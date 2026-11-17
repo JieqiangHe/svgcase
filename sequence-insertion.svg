@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Reference above alternate. The shaded interval is inserted between the retained flanks; not to scale. -->
+  <g id="sequence-insertion">
+    <g id="insertion-breakpoint-guides">
+      <line id="insertion-left-guide" class="ink" x1="128" y1="104" x2="104" y2="152" fill="none" stroke-dasharray="4 4"/>
+      <line id="insertion-right-guide" class="ink" x1="128" y1="104" x2="152" y2="152" fill="none" stroke-dasharray="4 4"/>
+    </g>
+    <g id="insertion-reference">
+      <rect id="insertion-reference-left-flank" class="fill ink" x="24" y="72" width="104" height="32"/>
+      <rect id="insertion-reference-right-flank" class="fill ink" x="128" y="72" width="104" height="32"/>
+    </g>
+    <g id="insertion-alternate">
+      <rect id="insertion-alternate-left-flank" class="fill ink" x="24" y="152" width="80" height="32"/>
+      <rect id="inserted-sequence" class="fill-accent ink" x="104" y="152" width="48" height="32"/>
+      <rect id="insertion-alternate-right-flank" class="fill ink" x="152" y="152" width="80" height="32"/>
+    </g>
+  </g>
+</svg>

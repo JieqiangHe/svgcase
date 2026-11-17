@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Inward-facing paired-end reads. The dashed interval is not sequenced by either mate. -->
+  <g id="paired-end-reads">
+    <line id="unsequenced-fragment-interval" class="ink" x1="88" y1="128" x2="168" y2="128" fill="none" stroke-dasharray="8 8"/>
+    <path id="first-mate-forward" class="fill ink" d="M24 112 H72 L88 128 L72 144 H24 Z"/>
+    <path id="second-mate-reverse" class="fill ink" d="M232 112 H184 L168 128 L184 144 H232 Z"/>
+  </g>
+</svg>

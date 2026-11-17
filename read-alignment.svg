@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Reference above mapped reads. Arrowheads indicate the mapped strand. -->
+  <g id="read-alignment">
+    <rect id="alignment-reference-interval" class="fill-accent ink" x="24" y="32" width="208" height="16"/>
+    <g id="mapped-read-stack">
+      <path id="aligned-read-1-forward" class="fill ink" d="M24 68 H104 L116 80 L104 92 H24 Z"/>
+      <path id="aligned-read-2-reverse" class="fill ink" d="M168 100 H76 L64 112 L76 124 H168 Z"/>
+      <path id="aligned-read-3-forward" class="fill ink" d="M96 132 H220 L232 144 L220 156 H96 Z"/>
+      <path id="aligned-read-4-forward" class="fill ink" d="M40 164 H164 L176 176 L164 188 H40 Z"/>
+      <path id="aligned-read-5-reverse" class="fill ink" d="M216 196 H140 L128 208 L140 220 H216 Z"/>
+    </g>
+  </g>
+</svg>

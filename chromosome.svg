@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Replicated chromosome: two sister chromatids joined at their centromeric regions. -->
+  <g id="chromosome">
+    <rect id="sister-centromere-connection" class="fill-accent ink" x="116" y="112" width="24" height="24" rx="8"/>
+    <g id="left-sister-chromatid">
+      <path id="left-chromatid-outline" class="fill ink" d="M88 28 C76 24 64 36 68 52 L100 112 C104 120 104 128 100 136 L52 200 C44 212 48 224 60 228 C72 232 84 224 88 212 L124 148 C128 132 128 116 124 100 L108 44 C104 36 100 28 88 28 Z"/>
+      <path id="left-centromeric-region" class="fill-accent ink" d="M100 112 C108 116 116 116 124 112 L124 136 C116 132 108 132 100 136 C104 128 104 120 100 112 Z"/>
+    </g>
+    <g id="right-sister-chromatid">
+      <path id="right-chromatid-outline" class="fill ink" d="M168 28 C180 24 192 36 188 52 L156 112 C152 120 152 128 156 136 L204 200 C212 212 208 224 196 228 C184 232 172 224 168 212 L132 148 C128 132 128 116 132 100 L148 44 C152 36 156 28 168 28 Z"/>
+      <path id="right-centromeric-region" class="fill-accent ink" d="M156 112 C148 116 140 116 132 112 L132 136 C140 132 148 132 156 136 C152 128 152 120 156 112 Z"/>
+    </g>
+  </g>
+</svg>

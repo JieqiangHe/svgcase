@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Schematic per-bin read depth; bar height represents coverage, without a numeric scale. -->
+  <g id="sequencing-coverage">
+    <g id="coverage-bins">
+      <rect id="coverage-bin-01" class="fill-accent ink" x="24" y="184" width="16" height="16"/>
+      <rect id="coverage-bin-02" class="fill-accent ink" x="40" y="168" width="16" height="32"/>
+      <rect id="coverage-bin-03" class="fill-accent ink" x="56" y="152" width="16" height="48"/>
+      <rect id="coverage-bin-04" class="fill-accent ink" x="72" y="120" width="16" height="80"/>
+      <rect id="coverage-bin-05" class="fill-accent ink" x="88" y="88" width="16" height="112"/>
+      <rect id="coverage-bin-06" class="fill-accent ink" x="104" y="64" width="16" height="136"/>
+      <rect id="coverage-bin-07" class="fill-accent ink" x="120" y="48" width="16" height="152"/>
+      <rect id="coverage-bin-08" class="fill-accent ink" x="136" y="72" width="16" height="128"/>
+      <rect id="coverage-bin-09" class="fill-accent ink" x="152" y="104" width="16" height="96"/>
+      <rect id="coverage-bin-10" class="fill-accent ink" x="168" y="136" width="16" height="64"/>
+      <rect id="coverage-bin-11" class="fill-accent ink" x="184" y="152" width="16" height="48"/>
+      <rect id="coverage-bin-12" class="fill-accent ink" x="200" y="168" width="16" height="32"/>
+      <rect id="coverage-bin-13" class="fill-accent ink" x="216" y="184" width="16" height="16"/>
+    </g>
+    <line id="coverage-zero-baseline" class="ink" x1="24" y1="200" x2="232" y2="200" fill="none"/>
+  </g>
+</svg>

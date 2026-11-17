@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Directional single-end read. Compartments indicate base positions, not nucleotide identities. -->
+  <g id="sequencing-read">
+    <g id="sequencing-read-bases">
+      <rect id="read-base-1" class="fill ink" x="24" y="112" width="32" height="32"/>
+      <rect id="read-base-2" class="fill ink" x="56" y="112" width="32" height="32"/>
+      <rect id="read-base-3" class="fill ink" x="88" y="112" width="32" height="32"/>
+      <rect id="read-base-4" class="fill ink" x="120" y="112" width="32" height="32"/>
+      <rect id="read-base-5" class="fill ink" x="152" y="112" width="32" height="32"/>
+    </g>
+    <path id="read-terminal-bases-and-direction" class="fill ink" d="M184 112 H208 L232 128 L208 144 H184 Z"/>
+  </g>
+</svg>
