@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="xylem-vessel">
+    <path id="xv-primary-wall" class="fill ink" d="M72 48 V208 C72 232 184 232 184 208 V48 Z" />
+    <path id="xv-spiral-secondary-wall-0" class="fill-accent ink" d="M72 64 C100 84 156 84 184 104 V116 C156 96 100 96 72 76 Z" />
+    <path id="xv-spiral-secondary-wall-1" class="fill-accent ink" d="M72 100 C100 120 156 120 184 140 V152 C156 132 100 132 72 112 Z" />
+    <path id="xv-spiral-secondary-wall-2" class="fill-accent ink" d="M72 136 C100 156 156 156 184 176 V188 C156 168 100 168 72 148 Z" />
+    <path id="xv-spiral-secondary-wall-3" class="fill-accent ink" d="M72 172 C100 192 156 192 184 212 V224 C156 204 100 204 72 184 Z" />
+    <ellipse id="xv-open-end-rim" class="fill-accent ink" cx="128" cy="48" rx="56" ry="16" />
+    <ellipse id="xv-lumen" class="fill ink" cx="128" cy="48" rx="40" ry="8" />
+    <path id="xv-longitudinal-wall-thickness" class="ink detail" d="M80 72 V204 M176 80 V208" fill="none" />
+  </g>
+</svg>

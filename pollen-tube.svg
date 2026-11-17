@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pollen-tube">
+    <circle id="pt-pollen-grain-wall" class="fill ink" cx="72" cy="64" r="36" />
+    <circle id="pt-pollen-grain-intine" class="fill-accent ink" cx="72" cy="64" r="28" />
+    <path id="pt-tube-wall" class="fill ink" d="M92 80 C128 88 128 132 160 148 C184 160 212 176 212 208 C212 228 188 232 184 212 C184 188 156 184 136 168 C100 144 108 112 80 100 Z" />
+    <path id="pt-tube-inner-wall" class="ink detail" d="M96 92 C120 108 116 136 144 156 C168 172 196 180 196 208" fill="none" />
+    <ellipse id="pt-vegetative-nucleus" class="fill-accent ink" cx="124" cy="136" rx="8" ry="12" />
+    <ellipse id="pt-sperm-cell-1" class="fill-accent ink" cx="156" cy="168" rx="8" ry="4" />
+    <ellipse id="pt-sperm-cell-2" class="fill-accent ink" cx="176" cy="184" rx="8" ry="4" />
+    <circle id="pt-apical-vesicle-0" class="fill ink" cx="196" cy="204" r="4" />
+    <circle id="pt-apical-vesicle-1" class="fill ink" cx="200" cy="216" r="4" />
+    <circle id="pt-apical-vesicle-2" class="fill ink" cx="188" cy="212" r="4" />
+  </g>
+</svg>

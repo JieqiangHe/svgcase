@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pavement-cell">
+    <path id="pv-cell-wall" class="fill ink" d="M84 36 C104 24 108 64 132 56 C156 48 148 24 176 36 C204 48 172 80 192 96 C216 112 232 88 228 124 C224 152 192 136 184 160 C180 184 216 184 196 212 C176 236 156 200 132 208 C108 216 112 236 84 224 C60 216 88 188 64 176 C40 164 24 188 28 152 C32 124 64 140 68 116 C72 92 36 92 48 64 C56 44 68 52 84 36 Z" />
+    <path id="pv-central-vacuole" class="fill-accent ink" d="M104 76 C120 68 144 80 164 88 C184 108 172 132 164 156 C156 184 128 192 104 176 C80 160 84 136 84 112 C84 92 88 84 104 76 Z" />
+    <ellipse id="pv-peripheral-nucleus" class="fill ink" cx="64" cy="152" rx="12" ry="8" />
+    <path id="pv-cytoplasmic-strand" class="ink detail" d="M76 148 C96 136 88 116 104 108" fill="none" />
+  </g>
+</svg>

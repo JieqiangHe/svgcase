@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="dicot-leaf">
+    <g id="dl-leaf">
+      <defs id="dl-leaf-venation-definitions">
+        <clipPath id="dl-leaf-venation-clip">
+          <path id="dl-leaf-venation-boundary" d="M116 212 C196 176 208 88 140 28 C56 68 48 160 116 212 Z" />
+        </clipPath>
+      </defs>
+      <path id="dl-leaf-blade" class="fill ink" d="M116 212 C196 176 208 88 140 28 C56 68 48 160 116 212 Z" />
+      <line id="dl-leaf-midvein" class="ink" x1="116" y1="212" x2="140" y2="28" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-0-0" class="ink detail" d="M120 176 Q104 152 96 148" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-0-2" class="ink detail" d="M120 176 Q144 156 152 156" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-1-0" class="ink detail" d="M124 144 Q108 120 84 120" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-1-2" class="ink detail" d="M124 144 Q148 128 168 128" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-2-0" class="ink detail" d="M128 116 Q112 92 88 88" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-2-2" class="ink detail" d="M128 116 Q152 96 176 100" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-3-0" class="ink detail" d="M132 88 Q116 64 96 60" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-3-2" class="ink detail" d="M132 88 Q156 68 176 68" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-4-0" class="ink detail" d="M136 60 Q116 36 112 36" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-secondary-vein-4-2" class="ink detail" d="M136 60 Q160 40 164 44" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-0-0" class="ink detail" d="M108 160 Q96 136 104 116" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-0-2" class="ink detail" d="M136 164 Q156 144 152 124" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-1-0" class="ink detail" d="M112 128 Q100 104 108 88" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-1-2" class="ink detail" d="M140 132 Q160 112 156 92" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-2-0" class="ink detail" d="M116 100 Q104 76 112 56" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+      <path id="dl-leaf-minor-vein-2-2" class="ink detail" d="M144 104 Q164 84 160 64" fill="none" clip-path="url(#dl-leaf-venation-clip)" />
+    </g>
+    <path id="dl-petiole" class="ink" d="M116 208 C108 220 112 228 104 232 M124 208 C116 224 124 228 116 232" fill="none" />
+  </g>
+</svg>
