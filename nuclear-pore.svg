@@ -6,21 +6,128 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Nuclear pore complex viewed along its transport axis, with an eightfold scaffold around the central channel. -->
   <g id="nuclear-pore">
-    <circle id="nuclear-pore-outer-scaffold-ring" class="fill ink" cx="128" cy="128" r="88"/>
-    <circle id="nuclear-pore-inner-scaffold-ring" class="fill-accent ink" cx="128" cy="128" r="56"/>
-    <g id="nuclear-pore-eightfold-subunits">
-      <circle id="nuclear-pore-scaffold-subunit-1" class="fill ink" cx="128" cy="64" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-2" class="fill ink" cx="176" cy="80" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-3" class="fill ink" cx="192" cy="128" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-4" class="fill ink" cx="176" cy="176" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-5" class="fill ink" cx="128" cy="192" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-6" class="fill ink" cx="80" cy="176" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-7" class="fill ink" cx="64" cy="128" r="16"/>
-      <circle id="nuclear-pore-scaffold-subunit-8" class="fill ink" cx="80" cy="80" r="16"/>
+    <g id="nuclear-pore-outer-scaffold-ring-layered-part">
+      <defs id="nuclear-pore-outer-scaffold-ring-layered-part-definitions">
+        <clipPath id="nuclear-pore-outer-scaffold-ring-volume-clip" clipPathUnits="userSpaceOnUse">
+          <circle cx="128" cy="128" r="88" id="nuclear-pore-outer-scaffold-ring-shade-boundary" />
+        </clipPath>
+      </defs>
+      <circle id="nuclear-pore-outer-scaffold-ring" class="fill ink" cx="128" cy="128" r="88" />
+      <path id="nuclear-pore-outer-scaffold-ring-lower-side-face" class="fill-accent" d="M76 204 C176 196 196 112 176 40 H224 V224 H32 Z" clip-path="url(#nuclear-pore-outer-scaffold-ring-volume-clip)" />
+      <circle id="nuclear-pore-outer-scaffold-ring-surface-outline" class="ink" cx="128" cy="128" r="88" fill="none" />
     </g>
-    <circle id="nuclear-pore-central-transport-channel" class="fill ink" cx="128" cy="128" r="28"/>
+    <g id="nuclear-pore-inner-scaffold-ring-layered-part">
+      <defs id="nuclear-pore-inner-scaffold-ring-layered-part-definitions">
+        <clipPath id="nuclear-pore-inner-scaffold-ring-volume-clip" clipPathUnits="userSpaceOnUse">
+          <circle cx="128" cy="128" r="56" id="nuclear-pore-inner-scaffold-ring-shade-boundary" />
+        </clipPath>
+      </defs>
+      <circle id="nuclear-pore-inner-scaffold-ring" class="fill-accent ink" cx="128" cy="128" r="56" />
+      <path id="nuclear-pore-inner-scaffold-ring-lower-side-face" class="fill-deep" d="M92 176 C160 172 172 116 156 72 H192 V192 H64 Z" clip-path="url(#nuclear-pore-inner-scaffold-ring-volume-clip)" />
+      <circle id="nuclear-pore-inner-scaffold-ring-surface-outline" class="ink" cx="128" cy="128" r="56" fill="none" />
+    </g>
+    <g id="nuclear-pore-eightfold-subunits">
+      <g id="nuclear-pore-scaffold-subunit-1-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-1-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-1-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="128" cy="64" r="16" id="nuclear-pore-scaffold-subunit-1-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-1" class="fill ink" cx="128" cy="64" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-1-lower-side-face" class="fill-accent" d="M116 80 C136 76 140 60 136 48 H152 V88 H104 Z" clip-path="url(#nuclear-pore-scaffold-subunit-1-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-1-surface-outline" class="ink" cx="128" cy="64" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-2-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-2-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-2-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="176" cy="80" r="16" id="nuclear-pore-scaffold-subunit-2-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-2" class="fill ink" cx="176" cy="80" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-2-lower-side-face" class="fill-accent" d="M164 96 C184 92 188 76 184 64 H200 V104 H152 Z" clip-path="url(#nuclear-pore-scaffold-subunit-2-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-2-surface-outline" class="ink" cx="176" cy="80" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-3-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-3-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-3-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="192" cy="128" r="16" id="nuclear-pore-scaffold-subunit-3-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-3" class="fill ink" cx="192" cy="128" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-3-lower-side-face" class="fill-accent" d="M180 144 C200 140 204 124 200 112 H216 V152 H168 Z" clip-path="url(#nuclear-pore-scaffold-subunit-3-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-3-surface-outline" class="ink" cx="192" cy="128" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-4-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-4-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-4-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="176" cy="176" r="16" id="nuclear-pore-scaffold-subunit-4-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-4" class="fill ink" cx="176" cy="176" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-4-lower-side-face" class="fill-accent" d="M164 192 C184 188 188 172 184 160 H200 V200 H152 Z" clip-path="url(#nuclear-pore-scaffold-subunit-4-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-4-surface-outline" class="ink" cx="176" cy="176" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-5-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-5-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-5-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="128" cy="192" r="16" id="nuclear-pore-scaffold-subunit-5-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-5" class="fill ink" cx="128" cy="192" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-5-lower-side-face" class="fill-accent" d="M116 208 C136 204 140 188 136 176 H152 V216 H104 Z" clip-path="url(#nuclear-pore-scaffold-subunit-5-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-5-surface-outline" class="ink" cx="128" cy="192" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-6-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-6-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-6-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="80" cy="176" r="16" id="nuclear-pore-scaffold-subunit-6-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-6" class="fill ink" cx="80" cy="176" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-6-lower-side-face" class="fill-accent" d="M68 192 C88 188 92 172 88 160 H104 V200 H56 Z" clip-path="url(#nuclear-pore-scaffold-subunit-6-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-6-surface-outline" class="ink" cx="80" cy="176" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-7-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-7-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-7-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="64" cy="128" r="16" id="nuclear-pore-scaffold-subunit-7-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-7" class="fill ink" cx="64" cy="128" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-7-lower-side-face" class="fill-accent" d="M52 144 C72 140 76 124 72 112 H88 V152 H40 Z" clip-path="url(#nuclear-pore-scaffold-subunit-7-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-7-surface-outline" class="ink" cx="64" cy="128" r="16" fill="none" />
+      </g>
+      <g id="nuclear-pore-scaffold-subunit-8-layered-part">
+        <defs id="nuclear-pore-scaffold-subunit-8-layered-part-definitions">
+          <clipPath id="nuclear-pore-scaffold-subunit-8-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="80" cy="80" r="16" id="nuclear-pore-scaffold-subunit-8-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="nuclear-pore-scaffold-subunit-8" class="fill ink" cx="80" cy="80" r="16" />
+        <path id="nuclear-pore-scaffold-subunit-8-lower-side-face" class="fill-accent" d="M68 96 C88 92 92 76 88 64 H104 V104 H56 Z" clip-path="url(#nuclear-pore-scaffold-subunit-8-volume-clip)" />
+        <circle id="nuclear-pore-scaffold-subunit-8-surface-outline" class="ink" cx="80" cy="80" r="16" fill="none" />
+      </g>
+    </g>
+    <g id="nuclear-pore-central-transport-channel-layered-part">
+      <defs id="nuclear-pore-central-transport-channel-layered-part-definitions">
+        <clipPath id="nuclear-pore-central-transport-channel-volume-clip" clipPathUnits="userSpaceOnUse">
+          <circle cx="128" cy="128" r="28" id="nuclear-pore-central-transport-channel-shade-boundary" />
+        </clipPath>
+      </defs>
+      <circle id="nuclear-pore-central-transport-channel" class="fill ink" cx="128" cy="128" r="28" />
+      <path id="nuclear-pore-central-transport-channel-lower-side-face" class="fill-accent" d="M112 152 C144 152 152 124 144 100 H164 V164 H92 Z" clip-path="url(#nuclear-pore-central-transport-channel-volume-clip)" />
+      <circle id="nuclear-pore-central-transport-channel-surface-outline" class="ink" cx="128" cy="128" r="28" fill="none" />
+    </g>
+    <path id="npc-peripheral-filament-0" class="ink detail" d="M128 64 Q128 64 128 32" fill="none" />
+    <path id="npc-peripheral-filament-1" class="ink detail" d="M176 80 Q208 80 208 48" fill="none" />
+    <path id="npc-peripheral-filament-2" class="ink detail" d="M192 128 Q224 128 224 128" fill="none" />
+    <path id="npc-peripheral-filament-3" class="ink detail" d="M176 176 Q208 176 208 208" fill="none" />
+    <path id="npc-peripheral-filament-4" class="ink detail" d="M128 192 Q128 192 128 224" fill="none" />
+    <path id="npc-peripheral-filament-5" class="ink detail" d="M80 176 Q48 176 48 208" fill="none" />
+    <path id="npc-peripheral-filament-6" class="ink detail" d="M64 128 Q32 128 32 128" fill="none" />
+    <path id="npc-peripheral-filament-7" class="ink detail" d="M80 80 Q48 80 48 48" fill="none" />
   </g>
 </svg>

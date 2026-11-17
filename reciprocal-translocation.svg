@@ -6,28 +6,28 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Two reference intervals above their derivatives. Distal segments exchange reciprocally; not to scale. -->
   <g id="reciprocal-translocation">
     <g id="translocation-exchange-guides">
-      <line id="translocation-a-to-b-guide" class="ink" x1="88" y1="104" x2="208" y2="152" fill="none" stroke-dasharray="4 4"/>
-      <line id="translocation-b-to-a-guide" class="ink" x1="208" y1="104" x2="88" y2="152" fill="none" stroke-dasharray="4 4"/>
+      <line id="translocation-a-to-b-guide" class="ink detail" x1="88" y1="104" x2="208" y2="152" fill="none" stroke-dasharray="4 4" />
+      <line id="translocation-b-to-a-guide" class="ink detail" x1="208" y1="104" x2="88" y2="152" fill="none" stroke-dasharray="4 4" />
     </g>
     <g id="translocation-reference-a">
-      <rect id="translocation-reference-a-proximal" class="fill ink" x="24" y="72" width="40" height="32"/>
-      <rect id="translocation-reference-a-distal" class="fill-accent ink" x="64" y="72" width="48" height="32"/>
+      <rect id="translocation-reference-a-proximal" class="fill ink" x="24" y="72" width="40" height="32" rx="8" />
+      <rect id="translocation-reference-a-distal" class="fill-accent ink" x="64" y="72" width="48" height="32" rx="8" />
     </g>
     <g id="translocation-reference-b">
-      <rect id="translocation-reference-b-proximal" class="fill-accent ink" x="144" y="72" width="40" height="32"/>
-      <rect id="translocation-reference-b-distal" class="fill ink" x="184" y="72" width="48" height="32"/>
+      <rect id="translocation-reference-b-proximal" class="fill-accent ink" x="144" y="72" width="40" height="32" rx="8" />
+      <rect id="translocation-reference-b-distal" class="fill ink" x="184" y="72" width="48" height="32" rx="8" />
     </g>
     <g id="translocation-derivative-a">
-      <rect id="translocation-derivative-a-retained-proximal" class="fill ink" x="24" y="152" width="40" height="32"/>
-      <rect id="translocation-derivative-a-received-distal" class="fill ink" x="64" y="152" width="48" height="32"/>
+      <rect id="translocation-derivative-a-retained-proximal" class="fill ink" x="24" y="152" width="40" height="32" rx="8" />
+      <rect id="translocation-derivative-a-received-distal" class="fill ink" x="64" y="152" width="48" height="32" rx="8" />
     </g>
     <g id="translocation-derivative-b">
-      <rect id="translocation-derivative-b-retained-proximal" class="fill-accent ink" x="144" y="152" width="40" height="32"/>
-      <rect id="translocation-derivative-b-received-distal" class="fill-accent ink" x="184" y="152" width="48" height="32"/>
+      <rect id="translocation-derivative-b-retained-proximal" class="fill-accent ink" x="144" y="152" width="40" height="32" rx="8" />
+      <rect id="translocation-derivative-b-received-distal" class="fill-accent ink" x="184" y="152" width="48" height="32" rx="8" />
     </g>
   </g>
 </svg>

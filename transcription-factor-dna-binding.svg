@@ -6,29 +6,56 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- A generic transcription factor at a highlighted DNA binding interval; protein geometry is a functional symbol. -->
   <g id="transcription-factor-dna-binding">
-    <rect id="tf-binding-dna-interval" class="fill-accent ink" x="88" y="160" width="80" height="32"/>
+    <rect id="tf-binding-dna-interval" class="fill-accent ink" x="88" y="160" width="80" height="32" rx="8" />
     <g id="tf-binding-duplex-dna">
-      <line id="tf-binding-duplex-dna-strand-1" class="ink" x1="24" y1="168" x2="232" y2="168" fill="none"/>
-      <line id="tf-binding-duplex-dna-strand-2" class="ink" x1="24" y1="184" x2="232" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-1" class="ink" x1="32" y1="168" x2="32" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-2" class="ink" x1="48" y1="168" x2="48" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-3" class="ink" x1="64" y1="168" x2="64" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-4" class="ink" x1="80" y1="168" x2="80" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-5" class="ink" x1="96" y1="168" x2="96" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-6" class="ink" x1="112" y1="168" x2="112" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-7" class="ink" x1="128" y1="168" x2="128" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-8" class="ink" x1="144" y1="168" x2="144" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-9" class="ink" x1="160" y1="168" x2="160" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-10" class="ink" x1="176" y1="168" x2="176" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-11" class="ink" x1="192" y1="168" x2="192" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-12" class="ink" x1="208" y1="168" x2="208" y2="184" fill="none"/>
-      <line id="tf-binding-duplex-dna-base-pair-13" class="ink" x1="224" y1="168" x2="224" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-strand-1" class="ink" x1="24" y1="168" x2="232" y2="168" fill="none" />
+      <line id="tf-binding-duplex-dna-strand-2" class="ink" x1="24" y1="184" x2="232" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-1" class="ink detail" x1="32" y1="168" x2="32" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-2" class="ink detail" x1="48" y1="168" x2="48" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-3" class="ink detail" x1="64" y1="168" x2="64" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-4" class="ink detail" x1="80" y1="168" x2="80" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-5" class="ink detail" x1="96" y1="168" x2="96" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-6" class="ink detail" x1="112" y1="168" x2="112" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-7" class="ink detail" x1="128" y1="168" x2="128" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-8" class="ink detail" x1="144" y1="168" x2="144" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-9" class="ink detail" x1="160" y1="168" x2="160" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-10" class="ink detail" x1="176" y1="168" x2="176" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-11" class="ink detail" x1="192" y1="168" x2="192" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-12" class="ink detail" x1="208" y1="168" x2="208" y2="184" fill="none" />
+      <line id="tf-binding-duplex-dna-base-pair-13" class="ink detail" x1="224" y1="168" x2="224" y2="184" fill="none" />
     </g>
-    <path id="tf-binding-protein-outline" class="fill ink" d="M72 164 C48 144 48 100 72 92 C64 60 100 44 124 68 C152 40 192 64 184 96 C212 112 208 148 184 164 H156 L144 148 H112 L100 164 Z"/>
-    <ellipse id="tf-binding-left-contact-domain" class="fill-accent ink" cx="100" cy="132" rx="20" ry="28"/>
-    <ellipse id="tf-binding-right-contact-domain" class="fill-accent ink" cx="156" cy="132" rx="20" ry="28"/>
+    <g id="tf-binding-protein-outline-layered-part">
+      <defs id="tf-binding-protein-outline-layered-part-definitions">
+        <clipPath id="tf-binding-protein-outline-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M72 164 C48 144 48 100 72 92 C64 60 100 44 124 68 C152 40 192 64 184 96 C212 112 208 148 184 164 H156 L144 148 H112 L100 164 Z" id="tf-binding-protein-outline-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="tf-binding-protein-outline" class="fill ink" d="M72 164 C48 144 48 100 72 92 C64 60 100 44 124 68 C152 40 192 64 184 96 C212 112 208 148 184 164 H156 L144 148 H112 L100 164 Z" />
+      <path id="tf-binding-protein-outline-lower-side-face" class="fill-accent" d="M84 156 C172 152 188 100 168 56 H212 V172 H44 Z" clip-path="url(#tf-binding-protein-outline-volume-clip)" />
+      <path id="tf-binding-protein-outline-surface-outline" class="ink" d="M72 164 C48 144 48 100 72 92 C64 60 100 44 124 68 C152 40 192 64 184 96 C212 112 208 148 184 164 H156 L144 148 H112 L100 164 Z" fill="none" />
+    </g>
+    <g id="tf-binding-left-contact-domain-layered-part">
+      <defs id="tf-binding-left-contact-domain-layered-part-definitions">
+        <clipPath id="tf-binding-left-contact-domain-volume-clip" clipPathUnits="userSpaceOnUse">
+          <ellipse cx="100" cy="132" rx="20" ry="28" id="tf-binding-left-contact-domain-shade-boundary" />
+        </clipPath>
+      </defs>
+      <ellipse id="tf-binding-left-contact-domain" class="fill-accent ink" cx="100" cy="132" rx="20" ry="28" />
+      <path id="tf-binding-left-contact-domain-lower-side-face" class="fill-deep" d="M88 156 C112 156 116 128 112 104 H128 V168 H72 Z" clip-path="url(#tf-binding-left-contact-domain-volume-clip)" />
+      <ellipse id="tf-binding-left-contact-domain-surface-outline" class="ink" cx="100" cy="132" rx="20" ry="28" fill="none" />
+    </g>
+    <g id="tf-binding-right-contact-domain-layered-part">
+      <defs id="tf-binding-right-contact-domain-layered-part-definitions">
+        <clipPath id="tf-binding-right-contact-domain-volume-clip" clipPathUnits="userSpaceOnUse">
+          <ellipse cx="156" cy="132" rx="20" ry="28" id="tf-binding-right-contact-domain-shade-boundary" />
+        </clipPath>
+      </defs>
+      <ellipse id="tf-binding-right-contact-domain" class="fill-accent ink" cx="156" cy="132" rx="20" ry="28" />
+      <path id="tf-binding-right-contact-domain-lower-side-face" class="fill-deep" d="M144 156 C168 156 172 128 168 104 H184 V168 H128 Z" clip-path="url(#tf-binding-right-contact-domain-volume-clip)" />
+      <ellipse id="tf-binding-right-contact-domain-surface-outline" class="ink" cx="156" cy="132" rx="20" ry="28" fill="none" />
+    </g>
   </g>
 </svg>

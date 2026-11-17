@@ -6,167 +6,815 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Hollow microtubule with alpha/beta-tubulin dimers. Only the visible wall protofilaments are drawn. -->
   <g id="microtubule">
-    <path id="microtubule-wall-outline" class="fill ink" d="M72 64 V192 C72 220 184 220 184 192 V64 Z"/>
+    <g id="microtubule-wall-outline-layered-part">
+      <defs id="microtubule-wall-outline-layered-part-definitions">
+        <clipPath id="microtubule-wall-outline-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M72 64 V192 C72 220 184 220 184 192 V64 Z" id="microtubule-wall-outline-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="microtubule-wall-outline" class="fill ink" d="M72 64 V192 C72 220 184 220 184 192 V64 Z" />
+      <path id="microtubule-wall-outline-lower-side-face" class="fill-accent" d="M92 200 C160 196 172 124 156 64 H192 V224 H64 Z" clip-path="url(#microtubule-wall-outline-volume-clip)" />
+      <path id="microtubule-wall-outline-surface-outline" class="ink" d="M72 64 V192 C72 220 184 220 184 192 V64 Z" fill="none" />
+    </g>
     <g id="microtubule-visible-protofilaments">
       <g id="microtubule-protofilament-1">
         <g id="microtubule-tubulin-dimer-1-1">
-          <rect id="microtubule-dimer-body-1-1" class="fill ink" x="72" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-1-1" class="ink" x1="72" y1="88" x2="88" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-0-0-layered-part">
+            <defs id="mt-alpha-tubulin-0-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-0-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-0-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-0-0" class="fill ink" cx="80" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-0-0-lower-side-face" class="fill-accent" d="M76 92 C84 92 88 84 84 76 H96 V100 H64 Z" clip-path="url(#mt-alpha-tubulin-0-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-0-0-surface-outline" class="ink" cx="80" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-0-0-layered-part">
+            <defs id="mt-beta-tubulin-0-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-0-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="96" rx="8" ry="8" id="mt-beta-tubulin-0-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-0-0" class="fill-accent ink" cx="80" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-0-0-lower-side-face" class="fill-deep" d="M76 104 C84 104 88 96 84 88 H96 V112 H64 Z" clip-path="url(#mt-beta-tubulin-0-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-0-0-surface-outline" class="ink" cx="80" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-1-2">
-          <rect id="microtubule-dimer-body-1-2" class="fill ink" x="72" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-1-2" class="ink" x1="72" y1="112" x2="88" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-0-1-layered-part">
+            <defs id="mt-alpha-tubulin-0-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-0-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-0-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-0-1" class="fill ink" cx="80" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-0-1-lower-side-face" class="fill-accent" d="M76 116 C84 116 88 108 84 100 H96 V124 H64 Z" clip-path="url(#mt-alpha-tubulin-0-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-0-1-surface-outline" class="ink" cx="80" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-0-1-layered-part">
+            <defs id="mt-beta-tubulin-0-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-0-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="120" rx="8" ry="8" id="mt-beta-tubulin-0-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-0-1" class="fill-accent ink" cx="80" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-0-1-lower-side-face" class="fill-deep" d="M76 128 C84 128 88 120 84 112 H96 V136 H64 Z" clip-path="url(#mt-beta-tubulin-0-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-0-1-surface-outline" class="ink" cx="80" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-1-3">
-          <rect id="microtubule-dimer-body-1-3" class="fill ink" x="72" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-1-3" class="ink" x1="72" y1="136" x2="88" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-0-2-layered-part">
+            <defs id="mt-alpha-tubulin-0-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-0-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-0-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-0-2" class="fill ink" cx="80" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-0-2-lower-side-face" class="fill-accent" d="M76 140 C84 140 88 132 84 124 H96 V148 H64 Z" clip-path="url(#mt-alpha-tubulin-0-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-0-2-surface-outline" class="ink" cx="80" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-0-2-layered-part">
+            <defs id="mt-beta-tubulin-0-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-0-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="144" rx="8" ry="8" id="mt-beta-tubulin-0-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-0-2" class="fill-accent ink" cx="80" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-0-2-lower-side-face" class="fill-deep" d="M76 152 C84 152 88 144 84 136 H96 V160 H64 Z" clip-path="url(#mt-beta-tubulin-0-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-0-2-surface-outline" class="ink" cx="80" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-1-4">
-          <rect id="microtubule-dimer-body-1-4" class="fill ink" x="72" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-1-4" class="ink" x1="72" y1="160" x2="88" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-0-3-layered-part">
+            <defs id="mt-alpha-tubulin-0-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-0-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-0-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-0-3" class="fill ink" cx="80" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-0-3-lower-side-face" class="fill-accent" d="M76 164 C84 164 88 156 84 148 H96 V172 H64 Z" clip-path="url(#mt-alpha-tubulin-0-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-0-3-surface-outline" class="ink" cx="80" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-0-3-layered-part">
+            <defs id="mt-beta-tubulin-0-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-0-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="168" rx="8" ry="8" id="mt-beta-tubulin-0-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-0-3" class="fill-accent ink" cx="80" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-0-3-lower-side-face" class="fill-deep" d="M76 176 C84 176 88 168 84 160 H96 V184 H64 Z" clip-path="url(#mt-beta-tubulin-0-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-0-3-surface-outline" class="ink" cx="80" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-1-5">
-          <rect id="microtubule-dimer-body-1-5" class="fill ink" x="72" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-1-5" class="ink" x1="72" y1="184" x2="88" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-0-4-layered-part">
+            <defs id="mt-alpha-tubulin-0-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-0-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-0-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-0-4" class="fill ink" cx="80" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-0-4-lower-side-face" class="fill-accent" d="M76 188 C84 188 88 180 84 172 H96 V196 H64 Z" clip-path="url(#mt-alpha-tubulin-0-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-0-4-surface-outline" class="ink" cx="80" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-0-4-layered-part">
+            <defs id="mt-beta-tubulin-0-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-0-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="80" cy="192" rx="8" ry="8" id="mt-beta-tubulin-0-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-0-4" class="fill-accent ink" cx="80" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-0-4-lower-side-face" class="fill-deep" d="M76 200 C84 200 88 192 84 184 H96 V208 H64 Z" clip-path="url(#mt-beta-tubulin-0-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-0-4-surface-outline" class="ink" cx="80" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-2">
         <g id="microtubule-tubulin-dimer-2-1">
-          <rect id="microtubule-dimer-body-2-1" class="fill ink" x="88" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-2-1" class="ink" x1="88" y1="88" x2="104" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-1-0-layered-part">
+            <defs id="mt-alpha-tubulin-1-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-1-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-1-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-1-0" class="fill ink" cx="96" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-1-0-lower-side-face" class="fill-accent" d="M92 92 C100 92 104 84 100 76 H112 V100 H80 Z" clip-path="url(#mt-alpha-tubulin-1-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-1-0-surface-outline" class="ink" cx="96" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-1-0-layered-part">
+            <defs id="mt-beta-tubulin-1-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-1-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="96" rx="8" ry="8" id="mt-beta-tubulin-1-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-1-0" class="fill-accent ink" cx="96" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-1-0-lower-side-face" class="fill-deep" d="M92 104 C100 104 104 96 100 88 H112 V112 H80 Z" clip-path="url(#mt-beta-tubulin-1-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-1-0-surface-outline" class="ink" cx="96" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-2-2">
-          <rect id="microtubule-dimer-body-2-2" class="fill ink" x="88" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-2-2" class="ink" x1="88" y1="112" x2="104" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-1-1-layered-part">
+            <defs id="mt-alpha-tubulin-1-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-1-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-1-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-1-1" class="fill ink" cx="96" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-1-1-lower-side-face" class="fill-accent" d="M92 116 C100 116 104 108 100 100 H112 V124 H80 Z" clip-path="url(#mt-alpha-tubulin-1-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-1-1-surface-outline" class="ink" cx="96" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-1-1-layered-part">
+            <defs id="mt-beta-tubulin-1-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-1-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="120" rx="8" ry="8" id="mt-beta-tubulin-1-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-1-1" class="fill-accent ink" cx="96" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-1-1-lower-side-face" class="fill-deep" d="M92 128 C100 128 104 120 100 112 H112 V136 H80 Z" clip-path="url(#mt-beta-tubulin-1-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-1-1-surface-outline" class="ink" cx="96" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-2-3">
-          <rect id="microtubule-dimer-body-2-3" class="fill ink" x="88" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-2-3" class="ink" x1="88" y1="136" x2="104" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-1-2-layered-part">
+            <defs id="mt-alpha-tubulin-1-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-1-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-1-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-1-2" class="fill ink" cx="96" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-1-2-lower-side-face" class="fill-accent" d="M92 140 C100 140 104 132 100 124 H112 V148 H80 Z" clip-path="url(#mt-alpha-tubulin-1-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-1-2-surface-outline" class="ink" cx="96" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-1-2-layered-part">
+            <defs id="mt-beta-tubulin-1-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-1-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="144" rx="8" ry="8" id="mt-beta-tubulin-1-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-1-2" class="fill-accent ink" cx="96" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-1-2-lower-side-face" class="fill-deep" d="M92 152 C100 152 104 144 100 136 H112 V160 H80 Z" clip-path="url(#mt-beta-tubulin-1-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-1-2-surface-outline" class="ink" cx="96" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-2-4">
-          <rect id="microtubule-dimer-body-2-4" class="fill ink" x="88" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-2-4" class="ink" x1="88" y1="160" x2="104" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-1-3-layered-part">
+            <defs id="mt-alpha-tubulin-1-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-1-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-1-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-1-3" class="fill ink" cx="96" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-1-3-lower-side-face" class="fill-accent" d="M92 164 C100 164 104 156 100 148 H112 V172 H80 Z" clip-path="url(#mt-alpha-tubulin-1-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-1-3-surface-outline" class="ink" cx="96" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-1-3-layered-part">
+            <defs id="mt-beta-tubulin-1-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-1-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="168" rx="8" ry="8" id="mt-beta-tubulin-1-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-1-3" class="fill-accent ink" cx="96" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-1-3-lower-side-face" class="fill-deep" d="M92 176 C100 176 104 168 100 160 H112 V184 H80 Z" clip-path="url(#mt-beta-tubulin-1-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-1-3-surface-outline" class="ink" cx="96" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-2-5">
-          <rect id="microtubule-dimer-body-2-5" class="fill ink" x="88" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-2-5" class="ink" x1="88" y1="184" x2="104" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-1-4-layered-part">
+            <defs id="mt-alpha-tubulin-1-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-1-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-1-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-1-4" class="fill ink" cx="96" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-1-4-lower-side-face" class="fill-accent" d="M92 188 C100 188 104 180 100 172 H112 V196 H80 Z" clip-path="url(#mt-alpha-tubulin-1-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-1-4-surface-outline" class="ink" cx="96" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-1-4-layered-part">
+            <defs id="mt-beta-tubulin-1-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-1-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="96" cy="192" rx="8" ry="8" id="mt-beta-tubulin-1-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-1-4" class="fill-accent ink" cx="96" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-1-4-lower-side-face" class="fill-deep" d="M92 200 C100 200 104 192 100 184 H112 V208 H80 Z" clip-path="url(#mt-beta-tubulin-1-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-1-4-surface-outline" class="ink" cx="96" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-3">
         <g id="microtubule-tubulin-dimer-3-1">
-          <rect id="microtubule-dimer-body-3-1" class="fill ink" x="104" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-3-1" class="ink" x1="104" y1="88" x2="120" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-2-0-layered-part">
+            <defs id="mt-alpha-tubulin-2-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-2-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-2-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-2-0" class="fill ink" cx="112" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-2-0-lower-side-face" class="fill-accent" d="M108 92 C116 92 120 84 116 76 H128 V100 H96 Z" clip-path="url(#mt-alpha-tubulin-2-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-2-0-surface-outline" class="ink" cx="112" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-2-0-layered-part">
+            <defs id="mt-beta-tubulin-2-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-2-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="96" rx="8" ry="8" id="mt-beta-tubulin-2-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-2-0" class="fill-accent ink" cx="112" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-2-0-lower-side-face" class="fill-deep" d="M108 104 C116 104 120 96 116 88 H128 V112 H96 Z" clip-path="url(#mt-beta-tubulin-2-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-2-0-surface-outline" class="ink" cx="112" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-3-2">
-          <rect id="microtubule-dimer-body-3-2" class="fill ink" x="104" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-3-2" class="ink" x1="104" y1="112" x2="120" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-2-1-layered-part">
+            <defs id="mt-alpha-tubulin-2-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-2-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-2-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-2-1" class="fill ink" cx="112" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-2-1-lower-side-face" class="fill-accent" d="M108 116 C116 116 120 108 116 100 H128 V124 H96 Z" clip-path="url(#mt-alpha-tubulin-2-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-2-1-surface-outline" class="ink" cx="112" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-2-1-layered-part">
+            <defs id="mt-beta-tubulin-2-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-2-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="120" rx="8" ry="8" id="mt-beta-tubulin-2-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-2-1" class="fill-accent ink" cx="112" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-2-1-lower-side-face" class="fill-deep" d="M108 128 C116 128 120 120 116 112 H128 V136 H96 Z" clip-path="url(#mt-beta-tubulin-2-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-2-1-surface-outline" class="ink" cx="112" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-3-3">
-          <rect id="microtubule-dimer-body-3-3" class="fill ink" x="104" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-3-3" class="ink" x1="104" y1="136" x2="120" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-2-2-layered-part">
+            <defs id="mt-alpha-tubulin-2-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-2-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-2-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-2-2" class="fill ink" cx="112" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-2-2-lower-side-face" class="fill-accent" d="M108 140 C116 140 120 132 116 124 H128 V148 H96 Z" clip-path="url(#mt-alpha-tubulin-2-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-2-2-surface-outline" class="ink" cx="112" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-2-2-layered-part">
+            <defs id="mt-beta-tubulin-2-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-2-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="144" rx="8" ry="8" id="mt-beta-tubulin-2-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-2-2" class="fill-accent ink" cx="112" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-2-2-lower-side-face" class="fill-deep" d="M108 152 C116 152 120 144 116 136 H128 V160 H96 Z" clip-path="url(#mt-beta-tubulin-2-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-2-2-surface-outline" class="ink" cx="112" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-3-4">
-          <rect id="microtubule-dimer-body-3-4" class="fill ink" x="104" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-3-4" class="ink" x1="104" y1="160" x2="120" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-2-3-layered-part">
+            <defs id="mt-alpha-tubulin-2-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-2-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-2-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-2-3" class="fill ink" cx="112" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-2-3-lower-side-face" class="fill-accent" d="M108 164 C116 164 120 156 116 148 H128 V172 H96 Z" clip-path="url(#mt-alpha-tubulin-2-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-2-3-surface-outline" class="ink" cx="112" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-2-3-layered-part">
+            <defs id="mt-beta-tubulin-2-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-2-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="168" rx="8" ry="8" id="mt-beta-tubulin-2-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-2-3" class="fill-accent ink" cx="112" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-2-3-lower-side-face" class="fill-deep" d="M108 176 C116 176 120 168 116 160 H128 V184 H96 Z" clip-path="url(#mt-beta-tubulin-2-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-2-3-surface-outline" class="ink" cx="112" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-3-5">
-          <rect id="microtubule-dimer-body-3-5" class="fill ink" x="104" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-3-5" class="ink" x1="104" y1="184" x2="120" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-2-4-layered-part">
+            <defs id="mt-alpha-tubulin-2-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-2-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-2-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-2-4" class="fill ink" cx="112" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-2-4-lower-side-face" class="fill-accent" d="M108 188 C116 188 120 180 116 172 H128 V196 H96 Z" clip-path="url(#mt-alpha-tubulin-2-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-2-4-surface-outline" class="ink" cx="112" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-2-4-layered-part">
+            <defs id="mt-beta-tubulin-2-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-2-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="112" cy="192" rx="8" ry="8" id="mt-beta-tubulin-2-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-2-4" class="fill-accent ink" cx="112" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-2-4-lower-side-face" class="fill-deep" d="M108 200 C116 200 120 192 116 184 H128 V208 H96 Z" clip-path="url(#mt-beta-tubulin-2-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-2-4-surface-outline" class="ink" cx="112" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-4">
         <g id="microtubule-tubulin-dimer-4-1">
-          <rect id="microtubule-dimer-body-4-1" class="fill ink" x="120" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-4-1" class="ink" x1="120" y1="88" x2="136" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-3-0-layered-part">
+            <defs id="mt-alpha-tubulin-3-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-3-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-3-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-3-0" class="fill ink" cx="128" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-3-0-lower-side-face" class="fill-accent" d="M124 92 C132 92 136 84 132 76 H144 V100 H112 Z" clip-path="url(#mt-alpha-tubulin-3-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-3-0-surface-outline" class="ink" cx="128" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-3-0-layered-part">
+            <defs id="mt-beta-tubulin-3-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-3-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="96" rx="8" ry="8" id="mt-beta-tubulin-3-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-3-0" class="fill-accent ink" cx="128" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-3-0-lower-side-face" class="fill-deep" d="M124 104 C132 104 136 96 132 88 H144 V112 H112 Z" clip-path="url(#mt-beta-tubulin-3-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-3-0-surface-outline" class="ink" cx="128" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-4-2">
-          <rect id="microtubule-dimer-body-4-2" class="fill ink" x="120" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-4-2" class="ink" x1="120" y1="112" x2="136" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-3-1-layered-part">
+            <defs id="mt-alpha-tubulin-3-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-3-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-3-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-3-1" class="fill ink" cx="128" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-3-1-lower-side-face" class="fill-accent" d="M124 116 C132 116 136 108 132 100 H144 V124 H112 Z" clip-path="url(#mt-alpha-tubulin-3-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-3-1-surface-outline" class="ink" cx="128" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-3-1-layered-part">
+            <defs id="mt-beta-tubulin-3-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-3-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="120" rx="8" ry="8" id="mt-beta-tubulin-3-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-3-1" class="fill-accent ink" cx="128" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-3-1-lower-side-face" class="fill-deep" d="M124 128 C132 128 136 120 132 112 H144 V136 H112 Z" clip-path="url(#mt-beta-tubulin-3-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-3-1-surface-outline" class="ink" cx="128" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-4-3">
-          <rect id="microtubule-dimer-body-4-3" class="fill ink" x="120" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-4-3" class="ink" x1="120" y1="136" x2="136" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-3-2-layered-part">
+            <defs id="mt-alpha-tubulin-3-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-3-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-3-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-3-2" class="fill ink" cx="128" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-3-2-lower-side-face" class="fill-accent" d="M124 140 C132 140 136 132 132 124 H144 V148 H112 Z" clip-path="url(#mt-alpha-tubulin-3-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-3-2-surface-outline" class="ink" cx="128" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-3-2-layered-part">
+            <defs id="mt-beta-tubulin-3-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-3-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="144" rx="8" ry="8" id="mt-beta-tubulin-3-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-3-2" class="fill-accent ink" cx="128" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-3-2-lower-side-face" class="fill-deep" d="M124 152 C132 152 136 144 132 136 H144 V160 H112 Z" clip-path="url(#mt-beta-tubulin-3-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-3-2-surface-outline" class="ink" cx="128" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-4-4">
-          <rect id="microtubule-dimer-body-4-4" class="fill ink" x="120" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-4-4" class="ink" x1="120" y1="160" x2="136" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-3-3-layered-part">
+            <defs id="mt-alpha-tubulin-3-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-3-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-3-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-3-3" class="fill ink" cx="128" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-3-3-lower-side-face" class="fill-accent" d="M124 164 C132 164 136 156 132 148 H144 V172 H112 Z" clip-path="url(#mt-alpha-tubulin-3-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-3-3-surface-outline" class="ink" cx="128" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-3-3-layered-part">
+            <defs id="mt-beta-tubulin-3-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-3-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="168" rx="8" ry="8" id="mt-beta-tubulin-3-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-3-3" class="fill-accent ink" cx="128" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-3-3-lower-side-face" class="fill-deep" d="M124 176 C132 176 136 168 132 160 H144 V184 H112 Z" clip-path="url(#mt-beta-tubulin-3-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-3-3-surface-outline" class="ink" cx="128" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-4-5">
-          <rect id="microtubule-dimer-body-4-5" class="fill ink" x="120" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-4-5" class="ink" x1="120" y1="184" x2="136" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-3-4-layered-part">
+            <defs id="mt-alpha-tubulin-3-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-3-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-3-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-3-4" class="fill ink" cx="128" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-3-4-lower-side-face" class="fill-accent" d="M124 188 C132 188 136 180 132 172 H144 V196 H112 Z" clip-path="url(#mt-alpha-tubulin-3-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-3-4-surface-outline" class="ink" cx="128" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-3-4-layered-part">
+            <defs id="mt-beta-tubulin-3-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-3-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="128" cy="192" rx="8" ry="8" id="mt-beta-tubulin-3-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-3-4" class="fill-accent ink" cx="128" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-3-4-lower-side-face" class="fill-deep" d="M124 200 C132 200 136 192 132 184 H144 V208 H112 Z" clip-path="url(#mt-beta-tubulin-3-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-3-4-surface-outline" class="ink" cx="128" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-5">
         <g id="microtubule-tubulin-dimer-5-1">
-          <rect id="microtubule-dimer-body-5-1" class="fill ink" x="136" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-5-1" class="ink" x1="136" y1="88" x2="152" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-4-0-layered-part">
+            <defs id="mt-alpha-tubulin-4-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-4-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-4-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-4-0" class="fill ink" cx="144" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-4-0-lower-side-face" class="fill-accent" d="M140 92 C148 92 152 84 148 76 H160 V100 H128 Z" clip-path="url(#mt-alpha-tubulin-4-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-4-0-surface-outline" class="ink" cx="144" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-4-0-layered-part">
+            <defs id="mt-beta-tubulin-4-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-4-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="96" rx="8" ry="8" id="mt-beta-tubulin-4-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-4-0" class="fill-accent ink" cx="144" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-4-0-lower-side-face" class="fill-deep" d="M140 104 C148 104 152 96 148 88 H160 V112 H128 Z" clip-path="url(#mt-beta-tubulin-4-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-4-0-surface-outline" class="ink" cx="144" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-5-2">
-          <rect id="microtubule-dimer-body-5-2" class="fill ink" x="136" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-5-2" class="ink" x1="136" y1="112" x2="152" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-4-1-layered-part">
+            <defs id="mt-alpha-tubulin-4-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-4-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-4-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-4-1" class="fill ink" cx="144" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-4-1-lower-side-face" class="fill-accent" d="M140 116 C148 116 152 108 148 100 H160 V124 H128 Z" clip-path="url(#mt-alpha-tubulin-4-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-4-1-surface-outline" class="ink" cx="144" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-4-1-layered-part">
+            <defs id="mt-beta-tubulin-4-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-4-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="120" rx="8" ry="8" id="mt-beta-tubulin-4-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-4-1" class="fill-accent ink" cx="144" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-4-1-lower-side-face" class="fill-deep" d="M140 128 C148 128 152 120 148 112 H160 V136 H128 Z" clip-path="url(#mt-beta-tubulin-4-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-4-1-surface-outline" class="ink" cx="144" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-5-3">
-          <rect id="microtubule-dimer-body-5-3" class="fill ink" x="136" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-5-3" class="ink" x1="136" y1="136" x2="152" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-4-2-layered-part">
+            <defs id="mt-alpha-tubulin-4-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-4-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-4-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-4-2" class="fill ink" cx="144" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-4-2-lower-side-face" class="fill-accent" d="M140 140 C148 140 152 132 148 124 H160 V148 H128 Z" clip-path="url(#mt-alpha-tubulin-4-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-4-2-surface-outline" class="ink" cx="144" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-4-2-layered-part">
+            <defs id="mt-beta-tubulin-4-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-4-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="144" rx="8" ry="8" id="mt-beta-tubulin-4-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-4-2" class="fill-accent ink" cx="144" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-4-2-lower-side-face" class="fill-deep" d="M140 152 C148 152 152 144 148 136 H160 V160 H128 Z" clip-path="url(#mt-beta-tubulin-4-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-4-2-surface-outline" class="ink" cx="144" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-5-4">
-          <rect id="microtubule-dimer-body-5-4" class="fill ink" x="136" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-5-4" class="ink" x1="136" y1="160" x2="152" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-4-3-layered-part">
+            <defs id="mt-alpha-tubulin-4-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-4-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-4-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-4-3" class="fill ink" cx="144" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-4-3-lower-side-face" class="fill-accent" d="M140 164 C148 164 152 156 148 148 H160 V172 H128 Z" clip-path="url(#mt-alpha-tubulin-4-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-4-3-surface-outline" class="ink" cx="144" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-4-3-layered-part">
+            <defs id="mt-beta-tubulin-4-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-4-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="168" rx="8" ry="8" id="mt-beta-tubulin-4-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-4-3" class="fill-accent ink" cx="144" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-4-3-lower-side-face" class="fill-deep" d="M140 176 C148 176 152 168 148 160 H160 V184 H128 Z" clip-path="url(#mt-beta-tubulin-4-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-4-3-surface-outline" class="ink" cx="144" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-5-5">
-          <rect id="microtubule-dimer-body-5-5" class="fill ink" x="136" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-5-5" class="ink" x1="136" y1="184" x2="152" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-4-4-layered-part">
+            <defs id="mt-alpha-tubulin-4-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-4-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-4-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-4-4" class="fill ink" cx="144" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-4-4-lower-side-face" class="fill-accent" d="M140 188 C148 188 152 180 148 172 H160 V196 H128 Z" clip-path="url(#mt-alpha-tubulin-4-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-4-4-surface-outline" class="ink" cx="144" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-4-4-layered-part">
+            <defs id="mt-beta-tubulin-4-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-4-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="144" cy="192" rx="8" ry="8" id="mt-beta-tubulin-4-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-4-4" class="fill-accent ink" cx="144" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-4-4-lower-side-face" class="fill-deep" d="M140 200 C148 200 152 192 148 184 H160 V208 H128 Z" clip-path="url(#mt-beta-tubulin-4-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-4-4-surface-outline" class="ink" cx="144" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-6">
         <g id="microtubule-tubulin-dimer-6-1">
-          <rect id="microtubule-dimer-body-6-1" class="fill ink" x="152" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-6-1" class="ink" x1="152" y1="88" x2="168" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-5-0-layered-part">
+            <defs id="mt-alpha-tubulin-5-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-5-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-5-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-5-0" class="fill ink" cx="160" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-5-0-lower-side-face" class="fill-accent" d="M156 92 C164 92 168 84 164 76 H176 V100 H144 Z" clip-path="url(#mt-alpha-tubulin-5-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-5-0-surface-outline" class="ink" cx="160" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-5-0-layered-part">
+            <defs id="mt-beta-tubulin-5-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-5-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="96" rx="8" ry="8" id="mt-beta-tubulin-5-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-5-0" class="fill-accent ink" cx="160" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-5-0-lower-side-face" class="fill-deep" d="M156 104 C164 104 168 96 164 88 H176 V112 H144 Z" clip-path="url(#mt-beta-tubulin-5-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-5-0-surface-outline" class="ink" cx="160" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-6-2">
-          <rect id="microtubule-dimer-body-6-2" class="fill ink" x="152" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-6-2" class="ink" x1="152" y1="112" x2="168" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-5-1-layered-part">
+            <defs id="mt-alpha-tubulin-5-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-5-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-5-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-5-1" class="fill ink" cx="160" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-5-1-lower-side-face" class="fill-accent" d="M156 116 C164 116 168 108 164 100 H176 V124 H144 Z" clip-path="url(#mt-alpha-tubulin-5-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-5-1-surface-outline" class="ink" cx="160" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-5-1-layered-part">
+            <defs id="mt-beta-tubulin-5-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-5-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="120" rx="8" ry="8" id="mt-beta-tubulin-5-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-5-1" class="fill-accent ink" cx="160" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-5-1-lower-side-face" class="fill-deep" d="M156 128 C164 128 168 120 164 112 H176 V136 H144 Z" clip-path="url(#mt-beta-tubulin-5-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-5-1-surface-outline" class="ink" cx="160" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-6-3">
-          <rect id="microtubule-dimer-body-6-3" class="fill ink" x="152" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-6-3" class="ink" x1="152" y1="136" x2="168" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-5-2-layered-part">
+            <defs id="mt-alpha-tubulin-5-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-5-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-5-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-5-2" class="fill ink" cx="160" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-5-2-lower-side-face" class="fill-accent" d="M156 140 C164 140 168 132 164 124 H176 V148 H144 Z" clip-path="url(#mt-alpha-tubulin-5-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-5-2-surface-outline" class="ink" cx="160" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-5-2-layered-part">
+            <defs id="mt-beta-tubulin-5-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-5-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="144" rx="8" ry="8" id="mt-beta-tubulin-5-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-5-2" class="fill-accent ink" cx="160" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-5-2-lower-side-face" class="fill-deep" d="M156 152 C164 152 168 144 164 136 H176 V160 H144 Z" clip-path="url(#mt-beta-tubulin-5-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-5-2-surface-outline" class="ink" cx="160" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-6-4">
-          <rect id="microtubule-dimer-body-6-4" class="fill ink" x="152" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-6-4" class="ink" x1="152" y1="160" x2="168" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-5-3-layered-part">
+            <defs id="mt-alpha-tubulin-5-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-5-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-5-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-5-3" class="fill ink" cx="160" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-5-3-lower-side-face" class="fill-accent" d="M156 164 C164 164 168 156 164 148 H176 V172 H144 Z" clip-path="url(#mt-alpha-tubulin-5-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-5-3-surface-outline" class="ink" cx="160" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-5-3-layered-part">
+            <defs id="mt-beta-tubulin-5-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-5-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="168" rx="8" ry="8" id="mt-beta-tubulin-5-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-5-3" class="fill-accent ink" cx="160" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-5-3-lower-side-face" class="fill-deep" d="M156 176 C164 176 168 168 164 160 H176 V184 H144 Z" clip-path="url(#mt-beta-tubulin-5-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-5-3-surface-outline" class="ink" cx="160" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-6-5">
-          <rect id="microtubule-dimer-body-6-5" class="fill ink" x="152" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-6-5" class="ink" x1="152" y1="184" x2="168" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-5-4-layered-part">
+            <defs id="mt-alpha-tubulin-5-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-5-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-5-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-5-4" class="fill ink" cx="160" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-5-4-lower-side-face" class="fill-accent" d="M156 188 C164 188 168 180 164 172 H176 V196 H144 Z" clip-path="url(#mt-alpha-tubulin-5-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-5-4-surface-outline" class="ink" cx="160" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-5-4-layered-part">
+            <defs id="mt-beta-tubulin-5-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-5-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="160" cy="192" rx="8" ry="8" id="mt-beta-tubulin-5-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-5-4" class="fill-accent ink" cx="160" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-5-4-lower-side-face" class="fill-deep" d="M156 200 C164 200 168 192 164 184 H176 V208 H144 Z" clip-path="url(#mt-beta-tubulin-5-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-5-4-surface-outline" class="ink" cx="160" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
       <g id="microtubule-protofilament-7">
         <g id="microtubule-tubulin-dimer-7-1">
-          <rect id="microtubule-dimer-body-7-1" class="fill ink" x="168" y="76" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-7-1" class="ink" x1="168" y1="88" x2="184" y2="88" fill="none"/>
+          <g id="mt-alpha-tubulin-6-0-layered-part">
+            <defs id="mt-alpha-tubulin-6-0-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-6-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="84" rx="8" ry="8" id="mt-alpha-tubulin-6-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-6-0" class="fill ink" cx="176" cy="84" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-6-0-lower-side-face" class="fill-accent" d="M172 92 C180 92 184 84 180 76 H192 V100 H160 Z" clip-path="url(#mt-alpha-tubulin-6-0-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-6-0-surface-outline" class="ink" cx="176" cy="84" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-6-0-layered-part">
+            <defs id="mt-beta-tubulin-6-0-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-6-0-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="96" rx="8" ry="8" id="mt-beta-tubulin-6-0-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-6-0" class="fill-accent ink" cx="176" cy="96" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-6-0-lower-side-face" class="fill-deep" d="M172 104 C180 104 184 96 180 88 H192 V112 H160 Z" clip-path="url(#mt-beta-tubulin-6-0-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-6-0-surface-outline" class="ink" cx="176" cy="96" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-7-2">
-          <rect id="microtubule-dimer-body-7-2" class="fill ink" x="168" y="100" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-7-2" class="ink" x1="168" y1="112" x2="184" y2="112" fill="none"/>
+          <g id="mt-alpha-tubulin-6-1-layered-part">
+            <defs id="mt-alpha-tubulin-6-1-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-6-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="108" rx="8" ry="8" id="mt-alpha-tubulin-6-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-6-1" class="fill ink" cx="176" cy="108" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-6-1-lower-side-face" class="fill-accent" d="M172 116 C180 116 184 108 180 100 H192 V124 H160 Z" clip-path="url(#mt-alpha-tubulin-6-1-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-6-1-surface-outline" class="ink" cx="176" cy="108" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-6-1-layered-part">
+            <defs id="mt-beta-tubulin-6-1-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-6-1-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="120" rx="8" ry="8" id="mt-beta-tubulin-6-1-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-6-1" class="fill-accent ink" cx="176" cy="120" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-6-1-lower-side-face" class="fill-deep" d="M172 128 C180 128 184 120 180 112 H192 V136 H160 Z" clip-path="url(#mt-beta-tubulin-6-1-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-6-1-surface-outline" class="ink" cx="176" cy="120" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-7-3">
-          <rect id="microtubule-dimer-body-7-3" class="fill ink" x="168" y="124" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-7-3" class="ink" x1="168" y1="136" x2="184" y2="136" fill="none"/>
+          <g id="mt-alpha-tubulin-6-2-layered-part">
+            <defs id="mt-alpha-tubulin-6-2-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-6-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="132" rx="8" ry="8" id="mt-alpha-tubulin-6-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-6-2" class="fill ink" cx="176" cy="132" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-6-2-lower-side-face" class="fill-accent" d="M172 140 C180 140 184 132 180 124 H192 V148 H160 Z" clip-path="url(#mt-alpha-tubulin-6-2-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-6-2-surface-outline" class="ink" cx="176" cy="132" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-6-2-layered-part">
+            <defs id="mt-beta-tubulin-6-2-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-6-2-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="144" rx="8" ry="8" id="mt-beta-tubulin-6-2-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-6-2" class="fill-accent ink" cx="176" cy="144" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-6-2-lower-side-face" class="fill-deep" d="M172 152 C180 152 184 144 180 136 H192 V160 H160 Z" clip-path="url(#mt-beta-tubulin-6-2-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-6-2-surface-outline" class="ink" cx="176" cy="144" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-7-4">
-          <rect id="microtubule-dimer-body-7-4" class="fill ink" x="168" y="148" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-7-4" class="ink" x1="168" y1="160" x2="184" y2="160" fill="none"/>
+          <g id="mt-alpha-tubulin-6-3-layered-part">
+            <defs id="mt-alpha-tubulin-6-3-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-6-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="156" rx="8" ry="8" id="mt-alpha-tubulin-6-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-6-3" class="fill ink" cx="176" cy="156" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-6-3-lower-side-face" class="fill-accent" d="M172 164 C180 164 184 156 180 148 H192 V172 H160 Z" clip-path="url(#mt-alpha-tubulin-6-3-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-6-3-surface-outline" class="ink" cx="176" cy="156" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-6-3-layered-part">
+            <defs id="mt-beta-tubulin-6-3-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-6-3-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="168" rx="8" ry="8" id="mt-beta-tubulin-6-3-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-6-3" class="fill-accent ink" cx="176" cy="168" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-6-3-lower-side-face" class="fill-deep" d="M172 176 C180 176 184 168 180 160 H192 V184 H160 Z" clip-path="url(#mt-beta-tubulin-6-3-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-6-3-surface-outline" class="ink" cx="176" cy="168" rx="8" ry="8" fill="none" />
+          </g>
         </g>
         <g id="microtubule-tubulin-dimer-7-5">
-          <rect id="microtubule-dimer-body-7-5" class="fill ink" x="168" y="172" width="16" height="24" rx="4"/>
-          <line id="microtubule-dimer-interface-7-5" class="ink" x1="168" y1="184" x2="184" y2="184" fill="none"/>
+          <g id="mt-alpha-tubulin-6-4-layered-part">
+            <defs id="mt-alpha-tubulin-6-4-layered-part-definitions">
+              <clipPath id="mt-alpha-tubulin-6-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="180" rx="8" ry="8" id="mt-alpha-tubulin-6-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-alpha-tubulin-6-4" class="fill ink" cx="176" cy="180" rx="8" ry="8" />
+            <path id="mt-alpha-tubulin-6-4-lower-side-face" class="fill-accent" d="M172 188 C180 188 184 180 180 172 H192 V196 H160 Z" clip-path="url(#mt-alpha-tubulin-6-4-volume-clip)" />
+            <ellipse id="mt-alpha-tubulin-6-4-surface-outline" class="ink" cx="176" cy="180" rx="8" ry="8" fill="none" />
+          </g>
+          <g id="mt-beta-tubulin-6-4-layered-part">
+            <defs id="mt-beta-tubulin-6-4-layered-part-definitions">
+              <clipPath id="mt-beta-tubulin-6-4-volume-clip" clipPathUnits="userSpaceOnUse">
+                <ellipse cx="176" cy="192" rx="8" ry="8" id="mt-beta-tubulin-6-4-shade-boundary" />
+              </clipPath>
+            </defs>
+            <ellipse id="mt-beta-tubulin-6-4" class="fill-accent ink" cx="176" cy="192" rx="8" ry="8" />
+            <path id="mt-beta-tubulin-6-4-lower-side-face" class="fill-deep" d="M172 200 C180 200 184 192 180 184 H192 V208 H160 Z" clip-path="url(#mt-beta-tubulin-6-4-volume-clip)" />
+            <ellipse id="mt-beta-tubulin-6-4-surface-outline" class="ink" cx="176" cy="192" rx="8" ry="8" fill="none" />
+          </g>
         </g>
       </g>
     </g>
-    <ellipse id="microtubule-open-rim" class="fill-accent ink" cx="128" cy="64" rx="56" ry="20"/>
-    <ellipse id="microtubule-hollow-lumen" class="fill-deep ink" cx="128" cy="64" rx="32" ry="8"/>
+    <g id="microtubule-open-rim-layered-part">
+      <defs id="microtubule-open-rim-layered-part-definitions">
+        <clipPath id="microtubule-open-rim-volume-clip" clipPathUnits="userSpaceOnUse">
+          <ellipse cx="128" cy="64" rx="56" ry="20" id="microtubule-open-rim-shade-boundary" />
+        </clipPath>
+      </defs>
+      <ellipse id="microtubule-open-rim" class="fill-accent ink" cx="128" cy="64" rx="56" ry="20" />
+      <path id="microtubule-open-rim-lower-side-face" class="fill-deep" d="M92 80 C160 80 172 60 156 44 H192 V92 H64 Z" clip-path="url(#microtubule-open-rim-volume-clip)" />
+      <ellipse id="microtubule-open-rim-surface-outline" class="ink" cx="128" cy="64" rx="56" ry="20" fill="none" />
+    </g>
+    <ellipse id="microtubule-hollow-lumen" class="fill-deep ink" cx="128" cy="64" rx="32" ry="8" />
   </g>
 </svg>

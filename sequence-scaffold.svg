@@ -6,18 +6,18 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Ordered contigs with unresolved gaps. Arrows record contig placement orientation; gap lengths are schematic. -->
   <g id="sequence-scaffold">
-    <path id="scaffold-total-span" class="ink" d="M24 88 V80 H232 V88" fill="none"/>
+    <path id="scaffold-total-span" class="ink" d="M24 88 V80 H232 V88" fill="none" />
     <g id="scaffold-unresolved-gaps">
-      <line id="scaffold-gap-1" class="ink" x1="80" y1="128" x2="104" y2="128" fill="none" stroke-dasharray="4 4"/>
-      <line id="scaffold-gap-2" class="ink" x1="152" y1="128" x2="176" y2="128" fill="none" stroke-dasharray="4 4"/>
+      <line id="scaffold-gap-1" class="ink" x1="80" y1="128" x2="104" y2="128" fill="none" stroke-dasharray="4 4" />
+      <line id="scaffold-gap-2" class="ink" x1="152" y1="128" x2="176" y2="128" fill="none" stroke-dasharray="4 4" />
     </g>
     <g id="scaffold-ordered-oriented-contigs">
-      <path id="scaffold-contig-1-forward" class="fill ink" d="M24 112 H64 L80 128 L64 144 H24 Z"/>
-      <path id="scaffold-contig-2-reverse" class="fill ink" d="M152 112 H120 L104 128 L120 144 H152 Z"/>
-      <path id="scaffold-contig-3-forward" class="fill ink" d="M176 112 H216 L232 128 L216 144 H176 Z"/>
+      <path id="scaffold-contig-1-forward" class="fill ink" d="M24 116 Q24 112 28 112 L60 112 Q64 112 68 116 L76 124 Q80 128 76 132 L68 140 Q64 144 60 144 L28 144 Q24 144 24 140 Z" />
+      <path id="scaffold-contig-2-reverse" class="fill ink" d="M152 116 Q152 112 148 112 L124 112 Q120 112 116 116 L108 124 Q104 128 108 132 L116 140 Q120 144 124 144 L148 144 Q152 144 152 140 Z" />
+      <path id="scaffold-contig-3-forward" class="fill ink" d="M176 116 Q176 112 180 112 L212 112 Q216 112 220 116 L228 124 Q232 128 228 132 L220 140 Q216 144 212 144 L180 144 Q176 144 176 140 Z" />
     </g>
   </g>
 </svg>

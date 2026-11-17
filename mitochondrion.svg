@@ -1,5 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <title>Mitochondrion</title>
-  <ellipse class="fill-accent ink" cx="128" cy="128" rx="108" ry="62" fill="#b6b6b6" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="fill ink" d="M30 128 A98 52 0 0 1 45 100.4 Q50 96.5 50 101.5 V124.8 A6 6 0 0 0 62 124.8 V94.6 Q62 89.6 67 87.3 A98 52 0 0 1 109 77 Q114 76.5 114 81.5 V127.2 A6 6 0 0 0 126 127.2 V81 Q126 76 131 76 A98 52 0 0 1 173 81.8 Q178 83.3 178 88.3 V124.4 A6 6 0 0 0 190 124.4 V92.7 Q190 87.7 195 90.1 A98 52 0 0 1 226 128 A98 52 0 0 1 221 144.4 Q216 150.9 216 145.9 V133.7 A6 6 0 0 0 204 133.7 V155.8 Q204 160.8 199 163.8 A98 52 0 0 1 163 176.6 Q158 177.5 158 172.5 V130.1 A6 6 0 0 0 146 130.1 V174.1 Q146 179.1 141 179.5 A98 52 0 0 1 99 177.7 Q94 176.8 94 171.8 V129.3 A6 6 0 0 0 82 129.3 V168.9 Q82 173.9 77 172.4 A98 52 0 0 1 30 128 Z" fill="#e1e1e1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mitochondrion">
+    <g id="mt-outer-membrane-layered-part">
+      <defs id="mt-outer-membrane-layered-part-definitions">
+        <clipPath id="mt-outer-membrane-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M28 132 C20 84 72 44 132 44 C192 40 232 68 228 116 C224 164 188 208 128 212 C76 216 32 184 28 132 Z" id="mt-outer-membrane-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="mt-outer-membrane" class="fill ink" d="M28 132 C20 84 72 44 132 44 C192 40 232 68 228 116 C224 164 188 208 128 212 C76 216 32 184 28 132 Z" />
+      <path id="mt-outer-membrane-lower-side-face" class="fill-accent" d="M68 200 C184 192 204 112 180 44 H236 V220 H20 Z" clip-path="url(#mt-outer-membrane-volume-clip)" />
+      <path id="mt-outer-membrane-surface-outline" class="ink" d="M28 132 C20 84 72 44 132 44 C192 40 232 68 228 116 C224 164 188 208 128 212 C76 216 32 184 28 132 Z" fill="none" />
+    </g>
+    <g id="mt-inner-membrane-layered-part">
+      <defs id="mt-inner-membrane-layered-part-definitions">
+        <clipPath id="mt-inner-membrane-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M40 132 C32 92 76 56 132 56 C184 52 220 76 216 116 C212 160 180 196 128 200 C80 204 44 176 40 132 Z" id="mt-inner-membrane-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="mt-inner-membrane" class="fill ink" d="M40 132 C32 92 76 56 132 56 C184 52 220 76 216 116 C212 160 180 196 128 200 C80 204 44 176 40 132 Z" />
+      <path id="mt-inner-membrane-lower-side-face" class="fill-accent" d="M72 188 C176 184 196 112 176 56 H224 V208 H32 Z" clip-path="url(#mt-inner-membrane-volume-clip)" />
+      <path id="mt-inner-membrane-surface-outline" class="ink" d="M40 132 C32 92 76 56 132 56 C184 52 220 76 216 116 C212 160 180 196 128 200 C80 204 44 176 40 132 Z" fill="none" />
+    </g>
+    <g id="mt-connected-crista-0">
+      <path id="mt-crista-0-continuous-lumen" class="fill-accent" d="M80 64 C96 80 72 108 68 132 C64 148 68 160 76 168 C52 164 52 140 60 120 C72 92 84 80 72 68 Z" />
+      <path id="mt-crista-0-folded-membrane" class="ink" d="M80 64 C96 80 72 108 68 132 C64 148 68 160 76 168 C52 164 52 140 60 120 C72 92 84 80 72 68" fill="none" />
+    </g>
+    <g id="mt-connected-crista-1">
+      <path id="mt-crista-1-continuous-lumen" class="fill-accent" d="M124 56 C144 76 116 108 108 136 C100 156 112 180 120 184 C96 184 84 160 96 132 C108 104 132 80 116 60 Z" />
+      <path id="mt-crista-1-folded-membrane" class="ink" d="M124 56 C144 76 116 108 108 136 C100 156 112 180 120 184 C96 184 84 160 96 132 C108 104 132 80 116 60" fill="none" />
+    </g>
+    <g id="mt-connected-crista-2">
+      <path id="mt-crista-2-continuous-lumen" class="fill-accent" d="M168 60 C192 80 164 116 152 144 C144 160 144 180 152 188 C128 188 128 160 140 136 C156 108 180 80 160 64 Z" />
+      <path id="mt-crista-2-folded-membrane" class="ink" d="M168 60 C192 80 164 116 152 144 C144 160 144 180 152 188 C128 188 128 160 140 136 C156 108 180 80 160 64" fill="none" />
+    </g>
+    <g id="mt-connected-crista-3">
+      <path id="mt-crista-3-continuous-lumen" class="fill-accent" d="M204 84 C220 108 188 128 184 152 C180 172 168 176 168 164 C168 140 196 116 196 92 Z" />
+      <path id="mt-crista-3-folded-membrane" class="ink" d="M204 84 C220 108 188 128 184 152 C180 172 168 176 168 164 C168 140 196 116 196 92" fill="none" />
+    </g>
+    <path id="mt-mitochondrial-dna" class="ink detail" d="M68 176 C56 156 84 144 92 160 C104 180 76 192 68 176 Z" fill="none" />
+    <circle id="mt-matrix-ribosome-0" class="solid" cx="52" cy="132" r="4" />
+    <circle id="mt-matrix-ribosome-1" class="solid" cx="132" cy="88" r="4" />
+    <circle id="mt-matrix-ribosome-2" class="solid" cx="124" cy="156" r="4" />
+    <circle id="mt-matrix-ribosome-3" class="solid" cx="192" cy="124" r="4" />
+    <circle id="mt-matrix-ribosome-4" class="solid" cx="160" cy="184" r="4" />
+  </g>
 </svg>

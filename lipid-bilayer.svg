@@ -6,91 +6,235 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Phospholipid bilayer: polar heads face the aqueous sides and paired tails face the hydrophobic interior. -->
   <g id="lipid-bilayer">
     <g id="bilayer-upper-leaflet">
       <g id="bilayer-upper-lipid-1">
-        <line id="bilayer-upper-lipid-1-tail-1" class="ink" x1="24" y1="100" x2="24" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-1-tail-2" class="ink" x1="32" y1="100" x2="32" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-1-head" class="fill-accent ink" cx="28" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-1-tail-1" class="ink" x1="24" y1="100" x2="24" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-1-tail-2" class="ink" x1="32" y1="100" x2="32" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-1-head-layered-part">
+          <defs id="bilayer-upper-lipid-1-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-1-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="28" cy="92" r="8" id="bilayer-upper-lipid-1-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-1-head" class="fill-accent ink" cx="28" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-1-head-lower-side-face" class="fill-deep" d="M24 100 C32 100 36 92 32 84 H44 V108 H12 Z" clip-path="url(#bilayer-upper-lipid-1-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-1-head-surface-outline" class="ink" cx="28" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-2">
-        <line id="bilayer-upper-lipid-2-tail-1" class="ink" x1="52" y1="100" x2="52" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-2-tail-2" class="ink" x1="60" y1="100" x2="60" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-2-head" class="fill-accent ink" cx="56" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-2-tail-1" class="ink" x1="52" y1="100" x2="52" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-2-tail-2" class="ink" x1="60" y1="100" x2="60" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-2-head-layered-part">
+          <defs id="bilayer-upper-lipid-2-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-2-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="56" cy="92" r="8" id="bilayer-upper-lipid-2-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-2-head" class="fill-accent ink" cx="56" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-2-head-lower-side-face" class="fill-deep" d="M52 100 C60 100 64 92 60 84 H72 V108 H40 Z" clip-path="url(#bilayer-upper-lipid-2-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-2-head-surface-outline" class="ink" cx="56" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-3">
-        <line id="bilayer-upper-lipid-3-tail-1" class="ink" x1="80" y1="100" x2="80" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-3-tail-2" class="ink" x1="88" y1="100" x2="88" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-3-head" class="fill-accent ink" cx="84" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-3-tail-1" class="ink" x1="80" y1="100" x2="80" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-3-tail-2" class="ink" x1="88" y1="100" x2="88" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-3-head-layered-part">
+          <defs id="bilayer-upper-lipid-3-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-3-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="84" cy="92" r="8" id="bilayer-upper-lipid-3-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-3-head" class="fill-accent ink" cx="84" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-3-head-lower-side-face" class="fill-deep" d="M80 100 C88 100 92 92 88 84 H100 V108 H68 Z" clip-path="url(#bilayer-upper-lipid-3-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-3-head-surface-outline" class="ink" cx="84" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-4">
-        <line id="bilayer-upper-lipid-4-tail-1" class="ink" x1="108" y1="100" x2="108" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-4-tail-2" class="ink" x1="116" y1="100" x2="116" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-4-head" class="fill-accent ink" cx="112" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-4-tail-1" class="ink" x1="108" y1="100" x2="108" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-4-tail-2" class="ink" x1="116" y1="100" x2="116" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-4-head-layered-part">
+          <defs id="bilayer-upper-lipid-4-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-4-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="112" cy="92" r="8" id="bilayer-upper-lipid-4-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-4-head" class="fill-accent ink" cx="112" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-4-head-lower-side-face" class="fill-deep" d="M108 100 C116 100 120 92 116 84 H128 V108 H96 Z" clip-path="url(#bilayer-upper-lipid-4-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-4-head-surface-outline" class="ink" cx="112" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-5">
-        <line id="bilayer-upper-lipid-5-tail-1" class="ink" x1="136" y1="100" x2="136" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-5-tail-2" class="ink" x1="144" y1="100" x2="144" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-5-head" class="fill-accent ink" cx="140" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-5-tail-1" class="ink" x1="136" y1="100" x2="136" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-5-tail-2" class="ink" x1="144" y1="100" x2="144" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-5-head-layered-part">
+          <defs id="bilayer-upper-lipid-5-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-5-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="140" cy="92" r="8" id="bilayer-upper-lipid-5-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-5-head" class="fill-accent ink" cx="140" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-5-head-lower-side-face" class="fill-deep" d="M136 100 C144 100 148 92 144 84 H156 V108 H124 Z" clip-path="url(#bilayer-upper-lipid-5-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-5-head-surface-outline" class="ink" cx="140" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-6">
-        <line id="bilayer-upper-lipid-6-tail-1" class="ink" x1="164" y1="100" x2="164" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-6-tail-2" class="ink" x1="172" y1="100" x2="172" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-6-head" class="fill-accent ink" cx="168" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-6-tail-1" class="ink" x1="164" y1="100" x2="164" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-6-tail-2" class="ink" x1="172" y1="100" x2="172" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-6-head-layered-part">
+          <defs id="bilayer-upper-lipid-6-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-6-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="168" cy="92" r="8" id="bilayer-upper-lipid-6-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-6-head" class="fill-accent ink" cx="168" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-6-head-lower-side-face" class="fill-deep" d="M164 100 C172 100 176 92 172 84 H184 V108 H152 Z" clip-path="url(#bilayer-upper-lipid-6-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-6-head-surface-outline" class="ink" cx="168" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-7">
-        <line id="bilayer-upper-lipid-7-tail-1" class="ink" x1="192" y1="100" x2="192" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-7-tail-2" class="ink" x1="200" y1="100" x2="200" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-7-head" class="fill-accent ink" cx="196" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-7-tail-1" class="ink" x1="192" y1="100" x2="192" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-7-tail-2" class="ink" x1="200" y1="100" x2="200" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-7-head-layered-part">
+          <defs id="bilayer-upper-lipid-7-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-7-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="196" cy="92" r="8" id="bilayer-upper-lipid-7-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-7-head" class="fill-accent ink" cx="196" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-7-head-lower-side-face" class="fill-deep" d="M192 100 C200 100 204 92 200 84 H212 V108 H180 Z" clip-path="url(#bilayer-upper-lipid-7-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-7-head-surface-outline" class="ink" cx="196" cy="92" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-upper-lipid-8">
-        <line id="bilayer-upper-lipid-8-tail-1" class="ink" x1="220" y1="100" x2="220" y2="124" fill="none"/>
-        <line id="bilayer-upper-lipid-8-tail-2" class="ink" x1="228" y1="100" x2="228" y2="124" fill="none"/>
-        <circle id="bilayer-upper-lipid-8-head" class="fill-accent ink" cx="224" cy="92" r="8"/>
+        <line id="bilayer-upper-lipid-8-tail-1" class="ink" x1="220" y1="100" x2="220" y2="124" fill="none" />
+        <line id="bilayer-upper-lipid-8-tail-2" class="ink" x1="228" y1="100" x2="228" y2="124" fill="none" />
+        <g id="bilayer-upper-lipid-8-head-layered-part">
+          <defs id="bilayer-upper-lipid-8-head-layered-part-definitions">
+            <clipPath id="bilayer-upper-lipid-8-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="224" cy="92" r="8" id="bilayer-upper-lipid-8-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-upper-lipid-8-head" class="fill-accent ink" cx="224" cy="92" r="8" />
+          <path id="bilayer-upper-lipid-8-head-lower-side-face" class="fill-deep" d="M220 100 C228 100 232 92 228 84 H240 V108 H208 Z" clip-path="url(#bilayer-upper-lipid-8-head-volume-clip)" />
+          <circle id="bilayer-upper-lipid-8-head-surface-outline" class="ink" cx="224" cy="92" r="8" fill="none" />
+        </g>
       </g>
     </g>
     <g id="bilayer-lower-leaflet">
       <g id="bilayer-lower-lipid-1">
-        <line id="bilayer-lower-lipid-1-tail-1" class="ink" x1="24" y1="156" x2="24" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-1-tail-2" class="ink" x1="32" y1="156" x2="32" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-1-head" class="fill-accent ink" cx="28" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-1-tail-1" class="ink" x1="24" y1="156" x2="24" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-1-tail-2" class="ink" x1="32" y1="156" x2="32" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-1-head-layered-part">
+          <defs id="bilayer-lower-lipid-1-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-1-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="28" cy="164" r="8" id="bilayer-lower-lipid-1-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-1-head" class="fill-accent ink" cx="28" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-1-head-lower-side-face" class="fill-deep" d="M24 172 C32 172 36 164 32 156 H44 V180 H12 Z" clip-path="url(#bilayer-lower-lipid-1-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-1-head-surface-outline" class="ink" cx="28" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-2">
-        <line id="bilayer-lower-lipid-2-tail-1" class="ink" x1="52" y1="156" x2="52" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-2-tail-2" class="ink" x1="60" y1="156" x2="60" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-2-head" class="fill-accent ink" cx="56" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-2-tail-1" class="ink" x1="52" y1="156" x2="52" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-2-tail-2" class="ink" x1="60" y1="156" x2="60" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-2-head-layered-part">
+          <defs id="bilayer-lower-lipid-2-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-2-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="56" cy="164" r="8" id="bilayer-lower-lipid-2-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-2-head" class="fill-accent ink" cx="56" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-2-head-lower-side-face" class="fill-deep" d="M52 172 C60 172 64 164 60 156 H72 V180 H40 Z" clip-path="url(#bilayer-lower-lipid-2-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-2-head-surface-outline" class="ink" cx="56" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-3">
-        <line id="bilayer-lower-lipid-3-tail-1" class="ink" x1="80" y1="156" x2="80" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-3-tail-2" class="ink" x1="88" y1="156" x2="88" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-3-head" class="fill-accent ink" cx="84" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-3-tail-1" class="ink" x1="80" y1="156" x2="80" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-3-tail-2" class="ink" x1="88" y1="156" x2="88" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-3-head-layered-part">
+          <defs id="bilayer-lower-lipid-3-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-3-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="84" cy="164" r="8" id="bilayer-lower-lipid-3-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-3-head" class="fill-accent ink" cx="84" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-3-head-lower-side-face" class="fill-deep" d="M80 172 C88 172 92 164 88 156 H100 V180 H68 Z" clip-path="url(#bilayer-lower-lipid-3-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-3-head-surface-outline" class="ink" cx="84" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-4">
-        <line id="bilayer-lower-lipid-4-tail-1" class="ink" x1="108" y1="156" x2="108" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-4-tail-2" class="ink" x1="116" y1="156" x2="116" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-4-head" class="fill-accent ink" cx="112" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-4-tail-1" class="ink" x1="108" y1="156" x2="108" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-4-tail-2" class="ink" x1="116" y1="156" x2="116" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-4-head-layered-part">
+          <defs id="bilayer-lower-lipid-4-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-4-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="112" cy="164" r="8" id="bilayer-lower-lipid-4-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-4-head" class="fill-accent ink" cx="112" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-4-head-lower-side-face" class="fill-deep" d="M108 172 C116 172 120 164 116 156 H128 V180 H96 Z" clip-path="url(#bilayer-lower-lipid-4-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-4-head-surface-outline" class="ink" cx="112" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-5">
-        <line id="bilayer-lower-lipid-5-tail-1" class="ink" x1="136" y1="156" x2="136" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-5-tail-2" class="ink" x1="144" y1="156" x2="144" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-5-head" class="fill-accent ink" cx="140" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-5-tail-1" class="ink" x1="136" y1="156" x2="136" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-5-tail-2" class="ink" x1="144" y1="156" x2="144" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-5-head-layered-part">
+          <defs id="bilayer-lower-lipid-5-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-5-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="140" cy="164" r="8" id="bilayer-lower-lipid-5-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-5-head" class="fill-accent ink" cx="140" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-5-head-lower-side-face" class="fill-deep" d="M136 172 C144 172 148 164 144 156 H156 V180 H124 Z" clip-path="url(#bilayer-lower-lipid-5-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-5-head-surface-outline" class="ink" cx="140" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-6">
-        <line id="bilayer-lower-lipid-6-tail-1" class="ink" x1="164" y1="156" x2="164" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-6-tail-2" class="ink" x1="172" y1="156" x2="172" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-6-head" class="fill-accent ink" cx="168" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-6-tail-1" class="ink" x1="164" y1="156" x2="164" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-6-tail-2" class="ink" x1="172" y1="156" x2="172" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-6-head-layered-part">
+          <defs id="bilayer-lower-lipid-6-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-6-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="168" cy="164" r="8" id="bilayer-lower-lipid-6-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-6-head" class="fill-accent ink" cx="168" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-6-head-lower-side-face" class="fill-deep" d="M164 172 C172 172 176 164 172 156 H184 V180 H152 Z" clip-path="url(#bilayer-lower-lipid-6-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-6-head-surface-outline" class="ink" cx="168" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-7">
-        <line id="bilayer-lower-lipid-7-tail-1" class="ink" x1="192" y1="156" x2="192" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-7-tail-2" class="ink" x1="200" y1="156" x2="200" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-7-head" class="fill-accent ink" cx="196" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-7-tail-1" class="ink" x1="192" y1="156" x2="192" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-7-tail-2" class="ink" x1="200" y1="156" x2="200" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-7-head-layered-part">
+          <defs id="bilayer-lower-lipid-7-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-7-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="196" cy="164" r="8" id="bilayer-lower-lipid-7-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-7-head" class="fill-accent ink" cx="196" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-7-head-lower-side-face" class="fill-deep" d="M192 172 C200 172 204 164 200 156 H212 V180 H180 Z" clip-path="url(#bilayer-lower-lipid-7-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-7-head-surface-outline" class="ink" cx="196" cy="164" r="8" fill="none" />
+        </g>
       </g>
       <g id="bilayer-lower-lipid-8">
-        <line id="bilayer-lower-lipid-8-tail-1" class="ink" x1="220" y1="156" x2="220" y2="132" fill="none"/>
-        <line id="bilayer-lower-lipid-8-tail-2" class="ink" x1="228" y1="156" x2="228" y2="132" fill="none"/>
-        <circle id="bilayer-lower-lipid-8-head" class="fill-accent ink" cx="224" cy="164" r="8"/>
+        <line id="bilayer-lower-lipid-8-tail-1" class="ink" x1="220" y1="156" x2="220" y2="132" fill="none" />
+        <line id="bilayer-lower-lipid-8-tail-2" class="ink" x1="228" y1="156" x2="228" y2="132" fill="none" />
+        <g id="bilayer-lower-lipid-8-head-layered-part">
+          <defs id="bilayer-lower-lipid-8-head-layered-part-definitions">
+            <clipPath id="bilayer-lower-lipid-8-head-volume-clip" clipPathUnits="userSpaceOnUse">
+              <circle cx="224" cy="164" r="8" id="bilayer-lower-lipid-8-head-shade-boundary" />
+            </clipPath>
+          </defs>
+          <circle id="bilayer-lower-lipid-8-head" class="fill-accent ink" cx="224" cy="164" r="8" />
+          <path id="bilayer-lower-lipid-8-head-lower-side-face" class="fill-deep" d="M220 172 C228 172 232 164 228 156 H240 V180 H208 Z" clip-path="url(#bilayer-lower-lipid-8-head-volume-clip)" />
+          <circle id="bilayer-lower-lipid-8-head-surface-outline" class="ink" cx="224" cy="164" r="8" fill="none" />
+        </g>
       </g>
     </g>
   </g>

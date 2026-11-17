@@ -6,12 +6,21 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Circular double-stranded plasmid with an oriented feature and an origin marker; sequence lengths are schematic. -->
   <g id="plasmid">
-    <circle id="plasmid-dna-outer-strand" class="ink" cx="128" cy="128" r="80" fill="none"/>
-    <circle id="plasmid-dna-inner-strand" class="ink" cx="128" cy="128" r="64" fill="none"/>
-    <path id="plasmid-oriented-feature" class="fill-accent ink" d="M208 128 C208 172 176 208 128 208 V216 L104 200 L128 184 V192 C164 192 192 164 192 128 Z"/>
-    <circle id="plasmid-replication-origin-marker" class="solid" cx="128" cy="56" r="8"/>
+    <circle id="plasmid-dna-outer-strand" class="ink" cx="128" cy="128" r="80" fill="none" />
+    <circle id="plasmid-dna-inner-strand" class="ink" cx="128" cy="128" r="64" fill="none" />
+    <g id="plasmid-oriented-feature-layered-part">
+      <defs id="plasmid-oriented-feature-layered-part-definitions">
+        <clipPath id="plasmid-oriented-feature-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M208 128 C208 172 176 208 128 208 V216 L104 200 L128 184 V192 C164 192 192 164 192 128 Z" id="plasmid-oriented-feature-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="plasmid-oriented-feature" class="fill-accent ink" d="M208 128 C208 172 176 208 128 208 V216 L104 200 L128 184 V192 C164 192 192 164 192 128 Z" />
+      <path id="plasmid-oriented-feature-lower-side-face" class="fill-deep" d="M124 208 C184 208 196 164 184 128 H216 V224 H96 Z" clip-path="url(#plasmid-oriented-feature-volume-clip)" />
+      <path id="plasmid-oriented-feature-surface-outline" class="ink" d="M208 128 C208 172 176 208 128 208 V216 L104 200 L128 184 V192 C164 192 192 164 192 128 Z" fill="none" />
+    </g>
+    <circle id="plasmid-replication-origin-marker" class="solid" cx="128" cy="56" r="8" />
   </g>
 </svg>

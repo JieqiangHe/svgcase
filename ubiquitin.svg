@@ -6,20 +6,76 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Ubiquitin functional symbol with a beta-grasp fold and a flexible C terminus ending in two glycine positions; not an atomic structure. -->
   <g id="ubiquitin">
-    <path id="ubiquitin-globular-domain" class="fill ink" d="M88 56 C56 52 36 80 44 108 C28 140 48 180 80 184 C100 208 144 204 160 184 C192 188 212 164 200 140 C216 108 192 72 168 76 C144 48 116 40 88 56 Z"/>
-    <g id="ubiquitin-beta-sheet-symbol">
-      <path id="ubiquitin-beta-strand-1" class="fill-accent ink" d="M72 144 V100 H68 L76 88 L84 100 H80 V144 Z"/>
-      <path id="ubiquitin-beta-strand-2" class="fill-accent ink" d="M88 88 V132 H84 L92 144 L100 132 H96 V88 Z"/>
-      <path id="ubiquitin-beta-strand-3" class="fill-accent ink" d="M104 144 V100 H100 L108 88 L116 100 H112 V144 Z"/>
-      <path id="ubiquitin-beta-strand-4" class="fill-accent ink" d="M120 88 V132 H116 L124 144 L132 132 H128 V88 Z"/>
-      <path id="ubiquitin-beta-strand-5" class="fill-accent ink" d="M136 144 V100 H132 L140 88 L148 100 H144 V144 Z"/>
+    <g id="ubiquitin-globular-domain-layered-part">
+      <defs id="ubiquitin-globular-domain-layered-part-definitions">
+        <clipPath id="ubiquitin-globular-domain-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M88 56 C56 52 36 80 44 108 C28 140 48 180 80 184 C100 208 144 204 160 184 C192 188 212 164 200 140 C216 108 192 72 168 76 C144 48 116 40 88 56 Z" id="ubiquitin-globular-domain-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="ubiquitin-globular-domain" class="fill ink" d="M88 56 C56 52 36 80 44 108 C28 140 48 180 80 184 C100 208 144 204 160 184 C192 188 212 164 200 140 C216 108 192 72 168 76 C144 48 116 40 88 56 Z" />
+      <path id="ubiquitin-globular-domain-lower-side-face" class="fill-accent" d="M72 188 C168 184 184 108 164 48 H216 V208 H28 Z" clip-path="url(#ubiquitin-globular-domain-volume-clip)" />
+      <path id="ubiquitin-globular-domain-surface-outline" class="ink" d="M88 56 C56 52 36 80 44 108 C28 140 48 180 80 184 C100 208 144 204 160 184 C192 188 212 164 200 140 C216 108 192 72 168 76 C144 48 116 40 88 56 Z" fill="none" />
     </g>
-    <path id="ubiquitin-alpha-helix-symbol" class="ink" d="M164 88 C184 88 184 104 164 104 C152 104 152 120 172 120 C192 120 192 136 172 136 C160 136 160 152 180 152" fill="none"/>
-    <path id="ubiquitin-flexible-c-terminal-tail" class="ink" d="M180 168 C192 180 184 196 208 196 H228" fill="none"/>
-    <circle id="ubiquitin-terminal-glycine-75" class="fill ink" cx="212" cy="196" r="4"/>
-    <circle id="ubiquitin-terminal-glycine-76" class="fill ink" cx="228" cy="196" r="4"/>
+    <g id="ubiquitin-beta-sheet-symbol">
+      <g id="ubiquitin-beta-strand-1-layered-part">
+        <defs id="ubiquitin-beta-strand-1-layered-part-definitions">
+          <clipPath id="ubiquitin-beta-strand-1-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M72 144 V100 H68 L76 88 L84 100 H80 V144 Z" id="ubiquitin-beta-strand-1-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="ubiquitin-beta-strand-1" class="fill-accent ink" d="M72 144 V100 H68 L76 88 L84 100 H80 V144 Z" />
+        <path id="ubiquitin-beta-strand-1-lower-side-face" class="fill-deep" d="M72 140 C80 140 84 112 80 88 H92 V152 H60 Z" clip-path="url(#ubiquitin-beta-strand-1-volume-clip)" />
+        <path id="ubiquitin-beta-strand-1-surface-outline" class="ink" d="M72 144 V100 H68 L76 88 L84 100 H80 V144 Z" fill="none" />
+      </g>
+      <g id="ubiquitin-beta-strand-2-layered-part">
+        <defs id="ubiquitin-beta-strand-2-layered-part-definitions">
+          <clipPath id="ubiquitin-beta-strand-2-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M88 88 V132 H84 L92 144 L100 132 H96 V88 Z" id="ubiquitin-beta-strand-2-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="ubiquitin-beta-strand-2" class="fill-accent ink" d="M88 88 V132 H84 L92 144 L100 132 H96 V88 Z" />
+        <path id="ubiquitin-beta-strand-2-lower-side-face" class="fill-deep" d="M88 140 C96 140 100 112 96 88 H108 V152 H76 Z" clip-path="url(#ubiquitin-beta-strand-2-volume-clip)" />
+        <path id="ubiquitin-beta-strand-2-surface-outline" class="ink" d="M88 88 V132 H84 L92 144 L100 132 H96 V88 Z" fill="none" />
+      </g>
+      <g id="ubiquitin-beta-strand-3-layered-part">
+        <defs id="ubiquitin-beta-strand-3-layered-part-definitions">
+          <clipPath id="ubiquitin-beta-strand-3-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M104 144 V100 H100 L108 88 L116 100 H112 V144 Z" id="ubiquitin-beta-strand-3-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="ubiquitin-beta-strand-3" class="fill-accent ink" d="M104 144 V100 H100 L108 88 L116 100 H112 V144 Z" />
+        <path id="ubiquitin-beta-strand-3-lower-side-face" class="fill-deep" d="M104 140 C112 140 116 112 112 88 H124 V152 H92 Z" clip-path="url(#ubiquitin-beta-strand-3-volume-clip)" />
+        <path id="ubiquitin-beta-strand-3-surface-outline" class="ink" d="M104 144 V100 H100 L108 88 L116 100 H112 V144 Z" fill="none" />
+      </g>
+      <g id="ubiquitin-beta-strand-4-layered-part">
+        <defs id="ubiquitin-beta-strand-4-layered-part-definitions">
+          <clipPath id="ubiquitin-beta-strand-4-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M120 88 V132 H116 L124 144 L132 132 H128 V88 Z" id="ubiquitin-beta-strand-4-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="ubiquitin-beta-strand-4" class="fill-accent ink" d="M120 88 V132 H116 L124 144 L132 132 H128 V88 Z" />
+        <path id="ubiquitin-beta-strand-4-lower-side-face" class="fill-deep" d="M120 140 C128 140 132 112 128 88 H140 V152 H108 Z" clip-path="url(#ubiquitin-beta-strand-4-volume-clip)" />
+        <path id="ubiquitin-beta-strand-4-surface-outline" class="ink" d="M120 88 V132 H116 L124 144 L132 132 H128 V88 Z" fill="none" />
+      </g>
+      <g id="ubiquitin-beta-strand-5-layered-part">
+        <defs id="ubiquitin-beta-strand-5-layered-part-definitions">
+          <clipPath id="ubiquitin-beta-strand-5-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M136 144 V100 H132 L140 88 L148 100 H144 V144 Z" id="ubiquitin-beta-strand-5-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="ubiquitin-beta-strand-5" class="fill-accent ink" d="M136 144 V100 H132 L140 88 L148 100 H144 V144 Z" />
+        <path id="ubiquitin-beta-strand-5-lower-side-face" class="fill-deep" d="M136 140 C144 140 148 112 144 88 H156 V152 H124 Z" clip-path="url(#ubiquitin-beta-strand-5-volume-clip)" />
+        <path id="ubiquitin-beta-strand-5-surface-outline" class="ink" d="M136 144 V100 H132 L140 88 L148 100 H144 V144 Z" fill="none" />
+      </g>
+    </g>
+    <path id="ubiquitin-alpha-helix-symbol" class="ink" d="M164 88 C184 88 184 104 164 104 C152 104 152 120 172 120 C192 120 192 136 172 136 C160 136 160 152 180 152" fill="none" />
+    <path id="ubiquitin-flexible-c-terminal-tail" class="ink" d="M180 168 C192 180 184 196 208 196 H228" fill="none" />
+    <circle id="ubiquitin-terminal-glycine-75" class="fill ink" cx="212" cy="196" r="4" />
+    <circle id="ubiquitin-terminal-glycine-76" class="fill ink" cx="228" cy="196" r="4" />
+    <path id="ub-fold-linker-1" class="ink detail" d="M80 80 C96 56 120 64 136 80" fill="none" />
+    <path id="ub-fold-linker-2" class="ink detail" d="M72 156 C96 184 132 164 148 156" fill="none" />
   </g>
 </svg>

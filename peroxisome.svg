@@ -6,24 +6,42 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Single-membrane peroxisome, illustrated with a crystalline inclusion; such inclusions are not universal. -->
   <g id="peroxisome">
-    <circle id="peroxisome-limiting-membrane" class="fill ink" cx="128" cy="128" r="84"/>
+    <g id="peroxisome-limiting-membrane-layered-part">
+      <defs id="peroxisome-limiting-membrane-layered-part-definitions">
+        <clipPath id="peroxisome-limiting-membrane-volume-clip" clipPathUnits="userSpaceOnUse">
+          <circle cx="128" cy="128" r="84" id="peroxisome-limiting-membrane-shade-boundary" />
+        </clipPath>
+      </defs>
+      <circle id="peroxisome-limiting-membrane" class="fill ink" cx="128" cy="128" r="84" />
+      <path id="peroxisome-limiting-membrane-lower-side-face" class="fill-accent" d="M76 200 C176 192 192 112 172 44 H220 V220 H36 Z" clip-path="url(#peroxisome-limiting-membrane-volume-clip)" />
+      <circle id="peroxisome-limiting-membrane-surface-outline" class="ink" cx="128" cy="128" r="84" fill="none" />
+    </g>
     <g id="peroxisome-crystalline-inclusion">
-      <path id="peroxisome-inclusion-outline" class="fill-accent ink" d="M128 80 L176 128 L128 176 L80 128 Z"/>
-      <line id="peroxisome-inclusion-axis-1" class="ink" x1="104" y1="104" x2="152" y2="152" fill="none"/>
-      <line id="peroxisome-inclusion-axis-2" class="ink" x1="104" y1="152" x2="152" y2="104" fill="none"/>
-      <path id="peroxisome-inclusion-inner-facet" class="fill-deep ink" d="M128 104 L152 128 L128 152 L104 128 Z"/>
+      <g id="peroxisome-inclusion-outline-layered-part">
+        <defs id="peroxisome-inclusion-outline-layered-part-definitions">
+          <clipPath id="peroxisome-inclusion-outline-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M124 84 Q128 80 132 84 L172 124 Q176 128 172 132 L132 172 Q128 176 124 172 L84 132 Q80 128 84 124 Z" id="peroxisome-inclusion-outline-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="peroxisome-inclusion-outline" class="fill-accent ink" d="M124 84 Q128 80 132 84 L172 124 Q176 128 172 132 L132 172 Q128 176 124 172 L84 132 Q80 128 84 124 Z" />
+        <path id="peroxisome-inclusion-outline-lower-side-face" class="fill-deep" d="M100 168 C156 164 164 120 152 80 H184 V184 H72 Z" clip-path="url(#peroxisome-inclusion-outline-volume-clip)" />
+        <path id="peroxisome-inclusion-outline-surface-outline" class="ink" d="M124 84 Q128 80 132 84 L172 124 Q176 128 172 132 L132 172 Q128 176 124 172 L84 132 Q80 128 84 124 Z" fill="none" />
+      </g>
+      <line id="peroxisome-inclusion-axis-1" class="ink" x1="104" y1="104" x2="152" y2="152" fill="none" />
+      <line id="peroxisome-inclusion-axis-2" class="ink" x1="104" y1="152" x2="152" y2="104" fill="none" />
+      <path id="peroxisome-inclusion-inner-facet" class="fill-deep ink" d="M124 108 Q128 104 132 108 L148 124 Q152 128 148 132 L132 148 Q128 152 124 148 L108 132 Q104 128 108 124 Z" />
     </g>
     <g id="peroxisome-matrix-particles">
-      <circle id="peroxisome-matrix-particle-1" class="solid" cx="88" cy="80" r="4"/>
-      <circle id="peroxisome-matrix-particle-2" class="solid" cx="156" cy="72" r="4"/>
-      <circle id="peroxisome-matrix-particle-3" class="solid" cx="192" cy="108" r="4"/>
-      <circle id="peroxisome-matrix-particle-4" class="solid" cx="184" cy="164" r="4"/>
-      <circle id="peroxisome-matrix-particle-5" class="solid" cx="144" cy="192" r="4"/>
-      <circle id="peroxisome-matrix-particle-6" class="solid" cx="88" cy="176" r="4"/>
-      <circle id="peroxisome-matrix-particle-7" class="solid" cx="64" cy="128" r="4"/>
+      <circle id="peroxisome-matrix-particle-1" class="solid" cx="88" cy="80" r="4" />
+      <circle id="peroxisome-matrix-particle-2" class="solid" cx="156" cy="72" r="4" />
+      <circle id="peroxisome-matrix-particle-3" class="solid" cx="192" cy="108" r="4" />
+      <circle id="peroxisome-matrix-particle-4" class="solid" cx="184" cy="164" r="4" />
+      <circle id="peroxisome-matrix-particle-5" class="solid" cx="144" cy="192" r="4" />
+      <circle id="peroxisome-matrix-particle-6" class="solid" cx="88" cy="176" r="4" />
+      <circle id="peroxisome-matrix-particle-7" class="solid" cx="64" cy="128" r="4" />
     </g>
   </g>
 </svg>

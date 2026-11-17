@@ -6,33 +6,33 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Two parent genes above a chimeric product. Exon fill records parental origin; not to scale. -->
   <g id="fusion-gene">
     <g id="fusion-parent-joining-guides">
-      <line id="fusion-first-parent-guide" class="ink" x1="112" y1="104" x2="128" y2="144" fill="none" stroke-dasharray="4 4"/>
-      <line id="fusion-second-parent-guide" class="ink" x1="144" y1="104" x2="128" y2="144" fill="none" stroke-dasharray="4 4"/>
+      <line id="fusion-first-parent-guide" class="ink detail" x1="112" y1="104" x2="128" y2="144" fill="none" stroke-dasharray="4 4" />
+      <line id="fusion-second-parent-guide" class="ink detail" x1="144" y1="104" x2="128" y2="144" fill="none" stroke-dasharray="4 4" />
     </g>
     <g id="fusion-first-parent-gene">
-      <line id="fusion-first-parent-backbone" class="ink" x1="24" y1="88" x2="112" y2="88" fill="none"/>
-      <rect id="fusion-first-parent-exon-1" class="fill ink" x="24" y="72" width="24" height="32"/>
-      <rect id="fusion-first-parent-exon-2" class="fill ink" x="64" y="72" width="24" height="32"/>
-      <path id="fusion-first-parent-direction" class="ink" d="M104 80 L112 88 L104 96" fill="none"/>
+      <line id="fusion-first-parent-backbone" class="ink" x1="24" y1="88" x2="112" y2="88" fill="none" />
+      <rect id="fusion-first-parent-exon-1" class="fill ink" x="24" y="72" width="24" height="32" rx="4" />
+      <rect id="fusion-first-parent-exon-2" class="fill ink" x="64" y="72" width="24" height="32" rx="4" />
+      <path id="fusion-first-parent-direction" class="ink" d="M104 80 L112 88 L104 96" fill="none" />
     </g>
     <g id="fusion-second-parent-gene">
-      <line id="fusion-second-parent-backbone" class="ink" x1="144" y1="88" x2="232" y2="88" fill="none"/>
-      <rect id="fusion-second-parent-exon-1" class="fill-accent ink" x="152" y="72" width="24" height="32"/>
-      <rect id="fusion-second-parent-exon-2" class="fill-accent ink" x="192" y="72" width="24" height="32"/>
-      <path id="fusion-second-parent-direction" class="ink" d="M224 80 L232 88 L224 96" fill="none"/>
+      <line id="fusion-second-parent-backbone" class="ink" x1="144" y1="88" x2="232" y2="88" fill="none" />
+      <rect id="fusion-second-parent-exon-1" class="fill-accent ink" x="152" y="72" width="24" height="32" rx="4" />
+      <rect id="fusion-second-parent-exon-2" class="fill-accent ink" x="192" y="72" width="24" height="32" rx="4" />
+      <path id="fusion-second-parent-direction" class="ink" d="M224 80 L232 88 L224 96" fill="none" />
     </g>
     <g id="fused-gene-product">
-      <line id="fusion-product-backbone" class="ink" x1="24" y1="168" x2="232" y2="168" fill="none"/>
-      <rect id="fusion-product-first-parent-exon-1" class="fill ink" x="24" y="152" width="24" height="32"/>
-      <rect id="fusion-product-first-parent-exon-2" class="fill ink" x="64" y="152" width="24" height="32"/>
-      <rect id="fusion-product-second-parent-exon-1" class="fill-accent ink" x="144" y="152" width="24" height="32"/>
-      <rect id="fusion-product-second-parent-exon-2" class="fill-accent ink" x="184" y="152" width="24" height="32"/>
-      <line id="fusion-product-junction" class="ink" x1="128" y1="148" x2="128" y2="188" fill="none" stroke-dasharray="4 4"/>
-      <path id="fusion-product-direction" class="ink" d="M224 160 L232 168 L224 176" fill="none"/>
+      <line id="fusion-product-backbone" class="ink" x1="24" y1="168" x2="232" y2="168" fill="none" />
+      <rect id="fusion-product-first-parent-exon-1" class="fill ink" x="24" y="152" width="24" height="32" rx="4" />
+      <rect id="fusion-product-first-parent-exon-2" class="fill ink" x="64" y="152" width="24" height="32" rx="4" />
+      <rect id="fusion-product-second-parent-exon-1" class="fill-accent ink" x="144" y="152" width="24" height="32" rx="4" />
+      <rect id="fusion-product-second-parent-exon-2" class="fill-accent ink" x="184" y="152" width="24" height="32" rx="4" />
+      <line id="fusion-product-junction" class="ink" x1="128" y1="148" x2="128" y2="188" fill="none" stroke-dasharray="4 4" />
+      <path id="fusion-product-direction" class="ink" d="M224 160 L232 168 L224 176" fill="none" />
     </g>
   </g>
 </svg>

@@ -6,46 +6,138 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- Proteasome symbol with an alpha-beta-beta-alpha core and two regulatory particles; visible seams do not enumerate all seven subunits per ring. -->
   <g id="proteasome">
     <g id="proteasome-upper-regulatory-particle">
-      <path id="proteasome-upper-regulatory-cap" class="fill ink" d="M76 64 L88 48 H104 V32 H152 V48 H168 L180 64 Z"/>
-      <line id="proteasome-upper-cap-stalk" class="ink" x1="128" y1="64" x2="128" y2="72" fill="none"/>
+      <g id="proteasome-upper-regulatory-cap-layered-part">
+        <defs id="proteasome-upper-regulatory-cap-layered-part-definitions">
+          <clipPath id="proteasome-upper-regulatory-cap-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M76 64 C64 48 84 36 100 40 C104 20 144 20 156 40 C180 32 196 48 180 64 Z" id="proteasome-upper-regulatory-cap-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="proteasome-upper-regulatory-cap" class="fill ink" d="M76 64 C64 48 84 36 100 40 C104 20 144 20 156 40 C180 32 196 48 180 64 Z" />
+        <path id="proteasome-upper-regulatory-cap-lower-side-face" class="fill-accent" d="M96 60 C160 60 172 40 160 24 H196 V72 H64 Z" clip-path="url(#proteasome-upper-regulatory-cap-volume-clip)" />
+        <path id="proteasome-upper-regulatory-cap-surface-outline" class="ink" d="M76 64 C64 48 84 36 100 40 C104 20 144 20 156 40 C180 32 196 48 180 64 Z" fill="none" />
+      </g>
+      <line id="proteasome-upper-cap-stalk" class="ink" x1="128" y1="64" x2="128" y2="72" fill="none" />
     </g>
     <g id="proteasome-lower-regulatory-particle">
-      <path id="proteasome-lower-regulatory-cap" class="fill ink" d="M76 192 L88 208 H104 V224 H152 V208 H168 L180 192 Z"/>
-      <line id="proteasome-lower-cap-stalk" class="ink" x1="128" y1="168" x2="128" y2="192" fill="none"/>
+      <g id="proteasome-lower-regulatory-cap-layered-part">
+        <defs id="proteasome-lower-regulatory-cap-layered-part-definitions">
+          <clipPath id="proteasome-lower-regulatory-cap-volume-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M76 192 C64 208 84 220 100 216 C104 236 144 236 156 216 C180 224 196 208 180 192 Z" id="proteasome-lower-regulatory-cap-shade-boundary" />
+          </clipPath>
+        </defs>
+        <path id="proteasome-lower-regulatory-cap" class="fill ink" d="M76 192 C64 208 84 220 100 216 C104 236 144 236 156 216 C180 224 196 208 180 192 Z" />
+        <path id="proteasome-lower-regulatory-cap-lower-side-face" class="fill-accent" d="M96 228 C160 228 172 208 160 192 H196 V240 H64 Z" clip-path="url(#proteasome-lower-regulatory-cap-volume-clip)" />
+        <path id="proteasome-lower-regulatory-cap-surface-outline" class="ink" d="M76 192 C64 208 84 220 100 216 C104 236 144 236 156 216 C180 224 196 208 180 192 Z" fill="none" />
+      </g>
+      <line id="proteasome-lower-cap-stalk" class="ink" x1="128" y1="168" x2="128" y2="192" fill="none" />
     </g>
     <g id="proteasome-four-ring-core">
       <g id="proteasome-alpha-ring-1">
-        <path id="proteasome-alpha-ring-1-wall" class="fill ink" d="M80 72 C96 60 160 60 176 72 V88 C160 100 96 100 80 88 Z"/>
-        <ellipse id="proteasome-alpha-ring-1-upper-rim" class="fill ink" cx="128" cy="72" rx="48" ry="12"/>
-        <line id="proteasome-alpha-ring-1-visible-subunit-interface-1" class="ink" x1="104" y1="80" x2="104" y2="92" fill="none"/>
-        <line id="proteasome-alpha-ring-1-visible-subunit-interface-2" class="ink" x1="128" y1="80" x2="128" y2="92" fill="none"/>
-        <line id="proteasome-alpha-ring-1-visible-subunit-interface-3" class="ink" x1="152" y1="80" x2="152" y2="92" fill="none"/>
+        <g id="proteasome-alpha-ring-1-wall-layered-part">
+          <defs id="proteasome-alpha-ring-1-wall-layered-part-definitions">
+            <clipPath id="proteasome-alpha-ring-1-wall-volume-clip" clipPathUnits="userSpaceOnUse">
+              <path d="M80 72 C96 60 160 60 176 72 V88 C160 100 96 100 80 88 Z" id="proteasome-alpha-ring-1-wall-shade-boundary" />
+            </clipPath>
+          </defs>
+          <path id="proteasome-alpha-ring-1-wall" class="fill ink" d="M80 72 C96 60 160 60 176 72 V88 C160 100 96 100 80 88 Z" />
+          <path id="proteasome-alpha-ring-1-wall-lower-side-face" class="fill-accent" d="M100 96 C156 92 164 76 152 64 H184 V104 H72 Z" clip-path="url(#proteasome-alpha-ring-1-wall-volume-clip)" />
+          <path id="proteasome-alpha-ring-1-wall-surface-outline" class="ink" d="M80 72 C96 60 160 60 176 72 V88 C160 100 96 100 80 88 Z" fill="none" />
+        </g>
+        <g id="proteasome-alpha-ring-1-upper-rim-layered-part">
+          <defs id="proteasome-alpha-ring-1-upper-rim-layered-part-definitions">
+            <clipPath id="proteasome-alpha-ring-1-upper-rim-volume-clip" clipPathUnits="userSpaceOnUse">
+              <ellipse cx="128" cy="72" rx="48" ry="12" id="proteasome-alpha-ring-1-upper-rim-shade-boundary" />
+            </clipPath>
+          </defs>
+          <ellipse id="proteasome-alpha-ring-1-upper-rim" class="fill ink" cx="128" cy="72" rx="48" ry="12" />
+          <path id="proteasome-alpha-ring-1-upper-rim-lower-side-face" class="fill-accent" d="M100 84 C156 80 164 68 152 60 H184 V92 H72 Z" clip-path="url(#proteasome-alpha-ring-1-upper-rim-volume-clip)" />
+          <ellipse id="proteasome-alpha-ring-1-upper-rim-surface-outline" class="ink" cx="128" cy="72" rx="48" ry="12" fill="none" />
+        </g>
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-1" class="ink detail" x1="104" y1="80" x2="104" y2="92" fill="none" />
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-2" class="ink detail" x1="128" y1="80" x2="128" y2="92" fill="none" />
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-3" class="ink detail" x1="152" y1="80" x2="152" y2="92" fill="none" />
       </g>
       <g id="proteasome-beta-ring-1">
-        <path id="proteasome-beta-ring-1-wall" class="fill-accent ink" d="M80 96 C96 84 160 84 176 96 V112 C160 124 96 124 80 112 Z"/>
-        <ellipse id="proteasome-beta-ring-1-upper-rim" class="fill-accent ink" cx="128" cy="96" rx="48" ry="12"/>
-        <line id="proteasome-beta-ring-1-visible-subunit-interface-1" class="ink" x1="104" y1="104" x2="104" y2="116" fill="none"/>
-        <line id="proteasome-beta-ring-1-visible-subunit-interface-2" class="ink" x1="128" y1="104" x2="128" y2="116" fill="none"/>
-        <line id="proteasome-beta-ring-1-visible-subunit-interface-3" class="ink" x1="152" y1="104" x2="152" y2="116" fill="none"/>
+        <g id="proteasome-beta-ring-1-wall-layered-part">
+          <defs id="proteasome-beta-ring-1-wall-layered-part-definitions">
+            <clipPath id="proteasome-beta-ring-1-wall-volume-clip" clipPathUnits="userSpaceOnUse">
+              <path d="M80 96 C96 84 160 84 176 96 V112 C160 124 96 124 80 112 Z" id="proteasome-beta-ring-1-wall-shade-boundary" />
+            </clipPath>
+          </defs>
+          <path id="proteasome-beta-ring-1-wall" class="fill-accent ink" d="M80 96 C96 84 160 84 176 96 V112 C160 124 96 124 80 112 Z" />
+          <path id="proteasome-beta-ring-1-wall-lower-side-face" class="fill-deep" d="M100 120 C156 116 164 100 152 88 H184 V128 H72 Z" clip-path="url(#proteasome-beta-ring-1-wall-volume-clip)" />
+          <path id="proteasome-beta-ring-1-wall-surface-outline" class="ink" d="M80 96 C96 84 160 84 176 96 V112 C160 124 96 124 80 112 Z" fill="none" />
+        </g>
+        <g id="proteasome-beta-ring-1-upper-rim-layered-part">
+          <defs id="proteasome-beta-ring-1-upper-rim-layered-part-definitions">
+            <clipPath id="proteasome-beta-ring-1-upper-rim-volume-clip" clipPathUnits="userSpaceOnUse">
+              <ellipse cx="128" cy="96" rx="48" ry="12" id="proteasome-beta-ring-1-upper-rim-shade-boundary" />
+            </clipPath>
+          </defs>
+          <ellipse id="proteasome-beta-ring-1-upper-rim" class="fill-accent ink" cx="128" cy="96" rx="48" ry="12" />
+          <path id="proteasome-beta-ring-1-upper-rim-lower-side-face" class="fill-deep" d="M100 108 C156 104 164 92 152 84 H184 V116 H72 Z" clip-path="url(#proteasome-beta-ring-1-upper-rim-volume-clip)" />
+          <ellipse id="proteasome-beta-ring-1-upper-rim-surface-outline" class="ink" cx="128" cy="96" rx="48" ry="12" fill="none" />
+        </g>
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-1" class="ink detail" x1="104" y1="104" x2="104" y2="116" fill="none" />
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-2" class="ink detail" x1="128" y1="104" x2="128" y2="116" fill="none" />
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-3" class="ink detail" x1="152" y1="104" x2="152" y2="116" fill="none" />
       </g>
       <g id="proteasome-beta-ring-2">
-        <path id="proteasome-beta-ring-2-wall" class="fill-accent ink" d="M80 120 C96 108 160 108 176 120 V136 C160 148 96 148 80 136 Z"/>
-        <ellipse id="proteasome-beta-ring-2-upper-rim" class="fill-accent ink" cx="128" cy="120" rx="48" ry="12"/>
-        <line id="proteasome-beta-ring-2-visible-subunit-interface-1" class="ink" x1="104" y1="128" x2="104" y2="140" fill="none"/>
-        <line id="proteasome-beta-ring-2-visible-subunit-interface-2" class="ink" x1="128" y1="128" x2="128" y2="140" fill="none"/>
-        <line id="proteasome-beta-ring-2-visible-subunit-interface-3" class="ink" x1="152" y1="128" x2="152" y2="140" fill="none"/>
+        <g id="proteasome-beta-ring-2-wall-layered-part">
+          <defs id="proteasome-beta-ring-2-wall-layered-part-definitions">
+            <clipPath id="proteasome-beta-ring-2-wall-volume-clip" clipPathUnits="userSpaceOnUse">
+              <path d="M80 120 C96 108 160 108 176 120 V136 C160 148 96 148 80 136 Z" id="proteasome-beta-ring-2-wall-shade-boundary" />
+            </clipPath>
+          </defs>
+          <path id="proteasome-beta-ring-2-wall" class="fill-accent ink" d="M80 120 C96 108 160 108 176 120 V136 C160 148 96 148 80 136 Z" />
+          <path id="proteasome-beta-ring-2-wall-lower-side-face" class="fill-deep" d="M100 144 C156 140 164 124 152 112 H184 V152 H72 Z" clip-path="url(#proteasome-beta-ring-2-wall-volume-clip)" />
+          <path id="proteasome-beta-ring-2-wall-surface-outline" class="ink" d="M80 120 C96 108 160 108 176 120 V136 C160 148 96 148 80 136 Z" fill="none" />
+        </g>
+        <g id="proteasome-beta-ring-2-upper-rim-layered-part">
+          <defs id="proteasome-beta-ring-2-upper-rim-layered-part-definitions">
+            <clipPath id="proteasome-beta-ring-2-upper-rim-volume-clip" clipPathUnits="userSpaceOnUse">
+              <ellipse cx="128" cy="120" rx="48" ry="12" id="proteasome-beta-ring-2-upper-rim-shade-boundary" />
+            </clipPath>
+          </defs>
+          <ellipse id="proteasome-beta-ring-2-upper-rim" class="fill-accent ink" cx="128" cy="120" rx="48" ry="12" />
+          <path id="proteasome-beta-ring-2-upper-rim-lower-side-face" class="fill-deep" d="M100 132 C156 128 164 116 152 108 H184 V140 H72 Z" clip-path="url(#proteasome-beta-ring-2-upper-rim-volume-clip)" />
+          <ellipse id="proteasome-beta-ring-2-upper-rim-surface-outline" class="ink" cx="128" cy="120" rx="48" ry="12" fill="none" />
+        </g>
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-1" class="ink detail" x1="104" y1="128" x2="104" y2="140" fill="none" />
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-2" class="ink detail" x1="128" y1="128" x2="128" y2="140" fill="none" />
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-3" class="ink detail" x1="152" y1="128" x2="152" y2="140" fill="none" />
       </g>
       <g id="proteasome-alpha-ring-2">
-        <path id="proteasome-alpha-ring-2-wall" class="fill ink" d="M80 144 C96 132 160 132 176 144 V160 C160 172 96 172 80 160 Z"/>
-        <ellipse id="proteasome-alpha-ring-2-upper-rim" class="fill ink" cx="128" cy="144" rx="48" ry="12"/>
-        <line id="proteasome-alpha-ring-2-visible-subunit-interface-1" class="ink" x1="104" y1="152" x2="104" y2="164" fill="none"/>
-        <line id="proteasome-alpha-ring-2-visible-subunit-interface-2" class="ink" x1="128" y1="152" x2="128" y2="164" fill="none"/>
-        <line id="proteasome-alpha-ring-2-visible-subunit-interface-3" class="ink" x1="152" y1="152" x2="152" y2="164" fill="none"/>
+        <g id="proteasome-alpha-ring-2-wall-layered-part">
+          <defs id="proteasome-alpha-ring-2-wall-layered-part-definitions">
+            <clipPath id="proteasome-alpha-ring-2-wall-volume-clip" clipPathUnits="userSpaceOnUse">
+              <path d="M80 144 C96 132 160 132 176 144 V160 C160 172 96 172 80 160 Z" id="proteasome-alpha-ring-2-wall-shade-boundary" />
+            </clipPath>
+          </defs>
+          <path id="proteasome-alpha-ring-2-wall" class="fill ink" d="M80 144 C96 132 160 132 176 144 V160 C160 172 96 172 80 160 Z" />
+          <path id="proteasome-alpha-ring-2-wall-lower-side-face" class="fill-accent" d="M100 168 C156 164 164 148 152 136 H184 V176 H72 Z" clip-path="url(#proteasome-alpha-ring-2-wall-volume-clip)" />
+          <path id="proteasome-alpha-ring-2-wall-surface-outline" class="ink" d="M80 144 C96 132 160 132 176 144 V160 C160 172 96 172 80 160 Z" fill="none" />
+        </g>
+        <g id="proteasome-alpha-ring-2-upper-rim-layered-part">
+          <defs id="proteasome-alpha-ring-2-upper-rim-layered-part-definitions">
+            <clipPath id="proteasome-alpha-ring-2-upper-rim-volume-clip" clipPathUnits="userSpaceOnUse">
+              <ellipse cx="128" cy="144" rx="48" ry="12" id="proteasome-alpha-ring-2-upper-rim-shade-boundary" />
+            </clipPath>
+          </defs>
+          <ellipse id="proteasome-alpha-ring-2-upper-rim" class="fill ink" cx="128" cy="144" rx="48" ry="12" />
+          <path id="proteasome-alpha-ring-2-upper-rim-lower-side-face" class="fill-accent" d="M100 156 C156 152 164 140 152 132 H184 V164 H72 Z" clip-path="url(#proteasome-alpha-ring-2-upper-rim-volume-clip)" />
+          <ellipse id="proteasome-alpha-ring-2-upper-rim-surface-outline" class="ink" cx="128" cy="144" rx="48" ry="12" fill="none" />
+        </g>
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-1" class="ink detail" x1="104" y1="152" x2="104" y2="164" fill="none" />
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-2" class="ink detail" x1="128" y1="152" x2="128" y2="164" fill="none" />
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-3" class="ink detail" x1="152" y1="152" x2="152" y2="164" fill="none" />
       </g>
     </g>
+    <path id="proteasome-upper-cap-domain-clefts" class="ink detail" d="M92 48 Q112 64 128 40 Q148 64 168 48" fill="none" />
+    <path id="proteasome-lower-cap-domain-clefts" class="ink detail" d="M92 208 Q112 192 128 216 Q148 192 168 208" fill="none" />
   </g>
 </svg>

@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <title>Gene</title>
-  <path class="ink" d="M20 128 H236" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="fill ink" d="M36 88 L172 88 L220 128 L172 168 L36 168 Z" fill="#e1e1e1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gene-arrow">
+    <line id="ga-genomic-context" class="ink" x1="24" y1="128" x2="232" y2="128" fill="none" />
+    <path id="ga-directed-coding-interval" class="fill-accent ink" d="M48 92 H164 C168 92 172 96 176 100 L216 124 Q220 128 216 132 L176 156 C172 160 168 164 164 164 H48 Q36 164 36 152 V104 Q36 92 48 92 Z" />
+    <path id="ga-internal-sequence-seam" class="ink detail" d="M52 108 H152 M52 148 H152" fill="none" />
+  </g>
 </svg>

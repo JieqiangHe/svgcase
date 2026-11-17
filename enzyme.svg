@@ -1,5 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <title>Enzyme with substrate</title>
-  <path class="fill ink" d="M184.1 174.4 C182 176.8 176.4 184.4 171.9 188.7 C167.5 193 162.5 196.8 157.3 200.1 C152.1 203.4 146.5 206.2 140.8 208.4 C135 210.5 128.9 212.2 122.9 213.1 C116.8 214 110.5 214.2 104.4 213.8 C98.3 213.3 92.1 212.1 86.3 210.3 C80.5 208.4 74.8 205.8 69.6 202.7 C64.4 199.7 59.5 195.9 55.1 191.8 C50.7 187.7 46.8 183.1 43.3 178.3 C39.8 173.4 36.7 168.2 34.1 162.8 C31.5 157.4 29.4 151.8 27.7 146 C26.1 140.2 24.9 134.1 24.4 128 C23.9 121.9 23.8 115.5 24.6 109.3 C25.4 103.2 26.8 96.8 29.1 90.9 C31.3 84.9 34.4 79 38.1 73.9 C41.8 68.7 46.4 63.8 51.4 59.8 C56.3 55.8 62.1 52.5 67.8 49.9 C73.6 47.4 79.9 45.7 86 44.6 C92.1 43.6 98.5 43.3 104.5 43.6 C110.6 43.8 116.6 44.8 122.4 46.1 C128.2 47.4 133.8 49.3 139.3 51.4 C144.7 53.6 150 56.2 155.1 59.2 C160.1 62.3 165.1 65.7 169.6 69.6 C174.1 73.5 180.1 80.6 182.1 82.8 L149.8 121.1 Q144 128 149.9 134.8 Z" fill="#e1e1e1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="fill-accent ink" d="M156 128 L167 108.9 L189 108.9 L200 128 L189 147.1 L167 147.1 Z" fill="#b6b6b6" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="enzyme">
+    <g id="enz-catalytic-fold-layered-part">
+      <defs id="enz-catalytic-fold-layered-part-definitions">
+        <clipPath id="enz-catalytic-fold-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M64 56 C104 28 148 40 164 64 C204 52 228 84 216 112 L168 112 C156 88 124 100 124 128 C124 156 160 164 176 144 H220 C224 176 188 212 152 200 C120 224 76 212 64 184 C28 172 28 128 44 108 C24 88 40 64 64 56 Z" id="enz-catalytic-fold-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="enz-catalytic-fold" class="fill ink" d="M64 56 C104 28 148 40 164 64 C204 52 228 84 216 112 L168 112 C156 88 124 100 124 128 C124 156 160 164 176 144 H220 C224 176 188 212 152 200 C120 224 76 212 64 184 C28 172 28 128 44 108 C24 88 40 64 64 56 Z" />
+      <path id="enz-catalytic-fold-lower-side-face" class="fill-accent" d="M72 200 C180 192 200 108 176 40 H228 V220 H24 Z" clip-path="url(#enz-catalytic-fold-volume-clip)" />
+      <path id="enz-catalytic-fold-surface-outline" class="ink" d="M64 56 C104 28 148 40 164 64 C204 52 228 84 216 112 L168 112 C156 88 124 100 124 128 C124 156 160 164 176 144 H220 C224 176 188 212 152 200 C120 224 76 212 64 184 C28 172 28 128 44 108 C24 88 40 64 64 56 Z" fill="none" />
+    </g>
+    <g id="enz-domain-left-layered-part">
+      <defs id="enz-domain-left-layered-part-definitions">
+        <clipPath id="enz-domain-left-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M48 112 C48 80 76 72 96 96 C112 112 104 144 76 144 C64 144 48 128 48 112 Z" id="enz-domain-left-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="enz-domain-left" class="fill-accent ink" d="M48 112 C48 80 76 72 96 96 C112 112 104 144 76 144 C64 144 48 128 48 112 Z" />
+      <path id="enz-domain-left-lower-side-face" class="fill-deep" d="M60 140 C92 136 100 108 92 80 H112 V152 H40 Z" clip-path="url(#enz-domain-left-volume-clip)" />
+      <path id="enz-domain-left-surface-outline" class="ink" d="M48 112 C48 80 76 72 96 96 C112 112 104 144 76 144 C64 144 48 128 48 112 Z" fill="none" />
+    </g>
+    <path id="enz-active-pocket" class="ink detail" d="M156 104 C132 112 132 140 160 148" fill="none" />
+    <g id="enz-bound-substrate-layered-part">
+      <defs id="enz-bound-substrate-layered-part-definitions">
+        <clipPath id="enz-bound-substrate-volume-clip" clipPathUnits="userSpaceOnUse">
+          <path d="M180 116 C196 108 208 116 208 128 C208 144 188 148 180 136 L168 128 Z" id="enz-bound-substrate-shade-boundary" />
+        </clipPath>
+      </defs>
+      <path id="enz-bound-substrate" class="fill-accent ink" d="M180 116 C196 108 208 116 208 128 C208 144 188 148 180 136 L168 128 Z" />
+      <path id="enz-bound-substrate-lower-side-face" class="fill-deep" d="M176 140 C200 140 204 124 200 112 H216 V152 H160 Z" clip-path="url(#enz-bound-substrate-volume-clip)" />
+      <path id="enz-bound-substrate-surface-outline" class="ink" d="M180 116 C196 108 208 116 208 128 C208 144 188 148 180 136 L168 128 Z" fill="none" />
+    </g>
+    <path id="enz-domain-fold" class="ink detail" d="M64 80 C88 60 112 84 96 100 M64 164 C84 184 112 172 112 152" fill="none" />
+  </g>
 </svg>

@@ -6,19 +6,82 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- An RNA segment ending in a poly(A) tail. Repeated beads denote adenosines symbolically, not actual tail length. -->
   <g id="poly-a-tail">
-    <path id="polya-upstream-rna" class="ink" d="M24 120 C40 96 56 144 72 120 C88 96 104 144 120 128" fill="none"/>
-    <line id="polya-tail-phosphodiester-backbone" class="ink" x1="120" y1="128" x2="224" y2="128" fill="none"/>
+    <path id="polya-upstream-rna" class="ink" d="M24 120 C40 96 56 144 72 120 C88 96 104 144 120 128" fill="none" />
+    <line id="polya-tail-phosphodiester-backbone" class="ink" x1="120" y1="128" x2="224" y2="128" fill="none" />
     <g id="polya-repeated-adenosine-symbols">
-      <circle id="polya-adenosine-symbol-1" class="fill-accent ink" cx="128" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-2" class="fill-accent ink" cx="144" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-3" class="fill-accent ink" cx="160" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-4" class="fill-accent ink" cx="176" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-5" class="fill-accent ink" cx="192" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-6" class="fill-accent ink" cx="208" cy="128" r="8"/>
-      <circle id="polya-adenosine-symbol-7" class="fill-accent ink" cx="224" cy="128" r="8"/>
+      <g id="polya-adenosine-symbol-1-layered-part">
+        <defs id="polya-adenosine-symbol-1-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-1-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="128" cy="128" r="8" id="polya-adenosine-symbol-1-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-1" class="fill-accent ink" cx="128" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-1-lower-side-face" class="fill-deep" d="M124 136 C132 136 136 128 132 120 H144 V144 H112 Z" clip-path="url(#polya-adenosine-symbol-1-volume-clip)" />
+        <circle id="polya-adenosine-symbol-1-surface-outline" class="ink" cx="128" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-2-layered-part">
+        <defs id="polya-adenosine-symbol-2-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-2-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="144" cy="128" r="8" id="polya-adenosine-symbol-2-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-2" class="fill-accent ink" cx="144" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-2-lower-side-face" class="fill-deep" d="M140 136 C148 136 152 128 148 120 H160 V144 H128 Z" clip-path="url(#polya-adenosine-symbol-2-volume-clip)" />
+        <circle id="polya-adenosine-symbol-2-surface-outline" class="ink" cx="144" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-3-layered-part">
+        <defs id="polya-adenosine-symbol-3-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-3-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="160" cy="128" r="8" id="polya-adenosine-symbol-3-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-3" class="fill-accent ink" cx="160" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-3-lower-side-face" class="fill-deep" d="M156 136 C164 136 168 128 164 120 H176 V144 H144 Z" clip-path="url(#polya-adenosine-symbol-3-volume-clip)" />
+        <circle id="polya-adenosine-symbol-3-surface-outline" class="ink" cx="160" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-4-layered-part">
+        <defs id="polya-adenosine-symbol-4-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-4-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="176" cy="128" r="8" id="polya-adenosine-symbol-4-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-4" class="fill-accent ink" cx="176" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-4-lower-side-face" class="fill-deep" d="M172 136 C180 136 184 128 180 120 H192 V144 H160 Z" clip-path="url(#polya-adenosine-symbol-4-volume-clip)" />
+        <circle id="polya-adenosine-symbol-4-surface-outline" class="ink" cx="176" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-5-layered-part">
+        <defs id="polya-adenosine-symbol-5-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-5-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="192" cy="128" r="8" id="polya-adenosine-symbol-5-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-5" class="fill-accent ink" cx="192" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-5-lower-side-face" class="fill-deep" d="M188 136 C196 136 200 128 196 120 H208 V144 H176 Z" clip-path="url(#polya-adenosine-symbol-5-volume-clip)" />
+        <circle id="polya-adenosine-symbol-5-surface-outline" class="ink" cx="192" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-6-layered-part">
+        <defs id="polya-adenosine-symbol-6-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-6-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="208" cy="128" r="8" id="polya-adenosine-symbol-6-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-6" class="fill-accent ink" cx="208" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-6-lower-side-face" class="fill-deep" d="M204 136 C212 136 216 128 212 120 H224 V144 H192 Z" clip-path="url(#polya-adenosine-symbol-6-volume-clip)" />
+        <circle id="polya-adenosine-symbol-6-surface-outline" class="ink" cx="208" cy="128" r="8" fill="none" />
+      </g>
+      <g id="polya-adenosine-symbol-7-layered-part">
+        <defs id="polya-adenosine-symbol-7-layered-part-definitions">
+          <clipPath id="polya-adenosine-symbol-7-volume-clip" clipPathUnits="userSpaceOnUse">
+            <circle cx="224" cy="128" r="8" id="polya-adenosine-symbol-7-shade-boundary" />
+          </clipPath>
+        </defs>
+        <circle id="polya-adenosine-symbol-7" class="fill-accent ink" cx="224" cy="128" r="8" />
+        <path id="polya-adenosine-symbol-7-lower-side-face" class="fill-deep" d="M220 136 C228 136 232 128 228 120 H240 V144 H208 Z" clip-path="url(#polya-adenosine-symbol-7-volume-clip)" />
+        <circle id="polya-adenosine-symbol-7-surface-outline" class="ink" cx="224" cy="128" r="8" fill="none" />
+      </g>
     </g>
   </g>
 </svg>

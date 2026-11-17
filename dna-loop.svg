@@ -6,11 +6,29 @@
     .fill { fill:#ffffff }
     .fill-accent { fill:#d8d8d8 }
     .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
   </style>
-  <!-- A looped DNA segment with two anchor intervals brought into proximity; no specific looping protein is implied. -->
   <g id="dna-loop">
-    <path id="loop-double-stranded-dna-band" class="fill-accent ink" d="M24 168 H64 C88 168 64 48 128 48 C192 48 168 168 192 168 H232 V184 H192 C152 184 176 64 128 64 C80 64 104 184 64 184 H24 Z"/>
-    <rect id="loop-first-anchor-interval" class="fill ink" x="48" y="160" width="32" height="32"/>
-    <rect id="loop-second-anchor-interval" class="fill ink" x="176" y="160" width="32" height="32"/>
+    <path id="loop-double-stranded-dna-band" class="fill-accent ink" d="M24 168 H64 C88 168 64 48 128 48 C192 48 168 168 192 168 H232 V184 H192 C152 184 176 64 128 64 C80 64 104 184 64 184 H24 Z" />
+    <g id="loop-first-anchor-interval-layered-part">
+      <defs id="loop-first-anchor-interval-layered-part-definitions">
+        <clipPath id="loop-first-anchor-interval-volume-clip" clipPathUnits="userSpaceOnUse">
+          <rect x="48" y="160" width="32" height="32" rx="8" id="loop-first-anchor-interval-shade-boundary" />
+        </clipPath>
+      </defs>
+      <rect id="loop-first-anchor-interval" class="fill ink" x="48" y="160" width="32" height="32" rx="8" />
+      <path id="loop-first-anchor-interval-lower-side-face" class="fill-accent" d="M52 192 C72 188 76 172 72 160 H88 V200 H40 Z" clip-path="url(#loop-first-anchor-interval-volume-clip)" />
+      <rect id="loop-first-anchor-interval-surface-outline" class="ink" x="48" y="160" width="32" height="32" rx="8" fill="none" />
+    </g>
+    <g id="loop-second-anchor-interval-layered-part">
+      <defs id="loop-second-anchor-interval-layered-part-definitions">
+        <clipPath id="loop-second-anchor-interval-volume-clip" clipPathUnits="userSpaceOnUse">
+          <rect x="176" y="160" width="32" height="32" rx="8" id="loop-second-anchor-interval-shade-boundary" />
+        </clipPath>
+      </defs>
+      <rect id="loop-second-anchor-interval" class="fill ink" x="176" y="160" width="32" height="32" rx="8" />
+      <path id="loop-second-anchor-interval-lower-side-face" class="fill-accent" d="M180 192 C200 188 204 172 200 160 H216 V200 H168 Z" clip-path="url(#loop-second-anchor-interval-volume-clip)" />
+      <rect id="loop-second-anchor-interval-surface-outline" class="ink" x="176" y="160" width="32" height="32" rx="8" fill="none" />
+    </g>
   </g>
 </svg>

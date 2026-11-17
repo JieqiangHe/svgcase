@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <title>Intron</title>
-  <rect class="fill ink" x="24" y="92" width="48" height="72" rx="4" fill="#e1e1e1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect class="fill ink" x="184" y="92" width="48" height="72" rx="4" fill="#e1e1e1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ink" d="M72 128 L128 68 L184 128" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="intron">
+    <rect id="in-upstream-exon-edge" class="fill-accent ink" x="24" y="104" width="32" height="48" rx="8" />
+    <rect id="in-downstream-exon-edge" class="fill-accent ink" x="200" y="104" width="32" height="48" rx="8" />
+    <path id="in-intronic-backbone" class="ink" d="M56 128 C88 128 100 100 128 88 C156 100 168 128 200 128" fill="none" />
+    <path id="in-splice-direction" class="ink" d="M116 88 L128 80 L140 88" fill="none" />
+    <path id="in-splice-boundaries" class="ink detail" d="M64 120 V136 M192 120 V136" fill="none" />
+  </g>
 </svg>
