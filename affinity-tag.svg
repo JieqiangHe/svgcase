@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="affinity-tag">
+    <path id="affinity-tag-peptide-backbone" class="ink" d="M32 128 L80 128 L128 128 L176 128 L224 128" fill="none" />
+    <circle id="affinity-tag-peptide-residue-1" class="fill-accent ink" cx="32" cy="128" r="8" />
+    <circle id="affinity-tag-peptide-residue-2" class="fill-accent ink" cx="80" cy="128" r="8" />
+    <circle id="affinity-tag-peptide-residue-3" class="fill-accent ink" cx="128" cy="128" r="8" />
+    <circle id="affinity-tag-peptide-residue-4" class="fill-accent ink" cx="176" cy="128" r="8" />
+    <circle id="affinity-tag-peptide-residue-5" class="fill-accent ink" cx="224" cy="128" r="8" />
+    <path id="affinity-tag-affinity-binding-head" class="fill-accent ink" d="M108 88 C108 72 120 68 144 80 C152 88 148 104 128 104 C120 104 108 96 108 88 Z" />
+    <path id="affinity-tag-affinity-binding-head-fold" class="ink detail" d="M120 80 Q136 80 136 96" fill="none" />
+    <line id="affinity-tag-affinity-linker" class="ink" x1="128" y1="104" x2="128" y2="120" fill="none" />
+  </g>
+</svg>
