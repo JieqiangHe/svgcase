@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- An RNA segment ending in a poly(A) tail. Repeated beads denote adenosines symbolically, not actual tail length. -->
+  <g id="poly-a-tail">
+    <path id="polya-upstream-rna" class="ink" d="M24 120 C40 96 56 144 72 120 C88 96 104 144 120 128" fill="none"/>
+    <line id="polya-tail-phosphodiester-backbone" class="ink" x1="120" y1="128" x2="224" y2="128" fill="none"/>
+    <g id="polya-repeated-adenosine-symbols">
+      <circle id="polya-adenosine-symbol-1" class="fill-accent ink" cx="128" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-2" class="fill-accent ink" cx="144" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-3" class="fill-accent ink" cx="160" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-4" class="fill-accent ink" cx="176" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-5" class="fill-accent ink" cx="192" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-6" class="fill-accent ink" cx="208" cy="128" r="8"/>
+      <circle id="polya-adenosine-symbol-7" class="fill-accent ink" cx="224" cy="128" r="8"/>
+    </g>
+  </g>
+</svg>

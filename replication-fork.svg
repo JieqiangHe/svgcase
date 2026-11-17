@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Fork moves toward the intact duplex at right. Leading synthesis points toward the fork; Okazaki synthesis points away, both 5-prime to 3-prime. -->
+  <g id="replication-fork">
+    <path id="replication-upper-parental-template" class="ink" d="M24 40 L144 120 H232" fill="none"/>
+    <path id="replication-lower-parental-template" class="ink" d="M24 216 L144 136 H232" fill="none"/>
+    <g id="replication-unopened-parental-base-pairs">
+      <line id="replication-parental-pair-1" class="ink" x1="160" y1="120" x2="160" y2="136" fill="none"/>
+      <line id="replication-parental-pair-2" class="ink" x1="176" y1="120" x2="176" y2="136" fill="none"/>
+      <line id="replication-parental-pair-3" class="ink" x1="192" y1="120" x2="192" y2="136" fill="none"/>
+      <line id="replication-parental-pair-4" class="ink" x1="208" y1="120" x2="208" y2="136" fill="none"/>
+      <line id="replication-parental-pair-5" class="ink" x1="224" y1="120" x2="224" y2="136" fill="none"/>
+    </g>
+    <g id="replication-leading-daughter">
+      <path id="replication-leading-continuous-strand" class="ink" d="M24 64 L120 128 M112 112 L120 128 L104 128" fill="none"/>
+      <line id="replication-leading-base-pair-1" class="ink" x1="48" y1="56" x2="48" y2="80" fill="none"/>
+      <line id="replication-leading-base-pair-2" class="ink" x1="72" y1="72" x2="72" y2="96" fill="none"/>
+      <line id="replication-leading-base-pair-3" class="ink" x1="96" y1="88" x2="96" y2="112" fill="none"/>
+    </g>
+    <g id="replication-lagging-daughter">
+      <path id="replication-okazaki-fragment-1" class="ink" d="M112 132 L88 148 M96 132 L88 148 H108" fill="none"/>
+      <path id="replication-okazaki-fragment-2" class="ink" d="M80 156 L56 172 M64 156 L56 172 H76" fill="none"/>
+      <path id="replication-okazaki-fragment-3" class="ink" d="M48 176 L24 192 M32 176 L24 192 H44" fill="none"/>
+      <line id="replication-lagging-base-pair-1" class="ink" x1="48" y1="176" x2="48" y2="200" fill="none"/>
+      <line id="replication-lagging-base-pair-2" class="ink" x1="72" y1="160" x2="72" y2="184" fill="none"/>
+      <line id="replication-lagging-base-pair-3" class="ink" x1="96" y1="144" x2="96" y2="168" fill="none"/>
+    </g>
+  </g>
+</svg>

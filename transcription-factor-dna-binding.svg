@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- A generic transcription factor at a highlighted DNA binding interval; protein geometry is a functional symbol. -->
+  <g id="transcription-factor-dna-binding">
+    <rect id="tf-binding-dna-interval" class="fill-accent ink" x="88" y="160" width="80" height="32"/>
+    <g id="tf-binding-duplex-dna">
+      <line id="tf-binding-duplex-dna-strand-1" class="ink" x1="24" y1="168" x2="232" y2="168" fill="none"/>
+      <line id="tf-binding-duplex-dna-strand-2" class="ink" x1="24" y1="184" x2="232" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-1" class="ink" x1="32" y1="168" x2="32" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-2" class="ink" x1="48" y1="168" x2="48" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-3" class="ink" x1="64" y1="168" x2="64" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-4" class="ink" x1="80" y1="168" x2="80" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-5" class="ink" x1="96" y1="168" x2="96" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-6" class="ink" x1="112" y1="168" x2="112" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-7" class="ink" x1="128" y1="168" x2="128" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-8" class="ink" x1="144" y1="168" x2="144" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-9" class="ink" x1="160" y1="168" x2="160" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-10" class="ink" x1="176" y1="168" x2="176" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-11" class="ink" x1="192" y1="168" x2="192" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-12" class="ink" x1="208" y1="168" x2="208" y2="184" fill="none"/>
+      <line id="tf-binding-duplex-dna-base-pair-13" class="ink" x1="224" y1="168" x2="224" y2="184" fill="none"/>
+    </g>
+    <path id="tf-binding-protein-outline" class="fill ink" d="M72 164 C48 144 48 100 72 92 C64 60 100 44 124 68 C152 40 192 64 184 96 C212 112 208 148 184 164 H156 L144 148 H112 L100 164 Z"/>
+    <ellipse id="tf-binding-left-contact-domain" class="fill-accent ink" cx="100" cy="132" rx="20" ry="28"/>
+    <ellipse id="tf-binding-right-contact-domain" class="fill-accent ink" cx="156" cy="132" rx="20" ry="28"/>
+  </g>
+</svg>

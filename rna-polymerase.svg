@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Generic RNA polymerase functional symbol: clamp, nucleic-acid cleft and catalytic center, not an atomic/subunit model. -->
+  <g id="rna-polymerase">
+    <path id="rnap-core-enzyme-outline" class="fill ink" d="M72 44 C40 44 24 76 36 108 C20 140 32 184 64 204 C96 224 140 220 160 200 C196 212 224 184 224 156 H168 C148 180 104 168 104 136 C104 108 132 96 160 112 H224 C224 76 192 40 160 48 C128 28 96 28 72 44 Z"/>
+    <ellipse id="rnap-core-subdomain" class="fill-accent ink" cx="72" cy="124" rx="24" ry="36"/>
+    <path id="rnap-clamp-domain" class="fill-accent ink" d="M144 52 C172 44 208 64 212 100 H172 C168 80 152 72 136 76 Z"/>
+    <circle id="rnap-catalytic-center" class="fill-deep ink" cx="108" cy="136" r="8"/>
+  </g>
+</svg>

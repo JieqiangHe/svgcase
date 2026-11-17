@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- A looped DNA segment with two anchor intervals brought into proximity; no specific looping protein is implied. -->
+  <g id="dna-loop">
+    <path id="loop-double-stranded-dna-band" class="fill-accent ink" d="M24 168 H64 C88 168 64 48 128 48 C192 48 168 168 192 168 H232 V184 H192 C152 184 176 64 128 64 C80 64 104 184 64 184 H24 Z"/>
+    <rect id="loop-first-anchor-interval" class="fill ink" x="48" y="160" width="32" height="32"/>
+    <rect id="loop-second-anchor-interval" class="fill ink" x="176" y="160" width="32" height="32"/>
+  </g>
+</svg>

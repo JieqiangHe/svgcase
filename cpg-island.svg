@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Dense CpG tick marks identify a CpG-rich interval, without encoding methylation state, exact sequence or quantitative island criteria. -->
+  <g id="cpg-island">
+    <rect id="cpg-rich-interval" class="fill-accent ink" x="72" y="100" width="112" height="60" rx="4"/>
+    <g id="cpg-sites-in-rich-interval">
+      <line id="cpg-island-site-1" class="ink" x1="80" y1="108" x2="80" y2="136" fill="none"/>
+      <line id="cpg-island-site-2" class="ink" x1="92" y1="108" x2="92" y2="136" fill="none"/>
+      <line id="cpg-island-site-3" class="ink" x1="104" y1="108" x2="104" y2="136" fill="none"/>
+      <line id="cpg-island-site-4" class="ink" x1="116" y1="108" x2="116" y2="136" fill="none"/>
+      <line id="cpg-island-site-5" class="ink" x1="128" y1="108" x2="128" y2="136" fill="none"/>
+      <line id="cpg-island-site-6" class="ink" x1="140" y1="108" x2="140" y2="136" fill="none"/>
+      <line id="cpg-island-site-7" class="ink" x1="152" y1="108" x2="152" y2="136" fill="none"/>
+      <line id="cpg-island-site-8" class="ink" x1="164" y1="108" x2="164" y2="136" fill="none"/>
+      <line id="cpg-island-site-9" class="ink" x1="176" y1="108" x2="176" y2="136" fill="none"/>
+    </g>
+    <g id="cpg-sparse-flanking-sites">
+      <line id="cpg-flanking-site-1" class="ink" x1="32" y1="108" x2="32" y2="136" fill="none"/>
+      <line id="cpg-flanking-site-2" class="ink" x1="48" y1="108" x2="48" y2="136" fill="none"/>
+      <line id="cpg-flanking-site-3" class="ink" x1="208" y1="108" x2="208" y2="136" fill="none"/>
+      <line id="cpg-flanking-site-4" class="ink" x1="224" y1="108" x2="224" y2="136" fill="none"/>
+    </g>
+    <g id="cpg-duplex-dna">
+      <line id="cpg-duplex-dna-strand-1" class="ink" x1="24" y1="136" x2="232" y2="136" fill="none"/>
+      <line id="cpg-duplex-dna-strand-2" class="ink" x1="24" y1="152" x2="232" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-1" class="ink" x1="32" y1="136" x2="32" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-2" class="ink" x1="48" y1="136" x2="48" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-3" class="ink" x1="64" y1="136" x2="64" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-4" class="ink" x1="80" y1="136" x2="80" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-5" class="ink" x1="96" y1="136" x2="96" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-6" class="ink" x1="112" y1="136" x2="112" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-7" class="ink" x1="128" y1="136" x2="128" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-8" class="ink" x1="144" y1="136" x2="144" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-9" class="ink" x1="160" y1="136" x2="160" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-10" class="ink" x1="176" y1="136" x2="176" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-11" class="ink" x1="192" y1="136" x2="192" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-12" class="ink" x1="208" y1="136" x2="208" y2="152" fill="none"/>
+      <line id="cpg-duplex-dna-base-pair-13" class="ink" x1="224" y1="136" x2="224" y2="152" fill="none"/>
+    </g>
+  </g>
+</svg>

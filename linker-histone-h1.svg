@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Linker histone H1 as a globular DNA-binding domain with a short N-terminal and a longer disordered C-terminal tail; not a nucleosome model. -->
+  <g id="linker-histone-h1">
+    <path id="h1-short-n-terminal-tail" class="ink" d="M80 100 C56 72 56 88 56 84 C40 84 44 64 56 64" fill="none"/>
+    <path id="h1-long-c-terminal-tail" class="ink" d="M136 124 C164 124 160 156 188 156 C220 156 208 188 184 188 C156 188 164 212 204 212 H224" fill="none"/>
+    <path id="h1-globular-dna-binding-domain" class="fill ink" d="M88 76 C64 80 64 120 88 128 C112 152 144 136 148 112 C160 88 128 80 108 76 Z"/>
+    <ellipse id="h1-globular-inner-subdomain" class="fill-accent ink" cx="104" cy="104" rx="16" ry="12"/>
+  </g>
+</svg>

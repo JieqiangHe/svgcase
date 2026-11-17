@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Single-membrane peroxisome, illustrated with a crystalline inclusion; such inclusions are not universal. -->
+  <g id="peroxisome">
+    <circle id="peroxisome-limiting-membrane" class="fill ink" cx="128" cy="128" r="84"/>
+    <g id="peroxisome-crystalline-inclusion">
+      <path id="peroxisome-inclusion-outline" class="fill-accent ink" d="M128 80 L176 128 L128 176 L80 128 Z"/>
+      <line id="peroxisome-inclusion-axis-1" class="ink" x1="104" y1="104" x2="152" y2="152" fill="none"/>
+      <line id="peroxisome-inclusion-axis-2" class="ink" x1="104" y1="152" x2="152" y2="104" fill="none"/>
+      <path id="peroxisome-inclusion-inner-facet" class="fill-deep ink" d="M128 104 L152 128 L128 152 L104 128 Z"/>
+    </g>
+    <g id="peroxisome-matrix-particles">
+      <circle id="peroxisome-matrix-particle-1" class="solid" cx="88" cy="80" r="4"/>
+      <circle id="peroxisome-matrix-particle-2" class="solid" cx="156" cy="72" r="4"/>
+      <circle id="peroxisome-matrix-particle-3" class="solid" cx="192" cy="108" r="4"/>
+      <circle id="peroxisome-matrix-particle-4" class="solid" cx="184" cy="164" r="4"/>
+      <circle id="peroxisome-matrix-particle-5" class="solid" cx="144" cy="192" r="4"/>
+      <circle id="peroxisome-matrix-particle-6" class="solid" cx="88" cy="176" r="4"/>
+      <circle id="peroxisome-matrix-particle-7" class="solid" cx="64" cy="128" r="4"/>
+    </g>
+  </g>
+</svg>

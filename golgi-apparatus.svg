@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Stacked Golgi cisternae with associated vesicles. Membranes and lumina are schematic. -->
+  <g id="golgi-apparatus">
+    <g id="golgi-cisternal-stack">
+      <path id="golgi-cisterna-1" class="fill ink" d="M56 40 C104 56 152 56 200 40 C212 36 216 52 204 56 C156 76 100 76 52 56 C40 52 44 36 56 40 Z"/>
+      <path id="golgi-cisterna-2" class="fill ink" d="M48 72 C96 88 160 88 208 72 C220 68 224 84 212 88 C164 108 92 108 44 88 C32 84 36 68 48 72 Z"/>
+      <path id="golgi-cisterna-3" class="fill ink" d="M40 104 C88 120 160 120 208 104 C220 100 224 116 212 120 C164 140 84 140 36 120 C24 116 28 100 40 104 Z"/>
+      <path id="golgi-cisterna-4" class="fill ink" d="M48 136 C96 152 152 152 200 136 C212 132 216 148 204 152 C156 172 92 172 44 152 C32 148 36 132 48 136 Z"/>
+      <path id="golgi-cisterna-5" class="fill ink" d="M64 168 C112 184 140 184 188 168 C200 164 204 180 192 184 C144 204 108 204 60 184 C48 180 52 164 64 168 Z"/>
+    </g>
+    <g id="golgi-associated-vesicles">
+      <circle id="golgi-vesicle-cis-left" class="fill ink" cx="28" cy="48" r="8"/>
+      <circle id="golgi-vesicle-middle-right" class="fill ink" cx="228" cy="92" r="8"/>
+      <circle id="golgi-vesicle-middle-left" class="fill ink" cx="28" cy="152" r="8"/>
+      <circle id="golgi-vesicle-trans-right" class="fill ink" cx="220" cy="200" r="12"/>
+    </g>
+  </g>
+</svg>

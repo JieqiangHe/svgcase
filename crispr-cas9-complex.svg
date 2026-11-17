@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Cas9 functional symbol with recognition/nuclease lobes, an RNA-DNA hybrid, a displaced DNA strand, a PAM interval and cleavage markers; not to scale. -->
+  <g id="crispr-cas9-complex">
+    <g id="cas9-protein-lobes">
+      <path id="cas9-recognition-lobe" class="fill ink" d="M112 48 C84 40 56 56 56 80 C32 104 40 144 60 160 C56 188 88 204 112 184 C136 196 152 172 140 148 V84 C140 64 128 52 112 48 Z"/>
+      <path id="cas9-nuclease-lobe" class="fill ink" d="M144 52 C176 36 208 64 204 92 C228 112 220 148 208 164 C216 188 188 208 164 188 C144 196 128 172 136 148 V84 C128 68 132 56 144 52 Z"/>
+    </g>
+    <rect id="cas9-pam-interval" class="fill-accent ink" x="192" y="148" width="24" height="32"/>
+    <path id="cas9-displaced-nontarget-dna" class="ink" d="M24 152 H72 C96 152 96 112 128 112 C160 112 160 152 184 152 H232" fill="none"/>
+    <line id="cas9-target-dna-strand" class="ink" x1="24" y1="176" x2="232" y2="176" fill="none"/>
+    <g id="cas9-flanking-duplex-base-pairs">
+      <line id="cas9-flanking-pair-1" class="ink" x1="32" y1="152" x2="32" y2="176" fill="none"/>
+      <line id="cas9-flanking-pair-2" class="ink" x1="48" y1="152" x2="48" y2="176" fill="none"/>
+      <line id="cas9-flanking-pair-3" class="ink" x1="64" y1="152" x2="64" y2="176" fill="none"/>
+      <line id="cas9-flanking-pair-4" class="ink" x1="224" y1="152" x2="224" y2="176" fill="none"/>
+    </g>
+    <path id="cas9-guide-rna-backbone" class="ink" d="M184 160 H88 C64 160 72 128 88 120 V72 C88 48 112 48 112 72 V88 H100 V112 C128 120 136 96 132 76" fill="none"/>
+    <g id="cas9-guide-scaffold-stem-pairs">
+      <line id="cas9-guide-scaffold-pair-1" class="ink" x1="88" y1="68" x2="112" y2="68" fill="none"/>
+      <line id="cas9-guide-scaffold-pair-2" class="ink" x1="88" y1="80" x2="112" y2="80" fill="none"/>
+    </g>
+    <g id="cas9-rna-dna-hybrid-pairs">
+      <line id="cas9-rna-dna-hybrid-pair-1" class="ink" x1="96" y1="160" x2="96" y2="176" fill="none"/>
+      <line id="cas9-rna-dna-hybrid-pair-2" class="ink" x1="112" y1="160" x2="112" y2="176" fill="none"/>
+      <line id="cas9-rna-dna-hybrid-pair-3" class="ink" x1="128" y1="160" x2="128" y2="176" fill="none"/>
+      <line id="cas9-rna-dna-hybrid-pair-4" class="ink" x1="144" y1="160" x2="144" y2="176" fill="none"/>
+      <line id="cas9-rna-dna-hybrid-pair-5" class="ink" x1="160" y1="160" x2="160" y2="176" fill="none"/>
+      <line id="cas9-rna-dna-hybrid-pair-6" class="ink" x1="176" y1="160" x2="176" y2="176" fill="none"/>
+    </g>
+    <path id="cas9-nontarget-cleavage-marker" class="solid" d="M168 144 H176 L172 152 Z"/>
+    <path id="cas9-target-cleavage-marker" class="solid" d="M168 184 H176 L172 176 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Ubiquitin functional symbol with a beta-grasp fold and a flexible C terminus ending in two glycine positions; not an atomic structure. -->
+  <g id="ubiquitin">
+    <path id="ubiquitin-globular-domain" class="fill ink" d="M88 56 C56 52 36 80 44 108 C28 140 48 180 80 184 C100 208 144 204 160 184 C192 188 212 164 200 140 C216 108 192 72 168 76 C144 48 116 40 88 56 Z"/>
+    <g id="ubiquitin-beta-sheet-symbol">
+      <path id="ubiquitin-beta-strand-1" class="fill-accent ink" d="M72 144 V100 H68 L76 88 L84 100 H80 V144 Z"/>
+      <path id="ubiquitin-beta-strand-2" class="fill-accent ink" d="M88 88 V132 H84 L92 144 L100 132 H96 V88 Z"/>
+      <path id="ubiquitin-beta-strand-3" class="fill-accent ink" d="M104 144 V100 H100 L108 88 L116 100 H112 V144 Z"/>
+      <path id="ubiquitin-beta-strand-4" class="fill-accent ink" d="M120 88 V132 H116 L124 144 L132 132 H128 V88 Z"/>
+      <path id="ubiquitin-beta-strand-5" class="fill-accent ink" d="M136 144 V100 H132 L140 88 L148 100 H144 V144 Z"/>
+    </g>
+    <path id="ubiquitin-alpha-helix-symbol" class="ink" d="M164 88 C184 88 184 104 164 104 C152 104 152 120 172 120 C192 120 192 136 172 136 C160 136 160 152 180 152" fill="none"/>
+    <path id="ubiquitin-flexible-c-terminal-tail" class="ink" d="M180 168 C192 180 184 196 208 196 H228" fill="none"/>
+    <circle id="ubiquitin-terminal-glycine-75" class="fill ink" cx="212" cy="196" r="4"/>
+    <circle id="ubiquitin-terminal-glycine-76" class="fill ink" cx="228" cy="196" r="4"/>
+  </g>
+</svg>

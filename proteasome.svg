@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Proteasome symbol with an alpha-beta-beta-alpha core and two regulatory particles; visible seams do not enumerate all seven subunits per ring. -->
+  <g id="proteasome">
+    <g id="proteasome-upper-regulatory-particle">
+      <path id="proteasome-upper-regulatory-cap" class="fill ink" d="M76 64 L88 48 H104 V32 H152 V48 H168 L180 64 Z"/>
+      <line id="proteasome-upper-cap-stalk" class="ink" x1="128" y1="64" x2="128" y2="72" fill="none"/>
+    </g>
+    <g id="proteasome-lower-regulatory-particle">
+      <path id="proteasome-lower-regulatory-cap" class="fill ink" d="M76 192 L88 208 H104 V224 H152 V208 H168 L180 192 Z"/>
+      <line id="proteasome-lower-cap-stalk" class="ink" x1="128" y1="168" x2="128" y2="192" fill="none"/>
+    </g>
+    <g id="proteasome-four-ring-core">
+      <g id="proteasome-alpha-ring-1">
+        <path id="proteasome-alpha-ring-1-wall" class="fill ink" d="M80 72 C96 60 160 60 176 72 V88 C160 100 96 100 80 88 Z"/>
+        <ellipse id="proteasome-alpha-ring-1-upper-rim" class="fill ink" cx="128" cy="72" rx="48" ry="12"/>
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-1" class="ink" x1="104" y1="80" x2="104" y2="92" fill="none"/>
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-2" class="ink" x1="128" y1="80" x2="128" y2="92" fill="none"/>
+        <line id="proteasome-alpha-ring-1-visible-subunit-interface-3" class="ink" x1="152" y1="80" x2="152" y2="92" fill="none"/>
+      </g>
+      <g id="proteasome-beta-ring-1">
+        <path id="proteasome-beta-ring-1-wall" class="fill-accent ink" d="M80 96 C96 84 160 84 176 96 V112 C160 124 96 124 80 112 Z"/>
+        <ellipse id="proteasome-beta-ring-1-upper-rim" class="fill-accent ink" cx="128" cy="96" rx="48" ry="12"/>
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-1" class="ink" x1="104" y1="104" x2="104" y2="116" fill="none"/>
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-2" class="ink" x1="128" y1="104" x2="128" y2="116" fill="none"/>
+        <line id="proteasome-beta-ring-1-visible-subunit-interface-3" class="ink" x1="152" y1="104" x2="152" y2="116" fill="none"/>
+      </g>
+      <g id="proteasome-beta-ring-2">
+        <path id="proteasome-beta-ring-2-wall" class="fill-accent ink" d="M80 120 C96 108 160 108 176 120 V136 C160 148 96 148 80 136 Z"/>
+        <ellipse id="proteasome-beta-ring-2-upper-rim" class="fill-accent ink" cx="128" cy="120" rx="48" ry="12"/>
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-1" class="ink" x1="104" y1="128" x2="104" y2="140" fill="none"/>
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-2" class="ink" x1="128" y1="128" x2="128" y2="140" fill="none"/>
+        <line id="proteasome-beta-ring-2-visible-subunit-interface-3" class="ink" x1="152" y1="128" x2="152" y2="140" fill="none"/>
+      </g>
+      <g id="proteasome-alpha-ring-2">
+        <path id="proteasome-alpha-ring-2-wall" class="fill ink" d="M80 144 C96 132 160 132 176 144 V160 C160 172 96 172 80 160 Z"/>
+        <ellipse id="proteasome-alpha-ring-2-upper-rim" class="fill ink" cx="128" cy="144" rx="48" ry="12"/>
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-1" class="ink" x1="104" y1="152" x2="104" y2="164" fill="none"/>
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-2" class="ink" x1="128" y1="152" x2="128" y2="164" fill="none"/>
+        <line id="proteasome-alpha-ring-2-visible-subunit-interface-3" class="ink" x1="152" y1="152" x2="152" y2="164" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

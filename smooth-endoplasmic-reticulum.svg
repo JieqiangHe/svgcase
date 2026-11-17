@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Connected smooth ER tubules with a continuous lumen, without bound ribosomes. -->
+  <g id="smooth-endoplasmic-reticulum">
+    <g id="ser-upper-left-tubule">
+      <path id="ser-upper-left-lumen" class="fill" d="M64 120 C80 92 52 72 64 40 C68 28 88 28 88 44 C80 68 112 88 88 128 Z"/>
+      <path id="ser-upper-left-membrane" class="ink" d="M64 120 C80 92 52 72 64 40 C68 28 88 28 88 44 C80 68 112 88 88 128" fill="none"/>
+    </g>
+    <g id="ser-upper-right-tubule">
+      <path id="ser-upper-right-lumen" class="fill" d="M152 120 C168 92 148 64 176 40 C188 28 204 40 192 52 C176 72 204 96 176 132 Z"/>
+      <path id="ser-upper-right-membrane" class="ink" d="M152 120 C168 92 148 64 176 40 C188 28 204 40 192 52 C176 72 204 96 176 132" fill="none"/>
+    </g>
+    <g id="ser-lower-tubule">
+      <path id="ser-lower-lumen" class="fill" d="M104 140 C88 164 116 184 100 208 C92 224 112 232 120 216 C144 184 112 164 128 152 Z"/>
+      <path id="ser-lower-membrane" class="ink" d="M104 140 C88 164 116 184 100 208 C92 224 112 232 120 216 C144 184 112 164 128 152" fill="none"/>
+    </g>
+    <g id="ser-main-tubule">
+      <path id="ser-main-lumen" class="fill" d="M32 116 C72 96 112 144 152 120 C180 104 208 104 224 116 C232 120 232 136 224 140 C192 128 176 132 160 144 C112 168 68 120 32 140 C24 136 24 120 32 116 Z"/>
+      <path id="ser-main-upper-left-boundary" class="ink" d="M32 116 C44 112 56 112 64 116" fill="none"/>
+      <path id="ser-main-upper-central-boundary" class="ink" d="M88 124 C112 136 132 132 152 120" fill="none"/>
+      <path id="ser-main-upper-right-boundary" class="ink" d="M176 112 C196 108 212 108 224 116 C232 120 232 136 224 140" fill="none"/>
+      <path id="ser-main-lower-right-boundary" class="ink" d="M224 140 C192 128 176 132 160 144 C148 152 140 152 128 152" fill="none"/>
+      <path id="ser-main-lower-left-boundary" class="ink" d="M104 148 C76 140 52 128 32 140 C24 136 24 120 32 116" fill="none"/>
+    </g>
+  </g>
+</svg>

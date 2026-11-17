@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Cargo-bearing transport vesicle. The two boundary circles represent the sides of one lipid bilayer. -->
+  <g id="transport-vesicle">
+    <circle id="vesicle-outer-bilayer-boundary" class="fill-accent ink" cx="128" cy="128" r="84"/>
+    <circle id="vesicle-inner-bilayer-boundary" class="fill ink" cx="128" cy="128" r="72"/>
+    <g id="vesicle-luminal-cargo">
+      <circle id="vesicle-cargo-1" class="fill-accent ink" cx="104" cy="104" r="16"/>
+      <circle id="vesicle-cargo-2" class="fill-accent ink" cx="156" cy="108" r="12"/>
+      <circle id="vesicle-cargo-3" class="fill-accent ink" cx="140" cy="156" r="20"/>
+      <circle id="vesicle-cargo-4" class="fill-accent ink" cx="88" cy="148" r="8"/>
+    </g>
+  </g>
+</svg>
