@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Splice graph: upper arcs include the cassette exon; the lower arc skips it. Arc height is not read support. -->
+  <g id="exon-skipping">
+    <line id="skipping-gene-backbone" class="ink" x1="24" y1="120" x2="232" y2="120" fill="none"/>
+    <g id="skipping-inclusion-junctions">
+      <path id="skipping-inclusion-upstream-junction" class="ink" d="M72 104 C72 64 104 64 104 104" fill="none"/>
+      <path id="skipping-inclusion-downstream-junction" class="ink" d="M152 104 C152 64 184 64 184 104" fill="none"/>
+    </g>
+    <path id="skipping-exclusion-junction" class="ink" d="M72 136 C72 208 184 208 184 136" fill="none"/>
+    <rect id="skipping-upstream-exon" class="fill ink" x="24" y="104" width="48" height="32"/>
+    <rect id="skipping-cassette-exon" class="fill-accent ink" x="104" y="104" width="48" height="32"/>
+    <rect id="skipping-downstream-exon" class="fill ink" x="184" y="104" width="48" height="32"/>
+  </g>
+</svg>

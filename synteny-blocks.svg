@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Conserved gene order across two genomic intervals. Ribbons join homologous intervals; not to scale. -->
+  <g id="synteny-blocks">
+    <g id="synteny-homology-ribbons">
+      <path id="synteny-homology-ribbon-1" class="fill-accent ink" d="M24 88 H72 L80 168 H32 Z"/>
+      <path id="synteny-homology-ribbon-2" class="fill-accent ink" d="M104 88 H152 L144 168 H96 Z"/>
+      <path id="synteny-homology-ribbon-3" class="fill-accent ink" d="M184 88 H232 L216 168 H168 Z"/>
+    </g>
+    <g id="synteny-first-genomic-interval">
+      <line id="synteny-first-backbone" class="ink" x1="24" y1="76" x2="232" y2="76" fill="none"/>
+      <path id="synteny-first-gene-1-forward" class="fill ink" d="M24 64 H56 L72 76 L56 88 H24 Z"/>
+      <path id="synteny-first-gene-2-forward" class="fill ink" d="M104 64 H136 L152 76 L136 88 H104 Z"/>
+      <path id="synteny-first-gene-3-reverse" class="fill ink" d="M232 64 H200 L184 76 L200 88 H232 Z"/>
+    </g>
+    <g id="synteny-second-genomic-interval">
+      <line id="synteny-second-backbone" class="ink" x1="24" y1="180" x2="232" y2="180" fill="none"/>
+      <path id="synteny-second-gene-1-forward" class="fill ink" d="M32 168 H64 L80 180 L64 192 H32 Z"/>
+      <path id="synteny-second-gene-2-forward" class="fill ink" d="M96 168 H128 L144 180 L128 192 H96 Z"/>
+      <path id="synteny-second-gene-3-reverse" class="fill ink" d="M216 168 H184 L168 180 L184 192 H216 Z"/>
+    </g>
+  </g>
+</svg>

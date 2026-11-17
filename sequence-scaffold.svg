@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Ordered contigs with unresolved gaps. Arrows record contig placement orientation; gap lengths are schematic. -->
+  <g id="sequence-scaffold">
+    <path id="scaffold-total-span" class="ink" d="M24 88 V80 H232 V88" fill="none"/>
+    <g id="scaffold-unresolved-gaps">
+      <line id="scaffold-gap-1" class="ink" x1="80" y1="128" x2="104" y2="128" fill="none" stroke-dasharray="4 4"/>
+      <line id="scaffold-gap-2" class="ink" x1="152" y1="128" x2="176" y2="128" fill="none" stroke-dasharray="4 4"/>
+    </g>
+    <g id="scaffold-ordered-oriented-contigs">
+      <path id="scaffold-contig-1-forward" class="fill ink" d="M24 112 H64 L80 128 L64 144 H24 Z"/>
+      <path id="scaffold-contig-2-reverse" class="fill ink" d="M152 112 H120 L104 128 L120 144 H152 Z"/>
+      <path id="scaffold-contig-3-forward" class="fill ink" d="M176 112 H216 L232 128 L216 144 H176 Z"/>
+    </g>
+  </g>
+</svg>

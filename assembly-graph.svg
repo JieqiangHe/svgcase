@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- An assembly graph bubble: oriented unitigs diverge into two paths and reconverge; lengths are schematic. -->
+  <g id="assembly-graph">
+    <g id="assembly-graph-overlap-edges">
+      <line id="assembly-incoming-to-upper-edge" class="ink" x1="64" y1="128" x2="88" y2="72" fill="none"/>
+      <line id="assembly-incoming-to-lower-edge" class="ink" x1="64" y1="128" x2="88" y2="184" fill="none"/>
+      <line id="assembly-upper-to-outgoing-edge" class="ink" x1="152" y1="72" x2="176" y2="128" fill="none"/>
+      <line id="assembly-lower-to-outgoing-edge" class="ink" x1="152" y1="184" x2="176" y2="128" fill="none"/>
+    </g>
+    <g id="assembly-graph-oriented-unitigs">
+      <path id="assembly-incoming-unitig" class="fill ink" d="M24 112 H48 L64 128 L48 144 H24 Z"/>
+      <path id="assembly-upper-unitig" class="fill ink" d="M88 56 H136 L152 72 L136 88 H88 Z"/>
+      <path id="assembly-lower-unitig" class="fill-accent ink" d="M88 168 H136 L152 184 L136 200 H88 Z"/>
+      <path id="assembly-outgoing-unitig" class="fill ink" d="M176 112 H216 L232 128 L216 144 H176 Z"/>
+    </g>
+  </g>
+</svg>

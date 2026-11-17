@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+  </style>
+  <!-- Reference above a split aligned RNA read. The thin inter-block connector denotes the skipped intron. -->
+  <g id="splice-junction">
+    <g id="splice-reference-gene">
+      <line id="splice-reference-intron" class="ink" x1="96" y1="88" x2="160" y2="88" fill="none"/>
+      <path id="splice-reference-intron-direction" class="ink" d="M120 80 L128 88 L120 96" fill="none"/>
+      <rect id="splice-reference-upstream-exon" class="fill ink" x="24" y="72" width="72" height="32"/>
+      <rect id="splice-reference-downstream-exon" class="fill ink" x="160" y="72" width="72" height="32"/>
+    </g>
+    <g id="splice-donor-and-acceptor-guides">
+      <line id="splice-donor-guide" class="ink" x1="96" y1="108" x2="96" y2="148" fill="none" stroke-dasharray="4 4"/>
+      <line id="splice-acceptor-guide" class="ink" x1="160" y1="108" x2="160" y2="148" fill="none" stroke-dasharray="4 4"/>
+    </g>
+    <g id="splice-split-aligned-read">
+      <line id="splice-read-skipped-intron" class="ink" x1="96" y1="164" x2="160" y2="164" fill="none"/>
+      <rect id="splice-read-upstream-alignment-block" class="fill-accent ink" x="48" y="152" width="48" height="24"/>
+      <path id="splice-read-downstream-alignment-block" class="fill-accent ink" d="M160 152 H208 L220 164 L208 176 H160 Z"/>
+    </g>
+  </g>
+</svg>
