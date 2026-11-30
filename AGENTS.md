@@ -33,7 +33,7 @@
   .detail { stroke-width:1 }
   ```
 
-- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`).
+- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all font-dependent or metadata text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`); outlined vector glyph paths (`class="solid"`) are permitted only when an intrinsic single-letter or compact biochemical code (e.g., nucleobase tiles `A`, `T`, `C`, `G`, `U`) defines molecular identity, never for prose labels or captions.
 - **Four-value grayscale encodes ONLY anatomical hierarchy and front-to-back occlusion — never directional lighting shadows**:
   - `#ffffff` (`.fill`): primary lumen, stroma/matrix, main domain, or foreground layer (`class="fill ink"`).
   - `#d8d8d8` (`.fill-accent`): membrane envelope, thylakoid, secondary subunit, modification highlight, or mid-ground layer (`class="fill-accent ink"`).
