@@ -1,0 +1,28 @@
+{
+  "id": "mrna",
+  "zh": "成熟信使 RNA",
+  "en": "Mature mRNA",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "mRNA",
+    "messenger-rna",
+    "transcript",
+    "mature-transcript",
+    "信使RNA",
+    "成熟转录本"
+  ],
+  "description": {
+    "biology": "Canonical processed eukaryotic messenger RNA oriented 5' to 3' left-to-right along the `y = 128` horizontal track axis. Displays the five signature cis-structural hallmarks of a translation-competent cytosolic mRNA: an angled 5' 7-methylguanosine (`m7G`) cap linked via an inverted 5'-5' triphosphate bridge, a compact 5' untranslated leader (`5' UTR`), an expanded central coding sequence (`CDS`) bounded by translation start (`AUG`) and stop (`UAA/UAG/UGA`) codons, an asymmetrically longer regulatory 3' untranslated region (`3' UTR`), and a 3' polyadenylated (`poly(A)`) tail.",
+    "parts": {
+      "cap-5p": "5' cap assembly comprising the globular `m7G` guanosine head (`cap-head` in `#8f8f8f`) and angled 5'-5' triphosphate linker (`cap-bridge`), serving as the docking site for eIF4E cap-binding complexes.",
+      "utr-5p": "Compact 5' untranslated leader bar (`20 x 8 px` in `#d8d8d8`) preceding the translation initiation site, suitable for attaching uORF or ribosome scanning annotations.",
+      "cds": "Expanded protein-coding open reading frame (`84 x 32 px`) partitioned into three closed, single-click recolorable blocks: initiation `start-codon` (`#d8d8d8`, commonly recolored green), main `cds-body` (`#ffffff`), and termination `stop-codon` (`#8f8f8f`, commonly recolored red and marking the canonical m6A enrichment boundary).",
+      "utr-3p": "Longer 3' untranslated regulatory trailer (`32 x 8 px` in `#d8d8d8`, 1.6x the length of `utr-5p`), providing clear docking space for miRNA/RISC, RNA-binding proteins, or m6A pins.",
+      "poly-a-tail": "3' polyadenylated tract (`poly-a-backbone` with three spaced adenosine nucleotide beads `poly-a-1`, `poly-a-2`, `poly-a-3`), individually selectable to depict deadenylation or PABP binding."
+    },
+    "scope": "Depicts a mature, intron-spliced cytosolic mRNA molecule. Unspliced nuclear pre-mRNA with introns (`pre-mrna`), capless prokaryotic polycistronic transcripts, covalently circularized back-spliced transcripts (`circrna`), and bound epitranscriptomic marks (`rna-m6a-site`) are reserved for separate icons."
+  }
+}
