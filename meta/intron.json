@@ -1,0 +1,47 @@
+{
+  "id": "intron",
+  "zh": "内含子与剪接桥",
+  "en": "Intron & Splice Junction",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "intron",
+    "splice-junction",
+    "splicing-caret",
+    "GU-AG-intron",
+    "内含子",
+    "剪接位点",
+    "可变剪接桥"
+  ],
+  "description": {
+    "biology": "Modular eukaryotic intron and splice-junction bridge (`x = 24..232`, `y = 104..152` exon flank ports) following canonical *Cell*, *Nature*, and IGV/Ensembl splicing notation. Depicts the `144 px` intronic sequence (`y = 128`) bounded by `5'` donor (`GU`) and `3'` acceptor (`AG`) flanking exon shoulders (`#exon-5p-flank`, `#exon-3p-flank`, `48 px` tall), crowned by an overhead `∧` spliceosome-excision caret (`#splice-arch`) joining the exact upper splice boundaries `(56, 104)` and `(200, 104)`.",
+    "parts": {
+      "intron-backbone": "Horizontal intronic genomic/pre-mRNA segment (`x = 56..200`, `y = 128`) spanning between the `5'` donor and `3'` acceptor splice junctions.",
+      "splice-arch": "Canonical inverted-V splicing caret (`(56, 104) -> (128, 64) -> (200, 104)`) indicating lariat excision and ligation of flanking exons.",
+      "exon-5p-flank": "Left `5'` flanking exon boundary stub (`32 x 48 px`, `y = 104..152`) matching the height and corner radius of `exon` and `cds-arrow`.",
+      "exon-3p-flank": "Right `3'` flanking exon boundary stub (`32 x 48 px`, `y = 104..152`) enabling seamless overlap with downstream `exon` or `cds-arrow` modules."
+    },
+    "scope": "Depicts a canonical spliceosomal intron flanked by `5'`/`3'` exon splice boundaries. Excised intron lariat intermediates and spliceosome snRNP complexes are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "genome-browser-blue",
+      "zh": "基因组浏览器外显子边界同色蓝",
+      "en": "Ensembl / IGV Splice-Flank Blue",
+      "rationale": "Colors the 5' and 3' flanking exon shoulders in exact matching sky blue (#93c5fd) with exon.svg so multi-exon gene models merge seamlessly.",
+      "fills": {
+        "exon-5p-flank": "#93c5fd",
+        "exon-3p-flank": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "exon",
+      "cds-arrow"
+    ]
+  }
+}

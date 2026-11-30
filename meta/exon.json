@@ -1,0 +1,54 @@
+{
+  "id": "exon",
+  "zh": "外显子",
+  "en": "Exon",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "exon",
+    "coding-exon",
+    "constitutive-exon",
+    "cassette-exon",
+    "外显子",
+    "编码外显子"
+  ],
+  "description": {
+    "biology": "Modular eukaryotic exon block (`160 x 48 px`, standard `y = 104..152` gene-body port) anchored on the horizontal `y = 128` genomic DNA backbone (`x = 24..232`). Represents a sequence segment retained in mature spliced mRNA after spliceosomal intron excision, flanked by `24 px` `5'` and `3'` genomic/intronic backbone stubs so multiple exons, alternative cassette exons, and `intron` splice bridges assemble cleanly along a single locus axis.",
+    "parts": {
+      "dna-backbone": "Horizontal genomic locus axis (`x = 24..232`, `y = 128`) providing `5'` and `3'` connection ports to adjacent `promoter`, `intron`, or `terminator` modules.",
+      "exon-body": "Standard `48 px`-tall (`y = 104..152`) rectangular exon block (`#ffffff`, `rx = 4`), single-click recolorable to distinguish constitutive exons from alternatively spliced cassette exons."
+    },
+    "scope": "Depicts an internal rectangular exon on a genomic locus track. Directional `3'` terminal coding exons or standalone open reading frames use `cds-arrow`, while processed cytosolic transcripts use `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "genome-browser-blue",
+      "zh": "基因组浏览器标准外显子蓝",
+      "en": "Ensembl / IGV Exon Blue",
+      "rationale": "Follows the de facto IGV, UCSC Genome Browser, TAIR, and Nature Genetics gene-model standard representing canonical exons in crisp sky blue (#93c5fd).",
+      "fills": {
+        "exon-body": "#93c5fd"
+      }
+    },
+    {
+      "id": "alternative-cassette-gold",
+      "zh": "可变剪接盒式外显子琥珀色",
+      "en": "Alternative Cassette Exon Gold",
+      "rationale": "Standard alternative-splicing convention highlighting an inclusion/skipping cassette exon in warm amber (#fcd34d) against flanking blue constitutive exons.",
+      "fills": {
+        "exon-body": "#fcd34d"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "intron",
+      "promoter",
+      "cds-arrow",
+      "terminator"
+    ]
+  }
+}

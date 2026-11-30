@@ -1,0 +1,48 @@
+{
+  "id": "terminator",
+  "zh": "转录终止子",
+  "en": "Transcriptional Terminator",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "terminator",
+    "NOS-terminator",
+    "OCS-terminator",
+    "HSP-terminator",
+    "polyA-signal",
+    "transcription-stop",
+    "终止子",
+    "转录终止子"
+  ],
+  "description": {
+    "biology": "Modular transcriptional terminator symbol (`x = 24..232` along `y = 128`) following the universal SBOL Visual and synthetic/molecular biology T-bar (`⊤`) standard. Pairs a `48 x 24 px` basal termination/cleavage cis-element (`#terminator-site`, `y = 116..140`, matching `promoter`'s `#core-element` height — representing `AAUAAA`/polyadenylation or `NOS`/`HSP` `3'` termination sequences) with an upright `12 px`-beam T-bar barrier (`#terminator-bar`, crossbar at `y = 60..72` matching `promoter`'s upper horizon) that signals RNA polymerase dissociation.",
+    "parts": {
+      "dna-backbone": "Horizontal genomic locus baseline (`x = 24..232`, `y = 128`) docking directly downstream of `cds-arrow` or `exon`.",
+      "terminator-site": "Basal `48 x 24 px` `3'` cis-termination sequence block (`#d8d8d8`, `y = 116..140`) seated on the DNA axis.",
+      "terminator-bar": "Closed architectural `⊤` stop beam (`#8f8f8f`, crossbar `x = 80..176, y = 60..72`), single-click recolorable in canonical stop-red."
+    },
+    "scope": "Depicts a DNA-level transcriptional terminator cis-element (`⊤`). RNA-level stem-loop hairpins (`rna-hairpin`) and mRNA translation stop codons (`mrna`) are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sbol-terminator-red",
+      "zh": "SBOL 转录终止标准红",
+      "en": "SBOL Stop-Red Terminator",
+      "rationale": "Follows the universal SBOL Visual, SnapGene, and Benchling convention coloring transcriptional terminators in crimson-coral red (#f87171 T-bar over #fecaca cis-site) as the visual counterpart to green promoter initiation.",
+      "fills": {
+        "terminator-bar": "#f87171",
+        "terminator-site": "#fecaca"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "promoter",
+      "cds-arrow",
+      "exon"
+    ]
+  }
+}

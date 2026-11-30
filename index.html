@@ -626,6 +626,12 @@
       </article>
 
       <article class="showcase-card" style="grid-column: 1 / -1;">
+        <h2>模块化真核基因结构无缝拼接（y = 128 统一轨道轴：promoter → exon ∧ intron ∧ cds-arrow → terminator）</h2>
+        <p class="showcase-desc">严格对齐水平基因组基准轴 y = 128 与外显子标准高度 48 px（y = 104..152），既可拼成真核多外显子可变剪接基因模型，也可直接拼成 T-DNA / 质粒表达框（promoter → cds-arrow → terminator）。</p>
+        <div id="liveGeneLocusStage" class="pair-stage"></div>
+      </article>
+
+      <article class="showcase-card" style="grid-column: 1 / -1;">
         <h2>模块化挂件插拔演示：表观转录组 mRNA（ac4C + m6A）与组蛋白尾巴修饰密码（Me · P · Ac · Ub）</h2>
         <p class="showcase-desc">所有 mark-* 挂件共享底部锚点 (128, 200)，可直接无损挂载到 mrna.svg 的 CDS / 终止密码子旁 3′ UTR，或任意多肽尾巴上，同时保持六边形/圆角方/正圆/宽胶囊四种色盲友好形状区分。</p>
         <div id="liveAssemblyStage" class="pair-stage"></div>
@@ -931,17 +937,31 @@
         img.src = `${dir}/${id}.svg`;
       });
 
-      // Build live assembly SVG from actual icons/ or icons-color/ files!
-      const [mrnaSvg, acSvg, meSvg, pSvg, ubSvg] = await Promise.all([
+      // Build live assembly SVGs from actual icons/ or icons-color/ files!
+      const [mrnaSvg, acSvg, meSvg, pSvg, ubSvg, promSvg, exonSvg, intrSvg, cdsSvg, termSvg] = await Promise.all([
         loadText(`${dir}/mrna.svg`),
         loadText(`${dir}/mark-acetyl.svg`),
         loadText(`${dir}/mark-methyl.svg`),
         loadText(`${dir}/mark-phospho.svg`),
-        loadText(`${dir}/mark-ubiquitin.svg`)
+        loadText(`${dir}/mark-ubiquitin.svg`),
+        loadText(`${dir}/promoter.svg`),
+        loadText(`${dir}/exon.svg`),
+        loadText(`${dir}/intron.svg`),
+        loadText(`${dir}/cds-arrow.svg`),
+        loadText(`${dir}/terminator.svg`)
       ]);
 
-      // Namespace internal classes (.c1/.c2) per embedded icon using nested <svg> via data URI images so zero CSS collisions occur!
       const toDataUri = s => 'data:image/svg+xml;utf8,' + encodeURIComponent(s);
+      document.getElementById('liveGeneLocusStage').innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 44 952 132" style="width:100%;max-width:860px;height:auto">
+          <image href="${toDataUri(promSvg)}" x="0" y="0" width="256" height="256" />
+          <image href="${toDataUri(intrSvg)}" x="336" y="0" width="256" height="256" />
+          <image href="${toDataUri(exonSvg)}" x="184" y="0" width="256" height="256" />
+          <image href="${toDataUri(cdsSvg)}"  x="488" y="0" width="256" height="256" />
+          <image href="${toDataUri(termSvg)}" x="696" y="0" width="256" height="256" />
+        </svg>
+      `;
+
       const stage = document.getElementById('liveAssemblyStage');
       stage.innerHTML = `
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" style="width:100%;max-width:640px;height:auto">

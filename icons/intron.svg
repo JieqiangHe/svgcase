@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="intron">
+    <line id="intron-backbone" class="ink" x1="56" y1="128" x2="200" y2="128" fill="none" />
+    <path id="splice-arch" class="ink" d="M56 104 L128 64 L200 104" fill="none" />
+    <path id="exon-5p-flank" class="fill-accent ink" d="M28 104 H56 V152 H28 A4 4 0 0 1 24 148 V108 A4 4 0 0 1 28 104 Z" />
+    <path id="exon-3p-flank" class="fill-accent ink" d="M200 104 H228 A4 4 0 0 1 232 108 V148 A4 4 0 0 1 228 152 H200 Z" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#bfdbfe }
+    .c2 { fill:#4ade80 }
+  </style>
+  <g id="promoter">
+    <line id="dna-backbone" class="ink" x1="24" y1="128" x2="232" y2="128" fill="none" />
+    <rect id="core-element" class="c1 ink" x="44" y="116" width="52" height="24" rx="4" />
+    <path id="tss-arrow" class="c2 ink" d="M120 128 V72 A12 12 0 0 1 132 60 H176 V48 L208 66 L176 84 V72 H132 V128 Z" />
+  </g>
+</svg>

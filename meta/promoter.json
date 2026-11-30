@@ -1,0 +1,58 @@
+{
+  "id": "promoter",
+  "zh": "启动子与转录起始位点",
+  "en": "Promoter & TSS",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "promoter",
+    "TSS",
+    "transcription-start-site",
+    "TATA-box",
+    "35S-promoter",
+    "Ubi-promoter",
+    "启动子",
+    "转录起始位点"
+  ],
+  "description": {
+    "biology": "Modular cis-regulatory promoter and `+1` transcription start site (`TSS`) track symbol aligned to the horizontal `y = 128` genomic DNA axis (`x = 24..232`, `208 px` stride). Combines an upstream core-promoter / proximal cis-regulatory element box (`52 x 24 px`, representing TATA/CAAT/Inr or plant cis-motifs such as G-box/ABRE) with the universal SBOL Visual and textbook right-angled bent `5' -> 3'` initiation arrow rising at `+1` (`x = 120`) to indicate RNA polymerase recruitment and sense-strand transcription polarity.",
+    "parts": {
+      "dna-backbone": "Horizontal genomic locus baseline (`x = 24..232`, `y = 128`) snapping end-to-end with `exon`, `cds-arrow`, and `terminator` modules.",
+      "core-element": "Upstream `52 x 24 px` cis-regulatory promoter box (`#d8d8d8`, `y = 116..140`), recolorable to denote tissue-specific, inducible, or constitutive (`CaMV 35S`, `ZmUbi1`) promoters.",
+      "tss-arrow": "Closed `12 px`-beam bent `+1 TSS` arrow (`#ffffff`, horizontal arm at `y = 60..72`) encoding transcriptional activation and strand direction; single-click recolorable (e.g., emerald green for active transcription or muted gray/red for silenced chromatin)."
+    },
+    "scope": "Depicts a sense-strand (`5' -> 3'`) promoter and `+1 TSS` module. Bidirectional promoters, distal looped enhancers, and bound RNA polymerase pre-initiation complexes (`pic`) are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sbol-active-promoter",
+      "zh": "SBOL / 教科书激活型启动子配色",
+      "en": "SBOL Active Promoter Green",
+      "rationale": "Follows SBOL Visual, SnapGene, and Nature Genetics conventions coloring the +1 TSS initiation arrow in permissive emerald green (#4ade80) paired with a sky-blue upstream cis-regulatory core element (#bfdbfe).",
+      "fills": {
+        "core-element": "#bfdbfe",
+        "tss-arrow": "#4ade80"
+      }
+    },
+    {
+      "id": "inducible-amber",
+      "zh": "诱导型/组织特异启动子琥珀金",
+      "en": "Inducible Promoter Amber",
+      "rationale": "Distinguishes inducible or stress-responsive plant promoters (such as ABA/drought-inducible RD29A or heat-shock promoters) using warm amber (#fcd34d) and gold (#fde68a).",
+      "fills": {
+        "core-element": "#fde68a",
+        "tss-arrow": "#fbbf24"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "exon",
+      "cds-arrow",
+      "terminator"
+    ]
+  }
+}
