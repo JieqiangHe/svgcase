@@ -24,5 +24,47 @@
       "poly-a-tail": "3' polyadenylated tract (`poly-a-backbone` with three spaced adenosine nucleotide beads `poly-a-1`, `poly-a-2`, `poly-a-3`), individually selectable to depict deadenylation or PABP binding."
     },
     "scope": "Depicts a mature, intron-spliced cytosolic mRNA molecule. Unspliced nuclear pre-mRNA with introns (`pre-mrna`), capless prokaryotic polycistronic transcripts, covalently circularized back-spliced transcripts (`circrna`), and bound epitranscriptomic marks (`rna-m6a-site`) are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "cis-landmarks",
+      "zh": "转录本顺式元件标准配色",
+      "en": "Cis-Element Landmark Palette",
+      "rationale": "Universal eukaryotic mRNA landmark convention: blue 5' m7G cap (#3b82f6), traffic-light green AUG start codon (#4ade80) and red stop codon (#f87171) bounding the open reading frame, neutral slate UTRs (#cbd5e1), and warm gold poly(A) adenosine beads (#fde68a).",
+      "fills": {
+        "cap-head": "#3b82f6",
+        "utr-5p": "#cbd5e1",
+        "start-codon": "#4ade80",
+        "cds-body": "#f8fafc",
+        "stop-codon": "#f87171",
+        "utr-3p": "#cbd5e1",
+        "poly-a-1": "#fde68a",
+        "poly-a-2": "#fde68a",
+        "poly-a-3": "#fde68a"
+      }
+    },
+    {
+      "id": "plant-emerald",
+      "zh": "植物转录本翠绿配色",
+      "en": "Plant Transcript Emerald",
+      "rationale": "Cohesive botanical emerald-mint tonal palette designed for plant gene expression and alternative splicing figures.",
+      "fills": {
+        "cap-head": "#10b981",
+        "utr-5p": "#a7f3d0",
+        "start-codon": "#6ee7b7",
+        "cds-body": "#ecfdf5",
+        "stop-codon": "#059669",
+        "utr-3p": "#a7f3d0",
+        "poly-a-1": "#d1fae5",
+        "poly-a-2": "#d1fae5",
+        "poly-a-3": "#d1fae5"
+      }
+    }
+  ],
+  "relations": {
+    "acceptsMarks": [
+      "mark-methyl",
+      "mark-acetyl"
+    ]
   }
 }

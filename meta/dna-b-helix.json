@@ -22,5 +22,45 @@
       "base-pairs": "Twelve horizontal Watson-Crick base-pair rungs (`base-pair-1` through `base-pair-12`), grouped in three visible groove windows and tucked cleanly behind foreground ribbons for individual locus or mismatch highlighting."
     },
     "scope": "Depicts an unmodified, intact vertical B-DNA segment (~1.75 helical turns). Flat horizontal sequence tracks (`dna-duplex`), A/Z-form helices, single-strand nicks (`dna-duplex-nicked`), overhangs, and covalent cytosine methylation sites (`dna-5mc-site`) are reserved for dedicated companion icons."
+  },
+  "palettes": [
+    {
+      "id": "antiparallel-strands",
+      "zh": "反平行双链对比配色",
+      "en": "Antiparallel Two-Strand Contrast",
+      "rationale": "Distinguishes the two antiparallel (5'->3' vs 3'->5') sugar-phosphate strands as sky-blue vs warm-gold ribbons while darkening occluded rear segments to preserve right-handed 3D groove depth.",
+      "fills": {
+        "strand-a-front-1": "#bfdbfe",
+        "strand-a-front-2": "#bfdbfe",
+        "strand-a-rear-1": "#60a5fa",
+        "strand-a-rear-2": "#60a5fa",
+        "strand-b-front-1": "#fde68a",
+        "strand-b-front-2": "#fde68a",
+        "strand-b-rear-1": "#f59e0b",
+        "strand-b-rear-2": "#f59e0b"
+      }
+    },
+    {
+      "id": "nature-blue",
+      "zh": "Nature 单色系深浅蓝",
+      "en": "Nature Tonal Blue",
+      "rationale": "Classic single-hue depth hierarchy commonly used in Nature structural biology figures, separating foreground antiparallel strands (#eff6ff / #93c5fd) from rear groove segments (#3b82f6).",
+      "fills": {
+        "rear-strands": "#3b82f6",
+        "strand-a-front-1": "#eff6ff",
+        "strand-a-front-2": "#eff6ff",
+        "strand-b-front-1": "#93c5fd",
+        "strand-b-front-2": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-single-strand"
+    ],
+    "components": [
+      "base-pair-at",
+      "base-pair-gc"
+    ]
   }
 }

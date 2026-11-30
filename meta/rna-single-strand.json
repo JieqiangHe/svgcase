@@ -21,5 +21,32 @@
       "nucleobases": "Nine unpaired projecting ribonucleobase rungs (`base-1` through `base-9`) anchored to the inner edge of each helical turn and individually addressable for highlighting specific nucleotide positions."
     },
     "scope": "Represents a generalized vertical single-stranded RNA helix. Mature mRNA architecture (`mrna` with 5' cap and poly(A) tail), folded secondary motifs (`rna-hairpin`, `trna-cloverleaf`, `trna-l-form`), and epitranscriptomic modifications (`rna-m6a-site`, `pseudouridine`) are provided as separate icons."
+  },
+  "palettes": [
+    {
+      "id": "rna-coral",
+      "zh": "RNA 珊瑚红教科书配色",
+      "en": "Textbook RNA Coral",
+      "rationale": "Follows standard molecular biology textbook convention pairing warm coral-rose single-stranded RNA (#fda4af / #e11d48) against cool blue double-stranded DNA.",
+      "fills": {
+        "rear-backbone": "#e11d48",
+        "front-backbone": "#fda4af"
+      }
+    },
+    {
+      "id": "plant-teal",
+      "zh": "植物非编码 RNA 青绿配色",
+      "en": "Plant sRNA Teal",
+      "rationale": "Botanical teal depth palette suited for plant small RNA (miRNA/siRNA), lncRNA, and viral ssRNA pathway schematics.",
+      "fills": {
+        "rear-backbone": "#0d9488",
+        "front-backbone": "#99f6e4"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-b-helix"
+    ]
   }
 }

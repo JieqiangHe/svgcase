@@ -26,5 +26,29 @@
       "coaxial-base-pairs": "Watson-Crick stem rungs (`t-bp-1..4`, `acceptor-bp-1..6`, `d-bp-1..4`, `anticodon-bp-1..5`) plus two diagonal `D`-`TYC` tertiary hydrogen-bond rungs (`tertiary-bp-1`, `tertiary-bp-2`) across the elbow."
     },
     "scope": "Depicts uncharged folded L-form tRNA ready for ribosomal E/P/A site composition. Secondary-structure cloverleaf diagrams (`trna-cloverleaf`) and aminoacyl-charged or nascent-peptide-bound tRNA states (`aminoacyl-trna`) are reserved for companion icons."
+  },
+  "palettes": [
+    {
+      "id": "coaxial-domains",
+      "zh": "tRNA 二维↔三维结构域对应配色",
+      "en": "2D-to-3D Coaxial Folding Domains",
+      "rationale": "Identical 6-domain color assignment to trna-cloverleaf, visually demonstrating how Acceptor (#93c5fd) + TΨC (#c4b5fd) stack into the upper horizontal helix while D (#6ee7b7) + Anticodon (#fde68a) stack into the vertical decoding limb.",
+      "fills": {
+        "cca-3p": "#f59e0b",
+        "acceptor-arm": "#93c5fd",
+        "d-arm": "#6ee7b7",
+        "anticodon-arm": "#fde68a",
+        "variable-loop": "#fda4af",
+        "t-arm": "#c4b5fd"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "trna-cloverleaf"
+    ],
+    "docksInto": [
+      "ribosome-80s-cutaway"
+    ]
   }
 }

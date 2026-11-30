@@ -22,5 +22,24 @@
       "symbol-g": "Font-independent G1-smooth outlined geometric `G` glyph (`#1a1a1a`) optically centered inside the domed purine tile."
     },
     "scope": "Depicts the canonical modular sequence/pairing monomer tile for `G` without sugar-phosphate groups. Inverted `5' m7G` cap structures (`mrna`), oxidative lesions (`8-oxog`), G-quadruplexes, and full skeletal purine ring structures are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准琥珀黄（G）",
+      "en": "Sanger / IGV Guanine Gold",
+      "rationale": "Follows the IGV / modern publication Sanger convention assigning warm amber-gold (#fcd34d) to Guanine (G) so dark foreground text/strokes remain high-contrast (replacing legacy black chromatogram ink).",
+      "fills": {
+        "purine-body": "#fcd34d"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "base-cytosine"
+    ],
+    "formsComplexes": [
+      "base-pair-gc"
+    ]
   }
 }

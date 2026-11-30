@@ -1,0 +1,48 @@
+{
+  "id": "base-pair-au",
+  "zh": "A=U 沃森-克里克碱基对",
+  "en": "A=U Watson-Crick Base Pair",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "A-U",
+    "A=U",
+    "AU-pair",
+    "adenine-uracil-pair",
+    "AU碱基对",
+    "腺嘌呤尿嘧啶碱基对"
+  ],
+  "description": {
+    "biology": "Canonical RNA Watson-Crick `A=U` purine-pyrimidine base pair (`208 x 80 px`, `x = 24..232`) found in RNA hairpins, tRNA stems, codon-anticodon duplexes, siRNA/miRNA-mRNA complexes, and CRISPR sgRNA-target hybrids. Shares the exact `208 px` double-helix span, `1:2` wedge-and-notch complementarity, and two-hydrogen-bond stoichiometry (`#h-bond-1`, `#h-bond-2`) of DNA `base-pair-at`, substituting unmethylated RNA Uracil (`U`) for Thymine (`T`).",
+    "parts": {
+      "adenine-subunit": "Left purine subunit (`#adenine-body` in `#ffffff` plus outlined `#symbol-a`) presenting a `20 px` pointed pairing wedge.",
+      "uracil-subunit": "Right RNA pyrimidine subunit (`#uracil-body` in `#d8d8d8` plus G1-smooth `#symbol-u`) presenting a complementary `20 px` V-notch.",
+      "hydrogen-bonds": "Two horizontal Watson-Crick hydrogen-bond links (`#h-bond-1`, `#h-bond-2`) tucked behind both nucleobase contours."
+    },
+    "scope": "Depicts a canonical Watson-Crick `A=U` RNA base pair without ribose-phosphate backbones. Non-canonical `G·U` wobble pairs, pseudouridine `Ψ=A` pairs, and standalone monomers (`base-adenine`, `base-uracil`) are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / RNA 标准碱基配色",
+      "en": "Sanger / RNA Base Palette",
+      "rationale": "Pairs standard Sanger/IGV green Adenine (A) with warm orange Uracil (U), visually distinguishing RNA A=U duplexes from DNA crimson-red A=T duplexes while preserving purine-pyrimidine contrast.",
+      "fills": {
+        "adenine-body": "#86efac",
+        "uracil-body": "#fdba74"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "base-adenine",
+      "base-uracil"
+    ],
+    "matchedViews": [
+      "base-pair-at",
+      "base-pair-gc"
+    ]
+  }
+}

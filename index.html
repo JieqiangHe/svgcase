@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVGuest Scientific Icons — Grayscale &amp; Publication Color Vector Library</title>
+  <meta name="description" content="Composable publication-grade scientific SVG elements with parallel grayscale (icons/) and textbook-colored (icons-color/) editions, structured #id parts, palette rationales, and macromolecular pairings.">
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-subtle: #f1efe9;
+      --ink: #18181b;
+      --ink-secondary: #52525b;
+      --ink-muted: #71717a;
+      --border: #e4e2dc;
+      --border-strong: #c8c5bc;
+      --accent: #18181b;
+      --accent-fg: #ffffff;
+      --tag-bg: #eceae3;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.05);
+      --shadow-md: 0 8px 24px rgba(24, 24, 27, 0.07);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(247, 246, 242, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .seg-group {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+    }
+    .seg-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+      font-weight: 600;
+    }
+
+    .search-input {
+      width: 210px;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .search-input:focus { border-color: var(--ink); }
+
+    /* Subbar filters */
+    .filter-bar {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px 4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-family: var(--font-mono);
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { border-color: var(--border-strong); color: var(--ink); }
+    .pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+    .folder-hint {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Main Workspace */
+    .main-wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px 48px;
+    }
+    .catalog-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 410px;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .catalog-layout { grid-template-columns: 1fr; }
+    }
+
+    /* Icon Grid */
+    .icon-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+      gap: 12px;
+    }
+    .icon-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .icon-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+    .icon-card.selected {
+      border-color: var(--ink);
+      box-shadow: 0 0 0 1px var(--ink);
+    }
+    .card-stage {
+      width: 128px;
+      height: 128px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border-radius: var(--radius-sm);
+    }
+    .card-stage img, .card-stage svg {
+      width: 116px;
+      height: 116px;
+      display: block;
+    }
+    .card-id {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      text-align: center;
+      word-break: break-all;
+    }
+    .card-zh {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      text-align: center;
+    }
+
+    /* Detail Inspector */
+    .inspector {
+      position: sticky;
+      top: 74px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .insp-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .insp-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .insp-id {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .kind-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--tag-bg);
+      color: var(--ink-secondary);
+    }
+
+    .stage-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+    }
+    .stage-256 {
+      width: 204px;
+      height: 204px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .stage-256 svg { width: 192px; height: 192px; cursor: crosshair; }
+    .stage-64-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .stage-64 {
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .stage-64 svg { width: 64px; height: 64px; }
+    .stage-caption {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* Palette selector & Rationale box */
+    .section-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .pal-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pal-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+    .pal-btn.active {
+      border-color: var(--ink);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .swatch-dots {
+      display: inline-flex;
+      gap: 3px;
+    }
+    .swatch-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(24, 24, 27, 0.25);
+    }
+    .rationale-box {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+    .rationale-swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+    .swatch-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* Biology & Parts */
+    .bio-text {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+    .parts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      max-height: 180px;
+      overflow-y: auto;
+    }
+    .part-item {
+      padding: 6px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .part-item:hover, .part-item.hl {
+      background: var(--surface-subtle);
+      border-color: var(--ink);
+    }
+    .part-id {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--ink);
+      margin-right: 6px;
+    }
+    .svg-hl {
+      filter: drop-shadow(0 0 4px rgba(24, 24, 27, 0.55)) brightness(0.92);
+    }
+
+    /* Relations & Actions */
+    .rel-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .rel-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .rel-chip:hover { border-color: var(--ink); }
+
+    .dl-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding-top: 4px;
+    }
+    .btn-dl {
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-dl.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    /* Pairings & Assemblies Tab */
+    .hidden { display: none !important; }
+    .pairings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 640px) {
+      .pairings-grid { grid-template-columns: 1fr; }
+    }
+    .showcase-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .showcase-card h2 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .showcase-desc {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+    .pair-stage {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+    .pair-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .pair-slot img { width: 152px; height: 152px; }
+    .pair-slot span { font-family: var(--font-mono); font-size: 12px; color: var(--ink-secondary); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1>SVGuest Scientific Icons</h1>
+        <span id="countLabel" class="brand-meta">icons/ + icons-color/</span>
+      </div>
+      <div class="toolbar">
+        <div class="seg-group" role="tablist" aria-label="View Mode">
+          <button id="tabCatalog" type="button" class="seg-btn active">图标总览 Catalog</button>
+          <button id="tabPairings" type="button" class="seg-btn">配对与组合演示 Pairings</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="Edition Folder">
+          <button id="modeColor" type="button" class="seg-btn active">彩色版 icons-color/</button>
+          <button id="modeGray" type="button" class="seg-btn">灰度版 icons/</button>
+        </div>
+        <input id="searchInput" type="search" class="search-input" placeholder="搜索 id / 中文 / English / 别名…" aria-label="Search icons">
+      </div>
+    </div>
+  </header>
+
+  <div id="filterBar" class="filter-bar">
+    <div id="catPills" class="cat-pills"></div>
+    <span id="folderPathHint" class="folder-hint">当前预览目录：./icons-color/*.svg</span>
+  </div>
+
+  <main class="main-wrap">
+    <!-- View 1: Catalog + Inspector -->
+    <section id="viewCatalog" class="catalog-layout">
+      <div id="iconGrid" class="icon-grid"></div>
+      <aside id="inspector" class="inspector" aria-live="polite">
+        <div class="insp-head">
+          <div>
+            <h2 id="inspTitle" class="insp-title">加载中…</h2>
+            <div id="inspId" class="insp-id"></div>
+          </div>
+          <span id="inspKind" class="kind-badge"></span>
+        </div>
+
+        <div class="stage-row">
+          <div id="stage256" class="stage-256"></div>
+          <div class="stage-64-col">
+            <div id="stage64" class="stage-64"></div>
+            <span class="stage-caption">64×64 px</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-label">配色方案与科学依据 (Palettes &amp; Rationale)</div>
+          <div id="palTabs" class="pal-tabs"></div>
+          <div id="rationaleBox" class="rationale-box"></div>
+        </div>
+
+        <div>
+          <div class="section-label">生物学结构语义 (Biology)</div>
+          <p id="bioText" class="bio-text"></p>
+        </div>
+
+        <div>
+          <div class="section-label">可编辑分层部件 (#id Parts — 悬停高亮)</div>
+          <div id="partsList" class="parts-list"></div>
+        </div>
+
+        <div id="relWrap">
+          <div class="section-label">配对与关联组件 (Relations)</div>
+          <div id="relChips" class="rel-chips"></div>
+        </div>
+
+        <div class="dl-row">
+          <button id="btnDlGray" type="button" class="btn-dl">下载灰度 icons/</button>
+          <button id="btnDlActive" type="button" class="btn-dl primary">下载当前配色 SVG</button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- View 2: Pairings & Assemblies Showcase -->
+    <section id="viewPairings" class="pairings-grid hidden">
+      <article class="showcase-card">
+        <h2>Watson–Crick 互补碱基对系统（A=T · G≡C · A=U）</h2>
+        <p class="showcase-desc">等跨度（208 px）锁钥互补几何：尖角楔形 A 专一匹配 V 型凹槽 T/U（2 条氢键），圆拱 G 专一匹配圆弧凹杯 C（3 条氢键），遵循 Sanger / IGV 基因组标准配色。</p>
+        <div class="pair-stage" data-pair-group="bp">
+          <div class="pair-slot" data-jump="base-pair-at"><img data-icon-src="base-pair-at" alt="base-pair-at"><span>base-pair-at (A=T)</span></div>
+          <div class="pair-slot" data-jump="base-pair-gc"><img data-icon-src="base-pair-gc" alt="base-pair-gc"><span>base-pair-gc (G≡C)</span></div>
+          <div class="pair-slot" data-jump="base-pair-au"><img data-icon-src="base-pair-au" alt="base-pair-au"><span>base-pair-au (A=U)</span></div>
+        </div>
+      </article>
+
+      <article class="showcase-card">
+        <h2>tRNA 二维三叶草 ↔ 三维倒 L 型共轴折叠配对</h2>
+        <p class="showcase-desc">6 大结构域（#cca-3p、#acceptor-arm、#t-arm、#d-arm、#variable-loop、#anticodon-arm）在两张图中一一对应同色编码，直观展示同轴堆叠折叠关系。</p>
+        <div class="pair-stage">
+          <div class="pair-slot" data-jump="trna-cloverleaf"><img data-icon-src="trna-cloverleaf" alt="trna-cloverleaf"><span>trna-cloverleaf (2D)</span></div>
+          <div class="pair-slot" data-jump="trna-l-form"><img data-icon-src="trna-l-form" alt="trna-l-form"><span>trna-l-form (3D)</span></div>
+        </div>
+      </article>
+
+      <article class="showcase-card">
+        <h2>真核 80S 核糖体：外观轮廓 ↔ 催化剖面配对</h2>
+        <p class="showcase-desc">严守同一 60S / 40S 外轮廓线：外观版用于宏观定位，剖面版揭示紧贴 mRNA 沟槽上方的 E（琥珀）/ P（绿）/ A（蓝）三腔室与多肽出口通道。</p>
+        <div class="pair-stage">
+          <div class="pair-slot" data-jump="ribosome-80s-surface"><img data-icon-src="ribosome-80s-surface" alt="ribosome-80s-surface"><span>ribosome-80s-surface</span></div>
+          <div class="pair-slot" data-jump="ribosome-80s-cutaway"><img data-icon-src="ribosome-80s-cutaway" alt="ribosome-80s-cutaway"><span>ribosome-80s-cutaway</span></div>
+        </div>
+      </article>
+
+      <article class="showcase-card">
+        <h2>双链 B-DNA ↔ 单链 RNA 螺旋对照</h2>
+        <p class="showcase-desc">统一垂直轴 x = 128 与 2.5D 斜投影规范：右侧双链反平行带状大沟/小沟 vs 单链核糖磷酸骨架与外露碱基短柱。</p>
+        <div class="pair-stage">
+          <div class="pair-slot" data-jump="dna-b-helix"><img data-icon-src="dna-b-helix" alt="dna-b-helix"><span>dna-b-helix</span></div>
+          <div class="pair-slot" data-jump="rna-single-strand"><img data-icon-src="rna-single-strand" alt="rna-single-strand"><span>rna-single-strand</span></div>
+        </div>
+      </article>
+
+      <article class="showcase-card" style="grid-column: 1 / -1;">
+        <h2>模块化挂件插拔演示：表观转录组 mRNA（ac4C + m6A）与组蛋白尾巴修饰密码（Me · P · Ac · Ub）</h2>
+        <p class="showcase-desc">所有 mark-* 挂件共享底部锚点 (128, 200)，可直接无损挂载到 mrna.svg 的 CDS / 终止密码子旁 3′ UTR，或任意多肽尾巴上，同时保持六边形/圆角方/正圆/宽胶囊四种色盲友好形状区分。</p>
+        <div id="liveAssemblyStage" class="pair-stage"></div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const state = {
+      manifest: [],
+      metaCache: {},
+      svgGrayCache: {},
+      folderMode: 'color', // 'color' | 'gray'
+      activeTab: 'catalog',
+      category: 'all',
+      query: '',
+      selectedId: null,
+      selectedPaletteId: null, // 'gray' or palette.id
+      currentRenderedSvg: ''
+    };
+
+    const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon']);
+    const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
+
+    async function loadText(url) {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error('Failed to load ' + url);
+      return r.text();
+    }
+
+    async function getMeta(id) {
+      if (!state.metaCache[id]) {
+        state.metaCache[id] = JSON.parse(await loadText(`./meta/${id}.json`));
+      }
+      return state.metaCache[id];
+    }
+
+    async function getGraySvg(id) {
+      if (!state.svgGrayCache[id]) {
+        state.svgGrayCache[id] = await loadText(`./icons/${id}.svg`);
+      }
+      return state.svgGrayCache[id];
+    }
+
+    function applyPaletteToSvg(graySvgText, fillsMap) {
+      if (!fillsMap) return graySvgText;
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(graySvgText, 'image/svg+xml');
+      const root = doc.documentElement;
+      const resolved = new Map();
+
+      function walk(el, inheritedHex) {
+        const eid = el.getAttribute && el.getAttribute('id');
+        const curHex = (eid && fillsMap[eid]) ? fillsMap[eid] : inheritedHex;
+        const tag = el.tagName ? el.tagName.toLowerCase() : '';
+        if (FILLABLE.has(tag) && curHex && eid) {
+          const clsList = (el.getAttribute('class') || '').split(/\s+/);
+          const hasGray = clsList.some(c => GRAY_CLS.has(c));
+          if (el.getAttribute('fill') !== 'none' && !clsList.includes('solid') && hasGray) {
+            resolved.set(eid, curHex);
+          }
+        }
+        if (el.children) {
+          for (const ch of el.children) walk(ch, curHex);
+        }
+      }
+      walk(root, null);
+
+      const hexToCls = new Map();
+      for (const hx of resolved.values()) {
+        if (!hexToCls.has(hx)) hexToCls.set(hx, 'c' + (hexToCls.size + 1));
+      }
+      let extraCss = '';
+      for (const [hx, cls] of hexToCls.entries()) {
+        extraCss += `\n    .${cls} { fill:${hx} }`;
+      }
+      let out = graySvgText.replace('  </style>', `${extraCss}\n  </style>`);
+      for (const [eid, hx] of resolved.entries()) {
+        const cName = hexToCls.get(hx);
+        const esc = eid.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
+        const re = new RegExp(`(id="${esc}"\\s+class=")([^"]+)(")`);
+        out = out.replace(re, (_, p1, clsStr, p3) => {
+          const next = clsStr.split(/\s+/).map(t => GRAY_CLS.has(t) ? cName : t).join(' ');
+          return p1 + next + p3;
+        });
+      }
+      return out;
+    }
+
+    function folderDir() {
+      return state.folderMode === 'color' ? './icons-color' : './icons';
+    }
+
+    function renderCategories() {
+      const cats = new Set();
+      state.manifest.forEach(m => m.categories.forEach(c => cats.add(c)));
+      const all = ['all', ...Array.from(cats)];
+      const wrap = document.getElementById('catPills');
+      wrap.innerHTML = '';
+      all.forEach(c => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pill' + (state.category === c ? ' active' : '');
+        b.textContent = c === 'all' ? `全部 (${state.manifest.length})` : c;
+        b.onclick = () => {
+          state.category = c;
+          renderCategories();
+          renderGrid();
+        };
+        wrap.appendChild(b);
+      });
+    }
+
+    function filteredManifest() {
+      const q = state.query.trim().toLowerCase();
+      return state.manifest.filter(item => {
+        if (state.category !== 'all' && !item.categories.includes(state.category)) return false;
+        if (!q) return true;
+        const hay = [item.id, item.zh, item.en, ...(item.aliases || [])].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderGrid() {
+      const list = filteredManifest();
+      const grid = document.getElementById('iconGrid');
+      grid.innerHTML = '';
+      const dir = folderDir();
+      document.getElementById('folderPathHint').textContent = `当前网格加载目录：${dir}/*.svg`;
+
+      list.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'icon-card' + (state.selectedId === item.id ? ' selected' : '');
+        card.innerHTML = `
+          <div class="card-stage"><img src="${dir}/${item.id}.svg" alt="${item.en}" loading="lazy"></div>
+          <div class="card-id">${item.id}</div>
+          <div class="card-zh">${item.zh}</div>
+        `;
+        card.onclick = () => selectIcon(item.id);
+        grid.appendChild(card);
+      });
+    }
+
+    async function selectIcon(id, preferredPalId = null) {
+      state.selectedId = id;
+      renderGrid();
+      const [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
+
+      document.getElementById('inspTitle').textContent = `${meta.zh} · ${meta.en}`;
+      document.getElementById('inspId').textContent = `icons/${id}.svg  |  icons-color/${id}.svg`;
+      document.getElementById('inspKind').textContent = meta.kind;
+      document.getElementById('bioText').textContent = meta.description.biology;
+
+      const defaultPal = state.folderMode === 'gray' ? 'gray' : meta.palettes[0].id;
+      state.selectedPaletteId = preferredPalId || defaultPal;
+      renderInspectorPaletteAndStage(meta, graySvg);
+      renderPartsList(meta);
+      renderRelations(meta);
+    }
+
+    function renderInspectorPaletteAndStage(meta, graySvg) {
+      const palTabs = document.getElementById('palTabs');
+      palTabs.innerHTML = '';
+
+      // Option 0: Canonical 4-value Grayscale
+      const grayBtn = document.createElement('button');
+      grayBtn.type = 'button';
+      grayBtn.className = 'pal-btn' + (state.selectedPaletteId === 'gray' ? ' active' : '');
+      grayBtn.innerHTML = `<span class="swatch-dots"><span class="swatch-dot" style="background:#ffffff"></span><span class="swatch-dot" style="background:#d8d8d8"></span><span class="swatch-dot" style="background:#8f8f8f"></span></span><span>四阶灰度原图 (icons/)</span>`;
+      grayBtn.onclick = () => {
+        state.selectedPaletteId = 'gray';
+        renderInspectorPaletteAndStage(meta, graySvg);
+      };
+      palTabs.appendChild(grayBtn);
+
+      meta.palettes.forEach((pal, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pal-btn' + (state.selectedPaletteId === pal.id ? ' active' : '');
+        const uniqueColors = Array.from(new Set(Object.values(pal.fills))).slice(0, 4);
+        const dots = uniqueColors.map(hx => `<span class="swatch-dot" style="background:${hx}"></span>`).join('');
+        const badge = idx === 0 ? ' · 默认彩色版' : '';
+        btn.innerHTML = `<span class="swatch-dots">${dots}</span><span>${pal.zh}${badge}</span>`;
+        btn.onclick = () => {
+          state.selectedPaletteId = pal.id;
+          renderInspectorPaletteAndStage(meta, graySvg);
+        };
+        palTabs.appendChild(btn);
+      });
+
+      const activePal = meta.palettes.find(p => p.id === state.selectedPaletteId) || null;
+      const svgOut = activePal ? applyPaletteToSvg(graySvg, activePal.fills) : graySvg;
+      state.currentRenderedSvg = svgOut;
+
+      const s256 = document.getElementById('stage256');
+      const s64 = document.getElementById('stage64');
+      s256.innerHTML = svgOut;
+      // Strip duplicate DOM IDs in thumbnail copy so #id queries hit stage256 cleanly
+      s64.innerHTML = svgOut.replace(/\sid="[^"]+"/g, '');
+
+      const rBox = document.getElementById('rationaleBox');
+      if (!activePal) {
+        rBox.innerHTML = `<strong>纯四阶灰度拓扑原图（AGENTS.md 基准）：</strong>仅用 <code>#ffffff</code>（主结构域/前景）、<code>#d8d8d8</code>（次级亚基/修饰层）、<code>#8f8f8f</code>（深层结构/后景遮挡）与 <code>#1a1a1a</code> 轮廓编码解剖层级，零光影伪影。`;
+      } else {
+        const chips = Object.entries(activePal.fills).map(
+          ([pid, hx]) => `<span class="swatch-chip"><span class="swatch-dot" style="background:${hx}"></span>#${pid}: ${hx}</span>`
+        ).join('');
+        rBox.innerHTML = `<div><strong>${activePal.zh} (${activePal.en})：</strong>${activePal.rationale}</div><div class="rationale-swatches">${chips}</div>`;
+      }
+
+      // Wire SVG hover -> parts list highlight
+      const svgEl = s256.querySelector('svg');
+      if (svgEl) {
+        svgEl.onmousemove = (e) => {
+          const hit = e.target.closest('[id]');
+          if (!hit) return;
+          document.querySelectorAll('.part-item').forEach(row => {
+            const p = row.getAttribute('data-part-id');
+            const isMatch = hit.id === p || Boolean(hit.closest('#' + CSS.escape(p)));
+            row.classList.toggle('hl', isMatch);
+          });
+        };
+        svgEl.onmouseleave = () => {
+          document.querySelectorAll('.part-item.hl').forEach(r => r.classList.remove('hl'));
+        };
+      }
+    }
+
+    function renderPartsList(meta) {
+      const list = document.getElementById('partsList');
+      list.innerHTML = '';
+      Object.entries(meta.description.parts).forEach(([pid, desc]) => {
+        const row = document.createElement('div');
+        row.className = 'part-item';
+        row.setAttribute('data-part-id', pid);
+        row.innerHTML = `<span class="part-id">#${pid}</span><span>${desc}</span>`;
+        row.onmouseenter = () => {
+          const target = document.querySelector(`#stage256 #${CSS.escape(pid)}`);
+          if (target) target.classList.add('svg-hl');
+        };
+        row.onmouseleave = () => {
+          const target = document.querySelector(`#stage256 #${CSS.escape(pid)}`);
+          if (target) target.classList.remove('svg-hl');
+        };
+        list.appendChild(row);
+      });
+    }
+
+    function renderRelations(meta) {
+      const wrap = document.getElementById('relWrap');
+      const chips = document.getElementById('relChips');
+      chips.innerHTML = '';
+      const rels = meta.relations || {};
+      const entries = [];
+      const labels = {
+        pairsWith: '互补配对',
+        formsComplexes: '组成复合物',
+        components: '包含组分',
+        matchedViews: '配对视图',
+        attachesTo: '可挂载至',
+        acceptsMarks: '可挂载修饰',
+        docksInto: '结合靶标'
+      };
+      Object.entries(rels).forEach(([k, v]) => {
+        if (k === 'anchorPort') {
+          const span = document.createElement('span');
+          span.className = 'rel-chip';
+          span.style.cursor = 'default';
+          span.textContent = `锚点 #${v.id} (${v.x}, ${v.y})`;
+          chips.appendChild(span);
+          entries.push(1);
+        } else if (Array.isArray(v)) {
+          v.forEach(targetId => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'rel-chip';
+            btn.textContent = `${labels[k] || k}: ${targetId} →`;
+            btn.onclick = () => selectIcon(targetId);
+            chips.appendChild(btn);
+            entries.push(1);
+          });
+        }
+      });
+      wrap.classList.toggle('hidden', entries.length === 0);
+    }
+
+    function triggerDownload(filename, content) {
+      const blob = new Blob([content], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    async function updatePairingsTab() {
+      const dir = folderDir();
+      document.querySelectorAll('[data-icon-src]').forEach(img => {
+        const id = img.getAttribute('data-icon-src');
+        img.src = `${dir}/${id}.svg`;
+      });
+
+      // Build live assembly SVG from actual icons/ or icons-color/ files!
+      const [mrnaSvg, acSvg, meSvg, pSvg, ubSvg] = await Promise.all([
+        loadText(`${dir}/mrna.svg`),
+        loadText(`${dir}/mark-acetyl.svg`),
+        loadText(`${dir}/mark-methyl.svg`),
+        loadText(`${dir}/mark-phospho.svg`),
+        loadText(`${dir}/mark-ubiquitin.svg`)
+      ]);
+
+      // Namespace internal classes (.c1/.c2) per embedded icon using nested <svg> via data URI images so zero CSS collisions occur!
+      const toDataUri = s => 'data:image/svg+xml;utf8,' + encodeURIComponent(s);
+      const stage = document.getElementById('liveAssemblyStage');
+      stage.innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" style="width:100%;max-width:640px;height:auto">
+          <!-- Left: Epitranscriptomic mRNA (mrna + ac4C + m6A) -->
+          <image href="${toDataUri(mrnaSvg)}" x="8" y="24" width="256" height="256" />
+          <image href="${toDataUri(acSvg)}" x="74" y="61" width="96" height="96" />
+          <image href="${toDataUri(meSvg)}" x="128" y="73" width="96" height="96" />
+          <!-- Divider -->
+          <line x1="282" y1="24" x2="282" y2="180" stroke="#e4e2dc" stroke-width="1.5" stroke-dasharray="4 4" />
+          <!-- Right: Histone Tail PTM Landscape (Me · P · Ac · Ub) -->
+          <path d="M304 154 C376 146 466 162 556 152" fill="none" stroke="#18181b" stroke-width="2" stroke-linecap="round" />
+          <rect x="550" y="126" width="36" height="50" rx="12" fill="${state.folderMode === 'color' ? '#fef3c7' : '#d8d8d8'}" stroke="#18181b" stroke-width="2" />
+          <image href="${toDataUri(meSvg)}" x="290" y="77" width="96" height="96" />
+          <image href="${toDataUri(pSvg)}"  x="342" y="77" width="96" height="96" />
+          <image href="${toDataUri(acSvg)}" x="396" y="79" width="96" height="96" />
+          <image href="${toDataUri(ubSvg)}" x="456" y="80" width="96" height="96" />
+        </svg>
+      `;
+    }
+
+    function setFolderMode(mode) {
+      state.folderMode = mode;
+      document.getElementById('modeColor').classList.toggle('active', mode === 'color');
+      document.getElementById('modeGray').classList.toggle('active', mode === 'gray');
+      renderGrid();
+      if (state.selectedId) selectIcon(state.selectedId);
+      if (state.activeTab === 'pairings') updatePairingsTab();
+    }
+
+    function setTab(tab) {
+      state.activeTab = tab;
+      const isCat = tab === 'catalog';
+      document.getElementById('tabCatalog').classList.toggle('active', isCat);
+      document.getElementById('tabPairings').classList.toggle('active', !isCat);
+      document.getElementById('viewCatalog').classList.toggle('hidden', !isCat);
+      document.getElementById('filterBar').classList.toggle('hidden', !isCat);
+      document.getElementById('viewPairings').classList.toggle('hidden', isCat);
+      if (!isCat) updatePairingsTab();
+    }
+
+    async function init() {
+      state.manifest = await JSON.parse(await loadText('./manifest.json'));
+      document.getElementById('countLabel').textContent = `${state.manifest.length} Grayscale (icons/) + ${state.manifest.length} Colored (icons-color/)`;
+      renderCategories();
+      renderGrid();
+      if (state.manifest.length > 0) {
+        await selectIcon('base-pair-gc');
+      }
+
+      document.getElementById('modeColor').onclick = () => setFolderMode('color');
+      document.getElementById('modeGray').onclick = () => setFolderMode('gray');
+      document.getElementById('tabCatalog').onclick = () => setTab('catalog');
+      document.getElementById('tabPairings').onclick = () => setTab('pairings');
+      document.getElementById('searchInput').oninput = (e) => {
+        state.query = e.target.value;
+        renderGrid();
+      };
+
+      document.getElementById('btnDlGray').onclick = async () => {
+        if (!state.selectedId) return;
+        const g = await getGraySvg(state.selectedId);
+        triggerDownload(`${state.selectedId}.svg`, g);
+      };
+      document.getElementById('btnDlActive').onclick = () => {
+        if (!state.selectedId || !state.currentRenderedSvg) return;
+        const suffix = state.selectedPaletteId === 'gray' ? '' : `-${state.selectedPaletteId}`;
+        triggerDownload(`${state.selectedId}${suffix}.svg`, state.currentRenderedSvg);
+      };
+
+      document.querySelectorAll('[data-jump]').forEach(el => {
+        el.onclick = () => {
+          setTab('catalog');
+          selectIcon(el.getAttribute('data-jump'));
+        };
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

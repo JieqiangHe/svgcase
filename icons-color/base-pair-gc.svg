@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#fcd34d }
+    .c2 { fill:#93c5fd }
+  </style>
+  <g id="base-pair-gc">
+    <g id="hydrogen-bonds">
+      <line id="h-bond-1" class="ink" x1="126" y1="104" x2="158" y2="104" fill="none" />
+      <line id="h-bond-2" class="ink" x1="136" y1="128" x2="168" y2="128" fill="none" />
+      <line id="h-bond-3" class="ink" x1="126" y1="152" x2="158" y2="152" fill="none" />
+    </g>
+    <g id="guanine-subunit">
+      <path id="guanine-body" class="c1 ink" d="M32 88 H124 A50 50 0 0 1 124 168 H32 A8 8 0 0 1 24 160 V96 A8 8 0 0 1 32 88 Z" />
+      <path id="symbol-g" class="solid" d="M95 118 C92 111 87 108 79 108 C68 108 62 116 62 128 C62 140 68 148 79 148 C88 148 94 145 96 140 V126 H81 V133 H89 V137 C87 140 84 141 79 141 C73 141 70 136 70 128 C70 120 73 115 79 115 C83 115 86 117 88 121 Z" />
+    </g>
+    <g id="cytosine-subunit">
+      <path id="cytosine-body" class="c2 ink" d="M140 88 H224 A8 8 0 0 1 232 96 V160 A8 8 0 0 1 224 168 H140 A50 50 0 0 0 140 88 Z" />
+      <path id="symbol-c" class="solid" d="M209 119 C207 112 202 108 194 108 C183 108 176 116 176 128 C176 140 183 148 194 148 C202 148 207 144 209 137 L202 135 C200 139 198 141 194 141 C188 141 184 136 184 128 C184 120 188 115 194 115 C198 115 200 117 202 121 Z" />
+    </g>
+  </g>
+</svg>

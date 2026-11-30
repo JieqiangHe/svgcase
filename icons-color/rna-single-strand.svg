@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e11d48 }
+    .c2 { fill:#fda4af }
+  </style>
+  <g id="rna-single-strand">
+    <g id="rear-backbone">
+      <path id="backbone-rear-1" class="c1 ink" d="M90 62 C90 82 166 102 166 122 L166 134 C166 114 90 94 90 74 Z" />
+      <path id="backbone-rear-2" class="c1 ink" d="M90 182 C90 199 144 215 161 232 L143 232 C120 219 90 207 90 194 Z" />
+    </g>
+    <g id="nucleobases">
+      <line id="base-1" class="ink" x1="97" y1="56" x2="121" y2="56" fill="none" />
+      <line id="base-2" class="ink" x1="92" y1="68" x2="119" y2="68" fill="none" />
+      <line id="base-3" class="ink" x1="106" y1="80" x2="121" y2="80" fill="none" />
+      <line id="base-4" class="ink" x1="135" y1="116" x2="150" y2="116" fill="none" />
+      <line id="base-5" class="ink" x1="137" y1="128" x2="164" y2="128" fill="none" />
+      <line id="base-6" class="ink" x1="135" y1="140" x2="159" y2="140" fill="none" />
+      <line id="base-7" class="ink" x1="97" y1="176" x2="121" y2="176" fill="none" />
+      <line id="base-8" class="ink" x1="92" y1="188" x2="119" y2="188" fill="none" />
+      <line id="base-9" class="ink" x1="106" y1="200" x2="121" y2="200" fill="none" />
+    </g>
+    <g id="front-backbone">
+      <path id="backbone-front-1" class="c2 ink" d="M143 24 C120 37 90 49 90 62 L90 74 C90 57 144 41 161 24 Z" />
+      <path id="backbone-front-2" class="c2 ink" d="M166 122 C166 142 90 162 90 182 L90 194 C90 174 166 154 166 134 Z" />
+    </g>
+  </g>
+</svg>

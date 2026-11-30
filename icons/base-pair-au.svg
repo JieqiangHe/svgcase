@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="base-pair-au">
+    <g id="hydrogen-bonds">
+      <line id="h-bond-1" class="ink" x1="126" y1="110" x2="158" y2="110" fill="none" />
+      <line id="h-bond-2" class="ink" x1="126" y1="146" x2="158" y2="146" fill="none" />
+    </g>
+    <g id="adenine-subunit">
+      <path id="adenine-body" class="fill ink" d="M32 88 H124 L144 128 L124 168 H32 A8 8 0 0 1 24 160 V96 A8 8 0 0 1 32 88 Z" />
+      <path id="symbol-a" class="solid" d="M76 108 H84 L98 148 H90 L87 139 H73 L70 148 H62 Z M80 118 L75 132 H85 Z" />
+    </g>
+    <g id="uracil-subunit">
+      <path id="uracil-body" class="fill-accent ink" d="M140 88 H224 A8 8 0 0 1 232 96 V160 A8 8 0 0 1 224 168 H140 L160 128 Z" />
+      <path id="symbol-u" class="solid" d="M178 108 H186 V133 C186 138 189 141 194 141 C199 141 202 138 202 133 V108 H210 V133 C210 142 203 148 194 148 C185 148 178 142 178 133 Z" />
+    </g>
+  </g>
+</svg>

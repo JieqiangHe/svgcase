@@ -21,5 +21,62 @@
       "rear-dna": "Entering linker dsDNA (`linker-dna-in` with `linker-in-seam`) and rear occluded superhelical turns (`dna-rear-1`, `dna-rear-2` in `#8f8f8f`) completing the ~1.67-turn wrap behind the histone octamer."
     },
     "scope": "Depicts the canonical unmodified nucleosome core particle with short entry/exit linker dsDNA. Linker histone H1 chromatosome sealing (`nucleosome-h1`), disordered N-terminal histone tails, post-translational marks (`histone-h3k27me3`), and higher-order chromatin arrays (`chromatin-open`, `chromatin-closed`) are reserved for variant and composite icons."
+  },
+  "palettes": [
+    {
+      "id": "chromatin-classic",
+      "zh": "染色质金核蓝链经典配色",
+      "en": "Classic Gold Octamer & Blue DNA",
+      "rationale": "Canonical Alberts / Cell chromatin palette contrasting a warm amber-ivory histone protein octamer (#fde68a) against cool blue left-handed nucleosomal dsDNA (#93c5fd foreground, #3b82f6 rear gyres).",
+      "fills": {
+        "histone-octamer": "#fef3c7",
+        "linker-dna-in": "#93c5fd",
+        "front-dna": "#93c5fd",
+        "dna-rear-1": "#3b82f6",
+        "dna-rear-2": "#3b82f6"
+      }
+    },
+    {
+      "id": "heterotypic-h2az",
+      "zh": "单拷贝异源 H2A.Z 核小体",
+      "en": "Heterotypic 1-Copy H2A.Z",
+      "rationale": "Highlights asymmetric incorporation of a single H2A.Z histone variant dimer (#fbbf24) into the upper gyre while keeping the remaining three dimers canonical (#f8fafc), modeling poised +1 TSS nucleosomes.",
+      "fills": {
+        "histone-octamer": "#f8fafc",
+        "octamer-top-left": "#fbbf24",
+        "octamer-upper-left": "#fbbf24",
+        "linker-dna-in": "#bfdbfe",
+        "front-dna": "#bfdbfe",
+        "dna-rear-1": "#60a5fa",
+        "dna-rear-2": "#60a5fa"
+      }
+    },
+    {
+      "id": "homotypic-h2az",
+      "zh": "双拷贝同源 H2A.Z 核小体",
+      "en": "Homotypic 2-Copy H2A.Z",
+      "rationale": "Highlights symmetric replacement of both upper- and lower-tier H2A/H2B dimers with variant H2A.Z (#fbbf24) across both superhelical gyres.",
+      "fills": {
+        "histone-octamer": "#f8fafc",
+        "octamer-top-left": "#fbbf24",
+        "octamer-upper-left": "#fbbf24",
+        "octamer-lower-left": "#fbbf24",
+        "linker-dna-in": "#bfdbfe",
+        "front-dna": "#bfdbfe",
+        "dna-rear-1": "#60a5fa",
+        "dna-rear-2": "#60a5fa"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "dna-b-helix"
+    ],
+    "acceptsMarks": [
+      "mark-methyl",
+      "mark-acetyl",
+      "mark-phospho",
+      "mark-ubiquitin"
+    ]
   }
 }

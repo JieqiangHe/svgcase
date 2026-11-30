@@ -22,5 +22,22 @@
       "subunit-40s": "Nested 40S small ribosomal subunit (`#d8d8d8`) tucked beneath the 60S interface, independently selectable for subunit-specific coloring."
     },
     "scope": "Depicts the intact exterior 80S ribosome optimized for whole-cell diagrams, rough endoplasmic reticulum (`RER`) membrane docking, and polysome arrays along `mrna`. Internal `E / P / A` tRNA-binding chambers and the polypeptide exit tunnel are depicted in the matched `ribosome-80s-cutaway` icon."
+  },
+  "palettes": [
+    {
+      "id": "subunit-contrast",
+      "zh": "核糖体大小亚基标准配色",
+      "en": "60S / 40S Subunit Contrast",
+      "rationale": "Matches the exterior ribonucleoprotein shell colors of ribosome-80s-cutaway, pairing a warm ivory-slate 60S large subunit (#f1f5f9) with a cool slate-blue 40S small decoding subunit (#cbd5e1).",
+      "fills": {
+        "subunit-60s": "#f1f5f9",
+        "subunit-40s": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "ribosome-80s-cutaway"
+    ]
   }
 }

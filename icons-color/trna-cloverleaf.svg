@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f59e0b }
+    .c2 { fill:#93c5fd }
+    .c3 { fill:#6ee7b7 }
+    .c4 { fill:#fde68a }
+    .c5 { fill:#fda4af }
+    .c6 { fill:#c4b5fd }
+  </style>
+  <g id="trna-cloverleaf">
+    <g id="stem-base-pairs">
+      <line id="acceptor-bp-1" class="ink detail" x1="120" y1="51" x2="136" y2="51" fill="none" />
+      <line id="acceptor-bp-2" class="ink detail" x1="120" y1="57" x2="136" y2="57" fill="none" />
+      <line id="acceptor-bp-3" class="ink detail" x1="120" y1="63" x2="136" y2="63" fill="none" />
+      <line id="acceptor-bp-4" class="ink detail" x1="120" y1="69" x2="136" y2="69" fill="none" />
+      <line id="acceptor-bp-5" class="ink detail" x1="120" y1="75" x2="136" y2="75" fill="none" />
+      <line id="acceptor-bp-6" class="ink detail" x1="120" y1="81" x2="136" y2="81" fill="none" />
+      <line id="acceptor-bp-7" class="ink detail" x1="120" y1="87" x2="136" y2="87" fill="none" />
+      <line id="d-bp-1" class="ink detail" x1="74" y1="112" x2="74" y2="128" fill="none" />
+      <line id="d-bp-2" class="ink detail" x1="81" y1="112" x2="81" y2="128" fill="none" />
+      <line id="d-bp-3" class="ink detail" x1="88" y1="112" x2="88" y2="128" fill="none" />
+      <line id="d-bp-4" class="ink detail" x1="95" y1="112" x2="95" y2="128" fill="none" />
+      <line id="anticodon-bp-1" class="ink detail" x1="120" y1="153" x2="136" y2="153" fill="none" />
+      <line id="anticodon-bp-2" class="ink detail" x1="120" y1="159" x2="136" y2="159" fill="none" />
+      <line id="anticodon-bp-3" class="ink detail" x1="120" y1="165" x2="136" y2="165" fill="none" />
+      <line id="anticodon-bp-4" class="ink detail" x1="120" y1="171" x2="136" y2="171" fill="none" />
+      <line id="anticodon-bp-5" class="ink detail" x1="120" y1="177" x2="136" y2="177" fill="none" />
+      <line id="t-bp-1" class="ink detail" x1="161" y1="112" x2="161" y2="128" fill="none" />
+      <line id="t-bp-2" class="ink detail" x1="167" y1="112" x2="167" y2="128" fill="none" />
+      <line id="t-bp-3" class="ink detail" x1="173" y1="112" x2="173" y2="128" fill="none" />
+      <line id="t-bp-4" class="ink detail" x1="179" y1="112" x2="179" y2="128" fill="none" />
+      <line id="t-bp-5" class="ink detail" x1="185" y1="112" x2="185" y2="128" fill="none" />
+    </g>
+    <path id="cca-3p" class="c1 ink" d="M136 26 A4 4 0 0 1 144 26 V46 H136 Z" />
+    <g id="acceptor-arm">
+      <line id="phosphate-link-5p" class="ink" x1="116" y1="40" x2="116" y2="46" fill="none" />
+      <circle id="phosphate-5p" class="c2 ink" cx="116" cy="36" r="4" />
+      <path id="acceptor-5p-strand" class="c2 ink" d="M112 46 H120 V92 A20 20 0 0 1 100 112 V104 A12 12 0 0 0 112 92 Z" />
+      <path id="acceptor-3p-strand" class="c2 ink" d="M136 46 H144 V92 A12 12 0 0 0 156 104 V112 A20 20 0 0 1 136 92 Z" />
+    </g>
+    <path id="d-arm" class="c3 ink" d="M100 104 V112 H64 A18 18 0 1 0 64 128 H100 A20 20 0 0 1 120 148 H112 A12 12 0 0 0 100 136 H68 A26 26 0 1 1 68 104 Z" />
+    <g id="anticodon-arm">
+      <line id="anticodon-1" class="ink" x1="120" y1="222" x2="120" y2="234" fill="none" />
+      <line id="anticodon-2" class="ink" x1="128" y1="224" x2="128" y2="236" fill="none" />
+      <line id="anticodon-3" class="ink" x1="136" y1="222" x2="136" y2="234" fill="none" />
+      <path id="anticodon-stem-loop" class="c4 ink" d="M112 148 H120 V186 A16 16 0 1 0 136 186 V148 H144 V182 A24 24 0 1 1 112 182 Z" />
+    </g>
+    <path id="variable-loop" class="c5 ink" d="M144 148 C147 153 150 159 153 165 A14 14 0 1 0 173 145 C167 142 161 139 156 136 V128 C147 128 147 134 152 139 L164 151 A4 4 0 1 1 158 157 L146 145 C141 140 136 140 136 148 Z" />
+    <path id="t-arm" class="c6 ink" d="M156 104 H190 A24 24 0 1 1 190 136 H156 V128 H194 A16 16 0 1 0 194 112 H156 Z" />
+  </g>
+</svg>

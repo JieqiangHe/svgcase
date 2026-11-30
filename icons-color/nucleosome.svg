@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#93c5fd }
+    .c2 { fill:#3b82f6 }
+    .c3 { fill:#fef3c7 }
+  </style>
+  <g id="nucleosome">
+    <g id="rear-dna">
+      <path id="linker-dna-in" class="c1 ink" d="M116 77 C154 75 186 65 218 50 L224 64 C190 79 156 90 116 91 Z" />
+      <path id="linker-in-seam" class="ink detail" d="M116 84 C155 82 188 72 221 57" fill="none" />
+      <path id="dna-rear-1" class="c2 ink" d="M56 77 C41 78 31 82 31 86 L31 100 C31 96 41 92 56 91 Z" />
+      <path id="dna-rear-2" class="c2 ink" d="M153 96 C153 87 123 80 92 82 C61 84 31 98 31 116 L31 130 C31 112 61 98 92 96 C123 94 153 101 153 110 Z" />
+    </g>
+    <g id="histone-octamer">
+      <g id="octamer-lower-ring">
+        <path id="octamer-lower-left" class="c3 ink" d="M40 115 C36 123 36 138 40 146 A52 17 0 0 0 59 159 V128 A52 17 0 0 1 40 115 Z" />
+        <path id="octamer-lower-right" class="c3 ink" d="M125 128 V159 A52 17 0 0 0 144 146 C148 138 148 123 144 115 A52 17 0 0 1 125 128 Z" />
+        <path id="octamer-lower-center" class="c3 ink" d="M59 128 V159 A52 17 0 0 0 125 159 V128 A52 17 0 0 1 59 128 Z" />
+      </g>
+      <g id="octamer-upper-ring">
+        <path id="octamer-upper-left" class="c3 ink" d="M40 84 C36 92 36 107 40 115 A52 17 0 0 0 59 128 V97 A52 17 0 0 1 40 84 Z" />
+        <path id="octamer-upper-right" class="c3 ink" d="M125 97 V128 A52 17 0 0 0 144 115 C148 107 148 92 144 84 A52 17 0 0 1 125 97 Z" />
+        <path id="octamer-upper-center" class="c3 ink" d="M59 97 V128 A52 17 0 0 0 125 128 V97 A52 17 0 0 1 59 97 Z" />
+        <path id="octamer-top-rear" class="c3 ink" d="M92 84 L59 71 A52 17 0 0 1 125 71 Z" />
+        <path id="octamer-top-left" class="c3 ink" d="M92 84 L59 97 A52 17 0 0 1 59 71 Z" />
+        <path id="octamer-top-right" class="c3 ink" d="M92 84 L125 71 A52 17 0 0 1 125 97 Z" />
+        <path id="octamer-top-front" class="c3 ink" d="M92 84 L125 97 A52 17 0 0 1 59 97 Z" />
+      </g>
+    </g>
+    <g id="front-dna">
+      <path id="dna-front-1" class="c1 ink" d="M31 86 C31 98 61 108 92 110 C123 112 153 105 153 96 L153 110 C153 119 123 126 92 124 C61 122 31 112 31 100 Z" />
+      <path id="dna-front-1-seam" class="ink detail" d="M31 93 C31 105 61 115 92 117 C123 119 153 112 153 103" fill="none" />
+      <path id="dna-front-2" class="c1 ink" d="M31 116 C31 130 61 140 92 142 C141 145 184 161 224 185 L218 199 C180 175 141 159 92 156 C61 154 31 144 31 130 Z" />
+      <path id="dna-front-2-seam" class="ink detail" d="M31 123 C31 137 61 147 92 149 C141 152 182 168 221 192" fill="none" />
+    </g>
+  </g>
+</svg>

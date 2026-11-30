@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2e8f0 }
+    .c2 { fill:#fcd34d }
+    .c3 { fill:#86efac }
+    .c4 { fill:#93c5fd }
+    .c5 { fill:#f8fafc }
+    .c6 { fill:#cbd5e1 }
+  </style>
+  <g id="ribosome-80s-cutaway">
+    <g id="catalytic-interior">
+      <path id="exit-tunnel" class="c1 ink" d="M92 37 C98 34 105 32 112 31 C116 52 124 72 132 94 H116 C108 74 99 55 92 37 Z" />
+      <path id="mrna-groove" class="c1 ink" d="M46 150 H208 V162 H46 Z" />
+      <path id="site-e" class="c2 ink" d="M66 152 V116 A16 16 0 0 1 98 116 V152 Z" />
+      <path id="site-p" class="c3 ink" d="M110 152 V106 A17 17 0 0 1 144 106 V152 Z" />
+      <path id="site-a" class="c4 ink" d="M156 152 V112 A17 17 0 0 1 190 112 V152 Z" />
+    </g>
+    <g id="subunit-60s">
+      <path id="subunit-60s-left" class="c5 ink" d="M92 37 C99 55 108 74 116 94 C112 97 110 101 110 106 V152 H98 V116 A16 16 0 0 0 66 116 V152 H40 C26 152 22 138 25 118 C29 94 44 76 62 66 C70 51 80 42 92 37 Z" />
+      <path id="subunit-60s-right" class="c5 ink" d="M112 31 C120 30 128 30 136 31 C168 34 196 52 210 78 C224 90 232 110 228 132 C226 144 218 152 210 152 H190 V112 A17 17 0 0 0 156 112 V152 H144 V106 C144 100 140 95 132 94 C124 72 116 52 112 31 Z" />
+    </g>
+    <path id="subunit-40s" class="c6 ink" d="M44 160 H210 C220 160 224 168 220 180 C214 202 184 222 142 224 C116 225 98 218 82 216 C64 214 42 202 36 180 C34 168 37 160 44 160 Z" />
+  </g>
+</svg>

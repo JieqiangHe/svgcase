@@ -22,5 +22,24 @@
       "symbol-c": "Font-independent G1-smooth outlined geometric `C` glyph (`#1a1a1a`) centered with `28 px` clearance between the concave pocket floor and basal edge."
     },
     "scope": "Depicts the unmodified modular sequence/pairing monomer tile for `C`. Epigenetically modified cytosine sites (`dna-5mc-site`, `dna-5hmc-site`, `rna-m5c-site`) and full skeletal pyrimidine ring structures are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准蓝（C）",
+      "en": "Sanger / IGV Cytosine Blue",
+      "rationale": "Universal automated Sanger chromatogram, IGV, and UCSC genome browser standard assigning sky blue (#93c5fd) to Cytosine (C).",
+      "fills": {
+        "pyrimidine-body": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "base-guanine"
+    ],
+    "formsComplexes": [
+      "base-pair-gc"
+    ]
   }
 }

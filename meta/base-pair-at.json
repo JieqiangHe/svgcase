@@ -1,0 +1,48 @@
+{
+  "id": "base-pair-at",
+  "zh": "A=T 沃森-克里克碱基对",
+  "en": "A=T Watson-Crick Base Pair",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "A-T",
+    "A=T",
+    "AT-pair",
+    "adenine-thymine-pair",
+    "AT碱基对",
+    "腺嘌呤胸腺嘧啶碱基对"
+  ],
+  "description": {
+    "biology": "Canonical DNA Watson-Crick `A=T` purine-pyrimidine base pair centered on the horizontal `y = 128` rung axis (`208 x 80 px`, `x = 24..232`). Encodes all three structural hallmarks of double-stranded DNA complementarity: a wider bicyclic Adenine purine subunit (`120 px`) paired with a narrower monocyclic Thymine pyrimidine subunit (`92 px`) to maintain constant `208 px` double-helix span identical to `base-pair-gc`, angular lock-and-key `1:2` wedge-and-notch steric matching, and two explicit horizontal hydrogen bonds (`#h-bond-1`, `#h-bond-2`) bridging the pairing interface.",
+    "parts": {
+      "adenine-subunit": "Left purine subunit (`#adenine-body` in `#ffffff` plus outlined `#symbol-a`) presenting a `20 px` pointed pairing wedge.",
+      "thymine-subunit": "Right DNA pyrimidine subunit (`#thymine-body` in `#d8d8d8` plus outlined `#symbol-t`) presenting a complementary `20 px` V-notch.",
+      "hydrogen-bonds": "Two horizontal Watson-Crick hydrogen-bond links (`#h-bond-1`, `#h-bond-2`) tucked cleanly behind both nucleobase contours, contrasting visually with the three hydrogen bonds of `base-pair-gc`."
+    },
+    "scope": "Depicts a canonical Watson-Crick `A=T` DNA base pair without sugar-phosphate backbone ribbons. Hoogsteen `A:T` pairs, mismatch lesions, RNA `A=U` pairs (`base-pair-au`), and individual un-paired monomers (`base-adenine`, `base-thymine`) are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准配色",
+      "en": "Sanger / IGV Genomics Palette",
+      "rationale": "Follows the universal automated Sanger chromatogram and IGV/UCSC genome browser convention pairing green Adenine (A) with red Thymine (T).",
+      "fills": {
+        "adenine-body": "#86efac",
+        "thymine-body": "#fca5a5"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "base-adenine",
+      "base-thymine"
+    ],
+    "matchedViews": [
+      "base-pair-gc",
+      "base-pair-au"
+    ]
+  }
+}

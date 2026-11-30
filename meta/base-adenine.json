@@ -22,5 +22,26 @@
       "symbol-a": "Font-independent outlined geometric `A` glyph (`#1a1a1a`) optically centered inside the purine tile for instant legibility down to `64 x 64 px`."
     },
     "scope": "Depicts the modular sequence/pairing monomer tile for `A` without deoxyribose/ribose sugar or phosphate groups. Full skeletal heterocyclic ring structures (`6-aminopurine`), whole nucleoside/nucleotide monomers (`atp`), and methylated carrier sites (`rna-m6a-site`, `dna-6ma-site`) are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准绿（A）",
+      "en": "Sanger / IGV Adenine Green",
+      "rationale": "Universal automated Sanger chromatogram, IGV, and UCSC genome browser standard assigning green (#86efac) to Adenine (A).",
+      "fills": {
+        "purine-body": "#86efac"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "base-thymine",
+      "base-uracil"
+    ],
+    "formsComplexes": [
+      "base-pair-at",
+      "base-pair-au"
+    ]
   }
 }

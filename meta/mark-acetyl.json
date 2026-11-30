@@ -1,0 +1,54 @@
+{
+  "id": "mark-acetyl",
+  "zh": "乙酰化修饰标签（Ac）",
+  "en": "Acetyl Modification Mark (Ac)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "rna-modifications",
+    "proteins"
+  ],
+  "aliases": [
+    "Ac",
+    "acetyl",
+    "acetylation",
+    "Kac",
+    "H3K27ac",
+    "H3K9ac",
+    "ac4C",
+    "乙酰基",
+    "乙酰化"
+  ],
+  "description": {
+    "biology": "Standalone attachable covalent acetyl (`-COCH3`, `Ac`) modification pin representing histone lysine acetylation (`H3K9ac`, `H3K27ac`, `H4K16ac` — neutralizing positive lysine charge to open euchromatin and recruit bromodomain readers), cytidine RNA acetylation (`ac4C`), and non-histone protein acetylation. Encoded with a crisp `96 x 96 px` rounded-square head (`#ffffff`, `rx = 16`) and shared `(128, 200)` basal attachment port so `Ac` and `Me` marks align seamlessly along histone tails or mRNA tracks while remaining distinct by silhouette alone.",
+    "parts": {
+      "acetyl-head": "Crisp `96 x 96 px` rounded-square badge (`#ffffff`, `rx = 16`), single-click recolorable (commonly euchromatic green or teal in chromatin landscapes).",
+      "symbol-ac": "Font-independent G1-smooth outlined `Ac` glyph (`#1a1a1a`) centered inside `acetyl-head`.",
+      "tether-stalk": "Vertical covalent amide/ester linkage stem (`x = 128`) tucked behind `acetyl-head`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)` marking the modified lysine or cytidine residue."
+    },
+    "scope": "Depicts a standalone attachable acetyl pin (`Ac`). Bulkier acyl modifications (crotonylation, lactylation, succinylation) and pre-assembled hyperacetylated open-chromatin nucleosomes (`chromatin-open`) are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "euchromatin-green",
+      "zh": "常染色质乙酰化激活绿（Ac）",
+      "en": "Euchromatic Acetyl Green",
+      "rationale": "Universal chromatin landscape convention using permissive green (#86efac) for lysine acetylation (H3K27ac, H3K9ac) and ac4C, reflecting charge neutralization and active transcription.",
+      "fills": {
+        "acetyl-head": "#86efac"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "attachesTo": [
+      "nucleosome",
+      "mrna"
+    ]
+  }
+}

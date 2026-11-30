@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""Repository sync & validation tool: syncs manifest.json + icons-color/*.svg from icons/*.svg and meta/*.json."""
+import argparse
+import json
+import re
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+ID_RE = re.compile(r"^[a-z][a-z0-9]*(-[a-z0-9]+)*$")
+HEX_RE = re.compile(r"^#[0-9a-f]{6}$")
+EXPECTED_STYLE = """.ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }"""
+
+FORBIDDEN_TAGS = {
+    "text", "tspan", "textPath", "title", "desc", "clipPath",
+    "linearGradient", "radialGradient", "filter", "image", "foreignObject",
+}
+SHAPE_TAGS = {"g", "path", "circle", "ellipse", "rect", "line", "polygon", "polyline"}
+FILLABLE_TAGS = {"path", "circle", "ellipse", "rect", "polygon"}
+GRAY_FILL_CLASSES = {"fill", "fill-accent", "fill-deep"}
+COLOR_ATTRS = {"fill", "stroke", "style", "stop-color", "flood-color"}
+INDEX_KEYS = ("id", "zh", "en", "kind", "categories", "aliases")
+VALID_KINDS = {"base", "complex", "variant"}
+RELATION_LIST_KEYS = {
+    "pairsWith", "formsComplexes", "components", "matchedViews",
+    "attachesTo", "acceptsMarks", "docksInto",
+}
+
+
+def render_color_svg(gray_svg_text: str, fills_map: dict[str, str]) -> str:
+    ns = "{http://www.w3.org/2000/svg}"
+    root = ET.fromstring(gray_svg_text)
+    resolved_shape_hex: dict[str, str] = {}
+
+    def walk(el, inherited_hex=None):
+        eid = el.attrib.get("id", "")
+        cur_hex = fills_map.get(eid, inherited_hex)
+        tag = el.tag.replace(ns, "")
+        if tag in FILLABLE_TAGS and cur_hex:
+            classes = set(el.attrib.get("class", "").split())
+            if el.attrib.get("fill") != "none" and "solid" not in classes and (classes & GRAY_FILL_CLASSES):
+                resolved_shape_hex[eid] = cur_hex
+        for child in el:
+            walk(child, cur_hex)
+
+    walk(root, None)
+
+    hex_to_cls: dict[str, str] = {}
+    for h in resolved_shape_hex.values():
+        if h not in hex_to_cls:
+            hex_to_cls[h] = f"c{len(hex_to_cls) + 1}"
+
+    extra_css = "".join(f"\n    .{cls} {{ fill:{hx} }}" for hx, cls in hex_to_cls.items())
+    out = gray_svg_text.replace("  </style>", f"{extra_css}\n  </style>", 1)
+
+    for eid, hx in resolved_shape_hex.items():
+        c_name = hex_to_cls[hx]
+        pattern = re.compile(rf'(id="{re.escape(eid)}"\s+class=")([^"]+)(")')
+
+        def repl(m):
+            tokens = [c_name if t in GRAY_FILL_CLASSES else t for t in m.group(2).split()]
+            return f"{m.group(1)}{' '.join(tokens)}{m.group(3)}"
+
+        out, count = pattern.subn(repl, out, count=1)
+        assert count == 1, f"Failed to apply color class to #{eid}"
+
+    return out
+
+
+def sync_all():
+    manifest_path = REPO / "manifest.json"
+    existing_order = []
+    if manifest_path.exists():
+        existing = json.loads(manifest_path.read_text(encoding="utf-8"))
+        existing_order = [m["id"] for m in existing]
+
+    meta_files = {p.stem: p for p in sorted((REPO / "meta").glob("*.json"))}
+    ordered_ids = [i for i in existing_order if i in meta_files] + [
+        i for i in sorted(meta_files) if i not in existing_order
+    ]
+
+    index_entries = []
+    color_dir = REPO / "icons-color"
+    color_dir.mkdir(exist_ok=True)
+
+    for icon_id in ordered_ids:
+        data = json.loads(meta_files[icon_id].read_text(encoding="utf-8"))
+        index_entries.append({k: data[k] for k in INDEX_KEYS})
+        gray_txt = (REPO / "icons" / f"{icon_id}.svg").read_text(encoding="utf-8")
+        col_txt = render_color_svg(gray_txt, data["palettes"][0]["fills"])
+        (color_dir / f"{icon_id}.svg").write_text(col_txt, encoding="utf-8")
+
+    manifest_path.write_text(
+        json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Synced manifest.json and icons-color/*.svg ({len(index_entries)} icons)")
+
+
+def validate(check_bbox=True):
+    svg_files = sorted((REPO / "icons").glob("*.svg"))
+    col_files = sorted((REPO / "icons-color").glob("*.svg"))
+    meta_files = sorted((REPO / "meta").glob("*.json"))
+    svg_ids = [p.stem for p in svg_files]
+    col_ids = [p.stem for p in col_files]
+    meta_ids = [p.stem for p in meta_files]
+    assert set(svg_ids) == set(meta_ids), f"icons/ vs meta/ mismatch: {set(svg_ids) ^ set(meta_ids)}"
+    assert set(svg_ids) == set(col_ids), f"icons/ vs icons-color/ mismatch: {set(svg_ids) ^ set(col_ids)}"
+    all_icon_ids = set(svg_ids)
+
+    manifest = json.loads((REPO / "manifest.json").read_text(encoding="utf-8"))
+    manifest_by_id = {m["id"]: m for m in manifest}
+    assert set(manifest_by_id.keys()) == all_icon_ids, "manifest.json vs icons/ mismatch"
+
+    ns = "{http://www.w3.org/2000/svg}"
+    for p in svg_files:
+        stem = p.stem
+        assert ID_RE.match(stem) and len(stem.split("-")) <= 4, f"Invalid stem: {stem}"
+        txt = p.read_text(encoding="utf-8")
+        root = ET.fromstring(txt)
+        assert root.attrib.get("viewBox") == "0 0 256 256"
+        assert root.attrib.get("width") == "256" and root.attrib.get("height") == "256"
+        style_el = root.find(f"{ns}style")
+        assert style_el is not None and style_el.text.strip() == EXPECTED_STYLE.strip()
+
+        top_gs = [c for c in root if c.tag == f"{ns}g"]
+        assert len(top_gs) == 1 and top_gs[0].attrib.get("id") == stem
+
+        seen_ids = set()
+        for el in root.iter():
+            tag = el.tag.replace(ns, "")
+            assert tag not in FORBIDDEN_TAGS, f"{stem}: forbidden <{tag}>"
+            assert "scale(" not in el.attrib.get("transform", "")
+            if tag in SHAPE_TAGS:
+                eid = el.attrib.get("id", "")
+                assert eid and ID_RE.match(eid) and not eid.endswith("-0") and eid not in seen_ids
+                seen_ids.add(eid)
+            for attr in COLOR_ATTRS:
+                if attr in el.attrib:
+                    assert attr == "fill" and el.attrib[attr] == "none"
+
+        attrs = re.findall(r'\b(?:d|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height)="([^"]+)"', txt)
+        nums = [float(n) for a in attrs for n in re.findall(r"-?\d+(?:\.\d+)?", a)]
+        assert all(n == int(n) for n in nums), f"{stem}: non-integer coordinate"
+
+        meta = json.loads((REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8"))
+        assert manifest_by_id[stem] == {k: meta[k] for k in INDEX_KEYS}
+        for part_id in meta["description"]["parts"]:
+            assert part_id in seen_ids, f"{stem}: missing #{part_id}"
+        for pal in meta["palettes"]:
+            assert set(pal.keys()) == {"id", "zh", "en", "rationale", "fills"}
+            for fid, hexv in pal["fills"].items():
+                assert fid in seen_ids and HEX_RE.match(hexv)
+        if "relations" in meta:
+            for rk, rv in meta["relations"].items():
+                if rk == "anchorPort":
+                    assert rv["id"] in seen_ids
+                elif rk in RELATION_LIST_KEYS:
+                    for t in rv:
+                        assert t in all_icon_ids
+
+        col_txt = (REPO / "icons-color" / f"{stem}.svg").read_text(encoding="utf-8")
+        assert col_txt == render_color_svg(txt, meta["palettes"][0]["fills"]), f"{stem}: icons-color out of sync"
+
+    if check_bbox:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch()
+            page = browser.new_page()
+            for p in svg_files:
+                txt = p.read_text(encoding="utf-8")
+                page.set_content(f"<html><body style='margin:0'>{txt}</body></html>")
+                bb = page.evaluate("""(id) => {
+                  const r = document.getElementById(id).getBBox();
+                  return {x1: Math.round(r.x*10)/10, y1: Math.round(r.y*10)/10,
+                          x2: Math.round((r.x+r.width)*10)/10, y2: Math.round((r.y+r.height)*10)/10};
+                }""", p.stem)
+                assert bb["x1"] >= 18 and bb["y1"] >= 18 and bb["x2"] <= 238 and bb["y2"] <= 238
+            browser.close()
+    print(f"Validated {len(svg_files)} grayscale + {len(col_files)} colored SVGs successfully.")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sync", action="store_true")
+    ap.add_argument("--no-browser", action="store_true")
+    args = ap.parse_args()
+    if args.sync:
+        sync_all()
+    validate(check_bbox=not args.no_browser)

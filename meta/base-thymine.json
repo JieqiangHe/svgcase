@@ -22,5 +22,27 @@
       "symbol-t": "Font-independent outlined geometric `T` glyph (`#1a1a1a`) centered with balanced `28 px` clearance between the V-notch apex and basal edge."
     },
     "scope": "Depicts the modular DNA sequence/pairing monomer tile for `T` without sugar-phosphate backbone atoms. Its unmethylated RNA counterpart (`base-uracil`), UV-induced cyclobutane pyrimidine dimers, and full skeletal `5-methyluracil` chemical structures are reserved for separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准红（T）",
+      "en": "Sanger / IGV Thymine Red",
+      "rationale": "Universal automated Sanger chromatogram, IGV, and UCSC genome browser standard assigning crimson-coral red (#fca5a5) to DNA Thymine (T).",
+      "fills": {
+        "pyrimidine-body": "#fca5a5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "base-adenine"
+    ],
+    "formsComplexes": [
+      "base-pair-at"
+    ],
+    "matchedViews": [
+      "base-uracil"
+    ]
   }
 }

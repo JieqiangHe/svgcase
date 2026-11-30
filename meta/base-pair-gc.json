@@ -1,0 +1,48 @@
+{
+  "id": "base-pair-gc",
+  "zh": "G≡C 沃森-克里克碱基对",
+  "en": "G≡C Watson-Crick Base Pair",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "G-C",
+    "G≡C",
+    "GC-pair",
+    "guanine-cytosine-pair",
+    "GC碱基对",
+    "鸟嘌呤胞嘧啶碱基对"
+  ],
+  "description": {
+    "biology": "Canonical high-stability Watson-Crick `G≡C` purine-pyrimidine base pair shared by dsDNA, dsRNA, and RNA-DNA hybrids (`208 x 80 px`, `x = 24..232`). Pairs a wider bicyclic Guanine purine subunit (`120 px`, convex `R = 50 px` circular dome) with a narrower monocyclic Cytosine pyrimidine subunit (`92 px`, concave `R = 50 px` circular pocket) across three explicit horizontal hydrogen bonds (`#h-bond-1`, `#h-bond-2`, `#h-bond-3`), preserving exact outer-span parity (`208 px`) with `base-pair-at` and `base-pair-au` while highlighting higher thermal stability (`Tm`).",
+    "parts": {
+      "guanine-subunit": "Left purine subunit (`#guanine-body` in `#ffffff` plus G1-smooth `#symbol-g`) presenting a convex circular pairing dome.",
+      "cytosine-subunit": "Right pyrimidine subunit (`#cytosine-body` in `#d8d8d8` plus G1-smooth `#symbol-c`) presenting a complementary concave circular pocket.",
+      "hydrogen-bonds": "Three horizontal Watson-Crick hydrogen-bond links (`#h-bond-1`, `#h-bond-2`, `#h-bond-3`) distinguishing `G≡C` triple H-bonding from `A=T` / `A=U` double H-bonding."
+    },
+    "scope": "Depicts a canonical Watson-Crick `G≡C` base pair without sugar-phosphate backbones. Wobble `G·U` pairs, CpG `5mC:G` methylated dinucleotides, and standalone monomers (`base-guanine`, `base-cytosine`) are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "sanger-igv",
+      "zh": "Sanger / IGV 测序标准配色",
+      "en": "Sanger / IGV Genomics Palette",
+      "rationale": "Follows the universal automated Sanger chromatogram and IGV/UCSC genome browser convention pairing amber-gold Guanine (G) with blue Cytosine (C).",
+      "fills": {
+        "guanine-body": "#fcd34d",
+        "cytosine-body": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "base-guanine",
+      "base-cytosine"
+    ],
+    "matchedViews": [
+      "base-pair-at",
+      "base-pair-au"
+    ]
+  }
+}

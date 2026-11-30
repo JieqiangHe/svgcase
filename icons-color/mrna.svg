@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#3b82f6 }
+    .c2 { fill:#cbd5e1 }
+    .c3 { fill:#4ade80 }
+    .c4 { fill:#f8fafc }
+    .c5 { fill:#f87171 }
+    .c6 { fill:#fde68a }
+  </style>
+  <g id="mrna">
+    <g id="cap-5p">
+      <path id="cap-bridge" class="ink" d="M34 115 L44 128 H52" fill="none" />
+      <circle id="cap-head" class="c1 ink" cx="28" cy="108" r="9" />
+    </g>
+    <rect id="utr-5p" class="c2 ink" x="52" y="124" width="20" height="8" />
+    <g id="cds">
+      <path id="start-codon" class="c3 ink" d="M76 112 H84 V144 H76 A4 4 0 0 1 72 140 V116 A4 4 0 0 1 76 112 Z" />
+      <rect id="cds-body" class="c4 ink" x="84" y="112" width="60" height="32" />
+      <path id="stop-codon" class="c5 ink" d="M144 112 H152 A4 4 0 0 1 156 116 V140 A4 4 0 0 1 152 144 H144 Z" />
+    </g>
+    <rect id="utr-3p" class="c2 ink" x="156" y="124" width="32" height="8" />
+    <g id="poly-a-tail">
+      <line id="poly-a-backbone" class="ink" x1="188" y1="128" x2="232" y2="128" fill="none" />
+      <circle id="poly-a-1" class="c6 ink" cx="200" cy="128" r="4" />
+      <circle id="poly-a-2" class="c6 ink" cx="216" cy="128" r="4" />
+      <circle id="poly-a-3" class="c6 ink" cx="232" cy="128" r="4" />
+    </g>
+  </g>
+</svg>
