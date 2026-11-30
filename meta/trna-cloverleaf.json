@@ -1,0 +1,30 @@
+{
+  "id": "trna-cloverleaf",
+  "zh": "三叶草型 tRNA",
+  "en": "tRNA Cloverleaf",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "tRNA",
+    "transfer-rna",
+    "cloverleaf-trna",
+    "tRNA-secondary-structure",
+    "转运RNA",
+    "三叶草结构tRNA"
+  ],
+  "description": {
+    "biology": "Canonical 2D secondary structure of cytosolic transfer RNA (~76 nt) following exact 5' to 3' strand polarity and consensus stem base-pair stoichiometry: a 7 bp acceptor stem topped by a 5' terminal phosphate and an overhanging single-stranded 3' CCA aminoacyl-accepting tail, a 4 bp dihydrouridine (`D`) stem-loop on the left, a 5 bp anticodon stem-loop at the bottom presenting three unpaired anticodon nucleotides (`nt 34-36`), an asymmetric southeast variable loop, and a 5 bp `TYC` stem-loop on the right.",
+    "parts": {
+      "cca-3p": "Single-stranded 3' discriminator and `CCA-OH` overhang (`#8f8f8f`) protruding above the 5' terminus as the covalent attachment site for aminoacylation.",
+      "acceptor-arm": "7 bp acceptor stem (`acceptor-5p-strand`, `acceptor-3p-strand` in `#ffffff`) plus the 5' terminal phosphate bead (`phosphate-5p`, `phosphate-link-5p`), domain-matched 1-to-1 with `#acceptor-arm` in `trna-l-form`.",
+      "d-arm": "Left 4 bp `D`-stem and expanded `D`-loop (`#d8d8d8`), domain-matched with `#d-arm` in `trna-l-form`.",
+      "anticodon-arm": "Bottom 5 bp anticodon stem-loop (`anticodon-stem-loop` in `#ffffff`) and three downward-projecting anticodon nucleotide rungs (`anticodon-1`, `anticodon-2`, `anticodon-3`) for codon recognition.",
+      "variable-loop": "Asymmetric southeast hairpin bulge (`#d8d8d8`) between the anticodon and `TYC` stems, diagnostic of authentic tRNA secondary topology.",
+      "t-arm": "Right 5 bp `TYC` stem-loop (`#d8d8d8`), domain-matched with `#t-arm` in `trna-l-form`.",
+      "stem-base-pairs": "Twenty-one 1 px Watson-Crick base-pair rungs (`acceptor-bp-1..7`, `d-bp-1..4`, `anticodon-bp-1..5`, `t-bp-1..5`) anchored cleanly across the four duplex stems."
+    },
+    "scope": "Depicts an uncharged canonical secondary-structure tRNA cloverleaf. Coaxially folded tertiary L-form tRNA (`trna-l-form`), aminoacylated tRNA carrying an esterified amino acid (`aminoacyl-trna`), and specific tRNA modifications (`pseudouridine`) are provided as separate icons."
+  }
+}

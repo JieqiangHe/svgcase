@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="trna-l-form">
+    <g id="coaxial-base-pairs">
+      <line id="tertiary-bp-1" class="ink detail" x1="68" y1="62" x2="84" y2="46" fill="none" />
+      <line id="tertiary-bp-2" class="ink detail" x1="72" y1="74" x2="92" y2="54" fill="none" />
+      <line id="t-bp-1" class="ink detail" x1="102" y1="38" x2="102" y2="56" fill="none" />
+      <line id="t-bp-2" class="ink detail" x1="110" y1="38" x2="110" y2="56" fill="none" />
+      <line id="t-bp-3" class="ink detail" x1="118" y1="38" x2="118" y2="56" fill="none" />
+      <line id="t-bp-4" class="ink detail" x1="126" y1="38" x2="126" y2="56" fill="none" />
+      <line id="acceptor-bp-1" class="ink detail" x1="137" y1="38" x2="137" y2="56" fill="none" />
+      <line id="acceptor-bp-2" class="ink detail" x1="144" y1="38" x2="144" y2="56" fill="none" />
+      <line id="acceptor-bp-3" class="ink detail" x1="151" y1="38" x2="151" y2="56" fill="none" />
+      <line id="acceptor-bp-4" class="ink detail" x1="158" y1="38" x2="158" y2="56" fill="none" />
+      <line id="acceptor-bp-5" class="ink detail" x1="165" y1="38" x2="165" y2="56" fill="none" />
+      <line id="acceptor-bp-6" class="ink detail" x1="172" y1="38" x2="172" y2="56" fill="none" />
+      <line id="d-bp-1" class="ink detail" x1="68" y1="86" x2="86" y2="86" fill="none" />
+      <line id="d-bp-2" class="ink detail" x1="68" y1="95" x2="86" y2="95" fill="none" />
+      <line id="d-bp-3" class="ink detail" x1="68" y1="104" x2="86" y2="104" fill="none" />
+      <line id="d-bp-4" class="ink detail" x1="68" y1="113" x2="86" y2="113" fill="none" />
+      <line id="anticodon-bp-1" class="ink detail" x1="68" y1="128" x2="86" y2="128" fill="none" />
+      <line id="anticodon-bp-2" class="ink detail" x1="68" y1="137" x2="86" y2="137" fill="none" />
+      <line id="anticodon-bp-3" class="ink detail" x1="68" y1="146" x2="86" y2="146" fill="none" />
+      <line id="anticodon-bp-4" class="ink detail" x1="68" y1="155" x2="86" y2="155" fill="none" />
+      <line id="anticodon-bp-5" class="ink detail" x1="68" y1="164" x2="86" y2="164" fill="none" />
+    </g>
+    <path id="cca-3p" class="fill-deep ink" d="M180 30 H206 A4 4 0 0 1 206 38 H180 Z" />
+    <g id="acceptor-arm">
+      <line id="phosphate-link-5p" class="ink" x1="180" y1="60" x2="186" y2="60" fill="none" />
+      <circle id="phosphate-5p" class="fill-accent ink" cx="190" cy="60" r="4" />
+      <rect id="acceptor-3p-strand" class="fill ink" x="132" y="30" width="48" height="8" />
+      <rect id="acceptor-5p-strand" class="fill ink" x="132" y="56" width="48" height="8" />
+    </g>
+    <g id="t-arm">
+      <path id="t-outer-elbow" class="fill-accent ink" d="M100 30 H132 V38 H100 C76 38 68 48 68 72 H60 C60 44 72 30 100 30 Z" />
+      <rect id="t-inner-strand" class="fill-accent ink" x="98" y="56" width="34" height="8" />
+    </g>
+    <g id="d-arm">
+      <rect id="d-outer-strand" class="fill-accent ink" x="60" y="72" width="8" height="50" />
+      <path id="d-inner-corner" class="fill-accent ink" d="M98 56 V64 C95 64 94 66 94 72 V80 H86 V72 C86 61 91 56 98 56 Z" />
+    </g>
+    <path id="variable-loop" class="fill-accent ink" d="M86 80 H94 C94 86 106 90 106 98 C106 106 94 110 94 116 H86 C86 108 98 104 98 98 C98 92 86 88 86 80 Z" />
+    <g id="anticodon-arm">
+      <line id="anticodon-1" class="ink" x1="69" y1="211" x2="69" y2="224" fill="none" />
+      <line id="anticodon-2" class="ink" x1="77" y1="213" x2="77" y2="226" fill="none" />
+      <line id="anticodon-3" class="ink" x1="85" y1="211" x2="85" y2="224" fill="none" />
+      <path id="anticodon-stem-loop" class="fill ink" d="M60 122 H68 V174 A17 17 0 1 0 86 174 V116 H94 V170 A25 25 0 1 1 60 170 Z" />
+    </g>
+  </g>
+</svg>
