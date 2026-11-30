@@ -1,0 +1,25 @@
+{
+  "id": "nucleosome",
+  "zh": "核小体",
+  "en": "Nucleosome",
+  "kind": "complex",
+  "categories": [
+    "chromatin"
+  ],
+  "aliases": [
+    "NCP",
+    "nucleosome-core-particle",
+    "chromatin-unit",
+    "核小体核心颗粒"
+  ],
+  "description": {
+    "biology": "Fundamental repeating unit of eukaryotic chromatin (~11 x 5.5 nm squat ~2:1 discoid spool) in coherent 2.5D oblique projection (`ry/rx = 17/52`). Approximately 147 bp of double-stranded DNA wraps ~1.67 left-handed superhelical turns around a bilobed 8-subunit histone octamer organized as two stacked 4-sector tiers (4 upper subunits + 4 lower subunits = 8 histones: central (H3-H4)2 tetramer and flanking H2A-H2B dimers separated by an equatorial waist seam), with entering and exiting linker dsDNA diverging on the dyad side.",
+    "parts": {
+      "octamer-upper-ring": "Upper 4-histone tier comprising four closed top sectors (`octamer-top-front`, `octamer-top-rear`, `octamer-top-left`, `octamer-top-right`) and three visible convex barrel wall faces (`octamer-upper-center`, `octamer-upper-left`, `octamer-upper-right`) for single-click subunit recoloring.",
+      "octamer-lower-ring": "Lower 4-histone tier (`octamer-lower-center`, `octamer-lower-left`, `octamer-lower-right`) separated from the upper ring by a pinched equatorial seam between the two DNA gyres, establishing the `4 + 4 = 8` octamer stoichiometry and enabling heterotypic vs homotypic variant coloring.",
+      "front-dna": "Foreground left-handed superhelical dsDNA gyres (`dna-front-1` and `dna-front-2` extending smoothly into exiting linker DNA) shaded in `#d8d8d8`, each split longitudinally by a 1 px Watson-Crick duplex seam (`dna-front-1-seam`, `dna-front-2-seam`) to denote antiparallel double-stranded DNA.",
+      "rear-dna": "Entering linker dsDNA (`linker-dna-in` with `linker-in-seam`) and rear occluded superhelical turns (`dna-rear-1`, `dna-rear-2` in `#8f8f8f`) completing the ~1.67-turn wrap behind the histone octamer."
+    },
+    "scope": "Depicts the canonical unmodified nucleosome core particle with short entry/exit linker dsDNA. Linker histone H1 chromatosome sealing (`nucleosome-h1`), disordered N-terminal histone tails, post-translational marks (`histone-h3k27me3`), and higher-order chromatin arrays (`chromatin-open`, `chromatin-closed`) are reserved for variant and composite icons."
+  }
+}

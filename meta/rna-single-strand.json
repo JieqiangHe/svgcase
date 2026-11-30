@@ -1,0 +1,25 @@
+{
+  "id": "rna-single-strand",
+  "zh": "单链 RNA",
+  "en": "Single-Stranded RNA",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "RNA",
+    "ssRNA",
+    "single-stranded-rna",
+    "单链RNA",
+    "核糖核酸"
+  ],
+  "description": {
+    "biology": "Unpaired single-stranded RNA polymer adopting a right-handed A-like helical stack in 2.5D cylindrical ribbon projection. A single continuous ribose-phosphate backbone curls vertically while unpaired ribonucleobases project inward toward the helical axis without a complementary partner strand.",
+    "parts": {
+      "front-backbone": "Foreground ribose-phosphate ribbon segments (`backbone-front-1`, `backbone-front-2`) in `#d8d8d8`, establishing right-handed helical polarity along the vertical axis.",
+      "rear-backbone": "Occluded rear ribose-phosphate ribbon segments (`backbone-rear-1`, `backbone-rear-2`) in `#8f8f8f`, forming smooth cylindrical fold-overs at the left and right limbs.",
+      "nucleobases": "Nine unpaired projecting ribonucleobase rungs (`base-1` through `base-9`) anchored to the inner edge of each helical turn and individually addressable for highlighting specific nucleotide positions."
+    },
+    "scope": "Represents a generalized vertical single-stranded RNA helix. Mature mRNA architecture (`mrna` with 5' cap and poly(A) tail), folded secondary motifs (`rna-hairpin`, `trna-cloverleaf`, `trna-l-form`), and epitranscriptomic modifications (`rna-m6a-site`, `pseudouridine`) are provided as separate icons."
+  }
+}
