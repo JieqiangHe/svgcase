@@ -1,15 +1,24 @@
-# 科学绘图元素创作规范
+# Scientific Illustration Element Guidelines
 
-## 创作原则
+## Principles & Scope
 
-- 从零原创绘制可组合的科学绘图元素（覆盖植物细胞与组织、分子生物学、表观遗传学、RNA 修饰、蛋白质、代谢与生物信息学），不复制或描摹 Bioicons、论文插图等现成作品，完全兼容 `GPL-3.0-or-later`。
-- 每个文件只表达独立可复用的单个对象、局部部件或稳定功能复合体，不制作机制流程组图。泛化的蛋白与复合体示意不宣称特定物种原子坐标，但必须还原公认的教科书级结构母型轮廓。
+- Author original, composable scientific vector elements from scratch covering plant cells & anatomy, molecular biology, epigenetics, RNA modifications, proteins, metabolism, plant interactors, labware, and bioinformatics. Never copy or trace Bioicons, published figures, or incompatible third-party assets; all artwork must remain compatible with `GPL-3.0-or-later`.
+- Each SVG depicts a single reusable object, structural component, attachable mark, or stable macromolecular complex — never multi-step pathway or mechanism scenes. Generalized protein and complex schematics do not claim species-specific atomic coordinates, but must capture the canonical textbook silhouette and symmetry of their structural family.
 
-## 画布、色板与样式
+## File Layout, Naming & Metadata
 
-- 单元素单文件，文件名采用英文 `kebab-case.svg`（如 `chloroplast.svg`、`nucleosome.svg`）。
-- 固定 `viewBox="0 0 256 256" width="256" height="256"`；安全区域为居中的 `224×224`（`16..240`），计入 `2 px` 描边外扩后，最外层几何坐标须落在 `[18, 238]` 内。
-- 每个文件包含逐字一致的 `<style>` 块，不得自行增删：
+- Store all SVGs flat in `icons/{id}.svg` and index metadata in root `manifest.json` (`{ "id", "zh", "en", "kind", "categories", "aliases" }`, where `kind` is `"base" | "complex" | "variant"`). Never commit raster preview PNGs to Git.
+- Every `id` (file stem and root `<g id="{id}">`) must be globally unique and match `^[a-z][a-z0-9]*(-[a-z0-9]+)*$` (`1–4` hyphenated lowercase tokens, starting with `[a-z]`, no numeric index prefixes). Use singular nouns unless the concept is inherently paired or grouped (`paired-end-reads`, `homologous-chromosomes`, `synteny-blocks`). Never create separate files for rotation or mirroring.
+- **Deterministic 3-step naming grammar (`<entity>[-<subtype/compartment>][-<state/lesion>].svg`)**:
+  1. **Root noun**: Use unambiguous proper nouns directly (`chloroplast`, `nucleosome`, `plasmid`, `mrna`, `holliday-junction`, `r-loop`); prefix polymer/carrier type for shared motifs (`dna-b-helix`, `dna-hairpin` vs `rna-hairpin` vs `beta-hairpin`); separate standalone attachable pins/tags (`mark-methyl`, `tag-gfp`) from carrier-bound sites (`dna-5mc-site`, `rna-m6a-site`).
+  2. **Representation disambiguation**: Omit view qualifiers when only one standard representation exists (`chloroplast.svg`). When multiple distinct representations coexist, qualify from the very first icon rather than occupying the bare noun (`dna-b-helix` vs `dna-duplex`, `trna-cloverleaf` vs `trna-l-form`, `membrane-bilayer` vs `membrane-band`, `leaf-dicot` vs `leaf-cross-section`).
+  3. **Qualifiers & notation**: Append subtype/compartment/sedimentation before state/modification/lesion (`ribosome-80s`, `atp-synthase-chloroplast`, `rna-pol-iv`, `chromatin-open`, `dna-duplex-nicked`, `nucleosome-h1`). Write `5′/3′` as trailing `5p/3p` (`utr-5p`, `dna-overhang-5p`), spell out Greek letters (`alpha-helix`, `pseudouridine`), and use compact lowercase biochemical codes without punctuation (`rna-m6a`, `histone-h3k27me3`, `rubisco-l8s8`).
+
+## Canvas, Palette & Style
+
+- Fixed `viewBox="0 0 256 256" width="256" height="256"`. Keep all artwork and strokes inside the centered `224×224` safe area (`16..240`); accounting for `2 px` stroke expansion, outermost geometry coordinates must stay within `[18, 238]`.
+- Canonical orientation: linear sequences and tracks run horizontally left-to-right (`5′ → 3′`); transmembrane proteins place the extracellular/apoplastic/luminal side UP and cytosolic/stromal side DOWN; standalone helices and tubules stand vertically centered (`x = 128`).
+- Every SVG must contain this exact verbatim `<style>` block without modification:
 
   ```css
   .ink { stroke:#1a1a1a; stroke-width:2;
@@ -21,45 +30,45 @@
   .detail { stroke-width:1 }
   ```
 
-- 除 `fill="none"` 外严禁任何内联颜色或 `style` 属性；禁止渐变、模糊、阴影滤镜、嵌入位图，以及 `<text>`、`<title>`、`<desc>` 等任何文本元素。
-- **四值灰度只编码解剖层级与前后遮挡，不画受光阴影**：
-  - `#ffffff`（`.fill`）：主腔体、基质、主结构域、前景层（用法 `class="fill ink"`）
-  - `#d8d8d8`（`.fill-accent`）：膜层、类囊体、次亚基、修饰强调、中景层（用法 `class="fill-accent ink"`）
-  - `#8f8f8f`（`.fill-deep`）：核仁、质体小球等深部结构，或后景被遮挡层（用法 `class="fill-deep ink"`，禁止跳级混用）
-  - `#1a1a1a`（`.ink` / `.solid`）：`2 px` 外轮廓、`.detail` `1 px` 内部结构线（纯线加 `fill="none"`）与微小实心标记
-- **禁用 `<clipPath>` 伪光影暗面**：不在细胞器、囊泡、薄壁环或轨道符号上切出右下受光阴影，保证元素任意旋转／镜像不穿帮，且单击部件即可整体重新配色。
+- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`).
+- **Four-value grayscale encodes ONLY anatomical hierarchy and front-to-back occlusion — never directional lighting shadows**:
+  - `#ffffff` (`.fill`): primary lumen, stroma/matrix, main domain, or foreground layer (`class="fill ink"`).
+  - `#d8d8d8` (`.fill-accent`): membrane envelope, thylakoid, secondary subunit, modification highlight, or mid-ground layer (`class="fill-accent ink"`).
+  - `#8f8f8f` (`.fill-deep`): deep internal structure (nucleolus, plastoglobule) or rear occluded layer (`class="fill-deep ink"`; never skip tone levels).
+  - `#1a1a1a` (`.ink` / `.solid`): `2 px` outer contours, `.detail` `1 px` internal structure lines (`class="ink detail" fill="none"`), and small solid markers.
+- **No `<clipPath>` pseudo-lighting crescents**: Never cut directional shadow shapes across organelles, vesicles, thin rims, or track symbols, ensuring lossless rotation/mirroring and single-click part recoloring.
 
-## 视角、线条与空间纪律
+## Perspective, Line & Spatial Discipline
 
-- **双模式视角隔离（严禁单图混用维度）**：
-  - **默认采用纯 2D 正交切面／正视图**：适用于细胞、细胞器、生物膜与跨膜蛋白、核糖体、酶、植物组织、化学结构与生信轨道（如叶绿体基粒统一画为侧面正交圆角胶囊叠盘，不混入 2.5D 椭圆顶面圆柱）。
-  - **仅在三维拓扑必需时采用统一 2.5D 微俯视**：仅限螺旋缠绕或中空桶状结构（如核小体、B-DNA 双螺旋、微管、蛋白酶体桶），同图椭圆截面保持统一扁率（`ry/rx ≈ 0.30–0.35`），以顶面、侧壁与前后遮挡区分层次。
-- **线条与端点铁律**：
-  - **开放路径（`fill="none"`）仅限真实一维线性实体**：单链核酸、多肽链、细胞骨架丝、化学键、基因组基线与方向箭头。
-  - **严禁悬空伪折痕／伪高光／游丝**：禁止在色块内外画悬空 `1 px` 弧线充当折叠或反光；多结构域蛋白必须拆分为相互贴合或前后叠压的独立闭合色块。
-  - **环状分子强制几何闭合**：质粒、cpDNA、mtDNA、circRNA 须为闭合路径（`Z`、`<circle>` 或规整双线闭环）；在整细胞／细胞器图中若空间狭小则直接省略次级微小包含物，绝不画未封口的蚊香线或撒灰尘碎点。
-  - **零悬空与零穿刺**：内部膜、横档、连接柄须精确止于母体边界，或置于下层由前景部件按“画家算法”自然遮挡接口。
-- **净距与缩略可读性**：
-  - 非接触描边净距 `≥ 4 px`；相邻部件要么留白 `≥ 4 px`，要么果断前后叠压 `≥ 6 px`，**严禁浅角度擦边相切挤出 `< 3 px` 的碎白缝或黑疙瘩**。
-  - 独立圆点半径 `≥ 3 px`；重复单元取清晰示意数量（如每组基粒 3–5 层、跨膜区 4–6 根柱体），确保缩至 `64×64 px` 仍清晰可辨。
+- **Strict two-mode projection isolation (never mix projections within one SVG)**:
+  - **Default — Pure 2D orthographic cross-section / profile**: Use for cells, organelles, membranes & transmembrane proteins, ribosomes, enzymes, plant tissues, chemical structures, and genomic tracks (e.g., chloroplast grana must be side-profile stacks of rounded-capsule thylakoid sacs, never 2.5D elliptical cylinders inside a 2D envelope).
+  - **Exception — Coherent 2.5D oblique projection**: Use ONLY when 3D helical wrapping or hollow barrel topology cannot be expressed in 2D (e.g., nucleosome, B-DNA double helix, microtubule, proteasome barrel). Keep a uniform ellipse aspect ratio (`ry/rx ≈ 0.30–0.35`) within the icon, separating depth via top face, side wall, and front/rear occlusion.
+- **Line & endpoint rules**:
+  - **Open paths (`fill="none"`) are restricted to physical 1D linear entities**: single-stranded nucleic acids, polypeptide chains, cytoskeletal filaments, chemical bonds, genomic baselines, and directional arrows.
+  - **Ban floating pseudo-creases, highlights & stray lines**: Never draw unanchored `1 px` arcs inside or outside shapes to suggest 3D roundness, sheen, or folding; split multi-domain proteins into abutting or overlapping closed shapes.
+  - **Geometric closure for circular molecules**: Plasmids, cpDNA, mtDNA, and circRNA must be closed paths (`Z`, `<circle>`, or closed concentric double loops); in whole-cell or organelle views where space is tight, omit minor inclusions rather than drawing open spirals or dust specks.
+  - **Zero dangling or overshooting endpoints**: Internal membranes, base-pair rungs, and stalks must terminate cleanly on parent boundaries or tuck behind foreground parts via Painter's Algorithm.
+- **Clearance & thumbnail legibility**:
+  - Maintain `≥ 4 px` clearance between non-touching strokes. Adjacent parts must either separate cleanly (`≥ 4 px`) or overlap decisively (`≥ 6 px`) — **ban shallow grazing tangents that trap `< 3 px` white slivers or ink smudges**.
+  - Standalone dots require `r ≥ 3 px`. Use clear schematic unit counts (e.g., `3–5` layers per granum, `4–6` transmembrane cylinders) so icons remain legible at `64×64 px`.
 
-## 结构可编辑性与组合基准
+## Editability & Composable Interfaces
 
-- 整个元素包裹在 `<g id="元素名">` 中；每个解剖／功能部件对应独立图元或 `<g>` 并带唯一语义化 `id`（如 `id="outer-envelope"`、`id="granum-1"`），严禁把不同部件合并为单条大路径。
-- 实心部件优先用**单条闭合路径**同时声明填充与描边，不重复堆叠同形轮廓路径，不使用改变线宽的 `scale()` 变换。
-- **分级坐标精度与拼接接口**：
-  - **模块化轨道与几何符号**（基因箭头、启动子、外显子、内含子、UTR、比对、脂双层）：锚点与尺寸对齐 `4 px` 网格，共享拼接基准——水平轨道轴线 `y = 128`，标准外显子／基因体高度 `48 px`（`y = 104..152`），标准脂双层总厚 `48 px`（`y = 104..152`）。
-  - **有机轮廓、螺旋与角度对称结构**：使用简短人类可读的 `1 px` 整数坐标（禁工具导出式密集点列与长小数），**曲线相切平滑（G1 连续无折角）与准确科学键角优先于控制点强行整除 4**。
+- Wrap the entire icon in `<g id="{id}">`. Each anatomical or functional part must be an independent primitive or `<g>` with a unique, concise `kebab-case` `id` (`^[a-z][a-z0-9]*(-[a-z0-9]+)*$`, `1`-indexed for repeats such as `granum-1`, `base-pair-1`, never `0`-indexed); never merge distinct parts into a single compound path.
+- Declare fill and stroke on a **single closed path** per solid part (`class="fill ink"`), avoiding stacked duplicate outlines or stroke-distorting `scale()` transforms.
+- **Two-tier coordinate precision & shared connection ports**:
+  - **Modular tracks & geometric symbols** (gene arrows, promoters, exons, introns, UTRs, alignments, lipid bilayers): snap anchors and dimensions to the `4 px` grid and align to shared ports — horizontal axis `y = 128`, standard exon/gene-body height `48 px` (`y = 104..152`), standard lipid bilayer height `48 px` (`y = 104..152`), standard flat dsDNA duplex height `20 px` (`y = 118..138`).
+  - **Organic contours, helices & angular structures**: use concise, human-readable `1 px` integer coordinates (no dense tool-exported point clouds or long decimals); **G1 tangent smoothness (zero kinks) and accurate scientific bond/symmetry angles take priority over snapping control handles to multiples of 4**.
 
-## 科学表达与反模式禁令
+## Scientific Expression & Anti-Patterns
 
-遵循 *Nature*、*Cell*、*The Plant Cell* 等主流期刊惯例，不为装饰牺牲科学拓扑：
+Follow *Nature*, *Cell*, and *The Plant Cell* conventions without sacrificing scientific topology for decoration:
 
-- **细胞与细胞器**：严格区分双层膜（叶绿体、线粒体、细胞核、自噬体）与单层膜（液泡、内质网、高尔基体、过氧化物酶体、囊泡）。线粒体嵴须为单一闭合内膜向内连续内陷（禁画脱离内膜的悬浮条块）；双层核膜须在核孔处回折融合留出真实通道（禁在完整圆环上贴圆珠）；胞间连丝质膜须连续贯通相邻细胞；植物细胞壁体现多边形轮廓与中胶层。
-- **核酸与染色质**：B-DNA 须为右手螺旋，体现交替的大沟与小沟及前后链遮挡（禁画等距对称麻花）。**核小体参考标准**：147 bp 较粗带状 DNA 绕矮圆柱组蛋白八聚体（宽高比约 2:1，参考 11 × 5.5 nm）左手超螺旋约 1.67 圈，连接 DNA 从同侧平滑进出，顶面表达四条组蛋白接缝，组蛋白尾部和连接组蛋白 H1 留作表观遗传变体。
-- **蛋白质、生物膜与代谢物**：蛋白机器须体现标志性功能架构（如核糖体大小亚基夹持 mRNA 通道与 E/P/A 腔室及 L 型 tRNA、酶催化裂隙与底物互补、通道／转运体的中央孔道或 V 型构象腔）；两侧脂双层须紧贴跨膜结构域无悬空断档；代谢物遵循标准 `120°`／`108°` 骨架键角与内缩双键。
-- **严禁 AI 常见偷懒画法**：云朵轮廓里漂圆鸡蛋、吃豆人缺口圆、吉他拨片配悬空眉毛线、切披萨饼图圆环、密集条形码跨膜区、大钢珠拼苯环、火柴人折线 tRNA。
+- **Cells & organelles**: Strictly distinguish double-membrane compartments (chloroplast, mitochondrion, nucleus, autophagosome) from single-membrane compartments (vacuole/tonoplast, ER, Golgi, peroxisome, vesicle). Mitochondrial cristae must be continuous invaginations of a single closed inner membrane (never detached floating islands); outer and inner nuclear membranes must fold back and fuse at nuclear pores to form open channels (never beads glued onto intact rings); plasmodesmal plasma membrane must run continuously between adjacent cells; plant cell walls show polygonal contours and middle lamella.
+- **Nucleic acids & chromatin**: B-DNA must be right-handed, showing alternating wide major grooves and narrow minor grooves with authentic front/rear strand occlusion and ribbon fold-overs (never symmetric diamond braids). **Nucleosome benchmark**: `147 bp` broad ribbon DNA wraps a squat cylindrical histone octamer (`~2:1` width-to-height ratio, ref. `11 × 5.5 nm`) in `~1.67` left-handed superhelical turns, with linker DNA entering and exiting smoothly on the same side, four histone seams on the top face, and histone tails / H1 reserved for epigenetic variants.
+- **Proteins, membranes & metabolites**: Macromolecular machines must convey signature functional architecture (e.g., ribosome large/small subunits flanking the mRNA channel with E/P/A cavities and L-form tRNAs; enzyme catalytic cleft complementary to substrate; channel/transporter central pore or V-shaped cavity). Flanking lipid bilayers must butt snugly against transmembrane domains without air gaps. Metabolites use standard `120°`/`108°` skeletal bond angles and inset double bonds.
+- **Banned AI anti-patterns**: cloud outlines containing floating eggs, Pac-Man wedge-mouth circles, guitar-pick blobs with floating eyebrow lines, pizza-slice wheels for ring complexes, cramped barcode stripes for transmembrane bundles, giant ball-and-stick marbles on aromatic rings, and stick-figure tRNAs.
 
-## 视觉自检要求
+## Visual Self-Check
 
-- 每次完成 SVG 后，必须先校验 XML 规范、样式块与 `[16, 240]` 含描边包围盒，再渲染 **`256×256` 原寸图**与 **`64×64` 缩略图**逐项排查：零悬空游丝／未闭合环、零擦边粘连、零折角扭结、零视角混杂，并验证单部件重配色无串色。
+- After creating each SVG, validate XML syntax, verbatim `<style>` block, ID naming regex, and `[16, 240]` stroke-inclusive bounding box; then render **`256×256` full-size** and **`64×64` thumbnail** previews in temporary scratch space to verify: zero dangling or unclosed lines, zero grazing tangents, zero curve kinks, zero mixed projections, and clean single-part recoloring without color bleed.
