@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#bae6fd }
+    .c3 { fill:#94a3b8 }
+    .c4 { fill:#cbd5e1 }
+    .s1 { stroke:#60a5fa }
+    .s2 { stroke:#64748b }
+  </style>
+  <g id="centrifuge-tube-conical">
+    <path id="tube-body" class="c1 ink" d="M94 58 H162 V164 C162 180 148 206 135 224 C131 230 125 230 121 224 C108 206 94 180 94 164 Z" />
+    <path id="meniscus-back" class="ink detail s1" fill="none" d="M94 126 Q128 120 162 126" />
+    <path id="liquid-sample" class="c2 ink" d="M94 126 Q128 134 162 126 V164 C162 180 148 206 135 224 C131 230 125 230 121 224 C108 206 94 180 94 164 Z" />
+    <rect id="tube-collar" class="c3 ink" x="92" y="54" width="72" height="8" rx="3" />
+    <path id="screw-cap" class="c4 ink" d="M92 32 C92 28 96 26 100 26 H156 C160 26 164 28 164 32 V54 H92 Z" />
+    <g id="cap-ridges">
+      <line id="cap-ridge-1" class="ink detail s2" x1="104" y1="30" x2="104" y2="50" />
+      <line id="cap-ridge-2" class="ink detail s2" x1="116" y1="30" x2="116" y2="50" />
+      <line id="cap-ridge-3" class="ink detail s2" x1="128" y1="30" x2="128" y2="50" />
+      <line id="cap-ridge-4" class="ink detail s2" x1="140" y1="30" x2="140" y2="50" />
+      <line id="cap-ridge-5" class="ink detail s2" x1="152" y1="30" x2="152" y2="50" />
+    </g>
+    <g id="graduation-marks">
+      <line id="grad-mark-1" class="ink detail s2" x1="142" y1="78" x2="156" y2="78" />
+      <line id="grad-mark-2" class="ink detail s2" x1="146" y1="92" x2="156" y2="92" />
+      <line id="grad-mark-3" class="ink detail s2" x1="142" y1="106" x2="156" y2="106" />
+      <line id="grad-mark-4" class="ink detail s2" x1="146" y1="120" x2="156" y2="120" />
+      <line id="grad-mark-5" class="ink detail s2" x1="142" y1="138" x2="156" y2="138" />
+      <line id="grad-mark-6" class="ink detail s2" x1="146" y1="152" x2="156" y2="152" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "id": "syringe-needleless",
+  "name": "Needleless Syringe (Leaf Infiltration)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "needleless-syringe",
+    "agroinfiltration-syringe",
+    "luer-slip-syringe",
+    "infiltration-syringe"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical orthographic schematic of a **needleless Luer-slip syringe** commonly used for *Agrobacterium*-mediated plant leaf agroinfiltration: a **plunger thumb rest** and **plunger rod** drive a ribbed elastomer **plunger stopper** inside a graduated **syringe barrel** with a top **barrel flange**, holding an **infiltration liquid** directly above an exposed bare **Luer-slip tip** (no needle).",
+    "parts": {
+      "plunger-thumb-rest": "Upper thumb pad for pressing the plunger during infiltration.",
+      "plunger-rod": "Central plunger shaft connecting thumb rest to rubber stopper.",
+      "barrel-flange": "Wide upper finger-grip collar of the syringe barrel.",
+      "plunger-stopper": "Twin-ribbed elastomer sealing gasket flush against the barrel wall.",
+      "syringe-barrel": "Clear cylindrical polypropylene syringe body.",
+      "infiltration-liquid": "Aqueous suspension (e.g., *Agrobacterium* infiltration buffer) filling the lower barrel.",
+      "luer-slip-tip": "Exposed needleless Luer-slip nozzle pressed against the abaxial leaf epidermis.",
+      "graduation-marks": "Six etched volumetric graduation ticks (`grad-mark-1`..`6`) without numerals."
+    },
+    "scope": "Needleless Luer-slip syringe for plant leaf infiltration (hypodermic needles are omitted). Pairs with `agrobacterium` and `leaf-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-syringe",
+      "name": "Nat. Protocols Slate Syringe & Sky Suspension Palette",
+      "rationale": "Matches microcentrifuge-tube.json labware colors: cool-slate plunger, flange, and Luer tip (#cbd5e1), dark-slate rubber gasket (#94a3b8), clear barrel (#f8fafc), sky-blue infiltration liquid (#bae6fd), and muted slate ticks (#64748b).",
+      "fills": {
+        "plunger-thumb-rest": "#cbd5e1",
+        "plunger-rod": "#cbd5e1",
+        "barrel-flange": "#cbd5e1",
+        "plunger-stopper": "#94a3b8",
+        "syringe-barrel": "#f8fafc",
+        "infiltration-liquid": "#bae6fd",
+        "luer-slip-tip": "#cbd5e1",
+        "graduation-marks": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agrobacterium",
+      "leaf-cross-section"
+    ]
+  }
+}

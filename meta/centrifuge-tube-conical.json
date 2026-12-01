@@ -1,0 +1,50 @@
+{
+  "id": "centrifuge-tube-conical",
+  "name": "Conical Centrifuge Tube",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "conical-tube",
+    "falcon-tube",
+    "15mL-tube",
+    "50mL-tube",
+    "centrifuge-tube"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical orthographic schematic of a standard screw-cap **conical centrifuge tube** (generic 15 mL / 50 mL format without volume markings or freestanding skirt): a ribbed **screw cap** seals the **collar** above a clear cylindrical-to-conical **tube body** etched with schematic **graduation marks** and holding an aqueous **liquid sample** with a concave **meniscus**.",
+    "parts": {
+      "screw-cap": "Closed ribbed polypropylene screw cap.",
+      "cap-ridges": "Vertical grip ridges (`cap-ridge-1`..`5`) along the screw cap.",
+      "tube-collar": "Threaded neck collar joining cap and barrel.",
+      "tube-body": "Clear cylindrical-to-conical polypropylene vessel tapering smoothly to a rounded apex.",
+      "meniscus-back": "Rear meniscus waterline arc completing the concave liquid surface.",
+      "liquid-sample": "Flush wall-to-wall aqueous buffer, culture medium, or lysate.",
+      "graduation-marks": "Six etched volumetric graduation ticks (`grad-mark-1`..`6`) without numerals."
+    },
+    "scope": "Generic unskirted conical centrifuge tube aligned in stroke weight, meniscus, and color system with `microcentrifuge-tube`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-conical",
+      "name": "Nat. Protocols Slate Cap & Sky Liquid Palette",
+      "rationale": "Matches microcentrifuge-tube.json exactly: cool-slate polypropylene cap and collar (#cbd5e1), crisp vessel body (#f8fafc), translucent sky-blue liquid (#bae6fd) with cobalt rear meniscus (#60a5fa), and muted slate graduation ticks (#64748b).",
+      "fills": {
+        "screw-cap": "#cbd5e1",
+        "cap-ridges": "#64748b",
+        "tube-collar": "#94a3b8",
+        "tube-body": "#f8fafc",
+        "meniscus-back": "#60a5fa",
+        "liquid-sample": "#bae6fd",
+        "graduation-marks": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "flask-erlenmeyer"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "micropipette",
+  "name": "Single-Channel Air-Displacement Micropipette",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "pipette",
+    "pipettor",
+    "Gilson",
+    "Eppendorf-pipette",
+    "air-displacement-pipette"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of a **single-channel air-displacement micropipette** without a mounted tip: an upper **plunger button** and **plunger rod**, curved ergonomic **finger hook**, contoured **handle body** with a blank **volume window** frame (no digits), left-mounted **tip-ejector button** and **ejector shaft**, tapered **lower shaft**, and exposed bare **tip cone** ready to dock a disposable `pipette-tip`.",
+    "parts": {
+      "plunger-button": "Upper thumb-actuated aspiration/dispensing plunger cap.",
+      "plunger-rod": "Plunger stem descending into the handle.",
+      "finger-hook": "Curved ergonomic finger rest projecting from the upper handle.",
+      "handle-body": "Contoured main micropipette grip housing.",
+      "volume-window": "Framed volumetric indicator window (numeric digits omitted).",
+      "window-dividers": "Horizontal wheel-slot divider lines inside the volume window.",
+      "ejector-button": "Thumb-actuated tip-ejector release button.",
+      "ejector-shaft": "Lateral tip-ejector collar rod flanking the lower barrel.",
+      "lower-shaft": "Tapered lower air-displacement barrel.",
+      "tip-cone": "Exposed terminal tip-mounting cone (`anchorPort` at `(128, 230)`)."
+    },
+    "scope": "Unmounted single-channel micropipette; multichannel pipettors belong to separate future icons. Pairs directly with `pipette-tip` and `microcentrifuge-tube`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-pipette",
+      "name": "Nat. Protocols Frost-Slate Micropipette Palette",
+      "rationale": "Consistent with microcentrifuge-tube.json labware palette: crisp white handle (#f8fafc), cool-slate lower shaft, hook, ejector, and window (#cbd5e1), and deeper slate plunger, ejector button, and tip cone (#94a3b8).",
+      "fills": {
+        "plunger-button": "#94a3b8",
+        "plunger-rod": "#cbd5e1",
+        "finger-hook": "#cbd5e1",
+        "handle-body": "#f8fafc",
+        "volume-window": "#cbd5e1",
+        "window-dividers": "#64748b",
+        "ejector-button": "#94a3b8",
+        "ejector-shaft": "#cbd5e1",
+        "lower-shaft": "#cbd5e1",
+        "tip-cone": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "tip-cone",
+      "x": 128,
+      "y": 230
+    },
+    "pairsWith": [
+      "pipette-tip",
+      "microcentrifuge-tube"
+    ]
+  }
+}

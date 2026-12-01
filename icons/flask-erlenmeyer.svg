@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="flask-erlenmeyer">
+    <path id="flask-body" class="fill ink" d="M108 34 H148 V86 L206 198 C212 212 206 226 192 226 H64 C50 226 44 212 50 198 L108 86 Z" />
+    <path id="meniscus-back" class="ink detail" fill="none" d="M72 156 Q128 148 184 156" />
+    <path id="culture-liquid" class="fill-accent ink" d="M72 156 Q128 164 184 156 L206 198 C212 212 206 226 192 226 H64 C50 226 44 212 50 198 Z" />
+    <rect id="flask-rim" class="fill-accent ink" x="102" y="26" width="52" height="8" rx="4" />
+    <g id="graduation-marks">
+      <line id="grad-mark-1" class="ink detail" x1="145" y1="106" x2="155" y2="106" />
+      <line id="grad-mark-2" class="ink detail" x1="152" y1="124" x2="164" y2="124" />
+      <line id="grad-mark-3" class="ink detail" x1="160" y1="142" x2="173" y2="142" />
+      <line id="grad-mark-4" class="ink detail" x1="176" y1="178" x2="190" y2="178" />
+    </g>
+  </g>
+</svg>

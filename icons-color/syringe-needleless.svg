@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#cbd5e1 }
+    .c3 { fill:#bae6fd }
+    .c4 { fill:#94a3b8 }
+    .s1 { stroke:#64748b }
+  </style>
+  <g id="syringe-needleless">
+    <path id="syringe-barrel" class="c1 ink" d="M94 72 H162 V196 L146 208 H110 L94 196 Z" />
+    <path id="luer-slip-tip" class="c2 ink" d="M118 208 H138 L135 230 H121 Z" />
+    <path id="infiltration-liquid" class="c3 ink" d="M94 126 H162 V196 L146 208 H110 L94 196 Z" />
+    <rect id="plunger-rod" class="c2 ink" x="122" y="34" width="12" height="76" />
+    <rect id="plunger-thumb-rest" class="c2 ink" x="100" y="24" width="56" height="10" rx="4" />
+    <rect id="barrel-flange" class="c2 ink" x="80" y="64" width="96" height="10" rx="4" />
+    <path id="plunger-stopper" class="c4 ink" d="M94 110 H162 V116 L158 118 L162 120 V126 H94 V120 L98 118 L94 116 Z" />
+    <g id="graduation-marks">
+      <line id="grad-mark-1" class="ink detail s1" x1="142" y1="90" x2="156" y2="90" />
+      <line id="grad-mark-2" class="ink detail s1" x1="146" y1="104" x2="156" y2="104" />
+      <line id="grad-mark-3" class="ink detail s1" x1="142" y1="138" x2="156" y2="138" />
+      <line id="grad-mark-4" class="ink detail s1" x1="146" y1="152" x2="156" y2="152" />
+      <line id="grad-mark-5" class="ink detail s1" x1="142" y1="166" x2="156" y2="166" />
+      <line id="grad-mark-6" class="ink detail s1" x1="146" y1="180" x2="156" y2="180" />
+    </g>
+  </g>
+</svg>

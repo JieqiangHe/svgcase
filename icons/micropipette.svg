@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="micropipette">
+    <rect id="ejector-button" class="fill-deep ink" x="103" y="42" width="12" height="16" rx="3" />
+    <path id="ejector-shaft" class="fill-accent ink" d="M107 58 H115 V192 H109 V146 L107 140 Z" />
+    <path id="finger-hook" class="fill-accent ink" d="M142 46 H166 C174 46 178 52 176 59 C174 65 166 66 158 64 L142 60 Z" />
+    <rect id="plunger-rod" class="fill-accent ink" x="122" y="34" width="12" height="14" />
+    <rect id="plunger-button" class="fill-deep ink" x="115" y="24" width="26" height="10" rx="4" />
+    <path id="handle-body" class="fill ink" d="M114 46 H142 C146 68 148 106 144 136 L140 144 H116 L112 136 C110 106 112 68 114 46 Z" />
+    <rect id="volume-window" class="fill-accent ink" x="120" y="72" width="16" height="36" rx="3" />
+    <g id="window-dividers">
+      <line id="window-bar-1" class="ink detail" x1="122" y1="84" x2="134" y2="84" />
+      <line id="window-bar-2" class="ink detail" x1="122" y1="96" x2="134" y2="96" />
+    </g>
+    <path id="lower-shaft" class="fill-accent ink" d="M116 144 H140 L136 206 H120 Z" />
+    <path id="tip-cone" class="fill-deep ink" d="M120 206 H136 L132 230 H124 Z" />
+  </g>
+</svg>

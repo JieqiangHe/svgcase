@@ -1,0 +1,47 @@
+{
+  "id": "flask-erlenmeyer",
+  "name": "Erlenmeyer Flask",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "erlenmeyer-flask",
+    "conical-flask",
+    "culture-flask",
+    "shaker-flask",
+    "liquid-culture"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of an open-mouthed borosilicate **Erlenmeyer (conical) flask**: a rolled **mouth rim** and cylindrical neck flare smoothly into a flat-bottomed conical **flask body** etched with schematic **graduation marks** and holding an aqueous **culture liquid** topped by a concave **meniscus**.",
+    "parts": {
+      "flask-rim": "Rolled open glass rim at the top of the flask neck.",
+      "flask-body": "Clear cylindrical-neck conical borosilicate vessel.",
+      "meniscus-back": "Rear meniscus waterline arc completing the concave liquid surface.",
+      "culture-liquid": "Flush wall-to-wall aqueous growth medium or buffer.",
+      "graduation-marks": "Four etched volumetric graduation ticks (`grad-mark-1`..`4`) without numerals."
+    },
+    "scope": "Open conical culture flask aligned in stroke weight, meniscus, and color system with `microcentrifuge-tube`. Pairs with `petri-dish-top` and `centrifuge-tube-conical`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-flask",
+      "name": "Nat. Protocols Clear Glass & Sky Culture Palette",
+      "rationale": "Matches microcentrifuge-tube.json labware palette: frosted slate glass rim (#cbd5e1), crisp clear flask body (#f8fafc), translucent sky-blue liquid medium (#bae6fd) with cobalt rear meniscus (#60a5fa), and slate ticks (#64748b).",
+      "fills": {
+        "flask-rim": "#cbd5e1",
+        "flask-body": "#f8fafc",
+        "meniscus-back": "#60a5fa",
+        "culture-liquid": "#bae6fd",
+        "graduation-marks": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "petri-dish-top",
+      "centrifuge-tube-conical",
+      "agrobacterium"
+    ]
+  }
+}

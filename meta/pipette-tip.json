@@ -1,0 +1,42 @@
+{
+  "id": "pipette-tip",
+  "name": "Pipette Tip",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "pipette-tip",
+    "disposable-tip",
+    "micropipette-tip",
+    "polypropylene-tip"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of an empty transparent polypropylene **pipette tip**: an upper flanged **mounting rim** and **sealing collar band** transition into a smoothly tapering conical **tip body** ending in a narrow dispensing orifice, marked with subtle volumetric **reference ticks** (no numerals).",
+    "parts": {
+      "tip-rim": "Flanged upper mounting rim lip for air-tight seating on a micropipette cone.",
+      "collar-band": "Reinforced upper collar sleeve below the rim.",
+      "tip-body": "Empty clear tapered polypropylene cone narrowing to a fine terminal orifice.",
+      "reference-marks": "Subtle horizontal volume-check rings (`ref-mark-1`..`3`) without digits."
+    },
+    "scope": "Empty disposable pipette tip docking onto `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-tip",
+      "name": "Nat. Protocols Clear Polypropylene Tip Palette",
+      "rationale": "Matches microcentrifuge-tube.json transparent plastic tones: frost-slate rim and collar (#cbd5e1 / #e2e8f0), clean translucent ice-white body (#f8fafc), and subtle slate reference ticks (#64748b).",
+      "fills": {
+        "tip-rim": "#cbd5e1",
+        "collar-band": "#e2e8f0",
+        "tip-body": "#f8fafc",
+        "reference-marks": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "attachesTo": [
+      "micropipette"
+    ]
+  }
+}

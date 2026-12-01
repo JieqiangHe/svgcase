@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#e2e8f0 }
+    .c3 { fill:#cbd5e1 }
+    .s1 { stroke:#64748b }
+  </style>
+  <g id="pipette-tip">
+    <path id="tip-body" class="c1 ink" d="M104 42 H152 L147 92 C143 138 136 188 131 230 H125 C120 188 113 138 109 92 Z" />
+    <path id="collar-band" class="c2 ink" d="M104 42 H152 L150 62 H106 Z" />
+    <rect id="tip-rim" class="c3 ink" x="98" y="30" width="60" height="12" rx="4" />
+    <g id="reference-marks">
+      <line id="ref-mark-1" class="ink detail s1" x1="118" y1="108" x2="138" y2="108" />
+      <line id="ref-mark-2" class="ink detail s1" x1="120" y1="148" x2="136" y2="148" />
+      <line id="ref-mark-3" class="ink detail s1" x1="123" y1="186" x2="133" y2="186" />
+    </g>
+  </g>
+</svg>

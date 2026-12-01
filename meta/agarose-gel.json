@@ -1,0 +1,48 @@
+{
+  "id": "agarose-gel",
+  "name": "Agarose Gel (Wells, Ladder & Lanes)",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "gel-electrophoresis",
+    "DNA-gel",
+    "agarose-slab",
+    "DNA-ladder",
+    "PCR-gel"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down schematic of an **agarose electrophoresis gel** slab: six recessed **loading wells** align along the cathode end; lane 1 contains an eight-band molecular-weight **marker ladder** whose band spacing narrows progressively down the gel; and lanes 2–6 display schematic single- and double-band nucleic-acid migration patterns without base-pair labels or assay-specific claims.",
+    "parts": {
+      "gel-tray": "Outer casting tray frame surrounding the agarose slab.",
+      "gel-slab": "Translucent agarose gel matrix.",
+      "loading-wells": "Six top sample-loading wells (`well-1`..`6`).",
+      "marker-ladder": "Lane 1 eight-band reference ladder (`ladder-band-1`..`8`) with progressively denser spacing downward.",
+      "sample-bands": "Schematic resolved sample bands (`sample-band-1`..`8`) across lanes 2–6."
+    },
+    "scope": "Generic unannotated agarose electrophoresis gel schematic without base-pair numbers. Pairs with `microcentrifuge-tube`, `micropipette`, and `plasmid`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-gel",
+      "name": "Nat. Protocols Slate Gel & Cobalt Band Palette",
+      "rationale": "Consistent with microcentrifuge-tube.json labware tones: cool-slate tray (#cbd5e1), clean pale-aqua gel matrix (#e0f2fe), darker slate loading wells (#94a3b8), crisp cobalt reference ladder (#60a5fa), and deeper royal-blue sample bands (#3b82f6).",
+      "fills": {
+        "gel-tray": "#cbd5e1",
+        "gel-slab": "#f8fafc",
+        "loading-wells": "#94a3b8",
+        "marker-ladder": "#60a5fa",
+        "sample-bands": "#3b82f6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "micropipette",
+      "plasmid"
+    ]
+  }
+}

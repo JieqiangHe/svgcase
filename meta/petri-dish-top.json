@@ -1,0 +1,55 @@
+{
+  "id": "petri-dish-top",
+  "name": "Petri Dish with Agar (Top View)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "petri-dish",
+    "agar-plate",
+    "culture-plate",
+    "MS-plate",
+    "LB-plate"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down orthographic view of a round circular **Petri dish filled with solidified agar medium** (such as MS plant-growth medium or LB bacterial agar): concentric **outer** and **inner dish walls** enclose a clean **agar medium** surface bounded by a fine peripheral **agar meniscus ring**. Empty by design so users can overlay seedlings, explants, or microbial colonies independently.",
+    "parts": {
+      "dish-outer-wall": "Outer circular polystyrene dish/lid rim.",
+      "dish-inner-wall": "Inner vertical wall ring of the dish base.",
+      "agar-medium": "Smooth solidified agar culture surface.",
+      "agar-meniscus-ring": "Fine concentric meniscus line along the agar–wall interface."
+    },
+    "scope": "Empty round agar plate in top view; square plates and side-view dishes are reserved for future icons."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-petri-aqua",
+      "name": "Nat. Protocols Clear Dish & Aqua Agar Palette",
+      "rationale": "Matches microcentrifuge-tube.json labware palette: frosted slate outer rim (#cbd5e1), crisp clear inner wall (#f8fafc), pale translucent aqua agar (#bae6fd), and cobalt meniscus line (#60a5fa).",
+      "fills": {
+        "dish-outer-wall": "#cbd5e1",
+        "dish-inner-wall": "#f8fafc",
+        "agar-medium": "#bae6fd",
+        "agar-meniscus-ring": "#60a5fa"
+      }
+    },
+    {
+      "id": "botanical-lb-agar-amber",
+      "name": "LB / MS Warm Nutrient Agar Palette",
+      "rationale": "Alternative pale nutrient-broth amber agar (#fef3c7) with warm rim accent (#d97706) for bacterial plating or plant MS-agar media.",
+      "fills": {
+        "dish-outer-wall": "#cbd5e1",
+        "dish-inner-wall": "#f8fafc",
+        "agar-medium": "#fef3c7",
+        "agar-meniscus-ring": "#d9b45f"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "flask-erlenmeyer",
+      "agrobacterium"
+    ]
+  }
+}
