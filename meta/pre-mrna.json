@@ -1,7 +1,6 @@
 {
   "id": "pre-mrna",
-  "zh": "前体信使 RNA（pre-mRNA）",
-  "en": "Precursor mRNA (pre-mRNA)",
+  "name": "Precursor mRNA (pre-mRNA)",
   "kind": "base",
   "categories": [
     "nucleic-acids",
@@ -13,10 +12,7 @@
     "pre-mRNA",
     "hnRNA",
     "primary-transcript",
-    "unspliced-mRNA",
-    "前体mRNA",
-    "初级转录本",
-    "未剪接RNA"
+    "unspliced-mRNA"
   ],
   "description": {
     "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of eukaryotic precursor mRNA (`pre-mRNA`, oriented `5' -> 3'` left-to-right): a co-transcriptional `5' m7G` cap (`cap-5p`) precedes `Exon 1` (`exon-1`, `E1`) and `Exon 2` (`exon-2`, `E2`) separated by an unspliced intron displaying the three conserved cis-splicing signals — `5' GU` splice donor (`label-gu`), internal branchpoint adenosine `A` (`branchpoint-a`), and `3' AG` splice acceptor (`label-ag`) beneath a canonical splicing bridge (`splice-caret`) — followed by an unpolyadenylated nascent `3'` transcript end.",
@@ -38,8 +34,7 @@
   "palettes": [
     {
       "id": "nrmcb-splicing-classic",
-      "zh": "NRMCB / Cell 双色外显子剪接标准配色",
-      "en": "NRMCB Two-Tone Exon Splicing Palette",
+      "name": "NRMCB Two-Tone Exon Splicing Palette",
       "rationale": "Follows Wilkinson et al. (Nat. Rev. Mol. Cell Biol. 2020) and Cell splicing conventions: sky-slate Exon 1 (#8eb4d6) and sage-mint Exon 2 (#bfe0d2) make subsequent exon-exon ligation immediately traceable, paired with an ochre-gold branchpoint adenosine (#f3d999).",
       "fills": {
         "cap-5p": "#7ea6c8",

@@ -1,7 +1,6 @@
 {
   "id": "r-loop",
-  "zh": "三链 R-loop 结构（RNA:DNA 杂合链与置换 ssDNA）",
-  "en": "Three-Stranded R-Loop (RNA:DNA Hybrid & Displaced ssDNA)",
+  "name": "Three-Stranded R-Loop (RNA:DNA Hybrid & Displaced ssDNA)",
   "kind": "complex",
   "categories": [
     "nucleic-acids",
@@ -13,9 +12,7 @@
     "R-loop",
     "RNA-DNA-hybrid",
     "DRIP-seq",
-    "displaced-ssDNA",
-    "R环",
-    "RNA-DNA杂合链"
+    "displaced-ssDNA"
   ],
   "description": {
     "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *The Plant Cell* schematic of a co-transcriptional three-stranded **R-loop** nucleic acid structure (García-Muse & Aguilera *NRMCB* 2019; Sun *et al.* *Science* 2013 *COOLAIR* convention): between base-paired upstream and downstream dsDNA flanks (`flanking-rungs`), an invading or nascent transcript (`invading-rna`, with free `5′ RNA` overhang tail and `3′` terminus `rna-3p-end`) anneals across an 8-rung **RNA:DNA hybrid** (`hybrid-rungs`) to the template DNA strand (`template-dna`), displacing the non-template coding strand upward into an exposed single-stranded DNA loop (`ssDNA`, `displaced-ssdna`).",
@@ -35,8 +32,7 @@
   "palettes": [
     {
       "id": "nrmcb-rloop-slate-terracotta",
-      "zh": "NRMCB 岩蓝 DNA 与赤陶 RNA 杂合链配色",
-      "en": "NRMCB Slate-Blue DNA & Terracotta RNA Hybrid Palette",
+      "name": "NRMCB Slate-Blue DNA & Terracotta RNA Hybrid Palette",
       "rationale": "Follows García-Muse & Aguilera (NRMCB 2019) and Cell transcription conventions: slate-blue DNA strands (#5b84a8 displaced ssDNA, #385d7a template DNA) contrasted sharply against terracotta-red invading RNA (#c85a48) and warm umber hybrid base-pair rungs (#8c6d53).",
       "fills": {
         "flanking-rungs": "#64748b",

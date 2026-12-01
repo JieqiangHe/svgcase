@@ -1,7 +1,6 @@
 {
   "id": "nucleosome-ptm",
-  "zh": "表观修饰核小体（组蛋白尾巴 Me · P · Ac · Ub 密码）",
-  "en": "Modified Nucleosome with Histone Tail PTMs",
+  "name": "Modified Nucleosome with Histone Tail PTMs",
   "kind": "variant",
   "categories": [
     "chromatin",
@@ -15,9 +14,7 @@
     "H3K4me3",
     "H3K27ac",
     "H3S10ph",
-    "H2Bub1",
-    "组蛋白修饰",
-    "组蛋白密码"
+    "H2Bub1"
   ],
   "description": {
     "biology": "Canonical *Nature Reviews Genetics* **Histone Code** nucleosome schematic (`ry/rx = 17/52`, matched directly to `nucleosome`; Jenuwein & Allis *Science* 2001; Millán-Zambrano *et al.* *NRG* 2022): flexible, intrinsically disordered **N-terminal and C-terminal histone tails** (`h3-tail`, `h3-phospho-branch`, `h4-tail`, `h2b-tail`) protrude between the `147 bp` superhelical dsDNA gyres (`front-dna`, `rear-dna`) from the 8-subunit histone octamer (`octamer-upper-ring`, `octamer-lower-ring`), bearing shape- and color-coded covalent post-translational modifications — circular **methylation (`Me`, `ptm-methyl`)**, rounded-square **phosphorylation (`P`, `ptm-phospho`)**, hexagonal **acetylation (`Ac`, `ptm-acetyl`)**, and capsule **monoubiquitination (`Ub`, `ptm-ubiquitin`)**.",
@@ -44,8 +41,7 @@
   "palettes": [
     {
       "id": "nrg-histone-code-classic",
-      "zh": "NRG 组蛋白修饰密码经典多维配色",
-      "en": "NRG Histone Code Multi-PTM Palette",
+      "name": "NRG Histone Code Multi-PTM Palette",
       "rationale": "Combines the canonical gold-octamer/blue-DNA nucleosome core (#fef3c7 / #93c5fd) with color-blind-safe shape-distinguished PTM badges: sky-blue Me (#8ecae6), amber-gold P (#f6d878), seafoam-teal Ac (#a8dadc), and plum-lilac Ub (#dfc2d6).",
       "fills": {
         "histone-octamer": "#fef3c7",

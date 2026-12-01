@@ -1,7 +1,6 @@
 {
   "id": "crispr-cas9",
-  "zh": "CRISPR-Cas9 双链切割复合物（3′ PAM 平端断裂）",
-  "en": "CRISPR-Cas9 Endonuclease Complex (3' PAM Blunt DSB)",
+  "name": "CRISPR-Cas9 Endonuclease Complex (3' PAM Blunt DSB)",
   "kind": "complex",
   "categories": [
     "genome-editing",
@@ -14,9 +13,7 @@
     "CRISPR-Cas9",
     "HNH-RuvC",
     "3p-NGG-PAM",
-    "blunt-DSB",
-    "基因编辑",
-    "Cas9核酸酶"
+    "blunt-DSB"
   ],
   "description": {
     "biology": "Canonical *Nature Reviews Genetics* / *Cell* / *Science* schematic of the *Streptococcus pyogenes* Class 2 Type II **SpCas9:sgRNA** ribonucleoprotein complex (Jinek *et al.* *Science* 2012; Nishimasu *et al.* *Cell* 2014): a bilobed enzyme comprising an upper alpha-helical recognition lobe (`rec-lobe`) and lower nuclease lobe (`nuc-lobe`) cradles a central R-loop chamber (`rloop-chamber`) upstream of a downstream `3′ NGG` protospacer-adjacent motif (`pam-box`). The single-guide RNA (`sgrna-strand`, displaying its `5′` 20-nt spacer hybridized via `sgrna-dna-rungs` and `3′` scaffold hairpin) directs vertically aligned `HNH` (`hnh-cut`) and `RuvC` (`ruvc-cut`) active sites to generate a **blunt-ended double-strand break** (`3 bp` upstream of PAM) across both target (`target-dna-5p`, `target-dna-3p`) and non-target (`nontarget-dna-5p`, `nontarget-dna-3p`) strands.",
@@ -44,8 +41,7 @@
   "palettes": [
     {
       "id": "nrg-cas9-mineral-blue",
-      "zh": "NRG / Cell 岩青蓝 Cas9 与赤陶向导 RNA 配色",
-      "en": "NRG Mineral-Blue Cas9 & Terracotta sgRNA Palette",
+      "name": "NRG Mineral-Blue Cas9 & Terracotta sgRNA Palette",
       "rationale": "Follows Anzalone et al. (Nat. Biotechnol. 2020) and Cell review conventions: cool sky-slate Cas9 lobes (#cfe0f0 REC, #a8c4de NUC), terracotta sgRNA and cleavage triangles (#c85a48), slate-blue DNA strands (#385d7a / #5b84a8), and amber-gold PAM (#f6d878).",
       "fills": {
         "rec-lobe": "#cfe0f0",

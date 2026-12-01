@@ -1,7 +1,6 @@
 {
   "id": "exon",
-  "zh": "外显子",
-  "en": "Exon",
+  "name": "Exon",
   "kind": "base",
   "categories": [
     "genomic-tracks",
@@ -11,9 +10,7 @@
     "exon",
     "coding-exon",
     "constitutive-exon",
-    "cassette-exon",
-    "外显子",
-    "编码外显子"
+    "cassette-exon"
   ],
   "description": {
     "biology": "Modular eukaryotic exon block (`160 x 48 px`, standard `y = 104..152` gene-body port) anchored on the horizontal `y = 128` genomic DNA backbone (`x = 24..232`). Represents a sequence segment retained in mature spliced mRNA after spliceosomal intron excision, flanked by `24 px` `5'` and `3'` genomic/intronic backbone stubs so multiple exons, alternative cassette exons, and `intron` splice bridges assemble cleanly along a single locus axis.",
@@ -26,8 +23,7 @@
   "palettes": [
     {
       "id": "genome-browser-blue",
-      "zh": "基因组浏览器标准外显子蓝",
-      "en": "Ensembl / IGV Exon Blue",
+      "name": "Ensembl / IGV Exon Blue",
       "rationale": "Follows the de facto IGV, UCSC Genome Browser, TAIR, and Nature Genetics gene-model standard representing canonical exons in crisp sky blue (#93c5fd).",
       "fills": {
         "exon-body": "#93c5fd"
@@ -35,8 +31,7 @@
     },
     {
       "id": "alternative-cassette-gold",
-      "zh": "可变剪接盒式外显子琥珀色",
-      "en": "Alternative Cassette Exon Gold",
+      "name": "Alternative Cassette Exon Gold",
       "rationale": "Standard alternative-splicing convention highlighting an inclusion/skipping cassette exon in warm amber (#fcd34d) against flanking blue constitutive exons.",
       "fills": {
         "exon-body": "#fcd34d"

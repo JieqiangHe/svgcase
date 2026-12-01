@@ -1,7 +1,6 @@
 {
   "id": "prime-editor",
-  "zh": "先导编辑器（nCas9-RT 逆转录融合酶与 pegRNA）",
-  "en": "CRISPR Prime Editor (nCas9-RT & pegRNA)",
+  "name": "CRISPR Prime Editor (nCas9-RT & pegRNA)",
   "kind": "complex",
   "categories": [
     "genome-editing",
@@ -14,9 +13,7 @@
     "prime-editing",
     "pegRNA",
     "nCas9-MMLV-RT",
-    "epegRNA",
-    "先导编辑",
-    "引导编辑器"
+    "epegRNA"
   ],
   "description": {
     "biology": "Canonical *Nature* / *Nature Biotechnology* schematic of **CRISPR Prime Editing** (Anzalone *et al.* *Nature* 2019; Chen & Liu *Nat. Rev. Genet.* 2023): `Cas9 (H840A)` nickase (`ncas9-core`) fused via a peptide tether (`rt-linker`) to an engineered reverse transcriptase (`RT`, `rt-domain`) is programmed by a `3′`-extended **prime editing guide RNA (`pegRNA`, `pegrna-strand`)**. While the `5′` spacer hybridizes (`spacer-rungs`) to the intact upper target DNA strand (`target-dna`), `H840A` nicks (`h840a-nick`) the PAM-containing lower strand (`nicked-dna-3p-flap`, `nicked-dna-5p-end`) so its freed `3′` DNA flap anneals (`pbs-rtt-rungs`) to the `pegRNA` primer-binding site (`PBS`) and primes `RT`-catalyzed synthesis of the edited DNA flap (`synthesized-edit-dna`, `edit-3p-arrow`) directly from the reverse-transcription template (`RTT`) without double-strand breaks or donor DNA.",
@@ -46,8 +43,7 @@
   "palettes": [
     {
       "id": "nbt-prime-editor-plum-emerald",
-      "zh": "Nat. Biotech. 梅紫逆转录酶与翡翠绿新生编辑链配色",
-      "en": "Nat. Biotech. Plum-Rose RT & Emerald Newly Synthesized DNA Palette",
+      "name": "Nat. Biotech. Plum-Rose RT & Emerald Newly Synthesized DNA Palette",
       "rationale": "Follows Anzalone et al. (Nature 2019 / Nat. Biotechnol. 2020): cool slate-blue nCas9 (#cbdbe9), muted plum-rose RT (#dfc2d6), terracotta pegRNA (#c85a48), and emerald-jade newly synthesized DNA (#2f855a) highlighting reverse-transcribed edits.",
       "fills": {
         "ncas9-core": "#cbdbe9",

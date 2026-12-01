@@ -1,7 +1,6 @@
 {
   "id": "cds-arrow",
-  "zh": "定向编码序列箭头（CDS）",
-  "en": "Directional CDS / Gene Arrow",
+  "name": "Directional CDS / Gene Arrow",
   "kind": "base",
   "categories": [
     "genomic-tracks",
@@ -12,10 +11,7 @@
     "ORF",
     "gene-arrow",
     "coding-sequence",
-    "terminal-exon",
-    "基因箭头",
-    "编码区箭头",
-    "开放阅读框"
+    "terminal-exon"
   ],
   "description": {
     "biology": "Modular directional protein-coding sequence (`CDS` / `ORF`) or `3'` terminal coding exon arrow aligned to the `y = 128` genomic locus axis (`x = 24..232`, standard `48 px` shaft height `y = 104..152` flaring to a `5' -> 3'` arrowhead at `y = 92..164`). Used universally across T-DNA / plasmid expression cassettes (`promoter -> cds-arrow -> terminator`), prokaryotic operons, comparative synteny tracks, and the `3'` terminal exon of eukaryotic spliced gene models (`exon -> intron -> cds-arrow`).",
@@ -28,8 +24,7 @@
   "palettes": [
     {
       "id": "sbol-cds-blue",
-      "zh": "SBOL / 基因图谱标准编码蓝",
-      "en": "SBOL / Genome Track CDS Blue",
+      "name": "SBOL / Genome Track CDS Blue",
       "rationale": "Follows SBOL Visual, IGV, and TAIR/Ensembl conventions using saturated cobalt-sky blue (#60a5fa) for protein-coding ORFs and terminal coding exons.",
       "fills": {
         "cds-body": "#60a5fa"
@@ -37,8 +32,7 @@
     },
     {
       "id": "exon-seamless-blue",
-      "zh": "多外显子拼接同色天蓝",
-      "en": "Spliced Exon-Match Sky Blue",
+      "name": "Spliced Exon-Match Sky Blue",
       "rationale": "Matches exon.svg and intron.svg (#93c5fd) identically when used as the 3' terminal exon of a multi-exon eukaryotic gene model.",
       "fills": {
         "cds-body": "#93c5fd"
@@ -46,8 +40,7 @@
     },
     {
       "id": "reporter-emerald",
-      "zh": "植物报告基因 / GFP 翠绿配色",
-      "en": "Reporter / Transgene Emerald",
+      "name": "Reporter / Transgene Emerald",
       "rationale": "Commonly used in plant T-DNA binary vector and transgenic construct maps to highlight GFP/GUS/LUC reporter ORFs (#6ee7b7).",
       "fills": {
         "cds-body": "#6ee7b7"

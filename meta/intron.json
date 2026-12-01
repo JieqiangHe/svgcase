@@ -1,7 +1,6 @@
 {
   "id": "intron",
-  "zh": "内含子与剪接桥",
-  "en": "Intron & Splice Junction",
+  "name": "Intron & Splice Junction",
   "kind": "base",
   "categories": [
     "genomic-tracks",
@@ -11,10 +10,7 @@
     "intron",
     "splice-junction",
     "splicing-caret",
-    "GU-AG-intron",
-    "内含子",
-    "剪接位点",
-    "可变剪接桥"
+    "GU-AG-intron"
   ],
   "description": {
     "biology": "Modular eukaryotic intron and splice-junction bridge (`x = 24..232`, `y = 104..152` exon flank ports) following canonical *Cell*, *Nature*, and IGV/Ensembl splicing notation. Depicts the `144 px` intronic sequence (`y = 128`) bounded by `5'` donor (`GU`) and `3'` acceptor (`AG`) flanking exon shoulders (`#exon-5p-flank`, `#exon-3p-flank`, `48 px` tall), crowned by an overhead `∧` spliceosome-excision caret (`#splice-arch`) joining the exact upper splice boundaries `(56, 104)` and `(200, 104)`.",
@@ -29,8 +25,7 @@
   "palettes": [
     {
       "id": "genome-browser-blue",
-      "zh": "基因组浏览器外显子边界同色蓝",
-      "en": "Ensembl / IGV Splice-Flank Blue",
+      "name": "Ensembl / IGV Splice-Flank Blue",
       "rationale": "Colors the 5' and 3' flanking exon shoulders in exact matching sky blue (#93c5fd) with exon.svg so multi-exon gene models merge seamlessly.",
       "fills": {
         "exon-5p-flank": "#93c5fd",

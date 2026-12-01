@@ -1,7 +1,6 @@
 {
   "id": "nucleosome",
-  "zh": "核小体",
-  "en": "Nucleosome",
+  "name": "Nucleosome",
   "kind": "complex",
   "categories": [
     "chromatin"
@@ -9,8 +8,7 @@
   "aliases": [
     "NCP",
     "nucleosome-core-particle",
-    "chromatin-unit",
-    "核小体核心颗粒"
+    "chromatin-unit"
   ],
   "description": {
     "biology": "Fundamental repeating unit of eukaryotic chromatin (~11 x 5.5 nm squat ~2:1 discoid spool) in coherent 2.5D oblique projection (`ry/rx = 17/52`). Approximately 147 bp of double-stranded DNA wraps ~1.67 left-handed superhelical turns around a bilobed 8-subunit histone octamer organized as two stacked 4-sector tiers (4 upper subunits + 4 lower subunits = 8 histones: central (H3-H4)2 tetramer and flanking H2A-H2B dimers separated by an equatorial waist seam), with entering and exiting linker dsDNA diverging on the dyad side.",
@@ -25,8 +23,7 @@
   "palettes": [
     {
       "id": "chromatin-classic",
-      "zh": "染色质金核蓝链经典配色",
-      "en": "Classic Gold Octamer & Blue DNA",
+      "name": "Classic Gold Octamer & Blue DNA",
       "rationale": "Canonical Alberts / Cell chromatin palette contrasting a warm amber-ivory histone protein octamer (#fde68a) against cool blue left-handed nucleosomal dsDNA (#93c5fd foreground, #3b82f6 rear gyres).",
       "fills": {
         "histone-octamer": "#fef3c7",
@@ -38,8 +35,7 @@
     },
     {
       "id": "heterotypic-h2az",
-      "zh": "单拷贝异源 H2A.Z 核小体",
-      "en": "Heterotypic 1-Copy H2A.Z",
+      "name": "Heterotypic 1-Copy H2A.Z",
       "rationale": "Highlights asymmetric incorporation of a single H2A.Z histone variant dimer (#fbbf24) into the upper gyre while keeping the remaining three dimers canonical (#f8fafc), modeling poised +1 TSS nucleosomes.",
       "fills": {
         "histone-octamer": "#f8fafc",
@@ -53,8 +49,7 @@
     },
     {
       "id": "homotypic-h2az",
-      "zh": "双拷贝同源 H2A.Z 核小体",
-      "en": "Homotypic 2-Copy H2A.Z",
+      "name": "Homotypic 2-Copy H2A.Z",
       "rationale": "Highlights symmetric replacement of both upper- and lower-tier H2A/H2B dimers with variant H2A.Z (#fbbf24) across both superhelical gyres.",
       "fills": {
         "histone-octamer": "#f8fafc",

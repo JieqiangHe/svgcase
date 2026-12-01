@@ -1,7 +1,6 @@
 {
   "id": "chromatin-closed-array",
-  "zh": "致密异染色质（HP1 桥联核小体簇）",
-  "en": "Closed Heterochromatin (HP1 Array)",
+  "name": "Closed Heterochromatin (HP1 Array)",
   "kind": "complex",
   "categories": [
     "chromatin",
@@ -12,9 +11,7 @@
     "closed-chromatin-array",
     "ATAC-seq-closed",
     "inaccessible-chromatin",
-    "HP1-array",
-    "异染色质簇",
-    "不可及染色质"
+    "HP1-array"
   ],
   "description": {
     "biology": "Pure 2D orthographic *Nature Reviews Genetics* inaccessible heterochromatin schematic (Klemm *et al.* *NRG* 2019 convention): five discoid nucleosomes (`disc-nuc-1` to `disc-nuc-5`) tightly interdigitated into a two-tier compacted array occluding regulatory DNA, cross-linked across repressive `H3K9me3` tail spheres (`me-cb1` to `me-cb5`) by bivalent `HP1` chromodomain dimers (`hp1-bridge-1`, `hp1-bridge-2`) and flanked by `5mC` methylated DNA (`dna-5mc-1`, `dna-5mc-2`).",
@@ -37,8 +34,7 @@
   "palettes": [
     {
       "id": "nrg-atac-closed",
-      "zh": "NRG 异染色质闭锁簇配色",
-      "en": "NRG Compacted HP1 Heterochromatin",
+      "name": "NRG Compacted HP1 Heterochromatin",
       "rationale": "Matches Klemm et al. (Nat. Rev. Genet. 2019): two-depth sand/taupe histone discs (#e2d2bc / #cbbba4), slate DNA loops (#83a8c8 / #6d92b2), coral-red H3K9me3 spheres (#e07a68), and lavender HP1 dimers (#b8a9d9).",
       "fills": {
         "dna-stub-l": "#6d92b2",

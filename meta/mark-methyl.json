@@ -1,7 +1,6 @@
 {
   "id": "mark-methyl",
-  "zh": "甲基化修饰标签（Me）",
-  "en": "Methyl Modification Mark (Me)",
+  "name": "Methyl Modification Mark (Me)",
   "kind": "base",
   "categories": [
     "epigenetics",
@@ -14,9 +13,7 @@
     "5mC",
     "m6A",
     "H3K27me3",
-    "H3K4me3",
-    "甲基",
-    "甲基化"
+    "H3K4me3"
   ],
   "description": {
     "biology": "Standalone attachable covalent methyl (`-CH3`, `Me`) modification pin used across DNA epigenetics (`5mC`, `6mA`), epitranscriptomics (`m6A`, `m5C`), and histone lysine/arginine methylation (`H3K4me3`, `H3K9me2`, `H3K27me3`). Distinguished within the four-mark PTM shape system by a point-top hexagonal head (`#d8d8d8`) anchored along the `x = 128` covalent tether stalk to a basal target-site locus (`(128, 200)`), enabling colorblind-safe discrimination from rounded-square acetylation (`mark-acetyl`), circular phosphorylation (`mark-phospho`), and macromolecular ubiquitination (`mark-ubiquitin`).",
@@ -31,8 +28,7 @@
   "palettes": [
     {
       "id": "epigenetic-coral",
-      "zh": "甲基化珊瑚红标准配色（Me）",
-      "en": "Epigenetic Methyl Coral",
+      "name": "Epigenetic Methyl Coral",
       "rationale": "Standard epigenetics and epitranscriptomics review palette using coral-red (#fca5a5) for DNA 5mC, repressive H3K9me/H3K27me3, and internal mRNA m6A methylation peaks.",
       "fills": {
         "methyl-head": "#fca5a5"
@@ -40,8 +36,7 @@
     },
     {
       "id": "active-h3k4me3",
-      "zh": "激活型组蛋白甲基化薄荷绿",
-      "en": "Permissive H3K4me3 Mint",
+      "name": "Permissive H3K4me3 Mint",
       "rationale": "Alternative euchromatic mint-teal (#6ee7b7) used when specifically contrasting active promoter H3K4me3 / H3K36me3 methylation against repressive heterochromatic marks.",
       "fills": {
         "methyl-head": "#6ee7b7"

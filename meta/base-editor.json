@@ -1,7 +1,6 @@
 {
   "id": "base-editor",
-  "zh": "单碱基编辑器（CBE / ABE 脱氨酶-nCas9 融合蛋白）",
-  "en": "CRISPR Base Editor (CBE / ABE Deaminase-nCas9)",
+  "name": "CRISPR Base Editor (CBE / ABE Deaminase-nCas9)",
   "kind": "complex",
   "categories": [
     "genome-editing",
@@ -15,9 +14,7 @@
     "cytosine-base-editor",
     "adenine-base-editor",
     "APOBEC-nCas9",
-    "TadA-nCas9",
-    "单碱基编辑",
-    "碱基编辑器"
+    "TadA-nCas9"
   ],
   "description": {
     "biology": "Canonical *Nature* / *Nature Biotechnology* schematic of a **CRISPR Base Editor** (`CBE` or `ABE`; Komor *et al.* *Nature* 2016; Gaudelli *et al.* *Nature* 2017): an evolved single-stranded DNA cytidine or deoxyadenosine `Deaminase` domain (`deaminase-domain`, `APOBEC` / `TadA*`) tethered via a flexible peptide linker (`fusion-linker`) to `D10A` Cas9 nickase (`ncas9-body`) acts on the **intact** displaced non-target `ssDNA` bubble (`displaced-ssdna`) inside a narrow activity window (`edited-base`) to catalyze **DSB-free `C → T` (via `U`) or `A → G` (via `I`) transition edits** (`label-edit`), while `nCas9` introduces a single nick (`nick-cut`) on the sgRNA-paired target strand (`target-dna-5p`, `target-dna-3p`) to bias cellular mismatch repair.",
@@ -45,8 +42,7 @@
   "palettes": [
     {
       "id": "nbt-base-editor-apricot-periwinkle",
-      "zh": "Nat. Biotech. 暖杏脱氨酶与岩蓝 nCas9 配色",
-      "en": "Nat. Biotech. Warm-Apricot Deaminase & Periwinkle nCas9 Palette",
+      "name": "Nat. Biotech. Warm-Apricot Deaminase & Periwinkle nCas9 Palette",
       "rationale": "Follows Rees & Liu (Nat. Rev. Genet. 2018) conventions: warm apricot deaminase (#f0c29c) and golden edited base (#f6d878) highlighted cleanly above periwinkle-slate nCas9 (#cbd6ec).",
       "fills": {
         "deaminase-domain": "#f0c29c",

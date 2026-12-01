@@ -9,6 +9,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 ID_RE = re.compile(r"^[a-z][a-z0-9]*(-[a-z0-9]+)*$")
 HEX_RE = re.compile(r"^#[0-9a-f]{6}$")
+CJK_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\u3000-\u303f\uff00-\uffef]")
 EXPECTED_STYLE = """.ink { stroke:#1a1a1a; stroke-width:2;
            stroke-linecap:round; stroke-linejoin:round }
     .solid { fill:#1a1a1a }
@@ -25,7 +26,7 @@ SHAPE_TAGS = {"g", "path", "circle", "ellipse", "rect", "line", "polygon", "poly
 FILLABLE_TAGS = {"path", "circle", "ellipse", "rect", "polygon"}
 GRAY_FILL_CLASSES = {"fill", "fill-accent", "fill-deep"}
 COLOR_ATTRS = {"fill", "stroke", "style", "stop-color", "flood-color"}
-INDEX_KEYS = ("id", "zh", "en", "kind", "categories", "aliases")
+INDEX_KEYS = ("id", "name", "kind", "categories", "aliases")
 VALID_KINDS = {"base", "complex", "variant"}
 RELATION_LIST_KEYS = {
     "pairsWith", "formsComplexes", "components", "matchedViews",
@@ -191,12 +192,18 @@ def validate(check_bbox=True):
         nums = [float(n) for a in attrs for n in re.findall(r"-?\d+(?:\.\d+)?", a)]
         assert all(n == int(n) for n in nums), f"{stem}: non-integer coordinate"
 
-        meta = json.loads((REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8"))
+        meta_raw = (REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8")
+        assert not CJK_RE.search(meta_raw), f"{stem}: non-English CJK characters in meta"
+        meta = json.loads(meta_raw)
+        assert set(meta.keys()) - {"relations"} == {
+            "id", "name", "kind", "categories", "aliases", "description", "palettes",
+        }, f"{stem}: unexpected meta keys"
+        assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
         assert manifest_by_id[stem] == {k: meta[k] for k in INDEX_KEYS}
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
         for pal in meta["palettes"]:
-            assert set(pal.keys()) == {"id", "zh", "en", "rationale", "fills"}
+            assert set(pal.keys()) == {"id", "name", "rationale", "fills"}
             for fid, hexv in pal["fills"].items():
                 assert fid in seen_ids and HEX_RE.match(hexv)
         if "relations" in meta:
