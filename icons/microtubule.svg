@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="microtubule">
+    <!-- Top hollow microtubule rim & recessed cylindrical lumen (rx=44, ry=14 -> 0.318) -->
+    <ellipse id="mt-top-rim" class="fill-accent ink" cx="128" cy="56" rx="44" ry="14" />
+    <ellipse id="mt-hollow-lumen" class="fill-deep ink" cx="128" cy="56" rx="24" ry="8" />
+
+    <!-- Alternating beta-tubulin (GTP-cap top) & alpha-tubulin (minus bottom) protofilament lattice -->
+    <g id="protofilament-lattice">
+      <path id="tubulin-beta-1" class="fill-accent ink" d="M84 56 A44 14 0 0 0 100 67 L100 91 A44 14 0 0 1 84 80 Z" />
+      <path id="tubulin-beta-2" class="fill-accent ink" d="M100 67 A44 14 0 0 0 118 70 L118 94 A44 14 0 0 1 100 91 Z" />
+      <path id="tubulin-beta-3" class="fill-accent ink" d="M118 70 A44 14 0 0 0 138 70 L138 94 A44 14 0 0 1 118 94 Z" />
+      <path id="tubulin-beta-4" class="fill-accent ink" d="M138 70 A44 14 0 0 0 156 67 L156 91 A44 14 0 0 1 138 94 Z" />
+      <path id="tubulin-beta-5" class="fill-accent ink" d="M156 67 A44 14 0 0 0 172 56 L172 80 A44 14 0 0 1 156 91 Z" />
+      <path id="tubulin-alpha-6" class="fill ink" d="M84 80 A44 14 0 0 0 100 91 L100 115 A44 14 0 0 1 84 104 Z" />
+      <path id="tubulin-alpha-7" class="fill ink" d="M100 91 A44 14 0 0 0 118 94 L118 118 A44 14 0 0 1 100 115 Z" />
+      <path id="tubulin-alpha-8" class="fill ink" d="M118 94 A44 14 0 0 0 138 94 L138 118 A44 14 0 0 1 118 118 Z" />
+      <path id="tubulin-alpha-9" class="fill ink" d="M138 94 A44 14 0 0 0 156 91 L156 115 A44 14 0 0 1 138 118 Z" />
+      <path id="tubulin-alpha-10" class="fill ink" d="M156 91 A44 14 0 0 0 172 80 L172 104 A44 14 0 0 1 156 115 Z" />
+      <path id="tubulin-beta-11" class="fill-accent ink" d="M84 104 A44 14 0 0 0 100 115 L100 139 A44 14 0 0 1 84 128 Z" />
+      <path id="tubulin-beta-12" class="fill-accent ink" d="M100 115 A44 14 0 0 0 118 118 L118 142 A44 14 0 0 1 100 139 Z" />
+      <path id="tubulin-beta-13" class="fill-accent ink" d="M118 118 A44 14 0 0 0 138 118 L138 142 A44 14 0 0 1 118 142 Z" />
+      <path id="tubulin-beta-14" class="fill-accent ink" d="M138 118 A44 14 0 0 0 156 115 L156 139 A44 14 0 0 1 138 142 Z" />
+      <path id="tubulin-beta-15" class="fill-accent ink" d="M156 115 A44 14 0 0 0 172 104 L172 128 A44 14 0 0 1 156 139 Z" />
+      <path id="tubulin-alpha-16" class="fill ink" d="M84 128 A44 14 0 0 0 100 139 L100 163 A44 14 0 0 1 84 152 Z" />
+      <path id="tubulin-alpha-17" class="fill ink" d="M100 139 A44 14 0 0 0 118 142 L118 166 A44 14 0 0 1 100 163 Z" />
+      <path id="tubulin-alpha-18" class="fill ink" d="M118 142 A44 14 0 0 0 138 142 L138 166 A44 14 0 0 1 118 166 Z" />
+      <path id="tubulin-alpha-19" class="fill ink" d="M138 142 A44 14 0 0 0 156 139 L156 163 A44 14 0 0 1 138 166 Z" />
+      <path id="tubulin-alpha-20" class="fill ink" d="M156 139 A44 14 0 0 0 172 128 L172 152 A44 14 0 0 1 156 163 Z" />
+      <path id="tubulin-beta-21" class="fill-accent ink" d="M84 152 A44 14 0 0 0 100 163 L100 187 A44 14 0 0 1 84 176 Z" />
+      <path id="tubulin-beta-22" class="fill-accent ink" d="M100 163 A44 14 0 0 0 118 166 L118 190 A44 14 0 0 1 100 187 Z" />
+      <path id="tubulin-beta-23" class="fill-accent ink" d="M118 166 A44 14 0 0 0 138 166 L138 190 A44 14 0 0 1 118 190 Z" />
+      <path id="tubulin-beta-24" class="fill-accent ink" d="M138 166 A44 14 0 0 0 156 163 L156 187 A44 14 0 0 1 138 190 Z" />
+      <path id="tubulin-beta-25" class="fill-accent ink" d="M156 163 A44 14 0 0 0 172 152 L172 176 A44 14 0 0 1 156 187 Z" />
+      <path id="tubulin-alpha-26" class="fill ink" d="M84 176 A44 14 0 0 0 100 187 L100 211 A44 14 0 0 1 84 200 Z" />
+      <path id="tubulin-alpha-27" class="fill ink" d="M100 187 A44 14 0 0 0 118 190 L118 214 A44 14 0 0 1 100 211 Z" />
+      <path id="tubulin-alpha-28" class="fill ink" d="M118 190 A44 14 0 0 0 138 190 L138 214 A44 14 0 0 1 118 214 Z" />
+      <path id="tubulin-alpha-29" class="fill ink" d="M138 190 A44 14 0 0 0 156 187 L156 211 A44 14 0 0 1 138 214 Z" />
+      <path id="tubulin-alpha-30" class="fill ink" d="M156 187 A44 14 0 0 0 172 176 L172 200 A44 14 0 0 1 156 211 Z" />
+    </g>
+
+    <!-- Crisp Liberation Sans Bold (+) and (-) polarity notation along x=128 -->
+    <path id="label-plus-end" class="solid" d="M122 37 Q121 35 121 34 Q120 32 120 31 Q120 29 121 27 Q121 26 122 25 L124 25 Q123 26 123 27 Q122 29 122 31 Q122 32 123 34 Q123 35 124 37 L122 37 Z M129 30 L129 33 L127 33 L127 30 L125 30 L125 29 L127 29 L127 26 L129 26 L129 29 L131 29 L131 30 L129 30 Z M132 37 Q133 35 133 34 Q134 32 134 31 Q134 29 133 27 Q133 26 132 25 L134 25 Q135 26 135 27 Q136 29 136 31 Q136 32 135 34 Q135 35 134 37 L132 37 Z" />
+    <path id="label-minus-end" class="solid" d="M124 235 Q123 233 122 232 Q122 230 122 229 Q122 227 122 225 Q123 224 124 223 L126 223 Q125 224 124 225 Q124 227 124 229 Q124 230 124 232 Q125 233 126 235 L124 235 Z M126 229 L126 228 L130 228 L130 229 L126 229 Z M130 235 Q131 233 132 232 Q132 230 132 229 Q132 227 132 225 Q131 224 130 223 L132 223 Q133 224 134 225 Q134 227 134 229 Q134 230 134 232 Q133 233 132 235 L130 235 Z" />
+  </g>
+</svg>

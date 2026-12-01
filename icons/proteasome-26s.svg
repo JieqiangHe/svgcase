@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="proteasome-26s">
+    <!-- Lower 19S regulatory particle base with solid top face (rx=50, ry=16 -> 0.32) -->
+    <ellipse id="rp-lower-face" class="fill ink" cx="128" cy="178" rx="50" ry="16" />
+    <path id="rp-19s-lower" class="fill ink" d="M78 178 V204 A50 16 0 0 0 178 204 V178 A50 16 0 0 1 78 178 Z" />
+
+    <!-- 20S Catalytic Core Particle: 4 stacked heptameric rings (alpha7-beta7-beta7-alpha7, rx=44, ry=14 -> 0.318) -->
+    <path id="ring-alpha-bot" class="fill-accent ink" d="M84 156 V178 A44 14 0 0 0 172 178 V156 A44 14 0 0 1 84 156 Z" />
+    <path id="ring-beta-bot" class="fill-deep ink" d="M84 134 V156 A44 14 0 0 0 172 156 V134 A44 14 0 0 1 84 134 Z" />
+    <path id="ring-beta-top" class="fill-deep ink" d="M84 108 V134 A44 14 0 0 0 172 134 V108 A44 14 0 0 1 84 108 Z" />
+    <path id="ring-alpha-top" class="fill-accent ink" d="M84 86 V108 A44 14 0 0 0 172 108 V86 A44 14 0 0 1 84 86 Z" />
+    <ellipse id="alpha-top-face" class="fill-accent ink" cx="128" cy="86" rx="44" ry="14" />
+
+    <!-- Upper 19S regulatory particle lid & AAA+ ATPase unfolding ring (rx=50, ry=16 -> 0.32) -->
+    <path id="rp-19s-upper" class="fill ink" d="M78 50 V78 A50 16 0 0 0 178 78 V50 A50 16 0 0 1 78 50 Z" />
+    <ellipse id="rp-top-face" class="fill ink" cx="128" cy="50" rx="50" ry="16" />
+    <ellipse id="translocation-pore" class="fill-deep ink" cx="128" cy="50" rx="18" ry="6" />
+
+    <!-- Unfolding polyubiquitinated polypeptide substrate threading into central pore -->
+    <path id="substrate-chain" class="ink" fill="none" d="M128 50 V26 C128 20 142 22 150 28" />
+    <circle id="ub-tag-1" class="fill-accent ink" cx="154" cy="30" r="6" />
+    <circle id="ub-tag-2" class="fill-accent ink" cx="166" cy="34" r="6" />
+
+    <!-- Crisp Liberation Sans Bold subunit labels centered in unobstructed barrel walls -->
+    <path id="label-19s" class="solid" d="M119 84 L119 83 L120 83 L120 78 L119 79 L119 78 L121 76 L122 76 L122 83 L124 83 L124 84 L119 84 Z M130 80 Q130 82 129 83 Q128 84 127 84 Q126 84 126 84 Q125 83 125 82 L126 82 Q126 83 127 83 Q128 83 128 82 Q128 82 128 81 Q128 81 128 81 Q127 81 127 81 Q126 81 125 81 Q125 80 125 79 Q125 78 125 77 Q126 76 127 76 Q129 76 129 77 Q130 78 130 80 Z M128 79 Q128 78 128 78 Q128 78 127 78 Q127 78 126 78 Q126 78 126 79 Q126 79 126 80 Q127 80 127 80 Q128 80 128 80 Q128 80 128 79 Z M137 82 Q137 83 137 84 Q136 84 134 84 Q133 84 132 84 Q131 83 131 82 L132 82 Q133 82 133 83 Q133 83 134 83 Q136 83 136 82 Q136 82 136 81 Q136 81 135 81 Q135 81 134 81 Q133 80 133 80 Q132 80 132 80 Q132 80 132 80 Q131 79 131 79 Q131 79 131 78 Q131 77 132 77 Q133 76 134 76 Q136 76 136 77 Q137 77 137 78 L136 78 Q136 78 135 78 Q135 77 134 77 Q133 77 133 78 Q133 79 133 79 Q133 79 133 79 Q134 79 135 79 Q136 80 136 80 Q137 80 137 80 Q137 81 137 81 Q137 81 137 82 Z" />
+    <path id="label-20s" class="solid" d="M118 139 L118 138 Q118 137 118 136 Q119 136 120 135 Q121 134 121 134 Q122 133 122 133 Q122 132 120 132 Q120 132 120 132 Q119 133 119 133 L118 133 Q118 132 118 131 Q119 131 120 131 Q122 131 123 131 Q123 132 123 133 Q123 134 123 134 Q123 134 122 135 Q122 135 122 136 Q121 136 121 136 Q120 137 120 137 Q120 137 120 138 L123 138 L123 139 L118 139 Z M130 135 Q130 137 129 138 Q129 139 127 139 Q124 139 124 135 Q124 133 125 132 Q125 132 126 131 Q126 131 127 131 Q129 131 130 132 Q130 133 130 135 Z M129 135 Q129 134 128 133 Q128 132 128 132 Q128 132 127 132 Q127 132 127 132 Q126 132 126 133 Q126 134 126 135 Q126 136 126 137 Q126 137 127 138 Q127 138 127 138 Q128 138 128 138 Q128 137 128 137 Q129 136 129 135 Z M138 137 Q138 138 138 138 Q137 139 135 139 Q133 139 132 139 Q132 138 131 137 L133 137 Q133 137 134 138 Q134 138 135 138 Q137 138 137 137 Q137 136 137 136 Q136 136 136 136 Q136 136 135 135 Q134 135 133 135 Q133 135 133 135 Q132 135 132 134 Q132 134 132 134 Q132 133 132 133 Q132 132 132 131 Q133 131 135 131 Q136 131 137 131 Q138 132 138 133 L137 133 Q136 132 136 132 Q136 132 135 132 Q133 132 133 133 Q133 133 133 133 Q134 134 134 134 Q134 134 135 134 Q136 134 137 135 Q138 135 138 135 Q138 135 138 136 Q138 136 138 137 Z" />
+  </g>
+</svg>

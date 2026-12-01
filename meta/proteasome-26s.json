@@ -1,0 +1,70 @@
+{
+  "id": "proteasome-26s",
+  "zh": "26S 蛋白酶体降解机器（19S 调节盖 + 20S α₇β₇β₇α₇ 核心桶）",
+  "en": "26S Proteasome (19S Cap & 20S Barrel)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "proteasome",
+    "26S-proteasome",
+    "20S-core-particle",
+    "19S-regulatory-particle",
+    "UPS",
+    "ubiquitin-proteasome",
+    "蛋白酶体",
+    "泛素降解"
+  ],
+  "description": {
+    "biology": "Canonical *Nature* / *Cell* coherent 2.5D barrel schematic (`ry/rx = 0.32`) of the eukaryotic **`26S` Proteasome** (Bard *et al.* *Annu. Rev. Biochem.* 2018): a cylindrical **`20S` Core Particle** stacked from **four heptameric rings (`α₇–β₇–β₇–α₇`)** — outer gating α-rings (`ring-alpha-top`, `alpha-top-face`, `ring-alpha-bot`) flanking inner proteolytic β-rings (`ring-beta-top`, `ring-beta-bot`) — is capped at both ends by **`19S` Regulatory Particles** (`rp-19s-upper`, `rp-top-face`, `rp-19s-lower`, `rp-lower-face`) whose central AAA+ ATPase pore (`translocation-pore`) unfolds and translocates a polyubiquitinated substrate (`substrate-chain`, `ub-tag-1`, `ub-tag-2`).",
+    "parts": {
+      "rp-19s-upper": "Upper `19S` regulatory particle (`RP`) recognizing, deubiquitinating, and unfolding substrates.",
+      "rp-top-face": "Top oblique surface of the upper `19S` regulatory cap.",
+      "translocation-pore": "Central `Rpt1–6` AAA+ ATPase unfolding and translocation channel.",
+      "ring-alpha-top": "Upper `20S` `α₁–₇` heptameric gate ring.",
+      "alpha-top-face": "Top annular collar of the `20S` core particle.",
+      "ring-beta-top": "Upper `20S` `β₁–₇` heptameric catalytic chamber (`β1/β2/β5` active sites).",
+      "ring-beta-bot": "Lower `20S` `β₁–₇` heptameric catalytic chamber.",
+      "ring-alpha-bot": "Lower `20S` `α₁–₇` heptameric ring.",
+      "rp-19s-lower": "Lower `19S` regulatory particle cap.",
+      "rp-lower-face": "Top collar face of the lower `19S` cap.",
+      "substrate-chain": "Unfolded target polypeptide threading into the `19S` pore.",
+      "ub-tag-1": "Proximal ubiquitin (`Ub`) moiety of the polyubiquitin degron.",
+      "ub-tag-2": "Distal ubiquitin (`Ub`) moiety of the polyubiquitin chain.",
+      "label-19s": "Outlined `Liberation Sans Bold` `19S` regulatory cap notation.",
+      "label-20s": "Outlined `Liberation Sans Bold` `20S` catalytic barrel notation."
+    },
+    "scope": "Terminal ATP-dependent protease of the ubiquitin-proteasome system (`UPS`), including plant `SCF`-mediated hormone signaling (`auxin-iaa`) and `mark-ubiquitin` turnover."
+  },
+  "palettes": [
+    {
+      "id": "cell-proteasome-sand-coral",
+      "zh": "Cell 暖沙 19S 盖与蓝珊瑚 20S α/β 四环配色",
+      "en": "Cell Warm-Sand 19S & Slate/Coral 20S Barrel Palette",
+      "rationale": "Follows cryo-EM review conventions (Bard et al. 2018): warm sand 19S caps (#e8d5c4), cool slate-blue 20S alpha gate rings (#b8cfe5), dusty coral-rose proteolytic beta rings (#d99b96), and plum-lilac ubiquitin tags (#dfc2d6).",
+      "fills": {
+        "rp-lower-face": "#f3e6da",
+        "rp-19s-lower": "#e8d5c4",
+        "ring-alpha-bot": "#b8cfe5",
+        "ring-beta-bot": "#d99b96",
+        "ring-beta-top": "#d99b96",
+        "ring-alpha-top": "#b8cfe5",
+        "alpha-top-face": "#cfe0f0",
+        "rp-19s-upper": "#e8d5c4",
+        "rp-top-face": "#f3e6da",
+        "translocation-pore": "#64748b",
+        "substrate-chain": "#475569",
+        "ub-tag-1": "#dfc2d6",
+        "ub-tag-2": "#dfc2d6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mark-ubiquitin",
+      "microtubule"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="endoplasmic-reticulum">
+    <!-- Single continuous closed ER membrane enclosing interconnected RER sheets & SER tubules -->
+    <path id="er-continuous-lumen" class="fill ink" fill-rule="evenodd" d="M36 56 H212 A10 10 0 0 1 212 76 H166 V108 H220 A10 10 0 0 1 220 128 H194 V160 H216 A10 10 0 0 1 216 180 H182 V196 A10 10 0 0 1 162 196 V180 H40 A10 10 0 0 1 40 160 H74 V128 H36 A10 10 0 0 1 36 108 H142 V76 H36 A10 10 0 0 1 36 56 Z M96 128 V160 H162 V128 Z" />
+
+    <!-- Smooth ER budding COPII exit vesicle on right -->
+    <circle id="ser-exit-vesicle" class="fill-accent ink" cx="216" cy="204" r="10" />
+
+    <!-- Bound 80S ribosomes studding cytosolic face of Rough ER (RER) sheets -->
+    <g id="rer-ribosomes">
+      <circle id="rer-ribosome-1" class="solid" cx="52" cy="51" r="4" />
+      <circle id="rer-ribosome-2" class="solid" cx="76" cy="51" r="4" />
+      <circle id="rer-ribosome-3" class="solid" cx="100" cy="51" r="4" />
+      <circle id="rer-ribosome-4" class="solid" cx="124" cy="51" r="4" />
+      <circle id="rer-ribosome-5" class="solid" cx="56" cy="81" r="4" />
+      <circle id="rer-ribosome-6" class="solid" cx="84" cy="81" r="4" />
+      <circle id="rer-ribosome-7" class="solid" cx="112" cy="81" r="4" />
+      <circle id="rer-ribosome-8" class="solid" cx="48" cy="103" r="4" />
+      <circle id="rer-ribosome-9" class="solid" cx="76" cy="103" r="4" />
+      <circle id="rer-ribosome-10" class="solid" cx="104" cy="103" r="4" />
+      <circle id="rer-ribosome-11" class="solid" cx="128" cy="103" r="4" />
+      <circle id="rer-ribosome-12" class="solid" cx="50" cy="155" r="4" />
+      <circle id="rer-ribosome-13" class="solid" cx="110" cy="155" r="4" />
+      <circle id="rer-ribosome-14" class="solid" cx="140" cy="155" r="4" />
+      <circle id="rer-ribosome-15" class="solid" cx="56" cy="185" r="4" />
+      <circle id="rer-ribosome-16" class="solid" cx="86" cy="185" r="4" />
+      <circle id="rer-ribosome-17" class="solid" cx="116" cy="185" r="4" />
+      <circle id="rer-ribosome-18" class="solid" cx="144" cy="185" r="4" />
+    </g>
+
+    <!-- Crisp Liberation Sans Bold RER / SER subdomain labels -->
+    <path id="label-rer" class="solid" d="M75 212 L73 209 L71 209 L71 212 L70 212 L70 204 L74 204 Q75 204 76 204 Q77 205 77 206 Q77 207 76 208 Q76 208 75 209 L77 212 L75 212 Z M75 206 Q75 205 73 205 L71 205 L71 208 L74 208 Q74 208 75 207 Q75 207 75 206 Z M79 212 L79 204 L85 204 L85 205 L80 205 L80 207 L85 207 L85 208 L80 208 L80 211 L85 211 L85 212 L79 212 Z M92 212 L91 209 L89 209 L89 212 L87 212 L87 204 L91 204 Q92 204 93 204 Q94 205 94 206 Q94 207 94 208 Q93 208 92 209 L94 212 L92 212 Z M92 206 Q92 205 91 205 L89 205 L89 208 L91 208 Q92 208 92 207 Q92 207 92 206 Z" />
+    <path id="label-ser" class="solid" d="M183 42 Q183 43 182 43 Q181 44 179 44 Q178 44 177 44 Q176 43 176 42 L177 42 Q177 42 178 43 Q178 43 179 43 Q181 43 181 42 Q181 41 181 41 Q181 41 180 41 Q180 41 179 40 Q178 40 178 40 Q177 40 177 40 Q177 40 176 39 Q176 39 176 39 Q176 38 176 38 Q176 37 177 36 Q178 36 179 36 Q181 36 182 36 Q182 37 183 38 L181 38 Q181 37 180 37 Q180 37 179 37 Q178 37 178 38 Q178 38 178 38 Q178 39 178 39 Q179 39 180 39 Q181 39 181 40 Q182 40 182 40 Q183 40 183 41 Q183 41 183 42 Z M184 44 L184 36 L191 36 L191 37 L186 37 L186 39 L191 39 L191 40 L186 40 L186 43 L191 43 L191 44 L184 44 Z M198 44 L196 41 L194 41 L194 44 L193 44 L193 36 L197 36 Q198 36 199 36 Q200 37 200 38 Q200 39 199 40 Q199 40 198 41 L200 44 L198 44 Z M198 38 Q198 37 197 37 L194 37 L194 40 L197 40 Q197 40 198 39 Q198 39 198 38 Z" />
+  </g>
+</svg>

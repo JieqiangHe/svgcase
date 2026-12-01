@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="leaf-cross-section">
+    <!-- Intercellular air space & mesophyll background -->
+    <rect id="mesophyll-airspace" class="fill" x="28" y="64" width="200" height="132" />
+
+    <!-- Waxy cuticle sealing adaxial leaf surface -->
+    <rect id="waxy-cuticle" class="fill-accent ink" x="26" y="36" width="204" height="10" rx="4" />
+
+    <!-- Adaxial upper epidermis monolayer -->
+    <g id="upper-epidermis">
+      <rect id="upper-epi-1" class="fill ink" x="28" y="46" width="40" height="18" rx="4" />
+      <rect id="upper-epi-2" class="fill ink" x="68" y="46" width="40" height="18" rx="4" />
+      <rect id="upper-epi-3" class="fill ink" x="108" y="46" width="40" height="18" rx="4" />
+      <rect id="upper-epi-4" class="fill ink" x="148" y="46" width="40" height="18" rx="4" />
+      <rect id="upper-epi-5" class="fill ink" x="188" y="46" width="40" height="18" rx="4" />
+    </g>
+
+    <!-- Columnar chloroplast-rich palisade mesophyll layer -->
+    <g id="palisade-mesophyll">
+      <rect id="palisade-1" class="fill-accent ink" x="29" y="64" width="38" height="58" rx="10" />
+      <rect id="palisade-2" class="fill-accent ink" x="69" y="64" width="38" height="58" rx="10" />
+      <rect id="palisade-3" class="fill-accent ink" x="109" y="64" width="38" height="58" rx="10" />
+      <rect id="palisade-4" class="fill-accent ink" x="149" y="64" width="38" height="58" rx="10" />
+      <rect id="palisade-5" class="fill-accent ink" x="189" y="64" width="38" height="58" rx="10" />
+    </g>
+
+    <!-- Loosely arranged spongy mesophyll cells bordering sub-stomatal air chamber -->
+    <g id="spongy-mesophyll">
+      <ellipse id="spongy-cell-1" class="fill-accent ink" cx="50" cy="144" rx="18" ry="13" />
+      <ellipse id="spongy-cell-2" class="fill-accent ink" cx="56" cy="176" rx="20" ry="12" />
+      <ellipse id="spongy-cell-3" class="fill-accent ink" cx="114" cy="142" rx="19" ry="13" />
+      <ellipse id="spongy-cell-4" class="fill-accent ink" cx="132" cy="174" rx="17" ry="12" />
+    </g>
+
+    <!-- Lateral leaf vein (vascular bundle: bundle sheath + upper Xylem + lower Phloem) -->
+    <circle id="bundle-sheath" class="fill ink" cx="190" cy="158" r="28" />
+    <path id="xylem-vessels" class="fill-deep ink" d="M170 156 A20 20 0 0 1 210 156 Z" />
+    <path id="phloem-sieve" class="fill-accent ink" d="M170 158 A20 20 0 0 0 210 158 Z" />
+
+    <!-- Abaxial lower epidermis interrupted by stomatal guard-cell pair & open stomatal pore -->
+    <g id="lower-epidermis">
+      <rect id="lower-epi-1" class="fill ink" x="28" y="196" width="38" height="18" rx="4" />
+      <rect id="lower-epi-2" class="fill ink" x="130" y="196" width="48" height="18" rx="4" />
+      <rect id="lower-epi-3" class="fill ink" x="178" y="196" width="50" height="18" rx="4" />
+    </g>
+    <ellipse id="guard-cell-left" class="fill-deep ink" cx="80" cy="205" rx="12" ry="9" />
+    <ellipse id="guard-cell-right" class="fill-deep ink" cx="114" cy="205" rx="12" ry="9" />
+
+    <!-- Stomatal gas-exchange arrow through open pore (x=97) -->
+    <path id="stomata-flux" class="ink" fill="none" d="M97 226 V174" />
+    <polygon id="stomata-arrow" class="solid" points="93,176 97,168 101,176" />
+  </g>
+</svg>

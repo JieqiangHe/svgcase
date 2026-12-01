@@ -1,0 +1,80 @@
+{
+  "id": "microtubule",
+  "zh": "细胞骨架微管（中空原丝晶格 · α/β-微管蛋白异二聚体）",
+  "en": "Microtubule (Hollow α/β-Tubulin Protofilament Lattice)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "plant-cells"
+  ],
+  "aliases": [
+    "microtubule",
+    "cortical-microtubule",
+    "alpha-beta-tubulin",
+    "protofilament",
+    "cytoskeleton",
+    "plus-end",
+    "微管",
+    "微管蛋白"
+  ],
+  "description": {
+    "biology": "Canonical *Alberts* / *The Plant Cell* vertically centered (`x = 128`) coherent 2.5D schematic (`ry/rx = 0.32`) of a hollow `25 nm` **Cytoskeletal Microtubule**: longitudinal **protofilaments** (`protofilament-lattice`, `30` individually selectable curved `tubulin-alpha-*` and `tubulin-beta-*` bricks) assemble head-to-tail from alternating **`α-tubulin`** and **`β-tubulin`** heterodimers around a `~15 nm` **hollow central lumen** (`mt-top-rim`, `mt-hollow-lumen`), establishing intrinsic structural polarity with `β-tubulin` exposed at the fast-growing **`(+)` end** (`label-plus-end`) and `α-tubulin` at the **`(-)` end** (`label-minus-end`).",
+    "parts": {
+      "mt-top-rim": "Annular `(+)`-end rim of the 13-protofilament microtubule cylinder.",
+      "mt-hollow-lumen": "Recessed `~15 nm` hollow interior lumen of the microtubule.",
+      "protofilament-lattice": "Cylindrical wall of alternating `β-tubulin` and `α-tubulin` subunits (`tubulin-beta-*` / `tubulin-alpha-*`).",
+      "label-plus-end": "Outlined `Liberation Sans Bold` fast-growing `(+)` GTP-cap polarity notation.",
+      "label-minus-end": "Outlined `Liberation Sans Bold` slow-growing `(-)` α-tubulin polarity notation."
+    },
+    "scope": "Core eukaryotic and plant cortical cytoskeletal polymer guiding cellulose synthase trajectories (`plasmodesma`) and mitotic spindle dynamics."
+  },
+  "palettes": [
+    {
+      "id": "alberts-microtubule-teal-mint",
+      "zh": "Alberts 经典青绿双色 α/β-微管蛋白晶格配色",
+      "en": "Alberts Two-Tone Mint/Teal α/β-Tubulin Lattice Palette",
+      "rationale": "Follows Molecular Biology of the Cell textbook convention: alternating pale mint α-tubulin (#d9efe6) and deeper seafoam-sage β-tubulin (#9ac7b7) heterodimer rows around a dark slate-teal hollow lumen (#4a6b60).",
+      "fills": {
+        "mt-top-rim": "#9ac7b7",
+        "mt-hollow-lumen": "#4a6b60",
+        "tubulin-beta-1": "#9ac7b7",
+        "tubulin-beta-2": "#9ac7b7",
+        "tubulin-beta-3": "#9ac7b7",
+        "tubulin-beta-4": "#9ac7b7",
+        "tubulin-beta-5": "#9ac7b7",
+        "tubulin-alpha-6": "#d9efe6",
+        "tubulin-alpha-7": "#d9efe6",
+        "tubulin-alpha-8": "#d9efe6",
+        "tubulin-alpha-9": "#d9efe6",
+        "tubulin-alpha-10": "#d9efe6",
+        "tubulin-beta-11": "#9ac7b7",
+        "tubulin-beta-12": "#9ac7b7",
+        "tubulin-beta-13": "#9ac7b7",
+        "tubulin-beta-14": "#9ac7b7",
+        "tubulin-beta-15": "#9ac7b7",
+        "tubulin-alpha-16": "#d9efe6",
+        "tubulin-alpha-17": "#d9efe6",
+        "tubulin-alpha-18": "#d9efe6",
+        "tubulin-alpha-19": "#d9efe6",
+        "tubulin-alpha-20": "#d9efe6",
+        "tubulin-beta-21": "#9ac7b7",
+        "tubulin-beta-22": "#9ac7b7",
+        "tubulin-beta-23": "#9ac7b7",
+        "tubulin-beta-24": "#9ac7b7",
+        "tubulin-beta-25": "#9ac7b7",
+        "tubulin-alpha-26": "#d9efe6",
+        "tubulin-alpha-27": "#d9efe6",
+        "tubulin-alpha-28": "#d9efe6",
+        "tubulin-alpha-29": "#d9efe6",
+        "tubulin-alpha-30": "#d9efe6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plasmodesma",
+      "nucleus",
+      "golgi-apparatus"
+    ]
+  }
+}
