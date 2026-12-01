@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chromatin-open-nfr">
+    <rect id="nfr-dna" class="fill ink" x="20" y="155" width="216" height="6" rx="3" />
+
+    <path id="tail-b1a" class="ink detail" fill="none" d="M38 122 C28 110 26 94 34 80 C38 73 36 67 32 62" />
+    <circle id="ac-b1a" class="fill-accent ink" cx="30" cy="98" r="5" />
+    <circle id="ac-b1b" class="fill-accent ink" cx="35" cy="78" r="5" />
+    <path id="tail-b1b" class="ink detail" fill="none" d="M64 122 C72 112 80 106 86 100" />
+    <circle id="ac-b1c" class="fill-accent ink" cx="81" cy="104" r="5" />
+
+    <path id="tail-b2a" class="ink detail" fill="none" d="M196 122 C188 110 188 94 196 80 C200 73 198 67 194 62" />
+    <circle id="ac-b2a" class="fill-accent ink" cx="191" cy="98" r="5" />
+    <circle id="ac-b2b" class="fill-accent ink" cx="197" cy="78" r="5" />
+    <path id="tail-b2b" class="ink detail" fill="none" d="M220 124 C228 114 232 106 234 98" />
+    <circle id="ac-b2c" class="fill-accent ink" cx="230" cy="104" r="5" />
+
+    <g id="disc-nuc-1">
+      <circle id="dna-loop-1" class="fill ink" cx="50" cy="138" r="22" />
+      <circle id="histone-disc-1" class="fill-accent ink" cx="50" cy="138" r="16" />
+      <path id="dyad-seam-1" class="ink detail" fill="none" d="M42 157 L58 160" />
+    </g>
+    <g id="disc-nuc-2">
+      <circle id="dna-loop-2" class="fill ink" cx="206" cy="138" r="22" />
+      <circle id="histone-disc-2" class="fill-accent ink" cx="206" cy="138" r="16" />
+      <path id="dyad-seam-2" class="ink detail" fill="none" d="M198 157 L214 160" />
+    </g>
+
+    <path id="nfr-bracket" class="ink detail" fill="none" d="M84 146 V140 H172 V146" />
+    <path id="label-nfr" class="solid" d="M117 133 L118 133 L118 129 C118 128 118 127 118 126 L119 128 L122 133 L123 133 L123 124 L122 124 L122 128 C122 129 122 130 122 131 L121 129 L119 124 L117 124 L117 133 Z M126 133 L128 133 L128 129 L131 129 L131 128 L128 128 L128 126 L131 126 L131 124 L126 124 L126 133 Z M135 128 L135 126 L136 126 C137 126 138 126 138 127 C138 128 137 128 136 128 L135 128 Z M138 133 L140 133 L138 129 C139 129 140 128 140 127 C140 125 138 124 136 124 L133 124 L133 133 L135 133 L135 130 L136 130 L138 133 Z" />
+    <path id="label-ac-b" class="solid" d="M45 78 L47 78 L48 76 L50 76 L51 78 L53 78 L50 70 L48 70 L45 78 Z M48 75 L48 74 C48 73 49 72 49 71 C49 72 49 73 50 74 L50 75 L48 75 Z M56 78 C57 78 58 78 58 77 L58 76 C57 77 57 77 56 77 C55 77 55 76 55 75 C55 74 55 73 56 73 C57 73 57 73 57 73 L58 72 C58 72 57 72 56 72 C55 72 53 73 53 75 C53 77 55 78 56 78 Z" />
+  </g>
+</svg>

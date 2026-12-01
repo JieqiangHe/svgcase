@@ -1,0 +1,74 @@
+{
+  "id": "chromatin-open-nfr",
+  "zh": "开放染色质（可及 NFR 窗口）",
+  "en": "Open Chromatin (Accessible NFR)",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "epigenetics",
+    "genomic-tracks",
+    "transcription"
+  ],
+  "aliases": [
+    "NFR",
+    "nucleosome-free-region",
+    "ATAC-seq-open",
+    "accessible-chromatin",
+    "NDR",
+    "核小体缺失区",
+    "开放染色质窗口",
+    "ATAC可及区"
+  ],
+  "description": {
+    "biology": "Pure 2D orthographic *Nature Reviews Genetics* chromatin accessibility schematic (Klemm, Shipony & Greenleaf *NRG* 2019 ATAC-seq convention): well-positioned `-1` (`disc-nuc-1`) and `+1` (`disc-nuc-2`) acetylated discoid nucleosomes flank a wide central Nucleosome-Free Region (`NFR`, `nfr-dna` + `nfr-bracket`) of accessible regulatory DNA where pioneer factors, enhancers, and RNA Polymerase II assemble.",
+    "parts": {
+      "nfr-dna": "Continuous horizontal accessible duplex DNA spanning the central Nucleosome-Free Region (`NFR`).",
+      "disc-nuc-1": "Upstream `-1` wrapped discoid nucleosome (`dna-loop-1`, `histone-disc-1`, `dyad-seam-1`).",
+      "disc-nuc-2": "Downstream `+1` wrapped discoid nucleosome (`dna-loop-2`, `histone-disc-2`, `dyad-seam-2`).",
+      "ac-b1b": "Active histone lysine acetylation (`Ac`, `H3K27ac`) mark on sinuous H3 tail.",
+      "nfr-bracket": "Span bracket demarcating the central accessible `NFR` window.",
+      "label-nfr": "Crisp outlined vector `NFR` notation.",
+      "label-ac-b": "Crisp outlined vector `Ac` acetylation notation."
+    },
+    "scope": "2D genomic-locus accessibility view matched with `chromatin-closed-array`; 2.5D 10-nm chromatin fiber view is provided in `chromatin-open-fiber`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-atac-open",
+      "zh": "NRG 染色质可及性（ATAC/NFR）配色",
+      "en": "NRG Chromatin Accessibility Palette",
+      "rationale": "Follows Klemm et al. (Nat. Rev. Genet. 2019): sky-slate DNA loops and NFR (#8eb4d6), warm sand histone cores (#ebd8be), and emerald-sage H3K27ac tail beads (#7ecfa2).",
+      "fills": {
+        "nfr-dna": "#8eb4d6",
+        "dna-loop-1": "#8eb4d6",
+        "histone-disc-1": "#ebd8be",
+        "dna-loop-2": "#8eb4d6",
+        "histone-disc-2": "#ebd8be",
+        "ac-b1a": "#7ecfa2",
+        "ac-b1b": "#7ecfa2",
+        "ac-b1c": "#7ecfa2",
+        "ac-b2a": "#7ecfa2",
+        "ac-b2b": "#7ecfa2",
+        "ac-b2c": "#7ecfa2"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "chromatin-closed-array",
+      "chromatin-open-fiber"
+    ],
+    "components": [
+      "nucleosome",
+      "dna-duplex",
+      "mark-acetyl"
+    ],
+    "pairsWith": [
+      "enhancer",
+      "promoter",
+      "transcription-factor",
+      "chromatin-remodeler",
+      "rna-pol-ii-dome"
+    ]
+  }
+}

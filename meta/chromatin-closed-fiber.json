@@ -1,0 +1,95 @@
+{
+  "id": "chromatin-closed-fiber",
+  "zh": "致密异染色质（2.5D 堆叠纤维）",
+  "en": "Closed Heterochromatin (Compacted Fiber)",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "chromatin-closed",
+    "heterochromatin",
+    "compacted-chromatin",
+    "H3K9me3",
+    "HP1-chromatin",
+    "异染色质",
+    "致密染色质",
+    "沉默染色质"
+  ],
+  "description": {
+    "biology": "Coherent 2.5D oblique schematic of transcriptionally silenced, compacted heterochromatin (*Nature Reviews Genetics* Allis & Jenuwein / Grewal convention): six squat cylindrical nucleosomes (`nucleosome-1` to `nucleosome-6`) condensed into a tight two-row array with zero exposed accessible linker DNA, stabilized by curved `HP1` chromodomain dimers (`hp1-a1`, `hp1-a2`) bridging repressive histone methylation spheres (`Me`, `H3K9me3`/`H3K27me3`) alongside flanking `5mC` DNA methylation pins (`dna-5mc-1`, `dna-5mc-2`).",
+    "parts": {
+      "nucleosome-1": "Front-left compacted cylindrical nucleosome.",
+      "nucleosome-3": "Front-center compacted cylindrical nucleosome.",
+      "nucleosome-5": "Front-right compacted cylindrical nucleosome.",
+      "nucleosome-2": "Rear-left occluded cylindrical nucleosome.",
+      "nucleosome-4": "Rear-center occluded cylindrical nucleosome.",
+      "nucleosome-6": "Rear-right occluded cylindrical nucleosome.",
+      "hp1-a1": "Left `HP1` chromodomain dimer bridging adjacent repressive `H3K9me3` tail marks (`me-1`, `me-2`).",
+      "hp1-a2": "Right `HP1` chromodomain dimer bridging adjacent repressive `H3K9me3` tail marks (`me-3`, `me-4`).",
+      "dna-5mc-1": "Upstream `5mC` CpG DNA methylation lollipop pin on `dna-in`.",
+      "dna-5mc-2": "Downstream `5mC` CpG DNA methylation lollipop pin on `dna-out`.",
+      "label-hp1-a": "Crisp outlined vector `HP1` notation.",
+      "label-me-a": "Crisp outlined vector `Me` repressive methylation notation."
+    },
+    "scope": "2.5D compacted fiber companion to `chromatin-open-fiber`; 2D discoid rosette companion to `chromatin-open-nfr` is provided in `chromatin-closed-array`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-heterochromatin-classic",
+      "zh": "Nature Reviews 异染色质标准配色",
+      "en": "Nature Reviews Genetics Heterochromatin",
+      "rationale": "Pairs shadowed parchment/taupe compacted octamers (#e2d2bc front, #cbbba4 rear) and deep slate DNA (#83a8c8 / #6d92b2) with coral-terracotta repressive H3K9me3 beads (#e07a68) and muted lavender HP1 bridges (#b8a9d9).",
+      "fills": {
+        "dna-in": "#688eae",
+        "dna-out": "#688eae",
+        "octamer-wall-2": "#cbbba4",
+        "octamer-top-2": "#dfd1bd",
+        "gyre-2-a": "#6d92b2",
+        "gyre-2-b": "#6d92b2",
+        "octamer-wall-4": "#cbbba4",
+        "octamer-top-4": "#dfd1bd",
+        "gyre-4-a": "#6d92b2",
+        "gyre-4-b": "#6d92b2",
+        "octamer-wall-6": "#cbbba4",
+        "octamer-top-6": "#dfd1bd",
+        "gyre-6-a": "#6d92b2",
+        "gyre-6-b": "#6d92b2",
+        "octamer-wall-1": "#e2d2bc",
+        "octamer-top-1": "#f2e6d5",
+        "gyre-1-a": "#83a8c8",
+        "gyre-1-b": "#83a8c8",
+        "octamer-wall-3": "#e2d2bc",
+        "octamer-top-3": "#f2e6d5",
+        "gyre-3-a": "#83a8c8",
+        "gyre-3-b": "#83a8c8",
+        "octamer-wall-5": "#e2d2bc",
+        "octamer-top-5": "#f2e6d5",
+        "gyre-5-a": "#83a8c8",
+        "gyre-5-b": "#83a8c8",
+        "hp1-a1": "#b8a9d9",
+        "hp1-a2": "#b8a9d9",
+        "me-1": "#e07a68",
+        "me-2": "#e07a68",
+        "me-3": "#e07a68",
+        "me-4": "#e07a68",
+        "me-5": "#e07a68",
+        "me-6": "#e07a68"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "chromatin-open-fiber",
+      "chromatin-closed-array"
+    ],
+    "components": [
+      "nucleosome",
+      "mark-methyl"
+    ],
+    "pairsWith": [
+      "chromatin-remodeler"
+    ]
+  }
+}

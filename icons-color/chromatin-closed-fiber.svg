@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#688eae }
+    .c2 { fill:#b8a9d9 }
+    .c3 { fill:#e07a68 }
+    .c4 { fill:#cbbba4 }
+    .c5 { fill:#dfd1bd }
+    .c6 { fill:#6d92b2 }
+    .c7 { fill:#e2d2bc }
+    .c8 { fill:#f2e6d5 }
+    .c9 { fill:#83a8c8 }
+  </style>
+  <g id="chromatin-closed-fiber">
+    <path id="dna-in" class="c1 ink" d="M22 156 H58 V161 H22 Z" />
+    <path id="dna-out" class="c1 ink" d="M190 156 H234 V161 H190 Z" />
+    <line id="dna-5mc-stem-1" class="ink detail" x1="34" y1="156" x2="34" y2="147" />
+    <circle id="dna-5mc-1" class="solid" cx="34" cy="145" r="3" />
+    <line id="dna-5mc-stem-2" class="ink detail" x1="220" y1="156" x2="220" y2="147" />
+    <circle id="dna-5mc-2" class="solid" cx="220" cy="145" r="3" />
+
+    <path id="tail-r1" class="ink detail" fill="none" d="M78 114 C72 102 72 90 78 78" />
+    <path id="tail-r2" class="ink detail" fill="none" d="M114 110 C110 98 110 88 106 78" />
+    <path id="tail-r3" class="ink detail" fill="none" d="M144 110 C148 98 148 88 152 78" />
+    <path id="tail-r4" class="ink detail" fill="none" d="M178 114 C184 102 184 90 178 78" />
+
+    <path id="hp1-a1" class="c2 ink" d="M70 74 C70 61 114 61 114 74 C114 80 105 80 103 75 C99 69 85 69 81 75 C79 80 70 80 70 74 Z" />
+    <path id="hp1-a2" class="c2 ink" d="M144 74 C144 61 188 61 188 74 C188 80 179 80 177 75 C173 69 159 69 155 75 C153 80 144 80 144 74 Z" />
+
+    <circle id="me-1" class="c3 ink" cx="78" cy="78" r="5" />
+    <circle id="me-2" class="c3 ink" cx="106" cy="78" r="5" />
+    <circle id="me-3" class="c3 ink" cx="152" cy="78" r="5" />
+    <circle id="me-4" class="c3 ink" cx="178" cy="78" r="5" />
+
+    <g id="nucleosome-2">
+      <path id="octamer-wall-2" class="c4 ink" d="M63 118 V136 A21 7 0 0 0 105 136 V118 A21 7 0 0 1 63 118 Z" />
+      <ellipse id="octamer-top-2" class="c5 ink" cx="84" cy="118" rx="21" ry="7" />
+      <path id="gyre-2-a" class="c6 ink" d="M61 121 C61 127 107 127 107 121 V126 C107 132 61 132 61 126 Z" />
+      <path id="gyre-2-b" class="c6 ink" d="M61 130 C61 136 107 136 107 130 V135 C107 141 61 141 61 135 Z" />
+    </g>
+    <g id="nucleosome-4">
+      <path id="octamer-wall-4" class="c4 ink" d="M107 114 V132 A21 7 0 0 0 149 132 V114 A21 7 0 0 1 107 114 Z" />
+      <ellipse id="octamer-top-4" class="c5 ink" cx="128" cy="114" rx="21" ry="7" />
+      <path id="gyre-4-a" class="c6 ink" d="M105 117 C105 123 151 123 151 117 V122 C151 128 105 128 105 122 Z" />
+      <path id="gyre-4-b" class="c6 ink" d="M105 126 C105 132 151 132 151 126 V131 C151 137 105 137 105 131 Z" />
+    </g>
+    <g id="nucleosome-6">
+      <path id="octamer-wall-6" class="c4 ink" d="M151 118 V136 A21 7 0 0 0 193 136 V118 A21 7 0 0 1 151 118 Z" />
+      <ellipse id="octamer-top-6" class="c5 ink" cx="172" cy="118" rx="21" ry="7" />
+      <path id="gyre-6-a" class="c6 ink" d="M149 121 C149 127 195 127 195 121 V126 C195 132 149 132 149 126 Z" />
+      <path id="gyre-6-b" class="c6 ink" d="M149 130 C149 136 195 136 195 130 V135 C195 141 149 141 149 135 Z" />
+    </g>
+
+    <path id="tail-f1" class="ink detail" fill="none" d="M55 144 C43 136 39 124 45 112" />
+    <circle id="me-5" class="c3 ink" cx="45" cy="112" r="5" />
+    <path id="tail-f2" class="ink detail" fill="none" d="M193 144 C205 136 209 124 203 112" />
+    <circle id="me-6" class="c3 ink" cx="203" cy="112" r="5" />
+
+    <g id="nucleosome-1">
+      <path id="octamer-wall-1" class="c7 ink" d="M53 144 V162 A21 7 0 0 0 95 162 V144 A21 7 0 0 1 53 144 Z" />
+      <ellipse id="octamer-top-1" class="c8 ink" cx="74" cy="144" rx="21" ry="7" />
+      <path id="gyre-1-a" class="c9 ink" d="M51 147 C51 153 97 153 97 147 V152 C97 158 51 158 51 152 Z" />
+      <path id="gyre-1-b" class="c9 ink" d="M51 156 C51 162 97 162 97 156 V161 C97 167 51 167 51 161 Z" />
+    </g>
+    <g id="nucleosome-3">
+      <path id="octamer-wall-3" class="c7 ink" d="M103 146 V164 A21 7 0 0 0 145 164 V146 A21 7 0 0 1 103 146 Z" />
+      <ellipse id="octamer-top-3" class="c8 ink" cx="124" cy="146" rx="21" ry="7" />
+      <path id="gyre-3-a" class="c9 ink" d="M101 149 C101 155 147 155 147 149 V154 C147 160 101 160 101 154 Z" />
+      <path id="gyre-3-b" class="c9 ink" d="M101 158 C101 164 147 164 147 158 V163 C147 169 101 169 101 163 Z" />
+    </g>
+    <g id="nucleosome-5">
+      <path id="octamer-wall-5" class="c7 ink" d="M153 144 V162 A21 7 0 0 0 195 162 V144 A21 7 0 0 1 153 144 Z" />
+      <ellipse id="octamer-top-5" class="c8 ink" cx="174" cy="144" rx="21" ry="7" />
+      <path id="gyre-5-a" class="c9 ink" d="M151 147 C151 153 197 153 197 147 V152 C197 158 151 158 151 152 Z" />
+      <path id="gyre-5-b" class="c9 ink" d="M151 156 C151 162 197 162 197 156 V161 C197 167 151 167 151 161 Z" />
+    </g>
+
+    <path id="label-hp1-a" class="solid" d="M82 55 L83 55 L83 51 L86 51 L86 55 L88 55 L88 47 L86 47 L86 50 L83 50 L83 47 L82 47 L82 55 Z M90 55 L92 55 L92 52 L93 52 C95 52 96 51 96 49 C96 47 95 47 93 47 L90 47 L90 55 Z M92 51 L92 48 L93 48 C94 48 95 48 95 49 C95 50 94 51 93 51 L92 51 Z M98 55 L103 55 L103 54 L101 54 L101 47 L100 47 C99 47 99 47 98 48 L98 49 L99 49 L99 54 L98 54 L98 55 Z" />
+    <path id="label-me-a" class="solid" d="M159 55 L160 55 L160 52 C160 51 160 50 160 49 L161 51 L162 54 L163 54 L164 51 L165 49 C165 50 165 51 165 52 L165 55 L166 55 L166 47 L165 47 L163 51 C163 51 163 52 163 52 C163 52 162 51 162 51 L161 47 L159 47 L159 55 Z M171 55 C172 55 173 55 173 54 L173 53 C172 54 172 54 171 54 C170 54 170 53 170 52 L173 52 C173 52 174 52 174 52 C174 50 173 49 171 49 C169 49 168 50 168 52 C168 54 169 55 171 55 Z M170 51 C170 50 170 50 171 50 C172 50 172 50 172 51 L170 51 Z" />
+  </g>
+</svg>

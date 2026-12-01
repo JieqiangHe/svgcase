@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#7ea6c8 }
+    .c2 { fill:#8eb4d6 }
+    .c3 { fill:#7ecfa2 }
+    .c4 { fill:#ebd8be }
+    .c5 { fill:#f6ead9 }
+  </style>
+  <g id="chromatin-open-fiber">
+    <path id="linker-ribbon-1" class="c1 ink" d="M20 154 C26 154 30 153 34 152 V157 C30 158 26 159 20 159 Z" />
+    <path id="linker-ribbon-2" class="c2 ink" d="M68 162 C90 166 98 124 114 124 V129 C100 129 92 171 68 167 Z" />
+    <path id="linker-ribbon-3" class="c2 ink" d="M148 134 C168 138 174 160 190 156 V161 C172 165 166 143 148 139 Z" />
+    <path id="linker-ribbon-4" class="c1 ink" d="M222 154 C228 154 232 153 236 151 V156 C232 158 228 159 222 159 Z" />
+
+    <path id="tail-1a" class="ink detail" fill="none" d="M40 144 C30 132 26 118 34 102 C38 94 36 88 32 82" />
+    <circle id="ac-1a" class="c3 ink" cx="31" cy="118" r="5" />
+    <circle id="ac-1b" class="c3 ink" cx="35" cy="98" r="5" />
+    <path id="tail-1b" class="ink detail" fill="none" d="M62 142 C68 132 76 126 82 120" />
+    <circle id="ac-1c" class="c3 ink" cx="77" cy="124" r="5" />
+
+    <path id="tail-2a" class="ink detail" fill="none" d="M122 114 C114 102 110 88 118 74 C121 68 120 62 116 58" />
+    <circle id="ac-2a" class="c3 ink" cx="114" cy="90" r="5" />
+    <circle id="ac-2b" class="c3 ink" cx="119" cy="71" r="5" />
+    <path id="tail-2b" class="ink detail" fill="none" d="M142 114 C150 104 158 100 164 94" />
+    <circle id="ac-2c" class="c3 ink" cx="159" cy="98" r="5" />
+
+    <path id="tail-3a" class="ink detail" fill="none" d="M200 140 C194 126 194 112 202 98 C206 91 205 85 202 80" />
+    <circle id="ac-3a" class="c3 ink" cx="196" cy="116" r="5" />
+    <circle id="ac-3b" class="c3 ink" cx="203" cy="95" r="5" />
+
+    <g id="nucleosome-1">
+      <path id="octamer-wall-1" class="c4 ink" d="M29 146 V164 A21 7 0 0 0 71 164 V146 A21 7 0 0 1 29 146 Z" />
+      <ellipse id="octamer-top-1" class="c5 ink" cx="50" cy="146" rx="21" ry="7" />
+      <path id="gyre-1-a" class="c2 ink" d="M27 149 C27 155 73 155 73 149 V154 C73 160 27 160 27 154 Z" />
+      <path id="gyre-1-b" class="c2 ink" d="M27 158 C27 164 73 164 73 158 V163 C73 169 27 169 27 163 Z" />
+    </g>
+    <g id="nucleosome-2">
+      <path id="octamer-wall-2" class="c4 ink" d="M109 118 V136 A21 7 0 0 0 151 136 V118 A21 7 0 0 1 109 118 Z" />
+      <ellipse id="octamer-top-2" class="c5 ink" cx="130" cy="118" rx="21" ry="7" />
+      <path id="gyre-2-a" class="c2 ink" d="M107 121 C107 127 153 127 153 121 V126 C153 132 107 132 107 126 Z" />
+      <path id="gyre-2-b" class="c2 ink" d="M107 130 C107 136 153 136 153 130 V135 C153 141 107 141 107 135 Z" />
+    </g>
+    <g id="nucleosome-3">
+      <path id="octamer-wall-3" class="c4 ink" d="M185 142 V160 A21 7 0 0 0 227 160 V142 A21 7 0 0 1 185 142 Z" />
+      <ellipse id="octamer-top-3" class="c5 ink" cx="206" cy="142" rx="21" ry="7" />
+      <path id="gyre-3-a" class="c2 ink" d="M183 145 C183 151 229 151 229 145 V150 C229 156 183 156 183 150 Z" />
+      <path id="gyre-3-b" class="c2 ink" d="M183 154 C183 160 229 160 229 154 V159 C229 165 183 165 183 159 Z" />
+    </g>
+
+    <path id="label-ac-a" class="solid" d="M129 68 L131 68 L132 66 L134 66 L135 68 L137 68 L134 60 L132 60 L129 68 Z M132 65 L132 64 C132 63 133 62 133 61 C133 62 133 63 134 64 L134 65 L132 65 Z M140 68 C141 68 142 68 142 67 L142 66 C141 67 141 67 140 67 C139 67 139 66 139 65 C139 64 139 63 140 63 C141 63 141 63 141 63 L142 62 C142 62 141 62 140 62 C139 62 137 63 137 65 C137 67 139 68 140 68 Z" />
+  </g>
+</svg>

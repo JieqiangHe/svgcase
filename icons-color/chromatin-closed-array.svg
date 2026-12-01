@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#6d92b2 }
+    .c2 { fill:#cbbba4 }
+    .c3 { fill:#b8a9d9 }
+    .c4 { fill:#e07a68 }
+    .c5 { fill:#83a8c8 }
+    .c6 { fill:#e2d2bc }
+  </style>
+  <g id="chromatin-closed-array">
+    <rect id="dna-stub-l" class="c1 ink" x="22" y="155" width="32" height="6" rx="3" />
+    <rect id="dna-stub-r" class="c1 ink" x="202" y="155" width="32" height="6" rx="3" />
+    <line id="dna-5mc-stem-1" class="ink detail" x1="34" y1="155" x2="34" y2="146" />
+    <circle id="dna-5mc-1" class="solid" cx="34" cy="144" r="3" />
+    <line id="dna-5mc-stem-2" class="ink detail" x1="222" y1="155" x2="222" y2="146" />
+    <circle id="dna-5mc-2" class="solid" cx="222" cy="144" r="3" />
+
+    <g id="disc-nuc-2">
+      <circle id="dna-loop-2" class="c1 ink" cx="98" cy="124" r="22" />
+      <circle id="histone-disc-2" class="c2 ink" cx="98" cy="124" r="16" />
+      <path id="dyad-seam-2" class="ink detail" fill="none" d="M90 143 L106 146" />
+    </g>
+    <g id="disc-nuc-4">
+      <circle id="dna-loop-4" class="c1 ink" cx="158" cy="124" r="22" />
+      <circle id="histone-disc-4" class="c2 ink" cx="158" cy="124" r="16" />
+      <path id="dyad-seam-4" class="ink detail" fill="none" d="M150 143 L166 146" />
+    </g>
+
+    <path id="tail-cb1" class="ink detail" fill="none" d="M64 122 C60 106 64 92 72 80" />
+    <path id="tail-cb2" class="ink detail" fill="none" d="M98 102 C98 92 100 86 102 80" />
+    <path id="tail-cb3" class="ink detail" fill="none" d="M128 122 C126 108 126 98 128 88" />
+    <path id="tail-cb4" class="ink detail" fill="none" d="M158 102 C158 92 156 86 154 80" />
+    <path id="tail-cb5" class="ink detail" fill="none" d="M192 122 C196 106 192 92 184 80" />
+
+    <path id="hp1-bridge-1" class="c3 ink" d="M64 76 C64 63 110 63 110 76 C110 82 101 82 99 77 C95 71 79 71 75 77 C73 82 64 82 64 76 Z" />
+    <path id="hp1-bridge-2" class="c3 ink" d="M146 76 C146 63 192 63 192 76 C192 82 183 82 181 77 C177 71 161 71 157 77 C155 82 146 82 146 76 Z" />
+
+    <circle id="me-cb1" class="c4 ink" cx="72" cy="80" r="5" />
+    <circle id="me-cb2" class="c4 ink" cx="102" cy="80" r="5" />
+    <circle id="me-cb3" class="c4 ink" cx="128" cy="86" r="5" />
+    <circle id="me-cb4" class="c4 ink" cx="154" cy="80" r="5" />
+    <circle id="me-cb5" class="c4 ink" cx="184" cy="80" r="5" />
+
+    <g id="disc-nuc-1">
+      <circle id="dna-loop-1" class="c5 ink" cx="68" cy="144" r="22" />
+      <circle id="histone-disc-1" class="c6 ink" cx="68" cy="144" r="16" />
+      <path id="dyad-seam-1" class="ink detail" fill="none" d="M60 163 L76 166" />
+    </g>
+    <g id="disc-nuc-3">
+      <circle id="dna-loop-3" class="c5 ink" cx="128" cy="144" r="22" />
+      <circle id="histone-disc-3" class="c6 ink" cx="128" cy="144" r="16" />
+      <path id="dyad-seam-3" class="ink detail" fill="none" d="M120 163 L136 166" />
+    </g>
+    <g id="disc-nuc-5">
+      <circle id="dna-loop-5" class="c5 ink" cx="188" cy="144" r="22" />
+      <circle id="histone-disc-5" class="c6 ink" cx="188" cy="144" r="16" />
+      <path id="dyad-seam-5" class="ink detail" fill="none" d="M180 163 L196 166" />
+    </g>
+
+    <path id="label-hp1-b" class="solid" d="M77 57 L78 57 L78 53 L81 53 L81 57 L83 57 L83 49 L81 49 L81 52 L78 52 L78 49 L77 49 L77 57 Z M85 57 L87 57 L87 54 L88 54 C90 54 91 53 91 51 C91 49 90 49 88 49 L85 49 L85 57 Z M87 53 L87 50 L88 50 C89 50 90 50 90 51 C90 52 89 53 88 53 L87 53 Z M93 57 L98 57 L98 56 L96 56 L96 49 L95 49 C94 49 94 49 93 50 L93 51 L94 51 L94 56 L93 56 L93 57 Z" />
+    <path id="label-me-b" class="solid" d="M162 57 L163 57 L163 54 C163 53 163 52 163 51 L164 53 L165 56 L166 56 L167 53 L168 51 C168 52 168 53 168 54 L168 57 L169 57 L169 49 L168 49 L166 53 C166 53 166 54 166 54 C166 54 165 53 165 53 L164 49 L162 49 L162 57 Z M174 57 C175 57 176 57 176 56 L176 55 C175 56 175 56 174 56 C173 56 173 55 173 54 L176 54 C176 54 177 54 177 54 C177 52 176 51 174 51 C172 51 171 52 171 54 C171 56 172 57 174 57 Z M173 53 C173 52 173 52 174 52 C175 52 175 52 175 53 L173 53 Z" />
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+{
+  "id": "chromatin-open-fiber",
+  "zh": "开放常染色质（2.5D 串珠纤维）",
+  "en": "Open Euchromatin (10-nm Fiber)",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "epigenetics",
+    "transcription"
+  ],
+  "aliases": [
+    "chromatin-open",
+    "euchromatin",
+    "beads-on-a-string",
+    "active-chromatin",
+    "H3K27ac-chromatin",
+    "常染色质",
+    "开放染色质",
+    "10nm染色质纤维"
+  ],
+  "description": {
+    "biology": "Coherent 2.5D oblique schematic of relaxed, transcriptionally permissive 10-nm euchromatin (*Nature Reviews Genetics* Allis & Jenuwein / Cavalli & Heard convention): three widely spaced squat `~2:1` cylindrical histone octamers (`nucleosome-1` to `nucleosome-3`) wrapped by double-gyre DNA ribbons and connected by long, undulating accessible linker DNA (`linker-ribbon-1` to `linker-ribbon-4`), with sinuous N-terminal histone tails bearing tandem active lysine acetylation spheres (`Ac`, e.g., `H3K9ac` / `H3K27ac`).",
+    "parts": {
+      "nucleosome-1": "Left squat cylindrical histone octamer (`octamer-wall-1`, `octamer-top-1`) wrapped by DNA gyres (`gyre-1-a`, `gyre-1-b`).",
+      "nucleosome-2": "Central elevated squat cylindrical histone octamer wrapped by two DNA gyres.",
+      "nucleosome-3": "Right squat cylindrical histone octamer wrapped by two DNA gyres.",
+      "linker-ribbon-2": "Left-central open accessible linker dsDNA ribbon.",
+      "linker-ribbon-3": "Right-central open accessible linker dsDNA ribbon.",
+      "ac-2b": "Active histone lysine acetylation (`Ac`, e.g., `H3K27ac`) sphere strung along sinuous N-terminal H3 tail (`tail-2a`).",
+      "label-ac-a": "Crisp outlined vector `Ac` acetylation notation."
+    },
+    "scope": "3D/2.5D chromatin fiber companion to `chromatin-closed-fiber`; 2D genomic-track NFR representation for ATAC-seq and cis-regulatory diagrams is provided in `chromatin-open-nfr`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-euchromatin-classic",
+      "zh": "Nature Reviews 常染色质标准配色",
+      "en": "Nature Reviews Genetics Euchromatin",
+      "rationale": "Follows Allis & Jenuwein (Nat. Rev. Genet.) conventions: warm parchment histone octamer cylinders (#ebd8be / #f6ead9) wrapped in slate-sky DNA ribbons (#8eb4d6) and decorated with active emerald-sage acetylation beads (#7ecfa2).",
+      "fills": {
+        "linker-ribbon-1": "#7ea6c8",
+        "linker-ribbon-2": "#8eb4d6",
+        "linker-ribbon-3": "#8eb4d6",
+        "linker-ribbon-4": "#7ea6c8",
+        "octamer-wall-1": "#ebd8be",
+        "octamer-top-1": "#f6ead9",
+        "gyre-1-a": "#8eb4d6",
+        "gyre-1-b": "#8eb4d6",
+        "octamer-wall-2": "#ebd8be",
+        "octamer-top-2": "#f6ead9",
+        "gyre-2-a": "#8eb4d6",
+        "gyre-2-b": "#8eb4d6",
+        "octamer-wall-3": "#ebd8be",
+        "octamer-top-3": "#f6ead9",
+        "gyre-3-a": "#8eb4d6",
+        "gyre-3-b": "#8eb4d6",
+        "ac-1a": "#7ecfa2",
+        "ac-1b": "#7ecfa2",
+        "ac-1c": "#7ecfa2",
+        "ac-2a": "#7ecfa2",
+        "ac-2b": "#7ecfa2",
+        "ac-2c": "#7ecfa2",
+        "ac-3a": "#7ecfa2",
+        "ac-3b": "#7ecfa2"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "chromatin-closed-fiber",
+      "chromatin-open-nfr"
+    ],
+    "components": [
+      "nucleosome",
+      "mark-acetyl"
+    ],
+    "pairsWith": [
+      "chromatin-remodeler",
+      "transcription-factor",
+      "mediator",
+      "rna-pol-ii-dome"
+    ]
+  }
+}

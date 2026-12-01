@@ -1,0 +1,73 @@
+{
+  "id": "chromatin-remodeler",
+  "zh": "ATP 依赖型染色质重塑复合物（SWI/SNF）",
+  "en": "ATP-Dependent Chromatin Remodeler (SWI/SNF)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "chromatin",
+    "epigenetics",
+    "transcription"
+  ],
+  "aliases": [
+    "SWI-SNF",
+    "BAF",
+    "BRAHMA",
+    "BRG1",
+    "ISWI",
+    "INO80",
+    "SWR1",
+    "chromatin-remodeler",
+    "染色质重塑复合物",
+    "染色质重塑酶"
+  ],
+  "description": {
+    "biology": "Cryo-EM-informed *Cell* / *Nature Reviews* schematic of an ATP-dependent `SWI/SNF` (mammalian `BAF`, plant `BRAHMA`/`SYD`) chromatin remodeling complex: a C-shaped `ARP`/base `scaffold-body` and basal bromodomain/histone-binding `reader-arm` frame a rightward nucleosome-hugging cavity beneath the bilobed Snf2-family `ATPase` DNA-translocase motor domain (`atpase-motor`) coupled to an `ATP` cofactor badge (`atp-badge`).",
+    "parts": {
+      "scaffold-body": "Curved C-shaped `SWI/SNF` base and `ARP` regulatory scaffold cradling the nucleosome.",
+      "atpase-motor": "Upper bilobed Snf2/BRG1 `ATPase` DNA-translocase motor domain driving nucleosome sliding or eviction.",
+      "reader-arm": "Basal histone/nucleosome-gripping finger & bromodomain reader module.",
+      "atp-badge": "Bound `ATP` nucleotide cofactor badge on the `ATPase` motor lobe.",
+      "label-remodeler": "Crisp outlined vector `SWI/SNF` superfamily notation.",
+      "label-atpase": "Crisp outlined vector `ATPase` motor notation.",
+      "label-atp": "Crisp outlined vector `ATP` cofactor notation."
+    },
+    "scope": "Generalized standalone ATP-dependent chromatin remodeler compatible with `nucleosome`, `chromatin-open-fiber`, and `chromatin-open-nfr`."
+  },
+  "palettes": [
+    {
+      "id": "cell-cerulean-gold",
+      "zh": "Cell 综述青岩蓝与 ATP 琥珀金",
+      "en": "Cell Review Cerulean-Slate & ATP Gold",
+      "rationale": "Follows Cramer and Narlikar Cell / Nature review diagrams: cool cerulean-slate subcomplex modules (#9dc0d9 scaffold, #dbe8f2 ATPase lobe, #7ba3c2 reader arm) highlighted by a warm gold ATP cofactor badge (#f6d878).",
+      "fills": {
+        "scaffold-body": "#9dc0d9",
+        "atpase-motor": "#dbe8f2",
+        "reader-arm": "#7ba3c2",
+        "atp-badge": "#f6d878"
+      }
+    },
+    {
+      "id": "teal-sage-remodeler",
+      "zh": "青绿重塑酶配色",
+      "en": "Muted Teal-Sage Remodeler",
+      "rationale": "Alternative mineral teal palette (#8dbfb8, #d7ece9, #6b9e97) distinguishing ISWI or INO80 family remodelers.",
+      "fills": {
+        "scaffold-body": "#8dbfb8",
+        "atpase-motor": "#d7ece9",
+        "reader-arm": "#6b9e97",
+        "atp-badge": "#f6d878"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nucleosome",
+      "chromatin-open-fiber",
+      "chromatin-open-nfr",
+      "chromatin-closed-fiber",
+      "transcription-factor",
+      "enhancer"
+    ]
+  }
+}
