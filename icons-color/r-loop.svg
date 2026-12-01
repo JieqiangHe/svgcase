@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c85a48 }
+    .c2 { fill:#a84332 }
+    .s1 { stroke:#64748b }
+    .s2 { stroke:#8c6d53 }
+    .s3 { stroke:#5b84a8 }
+    .s4 { stroke:#385d7a }
+    .s5 { stroke:#c85a48 }
+  </style>
+  <g id="r-loop">
+    <!-- Flanking dsDNA base-pair rungs -->
+    <g id="flanking-rungs">
+      <line id="ds-rung-1" class="ink detail s1" x1="32" y1="128" x2="32" y2="140" />
+      <line id="ds-rung-2" class="ink detail s1" x1="44" y1="128" x2="44" y2="140" />
+      <line id="ds-rung-3" class="ink detail s1" x1="56" y1="128" x2="56" y2="140" />
+      <line id="ds-rung-4" class="ink detail s1" x1="206" y1="128" x2="206" y2="140" />
+      <line id="ds-rung-5" class="ink detail s1" x1="216" y1="128" x2="216" y2="140" />
+      <line id="ds-rung-6" class="ink detail s1" x1="226" y1="128" x2="226" y2="140" />
+    </g>
+
+    <!-- RNA:DNA hybrid base-pair rungs inside R-loop -->
+    <g id="hybrid-rungs">
+      <line id="rloop-rung-1" class="ink detail s2" x1="100" y1="142" x2="100" y2="156" />
+      <line id="rloop-rung-2" class="ink detail s2" x1="110" y1="142" x2="110" y2="156" />
+      <line id="rloop-rung-3" class="ink detail s2" x1="120" y1="142" x2="120" y2="156" />
+      <line id="rloop-rung-4" class="ink detail s2" x1="130" y1="142" x2="130" y2="156" />
+      <line id="rloop-rung-5" class="ink detail s2" x1="140" y1="142" x2="140" y2="156" />
+      <line id="rloop-rung-6" class="ink detail s2" x1="150" y1="142" x2="150" y2="156" />
+      <line id="rloop-rung-7" class="ink detail s2" x1="160" y1="142" x2="160" y2="156" />
+      <line id="rloop-rung-8" class="ink detail s2" x1="168" y1="142" x2="168" y2="156" />
+    </g>
+
+    <!-- Upper non-template coding DNA strand: displaced upward into an unpaired ssDNA arch -->
+    <path id="displaced-ssdna" class="ink s3" fill="none" d="M24 128 H64 C88 128 92 72 132 72 C172 72 176 128 200 128 H232" />
+
+    <!-- Lower template DNA strand: flat hybrid floor x=96..172 so every rung terminates flush -->
+    <path id="template-dna" class="ink s4" fill="none" d="M24 140 H64 C80 140 82 156 96 156 H172 C186 156 188 140 200 140 H232" />
+
+    <!-- Invading / nascent RNA strand forming stable RNA:DNA hybrid + free 5' overhang tail -->
+    <path id="invading-rna" class="ink s5" fill="none" d="M174 142 H94 C78 142 70 168 52 180 C42 186 34 188 26 188" />
+    <circle id="rna-3p-end" class="c1" cx="174" cy="142" r="3" />
+
+    <!-- Crisp scientific notation -->
+    <path id="label-ssdna" class="solid" d="M116 62 C117 62 118 61 118 60 C118 59 117 58 117 58 C116 58 115 58 115 57 C115 57 115 56 116 56 C117 56 117 57 118 57 L118 56 C118 56 117 55 116 55 C114 55 114 56 114 57 C114 58 114 59 115 59 C116 59 117 60 117 60 C117 61 116 61 116 61 C115 61 115 61 114 60 L113 61 C114 62 115 62 116 62 Z M122 62 C124 62 125 61 125 60 C125 59 124 58 123 58 C122 58 121 58 121 57 C121 57 122 56 122 56 C123 56 123 57 124 57 L125 56 C124 56 123 55 122 55 C121 55 120 56 120 57 C120 58 121 59 122 59 C122 59 123 60 123 60 C123 61 123 61 122 61 C121 61 121 61 120 60 L119 61 C120 62 121 62 122 62 Z M126 62 L129 62 C132 62 133 61 133 58 C133 55 132 53 129 53 L126 53 L126 62 Z M128 61 L128 55 L129 55 C130 55 131 55 131 58 C131 60 130 61 129 61 L128 61 Z M135 62 L137 62 L137 58 C137 57 137 56 137 55 L138 57 L140 62 L142 62 L142 53 L140 53 L140 57 C140 58 141 59 141 60 L140 58 L137 53 L135 53 L135 62 Z M143 62 L145 62 L146 60 L149 60 L149 62 L151 62 L148 53 L146 53 L143 62 Z M146 58 L146 57 C147 56 147 55 147 54 C148 55 148 56 148 57 L148 58 L146 58 Z" />
+    <path id="label-hybrid" class="solid" d="M111 170 L111 167 L112 167 C113 167 114 167 114 168 C114 169 113 170 112 170 L111 170 Z M114 174 L116 174 L114 171 C115 170 116 170 116 168 C116 166 114 166 112 166 L110 166 L110 174 L111 174 L111 171 L112 171 L114 174 Z M117 174 L119 174 L119 171 C119 170 119 169 119 168 L120 170 L122 174 L124 174 L124 166 L122 166 L122 169 C122 170 122 171 122 172 L121 170 L119 166 L117 166 L117 174 Z M125 174 L126 174 L127 172 L130 172 L130 174 L132 174 L129 166 L127 166 L125 174 Z M127 171 L128 170 C128 169 128 168 128 167 C129 168 129 169 129 170 L129 171 L127 171 Z M134 170 C134 170 135 170 135 169 C135 168 134 168 134 168 C133 168 133 168 133 169 C133 170 133 170 134 170 Z M134 174 C134 174 135 174 135 173 C135 172 134 172 134 172 C133 172 133 172 133 173 C133 174 133 174 134 174 Z M137 174 L139 174 C142 174 143 173 143 170 C143 167 142 166 139 166 L137 166 L137 174 Z M138 173 L138 167 L139 167 C140 167 141 168 141 170 C141 172 140 173 139 173 L138 173 Z M145 174 L146 174 L146 171 C146 170 146 169 146 168 L147 170 L149 174 L151 174 L151 166 L150 166 L150 169 C150 170 150 171 150 172 L149 170 L147 166 L145 166 L145 174 Z M152 174 L154 174 L154 172 L157 172 L158 174 L159 174 L157 166 L155 166 L152 174 Z M155 171 L155 170 C155 169 156 168 156 167 C156 168 156 169 157 170 L157 171 L155 171 Z" />
+    <path id="label-5p-rna" class="c2" d="M31 204 C32 204 34 203 34 201 C34 200 33 199 31 199 C31 199 31 199 30 199 L30 197 L33 197 L33 196 L29 196 L29 200 C30 200 30 200 31 200 C32 200 32 200 32 201 C32 202 31 203 31 203 C30 203 29 202 29 202 L28 203 C29 204 30 204 31 204 Z M36 199 L37 199 L37 197 L37 195 L36 195 L36 199 Z M44 200 L44 197 L45 197 C46 197 46 197 46 198 C46 199 46 200 45 200 L44 200 Z M46 204 L48 204 L46 201 C47 200 48 200 48 198 C48 196 47 196 45 196 L42 196 L42 204 L44 204 L44 201 L45 201 L46 204 Z M50 204 L51 204 L51 201 C51 200 51 199 51 198 L52 200 L54 204 L56 204 L56 196 L54 196 L54 199 C54 200 55 201 55 202 L54 200 L51 196 L50 196 L50 204 Z M57 204 L59 204 L59 202 L62 202 L63 204 L64 204 L62 196 L60 196 L57 204 Z M60 201 L60 200 C60 199 60 198 61 197 C61 198 61 199 61 200 L62 201 L60 201 Z" />
+  </g>
+</svg>

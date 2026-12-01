@@ -1,0 +1,61 @@
+{
+  "id": "r-loop",
+  "zh": "三链 R-loop 结构（RNA:DNA 杂合链与置换 ssDNA）",
+  "en": "Three-Stranded R-Loop (RNA:DNA Hybrid & Displaced ssDNA)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "chromatin",
+    "transcription",
+    "epigenetics"
+  ],
+  "aliases": [
+    "R-loop",
+    "RNA-DNA-hybrid",
+    "DRIP-seq",
+    "displaced-ssDNA",
+    "R环",
+    "RNA-DNA杂合链"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *The Plant Cell* schematic of a co-transcriptional three-stranded **R-loop** nucleic acid structure (García-Muse & Aguilera *NRMCB* 2019; Sun *et al.* *Science* 2013 *COOLAIR* convention): between base-paired upstream and downstream dsDNA flanks (`flanking-rungs`), an invading or nascent transcript (`invading-rna`, with free `5′ RNA` overhang tail and `3′` terminus `rna-3p-end`) anneals across an 8-rung **RNA:DNA hybrid** (`hybrid-rungs`) to the template DNA strand (`template-dna`), displacing the non-template coding strand upward into an exposed single-stranded DNA loop (`ssDNA`, `displaced-ssdna`).",
+    "parts": {
+      "displaced-ssdna": "Upper non-template coding DNA strand displaced into an exposed single-stranded `ssDNA` arch.",
+      "template-dna": "Lower template DNA strand forming a flat central floor base-paired with the invading RNA.",
+      "invading-rna": "Invading / nascent RNA strand hybridized to template DNA with an unpaired `5′` overhang tail.",
+      "rna-3p-end": "3′ hydroxyl terminus bead of the hybridized RNA strand.",
+      "flanking-rungs": "Upstream and downstream Watson–Crick dsDNA base-pair rungs.",
+      "hybrid-rungs": "Eight canonical `RNA:DNA` heteroduplex base-pair rungs inside the R-loop.",
+      "label-ssdna": "Crisp outlined vector `ssDNA` displaced-loop notation.",
+      "label-hybrid": "Crisp outlined vector `RNA:DNA` heteroduplex notation.",
+      "label-5p-rna": "Crisp outlined vector `5′ RNA` overhang polarity notation."
+    },
+    "scope": "Standalone three-stranded R-loop structure compatible with `rna-pol-ii-elongating`, `dna-duplex`, `chromatin-open-nfr`, and `rna-m6a-reader`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-rloop-slate-terracotta",
+      "zh": "NRMCB 岩蓝 DNA 与赤陶 RNA 杂合链配色",
+      "en": "NRMCB Slate-Blue DNA & Terracotta RNA Hybrid Palette",
+      "rationale": "Follows García-Muse & Aguilera (NRMCB 2019) and Cell transcription conventions: slate-blue DNA strands (#5b84a8 displaced ssDNA, #385d7a template DNA) contrasted sharply against terracotta-red invading RNA (#c85a48) and warm umber hybrid base-pair rungs (#8c6d53).",
+      "fills": {
+        "flanking-rungs": "#64748b",
+        "hybrid-rungs": "#8c6d53",
+        "displaced-ssdna": "#5b84a8",
+        "template-dna": "#385d7a",
+        "invading-rna": "#c85a48",
+        "rna-3p-end": "#c85a48",
+        "label-5p-rna": "#a84332"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-pol-ii-elongating",
+      "dna-duplex",
+      "chromatin-open-nfr",
+      "rna-m6a-reader",
+      "rna-single-strand"
+    ]
+  }
+}

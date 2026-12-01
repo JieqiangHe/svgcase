@@ -1,0 +1,60 @@
+{
+  "id": "rna-m6a-eraser",
+  "zh": "RNA m⁶A 去甲基化酶（FTO / ALKBH5）",
+  "en": "m6A Eraser Dioxygenase (FTO / ALKBH5)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "proteins"
+  ],
+  "aliases": [
+    "m6A-eraser",
+    "FTO",
+    "ALKBH5",
+    "ALKBH10B",
+    "ALKBH9B",
+    "m6A-demethylase",
+    "AlkB-dioxygenase",
+    "m6A去甲基化酶",
+    "m6A擦除蛋白"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of an AlkB-subfamily `Fe(II)` and `2-oxoglutarate` (`2OG` / `alpha-ketoglutarate`)-dependent oxidative `m6A` RNA demethylase (mammalian `FTO` and `ALKBH5`; plant `ALKBH10B` and `ALKBH9B`; Jia *et al.* *Nat. Chem. Biol.* 2011; Zheng *et al.* *Mol. Cell* 2013): a conserved double-stranded beta-helix (`DSBH` / jelly-roll) catalytic core (`alkbh-core`) forms an open lateral nucleotide-flipping cleft flanked by a dynamic nucleotide-recognition lid (`Lid`, `flipping-lid`) and coordinated by a mononuclear non-heme `Fe` center (`fe-cofactor`) and `2OG` cosubstrate (`akg-cofactor`).",
+    "parts": {
+      "alkbh-core": "Core `DSBH` (jelly-roll) dioxygenase catalytic domain sculpted with an open `m6A` base-flipping active cleft.",
+      "flipping-lid": "Dynamic nucleotide-recognition lid (`NRL` hairpin loop) stepping out over the active cleft.",
+      "fe-cofactor": "Catalytic mononuclear non-heme `Fe(II)` ion sphere poised beside the base-flipping pocket.",
+      "akg-cofactor": "Bound `2-oxoglutarate` (`2OG` / `alpha-KG`) cosubstrate badge required for oxidative demethylation.",
+      "label-eraser": "Crisp outlined vector `FTO / ALKBH5` enzyme family notation.",
+      "label-lid": "Crisp outlined vector `Lid` subdomain notation.",
+      "label-fe": "Crisp outlined vector `Fe` cofactor notation.",
+      "label-akg": "Crisp outlined vector `2OG` cosubstrate notation."
+    },
+    "scope": "Completes the canonical epitranscriptomic triad (`rna-m6a-writer` -> `rna-m6a-reader` -> `rna-m6a-eraser`) acting on `mrna`, `pre-mrna`, and `circrna`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-eraser-terracotta",
+      "zh": "NRMCB 表观转录组 Eraser 陶粉珊瑚配色",
+      "en": "NRMCB Epitranscriptomic Eraser Dusty-Rose Palette",
+      "rationale": "Completes the Zaccara et al. (NRMCB 2019) epitranscriptomic triad alongside warm amber Writers (#f2d5b8) and seafoam-teal Readers (#95cfc0) using muted mineral rose-coral (#e4c3bf core, #ca9f9a lid) with iron-gold (#f6d878) and parchment 2OG (#f7efdf).",
+      "fills": {
+        "alkbh-core": "#e4c3bf",
+        "flipping-lid": "#ca9f9a",
+        "fe-cofactor": "#f6d878",
+        "akg-cofactor": "#f7efdf"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-m6a-writer",
+      "rna-m6a-reader",
+      "mrna",
+      "pre-mrna",
+      "circrna",
+      "mark-methyl"
+    ]
+  }
+}

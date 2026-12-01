@@ -1,0 +1,77 @@
+{
+  "id": "p-body",
+  "zh": "P-body 无膜生物分子凝聚体（液-液相分离颗粒）",
+  "en": "Processing Body / Biomolecular RNP Condensate (LLPS)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "proteins",
+    "translation"
+  ],
+  "aliases": [
+    "p-body-condensate",
+    "processing-body",
+    "stress-granule",
+    "biomolecular-condensate",
+    "LLPS-droplet",
+    "RNP-granule",
+    "P小体",
+    "相分离凝聚体",
+    "应激颗粒"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of a membraneless cytoplasmic ribonucleoprotein (`RNP`) biomolecular condensate formed by multivalent **liquid–liquid phase separation** (`LLPS`), exemplified by Processing Bodies (`P-body`) and stress granules (Banani, Lee, Hyman & Rosen *NRMCB* 2017; Ries *et al.* *Nature* 2019 `YTHDF` phase separation): a spherical dilute-to-dense liquid interface (`droplet-shell`) and denser internal core phase (`droplet-core`) enclose a physically percolated network of wavy mRNA transcripts (`condensate-rna-1..3`) crosslinked across multivalent RNA-binding / decapping scaffold hubs (`rbp-hub-1..7`, e.g., `DCP1/2`, `EDC4`, `CCR4-NOT`, `YTHDF`) tethered hub-to-hub by flexible intrinsically disordered regions (`idr-tether-1..6`).",
+    "parts": {
+      "droplet-shell": "Spherical outer phase-separated liquid droplet boundary (membraneless interface, not a lipid bilayer).",
+      "droplet-core": "Inner high-density RNP core subcompartment characteristic of multiphase condensates.",
+      "condensate-rna-1": "Upper multivalent wavy mRNA transcript scaffold inside the condensate.",
+      "condensate-rna-2": "Central multivalent wavy mRNA transcript scaffold bridging core RBP hubs.",
+      "condensate-rna-3": "Lower multivalent wavy mRNA transcript scaffold.",
+      "idr-tether-1": "Flexible IDR polypeptide crosslink tethering `rbp-hub-1` to `rbp-hub-3`.",
+      "idr-tether-2": "Flexible IDR polypeptide crosslink tethering `rbp-hub-1` to central `rbp-hub-4`.",
+      "idr-tether-3": "Flexible IDR polypeptide crosslink tethering `rbp-hub-2` to central `rbp-hub-4`.",
+      "idr-tether-4": "Flexible IDR polypeptide crosslink tethering `rbp-hub-2` to `rbp-hub-5`.",
+      "idr-tether-5": "Flexible IDR polypeptide crosslink tethering `rbp-hub-3` to `rbp-hub-6`.",
+      "idr-tether-6": "Flexible IDR polypeptide crosslink tethering `rbp-hub-4` to `rbp-hub-7`.",
+      "rbp-hub-1": "Upper-left multivalent RBP / decapping scaffold hub.",
+      "rbp-hub-2": "Upper-right multivalent RBP / effector hub.",
+      "rbp-hub-3": "Mid-left multivalent RBP / effector hub.",
+      "rbp-hub-4": "Central high-valency RNP scaffold hub.",
+      "rbp-hub-5": "Mid-right RBP client/scaffold node.",
+      "rbp-hub-6": "Lower-left RBP client/scaffold node.",
+      "rbp-hub-7": "Lower-right multivalent RBP scaffold node.",
+      "label-pbody": "Crisp outlined vector `P-body` condensate notation."
+    },
+    "scope": "Represents cytoplasmic membraneless RNP condensates (`P-body` / LLPS granules) downstream of `mrna` and `rna-m6a-reader` (`YTHDF`-driven partitioning)."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-condensate-llps",
+      "zh": "NRMCB 多相液-液相分离凝聚体矿物配色",
+      "en": "NRMCB Multiphase LLPS Condensate Mineral Palette",
+      "rationale": "Follows Banani et al. (NRMCB 2017) & Ries et al. (Nature 2019) condensate schematics: translucent-toned cool mist shell/core (#edf3f8 / #dbe7f2), terracotta mRNA strands (#c85a48), and seafoam/lavender/amber multivalent RBP/YTHDF hubs (#95cfc0, #c6b7e2, #f3d999).",
+      "fills": {
+        "droplet-shell": "#edf3f8",
+        "droplet-core": "#dbe7f2",
+        "condensate-rna-1": "#c85a48",
+        "condensate-rna-2": "#c85a48",
+        "condensate-rna-3": "#c85a48",
+        "rbp-hub-1": "#95cfc0",
+        "rbp-hub-2": "#c6b7e2",
+        "rbp-hub-3": "#c6b7e2",
+        "rbp-hub-4": "#95cfc0",
+        "rbp-hub-5": "#f3d999",
+        "rbp-hub-6": "#f3d999",
+        "rbp-hub-7": "#95cfc0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mrna",
+      "rna-m6a-reader",
+      "ribosome-80s-surface",
+      "rna-single-strand"
+    ]
+  }
+}
