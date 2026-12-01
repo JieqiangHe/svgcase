@@ -1,0 +1,49 @@
+{
+  "id": "root-system-taproot",
+  "name": "Taproot System Schematic",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "taproot",
+    "dicot-root-system",
+    "primary-root",
+    "lateral-roots",
+    "root-hairs",
+    "root-architecture"
+  ],
+  "description": {
+    "biology": "Organ-scale 2D longitudinal profile of a canonical eudicot **taproot system** (such as *Arabidopsis thaliana* or *Brassica*): a smoothly tapering **primary root** (`primary-root`) descending from a proximal stem-junction cut encloses a central **vascular stele** (`vascular-stele`) terminating above the apical **root cap** (`root-cap`). Three **lateral roots** (`lateral-roots`) originate endogenously from the pericycle margin of the stele above the maturation zone, emerge through the cortex, curve outward and gravitropically downward, and terminate in **lateral root caps** (`lateral-root-caps`). Closed tubular **root hairs** (`root-hairs`) occupy the differentiation zone behind the elongation region, lengthening progressively away from the root tip.",
+    "parts": {
+      "primary-root": "Smoothly tapering main vertical taproot body with a flat stem-proximal cut.",
+      "vascular-stele": "Central vascular cylinder terminating cleanly above the root cap.",
+      "root-cap": "Apical protective root cap sheathing the primary root tip.",
+      "lateral-roots": "Three endogenous lateral roots (`lateral-root-1`..`3`) initiating from the stele above the root-hair zone and curving outward and downward.",
+      "lateral-root-caps": "Apical protective root caps (`lateral-cap-1`..`3`) sheathing each lateral root tip.",
+      "root-hairs": "Closed tubular epidermal root hairs (`root-hair-1`..`8`) restricted to the maturation zone behind the root tip, increasing in length proximally."
+    },
+    "scope": "Organ-scale taproot architecture without tissue-layer subdivision (epidermis, cortex, endodermis, and xylem/phloem separation are depicted in `root-tip-longitudinal` and `root-cross-section-dicot`). Pairs with monocot `root-system-fibrous`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-root-earth",
+      "name": "Botanical Warm Cream & Earth Root Palette",
+      "rationale": "Standard botanical root histology colors: warm parchment root cortex (#f1e6d0), golden-ochre central stele (#d9b45f), and earthy tan root caps (#c9a27a).",
+      "fills": {
+        "primary-root": "#f1e6d0",
+        "vascular-stele": "#d9b45f",
+        "root-cap": "#c9a27a",
+        "lateral-roots": "#f1e6d0",
+        "lateral-root-caps": "#c9a27a",
+        "root-hairs": "#fbf7ee"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-system-fibrous",
+      "leaf-cross-section"
+    ]
+  }
+}

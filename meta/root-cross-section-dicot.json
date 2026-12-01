@@ -1,0 +1,61 @@
+{
+  "id": "root-cross-section-dicot",
+  "name": "Dicot Primary Root Cross-Section (Arabidopsis-Type, Diarch)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "root-cross-section",
+    "diarch-stele",
+    "casparian-strip",
+    "endodermis",
+    "pericycle",
+    "arabidopsis-root"
+  ],
+  "description": {
+    "biology": "Pure 2D circular transverse section of an *Arabidopsis*-type **diarch primary dicot root**. Concentric layers from outside inward comprise the **epidermis** (with two trichoblast root-hair outgrowths positioned strictly over anticlinal cortical walls in authentic *Arabidopsis* H-positions), a single-cell **cortex** monolayer, a single-cell **endodermis** bearing radial **Casparian strip** barriers, a uniseriate **pericycle** ring, and a central **diarch vascular stele** with a horizontal exarch **xylem axis** (outer small protoxylem poles flanking central larger metaxylem vessels) perpendicular to two **phloem poles**. In real *Arabidopsis thaliana* primary roots, the epidermis typically contains ~18–22 cells surrounding 8 cortical and 8 endodermal cells; many other eudicots possess multi-layered cortices and triarch, tetrarch, or polyarch steles.",
+    "parts": {
+      "epidermis": "Schematic 12-cell outer epidermal ring (`epi-cell-1`..`12`) with two H-position root-hair bulges over cortical radial walls.",
+      "cortex": "Single-layer ring of eight parenchymatous cortical cells (`cortex-cell-1`..`8`).",
+      "endodermis": "Single-layer ring of eight endodermal cells (`endo-cell-1`..`8`) controlling apoplastic uptake.",
+      "casparian-strips": "Eight lignified/suberized Casparian strip thickenings (`casparian-strip-1`..`8`) seated on endodermal radial walls.",
+      "pericycle": "Uniseriate eight-cell pericycle ring (`pericycle-cell-1`..`8`) giving rise to lateral roots.",
+      "vascular-stele": "Central stele cylinder housing the diarch vascular tissues.",
+      "xylem-axis": "Horizontal exarch xylem plate (`protoxylem-left`, `metaxylem-left/center/right`, `protoxylem-right`).",
+      "phloem-poles": "Two opposing phloem clusters (`phloem-top-1`..`3`, `phloem-bot-1`..`3`) perpendicular to the xylem axis."
+    },
+    "scope": "Primary *Arabidopsis*-type diarch root cross-section using schematic epidermal cell count (12 cells) for clarity at `64 x 64 px`. Secondary growth and monocot polyarch roots belong to separate future icons."
+  },
+  "palettes": [
+    {
+      "id": "botanical-dicot-root-xsec",
+      "name": "Botanical Dicot Root Histology Palette",
+      "rationale": "Matches leaf-cross-section vascular colors (terracotta xylem #d97757, sky-blue phloem #93c5fd) with warm cream epidermis (#f8f3e8), parchment cortex (#f1e6d0), warm ochre endodermis (#e8d5a8), dark umber Casparian strips (#7c2d12), and pale gold pericycle (#f3e8d2).",
+      "fills": {
+        "epidermis": "#f8f3e8",
+        "cortex": "#f1e6d0",
+        "endodermis": "#e8d5a8",
+        "casparian-strip-1": "#7c2d12",
+        "casparian-strip-2": "#7c2d12",
+        "casparian-strip-3": "#7c2d12",
+        "casparian-strip-4": "#7c2d12",
+        "casparian-strip-5": "#7c2d12",
+        "casparian-strip-6": "#7c2d12",
+        "casparian-strip-7": "#7c2d12",
+        "casparian-strip-8": "#7c2d12",
+        "pericycle": "#f3e8d2",
+        "vascular-stele": "#fbf8f1",
+        "xylem-axis": "#d97757",
+        "phloem-poles": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-tip-longitudinal",
+      "root-system-taproot"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "root-system-fibrous",
+  "name": "Fibrous Root System Schematic",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "fibrous-root",
+    "monocot-root-system",
+    "adventitious-roots",
+    "crown-roots",
+    "nodal-roots"
+  ],
+  "description": {
+    "biology": "Organ-scale 2D profile of a canonical monocot **fibrous root system** (such as rice, maize, or wheat): six **adventitious (crown/nodal) roots** of comparable diameter (`adventitious-roots`) radiate downward from a truncated **basal stem node** (`stem-base`) with no dominant central primary taproot. Each adventitious root terminates in a protective **root cap** (`root-caps`) and bears sparse curved **lateral roots** (`lateral-roots`).",
+    "parts": {
+      "stem-base": "Truncated basal monocot stem node from which adventitious crown roots emerge.",
+      "adventitious-roots": "Six equal-caliber crown/nodal roots (`adventitious-root-1`..`6`) forming a dense fibrous array.",
+      "root-caps": "Apical protective root caps (`root-cap-1`..`6`) sheathing the tips of all six adventitious roots.",
+      "lateral-roots": "Short secondary lateral branches (`lateral-root-1`..`5`) emerging from adventitious roots."
+    },
+    "scope": "Organ-scale monocot fibrous root architecture contrasting directly with eudicot `root-system-taproot`. Root hairs are omitted for thumbnail clarity."
+  },
+  "palettes": [
+    {
+      "id": "botanical-fibrous-earth",
+      "name": "Botanical Monocot Shoot-Base & Earth Root Palette",
+      "rationale": "Shares the warm parchment root palette (#f1e6d0) and earthy tan root caps (#c9a27a) of root-system-taproot, paired with a pale chlorophyll stem-base collar (#b0dbb9).",
+      "fills": {
+        "stem-base": "#b0dbb9",
+        "adventitious-roots": "#f1e6d0",
+        "lateral-roots": "#f1e6d0",
+        "root-caps": "#c9a27a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-system-taproot"
+    ]
+  }
+}

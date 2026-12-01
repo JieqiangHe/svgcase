@@ -1,0 +1,52 @@
+{
+  "id": "root-tip-longitudinal",
+  "name": "Root Tip Longitudinal Section (Arabidopsis-Type)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "root-apical-meristem",
+    "RAM",
+    "root-tip",
+    "quiescent-center",
+    "columella",
+    "root-zones"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of an *Arabidopsis*-type primary **root tip** oriented apex-down. Concentric single-cell files of **epidermis**, **cortex**, and **endodermis** flank a central **vascular stele** above the **quiescent center (`QC`)**, three tiered **columella** rows, and sheathing **lateral root cap** files. Developmental zonation (meristematic, elongation, and differentiation zones) is expressed exclusively through progressive axial cell elongation and proximal root-hair emergence on upper epidermal cells, without artificial zone bands or expression overlays. Many non-*Arabidopsis* species (including cereals and larger dicots) possess multi-layered cortices and open-type meristems.",
+    "parts": {
+      "vascular-stele": "Central procambial/vascular cylinder and flanking pericycle files (`stele-cell-1`..`24`).",
+      "endodermis": "Innermost ground-tissue monolayer (`endo-cell-1`..`18`) bordering the stele and quiescent center.",
+      "cortex": "Single parenchymatous cortical cell file on each side (`cortex-cell-1`..`18`).",
+      "epidermis": "Outermost epidermal cell file (`epi-cell-1`..`18`) with closed root-hair outgrowths in the proximal differentiation zone.",
+      "quiescent-center": "Central mitotically quiet organizing cells (`qc-cell-1`..`2`) directly beneath the stele.",
+      "columella": "Three gravity-sensing apical root-cap tiers (`columella-1`..`8`) directly distal to the quiescent center.",
+      "lateral-root-cap": "Flanking root-cap sheath files (`lrc-left-1`..`5`, `lrc-right-1`..`5`) enveloping the meristematic epidermis."
+    },
+    "scope": "Schematic cellular longitudinal root apex; cell counts along each longitudinal file are simplified for legibility at `64 x 64 px`. Developmental zone brackets, auxin gradients, and reporter expression overlays are intentionally excluded."
+  },
+  "palettes": [
+    {
+      "id": "botanical-ram-histology",
+      "name": "Arabidopsis Root Meristem Histology Palette",
+      "rationale": "Harmonizes with root-system-taproot and leaf-cross-section: soft cream epidermis (#f6efe0) and warm cortex (#f1e6d0), muted amber endodermis (#e8d5a8), golden stele (#d9b45f), earthy terracotta QC (#d97757), and warm tan columella/lateral root cap (#c9a27a).",
+      "fills": {
+        "vascular-stele": "#d9b45f",
+        "endodermis": "#e8d5a8",
+        "cortex": "#f1e6d0",
+        "epidermis": "#f8f3e8",
+        "quiescent-center": "#d97757",
+        "columella": "#c9a27a",
+        "lateral-root-cap": "#d9bea0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-system-taproot",
+      "root-cross-section-dicot"
+    ]
+  }
+}
