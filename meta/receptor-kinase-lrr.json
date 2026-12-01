@@ -1,0 +1,75 @@
+{
+  "id": "receptor-kinase-lrr",
+  "zh": "植物富亮氨酸重复受体激酶（LRR-RLK，如 FLS2 / BRI1）",
+  "en": "Plant LRR Receptor-Like Kinase (LRR-RLK)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "membranes",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "LRR-RLK",
+    "FLS2",
+    "BRI1",
+    "EFR",
+    "BAK1",
+    "PRR",
+    "PTI-immunity",
+    "受体激酶",
+    "模式识别受体"
+  ],
+  "description": {
+    "biology": "Canonical *Science* / *Annual Review of Plant Biology* schematic of a plant **Leucine-Rich Repeat Receptor-Like Kinase (`LRR-RLK`, e.g., `FLS2`, `EFR`, `BRI1`)** (Sun *et al.* *Science* 2013; Hohmann *et al.* *ARPB* 2017): an **apoplastic (`UP`) curved solenoid `LRR` ectodomain** (`lrr-ectodomain`: `lrr-repeat-1`..`6`) perceives a pathogen-associated `PAMP` or peptide/steroid hormone (`bound-ligand`) along its concave inner surface, transmitting activation through a **single-pass transmembrane α-helix** (`tm-helix`, embedded flush within `y = 104..152` `pm-left`/`pm-right`) and `juxtamembrane-linker` to the **cytosolic (`DOWN`) bilobed Ser/Thr kinase domain** (`kinase-nlobe`, `kinase-clobe`) undergoing trans-autophosphorylation (`phospho-badge`).",
+    "parts": {
+      "lrr-ectodomain": "Curved apoplastic horseshoe solenoid of stacked leucine-rich repeats (`lrr-repeat-1`..`6`).",
+      "bound-ligand": "Apoplastic `PAMP` (`flg22` / `elf18`) or hormone (`BL` / phytocytokine) bound in the inner `LRR` groove.",
+      "pm-left": "Left plasma membrane bilayer (`y = 104..152` standard port) flush against `tm-helix`.",
+      "pm-left-mid": "Left bilayer leaflet midline.",
+      "pm-right": "Right plasma membrane bilayer (`y = 104..152` standard port).",
+      "pm-right-mid": "Right bilayer leaflet midline.",
+      "tm-helix": "Single-pass transmembrane α-helical anchor.",
+      "juxtamembrane-linker": "Cytosolic juxtamembrane regulatory segment.",
+      "kinase-nlobe": "N-terminal ATP-binding lobe of the intracellular `RD` / `non-RD` kinase domain.",
+      "kinase-clobe": "C-terminal substrate-binding catalytic lobe of the kinase domain.",
+      "phospho-badge": "Activating autophosphorylation (`P`) site.",
+      "label-lrr": "Outlined `Liberation Sans Bold` apoplastic `LRR` ectodomain notation.",
+      "label-kinase": "Outlined `Liberation Sans Bold` cytosolic `Kinase` notation.",
+      "label-p": "Outlined `Liberation Sans Bold` `P` phosphorylation notation."
+    },
+    "scope": "Cell-surface pattern-recognition / hormone receptor (`PTI`); pairs end-to-end with `membrane-bilayer` (`y = 104..152`) and complements intracellular `nlr-resistosome` (`ETI`) and `mark-phospho`."
+  },
+  "palettes": [
+    {
+      "id": "science-lrr-rlk-sage-slate",
+      "zh": "Science 翠绿 LRR 螺线管与岩蓝胞内激酶配色",
+      "en": "Science Botanical LRR Ectodomain & Slate Kinase Palette",
+      "rationale": "Follows Sun et al. (Science 2013): alternating botanical mint/sage LRR solenoid repeats (#a8d5ba / #d4ede0) cradling a coral ligand (#e07a5f) above a warm lipid bilayer (#f7ebd2) and cool slate-blue cytosolic kinase (#b8cfe5 / #8eaed1) with gold P (#f6d878).",
+      "fills": {
+        "pm-left": "#f7ebd2",
+        "pm-left-mid": "#b08d57",
+        "pm-right": "#f7ebd2",
+        "pm-right-mid": "#b08d57",
+        "juxtamembrane-linker": "#475569",
+        "tm-helix": "#8da9c4",
+        "lrr-repeat-1": "#a8d5ba",
+        "lrr-repeat-2": "#d4ede0",
+        "lrr-repeat-3": "#a8d5ba",
+        "lrr-repeat-4": "#d4ede0",
+        "lrr-repeat-5": "#a8d5ba",
+        "lrr-repeat-6": "#d4ede0",
+        "bound-ligand": "#e07a5f",
+        "kinase-nlobe": "#b8cfe5",
+        "kinase-clobe": "#8eaed1",
+        "phospho-badge": "#f6d878"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "nlr-resistosome",
+      "mark-phospho"
+    ]
+  }
+}

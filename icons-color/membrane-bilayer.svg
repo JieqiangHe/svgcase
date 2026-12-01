@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#fbf4df }
+    .c2 { fill:#e2b279 }
+    .c3 { fill:#d89f62 }
+    .s1 { stroke:#9c7a44 }
+  </style>
+  <g id="membrane-bilayer">
+    <!-- Hydrophobic fatty-acyl interior core band (y=112..144) -->
+    <rect id="hydrophobic-core" class="c1" x="26" y="112" width="204" height="32" />
+
+    <!-- Hydrophobic fatty-acyl hydrocarbon tails (saturated & cis-unsaturated) -->
+    <g id="acyl-tails">
+      <path id="tail-top-1" class="ink detail s1" fill="none" d="M29 116 V126 M35 116 V126" />
+      <path id="tail-bot-1" class="ink detail s1" fill="none" d="M29 140 V130 M35 140 V130" />
+      <path id="tail-top-2" class="ink detail s1" fill="none" d="M45 116 V126 M51 116 V126" />
+      <path id="tail-bot-2" class="ink detail s1" fill="none" d="M45 140 V130 M51 140 V130" />
+      <path id="tail-top-3" class="ink detail s1" fill="none" d="M61 116 V126 M67 116 L67 121 L70 126" />
+      <path id="tail-bot-3" class="ink detail s1" fill="none" d="M61 140 V130 M67 140 L67 135 L70 130" />
+      <path id="tail-top-4" class="ink detail s1" fill="none" d="M77 116 V126 M83 116 V126" />
+      <path id="tail-bot-4" class="ink detail s1" fill="none" d="M77 140 V130 M83 140 V130" />
+      <path id="tail-top-5" class="ink detail s1" fill="none" d="M93 116 V126 M99 116 V126" />
+      <path id="tail-bot-5" class="ink detail s1" fill="none" d="M93 140 V130 M99 140 V130" />
+      <path id="tail-top-6" class="ink detail s1" fill="none" d="M109 116 V126 M115 116 L115 121 L118 126" />
+      <path id="tail-bot-6" class="ink detail s1" fill="none" d="M109 140 V130 M115 140 L115 135 L118 130" />
+      <path id="tail-top-7" class="ink detail s1" fill="none" d="M125 116 V126 M131 116 V126" />
+      <path id="tail-bot-7" class="ink detail s1" fill="none" d="M125 140 V130 M131 140 V130" />
+      <path id="tail-top-8" class="ink detail s1" fill="none" d="M141 116 V126 M147 116 V126" />
+      <path id="tail-bot-8" class="ink detail s1" fill="none" d="M141 140 V130 M147 140 V130" />
+      <path id="tail-top-9" class="ink detail s1" fill="none" d="M157 116 V126 M163 116 L163 121 L166 126" />
+      <path id="tail-bot-9" class="ink detail s1" fill="none" d="M157 140 V130 M163 140 L163 135 L166 130" />
+      <path id="tail-top-10" class="ink detail s1" fill="none" d="M173 116 V126 M179 116 V126" />
+      <path id="tail-bot-10" class="ink detail s1" fill="none" d="M173 140 V130 M179 140 V130" />
+      <path id="tail-top-11" class="ink detail s1" fill="none" d="M189 116 V126 M195 116 V126" />
+      <path id="tail-bot-11" class="ink detail s1" fill="none" d="M189 140 V130 M195 140 V130" />
+      <path id="tail-top-12" class="ink detail s1" fill="none" d="M205 116 V126 M211 116 L211 121 L214 126" />
+      <path id="tail-bot-12" class="ink detail s1" fill="none" d="M205 140 V130 M211 140 L211 135 L214 130" />
+      <path id="tail-top-13" class="ink detail s1" fill="none" d="M221 116 V126 M227 116 V126" />
+      <path id="tail-bot-13" class="ink detail s1" fill="none" d="M221 140 V130 M227 140 V130" />
+    </g>
+
+    <!-- Extracellular / Apoplastic / Luminal outer leaflet polar headgroups (y_top = 104) -->
+    <g id="outer-leaflet-heads">
+      <circle id="head-outer-1" class="c2 ink" cx="32" cy="110" r="6" />
+      <circle id="head-outer-2" class="c2 ink" cx="48" cy="110" r="6" />
+      <circle id="head-outer-3" class="c2 ink" cx="64" cy="110" r="6" />
+      <circle id="head-outer-4" class="c2 ink" cx="80" cy="110" r="6" />
+      <circle id="head-outer-5" class="c2 ink" cx="96" cy="110" r="6" />
+      <circle id="head-outer-6" class="c2 ink" cx="112" cy="110" r="6" />
+      <circle id="head-outer-7" class="c2 ink" cx="128" cy="110" r="6" />
+      <circle id="head-outer-8" class="c2 ink" cx="144" cy="110" r="6" />
+      <circle id="head-outer-9" class="c2 ink" cx="160" cy="110" r="6" />
+      <circle id="head-outer-10" class="c2 ink" cx="176" cy="110" r="6" />
+      <circle id="head-outer-11" class="c2 ink" cx="192" cy="110" r="6" />
+      <circle id="head-outer-12" class="c2 ink" cx="208" cy="110" r="6" />
+      <circle id="head-outer-13" class="c2 ink" cx="224" cy="110" r="6" />
+    </g>
+
+    <!-- Cytosolic / Stromal inner leaflet polar headgroups (y_bot = 152) -->
+    <g id="inner-leaflet-heads">
+      <circle id="head-inner-1" class="c3 ink" cx="32" cy="146" r="6" />
+      <circle id="head-inner-2" class="c3 ink" cx="48" cy="146" r="6" />
+      <circle id="head-inner-3" class="c3 ink" cx="64" cy="146" r="6" />
+      <circle id="head-inner-4" class="c3 ink" cx="80" cy="146" r="6" />
+      <circle id="head-inner-5" class="c3 ink" cx="96" cy="146" r="6" />
+      <circle id="head-inner-6" class="c3 ink" cx="112" cy="146" r="6" />
+      <circle id="head-inner-7" class="c3 ink" cx="128" cy="146" r="6" />
+      <circle id="head-inner-8" class="c3 ink" cx="144" cy="146" r="6" />
+      <circle id="head-inner-9" class="c3 ink" cx="160" cy="146" r="6" />
+      <circle id="head-inner-10" class="c3 ink" cx="176" cy="146" r="6" />
+      <circle id="head-inner-11" class="c3 ink" cx="192" cy="146" r="6" />
+      <circle id="head-inner-12" class="c3 ink" cx="208" cy="146" r="6" />
+      <circle id="head-inner-13" class="c3 ink" cx="224" cy="146" r="6" />
+    </g>
+  </g>
+</svg>

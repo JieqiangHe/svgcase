@@ -1,0 +1,53 @@
+{
+  "id": "nlr-resistosome",
+  "zh": "植物 NLR 抗病小体五聚体（ZAR1 五重对称钙通道轮）",
+  "en": "Plant NLR Resistosome Pentamer (ZAR1 Wheel)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "plant-interactors",
+    "membranes"
+  ],
+  "aliases": [
+    "ZAR1-resistosome",
+    "CNL-resistosome",
+    "NLR-pentamer",
+    "ETI-immunity",
+    "NB-ARC",
+    "calcium-channel",
+    "抗病小体",
+    "植物免疫受体"
+  ],
+  "description": {
+    "biology": "Canonical *Science* / *Cell* axial cryo-EM schematic of the activated pentameric **Plant `CNL` (`ZAR1`) Resistosome** (Wang *et al.* *Science* 2019; Bi *et al.* *Cell* 2021): upon effector recognition and `dATP`/`ATP` exchange, **five `NLR` protomers** assemble with strict `C₅` rotational symmetry (rendered as individually closed, non-pizza-slice subunits) into an outer ring of **five curved `LRR` sensor wings** (`lrr-wings`: `lrr-wing-1`..`5`), an intermediate oligomerization ring of **five `NB-ARC` hubs** (`nbarc-ring`: `nbarc-protomer-1`..`5`), and a central **`CC` α1-helix funnel collar** (`cc-funnel-collar`) forming a plasma-membrane **`Ca²⁺`-permeable channel pore** (`calcium-pore`) that triggers effector-triggered immunity (`ETI`).",
+    "parts": {
+      "lrr-wings": "Five curved C-terminal leucine-rich repeat (`LRR`) wings (`lrr-wing-1`..`5`).",
+      "nbarc-ring": "Five ATP-bound central `NB-ARC` (`NBD-HD1-WHD`) oligomerization hubs (`nbarc-protomer-1`..`5`).",
+      "cc-funnel-collar": "Pentameric N-terminal coiled-coil (`CC`) funnel inserting into the plasma membrane.",
+      "calcium-pore": "Central `Ca²⁺`-permeable resistosome channel lumen.",
+      "label-cc": "Outlined `Liberation Sans Bold` central `CC` funnel notation.",
+      "label-nlr": "Outlined `Liberation Sans Bold` `ZAR1 (NLR)` complex notation."
+    },
+    "scope": "Intracellular effector-triggered immunity (`ETI`) wheel; pairs with cell-surface `receptor-kinase-lrr` (`PTI`) and `membrane-bilayer`."
+  },
+  "palettes": [
+    {
+      "id": "science-zar1-resistosome-wheel",
+      "zh": "Science ZAR1 抗病小体五聚体经典三环配色",
+      "en": "Science ZAR1 Pentameric Resistosome Domain Palette",
+      "rationale": "Follows Wang et al. (Science 2019) domain coloring: sage-green peripheral LRR wings (#a8d5ba), warm ochre-gold NB-ARC hub protomers (#f0d2a8), and terracotta-coral central CC pore-forming funnel (#d98a76).",
+      "fills": {
+        "lrr-wings": "#a8d5ba",
+        "nbarc-ring": "#f0d2a8",
+        "cc-funnel-collar": "#d98a76",
+        "calcium-pore": "#fef9ef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "membrane-bilayer"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "rubisco-l8s8",
+  "zh": "RuBisCO 十六聚体羧化/加氧酶（L₈S₈ 桶冠结构）",
+  "en": "RuBisCO Hexadecamer (Form I L8S8 Holoenzyme)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "metabolism",
+    "plant-cells"
+  ],
+  "aliases": [
+    "RuBisCO",
+    "RbcL-RbcS",
+    "L8S8",
+    "ribulose-bisphosphate-carboxylase",
+    "Calvin-cycle",
+    "carbon-fixation",
+    "二磷酸核酮糖羧化酶"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Plants* / *Plant Physiology* side elevation of **Form I Hexadecameric `RuBisCO` (`L₈S₈`)** (Andersson & Backlund *Plant Physiol. Biochem.* 2008; Bracher *et al.* *COPB* 2017): an equatorial **`L₈` catalytic core** (`rbcl-octamer-core`: four antiparallel `RbcL₂` dimers represented by `rbcl-1`..`4` harboring interfacial `Mg²⁺`/`RuBP`/`CO₂` active pockets `active-site-1`, `active-site-2`) is capped at both polar ends by **two `S₄` crowns** of nuclear-encoded small subunits (`rbcs-upper-cap`: `rbcs-top-1`..`4`; `rbcs-lower-cap`: `rbcs-bot-1`..`4`).",
+    "parts": {
+      "rbcl-octamer-core": "Equatorial octameric barrel of plastid-encoded large catalytic subunits (`rbcl-1`..`4`).",
+      "rbcs-upper-cap": "Upper polar tetrameric crown of small subunits (`rbcs-top-1`..`4`).",
+      "rbcs-lower-cap": "Lower polar tetrameric crown of small subunits (`rbcs-bot-1`..`4`).",
+      "active-site-1": "Left interfacial `Mg²⁺`-coordinated `RuBP` carboxylation/oxygenation active pocket.",
+      "active-site-2": "Right interfacial `RuBP` active pocket.",
+      "label-plate": "Central stoichiometry nameplate across the equatorial waist.",
+      "label-rubisco": "Outlined `Liberation Sans Bold` `RuBisCO` holoenzyme notation.",
+      "label-l8s8": "Outlined `Liberation Sans Bold` `L8S8` hexadecameric stoichiometry notation."
+    },
+    "scope": "Primary carbon-fixing enzyme in the stroma of `chloroplast` within `leaf-cross-section`; powered by `ATP` from `atp-synthase-chloroplast`."
+  },
+  "palettes": [
+    {
+      "id": "natplants-rubisco-chlorophyll-sage",
+      "zh": "Nature Plants 双阶叶绿素青翠 L₈S₈ 配色",
+      "en": "Nature Plants Two-Tone Sage RbcL & Forest RbcS Palette",
+      "rationale": "Distinguishes antiparallel RbcL dimers in alternating pale/medium mint-sage (#dff2e5 / #b8dfc5), polar RbcS caps in deeper forest-sage (#88b499), and Mg2+/RuBP catalytic sites in warm gold (#f6d878).",
+      "fills": {
+        "rbcs-upper-cap": "#88b499",
+        "rbcs-lower-cap": "#88b499",
+        "rbcl-1": "#b8dfc5",
+        "rbcl-2": "#dff2e5",
+        "rbcl-3": "#b8dfc5",
+        "rbcl-4": "#dff2e5",
+        "active-site-1": "#f6d878",
+        "active-site-2": "#f6d878",
+        "label-plate": "#f8faf9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chloroplast",
+      "atp-synthase-chloroplast",
+      "leaf-cross-section"
+    ]
+  }
+}

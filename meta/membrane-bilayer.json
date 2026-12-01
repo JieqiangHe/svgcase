@@ -1,0 +1,50 @@
+{
+  "id": "membrane-bilayer",
+  "zh": "磷脂双分子层标准模块（y = 104..152 端口对齐）",
+  "en": "Phospholipid Bilayer (Standard 48 px Track)",
+  "kind": "base",
+  "categories": [
+    "membranes",
+    "plant-cells"
+  ],
+  "aliases": [
+    "lipid-bilayer",
+    "plasma-membrane",
+    "phospholipid-membrane",
+    "fluid-mosaic",
+    "生物膜",
+    "磷脂双分子层"
+  ],
+  "description": {
+    "biology": "Canonical *Alberts* / *Cell* pure 2D cross-section of a `48 px` (`y = 104..152`) **Fluid-Mosaic Phospholipid Bilayer** snapped to the library's `4 px` modular port grid (`16 px` lipid repeat centers): amphipathic phospholipids orient their hydrophilic **polar headgroups** toward the aqueous extracellular/apoplastic/luminal upper leaflet (`outer-leaflet-heads`) and cytosolic/stromal lower leaflet (`inner-leaflet-heads`), sequestering saturated and *cis*-unsaturated **fatty-acyl hydrocarbon tails** (`acyl-tails`) inside `hydrophobic-core`.",
+    "parts": {
+      "outer-leaflet-heads": "Thirteen polar phosphate-choline/galactolipid headgroups (`head-outer-1`..`13`) facing the apoplastic or luminal side (UP).",
+      "inner-leaflet-heads": "Thirteen polar headgroups (`head-inner-1`..`13`) facing the cytosolic or stromal side (DOWN).",
+      "acyl-tails": "Paired saturated and *cis*-unsaturated fatty-acyl hydrocarbon chains (`tail-top-*`, `tail-bot-*`).",
+      "hydrophobic-core": "Nonpolar interior core excluding water-soluble ions."
+    },
+    "scope": "Standard `y = 104..152` modular membrane segment compatible end-to-end with `receptor-kinase-lrr` and cellular membrane compartments (`vacuole`, `plasmodesma`)."
+  },
+  "palettes": [
+    {
+      "id": "alberts-phospholipid-amber-sand",
+      "zh": "Alberts 经典琥珀亲水头与暖沙脂双层配色",
+      "en": "Alberts Amber Headgroups & Warm-Sand Hydrophobic Core Palette",
+      "rationale": "Follows Molecular Biology of the Cell convention: warm amber-ochre polar headgroups (#e2b279 / #d89f62) framing a pale cream-sand hydrophobic fatty-acyl core (#fbf4df / #9c7a44).",
+      "fills": {
+        "hydrophobic-core": "#fbf4df",
+        "acyl-tails": "#9c7a44",
+        "outer-leaflet-heads": "#e2b279",
+        "inner-leaflet-heads": "#d89f62"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "atp-synthase-chloroplast",
+      "nlr-resistosome",
+      "vacuole"
+    ]
+  }
+}

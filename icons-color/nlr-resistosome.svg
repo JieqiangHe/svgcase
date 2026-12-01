@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#a8d5ba }
+    .c2 { fill:#f0d2a8 }
+    .c3 { fill:#d98a76 }
+    .c4 { fill:#fef9ef }
+  </style>
+  <g id="nlr-resistosome">
+    <!-- Five curved peripheral LRR sensor blades (C5 pentameric pinwheel) -->
+    <g id="lrr-wings">
+      <path id="lrr-wing-1" class="c1 ink" d="M128 68 C124 44 146 30 168 40 C162 52 148 52 144 72 Z" />
+      <path id="lrr-wing-2" class="c1 ink" d="M172 100 C193 89 213 105 211 129 C197 127 193 114 173 116 Z" />
+      <path id="lrr-wing-3" class="c1 ink" d="M155 151 C172 168 163 193 139 197 C137 184 148 176 140 157 Z" />
+      <path id="lrr-wing-4" class="c1 ink" d="M101 151 C90 173 64 171 52 150 C64 144 75 152 90 139 Z" />
+      <path id="lrr-wing-5" class="c1 ink" d="M84 100 C60 96 54 71 70 53 C80 63 75 76 93 86 Z" />
+    </g>
+
+    <!-- Five closed NB-ARC (NBD-HD1-WHD) ATP-bound oligomerization hubs -->
+    <g id="nbarc-ring">
+      <path id="nbarc-protomer-1" class="c2 ink" d="M115 86 C106 62 120 54 136 54 C150 62 141 86 141 86 L115 86 Z" />
+      <path id="nbarc-protomer-2" class="c2 ink" d="M151 93 C171 77 183 88 188 103 C184 119 159 118 159 118 L151 93 Z" />
+      <path id="nbarc-protomer-3" class="c2 ink" d="M155 129 C176 143 170 158 157 167 C141 169 134 144 134 144 L155 129 Z" />
+      <path id="nbarc-protomer-4" class="c2 ink" d="M122 144 C115 169 99 167 86 158 C80 143 101 129 101 129 L122 144 Z" />
+      <path id="nbarc-protomer-5" class="c2 ink" d="M97 118 C72 119 68 103 73 88 C85 77 105 93 105 93 L97 118 Z" />
+    </g>
+
+    <!-- Central CC alpha1-helix funnel forming plasma-membrane Ca2+ channel pore -->
+    <circle id="cc-funnel-collar" class="c3 ink" cx="128" cy="114" r="28" />
+    <circle id="calcium-pore" class="c4 ink" cx="128" cy="114" r="16" />
+
+    <!-- Crisp Liberation Sans Bold notation -->
+    <path id="label-cc" class="solid" d="M124 117 Q126 117 126 115 L128 116 Q127 117 126 118 Q125 118 124 118 Q122 118 121 117 Q120 116 120 114 Q120 112 121 111 Q122 110 124 110 Q125 110 126 111 Q127 111 127 112 L126 113 Q126 112 125 112 Q125 112 124 112 Q123 112 122 112 Q122 113 122 114 Q122 115 122 116 Q123 117 124 117 Z M132 117 Q134 117 134 115 L136 116 Q135 117 134 118 Q133 118 132 118 Q130 118 129 117 Q128 116 128 114 Q128 112 129 111 Q130 110 132 110 Q134 110 134 111 Q135 111 136 112 L134 113 Q134 112 133 112 Q133 112 132 112 Q131 112 131 112 Q130 113 130 114 Q130 115 131 116 Q131 117 132 117 Z" />
+    <path id="label-nlr" class="solid" d="M101 224 L94 224 L94 223 L98 217 L94 217 L94 216 L100 216 L100 217 L96 223 L101 223 L101 224 Z M108 224 L107 222 L104 222 L103 224 L101 224 L104 216 L106 216 L109 224 L108 224 Z M105 217 L105 217 Q105 217 105 218 Q105 218 104 221 L107 221 L106 218 L106 217 L105 217 Z M116 224 L115 221 L112 221 L112 224 L111 224 L111 216 L115 216 Q116 216 117 216 Q118 217 118 218 Q118 219 117 220 Q117 220 116 221 L118 224 L116 224 Z M116 218 Q116 217 115 217 L112 217 L112 220 L115 220 Q115 220 116 219 Q116 219 116 218 Z M120 224 L120 223 L122 223 L122 217 L120 218 L120 217 L122 216 L123 216 L123 223 L125 223 L125 224 L120 224 Z M132 226 Q131 225 130 224 Q130 223 130 221 Q130 219 130 218 Q131 217 132 215 L133 215 Q132 217 132 218 Q131 219 131 221 Q131 222 132 224 Q132 225 133 226 L132 226 Z M139 224 L136 218 Q136 219 136 219 L136 224 L134 224 L134 216 L136 216 L140 222 Q140 221 140 221 L140 216 L141 216 L141 224 L139 224 Z M143 224 L143 216 L145 216 L145 223 L149 223 L149 224 L143 224 Z M156 224 L154 221 L152 221 L152 224 L151 224 L151 216 L155 216 Q156 216 157 216 Q158 217 158 218 Q158 219 157 220 Q157 220 156 221 L158 224 L156 224 Z M156 218 Q156 217 155 217 L152 217 L152 220 L155 220 Q155 220 156 219 Q156 219 156 218 Z M159 226 Q160 225 160 224 Q160 222 160 221 Q160 219 160 218 Q160 217 159 215 L160 215 Q161 217 162 218 Q162 219 162 221 Q162 223 162 224 Q161 225 160 226 L159 226 Z" />
+  </g>
+</svg>

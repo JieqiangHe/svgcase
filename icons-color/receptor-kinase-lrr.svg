@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7ebd2 }
+    .c2 { fill:#8da9c4 }
+    .c3 { fill:#a8d5ba }
+    .c4 { fill:#d4ede0 }
+    .c5 { fill:#e07a5f }
+    .c6 { fill:#b8cfe5 }
+    .c7 { fill:#8eaed1 }
+    .c8 { fill:#f6d878 }
+    .s1 { stroke:#b08d57 }
+    .s2 { stroke:#475569 }
+  </style>
+  <g id="receptor-kinase-lrr">
+    <!-- Flanking plasma membrane bilayer aligned to standard port y=104..152 (zero air gaps!) -->
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="90" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" x1="28" y1="128" x2="112" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="142" y="104" width="90" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" x1="144" y1="128" x2="228" y2="128" />
+
+    <!-- Juxtamembrane linker into cytosol -->
+    <line id="juxtamembrane-linker" class="ink s2" x1="128" y1="152" x2="128" y2="168" />
+
+    <!-- Single-pass alpha-helical transmembrane domain (x=114..142, flush against bilayer!) -->
+    <rect id="tm-helix" class="c2 ink" x="114" y="98" width="28" height="60" rx="10" />
+
+    <!-- Apoplastic curved horseshoe LRR solenoid ectodomain (6 stacked LRR repeats, UP) -->
+    <g id="lrr-ectodomain">
+      <ellipse id="lrr-repeat-1" class="c3 ink" cx="128" cy="92" rx="18" ry="8" />
+      <ellipse id="lrr-repeat-2" class="c4 ink" cx="114" cy="80" rx="18" ry="8" />
+      <ellipse id="lrr-repeat-3" class="c3 ink" cx="108" cy="64" rx="18" ry="8" />
+      <ellipse id="lrr-repeat-4" class="c4 ink" cx="114" cy="48" rx="18" ry="8" />
+      <ellipse id="lrr-repeat-5" class="c3 ink" cx="130" cy="38" rx="18" ry="8" />
+      <ellipse id="lrr-repeat-6" class="c4 ink" cx="148" cy="38" rx="18" ry="8" />
+    </g>
+
+    <!-- Bound apoplastic PAMP / peptide hormone ligand (flg22 / brassinosteroid) in concave LRR groove -->
+    <ellipse id="bound-ligand" class="c5 ink" cx="140" cy="64" rx="11" ry="8" />
+
+    <!-- Intracellular bilobed Ser/Thr Kinase domain (DOWN) + autophosphorylation P badge -->
+    <rect id="kinase-nlobe" class="c6 ink" x="96" y="164" width="64" height="26" rx="12" />
+    <rect id="kinase-clobe" class="c7 ink" x="88" y="184" width="80" height="34" rx="15" />
+    <circle id="phospho-badge" class="c8 ink" cx="178" cy="198" r="12" />
+
+    <!-- Crisp Liberation Sans Bold notation -->
+    <path id="label-lrr" class="solid" d="M60 66 L60 58 L62 58 L62 65 L66 65 L66 66 L60 66 Z M73 66 L71 63 L69 63 L69 66 L68 66 L68 58 L72 58 Q73 58 74 58 Q75 59 75 60 Q75 61 74 62 Q74 62 73 63 L75 66 L73 66 Z M73 60 Q73 59 71 59 L69 59 L69 62 L72 62 Q72 62 73 61 Q73 61 73 60 Z M82 66 L80 63 L78 63 L78 66 L76 66 L76 58 L81 58 Q82 58 83 58 Q84 59 84 60 Q84 61 83 62 Q83 62 82 63 L84 66 L82 66 Z M82 60 Q82 59 80 59 L78 59 L78 62 L80 62 Q81 62 81 61 Q82 61 82 60 Z" />
+    <path id="label-kinase" class="solid" d="M114 206 L111 202 L110 203 L110 206 L108 206 L108 198 L110 198 L110 201 L114 198 L116 198 L112 201 L116 206 L114 206 Z M117 199 L117 197 L119 197 L119 199 L117 199 Z M117 206 L117 200 L119 200 L119 206 L117 206 Z M125 206 L125 202 Q125 201 124 201 Q123 201 123 201 Q123 202 123 203 L123 206 L121 206 L121 201 Q121 201 121 200 Q121 200 121 200 L122 200 Q122 200 122 200 Q122 201 122 201 L122 201 Q123 200 123 200 Q124 200 125 200 Q126 200 126 200 Q127 201 127 202 L127 206 L125 206 Z M130 206 Q129 206 128 206 Q128 205 128 204 Q128 203 129 203 Q129 202 130 202 L132 202 L132 202 Q132 201 132 201 Q131 201 131 201 Q130 201 130 201 Q130 201 130 202 L128 201 Q128 200 129 200 Q130 200 131 200 Q132 200 133 200 Q133 201 133 202 L133 204 Q133 205 134 205 Q134 205 134 205 Q134 205 134 205 L134 206 Q134 206 134 206 Q134 206 134 206 Q134 206 134 206 Q133 206 133 206 Q133 206 132 206 Q132 205 132 205 L132 205 Q131 206 130 206 Z M132 203 L131 203 Q130 203 130 203 Q130 203 130 204 Q130 204 130 204 Q130 205 130 205 Q130 205 130 205 Q131 205 131 205 Q131 205 132 204 Q132 204 132 203 L132 203 Z M141 204 Q141 205 140 206 Q139 206 138 206 Q136 206 136 206 Q135 205 135 204 L136 204 Q136 205 137 205 Q137 205 138 205 Q138 205 139 205 Q139 205 139 204 Q139 204 139 204 Q139 204 138 204 Q137 203 136 203 Q136 203 135 202 Q135 202 135 201 Q135 201 136 200 Q137 200 138 200 Q139 200 140 200 Q140 200 140 201 L139 201 Q139 201 139 201 Q138 201 138 201 Q137 201 137 201 Q137 201 137 201 Q137 202 137 202 Q137 202 138 202 Q138 202 139 202 Q140 202 140 203 Q140 203 140 203 Q141 204 141 204 Z M145 206 Q143 206 143 205 Q142 204 142 203 Q142 201 143 200 Q143 200 145 200 Q146 200 147 200 Q148 201 148 203 L148 203 L144 203 Q144 204 144 205 Q144 205 145 205 Q146 205 146 204 L147 204 Q147 206 145 206 Z M145 201 Q144 201 144 201 Q144 201 144 202 L146 202 Q146 201 146 201 Q145 201 145 201 Z" />
+    <path id="label-p" class="solid" d="M181 197 Q181 198 181 198 Q180 199 180 199 Q179 199 178 199 L176 199 L176 202 L175 202 L175 194 L178 194 Q180 194 180 195 Q181 196 181 197 Z M180 197 Q180 196 178 196 L176 196 L176 198 L178 198 Q179 198 179 198 Q180 197 180 197 Z" />
+  </g>
+</svg>
