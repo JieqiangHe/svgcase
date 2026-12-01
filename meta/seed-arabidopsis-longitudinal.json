@@ -1,0 +1,52 @@
+{
+  "id": "seed-arabidopsis-longitudinal",
+  "name": "Arabidopsis Mature Seed Longitudinal Section",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "arabidopsis-seed",
+    "dicot-seed",
+    "folded-embryo",
+    "cotyledons",
+    "radicle",
+    "testa"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of a mature ***Arabidopsis thaliana* (Brassicaceae) seed**: a protective **seed coat (testa)** encloses a persistent **single-cell peripheral endosperm layer** (aleurone-like monolayer) tightly enveloping a **U-folded mature embryo**. Two plump parallel **cotyledons** (`cotyledon-inner`, `cotyledon-outer`) fill the right side while the curved **hypocotyl–radicle axis** folds back along the opposite flank with the pointed **radicle** tip aimed toward the basal micropylar pole and the **embryonic SAM** nestled between the cotyledon bases. Note that many non-Brassicaceae dicots (such as common bean, *Phaseolus*) lack mature endosperm and possess a straight embryo (reserved for a future icon).",
+    "parts": {
+      "seed-coat": "Outer lignified/pigmented protective testa.",
+      "endosperm": "Persistent single-cell peripheral endosperm monolayer lining the seed coat.",
+      "embryo-cavity": "Internal embryonic compartment inside the endosperm layer.",
+      "hypocotyl-radicle": "Curved embryonic hypocotyl–radicle axis pointing toward the basal micropylar end.",
+      "embryonic-sam": "Embryonic shoot apical meristem at the cotyledon–hypocotyl junction.",
+      "cotyledons": "Paired parallel folded storage cotyledons (`cotyledon-inner`, `cotyledon-outer`)."
+    },
+    "scope": "Brassicaceae (*Arabidopsis*-type) mature dry seed with single-cell endosperm and folded embryo. Cereal grains are shown in `caryopsis-longitudinal`, and germinated seedlings in `seedling-dicot-light`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-arabidopsis-seed",
+      "name": "Botanical Arabidopsis Seed & Embryo Palette",
+      "rationale": "Earthy seed-coat brown (#c9a27a), warm cream single-cell endosperm (#f3e8d2), bright chlorophyll cotyledons (#8ac998 / #b0dbb9), soft pale-green hypocotyl-radicle (#d9ecd2), and deep green embryonic SAM (#5a9e6f).",
+      "fills": {
+        "seed-coat": "#c9a27a",
+        "endosperm": "#f3e8d2",
+        "embryo-cavity": "#fbf8f1",
+        "hypocotyl-radicle": "#d9ecd2",
+        "embryonic-sam": "#5a9e6f",
+        "cotyledon-inner": "#b0dbb9",
+        "cotyledon-outer": "#8ac998"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "silique-cross-section",
+      "ovule-embryo-sac-polygonum",
+      "caryopsis-longitudinal",
+      "seedling-dicot-light"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "fruit-tomato-cross-section",
+  "name": "Tomato Fruit Cross-Section (Bilocular Berry)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "tomato-fruit",
+    "berry-cross-section",
+    "pericarp",
+    "locular-gel",
+    "solanum-lycopersicum"
+  ],
+  "description": {
+    "biology": "Pure 2D equatorial transverse section of a canonical **two-locular (bilocular) tomato berry** (*Solanum lycopersicum*, characteristic of wild-type and cherry tomatoes). Concentric **pericarp** layers comprise the thin outer **exocarp** skin, thick fleshy **mesocarp**, and inner **endocarp** lining two symmetric locules divided by a **central axis** (septum/columella). Fleshy **placentae** bulge into each locule surrounded by translucent **locular gel** embedding the **seeds**. Large multilocular cultivated beefsteak tomatoes arise from domestication mutations in carpel-number loci such as *fasciated* (`fas`) and *locule number* (`lc`).",
+    "parts": {
+      "exocarp": "Thin outer fruit skin (epidermis and cuticle).",
+      "mesocarp": "Thick fleshy outer pericarp wall.",
+      "endocarp-locules": "Thin inner pericarp lining (`endocarp-left`, `endocarp-right`) bounding the two locules.",
+      "central-axis": "Central parenchymatous septum/columella dividing the two locules.",
+      "placentae": "Paired fleshy placental cushions (`placenta-left`, `placenta-right`) supporting seed attachment.",
+      "locular-gel": "Gelatinous parenchymatous tissue (`gel-left`, `gel-right`) filling each locule around the seeds.",
+      "seeds": "Eight schematic teardrop tomato seeds (`seed-1`..`8`) embedded in the locular gel."
+    },
+    "scope": "Bilocular wild-type fleshy berry equatorial section. Dry dehiscent fruits are shown in `silique-cross-section` and cereal grains in `caryopsis-longitudinal`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-tomato-ripe",
+      "name": "Botanical Ripe Tomato Berry Palette",
+      "rationale": "Scholarly desaturated botanical berry tones: deep crimson-terracotta exocarp (#c84b31), warm coral-red mesocarp (#e8836b), pale rose endocarp/axis/placentae (#fbd5cc / #f6b8a8), translucent amber-coral locular gel (#f8cfa8), and cream seeds (#f3e8d2).",
+      "fills": {
+        "exocarp": "#c84b31",
+        "mesocarp": "#e8836b",
+        "endocarp-locules": "#fbd5cc",
+        "locular-gel": "#f6cfa0",
+        "central-axis": "#f6b8a8",
+        "placentae": "#f2a593",
+        "seeds": "#f3e8d2"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "silique-cross-section",
+      "ethylene"
+    ]
+  }
+}

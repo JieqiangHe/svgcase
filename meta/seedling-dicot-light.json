@@ -1,0 +1,51 @@
+{
+  "id": "seedling-dicot-light",
+  "name": "Light-Grown Dicot Seedling (Epigeal)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "dicot-seedling",
+    "arabidopsis-seedling",
+    "photomorphogenesis",
+    "epigeal-seedling",
+    "cotyledons-hypocotyl"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical profile of a light-grown (photomorphogenic) epigeal **dicot seedling** (such as *Arabidopsis thaliana*): two fully expanded, open petiolate **cotyledons** flank a small central **shoot apex bud** atop a straight, upright **hypocotyl** that transitions smoothly into a tapering **primary root** bearing two short **lateral roots**, maturation-zone closed tubular **root hairs**, and an apical **root cap**.",
+    "parts": {
+      "cotyledons": "Paired expanded petiolate photosynthetic cotyledons (`cotyledon-left`, `cotyledon-right`).",
+      "shoot-apex-bud": "Small emerging apical shoot meristem bud between the cotyledon petioles.",
+      "hypocotyl": "Straight upright light-inhibited embryonic stem meeting the root smoothly.",
+      "primary-root": "Tapering primary taproot axis descending from the hypocotyl junction.",
+      "lateral-roots": "Two short emerging lateral roots (`lateral-root-1`, `lateral-root-2`).",
+      "root-hairs": "Closed tubular root hairs (`root-hair-1`..`6`) along the maturation zone behind the root tip.",
+      "root-cap": "Apical root cap sheathing the primary root tip."
+    },
+    "scope": "Photomorphogenic (light-grown) dicot seedling. Dark-grown skotomorphogenic/etiolated seedlings (`seedling-dicot-dark` with apical hook and closed cotyledons) and monocot seedlings (`seedling-monocot`) belong to separate future icons. Pairs with `seed-arabidopsis-longitudinal` and `root-system-taproot`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-seedling-photomorph",
+      "name": "Botanical Photomorphogenic Seedling Palette",
+      "rationale": "Chlorophyll-green open cotyledons (#8ac998), deep green shoot bud (#5a9e6f), pale green hypocotyl (#b0dbb9), warm root cream primary/lateral roots (#f1e6d0), and earthy tan root cap (#c9a27a).",
+      "fills": {
+        "cotyledons": "#8ac998",
+        "shoot-apex-bud": "#5a9e6f",
+        "hypocotyl": "#b0dbb9",
+        "primary-root": "#f1e6d0",
+        "lateral-roots": "#f1e6d0",
+        "root-hairs": "#fbf7ee",
+        "root-cap": "#c9a27a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "seed-arabidopsis-longitudinal",
+      "root-system-taproot",
+      "auxin-iaa"
+    ]
+  }
+}

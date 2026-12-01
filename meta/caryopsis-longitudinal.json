@@ -1,0 +1,56 @@
+{
+  "id": "caryopsis-longitudinal",
+  "name": "Cereal Caryopsis Longitudinal Section",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "caryopsis",
+    "cereal-grain",
+    "monocot-seed",
+    "aleurone",
+    "scutellum",
+    "starchy-endosperm"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of a generalized **cereal caryopsis** (Poaceae single-seeded dry fruit, without husk or ventral crease): a fused **pericarp–testa** fruit/seed wall encloses a continuous **single-cell aleurone layer** surrounding the voluminous **starchy endosperm**. Positioned laterally at the base is the monocot **embryo**, comprising the shield-like **scutellum** flush against the endosperm interface, the **coleoptile** sheathing the embryonic **plumule** above, and the **coleorhiza** sheathing the embryonic **radicle** below. The aleurone is depicted as a single cell layer following wheat and rice (barley develops a multilayered aleurone).",
+    "parts": {
+      "pericarp-testa": "Fused outer fruit wall (pericarp) and seed coat (testa).",
+      "aleurone-layer": "Single-cell peripheral aleurone layer secreting hydrolytic enzymes during germination.",
+      "starchy-endosperm": "Major starch-filled storage reserve occupying the upper grain.",
+      "embryo-bed": "Basal lateral embryonic region.",
+      "scutellum": "Shield-shaped monocot absorptive cotyledon bordering the starchy endosperm.",
+      "coleoptile": "Protective shoot sheath enveloping the embryonic plumule.",
+      "plumule": "Embryonic shoot apex and young leaf primordia inside the coleoptile.",
+      "coleorhiza": "Basal protective root sheath enveloping the radicle.",
+      "radicle": "Embryonic primary root inside the coleorhiza."
+    },
+    "scope": "Generic cereal caryopsis longitudinal anatomy without lemma/palea husks or a ventral crease. Contrasts with eudicot `seed-arabidopsis-longitudinal` and pairs with `gibberellin-ga3` and `abscisic-acid` germination signaling."
+  },
+  "palettes": [
+    {
+      "id": "botanical-caryopsis-grain",
+      "name": "Botanical Cereal Grain Golden & Sage Palette",
+      "rationale": "Earthy bran-brown fused pericarp-testa (#c9a27a), warm golden-amber aleurone (#e8c56b), bright ivory starchy endosperm (#fbf8f1), gold scutellum (#f6d878), chlorophyll coleoptile/plumule (#b0dbb9 / #5a9e6f), and earthy coleorhiza/radicle (#d9bea0 / #f1e6d0).",
+      "fills": {
+        "pericarp-testa": "#c9a27a",
+        "aleurone-layer": "#e8c56b",
+        "starchy-endosperm": "#fbf8f1",
+        "embryo-bed": "#f3e8d2",
+        "scutellum": "#f6d878",
+        "coleoptile": "#b0dbb9",
+        "plumule": "#5a9e6f",
+        "coleorhiza": "#d9bea0",
+        "radicle": "#f1e6d0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "seed-arabidopsis-longitudinal",
+      "gibberellin-ga3",
+      "abscisic-acid"
+    ]
+  }
+}

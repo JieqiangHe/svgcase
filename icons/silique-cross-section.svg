@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="silique-cross-section">
+    <ellipse id="locule-cavity" class="fill ink" cx="128" cy="128" rx="92" ry="72" />
+    <g id="valves">
+      <path id="valve-left" class="fill-accent ink" d="M108 50 C58 56 26 88 26 128 C26 168 58 200 108 206 L112 190 C70 184 44 160 44 128 C44 96 70 72 112 66 Z" />
+      <path id="valve-right" class="fill-accent ink" d="M148 50 C198 56 230 88 230 128 C230 168 198 200 148 206 L144 190 C186 184 212 160 212 128 C212 96 186 72 144 66 Z" />
+    </g>
+    <g id="dehiscence-zones">
+      <polygon id="dehiscence-zone-1" class="fill-deep ink" points="108,50 116,49 119,65 112,66" />
+      <polygon id="dehiscence-zone-2" class="fill-deep ink" points="140,49 148,50 144,66 137,65" />
+      <polygon id="dehiscence-zone-3" class="fill-deep ink" points="112,190 119,191 116,207 108,206" />
+      <polygon id="dehiscence-zone-4" class="fill-deep ink" points="137,191 144,190 148,206 140,207" />
+    </g>
+    <rect id="false-septum" class="fill-accent ink" x="124" y="64" width="8" height="128" />
+    <g id="repla">
+      <path id="replum-top" class="fill-deep ink" d="M116 49 Q128 45 140 49 L137 66 Q128 69 119 66 Z" />
+      <path id="replum-bottom" class="fill-deep ink" d="M119 190 Q128 187 137 190 L140 207 Q128 211 116 207 Z" />
+    </g>
+    <g id="funiculi">
+      <path id="funiculus-left" class="fill-accent ink" d="M120 66 C108 76 100 88 94 104 L102 108 C108 94 114 82 124 74 Z" />
+      <path id="funiculus-right" class="fill-accent ink" d="M136 190 C148 180 156 168 162 152 L154 148 C148 162 142 174 132 182 Z" />
+    </g>
+    <g id="seeds">
+      <ellipse id="seed-left" class="fill-deep ink" cx="84" cy="128" rx="22" ry="28" />
+      <ellipse id="seed-right" class="fill-deep ink" cx="172" cy="128" rx="22" ry="28" />
+    </g>
+  </g>
+</svg>

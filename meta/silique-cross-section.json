@@ -1,0 +1,51 @@
+{
+  "id": "silique-cross-section",
+  "name": "Silique Cross-Section (Brassicaceae)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "silique",
+    "arabidopsis-silique",
+    "brassicaceae-fruit",
+    "replum",
+    "false-septum",
+    "dehiscence-zone"
+  ],
+  "description": {
+    "biology": "Pure 2D transverse section of a Brassicaceae **silique** (such as *Arabidopsis thaliana* or *Brassica napus*): two lateral carpel **valves** (`valves`) meet two sturdy median **repla** (`repla`, placental frames) across four narrow **valve-margin dehiscence zones** (`dehiscence-zones`) where pod shattering occurs upon maturity. A thin central **false septum** (`false-septum`) divides the fruit into two locules, each containing a **seed** (`seeds`) suspended from a replum by a closed curved **funiculus** (`funiculi`).",
+    "parts": {
+      "locule-cavity": "Bilocular fruit interior divided by the false septum.",
+      "valves": "Two lateral protective fruit valves (`valve-left`, `valve-right`).",
+      "repla": "Two median vascularized placental frames (`replum-top`, `replum-bottom`).",
+      "dehiscence-zones": "Four narrow separation/lignification strips (`dehiscence-zone-1`..`4`) at the valve–replum junctions.",
+      "false-septum": "Central membranous septum partitioning the two locules.",
+      "funiculi": "Closed stalks (`funiculus-left`, `funiculus-right`) connecting the seeds to the repla.",
+      "seeds": "Two developing seeds (`seed-left`, `seed-right`), one per locule."
+    },
+    "scope": "Transverse cross-section of a mature indehisced Brassicaceae silique. External side-view siliques (`silique-side`) are reserved for a future companion icon. Pairs with `floral-diagram-arabidopsis` and `seed-arabidopsis-longitudinal`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-silique-green",
+      "name": "Botanical Brassicaceae Silique Palette",
+      "rationale": "Chlorophyll-green valves (#8ac998), deeper repla (#5a9e6f), contrasting gold dehiscence margins (#f6d878), cream false septum and funiculi (#f3e8d2), and warm seed-brown seeds (#c9a27a).",
+      "fills": {
+        "locule-cavity": "#f8faf5",
+        "valves": "#8ac998",
+        "repla": "#5a9e6f",
+        "dehiscence-zones": "#f6d878",
+        "false-septum": "#f3e8d2",
+        "funiculi": "#e8d5a8",
+        "seeds": "#c9a27a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "floral-diagram-arabidopsis",
+      "seed-arabidopsis-longitudinal"
+    ]
+  }
+}
