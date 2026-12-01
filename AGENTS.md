@@ -2,7 +2,7 @@
 
 ## Principles & Scope
 
-- Author original, composable scientific vector elements from scratch covering plant cells & anatomy, molecular biology, epigenetics, RNA modifications, proteins, metabolism, plant interactors, labware, and bioinformatics. Never copy or trace Bioicons, published figures, or incompatible third-party assets; all artwork must remain compatible with `GPL-3.0-or-later`.
+- Author original, composable scientific vector elements from scratch covering plant cells & anatomy, molecular biology, epigenetics, RNA modifications, proteins, metabolism, plant interactors, labware, and bioinformatics. Never copy or trace Bioicons, published figures, or incompatible third-party assets; new artwork must comply with root `LICENSE.md` (the svgcase Asset Library License).
 - Each SVG depicts a single reusable object, structural component, attachable mark, or stable macromolecular complex — never multi-step pathway or mechanism scenes. Follow *Cell*, *Nature Reviews*, and *Science* review conventions: calm architectural macromolecular contours, scholarly desaturated mineral palettes in `icons-color/`, and authoritative biological precision without forcing mechanical Lego-brick reuse of earlier icons when natural proportions differ. Generalized protein and complex schematics do not claim species-specific atomic coordinates, but must encode **authentic biological meaning**: canonical subunit stoichiometry and closed selectable subunit boundaries, macromolecular polarity/handedness, signature functional cavities/grooves, and true membrane/lumen topology — never empty geometric shells.
 
 ## File Layout, Naming & Metadata
