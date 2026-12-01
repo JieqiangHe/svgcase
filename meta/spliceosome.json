@@ -1,0 +1,66 @@
+{
+  "id": "spliceosome",
+  "zh": "催化剪接体与内含子套索复合物",
+  "en": "Catalytic Spliceosome & Intron Lariat",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "nucleic-acids",
+    "transcription"
+  ],
+  "aliases": [
+    "spliceosome",
+    "snRNP",
+    "U2-U5-U6",
+    "intron-lariat",
+    "splicing-complex",
+    "剪接体",
+    "内含子套索",
+    "RNA剪接复合物"
+  ],
+  "description": {
+    "biology": "Cryo-EM-informed *Nature Reviews Molecular Cell Biology* / *Science* schematic of the active eukaryotic catalytic spliceosome (`C / P` complex; Shi / Nagai / Luhrmann architecture): `U2` (`u2-snrnp`) and `U6` (`u6-snrnp`) catalytic snRNPs sit above the `U5` snRNP / Prp8 scaffold (`u5-snrnp`), aligning cleaved `Exon 1` (`spliced-exon-1`) and `Exon 2` (`spliced-exon-2`) nose-to-nose for exon ligation while extruding the authentic single-stem `2'-5'` phosphodiester `Intron Lariat` loop (`lariat-loop` + `lariat-3p-tail`) closed at the branchpoint adenosine (`lariat-bp-a`).",
+    "parts": {
+      "u2-snrnp": "`U2` snRNP lobe recognizing the intronic branchpoint region.",
+      "u6-snrnp": "`U6` snRNP catalytic ribozyme lobe harboring the active-site Mg2+ center.",
+      "u5-snrnp": "Basal `U5` snRNP / Prp8 scaffold aligning `E1` and `E2` for Step-2 transesterification.",
+      "spliced-exon-1": "Cleaved 5' `Exon 1` (`E1`) poised for exon-exon ligation.",
+      "spliced-exon-2": "Downstream 3' `Exon 2` (`E2`) juxtaposed against `E1`.",
+      "lariat-loop": "Closed `2'-5'` phosphodiester intronic `Lariat` loop formed after Step-1 5'SS cleavage.",
+      "lariat-3p-tail": "Single 3' intronic tail descending from branchpoint `A` to the 3' splice junction.",
+      "lariat-bp-a": "Branchpoint adenosine (`A`) forming the three-way `2'-5'` / `3'-5'` lariat node.",
+      "label-lariat": "Crisp outlined vector `Lariat` notation."
+    },
+    "scope": "Depicts the active catalytic spliceosome engaged on `pre-mrna` prior to mature `mrna` release."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-catalytic-snrnp",
+      "zh": "NRMCB / Science 剪接体多亚基配色",
+      "en": "NRMCB Multi-snRNP & Lariat Palette",
+      "rationale": "Matches Exon 1 (#8eb4d6), Exon 2 (#bfe0d2), and branchpoint A (#f3d999) directly with pre-mrna while distinguishing U2 (#d4e6df), catalytic U6 (#e8c8be), and U5/Prp8 (#cbc0e6) in desaturated mineral tones.",
+      "fills": {
+        "lariat-loop": "#8c6d53",
+        "lariat-3p-tail": "#8c6d53",
+        "u2-snrnp": "#d4e6df",
+        "u6-snrnp": "#e8c8be",
+        "u5-snrnp": "#cbc0e6",
+        "spliced-exon-1": "#8eb4d6",
+        "spliced-exon-2": "#bfe0d2",
+        "lariat-bp-a": "#f3d999"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "pre-mrna",
+      "intron",
+      "exon"
+    ],
+    "pairsWith": [
+      "mrna",
+      "rna-pol-ii-elongating",
+      "rna-m6a-writer"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "rna-m6a-writer",
+  "zh": "RNA m⁶A 甲基转移酶复合物（METTL3/14/WTAP）",
+  "en": "m6A Writer Complex (METTL3-METTL14-WTAP)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "proteins"
+  ],
+  "aliases": [
+    "m6A-writer",
+    "METTL3",
+    "METTL14",
+    "WTAP",
+    "MTA-MTB-FIP37",
+    "MAC-complex",
+    "m6A甲基转移酶",
+    "m6A写入蛋白"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of the eukaryotic nuclear `N6-methyladenosine` (`m6A`) methyltransferase writer core (Zaccara, Ries & Jaffrey *NRMCB* 2019; Chuan He convention; plant `MTA-MTB-FIP37`): catalytic `METTL3` (`mettl3-subunit`) carrying the `S-adenosylmethionine` (`SAM`, `sam-cofactor`) methyl donor heterodimerizes with allosteric RNA-binding `METTL14` (`mettl14-subunit`) to form a concave ventral `DRACH`-motif RNA-binding groove, capped above by regulatory adaptor `WTAP` (`wtap-subunit`).",
+    "parts": {
+      "mettl3-subunit": "Catalytic methyltransferase subunit `METTL3` (plant `MTA`).",
+      "mettl14-subunit": "Allosteric target-RNA recognition partner `METTL14` (plant `MTB`) co-forming the ventral `DRACH` cleft.",
+      "wtap-subunit": "Regulatory nuclear speckle-localizing adaptor subunit `WTAP` (plant `FIP37`).",
+      "sam-cofactor": "Bound `SAM` (`S-adenosylmethionine`) methyl-group donor cofactor badge.",
+      "label-mettl3": "Crisp outlined vector `METTL3` notation.",
+      "label-mettl14": "Crisp outlined vector `METTL14` notation.",
+      "label-wtap": "Crisp outlined vector `WTAP` notation.",
+      "label-sam": "Crisp outlined vector `SAM` cofactor notation."
+    },
+    "scope": "Core heterotrimeric m6A writer catalytic complex that installs `mark-methyl` onto `pre-mrna` and `mrna`; paired functionally with `rna-m6a-reader`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-writer-warm",
+      "zh": "NRMCB 表观转录组 Writer 暖杏琥珀配色",
+      "en": "NRMCB Epitranscriptomic Writer Warm Palette",
+      "rationale": "Follows Zaccara et al. (Nat. Rev. Mol. Cell Biol. 2019) epitranscriptomic conventions: warm mineral apricot/tan for the METTL3-METTL14 catalytic heterodimer (#f2d5b8 / #e4be9c), muted lavender for WTAP (#d8cde8), and cofactor gold for SAM (#f6d878).",
+      "fills": {
+        "wtap-subunit": "#d8cde8",
+        "mettl3-subunit": "#f2d5b8",
+        "mettl14-subunit": "#e4be9c",
+        "sam-cofactor": "#f6d878"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-m6a-reader",
+      "pre-mrna",
+      "mrna",
+      "mark-methyl",
+      "rna-pol-ii-elongating"
+    ]
+  }
+}

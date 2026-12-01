@@ -1,0 +1,67 @@
+{
+  "id": "pre-mrna",
+  "zh": "前体信使 RNA（pre-mRNA）",
+  "en": "Precursor mRNA (pre-mRNA)",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids",
+    "rna-modifications",
+    "transcription",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "pre-mRNA",
+    "hnRNA",
+    "primary-transcript",
+    "unspliced-mRNA",
+    "前体mRNA",
+    "初级转录本",
+    "未剪接RNA"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of eukaryotic precursor mRNA (`pre-mRNA`, oriented `5' -> 3'` left-to-right): a co-transcriptional `5' m7G` cap (`cap-5p`) precedes `Exon 1` (`exon-1`, `E1`) and `Exon 2` (`exon-2`, `E2`) separated by an unspliced intron displaying the three conserved cis-splicing signals — `5' GU` splice donor (`label-gu`), internal branchpoint adenosine `A` (`branchpoint-a`), and `3' AG` splice acceptor (`label-ag`) beneath a canonical splicing bridge (`splice-caret`) — followed by an unpolyadenylated nascent `3'` transcript end.",
+    "parts": {
+      "cap-5p": "5' 7-methylguanosine (`m7G`) cap sphere linked via `cap-bridge`.",
+      "exon-1": "Upstream coding exon (`E1`).",
+      "exon-2": "Downstream coding exon (`E2`).",
+      "intron-backbone": "Intervening intronic RNA sequence (`x = 96..168`) excised during splicing.",
+      "branchpoint-a": "Conserved intronic branchpoint adenosine (`A`) whose 2'-OH attacks the 5' GU splice site.",
+      "splice-caret": "Canonical splicing junction bridge (`^`) connecting the 5' and 3' splice sites.",
+      "tail-3p-rna": "Nascent 3' transcript extension prior to cleavage and polyadenylation.",
+      "label-gu": "Outlined `GU` 5' splice-donor dinucleotide notation.",
+      "label-ag": "Outlined `AG` 3' splice-acceptor dinucleotide notation.",
+      "label-5p": "Outlined `5'` terminal polarity notation.",
+      "label-3p": "Outlined `3'` terminal polarity notation."
+    },
+    "scope": "Unspliced primary RNA transcript substrate for `spliceosome` and `rna-m6a-writer`; mature spliced & polyadenylated transcript is provided in `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-splicing-classic",
+      "zh": "NRMCB / Cell 双色外显子剪接标准配色",
+      "en": "NRMCB Two-Tone Exon Splicing Palette",
+      "rationale": "Follows Wilkinson et al. (Nat. Rev. Mol. Cell Biol. 2020) and Cell splicing conventions: sky-slate Exon 1 (#8eb4d6) and sage-mint Exon 2 (#bfe0d2) make subsequent exon-exon ligation immediately traceable, paired with an ochre-gold branchpoint adenosine (#f3d999).",
+      "fills": {
+        "cap-5p": "#7ea6c8",
+        "exon-1": "#8eb4d6",
+        "exon-2": "#bfe0d2",
+        "branchpoint-a": "#f3d999",
+        "splice-caret": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mrna"
+    ],
+    "pairsWith": [
+      "spliceosome",
+      "rna-m6a-writer",
+      "rna-pol-ii-elongating"
+    ],
+    "acceptsMarks": [
+      "mark-methyl",
+      "mark-acetyl"
+    ]
+  }
+}

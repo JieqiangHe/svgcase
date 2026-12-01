@@ -1,0 +1,56 @@
+{
+  "id": "rna-m6a-reader",
+  "zh": "RNA m⁶A 阅读器蛋白（YTH 芳香笼结构域）",
+  "en": "m6A Reader Protein (YTH Domain)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "proteins"
+  ],
+  "aliases": [
+    "m6A-reader",
+    "YTH",
+    "YTHDF1",
+    "YTHDF2",
+    "YTHDF3",
+    "YTHDC1",
+    "ECT2",
+    "ECT3",
+    "CPSF30-L",
+    "m6A阅读器",
+    "YTH结构域蛋白"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of a `YTH`-family `m6A` reader protein (mammalian `YTHDF1/2/3`, `YTHDC1`; plant `ECT2/3/4`; Zaccara *et al.* *NRMCB* 2019): a folded globular C-terminal `YTH` domain (`yth-domain`) displays an open ventral recognition pocket lined by a conserved tryptophan **aromatic cage** (`aromatic-cage`) selective for the methylated `N6-methyladenosine` (`m6A`) base, coupled to an upper N-terminal intrinsically disordered effector region (`Reader (IDR)`, `idr-domain`) that regulates mRNA stability, translation, or biomolecular condensation.",
+    "parts": {
+      "yth-domain": "Globular `YTH` RNA-binding domain sculpted with an open `24 px` ventral `m6A`-binding cavity.",
+      "aromatic-cage": "Uniform horseshoe-shaped hydrophobic tryptophan aromatic-cage collar lining the `m6A` recognition pocket.",
+      "idr-domain": "Upper N-terminal low-complexity / intrinsically disordered effector region (`Reader (IDR)`).",
+      "label-yth": "Crisp outlined vector `YTH` domain notation.",
+      "label-idr": "Crisp outlined vector `Reader (IDR)` domain notation."
+    },
+    "scope": "Generalized YTH-family m6A reader compatible with `mrna`, `pre-mrna`, and `mark-methyl`; paired with `rna-m6a-writer`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-reader-seafoam",
+      "zh": "NRMCB 表观转录组 Reader 海沫青绿配色",
+      "en": "NRMCB YTH Reader Seafoam-Teal Palette",
+      "rationale": "Contrasts cleanly against warm amber Writers (#f2d5b8) using cool seafoam-teal (#95cfc0 YTH, #5e9e8f aromatic cage, #d7efe8 IDR), following Zaccara & Jaffrey NRMCB and Chuan He Cell review conventions.",
+      "fills": {
+        "idr-domain": "#d7efe8",
+        "yth-domain": "#95cfc0",
+        "aromatic-cage": "#5e9e8f"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-m6a-writer",
+      "mrna",
+      "pre-mrna",
+      "mark-methyl"
+    ]
+  }
+}
