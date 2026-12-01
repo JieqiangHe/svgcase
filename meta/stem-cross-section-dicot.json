@@ -1,0 +1,54 @@
+{
+  "id": "stem-cross-section-dicot",
+  "name": "Dicot Primary Stem Cross-Section",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "dicot-stem",
+    "eustele",
+    "stem-cross-section",
+    "primary-stem",
+    "vascular-ring"
+  ],
+  "description": {
+    "biology": "Pure 2D circular transverse section of a **primary dicot stem (eustele)**: a thin outer **cuticle** and uniseriate **epidermis** enclose a parenchymatous **cortex**, a single ring of **eight discrete open collateral vascular bundles** separated by medullary rays, and a central **pith** containing rounded parenchyma cells. Each bundle places **phloem** outward toward the epidermis, **xylem** inward toward the pith, and a narrow **fascicular cambium** strictly between them. Only primary anatomy is shown (no continuous interfascicular cambium ring, secondary xylem, or growth rings).",
+    "parts": {
+      "cuticle": "Outer hydrophobic waxy cuticle layer sheathing the stem epidermis.",
+      "epidermis": "Uniseriate epidermal ring (`epi-cell-1`..`16`).",
+      "cortex": "Ground cortical parenchyma surrounding the ring of vascular bundles.",
+      "phloem-bundles": "Outward-facing primary phloem caps (`phloem-1`..`8`) of the eight collateral bundles.",
+      "fascicular-cambium": "Discrete intrafascicular cambial bands (`cambium-1`..`8`) restricted inside each bundle.",
+      "xylem-bundles": "Inward-facing primary xylem wedges (`xylem-1`..`8`) pointing toward the pith.",
+      "pith": "Central ground-tissue pith cylinder.",
+      "pith-parenchyma": "Schematic central pith parenchyma cells (`pith-cell-1`..`7`)."
+    },
+    "scope": "Primary eustele stem anatomy prior to secondary thickening. Individual bundle histology is detailed in `vascular-bundle-dicot`, and monocot atactostele stems are shown in `stem-cross-section-monocot`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-dicot-stem",
+      "name": "Botanical Dicot Primary Stem Palette",
+      "rationale": "Matches leaf-cross-section tissue colors: wax-gold cuticle (#f6d878), pale green epidermis (#e9f2e1), soft cortex (#b0dbb9), sky-blue outer phloem (#93c5fd), bright chlorophyll fascicular cambium (#8ac998), terracotta inner xylem (#d97757), and cream pith (#f3e8d2).",
+      "fills": {
+        "cuticle": "#f6d878",
+        "epidermis": "#e9f2e1",
+        "cortex": "#b0dbb9",
+        "phloem-bundles": "#93c5fd",
+        "fascicular-cambium": "#8ac998",
+        "xylem-bundles": "#d97757",
+        "pith": "#f3e8d2",
+        "pith-parenchyma": "#fbf8f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "stem-cross-section-monocot",
+      "vascular-bundle-dicot",
+      "root-cross-section-dicot"
+    ]
+  }
+}

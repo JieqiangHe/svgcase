@@ -1,0 +1,57 @@
+{
+  "id": "shoot-apex-longitudinal",
+  "name": "Shoot Apex Longitudinal Section (SAM & Leaf Primordia)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "shoot-apical-meristem",
+    "SAM",
+    "tunica-corpus",
+    "L1-L2-L3",
+    "leaf-primordia",
+    "shoot-apex"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of an *Arabidopsis*-type **shoot apex** showing the dome-shaped **shoot apical meristem (`SAM`)** flanked by two emerging **leaf primordium** outgrowths (`leaf-primordium-left`, `leaf-primordium-right`). Encodes canonical tunica–corpus cellular layering: single-cell **L1** (`tunica-l1`) and **L2** (`tunica-l2`) tunica layers dividing strictly anticlinally across the dome over the multi-plane dividing **L3 corpus** (`corpus-l3`) and underlying **stem parenchyma** (`stem-parenchyma`). Gene-expression domains (CZ, PZ, RZ, WUS/CLV3) are intentionally omitted as they are molecular rather than anatomical boundaries. Grasses and many monocots typically possess only a single-layer tunica (L1).",
+    "parts": {
+      "tunica-l1": "Outermost uniseriate epidermal tunica layer (`l1-cell-1`..`9`) with anticlinal walls arching over the SAM dome.",
+      "tunica-l2": "Sub-epidermal uniseriate tunica layer (`l2-cell-1`..`8`) maintaining regular anticlinal alignment.",
+      "corpus-l3": "Inner corpus dome cells dividing in multiple planes (`l3-cell-1`..`7`).",
+      "leaf-primordium-left": "Left emerging leaf primordium bulge with dermal sheath and internal developing mesophyll core.",
+      "leaf-primordium-right": "Right emerging leaf primordium bulge with dermal sheath and internal developing mesophyll core.",
+      "stem-parenchyma": "Basal vegetative stem ground parenchyma cells (`stem-cell-1`..`10`).",
+      "stem-ground-tissue": "Underlying shoot axis silhouette backing the cellular layers."
+    },
+    "scope": "Anatomical tunica–corpus shoot apex without molecular expression overlays (`WUS`/`CLV3`/`CZ`/`PZ`/`RZ`). Pairs with `root-tip-longitudinal` and `leaf-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-sam-histology",
+      "name": "Botanical Tunica-Corpus Shoot Apex Palette",
+      "rationale": "Uses leaf-cross-section chlorophyll tones: pale epidermal L1 (#e9f2e1), soft mint L2 (#b0dbb9), deeper meristematic L3 corpus (#8ac998), green leaf primordia (#b0dbb9) with pale cores (#e9f2e1), and warm cream basal stem parenchyma (#f3e8d2).",
+      "fills": {
+        "stem-ground-tissue": "#f3e8d2",
+        "primordium-left-body": "#b0dbb9",
+        "prim-left-core-1": "#e9f2e1",
+        "prim-left-core-2": "#e9f2e1",
+        "primordium-right-body": "#b0dbb9",
+        "prim-right-core-1": "#e9f2e1",
+        "prim-right-core-2": "#e9f2e1",
+        "tunica-l1": "#e9f2e1",
+        "tunica-l2": "#b0dbb9",
+        "corpus-l3": "#8ac998",
+        "stem-parenchyma": "#f3e8d2"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-tip-longitudinal",
+      "leaf-cross-section",
+      "stem-cross-section-dicot"
+    ]
+  }
+}
