@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f5f3fa }
+    .c2 { fill:#dcd4ec }
+    .c3 { fill:#9e8bc2 }
+    .c4 { fill:#ede8f7 }
+    .c5 { fill:#c2b5de }
+  </style>
+  <g id="nucleus">
+    <!-- Stroke-free nucleoplasm interior disc (never bridges open nuclear pores!) -->
+    <circle id="nucleoplasm" class="c1" cx="128" cy="128" r="82" />
+
+    <!-- Peripheral lamina-associated heterochromatin chromocenters (closed shapes tucked behind INM) -->
+    <g id="heterochromatin-domains">
+      <path id="chromocenter-1" class="c2 ink" d="M201 149 A76 76 0 0 1 183 181 Q170 152 201 149 Z" />
+      <path id="chromocenter-2" class="c2 ink" d="M73 181 A76 76 0 0 1 55 149 Q86 152 73 181 Z" />
+      <path id="chromocenter-3" class="c2 ink" d="M110 54 A76 76 0 0 1 146 54 Q128 80 110 54 Z" />
+    </g>
+
+    <!-- Prominent dense spherical Nucleolus with internal fibrillar center -->
+    <circle id="nucleolus" class="c3 ink" cx="116" cy="124" r="28" />
+    <circle id="fibrillar-center" class="c4 ink" cx="109" cy="117" r="9" />
+
+    <!-- Six double-membrane perinuclear cisternae where ONM & INM fold back and fuse at 6 open nuclear pores -->
+    <g id="nuclear-envelope">
+      <path id="envelope-cisterna-1" class="c5 ink" d="M218 137 A90 90 0 0 1 181 201 A7 7 0 0 1 173 189 A76 76 0 0 0 204 136 A7 7 0 0 1 218 137 Z" />
+      <path id="envelope-cisterna-2" class="c5 ink" d="M165 210 A90 90 0 0 1 91 210 A7 7 0 0 1 97 197 A76 76 0 0 0 159 197 A7 7 0 0 1 165 210 Z" />
+      <path id="envelope-cisterna-3" class="c5 ink" d="M75 201 A90 90 0 0 1 38 137 A7 7 0 0 1 52 136 A76 76 0 0 0 83 189 A7 7 0 0 1 75 201 Z" />
+      <path id="envelope-cisterna-4" class="c5 ink" d="M38 119 A90 90 0 0 1 75 55 A7 7 0 0 1 83 67 A76 76 0 0 0 52 120 A7 7 0 0 1 38 119 Z" />
+      <path id="envelope-cisterna-5" class="c5 ink" d="M91 46 A90 90 0 0 1 165 46 A7 7 0 0 1 159 59 A76 76 0 0 0 97 59 A7 7 0 0 1 91 46 Z" />
+      <path id="envelope-cisterna-6" class="c5 ink" d="M181 55 A90 90 0 0 1 218 119 A7 7 0 0 1 204 120 A76 76 0 0 0 173 67 A7 7 0 0 1 181 55 Z" />
+    </g>
+  </g>
+</svg>

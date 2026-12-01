@@ -1,0 +1,56 @@
+{
+  "id": "mitochondrion",
+  "zh": "线粒体（光滑外膜 · 连续内折嵴内膜 · mtDNA）",
+  "en": "Mitochondrion (Continuous Cristae Inner Membrane)",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "metabolism",
+    "membranes"
+  ],
+  "aliases": [
+    "mitochondrion",
+    "mitochondria",
+    "cristae",
+    "inner-mitochondrial-membrane",
+    "mtDNA",
+    "OXPHOS",
+    "线粒体",
+    "线粒体嵴"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Alberts* pure 2D longitudinal cross-section of a **Mitochondrion** strictly preserving double-membrane topology: a smooth **outer mitochondrial membrane** (`outer-membrane`) surrounds a **single continuous closed inner mitochondrial membrane** (`inner-membrane-matrix`) that invaginates deeply into five rounded **cristae** folds (keeping every crista lumen topologically continuous with the intermembrane space, with zero detached islands), enclosing the mitochondrial matrix with its closed circular **`mtDNA` genome** (`mtdna-ring`) and **mitoribosome / matrix granules** (`matrix-granule-1`..`3`).",
+    "parts": {
+      "outer-membrane": "Smooth porin-containing outer mitochondrial membrane.",
+      "inner-membrane-matrix": "Single continuous closed inner mitochondrial membrane invaginating into five cristae around the matrix.",
+      "mtdna-ring": "Closed concentric circular double-stranded mitochondrial DNA (`mtDNA`) ring.",
+      "matrix-granule-1": "Left matrix mitoribosome / divalent-cation granule.",
+      "matrix-granule-2": "Central matrix granule.",
+      "matrix-granule-3": "Right matrix granule."
+    },
+    "scope": "Bioenergetic double-membrane organelle; pairs with `chloroplast`, `nucleus`, and cellular energy metabolites (`atp-molecule`)."
+  },
+  "palettes": [
+    {
+      "id": "alberts-mitochondrion-terracotta",
+      "zh": "Alberts 经典暖陶红线粒体双膜配色",
+      "en": "Alberts Warm-Terracotta Mitochondrion Palette",
+      "rationale": "Follows Molecular Biology of the Cell convention: warm terracotta-coral intermembrane/crista space (#e6b39a) contrasted cleanly against ivory-cream mitochondrial matrix (#fdf6ec) and sky-blue circular mtDNA (#93c5fd).",
+      "fills": {
+        "outer-membrane": "#e6b39a",
+        "inner-membrane-matrix": "#fdf6ec",
+        "mtdna-ring": "#93c5fd",
+        "matrix-granule-1": "#d97757",
+        "matrix-granule-2": "#d97757",
+        "matrix-granule-3": "#d97757"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chloroplast",
+      "nucleus",
+      "vacuole"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chloroplast">
+    <!-- Outer plastid envelope membrane (pure 2D lens cross-section) -->
+    <path id="outer-envelope" class="fill-accent ink" d="M22 128 C22 70 68 48 128 48 C188 48 234 70 234 128 C234 186 188 208 128 208 C68 208 22 186 22 128 Z" />
+
+    <!-- Inner plastid envelope membrane enclosing chloroplast stroma -->
+    <path id="inner-envelope-stroma" class="fill ink" d="M32 128 C32 78 74 58 128 58 C182 58 224 78 224 128 C224 178 182 198 128 198 C74 198 32 178 32 128 Z" />
+
+    <!-- Stroma lamellae (fret thylakoid bridges tucked cleanly behind grana via Painter's Algorithm) -->
+    <g id="stroma-lamellae">
+      <rect id="stroma-lamella-1" class="fill-deep ink" x="86" y="106" width="30" height="8" rx="4" />
+      <rect id="stroma-lamella-2" class="fill-deep ink" x="142" y="118" width="30" height="8" rx="4" />
+    </g>
+
+    <!-- Three side-profile grana stacks of rounded-capsule thylakoid discs (ZERO 2.5D ellipses!) -->
+    <g id="granum-1">
+      <rect id="granum-1-sac-1" class="fill-accent ink" x="52" y="92" width="42" height="12" rx="6" />
+      <rect id="granum-1-sac-2" class="fill-accent ink" x="52" y="104" width="42" height="12" rx="6" />
+      <rect id="granum-1-sac-3" class="fill-accent ink" x="52" y="116" width="42" height="12" rx="6" />
+      <rect id="granum-1-sac-4" class="fill-accent ink" x="52" y="128" width="42" height="12" rx="6" />
+    </g>
+    <g id="granum-2">
+      <rect id="granum-2-sac-1" class="fill-accent ink" x="108" y="80" width="42" height="12" rx="6" />
+      <rect id="granum-2-sac-2" class="fill-accent ink" x="108" y="92" width="42" height="12" rx="6" />
+      <rect id="granum-2-sac-3" class="fill-accent ink" x="108" y="104" width="42" height="12" rx="6" />
+      <rect id="granum-2-sac-4" class="fill-accent ink" x="108" y="116" width="42" height="12" rx="6" />
+      <rect id="granum-2-sac-5" class="fill-accent ink" x="108" y="128" width="42" height="12" rx="6" />
+    </g>
+    <g id="granum-3">
+      <rect id="granum-3-sac-1" class="fill-accent ink" x="164" y="92" width="42" height="12" rx="6" />
+      <rect id="granum-3-sac-2" class="fill-accent ink" x="164" y="104" width="42" height="12" rx="6" />
+      <rect id="granum-3-sac-3" class="fill-accent ink" x="164" y="116" width="42" height="12" rx="6" />
+      <rect id="granum-3-sac-4" class="fill-accent ink" x="164" y="128" width="42" height="12" rx="6" />
+    </g>
+
+    <!-- Stromal inclusions: lenticular starch grain, closed circular cpDNA ring, and plastoglobules -->
+    <ellipse id="starch-granule" class="fill ink" cx="84" cy="166" rx="26" ry="11" />
+    <path id="cpdna-ring" class="fill-accent ink" fill-rule="evenodd" d="M152 153 A13 13 0 1 1 152 179 A13 13 0 1 1 152 153 Z M152 158 A8 8 0 1 0 152 174 A8 8 0 1 0 152 158 Z" />
+    <circle id="plastoglobule-1" class="fill-deep ink" cx="186" cy="162" r="5" />
+    <circle id="plastoglobule-2" class="fill-deep ink" cx="198" cy="152" r="4" />
+  </g>
+</svg>

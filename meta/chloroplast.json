@@ -1,0 +1,64 @@
+{
+  "id": "chloroplast",
+  "zh": "叶绿体（双层被膜 · 类囊体基粒 · 淀粉粒 · cpDNA）",
+  "en": "Chloroplast (Double Envelope & Grana Thylakoids)",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "metabolism",
+    "membranes"
+  ],
+  "aliases": [
+    "chloroplast",
+    "plastid",
+    "thylakoid-granum",
+    "stroma",
+    "cpDNA",
+    "photosynthesis-organelle",
+    "叶绿体",
+    "质体"
+  ],
+  "description": {
+    "biology": "Canonical *The Plant Cell* / *Nature Plants* pure 2D orthographic cross-section of a land-plant **Chloroplast**: a smooth **double-membrane plastid envelope** (`outer-envelope` + `inner-envelope-stroma`) encloses the aqueous stroma housing **three side-profile grana stacks** (`granum-1`, `granum-2`, `granum-3` composed of stacked rounded-capsule thylakoid discs) interconnected by **stroma lamellae** (`stroma-lamellae`), alongside a lenticular **assimilatory starch granule** (`starch-granule`), a closed circular **chloroplast genome (`cpDNA`, `cpdna-ring`)**, and lipid-rich **plastoglobules** (`plastoglobule-1`, `plastoglobule-2`).",
+    "parts": {
+      "outer-envelope": "Outer plastid envelope membrane bounding the intermembrane space.",
+      "inner-envelope-stroma": "Inner plastid envelope membrane enclosing the chloroplast stroma.",
+      "granum-1": "Left side-profile granum stack of four appressed thylakoid discs.",
+      "granum-2": "Central side-profile granum stack of five appressed thylakoid discs.",
+      "granum-3": "Right side-profile granum stack of four appressed thylakoid discs.",
+      "stroma-lamellae": "Unstacked fret thylakoid bridges (`stroma-lamella-1`, `stroma-lamella-2`) connecting adjacent grana.",
+      "starch-granule": "Lenticular transient starch granule synthesized in the stroma.",
+      "cpdna-ring": "Closed concentric double-stranded circular plastome (`cpDNA`) nucleoid.",
+      "plastoglobule-1": "Thylakoid-associated lipoprotein plastoglobule droplet.",
+      "plastoglobule-2": "Secondary stromal plastoglobule droplet."
+    },
+    "scope": "Whole-organelle plastid cross-section; pairs with molecular photosynthetic machinery (`atp-synthase-chloroplast`, `rubisco-l8s8`) and leaf tissue (`leaf-cross-section`)."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-chloroplast-botanical",
+      "zh": "The Plant Cell 植物叶绿体双膜翠绿配色",
+      "en": "The Plant Cell Botanical Chloroplast Palette",
+      "rationale": "Follows Taiz & Zeiger / The Plant Cell review conventions: soft sage-mint double envelope (#a8d5b5 / #eef8f0), deeper chlorophyll-sage grana and stroma lamellae (#74b88a / #5c9e73), cream starch grain (#fdf6e2), blue cpDNA (#93c5fd), and carotenoid-gold plastoglobules (#e9c46a).",
+      "fills": {
+        "outer-envelope": "#a8d5b5",
+        "inner-envelope-stroma": "#eef8f0",
+        "stroma-lamellae": "#5c9e73",
+        "granum-1": "#74b88a",
+        "granum-2": "#74b88a",
+        "granum-3": "#74b88a",
+        "starch-granule": "#fdf6e2",
+        "cpdna-ring": "#93c5fd",
+        "plastoglobule-1": "#e9c46a",
+        "plastoglobule-2": "#e9c46a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mitochondrion",
+      "nucleus",
+      "vacuole"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vacuole",
+  "zh": "植物中央大液泡与单层液泡膜（V-ATPase · TIP 水通道）",
+  "en": "Plant Central Vacuole & Tonoplast",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "membranes"
+  ],
+  "aliases": [
+    "vacuole",
+    "tonoplast",
+    "central-vacuole",
+    "lytic-vacuole",
+    "V-ATPase",
+    "TIP-aquaporin",
+    "turgor",
+    "液泡",
+    "液泡膜"
+  ],
+  "description": {
+    "biology": "Canonical *The Plant Cell* pure 2D schematic of a mature **Plant Central Lytic Vacuole**: bounded by a strictly **single-membrane tonoplast** (`tonoplast-lumen`), an apical **`V-ATPase` proton pump** (`vatpase-vo` transmembrane sector + cytosolic `vatpase-v1-head`) acidifies the vacuolar cell sap (`H+`, `proton-influx-arrow`), a lateral **`TIP` aquaporin** water channel (`tip-aquaporin-top`, `tip-aquaporin-bot`, `water-influx-arrow`) drives osmotic water influx and cell turgor, and a prismatic **calcium oxalate crystal** (`oxalate-crystal`) represents mineral/solute storage.",
+    "parts": {
+      "tonoplast-lumen": "Single-membrane tonoplast enclosing the acidic central vacuolar sap.",
+      "vatpase-vo": "Membrane-embedded `Vo` proton-translocating sector of the tonoplast `V-ATPase`.",
+      "vatpase-v1-head": "Cytosolic `V1` ATP-hydrolyzing head of the `V-ATPase`.",
+      "proton-influx-arrow": "Directional `H+` transport shaft acidifying the vacuolar lumen.",
+      "proton-arrow-tip": "Inward `H+` translocation arrowhead.",
+      "tip-aquaporin-top": "Upper transmembrane wall of the Tonoplast Intrinsic Protein (`TIP`) water channel.",
+      "tip-aquaporin-bot": "Lower transmembrane wall of the `TIP` aquaporin pore.",
+      "water-influx-arrow": "Osmotic water influx shaft across the `TIP` pore.",
+      "water-arrow-tip": "Inward water transport arrowhead.",
+      "oxalate-crystal": "Stored vacuolar calcium oxalate prism crystal.",
+      "label-hplus": "Outlined `Liberation Sans Bold` luminal `H+` acidification notation.",
+      "label-vacuole": "Outlined `Liberation Sans Bold` `Vacuole` compartment notation.",
+      "label-tonoplast": "Outlined `Liberation Sans Bold` single-membrane `Tonoplast` notation."
+    },
+    "scope": "Signature single-membrane plant turgor and storage organelle; contrasts structurally with double-membrane `chloroplast`, `mitochondrion`, and `nucleus`."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-vacuole-aqua-apricot",
+      "zh": "The Plant Cell 澄澈液泡蓝与杏黄质子泵配色",
+      "en": "The Plant Cell Aqua Vacuole & Apricot V-ATPase Palette",
+      "rationale": "Follows plant cell physiology schematics: translucent glacier-aqua cell sap (#e6f4f8), warm apricot V-ATPase (#f0c29c / #e09f6d) with crimson H+ acidification (#c85a48), and cerulean TIP aquaporin (#8ecae6).",
+      "fills": {
+        "tonoplast-lumen": "#e6f4f8",
+        "vatpase-vo": "#f0c29c",
+        "vatpase-v1-head": "#e09f6d",
+        "proton-influx-arrow": "#c85a48",
+        "proton-arrow-tip": "#c85a48",
+        "tip-aquaporin-top": "#8ecae6",
+        "tip-aquaporin-bot": "#8ecae6",
+        "water-influx-arrow": "#2b6cb0",
+        "water-arrow-tip": "#2b6cb0",
+        "oxalate-crystal": "#f8fafc"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chloroplast",
+      "mitochondrion",
+      "golgi-apparatus"
+    ]
+  }
+}

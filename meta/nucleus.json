@@ -1,0 +1,59 @@
+{
+  "id": "nucleus",
+  "zh": "细胞核（核孔回折双层核膜 · 核仁 · 染色质中心）",
+  "en": "Cell Nucleus (Double Envelope, Nuclear Pores & Nucleolus)",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "nucleus",
+    "nuclear-envelope",
+    "nuclear-pore-complex",
+    "NPC",
+    "nucleolus",
+    "chromocenter",
+    "细胞核",
+    "核仁"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *The Plant Cell* 2D equatorial cross-section of a eukaryotic **Cell Nucleus**: six perinuclear **double-membrane envelope cisternae** (`nuclear-envelope`: `envelope-cisterna-1`..`6`) explicitly fold their outer nuclear membrane (`ONM`) back into their inner nuclear membrane (`INM`) at **six open nuclear pore channels**, enclosing `nucleoplasm` with peripheral lamina-associated **heterochromatin chromocenters** (`heterochromatin-domains`) and a dense spherical **Nucleolus** (`nucleolus`) containing a pale **fibrillar center** (`fibrillar-center`, site of `rDNA` transcription).",
+    "parts": {
+      "nuclear-envelope": "Six closed double-membrane perinuclear cisternae (`envelope-cisterna-1`..`6`) fused at open nuclear pore margins.",
+      "nucleoplasm": "Interior nucleoplasmic compartment continuous through the six open nuclear pore channels.",
+      "heterochromatin-domains": "Peripheral inner-membrane-appressed heterochromatin chromocenters (`chromocenter-1`..`3`).",
+      "nucleolus": "Dense spherical ribonucleoprotein nucleolus condensate.",
+      "fibrillar-center": "Internal nucleolar fibrillar center (`FC`) housing active `rDNA` repeats."
+    },
+    "scope": "Whole-organelle nuclear compartment housing `nucleosome`, `chromatin-open-fiber`, `chromatin-closed-fiber`, `rna-pol-ii-elongating`, and `spliceosome`; continuous externally with `endoplasmic-reticulum`."
+  },
+  "palettes": [
+    {
+      "id": "cell-nucleus-lavender-plum",
+      "zh": "Cell 堇紫双层核膜与深紫核仁配色",
+      "en": "Cell Lavender Nuclear Envelope & Plum Nucleolus Palette",
+      "rationale": "Uses classic hematoxylin/Cell nuclear purples: soft lilac-lavender perinuclear cisternae (#c2b5de), pale lavender chromocenters (#dcd4ec), and rich plum nucleolus (#9e8bc2) over an airy nucleoplasm (#f5f3fa).",
+      "fills": {
+        "nucleoplasm": "#f5f3fa",
+        "heterochromatin-domains": "#dcd4ec",
+        "nucleolus": "#9e8bc2",
+        "fibrillar-center": "#ede8f7",
+        "nuclear-envelope": "#c2b5de"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "nucleosome",
+      "chromatin-open-fiber",
+      "chromatin-closed-fiber"
+    ],
+    "pairsWith": [
+      "chloroplast",
+      "mitochondrion",
+      "golgi-apparatus"
+    ]
+  }
+}

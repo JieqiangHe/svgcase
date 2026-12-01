@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mitochondrion">
+    <!-- Smooth outer mitochondrial membrane (rx=56, ry=72) -->
+    <rect id="outer-membrane" class="fill-accent ink" x="22" y="56" width="212" height="144" rx="56" ry="72" />
+
+    <!-- SINGLE continuous closed inner mitochondrial membrane folding inward into 5 cristae -->
+    <path id="inner-membrane-matrix" class="fill ink" d="M78 66 H82 Q86 66 86 72 V110 A7 7 0 0 0 100 110 V72 Q100 66 104 66 H120 Q124 66 124 72 V112 A7 7 0 0 0 138 112 V72 Q138 66 142 66 H156 Q160 66 160 72 V110 A7 7 0 0 0 174 110 V72 Q174 66 178 66 A46 62 0 0 1 178 190 H160 Q156 190 156 184 V144 A7 7 0 0 0 142 144 V184 Q142 190 138 190 H120 Q116 190 116 184 V144 A7 7 0 0 0 102 144 V184 Q102 190 98 190 H78 A46 62 0 0 1 78 66 Z" />
+
+    <!-- Closed circular mitochondrial genome (mtDNA) & mitoribosome matrix granules -->
+    <path id="mtdna-ring" class="fill-accent ink" fill-rule="evenodd" d="M62 115 A13 13 0 1 1 62 141 A13 13 0 1 1 62 115 Z M62 120 A8 8 0 1 0 62 136 A8 8 0 1 0 62 120 Z" />
+    <circle id="matrix-granule-1" class="fill-deep ink" cx="112" cy="106" r="4" />
+    <circle id="matrix-granule-2" class="fill-deep ink" cx="149" cy="106" r="4" />
+    <circle id="matrix-granule-3" class="fill-deep ink" cx="192" cy="132" r="4" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "id": "golgi-apparatus",
+  "zh": "高尔基体（顺反极性单层扁平囊叠层与分选囊泡）",
+  "en": "Golgi Apparatus (Polarized Cis-to-Trans Stack)",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "proteins",
+    "membranes"
+  ],
+  "aliases": [
+    "Golgi-stack",
+    "dictyosome",
+    "cis-Golgi",
+    "trans-Golgi-network",
+    "TGN",
+    "secretory-pathway",
+    "高尔基体",
+    "扁平囊"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *The Plant Cell* orthographic cross-section of a **Golgi Apparatus (Dictyosome)** stack: four polarized, gently curved **single-membrane flattened cisternae** with dilated fenestrated rims progress from the ER-receiving **`cis` face** (`cis-vesicle-1`, `cis-vesicle-2`, `cis-cisterna`) through two **`medial` glycosylation cisternae** (`medial-cisterna-1`, `medial-cisterna-2`) to the **`trans` / TGN sorting cisterna** (`trans-cisterna`) budding secretory and clathrin-coated transport vesicles (`tgn-vesicle-1`..`3`).",
+    "parts": {
+      "cis-vesicle-1": "Left incoming `COPII` ER-to-Golgi transport vesicle.",
+      "cis-vesicle-2": "Right incoming `cis`-Golgi transport vesicle.",
+      "cis-cisterna": "Receiving `cis`-Golgi single-membrane cisterna.",
+      "medial-cisterna-1": "Upper `medial`-Golgi processing cisterna.",
+      "medial-cisterna-2": "Lower `medial`-Golgi cell-wall polysaccharide / glycoprotein processing cisterna.",
+      "trans-cisterna": "Maturing `trans`-Golgi sorting cisterna.",
+      "tgn-vesicle-1": "Left budding secretory vesicle at the `trans` rim.",
+      "tgn-vesicle-2": "Right budding `TGN` sorting vesicle.",
+      "tgn-vesicle-3": "Apical `trans`-Golgi network (`TGN`) secretory vesicle.",
+      "label-cis": "Outlined `Liberation Sans Bold` `cis` entry-face polarity notation.",
+      "label-trans": "Outlined `Liberation Sans Bold` `trans` exit-face polarity notation."
+    },
+    "scope": "Central secretory-pathway sorting organelle; pairs upstream with `nucleus` / `endoplasmic-reticulum` and downstream with `vacuole` and plasma-membrane `membrane-bilayer`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-golgi-ochre-gradient",
+      "zh": "NRMCB 顺反成熟暖赭渐变高尔基体配色",
+      "en": "NRMCB Cis-to-Trans Warm-Ochre Maturation Palette",
+      "rationale": "Encodes cisternal maturation polarity from pale sand-cream at the cis entry face (#f6e6cf / #f3dcc0) through warm ochre medial sacs (#e9c29b / #e2b287) to rich terracotta-amber at the trans sorting face (#d4956a).",
+      "fills": {
+        "cis-vesicle-1": "#f6e6cf",
+        "cis-vesicle-2": "#f6e6cf",
+        "cis-cisterna": "#f3dcc0",
+        "medial-cisterna-1": "#e9c29b",
+        "medial-cisterna-2": "#e2b287",
+        "trans-cisterna": "#d4956a",
+        "tgn-vesicle-1": "#e2b287",
+        "tgn-vesicle-2": "#d4956a",
+        "tgn-vesicle-3": "#d4956a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nucleus",
+      "vacuole",
+      "chloroplast"
+    ]
+  }
+}
