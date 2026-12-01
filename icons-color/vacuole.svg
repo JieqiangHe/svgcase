@@ -9,35 +9,59 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#e6f4f8 }
-    .c2 { fill:#f0c29c }
-    .c3 { fill:#e09f6d }
-    .c4 { fill:#c85a48 }
-    .c5 { fill:#8ecae6 }
-    .c6 { fill:#2b6cb0 }
-    .c7 { fill:#f8fafc }
-    .s1 { stroke:#c85a48 }
-    .s2 { stroke:#2b6cb0 }
+    .c2 { fill:#d89a6c }
+    .c3 { fill:#efc199 }
+    .c4 { fill:#fae3cc }
+    .c5 { fill:#e8b082 }
+    .c6 { fill:#d48f5c }
+    .c7 { fill:#c85a48 }
+    .c8 { fill:#ffffff }
+    .c9 { fill:#8ecae6 }
+    .c10 { fill:#2b6cb0 }
+    .c11 { fill:#dbeafe }
+    .c12 { fill:#93c5fd }
+    .s1 { stroke:#8c6d53 }
+    .s2 { stroke:#c85a48 }
+    .s3 { stroke:#2b6cb0 }
   </style>
   <g id="vacuole">
-    <!-- Turgid plant central vacuole bounded by a SINGLE tonoplast membrane -->
-    <rect id="tonoplast-lumen" class="c1 ink" x="34" y="48" width="184" height="168" rx="68" />
+    <!-- Organic turgid kidney-shaped central vacuole bounded by a SINGLE tonoplast membrane -->
+    <path id="tonoplast-lumen" class="c1 ink" d="M36 142 C32 94 60 56 106 56 C126 56 138 62 156 62 C192 62 216 90 216 136 C216 186 182 220 126 220 C70 220 40 188 36 142 Z" />
 
-    <!-- Orthogonal Tonoplast V-ATPase proton pump on top membrane pumping H+ into acidic sap -->
-    <rect id="vatpase-vo" class="c2 ink" x="114" y="38" width="24" height="20" rx="6" />
-    <circle id="vatpase-v1-head" class="c3 ink" cx="126" cy="29" r="10" />
-    <path id="proton-influx-arrow" class="ink s1" fill="none" d="M126 62 V84" />
-    <polygon id="proton-arrow-tip" class="c4" points="122,82 126,90 130,82" />
+    <!-- Architectural Tonoplast V-ATPase Proton Pump centered on upper-right membrane shoulder -->
+    <path id="vatpase-stator" class="ink s1" fill="none" d="M168 62 C178 56 180 42 170 36" />
+    <rect id="vatpase-stalk" class="c2 ink" x="150" y="42" width="8" height="14" rx="2" />
+    <g id="vatpase-vo-barrel">
+      <rect id="vatpase-vo-1" class="c3 ink" x="139" y="51" width="10" height="24" rx="4" />
+      <rect id="vatpase-vo-2" class="c4 ink" x="149" y="51" width="10" height="24" rx="4" />
+      <rect id="vatpase-vo-3" class="c3 ink" x="159" y="51" width="10" height="24" rx="4" />
+    </g>
+    <g id="vatpase-v1-head">
+      <ellipse id="vatpase-v1-left" class="c5 ink" cx="144" cy="34" rx="9" ry="10" />
+      <ellipse id="vatpase-v1-right" class="c5 ink" cx="164" cy="34" rx="9" ry="10" />
+      <ellipse id="vatpase-v1-mid" class="c6 ink" cx="154" cy="33" rx="10" ry="11" />
+    </g>
+    <path id="proton-influx-arrow" class="ink s2" fill="none" d="M154 81 V103" />
+    <polygon id="proton-arrow-tip" class="c7" points="150,101 154,109 158,101" />
+    <path id="label-hplus" class="solid" d="M152 125 L152 121 L148 121 L148 125 L147 125 L147 117 L148 117 L148 120 L152 120 L152 117 L154 117 L154 125 L152 125 Z M159 122 L159 124 L158 124 L158 122 L155 122 L155 120 L158 120 L158 118 L159 118 L159 120 L161 120 L161 122 L159 122 Z" />
 
-    <!-- Tonoplast Intrinsic Protein (TIP) Aquaporin channel embedded orthogonally on right membrane -->
-    <rect id="tip-aquaporin-top" class="c5 ink" x="206" y="114" width="24" height="12" rx="5" />
-    <rect id="tip-aquaporin-bot" class="c5 ink" x="206" y="134" width="24" height="12" rx="5" />
-    <path id="water-influx-arrow" class="ink s2" fill="none" d="M236 130 H192" />
-    <polygon id="water-arrow-tip" class="c6" points="194,126 186,130 194,134" />
+    <!-- Sculpted Hourglass TIP Aquaporin Water Channel embedded flush on right tonoplast -->
+    <g id="tip-aquaporin">
+      <rect id="tip-channel-pore" class="c8" x="206" y="128" width="20" height="16" rx="4" />
+      <path id="tip-wall-top" class="c9 ink" d="M202 118 C210 116 222 116 230 118 C232 124 228 130 216 130 C204 130 200 124 202 118 Z" />
+      <path id="tip-wall-bot" class="c9 ink" d="M202 154 C200 148 204 142 216 142 C228 142 232 148 230 154 C222 156 210 156 202 154 Z" />
+    </g>
+    <path id="water-influx-arrow" class="ink s3" fill="none" d="M236 136 H190" />
+    <polygon id="water-arrow-tip" class="c10" points="192,132 184,136 192,140" />
 
-    <!-- Vacuolar calcium oxalate crystal prism & turgor/pH notation -->
-    <polygon id="oxalate-crystal" class="c7 ink" points="72,158 90,148 104,162 86,172" />
-    <path id="label-hplus" class="solid" d="M124 108 L124 104 L120 104 L120 108 L118 108 L118 99 L120 99 L120 103 L124 103 L124 99 L126 99 L126 108 L124 108 Z M131 104 L131 107 L130 107 L130 104 L127 104 L127 103 L130 103 L130 100 L131 100 L131 103 L134 103 L134 104 L131 104 Z" />
-    <path id="label-vacuole" class="solid" d="M104 140 L102 140 L99 130 L101 130 L103 137 Q103 137 103 138 L104 138 L104 137 L106 130 L108 130 L104 140 Z M111 140 Q110 140 109 140 Q109 139 109 138 Q109 137 109 136 Q110 136 112 136 L113 136 L113 135 Q113 134 113 134 Q113 134 112 134 Q112 134 111 134 Q111 134 111 135 L109 135 Q109 134 110 133 Q111 132 112 132 Q114 132 114 133 Q115 134 115 135 L115 138 Q115 138 115 139 Q115 139 116 139 Q116 139 116 139 L116 140 Q116 140 116 140 Q116 140 116 140 Q115 140 115 140 Q115 140 115 140 Q114 140 114 140 Q114 139 113 139 L113 139 Q113 140 111 140 Z M113 137 L112 137 Q112 137 111 137 Q111 137 111 137 Q111 137 111 138 Q111 138 111 139 Q111 139 112 139 Q112 139 112 139 Q113 138 113 138 Q113 137 113 137 L113 137 Z M120 140 Q119 140 118 139 Q117 138 117 136 Q117 135 118 133 Q119 132 120 132 Q122 132 123 133 Q123 134 124 135 L122 135 Q122 134 121 134 Q121 134 120 134 Q119 134 119 136 Q119 139 120 139 Q121 139 121 138 Q122 138 122 137 L124 138 Q124 138 123 139 Q123 139 122 140 Q121 140 120 140 Z M127 133 L127 137 Q127 139 128 139 Q129 139 129 138 Q130 138 130 137 L130 133 L132 133 L132 138 Q132 139 132 140 L130 140 Q130 139 130 139 L130 139 Q130 139 129 140 Q128 140 128 140 Q126 140 126 139 Q125 139 125 137 L125 133 L127 133 Z M141 136 Q141 138 140 139 Q139 140 137 140 Q136 140 135 139 Q134 138 134 136 Q134 135 135 133 Q136 132 137 132 Q139 132 140 133 Q141 134 141 136 Z M139 136 Q139 135 139 134 Q138 134 137 134 Q136 134 136 136 Q136 138 136 138 Q136 139 137 139 Q139 139 139 136 Z M143 140 L143 130 L145 130 L145 140 L143 140 Z M150 140 Q148 140 147 139 Q146 138 146 136 Q146 134 147 133 Q148 132 150 132 Q151 132 152 134 Q153 135 153 137 L153 137 L148 137 Q148 138 149 138 Q149 139 150 139 Q151 139 151 138 L153 138 Q152 140 150 140 Z M150 134 Q149 134 149 134 Q148 135 148 135 L151 135 Q151 135 151 134 Q150 134 150 134 Z" />
-    <path id="label-tonoplast" class="solid" d="M103 192 L103 198 L101 198 L101 192 L99 192 L99 190 L106 190 L106 192 L103 192 Z M112 195 Q112 197 111 197 Q111 198 109 198 Q108 198 107 197 Q106 196 106 195 Q106 194 107 193 Q108 192 109 192 Q111 192 111 193 Q112 194 112 195 Z M111 195 Q111 194 110 194 Q110 193 109 193 Q108 193 108 195 Q108 196 108 197 Q109 197 109 197 Q111 197 111 195 Z M117 198 L117 195 Q117 193 116 193 Q116 193 115 194 Q115 194 115 195 L115 198 L114 198 L114 193 Q114 193 114 193 Q114 192 113 192 L115 192 Q115 192 115 193 Q115 193 115 193 L115 193 Q115 193 116 192 Q116 192 117 192 Q118 192 118 193 Q119 193 119 194 L119 198 L117 198 Z M126 195 Q126 197 125 197 Q124 198 123 198 Q122 198 121 197 Q120 196 120 195 Q120 194 121 193 Q122 192 123 192 Q124 192 125 193 Q126 194 126 195 Z M124 195 Q124 194 124 194 Q124 193 123 193 Q122 193 122 195 Q122 196 122 197 Q122 197 123 197 Q124 197 124 195 Z M133 195 Q133 197 132 197 Q132 198 131 198 Q130 198 130 198 Q129 198 129 197 L129 197 Q129 197 129 198 L129 200 L127 200 L127 194 Q127 193 127 192 L129 192 Q129 192 129 193 Q129 193 129 193 L129 193 Q129 192 131 192 Q132 192 132 193 Q133 194 133 195 Z M131 195 Q131 193 130 193 Q130 193 129 194 Q129 194 129 195 Q129 196 129 197 Q130 197 130 197 Q131 197 131 195 Z M134 198 L134 190 L136 190 L136 198 L134 198 Z M139 198 Q138 198 138 198 Q137 197 137 196 Q137 195 138 195 Q138 195 139 194 L141 194 L141 194 Q141 194 140 193 Q140 193 140 193 Q139 193 139 193 Q139 193 139 194 L137 194 Q138 193 138 193 Q139 192 140 192 Q141 192 142 193 Q142 193 142 194 L142 196 Q142 197 142 197 Q142 197 143 197 Q143 197 143 197 L143 198 Q143 198 143 198 Q143 198 143 198 Q142 198 142 198 Q142 198 142 198 Q141 198 141 198 Q141 198 141 197 L141 197 Q140 198 139 198 Z M141 195 L140 195 Q139 195 139 195 Q139 196 139 196 Q139 196 139 196 Q139 197 139 197 Q139 197 139 197 Q140 197 140 197 Q140 197 140 196 Q141 196 141 196 L141 195 Z M149 196 Q149 197 148 198 Q147 198 146 198 Q145 198 144 198 Q144 197 143 197 L145 196 Q145 197 145 197 Q145 197 146 197 Q147 197 147 197 Q147 197 147 196 Q147 196 147 196 Q147 196 146 196 Q145 195 145 195 Q144 195 144 195 Q144 194 144 194 Q144 193 144 193 Q145 192 146 192 Q147 192 148 192 Q148 193 149 194 L147 194 Q147 193 147 193 Q147 193 146 193 Q146 193 145 193 Q145 193 145 194 Q145 194 145 194 Q146 194 146 194 Q147 194 147 195 Q148 195 148 195 Q148 195 149 195 Q149 196 149 196 Z M152 198 Q151 198 151 198 Q150 197 150 197 L150 193 L150 193 L150 192 L150 192 L151 191 L152 191 L152 192 L153 192 L153 193 L152 193 L152 196 Q152 197 152 197 Q152 197 152 197 Q153 197 153 197 L153 198 Q152 198 152 198 Z" />
+    <!-- 3D-Faceted Monoclinic Calcium Oxalate Crystal Prism (3 closed abutting facets) -->
+    <g id="oxalate-crystal">
+      <polygon id="crystal-facet-top" class="c8 ink" points="72,158 102,142 126,155 96,171" />
+      <polygon id="crystal-facet-left" class="c11 ink" points="72,158 96,171 96,188 72,175" />
+      <polygon id="crystal-facet-right" class="c12 ink" points="96,171 126,155 126,172 96,188" />
+    </g>
+
+    <!-- Subtle acidic lumen pH cue (clean, minimal, authoritative plant physiology!) -->
+    <path id="label-ph" class="solid" d="M86 105 Q86 106 85 107 Q85 108 84 108 Q83 108 83 108 Q82 108 82 107 L82 107 Q82 107 82 108 L82 110 L80 110 L80 103 Q80 102 80 102 L82 102 Q82 102 82 102 Q82 102 82 103 L82 103 Q82 102 84 102 Q85 102 85 102 Q86 103 86 105 Z M84 105 Q84 103 83 103 Q82 103 82 103 Q82 104 82 105 Q82 106 82 106 Q82 107 83 107 Q84 107 84 105 Z M93 108 L93 104 L89 104 L89 108 L88 108 L88 100 L89 100 L89 103 L93 103 L93 100 L95 100 L95 108 L93 108 Z M106 105 Q106 107 105 107 Q104 108 102 108 Q101 108 100 108 Q100 107 100 106 L101 106 Q101 106 102 107 Q102 107 102 107 Q103 107 103 106 Q104 106 104 105 Q104 105 103 104 Q103 104 103 104 Q102 104 101 104 L100 104 L100 100 L105 100 L105 101 L102 101 L101 103 Q102 103 103 103 Q104 103 105 103 Q106 104 106 105 Z M107 108 L107 106 L109 106 L109 108 L107 108 Z M116 105 Q116 107 115 107 Q114 108 113 108 Q112 108 111 108 Q110 107 110 106 L112 106 Q112 106 112 107 Q112 107 113 107 Q114 107 114 106 Q114 106 114 105 Q114 105 114 104 Q114 104 113 104 Q112 104 112 104 L110 104 L110 100 L115 100 L115 101 L112 101 L112 103 Q112 103 113 103 Q115 103 115 103 Q116 104 116 105 Z" />
   </g>
 </svg>

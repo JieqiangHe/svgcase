@@ -17,24 +17,26 @@
     "endomembrane-network"
   ],
   "description": {
-    "biology": "Canonical *Cell* / *The Plant Cell* pure 2D cross-section of the **Endoplasmic Reticulum (`ER`)**: a **single continuous closed single-membrane cisternal lumen** (`er-continuous-lumen`) unites flattened **Rough ER (`RER`) sheets** studded on their cytosolic face with membrane-bound `80S` ribosomes (`rer-ribosomes`) and anastomosing **Smooth ER (`SER`) tubules** budding a `COPII` secretory exit vesicle (`ser-exit-vesicle`).",
+    "biology": "Canonical *Cell* / *The Plant Cell* wordless pure 2D cross-section of the **Endoplasmic Reticulum (`ER`)**: four concentric, smoothly filleted curved **Rough ER (`RER`) cisternal sheets** (`rer-continuous-lumen`) studded along their cytosolic surfaces with membrane-bound `80S` ribosomes (`rer-ribosomes`) transition seamlessly into slender branching curved **Smooth ER (`SER`) tubules** (`ser-tubule-network`) that bud off **`COPII` secretory exit vesicles** (`copii-vesicle-1`, `copii-vesicle-2`).",
     "parts": {
-      "er-continuous-lumen": "Single continuous closed ER membrane enclosing interconnected `RER` sheets and `SER` tubules.",
-      "rer-ribosomes": "Cytosolic `80S` ribosomes (`rer-ribosome-1`..`18`) co-translationally translocating proteins into the `RER` lumen.",
-      "ser-exit-vesicle": "Budding `COPII` transport vesicle exiting smooth ER toward the `cis`-Golgi.",
-      "label-rer": "Outlined `Liberation Sans Bold` `RER` rough-sheet domain notation.",
-      "label-ser": "Outlined `Liberation Sans Bold` `SER` smooth-tubule domain notation."
+      "rer-continuous-lumen": "Single continuous closed curved Rough ER cisternal sheet ribbon enclosing interconnected perinuclear cisternae.",
+      "ser-tubule-network": "Slender curved branching Smooth ER tubular network emerging off the outer ER crest for lipid synthesis and vesicle export.",
+      "copii-vesicle-1": "Larger budding `COPII` secretory exit vesicle lifting off an upper Smooth ER tubule.",
+      "copii-vesicle-2": "Smaller detached `COPII` transport vesicle trafficking toward the `cis`-Golgi.",
+      "rer-ribosomes": "Cytosolic `80S` ribosomes (`rer-ribosome-1`..`19`) organically arrayed along curved `RER` cisternal membranes."
     },
-    "scope": "Continuous endomembrane network bridging perinuclear `nucleus` membranes, `ribosome-80s-surface`, `golgi-apparatus`, and intercellular `plasmodesma` (`desmotubule`)."
+    "scope": "Wordless, rotation-friendly continuous endomembrane network bridging perinuclear `nucleus` envelopes, `ribosome-80s-surface`, `golgi-apparatus`, and intercellular `plasmodesma` (`desmotubule`)."
   },
   "palettes": [
     {
       "id": "cell-er-cerulean-slate",
       "name": "Cell Cerulean-Slate Continuous ER Palette",
-      "rationale": "Follows Alberts / Cell endomembrane color conventions: calm glacier-cerulean ER lumen (#dceaf5), slightly deeper budding COPII vesicle (#b8d4ea), and charcoal-slate bound 80S ribosomes (#475569).",
+      "rationale": "Follows Alberts / Cell endomembrane color conventions: calm glacier-cerulean RER sheets (#dcecf7), slightly deeper sky-blue SER tubules and budding COPII vesicles (#b8d6eb / #95bfd9), and charcoal-slate membrane-bound 80S ribosomes (#475569).",
       "fills": {
-        "er-continuous-lumen": "#dceaf5",
-        "ser-exit-vesicle": "#b8d4ea",
+        "ser-tubule-network": "#b8d6eb",
+        "rer-continuous-lumen": "#dcecf7",
+        "copii-vesicle-1": "#b8d6eb",
+        "copii-vesicle-2": "#95bfd9",
         "rer-ribosomes": "#475569"
       }
     }

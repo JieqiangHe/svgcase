@@ -11,64 +11,113 @@
     .c1 { fill:#f4f9f2 }
     .c2 { fill:#f6d878 }
     .c3 { fill:#e9f2e1 }
-    .c4 { fill:#7ec08d }
-    .c5 { fill:#a3d4ad }
-    .c6 { fill:#f3e8d2 }
-    .c7 { fill:#d97757 }
-    .c8 { fill:#93c5fd }
-    .c9 { fill:#5a9e6f }
-    .c10 { fill:#2b6cb0 }
+    .c4 { fill:#8ac998 }
+    .c5 { fill:#4e8f61 }
+    .c6 { fill:#b0dbb9 }
+    .c7 { fill:#f3e8d2 }
+    .c8 { fill:#fbf8f1 }
+    .c9 { fill:#d97757 }
+    .c10 { fill:#93c5fd }
+    .c11 { fill:#5a9e6f }
+    .c12 { fill:#2b6cb0 }
     .s1 { stroke:#2b6cb0 }
   </style>
   <g id="leaf-cross-section">
-    <!-- Intercellular air space & mesophyll background -->
-    <rect id="mesophyll-airspace" class="c1" x="28" y="64" width="200" height="132" />
+    <!-- Intercellular air space & vaulted sub-stomatal chamber backdrop -->
+    <rect id="mesophyll-airspace" class="c1" x="28" y="56" width="200" height="136" />
 
-    <!-- Waxy cuticle sealing adaxial leaf surface -->
-    <rect id="waxy-cuticle" class="c2 ink" x="26" y="36" width="204" height="10" rx="4" />
+    <!-- Adaxial waxy cuticle layer -->
+    <rect id="waxy-cuticle" class="c2 ink" x="26" y="32" width="204" height="8" rx="3" />
 
     <!-- Adaxial upper epidermis monolayer -->
     <g id="upper-epidermis">
-      <rect id="upper-epi-1" class="c3 ink" x="28" y="46" width="40" height="18" rx="4" />
-      <rect id="upper-epi-2" class="c3 ink" x="68" y="46" width="40" height="18" rx="4" />
-      <rect id="upper-epi-3" class="c3 ink" x="108" y="46" width="40" height="18" rx="4" />
-      <rect id="upper-epi-4" class="c3 ink" x="148" y="46" width="40" height="18" rx="4" />
-      <rect id="upper-epi-5" class="c3 ink" x="188" y="46" width="40" height="18" rx="4" />
+      <rect id="upper-epi-1" class="c3 ink" x="26" y="40" width="32" height="16" rx="4" />
+      <rect id="upper-epi-2" class="c3 ink" x="58" y="40" width="36" height="16" rx="4" />
+      <rect id="upper-epi-3" class="c3 ink" x="94" y="40" width="30" height="16" rx="4" />
+      <rect id="upper-epi-4" class="c3 ink" x="124" y="40" width="38" height="16" rx="4" />
+      <rect id="upper-epi-5" class="c3 ink" x="162" y="40" width="34" height="16" rx="4" />
+      <rect id="upper-epi-6" class="c3 ink" x="196" y="40" width="34" height="16" rx="4" />
     </g>
 
-    <!-- Columnar chloroplast-rich palisade mesophyll layer -->
+    <!-- Slender columnar palisade mesophyll parenchyma + peripheral chloroplasts -->
     <g id="palisade-mesophyll">
-      <rect id="palisade-1" class="c4 ink" x="29" y="64" width="38" height="58" rx="10" />
-      <rect id="palisade-2" class="c4 ink" x="69" y="64" width="38" height="58" rx="10" />
-      <rect id="palisade-3" class="c4 ink" x="109" y="64" width="38" height="58" rx="10" />
-      <rect id="palisade-4" class="c4 ink" x="149" y="64" width="38" height="58" rx="10" />
-      <rect id="palisade-5" class="c4 ink" x="189" y="64" width="38" height="58" rx="10" />
+      <rect id="palisade-1" class="c4 ink" x="27" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-2" class="c4 ink" x="56" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-3" class="c4 ink" x="85" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-4" class="c4 ink" x="114" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-5" class="c4 ink" x="143" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-6" class="c4 ink" x="172" y="56" width="29" height="58" rx="9" />
+      <rect id="palisade-7" class="c4 ink" x="201" y="56" width="28" height="58" rx="9" />
+    </g>
+    <g id="palisade-chloroplasts">
+      <circle id="pal-chl-1" class="c5 ink" cx="35" cy="74" r="3" />
+      <circle id="pal-chl-2" class="c5 ink" cx="48" cy="96" r="3" />
+      <circle id="pal-chl-3" class="c5 ink" cx="64" cy="74" r="3" />
+      <circle id="pal-chl-4" class="c5 ink" cx="77" cy="96" r="3" />
+      <circle id="pal-chl-5" class="c5 ink" cx="93" cy="74" r="3" />
+      <circle id="pal-chl-6" class="c5 ink" cx="106" cy="96" r="3" />
+      <circle id="pal-chl-7" class="c5 ink" cx="122" cy="74" r="3" />
+      <circle id="pal-chl-8" class="c5 ink" cx="135" cy="96" r="3" />
+      <circle id="pal-chl-9" class="c5 ink" cx="151" cy="74" r="3" />
+      <circle id="pal-chl-10" class="c5 ink" cx="164" cy="96" r="3" />
+      <circle id="pal-chl-11" class="c5 ink" cx="180" cy="74" r="3" />
+      <circle id="pal-chl-12" class="c5 ink" cx="193" cy="96" r="3" />
+      <circle id="pal-chl-13" class="c5 ink" cx="209" cy="74" r="3" />
+      <circle id="pal-chl-14" class="c5 ink" cx="221" cy="96" r="3" />
     </g>
 
-    <!-- Loosely arranged spongy mesophyll cells bordering sub-stomatal air chamber -->
+    <!-- Organically lobed, interconnected spongy mesophyll cells bridging around real air spaces -->
     <g id="spongy-mesophyll">
-      <ellipse id="spongy-cell-1" class="c5 ink" cx="50" cy="144" rx="18" ry="13" />
-      <ellipse id="spongy-cell-2" class="c5 ink" cx="56" cy="176" rx="20" ry="12" />
-      <ellipse id="spongy-cell-3" class="c5 ink" cx="114" cy="142" rx="19" ry="13" />
-      <ellipse id="spongy-cell-4" class="c5 ink" cx="132" cy="174" rx="17" ry="12" />
+      <path id="spongy-cell-1" class="c6 ink" d="M30 128 C30 116 48 115 60 122 C69 128 70 142 58 148 C48 152 44 146 36 146 C30 146 30 136 30 128 Z" />
+      <path id="spongy-cell-2" class="c6 ink" d="M62 142 C66 130 82 126 96 132 C104 136 106 146 98 152 C88 158 78 152 68 154 C61 155 60 148 62 142 Z" />
+      <path id="spongy-cell-3" class="c6 ink" d="M30 166 C30 154 46 150 58 154 C68 158 72 174 62 182 C52 188 30 182 30 166 Z" />
+      <path id="spongy-cell-4" class="c6 ink" d="M104 128 C106 116 124 114 136 122 C146 128 146 140 136 146 C126 150 118 144 110 144 C102 144 102 136 104 128 Z" />
+      <path id="spongy-cell-5" class="c6 ink" d="M116 164 C116 152 132 146 144 154 C152 160 150 178 138 184 C126 188 116 176 116 164 Z" />
     </g>
 
-    <!-- Lateral leaf vein (vascular bundle: bundle sheath + upper Xylem + lower Phloem) -->
-    <circle id="bundle-sheath" class="c6 ink" cx="190" cy="158" r="28" />
-    <path id="xylem-vessels" class="c7 ink" d="M170 156 A20 20 0 0 1 210 156 Z" />
-    <path id="phloem-sieve" class="c8 ink" d="M170 158 A20 20 0 0 0 210 158 Z" />
+    <!-- Authentic Lateral Leaf Vein: 8-cell Bundle Sheath Rosette + Xylem Vessels + Phloem Cells -->
+    <g id="bundle-sheath">
+      <circle id="bundle-sheath-1" class="c7 ink" cx="205" cy="162" r="11" />
+      <circle id="bundle-sheath-2" class="c7 ink" cx="190" cy="177" r="11" />
+      <circle id="bundle-sheath-3" class="c7 ink" cx="170" cy="177" r="11" />
+      <circle id="bundle-sheath-4" class="c7 ink" cx="155" cy="162" r="11" />
+      <circle id="bundle-sheath-5" class="c7 ink" cx="155" cy="142" r="11" />
+      <circle id="bundle-sheath-6" class="c7 ink" cx="170" cy="127" r="11" />
+      <circle id="bundle-sheath-7" class="c7 ink" cx="190" cy="127" r="11" />
+      <circle id="bundle-sheath-8" class="c7 ink" cx="205" cy="142" r="11" />
+    </g>
+    <circle id="vascular-stele" class="c8 ink" cx="180" cy="152" r="22" />
+    <g id="xylem-vessels">
+      <circle id="xylem-1" class="c9 ink" cx="171" cy="144" r="6" />
+      <circle id="xylem-2" class="c9 ink" cx="180" cy="140" r="7" />
+      <circle id="xylem-3" class="c9 ink" cx="189" cy="144" r="6" />
+    </g>
+    <g id="phloem-sieve">
+      <circle id="phloem-1" class="c10 ink" cx="170" cy="158" r="5" />
+      <circle id="phloem-2" class="c10 ink" cx="180" cy="160" r="5" />
+      <circle id="phloem-3" class="c10 ink" cx="190" cy="158" r="5" />
+      <circle id="phloem-4" class="c10 ink" cx="175" cy="167" r="4" />
+      <circle id="phloem-5" class="c10 ink" cx="185" cy="167" r="4" />
+    </g>
 
-    <!-- Abaxial lower epidermis interrupted by stomatal guard-cell pair & open stomatal pore -->
+    <!-- Abaxial lower epidermis flanking open stomatal pore at x=94 -->
     <g id="lower-epidermis">
-      <rect id="lower-epi-1" class="c3 ink" x="28" y="196" width="38" height="18" rx="4" />
-      <rect id="lower-epi-2" class="c3 ink" x="130" y="196" width="48" height="18" rx="4" />
-      <rect id="lower-epi-3" class="c3 ink" x="178" y="196" width="50" height="18" rx="4" />
+      <rect id="lower-epi-1" class="c3 ink" x="26" y="192" width="42" height="16" rx="4" />
+      <rect id="lower-epi-2" class="c3 ink" x="120" y="192" width="38" height="16" rx="4" />
+      <rect id="lower-epi-3" class="c3 ink" x="158" y="192" width="36" height="16" rx="4" />
+      <rect id="lower-epi-4" class="c3 ink" x="194" y="192" width="36" height="16" rx="4" />
     </g>
-    <ellipse id="guard-cell-left" class="c9 ink" cx="80" cy="205" rx="12" ry="9" />
-    <ellipse id="guard-cell-right" class="c9 ink" cx="114" cy="205" rx="12" ry="9" />
 
-    <!-- Stomatal gas-exchange arrow through open pore (x=97) -->
-    <path id="stomata-flux" class="ink s1" fill="none" d="M97 226 V174" />
-    <polygon id="stomata-arrow" class="c10" points="93,176 97,168 101,176" />
+    <!-- Thin abaxial waxy cuticle interrupted cleanly at the open stomatal pore -->
+    <rect id="lower-cuticle-left" class="c2 ink" x="26" y="208" width="54" height="6" rx="2" />
+    <rect id="lower-cuticle-right" class="c2 ink" x="108" y="208" width="122" height="6" rx="2" />
+
+    <!-- Paired curved kidney-shaped stomatal guard cells -->
+    <path id="guard-cell-left" class="c11 ink" d="M70 200 C70 192 82 190 89 194 C85 198 85 204 89 208 C82 212 70 208 70 200 Z" />
+    <path id="guard-cell-right" class="c11 ink" d="M118 200 C118 192 106 190 99 194 C103 198 103 204 99 208 C106 212 118 208 118 200 Z" />
+
+    <!-- Clean stomatal gas-exchange arrow terminating neatly inside sub-stomatal air cavity -->
+    <path id="stomata-flux" class="ink s1" fill="none" d="M94 230 V178" />
+    <polygon id="stomata-arrow" class="c12" points="90,180 94,172 98,180" />
   </g>
 </svg>

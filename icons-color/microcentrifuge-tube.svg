@@ -13,34 +13,38 @@
     .c3 { fill:#f8fafc }
     .c4 { fill:#bae6fd }
     .c5 { fill:#f6d878 }
-    .s1 { stroke:#64748b }
+    .s1 { stroke:#60a5fa }
+    .s2 { stroke:#64748b }
   </style>
   <g id="microcentrifuge-tube">
-    <!-- Flexible polypropylene hinge loop connecting open snap-cap to tube rim -->
-    <path id="hinge-strap" class="ink s1" fill="none" d="M106 78 C80 78 72 60 82 48" />
+    <!-- Molded integral polypropylene hinge strap flowing seamlessly from rim boss into snap-cap -->
+    <path id="hinge-strap" class="c1 ink" d="M108 77 C86 77 76 68 75 56 L82 54 C83 64 92 71 108 71 Z" />
 
-    <!-- Angled open flat-top snap-cap with inner sealing plug (upper-left) -->
-    <path id="snap-cap" class="c1 ink" d="M62 54 L108 28 L116 42 L70 68 Z" />
-    <path id="cap-sealing-plug" class="c2 ink" d="M80 56 L102 44 L107 52 L85 64 Z" />
+    <!-- Open flat-top snap-cap with chamfered inner sealing skirt -->
+    <path id="cap-sealing-plug" class="c2 ink" d="M86 58 L120 38 L124 46 C125 48 124 50 122 52 L96 67 C94 68 92 68 90 66 Z" />
+    <path id="snap-cap" class="c1 ink" d="M66 60 L126 25 C129 23 133 24 135 27 L138 32 L74 69 L69 67 C66 66 65 62 66 60 Z" />
 
-    <!-- Cylindrical-to-conical polypropylene microcentrifuge tube body -->
-    <path id="tube-body" class="c3 ink" d="M108 78 H180 V148 L154 216 C150 224 138 224 134 216 L108 148 Z" />
+    <!-- Translucent polypropylene 1.5 mL tube body with smooth G1 barrel-to-cone taper -->
+    <path id="tube-body" class="c3 ink" d="M110 76 H174 V134 C174 156 160 189 148 216 C145 223 139 223 136 216 C124 189 110 156 110 134 Z" />
 
-    <!-- Upper flared snap-lip collar (with right-hand thumb opener tab) -->
-    <rect id="tube-collar" class="c1 ink" x="102" y="72" width="90" height="10" rx="4" />
+    <!-- Rear meniscus waterline rim (1px detail behind liquid surface) -->
+    <path id="meniscus-back" class="ink detail s1" fill="none" d="M110 134 Q142 128 174 134" />
 
-    <!-- Aqueous reaction sample inside conical tube with concave meniscus -->
-    <path id="reaction-liquid" class="c4 ink" d="M114 136 Q144 144 174 136 V147 L151 208 C148 214 140 214 137 208 L114 147 Z" />
+    <!-- Aqueous reaction liquid sitting 100% FLUSH against exact inner/outer conical walls -->
+    <path id="reaction-liquid" class="c4 ink" d="M110 134 Q142 142 174 134 C174 156 160 189 148 216 C145 223 139 223 136 216 C124 189 110 156 110 134 Z" />
 
-    <!-- Centrifuged nucleic-acid / protein pellet nestled at conical tip -->
-    <ellipse id="tip-pellet" class="c5 ink" cx="144" cy="208" rx="7" ry="5" />
+    <!-- Centrifuged nucleic-acid / protein pellet nestled flush inside conical tip -->
+    <path id="tip-pellet" class="c5 ink" d="M133 207 Q142 203 151 207 L148 216 C145 223 139 223 136 216 Z" />
 
-    <!-- Volume graduation marks along barrel wall -->
+    <!-- Molded stepped snap-collar rim + ergonomic right-hand thumb-opener tab -->
+    <path id="tube-collar" class="c1 ink" d="M104 71 C104 69 106 68 108 68 H180 C186 68 190 70 190 73 C190 75 186 76 180 76 H108 C106 76 104 75 104 73 Z" />
+
+    <!-- Crisp etched volumetric graduation marks cleanly along upper barrel wall -->
     <g id="graduation-marks">
-      <line id="grad-mark-1" class="ink detail s1" x1="156" y1="98" x2="168" y2="98" />
-      <line id="grad-mark-2" class="ink detail s1" x1="156" y1="114" x2="168" y2="114" />
-      <line id="grad-mark-3" class="ink detail s1" x1="156" y1="130" x2="168" y2="130" />
-      <line id="grad-mark-4" class="ink detail s1" x1="156" y1="146" x2="168" y2="146" />
+      <line id="grad-mark-1" class="ink detail s2" x1="154" y1="92" x2="166" y2="92" />
+      <line id="grad-mark-2" class="ink detail s2" x1="158" y1="104" x2="166" y2="104" />
+      <line id="grad-mark-3" class="ink detail s2" x1="154" y1="116" x2="166" y2="116" />
+      <line id="grad-mark-4" class="ink detail s2" x1="158" y1="126" x2="166" y2="126" />
     </g>
   </g>
 </svg>

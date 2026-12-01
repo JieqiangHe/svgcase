@@ -16,21 +16,21 @@
     "turgor"
   ],
   "description": {
-    "biology": "Canonical *The Plant Cell* pure 2D schematic of a mature **Plant Central Lytic Vacuole**: bounded by a strictly **single-membrane tonoplast** (`tonoplast-lumen`), an apical **`V-ATPase` proton pump** (`vatpase-vo` transmembrane sector + cytosolic `vatpase-v1-head`) acidifies the vacuolar cell sap (`H+`, `proton-influx-arrow`), a lateral **`TIP` aquaporin** water channel (`tip-aquaporin-top`, `tip-aquaporin-bot`, `water-influx-arrow`) drives osmotic water influx and cell turgor, and a prismatic **calcium oxalate crystal** (`oxalate-crystal`) represents mineral/solute storage.",
+    "biology": "Canonical *The Plant Cell* pure 2D schematic of a mature turgid **Plant Central Lytic Vacuole**: an organic kidney-shaped **single-membrane tonoplast** (`tonoplast-lumen`) encloses acidic cell sap (`pH 5.5`, `label-ph`); an apical **`V-ATPase` proton pump** (`vatpase-vo-barrel` three-stave transmembrane ring, central `vatpase-stalk`, peripheral `vatpase-stator`, and cytosolic three-lobe `vatpase-v1-head`) pumps protons (`H+`, `proton-influx-arrow`, `proton-arrow-tip`) into the lumen; a lateral hourglass **`TIP` aquaporin** (`tip-aquaporin` with open transmembrane `tip-channel-pore`, `tip-wall-top`, and `tip-wall-bot`) conducts osmotic water influx (`water-influx-arrow`, `water-arrow-tip`); and a three-faceted monoclinic **calcium oxalate crystal** (`oxalate-crystal`) represents mineral storage.",
     "parts": {
-      "tonoplast-lumen": "Single-membrane tonoplast enclosing the acidic central vacuolar sap.",
-      "vatpase-vo": "Membrane-embedded `Vo` proton-translocating sector of the tonoplast `V-ATPase`.",
-      "vatpase-v1-head": "Cytosolic `V1` ATP-hydrolyzing head of the `V-ATPase`.",
+      "tonoplast-lumen": "Single-membrane organic tonoplast enclosing the acidic central vacuolar sap.",
+      "vatpase-stator": "Peripheral stator stalk stabilizing the `V-ATPase` rotor-stator assembly.",
+      "vatpase-stalk": "Central rotary stalk coupling `V1` ATP hydrolysis to `Vo` proton translocation.",
+      "vatpase-vo-barrel": "Membrane-embedded `Vo` proton-translocating barrel (`vatpase-vo-1`..`3`).",
+      "vatpase-v1-head": "Cytosolic three-lobe `V1` catalytic head (`vatpase-v1-left`, `vatpase-v1-mid`, `vatpase-v1-right`).",
       "proton-influx-arrow": "Directional `H+` transport shaft acidifying the vacuolar lumen.",
       "proton-arrow-tip": "Inward `H+` translocation arrowhead.",
-      "tip-aquaporin-top": "Upper transmembrane wall of the Tonoplast Intrinsic Protein (`TIP`) water channel.",
-      "tip-aquaporin-bot": "Lower transmembrane wall of the `TIP` aquaporin pore.",
-      "water-influx-arrow": "Osmotic water influx shaft across the `TIP` pore.",
-      "water-arrow-tip": "Inward water transport arrowhead.",
-      "oxalate-crystal": "Stored vacuolar calcium oxalate prism crystal.",
       "label-hplus": "Outlined `Liberation Sans Bold` luminal `H+` acidification notation.",
-      "label-vacuole": "Outlined `Liberation Sans Bold` `Vacuole` compartment notation.",
-      "label-tonoplast": "Outlined `Liberation Sans Bold` single-membrane `Tonoplast` notation."
+      "tip-aquaporin": "Hourglass Tonoplast Intrinsic Protein (`TIP`) water channel (`tip-channel-pore`, `tip-wall-top`, `tip-wall-bot`).",
+      "water-influx-arrow": "Osmotic water influx shaft across the open `TIP` aquaporin pore.",
+      "water-arrow-tip": "Inward water transport arrowhead.",
+      "oxalate-crystal": "Three-faceted monoclinic calcium oxalate crystal (`crystal-facet-top`, `crystal-facet-left`, `crystal-facet-right`).",
+      "label-ph": "Outlined `Liberation Sans Bold` acidic lumen `pH 5.5` indicator."
     },
     "scope": "Signature single-membrane plant turgor and storage organelle; contrasts structurally with double-membrane `chloroplast`, `mitochondrion`, and `nucleus`."
   },
@@ -38,18 +38,27 @@
     {
       "id": "plantcell-vacuole-aqua-apricot",
       "name": "The Plant Cell Aqua Vacuole & Apricot V-ATPase Palette",
-      "rationale": "Follows plant cell physiology schematics: translucent glacier-aqua cell sap (#e6f4f8), warm apricot V-ATPase (#f0c29c / #e09f6d) with crimson H+ acidification (#c85a48), and cerulean TIP aquaporin (#8ecae6).",
+      "rationale": "Follows plant cell physiology schematics: translucent glacier-aqua cell sap (#e6f4f8), warm apricot V-ATPase (#efc199 / #d48f5c) with crimson H+ acidification (#c85a48), cerulean TIP aquaporin (#8ecae6) framing an open white pore (#ffffff), and faceted ice-blue oxalate crystal (#ffffff / #dbeafe / #93c5fd).",
       "fills": {
         "tonoplast-lumen": "#e6f4f8",
-        "vatpase-vo": "#f0c29c",
-        "vatpase-v1-head": "#e09f6d",
+        "vatpase-stator": "#8c6d53",
+        "vatpase-stalk": "#d89a6c",
+        "vatpase-vo-1": "#efc199",
+        "vatpase-vo-2": "#fae3cc",
+        "vatpase-vo-3": "#efc199",
+        "vatpase-v1-left": "#e8b082",
+        "vatpase-v1-right": "#e8b082",
+        "vatpase-v1-mid": "#d48f5c",
         "proton-influx-arrow": "#c85a48",
         "proton-arrow-tip": "#c85a48",
-        "tip-aquaporin-top": "#8ecae6",
-        "tip-aquaporin-bot": "#8ecae6",
+        "tip-channel-pore": "#ffffff",
+        "tip-wall-top": "#8ecae6",
+        "tip-wall-bot": "#8ecae6",
         "water-influx-arrow": "#2b6cb0",
         "water-arrow-tip": "#2b6cb0",
-        "oxalate-crystal": "#f8fafc"
+        "crystal-facet-top": "#ffffff",
+        "crystal-facet-left": "#dbeafe",
+        "crystal-facet-right": "#93c5fd"
       }
     }
   ],
