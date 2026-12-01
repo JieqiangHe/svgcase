@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="stamen">
+    <path id="filament" class="fill ink" d="M121 112 H135 C135 156 137 196 140 230 H116 C119 196 121 156 121 112 Z" />
+    <path id="connective" class="fill-deep ink" d="M121 40 C123 35 133 35 135 40 V116 C133 121 123 121 121 116 Z" />
+    <g id="anther-thecae">
+      <path id="theca-left" class="fill-accent ink" d="M121 44 C114 28 96 24 88 38 C80 54 80 94 88 112 C96 126 114 124 121 110 Z" />
+      <path id="theca-right" class="fill-accent ink" d="M135 44 C142 28 160 24 168 38 C176 54 176 94 168 112 C160 126 142 124 135 110 Z" />
+    </g>
+    <g id="dehiscence-grooves">
+      <path id="stomium-left" class="ink detail" fill="none" d="M98 38 C93 60 93 90 98 112" />
+      <path id="stomium-right" class="ink detail" fill="none" d="M158 38 C163 60 163 90 158 112" />
+    </g>
+  </g>
+</svg>

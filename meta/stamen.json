@@ -1,0 +1,44 @@
+{
+  "id": "stamen",
+  "name": "Stamen",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "stamen",
+    "anther-and-filament",
+    "androecium",
+    "theca",
+    "connective"
+  ],
+  "description": {
+    "biology": "Pure 2D side profile of an angiosperm **stamen** oriented base-down: a closed, smoothly tapering **filament** supports a dithecal **anther** composed of two side-by-side pollen-bearing **thecae** (`theca-left`, `theca-right`) joined by a central **connective** (`connective`), with longitudinal **dehiscence grooves** (`dehiscence-grooves`) along each theca face.",
+    "parts": {
+      "filament": "Closed tapering stalk supporting the anther.",
+      "connective": "Central vascularized tissue uniting the two anther thecae.",
+      "anther-thecae": "Paired lateral anther lobes (`theca-left`, `theca-right`).",
+      "dehiscence-grooves": "Longitudinal stomium lines (`stomium-left`, `stomium-right`) marking the future pollen-release line."
+    },
+    "scope": "Whole-organ external side profile of a stamen. Internal four-locule anther wall histology appears in `anther-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-stamen-gold",
+      "name": "Botanical Pollen-Gold Stamen Palette",
+      "rationale": "Warm pollen-gold anther thecae (#f6d878), muted chlorophyll connective (#8ac998), and soft cream filament (#f3e8d2).",
+      "fills": {
+        "filament": "#f3e8d2",
+        "connective": "#8ac998",
+        "anther-thecae": "#f6d878"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "anther-cross-section",
+      "flower-dicot-longitudinal",
+      "pollen-grain-tricellular"
+    ]
+  }
+}

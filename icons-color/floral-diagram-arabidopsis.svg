@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8ac998 }
+    .c2 { fill:#fbcfe8 }
+    .c3 { fill:#f6d878 }
+    .c4 { fill:#fde68a }
+    .c5 { fill:#5a9e6f }
+    .c6 { fill:#f8faf5 }
+    .c7 { fill:#d97757 }
+  </style>
+  <g id="floral-diagram-arabidopsis">
+    <circle id="inflorescence-axis" class="solid" cx="128" cy="24" r="5" />
+    <g id="whorl-sepals">
+      <path id="sepal-median-adaxial" class="c1 ink" d="M89 60 Q104 43 128 35 Q152 43 167 60 A82 82 0 0 0 89 60 Z" />
+      <path id="sepal-median-abaxial" class="c1 ink" d="M167 208 Q152 225 128 233 Q104 225 89 208 A82 82 0 0 0 167 208 Z" />
+      <path id="sepal-lateral-left" class="c1 ink" d="M56 172 Q39 157 31 134 Q39 111 56 96 A80 80 0 0 0 56 172 Z" />
+      <path id="sepal-lateral-right" class="c1 ink" d="M200 96 Q217 111 225 134 Q217 157 200 172 A80 80 0 0 0 200 96 Z" />
+    </g>
+    <g id="whorl-petals">
+      <path id="petal-1" class="c2 ink" d="M69 109 C67 90 84 73 103 75 A62 62 0 0 0 69 109 Z" />
+      <path id="petal-2" class="c2 ink" d="M153 75 C172 73 189 90 187 109 A62 62 0 0 0 153 75 Z" />
+      <path id="petal-3" class="c2 ink" d="M187 159 C189 178 172 195 153 193 A62 62 0 0 0 187 159 Z" />
+      <path id="petal-4" class="c2 ink" d="M103 193 C84 195 67 178 69 159 A62 62 0 0 0 103 193 Z" />
+    </g>
+    <g id="whorl-stamens">
+      <path id="stamen-long-1" class="c3 ink" d="M111 88 C120 78 126 95 113 93 C104 103 98 86 111 88 Z" />
+      <path id="stamen-long-2" class="c3 ink" d="M145 88 C158 86 152 103 143 93 C130 95 136 78 145 88 Z" />
+      <path id="stamen-long-3" class="c3 ink" d="M145 180 C136 190 130 173 143 175 C152 165 158 182 145 180 Z" />
+      <path id="stamen-long-4" class="c3 ink" d="M111 180 C98 182 104 165 113 175 C126 173 120 190 111 180 Z" />
+      <path id="stamen-short-1" class="c4 ink" d="M74 134 C69 125 82 125 78 134 C82 143 69 143 74 134 Z" />
+      <path id="stamen-short-2" class="c4 ink" d="M182 134 C187 143 174 143 178 134 C174 125 187 125 182 134 Z" />
+    </g>
+    <g id="whorl-carpels">
+      <ellipse id="gynoecium-wall" class="c5 ink" cx="128" cy="134" rx="26" ry="20" />
+      <path id="locule-left" class="c6 ink" d="M126 118 C113 118 106 125 106 134 C106 143 113 150 126 150 Z" />
+      <path id="locule-right" class="c6 ink" d="M130 118 C143 118 150 125 150 134 C150 143 143 150 130 150 Z" />
+      <rect id="false-septum" class="c5 ink" x="125" y="114" width="6" height="40" />
+      <circle id="carpel-ovule-1" class="c7 ink" cx="117" cy="129" r="4" />
+      <circle id="carpel-ovule-2" class="c7 ink" cx="139" cy="129" r="4" />
+      <circle id="carpel-ovule-3" class="c7 ink" cx="117" cy="139" r="4" />
+      <circle id="carpel-ovule-4" class="c7 ink" cx="139" cy="139" r="4" />
+    </g>
+  </g>
+</svg>

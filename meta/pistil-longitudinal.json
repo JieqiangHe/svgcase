@@ -1,0 +1,55 @@
+{
+  "id": "pistil-longitudinal",
+  "name": "Pistil Longitudinal Section",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "pistil",
+    "gynoecium",
+    "carpel",
+    "stigma-style-ovary",
+    "transmitting-tract"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of an angiosperm **pistil** with a **superior ovary**: a receptive **stigma** crowned with closed epidermal **stigma papillae** leads down through the **style** and its central **transmitting tract** into the swollen **ovary**, where a central **placenta** bears four schematic **ovules** attached via closed **funiculi**. Pollen tubes are not depicted.",
+    "parts": {
+      "stigma-papillae": "Closed receptive epidermal papillae (`papilla-1`..`5`) along the stigma surface.",
+      "stigma-cap": "Bilobed apical stigma cushion.",
+      "ovary-style-wall": "Continuous carpel wall forming the style and superior ovary.",
+      "transmitting-tract": "Central stylar transmitting tissue guiding future pollen-tube growth into the ovary.",
+      "ovary-locule": "Internal ovarian cavity housing the ovules.",
+      "placenta": "Central placental axis within the ovary.",
+      "funiculi": "Closed stalks (`funiculus-1`..`4`) attaching each ovule to the placenta.",
+      "ovules": "Four schematic ovules (`ovule-1`..`4`) inside the ovary.",
+      "receptacle-base": "Basal floral torus supporting the superior ovary."
+    },
+    "scope": "Unpollinated mature pistil without pollen tubes; ovule count is schematic. Internal ovule and embryo-sac structure is detailed in `ovule-embryo-sac-polygonum`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-pistil-sage",
+      "name": "Botanical Gynoecium Sage & Gold Palette",
+      "rationale": "Uses leaf-cross-section chlorophyll greens: mint ovary/style wall (#b0dbb9), deeper receptacle (#5a9e6f), warm golden stigma & papillae (#f6d878 / #fde68a), pale transmitting tract (#e9f2e1), and terracotta ovules (#d97757).",
+      "fills": {
+        "receptacle-base": "#5a9e6f",
+        "ovary-style-wall": "#b0dbb9",
+        "stigma-cap": "#f6d878",
+        "stigma-papillae": "#fde68a",
+        "transmitting-tract": "#e9f2e1",
+        "ovary-locule": "#f8faf5",
+        "placenta": "#8ac998",
+        "funiculi": "#f3e8d2",
+        "ovules": "#d97757"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ovule-embryo-sac-polygonum",
+      "flower-dicot-longitudinal",
+      "stamen"
+    ]
+  }
+}

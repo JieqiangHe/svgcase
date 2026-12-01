@@ -1,0 +1,58 @@
+{
+  "id": "floral-diagram-arabidopsis",
+  "name": "Arabidopsis Floral Diagram (4 Whorls)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "arabidopsis-floral-diagram",
+    "ABC-model-whorls",
+    "brassicaceae-flower",
+    "tetradynamous",
+    "floral-whorls"
+  ],
+  "description": {
+    "biology": "Standard botanical **floral diagram of *Arabidopsis thaliana* (Brassicaceae: K2+2 C4 A2+4 G(2))** oriented with the adaxial **inflorescence axis** dot at the top (median plane vertical, lateral plane horizontal). Whorl 1 (`whorl-sepals`): 4 sepals (2 median, 2 lateral); Whorl 2 (`whorl-petals`): 4 cruciform petals on the four diagonals; Whorl 3 (`whorl-stamens`): 6 tetradynamous stamens comprising 4 larger inner long stamens paired in the median plane and 2 smaller outer short stamens in the lateral plane; Whorl 4 (`whorl-carpels`): 2 fused carpels whose **false septum** lies in the vertical median plane flanked laterally by the two fruit valves. Each whorl is grouped in its own `<g>` to enable one-click ABC floral-homeotic model recoloring.",
+    "parts": {
+      "inflorescence-axis": "Solid adaxial mother-axis dot (`r = 5 px`) defining the vertical median plane.",
+      "whorl-sepals": "Whorl 1 calyx (`sepal-median-adaxial`, `sepal-median-abaxial`, `sepal-lateral-left`, `sepal-lateral-right`).",
+      "whorl-petals": "Whorl 2 cruciform diagonal corolla (`petal-1`..`4`).",
+      "whorl-stamens": "Whorl 3 tetradynamous androecium (`stamen-long-1`..`4` in median pairs; `stamen-short-1`..`2` lateral).",
+      "whorl-carpels": "Whorl 4 syncarpous bicarpellate gynoecium (`gynoecium-wall`, median `false-septum`, lateral `locule-left/right`, `carpel-ovule-1`..`4`)."
+    },
+    "scope": "Symbolic floral ground-plan diagram (not an anatomical cross-section) specifically following Brassicaceae / *Arabidopsis* floral architecture for ABC(E)-model genetics. Pairs with `flower-dicot-longitudinal` and `silique-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "abc-model-floral-whorls",
+      "name": "ABC Floral Model Four-Whorl Palette",
+      "rationale": "Distinct scholarly colors for one-click ABC(E) genetics mapping: chlorophyll green sepals (#8ac998), soft rose petals (#fbcfe8), warm gold stamens (#f6d878 / #fde68a), and deeper sage carpels (#5a9e6f) with pale locules (#f8faf5).",
+      "fills": {
+        "whorl-sepals": "#8ac998",
+        "whorl-petals": "#fbcfe8",
+        "stamen-long-1": "#f6d878",
+        "stamen-long-2": "#f6d878",
+        "stamen-long-3": "#f6d878",
+        "stamen-long-4": "#f6d878",
+        "stamen-short-1": "#fde68a",
+        "stamen-short-2": "#fde68a",
+        "gynoecium-wall": "#5a9e6f",
+        "false-septum": "#5a9e6f",
+        "locule-left": "#f8faf5",
+        "locule-right": "#f8faf5",
+        "carpel-ovule-1": "#d97757",
+        "carpel-ovule-2": "#d97757",
+        "carpel-ovule-3": "#d97757",
+        "carpel-ovule-4": "#d97757"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "flower-dicot-longitudinal",
+      "stamen",
+      "pistil-longitudinal"
+    ]
+  }
+}

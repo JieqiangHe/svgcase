@@ -1,0 +1,60 @@
+{
+  "id": "ovule-embryo-sac-polygonum",
+  "name": "Anatropous Ovule with Polygonum-Type Embryo Sac",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "anatropous-ovule",
+    "polygonum-embryo-sac",
+    "megagametophyte",
+    "female-gametophyte",
+    "7-cell-8-nucleate"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of an **anatropous (180°-inverted) angiosperm ovule** housing a textbook **Polygonum-type 7-cell, 8-nucleate mature embryo sac**: a curved **funiculus** extends along the flank to the apical **chalaza**, while **outer** and **inner integuments** surround a thin **nucellus** and leave an open basal **micropyle** next to the funiculus. Inside the embryo sac: three **antipodal cells** occupy the chalazal pole; a large **central cell** contains **two unfused polar nuclei**; and the micropylar egg apparatus comprises one **egg cell** flanked by two **synergid cells**. Note that this represents the canonical Polygonum textbook stage; in *Arabidopsis thaliana*, the two polar nuclei typically fuse into a diploid secondary nucleus prior to fertilization and the antipodal cells degenerate before maturity, and non-Polygonum embryo sac types (e.g., *Oenothera*, *Allium*, *Fritillaria*) differ in cell/nucleus organization.",
+    "parts": {
+      "funiculus": "Ovule stalk rising along the flank to connect the placenta to the chalaza.",
+      "chalaza": "Basal/apical chalazal pole where funiculus and integuments join.",
+      "outer-integument": "Outer protective integument layer framing the micropyle opening.",
+      "inner-integument": "Inner protective integument layer lining the micropylar canal.",
+      "nucellus": "Thin nutritive megasporangial jacket directly surrounding the embryo sac.",
+      "central-cell": "Large central binucleate cell of the megagametophyte.",
+      "antipodal-cells": "Three chalazal antipodal cells (`antipodal-1`..`3`) with their nuclei (`antipodal-nucleus-1`..`3`).",
+      "polar-nuclei": "Two unfused polar nuclei (`polar-nucleus-1`..`2`) positioned in the central cell.",
+      "synergid-cells": "Two micropylar synergid cells (`synergid-1`..`2`) with their nuclei (`synergid-nucleus-1`..`2`).",
+      "egg-cell-group": "Female gamete (`egg-cell` and `egg-nucleus`) positioned directly above the synergids."
+    },
+    "scope": "Canonical textbook 7-cell, 8-nucleate Polygonum-type anatropous ovule prior to double fertilization. Pairs with `pistil-longitudinal` and `pollen-grain-tricellular`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-polygonum-ovule",
+      "name": "Botanical Ovule & Polygonum Embryo Sac Palette",
+      "rationale": "Soft chlorophyll outer integument & funiculus (#b0dbb9 / #8ac998), pale cream inner integument & nucellus (#e9f2e1 / #f3e8d2), bright white central cell (#ffffff), coral-terracotta egg cell (#fca5a5), sky-blue polar nuclei (#93c5fd), warm gold synergids (#f6d878), and muted sage antipodals (#c6e7cd).",
+      "fills": {
+        "funiculus": "#8ac998",
+        "chalaza": "#5a9e6f",
+        "outer-integument": "#b0dbb9",
+        "inner-integument": "#e9f2e1",
+        "nucellus": "#f3e8d2",
+        "central-cell": "#ffffff",
+        "antipodal-1": "#c6e7cd",
+        "antipodal-2": "#c6e7cd",
+        "antipodal-3": "#c6e7cd",
+        "polar-nuclei": "#93c5fd",
+        "synergid-1": "#f6d878",
+        "synergid-2": "#f6d878",
+        "egg-cell": "#fca5a5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pistil-longitudinal",
+      "pollen-grain-tricellular"
+    ]
+  }
+}

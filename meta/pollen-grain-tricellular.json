@@ -1,0 +1,51 @@
+{
+  "id": "pollen-grain-tricellular",
+  "name": "Tricellular Tricolpate Pollen Grain",
+  "kind": "complex",
+  "categories": [
+    "plant-cells"
+  ],
+  "aliases": [
+    "tricellular-pollen",
+    "tricolpate-pollen",
+    "pollen-grain",
+    "male-gametophyte",
+    "sperm-cells",
+    "exine-intine"
+  ],
+  "description": {
+    "biology": "Pure 2D polar-view optical cross-section of an *Arabidopsis*-type **tricellular, tricolpate eudicot pollen grain** (mature male gametophyte). Three sculpted **exine** lobes are interrupted at strict `120°` intervals by three germinal furrows (colpi, characteristic of eudicots), underlain by a continuous smooth **intine** wall. Inside the large **vegetative cell** lie one prominent **vegetative nucleus** and two compact **sperm cells** (each enclosing a condensed sperm nucleus). Note that this represents tricellular pollen shed in Brassicaceae (*Arabidopsis*) and Poaceae; many angiosperm species (e.g., tobacco, lily) shed bicellular pollen containing one vegetative cell and one undivided generative cell (reserved for a future variant).",
+    "parts": {
+      "exine": "Three sculpted sporopollenin outer wall lobes (`exine-lobe-1`..`3`) separated by three `120°` colpi.",
+      "intine": "Continuous inner pectocellulosic wall ring spanning across all three apertures.",
+      "vegetative-cell": "Large pollen-tube-forming vegetative cytoplasm filling the grain interior.",
+      "vegetative-nucleus": "Prominent vegetative cell nucleus.",
+      "sperm-cells": "Paired male gametes (`sperm-cell-1`..`2`) and their condensed nuclei (`sperm-nucleus-1`..`2`)."
+    },
+    "scope": "Tricellular tricolpate mature pollen in polar optical section. Bicellular pollen (`pollen-grain-bicellular`) and germinating pollen tubes (`pollen-tube`) belong to separate future icons. Pairs with `anther-cross-section` and `ovule-embryo-sac-polygonum`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-pollen-amber",
+      "name": "Botanical Exine-Gold & Gamete Pollen Palette",
+      "rationale": "Rich sporopollenin gold-ochre exine (#d9b45f), pale cream intine (#f3e8d2), warm ivory vegetative cytoplasm (#fefcf5), sage-green vegetative nucleus (#8ac998), and contrasting sky-blue sperm cells (#bfdbfe) with terracotta condensed sperm nuclei (#d97757).",
+      "fills": {
+        "exine": "#d9b45f",
+        "intine": "#f3e8d2",
+        "vegetative-cell": "#fefcf5",
+        "vegetative-nucleus": "#8ac998",
+        "sperm-cell-1": "#bfdbfe",
+        "sperm-cell-2": "#bfdbfe",
+        "sperm-nucleus-1": "#d97757",
+        "sperm-nucleus-2": "#d97757"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "anther-cross-section",
+      "stamen",
+      "ovule-embryo-sac-polygonum"
+    ]
+  }
+}

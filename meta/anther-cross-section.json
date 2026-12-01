@@ -1,0 +1,58 @@
+{
+  "id": "anther-cross-section",
+  "name": "Anther Cross-Section (Four Locules)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "anther-section",
+    "microsporangium",
+    "tapetum",
+    "endothecium",
+    "pollen-sac",
+    "four-locules"
+  ],
+  "description": {
+    "biology": "Pure 2D transverse section of a butterfly-shaped **tetrasporangiate (four-locule) angiosperm anther** at the **free-microspore stage**, when the secretory **tapetum** is still intact and **microspores** have already been released from tetrads (no callose wall remains). A central **connective** containing a **vascular bundle** (xylem and phloem) unites the four pollen sacs, each bounded from outside inward by four concentric wall layers: **epidermis**, **endothecium**, **middle layer**, and **tapetum**.",
+    "parts": {
+      "epidermis": "Outermost protective butterfly-shaped anther epidermis.",
+      "endothecium": "Sub-epidermal fibrous layer mediating anther wall dehiscence.",
+      "connective": "Central parenchymatous connective tissue bridging the two thecae.",
+      "vascular-bundle": "Central connective vascular strand (`connective-xylem-1`..`2`, `connective-phloem-1`..`2`).",
+      "middle-layer": "Thin third anther wall layer (`middle-layer-1`..`4`) surrounding each locule.",
+      "tapetum": "Intact innermost nutritive tapetal layer (`tapetum-1`..`4`) lining the four locules.",
+      "locule-cavities": "Four open microsporangial cavities (`locule-cavity-1`..`4`).",
+      "microspores": "Twelve schematic free unicellular microspores/pollen grains (`microspore-1`..`12`) dispersed within the locules."
+    },
+    "scope": "Free-microspore developmental stage with an intact tapetum (earlier tetrad/callose stages and later dehisced anthers with degenerated tapetum are excluded). Microspore count per locule is schematic for `64 x 64 px` clarity. Pairs with `stamen` and `pollen-grain-tricellular`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-anther-histology",
+      "name": "Botanical Anther Wall Histology Palette",
+      "rationale": "Distinguishes all four concentric anther wall layers cleanly: pale green epidermis (#e9f2e1), warm cream endothecium (#f3e8d2), soft sage middle layer (#d9ecd2), rich golden tapetum (#f6d878), terracotta xylem (#d97757), sky-blue phloem (#93c5fd), and warm amber microspores (#e6a84c).",
+      "fills": {
+        "epidermis": "#e9f2e1",
+        "endothecium": "#f3e8d2",
+        "connective": "#f8f3e8",
+        "connective-xylem-1": "#d97757",
+        "connective-xylem-2": "#d97757",
+        "connective-phloem-1": "#93c5fd",
+        "connective-phloem-2": "#93c5fd",
+        "middle-layer": "#d9ecd2",
+        "tapetum": "#f6d878",
+        "locule-cavities": "#ffffff",
+        "microspores": "#e6a84c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "stamen",
+      "pollen-grain-tricellular",
+      "flower-dicot-longitudinal"
+    ]
+  }
+}

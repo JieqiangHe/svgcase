@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f3e8d2 }
+    .c2 { fill:#d9b45f }
+    .c3 { fill:#fefcf5 }
+    .c4 { fill:#8ac998 }
+    .c5 { fill:#bfdbfe }
+    .c6 { fill:#d97757 }
+  </style>
+  <g id="pollen-grain-tricellular">
+    <circle id="intine" class="c1 ink" cx="128" cy="128" r="78" />
+    <g id="exine">
+      <path id="exine-lobe-1" class="c2 ink" d="M143 51 L152 44 L160 43 L168 45 L175 49 L182 53 L189 57 L196 60 L202 66 L206 74 L209 81 L214 88 L219 95 L221 103 L220 111 L220 119 L220 127 L220 135 L217 142 L212 149 L202 153 L200 153 A76 76 0 0 0 143 53 Z" />
+      <path id="exine-lobe-2" class="c2 ink" d="M187 179 L189 190 L185 198 L180 204 L173 208 L166 212 L159 216 L152 221 L144 223 L136 223 L128 222 L120 223 L112 223 L104 221 L97 216 L90 212 L83 208 L76 204 L71 198 L67 190 L69 179 L71 178 A76 76 0 0 0 185 178 Z" />
+      <path id="exine-lobe-3" class="c2 ink" d="M54 153 L44 149 L39 142 L36 135 L36 127 L36 119 L36 111 L35 103 L37 95 L42 88 L47 81 L50 74 L54 66 L60 60 L67 57 L74 53 L81 49 L88 45 L96 43 L104 44 L113 51 L113 53 A76 76 0 0 0 56 153 Z" />
+    </g>
+    <circle id="vegetative-cell" class="c3 ink" cx="128" cy="128" r="68" />
+    <path id="vegetative-nucleus" class="c4 ink" d="M88 106 C88 86 112 78 130 88 C144 96 146 116 134 128 C122 138 102 136 92 124 C88 118 88 112 88 106 Z" />
+    <g id="sperm-cells">
+      <path id="sperm-cell-1" class="c5 ink" d="M104 154 C114 140 138 140 148 154 C138 168 114 168 104 154 Z" />
+      <ellipse id="sperm-nucleus-1" class="c6 ink" cx="126" cy="154" rx="10" ry="6" />
+      <path id="sperm-cell-2" class="c5 ink" d="M148 122 C164 114 182 128 180 148 C170 162 150 156 146 140 C144 132 145 125 148 122 Z" />
+      <ellipse id="sperm-nucleus-2" class="c6 ink" cx="164" cy="138" rx="8" ry="10" />
+    </g>
+  </g>
+</svg>

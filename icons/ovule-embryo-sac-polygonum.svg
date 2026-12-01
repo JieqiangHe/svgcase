@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ovule-embryo-sac-polygonum">
+    <path id="outer-integument" class="fill-accent ink" d="M134 28 C184 28 214 68 214 128 C214 184 186 222 146 224 C138 224 134 218 136 210 C168 202 194 170 194 128 C194 82 170 48 134 48 C100 48 82 82 82 128 C82 166 96 196 112 208 C114 216 110 222 102 220 C80 208 66 174 66 128 C66 68 92 28 134 28 Z" />
+    <path id="funiculus" class="fill-accent ink" d="M46 226 C46 176 48 112 58 76 C68 44 96 28 134 28 C144 28 152 34 152 44 H116 C92 46 80 68 76 102 C72 142 74 188 78 226 Z" />
+    <path id="inner-integument" class="fill ink" d="M134 46 C172 46 196 80 196 128 C196 172 174 204 144 208 C138 208 136 202 139 196 C162 188 180 162 180 128 C180 88 160 60 134 60 C108 60 90 88 90 128 C90 162 104 188 122 196 C124 202 121 208 115 206 C92 196 78 168 78 128 C78 80 100 46 134 46 Z" />
+    <path id="chalaza" class="fill-deep ink" d="M108 42 C122 36 146 36 160 42 C156 54 146 58 134 58 C122 58 112 54 108 42 Z" />
+    <ellipse id="nucellus" class="fill-accent ink" cx="134" cy="126" rx="44" ry="68" />
+    <ellipse id="central-cell" class="fill ink" cx="134" cy="126" rx="36" ry="60" />
+    <g id="antipodal-cells">
+      <circle id="antipodal-1" class="fill-accent ink" cx="116" cy="85" r="10" />
+      <circle id="antipodal-2" class="fill-accent ink" cx="134" cy="79" r="10" />
+      <circle id="antipodal-3" class="fill-accent ink" cx="152" cy="85" r="10" />
+      <circle id="antipodal-nucleus-1" class="solid" cx="116" cy="85" r="3" />
+      <circle id="antipodal-nucleus-2" class="solid" cx="134" cy="79" r="3" />
+      <circle id="antipodal-nucleus-3" class="solid" cx="152" cy="85" r="3" />
+    </g>
+    <g id="polar-nuclei">
+      <circle id="polar-nucleus-1" class="fill-deep ink" cx="126" cy="124" r="7" />
+      <circle id="polar-nucleus-2" class="fill-deep ink" cx="142" cy="124" r="7" />
+    </g>
+    <g id="synergid-cells">
+      <path id="synergid-1" class="fill-accent ink" d="M110 166 C110 156 122 154 128 164 C130 174 124 184 116 182 C111 180 110 172 110 166 Z" />
+      <path id="synergid-2" class="fill-accent ink" d="M158 166 C158 156 146 154 140 164 C138 174 144 184 152 182 C157 180 158 172 158 166 Z" />
+      <circle id="synergid-nucleus-1" class="solid" cx="119" cy="171" r="3" />
+      <circle id="synergid-nucleus-2" class="solid" cx="149" cy="171" r="3" />
+    </g>
+    <g id="egg-cell-group">
+      <circle id="egg-cell" class="fill-deep ink" cx="134" cy="154" r="12" />
+      <circle id="egg-nucleus" class="solid" cx="134" cy="154" r="4" />
+    </g>
+  </g>
+</svg>

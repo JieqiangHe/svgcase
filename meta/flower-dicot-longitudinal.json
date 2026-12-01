@@ -1,0 +1,59 @@
+{
+  "id": "flower-dicot-longitudinal",
+  "name": "Dicot Flower Longitudinal Section (Hypogynous)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "dicot-flower",
+    "hypogynous-flower",
+    "superior-ovary",
+    "flower-section",
+    "perianth"
+  ],
+  "description": {
+    "biology": "Pure 2D median longitudinal section of a generalized **hypogynous dicot flower** with a **superior ovary** and free floral organs: a **pedicel** and **receptacle** bear outer leafy **sepals**, broad **petals**, free **stamens** (closed filaments and bilobed anthers inserted below the ovary), and a central **pistil** comprising a bilobed **stigma**, **style**, and cutaway **ovary** enclosing schematic **ovules** on a central placenta. Floral organ counts are schematic and do not represent a specific species (see `floral-diagram-arabidopsis` for Brassicaceae 4-4-6-2 symmetry); perigynous and epigynous flowers differ in ovary position.",
+    "parts": {
+      "pedicel": "Floral stalk supporting the flower.",
+      "receptacle": "Swollen apical floral torus bearing all four floral whorls.",
+      "sepals": "Outer calyx sepals (`sepal-left`, `sepal-right`).",
+      "petals": "Showy corolla petals (`petal-left`, `petal-right`).",
+      "stamens": "Free stamens (`filament-left/right` and bilobed `anther-left/right`) inserted beneath the ovary.",
+      "pistil": "Central superior gynoecium (`stigma`, `pistil-body`, `ovary-cavity`, `placenta`, `ovule-1`..`4`)."
+    },
+    "scope": "Generalized hypogynous dicot flower schematic without nectaries. Detailed individual organ anatomy appears in `stamen`, `pistil-longitudinal`, and `floral-diagram-arabidopsis`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-flower-blush",
+      "name": "Botanical Blossom Rose, Gold & Chlorophyll Palette",
+      "rationale": "Harmonizes with leaf-cross-section greens: chlorophyll pedicel/receptacle/sepals (#8ac998), soft rose petals (#fbcfe8), warm pollen-gold anthers (#f6d878) on cream filaments (#f3e8d2), mint-green pistil (#b0dbb9), and terracotta ovules (#d97757).",
+      "fills": {
+        "pedicel": "#8ac998",
+        "receptacle": "#8ac998",
+        "sepals": "#5a9e6f",
+        "petals": "#fbcfe8",
+        "filament-left": "#f3e8d2",
+        "filament-right": "#f3e8d2",
+        "anther-left": "#f6d878",
+        "anther-right": "#f6d878",
+        "pistil-body": "#b0dbb9",
+        "stigma": "#f6d878",
+        "ovary-cavity": "#f8faf5",
+        "placenta": "#e9f2e1",
+        "ovule-1": "#d97757",
+        "ovule-2": "#d97757",
+        "ovule-3": "#d97757",
+        "ovule-4": "#d97757"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "floral-diagram-arabidopsis",
+      "stamen",
+      "pistil-longitudinal"
+    ]
+  }
+}
