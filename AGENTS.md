@@ -52,7 +52,7 @@
   .detail { stroke-width:1 }
   ```
 
-- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all font-dependent or metadata text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`); concise outlined vector glyph paths (`class="solid"`) are permitted when canonical *Nature* / *Cell* / *Science* scientific notation sharpens molecular identity, domain architecture, covalent state, or strand polarity (e.g., `A`, `T`, `C`, `G`, `U`, `5′`, `3′`, `Pol II`, `CTD`, `TF`, `AD`, `DBD`, `Enhancer`, `P`, `Me`, `Ac`, `Ub`), never for multi-word prose sentences or captions.
+- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and metadata/legacy text elements (`<tspan>`, `<textPath>`, `<title>`, `<desc>`); concise editable `<text class="solid" x="..." y="..." text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="..." font-weight="700">` elements are permitted when canonical *Nature* / *Cell* / *Science* scientific notation sharpens molecular identity, domain architecture, covalent state, or strand polarity (e.g., `A`, `T`, `C`, `G`, `U`, `5′`, `3′`, `Pol II`, `CTD`, `TF`, `AD`, `DBD`, `Enhancer`, `P`, `Me`, `Ac`, `Ub`), never for multi-word prose sentences or captions.
 - **Four-value grayscale encodes ONLY anatomical hierarchy and front-to-back occlusion — never directional lighting shadows**:
   - `#ffffff` (`.fill`): primary lumen, stroma/matrix, main domain, or foreground layer (`class="fill ink"`).
   - `#d8d8d8` (`.fill-accent`): membrane envelope, thylakoid, secondary subunit, modification highlight, or mid-ground layer (`class="fill-accent ink"`).

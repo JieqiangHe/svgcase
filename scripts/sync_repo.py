@@ -19,11 +19,12 @@ EXPECTED_STYLE = """.ink { stroke:#1a1a1a; stroke-width:2;
     .detail { stroke-width:1 }"""
 
 FORBIDDEN_TAGS = {
-    "text", "tspan", "textPath", "title", "desc", "clipPath",
+    "tspan", "textPath", "title", "desc", "clipPath",
     "linearGradient", "radialGradient", "filter", "image", "foreignObject",
 }
-SHAPE_TAGS = {"g", "path", "circle", "ellipse", "rect", "line", "polygon", "polyline"}
-FILLABLE_TAGS = {"path", "circle", "ellipse", "rect", "polygon"}
+SHAPE_TAGS = {"g", "path", "circle", "ellipse", "rect", "line", "polygon", "polyline", "text"}
+FILLABLE_TAGS = {"path", "circle", "ellipse", "rect", "polygon", "text"}
+EXPECTED_FONT_FAMILY = "Liberation Sans, Arial, sans-serif"
 GRAY_FILL_CLASSES = {"fill", "fill-accent", "fill-deep"}
 COLOR_ATTRS = {"fill", "stroke", "style", "stop-color", "flood-color"}
 INDEX_KEYS = ("id", "name", "kind", "categories", "aliases")
@@ -184,6 +185,14 @@ def validate(check_bbox=True):
                 eid = el.attrib.get("id", "")
                 assert eid and ID_RE.match(eid) and not eid.endswith("-0") and eid not in seen_ids
                 seen_ids.add(eid)
+            if tag == "text":
+                assert "solid" in el.attrib.get("class", "").split(), f"{stem}: <text> missing .solid class"
+                assert el.attrib.get("font-family") == EXPECTED_FONT_FAMILY, f"{stem}: unexpected <text> font-family"
+                assert el.attrib.get("font-weight") == "700", f"{stem}: <text> must use font-weight=700"
+                assert el.attrib.get("text-anchor") in {"middle", "start", "end"}, f"{stem}: invalid <text> text-anchor"
+                fs = el.attrib.get("font-size", "")
+                assert fs.isdigit() and 8 <= int(fs) <= 72, f"{stem}: invalid <text> font-size={fs!r}"
+                assert (el.text or "").strip(), f"{stem}: empty <text>"
             for attr in COLOR_ATTRS:
                 if attr in el.attrib:
                     assert attr == "fill" and el.attrib[attr] == "none"
