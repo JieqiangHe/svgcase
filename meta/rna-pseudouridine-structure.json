@@ -1,0 +1,66 @@
+{
+  "id": "rna-pseudouridine-structure",
+  "name": "Pseudouridine Chemical Structure (Ψ)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "Psi",
+    "pseudouridine",
+    "C-glycoside",
+    "uridine-isomer"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **pseudouridine (`Ψ`, 5-ribosyluracil)**, the C5-isomer of uridine. Highlights both structural hallmarks that rigidify RNA helices: the unusual **`C5–Rib` carbon–carbon glycosidic bond** (`mod-c5-rib`, `c-glycoside-halo`) and the newly liberated **`N1–H` extra hydrogen-bond donor** (`label-n1h`, `n1h-donor-halo`).",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the uracil diketopyrimidine ring.",
+      "c-glycoside-halo": "Highlighted backdrop emphasizing the unusual `C5–Rib` C-glycosidic bond.",
+      "n1h-donor-halo": "Highlighted backdrop emphasizing the liberated `N1–H` water-bridging H-bond donor.",
+      "pyrimidine-bonds": "Regular `120°` uracil skeletal perimeter (`C2`, `N3–H`, `C4`, `C5`, `C6`, `N1–H`).",
+      "pyrimidine-double-bonds": "Endocyclic `C5=C6` alkene and exocyclic `C2=O`, `C4=O` carbonyl double bonds.",
+      "mod-c5-rib": "Highlighted `C5–Rib` carbon-carbon glycosidic linkage.",
+      "nitrogen-labels": "`N3–H` and highlighted `N1–H` ring imino nitrogens.",
+      "oxygen-labels": "CPK `C2=O` and `C4=O` carbonyl oxygens.",
+      "label-mod-rib": "Ribose (`Rib`) covalently attached at `C5`.",
+      "label-title": "Editable `Liberation Sans` `Ψ (Pseudouridine)` title."
+    },
+    "scope": "Publication chemical structure pairing with `rna-pseudouridine-site`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-psi-emerald-cpk",
+      "name": "Nat. Rev. CPK & Emerald C-Glycoside Palette",
+      "rationale": "Emerald-green highlights (#059669 on #d1fae5 halos) call out the C5–Rib carbon glycoside and free N1-H hydrogen-bond donor against CPK oxygens (#b91c1c).",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "c-glycoside-halo": "#d1fae5",
+        "n1h-donor-halo": "#d1fae5",
+        "pyrimidine-bonds": "#1e293b",
+        "db-c5-c6": "#1e293b",
+        "db-c4-o-1": "#b91c1c",
+        "db-c4-o-2": "#b91c1c",
+        "db-c2-o-1": "#b91c1c",
+        "db-c2-o-2": "#b91c1c",
+        "mod-c5-rib": "#059669",
+        "label-n3h": "#1d4ed8",
+        "label-n1h": "#059669",
+        "label-c4-o": "#b91c1c",
+        "label-c2-o": "#b91c1c",
+        "label-mod-rib": "#059669"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pseudouridine-site"
+    ],
+    "pairsWith": [
+      "rna-m5c-structure",
+      "rna-m6a-structure"
+    ]
+  }
+}

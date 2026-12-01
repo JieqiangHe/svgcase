@@ -1,0 +1,59 @@
+{
+  "id": "rna-m7g-cap",
+  "name": "5' m7G RNA Cap & Triphosphate Bridge (m7GpppN)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "translation"
+  ],
+  "aliases": [
+    "m7G-cap",
+    "5p-cap",
+    "m7GpppN",
+    "eIF4E-cap",
+    "capping",
+    "7-methylguanosine"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Molecular Cell* eukaryotic **5′ `m7G` cap (`m7GpppN1N2`)** structure showing the inverted positively charged `N7`-methylguanosine medallion (`m7g-cap-head`, `charge-plus-badge`) linked via an unusual **5′–5′ triphosphate bridge (`P–P–P`)** to the first transcribed nucleotides (`N1`, `N2`) of an mRNA strand.",
+    "parts": {
+      "m7g-cap-head": "Inverted `5'` terminal `m7G` cap medallion recognized by eIF4E and CBC.",
+      "label-m7g": "Editable `Liberation Sans` `m7G` superscript notation.",
+      "charge-plus-badge": "Electrostatic positive-charge marker denoting the cationic `N7+` methylguanosine ring.",
+      "label-plus": "Editable `Liberation Sans` `+` formal charge symbol.",
+      "triphosphate-bridge": "5′–5′ triphosphate backbone connector linking `m7G` to nucleotide `N1`.",
+      "triphosphate-groups": "Three sequential phosphate circles (`gamma`, `beta`, `alpha`) forming the `ppp` bridge.",
+      "rna-backbone": "Initial `5' -> 3'` mRNA backbone segment emerging downstream of the cap.",
+      "rna-5p-bases": "First transcribed nucleotide stems (`N1`, `N2`, `N3`) adjacent to the cap.",
+      "label-linkage": "Editable `Liberation Sans` `5'-5' ppp` linkage annotation.",
+      "label-sub": "Editable `Liberation Sans` `5' m7G Cap` title."
+    },
+    "scope": "Terminal 5′ cap module for translation initiation, decapping (DCP2), and pre-mRNA processing diagrams. Pairs with chemical structure `rna-m7g-structure` and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-indigo-cap",
+      "name": "Translation Cap Royal Violet & Gold Palette",
+      "rationale": "Royal lavender-indigo (#c4b5fd) for the m7G cap head paired with warm phosphate gold (#fde68a) triphosphate beads and slate RNA backbone (#cbd5e1).",
+      "fills": {
+        "m7g-cap-head": "#c4b5fd",
+        "charge-plus-badge": "#ede9fe",
+        "triphosphate-groups": "#fde68a",
+        "rna-backbone": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m7g-structure"
+    ],
+    "pairsWith": [
+      "mrna",
+      "pre-mrna",
+      "ribosome-80s-cutaway",
+      "p-body"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rna-m1a-structure">
+    <polygon id="pyrimidine-cushion" class="fill" points="83,118 83,150 112,167 141,150 141,118 112,101" />
+    <polygon id="imidazole-cushion" class="fill" points="141,118 172,107 191,134 172,161 141,150" />
+    <rect id="modification-halo" class="fill-accent" x="25" y="86" width="44" height="28" rx="14" />
+    <g id="purine-bonds">
+      <line id="b-n1-c6" class="ink" x1="95" y1="111" x2="112" y2="101" />
+      <line id="b-c6-c5" class="ink" x1="112" y1="101" x2="141" y2="118" />
+      <line id="b-c5-c4" class="ink" x1="141" y1="118" x2="141" y2="150" />
+      <line id="b-c4-n3" class="ink" x1="141" y1="150" x2="121" y2="162" />
+      <line id="b-n3-c2" class="ink" x1="103" y1="162" x2="83" y2="150" />
+      <line id="b-c2-n1" class="ink" x1="83" y1="150" x2="83" y2="130" />
+      <line id="b-c5-n7" class="ink" x1="141" y1="118" x2="162" y2="110" />
+      <line id="b-n7-c8" class="ink" x1="178" y1="115" x2="191" y2="134" />
+      <line id="b-c8-n9" class="ink" x1="191" y1="134" x2="178" y2="153" />
+      <line id="b-n9-c4" class="ink" x1="162" y1="158" x2="141" y2="150" />
+      <line id="b-c6-nh2" class="ink" x1="112" y1="101" x2="112" y2="81" />
+      <line id="b-n9-rib" class="ink" x1="178" y1="169" x2="183" y2="175" />
+    </g>
+    <g id="purine-double-bonds">
+      <line id="db-n1-c6" class="ink" x1="96" y1="117" x2="111" y2="108" />
+      <line id="db-c2-n3" class="ink" x1="90" y1="148" x2="107" y2="158" />
+      <line id="db-c4-c5" class="ink" x1="135" y1="146" x2="135" y2="122" />
+      <line id="db-n7-c8" class="ink" x1="173" y1="118" x2="184" y2="134" />
+    </g>
+    <line id="mod-n1-ch3" class="ink" x1="72" y1="111" x2="66" y2="108" />
+    <g id="nitrogen-labels">
+      <text id="label-n1" class="solid" x="85" y="123" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N⁺</text>
+      <text id="label-n3" class="solid" x="112" y="172" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n7" class="solid" x="172" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n9" class="solid" x="172" y="166" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-c6-nh2" class="solid" x="118" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">NH₂</text>
+    </g>
+    <text id="label-mod-ch3" class="solid" x="47" y="105" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">H₃C</text>
+    <text id="label-rib" class="solid" x="193" y="189" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Rib</text>
+    <text id="label-title" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">m¹A (N¹-Methyladenosine)</text>
+  </g>
+</svg>

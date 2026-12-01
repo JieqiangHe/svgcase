@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#d1fae5 }
+    .c3 { fill:#1d4ed8 }
+    .c4 { fill:#059669 }
+    .c5 { fill:#b91c1c }
+    .s1 { stroke:#1e293b }
+    .s2 { stroke:#b91c1c }
+    .s3 { stroke:#059669 }
+  </style>
+  <g id="rna-pseudouridine-structure">
+    <polygon id="pyrimidine-cushion" class="c1" points="116,90 147,108 147,144 116,162 85,144 85,108" />
+    <rect id="c-glycoside-halo" class="c2" x="165" y="75" width="38" height="28" rx="14" />
+    <rect id="n1h-donor-halo" class="c2" x="98" y="150" width="36" height="26" rx="13" />
+    <g id="pyrimidine-bonds">
+      <line id="b-n1-c2" class="ink s1" x1="106" y1="156" x2="85" y2="144" />
+      <line id="b-c2-n3" class="ink s1" x1="85" y1="144" x2="85" y2="119" />
+      <line id="b-n3-c4" class="ink s1" x1="94" y1="102" x2="116" y2="90" />
+      <line id="b-c4-c5" class="ink s1" x1="116" y1="90" x2="147" y2="108" />
+      <line id="b-c5-c6" class="ink s1" x1="147" y1="108" x2="147" y2="144" />
+      <line id="b-c6-n1" class="ink s1" x1="147" y1="144" x2="126" y2="156" />
+    </g>
+    <g id="pyrimidine-double-bonds">
+      <line id="db-c5-c6" class="ink s1" x1="141" y1="113" x2="141" y2="139" />
+      <line id="db-c4-o-1" class="ink s2" x1="119" y1="90" x2="119" y2="66" />
+      <line id="db-c4-o-2" class="ink s2" x1="113" y1="90" x2="113" y2="66" />
+      <line id="db-c2-o-1" class="ink s2" x1="83" y1="142" x2="63" y2="154" />
+      <line id="db-c2-o-2" class="ink s2" x1="86" y1="146" x2="65" y2="158" />
+    </g>
+    <line id="mod-c5-rib" class="ink s3" x1="147" y1="108" x2="168" y2="96" />
+    <g id="nitrogen-labels">
+      <text id="label-n3h" class="c3" x="80" y="113" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">HN</text>
+      <text id="label-n1h" class="c4" x="116" y="167" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">NH</text>
+    </g>
+    <g id="oxygen-labels">
+      <text id="label-c4-o" class="c5" x="116" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+      <text id="label-c2-o" class="c5" x="53" y="166" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    </g>
+    <text id="label-mod-rib" class="c4" x="184" y="94" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Rib</text>
+    <text id="label-title" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Ψ (Pseudouridine)</text>
+  </g>
+</svg>

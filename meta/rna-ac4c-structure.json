@@ -1,0 +1,67 @@
+{
+  "id": "rna-ac4c-structure",
+  "name": "N4-Acetylcytidine Chemical Structure (ac4C)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "ac4C",
+    "N4-acetylcytidine",
+    "NAT10-product",
+    "ac4C-structure"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`ac4C` (`N4`-acetylcytidine)**, the sole known eukaryotic RNA acetylation mark installed by NAT10. Shows the cytidine pyrimidine ring (`N1–Rib`, `C2=O`, `N3=C4`) extended at `N4` by the highlighted **`–C(=O)–CH3` acetyl amide moiety** (`mod-acetyl-group`, `modification-halo`) that favors proximal hydrogen-bond geometry and enhances mRNA stability.",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the cytidine pyrimidine ring.",
+      "modification-halo": "Highlighted backdrop enclosing the `N4`-acetyl group.",
+      "pyrimidine-bonds": "Canonical `120°` pyrimidine ring bonds and `N1–Rib` linkage.",
+      "pyrimidine-double-bonds": "Conjugated `N3=C4`, `C5=C6`, and `C2=O` double bonds.",
+      "mod-acetyl-group": "Highlighted `–C(=O)–CH3` acetyl substituent attached at `N4`.",
+      "nitrogen-labels": "CPK nitrogens (`N1`, `N3`, and amide `N4–H`).",
+      "label-c2-o": "CPK `C2=O` pyrimidine carbonyl oxygen.",
+      "label-mod-o": "Highlighted acetyl carbonyl oxygen (`=O`).",
+      "label-mod-ch3": "Highlighted acetyl terminal methyl (`CH3`).",
+      "label-rib": "Ribose (`Rib`) attachment at `N1`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication chemical structure pairing with `rna-ac4c-site`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-ac4c-apricot-cpk",
+      "name": "Nat. Rev. CPK & Apricot-Orange ac4C Palette",
+      "rationale": "Warm burnt-orange acetyl group (#ea580c on #ffedd5 halo) visually links ac4C chemistry to the apricot ac4C schematic badge.",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "modification-halo": "#ffedd5",
+        "pyrimidine-bonds": "#1e293b",
+        "db-n3-c4": "#1e293b",
+        "db-c5-c6": "#1e293b",
+        "db-c2-o-1": "#b91c1c",
+        "db-c2-o-2": "#b91c1c",
+        "mod-acetyl-group": "#ea580c",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-n4h": "#1d4ed8",
+        "label-c2-o": "#b91c1c",
+        "label-mod-o": "#ea580c",
+        "label-mod-ch3": "#ea580c",
+        "label-rib": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-ac4c-site"
+    ],
+    "pairsWith": [
+      "rna-m5c-structure",
+      "mark-acetyl"
+    ]
+  }
+}

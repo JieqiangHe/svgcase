@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbd5e1 }
+    .c2 { fill:#fff1f2 }
+    .c3 { fill:#fca5a5 }
+  </style>
+  <g id="rna-m6a-site">
+    <line id="tether-stalk" class="ink" x1="128" y1="108" x2="128" y2="139" fill="none" />
+    <g id="flanking-bases">
+      <line id="base-stem-1" class="ink" x1="64" y1="156" x2="64" y2="169" fill="none" />
+      <text id="motif-base-1" class="solid" x="64" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">G</text>
+      <line id="base-stem-2" class="ink" x1="94" y1="156" x2="94" y2="169" fill="none" />
+      <text id="motif-base-2" class="solid" x="94" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">G</text>
+      <line id="base-stem-3" class="ink" x1="162" y1="156" x2="162" y2="169" fill="none" />
+      <text id="motif-base-3" class="solid" x="162" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+      <line id="base-stem-4" class="ink" x1="192" y1="156" x2="192" y2="169" fill="none" />
+      <text id="motif-base-4" class="solid" x="192" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">U</text>
+    </g>
+    <rect id="rna-backbone" class="c1 ink" x="46" y="169" width="164" height="10" rx="5" />
+    <text id="label-5p" class="solid" x="30" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="226" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">3′</text>
+    <rect id="modified-base-tile" class="c2 ink" x="112" y="139" width="32" height="30" rx="6" />
+    <text id="label-base" class="solid" x="128" y="160" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">A</text>
+    <polygon id="m6a-badge" class="c3 ink" points="128,34 170,56 170,96 128,118 86,96 86,56" />
+    <text id="label-m6a" class="solid" x="128" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="28" font-weight="700">m⁶A</text>
+    <text id="label-motif" class="solid" x="128" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">DRACH motif</text>
+  </g>
+</svg>

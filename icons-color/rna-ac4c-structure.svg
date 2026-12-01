@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#ffedd5 }
+    .c3 { fill:#1d4ed8 }
+    .c4 { fill:#b91c1c }
+    .c5 { fill:#ea580c }
+    .c6 { fill:#475569 }
+    .s1 { stroke:#1e293b }
+    .s2 { stroke:#b91c1c }
+    .s3 { stroke:#ea580c }
+  </style>
+  <g id="rna-ac4c-structure">
+    <polygon id="pyrimidine-cushion" class="c1" points="106,110 134,126 134,158 106,174 78,158 78,126" />
+    <rect id="modification-halo" class="c2" x="118" y="25" width="72" height="72" rx="16" />
+    <g id="pyrimidine-bonds">
+      <line id="b-n1-c2" class="ink s1" x1="97" y1="169" x2="78" y2="158" />
+      <line id="b-c2-n3" class="ink s1" x1="78" y1="158" x2="78" y2="136" />
+      <line id="b-n3-c4" class="ink s1" x1="87" y1="121" x2="106" y2="110" />
+      <line id="b-c4-c5" class="ink s1" x1="106" y1="110" x2="134" y2="126" />
+      <line id="b-c5-c6" class="ink s1" x1="134" y1="126" x2="134" y2="158" />
+      <line id="b-c6-n1" class="ink s1" x1="134" y1="158" x2="115" y2="169" />
+      <line id="b-c4-n4" class="ink s1" x1="106" y1="110" x2="106" y2="91" />
+      <line id="b-n1-rib" class="ink s1" x1="106" y1="184" x2="106" y2="189" />
+    </g>
+    <g id="pyrimidine-double-bonds">
+      <line id="db-n3-c4" class="ink s1" x1="89" y1="126" x2="105" y2="117" />
+      <line id="db-c5-c6" class="ink s1" x1="128" y1="130" x2="128" y2="154" />
+      <line id="db-c2-o-1" class="ink s2" x1="77" y1="156" x2="60" y2="166" />
+      <line id="db-c2-o-2" class="ink s2" x1="80" y1="160" x2="62" y2="170" />
+    </g>
+    <g id="mod-acetyl-group">
+      <line id="mod-n4-cac" class="ink s3" x1="115" y1="76" x2="133" y2="66" />
+      <line id="mod-cac-o-1" class="ink s3" x1="135" y1="66" x2="135" y2="48" />
+      <line id="mod-cac-o-2" class="ink s3" x1="130" y1="66" x2="130" y2="48" />
+      <line id="mod-cac-me" class="ink s3" x1="133" y1="66" x2="148" y2="74" />
+    </g>
+    <g id="nitrogen-labels">
+      <text id="label-n1" class="c3" x="106" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n3" class="c3" x="78" y="131" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n4h" class="c3" x="101" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">HN</text>
+    </g>
+    <text id="label-c2-o" class="c4" x="50" y="178" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-mod-o" class="c5" x="133" y="43" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-mod-ch3" class="c5" x="166" y="87" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CH₃</text>
+    <text id="label-rib" class="c6" x="106" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Rib</text>
+    <text id="label-title" class="solid" x="128" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">ac⁴C (N⁴-Acetylcytidine)</text>
+  </g>
+</svg>

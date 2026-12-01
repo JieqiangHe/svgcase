@@ -1,0 +1,64 @@
+{
+  "id": "rna-m5c-structure",
+  "name": "5-Methylcytidine Chemical Structure (m5C)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "m5C",
+    "5-methylcytidine",
+    "m5C-structure",
+    "NSUN2-product"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`m5C` (5-methylcytidine)**: a cytidine pyrimidine core (`C2=O`, `N3=C4–NH2`, `C5=C6`, `N1–Rib`) bearing the highlighted **`C5–CH3` methyl group** (`mod-c5-ch3`, `label-mod-ch3`) installed by NSUN2/TRDMT1.",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the 6-membered cytidine pyrimidine ring.",
+      "modification-halo": "Highlighted backdrop spotlighting the C5 methyl substituent.",
+      "pyrimidine-bonds": "Regular `120°` pyrimidine ring bonds, `C4–NH2` amine, and `N1–Rib` glycosidic bond.",
+      "pyrimidine-double-bonds": "Conjugated `N3=C4`, `C5=C6`, and `C2=O` carbonyl double bonds.",
+      "mod-c5-ch3": "Highlighted `C5–CH3` covalent methyl bond.",
+      "nitrogen-labels": "CPK nitrogen labels (`N1`, `N3`, `C4–NH2`).",
+      "label-c2-o": "CPK `C2=O` carbonyl oxygen.",
+      "label-mod-ch3": "Highlighted `CH3` methyl modification label.",
+      "label-rib": "Ribose (`Rib`) attachment at `N1`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication chemical structure pairing with `rna-m5c-site` and analogous DNA `dna-5mc-structure`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-m5c-amber-cpk",
+      "name": "Nat. Rev. CPK & Amber-Crimson m5C Palette",
+      "rationale": "Neutral pyrimidine core (#f8fafc) with CPK blue nitrogens (#1d4ed8) and crimson oxygen (#b91c1c), highlighting the C5 methyl in warm amber-terracotta (#d97706 on #fef3c7).",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "modification-halo": "#fef3c7",
+        "pyrimidine-bonds": "#1e293b",
+        "pyrimidine-double-bonds": "#1e293b",
+        "db-c2-o-1": "#b91c1c",
+        "db-c2-o-2": "#b91c1c",
+        "mod-c5-ch3": "#d97706",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-c4-nh2": "#1d4ed8",
+        "label-c2-o": "#b91c1c",
+        "label-mod-ch3": "#d97706",
+        "label-rib": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m5c-site"
+    ],
+    "pairsWith": [
+      "rna-m6a-structure",
+      "rna-ac4c-structure"
+    ]
+  }
+}

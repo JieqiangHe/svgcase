@@ -1,0 +1,68 @@
+{
+  "id": "rna-m6a-site",
+  "name": "m6A RNA Modification Site (DRACH Motif)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "m6A",
+    "N6-methyladenosine",
+    "DRACH",
+    "GGACU",
+    "RNA-methylation",
+    "m6A-site"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* epitranscriptomic schematic of an internal **`m6A` (`N6`-methyladenosine)** site embedded within the consensus `GGACU` (`DRACH`) motif on a `5' -> 3'` single-stranded RNA track. Uses a point-top hexagonal badge matching `mark-methyl` linked covalently to the central modified adenosine (`A`) nucleotide tile.",
+    "parts": {
+      "m6a-badge": "Point-top hexagonal `m6A` modification badge matching the library methyl-mark silhouette.",
+      "label-m6a": "Editable `Liberation Sans` `m6A` superscript notation.",
+      "tether-stalk": "Covalent attachment stalk linking the `m6A` badge to the central adenosine tile.",
+      "modified-base-tile": "Central modified adenosine (`A`) nucleotide block seated flush on the RNA ribbon.",
+      "label-base": "Editable `Liberation Sans` `A` nucleobase symbol.",
+      "flanking-bases": "Canonical `G-G-[A]-C-U` (`DRACH`) consensus motif flanking nucleotides.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA sugar-phosphate backbone ribbon (`y = 174`).",
+      "label-5p": "Editable `Liberation Sans` `5'` strand polarity marker.",
+      "label-3p": "Editable `Liberation Sans` `3'` strand polarity marker.",
+      "label-motif": "Editable `Liberation Sans` `DRACH motif` sequence context annotation."
+    },
+    "scope": "Carrier-bound schematic site for pathway and transcript models. Pairs directly with the chemical structure `rna-m6a-structure` and enzymatic machinery `rna-m6a-writer`, `rna-m6a-reader`, and `rna-m6a-eraser`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-coral",
+      "name": "Epitranscriptome Coral m6A Palette",
+      "rationale": "Signature *Cell* / *Nature Reviews Molecular Cell Biology* coral-red (#fca5a5) m6A flag atop a warm paper adenosine tile (#fff1f2) and slate-teal RNA strand (#cbd5e1).",
+      "fills": {
+        "m6a-badge": "#fca5a5",
+        "modified-base-tile": "#fff1f2",
+        "rna-backbone": "#cbd5e1"
+      }
+    },
+    {
+      "id": "plant-mta-crimson",
+      "name": "Plant Epitranscriptome Terracotta Palette",
+      "rationale": "Alternative terracotta-amber m6A emphasis (#fdba74) paired with botanical sage RNA backbone (#bbf7d0) for plant MTA/MTB/ECT figures.",
+      "fills": {
+        "m6a-badge": "#fdba74",
+        "modified-base-tile": "#fffbeb",
+        "rna-backbone": "#bbf7d0"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m6a-structure"
+    ],
+    "pairsWith": [
+      "rna-m6a-writer",
+      "rna-m6a-reader",
+      "rna-m6a-eraser",
+      "mrna",
+      "mark-methyl"
+    ]
+  }
+}

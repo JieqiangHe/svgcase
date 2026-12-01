@@ -1,0 +1,71 @@
+{
+  "id": "rna-m7g-structure",
+  "name": "N7-Methylguanosine Chemical Structure (m7G)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism",
+    "translation"
+  ],
+  "aliases": [
+    "m7G",
+    "7-methylguanosine",
+    "m7G-structure",
+    "cap-base"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`m7G` (`N7`-methylguanosine)**: a guanosine purine core (`C6=O`, `N1–H`, `C2–NH2`, `N9–Rib`) bearing the highlighted **`N7⁺–CH3` cationic methyl substituent** (`mod-n7-ch3`, `label-n7`, `label-mod-ch3`) whose delocalized positive charge drives cation-π stacking inside the eIF4E cap-binding pocket.",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the 6-membered guanine pyrimidine ring.",
+      "imidazole-cushion": "Soft interior fill of the cationic 5-membered imidazolium ring.",
+      "modification-halo": "Highlighted backdrop emphasizing the `N7`-methyl substituent.",
+      "purine-bonds": "Canonical `120°`/`108°` guanine skeletal bonds and `N9–Rib` glycosidic bond.",
+      "purine-double-bonds": "Conjugated `C2=N3`, `C4=C5`, `N7⁺=C8`, and `C6=O` carbonyl double bonds.",
+      "mod-n7-ch3": "Highlighted `N7⁺–CH3` covalent methyl bond.",
+      "nitrogen-labels": "CPK nitrogens including formal cationic `N7⁺`.",
+      "label-c6-o": "CPK `C6=O` carbonyl oxygen.",
+      "label-mod-ch3": "Highlighted `CH3` methyl modification label.",
+      "label-rib": "Ribose (`Rib`) attachment at `N9`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication chemical structure pairing with `rna-m7g-cap`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-m7g-violet-cpk",
+      "name": "Nat. Rev. CPK & Royal Violet m7G Palette",
+      "rationale": "Royal violet highlight (#7c3aed on #ede9fe halo) marks the positively charged N7+-CH3 cap determinant alongside CPK blue nitrogens (#1d4ed8) and crimson C6=O (#b91c1c).",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "imidazole-cushion": "#f5f3ff",
+        "modification-halo": "#ede9fe",
+        "purine-bonds": "#1e293b",
+        "db-c2-n3": "#1e293b",
+        "db-c4-c5": "#1e293b",
+        "db-n7-c8": "#1e293b",
+        "db-c6-o-1": "#b91c1c",
+        "db-c6-o-2": "#b91c1c",
+        "mod-n7-ch3": "#7c3aed",
+        "label-n1h": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-n7": "#7c3aed",
+        "label-n9": "#1d4ed8",
+        "label-c2-nh2": "#1d4ed8",
+        "label-c6-o": "#b91c1c",
+        "label-mod-ch3": "#7c3aed",
+        "label-rib": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m7g-cap"
+    ],
+    "pairsWith": [
+      "mrna",
+      "rna-m6a-structure"
+    ]
+  }
+}

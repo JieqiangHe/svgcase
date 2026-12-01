@@ -1,0 +1,58 @@
+{
+  "id": "rna-nm-site",
+  "name": "2'-O-Methylation RNA Site (2'-O-Me / Nm)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "2p-O-Me",
+    "Nm",
+    "2-O-methylation",
+    "fibrillarin",
+    "HEN1",
+    "box-C-D-snoRNA",
+    "ribose-methylation"
+  ],
+  "description": {
+    "biology": "Anatomically faithful schematic of **2′-O-methylation (`2′-O-Me` / `Nm`)** on an RNA strand (deposited by box C/D snoRNP fibrillarin on rRNA/mRNA or plant HEN1 on miRNA/siRNA 3′ ends). Exposes the central **ribose pentagon** (`ribose-pentagon`) along the `5′ -> 3′` backbone with the generic nucleobase (`N`) rising from `C1′` and the **`2′-O-Me` capsule badge** tethered specifically downward from the **`C2′` ribose vertex** rather than the nucleobase.",
+    "parts": {
+      "ribose-pentagon": "Explicit ribofuranose pentagon embedded in the RNA backbone to localize sugar-ring modification.",
+      "generic-base-tile": "Unmodified generic nucleobase (`N` = A, C, G, or U) rising from the `C1′` vertex.",
+      "tether-2p": "Covalent linkage descending exclusively from the ribose `C2′` corner to the methyl badge.",
+      "nm-badge": "Rounded capsule badge carrying the `2′-O-Me` ribose-methylation mark.",
+      "label-nm": "Editable `Liberation Sans` `2'-O-Me` notation.",
+      "rna-backbone-left": "Upstream `5′` RNA sugar-phosphate backbone segment.",
+      "rna-backbone-right": "Downstream `3′` RNA sugar-phosphate backbone segment.",
+      "flanking-bases": "Flanking nucleobase stems along the RNA track."
+    },
+    "scope": "Carrier-bound `2′-O-Me` schematic distinguishing sugar-backbone methylation from nucleobase methylation. Pairs with full Haworth chemical structure `rna-nm-structure`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-cyan-nm",
+      "name": "Epitranscriptome Glacier-Cyan 2'-O-Me Palette",
+      "rationale": "Cool cyan-teal (#67e8f9) capsule paired with pale aqua ribose pentagon (#ecfeff) highlighting ribose-ring nuclease resistance.",
+      "fills": {
+        "nm-badge": "#67e8f9",
+        "ribose-pentagon": "#ecfeff",
+        "generic-base-tile": "#f8fafc",
+        "rna-backbone-left": "#cbd5e1",
+        "rna-backbone-right": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-nm-structure"
+    ],
+    "pairsWith": [
+      "rna-m7g-cap",
+      "argonaute-risc",
+      "dicer",
+      "mrna"
+    ]
+  }
+}

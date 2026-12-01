@@ -1,0 +1,67 @@
+{
+  "id": "rna-nm-structure",
+  "name": "2'-O-Methylribonucleoside Chemical Structure (2'-O-Me / Nm)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "2p-O-Me",
+    "Nm",
+    "2-O-methylribose",
+    "Haworth-ribose",
+    "HEN1-methylation"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC* Haworth projection of a **2′-O-methylated β-D-ribonucleoside (`2′-O-Me` / `Nm`)**: `Base` extends upward at `C1′` (β-anomer), `HOCH2` extends upward at `C4′` (D-ribose), `3′-OH` descends at `C3′`, and the highlighted **`2′-O–CH3` methoxy modification** (`mod-2p-ome`, `modification-halo`) replaces the reactive `2′-OH`, protecting RNA against alkaline hydrolysis and 3′-exonucleases.",
+    "parts": {
+      "ribose-cushion": "Soft interior fill of the β-D-ribofuranose pentose ring.",
+      "modification-halo": "Highlighted backdrop enclosing the `2′-O–CH3` ribose modification.",
+      "ribose-bonds": "Haworth ribofuranose bonds, `C1′–Base`, `C4′–CH2OH`, and `C3′–OH`.",
+      "haworth-front-bond": "Bolded front `C3′–C2′` Haworth perspective edge.",
+      "mod-2p-ome": "Highlighted `C2′–O–CH3` covalent ether modification.",
+      "base-box": "Generic nucleobase (`Base` = A, C, G, or U) attached at the β-`C1′` anomeric carbon.",
+      "label-o4p": "Ring `O4′` furanose oxygen.",
+      "label-c5-oh": "5′-hydroxylmethyl (`HOCH2`) group on `C4′`.",
+      "label-c3-oh": "Unmodified `3′-OH` ribose hydroxyl.",
+      "label-mod-o2": "Highlighted `2′-O` ether oxygen.",
+      "label-mod-ch3": "Highlighted `2′-O` methyl group (`CH3`).",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication Haworth chemical structure pairing with `rna-nm-site` and `atp-molecule`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-nm-cyan-cpk",
+      "name": "Nat. Rev. CPK & Cyan-Teal 2'-O-Me Palette",
+      "rationale": "Crisp teal-cyan highlight (#0891b2 on #cffafe halo) marks the 2'-O-methyl ether while CPK crimson (#b91c1c) denotes ring O4' and 3'-OH oxygens.",
+      "fills": {
+        "ribose-cushion": "#f8fafc",
+        "modification-halo": "#cffafe",
+        "base-box": "#e2e8f0",
+        "ribose-bonds": "#1e293b",
+        "haworth-front-bond": "#1e293b",
+        "mod-2p-ome": "#0891b2",
+        "label-o4p": "#b91c1c",
+        "label-c3-oh": "#b91c1c",
+        "label-mod-o2": "#0891b2",
+        "label-mod-ch3": "#0891b2",
+        "label-num-2p": "#0891b2",
+        "label-num-3p": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-nm-site"
+    ],
+    "pairsWith": [
+      "atp-molecule",
+      "rna-m6a-structure",
+      "rna-m7g-structure"
+    ]
+  }
+}

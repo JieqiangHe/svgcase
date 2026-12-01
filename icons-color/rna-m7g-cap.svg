@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbd5e1 }
+    .c2 { fill:#fde68a }
+    .c3 { fill:#c4b5fd }
+    .c4 { fill:#ede9fe }
+  </style>
+  <g id="rna-m7g-cap">
+    <path id="triphosphate-bridge" class="ink" d="M84 112 L102 128 L122 146 L142 166 L158 174" fill="none" />
+    <g id="rna-5p-bases">
+      <line id="cap-base-stem-1" class="ink" x1="170" y1="152" x2="170" y2="169" fill="none" />
+      <line id="cap-base-stem-2" class="ink" x1="188" y1="152" x2="188" y2="169" fill="none" />
+      <line id="cap-base-stem-3" class="ink" x1="204" y1="152" x2="204" y2="169" fill="none" />
+    </g>
+    <rect id="rna-backbone" class="c1 ink" x="158" y="169" width="56" height="10" rx="5" />
+    <text id="label-n1" class="solid" x="170" y="146" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">N₁</text>
+    <text id="label-n2" class="solid" x="188" y="146" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">N₂</text>
+    <text id="label-3p" class="solid" x="225" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">3′</text>
+    <g id="triphosphate-groups">
+      <circle id="phosphate-gamma" class="c2 ink" cx="102" cy="128" r="11" />
+      <circle id="phosphate-beta" class="c2 ink" cx="122" cy="146" r="11" />
+      <circle id="phosphate-alpha" class="c2 ink" cx="142" cy="166" r="11" />
+    </g>
+    <text id="label-p-gamma" class="solid" x="102" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p-beta" class="solid" x="122" y="151" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p-alpha" class="solid" x="142" y="171" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <circle id="m7g-cap-head" class="c3 ink" cx="62" cy="92" r="38" />
+    <text id="label-m7g" class="solid" x="62" y="101" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">m⁷G</text>
+    <circle id="charge-plus-badge" class="c4 ink" cx="94" cy="60" r="11" />
+    <text id="label-plus" class="solid" x="94" y="65" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">+</text>
+    <text id="label-linkage" class="solid" x="146" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′–5′ ppp</text>
+    <text id="label-sub" class="solid" x="128" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">5′ m⁷G Cap</text>
+  </g>
+</svg>

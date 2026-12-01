@@ -1,0 +1,57 @@
+{
+  "id": "rna-inosine-site",
+  "name": "Inosine RNA Editing Site (A-to-I, ADAR)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "inosine",
+    "A-to-I",
+    "ADAR",
+    "ADAR1",
+    "RNA-editing",
+    "hypoxanthine"
+  ],
+  "description": {
+    "biology": "Schematic epitranscriptomic representation of an **A-to-I RNA editing site** where ADAR adenosine deaminase converts adenosine (`A`) to **inosine (`I`)** on an RNA strand, altering coding potential (read as guanosine by the ribosome) and preventing aberrant dsRNA immune sensing. Encoded with a distinct vertical shield badge (`inosine-badge`) and vector `A -> I` editing notation.",
+    "parts": {
+      "inosine-badge": "Vertical shield-shaped inosine (`I`) modification badge.",
+      "label-inosine": "Editable `Liberation Sans` `I` inosine symbol.",
+      "tether-stalk": "Covalent stalk joining the inosine badge to the edited nucleotide locus.",
+      "modified-base-tile": "Central edited inosine (`I`) nucleotide tile seated on the RNA strand.",
+      "label-base": "Editable `Liberation Sans` `I` base symbol inside the tile.",
+      "flanking-bases": "Flanking unmodified nucleobase stems along the RNA track.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA backbone ribbon.",
+      "edit-arrow-shaft": "Vector shaft of the `A -> I` deamination conversion indicator.",
+      "edit-arrow-head": "Solid arrowhead pointing from adenosine (`A`) to inosine (`I`)."
+    },
+    "scope": "Carrier-bound A-to-I editing site schematic for ADAR, recoding, and innate-immunity diagrams. Pairs with chemical structure `rna-inosine-structure`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-sky-inosine",
+      "name": "Epitranscriptome Sky-Blue Inosine Palette",
+      "rationale": "Clear cerulean-sky blue (#93c5fd) for A-to-I editing contrasting sharply with coral m6A and amber m5C.",
+      "fills": {
+        "inosine-badge": "#93c5fd",
+        "modified-base-tile": "#eff6ff",
+        "rna-backbone": "#cbd5e1",
+        "edit-arrow-shaft": "#2563eb",
+        "edit-arrow-head": "#2563eb"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-inosine-structure"
+    ],
+    "pairsWith": [
+      "rna-m6a-site",
+      "mrna",
+      "ribosome-80s-cutaway"
+    ]
+  }
+}

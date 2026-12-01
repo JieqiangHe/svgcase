@@ -1,0 +1,64 @@
+{
+  "id": "rna-m1a-structure",
+  "name": "N1-Methyladenosine Chemical Structure (m1A)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "m1A",
+    "N1-methyladenosine",
+    "m1A-structure",
+    "cationic-adenosine"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`m1A` (`N1`-methyladenosine)** in its physiological cationic form (`pKa ~ 8.2`), highlighting the **`H3C–N1⁺` methyl group** directly on the Watson-Crick hydrogen-bonding face that disrupts standard A:U pairing and reshapes tRNA/5′-UTR secondary structure.",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the protonated adenine pyrimidine ring.",
+      "imidazole-cushion": "Soft interior fill of the fused imidazole ring.",
+      "modification-halo": "Highlighted backdrop spotlighting the `N1`-methyl steric block.",
+      "purine-bonds": "Canonical `120°`/`108°` purine bonds, `C6–NH2`, and `N9–Rib`.",
+      "purine-double-bonds": "Four conjugated double bonds (`N1⁺=C6`, `C2=N3`, `C4=C5`, `N7=C8`).",
+      "mod-n1-ch3": "Highlighted `N1⁺–CH3` covalent methyl bond.",
+      "nitrogen-labels": "CPK nitrogens including formal cationic `N1⁺`.",
+      "label-mod-ch3": "Highlighted `H3C` methyl modification label.",
+      "label-rib": "Ribose (`Rib`) attachment at `N9`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication chemical structure pairing with `rna-m1a-site`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-m1a-rose-cpk",
+      "name": "Nat. Rev. CPK & Rose-Magenta m1A Palette",
+      "rationale": "Vivid rose-magenta highlight (#db2777 on #fce7f3 halo) separates cationic N1+-CH3 from coral N6-methyl m6A.",
+      "fills": {
+        "pyrimidine-cushion": "#fdf2f8",
+        "imidazole-cushion": "#f1f5f9",
+        "modification-halo": "#fce7f3",
+        "purine-bonds": "#1e293b",
+        "purine-double-bonds": "#1e293b",
+        "mod-n1-ch3": "#db2777",
+        "label-n1": "#db2777",
+        "label-n3": "#1d4ed8",
+        "label-n7": "#1d4ed8",
+        "label-n9": "#1d4ed8",
+        "label-c6-nh2": "#1d4ed8",
+        "label-mod-ch3": "#db2777",
+        "label-rib": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m1a-site"
+    ],
+    "pairsWith": [
+      "rna-m6a-structure",
+      "trna-cloverleaf"
+    ]
+  }
+}

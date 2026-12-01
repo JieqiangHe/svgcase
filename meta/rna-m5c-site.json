@@ -1,0 +1,56 @@
+{
+  "id": "rna-m5c-site",
+  "name": "m5C RNA Modification Site (5-Methylcytidine)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "m5C",
+    "5-methylcytidine",
+    "NSUN2",
+    "TRDMT1",
+    "ALYREF",
+    "RNA-m5C"
+  ],
+  "description": {
+    "biology": "Schematic epitranscriptomic representation of an internal **`m5C` (5-methylcytidine)** site deposited by NSUN2/TRDMT1 on a `5' -> 3'` single-stranded RNA ribbon. Uses a distinct diamond badge tethered to a central cytidine (`C`) nucleotide tile for colorblind-safe separation from hexagonal `m6A` and circular `Psi`.",
+    "parts": {
+      "m5c-badge": "Diamond-shaped `m5C` modification badge distinguishing cytosine C5 methylation on RNA.",
+      "label-m5c": "Editable `Liberation Sans` `m5C` superscript notation.",
+      "tether-stalk": "Covalent stalk joining the `m5C` badge to the modified cytidine tile.",
+      "modified-base-tile": "Central modified cytidine (`C`) nucleotide tile seated on the RNA backbone.",
+      "label-base": "Editable `Liberation Sans` `C` nucleobase symbol.",
+      "flanking-bases": "Unmodified flanking nucleobase stems along the RNA track.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA sugar-phosphate backbone ribbon.",
+      "label-5p": "Editable `Liberation Sans` `5'` strand polarity marker.",
+      "label-3p": "Editable `Liberation Sans` `3'` strand polarity marker.",
+      "label-sub": "Editable `Liberation Sans` `5-Methylcytidine` identifier."
+    },
+    "scope": "Carrier-bound RNA `m5C` site schematic. Pairs with `rna-m5c-structure` for chemical detail and `mrna` for transcript transport diagrams."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-amber",
+      "name": "Epitranscriptome Gold-Amber m5C Palette",
+      "rationale": "Scholarly warm amber-gold (#fcd34d) for RNA m5C contrasting cleanly against coral m6A and teal pseudouridine on shared transcripts.",
+      "fills": {
+        "m5c-badge": "#fcd34d",
+        "modified-base-tile": "#fefce8",
+        "rna-backbone": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m5c-structure"
+    ],
+    "pairsWith": [
+      "rna-m6a-site",
+      "mrna",
+      "mark-methyl"
+    ]
+  }
+}

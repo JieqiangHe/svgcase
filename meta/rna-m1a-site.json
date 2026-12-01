@@ -1,0 +1,55 @@
+{
+  "id": "rna-m1a-site",
+  "name": "m1A RNA Modification Site (N1-Methyladenosine)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "m1A",
+    "N1-methyladenosine",
+    "TRMT6",
+    "TRMT61A",
+    "ALKBH3",
+    "tRNA-m1A"
+  ],
+  "description": {
+    "biology": "Schematic epitranscriptomic representation of an **`m1A` (`N1`-methyladenosine)** site deposited by TRMT6/TRMT61A on tRNA or mRNA 5′-UTR regions. Distinguished by a triangular crest badge carrying an electrostatic **`+` positive-charge medallion** (`charge-plus-badge`), highlighting the physiological protonation on the Watson-Crick edge that blocks standard base pairing.",
+    "parts": {
+      "m1a-badge": "Rounded triangular `m1A` badge distinguishing `N1` methylation from hexagonal `m6A`.",
+      "label-m1a": "Editable `Liberation Sans` `m1A` superscript notation.",
+      "charge-plus-badge": "Formal `+` positive-charge medallion marking physiological cationic state at `N1`.",
+      "label-plus": "Editable `Liberation Sans` `+` charge symbol.",
+      "tether-stalk": "Covalent stalk linking the `m1A` badge to the modified adenosine tile.",
+      "modified-base-tile": "Central modified adenosine (`A`) nucleotide tile.",
+      "flanking-bases": "Flanking unmodified nucleobase stems along the RNA track.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA backbone ribbon."
+    },
+    "scope": "Carrier-bound `m1A` site schematic for tRNA structural stabilization and translation-blocking figures. Pairs with `rna-m1a-structure` and `trna-cloverleaf`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-rose-m1a",
+      "name": "Epitranscriptome Rose-Magenta m1A Palette",
+      "rationale": "Distinctive rose-pink (#f9a8d4) crest paired with pale rose charge badge (#fdf2f8) separating cationic m1A from coral m6A.",
+      "fills": {
+        "m1a-badge": "#f9a8d4",
+        "charge-plus-badge": "#fdf2f8",
+        "modified-base-tile": "#fdf2f8",
+        "rna-backbone": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m1a-structure"
+    ],
+    "pairsWith": [
+      "trna-cloverleaf",
+      "rna-m6a-site",
+      "mrna"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "rna-ac4c-site",
+  "name": "ac4C RNA Modification Site (N4-Acetylcytidine)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "ac4C",
+    "N4-acetylcytidine",
+    "NAT10",
+    "RNA-acetylation",
+    "cytidine-acetylation"
+  ],
+  "description": {
+    "biology": "Schematic epitranscriptomic representation of an **`ac4C` (`N4`-acetylcytidine)** site catalyzed by the acetyltransferase NAT10 on mRNA, rRNA, and tRNA to promote transcript stability and translational fidelity. Uses a rounded-square badge matching the library's `mark-acetyl` shape code anchored to a central cytidine (`C`) tile.",
+    "parts": {
+      "ac4c-badge": "Rounded-square `ac4C` acetylation badge echoing `mark-acetyl` geometry.",
+      "label-ac4c": "Editable `Liberation Sans` `ac4C` superscript notation.",
+      "tether-stalk": "Covalent stalk linking the `ac4C` badge to the central cytidine tile.",
+      "modified-base-tile": "Central modified cytidine (`C`) nucleotide tile seated on the RNA strand.",
+      "flanking-bases": "Flanking unmodified nucleobase stems along the RNA track.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA backbone ribbon."
+    },
+    "scope": "Carrier-bound `ac4C` site schematic. Pairs with chemical structure `rna-ac4c-structure`, `mark-acetyl`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-apricot-ac4c",
+      "name": "Epitranscriptome Apricot-Orange ac4C Palette",
+      "rationale": "Warm apricot-orange (#fdba74) acetylation square distinguishing ac4C from amber m5C and coral m6A.",
+      "fills": {
+        "ac4c-badge": "#fdba74",
+        "modified-base-tile": "#fff7ed",
+        "rna-backbone": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-ac4c-structure"
+    ],
+    "pairsWith": [
+      "mark-acetyl",
+      "rna-m5c-site",
+      "mrna"
+    ]
+  }
+}

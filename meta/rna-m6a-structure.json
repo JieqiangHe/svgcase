@@ -1,0 +1,66 @@
+{
+  "id": "rna-m6a-structure",
+  "name": "N6-Methyladenosine Chemical Structure (m6A)",
+  "kind": "base",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "m6A",
+    "N6-methyladenosine",
+    "m6A-structure",
+    "epitranscriptomics-chemistry"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of **`m6A` (`N6`-methyladenosine)** showing the bicyclic purine core (`N1=C6`, `C2=N3`, `C4=C5`, `N7=C8`), the `N9`-glycosidic attachment to ribose (`Rib`), and the highlighted **`N6–CH3` methyl modification** (`mod-n6-ch3`, `label-mod-ch3`, `modification-halo`) installed by METTL3–METTL14 / plant MTA–MTB.",
+    "parts": {
+      "pyrimidine-cushion": "Soft background fill of the 6-membered pyrimidine ring of adenine.",
+      "imidazole-cushion": "Soft background fill of the 5-membered imidazole ring of adenine.",
+      "modification-halo": "Highlighted backdrop emphasizing the added `N6`-methyl group.",
+      "purine-bonds": "Canonical `120°`/`108°` purine skeletal framework and `N9–Rib` glycosidic bond.",
+      "purine-double-bonds": "Four conjugated aromatic double bonds (`N1=C6`, `C2=N3`, `C4=C5`, `N7=C8`).",
+      "mod-n6-ch3": "Covalent `N6–CH3` bond distinguishing `m6A` from unmodified adenosine.",
+      "nitrogen-labels": "CPK purine ring and exocyclic `N6` nitrogen labels.",
+      "label-mod-ch3": "Highlighted `CH3` methyl modification group.",
+      "label-rib": "Ribose (`Rib`) attachment locus at `N9`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication chemical structure matching the phytohormone series. Pairs with schematic track site `rna-m6a-site`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-epitranscriptome-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. CPK & Crimson Mod Palette",
+      "rationale": "Neutral slate-white purine core (#f8fafc) and CPK royal-blue nitrogens (#1d4ed8) spotlight the crimson N6-methyl modification (#dc2626 on #fee2e2 halo).",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "imidazole-cushion": "#f1f5f9",
+        "modification-halo": "#fee2e2",
+        "purine-bonds": "#1e293b",
+        "purine-double-bonds": "#1e293b",
+        "mod-n6-ch3": "#dc2626",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-n7": "#1d4ed8",
+        "label-n9": "#1d4ed8",
+        "label-n6h": "#1d4ed8",
+        "label-mod-ch3": "#dc2626",
+        "label-rib": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-m6a-site"
+    ],
+    "pairsWith": [
+      "rna-m6a-writer",
+      "rna-m6a-reader",
+      "rna-m6a-eraser",
+      "rna-m1a-structure"
+    ]
+  }
+}

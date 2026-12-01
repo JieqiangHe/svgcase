@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rna-m5c-site">
+    <line id="tether-stalk" class="ink" x1="128" y1="112" x2="128" y2="139" fill="none" />
+    <g id="flanking-bases">
+      <line id="base-stem-1" class="ink" x1="62" y1="153" x2="62" y2="169" fill="none" />
+      <line id="base-stem-2" class="ink" x1="82" y1="153" x2="82" y2="169" fill="none" />
+      <line id="base-stem-3" class="ink" x1="102" y1="153" x2="102" y2="169" fill="none" />
+      <line id="base-stem-4" class="ink" x1="154" y1="153" x2="154" y2="169" fill="none" />
+      <line id="base-stem-5" class="ink" x1="174" y1="153" x2="174" y2="169" fill="none" />
+      <line id="base-stem-6" class="ink" x1="194" y1="153" x2="194" y2="169" fill="none" />
+    </g>
+    <rect id="rna-backbone" class="fill-accent ink" x="46" y="169" width="164" height="10" rx="5" />
+    <text id="label-5p" class="solid" x="30" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="226" y="179" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">3′</text>
+    <rect id="modified-base-tile" class="fill ink" x="112" y="139" width="32" height="30" rx="6" />
+    <text id="label-base" class="solid" x="128" y="160" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">C</text>
+    <path id="m5c-badge" class="fill-accent ink" d="M128 32 L176 76 L128 120 L80 76 Z" />
+    <text id="label-m5c" class="solid" x="128" y="85" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">m⁵C</text>
+    <text id="label-sub" class="solid" x="128" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">5-Methylcytidine</text>
+  </g>
+</svg>

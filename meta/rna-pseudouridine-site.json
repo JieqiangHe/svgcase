@@ -1,0 +1,58 @@
+{
+  "id": "rna-pseudouridine-site",
+  "name": "Pseudouridine RNA Modification Site (Ψ)",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "Psi",
+    "pseudouridine",
+    "PUS",
+    "DKC1",
+    "uridine-isomerization",
+    "mRNA-vaccine"
+  ],
+  "description": {
+    "biology": "Schematic epitranscriptomic representation of a **pseudouridine (`Ψ`)** isomerization site catalyzed by PUS enzymes or H/ACA box snoRNP dyskerin on a `5' -> 3'` RNA strand. Encodes the unique C5–C1′ isomerization of uridine (`U`) via a double-ring concentric circular badge (`psi-outer-ring`, `psi-inner-ring`).",
+    "parts": {
+      "psi-outer-ring": "Outer ring of the concentric circular pseudouridine badge.",
+      "psi-inner-ring": "Inner core medallion framing the `Ψ` symbol to signify structural isomerization.",
+      "label-psi": "Editable `Liberation Sans` Greek capital `Ψ` symbol.",
+      "tether-stalk": "Covalent glycosidic stem linking the `Ψ` badge to the central uridine locus.",
+      "modified-base-tile": "Central uridine (`U`) locus tile seated on the RNA backbone.",
+      "label-base": "Editable `Liberation Sans` `U` precursor nucleobase symbol.",
+      "flanking-bases": "Unmodified flanking nucleobase stems along the RNA track.",
+      "rna-backbone": "Horizontal `5' -> 3'` RNA backbone ribbon.",
+      "label-5p": "Editable `Liberation Sans` `5'` strand polarity marker.",
+      "label-3p": "Editable `Liberation Sans` `3'` strand polarity marker.",
+      "label-sub": "Editable `Liberation Sans` `Pseudouridine` identifier."
+    },
+    "scope": "Carrier-bound `Ψ` schematic for mRNA, tRNA, rRNA, and therapeutic mRNA diagrams. Pairs with chemical structure `rna-pseudouridine-structure`."
+  },
+  "palettes": [
+    {
+      "id": "epitranscriptome-emerald",
+      "name": "Epitranscriptome Botanical Emerald Ψ Palette",
+      "rationale": "Cool emerald-teal (#6ee7b7) outer ring with pale mint core (#ecfdf5) signaling RNA stabilization and enhanced base stacking.",
+      "fills": {
+        "psi-outer-ring": "#6ee7b7",
+        "psi-inner-ring": "#ecfdf5",
+        "modified-base-tile": "#ecfdf5",
+        "rna-backbone": "#cbd5e1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pseudouridine-structure"
+    ],
+    "pairsWith": [
+      "rna-m6a-site",
+      "mrna",
+      "trna-cloverleaf"
+    ]
+  }
+}
