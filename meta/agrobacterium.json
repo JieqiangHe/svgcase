@@ -1,0 +1,65 @@
+{
+  "id": "agrobacterium",
+  "name": "Agrobacterium tumefaciens & Ti Plasmid T-DNA System",
+  "kind": "complex",
+  "categories": [
+    "plant-interactors",
+    "nucleic-acids",
+    "genome-editing"
+  ],
+  "aliases": [
+    "Agrobacterium-tumefaciens",
+    "Rhizobium-radiobacter",
+    "Ti-plasmid",
+    "T-DNA",
+    "vir-genes",
+    "T4SS"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Microbiology* / *The Plant Cell* schematic of **Agrobacterium-mediated plant genetic transformation** (Gelvin *MMBR* 2003; Lacroix & Citovsky *ARPhytopathol.* 2019): a rod-shaped Gram-negative bacterium (`bacterial-envelope` + `bacterial-cytoplasm`) houses a closed circular **chromosomal nucleoid** (`bacterial-chromosome`) alongside the **tumor-inducing (`Ti` / binary) plasmid** (`ti-plasmid-backbone`), whose **`vir` virulence regulon** (`vir-region`) excises single-stranded **`T-DNA`** (`tdna-region`, `tstrand-export`, `tstrand-arrow`) for polar export through the **Type IV Secretion System (`T4SS`, `t4ss-translocon`)** and **`T-pilus` conduit** (`t-pilus-conduit`).",
+    "parts": {
+      "bacterial-envelope": "Gram-negative outer membrane and peptidoglycan cell wall.",
+      "bacterial-cytoplasm": "Inner bacterial plasma membrane enclosing the cytoplasm.",
+      "bacterial-chromosome": "Closed circular/lobed bacterial chromosomal nucleoid.",
+      "ti-plasmid-backbone": "Closed concentric double-stranded `Ti` (or binary helper) plasmid ring.",
+      "tdna-region": "Transfer DNA (`T-DNA`) cassette flanked by `25 bp` left and right border repeats (`LB`/`RB`).",
+      "vir-region": "Virulence (`virA–virG`) operons sensing plant phenolic signals (`acetosyringone`).",
+      "t4ss-translocon": "Envelope-spanning `VirB1–11/VirD4` Type IV secretion nanomachine.",
+      "t-pilus-conduit": "Extracellular `VirB2/VirB5` T-pilus delivery channel.",
+      "tstrand-export": "`VirD2`-pilot-capped single-stranded `T-strand` exported into the host plant cell.",
+      "tstrand-arrow": "Directional `5′ → 3′` `T-DNA` transfer arrowhead.",
+      "label-ti": "Outlined `Liberation Sans Bold` `Ti` plasmid notation.",
+      "label-tdna": "Outlined `Liberation Sans Bold` `T-DNA` region notation.",
+      "label-vir": "Outlined `Liberation Sans Bold` `vir` regulon notation.",
+      "label-t4ss": "Outlined `Liberation Sans Bold` `T4SS` secretion channel notation."
+    },
+    "scope": "Workhorse plant genetic engineering delivery bacterium; pairs with `plasmid`, `crispr-cas9`, `promoter`, `cds-arrow`, and `nucleus`."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-agrobacterium-sage-gold",
+      "name": "The Plant Cell Sage Envelope, Gold T-DNA & Terracotta T4SS Palette",
+      "rationale": "Highlights the transferable T-DNA sector in warm gold (#f6d878) and T4SS/T-strand export apparatus in terracotta (#d98a76 / #c85a48) against a calm botanical sage envelope (#b8d8be) and sky-blue bacterial chromosome (#9ecae1).",
+      "fills": {
+        "bacterial-envelope": "#b8d8be",
+        "bacterial-cytoplasm": "#f3f9f4",
+        "bacterial-chromosome": "#9ecae1",
+        "ti-plasmid-backbone": "#e2e8f0",
+        "tdna-region": "#f6d878",
+        "vir-region": "#8ab8a8",
+        "t4ss-translocon": "#d98a76",
+        "t-pilus-conduit": "#e6b39a",
+        "tstrand-export": "#c85a48",
+        "tstrand-arrow": "#c85a48"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plasmid",
+      "crispr-cas9",
+      "nucleus",
+      "auxin-iaa"
+    ]
+  }
+}

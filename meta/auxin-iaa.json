@@ -1,0 +1,62 @@
+{
+  "id": "auxin-iaa",
+  "name": "Auxin (Indole-3-Acetic Acid, IAA)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "IAA",
+    "auxin",
+    "indole-3-acetic-acid",
+    "phytohormone",
+    "TIR1-AFB",
+    "polar-auxin-transport"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the master plant morphogenetic hormone **Indole-3-Acetic Acid (`IAA`, Auxin)** rendered with strict **`120°` hexagonal** and **`108°` pentagonal** bond angles and inset conjugated double bonds: a bicyclic **indole ring** (`benzene-ring` + `pyrrole-bonds` with secondary amine **`NH`**, `label-nh`, and four conjugated double bonds `aromatic-double-bonds`) carries a **`C3` carboxymethyl (`-CH₂-COOH`) side chain** (`acetate-backbone`, parallel carbonyl double bond `carbonyl-db-1`/`2` to `label-carbonyl-o`, and hydroxyl `label-hydroxyl-oh`).",
+    "parts": {
+      "benzene-cushion": "Interior highlight of the 6-membered benzene ring of indole.",
+      "pyrrole-cushion": "Interior highlight of the fused 5-membered pyrrole ring of indole.",
+      "benzene-ring": "Regular `120°` hexagonal `C3a–C4–C5–C6–C7–C7a` skeletal perimeter.",
+      "pyrrole-bonds": "Fused `108°` pentagonal `C3a–C3–C2–N1–C7a` pyrrole bonds.",
+      "aromatic-double-bonds": "Four inset conjugated Kekulé aromatic double bonds (`db-c4-c5`, `db-c6-c7`, `db-c3a-c7a`, `db-c2-c3`).",
+      "acetate-backbone": "C3 `-CH₂-C(=O)-OH` carboxymethyl side-chain σ-backbone.",
+      "carbonyl-db-1": "Inner line of the `120°` carboxylic `C=O` double bond.",
+      "carbonyl-db-2": "Outer parallel line of the carboxylic `C=O` double bond.",
+      "label-nh": "Outlined `Liberation Sans Bold` indole `N1` `NH` heteroatom notation.",
+      "label-carbonyl-o": "Outlined `Liberation Sans Bold` carbonyl `O` heteroatom notation.",
+      "label-hydroxyl-oh": "Outlined `Liberation Sans Bold` carboxylic `OH` notation.",
+      "label-iaa": "Outlined `Liberation Sans Bold` `Auxin (IAA)` compound notation."
+    },
+    "scope": "Archetypal small-molecule phytohormone acting as molecular glue for `TIR1/AFB` ubiquitin-ligase degradation via `proteasome-26s` across `leaf-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-iaa-cpk-botanical",
+      "name": "Nat. Chem. Biol. Botanical Indole Cushion & CPK Heteroatom Palette",
+      "rationale": "Combines subtle botanical sage ring cushions (#e8f3ea / #cde6d3) with IUPAC/CPK heteroatom accents: royal-blue nitrogen NH (#1d4ed8) and crimson carboxylate oxygens (#b91c1c).",
+      "fills": {
+        "benzene-cushion": "#e8f3ea",
+        "pyrrole-cushion": "#cde6d3",
+        "benzene-ring": "#1e293b",
+        "pyrrole-bonds": "#1e293b",
+        "aromatic-double-bonds": "#1e293b",
+        "acetate-backbone": "#1e293b",
+        "carbonyl-db-1": "#b91c1c",
+        "carbonyl-db-2": "#b91c1c",
+        "label-nh": "#1d4ed8",
+        "label-carbonyl-o": "#b91c1c",
+        "label-hydroxyl-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proteasome-26s",
+      "leaf-cross-section",
+      "agrobacterium"
+    ]
+  }
+}

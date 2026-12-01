@@ -1,0 +1,75 @@
+{
+  "id": "atp-molecule",
+  "name": "Adenosine 5'-Triphosphate (ATP)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "ATP",
+    "adenosine-triphosphate",
+    "energy-currency",
+    "phosphoanhydride",
+    "ribonucleotide"
+  ],
+  "description": {
+    "biology": "Canonical *Lehninger* / *Nature Reviews* biochemical schematic of **Adenosine `5′`-Triphosphate (`ATP`)**: a `5′` linear **triphosphate chain** (`gamma-phosphate`, `beta-phosphate`, `alpha-phosphate` linked by high-energy phosphoanhydride bridges along `phosphate-backbone`) esterifies to the **`β-D-ribose` furanose ring** (`ribose-cushion`, `ribose-bonds`, ring oxygen `label-o4`, and `3′-OH` / `2′-OH` cis-diol `oh-3p-stem`, `oh-2p-stem`), which connects via the β-`N9` `glycosidic-bond` to the bicyclic **`Adenine` purine nucleobase** (`adenine-imidazole`, `adenine-pyrimidine`, exocyclic `6-NH₂` `nh2-stem`).",
+    "parts": {
+      "gamma-phosphate": "Terminal `γ`-phosphoryl group transferred during kinase and ATPase reactions.",
+      "beta-phosphate": "Middle `β`-phosphoryl group of the phosphoanhydride chain.",
+      "alpha-phosphate": "Proximal `α`-phosphoryl group esterified to ribose `5′-O`.",
+      "phosphate-backbone": "Phosphoanhydride and `5′`-phosphoester covalent linkage.",
+      "ribose-cushion": "Interior furanose ring highlight of `β-D-ribose`.",
+      "ribose-bonds": "Pentagonal `C1′–C2′–C3′–C4′–O4′` ribose ring skeleton.",
+      "oh-3p-stem": "`3′` hydroxyl bond distinguishing ribose/deoxyribose polymerization.",
+      "oh-2p-stem": "`2′` hydroxyl bond characteristic of ribonucleotides (`ATP` / `RNA`).",
+      "glycosidic-bond": "`β-N9` glycosidic bond linking `C1′` of ribose to adenine.",
+      "adenine-imidazole": "5-membered imidazole ring of the bicyclic adenine purine.",
+      "adenine-pyrimidine": "6-membered pyrimidine ring of adenine.",
+      "nh2-stem": "Exocyclic `C6` amino (`-NH₂`) bond of adenine.",
+      "label-pg": "Outlined `Liberation Sans Bold` `γ-P` notation.",
+      "label-pb": "Outlined `Liberation Sans Bold` `β-P` notation.",
+      "label-pa": "Outlined `Liberation Sans Bold` `α-P` notation.",
+      "label-o4": "Outlined `Liberation Sans Bold` furanose `O` notation.",
+      "label-oh-3p": "Outlined `Liberation Sans Bold` `3′-OH` notation.",
+      "label-oh-2p": "Outlined `Liberation Sans Bold` `2′-OH` notation.",
+      "label-nh2": "Outlined `Liberation Sans Bold` `NH2` notation.",
+      "label-atp": "Outlined `Liberation Sans Bold` `ATP` compound notation."
+    },
+    "scope": "Universal bioenergetic substrate and RNA precursor; synthesized by `atp-synthase-chloroplast` and `mitochondrion`, consumed by `chromatin-remodeler`, `dna-helicase-mcm`, `proteasome-26s`, and `receptor-kinase-lrr`, and donates `mark-phospho`."
+  },
+  "palettes": [
+    {
+      "id": "lehninger-atp-gold-sage",
+      "name": "Lehninger Golden Triphosphate, Ice-Blue Ribose & Sage Adenine Palette",
+      "rationale": "Encodes phosphoryl transfer potential via graded amber-gold gamma/beta/alpha phosphates (#f6c85f -> #f8da82 -> #fae8ac), pale ice-blue ribose (#eef6fb), and Sanger-green adenine purine (#b8d8be / #cde6d3 matching base-adenine).",
+      "fills": {
+        "phosphate-backbone": "#92400e",
+        "gamma-phosphate": "#f6c85f",
+        "beta-phosphate": "#f8da82",
+        "alpha-phosphate": "#fae8ac",
+        "ribose-cushion": "#eef6fb",
+        "ribose-bonds": "#334155",
+        "oh-3p-stem": "#334155",
+        "oh-2p-stem": "#334155",
+        "glycosidic-bond": "#334155",
+        "adenine-imidazole": "#b8d8be",
+        "adenine-pyrimidine": "#cde6d3",
+        "nh2-stem": "#334155"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "base-adenine",
+      "mark-phospho"
+    ],
+    "pairsWith": [
+      "atp-synthase-chloroplast",
+      "mitochondrion",
+      "chromatin-remodeler",
+      "receptor-kinase-lrr"
+    ]
+  }
+}

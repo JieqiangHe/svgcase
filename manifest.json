@@ -1152,8 +1152,7 @@
   },
   {
     "id": "atp-synthase-chloroplast",
-    "zh": "叶绿体 CF₀CF₁ ATP 合酶（旋转催化分子马达）",
-    "en": "Chloroplast CF0CF1 ATP Synthase",
+    "name": "Chloroplast CF0CF1 ATP Synthase",
     "kind": "complex",
     "categories": [
       "proteins",
@@ -1166,15 +1165,12 @@
       "ATP-synthase",
       "rotary-ATPase",
       "photophosphorylation",
-      "c14-ring",
-      "ATP合酶",
-      "光合磷酸化"
+      "c14-ring"
     ]
   },
   {
     "id": "membrane-bilayer",
-    "zh": "磷脂双分子层标准模块（y = 104..152 端口对齐）",
-    "en": "Phospholipid Bilayer (Standard 48 px Track)",
+    "name": "Phospholipid Bilayer (Standard 48 px Track)",
     "kind": "base",
     "categories": [
       "membranes",
@@ -1184,15 +1180,12 @@
       "lipid-bilayer",
       "plasma-membrane",
       "phospholipid-membrane",
-      "fluid-mosaic",
-      "生物膜",
-      "磷脂双分子层"
+      "fluid-mosaic"
     ]
   },
   {
     "id": "nlr-resistosome",
-    "zh": "植物 NLR 抗病小体五聚体（ZAR1 五重对称钙通道轮）",
-    "en": "Plant NLR Resistosome Pentamer (ZAR1 Wheel)",
+    "name": "Plant NLR Resistosome Pentamer (ZAR1 Wheel)",
     "kind": "complex",
     "categories": [
       "proteins",
@@ -1205,15 +1198,12 @@
       "NLR-pentamer",
       "ETI-immunity",
       "NB-ARC",
-      "calcium-channel",
-      "抗病小体",
-      "植物免疫受体"
+      "calcium-channel"
     ]
   },
   {
     "id": "receptor-kinase-lrr",
-    "zh": "植物富亮氨酸重复受体激酶（LRR-RLK，如 FLS2 / BRI1）",
-    "en": "Plant LRR Receptor-Like Kinase (LRR-RLK)",
+    "name": "Plant LRR Receptor-Like Kinase (LRR-RLK)",
     "kind": "complex",
     "categories": [
       "proteins",
@@ -1227,15 +1217,12 @@
       "EFR",
       "BAK1",
       "PRR",
-      "PTI-immunity",
-      "受体激酶",
-      "模式识别受体"
+      "PTI-immunity"
     ]
   },
   {
     "id": "rubisco-l8s8",
-    "zh": "RuBisCO 十六聚体羧化/加氧酶（L₈S₈ 桶冠结构）",
-    "en": "RuBisCO Hexadecamer (Form I L8S8 Holoenzyme)",
+    "name": "RuBisCO Hexadecamer (Form I L8S8 Holoenzyme)",
     "kind": "complex",
     "categories": [
       "proteins",
@@ -1248,8 +1235,91 @@
       "L8S8",
       "ribulose-bisphosphate-carboxylase",
       "Calvin-cycle",
-      "carbon-fixation",
-      "二磷酸核酮糖羧化酶"
+      "carbon-fixation"
+    ]
+  },
+  {
+    "id": "agrobacterium",
+    "name": "Agrobacterium tumefaciens & Ti Plasmid T-DNA System",
+    "kind": "complex",
+    "categories": [
+      "plant-interactors",
+      "nucleic-acids",
+      "genome-editing"
+    ],
+    "aliases": [
+      "Agrobacterium-tumefaciens",
+      "Rhizobium-radiobacter",
+      "Ti-plasmid",
+      "T-DNA",
+      "vir-genes",
+      "T4SS"
+    ]
+  },
+  {
+    "id": "atp-molecule",
+    "name": "Adenosine 5'-Triphosphate (ATP)",
+    "kind": "base",
+    "categories": [
+      "metabolism",
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "ATP",
+      "adenosine-triphosphate",
+      "energy-currency",
+      "phosphoanhydride",
+      "ribonucleotide"
+    ]
+  },
+  {
+    "id": "auxin-iaa",
+    "name": "Auxin (Indole-3-Acetic Acid, IAA)",
+    "kind": "base",
+    "categories": [
+      "metabolism",
+      "plant-anatomy"
+    ],
+    "aliases": [
+      "IAA",
+      "auxin",
+      "indole-3-acetic-acid",
+      "phytohormone",
+      "TIR1-AFB",
+      "polar-auxin-transport"
+    ]
+  },
+  {
+    "id": "microcentrifuge-tube",
+    "name": "Microcentrifuge / PCR Reaction Tube",
+    "kind": "base",
+    "categories": [
+      "labware"
+    ],
+    "aliases": [
+      "Eppendorf-tube",
+      "1.5mL-tube",
+      "PCR-tube",
+      "reaction-tube",
+      "pellet",
+      "supernatant"
+    ]
+  },
+  {
+    "id": "paired-end-reads",
+    "name": "Paired-End Sequencing Reads Alignment (IGV Pileup)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "genomic-tracks"
+    ],
+    "aliases": [
+      "paired-end-NGS",
+      "Illumina-reads",
+      "BAM-alignment",
+      "IGV-pileup",
+      "Read1-Read2",
+      "insert-size"
     ]
   }
 ]

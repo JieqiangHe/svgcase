@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#fef3c7 }
+    .c2 { fill:#e2e8f0 }
+    .c3 { fill:#f59e0b }
+    .c4 { fill:#9ecae1 }
+    .c5 { fill:#e5a999 }
+    .s1 { stroke:#64748b }
+  </style>
+  <g id="paired-end-reads">
+    <!-- Vertical variant / SNP alignment column highlight across pileup -->
+    <rect id="variant-column" class="c1" x="124" y="52" width="8" height="140" />
+
+    <!-- Reference Genome coordinate ticks & track bar (y=52..68) -->
+    <g id="ref-ticks">
+      <line id="ref-tick-1" class="ink detail s1" x1="32" y1="44" x2="32" y2="52" />
+      <line id="ref-tick-2" class="ink detail s1" x1="56" y1="44" x2="56" y2="52" />
+      <line id="ref-tick-3" class="ink detail s1" x1="80" y1="44" x2="80" y2="52" />
+      <line id="ref-tick-4" class="ink detail s1" x1="104" y1="44" x2="104" y2="52" />
+      <line id="ref-tick-5" class="ink detail s1" x1="128" y1="44" x2="128" y2="52" />
+      <line id="ref-tick-6" class="ink detail s1" x1="152" y1="44" x2="152" y2="52" />
+      <line id="ref-tick-7" class="ink detail s1" x1="176" y1="44" x2="176" y2="52" />
+      <line id="ref-tick-8" class="ink detail s1" x1="200" y1="44" x2="200" y2="52" />
+      <line id="ref-tick-9" class="ink detail s1" x1="224" y1="44" x2="224" y2="52" />
+    </g>
+    <rect id="reference-genome" class="c2 ink" x="24" y="52" width="208" height="16" rx="4" />
+    <rect id="ref-snp-locus" class="c3 ink" x="124" y="52" width="8" height="16" />
+
+    <!-- Mate-pair unsequenced insert-size bridges (tucked behind R1/R2 arrows) -->
+    <g id="insert-bridges">
+      <line id="insert-bridge-1" class="ink detail s1" x1="88" y1="96" x2="152" y2="96" />
+      <line id="insert-bridge-2" class="ink detail s1" x1="104" y1="128" x2="168" y2="128" />
+      <line id="insert-bridge-3" class="ink detail s1" x1="76" y1="160" x2="140" y2="160" />
+    </g>
+
+    <!-- Tiled Paired-End Row 1 (y=88..104) -->
+    <polygon id="read1-pair-1" class="c4 ink" points="28,88 82,88 92,96 82,104 28,104" />
+    <polygon id="read2-pair-1" class="c5 ink" points="212,88 158,88 148,96 158,104 212,104" />
+
+    <!-- Tiled Paired-End Row 2 (y=120..136, R1 spanning SNP!) -->
+    <polygon id="read1-pair-2" class="c4 ink" points="48,120 102,120 112,128 102,136 48,136" />
+    <polygon id="read2-pair-2" class="c5 ink" points="228,120 174,120 164,128 174,136 228,136" />
+
+    <!-- Tiled Paired-End Row 3 (y=152..168, R2 spanning SNP!) -->
+    <polygon id="read1-pair-3" class="c4 ink" points="24,152 74,152 84,160 74,168 24,168" />
+    <polygon id="read2-pair-3" class="c5 ink" points="188,152 130,152 120,160 130,168 188,168" />
+
+    <!-- Crisp Liberation Sans Bold R1 / Insert / R2 bioinformatics notation -->
+    <path id="label-r1" class="solid" d="M43 204 L41 201 L40 201 L40 204 L38 204 L38 196 L42 196 Q43 196 44 197 Q45 198 45 199 Q45 199 44 200 Q44 201 43 201 L45 204 L43 204 Z M43 199 Q43 198 42 198 L40 198 L40 200 L42 200 Q42 200 43 200 Q43 199 43 199 Z M49 204 Q47 204 47 203 Q46 203 46 201 Q46 200 47 199 Q47 198 49 198 Q50 198 50 199 Q51 200 51 201 L51 201 L47 201 Q47 202 48 203 Q48 203 49 203 Q49 203 50 202 L51 203 Q50 204 49 204 Z M49 199 Q48 199 48 199 Q47 200 47 200 L50 200 Q50 200 49 199 Q49 199 49 199 Z M54 204 Q53 204 53 204 Q52 203 52 202 Q52 201 53 201 Q53 201 54 200 L56 200 L56 200 Q56 200 55 199 Q55 199 55 199 Q54 199 54 199 Q54 199 54 200 L52 200 Q52 199 53 199 Q54 198 55 198 Q56 198 56 199 Q57 199 57 200 L57 202 Q57 203 57 203 Q57 203 58 203 Q58 203 58 203 L58 204 Q58 204 58 204 Q58 204 57 204 Q57 204 57 204 Q57 204 57 204 Q56 204 56 204 Q56 204 56 203 L56 203 Q55 204 54 204 Z M56 201 L55 201 Q54 201 54 201 Q54 202 54 202 Q54 202 54 202 Q54 203 54 203 Q54 203 54 203 Q55 203 55 203 Q55 203 55 202 Q56 202 56 202 L56 201 Z M63 204 Q63 204 63 204 Q62 203 62 203 L62 203 Q62 204 61 204 Q60 204 59 203 Q58 203 58 201 Q58 200 59 199 Q60 198 61 198 Q61 198 62 198 Q62 199 62 199 L62 199 L62 198 L62 196 L64 196 L64 203 Q64 203 64 204 L63 204 Z M62 201 Q62 200 62 200 Q62 199 61 199 Q61 199 60 200 Q60 200 60 201 Q60 203 61 203 Q62 203 62 203 Q62 202 62 201 Z M69 204 L69 203 L71 203 L71 198 L69 199 L69 198 L71 196 L72 196 L72 203 L74 203 L74 204 L69 204 Z" />
+    <path id="label-r2" class="solid" d="M183 204 L181 201 L180 201 L180 204 L178 204 L178 196 L182 196 Q183 196 184 197 Q185 198 185 199 Q185 199 184 200 Q184 201 183 201 L185 204 L183 204 Z M183 199 Q183 198 182 198 L180 198 L180 200 L182 200 Q182 200 183 200 Q183 199 183 199 Z M189 204 Q187 204 187 203 Q186 203 186 201 Q186 200 187 199 Q187 198 189 198 Q190 198 191 199 Q191 200 191 201 L191 201 L187 201 Q187 202 188 203 Q188 203 189 203 Q189 203 190 202 L191 203 Q190 204 189 204 Z M189 199 Q188 199 188 199 Q187 200 187 200 L190 200 Q190 200 189 199 Q189 199 189 199 Z M194 204 Q193 204 193 204 Q192 203 192 202 Q192 201 193 201 Q193 201 194 200 L196 200 L196 200 Q196 200 195 199 Q195 199 195 199 Q194 199 194 199 Q194 199 194 200 L192 200 Q193 199 193 199 Q194 198 195 198 Q196 198 197 199 Q197 199 197 200 L197 202 Q197 203 197 203 Q197 203 198 203 Q198 203 198 203 L198 204 Q198 204 198 204 Q198 204 198 204 Q197 204 197 204 Q197 204 197 204 Q196 204 196 204 Q196 204 196 203 L196 203 Q195 204 194 204 Z M196 201 L195 201 Q194 201 194 201 Q194 202 194 202 Q194 202 194 202 Q194 203 194 203 Q194 203 194 203 Q195 203 195 203 Q195 203 195 202 Q196 202 196 202 L196 201 Z M203 204 Q203 204 203 204 Q203 203 203 203 L203 203 Q202 204 201 204 Q200 204 199 203 Q199 203 199 201 Q199 200 199 199 Q200 198 201 198 Q201 198 202 198 Q202 199 203 199 L203 199 L203 198 L203 196 L204 196 L204 203 Q204 203 204 204 L203 204 Z M203 201 Q203 200 202 200 Q202 199 201 199 Q201 199 200 200 Q200 200 200 201 Q200 203 201 203 Q202 203 202 203 Q203 202 203 201 Z M209 204 L209 203 Q209 202 209 202 Q210 201 211 200 Q212 200 212 199 Q212 199 212 199 Q212 198 211 198 Q211 198 211 198 Q210 198 210 199 L209 198 Q209 197 210 197 Q210 196 211 196 Q213 196 213 197 Q214 197 214 198 Q214 199 214 199 Q213 200 213 200 Q213 201 212 201 Q212 201 212 201 Q211 202 211 202 Q211 202 210 203 L214 203 L214 204 L209 204 Z" />
+  </g>
+</svg>
