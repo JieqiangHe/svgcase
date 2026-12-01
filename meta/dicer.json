@@ -1,0 +1,77 @@
+{
+  "id": "dicer",
+  "zh": "Dicer / DCL 双链小 RNA 内切酶",
+  "en": "Dicer / DCL RNase III Endonuclease",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "rna-modifications",
+    "epigenetics"
+  ],
+  "aliases": [
+    "Dicer",
+    "DCL1",
+    "DCL4",
+    "RNase-III",
+    "siRNA-biogenesis",
+    "miRNA-processing",
+    "Dicer内切酶",
+    "小RNA加工酶"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *The Plant Cell* schematic of **Dicer / Dicer-like (`DCL`)** RNase III endonuclease (MacRae *et al.* *Science* 2006; Wei *et al.* *Science* 2021): an L-shaped molecular ruler (`ruler-body`) separates the `PAZ` cap (`paz-domain`, anchoring the signature `2-nt 3′` overhang of `rna-3p-product` adjacent to the `5′` monophosphate `rna-5p-phosphate` of `rna-5p-product`) by `~65 Å` (`21–24 bp`, `si-duplex-rungs`) from the intramolecular **`RNase IIIa` / `RNase IIIb`** catalytic pseudodimer (`rnase-iiia`, `rnase-iiib`), which introduces `2-nt` staggered cuts (`cut-iiia`, `cut-iiib`) to excise the apical hairpin loop (`apical-hairpin`, `loop-rungs`) cradled by the C-terminal helicase clamp (`helicase-clamp`).",
+    "parts": {
+      "ruler-body": "L-shaped platform/connector molecular ruler establishing the 21-24 nt product length.",
+      "paz-domain": "N-terminal/central `PAZ` cap recognizing the `2-nt 3′` terminal RNA overhang.",
+      "helicase-clamp": "ATPase/helicase domain cradling the substrate terminal stem-loop.",
+      "substrate-channel": "Central dsRNA binding channel spanning from `PAZ` to the `RNase III` active center.",
+      "rnase-iiia": "Upper `RNase IIIa` catalytic domain cleaving the `3′`-overhang-bearing RNA strand.",
+      "rnase-iiib": "Lower `RNase IIIb` catalytic domain introducing a `2-nt` staggered cut on the opposite strand.",
+      "si-duplex-rungs": "Watson-Crick base-pair rungs of the measured ~21-24 nt miRNA/siRNA duplex.",
+      "loop-rungs": "Stem base-pair rungs of the cleaved pre-miRNA apical hairpin.",
+      "rna-5p-product": "Upper `5′`-phosphorylated small RNA strand.",
+      "rna-3p-product": "Lower small RNA strand displaying the canonical `2-nt 3′` overhang.",
+      "rna-5p-phosphate": "`5′` monophosphate group recognized by the platform/PAZ pocket.",
+      "apical-hairpin": "Excised terminal pre-miRNA stem-loop.",
+      "cut-iiia": "Catalytic cleavage arrowhead from `RNase IIIa`.",
+      "cut-iiib": "Offset `2-nt` staggered cleavage arrowhead from `RNase IIIb`.",
+      "label-paz": "Outlined `Liberation Sans Bold` `PAZ` domain notation.",
+      "label-iiia": "Outlined `Liberation Sans Bold` `RNase IIIa` notation.",
+      "label-iiib": "Outlined `Liberation Sans Bold` `RNase IIIb` notation.",
+      "label-dicer": "Outlined `Liberation Sans Bold` `Dicer` enzyme notation."
+    },
+    "scope": "Biogenesis endonuclease generating `21–24 nt` `miRNA`/`siRNA` duplexes loaded directly into `argonaute-risc` for post-transcriptional silencing or `dna-methyltransferase`-coupled RdDM."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-dicer-slate-terracotta",
+      "zh": "NRMCB 岩青分子尺与赤陶 RNase III 配色",
+      "en": "NRMCB Slate Molecular Ruler & Terracotta RNase III Palette",
+      "rationale": "Contrasts the structural PAZ-ruler-helicase scaffold (#e2ecf5 / #b8d4e8 / #9ab8d2) against warm terracotta catalytic RNase IIIa/b domains (#e6b8a2 / #d4957a) and crimson small RNA duplexes (#c85a48).",
+      "fills": {
+        "ruler-body": "#e2ecf5",
+        "paz-domain": "#b8d4e8",
+        "helicase-clamp": "#9ab8d2",
+        "substrate-channel": "#f8fafc",
+        "rnase-iiia": "#e6b8a2",
+        "rnase-iiib": "#d4957a",
+        "si-duplex-rungs": "#8c6d53",
+        "loop-rungs": "#94a3b8",
+        "rna-5p-product": "#c85a48",
+        "rna-3p-product": "#c85a48",
+        "rna-5p-phosphate": "#c85a48",
+        "apical-hairpin": "#64748b",
+        "cut-iiia": "#b83b2a",
+        "cut-iiib": "#b83b2a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "argonaute-risc",
+      "dna-methyltransferase",
+      "rna-single-strand",
+      "mrna"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "dna-methyltransferase",
+  "zh": "DNA 甲基转移酶（DNMT / CMT / DRM2 翻出甲基化）",
+  "en": "DNA Methyltransferase (DNMT / DRM2 Base-Flipping)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "proteins",
+    "nucleic-acids",
+    "chromatin"
+  ],
+  "aliases": [
+    "DNMT1",
+    "DNMT3A",
+    "DNMT3B",
+    "MET1",
+    "CMT3",
+    "DRM2",
+    "5mC-writer",
+    "DNA甲基化酶"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Genetics* / *Science* schematic of a C5-cytosine **DNA Methyltransferase (`DNMT1` / `DNMT3A` / plant `MET1`, `CMT3`, `DRM2`)** (Law & Jacobsen *NRG* 2010; Song *et al.* *Science* 2012): the `MTase` catalytic domain (`mtase-domain`) and intercalating target-recognition wedge (`trd-wedge`) engage `dsDNA` (`dna-upper-strand`, `dna-lower-strand`, `dsdna-rungs`) to rotate the target **cytosine (`C`, `flipped-cytosine`) `180°` extrahelically** into `catalytic-pocket`, transferring a methyl group (`methyl-group`, `c5-methyl-bond`) from `S-adenosyl-L-methionine` (`SAM`, `sam-cofactor`) onto carbon-5 to establish **`5-methylcytosine` (`5mC`)**.",
+    "parts": {
+      "mtase-domain": "Conserved C5-cytosine methyltransferase catalytic fold embracing target dsDNA.",
+      "trd-wedge": "Target-recognition domain (`TRD`) loop stabilizing the orphan guanine and DNA minor/major groove.",
+      "catalytic-pocket": "Active-site cavity housing extrahelical cytosine flipping and `SAM` methyl transfer.",
+      "dsdna-rungs": "Flanking Watson-Crick base-pair rungs plus the unpaired orphan guanine stub.",
+      "dna-lower-strand": "Intact lower DNA strand opposite the flipped target cytosine.",
+      "dna-upper-strand": "Target DNA strand displaying extrahelical base flipping into the catalytic pocket.",
+      "flipped-cytosine": "Extrahelically flipped target cytosine (`C`) ring poised for C5 methylation.",
+      "c5-methyl-bond": "Covalent C5-methyl transfer bond forming `5-methylcytosine` (`5mC`).",
+      "sam-cofactor": "Bound `S-adenosyl-L-methionine` (`SAM` / `AdoMet`) methyl donor badge.",
+      "methyl-group": "Transferred methyl (`Me`) moiety establishing epigenetic `5mC`.",
+      "label-dnmt": "Outlined `Liberation Sans Bold` `DNMT` enzyme notation.",
+      "label-sam": "Outlined `Liberation Sans Bold` `SAM` cofactor notation.",
+      "label-c": "Outlined `Liberation Sans Bold` flipped `C` base notation.",
+      "label-me": "Outlined `Liberation Sans Bold` `Me` mark notation.",
+      "label-5mc": "Outlined `Liberation Sans Bold` `5mC` epigenetic product notation."
+    },
+    "scope": "Epigenetic `5mC` writer acting on `dna-duplex` and heterochromatic loci (`chromatin-closed-fiber`, `chromatin-closed-array`, `nucleosome-h1`); pairs with `mark-methyl` and `argonaute-risc` (RdDM)."
+  },
+  "palettes": [
+    {
+      "id": "nrg-dnmt-periwinkle-gold",
+      "zh": "NRG 岩堇蓝 DNMT 与琥珀金 5mC 配色",
+      "en": "NRG Periwinkle DNMT & Amber-Gold 5mC Palette",
+      "rationale": "Follows Nature Reviews Genetics epigenetic writer conventions: cool periwinkle-indigo DNMT scaffold (#d4ddef / #a4b8dc) paired with parchment-amber SAM (#e8c89e) and bright gold C5-methyl group (#f6d878).",
+      "fills": {
+        "mtase-domain": "#d4ddef",
+        "trd-wedge": "#a4b8dc",
+        "catalytic-pocket": "#f8fafc",
+        "sam-cofactor": "#e8c89e",
+        "flipped-cytosine": "#cfe0f0",
+        "methyl-group": "#f6d878",
+        "dsdna-rungs": "#64748b",
+        "dna-lower-strand": "#385d7a",
+        "dna-upper-strand": "#5b84a8",
+        "c5-methyl-bond": "#b45309"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dna-duplex",
+      "mark-methyl",
+      "nucleosome-h1",
+      "chromatin-closed-fiber",
+      "argonaute-risc"
+    ]
+  }
+}

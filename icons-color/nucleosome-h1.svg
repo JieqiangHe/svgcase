@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#93c5fd }
+    .c2 { fill:#3b82f6 }
+    .c3 { fill:#fef3c7 }
+    .c4 { fill:#d8a4b8 }
+    .s1 { stroke:#9d5b75 }
+  </style>
+  <g id="nucleosome-h1">
+    <!-- Rear DNA gyres & convergent entering linker dsDNA -->
+    <g id="rear-dna">
+      <path id="linker-dna-in" class="c1 ink" d="M110 83 C150 84 190 92 232 98 L230 112 C188 106 148 98 110 97 Z" />
+      <path id="linker-in-seam" class="ink detail" fill="none" d="M110 90 C150 91 189 99 231 105" />
+      <path id="dna-rear-1" class="c2 ink" d="M50 83 C35 84 25 88 25 92 L25 106 C25 102 35 98 50 97 Z" />
+      <path id="dna-rear-2" class="c2 ink" d="M147 102 C147 93 117 86 86 88 C55 90 25 104 25 122 L25 136 C25 118 55 104 86 102 C117 100 147 107 147 116 Z" />
+    </g>
+
+    <!-- 8-Subunit Histone Octamer Core (4 upper + 4 lower subunits, cx=86) -->
+    <g id="histone-octamer">
+      <g id="octamer-lower-ring">
+        <path id="octamer-lower-left" class="c3 ink" d="M34 121 C30 129 30 144 34 152 A52 17 0 0 0 53 165 V134 A52 17 0 0 1 34 121 Z" />
+        <path id="octamer-lower-right" class="c3 ink" d="M119 134 V165 A52 17 0 0 0 138 152 C142 144 142 129 138 121 A52 17 0 0 1 119 134 Z" />
+        <path id="octamer-lower-center" class="c3 ink" d="M53 134 V165 A52 17 0 0 0 119 165 V134 A52 17 0 0 1 53 134 Z" />
+      </g>
+      <g id="octamer-upper-ring">
+        <path id="octamer-upper-left" class="c3 ink" d="M34 90 C30 98 30 113 34 121 A52 17 0 0 0 53 134 V103 A52 17 0 0 1 34 90 Z" />
+        <path id="octamer-upper-right" class="c3 ink" d="M119 103 V134 A52 17 0 0 0 138 121 C142 113 142 98 138 90 A52 17 0 0 1 119 103 Z" />
+        <path id="octamer-upper-center" class="c3 ink" d="M53 103 V134 A52 17 0 0 0 119 134 V103 A52 17 0 0 1 53 103 Z" />
+        <path id="octamer-top-rear" class="c3 ink" d="M86 90 L53 77 A52 17 0 0 1 119 77 Z" />
+        <path id="octamer-top-left" class="c3 ink" d="M86 90 L53 103 A52 17 0 0 1 53 77 Z" />
+        <path id="octamer-top-right" class="c3 ink" d="M86 90 L119 77 A52 17 0 0 1 119 103 Z" />
+        <path id="octamer-top-front" class="c3 ink" d="M86 90 L119 103 A52 17 0 0 1 53 103 Z" />
+      </g>
+    </g>
+
+    <!-- Foreground DNA gyres & convergent exiting linker dsDNA -->
+    <g id="front-dna">
+      <path id="dna-front-1" class="c1 ink" d="M25 92 C25 104 55 114 86 116 C117 118 147 111 147 102 L147 116 C147 125 117 132 86 130 C55 128 25 118 25 106 Z" />
+      <path id="dna-front-1-seam" class="ink detail" fill="none" d="M25 99 C25 111 55 121 86 123 C117 125 147 118 147 109" />
+      <path id="dna-front-2" class="c1 ink" d="M25 122 C25 136 55 146 86 148 C136 150 184 142 230 136 L232 150 C186 156 136 164 86 162 C55 160 25 150 25 136 Z" />
+      <path id="dna-front-2-seam" class="ink detail" fill="none" d="M25 129 C25 143 55 153 86 155 C136 157 185 149 231 143" />
+    </g>
+
+    <!-- Linker Histone H1 globular winged-helix domain clamping dyad entry/exit crossover + C-terminal tail -->
+    <path id="h1-ctd-tail" class="ink s1" fill="none" d="M192 124 C204 118 212 132 222 124" />
+    <ellipse id="h1-globular" class="c4 ink" cx="168" cy="124" rx="24" ry="20" />
+    <path id="label-h1" class="solid" d="M166 129 L166 125 L162 125 L162 129 L160 129 L160 119 L162 119 L162 123 L166 123 L166 119 L168 119 L168 129 L166 129 Z M170 129 L170 128 L172 128 L172 121 L170 122 L170 121 L172 119 L174 119 L174 128 L176 128 L176 129 L170 129 Z" />
+  </g>
+</svg>

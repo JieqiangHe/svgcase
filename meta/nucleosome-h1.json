@@ -1,0 +1,59 @@
+{
+  "id": "nucleosome-h1",
+  "zh": "染色质小体（连接组蛋白 H1 锁合核小体）",
+  "en": "Chromatosome (Linker Histone H1-Bound Nucleosome)",
+  "kind": "variant",
+  "categories": [
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "chromatosome",
+    "linker-histone-H1",
+    "H1-nucleosome",
+    "H5",
+    "166bp-nucleosome",
+    "连接组蛋白H1",
+    "染色质小体"
+  ],
+  "description": {
+    "biology": "Canonical *Nature* / *Molecular Cell* 2.5D schematic of the **`~166 bp` Chromatosome** (`ry/rx = 17/52`, matched directly to `nucleosome`; Zhou *et al.* *Nature* 2015; Bednar *et al.* *Mol. Cell* 2017): around the 8-subunit core histone octamer (`octamer-upper-ring` + `octamer-lower-ring`), the winged-helix **globular domain of Linker Histone `H1`** (`h1-globular`) binds on-dyad at the DNA entry/exit crossover, drawing entering (`linker-dna-in`) and exiting (`dna-front-2`) linker duplexes into a **sealed convergent stem** reinforced by `H1`'s basic C-terminal tail (`h1-ctd-tail`) to promote chromatin compaction.",
+    "parts": {
+      "octamer-upper-ring": "Upper 4-histone tier (`2 × H2A/H2B/H3/H4` sectors) matching `nucleosome`.",
+      "octamer-lower-ring": "Lower 4-histone tier completing the 8-subunit core histone octamer.",
+      "rear-dna": "Convergent entering linker dsDNA (`linker-dna-in`) and rear superhelical gyres (`dna-rear-1`, `dna-rear-2`).",
+      "front-dna": "Foreground left-handed superhelical dsDNA gyres (`dna-front-1`, `dna-front-2`) converging across the dyad.",
+      "h1-globular": "Winged-helix globular domain of linker histone `H1` clamping the dyad entry/exit DNA stem.",
+      "h1-ctd-tail": "Basic disordered C-terminal tail of `H1` neutralizing convergent linker DNA.",
+      "label-h1": "Outlined `Liberation Sans Bold` `H1` linker histone notation."
+    },
+    "scope": "Linker-histone-sealed chromatosome variant of `nucleosome`; bridges individual nucleosomes to compacted `chromatin-closed-fiber` and `chromatin-closed-array`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-chromatosome-gold-plum",
+      "zh": "NRG 金核蓝链与梅紫 H1 锁合配色",
+      "en": "NRG Gold Octamer, Blue DNA & Plum-Rose H1 Palette",
+      "rationale": "Preserves exact palette continuity with nucleosome.svg (#fef3c7 octamer, #93c5fd / #3b82f6 DNA) while highlighting the dyad-sealing H1 globular domain in muted plum-rose (#d8a4b8).",
+      "fills": {
+        "histone-octamer": "#fef3c7",
+        "linker-dna-in": "#93c5fd",
+        "front-dna": "#93c5fd",
+        "dna-rear-1": "#3b82f6",
+        "dna-rear-2": "#3b82f6",
+        "h1-globular": "#d8a4b8",
+        "h1-ctd-tail": "#9d5b75"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "formsComplexes": [
+      "chromatin-closed-fiber",
+      "chromatin-closed-array"
+    ]
+  }
+}

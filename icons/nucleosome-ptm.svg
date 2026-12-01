@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="nucleosome-ptm">
+    <!-- Disordered N-terminal histone tails emerging from core octamer -->
+    <path id="h3-tail" class="ink" fill="none" d="M82 92 C72 74 62 60 50 52" />
+    <path id="h3-phospho-branch" class="ink" fill="none" d="M68 72 C56 74 44 78 36 84" />
+    <path id="h4-tail" class="ink" fill="none" d="M128 88 C140 68 156 56 174 50" />
+    <path id="h2b-tail" class="ink" fill="none" d="M72 170 C62 184 58 196 64 206" />
+
+    <!-- Rear DNA gyres & entering linker dsDNA -->
+    <g id="rear-dna">
+      <path id="linker-dna-in" class="fill-accent ink" d="M134 91 C168 89 198 79 228 66 L234 80 C202 93 170 104 134 105 Z" />
+      <path id="linker-in-seam" class="ink detail" fill="none" d="M134 98 C169 96 200 86 231 73" />
+      <path id="dna-rear-1" class="fill-deep ink" d="M74 91 C59 92 49 96 49 100 L49 114 C49 110 59 106 74 105 Z" />
+      <path id="dna-rear-2" class="fill-deep ink" d="M171 110 C171 101 141 94 110 96 C79 98 49 112 49 130 L49 144 C49 126 79 112 110 110 C141 108 171 115 171 124 Z" />
+    </g>
+
+    <!-- 8-Subunit Histone Octamer Core (cx=110) -->
+    <g id="histone-octamer">
+      <g id="octamer-lower-ring">
+        <path id="octamer-lower-left" class="fill ink" d="M58 129 C54 137 54 152 58 160 A52 17 0 0 0 77 173 V142 A52 17 0 0 1 58 129 Z" />
+        <path id="octamer-lower-right" class="fill ink" d="M143 142 V173 A52 17 0 0 0 162 160 C166 152 166 137 162 129 A52 17 0 0 1 143 142 Z" />
+        <path id="octamer-lower-center" class="fill ink" d="M77 142 V173 A52 17 0 0 0 143 173 V142 A52 17 0 0 1 77 142 Z" />
+      </g>
+      <g id="octamer-upper-ring">
+        <path id="octamer-upper-left" class="fill ink" d="M58 98 C54 106 54 121 58 129 A52 17 0 0 0 77 142 V111 A52 17 0 0 1 58 98 Z" />
+        <path id="octamer-upper-right" class="fill ink" d="M143 111 V142 A52 17 0 0 0 162 129 C166 121 166 106 162 98 A52 17 0 0 1 143 111 Z" />
+        <path id="octamer-upper-center" class="fill ink" d="M77 111 V142 A52 17 0 0 0 143 142 V111 A52 17 0 0 1 77 111 Z" />
+        <path id="octamer-top-rear" class="fill ink" d="M110 98 L77 85 A52 17 0 0 1 143 85 Z" />
+        <path id="octamer-top-left" class="fill ink" d="M110 98 L77 111 A52 17 0 0 1 77 85 Z" />
+        <path id="octamer-top-right" class="fill ink" d="M110 98 L143 85 A52 17 0 0 1 143 111 Z" />
+        <path id="octamer-top-front" class="fill ink" d="M110 98 L143 111 A52 17 0 0 1 77 111 Z" />
+      </g>
+    </g>
+
+    <!-- Foreground DNA gyres & exiting linker dsDNA -->
+    <g id="front-dna">
+      <path id="dna-front-1" class="fill-accent ink" d="M49 100 C49 112 79 122 110 124 C141 126 171 119 171 110 L171 124 C171 133 141 140 110 138 C79 136 49 126 49 114 Z" />
+      <path id="dna-front-1-seam" class="ink detail" fill="none" d="M49 107 C49 119 79 129 110 131 C141 133 171 126 171 117" />
+      <path id="dna-front-2" class="fill-accent ink" d="M49 130 C49 144 79 154 110 156 C155 159 196 175 234 197 L228 211 C192 189 155 173 110 170 C79 168 49 158 49 144 Z" />
+      <path id="dna-front-2-seam" class="ink detail" fill="none" d="M49 137 C49 151 79 161 110 163 C155 166 194 182 231 204" />
+    </g>
+
+    <!-- Shape-coded Covalent Histone Tail PTM Badges: Circle Me, Rounded-Square P, Hexagon Ac, Capsule Ub -->
+    <circle id="ptm-methyl" class="fill-accent ink" cx="48" cy="48" r="14" />
+    <rect id="ptm-phospho" class="fill ink" x="20" y="72" width="22" height="22" rx="6" />
+    <polygon id="ptm-acetyl" class="fill-accent ink" points="174,34 188,42 188,58 174,66 160,58 160,42" />
+    <rect id="ptm-ubiquitin" class="fill-deep ink" x="48" y="196" width="36" height="22" rx="11" />
+
+    <!-- Crisp Liberation Sans Bold PTM notation -->
+    <path id="label-me" class="solid" d="M47 52 L47 47 Q47 47 47 47 Q47 47 47 46 Q47 47 47 48 L45 52 L44 52 L43 48 L42 46 Q42 47 42 47 L42 52 L41 52 L41 44 L43 44 L44 49 L45 49 L45 50 L45 49 L46 44 L49 44 L49 52 L47 52 Z M52 52 Q51 52 50 51 Q50 51 50 49 Q50 48 50 47 Q51 46 53 46 Q54 46 54 47 Q55 48 55 49 L55 49 L51 49 Q51 50 52 51 Q52 51 53 51 Q53 51 54 50 L55 51 Q54 52 52 52 Z M52 47 Q52 47 52 47 Q51 48 51 48 L54 48 Q54 48 53 47 Q53 47 52 47 Z" />
+    <path id="label-p" class="solid" d="M34 81 Q34 82 34 83 Q34 83 33 84 Q32 84 31 84 L29 84 L29 87 L28 87 L28 79 L31 79 Q33 79 34 79 Q34 80 34 81 Z M33 81 Q33 80 31 80 L29 80 L29 83 L31 83 Q32 83 32 82 Q33 82 33 81 Z" />
+    <path id="label-ac" class="solid" d="M173 54 L172 52 L170 52 L169 54 L167 54 L170 46 L172 46 L175 54 L173 54 Z M171 48 L171 48 Q171 48 171 48 Q171 48 170 51 L172 51 L171 49 L171 48 L171 48 Z M178 54 Q177 54 176 53 Q175 53 175 51 Q175 50 176 49 Q177 48 178 48 Q179 48 180 49 Q181 49 181 50 L179 50 Q179 50 179 49 Q179 49 178 49 Q177 49 177 51 Q177 53 178 53 Q179 53 179 53 Q179 53 179 52 L181 52 Q181 53 180 53 Q180 54 179 54 Q179 54 178 54 Z" />
+    <path id="label-ub" class="solid" d="M62 211 Q61 211 60 210 Q59 210 59 208 L59 203 L61 203 L61 208 Q61 209 61 209 Q62 210 62 210 Q63 210 64 209 Q64 209 64 208 L64 203 L66 203 L66 208 Q66 210 65 210 Q64 211 62 211 Z M73 208 Q73 210 72 210 Q72 211 71 211 Q70 211 69 211 Q69 211 69 210 L69 210 Q69 210 69 211 Q69 211 69 211 L67 211 Q67 210 67 210 L67 203 L69 203 L69 205 L69 206 L69 206 Q69 205 71 205 Q72 205 72 206 Q73 207 73 208 Z M71 208 Q71 207 71 207 Q71 206 70 206 Q69 206 69 207 Q69 207 69 208 Q69 209 69 210 Q69 210 70 210 Q71 210 71 208 Z" />
+  </g>
+</svg>

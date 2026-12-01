@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2ecf5 }
+    .c2 { fill:#9ab8d2 }
+    .c3 { fill:#b8d4e8 }
+    .c4 { fill:#f8fafc }
+    .c5 { fill:#e6b8a2 }
+    .c6 { fill:#d4957a }
+    .c7 { fill:#c85a48 }
+    .c8 { fill:#b83b2a }
+    .s1 { stroke:#8c6d53 }
+    .s2 { stroke:#94a3b8 }
+    .s3 { stroke:#c85a48 }
+    .s4 { stroke:#64748b }
+  </style>
+  <g id="dicer">
+    <!-- L-shaped Dicer platform/connector ruler spine (~21-24 nt molecular ruler) -->
+    <rect id="ruler-body" class="c1 ink" x="34" y="88" width="112" height="114" rx="18" />
+
+    <!-- Right-lower ATPase/Helicase clamp cradling hairpin stem-loop -->
+    <rect id="helicase-clamp" class="c2 ink" x="132" y="152" width="98" height="50" rx="18" />
+
+    <!-- Left PAZ domain cap anchoring the 2-nt 3' overhang -->
+    <rect id="paz-domain" class="c3 ink" x="24" y="64" width="68" height="102" rx="18" />
+
+    <!-- Spacious substrate channel window enclosing both 3' overhang and apical hairpin -->
+    <rect id="substrate-channel" class="c4 ink" x="34" y="98" width="188" height="42" rx="14" />
+
+    <!-- Tandem intramolecular RNase IIIa (upper) & RNase IIIb (lower) catalytic dimer -->
+    <rect id="rnase-iiia" class="c5 ink" x="114" y="46" width="86" height="44" rx="16" />
+    <rect id="rnase-iiib" class="c6 ink" x="114" y="148" width="86" height="44" rx="16" />
+
+    <!-- dsRNA / pre-miRNA base-pair rungs (21-nt product left + cleaved loop right) -->
+    <g id="si-duplex-rungs">
+      <line id="dicer-rung-1" class="ink detail s1" x1="60" y1="112" x2="60" y2="126" />
+      <line id="dicer-rung-2" class="ink detail s1" x1="72" y1="112" x2="72" y2="126" />
+      <line id="dicer-rung-3" class="ink detail s1" x1="84" y1="112" x2="84" y2="126" />
+      <line id="dicer-rung-4" class="ink detail s1" x1="96" y1="112" x2="96" y2="126" />
+      <line id="dicer-rung-5" class="ink detail s1" x1="108" y1="112" x2="108" y2="126" />
+      <line id="dicer-rung-6" class="ink detail s1" x1="120" y1="112" x2="120" y2="126" />
+      <line id="dicer-rung-7" class="ink detail s1" x1="132" y1="112" x2="132" y2="126" />
+      <line id="dicer-rung-8" class="ink detail s1" x1="142" y1="112" x2="142" y2="126" />
+    </g>
+    <g id="loop-rungs">
+      <line id="dicer-loop-rung-1" class="ink detail s2" x1="164" y1="112" x2="164" y2="126" />
+      <line id="dicer-loop-rung-2" class="ink detail s2" x1="176" y1="112" x2="176" y2="126" />
+      <line id="dicer-loop-rung-3" class="ink detail s2" x1="188" y1="112" x2="188" y2="126" />
+    </g>
+
+    <!-- Upper 5' RNA strand cleaved at x=144..150 -->
+    <path id="rna-5p-product" class="ink s3" fill="none" d="M54 112 H144" />
+    <!-- Lower 3' RNA strand with signature 2-nt 3' overhang in PAZ pocket (x=40), cleaved staggered at x=152..158 -->
+    <path id="rna-3p-product" class="ink s3" fill="none" d="M40 126 H152" />
+    <circle id="rna-5p-phosphate" class="c7" cx="54" cy="112" r="3" />
+
+    <!-- Right-hand cleaved pre-miRNA apical hairpin loop housed cleanly inside channel -->
+    <path id="apical-hairpin" class="ink s4" fill="none" d="M150 112 H194 C212 112 212 126 194 126 H158" />
+
+    <!-- 2-nt staggered RNase IIIa / IIIb cleavage arrowheads -->
+    <polygon id="cut-iiia" class="c8" points="143,100 147,108 151,100" />
+    <polygon id="cut-iiib" class="c8" points="151,138 155,130 159,138" />
+
+    <!-- Crisp Liberation Sans Bold labels -->
+    <path id="label-paz" class="solid" d="M53 80 Q53 81 53 82 Q52 82 52 83 Q51 83 50 83 L48 83 L48 86 L46 86 L46 78 L50 78 Q51 78 52 78 Q53 79 53 80 Z M51 80 Q51 79 50 79 L48 79 L48 82 L50 82 Q51 82 51 81 Q51 81 51 80 Z M60 86 L60 84 L57 84 L56 86 L54 86 L57 78 L59 78 L62 86 L60 86 Z M58 79 L58 79 Q58 79 58 80 Q58 80 57 83 L59 83 L58 80 L58 79 L58 79 Z M70 86 L63 86 L63 85 L68 79 L64 79 L64 78 L69 78 L69 79 L65 85 L70 85 L70 86 Z" />
+    <path id="label-iiia" class="solid" d="M134 72 L132 69 L130 69 L130 72 L128 72 L128 64 L132 64 Q134 64 135 64 Q135 65 135 66 Q135 67 135 68 Q134 68 134 69 L136 72 L134 72 Z M134 66 Q134 65 132 65 L130 65 L130 68 L132 68 Q133 68 133 67 Q134 67 134 66 Z M142 72 L138 66 Q139 67 139 67 L139 72 L137 72 L137 64 L139 64 L143 70 Q143 69 143 69 L143 64 L144 64 L144 72 L142 72 Z M147 72 Q146 72 146 72 Q145 71 145 70 Q145 69 146 69 Q147 68 148 68 L149 68 L149 68 Q149 67 149 67 Q149 67 148 67 Q148 67 148 67 Q147 67 147 68 L146 67 Q146 66 146 66 Q147 66 148 66 Q150 66 150 66 Q151 67 151 68 L151 70 Q151 71 151 71 Q151 71 151 71 Q152 71 152 71 L152 72 Q152 72 151 72 Q151 72 151 72 Q151 72 151 72 Q151 72 151 72 Q150 72 150 72 Q149 71 149 71 L149 71 Q149 72 147 72 Z M149 69 L148 69 Q148 69 148 69 Q147 69 147 70 Q147 70 147 70 Q147 71 147 71 Q147 71 148 71 Q148 71 148 71 Q149 71 149 70 Q149 70 149 69 L149 69 Z M158 70 Q158 71 157 72 Q156 72 155 72 Q154 72 153 72 Q152 71 152 70 L154 70 Q154 71 154 71 Q154 71 155 71 Q156 71 156 71 Q156 71 156 70 Q156 70 156 70 Q156 70 155 70 Q154 69 153 69 Q153 69 153 68 Q152 68 152 67 Q152 67 153 66 Q154 66 155 66 Q156 66 157 66 Q158 66 158 67 L156 67 Q156 67 156 67 Q156 67 155 67 Q155 67 154 67 Q154 67 154 67 Q154 68 154 68 Q154 68 155 68 Q156 68 156 68 Q157 68 157 69 Q158 69 158 69 Q158 70 158 70 Z M162 72 Q161 72 160 71 Q159 70 159 69 Q159 67 160 66 Q161 66 162 66 Q163 66 164 66 Q165 67 165 69 L165 69 L161 69 Q161 70 161 71 Q161 71 162 71 Q163 71 163 70 L165 70 Q164 72 162 72 Z M162 67 Q161 67 161 67 Q161 67 161 68 L163 68 Q163 67 163 67 Q162 67 162 67 Z M170 72 L170 64 L171 64 L171 72 L170 72 Z M173 72 L173 64 L175 64 L175 72 L173 72 Z M176 72 L176 64 L178 64 L178 72 L176 72 Z M181 72 Q180 72 180 72 Q179 71 179 70 Q179 69 180 69 Q181 68 182 68 L183 68 L183 68 Q183 67 183 67 Q183 67 182 67 Q182 67 182 67 Q181 67 181 68 L180 67 Q180 66 181 66 Q181 66 182 66 Q184 66 184 66 Q185 67 185 68 L185 70 Q185 71 185 71 Q185 71 185 71 Q186 71 186 71 L186 72 Q186 72 186 72 Q185 72 185 72 Q185 72 185 72 Q185 72 185 72 Q184 72 184 72 Q184 71 183 71 L183 71 Q183 72 181 72 Z M183 69 L182 69 Q182 69 182 69 Q181 69 181 70 Q181 70 181 70 Q181 71 181 71 Q182 71 182 71 Q182 71 183 71 Q183 71 183 70 Q183 70 183 69 L183 69 Z" />
+    <path id="label-iiib" class="solid" d="M134 174 L132 171 L130 171 L130 174 L128 174 L128 166 L132 166 Q134 166 135 166 Q135 167 135 168 Q135 169 135 170 Q134 170 134 171 L136 174 L134 174 Z M134 168 Q134 167 132 167 L130 167 L130 170 L132 170 Q133 170 133 169 Q134 169 134 168 Z M142 174 L138 168 Q138 169 138 169 L138 174 L137 174 L137 166 L139 166 L143 172 Q142 171 142 171 L142 166 L144 166 L144 174 L142 174 Z M147 174 Q146 174 146 174 Q145 173 145 172 Q145 171 146 171 Q147 170 148 170 L149 170 L149 170 Q149 169 149 169 Q149 169 148 169 Q148 169 148 169 Q147 169 147 170 L146 169 Q146 168 146 168 Q147 168 148 168 Q149 168 150 168 Q151 169 151 170 L151 172 Q151 173 151 173 Q151 173 151 173 Q151 173 152 173 L152 174 Q152 174 151 174 Q151 174 151 174 Q151 174 151 174 Q151 174 151 174 Q150 174 150 174 Q149 173 149 173 L149 173 Q149 174 147 174 Z M149 171 L148 171 Q148 171 147 171 Q147 171 147 172 Q147 172 147 172 Q147 173 147 173 Q147 173 148 173 Q148 173 148 173 Q149 173 149 172 Q149 172 149 171 L149 171 Z M158 172 Q158 173 157 174 Q156 174 155 174 Q154 174 153 174 Q152 173 152 172 L154 172 Q154 173 154 173 Q154 173 155 173 Q156 173 156 173 Q156 173 156 172 Q156 172 156 172 Q156 172 155 172 Q154 171 153 171 Q153 171 153 170 Q152 170 152 169 Q152 169 153 168 Q154 168 155 168 Q156 168 157 168 Q158 168 158 169 L156 169 Q156 169 156 169 Q156 169 155 169 Q154 169 154 169 Q154 169 154 169 Q154 170 154 170 Q154 170 155 170 Q156 170 156 170 Q157 170 157 171 Q157 171 158 171 Q158 172 158 172 Z M162 174 Q160 174 160 173 Q159 172 159 171 Q159 169 160 168 Q160 168 162 168 Q163 168 164 168 Q165 169 165 171 L165 171 L161 171 Q161 172 161 173 Q161 173 162 173 Q163 173 163 172 L165 172 Q164 174 162 174 Z M162 169 Q161 169 161 169 Q161 169 161 170 L163 170 Q163 169 163 169 Q162 169 162 169 Z M169 174 L169 166 L171 166 L171 174 L169 174 Z M173 174 L173 166 L175 166 L175 174 L173 174 Z M176 174 L176 166 L178 166 L178 174 L176 174 Z M186 171 Q186 172 185 173 Q185 174 183 174 Q183 174 182 174 Q182 174 181 173 L181 173 Q181 173 181 174 Q181 174 181 174 L180 174 Q180 173 180 173 L180 165 L181 165 L181 168 L181 169 L181 169 Q182 168 183 168 Q185 168 185 168 Q186 169 186 171 Z M184 171 Q184 170 184 169 Q183 169 183 169 Q182 169 182 169 Q181 170 181 171 Q181 172 182 172 Q182 173 183 173 Q184 173 184 171 Z" />
+    <path id="label-dicer" class="solid" d="M68 185 Q68 187 67 188 Q67 189 66 189 Q65 190 63 190 L60 190 L60 181 L63 181 Q65 181 67 182 Q68 183 68 185 Z M66 185 Q66 184 65 183 Q64 183 63 183 L62 183 L62 189 L63 189 Q65 189 65 188 Q66 187 66 185 Z M69 182 L69 181 L71 181 L71 182 L69 182 Z M69 190 L69 183 L71 183 L71 190 L69 190 Z M76 190 Q75 190 74 189 Q73 188 73 187 Q73 185 74 184 Q75 183 76 183 Q77 183 78 184 Q79 184 79 185 L77 185 Q77 185 77 185 Q77 184 76 184 Q75 184 75 187 Q75 189 76 189 Q77 189 77 189 Q77 188 77 188 L79 188 Q79 188 79 189 Q78 190 78 190 Q77 190 76 190 Z M84 190 Q82 190 81 189 Q80 188 80 187 Q80 185 81 184 Q82 183 84 183 Q85 183 86 184 Q87 185 87 187 L87 187 L82 187 Q82 188 83 188 Q83 189 84 189 Q85 189 85 188 L87 188 Q86 190 84 190 Z M84 184 Q83 184 83 185 Q82 185 82 186 L85 186 Q85 185 84 185 Q84 184 84 184 Z M88 190 L88 185 Q88 184 88 184 Q88 183 88 183 L90 183 Q90 183 90 184 Q90 184 90 185 L90 185 Q90 184 90 184 Q91 183 91 183 Q91 183 92 183 Q92 183 92 183 L92 185 Q92 184 91 184 Q91 184 90 185 Q90 186 90 187 L90 190 L88 190 Z" />
+  </g>
+</svg>

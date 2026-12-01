@@ -1,0 +1,71 @@
+{
+  "id": "argonaute-risc",
+  "zh": "Argonaute-RISC RNA 诱导沉默复合物",
+  "en": "Argonaute-RISC Silencing Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "rna-modifications",
+    "translation",
+    "epigenetics"
+  ],
+  "aliases": [
+    "AGO2",
+    "AGO1",
+    "AGO4",
+    "RISC",
+    "miRNA-RISC",
+    "siRNA-slicer",
+    "RNAi",
+    "RNA沉默复合物"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews Molecular Cell Biology* schematic of an **Argonaute (`AGO`) RNA-Induced Silencing Complex (`RISC`)** (Schirle & MacRae *Science* 2012; Bartel *Cell* 2018): a bilobed four-domain protein — upper `N–PAZ` arch (`n-paz-lobe`), lower-left `MID` `5′`-phosphate pocket (`mid-domain`), and lower-right `RNase H`-fold **`PIWI` slicer lobe** (`piwi-lobe`) — pre-organizes a `21-nt` guide `miRNA`/`siRNA` (`guide-rna`, with `5′` monophosphate `guide-5p-p`) inside `risc-cleft` to base-pair (`duplex-rungs`) with complementary target `mRNA` (`target-mrna-5p`, `target-mrna-3p`) and catalyze endonucleolytic cleavage (`slicer-cut`) opposite guide nucleotides `10–11`.",
+    "parts": {
+      "n-paz-lobe": "Upper `N` and `PAZ` lobe cradling the `3′` end of the guide small RNA.",
+      "mid-domain": "Lower-left `MID` domain forming the basic binding pocket for the guide `5′` monophosphate.",
+      "piwi-lobe": "Lower-right `RNase H`-like `PIWI` catalytic domain harboring the `DEDH` slicer tetrad.",
+      "risc-cleft": "Central nucleic-acid binding channel accommodating the guide-target RNA duplex.",
+      "duplex-rungs": "Seed and central complementarity base-pair rungs between guide RNA and target mRNA.",
+      "target-mrna-5p": "Upstream `5′` segment of the cleaved target mRNA.",
+      "target-mrna-3p": "Downstream `3′` segment of the sliced target mRNA.",
+      "guide-rna": "Single-stranded `21-nt` guide `miRNA` or `siRNA` strand.",
+      "guide-5p-p": "Guide `5′` monophosphate group anchored inside the `MID` pocket.",
+      "slicer-cut": "`PIWI` catalytic slicer arrowhead cleaving target mRNA opposite `g10–g11`.",
+      "label-ago": "Outlined `Liberation Sans Bold` `AGO-RISC` complex notation.",
+      "label-mid": "Outlined `Liberation Sans Bold` `MID` domain notation.",
+      "label-piwi": "Outlined `Liberation Sans Bold` `PIWI` catalytic domain notation.",
+      "label-mirna": "Outlined `Liberation Sans Bold` `miRNA` guide notation."
+    },
+    "scope": "Effector ribonucleoprotein complex downstream of `dicer`; pairs with `mrna`, `p-body` (translational repression/decay), and `dna-methyltransferase` (plant AGO4 RdDM)."
+  },
+  "palettes": [
+    {
+      "id": "cell-ago-celadon-sage",
+      "zh": "Cell 青瓷鼠尾草绿 AGO-RISC 配色",
+      "en": "Cell Celadon-Sage AGO-RISC Palette",
+      "rationale": "Follows Bartel (Cell 2018) conventions: calm mineral celadon-sage AGO lobes (#d2e5df N-PAZ, #b5d6cc MID, #8ab8a8 catalytic PIWI) contrasting terracotta guide miRNA (#c85a48) and slate-blue target mRNA (#385d7a).",
+      "fills": {
+        "n-paz-lobe": "#d2e5df",
+        "mid-domain": "#b5d6cc",
+        "piwi-lobe": "#8ab8a8",
+        "risc-cleft": "#f7fbf9",
+        "duplex-rungs": "#8c6d53",
+        "target-mrna-5p": "#385d7a",
+        "target-mrna-3p": "#385d7a",
+        "guide-rna": "#c85a48",
+        "guide-5p-p": "#f6d878",
+        "slicer-cut": "#c85a48"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dicer",
+      "mrna",
+      "p-body",
+      "dna-methyltransferase",
+      "rna-single-strand"
+    ]
+  }
+}
