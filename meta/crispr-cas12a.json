@@ -1,0 +1,76 @@
+{
+  "id": "crispr-cas12a",
+  "zh": "CRISPR-Cas12a 核酸酶复合物（5′ PAM 交错黏端切割）",
+  "en": "CRISPR-Cas12a (Cpf1) Complex (5' PAM Staggered Cut)",
+  "kind": "complex",
+  "categories": [
+    "genome-editing",
+    "proteins",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "Cas12a",
+    "Cpf1",
+    "LbCas12a",
+    "AsCas12a",
+    "5p-TTTV-PAM",
+    "staggered-DSB",
+    "sticky-end-CRISPR",
+    "Cas12a黏端切割"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Biotechnology* schematic of Class 2 Type V **Cas12a (`Cpf1`):crRNA** endonuclease (Zetsche *et al.* *Cell* 2015; Yamano *et al.* *Cell* 2016): unlike `SpCas9`, `Cas12a` recognizes a T-rich **`5′ TTV / TTTV` PAM** on the upstream left duplex (`pam-box`), requires only a single autonomous **`crRNA`** (`crrna-strand`) bearing a `5′` direct-repeat pseudoknot stem-loop (without `tracrRNA`), and uses a single `RuvC-Nuc` catalytic pocket (`ruvc-lobe`) to introduce **offset PAM-distal staggered cuts** (`~18 nt` on non-target strand `stagger-cut-bot` vs `~23 nt` on target strand `stagger-cut-top`), leaving `4–5 nt` `5′` cohesive overhangs.",
+    "parts": {
+      "rec-lobe": "Upper `REC1/REC2` recognition lobe stabilizing the `crRNA:DNA` hybrid.",
+      "ruvc-lobe": "Lower `WED / RuvC-Nuc` catalytic cradle (lacking an `HNH` domain).",
+      "rloop-chamber": "Central R-loop cavity downstream of the `5′ PAM`.",
+      "dsdna-rungs": "Flanking upstream and downstream dsDNA base-pair rungs.",
+      "crrna-dna-rungs": "`crRNA` spacer:target-DNA heteroduplex base-pair rungs.",
+      "target-dna-5p": "Upstream target DNA strand extending to the PAM-distal cleavage site.",
+      "target-dna-3p": "Downstream cleaved target DNA strand.",
+      "nontarget-dna-5p": "Upstream displaced non-target DNA strand cleaved proximal to the spacer midpoint.",
+      "nontarget-dna-3p": "Downstream non-target DNA overhang segment producing a `5′` sticky end.",
+      "pam-box": "Upstream `5′ TTV` protospacer-adjacent motif (`PAM`) badge.",
+      "crrna-strand": "Single compact `crRNA` guide featuring its `5′` direct-repeat pseudoknot hairpin.",
+      "stagger-cut-top": "PAM-distal cleavage arrowhead on the target DNA strand (`~23 nt`).",
+      "stagger-cut-bot": "Offset upstream cleavage arrowhead on the non-target strand (`~18 nt`).",
+      "label-cas12a": "Outlined `Liberation Sans Bold` `Cas12a` enzyme notation.",
+      "label-crrna": "Outlined `Liberation Sans Bold` `crRNA` guide notation.",
+      "label-ruvc": "Outlined `Liberation Sans Bold` single-pocket `RuvC` nuclease notation.",
+      "label-pam": "Outlined `Liberation Sans Bold` upstream `PAM` notation."
+    },
+    "scope": "Type V `5′ PAM` staggered-cleaving CRISPR nuclease; contrasts directly with `crispr-cas9` (`3′ PAM`, `sgRNA`, `HNH + RuvC` blunt DSB)."
+  },
+  "palettes": [
+    {
+      "id": "nbt-cas12a-seafoam-sage",
+      "zh": "Nat. Biotech. 海沫鼠尾草绿 Cas12a 配色",
+      "en": "Nat. Biotech. Seafoam-Sage Cas12a Palette",
+      "rationale": "Distinguishes Type V Cas12a/Cpf1 from sky-blue Type II Cas9 in multiplex genome-editing schematics using mineral seafoam-sage lobes (#cde6dc REC, #9ac7b7 RuvC) paired with terracotta crRNA (#c85a48) and gold 5' PAM (#f6d878).",
+      "fills": {
+        "rec-lobe": "#cde6dc",
+        "ruvc-lobe": "#9ac7b7",
+        "rloop-chamber": "#f5fbf8",
+        "pam-box": "#f6d878",
+        "dsdna-rungs": "#64748b",
+        "crrna-dna-rungs": "#8c6d53",
+        "target-dna-5p": "#385d7a",
+        "target-dna-3p": "#385d7a",
+        "nontarget-dna-5p": "#5b84a8",
+        "nontarget-dna-3p": "#5b84a8",
+        "crrna-strand": "#c85a48",
+        "stagger-cut-top": "#c85a48",
+        "stagger-cut-bot": "#c85a48"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "crispr-cas9",
+      "base-editor",
+      "prime-editor",
+      "dna-duplex",
+      "r-loop"
+    ]
+  }
+}

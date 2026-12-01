@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cde6dc }
+    .c2 { fill:#9ac7b7 }
+    .c3 { fill:#f5fbf8 }
+    .c4 { fill:#f6d878 }
+    .c5 { fill:#c85a48 }
+    .s1 { stroke:#64748b }
+    .s2 { stroke:#8c6d53 }
+    .s3 { stroke:#385d7a }
+    .s4 { stroke:#5b84a8 }
+    .s5 { stroke:#c85a48 }
+  </style>
+  <g id="crispr-cas12a">
+    <!-- Upper REC1/REC2 lobe tucked cleanly behind WED/RuvC shoulders -->
+    <path id="rec-lobe" class="c1 ink" d="M64 108 V92 C64 60 90 42 132 42 C172 42 196 60 196 92 V108 Z" />
+
+    <!-- Lower WED / RuvC-Nuc cradle of bilobed Cas12a -->
+    <path id="ruvc-lobe" class="c2 ink" d="M48 138 C48 108 64 96 88 96 H172 C194 96 210 108 210 138 C210 188 178 210 130 210 C80 210 48 188 48 138 Z" />
+
+    <!-- Spacious central R-loop & 5'-crRNA chamber -->
+    <rect id="rloop-chamber" class="c3 ink" x="72" y="78" width="120" height="94" rx="22" />
+
+    <!-- Flanking dsDNA & crRNA:DNA heteroduplex rungs -->
+    <g id="dsdna-rungs">
+      <line id="cas12-ds-rung-1" class="ink detail s1" x1="25" y1="126" x2="25" y2="138" />
+      <line id="cas12-ds-rung-2" class="ink detail s1" x1="208" y1="126" x2="208" y2="138" />
+      <line id="cas12-ds-rung-3" class="ink detail s1" x1="218" y1="126" x2="218" y2="138" />
+      <line id="cas12-ds-rung-4" class="ink detail s1" x1="228" y1="126" x2="228" y2="138" />
+    </g>
+    <g id="crrna-dna-rungs">
+      <line id="cas12-hyb-rung-1" class="ink detail s2" x1="104" y1="102" x2="104" y2="114" />
+      <line id="cas12-hyb-rung-2" class="ink detail s2" x1="114" y1="102" x2="114" y2="114" />
+      <line id="cas12-hyb-rung-3" class="ink detail s2" x1="124" y1="102" x2="124" y2="114" />
+      <line id="cas12-hyb-rung-4" class="ink detail s2" x1="134" y1="102" x2="134" y2="114" />
+      <line id="cas12-hyb-rung-5" class="ink detail s2" x1="144" y1="102" x2="144" y2="114" />
+      <line id="cas12-hyb-rung-6" class="ink detail s2" x1="154" y1="102" x2="154" y2="114" />
+      <line id="cas12-hyb-rung-7" class="ink detail s2" x1="162" y1="102" x2="162" y2="114" />
+    </g>
+
+    <!-- Target DNA strand cleaved at PAM-distal staggered site x=164..170 (~23 nt) -->
+    <path id="target-dna-5p" class="ink s3" fill="none" d="M20 126 H70 C80 126 84 114 96 114 H164" />
+    <path id="target-dna-3p" class="ink s3" fill="none" d="M170 114 C180 114 186 126 198 126 H236" />
+
+    <!-- Non-target DNA strand cleaved upstream at x=142..148 (~18 nt -> 5' sticky overhang!) -->
+    <path id="nontarget-dna-5p" class="ink s4" fill="none" d="M20 138 H70 C80 138 84 158 96 158 H142" />
+    <path id="nontarget-dna-3p" class="ink s4" fill="none" d="M148 158 H168 C180 158 186 138 198 138 H236" />
+
+    <!-- 5' TTV PAM motif badge on UPSTREAM left duplex -->
+    <rect id="pam-box" class="c4 ink" x="32" y="121" width="34" height="22" rx="5" />
+    <path id="label-pam" class="solid" d="M44 131 Q44 132 43 132 Q43 133 42 133 Q42 133 41 133 L39 133 L39 136 L37 136 L37 128 L41 128 Q42 128 43 129 Q44 130 44 131 Z M42 131 Q42 130 41 130 L39 130 L39 132 L41 132 Q41 132 42 132 Q42 131 42 131 Z M50 136 L50 134 L47 134 L46 136 L44 136 L47 128 L49 128 L52 136 L50 136 Z M48 130 L48 130 Q48 130 48 130 Q48 130 47 133 L49 133 L48 131 L48 130 L48 130 Z M59 136 L59 131 Q59 131 59 131 Q59 131 59 130 Q59 131 59 132 L57 136 L56 136 L55 132 L54 130 Q54 131 54 131 L54 136 L53 136 L53 128 L55 128 L56 133 L57 133 L57 134 L57 133 L59 128 L61 128 L61 136 L59 136 Z" />
+
+    <!-- Single compact crRNA: 5' direct-repeat pseudoknot on LEFT (x=82..100) + 3' spacer -->
+    <path id="crrna-strand" class="ink s5" fill="none" d="M80 102 H88 V90 C88 84 98 84 98 90 V102 H164" />
+
+    <!-- Offset staggered cleavage arrowheads (x=167 top vs x=145 bottom) -->
+    <polygon id="stagger-cut-top" class="c5" points="163,125 167,117 171,125" />
+    <polygon id="stagger-cut-bot" class="c5" points="141,147 145,155 149,147" />
+
+    <!-- Crisp >=12px Liberation Sans Bold notation -->
+    <path id="label-cas12a" class="solid" d="M112 65 Q114 65 115 63 L116 63 Q116 65 115 65 Q114 66 112 66 Q110 66 108 65 Q107 64 107 61 Q107 59 108 57 Q110 56 112 56 Q114 56 115 57 Q116 58 116 59 L114 59 Q114 59 114 58 Q113 58 112 58 Q111 58 110 59 Q109 60 109 61 Q109 63 110 64 Q111 65 112 65 Z M120 66 Q119 66 118 66 Q117 65 117 64 Q117 63 118 62 Q119 62 120 62 L122 62 L122 61 Q122 60 122 60 Q121 60 121 60 Q120 60 120 60 Q120 60 120 61 L118 61 Q118 60 119 59 Q119 58 121 58 Q122 58 123 59 Q124 60 124 61 L124 64 Q124 64 124 65 Q124 65 124 65 Q125 65 125 65 L125 66 Q125 66 125 66 Q124 66 124 66 Q124 66 124 66 Q124 66 124 66 Q123 66 123 66 Q122 65 122 65 L122 65 Q121 66 120 66 Z M122 63 L121 63 Q120 63 120 63 Q120 63 120 63 Q119 63 119 64 Q119 64 120 65 Q120 65 120 65 Q121 65 121 65 Q121 64 122 64 Q122 63 122 63 L122 63 Z M132 64 Q132 65 131 66 Q130 66 129 66 Q127 66 127 66 Q126 65 125 64 L127 64 Q127 64 128 65 Q128 65 129 65 Q130 65 130 65 Q130 64 130 64 Q130 64 130 63 Q130 63 129 63 Q127 63 127 63 Q126 62 126 62 Q126 61 126 61 Q126 60 127 59 Q127 58 129 58 Q130 58 131 59 Q132 59 132 60 L130 61 Q130 60 130 60 Q130 60 129 60 Q128 60 128 60 Q127 60 127 60 Q127 61 128 61 Q128 61 129 61 Q130 61 130 62 Q131 62 131 62 Q132 62 132 63 Q132 63 132 64 Z M134 66 L134 65 L136 65 L136 58 L134 59 L134 58 L136 56 L138 56 L138 65 L140 65 L140 66 L134 66 Z M141 66 L141 65 Q142 64 142 63 Q143 62 144 61 Q145 61 146 60 Q146 60 146 59 Q146 58 145 58 Q144 58 144 58 Q144 58 143 59 L141 59 Q142 58 142 57 Q143 56 145 56 Q146 56 147 57 Q148 58 148 59 Q148 60 148 60 Q147 61 147 61 Q147 62 146 62 Q146 62 145 63 Q145 63 144 64 Q144 64 144 64 L148 64 L148 66 L141 66 Z M152 66 Q151 66 150 66 Q149 65 149 64 Q149 63 150 62 Q151 62 152 62 L154 62 L154 61 Q154 60 154 60 Q153 60 153 60 Q152 60 152 60 Q152 60 152 61 L150 61 Q150 60 151 59 Q151 58 153 58 Q154 58 155 59 Q156 60 156 61 L156 64 Q156 64 156 65 Q156 65 156 65 Q157 65 157 65 L157 66 Q157 66 156 66 Q156 66 156 66 Q156 66 156 66 Q156 66 156 66 Q155 66 154 66 Q154 65 154 65 L154 65 Q153 66 152 66 Z M154 63 L153 63 Q152 63 152 63 Q152 63 151 63 Q151 63 151 64 Q151 64 152 65 Q152 65 152 65 Q153 65 153 65 Q153 64 154 64 Q154 63 154 63 L154 63 Z" />
+    <path id="label-crrna" class="solid" d="M118 95 Q117 95 116 94 Q115 93 115 92 Q115 90 116 89 Q117 89 118 89 Q119 89 120 89 Q121 90 121 91 L119 91 Q119 90 119 90 Q119 90 118 90 Q117 90 117 92 Q117 94 118 94 Q119 94 119 94 Q119 93 120 93 L121 93 Q121 94 121 94 Q120 95 120 95 Q119 95 118 95 Z M123 95 L123 90 Q123 90 123 89 Q123 89 123 89 L124 89 Q124 89 124 89 Q124 90 124 90 L124 90 Q124 89 125 89 Q125 89 125 89 Q125 89 126 89 Q126 89 126 89 L126 90 Q126 90 126 90 Q125 90 125 90 Q124 91 124 92 L124 95 L123 95 Z M133 95 L131 92 L129 92 L129 95 L127 95 L127 87 L132 87 Q133 87 134 87 Q135 88 135 89 Q135 90 134 91 Q134 91 133 92 L135 95 L133 95 Z M133 89 Q133 88 131 88 L129 88 L129 91 L131 91 Q132 91 132 90 Q133 90 133 89 Z M141 95 L138 89 Q138 90 138 90 L138 95 L136 95 L136 87 L138 87 L142 93 Q142 92 142 92 L142 87 L143 87 L143 95 L141 95 Z M151 95 L150 93 L147 93 L146 95 L145 95 L148 87 L150 87 L153 95 L151 95 Z M149 88 L149 88 Q149 88 148 89 Q148 89 147 92 L150 92 L149 89 L149 88 L149 88 Z" />
+    <path id="label-ruvc" class="solid" d="M122 194 L120 191 L118 191 L118 194 L116 194 L116 186 L121 186 Q122 186 123 186 Q124 187 124 188 Q124 189 123 190 Q123 190 122 191 L124 194 L122 194 Z M122 188 Q122 187 120 187 L118 187 L118 190 L120 190 Q121 190 122 189 Q122 189 122 188 Z M127 188 L127 191 Q127 193 128 193 Q129 193 129 192 Q129 192 129 191 L129 188 L131 188 L131 193 Q131 193 131 194 L130 194 Q130 193 130 193 L129 193 Q129 193 129 194 Q128 194 127 194 Q126 194 126 193 Q125 193 125 192 L125 188 L127 188 Z M137 194 L135 194 L132 188 L134 188 L135 191 Q135 191 136 193 Q136 192 136 192 Q136 191 137 188 L139 188 L137 194 Z M144 193 Q145 193 146 191 L148 192 Q147 193 146 194 Q145 194 144 194 Q142 194 141 193 Q140 192 140 190 Q140 188 141 187 Q142 186 144 186 Q145 186 146 186 Q147 187 147 188 L146 188 Q146 188 145 187 Q145 187 144 187 Q143 187 142 188 Q141 188 141 190 Q141 191 142 192 Q143 193 144 193 Z" />
+  </g>
+</svg>

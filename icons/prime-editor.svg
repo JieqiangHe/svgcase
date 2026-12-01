@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="prime-editor">
+    <!-- Peptide tether on lower-left linking nCas9 to Reverse Transcriptase (RT) -->
+    <path id="rt-linker" class="ink" fill="none" d="M52 134 C38 150 42 180 60 186" />
+
+    <!-- Engineered Reverse Transcriptase (RT) domain cradling PBS/RTT polymerization -->
+    <rect id="rt-domain" class="fill-deep ink" x="56" y="140" width="142" height="72" rx="24" />
+
+    <!-- nCas9 (H840A) nickase scaffold -->
+    <path id="ncas9-core" class="fill-accent ink" d="M46 112 C46 68 76 42 126 42 C176 42 206 68 206 112 C206 134 192 146 170 146 H82 C60 146 46 134 46 112 Z" />
+
+    <!-- Smooth unified R-loop + RT catalytic chamber -->
+    <rect id="active-chamber" class="fill ink" x="68" y="78" width="118" height="98" rx="22" />
+
+    <!-- Rungs: flanking dsDNA, pegRNA spacer:DNA, and PBS/RTT reverse-transcription hybrid -->
+    <g id="dsdna-rungs">
+      <line id="pe-ds-rung-1" class="ink detail" x1="28" y1="116" x2="28" y2="128" />
+      <line id="pe-ds-rung-2" class="ink detail" x1="38" y1="116" x2="38" y2="128" />
+      <line id="pe-ds-rung-3" class="ink detail" x1="48" y1="116" x2="48" y2="128" />
+      <line id="pe-ds-rung-4" class="ink detail" x1="230" y1="116" x2="230" y2="128" />
+    </g>
+    <g id="spacer-rungs">
+      <line id="pe-sp-rung-1" class="ink detail" x1="94" y1="90" x2="94" y2="102" />
+      <line id="pe-sp-rung-2" class="ink detail" x1="104" y1="90" x2="104" y2="102" />
+      <line id="pe-sp-rung-3" class="ink detail" x1="114" y1="90" x2="114" y2="102" />
+      <line id="pe-sp-rung-4" class="ink detail" x1="124" y1="90" x2="124" y2="102" />
+      <line id="pe-sp-rung-5" class="ink detail" x1="134" y1="90" x2="134" y2="102" />
+      <line id="pe-sp-rung-6" class="ink detail" x1="144" y1="90" x2="144" y2="102" />
+      <line id="pe-sp-rung-7" class="ink detail" x1="154" y1="90" x2="154" y2="102" />
+    </g>
+    <g id="pbs-rtt-rungs">
+      <line id="pe-rt-rung-1" class="ink detail" x1="102" y1="150" x2="102" y2="164" />
+      <line id="pe-rt-rung-2" class="ink detail" x1="112" y1="150" x2="112" y2="164" />
+      <line id="pe-rt-rung-3" class="ink detail" x1="122" y1="150" x2="122" y2="164" />
+      <line id="pe-rt-rung-4" class="ink detail" x1="132" y1="150" x2="132" y2="164" />
+      <line id="pe-rt-rung-5" class="ink detail" x1="142" y1="150" x2="142" y2="164" />
+      <line id="pe-rt-rung-6" class="ink detail" x1="152" y1="150" x2="152" y2="164" />
+    </g>
+
+    <!-- Intact upper target DNA strand -->
+    <path id="target-dna" class="ink" fill="none" d="M20 116 H58 C72 116 76 102 90 102 H160 C172 102 176 116 186 116 H236" />
+
+    <!-- Nicked lower strand: 3' DNA flap annealed to PBS + newly reverse-transcribed edit -->
+    <path id="nicked-dna-3p-flap" class="ink" fill="none" d="M20 128 H64 C78 128 84 150 98 150 H126" />
+    <path id="synthesized-edit-dna" class="ink" fill="none" d="M126 150 H156" />
+    <polygon id="edit-3p-arrow" class="solid" points="153,146 161,150 153,154" />
+
+    <!-- Downstream 5' nicked DNA segment (with H840A nick triangle at x=162) -->
+    <path id="nicked-dna-5p-end" class="ink" fill="none" d="M162 128 H236" />
+    <polygon id="h840a-nick" class="solid" points="158,138 162,131 166,138" />
+
+    <!-- Continuous 3'-extended pegRNA: 5' spacer -> loop -> 3' RTT + PBS template -->
+    <path id="pegrna-strand" class="ink" fill="none" d="M88 90 H160 C176 90 176 164 160 164 H96" />
+
+    <!-- 3' PAM motif badge -->
+    <rect id="pam-box" class="fill ink" x="190" y="111" width="34" height="22" rx="5" />
+    <path id="label-pam" class="solid" d="M202 121 Q202 122 201 122 Q201 123 200 123 Q200 123 199 123 L197 123 L197 126 L195 126 L195 118 L199 118 Q200 118 201 119 Q202 120 202 121 Z M200 121 Q200 120 199 120 L197 120 L197 122 L199 122 Q199 122 200 122 Q200 121 200 121 Z M208 126 L208 124 L205 124 L204 126 L202 126 L205 118 L207 118 L210 126 L208 126 Z M206 120 L206 120 Q206 120 206 120 Q206 120 205 123 L207 123 L206 121 L206 120 L206 120 Z M217 126 L217 121 Q217 121 217 121 Q217 121 217 120 Q217 121 217 122 L215 126 L214 126 L213 122 L212 120 Q212 121 212 121 L212 126 L211 126 L211 118 L213 118 L214 123 L215 123 L215 124 L215 123 L217 118 L219 118 L219 126 L217 126 Z" />
+
+    <!-- Crisp >=12px Liberation Sans Bold notation -->
+    <path id="label-ncas9" class="solid" d="M111 66 L111 62 Q111 60 110 60 Q109 60 109 61 Q109 61 109 62 L109 66 L107 66 L107 61 Q107 60 107 60 Q107 59 107 59 L108 59 Q108 59 109 60 Q109 60 109 60 L109 60 Q109 60 109 59 Q110 59 111 59 Q112 59 112 60 Q113 60 113 62 L113 66 L111 66 Z M119 65 Q121 65 121 63 L123 64 Q123 65 122 65 Q121 66 119 66 Q117 66 116 65 Q115 64 115 61 Q115 59 116 58 Q117 57 119 57 Q121 57 122 58 Q123 58 123 59 L121 60 Q121 59 120 59 Q120 58 119 58 Q118 58 117 59 Q116 60 116 61 Q116 63 117 64 Q118 65 119 65 Z M126 66 Q125 66 125 66 Q124 65 124 64 Q124 63 125 62 Q125 62 127 62 L128 62 L128 61 Q128 61 128 60 Q128 60 127 60 Q127 60 126 60 Q126 61 126 61 L124 61 Q124 60 125 60 Q126 59 127 59 Q129 59 129 60 Q130 60 130 61 L130 64 Q130 65 130 65 Q130 65 131 65 Q131 65 131 65 L131 66 Q131 66 131 66 Q131 66 130 66 Q130 66 130 66 Q130 66 130 66 Q129 66 129 66 Q128 65 128 65 L128 65 Q128 66 126 66 Z M128 63 L127 63 Q127 63 126 63 Q126 63 126 63 Q126 64 126 64 Q126 64 126 65 Q126 65 127 65 Q127 65 127 65 Q128 64 128 64 Q128 64 128 63 L128 63 Z M138 64 Q138 65 137 66 Q136 66 135 66 Q133 66 133 66 Q132 65 132 64 L133 64 Q133 65 134 65 Q134 65 135 65 Q135 65 136 65 Q136 65 136 64 Q136 64 136 64 Q136 63 135 63 Q133 63 133 63 Q132 62 132 62 Q132 62 132 61 Q132 60 133 60 Q133 59 135 59 Q136 59 137 59 Q137 60 138 61 L136 61 Q136 61 136 60 Q135 60 135 60 Q134 60 134 60 Q133 61 133 61 Q133 61 134 61 Q134 62 134 62 Q135 62 136 62 Q137 62 137 62 Q137 63 138 63 Q138 63 138 64 Z M145 61 Q145 64 144 65 Q144 66 142 66 Q141 66 140 66 Q139 65 139 64 L141 64 Q141 65 142 65 Q143 65 143 64 Q143 63 143 62 Q143 62 143 63 Q142 63 142 63 Q140 63 140 62 Q139 61 139 60 Q139 59 140 58 Q141 57 142 57 Q144 57 144 58 Q145 59 145 61 Z M143 60 Q143 59 143 59 Q143 58 142 58 Q141 58 141 59 Q141 59 141 60 Q141 61 141 61 Q141 62 142 62 Q143 62 143 61 Q143 61 143 60 Z" />
+    <path id="label-pegrna" class="solid" d="M104 121 Q104 122 104 123 Q103 124 102 124 Q101 124 101 124 Q100 124 100 123 L100 123 Q100 123 100 124 L100 126 L98 126 L98 119 Q98 118 98 118 L100 118 Q100 118 100 118 Q100 118 100 119 L100 119 Q101 118 102 118 Q103 118 104 118 Q104 119 104 121 Z M103 121 Q103 119 101 119 Q101 119 100 119 Q100 120 100 121 Q100 122 100 122 Q101 123 101 123 Q103 123 103 121 Z M109 124 Q107 124 106 123 Q106 122 106 121 Q106 119 106 118 Q107 118 109 118 Q110 118 111 118 Q111 119 111 121 L111 121 L107 121 Q107 122 108 123 Q108 123 109 123 Q110 123 110 122 L111 122 Q111 124 109 124 Z M109 119 Q108 119 108 119 Q107 119 107 120 L110 120 Q110 119 109 119 Q109 119 109 119 Z M115 127 Q114 127 114 126 Q113 126 113 125 L114 125 Q114 125 115 125 Q115 125 116 125 Q116 125 117 125 Q117 125 117 124 L117 123 L117 123 L117 123 Q116 124 115 124 Q114 124 113 123 Q112 122 112 121 Q112 119 113 118 Q114 118 115 118 Q116 118 117 119 L117 119 Q117 118 117 118 Q117 118 117 118 L119 118 Q118 118 118 119 L118 124 Q118 125 118 126 Q117 127 115 127 Z M117 121 Q117 120 117 119 Q116 119 116 119 Q114 119 114 121 Q114 123 116 123 Q116 123 117 122 Q117 122 117 121 Z M126 124 L124 121 L122 121 L122 124 L120 124 L120 116 L124 116 Q126 116 127 116 Q128 117 128 118 Q128 119 127 120 Q127 120 126 121 L128 124 L126 124 Z M126 118 Q126 117 124 117 L122 117 L122 120 L124 120 Q125 120 125 119 Q126 119 126 118 Z M134 124 L131 118 Q131 119 131 119 L131 124 L129 124 L129 116 L131 116 L135 122 Q135 121 135 121 L135 116 L136 116 L136 124 L134 124 Z M144 124 L143 122 L140 122 L139 124 L138 124 L141 116 L143 116 L146 124 L144 124 Z M142 117 L142 117 Q141 117 141 118 Q141 118 140 121 L143 121 L142 118 L142 117 L142 117 Z" />
+    <path id="label-rt" class="solid" d="M125 198 L123 195 L121 195 L121 198 L119 198 L119 189 L123 189 Q125 189 126 190 Q126 190 126 192 Q126 193 126 193 Q125 194 125 194 L127 198 L125 198 Z M125 192 Q125 191 123 191 L121 191 L121 193 L123 193 Q124 193 124 193 Q125 192 125 192 Z M132 191 L132 198 L131 198 L131 191 L128 191 L128 189 L135 189 L135 191 L132 191 Z" />
+  </g>
+</svg>

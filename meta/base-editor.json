@@ -1,0 +1,77 @@
+{
+  "id": "base-editor",
+  "zh": "单碱基编辑器（CBE / ABE 脱氨酶-nCas9 融合蛋白）",
+  "en": "CRISPR Base Editor (CBE / ABE Deaminase-nCas9)",
+  "kind": "complex",
+  "categories": [
+    "genome-editing",
+    "proteins",
+    "nucleic-acids",
+    "epigenetics"
+  ],
+  "aliases": [
+    "CBE",
+    "ABE",
+    "cytosine-base-editor",
+    "adenine-base-editor",
+    "APOBEC-nCas9",
+    "TadA-nCas9",
+    "单碱基编辑",
+    "碱基编辑器"
+  ],
+  "description": {
+    "biology": "Canonical *Nature* / *Nature Biotechnology* schematic of a **CRISPR Base Editor** (`CBE` or `ABE`; Komor *et al.* *Nature* 2016; Gaudelli *et al.* *Nature* 2017): an evolved single-stranded DNA cytidine or deoxyadenosine `Deaminase` domain (`deaminase-domain`, `APOBEC` / `TadA*`) tethered via a flexible peptide linker (`fusion-linker`) to `D10A` Cas9 nickase (`ncas9-body`) acts on the **intact** displaced non-target `ssDNA` bubble (`displaced-ssdna`) inside a narrow activity window (`edited-base`) to catalyze **DSB-free `C → T` (via `U`) or `A → G` (via `I`) transition edits** (`label-edit`), while `nCas9` introduces a single nick (`nick-cut`) on the sgRNA-paired target strand (`target-dna-5p`, `target-dna-3p`) to bias cellular mismatch repair.",
+    "parts": {
+      "deaminase-domain": "Evolved ssDNA cytidine (`APOBEC`) or adenosine (`TadA*`) deaminase domain perched over the R-loop editing window.",
+      "fusion-linker": "Flexible XTEN / peptide tether fusing the deaminase domain to `nCas9`.",
+      "ncas9-body": "`Cas9 (D10A)` nickase scaffold retaining `HNH` nicking activity while inactivating `RuvC`.",
+      "rloop-chamber": "Central R-loop chamber exposing the single-stranded editing window.",
+      "dsdna-rungs": "Flanking upstream and downstream dsDNA base-pair rungs.",
+      "sgrna-dna-rungs": "`sgRNA:target-DNA` heteroduplex base-pair rungs.",
+      "displaced-ssdna": "Intact displaced PAM-containing single-stranded DNA arch carrying the edited base (zero DSB).",
+      "target-dna-5p": "Upstream segment of the sgRNA-paired target DNA strand.",
+      "target-dna-3p": "Downstream segment of the nicked target DNA strand.",
+      "sgrna-strand": "Guide RNA strand hybridized to the lower target DNA strand.",
+      "pam-box": "Downstream `3′ PAM` recognition motif badge.",
+      "edited-base": "Chemically deaminated target nucleotide (`U` or `I` intermediate) within the ssDNA activity window.",
+      "nick-cut": "Single-strand nicking arrowhead on the unedited target strand.",
+      "label-deaminase": "Outlined `Liberation Sans Bold` `Deaminase` catalytic domain notation.",
+      "label-edit": "Outlined `Liberation Sans Bold` `C → T / A → G` transition chemistry notation.",
+      "label-ncas9": "Outlined `Liberation Sans Bold` `nCas9` nickase scaffold notation.",
+      "label-pam": "Outlined `Liberation Sans Bold` `PAM` motif notation."
+    },
+    "scope": "DSB-free transition base editor (`CBE` / `ABE`); pairs with `prime-editor` (all 12 substitutions + indels) and `crispr-cas9` (canonical DSB nuclease)."
+  },
+  "palettes": [
+    {
+      "id": "nbt-base-editor-apricot-periwinkle",
+      "zh": "Nat. Biotech. 暖杏脱氨酶与岩蓝 nCas9 配色",
+      "en": "Nat. Biotech. Warm-Apricot Deaminase & Periwinkle nCas9 Palette",
+      "rationale": "Follows Rees & Liu (Nat. Rev. Genet. 2018) conventions: warm apricot deaminase (#f0c29c) and golden edited base (#f6d878) highlighted cleanly above periwinkle-slate nCas9 (#cbd6ec).",
+      "fills": {
+        "deaminase-domain": "#f0c29c",
+        "ncas9-body": "#cbd6ec",
+        "rloop-chamber": "#f7f9fc",
+        "pam-box": "#f6d878",
+        "edited-base": "#f6d878",
+        "fusion-linker": "#64748b",
+        "dsdna-rungs": "#64748b",
+        "sgrna-dna-rungs": "#8c6d53",
+        "displaced-ssdna": "#5b84a8",
+        "target-dna-5p": "#385d7a",
+        "target-dna-3p": "#385d7a",
+        "sgrna-strand": "#c85a48",
+        "nick-cut": "#c85a48"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "prime-editor",
+      "crispr-cas9",
+      "crispr-cas12a",
+      "dna-duplex",
+      "r-loop"
+    ]
+  }
+}
