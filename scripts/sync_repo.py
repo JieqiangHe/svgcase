@@ -36,39 +36,81 @@ RELATION_LIST_KEYS = {
 def render_color_svg(gray_svg_text: str, fills_map: dict[str, str]) -> str:
     ns = "{http://www.w3.org/2000/svg}"
     root = ET.fromstring(gray_svg_text)
-    resolved_shape_hex: dict[str, str] = {}
+    top_g = next((c for c in root if c.tag == f"{ns}g"), None)
+    root_gid = top_g.attrib.get("id", "") if top_g is not None else ""
+    resolved_fill_hex: dict[str, str] = {}
+    resolved_stroke_hex: dict[str, str] = {}
 
-    def walk(el, inherited_hex=None):
+    def has_gray_fill_descendant(node) -> bool:
+        for d in node.iter():
+            t = d.tag.replace(ns, "")
+            if t in FILLABLE_TAGS and d.attrib.get("fill") != "none":
+                if set(d.attrib.get("class", "").split()) & GRAY_FILL_CLASSES:
+                    return True
+        return False
+
+    def walk(el, inherited_fill_hex=None, inherited_stroke_hex=None, explicit_solid_ok=False):
         eid = el.attrib.get("id", "")
-        cur_hex = fills_map.get(eid, inherited_hex)
+        direct = eid in fills_map
         tag = el.tag.replace(ns, "")
-        if tag in FILLABLE_TAGS and cur_hex:
-            classes = set(el.attrib.get("class", "").split())
-            if el.attrib.get("fill") != "none" and "solid" not in classes and (classes & GRAY_FILL_CLASSES):
-                resolved_shape_hex[eid] = cur_hex
+        classes = set(el.attrib.get("class", "").split())
+
+        fill_hex = fills_map[eid] if direct else inherited_fill_hex
+        stroke_hex = inherited_stroke_hex
+        if direct and eid != root_gid:
+            if tag == "g":
+                stroke_hex = fills_map[eid] if not has_gray_fill_descendant(el) else inherited_stroke_hex
+            elif (tag == "line" or el.attrib.get("fill") == "none") and "ink" in classes:
+                stroke_hex = fills_map[eid]
+
+        solid_ok = (direct and eid != root_gid and tag != "g") or explicit_solid_ok
+        if eid:
+            if (tag == "line" or el.attrib.get("fill") == "none") and "ink" in classes and stroke_hex:
+                resolved_stroke_hex[eid] = stroke_hex
+            elif tag in FILLABLE_TAGS and el.attrib.get("fill") != "none" and fill_hex:
+                if classes & GRAY_FILL_CLASSES:
+                    resolved_fill_hex[eid] = fill_hex
+                elif "solid" in classes and solid_ok:
+                    resolved_fill_hex[eid] = fill_hex
         for child in el:
-            walk(child, cur_hex)
+            walk(child, fill_hex, stroke_hex, solid_ok)
 
-    walk(root, None)
+    walk(root, None, None, False)
 
-    hex_to_cls: dict[str, str] = {}
-    for h in resolved_shape_hex.values():
-        if h not in hex_to_cls:
-            hex_to_cls[h] = f"c{len(hex_to_cls) + 1}"
+    fill_hex_to_cls: dict[str, str] = {}
+    for h in resolved_fill_hex.values():
+        if h not in fill_hex_to_cls:
+            fill_hex_to_cls[h] = f"c{len(fill_hex_to_cls) + 1}"
 
-    extra_css = "".join(f"\n    .{cls} {{ fill:{hx} }}" for hx, cls in hex_to_cls.items())
+    stroke_hex_to_cls: dict[str, str] = {}
+    for h in resolved_stroke_hex.values():
+        if h not in stroke_hex_to_cls:
+            stroke_hex_to_cls[h] = f"s{len(stroke_hex_to_cls) + 1}"
+
+    extra_css = "".join(f"\n    .{cls} {{ fill:{hx} }}" for hx, cls in fill_hex_to_cls.items())
+    extra_css += "".join(f"\n    .{cls} {{ stroke:{hx} }}" for hx, cls in stroke_hex_to_cls.items())
     out = gray_svg_text.replace("  </style>", f"{extra_css}\n  </style>", 1)
 
-    for eid, hx in resolved_shape_hex.items():
-        c_name = hex_to_cls[hx]
+    for eid, hx in resolved_fill_hex.items():
+        c_name = fill_hex_to_cls[hx]
         pattern = re.compile(rf'(id="{re.escape(eid)}"\s+class=")([^"]+)(")')
 
-        def repl(m):
-            tokens = [c_name if t in GRAY_FILL_CLASSES else t for t in m.group(2).split()]
+        def repl_fill(m):
+            tokens = [c_name if (t in GRAY_FILL_CLASSES or t == "solid") else t for t in m.group(2).split()]
             return f"{m.group(1)}{' '.join(tokens)}{m.group(3)}"
 
-        out, count = pattern.subn(repl, out, count=1)
-        assert count == 1, f"Failed to apply color class to #{eid}"
+        out, count = pattern.subn(repl_fill, out, count=1)
+        assert count == 1, f"Failed to apply fill class to #{eid}"
+
+    for eid, hx in resolved_stroke_hex.items():
+        s_name = stroke_hex_to_cls[hx]
+        pattern = re.compile(rf'(id="{re.escape(eid)}"\s+class=")([^"]+)(")')
+
+        def repl_stroke(m):
+            return f"{m.group(1)}{m.group(2)} {s_name}{m.group(3)}"
+
+        out, count = pattern.subn(repl_stroke, out, count=1)
+        assert count == 1, f"Failed to apply stroke class to #{eid}"
 
     return out
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rna-pol-ii-elongating">
+    <path id="ctd-tail" class="ink" fill="none" d="M98 92 C84 84 76 68 62 68 C48 68 44 78 32 78 C27 78 24 81 22 85" />
+    <circle id="phospho-1" class="fill ink" cx="66" cy="70" r="8" />
+    <path id="label-p-1" class="solid" d="M63 65 H67 C69 65 70 66 70 68 C70 70 69 71 67 71 H65 V75 H63 Z M65 67 V69 H67 C68 69 68 67 67 67 Z" />
+    <circle id="phospho-2" class="fill ink" cx="39" cy="76" r="8" />
+    <path id="label-p-2" class="solid" d="M36 71 H40 C42 71 43 72 43 74 C43 76 42 77 40 77 H38 V81 H36 Z M38 73 V75 H40 C41 75 41 73 40 73 Z" />
+    <path id="label-ctd" class="solid" d="M44 54 C45 54 46 54 47 53 L46 52 C45 52 45 53 44 53 C42 53 41 51 41 49 C41 47 42 46 44 46 C45 46 45 46 46 47 L47 45 C46 45 45 44 44 44 C41 44 39 46 39 49 C39 52 41 54 44 54 Z M51 54 L53 54 L53 46 L55 46 L55 44 L48 44 L48 46 L51 46 L51 54 Z M57 54 L60 54 C63 54 65 52 65 49 C65 46 63 44 60 44 L57 44 L57 54 Z M59 52 L59 46 L60 46 C62 46 63 47 63 49 C63 51 62 52 60 52 L59 52 Z" />
+    <path id="pol-ii-body" class="fill-accent ink" d="M88 130 C88 82 118 60 154 60 C190 60 216 86 216 130 C216 160 200 176 176 176 H118 C98 176 88 160 88 130 Z" />
+    <path id="label-pol-ii" class="solid" d="M132 92 L135 92 L135 88 L137 88 C139 88 141 86 141 83 C141 80 139 79 136 79 L132 79 L132 92 Z M135 86 L135 81 L136 81 C138 81 139 82 139 83 C139 85 138 86 136 86 L135 86 Z M148 92 C150 92 152 90 152 87 C152 84 150 82 148 82 C145 82 143 84 143 87 C143 90 145 92 148 92 Z M148 90 C147 90 146 89 146 87 C146 85 147 84 148 84 C149 84 150 85 150 87 C150 89 149 90 148 90 Z M157 92 C158 92 158 92 159 92 L158 90 C158 90 157 90 157 89 L157 78 L155 78 L155 89 C155 91 156 92 157 92 Z M165 92 L168 92 L168 79 L165 79 L165 92 Z M171 92 L174 92 L174 79 L171 79 L171 92 Z" />
+    <rect id="active-chamber" class="fill ink detail" x="102" y="108" width="100" height="54" rx="24" />
+    <path id="coding-strand" class="ink" fill="none" d="M22 138 H108 C128 118 176 118 196 138 H234" />
+    <path id="template-strand" class="ink" fill="none" d="M22 146 H108 C128 158 176 158 196 146 H234" />
+    <g id="hybrid-rungs">
+      <line id="hybrid-rung-1" class="ink detail" x1="140" y1="144" x2="140" y2="153" />
+      <line id="hybrid-rung-2" class="ink detail" x1="150" y1="144" x2="150" y2="154" />
+      <line id="hybrid-rung-3" class="ink detail" x1="160" y1="144" x2="160" y2="154" />
+      <line id="hybrid-rung-4" class="ink detail" x1="170" y1="144" x2="170" y2="153" />
+    </g>
+    <path id="nascent-rna" class="ink" fill="none" d="M178 144 H134 C114 144 100 120 78 110 C62 103 44 107 26 101" />
+    <circle id="rna-3p-site" class="solid" cx="179" cy="144" r="3" />
+    <path id="label-nascent-rna" class="solid" d="M28 125 C30 125 31 124 31 122 C31 120 30 119 28 119 C28 119 28 119 27 119 L27 117 L31 117 L31 115 L26 115 L25 120 L26 121 C27 120 27 120 28 120 C29 120 29 121 29 122 C29 123 29 124 28 124 C27 124 26 123 26 123 L25 124 C25 125 26 125 28 125 Z M34 119 L35 119 L35 117 L36 115 L34 115 L34 119 Z M43 120 L43 117 L44 117 C46 117 46 117 46 118 C46 119 46 120 44 120 L43 120 Z M47 125 L49 125 L46 121 C48 121 48 120 48 118 C48 116 47 115 45 115 L41 115 L41 125 L43 125 L43 121 L45 121 L47 125 Z M50 125 L52 125 L52 121 C52 120 52 119 52 118 L53 120 L56 125 L58 125 L58 115 L56 115 L56 119 C56 120 56 122 56 123 L55 121 L52 115 L50 115 L50 125 Z M59 125 L61 125 L62 123 L65 123 L66 125 L68 125 L65 115 L62 115 L59 125 Z M62 121 L63 120 C63 119 63 118 63 117 C64 118 64 119 64 120 L65 121 L62 121 Z" />
+  </g>
+</svg>

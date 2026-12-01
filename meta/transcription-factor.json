@@ -1,0 +1,65 @@
+{
+  "id": "transcription-factor",
+  "zh": "转录因子（DBD + AD 双结构域）",
+  "en": "Transcription Factor (DBD + AD)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "transcription"
+  ],
+  "aliases": [
+    "TF",
+    "activator",
+    "pioneer-factor",
+    "DBD",
+    "transactivation-domain",
+    "转录因子",
+    "转录激活因子"
+  ],
+  "description": {
+    "biology": "Modular eukaryotic sequence-specific transcription factor (*Cell* review convention) composed of two overlapping functional domains: a basal sequence-specific DNA-binding domain (`DBD`) that recognizes cis-regulatory motifs in enhancers and promoters, topped by a larger intrinsically disordered or globular transactivation domain (`TF (AD)`) that recruits Mediator, chromatin remodelers, and RNA Polymerase II.",
+    "parts": {
+      "dbd-domain": "Basal rounded DNA-binding domain (`DBD`) shaped to seat cleanly onto `enhancer`, `promoter`, or `dna-duplex`.",
+      "ad-domain": "Upper globular/condensate-forming transactivation domain (`TF (AD)`) overlapping `dbd-domain`.",
+      "label-ad": "Crisp outlined vector `TF (AD)` domain notation.",
+      "label-dbd": "Crisp outlined vector `DBD` domain notation."
+    },
+    "scope": "Generalized two-domain eukaryotic activator/TF schematic suitable for promoter, enhancer, and transcriptional condensate models."
+  },
+  "palettes": [
+    {
+      "id": "cell-sage-slate",
+      "zh": "Cell 综述鼠尾草绿与岩蓝双域配色",
+      "en": "Cell Review Sage AD & Slate DBD",
+      "rationale": "Follows Cell transcription and biomolecular condensate review conventions: sage-mint (#bfe0d2) for the effector/activation domain (AD) paired with DNA-matched slate-sky blue (#8eb4d6) for the DNA-binding domain (DBD).",
+      "fills": {
+        "ad-domain": "#bfe0d2",
+        "dbd-domain": "#8eb4d6"
+      }
+    },
+    {
+      "id": "lavender-regulator",
+      "zh": "紫灰调控因子配色",
+      "en": "Muted Lavender Regulator",
+      "rationale": "Alternative scholarly mineral palette using dusty lavender (#d5c8e8) and cool periwinkle (#9bb3d9) to distinguish pioneer or repressor factors.",
+      "fills": {
+        "ad-domain": "#d5c8e8",
+        "dbd-domain": "#9bb3d9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "enhancer",
+      "promoter",
+      "dna-duplex",
+      "rna-pol-ii-dome",
+      "rna-pol-ii-cleft"
+    ],
+    "acceptsMarks": [
+      "mark-phospho",
+      "mark-acetyl",
+      "mark-ubiquitin"
+    ]
+  }
+}

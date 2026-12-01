@@ -3,7 +3,7 @@
 ## Principles & Scope
 
 - Author original, composable scientific vector elements from scratch covering plant cells & anatomy, molecular biology, epigenetics, RNA modifications, proteins, metabolism, plant interactors, labware, and bioinformatics. Never copy or trace Bioicons, published figures, or incompatible third-party assets; all artwork must remain compatible with `GPL-3.0-or-later`.
-- Each SVG depicts a single reusable object, structural component, attachable mark, or stable macromolecular complex — never multi-step pathway or mechanism scenes. Generalized protein and complex schematics do not claim species-specific atomic coordinates, but must encode **authentic biological meaning**: canonical subunit stoichiometry and closed selectable subunit boundaries, macromolecular polarity/handedness, signature functional cavities/grooves, and true membrane/lumen topology — never empty geometric shells.
+- Each SVG depicts a single reusable object, structural component, attachable mark, or stable macromolecular complex — never multi-step pathway or mechanism scenes. Follow *Cell*, *Nature Reviews*, and *Science* review conventions: calm architectural macromolecular contours, scholarly desaturated mineral palettes in `icons-color/`, and authoritative biological precision without forcing mechanical Lego-brick reuse of earlier icons when natural proportions differ. Generalized protein and complex schematics do not claim species-specific atomic coordinates, but must encode **authentic biological meaning**: canonical subunit stoichiometry and closed selectable subunit boundaries, macromolecular polarity/handedness, signature functional cavities/grooves, and true membrane/lumen topology — never empty geometric shells.
 
 ## File Layout, Naming & Metadata
 
@@ -34,7 +34,7 @@
   .detail { stroke-width:1 }
   ```
 
-- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all font-dependent or metadata text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`); outlined vector glyph paths (`class="solid"`) are permitted only when an intrinsic single-letter or compact biochemical code (e.g., nucleobase tiles `A`, `T`, `C`, `G`, `U`) defines molecular identity, never for prose labels or captions.
+- Forbid inline color or `style` attributes except `fill="none"`. Forbid gradients, blurs, shadow filters, embedded bitmaps, and all font-dependent or metadata text elements (`<text>`, `<tspan>`, `<title>`, `<desc>`); concise outlined vector glyph paths (`class="solid"`) are permitted when canonical *Nature* / *Cell* / *Science* scientific notation sharpens molecular identity, domain architecture, covalent state, or strand polarity (e.g., `A`, `T`, `C`, `G`, `U`, `5′`, `3′`, `Pol II`, `CTD`, `TF`, `AD`, `DBD`, `Enhancer`, `P`, `Me`, `Ac`, `Ub`), never for multi-word prose sentences or captions.
 - **Four-value grayscale encodes ONLY anatomical hierarchy and front-to-back occlusion — never directional lighting shadows**:
   - `#ffffff` (`.fill`): primary lumen, stroma/matrix, main domain, or foreground layer (`class="fill ink"`).
   - `#d8d8d8` (`.fill-accent`): membrane envelope, thylakoid, secondary subunit, modification highlight, or mid-ground layer (`class="fill-accent ink"`).

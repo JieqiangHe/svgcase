@@ -1,0 +1,76 @@
+{
+  "id": "rna-pol-ii-elongating",
+  "zh": "RNA 聚合酶 II（转录延伸复合物）",
+  "en": "RNA Polymerase II (Elongating)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "transcription",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "elongation-complex",
+    "transcription-bubble",
+    "EC",
+    "Pol-II-elongating",
+    "转录延伸复合物",
+    "转录泡"
+  ],
+  "description": {
+    "biology": "Active eukaryotic RNA Polymerase II elongation complex (`Pol II`, *Cell* / *Nature Reviews* cutaway convention): downstream double-stranded DNA enters from the right, unwinds inside the active-center chamber into a non-template coding arch and a lower template strand base-paired across an `RNA:DNA` hybrid (`hybrid-rungs`) up to the catalytic 3'-OH addition site (`rna-3p-site`), reanneals upstream on the left, and extrudes nascent `5' RNA` through the RNA exit channel below the hyperphosphorylated `CTD` tail (`P`).",
+    "parts": {
+      "pol-ii-body": "Outer `Pol II` holoenzyme dome framing the DNA entry/exit channels.",
+      "active-chamber": "Cutaway catalytic cleft window revealing the unwound transcription bubble.",
+      "coding-strand": "Continuous upper non-template (coding) DNA strand arching over the transcription bubble.",
+      "template-strand": "Continuous lower template DNA strand base-pairing with nascent RNA inside the cleft.",
+      "hybrid-rungs": "Four base-pair hydrogen-bond ticks (`hybrid-rung-1` to `hybrid-rung-4`) within the nascent `RNA:DNA` hybrid.",
+      "nascent-rna": "Newly synthesized `5' RNA` transcript separating from the hybrid and emerging via the upper-left RNA exit channel.",
+      "rna-3p-site": "Catalytic growing 3'-OH nucleotide addition site at the right end of the `RNA:DNA` hybrid.",
+      "ctd-tail": "Hyperphosphorylated RPB1 C-terminal domain (`CTD`) tail positioned near the RNA exit channel to couple 5' capping and splicing.",
+      "phospho-1": "Proximal `CTD` phosphorylation badge (`Ser5P`/`Ser2P`).",
+      "phospho-2": "Distal `CTD` phosphorylation badge (`Ser2P`).",
+      "label-pol-ii": "Crisp outlined vector `Pol II` label.",
+      "label-ctd": "Crisp outlined vector `CTD` label.",
+      "label-p-1": "Outlined `P` phosphorylation symbol on `phospho-1`.",
+      "label-p-2": "Outlined `P` phosphorylation symbol on `phospho-2`.",
+      "label-nascent-rna": "Crisp outlined vector `5' RNA` transcript label."
+    },
+    "scope": "Depicts an actively transcribing elongation complex with bound template DNA and nascent RNA; unliganded holoenzyme forms are provided in `rna-pol-ii-dome` and `rna-pol-ii-cleft`."
+  },
+  "palettes": [
+    {
+      "id": "cell-elongation-classic",
+      "zh": "Cell 综述转录延伸标准配色",
+      "en": "Cell Review Elongation Complex",
+      "rationale": "Combines warm apricot Pol II (#f2d5b8) and ivory active chamber (#fffaf5) with slate-blue DNA strands (#5b84a8 / #385d7a), terracotta-red nascent 5' RNA (#c85a48), and phospho-gold CTD marks (#f6d878).",
+      "fills": {
+        "pol-ii-body": "#f2d5b8",
+        "active-chamber": "#fffaf5",
+        "phospho-1": "#f6d878",
+        "phospho-2": "#f6d878",
+        "coding-strand": "#5b84a8",
+        "template-strand": "#385d7a",
+        "hybrid-rungs": "#8c6d53",
+        "nascent-rna": "#c85a48",
+        "rna-3p-site": "#c85a48",
+        "label-nascent-rna": "#a84332"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pol-ii-dome",
+      "rna-pol-ii-cleft"
+    ],
+    "components": [
+      "dna-duplex",
+      "rna-single-strand",
+      "mark-phospho"
+    ],
+    "pairsWith": [
+      "mrna",
+      "promoter",
+      "terminator"
+    ]
+  }
+}

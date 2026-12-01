@@ -1,0 +1,68 @@
+{
+  "id": "dna-duplex",
+  "zh": "平展双链 DNA（5′/3′）",
+  "en": "Antiparallel dsDNA Duplex",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids",
+    "transcription"
+  ],
+  "aliases": [
+    "dsDNA",
+    "linear-DNA",
+    "DNA-ladder",
+    "antiparallel-DNA",
+    "双链DNA",
+    "平展DNA双链",
+    "反平行DNA"
+  ],
+  "description": {
+    "biology": "Pure 2D orthographic schematic of antiparallel double-stranded DNA (*Cell* / *Nature Reviews* convention), showing the upper 5' to 3' sense/coding sugar-phosphate backbone paired opposite the lower 3' to 5' template strand across ten evenly spaced Watson-Crick base-pair rungs, with explicit outlined 5' and 3' terminal polarity notation.",
+    "parts": {
+      "strand-5p-3p": "Upper 5' to 3' sense (non-template/coding) sugar-phosphate backbone ribbon.",
+      "strand-3p-5p": "Lower 3' to 5' antisense (template) sugar-phosphate backbone ribbon.",
+      "base-rungs": "Ten evenly spaced transverse Watson-Crick hydrogen-bonded base-pair rungs (`base-pair-1` to `base-pair-10`).",
+      "label-top-5p": "Outlined 5' terminal polarity marker on the upper strand.",
+      "label-top-3p": "Outlined 3' terminal polarity marker on the upper strand.",
+      "label-bot-3p": "Outlined 3' terminal polarity marker on the lower strand.",
+      "label-bot-5p": "Outlined 5' terminal polarity marker on the lower strand."
+    },
+    "scope": "Provides a flat 2D antiparallel DNA duplex for transcription, repair, and cis-regulatory schematics; 3D right-handed helical B-DNA with major/minor grooves is provided in `dna-b-helix`."
+  },
+  "palettes": [
+    {
+      "id": "cell-slate-sky",
+      "zh": "Cell 综述双色反平行蓝",
+      "en": "Cell Review Slate-Sky Duplex",
+      "rationale": "Follows Cell and Molecular Cell review conventions: muted sky-slate (#8eb4d6) for the 5'->3' coding strand and pale ice-blue (#bfd6ea) for the 3'->5' template strand across calm slate rungs (#64748b).",
+      "fills": {
+        "strand-5p-3p": "#8eb4d6",
+        "strand-3p-5p": "#bfd6ea",
+        "base-rungs": "#64748b"
+      }
+    },
+    {
+      "id": "nature-teal",
+      "zh": "Nature 青灰双链配色",
+      "en": "Nature Muted Teal Duplex",
+      "rationale": "Alternative Nature Reviews Genetics palette pairing desaturated sea-teal (#7fb3ad) and mist-teal (#bce0dc) strands.",
+      "fills": {
+        "strand-5p-3p": "#7fb3ad",
+        "strand-3p-5p": "#bce0dc",
+        "base-rungs": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-b-helix"
+    ],
+    "pairsWith": [
+      "transcription-factor",
+      "enhancer",
+      "promoter",
+      "rna-pol-ii-dome",
+      "rna-pol-ii-cleft"
+    ]
+  }
+}

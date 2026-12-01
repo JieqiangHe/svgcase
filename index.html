@@ -632,6 +632,19 @@
       </article>
 
       <article class="showcase-card" style="grid-column: 1 / -1;">
+        <h2>《Cell》综述级真核转录调控套件（dna-duplex · enhancer · transcription-factor · 3 款 Pol II 构象）</h2>
+        <p class="showcase-desc">遵循《Cell》/《Molecular Cell》综述的低饱和矿物色系与转曲矢量学术标注（5′/3′、Enhancer、TF (AD)、DBD、Pol II、CTD、P、5′ RNA），同时覆盖流线穹顶型、RPB1/RPB2 蟹钳裂口型与转录泡延伸复合物三种经典 RNA 聚合酶 II 表达范式。</p>
+        <div class="pair-stage" style="flex-wrap: wrap;">
+          <div class="pair-slot" data-jump="dna-duplex"><img data-icon-src="dna-duplex" alt="dna-duplex"><span>dna-duplex</span></div>
+          <div class="pair-slot" data-jump="enhancer"><img data-icon-src="enhancer" alt="enhancer"><span>enhancer</span></div>
+          <div class="pair-slot" data-jump="transcription-factor"><img data-icon-src="transcription-factor" alt="transcription-factor"><span>transcription-factor</span></div>
+          <div class="pair-slot" data-jump="rna-pol-ii-dome"><img data-icon-src="rna-pol-ii-dome" alt="rna-pol-ii-dome"><span>rna-pol-ii-dome</span></div>
+          <div class="pair-slot" data-jump="rna-pol-ii-cleft"><img data-icon-src="rna-pol-ii-cleft" alt="rna-pol-ii-cleft"><span>rna-pol-ii-cleft</span></div>
+          <div class="pair-slot" data-jump="rna-pol-ii-elongating"><img data-icon-src="rna-pol-ii-elongating" alt="rna-pol-ii-elongating"><span>rna-pol-ii-elongating</span></div>
+        </div>
+      </article>
+
+      <article class="showcase-card" style="grid-column: 1 / -1;">
         <h2>模块化挂件插拔演示：表观转录组 mRNA（ac4C + m6A）与组蛋白尾巴修饰密码（Me · P · Ac · Ub）</h2>
         <p class="showcase-desc">所有 mark-* 挂件共享底部锚点 (128, 200)，可直接无损挂载到 mrna.svg 的 CDS / 终止密码子旁 3′ UTR，或任意多肽尾巴上，同时保持六边形/圆角方/正圆/宽胶囊四种色盲友好形状区分。</p>
         <div id="liveAssemblyStage" class="pair-stage"></div>
@@ -681,42 +694,83 @@
       const parser = new DOMParser();
       const doc = parser.parseFromString(graySvgText, 'image/svg+xml');
       const root = doc.documentElement;
-      const resolved = new Map();
+      const topG = Array.from(root.children).find(el => el.tagName && el.tagName.toLowerCase() === 'g');
+      const rootGid = topG ? (topG.getAttribute('id') || '') : '';
+      const resolvedFill = new Map();
+      const resolvedStroke = new Map();
 
-      function walk(el, inheritedHex) {
-        const eid = el.getAttribute && el.getAttribute('id');
-        const curHex = (eid && fillsMap[eid]) ? fillsMap[eid] : inheritedHex;
+      function hasGrayFillDescendant(node) {
+        const all = [node, ...Array.from(node.querySelectorAll('*'))];
+        return all.some(d => {
+          const t = d.tagName ? d.tagName.toLowerCase() : '';
+          if (!FILLABLE.has(t) || d.getAttribute('fill') === 'none') return false;
+          const cl = (d.getAttribute('class') || '').split(/\s+/);
+          return cl.some(c => GRAY_CLS.has(c));
+        });
+      }
+
+      function walk(el, inheritedFillHex, inheritedStrokeHex, explicitSolidOk) {
+        const eid = (el.getAttribute && el.getAttribute('id')) || '';
+        const direct = Boolean(eid && Object.prototype.hasOwnProperty.call(fillsMap, eid));
         const tag = el.tagName ? el.tagName.toLowerCase() : '';
-        if (FILLABLE.has(tag) && curHex && eid) {
-          const clsList = (el.getAttribute('class') || '').split(/\s+/);
-          const hasGray = clsList.some(c => GRAY_CLS.has(c));
-          if (el.getAttribute('fill') !== 'none' && !clsList.includes('solid') && hasGray) {
-            resolved.set(eid, curHex);
+        const clsList = ((el.getAttribute && el.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
+
+        const fillHex = direct ? fillsMap[eid] : inheritedFillHex;
+        let strokeHex = inheritedStrokeHex;
+        if (direct && eid !== rootGid) {
+          if (tag === 'g') {
+            strokeHex = hasGrayFillDescendant(el) ? inheritedStrokeHex : fillsMap[eid];
+          } else if ((tag === 'line' || el.getAttribute('fill') === 'none') && clsList.includes('ink')) {
+            strokeHex = fillsMap[eid];
+          }
+        }
+        const solidOk = (direct && eid !== rootGid && tag !== 'g') || explicitSolidOk;
+        if (eid) {
+          if ((tag === 'line' || el.getAttribute('fill') === 'none') && clsList.includes('ink') && strokeHex) {
+            resolvedStroke.set(eid, strokeHex);
+          } else if (FILLABLE.has(tag) && el.getAttribute('fill') !== 'none' && fillHex) {
+            const hasGray = clsList.some(c => GRAY_CLS.has(c));
+            if (hasGray || (clsList.includes('solid') && solidOk)) {
+              resolvedFill.set(eid, fillHex);
+            }
           }
         }
         if (el.children) {
-          for (const ch of el.children) walk(ch, curHex);
+          for (const ch of el.children) walk(ch, fillHex, strokeHex, solidOk);
         }
       }
-      walk(root, null);
+      walk(root, null, null, false);
 
-      const hexToCls = new Map();
-      for (const hx of resolved.values()) {
-        if (!hexToCls.has(hx)) hexToCls.set(hx, 'c' + (hexToCls.size + 1));
+      const fillHexToCls = new Map();
+      for (const hx of resolvedFill.values()) {
+        if (!fillHexToCls.has(hx)) fillHexToCls.set(hx, 'c' + (fillHexToCls.size + 1));
+      }
+      const strokeHexToCls = new Map();
+      for (const hx of resolvedStroke.values()) {
+        if (!strokeHexToCls.has(hx)) strokeHexToCls.set(hx, 's' + (strokeHexToCls.size + 1));
       }
       let extraCss = '';
-      for (const [hx, cls] of hexToCls.entries()) {
+      for (const [hx, cls] of fillHexToCls.entries()) {
         extraCss += `\n    .${cls} { fill:${hx} }`;
       }
+      for (const [hx, cls] of strokeHexToCls.entries()) {
+        extraCss += `\n    .${cls} { stroke:${hx} }`;
+      }
       let out = graySvgText.replace('  </style>', `${extraCss}\n  </style>`);
-      for (const [eid, hx] of resolved.entries()) {
-        const cName = hexToCls.get(hx);
+      for (const [eid, hx] of resolvedFill.entries()) {
+        const cName = fillHexToCls.get(hx);
         const esc = eid.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
         const re = new RegExp(`(id="${esc}"\\s+class=")([^"]+)(")`);
         out = out.replace(re, (_, p1, clsStr, p3) => {
-          const next = clsStr.split(/\s+/).map(t => GRAY_CLS.has(t) ? cName : t).join(' ');
+          const next = clsStr.split(/\s+/).map(t => (GRAY_CLS.has(t) || t === 'solid') ? cName : t).join(' ');
           return p1 + next + p3;
         });
+      }
+      for (const [eid, hx] of resolvedStroke.entries()) {
+        const sName = strokeHexToCls.get(hx);
+        const esc = eid.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
+        const re = new RegExp(`(id="${esc}"\\s+class=")([^"]+)(")`);
+        out = out.replace(re, (_, p1, clsStr, p3) => `${p1}${clsStr} ${sName}${p3}`);
       }
       return out;
     }

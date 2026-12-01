@@ -1,0 +1,60 @@
+{
+  "id": "enhancer",
+  "zh": "增强子顺式调控元件",
+  "en": "Cis-Regulatory Enhancer",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "transcription",
+    "epigenetics"
+  ],
+  "aliases": [
+    "enhancer",
+    "CRE",
+    "cis-regulatory-element",
+    "super-enhancer",
+    "增强子",
+    "顺式调控元件"
+  ],
+  "description": {
+    "biology": "Clean *Cell* / *Nature Reviews Genetics* schematic of a distal cis-regulatory enhancer cassette (`Enhancer`) threaded along the `y = 128` genomic DNA axis, providing clustered transcription-factor binding sites that recruit coactivators and Mediator to stimulate target promoter transcription across chromatin loops.",
+    "parts": {
+      "dna-backbone": "Horizontal flanking genomic DNA axis aligned to the standard `y = 128` track port (`x = 24..232`).",
+      "enhancer-box": "Rounded rectangular enhancer cis-regulatory module.",
+      "label-enhancer": "Crisp outlined vector `Enhancer` notation."
+    },
+    "scope": "Depicts a modular cis-regulatory enhancer locus compatible with `promoter`, `exon`, and `transcription-factor`."
+  },
+  "palettes": [
+    {
+      "id": "cell-ochre-gold",
+      "zh": "Cell 综述暖金增强子配色",
+      "en": "Cell Review Warm Ochre Enhancer",
+      "rationale": "Follows Cell and Nature Reviews Genetics chromatin/transcription diagrams where active enhancers (H3K27ac/H3K4me1-marked CREs) are rendered in scholarly warm ochre-gold (#f3d999).",
+      "fills": {
+        "enhancer-box": "#f3d999"
+      }
+    },
+    {
+      "id": "super-enhancer-amber",
+      "zh": "超级增强子琥珀配色",
+      "en": "Super-Enhancer Amber",
+      "rationale": "Richer warm amber (#eab66a) used in condensate and super-enhancer review figures.",
+      "fills": {
+        "enhancer-box": "#eab66a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "promoter",
+      "transcription-factor",
+      "dna-duplex",
+      "rna-pol-ii-dome"
+    ],
+    "acceptsMarks": [
+      "mark-acetyl",
+      "mark-methyl"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "rna-pol-ii-cleft",
+  "zh": "RNA 聚合酶 II（蟹钳裂口型）",
+  "en": "RNA Polymerase II (Cleft)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "transcription"
+  ],
+  "aliases": [
+    "Pol-II-cleft",
+    "RPB1-RPB2",
+    "RNAPII-clamp",
+    "crab-claw-Pol-II",
+    "RNA聚合酶II钳口型",
+    "PolII双亚基"
+  ],
+  "description": {
+    "biology": "Structural *Cell* schematic of eukaryotic RNA Polymerase II (`Pol II`, Kornberg / Cramer architecture) resolving its signature rightward-opening DNA-entry crab-claw pincer formed between the main catalytic core & lower jaw (`RPB1`) and the recessed upper clamp/lobe (`RPB2`), trailed on the left by the flexible phosphorylated RPB1 `CTD` tail (`P`).",
+    "parts": {
+      "rpb1-core": "Main catalytic subunit `RPB1` forming the rear core and lower jaw of the active-center cleft.",
+      "rpb2-clamp": "Secondary large subunit `RPB2` forming the upper clamp lobe across the rightward downstream-DNA entry cleft.",
+      "ctd-tail": "Flexible S-wave intrinsically disordered RPB1 C-terminal domain (`CTD`) tail.",
+      "phospho-1": "Proximal `CTD` phosphorylation badge (`Ser5P`/`Ser2P`).",
+      "phospho-2": "Distal `CTD` phosphorylation badge (`Ser5P`/`Ser2P`).",
+      "label-pol-ii": "Crisp outlined vector `Pol II` label.",
+      "label-ctd": "Crisp outlined vector `CTD` label.",
+      "label-p-1": "Outlined `P` phosphorylation symbol on `phospho-1`.",
+      "label-p-2": "Outlined `P` phosphorylation symbol on `phospho-2`."
+    },
+    "scope": "Highlights the RPB1/RPB2 active-center DNA-binding cleft without bound nucleic acids; streamlined dome and active elongating complex views are provided in `rna-pol-ii-dome` and `rna-pol-ii-elongating`."
+  },
+  "palettes": [
+    {
+      "id": "kornberg-cramer-apricot",
+      "zh": "Cell 双亚基暖杏与驼棕配色",
+      "en": "Cell Bilobed Apricot & Ochre-Tan",
+      "rationale": "Distinguishes the RPB1 catalytic body (#f2d5b8) from the recessed RPB2 upper pincer lobe (#e5be96) with phospho-gold (#f6d878) CTD marks, following Kornberg and Cramer structural review conventions.",
+      "fills": {
+        "rpb1-core": "#f2d5b8",
+        "rpb2-clamp": "#e5be96",
+        "phospho-1": "#f6d878",
+        "phospho-2": "#f6d878"
+      }
+    },
+    {
+      "id": "cool-slate-pol",
+      "zh": "冷岩蓝双亚基配色",
+      "en": "Cool Slate Bilobed Pol II",
+      "rationale": "Alternative cool mineral palette (#cbdced / #9fbcd9) for multi-polymerase comparisons (Pol I vs Pol II vs Pol III).",
+      "fills": {
+        "rpb1-core": "#cbdced",
+        "rpb2-clamp": "#9fbcd9",
+        "phospho-1": "#f6d878",
+        "phospho-2": "#f6d878"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pol-ii-dome",
+      "rna-pol-ii-elongating"
+    ],
+    "pairsWith": [
+      "dna-duplex",
+      "promoter",
+      "transcription-factor"
+    ],
+    "components": [
+      "mark-phospho"
+    ]
+  }
+}
