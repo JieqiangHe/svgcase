@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f0d5be }
+    .c2 { fill:#cde6dc }
+    .c3 { fill:#cfe0f0 }
+    .c4 { fill:#93c5fd }
+    .c5 { fill:#eff6ff }
+    .s1 { stroke:#3b82f6 }
+  </style>
+  <g id="pcna-sliding-clamp">
+    <!-- Three closed head-to-tail bilobed PCNA monomers forming homotrimeric ring -->
+    <path id="pcna-monomer-3" class="c1 ink" d="M131 166 C107 157 92 131 96 107 C89 90 74 80 57 87 C40 119 54 152 60 167 C70 180 92 208 128 210 C143 198 139 181 131 166 Z" />
+    <path id="pcna-monomer-2" class="c2 ink" d="M160 107 C164 131 149 157 125 166 C115 180 113 198 128 210 C164 208 186 180 196 167 C202 152 216 119 199 87 C182 80 168 92 160 107 Z" />
+    <path id="pcna-monomer-1" class="c3 ink" d="M94 111 C113 95 143 95 162 111 C180 113 196 106 199 87 C180 57 144 52 128 50 C112 52 76 57 57 87 C60 106 77 111 94 111 Z" />
+
+    <!-- Positively charged central sliding channel encircling cross-sectional dsDNA duplex -->
+    <circle id="dsdna-outer" class="c4 ink" cx="128" cy="128" r="22" />
+    <circle id="dsdna-core" class="c5 ink" cx="128" cy="128" r="13" />
+    <line id="dsdna-bp-1" class="ink detail s1" x1="116" y1="128" x2="140" y2="128" />
+    <line id="dsdna-bp-2" class="ink detail s1" x1="128" y1="116" x2="128" y2="140" />
+
+    <!-- Crisp Liberation Sans Bold subunit & complex labels -->
+    <path id="label-pcna" class="solid" d="M117 68 Q117 69 117 69 Q116 70 116 70 Q115 71 114 71 L112 71 L112 74 L110 74 L110 65 L114 65 Q115 65 116 66 Q117 67 117 68 Z M115 68 Q115 67 114 67 L112 67 L112 69 L114 69 Q114 69 115 69 Q115 69 115 68 Z M123 73 Q125 73 125 71 L127 72 Q126 73 125 73 Q124 74 123 74 Q121 74 120 73 Q118 72 118 69 Q118 67 120 66 Q121 65 123 65 Q124 65 125 66 Q126 66 127 67 L125 68 Q125 67 124 67 Q124 66 123 66 Q122 66 121 67 Q120 68 120 69 Q120 71 121 72 Q122 73 123 73 Z M134 74 L130 67 Q130 68 130 69 L130 74 L128 74 L128 65 L131 65 L134 72 Q134 71 134 70 L134 65 L136 65 L136 74 L134 74 Z M144 74 L144 72 L140 72 L139 74 L138 74 L141 65 L143 65 L146 74 L144 74 Z M142 66 L142 67 Q142 67 142 67 Q142 67 141 70 L143 70 L142 68 L142 67 L142 66 Z" />
+    <path id="label-sub-2" class="solid" d="M173 162 L173 154 L175 154 L175 162 L173 162 Z M177 162 L177 154 L179 154 L179 162 L177 162 Z" />
+    <path id="label-sub-3" class="solid" d="M76 162 L76 154 L77 154 L77 162 L76 162 Z M79 162 L79 154 L81 154 L81 162 L79 162 Z M83 162 L83 154 L84 154 L84 162 L83 162 Z" />
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#385d7a }
+    .c2 { fill:#c85a48 }
+    .c3 { fill:#5b84a8 }
+    .c4 { fill:#d97757 }
+    .c5 { fill:#b45309 }
+    .s1 { stroke:#64748b }
+    .s2 { stroke:#385d7a }
+    .s3 { stroke:#c85a48 }
+    .s4 { stroke:#5b84a8 }
+    .s5 { stroke:#d97757 }
+  </style>
+  <g id="holliday-junction">
+    <!-- Orthogonal Watson-Crick base-pair rungs on all four duplex arms -->
+    <g id="north-rungs">
+      <line id="hj-n-rung-1" class="ink detail s1" x1="114" y1="36" x2="142" y2="36" />
+      <line id="hj-n-rung-2" class="ink detail s1" x1="114" y1="50" x2="142" y2="50" />
+      <line id="hj-n-rung-3" class="ink detail s1" x1="114" y1="64" x2="142" y2="64" />
+      <line id="hj-n-rung-4" class="ink detail s1" x1="114" y1="78" x2="142" y2="78" />
+      <line id="hj-n-rung-5" class="ink detail s1" x1="114" y1="92" x2="142" y2="92" />
+    </g>
+    <g id="south-rungs">
+      <line id="hj-s-rung-1" class="ink detail s1" x1="114" y1="164" x2="142" y2="164" />
+      <line id="hj-s-rung-2" class="ink detail s1" x1="114" y1="178" x2="142" y2="178" />
+      <line id="hj-s-rung-3" class="ink detail s1" x1="114" y1="192" x2="142" y2="192" />
+      <line id="hj-s-rung-4" class="ink detail s1" x1="114" y1="206" x2="142" y2="206" />
+      <line id="hj-s-rung-5" class="ink detail s1" x1="114" y1="220" x2="142" y2="220" />
+    </g>
+    <g id="west-rungs">
+      <line id="hj-w-rung-1" class="ink detail s1" x1="36" y1="114" x2="36" y2="142" />
+      <line id="hj-w-rung-2" class="ink detail s1" x1="50" y1="114" x2="50" y2="142" />
+      <line id="hj-w-rung-3" class="ink detail s1" x1="64" y1="114" x2="64" y2="142" />
+      <line id="hj-w-rung-4" class="ink detail s1" x1="78" y1="114" x2="78" y2="142" />
+      <line id="hj-w-rung-5" class="ink detail s1" x1="92" y1="114" x2="92" y2="142" />
+    </g>
+    <g id="east-rungs">
+      <line id="hj-e-rung-1" class="ink detail s1" x1="164" y1="114" x2="164" y2="142" />
+      <line id="hj-e-rung-2" class="ink detail s1" x1="178" y1="114" x2="178" y2="142" />
+      <line id="hj-e-rung-3" class="ink detail s1" x1="192" y1="114" x2="192" y2="142" />
+      <line id="hj-e-rung-4" class="ink detail s1" x1="206" y1="114" x2="206" y2="142" />
+      <line id="hj-e-rung-5" class="ink detail s1" x1="220" y1="114" x2="220" y2="142" />
+    </g>
+
+    <!-- Parental Strand A (West 5' -> North 3', continuous L-bend) -->
+    <path id="strand-parent-a" class="ink s2" fill="none" d="M24 114 H100 Q114 114 114 100 V30" />
+    <circle id="end-5p-w" class="c1" cx="24" cy="114" r="3" />
+    <polygon id="end-3p-n" class="c1" points="110,32 114,22 118,32" />
+
+    <!-- Parental Strand B (East 5' -> South 3', continuous L-bend) -->
+    <path id="strand-parent-b" class="ink s3" fill="none" d="M232 142 H156 Q142 142 142 156 V226" />
+    <circle id="end-5p-e" class="c2" cx="232" cy="142" r="3" />
+    <polygon id="end-3p-s" class="c2" points="138,224 142,234 146,224" />
+
+    <!-- Recombinant Strand AB (North 5' Homolog A -> exchanged at y=72 into East 3' Homolog B) -->
+    <path id="strand-recomb-ab-5p" class="ink s4" fill="none" d="M142 24 V72" />
+    <path id="strand-recomb-ab-3p" class="ink s5" fill="none" d="M142 72 V100 Q142 114 156 114 H226" />
+    <circle id="end-5p-n" class="c3" cx="142" cy="24" r="3" />
+    <polygon id="end-3p-e" class="c4" points="224,110 234,114 224,118" />
+
+    <!-- Recombinant Strand BA (South 5' Homolog B -> exchanged at y=184 into West 3' Homolog A) -->
+    <path id="strand-recomb-ba-5p" class="ink s5" fill="none" d="M114 232 V184" />
+    <path id="strand-recomb-ba-3p" class="ink s4" fill="none" d="M114 184 V156 Q114 142 100 142 H30" />
+    <circle id="end-5p-s" class="c4" cx="114" cy="232" r="3" />
+    <polygon id="end-3p-w" class="c3" points="32,138 22,142 32,146" />
+
+    <!-- Symmetric resolvase cleavage triangles across central open planar core -->
+    <polygon id="resolvase-cut-1" class="c5" points="116,122 124,116 122,126" />
+    <polygon id="resolvase-cut-2" class="c5" points="140,134 132,140 134,130" />
+  </g>
+</svg>

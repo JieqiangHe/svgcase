@@ -1,0 +1,69 @@
+{
+  "id": "dna-polymerase",
+  "zh": "复制型右手构象 DNA 聚合酶（含校对域）",
+  "en": "Replicative Right-Hand DNA Polymerase (with Exo)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "Pol-delta",
+    "Pol-epsilon",
+    "DNA-Pol",
+    "Klenow-right-hand",
+    "3p-5p-exonuclease",
+    "DNA聚合酶",
+    "复制聚合酶"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Structural & Molecular Biology* schematic of a high-fidelity replicative **Right-Hand DNA Polymerase** (`Pol δ` / `Pol ε`; Swan *et al.* *NSMB* 2009; Johansson & Dixon *NRMCB* 2013): the `Thumb` (`thumb-domain`) grips the upstream primer:template `dsDNA` duplex (`duplex-rungs`), the catalytic `Palm` (`palm-domain`) positions the nascent primer `3′-OH` terminus (`nascent-primer`, `primer-3p-arrow`) along `template-dna` (`template-ticks`), the `Fingers` (`fingers-domain`) close over the incoming Watson–Crick-paired **`dNTP`** (`incoming-dntp`) inside `polymerase-cleft`, and the `3′→5′` proofreading exonuclease (`exo-domain`) excises misincorporated nucleotides.",
+    "parts": {
+      "palm-domain": "Catalytic `Palm` subdomain coordinating the two divalent `Mg²⁺` ions for phosphodiester bond formation.",
+      "thumb-domain": "Upper-left `Thumb` subdomain clamping the newly synthesized minor groove of primer:template `dsDNA`.",
+      "fingers-domain": "Upper-right `Fingers` subdomain closing upon cognate `dNTP` binding.",
+      "exo-domain": "High-fidelity `3′→5′` proofreading exonuclease (`Exo`) domain.",
+      "polymerase-cleft": "Central primer-template polymerization channel.",
+      "duplex-rungs": "Watson-Crick base-pair rungs of the synthesized primer-template duplex.",
+      "template-ticks": "Unpaired downstream single-stranded template nucleotides.",
+      "template-dna": "Continuous `3′→5′` template DNA strand.",
+      "nascent-primer": "Growing `5′→3′` nascent DNA strand.",
+      "primer-3p-arrow": "Catalytic `3′-OH` extension arrowhead poised for nucleophilic attack on `dNTP`.",
+      "incoming-dntp": "Incoming deoxyribonucleoside triphosphate (`dNTP`) substrate badge.",
+      "label-thumb": "Outlined `Liberation Sans Bold` `Thumb` domain notation.",
+      "label-fingers": "Outlined `Liberation Sans Bold` `Fingers` domain notation.",
+      "label-palm": "Outlined `Liberation Sans Bold` `Palm` catalytic domain notation.",
+      "label-exo": "Outlined `Liberation Sans Bold` `Exo` proofreading domain notation.",
+      "label-dntp": "Outlined `Liberation Sans Bold` `dNTP` substrate notation."
+    },
+    "scope": "High-fidelity replicative polymerase tethered by `pcna-sliding-clamp` downstream of `dna-helicase-mcm`."
+  },
+  "palettes": [
+    {
+      "id": "nsmb-polymerase-multidomain",
+      "zh": "NSMB 右手多结构域聚合酶与琥珀 dNTP 配色",
+      "en": "NSMB Right-Hand Multi-Domain Polymerase Palette",
+      "rationale": "Assigns classic NSMB structural domain hues: sky-blue Palm (#b8d0e8), sage Thumb (#cde6dc), slate-blue Fingers (#9ab8d8), plum-rose 3'->5' Exo (#dfc2d6), crimson nascent primer (#c85a48), and golden incoming dNTP (#f6d878).",
+      "fills": {
+        "palm-domain": "#b8d0e8",
+        "thumb-domain": "#cde6dc",
+        "fingers-domain": "#9ab8d8",
+        "exo-domain": "#dfc2d6",
+        "polymerase-cleft": "#f8fafc",
+        "incoming-dntp": "#f6d878",
+        "duplex-rungs": "#64748b",
+        "template-ticks": "#94a3b8",
+        "template-dna": "#385d7a",
+        "nascent-primer": "#c85a48",
+        "primer-3p-arrow": "#c85a48"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pcna-sliding-clamp",
+      "dna-helicase-mcm",
+      "dna-duplex"
+    ]
+  }
+}

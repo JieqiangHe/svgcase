@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="dna-helicase-mcm">
+    <!-- Rear occluded half of hexameric MCM ring (3 rear subunits behind central channel) -->
+    <g id="mcm-rear-tier">
+      <rect id="mcm-rear-top" class="fill-deep ink" x="76" y="64" width="76" height="28" rx="12" />
+      <rect id="mcm-rear-mid" class="fill-deep ink" x="70" y="114" width="76" height="28" rx="12" />
+      <rect id="mcm-rear-bot" class="fill-deep ink" x="76" y="164" width="76" height="28" rx="12" />
+    </g>
+
+    <!-- Excluded lagging-strand template deflected cleanly over exterior of hexamer -->
+    <path id="excluded-lagging-dna" class="ink" fill="none" d="M172 120 C172 74 156 46 120 46 H28" />
+    <polygon id="excluded-5p-arrow" class="solid" points="34,42 24,46 34,50" />
+
+    <!-- Parental dsDNA entering from right & leading-strand template threading THROUGH central pore -->
+    <g id="parental-rungs">
+      <line id="mcm-ds-rung-1" class="ink detail" x1="184" y1="120" x2="184" y2="136" />
+      <line id="mcm-ds-rung-2" class="ink detail" x1="196" y1="120" x2="196" y2="136" />
+      <line id="mcm-ds-rung-3" class="ink detail" x1="208" y1="120" x2="208" y2="136" />
+      <line id="mcm-ds-rung-4" class="ink detail" x1="220" y1="120" x2="220" y2="136" />
+      <line id="mcm-ds-rung-5" class="ink detail" x1="230" y1="120" x2="230" y2="136" />
+    </g>
+    <path id="parental-upper-dna" class="ink" fill="none" d="M172 120 H236" />
+    <path id="threading-leading-dna" class="ink" fill="none" d="M236 136 H172 C158 136 150 128 136 128 H24" />
+    <circle id="leading-3p-end" class="solid" cx="24" cy="128" r="3" />
+
+    <!-- Foreground 3 visible MCM subunits: left AAA+ motor domain + right N-tier zinc-finger collar -->
+    <g id="mcm-front-aaa">
+      <rect id="mcm-aaa-top" class="fill-accent ink" x="66" y="76" width="62" height="34" rx="14" />
+      <rect id="mcm-aaa-mid" class="fill ink" x="62" y="111" width="64" height="36" rx="15" />
+      <rect id="mcm-aaa-bot" class="fill-accent ink" x="66" y="148" width="62" height="34" rx="14" />
+    </g>
+    <g id="mcm-front-ntier">
+      <rect id="mcm-ntier-top" class="fill ink" x="124" y="80" width="40" height="30" rx="12" />
+      <rect id="mcm-ntier-mid" class="fill-accent ink" x="122" y="113" width="42" height="32" rx="13" />
+      <rect id="mcm-ntier-bot" class="fill ink" x="124" y="146" width="40" height="30" rx="12" />
+    </g>
+
+    <!-- Crisp Liberation Sans Bold notation -->
+    <path id="label-mcm" class="solid" d="M97 210 L97 205 Q97 204 97 204 Q97 204 97 203 Q96 204 96 205 L95 210 L93 210 L92 205 L91 203 Q91 204 91 205 L91 210 L89 210 L89 201 L92 201 L93 206 L94 207 L94 208 L94 206 L96 201 L98 201 L98 210 L97 210 Z M105 209 Q106 209 107 207 L108 208 Q108 209 107 209 Q106 210 105 210 Q102 210 101 209 Q100 208 100 205 Q100 203 101 202 Q102 201 104 201 Q106 201 107 202 Q108 202 108 203 L107 204 Q107 203 106 203 Q105 202 104 202 Q103 202 103 203 Q102 204 102 205 Q102 207 103 208 Q103 209 105 209 Z M117 210 L117 205 Q117 204 117 204 Q117 204 117 203 Q117 204 117 205 L115 210 L114 210 L112 205 L112 203 Q112 204 112 205 L112 210 L110 210 L110 201 L112 201 L114 206 L114 207 L114 208 L115 206 L117 201 L119 201 L119 210 L117 210 Z M121 210 L121 209 Q121 208 122 207 Q122 207 123 206 Q124 205 124 204 Q125 204 125 204 Q125 202 124 202 Q123 202 123 203 Q122 203 122 204 L121 203 Q121 202 122 202 Q122 201 124 201 Q125 201 126 202 Q127 202 127 203 Q127 204 126 205 Q126 205 126 206 Q125 206 125 206 Q124 207 124 207 Q124 207 123 208 Q123 208 123 209 L127 209 L127 210 L121 210 Z M128 207 L128 206 L131 206 L131 207 L128 207 Z M139 202 Q138 203 138 204 Q137 205 137 206 Q136 207 136 208 Q136 209 136 210 L134 210 Q134 209 134 208 Q134 207 135 206 Q136 205 137 203 L133 203 L133 201 L139 201 L139 202 Z" />
+    <path id="label-aaa" class="solid" d="M85 133 L84 131 L81 131 L81 133 L79 133 L82 125 L84 125 L86 133 L85 133 Z M83 127 L83 127 Q83 127 82 127 Q82 127 82 130 L84 130 L83 128 L83 127 L83 127 Z M93 133 L92 131 L89 131 L89 133 L87 133 L90 125 L92 125 L94 133 L93 133 Z M91 127 L91 127 Q91 127 91 127 Q91 127 90 130 L92 130 L91 128 L91 127 L91 127 Z M101 133 L100 131 L97 131 L97 133 L95 133 L98 125 L100 125 L103 133 L101 133 Z M99 127 L99 127 Q99 127 99 127 Q99 127 98 130 L100 130 L99 128 L99 127 L99 127 Z M107 130 L107 132 L106 132 L106 130 L104 130 L104 129 L106 129 L106 127 L107 127 L107 129 L109 129 L109 130 L107 130 Z" />
+    <path id="label-ntier" class="solid" d="M144 133 L141 127 Q141 128 141 128 L141 133 L139 133 L139 125 L141 125 L145 131 Q145 130 145 130 L145 125 L147 125 L147 133 L144 133 Z" />
+  </g>
+</svg>

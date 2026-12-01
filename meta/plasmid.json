@@ -1,0 +1,69 @@
+{
+  "id": "plasmid",
+  "zh": "闭合环状质粒表达载体（ori · 启动子 · CDS · MCS · KanR）",
+  "en": "Circular Plasmid Expression Vector",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "plasmid-vector",
+    "expression-vector",
+    "binary-vector",
+    "pCAMBIA",
+    "pUC19",
+    "cloning-vector",
+    "质粒",
+    "表达载体"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Protocols* / *Addgene* closed circular **`dsDNA` Plasmid Expression Vector** map (`plasmid-backbone` rendered as a strictly closed concentric double-circle path): displays the autonomous **origin of replication (`ori`, `ori-box`)**, a bent-arrow **promoter transcription start site (`promoter-tss`, `promoter-arrow`)** driving a clockwise **coding sequence cassette (`CDS`, `cds-cassette`)**, a **multiple cloning site (`MCS`, `mcs-region`)** scored with unique restriction endonuclease sites (`mcs-ticks`), and an **antibiotic resistance selectable marker (`KanR`, `resistance-marker`)**.",
+    "parts": {
+      "plasmid-backbone": "Closed concentric circular double-stranded DNA vector backbone.",
+      "ori-box": "Origin of replication (`ori`) governing plasmid copy number.",
+      "promoter-tss": "Bent promoter transcription start site (`TSS`) stalk.",
+      "promoter-arrow": "Directional promoter transcription arrowhead.",
+      "cds-cassette": "Clockwise directional coding sequence (`CDS` / transgene) arc arrow.",
+      "mcs-region": "Polylinker / multiple cloning site (`MCS`) arc.",
+      "mcs-ticks": "Radial restriction enzyme recognition site ticks within the `MCS`.",
+      "resistance-marker": "Directional antibiotic selection marker (`KanR` / `AmpR`) arc arrow.",
+      "label-plasmid": "Outlined `Liberation Sans Bold` central `Plasmid` title.",
+      "label-size": "Outlined `Liberation Sans Bold` `dsDNA` topology subtitle.",
+      "label-ori": "Outlined `Liberation Sans Bold` `ori` callout.",
+      "label-cds": "Outlined `Liberation Sans Bold` `CDS` callout.",
+      "label-mcs": "Outlined `Liberation Sans Bold` `MCS` callout.",
+      "label-kanr": "Outlined `Liberation Sans Bold` `KanR` selection marker callout."
+    },
+    "scope": "Standalone circular vector map complementing linear genomic track elements (`promoter`, `cds-arrow`, `terminator`) and bacterial delivery systems (`agrobacterium`)."
+  },
+  "palettes": [
+    {
+      "id": "natprot-vector-map-classic",
+      "zh": "Nat. Protocols 经典质粒图谱矿物配色",
+      "en": "Nat. Protocols Classic Plasmid Map Mineral Palette",
+      "rationale": "Follows SnapGene / Nature Protocols vector map conventions in desaturated mineral tones: gold ori (#f6d878), sky-blue CDS (#9ecae1), rose-coral MCS (#f2cbc2), and sage-green antibiotic marker (#b8d8be) on a neutral slate dsDNA ring (#e2e8f0).",
+      "fills": {
+        "plasmid-backbone": "#e2e8f0",
+        "ori-box": "#f6d878",
+        "cds-cassette": "#9ecae1",
+        "mcs-region": "#f2cbc2",
+        "mcs-ticks": "#991b1b",
+        "resistance-marker": "#b8d8be",
+        "promoter-tss": "#2b6cb0",
+        "promoter-arrow": "#2b6cb0"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "promoter",
+      "cds-arrow",
+      "terminator"
+    ],
+    "pairsWith": [
+      "dna-duplex",
+      "crispr-cas9"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "holliday-junction",
+  "zh": "霍利迪交叉四链同源重组中间体",
+  "en": "Holliday Junction (Four-Way Recombination Intermediate)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "Holliday-junction",
+    "four-way-junction",
+    "homologous-recombination",
+    "branch-migration",
+    "RuvC-resolvase",
+    "霍利迪交叉",
+    "同源重组十字结构"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* open-planar cruciform schematic of a **Holliday Junction** four-way `dsDNA` homologous recombination intermediate (Liu & West *NRMCB* 2004; Kowalczykowski *CSHPB* 2015): four antiparallel base-paired duplex arms (`north-rungs`, `south-rungs`, `west-rungs`, `east-rungs`) meet at a central strand-exchange core (`5′` beads and `3′` arrowheads explicitly establishing `5′→3′` antiparallel polarity on all four arms), uniting two parental strands (`strand-parent-a`, `strand-parent-b`) with two reciprocally exchanged heteroduplex strands (`strand-recomb-ab-5p`/`3p` and `strand-recomb-ba-5p`/`3p`) flanked by symmetric resolvase incision triangles (`resolvase-cut-1`, `resolvase-cut-2`).",
+    "parts": {
+      "north-rungs": "Watson-Crick base-pair rungs of the northern heteroduplex arm.",
+      "south-rungs": "Watson-Crick base-pair rungs of the southern heteroduplex arm.",
+      "west-rungs": "Watson-Crick base-pair rungs of the western parental duplex arm.",
+      "east-rungs": "Watson-Crick base-pair rungs of the eastern parental duplex arm.",
+      "strand-parent-a": "Continuous Homolog A strand (`West 5′ → North 3′`).",
+      "end-5p-w": "`5′` terminal bead on the western arm.",
+      "end-3p-n": "`3′` arrowhead on the northern arm.",
+      "strand-parent-b": "Continuous Homolog B strand (`East 5′ → South 3′`).",
+      "end-5p-e": "`5′` terminal bead on the eastern arm.",
+      "end-3p-s": "`3′` arrowhead on the southern arm.",
+      "strand-recomb-ab-5p": "`5′` Homolog A segment of the north-to-east recombinant strand.",
+      "strand-recomb-ab-3p": "`3′` Homolog B segment of the north-to-east recombinant strand.",
+      "end-5p-n": "`5′` terminal bead on the northern arm.",
+      "end-3p-e": "`3′` arrowhead on the eastern arm.",
+      "strand-recomb-ba-5p": "`5′` Homolog B segment of the south-to-west recombinant strand.",
+      "strand-recomb-ba-3p": "`3′` Homolog A segment of the south-to-west recombinant strand.",
+      "end-5p-s": "`5′` terminal bead on the southern arm.",
+      "end-3p-w": "`3′` arrowhead on the western arm.",
+      "resolvase-cut-1": "Upper-left symmetric Holliday junction resolvase (`GEN1` / `MUS81` / `RuvC`) cleavage marker.",
+      "resolvase-cut-2": "Lower-right symmetric resolvase cleavage marker."
+    },
+    "scope": "Central homologous recombination intermediate downstream of `crispr-cas9` / `crispr-cas12a` HDR or meiotic crossover; pairs with `dna-duplex` and `dna-b-helix`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-recombination-homologs",
+      "zh": "NRMCB 蓝陶双亲本同源重组交换配色",
+      "en": "NRMCB Slate-Blue & Terracotta Homolog Exchange Palette",
+      "rationale": "Tracks reciprocal strand exchange across homologous chromosomes by contrasting slate-blue Homolog A strands (#385d7a / #5b84a8) against terracotta Homolog B strands (#c85a48 / #d97757) with amber resolvase incisions (#b45309).",
+      "fills": {
+        "north-rungs": "#64748b",
+        "south-rungs": "#64748b",
+        "west-rungs": "#64748b",
+        "east-rungs": "#64748b",
+        "strand-parent-a": "#385d7a",
+        "end-5p-w": "#385d7a",
+        "end-3p-n": "#385d7a",
+        "strand-parent-b": "#c85a48",
+        "end-5p-e": "#c85a48",
+        "end-3p-s": "#c85a48",
+        "strand-recomb-ab-5p": "#5b84a8",
+        "end-5p-n": "#5b84a8",
+        "strand-recomb-ab-3p": "#d97757",
+        "end-3p-e": "#d97757",
+        "strand-recomb-ba-5p": "#d97757",
+        "end-5p-s": "#d97757",
+        "strand-recomb-ba-3p": "#5b84a8",
+        "end-3p-w": "#5b84a8",
+        "resolvase-cut-1": "#b45309",
+        "resolvase-cut-2": "#b45309"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dna-duplex",
+      "dna-b-helix",
+      "crispr-cas9",
+      "crispr-cas12a"
+    ]
+  }
+}

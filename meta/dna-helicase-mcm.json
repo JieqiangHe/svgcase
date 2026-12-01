@@ -1,0 +1,67 @@
+{
+  "id": "dna-helicase-mcm",
+  "zh": "MCM2-7 复制解旋酶六聚体环",
+  "en": "MCM2-7 Replicative Helicase Hexamer",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "MCM2-7",
+    "CMG-helicase",
+    "replicative-helicase",
+    "AAA+-helicase",
+    "replication-fork",
+    "DNA解旋酶",
+    "MCM六聚体"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Molecular Cell Biology* / *Cell* schematic of the eukaryotic **MCM2–7** replicative helicase motor (Costa & Diffley *NRMCB* 2022; Burgers & Kunkel *Annu. Rev. Biochem.* 2017): a two-tiered heterohexameric barrel — right-hand `N`-terminal collar (`mcm-front-ntier`) leading at the parental replication fork (`parental-upper-dna`, `parental-rungs`) and left-hand `AAA+` ATPase motor tier (`mcm-front-aaa`, occluding rear hexamer staves `mcm-rear-tier`) — unwinds `dsDNA` via **steric exclusion**, threading the `3′→5′` leading-strand template (`threading-leading-dna`, `leading-3p-end`) axially through the central pore while deflecting the `5′→3′` lagging-strand template (`excluded-lagging-dna`, `excluded-5p-arrow`) across the exterior.",
+    "parts": {
+      "mcm-rear-tier": "Rear occluded subunits of the hexameric `MCM2–7` ring behind the central translocation pore.",
+      "mcm-front-aaa": "Foreground `AAA+` C-terminal ATPase motor domains driving `3′→5′` ssDNA translocation.",
+      "mcm-front-ntier": "Foreground `N`-terminal zinc-finger collar tier engaging the incoming replication fork.",
+      "parental-rungs": "Watson-Crick base-pair rungs of incoming parental `dsDNA`.",
+      "parental-upper-dna": "Parental `dsDNA` strand continuous with the excluded lagging-strand template.",
+      "excluded-lagging-dna": "Sterically excluded `5′→3′` lagging-strand template deflected over the hexamer exterior.",
+      "excluded-5p-arrow": "Directional `5′` arrowhead of the excluded lagging-strand template.",
+      "threading-leading-dna": "Translocating `3′→5′` leading-strand template threaded axially through the `MCM2–7` central channel.",
+      "leading-3p-end": "`3′` terminal bead of the threaded template strand.",
+      "label-mcm": "Outlined `Liberation Sans Bold` `MCM2-7` complex notation.",
+      "label-aaa": "Outlined `Liberation Sans Bold` `AAA+` motor tier notation.",
+      "label-ntier": "Outlined `Liberation Sans Bold` `N`-tier collar notation."
+    },
+    "scope": "Core replicative helicase engine of the eukaryotic replisome; pairs with `dna-polymerase`, `pcna-sliding-clamp`, and `dna-duplex`."
+  },
+  "palettes": [
+    {
+      "id": "nrmcb-mcm-slate-terracotta",
+      "zh": "NRMCB 岩青蓝 MCM 六聚体与赤陶分叉链配色",
+      "en": "NRMCB Slate-Blue MCM Hexamer & Terracotta Excluded Strand Palette",
+      "rationale": "Uses layered cool mineral blues (#e4eef7 N-tier, #bfd4ea / #d8e6f4 AAA+ motor, #8ea8c3 rear ring) to convey 3D hexameric depth while contrasting the threaded leading template (#385d7a) against the sterically excluded lagging strand (#c85a48).",
+      "fills": {
+        "mcm-rear-tier": "#8ea8c3",
+        "mcm-aaa-top": "#bfd4ea",
+        "mcm-aaa-mid": "#d8e6f4",
+        "mcm-aaa-bot": "#bfd4ea",
+        "mcm-ntier-top": "#e4eef7",
+        "mcm-ntier-mid": "#c7dcf0",
+        "mcm-ntier-bot": "#e4eef7",
+        "parental-rungs": "#64748b",
+        "parental-upper-dna": "#5b84a8",
+        "excluded-lagging-dna": "#c85a48",
+        "excluded-5p-arrow": "#c85a48",
+        "threading-leading-dna": "#385d7a",
+        "leading-3p-end": "#385d7a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dna-polymerase",
+      "pcna-sliding-clamp",
+      "dna-duplex"
+    ]
+  }
+}
