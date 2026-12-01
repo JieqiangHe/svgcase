@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#8ac998 }
+    .c3 { fill:#5a9e6f }
+    .c4 { fill:#f3e8d2 }
+    .c5 { fill:#4e8f61 }
+  </style>
+  <g id="stoma-kidney-closed">
+    <path id="stomatal-pore" class="c1 ink" d="M128 74 C131 92 132 110 132 128 C132 146 131 164 128 182 C125 164 124 146 124 128 C124 110 125 92 128 74 Z" />
+    <path id="guard-cell-left" class="c2 ink" d="M128 38 C86 38 60 76 60 128 C60 180 86 218 128 218 V182 C124 164 122 146 122 128 C122 110 124 92 128 74 Z" />
+    <path id="guard-cell-right" class="c2 ink" d="M128 38 C170 38 196 76 196 128 C196 180 170 218 128 218 V182 C132 164 134 146 134 128 C134 110 132 92 128 74 Z" />
+    <path id="ventral-wall-left" class="c3 ink" d="M128 74 C124 92 122 110 122 128 C122 146 124 164 128 182 L120 186 C114 166 112 146 112 128 C112 110 114 90 120 70 Z" />
+    <path id="ventral-wall-right" class="c3 ink" d="M128 74 C132 92 134 110 134 128 C134 146 132 164 128 182 L136 186 C142 166 144 146 144 128 C144 110 142 90 136 70 Z" />
+    <g id="guard-nuclei">
+      <ellipse id="nucleus-left" class="c4 ink" cx="88" cy="128" rx="11" ry="14" />
+      <ellipse id="nucleus-right" class="c4 ink" cx="168" cy="128" rx="11" ry="14" />
+    </g>
+    <g id="chloroplasts-left">
+      <circle id="chl-left-1" class="c5 ink" cx="108" cy="58" r="7" />
+      <circle id="chl-left-2" class="c5 ink" cx="88" cy="86" r="7" />
+      <circle id="chl-left-3" class="c5 ink" cx="88" cy="170" r="7" />
+      <circle id="chl-left-4" class="c5 ink" cx="108" cy="198" r="7" />
+    </g>
+    <g id="chloroplasts-right">
+      <circle id="chl-right-1" class="c5 ink" cx="148" cy="58" r="7" />
+      <circle id="chl-right-2" class="c5 ink" cx="168" cy="86" r="7" />
+      <circle id="chl-right-3" class="c5 ink" cx="168" cy="170" r="7" />
+      <circle id="chl-right-4" class="c5 ink" cx="148" cy="198" r="7" />
+    </g>
+  </g>
+</svg>

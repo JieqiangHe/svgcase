@@ -1,0 +1,56 @@
+{
+  "id": "stoma-kidney-open",
+  "name": "Kidney-Type Stoma, Open (Surface View)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "stoma-open",
+    "stomata",
+    "kidney-guard-cells",
+    "open-stoma",
+    "stomatal-aperture"
+  ],
+  "description": {
+    "biology": "Pure 2D paradermal surface view of an **open dicot kidney-type stoma** (*Arabidopsis*-type anomocytic stoma lacking distinct subsidiary cells): two turgid **kidney-shaped guard cells** with thickened inner **ventral walls** bow outward to open a wide elliptical **stomatal pore**. Each guard cell houses one prominent **nucleus** and four photosynthetic **chloroplasts** (unlike adjacent pavement epidermal cells). Grasses and other Poaceae possess dumbbell-shaped guard cells flanked by subsidiary cells (not shown).",
+    "parts": {
+      "stomatal-pore": "Wide open central elliptical stomatal aperture for gas exchange.",
+      "guard-cell-left": "Left turgid kidney-shaped stomatal guard cell.",
+      "guard-cell-right": "Right turgid kidney-shaped stomatal guard cell.",
+      "ventral-wall-left": "Thickened inner pore-facing ventral wall of the left guard cell.",
+      "ventral-wall-right": "Thickened inner pore-facing ventral wall of the right guard cell.",
+      "guard-nuclei": "Single nucleus in each guard cell (`nucleus-left`, `nucleus-right`).",
+      "chloroplasts-left": "Four schematic chloroplasts (`chl-left-1`..`4`) inside the left guard cell.",
+      "chloroplasts-right": "Four schematic chloroplasts (`chl-right-1`..`4`) inside the right guard cell."
+    },
+    "scope": "Open turgid surface-view kidney stoma without subsidiary cells or ion channels. Shares exact `#id` hierarchy and palette with its closed variant `stoma-kidney-closed`, and pairs with transverse `leaf-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-stoma-guard",
+      "name": "Botanical Guard Cell & Chloroplast Palette",
+      "rationale": "Directly aligns with leaf-cross-section guard-cell and chloroplast tones: soft sage guard cells (#8ac998), deeper thickened ventral pore walls (#5a9e6f), rich chlorophyll chloroplasts (#4e8f61), warm cream nuclei (#f3e8d2), and clean white stomatal pore (#ffffff).",
+      "fills": {
+        "stomatal-pore": "#ffffff",
+        "guard-cell-left": "#8ac998",
+        "guard-cell-right": "#8ac998",
+        "ventral-wall-left": "#5a9e6f",
+        "ventral-wall-right": "#5a9e6f",
+        "guard-nuclei": "#f3e8d2",
+        "chloroplasts-left": "#4e8f61",
+        "chloroplasts-right": "#4e8f61"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "stoma-kidney-closed"
+    ],
+    "pairsWith": [
+      "leaf-cross-section",
+      "abscisic-acid"
+    ]
+  }
+}

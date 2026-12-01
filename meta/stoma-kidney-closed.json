@@ -1,0 +1,56 @@
+{
+  "id": "stoma-kidney-closed",
+  "name": "Kidney-Type Stoma, Closed (Surface View)",
+  "kind": "variant",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "stoma-closed",
+    "closed-stoma",
+    "stomatal-closure",
+    "flaccid-guard-cells",
+    "ABA-closure"
+  ],
+  "description": {
+    "biology": "Pure 2D paradermal surface view of a **closed dicot kidney-type stoma** (*Arabidopsis*-type anomocytic stoma following turgor loss, e.g., under drought/ABA signaling): the two flaccid **kidney-shaped guard cells** relax inward while retaining curved kidney contours, bringing their thickened **ventral walls** together to narrow the **stomatal pore** to a closed slit. Each guard cell retains its single **nucleus** and four **chloroplasts**.",
+    "parts": {
+      "stomatal-pore": "Narrowed closed stomatal slit between the apposed ventral walls.",
+      "guard-cell-left": "Left flaccid kidney-shaped guard cell.",
+      "guard-cell-right": "Right flaccid kidney-shaped guard cell.",
+      "ventral-wall-left": "Thickened inner ventral wall of the left guard cell apposed to the pore slit.",
+      "ventral-wall-right": "Thickened inner ventral wall of the right guard cell apposed to the pore slit.",
+      "guard-nuclei": "Single nucleus in each guard cell (`nucleus-left`, `nucleus-right`).",
+      "chloroplasts-left": "Four schematic chloroplasts (`chl-left-1`..`4`) inside the left guard cell.",
+      "chloroplasts-right": "Four schematic chloroplasts (`chl-right-1`..`4`) inside the right guard cell."
+    },
+    "scope": "Closed turgor-loss state variant matched 1-to-1 in `#id` hierarchy, element count, and palette with `stoma-kidney-open` for direct state-comparison figures."
+  },
+  "palettes": [
+    {
+      "id": "botanical-stoma-guard",
+      "name": "Botanical Guard Cell & Chloroplast Palette",
+      "rationale": "Directly aligns with leaf-cross-section guard-cell and chloroplast tones: soft sage guard cells (#8ac998), deeper thickened ventral pore walls (#5a9e6f), rich chlorophyll chloroplasts (#4e8f61), warm cream nuclei (#f3e8d2), and clean white stomatal pore (#ffffff).",
+      "fills": {
+        "stomatal-pore": "#ffffff",
+        "guard-cell-left": "#8ac998",
+        "guard-cell-right": "#8ac998",
+        "ventral-wall-left": "#5a9e6f",
+        "ventral-wall-right": "#5a9e6f",
+        "guard-nuclei": "#f3e8d2",
+        "chloroplasts-left": "#4e8f61",
+        "chloroplasts-right": "#4e8f61"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "stoma-kidney-open"
+    ],
+    "pairsWith": [
+      "abscisic-acid",
+      "leaf-cross-section"
+    ]
+  }
+}
