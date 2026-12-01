@@ -1,0 +1,60 @@
+{
+  "id": "cytokinin-tz",
+  "name": "Cytokinin (trans-Zeatin, tZ)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "tZ",
+    "trans-zeatin",
+    "zeatin",
+    "cytokinin",
+    "CK",
+    "phytohormone",
+    "AHK-receptor"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the primary bioactive isoprenoid cytokinin **`trans`-Zeatin (`tZ`, `C10H13N5O`)** rendered with strict **`120°` pyrimidine** and **`108°` imidazole** bond angles: a `9H`-purine (adenine) core (`purine-bonds`, `purine-double-bonds`) carries an **`(E)`-4-hydroxy-3-methylbut-2-en-1-ylamino** isoprenoid side chain (`isoprenoid-chain`) at `C6` that activates histidine-kinase cytokinin receptors (`AHK2/3/4`) to promote cell division and shoot meristem maintenance.",
+    "parts": {
+      "pyrimidine-cushion": "Interior highlight of the 6-membered pyrimidine ring of purine.",
+      "imidazole-cushion": "Interior highlight of the fused 5-membered imidazole ring of purine.",
+      "purine-bonds": "Regular `120°`/`108°` bicyclic `9H`-purine skeletal perimeter.",
+      "purine-double-bonds": "Four inset conjugated aromatic double bonds (`N1=C6`, `C2=N3`, `C4=C5`, `N7=C8`).",
+      "isoprenoid-chain": "C6 `(E)`-4-hydroxy-3-methylbut-2-en-1-ylamino *trans*-zeatin side chain.",
+      "nitrogen-labels": "Outlined `Liberation Sans Bold` purine and exocyclic amine nitrogen notations (`N1`, `N3`, `N7`, `N9H`, `C6-HN`).",
+      "label-chain-oh": "Outlined `Liberation Sans Bold` terminal allylic hydroxyl (`OH`) notation.",
+      "label-tz": "Outlined `Liberation Sans Bold` `Cytokinin (tZ)` compound notation."
+    },
+    "scope": "Canonical bioactive isoprenoid cytokinin pairing with `auxin-iaa` for root/shoot patterning and `gibberellin-ga3`, `abscisic-acid`, and `strigol` in hormone crosstalk diagrams."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-tz-teal-cpk",
+      "name": "Nat. Chem. Biol. Teal Purine Cushion & CPK Heteroatom Palette",
+      "rationale": "Pairs calm sea-teal purine cushions (#e3f3f1 / #c2e5e0) with IUPAC/CPK heteroatom accents: royal-blue nitrogens (#1d4ed8) and crimson hydroxyl oxygen (#b91c1c).",
+      "fills": {
+        "pyrimidine-cushion": "#e3f3f1",
+        "imidazole-cushion": "#c2e5e0",
+        "purine-bonds": "#1e293b",
+        "purine-double-bonds": "#1e293b",
+        "isoprenoid-chain": "#1e293b",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-n7": "#1d4ed8",
+        "label-n9h": "#1d4ed8",
+        "label-c6-nh": "#1d4ed8",
+        "label-chain-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "auxin-iaa",
+      "gibberellin-ga3",
+      "strigol",
+      "leaf-cross-section"
+    ]
+  }
+}

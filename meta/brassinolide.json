@@ -1,0 +1,70 @@
+{
+  "id": "brassinolide",
+  "name": "Brassinolide (BL, Brassinosteroid)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "BL",
+    "BR",
+    "brassinolide",
+    "brassinosteroid",
+    "BRI1",
+    "phytohormone"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the most bioactive polyhydroxylated plant steroid hormone **Brassinolide (`BL`, `C28H48O6`)**: an **`A–B–C–D` steroid nucleus** (`steroid-core`) distinguished by a Baeyer–Villiger **7-membered B-ring ε-lactone (`C6(=O)–O7–C7a`)**, *cis*-vicinal **`2α,3α`-diol** (`c2-oh-dash`, `c3-oh-dash`), β-angular methyls (`c18-methyl-wedge`, `c19-methyl-wedge`), and a **`C17` `(22R,23R)`-dihydroxy campestane side chain** (`steroid-side-chain`) perceived extracellularly by the `BRI1–BAK1` `LRR-RLK` complex.",
+    "parts": {
+      "ring-a-cushion": "Interior highlight of steroid ring A carrying the `2α,3α`-diol.",
+      "ring-b-lactone-cushion": "Interior highlight of the signature 7-membered B-ring ε-lactone (`6-oxo-7-oxa`).",
+      "ring-c-cushion": "Interior highlight of steroid ring C.",
+      "ring-d-cushion": "Interior highlight of the 5-membered steroid D ring.",
+      "steroid-core": "Tetracyclic `6–7–6–5` brassinosteroid core with `C6=O` carbonyl and `O7` ring oxygen.",
+      "c2-oh-dash": "Hashed α-stereochemical wedge for the `C2α` hydroxyl.",
+      "c3-oh-dash": "Hashed α-stereochemical wedge for the `C3α` hydroxyl.",
+      "c19-methyl-wedge": "Solid β-stereochemical wedge for the `C19` angular methyl on `C10`.",
+      "c18-methyl-wedge": "Solid β-stereochemical wedge for the `C18` angular methyl on `C13`.",
+      "steroid-side-chain": "`C17` `(22R,23R,24S)`-22,23-dihydroxy-24-methyl side chain.",
+      "oxygen-labels": "Outlined `Liberation Sans Bold` diol and B-ring lactone oxygen notations (`HO`, `O`, `OH`).",
+      "label-bl": "Outlined `Liberation Sans Bold` `Brassinolide (BL)` compound notation."
+    },
+    "scope": "Archetypal brassinosteroid growth-promoting hormone perceived directly at the plasma membrane by `receptor-kinase-lrr` (`BRI1/BAK1`)."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-bl-gold-cpk",
+      "name": "Nat. Chem. Biol. Honey-Gold Brassinosteroid & CPK Oxygen Palette",
+      "rationale": "Renders the steroid rings in warm sunlit gold (#fdf5dc / #faecc8), emphasizes the diagnostic 7-membered B-ring lactone in deeper honey-ochre (#f6dfb0), and highlights oxygens in CPK crimson (#b91c1c).",
+      "fills": {
+        "ring-a-cushion": "#fdf5dc",
+        "ring-b-lactone-cushion": "#f6dfb0",
+        "ring-c-cushion": "#fdf5dc",
+        "ring-d-cushion": "#faecc8",
+        "steroid-core": "#1e293b",
+        "c6-carbonyl-db-1": "#b91c1c",
+        "c6-carbonyl-db-2": "#b91c1c",
+        "c2-oh-dash": "#1e293b",
+        "c3-oh-dash": "#1e293b",
+        "c19-methyl-wedge": "#1e293b",
+        "c18-methyl-wedge": "#1e293b",
+        "steroid-side-chain": "#1e293b",
+        "label-c2-oh": "#b91c1c",
+        "label-c3-oh": "#b91c1c",
+        "label-c6-o": "#b91c1c",
+        "label-o7": "#b91c1c",
+        "label-c22-oh": "#b91c1c",
+        "label-c23-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "auxin-iaa",
+      "gibberellin-ga3",
+      "membrane-bilayer"
+    ]
+  }
+}

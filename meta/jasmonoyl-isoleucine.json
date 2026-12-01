@@ -1,0 +1,78 @@
+{
+  "id": "jasmonoyl-isoleucine",
+  "name": "Jasmonoyl-L-Isoleucine ((+)-7-iso-JA-Ile)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "JA-Ile",
+    "7-iso-JA-Ile",
+    "jasmonoyl-isoleucine",
+    "COI1-JAZ",
+    "jasmonate-conjugate",
+    "phytohormone"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Chemical Biology* skeletal structure of the **true bioactive jasmonate receptor ligand `(+)-7-iso-Jasmonoyl-L-isoleucine` (`JA-Ile`, `C18H29NO4`)**: unlike free *trans* `(-)-JA`, the active epimer features a **`(1R,2S)` *cis*-cyclopentanone** core (`cyclopentanone-ring`, `c1-acetyl-stereo`, `c2-pentenyl-stereo`) carrying the **`(Z)`-pent-2-enyl** chain (`pentenyl-chain`) and an amide linkage (`amide-linker`) to **`(2S,3S)`-`L`-isoleucine** (`isoleucine-carboxyl`, `isoleucine-secbutyl`), acting as molecular glue between `COI1` and `JAZ` repressors.",
+    "parts": {
+      "cyclopentanone-cushion": "Interior highlight of the 5-membered cyclopentanone ring.",
+      "cyclopentanone-ring": "Regular `108°` cyclopentanone skeletal perimeter.",
+      "ketone-db-1": "Upper line of the `C3=O` ketone carbonyl double bond.",
+      "ketone-db-2": "Lower line of the `C3=O` ketone carbonyl double bond.",
+      "c2-pentenyl-stereo": "Solid stereochemical wedge defining the bioactive *cis* `(2S)` configuration.",
+      "pentenyl-chain": "`(Z)`-pent-2-enyl *cis*-alkenyl side chain.",
+      "c1-acetyl-stereo": "Solid stereochemical wedge defining the bioactive *cis* `(1R)` configuration.",
+      "amide-linker": "Peptide-like `-CH2-C(=O)-NH-` amide conjugation formed by `JAR1`.",
+      "ile-ca-carboxyl-stereo": "Solid stereochemical wedge defining the `L`-isoleucine `(2S)` α-carbon.",
+      "isoleucine-carboxyl": "Carboxylic acid (`-COOH`) headgroup of `L`-isoleucine interacting with `COI1` arginines.",
+      "isoleucine-secbutyl": "`sec`-butyl hydrophobic tail of `L`-isoleucine.",
+      "ile-cb-methyl-stereo": "Solid stereochemical wedge defining the `(3S)` β-carbon methyl of `L`-isoleucine.",
+      "nitrogen-labels": "Outlined `Liberation Sans Bold` amide nitrogen and vertically stacked hydrogen (`N`, `H`).",
+      "oxygen-labels": "Outlined `Liberation Sans Bold` ketone, amide, and carboxyl oxygen notations (`O`, `OH`).",
+      "label-ja-ile": "Outlined `Liberation Sans Bold` `Jasmonoyl-Ile (JA-Ile)` compound notation."
+    },
+    "scope": "Bioactive `COI1–JAZ` molecular-glue conjugate derived from `jasmonic-acid` via `JAR1`; drives `proteasome-26s` degradation of `JAZ` repressors."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-jaile-coral-cpk",
+      "name": "Nat. Chem. Biol. Coral Jasmonoyl-Ile & CPK Heteroatom Palette",
+      "rationale": "Harmonizes with jasmonic-acid in warm defense-coral (#fae0dc) while highlighting the JAR1-formed amide nitrogen in CPK blue (#1d4ed8) and carbonyl/carboxyl oxygens in CPK crimson (#b91c1c).",
+      "fills": {
+        "cyclopentanone-cushion": "#fae0dc",
+        "cyclopentanone-ring": "#1e293b",
+        "ketone-db-1": "#b91c1c",
+        "ketone-db-2": "#b91c1c",
+        "c2-pentenyl-stereo": "#1e293b",
+        "pentenyl-chain": "#1e293b",
+        "c1-acetyl-stereo": "#1e293b",
+        "amide-linker": "#1e293b",
+        "amide-carbonyl-db-1": "#b91c1c",
+        "amide-carbonyl-db-2": "#b91c1c",
+        "ile-ca-carboxyl-stereo": "#1e293b",
+        "isoleucine-carboxyl": "#1e293b",
+        "ile-carboxyl-db-1": "#b91c1c",
+        "ile-carboxyl-db-2": "#b91c1c",
+        "isoleucine-secbutyl": "#1e293b",
+        "ile-cb-methyl-stereo": "#1e293b",
+        "label-amide-n": "#1d4ed8",
+        "label-amide-h": "#1d4ed8",
+        "label-ketone-o": "#b91c1c",
+        "label-amide-o": "#b91c1c",
+        "label-ile-co": "#b91c1c",
+        "label-ile-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "jasmonic-acid",
+      "proteasome-26s",
+      "salicylic-acid",
+      "ethylene"
+    ]
+  }
+}

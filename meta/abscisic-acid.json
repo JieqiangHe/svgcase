@@ -1,0 +1,64 @@
+{
+  "id": "abscisic-acid",
+  "name": "Abscisic Acid ((+)-ABA)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "ABA",
+    "abscisic-acid",
+    "S-ABA",
+    "phytohormone",
+    "PYR-PYL-RCAR",
+    "stomatal-closure"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the sesquiterpenoid abiotic-stress hormone **`(+)-(S)`-Abscisic Acid (`ABA`, `C15H20O4`)**: a `2,6,6`-trimethyl-`4`-oxocyclohex-`2`-en-`1`-yl ring (`cyclohexenone-ring`, `ring-alkene-db`, `ring-ketone-db-1`/`2`, `ring-methyls`) carries the **`(1'S)` tertiary hydroxyl** (`c1p-oh-wedge`) and the signature **`(2Z,4E)`-3-methylpenta-2,4-dienoic acid** side chain (`dienoic-acid-chain`) that binds `PYR/PYL/RCAR` receptors to drive stomatal closure and drought tolerance.",
+    "parts": {
+      "cyclohexenone-cushion": "Interior highlight of the 6-membered cyclohexenone ring.",
+      "cyclohexenone-ring": "Regular `120°` cyclohexenone skeletal perimeter.",
+      "ring-alkene-db": "Endocyclic `C2'=C3'` conjugated double bond.",
+      "ring-ketone-db-1": "Upper line of the `C4'=O` conjugated ketone double bond.",
+      "ring-ketone-db-2": "Lower line of the `C4'=O` conjugated ketone double bond.",
+      "ring-methyls": "`C2'` methyl and `C6'` gem-dimethyl ring substituents.",
+      "c1p-oh-wedge": "Solid stereochemical wedge defining the natural `(1'S)` tertiary hydroxyl configuration.",
+      "dienoic-acid-chain": "Signature `(2Z,4E)`-3-methylpenta-2,4-dienoic acid conjugated side chain.",
+      "oxygen-labels": "Outlined `Liberation Sans Bold` ketone, tertiary hydroxyl, and carboxyl oxygen notations.",
+      "label-aba": "Outlined `Liberation Sans Bold` `Abscisic Acid (ABA)` compound notation."
+    },
+    "scope": "Master drought, salinity, seed dormancy, and stomatal-closure phytohormone pairing with `leaf-cross-section` guard cells and antagonizing `gibberellin-ga3`."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-aba-amber-cpk",
+      "name": "Nat. Chem. Biol. Drought-Amber ABA & CPK Oxygen Palette",
+      "rationale": "Evokes abiotic stress and senescence physiology with warm ochre-amber ring cushioning (#fdf0d5) paired with dark slate carbon bonds (#1e293b) and CPK crimson oxygens (#b91c1c).",
+      "fills": {
+        "cyclohexenone-cushion": "#fdf0d5",
+        "cyclohexenone-ring": "#1e293b",
+        "ring-alkene-db": "#1e293b",
+        "ring-ketone-db-1": "#b91c1c",
+        "ring-ketone-db-2": "#b91c1c",
+        "ring-methyls": "#1e293b",
+        "c1p-oh-wedge": "#1e293b",
+        "dienoic-acid-chain": "#1e293b",
+        "carboxyl-db-1": "#b91c1c",
+        "carboxyl-db-2": "#b91c1c",
+        "label-ring-o": "#b91c1c",
+        "label-c1p-oh": "#b91c1c",
+        "label-carboxyl-o": "#b91c1c",
+        "label-carboxyl-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gibberellin-ga3",
+      "leaf-cross-section",
+      "vacuole",
+      "ethylene"
+    ]
+  }
+}

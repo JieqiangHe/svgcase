@@ -1,0 +1,58 @@
+{
+  "id": "ethylene",
+  "name": "Ethylene (C2H4, ET)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "ET",
+    "ethylene",
+    "ethene",
+    "C2H4",
+    "phytohormone",
+    "ETR1",
+    "fruit-ripening"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* planar `sp2` molecular structure of the gaseous plant hormone **Ethylene (`C2H4`, `ET`)**: exact **`120°`** trigonal planar `H–C–H` and `H–C=C` bond angles flank a central symmetric **`C=C` double bond** (`cc-double-bond-1`/`2`) framed by a subtle **`π`-electron cloud cushion** (`pi-cloud-cushion`) that coordinates the copper(I) cofactor inside ER-localized `ETR1` receptors to regulate fruit ripening, senescence, and triple-response growth.",
+    "parts": {
+      "pi-cloud-cushion": "Subtle stroke-free highlight representing the reactive alkene `π`-electron cloud that coordinates `Cu(I)` in `ETR1`.",
+      "cc-double-bond-1": "Lower line of the central `C=C` double bond.",
+      "cc-double-bond-2": "Upper line of the central `C=C` double bond.",
+      "ch-bonds": "Four `120°` trigonal planar `C–H` single bonds.",
+      "carbon-atoms": "Outlined `Liberation Sans Bold` central `sp2` carbon atom symbols (`C`).",
+      "hydrogen-atoms": "Outlined `Liberation Sans Bold` terminal hydrogen atom symbols (`H`).",
+      "label-et": "Outlined `Liberation Sans Bold` `Ethylene (ET)` compound notation."
+    },
+    "scope": "Simplest gaseous phytohormone acting at `endoplasmic-reticulum`-localized `ETR1` receptors and crosstalking with `auxin-iaa`, `jasmonic-acid`, and `abscisic-acid`."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-et-sky-cpk",
+      "name": "Nat. Chem. Biol. Sky Pi-Cloud Ethylene Palette",
+      "rationale": "Highlights ethylene's gaseous identity and Cu(I)-coordinating alkene pi-cloud in crisp pale glacier-sky (#dff1fc) while preserving canonical dark-slate carbon bonds (#1e293b) and muted slate hydrogens (#475569).",
+      "fills": {
+        "pi-cloud-cushion": "#dff1fc",
+        "cc-double-bond-1": "#1e293b",
+        "cc-double-bond-2": "#1e293b",
+        "ch-bonds": "#1e293b",
+        "label-c1": "#1e293b",
+        "label-c2": "#1e293b",
+        "label-h1": "#475569",
+        "label-h2": "#475569",
+        "label-h3": "#475569",
+        "label-h4": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "endoplasmic-reticulum",
+      "auxin-iaa",
+      "jasmonic-acid",
+      "abscisic-acid"
+    ]
+  }
+}

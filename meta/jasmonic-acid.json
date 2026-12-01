@@ -1,0 +1,68 @@
+{
+  "id": "jasmonic-acid",
+  "name": "Jasmonic Acid ((-)-JA)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "JA",
+    "jasmonic-acid",
+    "jasmonate",
+    "oxylipin",
+    "phytohormone",
+    "wounding-defense"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the oxylipin defense hormone **`(-)-(1R,2R)`-Jasmonic Acid (`JA`, `C12H18O3`)**: a `108°` **cyclopentanone ring** (`cyclopentanone-ring`, `ketone-db-1`/`2`) bears a *trans*-configured **`(1R)` carboxymethyl (`-CH2-COOH`)** chain (`c1-acetic-dash`) and **`(2R)` `(Z)`-pent-2-enyl** *cis*-alkenyl side chain (`c2-pentenyl-wedge`, `pentenyl-chain`); enzymatic conjugation with `L`-isoleucine produces the bioactive `COI1–JAZ` receptor ligand `jasmonoyl-isoleucine`.",
+    "parts": {
+      "cyclopentanone-cushion": "Interior highlight of the 5-membered cyclopentanone ring.",
+      "cyclopentanone-ring": "Regular `108°` cyclopentanone skeletal perimeter.",
+      "ketone-db-1": "Lower line of the `C3=O` ketone carbonyl double bond.",
+      "ketone-db-2": "Upper line of the `C3=O` ketone carbonyl double bond.",
+      "c1-acetic-dash": "Hashed stereochemical wedge defining the `(1R)` configuration at `C1`.",
+      "acetic-c-c": "Carboxymethyl `C–C` backbone bond linking `C1` to the carboxylic acid.",
+      "carboxyl-db-1": "Right parallel line of the carboxylic `C=O` double bond.",
+      "carboxyl-db-2": "Left parallel line of the carboxylic `C=O` double bond.",
+      "carboxyl-oh-bond": "Single bond from carboxyl carbon to `HO`.",
+      "c2-pentenyl-wedge": "Solid stereochemical wedge defining the *trans* `(2R)` configuration at `C2`.",
+      "pentenyl-chain": "Five-carbon `(Z)`-pent-2-enyl side chain with *cis* `C2'=C3'` double bond.",
+      "oxygen-labels": "Outlined `Liberation Sans Bold` ketone and carboxylic acid oxygen notations (`O`, `HO`).",
+      "label-ja": "Outlined `Liberation Sans Bold` `Jasmonic Acid (JA)` compound notation."
+    },
+    "scope": "Canonical free jasmonate oxylipin precursor for wounding and necrotrophic defense; pairs directly with its bioactive conjugate `jasmonoyl-isoleucine` and antagonistic `salicylic-acid`."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-ja-rose-cpk",
+      "name": "Nat. Chem. Biol. Defense-Rose Jasmonate & CPK Oxygen Palette",
+      "rationale": "Uses soft rose-terracotta cushioning (#fce7e3) conventional for jasmonate wounding/herbivory defense pathways, paired with dark-slate bonds (#1e293b) and CPK crimson oxygens (#b91c1c).",
+      "fills": {
+        "cyclopentanone-cushion": "#fce7e3",
+        "cyclopentanone-ring": "#1e293b",
+        "ketone-db-1": "#b91c1c",
+        "ketone-db-2": "#b91c1c",
+        "c1-acetic-dash": "#1e293b",
+        "acetic-c-c": "#1e293b",
+        "carboxyl-db-1": "#b91c1c",
+        "carboxyl-db-2": "#b91c1c",
+        "carboxyl-oh-bond": "#1e293b",
+        "c2-pentenyl-wedge": "#1e293b",
+        "pentenyl-chain": "#1e293b",
+        "label-ketone-o": "#b91c1c",
+        "label-carboxyl-o": "#b91c1c",
+        "label-carboxyl-oh": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "jasmonoyl-isoleucine",
+      "salicylic-acid",
+      "ethylene",
+      "proteasome-26s"
+    ]
+  }
+}

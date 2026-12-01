@@ -1,0 +1,68 @@
+{
+  "id": "strigol",
+  "name": "Strigol (SL, Strigolactone)",
+  "kind": "base",
+  "categories": [
+    "metabolism",
+    "plant-anatomy",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "SL",
+    "strigol",
+    "strigolactone",
+    "GR24",
+    "D14",
+    "shoot-branching",
+    "phytohormone"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of the founding natural strigolactone **`(+)`-Strigol (`SL`, `C19H22O6`)**: a tricyclic **`A–B–C` lactone core** (`abc-core`, `6–5–5` rings with `C8` gem-dimethyl, `C5-OH`, `C4a=C8a`, and C-ring γ-butyrolactone) connects via a labile **`(E)`-enol-ether bridge (`=CH–O–`)** (`enol-ether-bridge`) to the conserved **`D`-ring `3`-methylbutenolide** (`d-ring-butenolide`), which is cleaved covalently by the `D14` α/β-hydrolase receptor to repress shoot branching and recruit arbuscular mycorrhizal fungi.",
+    "parts": {
+      "ring-a-cushion": "Interior highlight of the 6-membered cyclohexene A ring.",
+      "ring-b-cushion": "Interior highlight of the fused 5-membered B ring.",
+      "ring-c-cushion": "Interior highlight of the 5-membered C-ring γ-butyrolactone.",
+      "ring-d-cushion": "Interior highlight of the conserved D-ring methylbutenolide pharmacophore.",
+      "abc-core": "Tricyclic `6–5–5` `ABC` lactone scaffold with `C8` gem-dimethyl, `C5-OH`, and `C2=O`.",
+      "enol-ether-bridge": "`(E)`-configured `=CH–O–` enol-ether linkage hydrolyzed by `D14`.",
+      "d-ring-butenolide": "Bioactive `3`-methylfuran-`2(5H)`-one (`D`-ring) lactone required for `D14`/`MAX2` signaling.",
+      "oxygen-labels": "Outlined `Liberation Sans Bold` hydroxyl, lactone, and enol-ether oxygen notations (`OH`, `O`).",
+      "label-sl": "Outlined `Liberation Sans Bold` `Strigol (SL)` compound notation."
+    },
+    "scope": "Canonical natural strigolactone controlling shoot branching and rhizosphere symbiosis; pairs with `auxin-iaa`, `cytokinin-tz`, and `proteasome-26s` (`SCF-MAX2`)."
+  },
+  "palettes": [
+    {
+      "id": "natchembiol-sl-apricot-cpk",
+      "name": "Nat. Chem. Biol. Rhizosphere-Apricot Strigolactone & CPK Palette",
+      "rationale": "Uses warm root-exudate sand and apricot gradients (#fceddc / #f7dfc4) intensifying onto the bioactive C- and D-ring lactones (#f3cca6), paired with CPK crimson oxygens (#b91c1c).",
+      "fills": {
+        "ring-a-cushion": "#fceddc",
+        "ring-b-cushion": "#f7dfc4",
+        "ring-c-cushion": "#f3cca6",
+        "ring-d-cushion": "#f3cca6",
+        "abc-core": "#1e293b",
+        "ring-c-carbonyl-db-1": "#b91c1c",
+        "ring-c-carbonyl-db-2": "#b91c1c",
+        "enol-ether-bridge": "#1e293b",
+        "d-ring-butenolide": "#1e293b",
+        "ring-d-carbonyl-db-1": "#b91c1c",
+        "ring-d-carbonyl-db-2": "#b91c1c",
+        "label-c5-oh": "#b91c1c",
+        "label-c-ring-o": "#b91c1c",
+        "label-c-co": "#b91c1c",
+        "label-enol-o": "#b91c1c",
+        "label-d-ring-o": "#b91c1c",
+        "label-d-co": "#b91c1c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "auxin-iaa",
+      "cytokinin-tz",
+      "proteasome-26s",
+      "leaf-cross-section"
+    ]
+  }
+}
