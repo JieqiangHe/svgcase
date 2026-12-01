@@ -1,0 +1,59 @@
+{
+  "id": "mark-crotonyl",
+  "name": "Crotonylation Modification Mark (Cr / Kcr)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Cr",
+    "Kcr",
+    "crotonyl",
+    "crotonylation",
+    "H3K18cr",
+    "H3K9cr",
+    "histone-crotonylation"
+  ],
+  "description": {
+    "biology": "Attachable **lysine crotonylation mark (`Cr` / `Kcr`)** encoding planar four-carbon α,β-unsaturated histone acylation recognized by YEATS and DPF reader domains at active enhancers and promoters. Uses a rigid beveled octagonal badge (`crotonyl-head`) anchored to `(128, 200)`.",
+    "parts": {
+      "crotonyl-head": "Beveled octagonal badge evoking the rigid planar crotonyl π-conjugated group.",
+      "symbol-cr": "Editable `Liberation Sans` `Cr` notation.",
+      "tether-stalk": "Vertical covalent stalk connecting the badge to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Cr` PTM pin pairing with chemical structure `histone-kcr-structure` and `mark-acetyl`."
+  },
+  "palettes": [
+    {
+      "id": "metabolic-crotonyl-gold",
+      "name": "Metabolic Epigenetics Saffron-Gold Crotonyl Palette",
+      "rationale": "Luminous saffron-amber (#fde047) octagon differentiates Kcr from apricot Kac, rose Kla, and indigo Ksucc.",
+      "fills": {
+        "crotonyl-head": "#fde047"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "matchedViews": [
+      "histone-kcr-structure"
+    ],
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-acetyl",
+      "mark-lactyl",
+      "mark-succinyl"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "mark-succinyl",
+  "name": "Succinylation Modification Mark (Suc / Ksucc)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Suc",
+    "Ksucc",
+    "succinyl",
+    "succinylation",
+    "H3K122succ",
+    "histone-succinylation"
+  ],
+  "description": {
+    "biology": "Attachable **lysine succinylation mark (`Suc` / `Ksucc`, e.g., `H3K122succ`)** reflecting TCA-cycle succinyl-CoA signaling on histones and mitochondrial enzymes. Pairs a wide rounded-pill badge (`succinyl-head`) with a formal **`−` anionic charge medallion** (`charge-minus-badge`) signifying the dramatic `+1 -> −1` electrostatic charge reversal.",
+    "parts": {
+      "succinyl-head": "Wide rounded-rectangle pill badge carrying `Suc`.",
+      "symbol-suc": "Editable `Liberation Sans` `Suc` notation.",
+      "charge-minus-badge": "Anionic `−` medallion marking the physiological negative charge of succinyl-lysine.",
+      "symbol-minus": "Editable `Liberation Sans` minus charge sign.",
+      "tether-stalk": "Vertical covalent stalk connecting the badge to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Suc` PTM pin pairing with chemical structure `histone-ksucc-structure` and `mitochondrion`."
+  },
+  "palettes": [
+    {
+      "id": "metabolic-succinyl-periwinkle",
+      "name": "Metabolic Epigenetics Periwinkle-Indigo Succinyl Palette",
+      "rationale": "Cool periwinkle-indigo (#a5b4fc) conveys anionic acidic charge reversal contrasting cleanly against neutral warm acyl marks.",
+      "fills": {
+        "succinyl-head": "#a5b4fc",
+        "charge-minus-badge": "#eef2ff"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "matchedViews": [
+      "histone-ksucc-structure"
+    ],
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-acetyl",
+      "mark-lactyl",
+      "mark-crotonyl",
+      "mitochondrion"
+    ]
+  }
+}

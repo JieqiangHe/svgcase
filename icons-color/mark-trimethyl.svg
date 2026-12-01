@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#6ee7b7 }
+  </style>
+  <g id="mark-trimethyl">
+    <g id="tether-stalk">
+      <path id="stalk-stem" class="ink" fill="none" d="M128 200 V100" />
+      <path id="stalk-left" class="ink" fill="none" d="M128 164 L88 134" />
+      <path id="stalk-right" class="ink" fill="none" d="M128 164 L168 134" />
+    </g>
+    <circle id="anchor-site" class="solid" cx="128" cy="200" r="5" />
+    <polygon id="methyl-head-1" class="c1 ink" points="128,30 159,48 159,84 128,102 97,84 97,48" />
+    <polygon id="methyl-head-2" class="c1 ink" points="88,98 119,116 119,152 88,170 57,152 57,116" />
+    <polygon id="methyl-head-3" class="c1 ink" points="168,98 199,116 199,152 168,170 137,152 137,116" />
+    <text id="symbol-me-1" class="solid" x="128" y="76" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">Me</text>
+    <text id="symbol-me-2" class="solid" x="88" y="144" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">Me</text>
+    <text id="symbol-me-3" class="solid" x="168" y="144" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">Me</text>
+  </g>
+</svg>

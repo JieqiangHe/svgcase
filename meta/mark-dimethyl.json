@@ -1,0 +1,68 @@
+{
+  "id": "mark-dimethyl",
+  "name": "Dimethylation Modification Cluster (Me2)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins"
+  ],
+  "aliases": [
+    "Me2",
+    "Kme2",
+    "dimethyl",
+    "dimethylation",
+    "H3K9me2",
+    "H3K4me2",
+    "H3K27me2",
+    "H3K36me2"
+  ],
+  "description": {
+    "biology": "Standalone attachable **dimethylation cluster (`Me2`)** used across histone-code figures (`H3K9me2` plant heterochromatin, `H3K4me2` active bodies, `H3K27me2`). Extends `mark-methyl`'s point-top hexagonal shape language into a cleanly separated twin-hexagon fork anchored to `(128, 200)`.",
+    "parts": {
+      "methyl-head-1": "Left point-top hexagonal methyl badge (`Me`).",
+      "methyl-head-2": "Right point-top hexagonal methyl badge (`Me`).",
+      "symbol-me-1": "Editable `Liberation Sans` `Me` glyph on left unit.",
+      "symbol-me-2": "Editable `Liberation Sans` `Me` glyph on right unit.",
+      "tether-stalk": "Bifurcated covalent tether stalk joining both methyl badges to the basal residue anchor.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Me2` histone-tail and protein dimethylation pin pairing seamlessly with `mark-methyl` (`Me`), `mark-trimethyl` (`Me3`), and `nucleosome-ptm`."
+  },
+  "palettes": [
+    {
+      "id": "repressive-h3k9me2-coral",
+      "name": "Heterochromatin H3K9me2 Coral",
+      "rationale": "Classic plant & mammalian heterochromatin coral-red (#fca5a5) matching mark-methyl for repressive H3K9me2 and H3K27me2.",
+      "fills": {
+        "methyl-head-1": "#fca5a5",
+        "methyl-head-2": "#fca5a5"
+      }
+    },
+    {
+      "id": "active-h3k4me2-mint",
+      "name": "Euchromatin H3K4me2 Mint",
+      "rationale": "Alternative active-chromatin mint-teal (#6ee7b7) for H3K4me2 / H3K36me2.",
+      "fills": {
+        "methyl-head-1": "#6ee7b7",
+        "methyl-head-2": "#6ee7b7"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-methyl",
+      "mark-trimethyl",
+      "mark-arginine-dimethyl"
+    ]
+  }
+}

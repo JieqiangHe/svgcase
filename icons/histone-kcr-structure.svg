@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="histone-kcr-structure">
+    <rect id="modification-halo" class="fill-accent" x="109" y="86" width="116" height="72" rx="18" />
+    <path id="histone-tail-cut" class="ink" fill="none" d="M24 122 Q34 132 30 142 Q26 152 36 162" />
+    <g id="lysine-chain">
+      <line id="b-cb-cg" class="ink" x1="30" y1="142" x2="47" y2="132" />
+      <line id="b-cg-cd" class="ink" x1="47" y1="132" x2="65" y2="142" />
+      <line id="b-cd-ce" class="ink" x1="65" y1="142" x2="82" y2="132" />
+      <line id="b-ce-nz" class="ink" x1="82" y1="132" x2="91" y2="137" />
+    </g>
+    <text id="label-lys-tail" class="solid" x="22" y="176" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">Histone Lys</text>
+    <g id="mod-crotonyl">
+      <line id="mod-nz-c1" class="ink" x1="108" y1="137" x2="122" y2="129" />
+      <line id="mod-c1-o-1" class="ink" x1="124" y1="129" x2="124" y2="111" />
+      <line id="mod-c1-o-2" class="ink" x1="119" y1="129" x2="119" y2="111" />
+      <line id="mod-c1-c2" class="ink" x1="122" y1="129" x2="144" y2="142" />
+      <line id="mod-c2-c3" class="ink" x1="144" y1="142" x2="169" y2="128" />
+      <line id="mod-c2-c3-db" class="ink" x1="151" y1="144" x2="167" y2="135" />
+      <line id="mod-c3-c4" class="ink" x1="169" y1="128" x2="182" y2="136" />
+    </g>
+    <text id="label-nz" class="solid" x="99" y="147" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+    <text id="label-nzh" class="solid" x="99" y="164" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">H</text>
+    <text id="label-mod-o" class="solid" x="122" y="106" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-mod-ch3" class="solid" x="201" y="148" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CH₃</text>
+    <text id="label-title" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Kcr ((E)-Crotonyl-lysine)</text>
+  </g>
+</svg>

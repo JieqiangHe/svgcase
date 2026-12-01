@@ -1,0 +1,62 @@
+{
+  "id": "mark-arginine-dimethyl",
+  "name": "Arginine Dimethylation Mark (Rme2a / Rme2s)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins"
+  ],
+  "aliases": [
+    "Rme2",
+    "Rme2a",
+    "Rme2s",
+    "ADMA",
+    "SDMA",
+    "PRMT1",
+    "PRMT5",
+    "H3R2me2",
+    "H4R3me2"
+  ],
+  "description": {
+    "biology": "Attachable **histone/protein arginine dimethylation mark (`Rme2`)** deposited by Type I (asymmetric `aDMA`, e.g., PRMT1/CARM1) or Type II (symmetric `sDMA`, e.g., PRMT5) protein arginine methyltransferases. Distinguishes arginine methylation from lysine `mark-dimethyl` via a central **`R` guanidinium hub** branching into twin circular `Me` heads anchored at `(128, 200)`.",
+    "parts": {
+      "arginine-hub": "Central `R` (arginine guanidinium) hub distinguishing arginine from lysine methylation.",
+      "symbol-arg": "Editable `Liberation Sans` `R` residue symbol.",
+      "methyl-head-1": "Left circular methyl badge (`Me`).",
+      "methyl-head-2": "Right circular methyl badge (`Me`).",
+      "symbol-me-1": "Editable `Liberation Sans` `Me` glyph on left lobe.",
+      "symbol-me-2": "Editable `Liberation Sans` `Me` glyph on right lobe.",
+      "guanidinium-stalk": "Bifurcated guanidinium Y-linkage anchoring to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Rme2` mark for PRMT5/PRMT1 chromatin and splicing-factor figures; recolor lobes independently or identically for `aDMA` vs `sDMA`."
+  },
+  "palettes": [
+    {
+      "id": "prmt-plum-rme2",
+      "name": "PRMT Plum-Rose Arginine Methylation Palette",
+      "rationale": "Scholarly dusty plum-rose (#f0abfc) twin circles atop an ivory R hub (#fdf4ff) distinguishing arginine dimethylation from coral lysine methylation.",
+      "fills": {
+        "methyl-head-1": "#f0abfc",
+        "methyl-head-2": "#f0abfc",
+        "arginine-hub": "#fdf4ff"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-dimethyl",
+      "mark-citrulline"
+    ]
+  }
+}

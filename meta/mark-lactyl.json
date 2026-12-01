@@ -1,0 +1,58 @@
+{
+  "id": "mark-lactyl",
+  "name": "Lactylation Modification Mark (La / Kla)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "La",
+    "Kla",
+    "lactyl",
+    "lactylation",
+    "H3K18la",
+    "histone-lactylation"
+  ],
+  "description": {
+    "biology": "Attachable **lysine lactylation mark (`La` / `Kla`, e.g., `H3K18la`)** linking glycolytic lactate metabolism directly to transcriptional activation on histone tails and metabolic enzymes. Uses an unmistakable smooth teardrop silhouette (`lactyl-head`) anchored to `(128, 200)`.",
+    "parts": {
+      "lactyl-head": "Smooth teardrop lactylation badge distinguishing glycolytic `La` from square `Ac` and hexagonal `Me`.",
+      "symbol-la": "Editable `Liberation Sans` `La` notation.",
+      "tether-stalk": "Vertical covalent stalk connecting the badge to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `La` PTM pin pairing with chemical structure `histone-kla-structure` and `mark-acetyl`."
+  },
+  "palettes": [
+    {
+      "id": "metabolic-lactyl-rose",
+      "name": "Metabolic Epigenetics Salmon-Rose Lactyl Palette",
+      "rationale": "Warm salmon-rose (#fda4af) teardrop evokes lactate-driven metabolic epigenetics while contrasting cleanly with golden crotonyl and indigo succinyl.",
+      "fills": {
+        "lactyl-head": "#fda4af"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "matchedViews": [
+      "histone-kla-structure"
+    ],
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-acetyl",
+      "mark-crotonyl",
+      "mark-succinyl"
+    ]
+  }
+}

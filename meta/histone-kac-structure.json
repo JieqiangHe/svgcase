@@ -1,0 +1,62 @@
+{
+  "id": "histone-kac-structure",
+  "name": "Acetyl-Lysine Chemical Structure (Kac)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Kac",
+    "acetyl-lysine",
+    "H3K27ac-chemistry",
+    "H3K9ac-chemistry",
+    "HAT-product"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* side-chain chemical structure of **`Nε`-acetyl-L-lysine (`Kac`)** deposited by HAT/KAT acetyltransferases from acetyl-CoA. Highlights the planar neutral **`–C(=O)–CH3` acetyl amide** (`mod-acetyl`) that neutralizes lysine's positive charge to weaken histone–DNA electrostatic affinity and recruit bromodomain readers.",
+    "parts": {
+      "histone-tail-cut": "Wavy peptide attachment line anchoring the lysine side chain.",
+      "lysine-chain": "Four-methylene `(CH2)4` lysine aliphatic side chain.",
+      "modification-halo": "Highlighted backdrop enclosing the `–C(=O)–CH3` acetyl head.",
+      "mod-acetyl": "Highlighted amide carbonyl (`C=O`) and methyl (`CH3`) bonds.",
+      "label-nz": "CPK amide nitrogen (`Nε`).",
+      "label-nzh": "Amide `N–H` hydrogen stacked cleanly beneath `Nε`.",
+      "label-mod-o": "Highlighted acetyl carbonyl oxygen (`=O`).",
+      "label-mod-ch3": "Highlighted terminal acetyl methyl (`CH3`).",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Reference acylation chemistry pairing with `mark-acetyl` and contrasting directly with `Kla`, `Kcr`, and `Ksucc`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-kac-apricot-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. Neutral Kac Palette",
+      "rationale": "Warm burnt-amber highlight (#ea580c on #ffedd5 halo) calls out the neutral two-carbon acetyl moiety.",
+      "fills": {
+        "modification-halo": "#ffedd5",
+        "histone-tail-cut": "#64748b",
+        "lysine-chain": "#1e293b",
+        "mod-acetyl": "#ea580c",
+        "label-nz": "#1d4ed8",
+        "label-nzh": "#1d4ed8",
+        "label-mod-o": "#ea580c",
+        "label-mod-ch3": "#ea580c",
+        "label-lys-tail": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mark-acetyl"
+    ],
+    "pairsWith": [
+      "histone-kla-structure",
+      "histone-kcr-structure",
+      "histone-ksucc-structure",
+      "histone-kme3-structure"
+    ]
+  }
+}

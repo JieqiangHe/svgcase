@@ -1,0 +1,61 @@
+{
+  "id": "histone-kcr-structure",
+  "name": "Crotonyl-Lysine Chemical Structure (Kcr)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Kcr",
+    "crotonyl-lysine",
+    "trans-crotonyl",
+    "YEATS-ligand",
+    "H3K18cr-chemistry"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`Nε`-(E)-crotonyl-L-lysine (`Kcr`)**: a rigid, planar four-carbon α,β-unsaturated trans-enone (`–C(=O)–CH=CH–CH3`) whose conjugated π-system stacks selectively inside YEATS-domain reader aromatic sandwiches to activate gene transcription.",
+    "parts": {
+      "histone-tail-cut": "Wavy peptide attachment line anchoring the lysine side chain.",
+      "lysine-chain": "Four-methylene `(CH2)4` lysine aliphatic side chain.",
+      "modification-halo": "Highlighted backdrop enclosing the planar `(E)`-crotonyl chain.",
+      "mod-crotonyl": "Highlighted carbonyl (`C=O`), rigid trans-alkene (`C=C`), and terminal methyl (`CH3`).",
+      "label-nz": "CPK amide nitrogen (`Nε`).",
+      "label-nzh": "Amide `N–H` hydrogen.",
+      "label-mod-o": "Highlighted carbonyl oxygen (`=O`).",
+      "label-mod-ch3": "Highlighted terminal crotonyl methyl (`CH3`).",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Chemical side-chain structure pairing with `mark-crotonyl` and contrasting directly with `Kac`, `Kla`, and `Ksucc`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-kcr-amber-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. Ochre-Gold Kcr Palette",
+      "rationale": "Deep ochre-amber highlight (#ca8a04 on #fef9c3 halo) links crotonyl chemistry to the saffron-gold mark-crotonyl octagon.",
+      "fills": {
+        "modification-halo": "#fef9c3",
+        "histone-tail-cut": "#64748b",
+        "lysine-chain": "#1e293b",
+        "mod-crotonyl": "#ca8a04",
+        "label-nz": "#1d4ed8",
+        "label-nzh": "#1d4ed8",
+        "label-mod-o": "#ca8a04",
+        "label-mod-ch3": "#ca8a04",
+        "label-lys-tail": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mark-crotonyl"
+    ],
+    "pairsWith": [
+      "histone-kac-structure",
+      "histone-kla-structure",
+      "histone-ksucc-structure"
+    ]
+  }
+}

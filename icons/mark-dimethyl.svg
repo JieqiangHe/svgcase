@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mark-dimethyl">
+    <g id="tether-stalk">
+      <path id="stalk-stem" class="ink" fill="none" d="M128 200 V168" />
+      <path id="stalk-left" class="ink" fill="none" d="M128 168 L88 144" />
+      <path id="stalk-right" class="ink" fill="none" d="M128 168 L168 144" />
+    </g>
+    <circle id="anchor-site" class="solid" cx="128" cy="200" r="5" />
+    <polygon id="methyl-head-1" class="fill-accent ink" points="88,67 124,88 124,128 88,149 52,128 52,88" />
+    <polygon id="methyl-head-2" class="fill-accent ink" points="168,67 204,88 204,128 168,149 132,128 132,88" />
+    <text id="symbol-me-1" class="solid" x="88" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="700">Me</text>
+    <text id="symbol-me-2" class="solid" x="168" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="700">Me</text>
+  </g>
+</svg>

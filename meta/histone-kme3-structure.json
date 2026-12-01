@@ -1,0 +1,62 @@
+{
+  "id": "histone-kme3-structure",
+  "name": "Trimethyl-Lysine Chemical Structure (Kme3)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Kme3",
+    "trimethyl-lysine",
+    "H3K4me3-chemistry",
+    "H3K27me3-chemistry",
+    "quaternary-ammonium"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* side-chain chemical structure of **`Nε`-trimethyl-L-lysine (`Kme3`)**: the four-methylene histone lysine chain terminates in a permanently cationic **quaternary ammonium head (`–N⁺(CH3)3`)** (`mod-trimethyl`, `label-nz-plus`) that retains a `+1` charge across physiological pH and docks into chromodomain, Tudor, and PHD aromatic cages via cation–π interactions.",
+    "parts": {
+      "histone-tail-cut": "Wavy polypeptide backbone attachment line anchoring the lysine side chain to the histone tail.",
+      "lysine-chain": "Four-methylene `(CH2)4` lysine aliphatic side chain.",
+      "modification-halo": "Highlighted backdrop enclosing the cationic trimethylammonium head.",
+      "mod-trimethyl": "Three covalent `N⁺–CH3` bonds defining the `Kme3` trimethylation state.",
+      "label-nz-plus": "Formal cationic `N⁺` ε-nitrogen.",
+      "label-me-1": "Upper `CH3` methyl group.",
+      "label-me-2": "Right `CH3` methyl group.",
+      "label-me-3": "Lower `CH3` methyl group.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Chemical side-chain structure pairing with `mark-trimethyl` and the histone acylation chemistry series (`Kac`, `Kla`, `Kcr`, `Ksucc`)."
+  },
+  "palettes": [
+    {
+      "id": "nrm-kme3-emerald-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. Cationic Kme3 Palette",
+      "rationale": "Botanical emerald highlight (#059669 on #d1fae5 halo) marks the Kme3 quaternary ammonium alongside dark slate aliphatic carbon bonds (#1e293b).",
+      "fills": {
+        "modification-halo": "#d1fae5",
+        "histone-tail-cut": "#64748b",
+        "lysine-chain": "#1e293b",
+        "mod-trimethyl": "#059669",
+        "label-nz-plus": "#1d4ed8",
+        "label-me-1": "#059669",
+        "label-me-2": "#059669",
+        "label-me-3": "#059669",
+        "label-lys-tail": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mark-trimethyl"
+    ],
+    "pairsWith": [
+      "histone-kac-structure",
+      "histone-kla-structure",
+      "histone-kcr-structure",
+      "histone-ksucc-structure"
+    ]
+  }
+}

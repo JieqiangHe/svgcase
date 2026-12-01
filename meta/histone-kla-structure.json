@@ -1,0 +1,65 @@
+{
+  "id": "histone-kla-structure",
+  "name": "L-Lactyl-Lysine Chemical Structure (Kla)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Kla",
+    "lactyl-lysine",
+    "L-lactylation",
+    "H3K18la-chemistry",
+    "glycolysis-epigenetics"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* stereochemical structure of **`Nε`-(S)-L-lactyl-L-lysine (`Kla`)**: a neutral three-carbon α-hydroxypropionyl amide installed on histone tails from L-lactate/lactyl-CoA. Features the verified **`(S)` chiral α-hydroxyl wedge** (`mod-c2-oh-wedge`, `label-mod-oh`) that distinguishes polar lactylation from simple acetylation (`Kac`).",
+    "parts": {
+      "histone-tail-cut": "Wavy peptide attachment line anchoring the lysine side chain.",
+      "lysine-chain": "Four-methylene `(CH2)4` lysine aliphatic side chain.",
+      "modification-halo": "Highlighted backdrop enclosing the `(S)`-L-lactyl head.",
+      "mod-lactyl": "Highlighted lactyl amide carbonyl (`C=O`), `C1–C2`, and terminal `C2–CH3` bonds.",
+      "mod-c2-oh-wedge": "Solid front stereochemical wedge defining the natural `(S)`-L-lactyl α-hydroxyl configuration.",
+      "label-nz": "CPK amide nitrogen (`Nε`).",
+      "label-nzh": "Amide `N–H` hydrogen positioned trans to the carbonyl oxygen.",
+      "label-mod-o": "Highlighted amide carbonyl oxygen (`=O`).",
+      "label-mod-oh": "Highlighted `(S)` α-hydroxyl (`OH`) polar hydrogen-bond group.",
+      "label-mod-ch3": "Highlighted terminal methyl (`CH3`).",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Stereochemically verified lactylation structure pairing with `mark-lactyl` and `histone-kac-structure`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-kla-rose-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. Rose-Crimson Kla Palette",
+      "rationale": "Crimson-rose highlight (#e11d48 on #ffe4e6 halo) links L-lactyl chemistry to the salmon-rose mark-lactyl teardrop.",
+      "fills": {
+        "modification-halo": "#ffe4e6",
+        "histone-tail-cut": "#64748b",
+        "lysine-chain": "#1e293b",
+        "mod-lactyl": "#e11d48",
+        "mod-c2-oh-wedge": "#e11d48",
+        "label-nz": "#1d4ed8",
+        "label-nzh": "#1d4ed8",
+        "label-mod-o": "#e11d48",
+        "label-mod-oh": "#e11d48",
+        "label-mod-ch3": "#e11d48",
+        "label-lys-tail": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mark-lactyl"
+    ],
+    "pairsWith": [
+      "histone-kac-structure",
+      "histone-kcr-structure",
+      "histone-ksucc-structure"
+    ]
+  }
+}

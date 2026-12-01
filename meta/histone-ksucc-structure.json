@@ -1,0 +1,64 @@
+{
+  "id": "histone-ksucc-structure",
+  "name": "Succinyl-Lysine Chemical Structure (Ksucc)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "Ksucc",
+    "succinyl-lysine",
+    "H3K122succ-chemistry",
+    "charge-reversal",
+    "succinyl-CoA"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **`Nε`-succinyl-L-lysine (`Ksucc`)** in its physiological anionic carboxylate form (`–C(=O)–CH2–CH2–COO⁻`). Highlights the bulky four-carbon acidic tail that flips lysine's charge from **`+1` to `−1`**, strongly destabilizing histone–DNA contacts at the nucleosome dyad (`H3K122succ`).",
+    "parts": {
+      "histone-tail-cut": "Wavy peptide attachment line anchoring the lysine side chain.",
+      "lysine-chain": "Four-methylene `(CH2)4` lysine aliphatic side chain.",
+      "modification-halo": "Highlighted backdrop enclosing the acidic succinyl tail.",
+      "mod-succinyl": "Highlighted four-carbon succinyl amide and terminal carboxylate bonds.",
+      "label-nz": "CPK amide nitrogen (`Nε`).",
+      "label-nzh": "Amide `N–H` hydrogen.",
+      "label-mod-o1": "Highlighted amide carbonyl oxygen (`=O`).",
+      "label-mod-o2": "Highlighted carboxylate carbonyl oxygen (`=O`).",
+      "label-mod-o3": "Highlighted anionic carboxylate oxygen (`O⁻`).",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Acidic acylation chemistry pairing with `mark-succinyl` and contrasting against neutral `Kac`/`Kla`/`Kcr` and cationic `Kme3`."
+  },
+  "palettes": [
+    {
+      "id": "nrm-ksucc-indigo-cpk",
+      "name": "Nat. Rev. Mol. Cell Biol. Anionic Indigo Ksucc Palette",
+      "rationale": "Deep indigo highlight (#4f46e5 on #e0e7ff halo) visually links anionic succinyl chemistry to the periwinkle mark-succinyl badge.",
+      "fills": {
+        "modification-halo": "#e0e7ff",
+        "histone-tail-cut": "#64748b",
+        "lysine-chain": "#1e293b",
+        "mod-succinyl": "#4f46e5",
+        "label-nz": "#1d4ed8",
+        "label-nzh": "#1d4ed8",
+        "label-mod-o1": "#4f46e5",
+        "label-mod-o2": "#4f46e5",
+        "label-mod-o3": "#4f46e5",
+        "label-lys-tail": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mark-succinyl"
+    ],
+    "pairsWith": [
+      "histone-kac-structure",
+      "histone-kla-structure",
+      "histone-kcr-structure",
+      "histone-kme3-structure"
+    ]
+  }
+}

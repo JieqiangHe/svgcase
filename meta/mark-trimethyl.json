@@ -1,0 +1,86 @@
+{
+  "id": "mark-trimethyl",
+  "name": "Trimethylation Modification Cluster (Me3)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins"
+  ],
+  "aliases": [
+    "Me3",
+    "Kme3",
+    "trimethyl",
+    "trimethylation",
+    "H3K4me3",
+    "H3K27me3",
+    "H3K9me3",
+    "H3K36me3"
+  ],
+  "description": {
+    "biology": "Iconic *Nature Reviews* / *Cell* **trimethylation cluster (`Me3`)** encoding histone lysine trimethylation states (`H3K4me3` active promoters, `H3K27me3` Polycomb repression, `H3K9me3` constitutive heterochromatin, `H3K36me3` transcription elongation). Arranges three equal point-top hexagons in a crisp triangular cluster anchored to `(128, 200)`.",
+    "parts": {
+      "methyl-head-1": "Apical point-top hexagonal methyl badge (`Me`).",
+      "methyl-head-2": "Lower-left hexagonal methyl badge (`Me`).",
+      "methyl-head-3": "Lower-right hexagonal methyl badge (`Me`).",
+      "symbol-me-1": "Editable `Liberation Sans` `Me` glyph on apical unit.",
+      "symbol-me-2": "Editable `Liberation Sans` `Me` glyph on lower-left unit.",
+      "symbol-me-3": "Editable `Liberation Sans` `Me` glyph on lower-right unit.",
+      "tether-stalk": "Tri-branched covalent stalk connecting all three methyl units to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Me3` cluster pairing with `mark-methyl`, `mark-dimethyl`, `histone-kme3-structure`, and chromatin complexes (`chromatin-open-fiber`, `chromatin-closed-fiber`)."
+  },
+  "palettes": [
+    {
+      "id": "active-h3k4me3-mint",
+      "name": "Active Promoter H3K4me3 Emerald-Mint",
+      "rationale": "Signature active-TSS euchromatin emerald-mint (#6ee7b7) used across *Nature* / *Cell* chromatin state maps for H3K4me3.",
+      "fills": {
+        "methyl-head-1": "#6ee7b7",
+        "methyl-head-2": "#6ee7b7",
+        "methyl-head-3": "#6ee7b7"
+      }
+    },
+    {
+      "id": "repressive-h3k27me3-coral",
+      "name": "Polycomb H3K27me3 / H3K9me3 Coral-Red",
+      "rationale": "Classic repressive chromatin coral-red (#fca5a5) for PRC2-deposited H3K27me3 and SUV39H/KYP H3K9me3.",
+      "fills": {
+        "methyl-head-1": "#fca5a5",
+        "methyl-head-2": "#fca5a5",
+        "methyl-head-3": "#fca5a5"
+      }
+    },
+    {
+      "id": "elongation-h3k36me3-sky",
+      "name": "Gene-Body H3K36me3 Sky-Blue",
+      "rationale": "Clear cerulean-sky (#93c5fd) distinguishing co-transcriptional gene-body H3K36me3 from promoter H3K4me3.",
+      "fills": {
+        "methyl-head-1": "#93c5fd",
+        "methyl-head-2": "#93c5fd",
+        "methyl-head-3": "#93c5fd"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "matchedViews": [
+      "histone-kme3-structure"
+    ],
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-methyl",
+      "mark-dimethyl",
+      "chromatin-open-fiber",
+      "chromatin-closed-fiber"
+    ]
+  }
+}

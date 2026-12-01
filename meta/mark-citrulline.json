@@ -1,0 +1,55 @@
+{
+  "id": "mark-citrulline",
+  "name": "Citrullination Modification Mark (Cit / Deimination)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "chromatin",
+    "proteins"
+  ],
+  "aliases": [
+    "Cit",
+    "citrulline",
+    "citrullination",
+    "deimination",
+    "PAD4",
+    "PADI4",
+    "H3Cit",
+    "NETosis"
+  ],
+  "description": {
+    "biology": "Attachable **arginine citrullination (deimination) mark (`Cit`)** catalyzed by PAD4 (`PADI4`), converting positively charged peptidyl-arginine into neutral citrulline to drive chromatin decondensation (`H3Cit`) and antagonize arginine methylation. Uses a distinctive heraldic shield silhouette (`citrulline-head`) anchored to `(128, 200)`.",
+    "parts": {
+      "citrulline-head": "Curved shield badge distinguishing irreversible arginine deimination (`Cit`) from acyl and methyl pins.",
+      "symbol-cit": "Editable `Liberation Sans` `Cit` notation.",
+      "tether-stalk": "Vertical covalent stalk connecting the badge to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `Cit` histone-tail and protein deimination pin pairing with `mark-arginine-dimethyl` and `nucleosome-ptm`."
+  },
+  "palettes": [
+    {
+      "id": "chromatin-cit-seafoam",
+      "name": "Chromatin Decondensation Seafoam-Teal Cit Palette",
+      "rationale": "Cool seafoam-teal (#5eead4) shield distinguishes neutral citrullination from plum arginine methylation.",
+      "fills": {
+        "citrulline-head": "#5eead4"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "attachesTo": [
+      "nucleosome",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-arginine-dimethyl",
+      "chromatin-open-fiber"
+    ]
+  }
+}

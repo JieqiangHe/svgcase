@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="histone-kac-structure">
+    <rect id="modification-halo" class="fill-accent" x="136" y="78" width="78" height="78" rx="16" />
+    <path id="histone-tail-cut" class="ink" fill="none" d="M36 118 Q46 128 42 138 Q38 148 48 158" />
+    <g id="lysine-chain">
+      <line id="b-cb-cg" class="ink" x1="42" y1="138" x2="63" y2="126" />
+      <line id="b-cg-cd" class="ink" x1="63" y1="126" x2="84" y2="138" />
+      <line id="b-cd-ce" class="ink" x1="84" y1="138" x2="104" y2="126" />
+      <line id="b-ce-nz" class="ink" x1="104" y1="126" x2="116" y2="133" />
+    </g>
+    <text id="label-lys-tail" class="solid" x="34" y="172" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">Histone Lys</text>
+    <g id="mod-acetyl">
+      <line id="mod-nz-c1" class="ink" x1="134" y1="133" x2="151" y2="123" />
+      <line id="mod-c1-o-1" class="ink" x1="154" y1="123" x2="154" y2="103" />
+      <line id="mod-c1-o-2" class="ink" x1="149" y1="123" x2="149" y2="103" />
+      <line id="mod-c1-c2" class="ink" x1="151" y1="123" x2="168" y2="132" />
+    </g>
+    <text id="label-nz" class="solid" x="125" y="143" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+    <text id="label-nzh" class="solid" x="125" y="162" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">H</text>
+    <text id="label-mod-o" class="solid" x="151" y="98" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-mod-ch3" class="solid" x="187" y="145" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CH₃</text>
+    <text id="label-title" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Kac (Acetyl-lysine, neutral)</text>
+  </g>
+</svg>
