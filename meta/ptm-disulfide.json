@@ -1,0 +1,49 @@
+{
+  "id": "ptm-disulfide",
+  "name": "Disulfide Bond Bridge (Cys-S-S-Cys)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "metabolism"
+  ],
+  "aliases": [
+    "disulfide",
+    "S-S-bond",
+    "cystine",
+    "redox-switch",
+    "protein-folding",
+    "PDI"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* schematic of an intramolecular or intermolecular **disulfide bond (`Cys–S–S–Cys`)** formed by oxidative cysteine thiol crosslinking in the ER lumen or during redox-regulated protein oligomerization (e.g., plant `NPR1` immunity switch). Bridges two smoothly bowed polypeptide ribbons across paired sulfur medallions.",
+    "parts": {
+      "peptide-left": "Left folded polypeptide strand contributing the first cysteine residue.",
+      "peptide-right": "Right folded polypeptide strand contributing the partner cysteine residue.",
+      "sulfur-left": "Left cysteine sulfur atom (`S`).",
+      "sulfur-right": "Right cysteine sulfur atom (`S`).",
+      "disulfide-bonds": "Covalent `Cβ–S`, central `S–S`, and `S–Cβ` bridge bonds.",
+      "label-title": "Editable `Liberation Sans` `Disulfide Bond (S-S)` title."
+    },
+    "scope": "Structural and redox cysteine crosslink module pairing with `endoplasmic-reticulum` and `ptm-s-nitrosylation`."
+  },
+  "palettes": [
+    {
+      "id": "redox-disulfide-gold",
+      "name": "Structural Biology Sulfur-Gold Disulfide Palette",
+      "rationale": "Universal CPK sulfur yellow-gold (#fde047) medallions lock together cool slate-blue polypeptide ribbons (#cbd5e1).",
+      "fills": {
+        "peptide-left": "#cbd5e1",
+        "peptide-right": "#cbd5e1",
+        "sulfur-left": "#fde047",
+        "sulfur-right": "#fde047",
+        "bond-s-s": "#ca8a04"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ptm-s-nitrosylation",
+      "endoplasmic-reticulum"
+    ]
+  }
+}

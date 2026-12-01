@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f9a8d4 }
+    .c2 { fill:#fce7f3 }
+    .c3 { fill:#fdf2f8 }
+    .c4 { fill:#be185d }
+  </style>
+  <g id="ptm-parylation">
+    <g id="par-linkages">
+      <line id="link-base" class="ink" x1="128" y1="214" x2="128" y2="180" />
+      <line id="link-1-2" class="ink" x1="128" y1="180" x2="128" y2="136" />
+      <line id="link-2-3" class="ink" x1="128" y1="136" x2="104" y2="94" />
+      <line id="link-3-4" class="ink" x1="104" y1="94" x2="80" y2="52" />
+      <line id="link-2-5" class="ink" x1="128" y1="136" x2="168" y2="104" />
+      <line id="link-5-6" class="ink" x1="168" y1="104" x2="196" y2="66" />
+      <line id="link-3-7" class="ink" x1="104" y1="94" x2="138" y2="54" />
+    </g>
+    <circle id="anchor-site" class="solid" cx="128" cy="214" r="5" />
+    <g id="adpr-beads">
+      <circle id="adpr-unit-1" class="c1 ink" cx="128" cy="180" r="17" />
+      <circle id="adpr-unit-2" class="c1 ink" cx="128" cy="136" r="17" />
+      <circle id="adpr-unit-3" class="c1 ink" cx="104" cy="94" r="17" />
+      <circle id="adpr-unit-4" class="c1 ink" cx="80" cy="52" r="17" />
+      <circle id="adpr-unit-5" class="c2 ink" cx="168" cy="104" r="17" />
+      <circle id="adpr-unit-6" class="c2 ink" cx="196" cy="66" r="17" />
+      <circle id="adpr-unit-7" class="c2 ink" cx="138" cy="54" r="17" />
+    </g>
+    <g id="adpr-labels">
+      <text id="label-adpr-1" class="solid" x="128" y="184" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-2" class="solid" x="128" y="140" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-3" class="solid" x="104" y="98" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-4" class="solid" x="80" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-5" class="solid" x="168" y="108" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-6" class="solid" x="196" y="70" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+      <text id="label-adpr-7" class="solid" x="138" y="58" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="9" font-weight="700">ADPr</text>
+    </g>
+    <rect id="par-tag" class="c3 ink" x="164" y="166" width="48" height="24" rx="8" />
+    <text id="label-par" class="c4" x="188" y="183" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">PAR</text>
+    <text id="label-title" class="solid" x="128" y="232" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Poly(ADP-Ribose) (PAR)</text>
+  </g>
+</svg>

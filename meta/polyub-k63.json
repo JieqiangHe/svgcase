@@ -1,0 +1,56 @@
+{
+  "id": "polyub-k63",
+  "name": "K63-Linked Polyubiquitin Chain (Signaling & Repair)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "K63-polyUb",
+    "K63-ubiquitin",
+    "signaling-ubiquitin",
+    "NFkB-ubiquitin",
+    "endocytosis-Ub"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* schematic of a **K63-linked tetraubiquitin chain (`Poly-Ub K63`)** adopting its extended, open beads-on-a-string conformation that serves as a non-degradative molecular scaffold in innate immune signaling, receptor endocytosis, and DNA double-strand break repair.",
+    "parts": {
+      "ub-unit-1": "Proximal ubiquitin unit linked to the target lysine.",
+      "ub-unit-2": "Second linear K63-linked ubiquitin unit.",
+      "ub-unit-3": "Third linear K63-linked ubiquitin unit.",
+      "ub-unit-4": "Distal fourth ubiquitin unit.",
+      "isopeptide-axis": "Linear extended Lys63–Gly76 isopeptide backbone.",
+      "anchor-site": "Basal substrate lysine attachment node at `(128, 222)`.",
+      "linkage-tag": "`K63` topology badge distinguishing signaling K63 from degradative K48."
+    },
+    "scope": "Extended signaling polyubiquitin scaffold contrasting directly with compact `polyub-k48`."
+  },
+  "palettes": [
+    {
+      "id": "signaling-k63-sky",
+      "name": "Signaling Sky-Blue K63 Poly-Ub Palette",
+      "rationale": "Clear sky-blue (#93c5fd) distinguishes non-degradative K63 scaffolding from warm amber degradative K48 chains.",
+      "fills": {
+        "ub-unit-1": "#93c5fd",
+        "ub-unit-2": "#93c5fd",
+        "ub-unit-3": "#93c5fd",
+        "ub-unit-4": "#93c5fd",
+        "linkage-tag": "#eff6ff",
+        "label-k63": "#1d4ed8"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 222
+    },
+    "pairsWith": [
+      "polyub-k48",
+      "mark-ubiquitin",
+      "receptor-kinase-lrr"
+    ]
+  }
+}

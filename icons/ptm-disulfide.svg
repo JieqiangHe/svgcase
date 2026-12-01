@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ptm-disulfide">
+    <path id="peptide-left" class="fill-accent ink" d="M44 48 C68 68 74 96 74 128 C74 160 68 188 44 208 L34 198 C54 180 60 156 60 128 C60 100 54 76 34 58 Z" />
+    <path id="peptide-right" class="fill-accent ink" d="M212 48 C188 68 182 96 182 128 C182 160 188 188 212 208 L222 198 C202 180 196 156 196 128 C196 100 202 76 222 58 Z" />
+    <g id="disulfide-bonds">
+      <line id="bond-cys-left" class="ink" x1="74" y1="128" x2="88" y2="128" />
+      <line id="bond-s-s" class="ink" x1="120" y1="128" x2="136" y2="128" />
+      <line id="bond-cys-right" class="ink" x1="168" y1="128" x2="182" y2="128" />
+    </g>
+    <circle id="sulfur-left" class="fill ink" cx="104" cy="128" r="18" />
+    <circle id="sulfur-right" class="fill ink" cx="152" cy="128" r="18" />
+    <text id="label-s-left" class="solid" x="104" y="135" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">S</text>
+    <text id="label-s-right" class="solid" x="152" y="135" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">S</text>
+    <text id="label-cys-left" class="solid" x="104" y="100" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cys</text>
+    <text id="label-cys-right" class="solid" x="152" y="100" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cys</text>
+    <text id="label-title" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Disulfide Bond (S–S)</text>
+  </g>
+</svg>

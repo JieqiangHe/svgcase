@@ -1,0 +1,54 @@
+{
+  "id": "mark-sumo",
+  "name": "SUMOylation Modification Mark (SUMO)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "epigenetics",
+    "chromatin"
+  ],
+  "aliases": [
+    "SUMO",
+    "SUMO1",
+    "SUMO2",
+    "SUMO3",
+    "SUMOylation",
+    "SIZ1",
+    "ubiquitin-like"
+  ],
+  "description": {
+    "biology": "Attachable **SUMOylation mark (`SUMO`, Small Ubiquitin-like Modifier)** conjugated by E1–UBC9–SIZ1/PIAS enzymes to regulate nuclear transport, chromatin organization, transcription factor stability, and plant abiotic/biotic stress responses. Uses a wide flat-top elongated hexagonal badge (`sumo-head`) clearly distinct from oval `mark-ubiquitin`.",
+    "parts": {
+      "sumo-head": "Elongated horizontal hexagonal badge giving `SUMO` a unique ubiquitin-like silhouette.",
+      "symbol-sumo": "Editable `Liberation Sans` `SUMO` notation.",
+      "tether-stalk": "Vertical isopeptide stalk connecting to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable monomeric `SUMO` tag pairing with `mark-ubiquitin`, `mark-nedd8`, and `transcription-factor`."
+  },
+  "palettes": [
+    {
+      "id": "ubl-sumo-lavender",
+      "name": "Ubiquitin-Like Lavender SUMO Palette",
+      "rationale": "Soft lavender-violet (#c4b5fd) distinguishes nuclear SUMOylation cleanly from amber Ub and mint NEDD8.",
+      "fills": {
+        "sumo-head": "#c4b5fd"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "attachesTo": [
+      "transcription-factor",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-ubiquitin",
+      "mark-nedd8"
+    ]
+  }
+}

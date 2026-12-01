@@ -1,0 +1,51 @@
+{
+  "id": "ptm-prenylation",
+  "name": "C-Terminal Prenylation Lipid Anchor (Farnesyl C15)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "membranes",
+    "metabolism"
+  ],
+  "aliases": [
+    "prenylation",
+    "farnesylation",
+    "geranylgeranylation",
+    "CaaX-box",
+    "isoprenoid-anchor",
+    "ROP-GTPase"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* membrane-anchoring schematic of irreversible **C-terminal protein prenylation** (farnesylation on `CaaX` motifs of Ras/ROP GTPases): a cysteine **thioether sulfur** (`sulfur-node`, lacking the thioester carbonyl of palmitoylation) links directly to a **3-unit C15 farnesyl isoprenoid zigzag chain** (`isoprenoid-chain`) displaying all three hallmark `C=C` alkene double bonds and branched methyl substituents.",
+    "parts": {
+      "anchor-cys": "Upper cysteine (`Cys`) `CaaX` attachment node at `(128, 30)`.",
+      "sulfur-node": "Irreversible thioether sulfur badge (`S`).",
+      "isoprenoid-chain": "Exact 3-isoprene (C15) farnesyl zigzag chain with three `C=C` alkenes and three methyl branches.",
+      "label-title": "Editable `Liberation Sans` `Prenylation (Farnesyl)` title."
+    },
+    "scope": "Irreversible isoprenoid lipid anchor contrasting directly with reversible saturated `ptm-palmitoylation` and extracellular `ptm-gpi-anchor`."
+  },
+  "palettes": [
+    {
+      "id": "lipid-prenyl-olive",
+      "name": "Lipid Anchor Sulfur-Gold & Botanical Olive Prenyl Palette",
+      "rationale": "CPK sulfur-gold (#fde047) tops a distinct botanical olive-teal isoprenoid chain (#0f766e) separating branched prenylation from ochre palmitoylation.",
+      "fills": {
+        "sulfur-node": "#fde047",
+        "isoprenoid-chain": "#0f766e"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-cys",
+      "x": 128,
+      "y": 30
+    },
+    "pairsWith": [
+      "membrane-bilayer",
+      "ptm-palmitoylation",
+      "ptm-gpi-anchor"
+    ]
+  }
+}

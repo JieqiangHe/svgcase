@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ptm-prenylation">
+    <line id="cys-bond" class="ink" x1="128" y1="30" x2="128" y2="40" />
+    <circle id="anchor-cys" class="solid" cx="128" cy="30" r="5" />
+    <text id="label-cys" class="solid" x="154" y="35" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cys</text>
+    <g id="isoprenoid-chain">
+      <path id="prenyl-backbone" class="ink" fill="none" d="M128 72 L116 84 L140 96 L116 108 L140 120 L116 132 L140 144 L116 156 L140 168 L116 180 L140 192 L116 204" />
+      <line id="isoprene-db-1" class="ink" x1="136" y1="104" x2="122" y2="111" />
+      <line id="isoprene-db-2" class="ink" x1="136" y1="152" x2="122" y2="159" />
+      <line id="isoprene-db-3" class="ink" x1="136" y1="200" x2="122" y2="207" />
+      <line id="methyl-branch-1" class="ink" x1="116" y1="108" x2="98" y2="108" />
+      <line id="methyl-branch-2" class="ink" x1="116" y1="156" x2="98" y2="156" />
+      <line id="methyl-branch-3" class="ink" x1="116" y1="204" x2="98" y2="204" />
+      <line id="methyl-branch-4" class="ink" x1="116" y1="204" x2="132" y2="214" />
+    </g>
+    <circle id="sulfur-node" class="fill-accent ink" cx="128" cy="56" r="16" />
+    <text id="label-sulfur" class="solid" x="128" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">S</text>
+    <text id="label-title" class="solid" x="128" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">Prenylation (Farnesyl)</text>
+  </g>
+</svg>

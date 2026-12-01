@@ -1,0 +1,63 @@
+{
+  "id": "ptm-parylation",
+  "name": "Poly(ADP-Ribose) Branched Chain (PARylation)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "epigenetics",
+    "chromatin"
+  ],
+  "aliases": [
+    "PAR",
+    "PARylation",
+    "ADP-ribosylation",
+    "PARP1",
+    "PARG",
+    "DNA-damage-response"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* schematic of **poly(ADP-ribosyl)ation (`PARylation` / `PAR`)** synthesized by PARP1/2 at DNA strand breaks and relaxed chromatin loci: a branched polymeric bead-chain of covalently linked `ADP-ribose` (`ADPr`) units radiating from a Glu/Asp/Ser target site (`(128, 214)`) to recruit DNA-repair factors and remodelers.",
+    "parts": {
+      "adpr-beads": "Seven branched `ADP-ribose` (`ADPr`) polymer units distinguishing linear stem beads from secondary branches.",
+      "adpr-labels": "Editable `Liberation Sans` `ADPr` unit labels.",
+      "par-linkages": "2′-1″ ribose–ribose linear and 2″-1‴ branching glycosidic bonds.",
+      "anchor-site": "Basal target-residue attachment node at `(128, 214)`.",
+      "par-tag": "`PAR` summary badge for rapid recognition at thumbnail scale.",
+      "label-title": "Editable `Liberation Sans` `Poly(ADP-Ribose) (PAR)` title."
+    },
+    "scope": "Branched anionic ADP-ribose polymer pairing with `nucleosome-ptm`, `chromatin-remodeler`, and `dna-duplex`."
+  },
+  "palettes": [
+    {
+      "id": "ddr-par-magenta",
+      "name": "DNA Damage Response Magenta-Rose PAR Palette",
+      "rationale": "Signature magenta-rose main chain (#f9a8d4) with soft blush side branches (#fce7f3) makes branched PARylation unmistakably distinct from poly-Ub and N-glycans.",
+      "fills": {
+        "adpr-unit-1": "#f9a8d4",
+        "adpr-unit-2": "#f9a8d4",
+        "adpr-unit-3": "#f9a8d4",
+        "adpr-unit-4": "#f9a8d4",
+        "adpr-unit-5": "#fce7f3",
+        "adpr-unit-6": "#fce7f3",
+        "adpr-unit-7": "#fce7f3",
+        "par-tag": "#fdf2f8",
+        "label-par": "#be185d"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 214
+    },
+    "attachesTo": [
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "chromatin-remodeler",
+      "dna-duplex",
+      "atp-molecule"
+    ]
+  }
+}

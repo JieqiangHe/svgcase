@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ptm-gpi-anchor">
+    <g id="gpi-linkages">
+      <line id="link-cterm-etnp" class="ink" x1="128" y1="26" x2="128" y2="48" />
+      <line id="link-etnp-man3" class="ink" x1="128" y1="48" x2="128" y2="74" />
+      <line id="link-man3-man2" class="ink" x1="128" y1="74" x2="100" y2="88" />
+      <line id="link-man2-man1" class="ink" x1="100" y1="88" x2="128" y2="102" />
+      <line id="link-man1-glcn" class="ink" x1="128" y1="102" x2="128" y2="126" />
+      <line id="link-glcn-ino" class="ink" x1="128" y1="126" x2="128" y2="152" />
+      <line id="link-ino-p" class="ink" x1="128" y1="152" x2="128" y2="176" />
+      <path id="link-glycerol" class="ink" fill="none" d="M128 176 V186 M112 186 H144" />
+    </g>
+    <g id="phospholipid-tails">
+      <path id="acyl-tail-left" class="ink" fill="none" d="M112 186 L106 196 L118 206 L106 216 L116 226" />
+      <path id="acyl-tail-right" class="ink" fill="none" d="M144 186 L138 196 L150 206 L138 216 L148 226" />
+    </g>
+    <circle id="anchor-cterm" class="solid" cx="128" cy="26" r="5" />
+    <text id="label-cterm" class="solid" x="162" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">C-term</text>
+    <circle id="etnp-phosphate" class="fill ink" cx="128" cy="48" r="9" />
+    <text id="label-etnp" class="solid" x="160" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">EtNP</text>
+    <g id="mannose-core">
+      <circle id="man-3" class="fill-accent ink" cx="128" cy="74" r="9" />
+      <circle id="man-2" class="fill-accent ink" cx="100" cy="88" r="9" />
+      <circle id="man-1" class="fill-accent ink" cx="128" cy="102" r="9" />
+    </g>
+    <rect id="glcn-residue" class="fill-deep ink" x="119" y="117" width="18" height="18" />
+    <polygon id="inositol-ring" class="fill ink" points="128,141 139,147 139,157 128,163 117,157 117,147" />
+    <circle id="pi-phosphate" class="fill-accent ink" cx="128" cy="176" r="9" />
+    <text id="label-pi-p" class="solid" x="128" y="180" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">P</text>
+    <text id="label-man" class="solid" x="72" y="92" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">Man₃</text>
+    <text id="label-glcn" class="solid" x="160" y="130" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">GlcN</text>
+    <text id="label-ino" class="solid" x="158" y="156" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">Ino</text>
+  </g>
+</svg>

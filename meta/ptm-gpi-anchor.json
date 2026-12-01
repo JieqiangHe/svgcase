@@ -1,0 +1,58 @@
+{
+  "id": "ptm-gpi-anchor",
+  "name": "GPI Membrane Anchor (Glycosylphosphatidylinositol)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "membranes",
+    "plant-cells"
+  ],
+  "aliases": [
+    "GPI-anchor",
+    "glycosylphosphatidylinositol",
+    "GPI-AP",
+    "outer-leaflet-anchor"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* vertical schematic of a **glycosylphosphatidylinositol (`GPI`) membrane anchor** that tethers extracellular/apoplastic proteins (such as plant COBRA, FLA, and SKU5) to the outer plasma-membrane leaflet: C-terminal amide linkage → phosphoethanolamine (`EtNP`) → SNFG trimannose (`Man3`) → glucosamine (`GlcN`) → `myo`-inositol hexagon (`Ino`) → phosphodiester (`P`) → dual zigzag phospholipid fatty-acyl tails.",
+    "parts": {
+      "anchor-cterm": "Upper protein C-terminal attachment node at `(128, 26)`.",
+      "etnp-phosphate": "Phosphoethanolamine (`EtNP`) ethanolamine-phosphate linker.",
+      "mannose-core": "SNFG trimannosyl (`Man3`) glycan bridge.",
+      "glcn-residue": "SNFG glucosamine (`GlcN`) non-acetylated hexosamine square.",
+      "inositol-ring": "`myo`-Inositol six-membered cyclitol ring (`Ino`).",
+      "pi-phosphate": "Phosphatidylinositol phosphodiester headgroup (`P`).",
+      "phospholipid-tails": "Dual hydrophobic fatty-acyl zigzag tails inserting into the outer membrane leaflet.",
+      "gpi-linkages": "Covalent glycan and glycerol backbone connectors."
+    },
+    "scope": "Extracellular outer-leaflet glycolipid anchor pairing with `membrane-bilayer`, `ptm-n-glycan`, and cytosolic `ptm-palmitoylation`."
+  },
+  "palettes": [
+    {
+      "id": "snfg-gpi-anchor",
+      "name": "SNFG Glycan & Phospholipid GPI Palette",
+      "rationale": "Combines SNFG green mannose (#22c55e) and blue GlcN (#3b82f6) with warm gold phosphates (#fde68a), pale ivory inositol (#f8fafc), and ochre acyl tails (#b45309).",
+      "fills": {
+        "etnp-phosphate": "#fde68a",
+        "mannose-core": "#22c55e",
+        "glcn-residue": "#3b82f6",
+        "inositol-ring": "#f1f5f9",
+        "pi-phosphate": "#fde68a",
+        "phospholipid-tails": "#b45309"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-cterm",
+      "x": 128,
+      "y": 26
+    },
+    "pairsWith": [
+      "membrane-bilayer",
+      "ptm-n-glycan",
+      "ptm-palmitoylation",
+      "ptm-prenylation"
+    ]
+  }
+}

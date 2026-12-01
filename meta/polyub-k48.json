@@ -1,0 +1,58 @@
+{
+  "id": "polyub-k48",
+  "name": "K48-Linked Polyubiquitin Chain (Proteasomal Degradation)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "Poly-Ub",
+    "K48-polyUb",
+    "K48-ubiquitin",
+    "polyubiquitination",
+    "UPS",
+    "degron"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* schematic of a **K48-linked tetraubiquitin chain (`Poly-Ub K48`)** adopting its characteristic compact, closed zigzag topology that targets modified substrates to the **26S proteasome** (`proteasome-26s`) for ATP-dependent proteolysis.",
+    "parts": {
+      "ub-unit-1": "Proximal ubiquitin capsule conjugated to the substrate lysine.",
+      "ub-unit-2": "Second ubiquitin unit linked via Lys48 isopeptide bond.",
+      "ub-unit-3": "Third ubiquitin unit in alternating zigzag pack.",
+      "ub-unit-4": "Distal fourth ubiquitin unit completing the canonical tetra-Ub degron.",
+      "isopeptide-links": "Alternating Lys48–Gly76 isopeptide linkages giving compact zigzag architecture.",
+      "anchor-site": "Basal substrate lysine attachment node at `(128, 220)`.",
+      "linkage-tag": "`K48` topology badge distinguishing degradative K48 from linear K63 chains."
+    },
+    "scope": "Compact degradative polyubiquitin chain pairing directly with `proteasome-26s`, `polyub-k63`, and `mark-ubiquitin`."
+  },
+  "palettes": [
+    {
+      "id": "ups-k48-amber",
+      "name": "UPS Degradation Warm Amber K48 Palette",
+      "rationale": "Warm terracotta-amber (#fdba74) distinguishes degradative K48 polyubiquitin cleanly from sky-blue signaling K63 chains.",
+      "fills": {
+        "ub-unit-1": "#fdba74",
+        "ub-unit-2": "#fdba74",
+        "ub-unit-3": "#fdba74",
+        "ub-unit-4": "#fdba74",
+        "linkage-tag": "#fff7ed",
+        "label-k48": "#c2410c"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 220
+    },
+    "pairsWith": [
+      "proteasome-26s",
+      "polyub-k63",
+      "mark-ubiquitin",
+      "mark-nedd8"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ptm-palmitoylation">
+    <line id="cys-bond" class="ink" x1="128" y1="30" x2="128" y2="40" />
+    <circle id="anchor-cys" class="solid" cx="128" cy="30" r="5" />
+    <text id="label-cys" class="solid" x="154" y="35" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cys</text>
+    <line id="thioester-s-c" class="ink" x1="128" y1="72" x2="128" y2="86" />
+    <g id="thioester-carbonyl">
+      <line id="carbonyl-db-1" class="ink" x1="128" y1="83" x2="152" y2="83" />
+      <line id="carbonyl-db-2" class="ink" x1="128" y1="89" x2="152" y2="89" />
+    </g>
+    <text id="label-carbonyl-o" class="solid" x="163" y="91" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <path id="palmitoyl-acyl-chain" class="ink" fill="none" d="M128 86 L114 102 L142 118 L114 134 L142 150 L114 166 L142 182 L114 198" />
+    <circle id="sulfur-node" class="fill-accent ink" cx="128" cy="56" r="16" />
+    <text id="label-sulfur" class="solid" x="128" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">S</text>
+    <text id="label-title" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">S-Palmitoylation (C16)</text>
+  </g>
+</svg>

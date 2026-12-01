@@ -1,0 +1,51 @@
+{
+  "id": "ptm-s-nitrosylation",
+  "name": "S-Nitrosylation Redox Mark (S-NO / SNO)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "metabolism",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "SNO",
+    "S-nitrosylation",
+    "S-nitrosothiol",
+    "nitric-oxide",
+    "redox-PTM",
+    "NPR1-SNO"
+  ],
+  "description": {
+    "biology": "Attachable **cysteine S-nitrosylation redox mark (`S–NO` / `SNO`)** encoding nitric-oxide (`NO`) signaling on reactive protein thiols (such as plant salicylic-acid immunity regulator `NPR1` and metabolic enzymes). Preserves the authentic bent `C–S–NO` (~115°) nitrosothiol geometry linking a sulfur circle (`sulfur-head`) to a nitric-oxide capsule (`no-head`) from anchor `(128, 200)`.",
+    "parts": {
+      "sulfur-head": "Reactive cysteine thiol sulfur medallion (`S`).",
+      "no-head": "Covalent nitric-oxide (`NO`) nitrosyl capsule angled at authentic ~115° geometry.",
+      "tether-stalk": "Bent covalent `Cβ–S–NO` linkage anchored to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal cysteine target-site node at `(128, 200)`.",
+      "label-title": "Editable `Liberation Sans` `S-Nitrosylation (SNO)` title."
+    },
+    "scope": "Attachable cysteine redox-signaling PTM pin pairing with `ptm-disulfide` and `salicylic-acid`."
+  },
+  "palettes": [
+    {
+      "id": "redox-sno-gold-sky",
+      "name": "Redox Signaling Sulfur-Gold & Nitric-Oxide Sky Palette",
+      "rationale": "CPK sulfur-gold (#fde047) paired with luminous nitric-oxide sky-blue (#7dd3fc) immediately communicates S-nitrosothiol chemistry.",
+      "fills": {
+        "sulfur-head": "#fde047",
+        "no-head": "#7dd3fc"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "pairsWith": [
+      "ptm-disulfide",
+      "salicylic-acid"
+    ]
+  }
+}

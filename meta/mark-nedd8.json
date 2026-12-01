@@ -1,0 +1,49 @@
+{
+  "id": "mark-nedd8",
+  "name": "NEDDylation Modification Mark (NEDD8 / RUB1)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "NEDD8",
+    "RUB1",
+    "NEDDylation",
+    "Cullin-RING",
+    "SCF-complex",
+    "CSN-deneddylation"
+  ],
+  "description": {
+    "biology": "Attachable **NEDDylation (`NEDD8` / plant `RUB1`)** ubiquitin-like modifier conjugated onto Cullin subunits to switch on Cullin-RING E3 ubiquitin ligases (CRLs), including plant hormone SCF receptors (`TIR1`, `COI1`, `SLY1/GID1`) and COP9 signalosome (`CSN`) deneddylation cycles. Uses a distinctive peaked-roof pentagonal badge (`nedd8-head`) anchored to `(128, 200)`.",
+    "parts": {
+      "nedd8-head": "Peaked-crest pentagonal badge distinguishing `NEDD8` from `Ub` and `SUMO`.",
+      "symbol-nedd8": "Editable `Liberation Sans` `NEDD8` notation.",
+      "tether-stalk": "Vertical covalent isopeptide stalk connecting to `(128, 200)`.",
+      "anchor-site": "Solid `r = 5 px` basal attachment node at `(128, 200)`."
+    },
+    "scope": "Attachable `NEDD8`/`RUB1` switch tag pairing with `polyub-k48`, `mark-ubiquitin`, and `auxin-iaa` / `jasmonoyl-isoleucine` SCF pathways."
+  },
+  "palettes": [
+    {
+      "id": "crl-nedd8-jade",
+      "name": "CRL Activation Mint-Jade NEDD8 Palette",
+      "rationale": "Crisp jade-mint (#6ee7b7) signals Cullin-RING E3 ligase activation while contrasting cleanly with lavender SUMO and amber K48 poly-Ub.",
+      "fills": {
+        "nedd8-head": "#6ee7b7"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 200
+    },
+    "pairsWith": [
+      "mark-ubiquitin",
+      "polyub-k48",
+      "mark-sumo"
+    ]
+  }
+}

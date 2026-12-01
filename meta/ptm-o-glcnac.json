@@ -1,0 +1,54 @@
+{
+  "id": "ptm-o-glcnac",
+  "name": "O-GlcNAc Modification Mark (SNFG Blue Square)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "epigenetics",
+    "metabolism"
+  ],
+  "aliases": [
+    "O-GlcNAc",
+    "O-GlcNAcylation",
+    "OGT",
+    "OGA",
+    "SECRET-AGENT",
+    "SEC",
+    "SNFG-GlcNAc"
+  ],
+  "description": {
+    "biology": "Canonical **SNFG (Symbol Nomenclature for Glycans)** schematic for dynamic nucleocytoplasmic **O-GlcNAcylation**: a single unextended `N`-acetylglucosamine square (`glcnac-square`, strict SNFG cobalt blue) attached via an O-glycosidic bond to Ser/Thr residues by OGT (or plant SECRET AGENT) in direct nutrient-sensing crosstalk with phosphorylation (`mark-phospho`).",
+    "parts": {
+      "glcnac-square": "Unencumbered SNFG square representing monomeric `GlcNAc`.",
+      "tether-stalk": "Vertical O-glycosidic linkage descending to the Ser/Thr target site.",
+      "anchor-site": "Basal Ser/Thr target-site anchor node at `(128, 196)`.",
+      "label-oglcnac": "Editable `Liberation Sans` `O-GlcNAc` notation."
+    },
+    "scope": "Standalone attachable SNFG `O-GlcNAc` mark pairing with `mark-phospho` (Ser/Thr Yin-Yang competition) and `ptm-n-glycan`."
+  },
+  "palettes": [
+    {
+      "id": "snfg-glcnac-blue",
+      "name": "SNFG Standard Cobalt-Blue O-GlcNAc Palette",
+      "rationale": "Mandatory SNFG blue square (#3b82f6) for N-acetylglucosamine ensuring instant glycobiology recognition.",
+      "fills": {
+        "glcnac-square": "#3b82f6"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 196
+    },
+    "attachesTo": [
+      "transcription-factor",
+      "nucleosome-ptm"
+    ],
+    "pairsWith": [
+      "mark-phospho",
+      "ptm-n-glycan"
+    ]
+  }
+}

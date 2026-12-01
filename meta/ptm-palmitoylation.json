@@ -1,0 +1,56 @@
+{
+  "id": "ptm-palmitoylation",
+  "name": "S-Palmitoylation Lipid Anchor (S-Acylation, C16)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "membranes",
+    "metabolism"
+  ],
+  "aliases": [
+    "palmitoylation",
+    "S-acylation",
+    "S-palmitoyl",
+    "DHHC",
+    "PAT",
+    "lipid-anchor"
+  ],
+  "description": {
+    "biology": "Canonical *Cell* / *Nature Reviews* membrane-anchoring schematic of reversible **S-palmitoylation (S-acylation)** catalyzed by DHHC/PAT acyltransferases: a cysteine **thioester linkage** (`sulfur-node` + `thioester-carbonyl` `C=O`) tethers an unbranched saturated **16-carbon hydrophobic zigzag palmitoyl tail** (`palmitoyl-acyl-chain`) that inserts vertically into a plasma-membrane leaflet (`membrane-bilayer`).",
+    "parts": {
+      "anchor-cys": "Upper cysteine (`Cys`) protein attachment node at `(128, 30)`.",
+      "sulfur-node": "Cysteine thioester sulfur badge (`S`).",
+      "thioester-carbonyl": "Labile thioester `C=O` double bond distinguishing reversible S-palmitoylation from irreversible thioether prenylation.",
+      "label-carbonyl-o": "CPK thioester carbonyl oxygen (`O`).",
+      "palmitoyl-acyl-chain": "Unbranched saturated C16 hydrophobic zigzag acyl tail for lipid-bilayer insertion.",
+      "label-title": "Editable `Liberation Sans` `S-Palmitoylation (C16)` title."
+    },
+    "scope": "Reversible fatty-acyl membrane anchor pairing directly with `membrane-bilayer`, `ptm-prenylation`, and `ptm-gpi-anchor`."
+  },
+  "palettes": [
+    {
+      "id": "lipid-palmitoyl-amber",
+      "name": "Lipid Anchor Sulfur-Gold & Ochre Palmitoyl Palette",
+      "rationale": "CPK sulfur-gold (#fde047) and crimson thioester oxygen (#b91c1c) top a warm hydrophobic ochre-brown acyl chain (#b45309).",
+      "fills": {
+        "sulfur-node": "#fde047",
+        "thioester-carbonyl": "#b91c1c",
+        "label-carbonyl-o": "#b91c1c",
+        "palmitoyl-acyl-chain": "#b45309",
+        "thioester-s-c": "#b45309"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-cys",
+      "x": 128,
+      "y": 30
+    },
+    "pairsWith": [
+      "membrane-bilayer",
+      "ptm-prenylation",
+      "ptm-gpi-anchor"
+    ]
+  }
+}

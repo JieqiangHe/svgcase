@@ -1,0 +1,61 @@
+{
+  "id": "ptm-n-glycan",
+  "name": "N-Linked Glycan Tree (SNFG Complex Biantennary)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "membranes",
+    "plant-cells"
+  ],
+  "aliases": [
+    "N-glycan",
+    "N-glycosylation",
+    "SNFG",
+    "oligosaccharide",
+    "Asn-glycan",
+    "ER-Golgi-glycan"
+  ],
+  "description": {
+    "biology": "Canonical **SNFG (Symbol Nomenclature for Glycans)** complex biantennary **N-linked glycan** attached to an asparagine (`Asn`) sequon (`N–X–S/T`) on secreted proteins and plasma-membrane receptors (`LRR-RLK`). Encodes exact monosaccharide topology: chitobiose core (`2 × GlcNAc` blue squares) with core `Fuc` (red triangle), branching `Man3` trimannosyl core (green circles), antennae `GlcNAc` (blue squares), `Gal` (yellow circles), and terminal `Neu5Ac` sialic acid caps (purple diamonds).",
+    "parts": {
+      "glcnac-residues": "SNFG square `GlcNAc` (N-acetylglucosamine) residues in the chitobiose stem and biantennary branches.",
+      "core-fucose": "SNFG triangular core fucose (`Fuc`) attached to the proximal `GlcNAc`.",
+      "mannose-core": "SNFG circular trimannosyl (`Man3`) Y-branching core.",
+      "galactose-residues": "SNFG circular galactose (`Gal`) sub-terminal antenna residues.",
+      "sialic-acid-caps": "SNFG diamond terminal sialic acid (`Neu5Ac`) caps.",
+      "glycosidic-bonds": "Covalent glycosidic linkages connecting the oligosaccharide tree.",
+      "anchor-asn": "Basal asparagine (`Asn`) N-glycosidic attachment node at `(128, 224)`."
+    },
+    "scope": "Standard SNFG complex N-glycan tree for ER/Golgi maturation and extracellular receptor diagrams. Pairs with `golgi-apparatus`, `endoplasmic-reticulum`, `receptor-kinase-lrr`, and `ptm-o-glcnac`."
+  },
+  "palettes": [
+    {
+      "id": "snfg-international-glycan",
+      "name": "SNFG International Glycobiology Standard Palette",
+      "rationale": "Follows the mandatory Symbol Nomenclature for Glycans (SNFG) color specification: GlcNAc blue (#3b82f6), Man green (#22c55e), Gal yellow (#facc15), Neu5Ac purple (#a855f7), and Fuc red (#ef4444).",
+      "fills": {
+        "glcnac-residues": "#3b82f6",
+        "core-fucose": "#ef4444",
+        "mannose-core": "#22c55e",
+        "galactose-residues": "#facc15",
+        "sialic-acid-caps": "#a855f7"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-asn",
+      "x": 128,
+      "y": 224
+    },
+    "attachesTo": [
+      "receptor-kinase-lrr"
+    ],
+    "pairsWith": [
+      "golgi-apparatus",
+      "endoplasmic-reticulum",
+      "ptm-o-glcnac",
+      "ptm-gpi-anchor"
+    ]
+  }
+}

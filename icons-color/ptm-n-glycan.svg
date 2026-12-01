@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#3b82f6 }
+    .c2 { fill:#ef4444 }
+    .c3 { fill:#22c55e }
+    .c4 { fill:#facc15 }
+    .c5 { fill:#a855f7 }
+  </style>
+  <g id="ptm-n-glycan">
+    <g id="glycosidic-bonds">
+      <line id="bond-asn-glcnac1" class="ink" x1="128" y1="224" x2="128" y2="198" />
+      <line id="bond-glcnac1-fuc" class="ink" x1="128" y1="198" x2="164" y2="198" />
+      <line id="bond-glcnac1-glcnac2" class="ink" x1="128" y1="198" x2="128" y2="168" />
+      <line id="bond-glcnac2-mancore" class="ink" x1="128" y1="168" x2="128" y2="138" />
+      <line id="bond-mancore-manl" class="ink" x1="128" y1="138" x2="82" y2="112" />
+      <line id="bond-mancore-manr" class="ink" x1="128" y1="138" x2="174" y2="112" />
+      <line id="bond-arm-left" class="ink" x1="82" y1="112" x2="82" y2="30" />
+      <line id="bond-arm-right" class="ink" x1="174" y1="112" x2="174" y2="30" />
+    </g>
+    <circle id="anchor-asn" class="solid" cx="128" cy="224" r="5" />
+    <text id="label-asn" class="solid" x="150" y="229" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Asn</text>
+    <g id="glcnac-residues">
+      <rect id="glcnac-1" class="c1 ink" x="118" y="188" width="20" height="20" />
+      <rect id="glcnac-2" class="c1 ink" x="118" y="158" width="20" height="20" />
+      <rect id="glcnac-arm-l" class="c1 ink" x="72" y="74" width="20" height="20" />
+      <rect id="glcnac-arm-r" class="c1 ink" x="164" y="74" width="20" height="20" />
+    </g>
+    <polygon id="core-fucose" class="c2 ink" points="166,188 178,208 154,208" />
+    <g id="mannose-core">
+      <circle id="man-core" class="c3 ink" cx="128" cy="138" r="10" />
+      <circle id="man-arm-l" class="c3 ink" cx="82" cy="112" r="10" />
+      <circle id="man-arm-r" class="c3 ink" cx="174" cy="112" r="10" />
+    </g>
+    <g id="galactose-residues">
+      <circle id="gal-arm-l" class="c4 ink" cx="82" cy="56" r="10" />
+      <circle id="gal-arm-r" class="c4 ink" cx="174" cy="56" r="10" />
+    </g>
+    <g id="sialic-acid-caps">
+      <polygon id="sia-arm-l" class="c5 ink" points="82,20 94,30 82,40 70,30" />
+      <polygon id="sia-arm-r" class="c5 ink" points="174,20 186,30 174,40 162,30" />
+    </g>
+  </g>
+</svg>
