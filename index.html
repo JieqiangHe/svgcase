@@ -69,7 +69,8 @@
 
 html, body {
   margin: 0;
-  min-height: 100%;
+  height: 100%;
+  overflow: hidden;
   background: var(--view);
   color: var(--fg);
   font: 13px/1.5 var(--font-sans);
@@ -77,6 +78,7 @@ html, body {
 }
 
 body {
+  height: 100dvh;
   display: flex;
   flex-direction: column;
 }
@@ -127,7 +129,7 @@ code {
   font: 11.5px/1.35 var(--font-mono);
   padding: 1px 4px;
   border-radius: 4px;
-  background: var(--side);
+  background: var(--view);
   box-shadow: inset 0 0 0 1px var(--h4b);
   color: var(--fg);
 }
@@ -145,7 +147,7 @@ code {
 }
 
 /* ---------- motion ---------- */
-button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
+button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card, .swatch-chip {
   transition: background-color .15s, color .15s, border-color .15s, box-shadow .16s, opacity .15s;
 }
 ::view-transition-old(root), ::view-transition-new(root) {
@@ -158,16 +160,14 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 
 /* ---------- header ---------- */
 .topbar {
-  position: sticky;
-  top: 0;
+  flex: none;
   z-index: 25;
   background: var(--bar);
   border-bottom: 1px solid var(--line);
 }
 .topbar-inner {
-  max-width: 1340px;
-  margin: 0 auto;
-  padding: 9px 22px;
+  width: 100%;
+  padding: 9px 18px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -178,12 +178,14 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   display: inline-flex;
   align-items: center;
   text-decoration: none;
+  color: var(--fg);
+  border-radius: 5px;
+  flex: none;
 }
 .brand-logo {
   height: 23px;
   width: auto;
   display: block;
-  color: var(--fg);
 }
 
 .controls {
@@ -193,46 +195,51 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   gap: 8px;
 }
 
-/* Search box */
+/* Search box (matched 30 px height, 1 px border, 7 px radius & recessed track with sliders) */
 .search-wrap {
   position: relative;
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  height: 30px;
 }
 .search-icon {
   position: absolute;
-  left: 8px;
-  width: 14px;
-  height: 14px;
+  left: 9px;
+  width: 13.5px;
+  height: 13.5px;
   stroke: var(--t3);
   fill: none;
   stroke-width: 1.5;
   pointer-events: none;
 }
 .search-input {
-  width: 224px;
-  height: 28px;
-  padding: 0 30px 0 27px;
-  border-radius: 6px;
+  width: 168px;
+  height: 30px;
+  padding: 0 28px 0 27px;
+  border-radius: 7px;
   border: 1px solid var(--btnb);
-  background: var(--btn);
+  background: var(--view);
   color: var(--fg);
-  font-size: 12.5px;
+  font-size: 12px;
+  line-height: 1;
+  transition: border-color .15s, background-color .15s;
 }
 .search-input::placeholder { color: var(--t3); }
 .search-input:focus {
   outline: none;
   border-color: var(--onb);
+  background: var(--btn);
 }
 .search-kbd {
   position: absolute;
   right: 6px;
+  background: var(--btn);
   pointer-events: none;
 }
 .search-input:focus ~ .search-kbd { display: none; }
 .search-clear {
   position: absolute;
-  right: 4px;
+  right: 5px;
   width: 20px;
   height: 20px;
   padding: 0;
@@ -245,93 +252,201 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 .search-clear:hover { background: var(--btnh); color: var(--fg); }
 
-/* Recessed segmented toggle (matched 28 px height with search input) */
+/* Recessed sliding segmented toggle (identical 30 px box framing as search input) */
 .seg {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  height: 28px;
-  gap: 2px;
+  height: 30px;
   padding: 2px;
-  border-radius: 6px;
+  border: 1px solid var(--btnb);
+  border-radius: 7px;
   background: var(--view);
-  box-shadow: inset 0 0 0 1px var(--btnb);
+  user-select: none;
+}
+.seg-thumb {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 0;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  pointer-events: none;
+  z-index: 0;
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), width .2s cubic-bezier(.2, .8, .2, 1);
 }
 .seg button {
+  position: relative;
+  z-index: 1;
   height: 24px;
   padding: 0 10px;
   border: 0;
-  border-radius: 4px;
+  border-radius: 5px;
   background: transparent;
   color: var(--h4);
   font-size: 12px;
   font-weight: 500;
+  line-height: 1;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  white-space: nowrap;
 }
 .seg button:hover { background: transparent; color: var(--fg); }
-.seg button.on {
-  background: var(--btn);
-  color: var(--fg);
-  box-shadow: var(--sh);
+.seg button.on { background: transparent; color: var(--fg); }
+.seg.seg-icon button {
+  width: 28px;
+  padding: 0;
 }
-
-.nav-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  height: 28px;
-  padding: 0 8px;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--h4);
-  text-decoration: none;
-}
-.nav-link svg {
-  width: 11px;
-  height: 11px;
+.seg button svg {
+  width: 13.5px;
+  height: 13.5px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.nav-link:hover { background: var(--btnh); color: var(--fg); }
 
-.icon-btn {
+/* Single-slot recessed pill for GitHub link (matches .seg track + thumb elevation) */
+.seg-single .gh-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 28px;
-  height: 28px;
-  padding: 0;
+  height: 24px;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  color: var(--h4);
+  text-decoration: none;
+  flex: none;
+  transition: background-color .15s, color .15s;
+}
+.seg-single .gh-link:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.seg-single .gh-link svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+  fill: currentColor;
+}
+
+/* Compact sliding toggle variant (used for grid density inside center toolbar) */
+.seg-sm {
+  height: 26px;
+  border-radius: 6px;
+}
+.seg-sm .seg-thumb {
+  border-radius: 4px;
+}
+.seg-sm button {
+  height: 20px;
+  border-radius: 4px;
+}
+.seg-sm.seg-icon button {
+  width: 24px;
+}
+.seg-sm button svg {
+  width: 12.5px;
+  height: 12.5px;
+}
+
+/* ---------- 3-pane fixed-viewport workbench ---------- */
+.workbench {
+  flex: 1;
+  min-height: 0;
   display: grid;
-  place-items: center;
-  border: 0;
+  grid-template-columns: 208px minmax(0, 1fr) 388px;
+  overflow: hidden;
+}
+
+/* ---------- left sidebar (categories & element kind) ---------- */
+.sidebar {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  background: var(--side);
+  border-right: 1px solid var(--line);
+  padding: 12px 10px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.side-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.side-head {
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--t3);
+}
+.side-head em {
+  font-style: normal;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.kind-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.kind-btn {
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid transparent;
   border-radius: 6px;
   background: transparent;
   color: var(--h4);
-}
-.icon-btn:hover { background: var(--btnh); color: var(--fg); }
-.icon-btn svg {
-  width: 15px;
-  height: 15px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.3;
-}
-.icon-btn .half { fill: currentColor; stroke: none; }
-
-/* ---------- category strip ---------- */
-.catbar {
-  max-width: 1340px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 10px 22px 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 2px;
+  justify-content: space-between;
+  gap: 4px;
 }
-.cat-btn {
-  padding: 6px 7px;
+.kind-btn:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.kind-btn.on {
+  background: var(--btn);
+  border-color: var(--btnb);
+  color: var(--fg);
+  box-shadow: var(--sh);
+}
+.kind-btn em {
+  font-style: normal;
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.kind-btn.on em { color: var(--onb); }
+
+.side-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.side-item {
+  width: 100%;
+  height: 28px;
+  padding: 0 8px;
   border: 1px solid transparent;
   border-radius: 6px;
   background: transparent;
@@ -339,59 +454,175 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-size: 12px;
   font-weight: 500;
   line-height: 1;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
 }
-.cat-btn:hover {
-  background: var(--bar);
+.side-item:hover {
+  background: var(--btnh);
   color: var(--fg);
 }
-.cat-btn.on {
+.side-item.on {
   background: var(--btn);
   border-color: var(--btnb);
   color: var(--fg);
   box-shadow: var(--sh);
 }
-.cat-btn em {
+.side-item.dim { opacity: 0.48; }
+.side-item span {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.side-item em {
+  flex: none;
   font-style: normal;
   font-size: 11px;
   font-weight: 400;
-  line-height: 1;
   color: var(--t3);
   font-variant-numeric: tabular-nums;
 }
-.cat-btn.on em { color: var(--onb); }
-.match-count {
-  margin-left: auto;
-  padding-left: 8px;
-  font-size: 11.5px;
-  color: var(--t3);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+.side-item.on em { color: var(--onb); }
+
+/* ---------- center catalog pane ---------- */
+.catalog-wrap {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--view);
 }
 
-/* ---------- workspace ---------- */
-.workspace {
-  flex: 1;
-  max-width: 1340px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 8px 22px 32px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 392px;
-  gap: 16px;
-  align-items: start;
+.grid-bar {
+  flex: none;
+  padding: 8px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--view);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
-@media (max-width: 980px) {
-  .workspace { grid-template-columns: 1fr; }
+.grid-status {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.grid-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--fg);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.grid-count {
+  flex: none;
+  font: 500 11px/1 var(--font-mono);
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.clear-filters-btn {
+  flex: none;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 5px;
+  border: 1px solid var(--btnb);
+  background: var(--btn);
+  color: var(--h4);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+}
+.clear-filters-btn:hover {
+  border-color: var(--onb);
+  color: var(--fg);
+}
+.grid-tools {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Single-row horizontal category strip shown when left sidebar collapses (<= 1040px) */
+.compact-cats {
+  display: none;
+  flex: none;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bar);
+  overflow-x: auto;
+  scrollbar-width: none;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.compact-cats::-webkit-scrollbar { display: none; }
+.cat-pill {
+  flex: none;
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--h4);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.cat-pill:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.cat-pill.on {
+  background: var(--btn);
+  border-color: var(--btnb);
+  color: var(--fg);
+  box-shadow: var(--sh);
+}
+.cat-pill em {
+  font-style: normal;
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.cat-pill.on em { color: var(--onb); }
+.cat-sep {
+  flex: none;
+  width: 1px;
+  height: 14px;
+  margin: 0 3px;
+  background: var(--line);
+}
+
+.catalog-pane {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 14px 18px 28px;
 }
 
 /* ---------- icon grid ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
   gap: 10px;
+}
+.grid.compact {
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: 8px;
 }
 .card {
   padding: 9px;
@@ -404,6 +635,11 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   gap: 7px;
   text-align: left;
   cursor: pointer;
+}
+.grid.compact .card {
+  padding: 7px;
+  gap: 5px;
+  border-radius: 8px;
 }
 .card:hover {
   background: var(--btn);
@@ -420,6 +656,9 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   background: var(--well);
   box-shadow: inset 0 0 0 1px var(--well-line);
   overflow: hidden;
+}
+.grid.compact .card-well {
+  border-radius: 5px;
 }
 .card-well img {
   position: absolute;
@@ -447,6 +686,10 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.grid.compact .card-name {
+  font-size: 11px;
+  line-height: 1.25;
+}
 .card-id {
   margin-top: 1px;
   font: 10.5px/1.3 var(--font-mono);
@@ -454,6 +697,9 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.grid.compact .card-id {
+  display: none;
 }
 
 .empty-state {
@@ -467,26 +713,98 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 .empty-state p { margin: 0 0 10px; font-size: 13px; }
 
-/* ---------- inspector ---------- */
-.inspector {
-  position: sticky;
-  top: 56px;
-  max-height: calc(100vh - 70px);
-  overflow-y: auto;
-  scrollbar-width: thin;
+.load-sentinel {
+  height: 1px;
+  width: 100%;
+}
+.grid-footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--h4);
+}
+.batch-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.load-more-btn {
+  height: 24px;
+  padding: 0 10px;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+.inline-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 12px;
+  font-size: 11px;
+  color: var(--t3);
+}
+
+/* Floating Back-to-Top button inside center pane */
+.back-top {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  z-index: 12;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid var(--btnb);
   background: var(--btn);
-  border-radius: 10px;
-  box-shadow: inset 0 0 0 1px var(--btnb), var(--sh);
-  padding: 14px;
+  box-shadow: var(--shm);
+  color: var(--h4);
+  font-size: 11.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.back-top:hover {
+  border-color: var(--onb);
+  color: var(--fg);
+}
+.back-top svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- right permanently docked inspector ---------- */
+.drawer-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: #0000005c;
+}
+.inspector {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  background: var(--side);
+  border-left: 1px solid var(--line);
+  padding: 14px 16px 22px;
   display: flex;
   flex-direction: column;
   gap: 12px;
-}
-@media (max-width: 980px) {
-  .inspector {
-    position: static;
-    max-height: none;
-  }
 }
 
 .insp-head {
@@ -494,6 +812,29 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   align-items: flex-start;
   justify-content: space-between;
   gap: 8px;
+}
+.insp-head-right {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.drawer-close {
+  display: none;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid var(--btnb);
+  background: var(--btn);
+  color: var(--h4);
+  place-items: center;
+  font-size: 16px;
+  line-height: 1;
+}
+.drawer-close:hover {
+  background: var(--btnh);
+  color: var(--fg);
 }
 .insp-title {
   margin: 0;
@@ -515,8 +856,8 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   flex: none;
   padding: 2px 7px;
   border-radius: 4px;
-  background: var(--side);
-  box-shadow: inset 0 0 0 1px var(--line);
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
   font: 500 10.5px/1.4 var(--font-mono);
   color: var(--h4);
 }
@@ -525,8 +866,8 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .stage-frame {
   padding: 10px;
   border-radius: 8px;
-  background: var(--side);
-  box-shadow: inset 0 0 0 1px var(--line);
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -699,12 +1040,15 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   gap: 5px;
 }
 .pal-btn {
-  height: 26px;
-  padding: 0 8px;
+  min-height: 26px;
+  max-width: 100%;
+  padding: 4px 8px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-size: 11.5px;
+  line-height: 1.3;
+  text-align: left;
   color: var(--h4);
 }
 .pal-btn.on {
@@ -714,6 +1058,7 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-weight: 500;
 }
 .dots {
+  flex: none;
   display: inline-flex;
   gap: 2.5px;
 }
@@ -738,8 +1083,8 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   height: 21px;
   padding: 0 6px;
   border-radius: 4px;
-  border: 1px solid var(--line);
-  background: var(--side);
+  border: 1px solid var(--btnb);
+  background: var(--btn);
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -760,15 +1105,15 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  max-height: 176px;
+  max-height: 184px;
   overflow-y: auto;
   scrollbar-width: thin;
 }
 .part-row {
   padding: 5px 8px;
   border-radius: 6px;
-  background: var(--side);
-  box-shadow: inset 0 0 0 1px var(--line);
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
   font-size: 11.5px;
   line-height: 1.42;
   color: var(--h4);
@@ -816,9 +1161,9 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 .rel-card {
   padding: 5px 7px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--btnb);
   border-radius: 6px;
-  background: var(--side);
+  background: var(--btn);
   display: flex;
   align-items: center;
   gap: 7px;
@@ -865,24 +1210,6 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   color: var(--t3);
 }
 
-/* ---------- footer ---------- */
-.footer {
-  border-top: 1px solid var(--line);
-  background: var(--bar);
-  padding: 14px 22px;
-  text-align: center;
-  font-size: 11.5px;
-  color: var(--h4);
-}
-.footer-inner {
-  max-width: 1340px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 6px 14px;
-}
 .link-btn {
   padding: 0;
   border: 0;
@@ -920,12 +1247,47 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
   pointer-events: none;
 }
 
+/* Tablet / split-screen: collapse left sidebar into single-row horizontal strip, keep right inspector permanently docked */
+@media (max-width: 1040px) {
+  .workbench { grid-template-columns: minmax(0, 1fr) 340px; }
+  .sidebar { display: none; }
+  .compact-cats { display: flex; }
+  .stage-main { width: 182px; height: 182px; }
+  .stage-main svg { width: 170px; height: 170px; }
+}
+
+/* Mobile (< 760px): full-width scrollable grid + right slide-over inspector drawer on card tap */
+@media (max-width: 760px) {
+  .workbench { grid-template-columns: minmax(0, 1fr); }
+  .drawer-backdrop.open { display: block; }
+  .inspector {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(100vw, 400px);
+    z-index: 45;
+    box-shadow: -8px 0 28px #00000038;
+    transform: translateX(100%);
+    transition: transform .22s cubic-bezier(.2, .8, .2, 1);
+  }
+  .inspector.open { transform: translateX(0); }
+  .drawer-close { display: grid; }
+}
+
 @media (max-width: 640px) {
-  .topbar-inner, .catbar, .workspace { padding-left: 14px; padding-right: 14px; }
-  .controls { width: 100%; justify-content: space-between; }
-  .search-wrap { flex: 1; min-width: 140px; }
+  .topbar-inner, .grid-bar, .catalog-pane { padding-left: 14px; padding-right: 14px; }
+  .brand-logo { height: 21px; }
+  .controls { width: 100%; gap: 6px; }
+  .search-wrap { flex: 1 1 100%; }
   .search-input { width: 100%; }
+  .seg button { padding: 0 9px; font-size: 11.5px; }
+  .seg.seg-icon button { width: 26px; padding: 0; }
+  .seg-single { margin-left: auto; }
+  .seg-single .gh-link { width: 26px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); }
+  .grid.compact { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); }
+  .back-top { right: 14px; bottom: 14px; }
 }
 </style>
 </head>
@@ -934,7 +1296,7 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" id="brandReset" class="brand" aria-label="svgcase catalog home">
+      <a href="#" id="brandReset" class="brand" aria-label="svgcase catalog home" title="Reset filters">
         <svg class="brand-logo" viewBox="8 21 890 195" role="img" aria-hidden="true">
           <g transform="translate(-48.1 -95.48) scale(1.4)">
             <rect x="44" y="111" width="152" height="100" rx="5" fill="none" stroke="currentColor" stroke-width="6.428571"/>
@@ -957,31 +1319,95 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
       </a>
 
       <div class="controls">
+        <div id="editionSeg" class="seg" role="group" aria-label="Edition">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button id="modeGray" type="button" class="on" aria-pressed="true" title="Canonical 4-value grayscale edition (G)">Grayscale</button>
+          <button id="modeColor" type="button" aria-pressed="false" title="Publication color edition (G)">Color</button>
+        </div>
+
+        <div id="themeSeg" class="seg seg-icon" role="group" aria-label="Theme">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button id="themeLight" type="button" aria-pressed="false" title="Light theme (T)" aria-label="Light theme">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.7"/><path d="M8 2.2v1.3M8 12.5v1.3M2.2 8h1.3M12.5 8h1.3M3.9 3.9l.95.95M11.15 11.15l.95.95M12.1 3.9l-.95.95M4.85 11.15l-.95.95"/></svg>
+          </button>
+          <button id="themeDark" type="button" aria-pressed="false" title="Dark theme (T)" aria-label="Dark theme">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.8 9.9A5.2 5.2 0 0 1 6.1 3.2a5.2 5.2 0 1 0 6.7 6.7z"/></svg>
+          </button>
+        </div>
+
+        <div class="seg seg-single">
+          <a class="gh-link" href="https://github.com/JieqiangHe/svgcase" target="_blank" rel="noopener" title="svgcase on GitHub" aria-label="svgcase on GitHub">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+        </div>
+
         <div class="search-wrap">
           <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="m10.3 10.3 3.2 3.2"/></svg>
           <input id="searchInput" type="text" class="search-input" placeholder="Search icons…" autocomplete="off" spellcheck="false" aria-label="Search icons">
           <kbd id="searchKbd" class="search-kbd">/</kbd>
           <button id="searchClear" type="button" class="search-clear" title="Clear search (Esc)" aria-label="Clear search" hidden>×</button>
         </div>
-
-        <div class="seg" role="group" aria-label="Edition">
-          <button id="modeGray" type="button" class="on" title="Canonical 4-value grayscale edition (G)">Grayscale</button>
-          <button id="modeColor" type="button" title="Publication color edition (G)">Color</button>
-        </div>
-
-        <a class="nav-link" href="https://www.svguest.online/" target="_blank" rel="noopener" title="Open svguest vector editor"><span>svguest</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></a>
-
-        <button id="btnTheme" type="button" class="icon-btn" title="Toggle theme (T)" aria-label="Toggle theme">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path class="half" d="M8 2.5a5.5 5.5 0 0 0 0 11z"/></svg>
-        </button>
       </div>
     </div>
   </header>
 
-  <nav id="catBar" class="catbar" aria-label="Categories"></nav>
+  <main class="workbench">
+    <aside id="sidebar" class="sidebar" aria-label="Filters">
+      <div class="side-sec">
+        <div class="side-head"><span>Type</span></div>
+        <div id="kindFilter" class="kind-grid" role="group" aria-label="Element type"></div>
+      </div>
+      <div class="side-sec">
+        <div class="side-head"><span>Categories</span><em id="catCount"></em></div>
+        <nav id="catList" class="side-list" aria-label="Categories"></nav>
+      </div>
+    </aside>
 
-  <main class="workspace">
-    <section id="iconGrid" class="grid" aria-label="Icon catalog"></section>
+    <div id="catalogWrap" class="catalog-wrap">
+      <div class="grid-bar">
+        <div class="grid-status">
+          <span id="gridTitle" class="grid-title">All elements</span>
+          <span id="gridCount" class="grid-count"></span>
+          <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
+        </div>
+        <div class="grid-tools">
+          <div id="densitySeg" class="seg seg-sm seg-icon" role="group" aria-label="Grid density">
+            <span class="seg-thumb" aria-hidden="true"></span>
+            <button id="densStandard" type="button" class="on" aria-pressed="true" title="Standard grid view" aria-label="Standard grid view">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1"/><rect x="9" y="2.2" width="4.8" height="4.8" rx="1"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1"/><rect x="9" y="9" width="4.8" height="4.8" rx="1"/></svg>
+            </button>
+            <button id="densCompact" type="button" aria-pressed="false" title="Compact grid view" aria-label="Compact grid view">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="2" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="2" width="2.8" height="2.8" rx=".6"/><rect x="2" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="2" y="11.2" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="11.2" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="11.2" width="2.8" height="2.8" rx=".6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="compactCats" class="compact-cats" aria-label="Categories"></nav>
+
+      <div id="catalogPane" class="catalog-pane">
+        <section id="iconGrid" class="grid" aria-label="Icon catalog"></section>
+        <div id="loadSentinel" class="load-sentinel" aria-hidden="true"></div>
+        <footer id="gridFooter" class="grid-footer">
+          <div class="batch-row">
+            <span id="batchStatus"></span>
+            <button id="btnLoadMore" type="button" class="load-more-btn" hidden>Load more</button>
+          </div>
+          <div class="inline-footer">
+            <span>svgcase · Scientific assets for <a href="https://www.svguest.online/" target="_blank" rel="noopener">svguest</a></span>
+            <span>Free for non-commercial academic figures (<button id="btnCopyCredit" type="button" class="link-btn" title="Copy required attribution line for external tools">Copy credit</button>)</span>
+            <span><a href="./LICENSE.md" target="_blank" rel="noopener">Asset License</a> · © 2026 Jieqiang He</span>
+          </div>
+        </footer>
+      </div>
+
+      <button id="btnBackTop" type="button" class="back-top" title="Scroll back to top" aria-label="Scroll back to top" hidden>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 12.5V3.5M4.2 7.2 8 3.5l3.8 3.7"/></svg>
+        <span>Top</span>
+      </button>
+    </div>
+
+    <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
 
     <aside id="inspector" class="inspector" aria-live="polite">
       <div class="insp-head">
@@ -989,7 +1415,10 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
           <h2 id="inspName" class="insp-title">Loading…</h2>
           <div id="inspSub" class="insp-sub"></div>
         </div>
-        <span id="inspKind" class="badge"></span>
+        <div class="insp-head-right">
+          <span id="inspKind" class="badge"></span>
+          <button id="btnCloseDrawer" type="button" class="drawer-close" title="Close details (Esc)" aria-label="Close details">×</button>
+        </div>
       </div>
 
       <div id="stageFrame" class="stage-frame">
@@ -1053,14 +1482,6 @@ button, .card, .cat-btn, .pal-btn, .part-row, .rel-card, .swatch-chip {
     </aside>
   </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <span>svgcase · Scientific assets for <a href="https://www.svguest.online/" target="_blank" rel="noopener">svguest</a></span>
-      <span>Free for non-commercial academic figures in svguest · Attribution required in external tools (<button id="btnCopyCredit" type="button" class="link-btn" title="Copy required attribution line for external tools">Copy credit</button>)</span>
-      <span><a href="./LICENSE.md" target="_blank" rel="noopener">Asset License</a> · © 2026 Jieqiang He</span>
-    </div>
-  </footer>
-
   <div id="toast" class="toast" hidden></div>
 
 <script>
@@ -1073,6 +1494,13 @@ const ACRONYMS = new Set(['dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trn
 const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon']);
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
 const LEAF_SHAPES = new Set(['path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline']);
+const BATCH_SIZE = 60;
+const KIND_LABELS = [
+  ['all', 'All'],
+  ['base', 'Base'],
+  ['complex', 'Complex'],
+  ['variant', 'Variant']
+];
 const REL_LABELS = {
   pairsWith: 'Pairs with',
   matchedViews: 'Matched view',
@@ -1087,21 +1515,31 @@ const $ = id => document.getElementById(id);
 const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SD = matchMedia('(prefers-color-scheme: dark)');
 
+function savedDensity() {
+  try { return localStorage.scDensity === 'compact' ? 'compact' : 'standard'; } catch (_) { return 'standard'; }
+}
+
 const state = {
   manifest: [],
   byId: new Map(),
+  categoryOrder: [],
   metaCache: new Map(),
   grayCache: new Map(),
   colorCache: new Map(),
   uriCache: new Map(),
   inflightSvg: new Map(),
-  edition: 'gray',        // 'gray' | 'color'
+  edition: 'gray',         // 'gray' | 'color'
+  kind: 'all',             // 'all' | 'base' | 'complex' | 'variant'
   category: 'all',
   query: '',
+  density: savedDensity(), // 'standard' | 'compact'
+  filtered: [],
+  renderedCount: 0,
   selectedId: null,
   selectedPaletteId: null, // 'gray' or palette.id
   currentSvg: '',
-  pureWhiteWell: false
+  pureWhiteWell: false,
+  drawerOpen: false
 };
 
 // ---------- formatting & clipboard ----------
@@ -1143,12 +1581,37 @@ async function copyText(str, okMsg) {
   }
 }
 
-// ---------- theme (ocrp / svguest convention) ----------
+// ---------- sliding segmented controls & theme (ocrp / svguest convention) ----------
+function positionThumb(seg, animate = true) {
+  if (!seg) return;
+  const thumb = seg.querySelector('.seg-thumb');
+  const active = seg.querySelector('button.on');
+  if (!thumb || !active) return;
+  const segRect = seg.getBoundingClientRect();
+  const actRect = active.getBoundingClientRect();
+  if (!actRect.width) return;
+  const x = actRect.left - segRect.left - seg.clientLeft;
+  const runAnim = animate && !RM();
+  if (!runAnim) thumb.style.transition = 'none';
+  thumb.style.width = `${actRect.width}px`;
+  thumb.style.transform = `translateX(${x}px)`;
+  if (!runAnim) {
+    thumb.offsetWidth;
+    thumb.style.transition = '';
+  }
+}
+
+function syncSegThumbs(animate = false) {
+  positionThumb($('editionSeg'), animate);
+  positionThumb($('themeSeg'), animate);
+  positionThumb($('densitySeg'), animate);
+}
+
 function savedTheme() {
   try { return localStorage.scTheme; } catch (_) { return null; }
 }
 
-function applyTheme(dark) {
+function applyTheme(dark, animate = true) {
   const root = document.documentElement;
   if (dark) root.dataset.theme = 'dark';
   else delete root.dataset.theme;
@@ -1156,29 +1619,37 @@ function applyTheme(dark) {
   if (fav) {
     fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23f5f4ef' : '%23141413');
   }
-  const btn = $('btnTheme');
-  if (btn) {
-    const label = `Theme: ${dark ? 'dark' : 'light'} (T)`;
-    btn.title = label;
-    btn.setAttribute('aria-label', label);
+  const lightBtn = $('themeLight');
+  const darkBtn = $('themeDark');
+  if (lightBtn && darkBtn) {
+    lightBtn.classList.toggle('on', !dark);
+    darkBtn.classList.toggle('on', dark);
+    lightBtn.setAttribute('aria-pressed', String(!dark));
+    darkBtn.setAttribute('aria-pressed', String(dark));
+    positionThumb($('themeSeg'), animate);
   }
 }
 
-function toggleTheme() {
-  const nextDark = document.documentElement.dataset.theme !== 'dark';
+function setTheme(nextDark) {
+  const curDark = document.documentElement.dataset.theme === 'dark';
+  if (nextDark === curDark) return;
   try {
     if (nextDark === SD.matches) localStorage.removeItem('scTheme');
     else localStorage.scTheme = nextDark ? 'dark' : 'light';
   } catch (_) {}
   if (!document.startViewTransition || document.hidden || RM()) {
-    applyTheme(nextDark);
+    applyTheme(nextDark, true);
   } else {
-    document.startViewTransition(() => applyTheme(nextDark));
+    document.startViewTransition(() => applyTheme(nextDark, true));
   }
 }
 
+function toggleTheme() {
+  setTheme(document.documentElement.dataset.theme !== 'dark');
+}
+
 SD.addEventListener('change', e => {
-  if (!savedTheme()) applyTheme(e.matches);
+  if (!savedTheme()) applyTheme(e.matches, true);
 });
 
 // ---------- data fetching, throttled thumbnails & DOM palette engine ----------
@@ -1301,7 +1772,7 @@ function observeThumb(img, id, edition) {
         thumbObserver.unobserve(el);
         loadThumbInto(el, el.dataset.id, el.dataset.ed);
       }
-    }, { rootMargin: '280px 0px' });
+    }, { root: $('catalogPane'), rootMargin: '320px 0px' });
   }
   thumbObserver.observe(img);
 }
@@ -1406,16 +1877,18 @@ function applyPaletteToSvg(graySvgText, fillsMap) {
   return new XMLSerializer().serializeToString(root) + '\n';
 }
 
-// ---------- filtering & rendering ----------
+// ---------- filtering, sidebar & incremental batch rendering ----------
 function filteredItems() {
   const q = state.query.trim().toLowerCase();
   const terms = q ? q.split(/\s+/) : [];
   return state.manifest.filter(item => {
+    if (state.kind !== 'all' && item.kind !== state.kind) return false;
     if (state.category !== 'all' && !item.categories.includes(state.category)) return false;
     if (!terms.length) return true;
     const hay = [
       item.id,
       item.name,
+      item.kind || '',
       ...(item.categories || []),
       ...(item.aliases || [])
     ].join(' ').toLowerCase();
@@ -1423,85 +1896,222 @@ function filteredItems() {
   });
 }
 
-function renderCategories() {
-  const counts = new Map();
+function renderFilters() {
+  const kindCounts = { all: state.manifest.length, base: 0, complex: 0, variant: 0 };
+  const catCounts = new Map();
+  let kindTotal = 0;
+
   for (const item of state.manifest) {
-    for (const c of item.categories) {
-      counts.set(c, (counts.get(c) || 0) + 1);
+    if (Object.prototype.hasOwnProperty.call(kindCounts, item.kind)) kindCounts[item.kind]++;
+    if (state.kind === 'all' || item.kind === state.kind) {
+      kindTotal++;
+      for (const c of item.categories) {
+        catCounts.set(c, (catCounts.get(c) || 0) + 1);
+      }
     }
   }
-  const bar = $('catBar');
-  bar.replaceChildren();
-  const slugs = ['all', ...counts.keys()];
-  for (const slug of slugs) {
+
+  // Left sidebar: element kind (2x2 grid)
+  const kindWrap = $('kindFilter');
+  kindWrap.replaceChildren();
+  for (const [key, label] of KIND_LABELS) {
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'cat-btn' + (state.category === slug ? ' on' : '');
-    const n = slug === 'all' ? state.manifest.length : counts.get(slug);
+    btn.className = 'kind-btn' + (state.kind === key ? ' on' : '');
+    btn.innerHTML = `<span>${label}</span><em>${kindCounts[key] || 0}</em>`;
+    btn.onclick = () => {
+      if (state.kind === key) return;
+      state.kind = key;
+      renderFilters();
+      renderGrid(true);
+    };
+    kindWrap.appendChild(btn);
+  }
+
+  // Left sidebar: vertical category list
+  const slugs = ['all', ...state.categoryOrder];
+  $('catCount').textContent = String(state.categoryOrder.length);
+  const catList = $('catList');
+  catList.replaceChildren();
+
+  for (const slug of slugs) {
+    const n = slug === 'all' ? kindTotal : (catCounts.get(slug) || 0);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'side-item' + (state.category === slug ? ' on' : '') + (n === 0 && slug !== 'all' ? ' dim' : '');
     btn.innerHTML = `<span>${escHtml(fmtCategory(slug))}</span><em>${n}</em>`;
     btn.onclick = () => {
+      if (state.category === slug) return;
       state.category = slug;
-      renderCategories();
-      renderGrid();
+      renderFilters();
+      renderGrid(true);
     };
-    bar.appendChild(btn);
+    catList.appendChild(btn);
   }
-  const matchEl = document.createElement('span');
-  matchEl.id = 'matchCount';
-  matchEl.className = 'match-count';
-  matchEl.hidden = true;
-  bar.appendChild(matchEl);
+
+  // <= 1040px single-row horizontal ribbon (kind pills + separator + category pills)
+  const ribbon = $('compactCats');
+  ribbon.replaceChildren();
+  for (const [key, label] of KIND_LABELS) {
+    if (key === 'all') continue;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cat-pill' + (state.kind === key ? ' on' : '');
+    btn.innerHTML = `<span>${label}</span><em>${kindCounts[key] || 0}</em>`;
+    btn.onclick = () => {
+      state.kind = state.kind === key ? 'all' : key;
+      renderFilters();
+      renderGrid(true);
+    };
+    ribbon.appendChild(btn);
+  }
+  const sep = document.createElement('span');
+  sep.className = 'cat-sep';
+  sep.setAttribute('aria-hidden', 'true');
+  ribbon.appendChild(sep);
+
+  for (const slug of slugs) {
+    const n = slug === 'all' ? kindTotal : (catCounts.get(slug) || 0);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cat-pill' + (state.category === slug ? ' on' : '');
+    btn.innerHTML = `<span>${escHtml(fmtCategory(slug))}</span><em>${n}</em>`;
+    btn.onclick = () => {
+      if (state.category === slug) return;
+      state.category = slug;
+      renderFilters();
+      renderGrid(true);
+    };
+    ribbon.appendChild(btn);
+  }
 }
 
-function renderGrid() {
-  const list = filteredItems();
+function updateGridHeader() {
+  const total = state.manifest.length;
+  const matched = state.filtered.length;
+  const q = state.query.trim();
+  const hasFilter = state.category !== 'all' || state.kind !== 'all' || q.length > 0;
+
+  let title = 'All elements';
+  if (q) {
+    title = `Results for “${q}”`;
+  } else {
+    const parts = [];
+    if (state.category !== 'all') parts.push(fmtCategory(state.category));
+    if (state.kind !== 'all') {
+      const kLabel = KIND_LABELS.find(([k]) => k === state.kind)?.[1] || state.kind;
+      parts.push(state.category === 'all' ? `${kLabel} elements` : kLabel);
+    }
+    if (parts.length) title = parts.join(' · ');
+  }
+
+  $('gridTitle').textContent = title;
+  $('gridCount').textContent = hasFilter ? `${matched} / ${total}` : String(total);
+  $('btnClearFilters').hidden = !hasFilter;
+}
+
+function updateBatchStatus() {
+  const total = state.filtered.length;
+  const shown = state.renderedCount;
+  const statusEl = $('batchStatus');
+  const moreBtn = $('btnLoadMore');
+
+  if (!total) {
+    statusEl.textContent = '';
+    moreBtn.hidden = true;
+    return;
+  }
+  if (shown < total) {
+    statusEl.textContent = `Showing ${shown} of ${total} elements`;
+    moreBtn.hidden = false;
+  } else {
+    statusEl.textContent = total === state.manifest.length
+      ? `All ${total} elements`
+      : `${total} matching elements`;
+    moreBtn.hidden = true;
+  }
+}
+
+function createCardEl(item) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'card' + (state.selectedId === item.id ? ' on' : '');
+  btn.dataset.iconId = item.id;
+  btn.innerHTML = `
+    <div class="card-well"><img alt="${escHtml(item.name)}" decoding="async"></div>
+    <div class="card-meta">
+      <div class="card-name" title="${escHtml(item.name)}">${escHtml(item.name)}</div>
+      <div class="card-id">${escHtml(item.id)}</div>
+    </div>
+  `;
+  btn.onclick = () => selectIcon(item.id, null, { openDrawer: true });
+  return btn;
+}
+
+function appendNextBatch() {
+  if (state.renderedCount >= state.filtered.length) return 0;
+  const grid = $('iconGrid');
+  const slice = state.filtered.slice(state.renderedCount, state.renderedCount + BATCH_SIZE);
+  const frag = document.createDocumentFragment();
+  const imgsToObserve = [];
+
+  for (const item of slice) {
+    const btn = createCardEl(item);
+    imgsToObserve.push([btn.querySelector('img'), item.id]);
+    frag.appendChild(btn);
+  }
+  grid.appendChild(frag);
+  state.renderedCount += slice.length;
+  for (const [img, id] of imgsToObserve) observeThumb(img, id, state.edition);
+  updateBatchStatus();
+  return slice.length;
+}
+
+let batchObserver = null;
+function ensureBatchObserver() {
+  if (batchObserver || !('IntersectionObserver' in window)) return;
+  batchObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting && state.renderedCount < state.filtered.length) {
+        appendNextBatch();
+      }
+    }
+  }, { root: $('catalogPane'), rootMargin: '420px 0px' });
+  batchObserver.observe($('loadSentinel'));
+}
+
+function renderGrid(resetScroll = false) {
+  state.filtered = filteredItems();
+  state.renderedCount = 0;
+
   const grid = $('iconGrid');
   if (thumbObserver) thumbObserver.disconnect();
   thumbQueue.length = 0;
   grid.replaceChildren();
+  updateGridHeader();
 
-  const matchEl = $('matchCount');
-  if (matchEl) {
-    const searching = state.query.trim().length > 0;
-    matchEl.hidden = !searching;
-    if (searching) matchEl.textContent = `${list.length} / ${state.manifest.length}`;
+  if (resetScroll) {
+    $('catalogPane').scrollTop = 0;
+    updateBackTop();
   }
 
-  if (!list.length) {
+  if (!state.filtered.length) {
     const empty = document.createElement('div');
     empty.className = 'empty-state';
     empty.innerHTML = '<p>No matching vector elements.</p><button type="button" id="btnResetEmpty">Reset filters</button>';
     grid.appendChild(empty);
     $('btnResetEmpty').onclick = resetFilters;
+    updateBatchStatus();
     return;
   }
 
-  const frag = document.createDocumentFragment();
-  const imgsToObserve = [];
-  for (const item of list) {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'card' + (state.selectedId === item.id ? ' on' : '');
-    btn.dataset.iconId = item.id;
-    btn.innerHTML = `
-      <div class="card-well"><img alt="${escHtml(item.name)}" decoding="async"></div>
-      <div class="card-meta">
-        <div class="card-name" title="${escHtml(item.name)}">${escHtml(item.name)}</div>
-        <div class="card-id">${escHtml(item.id)}</div>
-      </div>
-    `;
-    const img = btn.querySelector('img');
-    imgsToObserve.push([img, item.id]);
-    btn.onclick = async () => {
-      await selectIcon(item.id);
-      if (matchMedia('(max-width: 980px)').matches) {
-        $('inspector').scrollIntoView({ behavior: RM() ? 'auto' : 'smooth', block: 'start' });
-      }
-    };
-    frag.appendChild(btn);
+  appendNextBatch();
+  ensureBatchObserver();
+  // If viewport is tall enough that sentinel is already visible after batch 1, fill next batch immediately
+  const pane = $('catalogPane');
+  if (state.renderedCount < state.filtered.length && pane.scrollHeight <= pane.clientHeight + 240) {
+    appendNextBatch();
   }
-  grid.appendChild(frag);
-  for (const [img, id] of imgsToObserve) observeThumb(img, id, state.edition);
 }
 
 function updateSelectedCardUI() {
@@ -1510,19 +2120,29 @@ function updateSelectedCardUI() {
   }
 }
 
+function setDrawerOpen(open) {
+  state.drawerOpen = Boolean(open);
+  $('inspector').classList.toggle('open', state.drawerOpen);
+  $('drawerBackdrop').classList.toggle('open', state.drawerOpen);
+}
+
 let activeReqToken = 0;
-async function selectIcon(id, preferredPalId = null) {
+async function selectIcon(id, preferredPalId = null, opts = {}) {
   if (!state.byId.has(id)) return;
   state.selectedId = id;
   updateSelectedCardUI();
   if (location.hash.slice(1) !== id) {
     history.replaceState(null, '', '#' + id);
   }
+  if (opts.openDrawer && matchMedia('(max-width: 760px)').matches) {
+    setDrawerOpen(true);
+  }
 
   const token = ++activeReqToken;
   const [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
   if (token !== activeReqToken) return;
 
+  $('inspector').scrollTop = 0;
   $('inspName').textContent = meta.name;
   $('inspSub').textContent = `${meta.id} · ${meta.categories.map(fmtCategory).join(', ')}`;
   $('inspKind').textContent = meta.kind;
@@ -1761,23 +2381,58 @@ function setEdition(ed) {
   state.edition = ed;
   $('modeColor').classList.toggle('on', ed === 'color');
   $('modeGray').classList.toggle('on', ed === 'gray');
-  renderGrid();
+  $('modeColor').setAttribute('aria-pressed', String(ed === 'color'));
+  $('modeGray').setAttribute('aria-pressed', String(ed === 'gray'));
+  positionThumb($('editionSeg'), true);
+
+  const pane = $('catalogPane');
+  const prevTop = pane.scrollTop;
+  const targetCount = Math.max(BATCH_SIZE, state.renderedCount);
+  renderGrid(false);
+  while (state.renderedCount < targetCount && state.renderedCount < state.filtered.length) {
+    appendNextBatch();
+  }
+  pane.scrollTop = prevTop;
   if (state.selectedId) selectIcon(state.selectedId);
+}
+
+function setDensity(dens, animate = true) {
+  const next = dens === 'compact' ? 'compact' : 'standard';
+  state.density = next;
+  $('iconGrid').classList.toggle('compact', next === 'compact');
+  $('densStandard').classList.toggle('on', next === 'standard');
+  $('densCompact').classList.toggle('on', next === 'compact');
+  $('densStandard').setAttribute('aria-pressed', String(next === 'standard'));
+  $('densCompact').setAttribute('aria-pressed', String(next === 'compact'));
+  positionThumb($('densitySeg'), animate);
+  try { localStorage.scDensity = next; } catch (_) {}
+
+  const pane = $('catalogPane');
+  if (state.renderedCount < state.filtered.length && pane.scrollHeight <= pane.clientHeight + 240) {
+    appendNextBatch();
+  }
+  updateBackTop();
+}
+
+function updateBackTop() {
+  const pane = $('catalogPane');
+  $('btnBackTop').hidden = pane.scrollTop < 360;
 }
 
 function resetFilters() {
   state.query = '';
   state.category = 'all';
+  state.kind = 'all';
   const input = $('searchInput');
   input.value = '';
   $('searchClear').hidden = true;
   $('searchKbd').hidden = false;
-  renderCategories();
-  renderGrid();
+  renderFilters();
+  renderGrid(true);
 }
 
 function stepSelection(delta, byRow = false) {
-  const cards = Array.from($('iconGrid').querySelectorAll('.card'));
+  let cards = Array.from($('iconGrid').querySelectorAll('.card'));
   if (!cards.length) return;
   let idx = cards.findIndex(c => c.dataset.iconId === state.selectedId);
   if (idx < 0) idx = 0;
@@ -1789,7 +2444,14 @@ function stepSelection(delta, byRow = false) {
     while (cols < cards.length && Math.abs(cards[cols].offsetTop - top0) < 4) cols++;
     step = delta * cols;
   }
-  const nextIdx = Math.max(0, Math.min(cards.length - 1, idx + step));
+
+  let desired = idx + step;
+  while (desired >= cards.length && state.renderedCount < state.filtered.length) {
+    appendNextBatch();
+    cards = Array.from($('iconGrid').querySelectorAll('.card'));
+  }
+
+  const nextIdx = Math.max(0, Math.min(cards.length - 1, desired));
   if (nextIdx !== idx) {
     const target = cards[nextIdx];
     selectIcon(target.dataset.iconId);
@@ -1811,11 +2473,17 @@ addEventListener('keydown', e => {
         state.query = '';
         $('searchClear').hidden = true;
         $('searchKbd').hidden = false;
-        renderGrid();
+        renderGrid(true);
       } else {
         input.blur();
       }
     }
+    return;
+  }
+
+  if (e.key === 'Escape' && state.drawerOpen) {
+    e.preventDefault();
+    setDrawerOpen(false);
     return;
   }
 
@@ -1859,15 +2527,39 @@ addEventListener('keydown', e => {
 
 // ---------- init ----------
 async function init() {
-  applyTheme(document.documentElement.dataset.theme === 'dark');
+  applyTheme(document.documentElement.dataset.theme === 'dark', false);
+  setDensity(state.density, false);
+  positionThumb($('editionSeg'), false);
+  addEventListener('resize', () => {
+    syncSegThumbs(false);
+    if (state.drawerOpen && !matchMedia('(max-width: 760px)').matches) {
+      setDrawerOpen(false);
+    }
+  });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => syncSegThumbs(false));
+  }
 
-  $('btnTheme').onclick = toggleTheme;
+  $('themeLight').onclick = () => setTheme(false);
+  $('themeDark').onclick = () => setTheme(true);
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
+  $('densStandard').onclick = () => setDensity('standard', true);
+  $('densCompact').onclick = () => setDensity('compact', true);
+  $('btnClearFilters').onclick = resetFilters;
+  $('btnLoadMore').onclick = () => appendNextBatch();
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
   $('btnCopyCredit').onclick = () => copyText(CREDIT_LINE, 'Copied attribution line');
   $('brandReset').onclick = e => { e.preventDefault(); resetFilters(); };
+  $('btnCloseDrawer').onclick = () => setDrawerOpen(false);
+  $('drawerBackdrop').onclick = () => setDrawerOpen(false);
+
+  const pane = $('catalogPane');
+  pane.addEventListener('scroll', updateBackTop, { passive: true });
+  $('btnBackTop').onclick = () => {
+    pane.scrollTo({ top: 0, behavior: RM() ? 'auto' : 'smooth' });
+  };
 
   $('btnWell').onclick = () => {
     state.pureWhiteWell = !state.pureWhiteWell;
@@ -1883,22 +2575,32 @@ async function init() {
     const hasVal = state.query.length > 0;
     searchClear.hidden = !hasVal;
     searchKbd.hidden = hasVal;
-    renderGrid();
+    renderGrid(true);
   };
   searchClear.onclick = () => {
     searchInput.value = '';
     state.query = '';
     searchClear.hidden = true;
     searchKbd.hidden = false;
-    renderGrid();
+    renderGrid(true);
     searchInput.focus();
   };
 
   state.manifest = JSON.parse(await fetchText(`${API_BASE}/manifest.json`));
-  for (const m of state.manifest) state.byId.set(m.id, m);
+  const totalCatCounts = new Map();
+  for (const m of state.manifest) {
+    state.byId.set(m.id, m);
+    for (const c of m.categories) {
+      totalCatCounts.set(c, (totalCatCounts.get(c) || 0) + 1);
+    }
+  }
+  state.categoryOrder = Array.from(totalCatCounts.keys()).sort((a, b) => {
+    const diff = totalCatCounts.get(b) - totalCatCounts.get(a);
+    return diff !== 0 ? diff : a.localeCompare(b);
+  });
 
-  renderCategories();
-  renderGrid();
+  renderFilters();
+  renderGrid(true);
 
   const hashId = decodeURIComponent(location.hash.slice(1));
   const initialId = state.byId.has(hashId)
