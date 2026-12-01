@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbd5e1 }
+    .c2 { fill:#f1f5f9 }
+    .c3 { fill:#fff1f2 }
+    .c4 { fill:#f8fafc }
+    .c5 { fill:#fca5a5 }
+  </style>
+  <g id="dna-5mc-site">
+    <line id="lollipop-stalk" class="ink" x1="128" y1="112" x2="128" y2="144" fill="none" />
+    <g id="base-rungs">
+      <line id="base-pair-1" class="ink detail" x1="64" y1="160" x2="64" y2="186" />
+      <line id="base-pair-2" class="ink detail" x1="80" y1="160" x2="80" y2="186" />
+      <line id="base-pair-3" class="ink detail" x1="96" y1="160" x2="96" y2="186" />
+      <line id="base-pair-4" class="ink detail" x1="160" y1="160" x2="160" y2="186" />
+      <line id="base-pair-5" class="ink detail" x1="176" y1="160" x2="176" y2="186" />
+      <line id="base-pair-6" class="ink detail" x1="192" y1="160" x2="192" y2="186" />
+    </g>
+    <rect id="strand-5p-3p" class="c1 ink" x="48" y="152" width="160" height="8" rx="3" />
+    <rect id="strand-3p-5p" class="c2 ink" x="48" y="186" width="160" height="8" rx="3" />
+    <text id="label-top-5p" class="solid" x="32" y="161" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-top-3p" class="solid" x="224" y="161" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-bot-3p" class="solid" x="32" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-bot-5p" class="solid" x="224" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <line id="central-hbond" class="ink detail" x1="128" y1="160" x2="128" y2="186" />
+    <rect id="modified-base-tile" class="c3 ink" x="114" y="144" width="28" height="24" rx="5" />
+    <text id="label-top-base" class="solid" x="128" y="162" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">C</text>
+    <rect id="paired-base-tile" class="c4 ink" x="114" y="178" width="28" height="24" rx="5" />
+    <text id="label-bot-base" class="solid" x="128" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">G</text>
+    <circle id="lollipop-head" class="c5 ink" cx="128" cy="74" r="38" />
+    <text id="label-5mc" class="solid" x="128" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700">5mC</text>
+    <text id="label-sub" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">5-Methylcytosine (CpG)</text>
+  </g>
+</svg>

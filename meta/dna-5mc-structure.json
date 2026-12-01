@@ -1,0 +1,65 @@
+{
+  "id": "dna-5mc-structure",
+  "name": "5-Methylcytosine Chemical Structure (5mC)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "5mC",
+    "5-methylcytosine",
+    "5mdC",
+    "DNA-methylation-chemistry"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* skeletal chemical structure of **DNA `5mC` (5-methyl-2′-deoxycytidine base)**: a cytosine pyrimidine ring linked at `N1` to 2′-deoxyribose (`dR`) and carrying the highlighted **`C5–CH3` methyl group** (`mod-c5-ch3`, `label-mod-ch3`) installed by DNMT1/DNMT3A/3B or plant MET1/CMT3/DRM2.",
+    "parts": {
+      "pyrimidine-cushion": "Soft interior fill of the cytosine pyrimidine ring.",
+      "modification-halo": "Highlighted backdrop emphasizing the `C5`-methyl substituent.",
+      "pyrimidine-bonds": "Canonical `120°` pyrimidine ring bonds, `C4–NH2`, and `N1–dR` deoxyribosyl bond.",
+      "pyrimidine-double-bonds": "Conjugated `N3=C4`, `C5=C6`, and `C2=O` carbonyl double bonds.",
+      "mod-c5-ch3": "Highlighted `C5–CH3` covalent methyl bond.",
+      "nitrogen-labels": "CPK nitrogen labels (`N1`, `N3`, `C4–NH2`).",
+      "label-c2-o": "CPK `C2=O` carbonyl oxygen.",
+      "label-mod-ch3": "Highlighted `CH3` methyl modification.",
+      "label-dr": "2′-deoxyribose (`dR`) DNA backbone attachment at `N1`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Entry structure of the DNA TET oxidation chemical series (`5mC -> 5hmC -> 5fC -> 5caC`). Pairs with `dna-5mc-site` and RNA counterpart `rna-m5c-structure`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-5mc-crimson-cpk",
+      "name": "Nat. Rev. Genet. CPK & Crimson 5mC Palette",
+      "rationale": "Neutral pyrimidine core (#f8fafc) and CPK blue nitrogens (#1d4ed8) spotlight the epigenetic crimson C5-methyl (#dc2626 on #fee2e2 halo).",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "modification-halo": "#fee2e2",
+        "pyrimidine-bonds": "#1e293b",
+        "db-n3-c4": "#1e293b",
+        "db-c5-c6": "#1e293b",
+        "db-c2-o-1": "#b91c1c",
+        "db-c2-o-2": "#b91c1c",
+        "mod-c5-ch3": "#dc2626",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-c4-nh2": "#1d4ed8",
+        "label-c2-o": "#b91c1c",
+        "label-mod-ch3": "#dc2626",
+        "label-dr": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-5mc-site"
+    ],
+    "pairsWith": [
+      "dna-5hmc-structure",
+      "rna-m5c-structure",
+      "dna-methyltransferase"
+    ]
+  }
+}

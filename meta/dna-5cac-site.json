@@ -1,0 +1,56 @@
+{
+  "id": "dna-5cac-site",
+  "name": "5caC DNA Modification Lollipop Site (TET Step 3)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin"
+  ],
+  "aliases": [
+    "5caC",
+    "5-carboxylcytosine",
+    "TET-terminal-oxidation",
+    "TDG-BER"
+  ],
+  "description": {
+    "biology": "Schematic lollipop representation of **5-carboxylcytosine (`5caC`)**, the terminal TET oxidation product excised by TDG and repaired via base excision repair (`BER`) to restore unmodified cytosine. Distinguished by an octagonal lollipop head (`lollipop-head`) carrying a **`−` carboxylate charge badge** (`charge-minus-badge`) reflecting physiological ionization.",
+    "parts": {
+      "lollipop-head": "Octagonal `5caC` modification lollipop completing the TET shape progression.",
+      "label-5cac": "Editable `Liberation Sans` `5caC` notation.",
+      "charge-minus-badge": "Anionic `−` charge medallion marking physiological carboxylate ionization.",
+      "label-minus": "Editable `Liberation Sans` minus symbol.",
+      "lollipop-stalk": "Covalent stalk linking `5caC` to the cytosine tile.",
+      "modified-base-tile": "Modified cytosine (`C`) nucleotide tile on the upper DNA strand.",
+      "paired-base-tile": "Complementary guanine (`G`) tile on the lower DNA strand.",
+      "strand-5p-3p": "Upper `5′ -> 3′` DNA backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` DNA backbone."
+    },
+    "scope": "Carrier-bound `5caC` site schematic completing the `5mC -> 5hmC -> 5fC -> 5caC` track series. Pairs with `dna-5cac-structure`."
+  },
+  "palettes": [
+    {
+      "id": "tet-cascade-violet-5cac",
+      "name": "TET Oxidation Soft Violet 5caC Palette",
+      "rationale": "Soft lavender-violet (#d8b4fe) distinguishes terminal anionic 5caC from coral 5mC, sky 5hmC, and amber 5fC.",
+      "fills": {
+        "lollipop-head": "#d8b4fe",
+        "charge-minus-badge": "#faf5ff",
+        "modified-base-tile": "#faf5ff",
+        "paired-base-tile": "#f8fafc",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-5cac-structure"
+    ],
+    "pairsWith": [
+      "dna-5fc-site",
+      "dna-5hmc-site",
+      "dna-5mc-site"
+    ]
+  }
+}

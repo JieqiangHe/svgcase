@@ -1,0 +1,54 @@
+{
+  "id": "dna-5fc-site",
+  "name": "5fC DNA Modification Lollipop Site (TET Step 2)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin"
+  ],
+  "aliases": [
+    "5fC",
+    "5-formylcytosine",
+    "TET-oxidation",
+    "TDG-substrate"
+  ],
+  "description": {
+    "biology": "Schematic lollipop representation of **5-formylcytosine (`5fC`)**, the second TET oxidation intermediate of `5mC` that acts as a direct excision substrate for thymine DNA glycosylase (`TDG`) during active DNA demethylation. Distinguished by a point-top pentagonal lollipop head (`lollipop-head`).",
+    "parts": {
+      "lollipop-head": "Pentagonal `5fC` modification lollipop distinguishing formylated cytosine from `5mC` and `5hmC`.",
+      "label-5fc": "Editable `Liberation Sans` `5fC` notation.",
+      "lollipop-stalk": "Covalent stalk linking `5fC` to the cytosine tile.",
+      "modified-base-tile": "Modified cytosine (`C`) nucleotide tile on the upper DNA strand.",
+      "paired-base-tile": "Complementary guanine (`G`) tile on the lower DNA strand.",
+      "strand-5p-3p": "Upper `5′ -> 3′` DNA backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` DNA backbone.",
+      "base-rungs": "Flanking Watson-Crick base-pair rungs."
+    },
+    "scope": "Carrier-bound `5fC` site schematic for TET/TDG demethylation diagrams. Pairs with `dna-5fc-structure`."
+  },
+  "palettes": [
+    {
+      "id": "tet-cascade-amber-5fc",
+      "name": "TET Oxidation Amber-Gold 5fC Palette",
+      "rationale": "Warm golden-amber (#fcd34d) marks the intermediate aldehyde stage of TET-mediated cytosine oxidation.",
+      "fills": {
+        "lollipop-head": "#fcd34d",
+        "modified-base-tile": "#fefce8",
+        "paired-base-tile": "#f8fafc",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-5fc-structure"
+    ],
+    "pairsWith": [
+      "dna-5hmc-site",
+      "dna-5cac-site",
+      "dna-5mc-site"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "dna-methylation-contexts",
+  "name": "DNA Methylation Contexts (Unmethylated vs CG / CHG / CHH)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "CG-CHG-CHH",
+    "unmethylated-CpG",
+    "bisulfite-lollipop",
+    "RdDM",
+    "MET1-CMT3-DRM2",
+    "plant-DNA-methylation"
+  ],
+  "description": {
+    "biology": "Canonical *Nature Reviews Genetics* / *The Plant Cell* comparative **DNA methylation lollipop diagram** contrasting an **unmethylated cytosine** (`unmethylated-site`, hollow open circles) against the three plant/eukaryotic sequence contexts: **symmetric `CG`** (maintained by MET1/DNMT1, paired top/bottom filled lollipops), **symmetric `CHG`** (maintained by CMT3, paired filled lollipops), and **asymmetric `CHH`** (deposited de novo by RdDM/DRM2/CMT2, single-strand upper lollipop only).",
+    "parts": {
+      "unmethylated-site": "Open white circular lollipops (`○`) indicating unmethylated cytosines on both strands.",
+      "cg-context": "Symmetric paired filled `CG` methylation lollipops (crimson in color edition).",
+      "chg-context": "Symmetric paired filled `CHG` methylation lollipops (cobalt blue in color edition).",
+      "chh-context": "Asymmetric single-strand `CHH` methylation lollipop (emerald green in color edition).",
+      "strand-5p-3p": "Upper `5′ -> 3′` antiparallel DNA backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` antiparallel DNA backbone.",
+      "base-rungs": "Watson-Crick base-pair rungs bridging the duplex.",
+      "label-unm": "Unmethylated cytosine (`C`) header.",
+      "label-cg": "`CG` symmetric context label.",
+      "label-chg": "`CHG` symmetric context label.",
+      "label-chh": "`CHH` asymmetric context label.",
+      "label-asym": "`asym.` cue noting single-strand `CHH` asymmetry."
+    },
+    "scope": "Comparative bisulfite/WGBS lollipop module contrasting unmethylated vs `CG`/`CHG`/`CHH` contexts; each lollipop group can be independently recolored or deleted. Pairs with `dna-5mc-site` and `dna-methyltransferase`."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-tri-context",
+      "name": "The Plant Cell Tri-Context (Red CG / Blue CHG / Green CHH)",
+      "rationale": "The universal *Plant Cell* / *Nature Plants* WGBS color convention: open white unmethylated C (#ffffff), crimson CG (#ef4444), cobalt blue CHG (#3b82f6), and emerald green CHH (#10b981).",
+      "fills": {
+        "unm-lollipop-top": "#ffffff",
+        "unm-lollipop-bot": "#ffffff",
+        "cg-lollipop-top": "#ef4444",
+        "cg-lollipop-bot": "#ef4444",
+        "chg-lollipop-top": "#3b82f6",
+        "chg-lollipop-bot": "#3b82f6",
+        "chh-lollipop-top": "#10b981",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9",
+        "label-cg": "#dc2626",
+        "label-chg": "#2563eb",
+        "label-chh": "#059669",
+        "label-asym": "#059669"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dna-5mc-site",
+      "dna-methyltransferase",
+      "chromatin-closed-array",
+      "dna-duplex"
+    ]
+  }
+}

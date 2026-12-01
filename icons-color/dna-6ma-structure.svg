@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#f1f5f9 }
+    .c3 { fill:#d1fae5 }
+    .c4 { fill:#1d4ed8 }
+    .c5 { fill:#059669 }
+    .c6 { fill:#475569 }
+    .s1 { stroke:#1e293b }
+    .s2 { stroke:#059669 }
+  </style>
+  <g id="dna-6ma-structure">
+    <polygon id="pyrimidine-cushion" class="c1" points="67,113 67,147 96,164 125,147 125,113 96,96" />
+    <polygon id="imidazole-cushion" class="c2" points="125,113 158,102 178,130 158,158 125,147" />
+    <rect id="modification-halo" class="c3" x="110" y="33" width="42" height="28" rx="14" />
+    <g id="purine-bonds">
+      <line id="b-n1-c6" class="ink s1" x1="75" y1="108" x2="96" y2="96" />
+      <line id="b-c6-c5" class="ink s1" x1="96" y1="96" x2="125" y2="113" />
+      <line id="b-c5-c4" class="ink s1" x1="125" y1="113" x2="125" y2="147" />
+      <line id="b-c4-n3" class="ink s1" x1="125" y1="147" x2="105" y2="159" />
+      <line id="b-n3-c2" class="ink s1" x1="87" y1="159" x2="67" y2="147" />
+      <line id="b-c2-n1" class="ink s1" x1="67" y1="147" x2="67" y2="123" />
+      <line id="b-c5-n7" class="ink s1" x1="125" y1="113" x2="148" y2="106" />
+      <line id="b-n7-c8" class="ink s1" x1="164" y1="111" x2="178" y2="130" />
+      <line id="b-c8-n9" class="ink s1" x1="178" y1="130" x2="164" y2="149" />
+      <line id="b-n9-c4" class="ink s1" x1="148" y1="154" x2="125" y2="147" />
+      <line id="b-c6-n6" class="ink s1" x1="96" y1="96" x2="96" y2="74" />
+      <line id="b-n9-dr" class="ink s1" x1="164" y1="166" x2="169" y2="173" />
+    </g>
+    <g id="purine-double-bonds">
+      <line id="db-n1-c6" class="ink s1" x1="77" y1="114" x2="95" y2="103" />
+      <line id="db-c2-n3" class="ink s1" x1="73" y1="144" x2="91" y2="154" />
+      <line id="db-c4-c5" class="ink s1" x1="120" y1="142" x2="120" y2="118" />
+      <line id="db-n7-c8" class="ink s1" x1="158" y1="113" x2="170" y2="130" />
+    </g>
+    <line id="mod-n6-ch3" class="ink s2" x1="105" y1="59" x2="112" y2="54" />
+    <g id="nitrogen-labels">
+      <text id="label-n1" class="c4" x="67" y="118" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n3" class="c4" x="96" y="169" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n7" class="c4" x="158" y="107" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n9" class="c4" x="158" y="163" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n6h" class="c4" x="91" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">HN</text>
+    </g>
+    <text id="label-mod-ch3" class="c5" x="130" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CH₃</text>
+    <text id="label-dr" class="c6" x="179" y="187" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">dR</text>
+    <text id="label-title" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">6mA (N⁶-Methyladenine)</text>
+  </g>
+</svg>

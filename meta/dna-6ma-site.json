@@ -1,0 +1,55 @@
+{
+  "id": "dna-6ma-site",
+  "name": "6mA DNA Methylation Lollipop Site (N6-Methyladenine)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin"
+  ],
+  "aliases": [
+    "6mA",
+    "N6-mA",
+    "N6-methyladenine",
+    "Dam-methylation",
+    "N6-methyldeoxyadenosine"
+  ],
+  "description": {
+    "biology": "Schematic lollipop representation of **DNA `6mA` (`N6`-methyldeoxyadenosine)** anchored onto an **`A:T` base pair** within an antiparallel dsDNA duplex. Uses the point-top hexagonal purine-methyl silhouette (`lollipop-head`) matching `mark-methyl` and `rna-m6a-site` while distinguishing DNA adenine methylation from cytosine `5mC`.",
+    "parts": {
+      "lollipop-head": "Point-top hexagonal `6mA` modification badge.",
+      "label-6ma": "Editable `Liberation Sans` `6mA` notation.",
+      "lollipop-stalk": "Covalent stalk linking `6mA` to the central adenine tile.",
+      "modified-base-tile": "Methylated adenine (`A`) tile on the upper DNA strand.",
+      "paired-base-tile": "Complementary thymine (`T`) tile on the lower DNA strand.",
+      "strand-5p-3p": "Upper `5′ -> 3′` DNA backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` DNA backbone.",
+      "base-rungs": "Flanking Watson-Crick base-pair rungs."
+    },
+    "scope": "Carrier-bound DNA `6mA` site schematic for prokaryotic R-M, Chlamydomonas, and plant/eukaryotic DNA adenine methylation diagrams. Pairs with `dna-6ma-structure`."
+  },
+  "palettes": [
+    {
+      "id": "epigenetic-emerald-6ma",
+      "name": "Epigenetic Botanical Mint 6mA Palette",
+      "rationale": "Crisp mint-emerald (#6ee7b7) differentiates DNA adenine 6mA methylation cleanly from coral-red cytosine 5mC.",
+      "fills": {
+        "lollipop-head": "#6ee7b7",
+        "modified-base-tile": "#ecfdf5",
+        "paired-base-tile": "#f8fafc",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-6ma-structure"
+    ],
+    "pairsWith": [
+      "dna-5mc-site",
+      "dna-duplex",
+      "mark-methyl"
+    ]
+  }
+}

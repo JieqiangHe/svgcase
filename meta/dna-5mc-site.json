@@ -1,0 +1,59 @@
+{
+  "id": "dna-5mc-site",
+  "name": "5mC DNA Methylation Lollipop Site (CpG)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "5mC",
+    "DNA-methylation",
+    "CpG-methylation",
+    "methylated-lollipop",
+    "DNMT",
+    "MET1"
+  ],
+  "description": {
+    "biology": "Classic *Nature Reviews Genetics* / *Cell* epigenetic **lollipop schematic of DNA 5-methylcytosine (`5mC`)** anchored onto a `C:G` base pair within an antiparallel dsDNA duplex (`5′ -> 3′` / `3′ <- 5′`). Uses the canonical circular lollipop head (`lollipop-head`) recognized across bisulfite sequencing and chromatin silencing figures.",
+    "parts": {
+      "lollipop-head": "Canonical circular `5mC` lollipop medallion symbolizing methylated cytosine.",
+      "label-5mc": "Editable `Liberation Sans` `5mC` notation.",
+      "lollipop-stalk": "Vertical covalent lollipop stem anchoring `5mC` to the cytosine nucleotide tile.",
+      "modified-base-tile": "Methylated cytosine (`C`) tile embedded on the top `5′ -> 3′` DNA strand.",
+      "paired-base-tile": "Complementary guanine (`G`) tile on the bottom `3′ <- 5′` strand.",
+      "strand-5p-3p": "Upper `5′ -> 3′` DNA sugar-phosphate backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` antiparallel DNA backbone.",
+      "base-rungs": "Flanking Watson-Crick base-pair rungs along the duplex.",
+      "label-sub": "Editable `Liberation Sans` `5-Methylcytosine (CpG)` annotation."
+    },
+    "scope": "Single-locus `5mC` lollipop schematic for epigenetics and promoter silencing diagrams. Pairs with chemical structure `dna-5mc-structure`, `dna-methylation-contexts`, and `dna-methyltransferase`."
+  },
+  "palettes": [
+    {
+      "id": "epigenetic-crimson-5mc",
+      "name": "Epigenetic Crimson 5mC Lollipop Palette",
+      "rationale": "Signature epigenetics crimson-coral (#fca5a5) lollipop head paired with cool slate-blue dsDNA strands (#cbd5e1 / #f1f5f9).",
+      "fills": {
+        "lollipop-head": "#fca5a5",
+        "modified-base-tile": "#fff1f2",
+        "paired-base-tile": "#f8fafc",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-5mc-structure"
+    ],
+    "pairsWith": [
+      "dna-methyltransferase",
+      "dna-duplex",
+      "dna-methylation-contexts",
+      "mark-methyl"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dna-5hmc-site",
+  "name": "5hmC DNA Modification Lollipop Site (TET Step 1)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "chromatin"
+  ],
+  "aliases": [
+    "5hmC",
+    "5-hydroxymethylcytosine",
+    "TET1",
+    "TET2",
+    "TET3",
+    "active-demethylation"
+  ],
+  "description": {
+    "biology": "Schematic lollipop representation of **5-hydroxymethylcytosine (`5hmC`)**, the first TET dioxygenase oxidation intermediate of `5mC` enriched in embryonic stem cells and neurons. Uses a diamond lollipop head (`lollipop-head`) on an antiparallel dsDNA `C:G` pair to distinguish oxidized `5hmC` from circular `5mC`.",
+    "parts": {
+      "lollipop-head": "Diamond-shaped `5hmC` modification lollipop distinguishing TET-oxidized cytosine from `5mC`.",
+      "label-5hmc": "Editable `Liberation Sans` `5hmC` notation.",
+      "lollipop-stalk": "Covalent stalk connecting `5hmC` to the central cytosine tile.",
+      "modified-base-tile": "Modified cytosine (`C`) nucleotide tile on the upper DNA strand.",
+      "paired-base-tile": "Complementary guanine (`G`) tile on the lower DNA strand.",
+      "strand-5p-3p": "Upper `5′ -> 3′` DNA backbone.",
+      "strand-3p-5p": "Lower `3′ <- 5′` DNA backbone.",
+      "base-rungs": "Flanking Watson-Crick base-pair rungs."
+    },
+    "scope": "Carrier-bound `5hmC` site schematic for TET oxidation pathways. Pairs with `dna-5hmc-structure` and `dna-5mc-site`."
+  },
+  "palettes": [
+    {
+      "id": "tet-cascade-sky-5hmc",
+      "name": "TET Oxidation Sky-Blue 5hmC Palette",
+      "rationale": "Cool cerulean-sky (#7dd3fc) marks the first hydroxylation step in the TET active demethylation cascade.",
+      "fills": {
+        "lollipop-head": "#7dd3fc",
+        "modified-base-tile": "#f0f9ff",
+        "paired-base-tile": "#f8fafc",
+        "strand-5p-3p": "#cbd5e1",
+        "strand-3p-5p": "#f1f5f9"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-5hmc-structure"
+    ],
+    "pairsWith": [
+      "dna-5mc-site",
+      "dna-5fc-site",
+      "dna-5cac-site"
+    ]
+  }
+}

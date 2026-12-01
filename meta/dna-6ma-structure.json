@@ -1,0 +1,64 @@
+{
+  "id": "dna-6ma-structure",
+  "name": "N6-Methyladenine Chemical Structure (6mA)",
+  "kind": "base",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "metabolism"
+  ],
+  "aliases": [
+    "6mA",
+    "N6-mA",
+    "N6-methyladenine",
+    "6mdA",
+    "Dam-product"
+  ],
+  "description": {
+    "biology": "Canonical *IUPAC / ACS* chemical structure of **DNA `6mA` (`N6`-methyl-2′-deoxyadenosine base)**: a bicyclic adenine purine core linked at `N9` to 2′-deoxyribose (`dR`) and bearing the highlighted **`N6–CH3` exocyclic methyl group** (`mod-n6-ch3`, `label-mod-ch3`) projecting into the DNA major groove.",
+    "parts": {
+      "pyrimidine-cushion": "Soft background fill of the 6-membered pyrimidine ring of adenine.",
+      "imidazole-cushion": "Soft background fill of the fused 5-membered imidazole ring.",
+      "modification-halo": "Highlighted backdrop emphasizing the `N6`-methyl substituent.",
+      "purine-bonds": "Canonical `120°`/`108°` purine skeletal bonds and `N9–dR` DNA linkage.",
+      "purine-double-bonds": "Four conjugated double bonds (`N1=C6`, `C2=N3`, `C4=C5`, `N7=C8`).",
+      "mod-n6-ch3": "Highlighted `N6–CH3` covalent methyl bond.",
+      "nitrogen-labels": "CPK purine ring and exocyclic `N6` nitrogen labels.",
+      "label-mod-ch3": "Highlighted `CH3` methyl modification.",
+      "label-dr": "2′-deoxyribose (`dR`) DNA backbone attachment at `N9`.",
+      "label-title": "Editable `Liberation Sans` compound title."
+    },
+    "scope": "Publication DNA adenine-methylation chemical structure pairing with `dna-6ma-site` and RNA counterpart `rna-m6a-structure`."
+  },
+  "palettes": [
+    {
+      "id": "nrg-6ma-emerald-cpk",
+      "name": "Nat. Rev. Genet. CPK & Botanical Emerald 6mA Palette",
+      "rationale": "Botanical emerald highlight (#059669 on #d1fae5 halo) visually distinguishes DNA 6mA from RNA coral m6A and DNA crimson 5mC.",
+      "fills": {
+        "pyrimidine-cushion": "#f8fafc",
+        "imidazole-cushion": "#f1f5f9",
+        "modification-halo": "#d1fae5",
+        "purine-bonds": "#1e293b",
+        "purine-double-bonds": "#1e293b",
+        "mod-n6-ch3": "#059669",
+        "label-n1": "#1d4ed8",
+        "label-n3": "#1d4ed8",
+        "label-n7": "#1d4ed8",
+        "label-n9": "#1d4ed8",
+        "label-n6h": "#1d4ed8",
+        "label-mod-ch3": "#059669",
+        "label-dr": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-6ma-site"
+    ],
+    "pairsWith": [
+      "dna-5mc-structure",
+      "rna-m6a-structure"
+    ]
+  }
+}

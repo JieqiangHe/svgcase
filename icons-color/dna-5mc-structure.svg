@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#fee2e2 }
+    .c3 { fill:#1d4ed8 }
+    .c4 { fill:#b91c1c }
+    .c5 { fill:#dc2626 }
+    .c6 { fill:#475569 }
+    .s1 { stroke:#1e293b }
+    .s2 { stroke:#b91c1c }
+    .s3 { stroke:#dc2626 }
+  </style>
+  <g id="dna-5mc-structure">
+    <polygon id="pyrimidine-cushion" class="c1" points="116,90 147,108 147,144 116,162 85,144 85,108" />
+    <rect id="modification-halo" class="c2" x="163" y="76" width="42" height="28" rx="14" />
+    <g id="pyrimidine-bonds">
+      <line id="b-n1-c2" class="ink s1" x1="107" y1="157" x2="85" y2="144" />
+      <line id="b-c2-n3" class="ink s1" x1="85" y1="144" x2="85" y2="118" />
+      <line id="b-n3-c4" class="ink s1" x1="93" y1="103" x2="116" y2="90" />
+      <line id="b-c4-c5" class="ink s1" x1="116" y1="90" x2="147" y2="108" />
+      <line id="b-c5-c6" class="ink s1" x1="147" y1="108" x2="147" y2="144" />
+      <line id="b-c6-n1" class="ink s1" x1="147" y1="144" x2="125" y2="157" />
+      <line id="b-c4-nh2" class="ink s1" x1="116" y1="90" x2="116" y2="67" />
+      <line id="b-n1-dr" class="ink s1" x1="116" y1="172" x2="116" y2="183" />
+    </g>
+    <g id="pyrimidine-double-bonds">
+      <line id="db-n3-c4" class="ink s1" x1="96" y1="109" x2="115" y2="97" />
+      <line id="db-c5-c6" class="ink s1" x1="141" y1="113" x2="141" y2="139" />
+      <line id="db-c2-o-1" class="ink s2" x1="83" y1="142" x2="63" y2="154" />
+      <line id="db-c2-o-2" class="ink s2" x1="86" y1="146" x2="65" y2="158" />
+    </g>
+    <line id="mod-c5-ch3" class="ink s3" x1="147" y1="108" x2="165" y2="98" />
+    <g id="nitrogen-labels">
+      <text id="label-n1" class="c3" x="116" y="167" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-n3" class="c3" x="85" y="113" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+      <text id="label-c4-nh2" class="c3" x="122" y="60" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">NH₂</text>
+    </g>
+    <text id="label-c2-o" class="c4" x="53" y="166" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-mod-ch3" class="c5" x="183" y="95" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CH₃</text>
+    <text id="label-dr" class="c6" x="116" y="200" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">dR</text>
+    <text id="label-title" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">5mC (5-Methylcytosine)</text>
+  </g>
+</svg>

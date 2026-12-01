@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#ef4444 }
+    .c3 { fill:#3b82f6 }
+    .c4 { fill:#10b981 }
+    .c5 { fill:#cbd5e1 }
+    .c6 { fill:#f1f5f9 }
+    .c7 { fill:#dc2626 }
+    .c8 { fill:#2563eb }
+    .c9 { fill:#059669 }
+  </style>
+  <g id="dna-methylation-contexts">
+    <g id="base-rungs">
+      <line id="base-pair-1" class="ink detail" x1="56" y1="122" x2="56" y2="142" />
+      <line id="base-pair-2" class="ink detail" x1="72" y1="122" x2="72" y2="142" />
+      <line id="base-pair-3" class="ink detail" x1="90" y1="122" x2="90" y2="142" />
+      <line id="base-pair-4" class="ink detail" x1="110" y1="122" x2="110" y2="142" />
+      <line id="base-pair-5" class="ink detail" x1="128" y1="122" x2="128" y2="142" />
+      <line id="base-pair-6" class="ink detail" x1="146" y1="122" x2="146" y2="142" />
+      <line id="base-pair-7" class="ink detail" x1="166" y1="122" x2="166" y2="142" />
+      <line id="base-pair-8" class="ink detail" x1="184" y1="122" x2="184" y2="142" />
+      <line id="base-pair-9" class="ink detail" x1="200" y1="122" x2="200" y2="142" />
+    </g>
+    <g id="unmethylated-site">
+      <line id="unm-stalk-top" class="ink" x1="72" y1="87" x2="72" y2="114" fill="none" />
+      <line id="unm-stalk-bot" class="ink" x1="72" y1="150" x2="72" y2="177" fill="none" />
+      <circle id="unm-lollipop-top" class="c1 ink" cx="72" cy="74" r="13" />
+      <circle id="unm-lollipop-bot" class="c1 ink" cx="72" cy="190" r="13" />
+    </g>
+    <g id="cg-context">
+      <line id="cg-stalk-top" class="ink" x1="110" y1="87" x2="110" y2="114" fill="none" />
+      <line id="cg-stalk-bot" class="ink" x1="110" y1="150" x2="110" y2="177" fill="none" />
+      <circle id="cg-lollipop-top" class="c2 ink" cx="110" cy="74" r="13" />
+      <circle id="cg-lollipop-bot" class="c2 ink" cx="110" cy="190" r="13" />
+    </g>
+    <g id="chg-context">
+      <line id="chg-stalk-top" class="ink" x1="146" y1="87" x2="146" y2="114" fill="none" />
+      <line id="chg-stalk-bot" class="ink" x1="146" y1="150" x2="146" y2="177" fill="none" />
+      <circle id="chg-lollipop-top" class="c3 ink" cx="146" cy="74" r="13" />
+      <circle id="chg-lollipop-bot" class="c3 ink" cx="146" cy="190" r="13" />
+    </g>
+    <g id="chh-context">
+      <line id="chh-stalk-top" class="ink" x1="184" y1="87" x2="184" y2="114" fill="none" />
+      <circle id="chh-lollipop-top" class="c4 ink" cx="184" cy="74" r="13" />
+    </g>
+    <rect id="strand-5p-3p" class="c5 ink" x="48" y="114" width="160" height="8" rx="3" />
+    <rect id="strand-3p-5p" class="c6 ink" x="48" y="142" width="160" height="8" rx="3" />
+    <text id="label-top-5p" class="solid" x="32" y="123" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-top-3p" class="solid" x="224" y="123" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-bot-3p" class="solid" x="32" y="151" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-bot-5p" class="solid" x="224" y="151" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-unm" class="solid" x="72" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-cg" class="c7" x="110" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CG</text>
+    <text id="label-chg" class="c8" x="146" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CHG</text>
+    <text id="label-chh" class="c9" x="184" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CHH</text>
+    <text id="label-asym" class="c9" x="184" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">asym.</text>
+    <text id="label-sub" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Unmethylated vs CG · CHG · CHH</text>
+  </g>
+</svg>
