@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#528c5d }
+    .c2 { fill:#6ca876 }
+    .c3 { fill:#7d5c3f }
+    .c4 { fill:#f29b7e }
+    .s1 { stroke:#2c5435 }
+    .s2 { stroke:#32633e }
+    .s3 { stroke:#b85644 }
+  </style>
+  <g id="peach-whole">
+    <g id="peach-leaves">
+      <path id="peach-leaf-back" class="c1 ink detail" d="M126 68 C110 48 82 36 52 38 C64 58 92 72 124 72 Z" />
+      <path id="peach-leaf-back-vein" class="ink detail s1" fill="none" d="M120 68 C98 56 78 48 62 42" />
+      <path id="peach-leaf-front" class="c2 ink" d="M130 68 C148 44 180 30 214 34 C198 58 168 74 132 72 Z" />
+      <path id="peach-leaf-front-vein" class="ink detail s2" fill="none" d="M135 68 C158 55 182 44 202 38" />
+    </g>
+    <path id="peach-stem" class="c3 ink" d="M124 84 L124 58 Q128 55 132 58 L132 84 Z" />
+    <path id="peach-body" class="c4 ink" d="M128 84 C112 68 78 68 62 94 C44 122 50 168 76 198 C94 218 116 226 128 230 C140 226 162 218 180 198 C206 168 212 122 194 94 C178 68 144 68 128 84 Z" />
+    <path id="ventral-suture" class="ink detail s3" fill="none" d="M128 84 C146 106 154 144 148 182 C144 204 136 220 128 230" />
+  </g>
+</svg>

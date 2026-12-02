@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pear-longitudinal">
+    <path id="pear-pedicel" class="fill-deep ink" d="M122 66 C122 48 125 34 133 24 C136 22 140 24 139 28 C133 38 130 50 130 66 Z" />
+    <path id="exocarp" class="fill-deep ink" d="M126 62 C106 62 94 82 92 106 C90 124 70 144 64 168 C58 198 78 228 116 228 C121 228 124 227 126 227 C128 227 131 228 136 228 C174 228 194 198 188 168 C182 144 162 124 160 106 C158 82 146 62 126 62 Z" />
+    <path id="hypanthium-flesh" class="fill ink detail" d="M126 70 C110 70 101 86 99 108 C97 127 78 147 73 169 C68 194 85 220 117 220 C122 220 124 219 126 219 C128 219 130 220 135 220 C167 220 184 194 179 169 C174 147 155 127 153 108 C151 86 142 70 126 70 Z" />
+    <g id="stone-cells">
+      <circle id="stone-cell-1" class="fill-deep" cx="106" cy="128" r="3" />
+      <circle id="stone-cell-2" class="fill-deep" cx="146" cy="128" r="3" />
+      <circle id="stone-cell-3" class="fill-deep" cx="94" cy="150" r="3" />
+      <circle id="stone-cell-4" class="fill-deep" cx="158" cy="150" r="3" />
+      <circle id="stone-cell-5" class="fill-deep" cx="88" cy="174" r="3" />
+      <circle id="stone-cell-6" class="fill-deep" cx="164" cy="174" r="3" />
+      <circle id="stone-cell-7" class="fill-deep" cx="96" cy="196" r="3" />
+      <circle id="stone-cell-8" class="fill-deep" cx="156" cy="196" r="3" />
+      <circle id="stone-cell-9" class="fill-deep" cx="112" cy="208" r="3" />
+      <circle id="stone-cell-10" class="fill-deep" cx="140" cy="208" r="3" />
+      <circle id="stone-cell-11" class="fill-deep" cx="114" cy="108" r="3" />
+      <circle id="stone-cell-12" class="fill-deep" cx="138" cy="108" r="3" />
+    </g>
+    <path id="core-line" class="ink detail" fill="none" d="M126 122 C108 130 98 150 100 174 C102 194 114 204 126 210 C138 204 150 194 152 174 C154 150 144 130 126 122 Z" />
+    <path id="vascular-axis" class="ink detail" fill="none" d="M126 70 L126 216" />
+    <g id="endocarp-core">
+      <path id="locule-left" class="fill-accent ink detail" d="M124 146 C113 152 108 164 110 178 C112 188 118 194 124 196 Z" />
+      <path id="locule-right" class="fill-accent ink detail" d="M128 146 C139 152 144 164 142 178 C140 188 134 194 128 196 Z" />
+    </g>
+    <g id="pear-seeds">
+      <path id="seed-left" class="fill-deep ink detail" d="M121 159 C116 164 113 173 115 182 C117 186 121 185 122 180 C124 172 123 164 121 159 Z" />
+      <path id="seed-right" class="fill-deep ink detail" d="M131 159 C136 164 139 173 137 182 C135 186 131 185 130 180 C128 172 129 164 131 159 Z" />
+    </g>
+    <path id="calyx-tube" class="fill-deep ink detail" d="M119 218 L126 209 L133 218 L131 232 L126 226 L121 232 Z" />
+  </g>
+</svg>

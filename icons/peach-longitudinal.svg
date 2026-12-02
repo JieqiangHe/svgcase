@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="peach-longitudinal">
+    <path id="peach-stem" class="fill-deep ink" d="M124 66 L124 38 Q128 35 132 38 L132 66 Z" />
+    <path id="exocarp" class="fill-deep ink" d="M128 66 C110 50 74 52 56 80 C38 110 44 162 72 196 C92 218 116 228 128 232 C140 228 164 218 184 196 C212 162 218 110 200 80 C182 52 146 50 128 66 Z" />
+    <path id="mesocarp-flesh" class="fill ink detail" d="M128 76 C113 62 82 63 66 88 C50 114 55 160 80 190 C97 210 117 218 128 222 C139 218 159 210 176 190 C201 160 206 114 190 88 C174 63 143 62 128 76 Z" />
+    <path id="endocarp-pit" class="fill-deep ink" d="M128 98 C108 100 94 120 94 146 C94 174 108 194 128 200 C148 194 162 174 162 146 C162 120 148 100 128 98 Z" />
+    <g id="pit-furrows">
+      <path id="pit-furrow-1" class="ink detail" fill="none" d="M104 124 C100 138 101 156 108 172" />
+      <path id="pit-furrow-2" class="ink detail" fill="none" d="M152 124 C156 138 155 156 148 172" />
+      <path id="pit-furrow-3" class="ink detail" fill="none" d="M114 108 Q106 116 105 124" />
+      <path id="pit-furrow-4" class="ink detail" fill="none" d="M142 108 Q150 116 151 124" />
+      <path id="pit-furrow-5" class="ink detail" fill="none" d="M112 180 Q119 188 125 192" />
+      <path id="pit-furrow-6" class="ink detail" fill="none" d="M144 180 Q137 188 131 192" />
+    </g>
+    <path id="stone-cavity" class="fill-accent ink detail" d="M128 114 C115 118 109 134 110 152 C111 168 119 180 128 184 C137 180 145 168 146 152 C147 134 141 118 128 114 Z" />
+    <path id="seed-kernel" class="fill ink detail" d="M128 122 C119 127 115 140 116 154 C117 166 122 174 128 176 C134 174 139 166 140 154 C141 140 137 127 128 122 Z" />
+  </g>
+</svg>

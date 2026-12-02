@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#785a3e }
+    .c2 { fill:#b32e3f }
+    .c3 { fill:#eda0a8 }
+    .c4 { fill:#e0c79e }
+    .c5 { fill:#bfa074 }
+    .c6 { fill:#faf1dc }
+    .s1 { stroke:#588c56 }
+    .s2 { stroke:#9c4752 }
+  </style>
+  <g id="cherry-longitudinal">
+    <path id="cherry-pedicel" class="ink s1" fill="none" d="M128 86 C128 60 134 38 144 24" />
+    <path id="cherry-spur" class="c1 ink detail" d="M140 22 Q146 20 150 24 L146 30 Q141 28 140 22 Z" />
+    <path id="exocarp" class="c2 ink" d="M128 88 C108 74 72 78 56 108 C40 140 54 190 88 216 C104 226 118 230 128 230 C138 230 152 226 168 216 C202 190 216 140 200 108 C184 78 148 74 128 88 Z" />
+    <path id="mesocarp-flesh" class="c3 ink detail" d="M128 97 C111 85 80 88 66 114 C52 142 64 185 94 208 C108 217 119 220 128 220 C137 220 148 217 162 208 C192 185 204 142 190 114 C176 88 145 85 128 97 Z" />
+    <path id="pedicel-trace" class="ink detail s2" fill="none" d="M128 94 L128 124" />
+    <ellipse id="endocarp-stone" class="c4 ink" cx="128" cy="158" rx="30" ry="36" />
+    <ellipse id="stone-cavity" class="c5 ink detail" cx="128" cy="158" rx="22" ry="28" />
+    <path id="seed-kernel" class="c6 ink detail" d="M128 136 C118 140 113 151 114 164 C115 174 121 180 128 180 C135 180 141 174 142 164 C143 151 138 140 128 136 Z" />
+  </g>
+</svg>

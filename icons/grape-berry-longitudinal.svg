@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="grape-berry-longitudinal">
+    <path id="berry-pedicel" class="fill-deep ink" d="M123 64 C123 48 125 36 130 26 C133 24 137 26 136 30 C132 40 131 50 131 64 Z" />
+    <path id="berry-receptacle" class="fill-deep ink detail" d="M116 74 C118 65 123 61 128 61 C133 61 138 65 140 74 Q128 78 116 74 Z" />
+    <ellipse id="exocarp" class="fill-deep ink" cx="128" cy="152" rx="68" ry="78" />
+    <ellipse id="mesocarp-pulp" class="fill ink detail" cx="128" cy="152" rx="60" ry="70" />
+    <g id="vascular-network">
+      <path id="peripheral-vascular" class="ink detail" fill="none" d="M128 84 C96 90 76 118 76 152 C76 186 98 214 128 218 C158 214 180 186 180 152 C180 118 160 90 128 84" />
+      <path id="vascular-brush-center" class="ink detail" fill="none" d="M128 76 L128 148" />
+      <path id="vascular-brush-left" class="ink detail" fill="none" d="M127 84 Q118 106 114 128" />
+      <path id="vascular-brush-right" class="ink detail" fill="none" d="M129 84 Q138 106 142 128" />
+    </g>
+    <ellipse id="endocarp-zone" class="fill-accent ink detail" cx="128" cy="156" rx="34" ry="44" />
+    <g id="grape-seeds">
+      <path id="seed-left" class="fill-deep ink detail" d="M118 124 C107 132 102 148 104 166 C106 178 115 184 121 178 C126 170 125 148 122 132 Z" />
+      <path id="seed-right" class="fill-deep ink detail" d="M138 124 C149 132 154 148 152 166 C150 178 141 184 135 178 C130 170 131 148 134 132 Z" />
+    </g>
+  </g>
+</svg>

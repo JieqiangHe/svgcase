@@ -1,0 +1,70 @@
+{
+  "id": "apple-whole",
+  "name": "Apple Fruit (Whole Pome)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "apple",
+    "Malus-domestica",
+    "pome",
+    "fruit",
+    "rosaceae-fruit"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of a whole **apple (*Malus domestica*)**, a classic Rosaceae **pome** (accessory fruit derived largely from the fleshy hypanthium): displays the dimpled apical **stem basin** (`stem-basin`), curved woody **pedicel** (`apple-pedicel`), single veined elliptic **leaf** (`apple-leaf-group`), broad-shouldered **fruit body** (`apple-body`), and recessed basal **persistent calyx remnant** (`calyx-remnant`).",
+    "parts": {
+      "apple-body": "Broad-shouldered heart-dimpled pome fruit body with smooth upper cavity and basal depression.",
+      "stem-basin": "Concave apical pedicel cavity marking the insertion point of the fruit stalk.",
+      "apple-pedicel": "Curved woody fruiting stalk emerging from the stem basin.",
+      "apple-leaf-group": "Single elliptic apple leaf with central midrib and arcuate lateral veins.",
+      "calyx-remnant": "Recessed persistent five-sepaled calyx remnant at the distal floral end."
+    },
+    "scope": "Simple whole-fruit emblem for phylogenies, domestication diagrams, and comparative crop figures. Pairs with `apple-longitudinal` and `apple-cross-section` for internal pome anatomy."
+  },
+  "palettes": [
+    {
+      "id": "fuji-crimson-apple",
+      "name": "Fuji Crimson Pome Palette",
+      "rationale": "Scholarly anthocyanin crimson peel (#d6554e), woody brown pedicel (#826044), deep calyx remnant (#634c38), and fresh Rosaceae green leaf (#6ca876).",
+      "fills": {
+        "apple-body": "#d6554e",
+        "apple-pedicel": "#826044",
+        "calyx-remnant": "#634c38",
+        "apple-leaf": "#6ca876",
+        "apple-leaf-midrib": "#366642",
+        "apple-leaf-vein-1": "#366642",
+        "apple-leaf-vein-2": "#366642",
+        "apple-leaf-vein-3": "#366642",
+        "stem-basin": "#872f2a"
+      }
+    },
+    {
+      "id": "granny-smith-green-apple",
+      "name": "Granny Smith Chlorophyll Apple Palette",
+      "rationale": "Chlorophyll-rich green-skin apple cultivar (#91c968) contrasting anthocyanin-free peel genetics.",
+      "fills": {
+        "apple-body": "#91c968",
+        "apple-pedicel": "#826044",
+        "calyx-remnant": "#634c38",
+        "apple-leaf": "#5d9968",
+        "apple-leaf-midrib": "#315e3b",
+        "apple-leaf-vein-1": "#315e3b",
+        "apple-leaf-vein-2": "#315e3b",
+        "apple-leaf-vein-3": "#315e3b",
+        "stem-basin": "#56853c"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "apple-longitudinal",
+      "apple-cross-section"
+    ],
+    "pairsWith": [
+      "pear-whole",
+      "peach-whole"
+    ]
+  }
+}

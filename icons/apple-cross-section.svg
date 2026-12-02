@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="apple-cross-section">
+    <circle id="exocarp" class="fill-deep ink" cx="128" cy="128" r="102" />
+    <circle id="hypanthium-flesh" class="fill ink detail" cx="128" cy="128" r="93" />
+    <path id="core-line" class="ink detail" fill="none" d="M112 74 Q128 66 144 74 Q161 83 174 96 Q187 109 184 127 Q181 145 173 162 Q164 178 146 181 Q128 184 110 181 Q92 178 83 162 Q75 145 72 127 Q69 109 82 96 Q95 83 112 74 Z" />
+    <g id="vascular-bundles">
+      <circle id="vascular-bundle-1" class="fill-deep" cx="128" cy="66" r="3" />
+      <circle id="vascular-bundle-2" class="fill-deep" cx="164" cy="78" r="3" />
+      <circle id="vascular-bundle-3" class="fill-deep" cx="187" cy="109" r="3" />
+      <circle id="vascular-bundle-4" class="fill-deep" cx="187" cy="147" r="3" />
+      <circle id="vascular-bundle-5" class="fill-deep" cx="164" cy="178" r="3" />
+      <circle id="vascular-bundle-6" class="fill-deep" cx="128" cy="190" r="3" />
+      <circle id="vascular-bundle-7" class="fill-deep" cx="92" cy="178" r="3" />
+      <circle id="vascular-bundle-8" class="fill-deep" cx="69" cy="147" r="3" />
+      <circle id="vascular-bundle-9" class="fill-deep" cx="69" cy="109" r="3" />
+      <circle id="vascular-bundle-10" class="fill-deep" cx="92" cy="78" r="3" />
+    </g>
+    <g id="star-endocarp">
+      <path id="locule-1" class="fill-accent ink detail" d="M128 119 Q141 99 128 80 Q115 99 128 119 Z" />
+      <path id="locule-2" class="fill-accent ink detail" d="M137 125 Q160 131 174 113 Q152 107 137 125 Z" />
+      <path id="locule-3" class="fill-accent ink detail" d="M133 135 Q135 159 156 167 Q156 144 133 135 Z" />
+      <path id="locule-4" class="fill-accent ink detail" d="M123 135 Q100 144 100 167 Q121 159 123 135 Z" />
+      <path id="locule-5" class="fill-accent ink detail" d="M119 125 Q104 107 82 113 Q96 131 119 125 Z" />
+    </g>
+    <g id="apple-seeds">
+      <path id="seed-1" class="fill-deep ink detail" d="M128 112 Q136 99 128 89 Q120 99 128 112 Z" />
+      <path id="seed-2" class="fill-deep ink detail" d="M143 123 Q158 126 165 116 Q153 112 143 123 Z" />
+      <path id="seed-3" class="fill-deep ink detail" d="M137 141 Q139 156 151 160 Q151 147 137 141 Z" />
+      <path id="seed-4" class="fill-deep ink detail" d="M119 141 Q105 147 105 160 Q117 156 119 141 Z" />
+      <path id="seed-5" class="fill-deep ink detail" d="M113 123 Q103 112 91 116 Q98 126 113 123 Z" />
+    </g>
+  </g>
+</svg>

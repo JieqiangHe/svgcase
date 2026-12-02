@@ -1,0 +1,70 @@
+{
+  "id": "grape-cluster",
+  "name": "Grape Bunch (Conical Berry Cluster)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "grape",
+    "Vitis-vinifera",
+    "berry-cluster",
+    "bunch",
+    "vitaceae"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of a **grape cluster (*Vitis vinifera*)**: a branched **peduncle** (`grape-peduncle`) bearing a coiled **spiral tendril** (`grape-tendril`) and a palmate-lobed **grape leaf** (`grape-leaf-group`) supports a conical panicle of eighteen overlapping **true berries** arranged in three depth tiers (`berries-rear`, `berries-mid`, `berries-front`) tapering from wide upper shoulders to a single terminal berry.",
+    "parts": {
+      "grape-peduncle": "Woody-green branched rachis and peduncle suspending the berry cluster.",
+      "grape-tendril": "Coiled Vitaceae stem tendril emerging opposite the leaf node.",
+      "grape-leaf-group": "Palmately lobed grape leaf with radiating primary veins.",
+      "berries-rear": "Background tier of eight overlapping plump grape berries.",
+      "berries-mid": "Midground tier of seven grape berries defining the conical cluster contour.",
+      "berries-front": "Three central foreground berries completing the conical bunch depth."
+    },
+    "scope": "Whole-bunch species emblem for viticulture, domestication, and anthocyanin studies. Pairs with `grape-berry-longitudinal` for internal berry anatomy."
+  },
+  "palettes": [
+    {
+      "id": "cabernet-wine-purple",
+      "name": "Wine Grape Anthocyanin Purple Palette",
+      "rationale": "Three-depth anthocyanin purple berries (#664878 rear, #825f96 mid, #9c79b0 front) paired with fresh vine foliage (#68a672) and woody-green rachis (#738f5a).",
+      "fills": {
+        "berries-rear": "#664878",
+        "berries-mid": "#825f96",
+        "berries-front": "#9c79b0",
+        "peduncle-main": "#738f5a",
+        "peduncle-branch-l": "#506b3d",
+        "peduncle-branch-r": "#506b3d",
+        "grape-tendril": "#5b854e",
+        "grape-leaf": "#68a672",
+        "grape-leaf-vein-1": "#33633e",
+        "grape-leaf-vein-2": "#33633e",
+        "grape-leaf-vein-3": "#33633e"
+      }
+    },
+    {
+      "id": "shine-muscat-green",
+      "name": "White / Green Table Grape Palette",
+      "rationale": "Anthocyanin-deficient translucent green berries (#7bb55e rear, #97cc78 mid, #b5e096 front) representing MYBA1/MYBA2 white-grape alleles.",
+      "fills": {
+        "berries-rear": "#7bb55e",
+        "berries-mid": "#97cc78",
+        "berries-front": "#b5e096",
+        "peduncle-main": "#738f5a",
+        "peduncle-branch-l": "#506b3d",
+        "peduncle-branch-r": "#506b3d",
+        "grape-tendril": "#5b854e",
+        "grape-leaf": "#5c9967",
+        "grape-leaf-vein-1": "#2e5c39",
+        "grape-leaf-vein-2": "#2e5c39",
+        "grape-leaf-vein-3": "#2e5c39"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "grape-berry-longitudinal"
+    ]
+  }
+}

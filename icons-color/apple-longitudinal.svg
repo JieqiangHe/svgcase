@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#826044 }
+    .c2 { fill:#d6554e }
+    .c3 { fill:#faf2dc }
+    .c4 { fill:#e6d7b8 }
+    .c5 { fill:#6e4730 }
+    .c6 { fill:#634c38 }
+    .s1 { stroke:#b89968 }
+  </style>
+  <g id="apple-longitudinal">
+    <path id="apple-pedicel" class="c1 ink" d="M124 88 C124 64 126 44 134 28 C137 26 141 28 140 32 C133 48 132 66 132 88 Z" />
+    <path id="exocarp" class="c2 ink" d="M128 84 C112 70 78 68 58 92 C36 118 42 170 66 204 C82 224 104 230 118 226 C123 224 126 223 128 223 C130 223 133 224 138 226 C152 230 174 224 190 204 C214 170 220 118 198 92 C178 68 144 70 128 84 Z" />
+    <path id="hypanthium-flesh" class="c3 ink detail" d="M128 92 C114 79 84 78 66 99 C47 122 52 167 74 198 C88 216 106 221 118 218 C123 216 126 215 128 215 C130 215 133 216 138 218 C150 221 168 216 182 198 C204 167 209 122 190 99 C172 78 142 79 128 92 Z" />
+    <path id="core-line" class="ink detail s1" fill="none" d="M128 100 C106 106 90 128 92 156 C94 182 110 198 128 206 C146 198 162 182 164 156 C166 128 150 106 128 100 Z" />
+    <path id="vascular-axis" class="ink detail s1" fill="none" d="M128 92 L128 214" />
+    <g id="endocarp-core">
+      <path id="locule-left" class="c4 ink detail" d="M126 126 C113 132 106 146 108 162 C110 174 118 182 126 184 Z" />
+      <path id="locule-right" class="c4 ink detail" d="M130 126 C143 132 150 146 148 162 C146 174 138 182 130 184 Z" />
+    </g>
+    <g id="apple-seeds">
+      <path id="seed-left" class="c5 ink detail" d="M122 142 C116 148 112 158 115 168 C117 173 122 172 123 166 C125 157 124 148 122 142 Z" />
+      <path id="seed-right" class="c5 ink detail" d="M134 142 C140 148 144 158 141 168 C139 173 134 172 133 166 C131 157 132 148 134 142 Z" />
+    </g>
+    <path id="calyx-tube" class="c6 ink detail" d="M121 215 L128 205 L135 215 L133 230 L128 224 L123 230 Z" />
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+{
+  "id": "coffee-bean",
+  "name": "Coffee Beans (Paired Endosperm Seeds)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy",
+    "metabolism"
+  ],
+  "aliases": [
+    "coffee",
+    "coffee-beans",
+    "Coffea-arabica",
+    "arabica",
+    "caffeine-crop"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical view of paired **coffee beans (*Coffea arabica*)**\u2014the plano-convex folded **endosperm seeds** extracted from the coffee cherry\u2014showing two angled ovoid seeds (`coffee-bean-back`, `coffee-bean-front`) each bisected pole-to-pole by the diagnostic sigmoidal **S-shaped ventral center-cut furrow** (`bean-back-crease`, `bean-front-crease`) where the folded endosperm meets the silverskin remnant.",
+    "parts": {
+      "coffee-bean-back": "Rear angled coffee seed showing convex endosperm contour and sigmoidal ventral crease.",
+      "coffee-bean-front": "Foreground angled coffee seed highlighting the diagnostic S-shaped center-cut furrow."
+    },
+    "scope": "Simple coffee seed emblem for caffeine/chlorogenic acid metabolism, Coffea comparative genomics, and phylogenies. Pairs with `coffee-cherry-section` and `coffee-branch`."
+  },
+  "palettes": [
+    {
+      "id": "roasted-arabica-brown",
+      "name": "Medium-Roasted Arabica Coffee Palette",
+      "rationale": "Warm roasted umber-chestnut seeds (#754f38 rear, #8c6247 front) with paler toasted silverskin chaff crease (#d9c5a8).",
+      "fills": {
+        "bean-back-body": "#754f38",
+        "bean-back-crease": "#d4be9e",
+        "bean-front-body": "#8c6247",
+        "bean-front-crease": "#e3d1b6"
+      }
+    },
+    {
+      "id": "raw-green-coffee-seed",
+      "name": "Unroasted Green Arabica Seed Palette",
+      "rationale": "Natural unroasted pale-olive green coffee endosperm (#95b084 rear, #adc79b front) with parchment-cream center crease (#e8e3d0).",
+      "fills": {
+        "bean-back-body": "#95b084",
+        "bean-back-crease": "#e3decb",
+        "bean-front-body": "#adc79b",
+        "bean-front-crease": "#ede8d8"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "coffee-cherry-section",
+      "coffee-branch"
+    ],
+    "pairsWith": [
+      "tea-shoot"
+    ]
+  }
+}

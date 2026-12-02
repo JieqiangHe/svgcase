@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#66a370 }
+    .c2 { fill:#785a3e }
+    .c3 { fill:#b33040 }
+    .c4 { fill:#cf4252 }
+    .s1 { stroke:#315e3a }
+    .s2 { stroke:#588c56 }
+    .s3 { stroke:#701a25 }
+    .s4 { stroke:#82202d }
+  </style>
+  <g id="cherry-pair">
+    <g id="cherry-leaf-group">
+      <path id="cherry-leaf" class="c1 ink" d="M138 42 C152 26 180 22 208 36 C202 60 180 74 156 68 C146 65 139 54 138 42 Z" />
+      <path id="cherry-leaf-midrib" class="ink detail s1" fill="none" d="M141 44 C160 41 180 39 198 38" />
+      <path id="cherry-leaf-vein-1" class="ink detail s1" fill="none" d="M158 42 Q166 34 176 33" />
+      <path id="cherry-leaf-vein-2" class="ink detail s1" fill="none" d="M166 41 Q174 50 184 53" />
+    </g>
+    <g id="cherry-pedicels">
+      <path id="pedicel-left" class="ink s2" fill="none" d="M133 40 C114 72 98 112 90 148" />
+      <path id="pedicel-right" class="ink s2" fill="none" d="M135 40 C150 72 160 108 164 142" />
+      <path id="cherry-spur" class="c2 ink" d="M128 28 C132 24 140 24 142 28 L140 43 Q135 46 130 43 Z" />
+    </g>
+    <g id="cherry-left">
+      <path id="cherry-body-left" class="c3 ink" d="M90 146 C76 138 54 142 46 162 C38 184 52 212 74 222 C84 226 94 226 104 222 C126 212 138 184 130 162 C122 142 104 138 90 146 Z" />
+      <path id="cherry-dimple-left" class="ink detail s3" fill="none" d="M80 145 Q90 152 100 145" />
+    </g>
+    <g id="cherry-right">
+      <path id="cherry-body-right" class="c4 ink" d="M164 142 C150 134 128 138 120 158 C112 180 126 208 148 218 C158 222 168 222 178 218 C200 208 212 180 204 158 C196 138 178 134 164 142 Z" />
+      <path id="cherry-dimple-right" class="ink detail s4" fill="none" d="M154 141 Q164 148 174 141" />
+    </g>
+  </g>
+</svg>

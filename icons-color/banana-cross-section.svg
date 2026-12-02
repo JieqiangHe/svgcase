@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f2d45c }
+    .c2 { fill:#bd9b2e }
+    .c3 { fill:#f2e7bd }
+    .c4 { fill:#fcf7e1 }
+    .s1 { stroke:#c9b686 }
+  </style>
+  <g id="banana-cross-section">
+    <path id="banana-peel" class="c1 ink" d="M120 27 Q128 26 136 27 Q144 28 151 31 Q158 35 165 39 Q171 43 177 48 Q183 52 189 57 Q195 61 201 66 Q207 70 213 76 Q218 82 222 89 Q225 96 227 104 Q228 112 227 120 Q226 128 224 135 Q222 143 219 150 Q217 157 215 164 Q213 171 210 178 Q207 186 203 193 Q200 200 194 205 Q188 211 181 214 Q174 218 166 220 Q158 221 151 221 Q143 222 135 222 Q128 222 121 222 Q113 222 105 221 Q98 221 90 220 Q82 218 75 214 Q68 211 62 205 Q56 200 53 193 Q49 186 46 178 Q43 171 41 164 Q39 157 37 150 Q34 143 32 135 Q30 128 29 120 Q28 112 29 104 Q31 96 34 89 Q38 82 43 76 Q49 70 55 66 Q61 61 67 57 Q73 52 79 48 Q85 43 91 39 Q98 35 105 31 Q112 28 120 27 Z" />
+    <g id="peel-vascular">
+      <circle id="peel-bundle-1" class="c2" cx="128" cy="39" r="3" />
+      <circle id="peel-bundle-2" class="c2" cx="185" cy="60" r="3" />
+      <circle id="peel-bundle-3" class="c2" cx="216" cy="113" r="3" />
+      <circle id="peel-bundle-4" class="c2" cx="205" cy="172" r="3" />
+      <circle id="peel-bundle-5" class="c2" cx="158" cy="212" r="3" />
+      <circle id="peel-bundle-6" class="c2" cx="98" cy="212" r="3" />
+      <circle id="peel-bundle-7" class="c2" cx="51" cy="172" r="3" />
+      <circle id="peel-bundle-8" class="c2" cx="40" cy="113" r="3" />
+      <circle id="peel-bundle-9" class="c2" cx="71" cy="60" r="3" />
+    </g>
+    <path id="peel-inner-lining" class="c3 ink detail" d="M122 46 Q128 45 134 46 Q141 47 147 48 Q153 50 159 53 Q165 56 170 60 Q175 64 179 68 Q183 73 187 78 Q191 83 194 88 Q197 93 199 98 Q202 104 204 110 Q206 116 207 122 Q208 128 208 134 Q208 141 207 147 Q206 153 204 159 Q202 166 198 171 Q195 177 190 181 Q186 186 181 190 Q176 193 170 196 Q164 199 158 201 Q152 203 146 204 Q140 205 134 205 Q128 205 122 205 Q116 205 110 204 Q104 203 98 201 Q92 199 86 196 Q80 193 75 190 Q70 186 66 181 Q61 177 58 171 Q54 166 52 159 Q50 153 49 147 Q48 141 48 134 Q48 128 49 122 Q50 116 52 110 Q54 104 57 98 Q59 93 62 88 Q65 83 69 78 Q73 73 77 68 Q81 64 86 60 Q91 56 97 53 Q103 50 109 48 Q115 47 122 46 Z" />
+    <path id="trilocular-flesh" class="c4 ink detail" d="M122 56 Q128 56 134 56 Q139 57 145 58 Q150 60 155 63 Q160 65 164 69 Q169 72 172 76 Q176 80 180 84 Q183 88 185 93 Q188 97 190 102 Q193 107 194 112 Q196 117 197 123 Q198 128 198 134 Q198 139 197 145 Q196 150 194 156 Q193 161 190 166 Q187 171 183 175 Q179 179 174 182 Q170 185 165 188 Q160 190 154 192 Q149 193 144 194 Q139 195 133 195 Q128 196 123 195 Q117 195 112 194 Q107 193 102 192 Q96 190 91 188 Q86 185 82 182 Q77 179 73 175 Q69 171 66 166 Q63 161 62 156 Q60 150 59 145 Q58 139 58 134 Q58 128 59 123 Q60 117 62 112 Q63 107 66 102 Q68 97 71 93 Q73 88 76 84 Q80 80 84 76 Q87 72 92 69 Q96 65 101 63 Q106 60 111 58 Q117 57 122 56 Z" />
+    <g id="carpel-septa">
+      <path id="carpel-septum-1" class="ink detail s1" fill="none" d="M128 128 L128 62" />
+      <path id="carpel-septum-2" class="ink detail s1" fill="none" d="M128 128 L185 161" />
+      <path id="carpel-septum-3" class="ink detail s1" fill="none" d="M128 128 L71 161" />
+    </g>
+    <g id="aborted-ovules">
+      <circle id="aborted-ovule-1" class="solid" cx="140" cy="110" r="3" />
+      <circle id="aborted-ovule-2" class="solid" cx="150" cy="126" r="3" />
+      <circle id="aborted-ovule-3" class="solid" cx="138" cy="148" r="3" />
+      <circle id="aborted-ovule-4" class="solid" cx="118" cy="148" r="3" />
+      <circle id="aborted-ovule-5" class="solid" cx="106" cy="126" r="3" />
+      <circle id="aborted-ovule-6" class="solid" cx="116" cy="110" r="3" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#6ca876 }
+    .c2 { fill:#826044 }
+    .c3 { fill:#d6554e }
+    .c4 { fill:#634c38 }
+    .s1 { stroke:#366642 }
+    .s2 { stroke:#872f2a }
+  </style>
+  <g id="apple-whole">
+    <g id="apple-leaf-group">
+      <path id="apple-leaf" class="c1 ink" d="M132 62 C140 42 162 32 192 34 C194 56 178 76 154 78 C144 79 135 72 132 62 Z" />
+      <path id="apple-leaf-midrib" class="ink detail s1" fill="none" d="M134 62 C152 54 170 46 184 39" />
+      <path id="apple-leaf-vein-1" class="ink detail s1" fill="none" d="M150 55 Q155 44 164 40" />
+      <path id="apple-leaf-vein-2" class="ink detail s1" fill="none" d="M158 51 Q167 59 175 61" />
+      <path id="apple-leaf-vein-3" class="ink detail s1" fill="none" d="M167 47 Q172 41 178 39" />
+    </g>
+    <path id="apple-pedicel" class="c2 ink" d="M124 91 C124 68 127 46 135 30 C138 28 142 30 141 34 C134 49 132 68 132 91 Z" />
+    <path id="apple-body" class="c3 ink" d="M128 89 C112 76 80 74 62 96 C42 120 46 168 68 202 C82 222 104 228 118 224 C123 222 126 221 128 221 C130 221 133 222 138 224 C152 228 174 222 188 202 C210 168 214 120 194 96 C176 74 144 76 128 89 Z" />
+    <path id="stem-basin" class="ink detail s2" fill="none" d="M108 86 Q128 98 148 86" />
+    <path id="calyx-remnant" class="c4 ink detail" d="M121 223 L125 229 L128 225 L131 229 L135 223 Q128 221 121 223 Z" />
+  </g>
+</svg>

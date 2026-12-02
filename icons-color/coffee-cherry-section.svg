@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#6c8754 }
+    .c2 { fill:#c93b44 }
+    .c3 { fill:#f5c8a8 }
+    .c4 { fill:#fcf8eb }
+    .c5 { fill:#dec287 }
+    .c6 { fill:#f7f2e3 }
+    .c7 { fill:#9cb886 }
+    .c8 { fill:#694635 }
+    .s1 { stroke:#536e42 }
+  </style>
+  <g id="coffee-cherry-section">
+    <path id="cherry-pedicel" class="c1 ink" d="M124 54 L124 28 Q128 25 132 28 L132 54 Z" />
+    <ellipse id="exocarp-skin" class="c2 ink" cx="128" cy="140" rx="76" ry="88" />
+    <ellipse id="mesocarp-pulp" class="c3 ink detail" cx="128" cy="140" rx="66" ry="78" />
+    <ellipse id="mucilage-layer" class="c4 ink detail" cx="128" cy="140" rx="56" ry="67" />
+    <g id="parchment-endocarp">
+      <path id="parchment-left" class="c5 ink detail" d="M123 82 C98 84 80 108 80 140 C80 172 98 196 123 198 Z" />
+      <path id="parchment-right" class="c5 ink detail" d="M133 82 C158 84 176 108 176 140 C176 172 158 196 133 198 Z" />
+    </g>
+    <g id="silverskin-testa">
+      <path id="silverskin-left" class="c6 ink detail" d="M120 89 C101 92 87 113 87 140 C87 167 101 188 120 191 Z" />
+      <path id="silverskin-right" class="c6 ink detail" d="M136 89 C155 92 169 113 169 140 C169 167 155 188 136 191 Z" />
+    </g>
+    <g id="coffee-seeds">
+      <path id="coffee-seed-left" class="c7 ink detail" d="M117 95 C102 99 93 117 93 140 C93 163 102 181 117 185 Z" />
+      <path id="coffee-seed-right" class="c7 ink detail" d="M139 95 C154 99 163 117 163 140 C163 163 154 181 139 185 Z" />
+      <path id="seed-fold-left" class="ink detail s1" fill="none" d="M117 140 C110 140 106 133 109 124" />
+      <path id="seed-fold-right" class="ink detail s1" fill="none" d="M139 140 C146 140 150 133 147 124" />
+    </g>
+    <path id="floral-disc" class="c8 ink detail" d="M118 226 Q128 232 138 226 L135 232 Q128 234 121 232 Z" />
+  </g>
+</svg>

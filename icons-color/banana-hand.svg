@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3c146 }
+    .c2 { fill:#5c4632 }
+    .c3 { fill:#f0d35c }
+    .c4 { fill:#f7e17c }
+    .c5 { fill:#78ab60 }
+    .c6 { fill:#c8d99c }
+    .s1 { stroke:#a88724 }
+    .s2 { stroke:#b59228 }
+    .s3 { stroke:#bd9a2c }
+  </style>
+  <g id="banana-hand">
+    <g id="banana-finger-1">
+      <path id="finger-1-body" class="c1 ink" d="M88 68 C100 94 128 118 164 128 C186 134 206 130 220 120 C222 126 218 134 210 142 C188 160 152 162 120 146 C94 134 78 106 76 74 Z" />
+      <path id="finger-1-ridge" class="ink detail s1" fill="none" d="M85 78 C98 110 132 136 172 142 C190 144 205 139 216 130" />
+      <path id="finger-1-tip" class="c2 ink detail" d="M218 120 L224 118 L223 125 L218 126 Z" />
+    </g>
+    <g id="banana-finger-2">
+      <path id="finger-2-body" class="c3 ink" d="M76 72 C80 108 100 144 134 166 C160 182 186 184 208 174 C210 182 204 192 192 198 C164 212 124 206 94 180 C68 158 58 118 64 78 Z" />
+      <path id="finger-2-ridge" class="ink detail s2" fill="none" d="M72 84 C78 126 104 164 144 184 C166 194 186 194 202 184" />
+      <path id="finger-2-tip" class="c2 ink detail" d="M206 174 L212 173 L210 180 L204 180 Z" />
+    </g>
+    <g id="banana-finger-3">
+      <path id="finger-3-body" class="c4 ink" d="M62 76 C56 116 66 160 94 190 C116 214 146 226 174 222 C174 230 164 236 148 236 C114 236 78 214 56 180 C38 150 38 112 52 78 Z" />
+      <path id="finger-3-ridge" class="ink detail s3" fill="none" d="M56 88 C52 132 68 178 102 208 C122 224 146 230 166 226" />
+      <path id="finger-3-tip" class="c2 ink detail" d="M172 222 L178 222 L176 229 L170 228 Z" />
+    </g>
+    <path id="banana-crown" class="c5 ink" d="M46 42 C52 36 62 34 68 38 C76 48 84 58 94 66 C94 74 86 78 76 80 C64 82 52 80 48 74 C48 64 46 52 46 42 Z" />
+    <path id="crown-cut" class="c6 ink detail" d="M46 42 C52 36 62 34 68 38 C64 44 54 46 46 42 Z" />
+  </g>
+</svg>
