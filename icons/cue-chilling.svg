@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cue-chilling">
+    <path id="thermometer-glass" class="fill ink" d="M74 48 C74 39 80 33 88 33 C96 33 102 39 102 48 L102 174 A26 26 0 1 1 74 174 Z" />
+    <path id="liquid-column" class="fill-accent ink detail" d="M81 118 L95 118 L95 177 A18 18 0 1 1 81 177 Z" />
+    <path id="capillary-bore" class="ink detail" fill="none" d="M88 48 L88 118" />
+    <g id="scale-ticks">
+      <path id="tick-1" class="ink detail" fill="none" d="M102 64 L111 64" />
+      <path id="tick-2" class="ink detail" fill="none" d="M102 84 L109 84" />
+      <path id="tick-3" class="ink detail" fill="none" d="M102 104 L111 104" />
+      <path id="tick-4c" class="ink detail" fill="none" d="M102 118 L114 118" />
+      <path id="tick-0c" class="ink" fill="none" d="M66 144 L74 144 M102 144 L114 144" />
+      <path id="tick-sub" class="ink detail" fill="none" d="M102 162 L109 162" />
+    </g>
+    <rect id="temp-badge" class="fill-accent ink" x="124" y="44" width="84" height="36" rx="10" ry="10" />
+    <text id="label-temp" class="solid" x="166" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700">4°C</text>
+    <g id="cold-breeze">
+      <path id="breeze-1" class="ink" fill="none" d="M128 118 L194 118 C206 118 212 109 207 101 C203 95 194 96 192 103" />
+      <path id="breeze-2" class="ink" fill="none" d="M128 144 L208 144 C221 144 226 154 220 163 C215 170 205 168 203 160" />
+      <path id="breeze-3" class="ink detail" fill="none" d="M136 170 L182 170 C191 170 195 177 190 183" />
+    </g>
+  </g>
+</svg>

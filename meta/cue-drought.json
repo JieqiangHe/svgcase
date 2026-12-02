@@ -1,0 +1,60 @@
+{
+  "id": "cue-drought",
+  "name": "Drought Stress Cue (Arid Sun & Water Deficit)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "drought",
+    "water-deficit",
+    "arid-stress",
+    "dehydration-cue",
+    "osmotic-drought"
+  ],
+  "description": {
+    "biology": "Pure 2D environmental trigger badge for **drought / water-deficit stress**: a radiant twelve-ray **scorching sun** (`scorching-sun`) paired with a **depleted water droplet** (`depleted-droplet`) showing falling gauge marks, a low residual meniscus, and a bold **water-deficit slash** (`deficit-slash`).",
+    "parts": {
+      "scorching-sun": "Radiant solar corona with twelve alternating rays driving evaporative demand.",
+      "depleted-droplet": "Graduated water droplet depleted to a low residual meniscus.",
+      "deficit-slash": "Diagonal prohibition bar denoting acute water deficit."
+    },
+    "scope": "Header and timeline treatment cue for drought, PEG osmotic stress, and stomatal closure figures. Pairs with `soil-drought-cracked`, `plant-drought-wilted`, and `cell-plasmolysis`."
+  },
+  "palettes": [
+    {
+      "id": "arid-sun-drought",
+      "name": "Arid Amber Sun & Depleted Water Palette",
+      "rationale": "Warm solar amber-gold sun (#eb9d38 / #fad678), pale parched droplet shell (#f7f4eb) with receding slate-blue residual water (#6ba3c9), and muted terracotta deficit bar (#c94b42).",
+      "fills": {
+        "scorching-sun": "#f5c35b",
+        "sun-disc": "#eb9d38",
+        "sun-core": "#fad87d",
+        "droplet-shell": "#f7f4eb",
+        "droplet-meniscus": "#6ba3c9",
+        "deficit-slash": "#c94b42"
+      }
+    },
+    {
+      "id": "severe-heat-drought",
+      "name": "Severe Heat-Drought Ochre Palette",
+      "rationale": "Deep vermilion-orange sun (#de6a33) and warm ochre tones for combined heat-and-drought treatments.",
+      "fills": {
+        "scorching-sun": "#ed944d",
+        "sun-disc": "#de6a33",
+        "sun-core": "#f7bc68",
+        "droplet-shell": "#f7efe4",
+        "droplet-meniscus": "#7aa8bd",
+        "deficit-slash": "#b53c35"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-drought-cracked",
+      "plant-drought-wilted",
+      "cell-plasmolysis"
+    ]
+  }
+}

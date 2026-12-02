@@ -1,0 +1,105 @@
+{
+  "id": "plant-control-healthy",
+  "name": "Healthy Control Plant (Seamless 3-Tier Dicot Baseline)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "control-plant",
+    "healthy-seedling",
+    "mock-control",
+    "well-watered-plant",
+    "wild-type-control"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot baseline under **optimal non-stressed conditions**: a sinuous tapering **stem** (`plant-stem`) bearing three developmental tiers of turgid ovate-acuminate leaves (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`) and a three-primordia **apical shoot bud** (`apical-bud`), anchored inside an open-sided **cutaway rhizosphere strip** (`soil-line`, docking at `(20, 174) ↔ (236, 174)`) by a richly branched **taproot system with root hairs** (`root-system-front`, `root-system-rear`, `root-hairs`).",
+    "parts": {
+      "soil-line": "Open-sided 216 px cutaway rhizosphere horizon (x = 20..236, y = 174..236) with wrap-around boundary clods.",
+      "root-hairs": "Maturation-zone root hairs along the primary root.",
+      "root-system-rear": "Rear-depth secondary lateral roots.",
+      "root-system-front": "Foreground sculpted taproot and primary lateral roots.",
+      "leaf-basal-left": "Mature lower-left basal leaf.",
+      "leaf-basal-right": "Mature lower-right basal leaf.",
+      "plant-stem": "Sinuous tapering turgid herbaceous stem.",
+      "leaf-mid-left": "Fully expanded mid-canopy left leaf.",
+      "leaf-mid-right": "Fully expanded mid-canopy right leaf.",
+      "leaf-young-left": "Ascending young upper-left leaf.",
+      "leaf-young-right": "Ascending young upper-right leaf.",
+      "apical-bud": "Three-primordia unfolding shoot apex."
+    },
+    "scope": "Repeatable modular field-row plant tile (`Δx = 216 px`) snapping seamlessly side-by-side with itself or all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
+  },
+  "palettes": [
+    {
+      "id": "vigorous-emerald-control",
+      "name": "Vigorous 3-Tier Emerald Control Palette",
+      "rationale": "Natural developmental chlorophyll gradient from deep forest-green basal leaves (#36733b) through lush emerald middle leaves (#458a46) to fresh young upper leaves (#60a854) and tender lime apex (#96d674), over Style A earth-tone roots (#a0825d / #d4c2a3) in a soft loam cutaway (#f5efe6).",
+      "fills": {
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
+        "root-hairs": "#bfa98a",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#63a152",
+        "leaf-basal-left-petiole": "#468244",
+        "leaf-basal-left-blade": "#36733b",
+        "leaf-basal-right-petiole": "#468244",
+        "leaf-basal-right-blade": "#36733b",
+        "leaf-mid-left-petiole": "#54964d",
+        "leaf-mid-left-blade": "#458a46",
+        "leaf-mid-right-petiole": "#54964d",
+        "leaf-mid-right-blade": "#458a46",
+        "leaf-young-left-petiole": "#68ad58",
+        "leaf-young-left-blade": "#60a854",
+        "leaf-young-right-petiole": "#68ad58",
+        "leaf-young-right-blade": "#60a854",
+        "bud-left": "#76bd5e",
+        "bud-right": "#76bd5e",
+        "bud-center": "#96d674"
+      }
+    },
+    {
+      "id": "glaucous-sage-control",
+      "name": "Cool Glaucous-Sage Control Palette",
+      "rationale": "Cooler blue-green foliage tones (#356e4e / #498762 / #62a379) for glaucous dicot crops.",
+      "fills": {
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
+        "root-hairs": "#bfa98a",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#589468",
+        "leaf-basal-left-petiole": "#3f7a58",
+        "leaf-basal-left-blade": "#356e4e",
+        "leaf-basal-right-petiole": "#3f7a58",
+        "leaf-basal-right-blade": "#356e4e",
+        "leaf-mid-left-petiole": "#4f8c67",
+        "leaf-mid-left-blade": "#498762",
+        "leaf-mid-right-petiole": "#4f8c67",
+        "leaf-mid-right-blade": "#498762",
+        "leaf-young-left-petiole": "#65a67c",
+        "leaf-young-left-blade": "#62a379",
+        "leaf-young-right-petiole": "#65a67c",
+        "leaf-young-right-blade": "#62a379",
+        "bud-left": "#77b88b",
+        "bud-right": "#77b88b",
+        "bud-center": "#93cf9f"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "plant-drought-wilted",
+      "plant-salt-necrosis",
+      "plant-alkali-chlorosis",
+      "plant-saline-alkali",
+      "plant-chilling-injured",
+      "plant-freezing-injured"
+    ]
+  }
+}

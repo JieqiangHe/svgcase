@@ -1,0 +1,67 @@
+{
+  "id": "soil-saline-alkali",
+  "name": "Saline-Alkali Soil Tile (Seamless Soda-Crust Solonetz Horizon)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "soda-saline-alkali-soil",
+    "solonetz",
+    "sodic-alkaline-soil",
+    "saline-sodic-soil",
+    "tileable-solonetz"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **combined soda saline-alkali soil profile** (Solonetz): sealed by a continuous white crystalline **soda-salt druse** (`soda-salt-crust`), the dispersive matrix (`sodic-matrix`) forms four full interior dome-topped **columnar prisms** plus a split wrap-around fifth column (`columnar-clods`, `bleached-dome-caps`) that fuses across adjacent tiles, loaded with **`pH 9+`, `Na+`, and `OH-`** (`saline-alkali-ions`).",
+    "parts": {
+      "sodic-matrix": "Open-sided 216 px dispersive sodic soil band (x = 20..236).",
+      "columnar-clods": "Four interior Solonetz dome columns plus one wrap-around column split across x = 20 / 236.",
+      "bleached-dome-caps": "Whitish alkali-dispersed silica caps crowning each columnar dome.",
+      "soda-salt-crust": "Open-sided crystalline Na2CO3/NaHCO3 + NaCl crust docking at (20, 80..93) and (236, 80..93).",
+      "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers.",
+      "subsoil-base": "Lower geological cutline at y = 216."
+    },
+    "scope": "Repeatable modular soda saline-alkali tile (`Δx = 216 px`) combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
+  },
+  "palettes": [
+    {
+      "id": "soda-solonetz-crust",
+      "name": "White-Crusted Soda Saline-Alkali Solonetz Palette",
+      "rationale": "Stark chalk-white soda-salt surface druse (#fafcfd) and bleached dome caps (#edeae4) sealing compacted grey-taupe columnar clay (#c2bab0 / #968b7e), paired with amber Na+ (#f2be6b) and alkaline violet pH 9+ / OH- (#dfd4f5 / #baa4e3).",
+      "fills": {
+        "sodic-matrix": "#c2bab0",
+        "columnar-clods": "#968b7e",
+        "bleached-dome-caps": "#edeae4",
+        "soda-crust-body": "#fafcfd",
+        "sa-soil-ph": "#dfd4f5",
+        "sa-soil-na": "#f2be6b",
+        "sa-soil-oh": "#baa4e3"
+      }
+    },
+    {
+      "id": "arid-soda-saline-alkali",
+      "name": "Arid Songnen-Plain Soda Soil Palette",
+      "rationale": "Pale grey-tan compacted soda clay (#cfc7b8 / #a39887) representing northeastern soda steppes.",
+      "fills": {
+        "sodic-matrix": "#cfc7b8",
+        "columnar-clods": "#a39887",
+        "bleached-dome-caps": "#f2efe9",
+        "soda-crust-body": "#ffffff",
+        "sa-soil-ph": "#dce4f5",
+        "sa-soil-na": "#ebb865",
+        "sa-soil-oh": "#9db4e0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "soil-saline",
+      "soil-alkaline",
+      "cue-saline-alkali",
+      "plant-saline-alkali"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d9e3eb }
+    .c2 { fill:#cfdbe6 }
+    .c3 { fill:#fafcfd }
+    .c4 { fill:#e4ecf2 }
+    .c5 { fill:#f0b454 }
+    .c6 { fill:#76b3a6 }
+  </style>
+  <g id="cue-salt-nacl">
+    <g id="halite-crystals">
+      <path id="halite-cube-back" class="c1 ink" d="M38 110 L92 94 L108 148 L54 164 Z" />
+      <path id="halite-cleavage-back" class="ink detail" fill="none" d="M52 120 L82 111 L91 141" />
+      <path id="halite-cube-side" class="c2 ink" d="M108 148 L158 140 L166 190 L116 198 Z" />
+      <path id="halite-cleavage-side" class="ink detail" fill="none" d="M122 158 L146 154 L150 178" />
+      <rect id="halite-cube-front" class="c3 ink" x="50" y="132" width="76" height="76" rx="4" ry="4" />
+      <rect id="halite-hopper-1" class="c4 ink detail" x="63" y="145" width="50" height="50" />
+      <rect id="halite-hopper-2" class="c3 ink detail" x="75" y="157" width="26" height="26" />
+      <rect id="halite-hopper-3" class="c1 ink detail" x="83" y="165" width="10" height="10" />
+    </g>
+    <g id="ion-sodium">
+      <circle id="na-sphere" class="c5 ink" cx="154" cy="76" r="30" />
+    <text id="label-na" class="solid" x="154" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700">Na+</text>
+    </g>
+    <g id="ion-chloride">
+      <circle id="cl-sphere" class="c6 ink" cx="198" cy="136" r="34" />
+    <text id="label-cl" class="solid" x="198" y="145" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">Cl-</text>
+    </g>
+  </g>
+</svg>

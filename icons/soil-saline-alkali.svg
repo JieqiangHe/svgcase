@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="soil-saline-alkali">
+    <path id="sodic-matrix" class="fill-accent" d="M20 84 L236 84 L236 216 L20 216 Z" />
+    <g id="columnar-clods">
+      <path id="sodic-wrap-l" class="fill-deep" d="M20 99 C29 99 37 103 39 109 C40 140 39 174 37 208 L20 208 Z" />
+      <path id="sodic-wrap-l-rim" class="ink detail" fill="none" d="M20 99 C29 99 37 103 39 109 C40 140 39 174 37 208 L20 208" />
+      <path id="sodic-wrap-r" class="fill-deep" d="M236 99 C227 99 219 103 217 109 C216 140 217 174 219 208 L236 208 Z" />
+      <path id="sodic-wrap-r-rim" class="ink detail" fill="none" d="M236 99 C227 99 219 103 217 109 C216 140 217 174 219 208 L236 208" />
+      <path id="sodic-column-1" class="fill-deep ink detail" d="M46 107 C54 98 74 98 82 107 C84 138 82 172 80 208 L48 208 C47 172 45 138 46 107 Z" />
+      <path id="sodic-column-2" class="fill-deep ink detail" d="M89 111 C96 103 114 103 121 111 C122 142 121 174 119 208 L91 208 C90 174 88 142 89 111 Z" />
+      <path id="sodic-column-3" class="fill-deep ink detail" d="M128 108 C136 100 156 100 164 108 C166 140 164 174 162 208 L130 208 C129 174 127 140 128 108 Z" />
+      <path id="sodic-column-4" class="fill-deep ink detail" d="M171 106 C179 97 201 97 209 106 C211 138 209 172 207 208 L173 208 C172 172 170 138 171 106 Z" />
+      <path id="prism-joint-wrap" class="ink detail" fill="none" d="M20 150 L39 152 M217 152 L236 150" />
+      <path id="prism-joint-1" class="ink detail" fill="none" d="M47 148 L82 151 M47 181 L81 178" />
+      <path id="prism-joint-2" class="ink detail" fill="none" d="M172 150 L209 153 M172 182 L208 179" />
+    </g>
+    <g id="bleached-dome-caps">
+      <path id="dome-cap-wrap-l" class="fill" d="M20 99 C28 99 35 102 37 108 C31 105 25 104 20 104 Z" />
+      <path id="dome-cap-wrap-r" class="fill" d="M236 99 C228 99 221 102 219 108 C225 105 231 104 236 104 Z" />
+      <path id="dome-cap-1" class="fill ink detail" d="M48 106 C55 98 73 98 80 106 C72 104 56 104 48 106 Z" />
+      <path id="dome-cap-2" class="fill ink detail" d="M91 110 C97 103 113 103 119 110 C112 108 98 108 91 110 Z" />
+      <path id="dome-cap-3" class="fill ink detail" d="M130 107 C137 100 155 100 162 107 C154 105 138 105 130 107 Z" />
+      <path id="dome-cap-4" class="fill ink detail" d="M173 105 C180 97 200 97 207 105 C198 103 182 103 173 105 Z" />
+    </g>
+    <g id="soda-salt-crust">
+      <path id="soda-crust-body" class="fill" d="M20 84 C28 84 35 83 42 82 L49 71 L62 75 L61 82 C69 79 77 79 84 82 L92 69 L106 73 L104 81 C112 78 120 78 127 81 L136 68 L150 73 L148 82 C157 79 165 79 172 82 L181 70 L194 75 L192 83 C201 80 210 80 217 83 L223 73 L230 81 C232 83 234 84 236 84 L236 94 C200 97 164 94 128 97 C92 94 56 97 20 94 Z" />
+      <path id="soda-crust-top" class="ink" fill="none" d="M20 84 C28 84 35 83 42 82 L49 71 L62 75 L61 82 C69 79 77 79 84 82 L92 69 L106 73 L104 81 C112 78 120 78 127 81 L136 68 L150 73 L148 82 C157 79 165 79 172 82 L181 70 L194 75 L192 83 C201 80 210 80 217 83 L223 73 L230 81 C232 83 234 84 236 84" />
+      <path id="soda-crust-bed" class="ink detail" fill="none" d="M20 94 C56 97 92 94 128 97 C164 94 200 97 236 94" />
+      <path id="soda-crust-facets" class="ink detail" fill="none" d="M49 71 L53 85 M92 69 L96 85 M136 68 L140 86 M181 70 L185 86" />
+    </g>
+    <g id="saline-alkali-ions">
+      <rect id="sa-soil-ph" class="fill ink" x="96" y="116" width="64" height="26" rx="8" ry="8" />
+    <text id="label-sa-soil-ph" class="solid" x="128" y="135" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">pH 9+</text>
+      <circle id="sa-soil-na" class="fill ink" cx="98" cy="176" r="20" />
+    <text id="label-sa-soil-na" class="solid" x="98" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">Na+</text>
+      <circle id="sa-soil-oh" class="fill ink" cx="158" cy="176" r="20" />
+    <text id="label-sa-soil-oh" class="solid" x="158" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">OH-</text>
+    </g>
+    <path id="subsoil-base" class="ink detail" fill="none" d="M20 216 L236 216" />
+  </g>
+</svg>

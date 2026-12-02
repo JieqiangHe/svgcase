@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8c6d4e }
+    .c2 { fill:#5c422a }
+    .c3 { fill:#6e5237 }
+    .c4 { fill:#6cb6e0 }
+  </style>
+  <g id="soil-hydrated">
+    <path id="soil-matrix" class="c1" d="M20 84 C52 84 76 87 108 85 C140 83 168 87 198 85 C214 84 224 84 236 84 L236 216 L20 216 Z" />
+    <path id="humus-horizon" class="c2" d="M20 84 C52 84 76 87 108 85 C140 83 168 87 198 85 C214 84 224 84 236 84 L236 94 C216 94 196 97 168 95 C138 93 108 97 76 95 C52 93 36 94 20 94 Z" />
+    <path id="humus-seam" class="ink detail" fill="none" d="M20 94 C36 94 52 93 76 95 C108 97 138 93 168 95 C196 97 216 94 236 94" />
+    <g id="soil-aggregates">
+      <path id="soil-wrap-1-l" class="c3" d="M20 100 C36 100 44 105 44 113 C44 121 36 126 20 126 Z" />
+      <path id="soil-wrap-1-l-rim" class="ink detail" fill="none" d="M20 100 C36 100 44 105 44 113 C44 121 36 126 20 126" />
+      <path id="soil-wrap-1-r" class="c3" d="M236 100 C222 100 214 105 214 113 C214 121 222 126 236 126 Z" />
+      <path id="soil-wrap-1-r-rim" class="ink detail" fill="none" d="M236 100 C222 100 214 105 214 113 C214 121 222 126 236 126" />
+      <path id="soil-wrap-2-l" class="c3" d="M20 138 C32 138 38 143 38 152 C38 161 32 166 20 166 Z" />
+      <path id="soil-wrap-2-l-rim" class="ink detail" fill="none" d="M20 138 C32 138 38 143 38 152 C38 161 32 166 20 166" />
+      <path id="soil-wrap-2-r" class="c3" d="M236 138 C223 138 216 143 216 152 C216 161 223 166 236 166 Z" />
+      <path id="soil-wrap-2-r-rim" class="ink detail" fill="none" d="M236 138 C223 138 216 143 216 152 C216 161 223 166 236 166" />
+      <path id="soil-wrap-3-l" class="c3" d="M20 178 C37 178 46 183 46 192 C46 201 37 206 20 206 Z" />
+      <path id="soil-wrap-3-l-rim" class="ink detail" fill="none" d="M20 178 C37 178 46 183 46 192 C46 201 37 206 20 206" />
+      <path id="soil-wrap-3-r" class="c3" d="M236 178 C220 178 212 183 212 192 C212 201 220 206 236 206 Z" />
+      <path id="soil-wrap-3-r-rim" class="ink detail" fill="none" d="M236 178 C220 178 212 183 212 192 C212 201 220 206 236 206" />
+      <path id="soil-ped-1" class="c3 ink detail" d="M53 106 Q54 100 66 99 L84 98 Q96 97 98 103 L102 112 Q104 118 98 121 L88 127 Q82 130 74 128 L60 124 Q52 122 53 116 Z" />
+      <path id="soil-ped-2" class="c3 ink detail" d="M113 104 Q114 98 126 97 L144 97 Q156 96 158 102 L160 112 Q162 118 156 121 L146 127 Q140 130 132 127 L118 123 Q110 120 111 114 Z" />
+      <path id="soil-ped-3" class="c3 ink detail" d="M169 104 Q170 99 180 99 L194 98 Q204 98 205 104 L207 114 Q208 120 202 123 L192 127 Q186 130 180 127 L172 121 Q166 118 167 113 Z" />
+      <path id="soil-ped-4" class="c3 ink detail" d="M45 144 Q46 138 57 137 L75 137 Q86 136 88 143 L90 153 Q92 160 86 163 L76 169 Q70 172 63 169 L51 163 Q44 160 45 154 Z" />
+      <path id="soil-ped-5" class="c3 ink detail" d="M101 144 Q102 138 115 137 L135 136 Q148 135 150 142 L152 153 Q154 160 147 163 L135 169 Q128 172 120 168 L106 162 Q98 158 99 152 Z" />
+      <path id="soil-ped-6" class="c3 ink detail" d="M161 142 Q162 136 174 137 L194 137 Q206 138 207 145 L207 155 Q208 162 201 165 L191 169 Q184 172 177 168 L165 162 Q158 158 159 152 Z" />
+      <path id="soil-ped-7" class="c3 ink detail" d="M55 185 Q56 178 69 179 L89 179 Q102 180 104 186 L106 196 Q108 202 101 204 L89 206 Q82 208 74 206 L62 204 Q54 202 55 195 Z" />
+      <path id="soil-ped-8" class="c3 ink detail" d="M117 184 Q118 178 131 177 L153 177 Q166 176 167 183 L169 195 Q170 202 162 204 L150 206 Q142 208 134 206 L122 202 Q114 200 115 194 Z" />
+      <path id="soil-ped-9" class="c3 ink detail" d="M94 131 Q94 128 97 128 L103 127 Q106 127 106 130 L107 133 Q107 136 104 136 L98 137 Q95 137 95 134 Z" />
+      <path id="soil-ped-10" class="c3 ink detail" d="M173 181 Q174 176 182 177 L194 177 Q202 178 203 185 L203 195 Q204 202 197 203 L187 205 Q180 206 178 203 L174 197 Q172 194 173 189 Z" />
+    </g>
+    <g id="capillary-water">
+      <path id="water-film-1" class="c4 ink detail" d="M42 106 C47 109 50 109 55 106 C53 114 53 119 56 125 C49 122 45 122 40 125 C43 118 43 112 42 106 Z" />
+      <path id="water-film-2" class="c4 ink detail" d="M100 106 C106 109 110 109 115 106 C112 114 112 120 116 126 C108 123 103 123 97 126 C100 119 101 112 100 106 Z" />
+      <path id="water-film-3" class="c4 ink detail" d="M158 106 C163 109 166 109 171 106 C168 114 168 120 172 126 C165 123 160 123 155 126 C158 119 158 112 158 106 Z" />
+      <path id="water-film-4" class="c4 ink detail" d="M205 106 C210 109 213 109 218 106 C215 114 215 119 218 125 C212 122 208 122 203 125 C206 118 206 112 205 106 Z" />
+      <path id="water-film-5" class="c4 ink detail" d="M89 144 C95 147 99 147 104 144 C101 153 101 159 105 166 C97 162 92 162 86 166 C89 158 90 151 89 144 Z" />
+      <path id="water-film-6" class="c4 ink detail" d="M150 144 C155 147 159 147 164 144 C161 153 161 159 165 166 C157 162 152 162 146 166 C149 158 150 151 150 144 Z" />
+      <path id="water-film-7" class="c4 ink detail" d="M68 168 C78 171 88 171 98 168 C95 174 95 177 98 181 C87 178 77 178 66 181 Z" />
+      <path id="water-film-8" class="c4 ink detail" d="M105 184 C111 187 115 187 120 184 C117 192 117 197 120 203 C113 199 108 199 103 203 C106 196 106 190 105 184 Z" />
+    </g>
+    <path id="surface-horizon" class="ink" fill="none" d="M20 84 C52 84 76 87 108 85 C140 83 168 87 198 85 C214 84 224 84 236 84" />
+    <path id="subsoil-base" class="ink detail" fill="none" d="M20 216 L236 216" />
+  </g>
+</svg>

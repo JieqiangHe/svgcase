@@ -1,0 +1,68 @@
+{
+  "id": "cue-alkali-ph",
+  "name": "Alkali Stress Cue (High pH, OH- & HCO3-)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "metabolism"
+  ],
+  "aliases": [
+    "alkali-stress",
+    "high-pH",
+    "alkaline-stress",
+    "NaHCO3",
+    "Na2CO3",
+    "carbonate-stress"
+  ],
+  "description": {
+    "biology": "Pure 2D environmental trigger badge for **alkaline (high-pH) stress**: a graduated four-sector **pH meter arch** (`ph-scale-arch`) with its **indicator needle** (`ph-needle`) deflected into the strong alkaline zone (`ph-badge`, `pH 9+`), paired with **hydroxide (`OH-`)** (`ion-hydroxide`) and **bicarbonate (`HCO3-`)** (`ion-bicarbonate`) badges that drive rhizosphere proton depletion and `Fe3+` precipitation.",
+    "parts": {
+      "ph-scale-arch": "Graduated four-zone semicircular pH indicator scale.",
+      "ph-needle": "Gauge needle pointing into the high-pH alkaline sector.",
+      "ph-badge": "Editable high-pH threshold callout pill (`pH 9+`).",
+      "ion-hydroxide": "Hydroxide anion (OH-) sphere representing apoplastic proton depletion.",
+      "ion-bicarbonate": "Bicarbonate anion (HCO3-) capsule representing carbonate/bicarbonate buffering."
+    },
+    "scope": "Treatment badge for NaHCO3 / Na2CO3 / high-pH alkaline stress, explicitly distinguished from neutral NaCl (`cue-salt-nacl`). Pairs with `soil-alkaline`, `plant-alkali-chlorosis`, and `cue-saline-alkali`."
+  },
+  "palettes": [
+    {
+      "id": "universal-indicator-alkali",
+      "name": "Universal pH Indicator Alkaline Violet Palette",
+      "rationale": "Classic universal-indicator spectrum from warm coral acid (#e6856e) through green neutral (#84bd71) and teal (#64abba) to deep alkaline indigo-violet (#7e63b8), paired with lavender OH- (#a188d4) and cool slate-blue HCO3- (#a8c8de).",
+      "fills": {
+        "ph-zone-acid": "#e6856e",
+        "ph-zone-neutral": "#84bd71",
+        "ph-zone-mild-alkali": "#64abba",
+        "ph-zone-high-alkali": "#7e63b8",
+        "needle-hub": "#faf9f5",
+        "ph-badge": "#efeaf7",
+        "oh-sphere": "#a188d4",
+        "hco3-pill": "#a8c8de"
+      }
+    },
+    {
+      "id": "cobalt-teal-alkali",
+      "name": "Scholarly Cobalt-Teal Alkaline Palette",
+      "rationale": "Desaturated mineral cobalt and slate-violet tones (#5a78b5 / #859ad1) for calm multi-panel review figures.",
+      "fills": {
+        "ph-zone-acid": "#d99b78",
+        "ph-zone-neutral": "#8fb884",
+        "ph-zone-mild-alkali": "#749ec2",
+        "ph-zone-high-alkali": "#5a78b5",
+        "needle-hub": "#faf9f5",
+        "ph-badge": "#eaeff7",
+        "oh-sphere": "#859ad1",
+        "hco3-pill": "#b0c7db"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-alkaline",
+      "plant-alkali-chlorosis",
+      "cue-salt-nacl",
+      "cue-saline-alkali"
+    ]
+  }
+}

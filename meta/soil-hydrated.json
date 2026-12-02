@@ -1,0 +1,62 @@
+{
+  "id": "soil-hydrated",
+  "name": "Hydrated Loam Soil Tile (Seamless Well-Watered Horizon)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "control-soil",
+    "well-watered-soil",
+    "moist-loam",
+    "rhizosphere-control",
+    "tileable-soil"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **well-watered fertile loam soil profile**: an open-sided **humus topsoil band** (`humus-horizon`) and **soil matrix** (`soil-matrix`) with C1-continuous wrap-around boundary peds and staggered **crumb aggregates** (`soil-aggregates`) bridged by concave **capillary water films** (`capillary-water`).",
+    "parts": {
+      "soil-matrix": "Open-sided 216 px modular soil matrix band (x = 20..236, y = 84..216).",
+      "humus-horizon": "Continuous organic-rich surface A-horizon band.",
+      "humus-seam": "Internal 1 px transition seam below the humus rim.",
+      "soil-aggregates": "Staggered loam aggregates plus three wrap-around boundary ped pairs at x = 20 / 236.",
+      "capillary-water": "Eight concave capillary water films bridging inter-aggregate pore throats.",
+      "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
+      "subsoil-base": "Lower geological cutline at y = 216."
+    },
+    "scope": "Repeatable modular soil tile (`Δx = 216 px`) matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali` to build wide field or gradient transect scenes."
+  },
+  "palettes": [
+    {
+      "id": "moist-humus-loam",
+      "name": "Moist Rich Loam & Capillary Water Palette",
+      "rationale": "Dark humus surface rim (#5c422a), rich moist loam matrix (#8c6d4e), deeper crumb peds (#6e5237), and clear sky-blue capillary pore-water films (#6cb6e0).",
+      "fills": {
+        "soil-matrix": "#8c6d4e",
+        "humus-horizon": "#5c422a",
+        "soil-aggregates": "#6e5237",
+        "capillary-water": "#6cb6e0"
+      }
+    },
+    {
+      "id": "warm-silt-loam",
+      "name": "Warm Silt-Loam Control Palette",
+      "rationale": "Lighter warm earth-brown silt loam (#a68563 / #876949) with turquoise pore-water films (#68b0bf).",
+      "fills": {
+        "soil-matrix": "#a68563",
+        "humus-horizon": "#73563a",
+        "soil-aggregates": "#876949",
+        "capillary-water": "#68b0bf"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-drought-cracked",
+      "soil-saline",
+      "soil-alkaline",
+      "soil-saline-alkali",
+      "plant-control-healthy"
+    ]
+  }
+}

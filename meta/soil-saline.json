@@ -1,0 +1,65 @@
+{
+  "id": "soil-saline",
+  "name": "Saline Soil Tile (Seamless Crystalline Halite Crust & NaCl)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "saline-soil",
+    "salt-crust-soil",
+    "halomorphic-soil",
+    "soil-salinization",
+    "tileable-saline-soil"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **neutral saline soil profile**: an open-sided **soil matrix** (`soil-matrix`, `soil-aggregates`) capped by a continuous white crystalline **halite efflorescence druse** (`salt-efflorescence-crust`) that fuses across adjacent tiles without vertical seams, paired with **tilted cubic halite grains** (`pore-salt-crystals`) and **`Na+` / `Cl-` ions** (`pore-ions`).",
+    "parts": {
+      "soil-matrix": "Open-sided 216 px modular saline soil band (x = 20..236).",
+      "soil-aggregates": "Staggered soil peds plus three wrap-around boundary ped pairs at x = 20 / 236.",
+      "salt-efflorescence-crust": "Open-sided crystalline NaCl druse crust docking at (20, 84..94) and (236, 84..94).",
+      "pore-salt-crystals": "Six tilted cubic halite micro-crystals in upper capillary pores.",
+      "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions.",
+      "subsoil-base": "Lower geological cutline at y = 216."
+    },
+    "scope": "Repeatable modular neutral-salinity soil tile (`Δx = 216 px`) contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
+  },
+  "palettes": [
+    {
+      "id": "white-crust-saline-soil",
+      "name": "Crystalline Halite-Druse Saline Soil Palette",
+      "rationale": "Sparkling mineral-white crystalline salt druse (#fafcfd) over muted grey-brown saline earth (#a89176 / #877158), with amber Na+ (#f2be6b) and sea-teal Cl- (#88c4b8) pore ions.",
+      "fills": {
+        "soil-matrix": "#a89176",
+        "soil-aggregates": "#877158",
+        "crust-body": "#fafcfd",
+        "pore-salt-crystals": "#eef4f7",
+        "pore-na": "#f2be6b",
+        "pore-cl": "#88c4b8"
+      }
+    },
+    {
+      "id": "coastal-saline-soil",
+      "name": "Coastal Grey-Silt Saline Soil Palette",
+      "rationale": "Cool coastal estuarine silt (#9ca19e / #7b827f) capped by bright sea-salt efflorescence (#ffffff).",
+      "fills": {
+        "soil-matrix": "#9ca19e",
+        "soil-aggregates": "#7b827f",
+        "crust-body": "#ffffff",
+        "pore-salt-crystals": "#e8f0f5",
+        "pore-na": "#f2be6b",
+        "pore-cl": "#88c4b8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "soil-alkaline",
+      "soil-saline-alkali",
+      "cue-salt-nacl",
+      "plant-salt-necrosis"
+    ]
+  }
+}

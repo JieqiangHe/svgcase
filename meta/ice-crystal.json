@@ -1,0 +1,56 @@
+{
+  "id": "ice-crystal",
+  "name": "Hexagonal Ice Crystal (Dendritic Frost Snowflake)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress"
+  ],
+  "aliases": [
+    "snowflake",
+    "frost-crystal",
+    "ice-nucleation",
+    "sub-zero-ice",
+    "cryobiology"
+  ],
+  "description": {
+    "biology": "Pure 2D crystallographic profile of a **hexagonal dendritic ice crystal (`Ih` lattice)**: a central **ice-nucleation core** (`crystal-nucleus`) and **basal hexagonal plate** (`hexagonal-plate`) radiating six 60°-symmetric spear-tipped **primary arms** (`primary-arms`) and twenty-four faceted **secondary dendritic branches** (`dendritic-branches`).",
+    "parts": {
+      "dendritic-branches": "Twenty-four 60°-angled secondary hexagonal fern branches.",
+      "primary-arms": "Six faceted spear-tipped primary crystallographic axes.",
+      "hexagonal-plate": "Central hexagonal prism plate.",
+      "crystal-nucleus": "Inner hexagonal ice-nucleation core."
+    },
+    "scope": "Standalone attachable frost/cryobiology element for sub-zero freezing, ice-binding antifreeze proteins (AFPs), and cryopreservation diagrams. Pairs with `cue-freezing`, `plant-freezing-injured`, and `cell-freezing-ice`."
+  },
+  "palettes": [
+    {
+      "id": "glacial-ice-blue",
+      "name": "Glacial Ice-Blue Crystal Palette",
+      "rationale": "Crystalline ice-white primary axes (#f5fbff) paired with translucent glacier-cyan hexagonal plates and side branches (#b8dff5).",
+      "fills": {
+        "dendritic-branches": "#b8dff5",
+        "primary-arms": "#f5fbff",
+        "hexagonal-plate": "#cde9f7",
+        "crystal-nucleus": "#ffffff"
+      }
+    },
+    {
+      "id": "deep-frost-cobalt",
+      "name": "Deep Frost Cobalt-Ice Palette",
+      "rationale": "Higher-contrast arctic sky-blue (#8cc4e8 / #e6f4fc) for light paper backgrounds.",
+      "fills": {
+        "dendritic-branches": "#8cc4e8",
+        "primary-arms": "#e6f4fc",
+        "hexagonal-plate": "#a8d5f0",
+        "crystal-nucleus": "#f7fcff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-freezing",
+      "plant-freezing-injured",
+      "cell-freezing-ice"
+    ]
+  }
+}

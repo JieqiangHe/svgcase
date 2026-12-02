@@ -1,0 +1,59 @@
+{
+  "id": "cue-chilling",
+  "name": "Chilling Stress Cue (Positive Low Temperature, 4°C)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "chilling-stress",
+    "cold-stress",
+    "4C-chilling",
+    "chilling-injury",
+    "non-freezing-cold"
+  ],
+  "description": {
+    "biology": "Pure 2D environmental trigger badge for **chilling stress (`0-12°C`, above freezing)**: a laboratory **thermometer** (`thermometer-glass`, `scale-ticks`) whose cool **liquid column** (`liquid-column`) rests above the bold `0°C` reference mark at editable **`4°C`** (`temp-badge`, `label-temp`), accompanied by crisp **cold-breeze curls** (`cold-breeze`) and **zero ice crystals**, distinguishing positive-temperature chilling from sub-zero freezing.",
+    "parts": {
+      "thermometer-glass": "Unified glass capillary stem and sensing bulb.",
+      "liquid-column": "Cool cyan indicator column positioned positively above the 0°C mark.",
+      "capillary-bore": "Upper empty capillary bore.",
+      "scale-ticks": "Graduated temperature ticks highlighting the 0°C freezing threshold.",
+      "temp-badge": "Editable `4°C` chilling temperature callout pill.",
+      "cold-breeze": "Three cold-air streamlines signifying non-freezing cold exposure."
+    },
+    "scope": "Treatment cue for 4°C-10°C chilling experiments (e.g., rice/maize/tomato chilling sensitivity, COLD1/CBF signaling). Contrasts directly with `cue-freezing`; pairs with `plant-chilling-injured` and `membrane-gel-chilling`."
+  },
+  "palettes": [
+    {
+      "id": "cool-cyan-chilling",
+      "name": "Cool Cyan 4°C Chilling Palette",
+      "rationale": "Clean glass white (#f7fafc), cool sky-cyan thermometer column (#56a8c9), pale ice-blue `4°C` badge (#dceef5), and crisp slate-teal cold-wind streamlines (#4d8ca8).",
+      "fills": {
+        "thermometer-glass": "#f7fafc",
+        "liquid-column": "#56a8c9",
+        "temp-badge": "#dceef5",
+        "cold-breeze": "#4d8ca8"
+      }
+    },
+    {
+      "id": "slate-blue-chilling",
+      "name": "Muted Slate-Blue Chilling Palette",
+      "rationale": "Calm mineral periwinkle-blue (#6c8ec4) for side-by-side comparison with deep-indigo freezing panels.",
+      "fills": {
+        "thermometer-glass": "#f7f9fc",
+        "liquid-column": "#6c8ec4",
+        "temp-badge": "#e1e9f5",
+        "cold-breeze": "#5878ab"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-freezing",
+      "plant-chilling-injured",
+      "membrane-gel-chilling"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "plant-salt-necrosis",
+  "name": "Salt-Stressed Plant (Seamless Acropetal Old-Leaf Salt Burn)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "salt-toxicity-plant",
+    "salt-burn",
+    "NaCl-phenotype",
+    "old-leaf-necrosis"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **neutral `NaCl` salt stress**, capturing the three-tier acropetal gradient of transpiration-driven `Na+` toxicity: **basal oldest leaves** (`leaf-basal-*`) droop with wide russet-brown necrotic 'salt burn' margins, **middle mature leaves** (`leaf-mid-*`) develop incipient tip-and-margin scorch around olive-green centers, while **young upper leaves and the apical bud** (`leaf-young-*`, `apical-bud`) remain green via HKT1/SOS1 `Na+` exclusion, above osmotic-shortened **roots** in a white salt-crusted open-sided **rhizosphere strip** (`soil-line`).",
+    "parts": {
+      "soil-line": "Open-sided 216 px saline rhizosphere horizon (x = 20..236) with wrap-around white salt-druse crust and clods.",
+      "root-system-rear": "Shortened secondary lateral roots.",
+      "root-system-front": "Moderately shortened taproot and primary laterals.",
+      "leaf-basal-left": "Severely salt-burned lower-left leaf with wide necrotic margin.",
+      "leaf-basal-right": "Severely salt-burned lower-right leaf with wide necrotic margin.",
+      "plant-stem": "Sinuous slightly dwarfed stem.",
+      "leaf-mid-left": "Middle-left leaf showing progressive marginal salt scorch.",
+      "leaf-mid-right": "Middle-right leaf showing progressive marginal salt scorch.",
+      "leaf-young-left": "Protected green upper-left young leaf.",
+      "leaf-young-right": "Protected green upper-right young leaf.",
+      "apical-bud": "Protected green three-primordia shoot apex."
+    },
+    "scope": "Repeatable modular NaCl phenotype tile (`Δx = 216 px`) explicitly contrasting **old-leaf marginal necrosis** against **young-leaf interveinal chlorosis** in `plant-alkali-chlorosis`. Pairs with `cue-salt-nacl` and `soil-saline`."
+  },
+  "palettes": [
+    {
+      "id": "nacl-old-leaf-burn",
+      "name": "3-Tier Progressive Salt-Burn & Protected Apex Palette",
+      "rationale": "Deep russet-brown necrotic margins (#ad5324) around chlorotic basal cores (#bdb552), amber-tan incipient margin scorch (#c77432) around olive-green middle blades (#7fa64c), protected emerald young upper leaves (#5ba352 / #8fd16f), and white halite surface crust (#fafcfd).",
+      "fills": {
+        "rhizo-band": "#f1eee8",
+        "rhizo-rim": "#dfd6c7",
+        "rhizo-clods": "#ded5c5",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#6b9e52",
+        "leaf-basal-left-petiole": "#8f8c46",
+        "leaf-basal-left-blade": "#ad5324",
+        "leaf-basal-left-inner": "#bdb552",
+        "leaf-basal-right-petiole": "#8f8c46",
+        "leaf-basal-right-blade": "#ad5324",
+        "leaf-basal-right-inner": "#bdb552",
+        "leaf-mid-left-petiole": "#6d994c",
+        "leaf-mid-left-blade": "#c77432",
+        "leaf-mid-left-inner": "#7fa64c",
+        "leaf-mid-right-petiole": "#6d994c",
+        "leaf-mid-right-blade": "#c77432",
+        "leaf-mid-right-inner": "#7fa64c",
+        "leaf-young-left-petiole": "#62a654",
+        "leaf-young-left-blade": "#5ba352",
+        "leaf-young-right-petiole": "#62a654",
+        "leaf-young-right-blade": "#5ba352",
+        "bud-left": "#72b85c",
+        "bud-right": "#72b85c",
+        "bud-center": "#8fd16f"
+      }
+    },
+    {
+      "id": "severe-salt-scorch",
+      "name": "Acute High-Salinity Scorch Palette",
+      "rationale": "Darker dry-brown necrotic margins (#8f3f1b) and olive-yellow upper foliage (#8db356).",
+      "fills": {
+        "rhizo-band": "#f1eee8",
+        "rhizo-rim": "#dfd6c7",
+        "rhizo-clods": "#ded5c5",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#829e52",
+        "leaf-basal-left-petiole": "#8a783f",
+        "leaf-basal-left-blade": "#8f3f1b",
+        "leaf-basal-left-inner": "#c2a34c",
+        "leaf-basal-right-petiole": "#8a783f",
+        "leaf-basal-right-blade": "#8f3f1b",
+        "leaf-basal-right-inner": "#c2a34c",
+        "leaf-mid-left-petiole": "#82964b",
+        "leaf-mid-left-blade": "#a85826",
+        "leaf-mid-left-inner": "#9cb052",
+        "leaf-mid-right-petiole": "#82964b",
+        "leaf-mid-right-blade": "#a85826",
+        "leaf-mid-right-inner": "#9cb052",
+        "leaf-young-left-petiole": "#85ab54",
+        "leaf-young-left-blade": "#8db356",
+        "leaf-young-right-petiole": "#85ab54",
+        "leaf-young-right-blade": "#8db356",
+        "bud-left": "#99bd60",
+        "bud-right": "#99bd60",
+        "bud-center": "#b0cf72"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-alkali-chlorosis",
+      "plant-saline-alkali",
+      "cue-salt-nacl",
+      "soil-saline"
+    ]
+  }
+}

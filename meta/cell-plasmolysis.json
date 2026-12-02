@@ -1,0 +1,75 @@
+{
+  "id": "cell-plasmolysis",
+  "name": "Cellular Plasmolysis (Hyperosmotic Protoplast Retraction)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-cells"
+  ],
+  "aliases": [
+    "plasmolysis",
+    "osmotic-shrinkage",
+    "hechtian-strands",
+    "hyperosmotic-stress",
+    "water-loss-cell"
+  ],
+  "description": {
+    "biology": "Pure 2D plant-cell cross-section undergoing **concave plasmolysis** under hyperosmotic drought or salt stress: water efflux shrinks the **central vacuole** (`contracted-vacuole`) and retracts the **protoplast** (`shrunken-protoplast`, `cell-organelles`) away from the rigid **cellulose cell wall** (`cell-wall`), opening a wide **periplasmic space** (`periplasmic-space`) bridged by twelve taut **Hechtian plasma-membrane strands** (`hechtian-strands`).",
+    "parts": {
+      "cell-wall": "Rigid outer polygonal cellulose-pectin plant cell wall.",
+      "periplasmic-space": "Expanded apoplastic gap flooded by hyperosmotic external solution.",
+      "hechtian-strands": "Twelve taut plasma-membrane tethers anchored to cell-wall plasmodesmal sites.",
+      "shrunken-protoplast": "Concave retracted plasma membrane and concentrated cytoplasm.",
+      "contracted-vacuole": "Water-depleted contracted central vacuole (tonoplast).",
+      "cell-organelles": "Displaced nucleus with nucleolus and crowded chloroplasts."
+    },
+    "scope": "Canonical cellular hallmark of drought and high-salinity hyperosmotic stress. Pairs with `cue-drought`, `cue-salt-nacl`, `plant-drought-wilted`, and `vacuole`."
+  },
+  "palettes": [
+    {
+      "id": "hyperosmotic-plasmolysis",
+      "name": "Plant Cell Plasmolysis Textbook Palette",
+      "rationale": "Sage-green cellulose cell wall (#9dc284), pale watery periplasmic gap (#f4f8f7), warm cream concentrated cytoplasm (#f5ebd0) with taut membrane strands (#7a694c), sky-blue contracted vacuole (#9ecbe6), emerald chloroplasts (#4a8f4d), and violet-slate nucleus (#877ab5).",
+      "fills": {
+        "cell-wall": "#9dc284",
+        "periplasmic-space": "#f4f8f7",
+        "hechtian-strands": "#7a694c",
+        "shrunken-protoplast": "#f5ebd0",
+        "contracted-vacuole": "#9ecbe6",
+        "cell-nucleus": "#877ab5",
+        "cell-nucleolus": "#4b3f73",
+        "chloroplast-1": "#4a8f4d",
+        "chloroplast-2": "#4a8f4d",
+        "chloroplast-3": "#4a8f4d",
+        "chloroplast-4": "#4a8f4d"
+      }
+    },
+    {
+      "id": "anthocyanin-epidermal-plasmolysis",
+      "name": "Onion-Epidermis Anthocyanin Vacuole Plasmolysis Palette",
+      "rationale": "Classic red-onion plasmolysis microscopy assay with concentrated magenta-rose vacuolar sap (#d16b8f).",
+      "fills": {
+        "cell-wall": "#b8c7a3",
+        "periplasmic-space": "#f7f7f5",
+        "hechtian-strands": "#7d5466",
+        "shrunken-protoplast": "#f5e6eb",
+        "contracted-vacuole": "#d16b8f",
+        "cell-nucleus": "#7d689e",
+        "cell-nucleolus": "#453561",
+        "chloroplast-1": "#689958",
+        "chloroplast-2": "#689958",
+        "chloroplast-3": "#689958",
+        "chloroplast-4": "#689958"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-drought",
+      "cue-salt-nacl",
+      "plant-drought-wilted",
+      "plant-salt-necrosis",
+      "vacuole"
+    ]
+  }
+}

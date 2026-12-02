@@ -1,0 +1,88 @@
+{
+  "id": "cell-freezing-ice",
+  "name": "Apoplastic Ice Nucleation & Cellular Freeze-Dehydration",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-cells"
+  ],
+  "aliases": [
+    "extracellular-ice",
+    "apoplastic-freezing",
+    "freeze-dehydration",
+    "frost-cell-injury"
+  ],
+  "description": {
+    "biology": "Pure 2D histological cross-section of **sub-zero freezing injury** in plant tissue: sharp faceted **apoplastic ice crystals** (`apoplastic-ice-crystals`) nucleate and wedge open the intercellular space between two adjacent plant cells (`cell-left`, `cell-right`), lowering apoplastic water potential to cause severe **cellular freeze-dehydration**, protoplast collapse, and mechanical cell-wall indentation.",
+    "parts": {
+      "cell-left": "Left plant cell showing indented cell wall, membrane tethers, and freeze-dehydrated protoplast.",
+      "cell-right": "Right plant cell showing indented cell wall, membrane tethers, and freeze-dehydrated protoplast.",
+      "apoplastic-ice-crystals": "Sharp faceted hexagonal extracellular ice prisms expanding in the intercellular space."
+    },
+    "scope": "Canonical cellular mechanism distinguishing sub-zero **freezing injury** (`cue-freezing`, `plant-freezing-injured`) from positive-temperature **chilling** (`membrane-gel-chilling`)."
+  },
+  "palettes": [
+    {
+      "id": "glacial-apoplastic-ice",
+      "name": "Glacial Apoplastic Ice & Freeze-Dehydrated Cell Palette",
+      "rationale": "Sparkling ice-white and glacier-cyan extracellular ice prisms (#f0f9ff / #9ed2f0), muted olive-sage cell walls (#9ab884), dehydrated amber-cream protoplasts (#ebdcb8), and crowded organelles (#4a8f4d / #877ab5).",
+      "fills": {
+        "left-cell-wall": "#9ab884",
+        "left-cell-lumen": "#f5f8fa",
+        "left-tethers": "#7a694c",
+        "left-protoplast": "#ebdcb8",
+        "left-vacuole": "#b8d4e3",
+        "left-nucleus": "#877ab5",
+        "left-chloroplast-1": "#4a8f4d",
+        "right-cell-wall": "#9ab884",
+        "right-cell-lumen": "#f5f8fa",
+        "right-tethers": "#7a694c",
+        "right-protoplast": "#ebdcb8",
+        "right-vacuole": "#b8d4e3",
+        "right-nucleus": "#877ab5",
+        "right-chloroplast-1": "#4a8f4d",
+        "ice-prism-1": "#9ed2f0",
+        "ice-prism-2": "#9ed2f0",
+        "ice-prism-center": "#f0f9ff",
+        "ice-facet-1": "#3e78a8",
+        "ice-facet-2": "#3e78a8",
+        "ice-facet-center": "#4b86b8"
+      }
+    },
+    {
+      "id": "deep-cobalt-cryo",
+      "name": "Deep Cryo-Cobalt Extracellular Ice Palette",
+      "rationale": "Higher-contrast arctic cobalt-ice prisms (#7bb8e3 / #e6f4fc) for compact mechanism thumbnails.",
+      "fills": {
+        "left-cell-wall": "#8fa87e",
+        "left-cell-lumen": "#f4f7fa",
+        "left-tethers": "#7a694c",
+        "left-protoplast": "#e6d4ad",
+        "left-vacuole": "#adc8db",
+        "left-nucleus": "#7d6f9e",
+        "left-chloroplast-1": "#4f8249",
+        "right-cell-wall": "#8fa87e",
+        "right-cell-lumen": "#f4f7fa",
+        "right-tethers": "#7a694c",
+        "right-protoplast": "#e6d4ad",
+        "right-vacuole": "#adc8db",
+        "right-nucleus": "#7d6f9e",
+        "right-chloroplast-1": "#4f8249",
+        "ice-prism-1": "#7bb8e3",
+        "ice-prism-2": "#7bb8e3",
+        "ice-prism-center": "#e6f4fc",
+        "ice-facet-1": "#316494",
+        "ice-facet-2": "#316494",
+        "ice-facet-center": "#3a6fa1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-freezing",
+      "ice-crystal",
+      "plant-freezing-injured",
+      "membrane-gel-chilling"
+    ]
+  }
+}

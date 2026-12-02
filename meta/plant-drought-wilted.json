@@ -1,0 +1,114 @@
+{
+  "id": "plant-drought-wilted",
+  "name": "Drought-Wilted Plant (Seamless Turgor Loss & Deep Roots)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "wilted-plant",
+    "drought-phenotype",
+    "leaf-rolling",
+    "water-deficit-plant"
+  ],
+  "description": {
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **drought / water-deficit stress**: systemic loss of cellular turgor produces a classic **shepherd's-crook nodding stem** (`plant-stem`, `apical-bud`), flaccid arched petioles, and **six longitudinally inward-rolled wilted leaves** (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), anchored in a cracked open-sided **parched rhizosphere strip** (`soil-line`) by steep narrow-angle **deep taproot foraging** (`root-system-front`, `root-system-rear`).",
+    "parts": {
+      "soil-line": "Open-sided 216 px parched rhizosphere horizon (x = 20..236) with surface shrinkage cracks and wrap-around clods.",
+      "root-system-rear": "Steeply angled deep secondary roots.",
+      "root-system-front": "Elongated vertical hydrotropic taproot and deep laterals.",
+      "leaf-basal-left": "Desiccated rolled lower-left basal leaf.",
+      "leaf-basal-right": "Desiccated rolled lower-right basal leaf.",
+      "plant-stem": "Turgor-depleted shepherd's-crook nodding stem.",
+      "leaf-mid-left": "Severely wilted and longitudinally rolled mid-left leaf.",
+      "leaf-mid-right": "Severely wilted and longitudinally rolled mid-right leaf.",
+      "leaf-young-left": "Flaccid hanging upper-left young leaf.",
+      "leaf-young-right": "Flaccid hanging upper-right young leaf.",
+      "apical-bud": "Drooping wilted shoot apex."
+    },
+    "scope": "Repeatable modular drought plant tile (`Δx = 216 px`) docking seamlessly side-by-side with itself or `plant-control-healthy` for field-row stress transects. Pairs with `cue-drought`, `soil-drought-cracked`, and `cell-plasmolysis`."
+  },
+  "palettes": [
+    {
+      "id": "parched-olive-wilted",
+      "name": "Drought-Wilted Olive & Parched Straw-Tan Palette",
+      "rationale": "Senescing ochre-tan basal leaves (#ad914b / #d9bf7c), dull olive-sage middle leaves (#738c4f / #cfb26e), wilted sage young leaves (#859e59), and deep foraging earth roots (#a0825d / #d4c2a3) in a cracked sand-ochre rhizosphere (#f7eedb).",
+      "fills": {
+        "rhizo-band": "#f7eedb",
+        "rhizo-rim": "#ebd7b7",
+        "rhizo-clods": "#e6d0ad",
+        "rhizo-fissure-l": "#593e28",
+        "rhizo-fissure-r": "#593e28",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#8aa15a",
+        "leaf-basal-left-petiole": "#9c8b4e",
+        "leaf-basal-left-blade": "#ad914b",
+        "leaf-basal-left-roll": "#d9bf7c",
+        "leaf-basal-right-petiole": "#9c8b4e",
+        "leaf-basal-right-blade": "#ad914b",
+        "leaf-basal-right-roll": "#d9bf7c",
+        "leaf-mid-left-petiole": "#7d9452",
+        "leaf-mid-left-blade": "#738c4f",
+        "leaf-mid-left-roll": "#cfb26e",
+        "leaf-mid-right-petiole": "#7d9452",
+        "leaf-mid-right-blade": "#738c4f",
+        "leaf-mid-right-roll": "#cfb26e",
+        "leaf-young-left-petiole": "#8aa15c",
+        "leaf-young-left-blade": "#859e59",
+        "leaf-young-left-roll": "#c4ba76",
+        "leaf-young-right-petiole": "#8aa15c",
+        "leaf-young-right-blade": "#859e59",
+        "leaf-young-right-roll": "#c4ba76",
+        "bud-left": "#96ad64",
+        "bud-right": "#96ad64",
+        "bud-center": "#a8bd72"
+      }
+    },
+    {
+      "id": "severe-senescent-drought",
+      "name": "Severe Desiccation Straw-Ochre Palette",
+      "rationale": "Advanced drought desiccation with straw-brown lower foliage (#a67b3d) and yellow-olive upper leaves (#9cab58).",
+      "fills": {
+        "rhizo-band": "#f7eedb",
+        "rhizo-rim": "#ebd7b7",
+        "rhizo-clods": "#e6d0ad",
+        "rhizo-fissure-l": "#593e28",
+        "rhizo-fissure-r": "#593e28",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#9eab5c",
+        "leaf-basal-left-petiole": "#997843",
+        "leaf-basal-left-blade": "#a67b3d",
+        "leaf-basal-left-roll": "#dec082",
+        "leaf-basal-right-petiole": "#997843",
+        "leaf-basal-right-blade": "#a67b3d",
+        "leaf-basal-right-roll": "#dec082",
+        "leaf-mid-left-petiole": "#998f4c",
+        "leaf-mid-left-blade": "#b59b4e",
+        "leaf-mid-left-roll": "#dbbf7b",
+        "leaf-mid-right-petiole": "#998f4c",
+        "leaf-mid-right-blade": "#b59b4e",
+        "leaf-mid-right-roll": "#dbbf7b",
+        "leaf-young-left-petiole": "#9cab58",
+        "leaf-young-left-blade": "#9cab58",
+        "leaf-young-left-roll": "#cfd182",
+        "leaf-young-right-petiole": "#9cab58",
+        "leaf-young-right-blade": "#9cab58",
+        "leaf-young-right-roll": "#cfd182",
+        "bud-left": "#acb866",
+        "bud-right": "#acb866",
+        "bud-center": "#bdcc76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "cue-drought",
+      "soil-drought-cracked",
+      "cell-plasmolysis"
+    ]
+  }
+}
