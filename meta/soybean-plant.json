@@ -1,0 +1,102 @@
+{
+  "id": "soybean-plant",
+  "name": "Soybean Plant (Glycine max w/ Symbiotic Root Nodules)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-interactors"
+  ],
+  "aliases": [
+    "soybean",
+    "Glycine-max",
+    "legume-plant",
+    "nodulated-soybean"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant botanical schematic of **soybean (*Glycine max*)**: an erect herbaceous stem (`soybean-stem`) bearing three **trifoliate compound leaves** (`trifoliate-left`, `trifoliate-right`, `trifoliate-top`) and axillary clusters of plump hanging **soybean pods** (`soybean-pods`), anchored below the **soil line** (`soil-line`) by a tapered branched taproot system (`root-system-front`, `root-system-rear`) studded with spherical nitrogen-fixing **root nodules** (`root-nodules`).",
+    "parts": {
+      "soil-line": "Horizontal ground plane separating shoot and rhizosphere.",
+      "root-system-rear": "Rear-depth secondary lateral roots.",
+      "root-system-front": "Foreground sculpted taproot and primary lateral roots.",
+      "root-nodules": "Nine spherical pink-tan symbiotic nitrogen-fixing legume root nodules.",
+      "soybean-stem": "Gracefully S-curving herbaceous legume stem flush with the root collet.",
+      "trifoliate-left": "Lower-left trifoliate compound leaf with extended terminal petiolule.",
+      "trifoliate-right": "Mid-right trifoliate compound leaf.",
+      "trifoliate-upper-left": "Upper-left ascending trifoliate canopy leaf.",
+      "trifoliate-top": "Apical young trifoliate leaf crown.",
+      "soybean-pods": "Five clustered hanging legume pods emerging from the stem nodes.",
+      "soybean-blossom": "Small axillary papilionaceous soybean flower at the upper stem node."
+    },
+    "scope": "Whole-plant model legume emblem for symbiotic nitrogen fixation, photoperiod flowering, and oil/protein genomics. Pairs with `soybean-pod` and `root-nodule-section`."
+  },
+  "palettes": [
+    {
+      "id": "vegetative-edamame-soybean",
+      "name": "Green Pod-Filling Soybean Palette",
+      "rationale": "Layered trifoliate legume foliage greens (#427d42 / #579950 / #70b05e), vibrant green filling pods (#8fc25d / #74ab4c), earth-tone Style A brush roots (#a0825d / #d4c2a3), and warm rosy-tan leghemoglobin-tinted root nodules (#d9927c).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "root-nodules": "#d9927c",
+        "soybean-stem": "#689e4e",
+        "leaflet-l1-blade": "#427d42",
+        "leaflet-l2-blade": "#427d42",
+        "leaflet-l3-blade": "#579950",
+        "leaflet-r1-blade": "#427d42",
+        "leaflet-r2-blade": "#427d42",
+        "leaflet-r3-blade": "#579950",
+        "leaflet-t1-blade": "#579950",
+        "leaflet-t2-blade": "#579950",
+        "leaflet-t3-blade": "#70b05e",
+        "pod-1": "#8fc25d",
+        "pod-2": "#74ab4c",
+        "pod-3": "#8fc25d",
+        "pod-4": "#74ab4c",
+        "leaflet-ul1-blade": "#427d42",
+        "leaflet-ul2-blade": "#579950",
+        "leaflet-ul3-blade": "#579950",
+        "pod-5": "#8fc25d",
+        "blossom-banner": "#d6b8e3",
+        "blossom-wing": "#b890cc"
+      }
+    },
+    {
+      "id": "mature-golden-soybean",
+      "name": "Mature Golden Harvest Soybean Palette",
+      "rationale": "Senescing golden-tan pods (#deb862 / #c99f49) and yellowing foliage for physiological maturity figures.",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "root-nodules": "#d9927c",
+        "soybean-stem": "#9c8d52",
+        "leaflet-l1-blade": "#8fa349",
+        "leaflet-l2-blade": "#8fa349",
+        "leaflet-l3-blade": "#abbd59",
+        "leaflet-r1-blade": "#8fa349",
+        "leaflet-r2-blade": "#8fa349",
+        "leaflet-r3-blade": "#abbd59",
+        "leaflet-t1-blade": "#abbd59",
+        "leaflet-t2-blade": "#abbd59",
+        "leaflet-t3-blade": "#c2cf6d",
+        "pod-1": "#deb862",
+        "pod-2": "#c99f49",
+        "pod-3": "#deb862",
+        "pod-4": "#c99f49",
+        "leaflet-ul1-blade": "#8fa349",
+        "leaflet-ul2-blade": "#abbd59",
+        "leaflet-ul3-blade": "#abbd59",
+        "pod-5": "#deb862",
+        "blossom-banner": "#d6b8e3",
+        "blossom-wing": "#b890cc"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "soybean-pod",
+      "root-nodule-section"
+    ]
+  }
+}

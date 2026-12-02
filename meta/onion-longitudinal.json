@@ -1,0 +1,75 @@
+{
+  "id": "onion-longitudinal",
+  "name": "Onion Longitudinal Section (Tunicate Bulb Anatomy)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "onion-section",
+    "tunicate-bulb-section",
+    "Allium-bulb-anatomy",
+    "basal-plate"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal cutaway of an **onion (*Allium cepa*)** tunicate bulb illustrating monocot storage-leaf modification: encased in a thin dry **papery tunic** (`papery-tunic`), concentric thickened **fleshy scale leaves** (`fleshy-scales`) arise directly from the flattened conical **basal plate** (`basal-plate`, the compressed stem), enclosing a central emerging **apical shoot bud** (`apical-shoot-bud`) above a tuft of fibrous adventitious **basal roots** (`basal-roots-front`, `basal-roots-rear`).",
+    "parts": {
+      "basal-roots-rear": "Rear-depth fibrous adventitious roots.",
+      "basal-roots-front": "Foreground fibrous adventitious roots emerging from the basal plate.",
+      "papery-tunic": "Outer protective dry papery tunic layer.",
+      "fleshy-scales": "Four concentric layers of thickened fleshy storage leaf bases.",
+      "apical-shoot-bud": "Central nascent green foliage shoot rising from the apical meristem.",
+      "basal-plate": "Compact flattened conical stem plate uniting the scale leaves and adventitious roots."
+    },
+    "scope": "Canonical textbook tunicate-bulb histology contrasting modified leaf bases against stem tubers and taproots. Pairs with `onion-whole`, `potato-tuber-section`, and `carrot-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "golden-onion-section",
+      "name": "Yellow Onion Longitudinal Section Palette",
+      "rationale": "Copper-tan dry tunic (#d49348), alternating luminous ivory-cream fleshy scale leaves (#fcfbf5 / #f0ece0), tender chartreuse-green central apical shoot (#b8d977), warm tan compressed basal plate (#c4a778), and earth-tone Style A roots (#a0825d / #d4c2a3).",
+      "fills": {
+        "basal-roots-rear": "#d4c2a3",
+        "basal-roots-front": "#a0825d",
+        "papery-tunic": "#d49348",
+        "scale-leaf-1": "#fcfbf5",
+        "scale-leaf-2": "#f0ece0",
+        "scale-leaf-3": "#fcfbf5",
+        "scale-leaf-4": "#ece7d8",
+        "shoot-bud-body": "#b8d977",
+        "shoot-bud-midline": "#739942",
+        "basal-plate-stem": "#c4a778",
+        "basal-plate-vascular": "#7a5e39",
+        "lateral-bulblet": "#cbe396"
+      }
+    },
+    {
+      "id": "red-onion-section",
+      "name": "Red / Purple Onion Longitudinal Section Palette",
+      "rationale": "Deep magenta tunic (#9c3d5e) framing white scales banded with anthocyanin rose-violet epidermis (#e6bfd0 / #fcf7fa).",
+      "fills": {
+        "basal-roots-rear": "#d4c2a3",
+        "basal-roots-front": "#a0825d",
+        "papery-tunic": "#9c3d5e",
+        "scale-leaf-1": "#fcf7fa",
+        "scale-leaf-2": "#e8c5d6",
+        "scale-leaf-3": "#fcf7fa",
+        "scale-leaf-4": "#e3bad0",
+        "shoot-bud-body": "#b8d977",
+        "shoot-bud-midline": "#739942",
+        "basal-plate-stem": "#b89098",
+        "basal-plate-vascular": "#754d58",
+        "lateral-bulblet": "#cbe396"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "onion-whole"
+    ],
+    "pairsWith": [
+      "potato-tuber-section",
+      "carrot-cross-section"
+    ]
+  }
+}

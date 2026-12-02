@@ -1,0 +1,78 @@
+{
+  "id": "soybean-pod",
+  "name": "Soybean Pod (Opened Fabaceae Legume Anatomy)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "legume-pod",
+    "edamame",
+    "Glycine-max-pod",
+    "fabaceae-legume",
+    "marginal-placentation"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical cutaway of an opened **soybean pod (*Glycine max*)**, a canonical unicarpellate Fabaceae **dehiscent legume**: supported by a curved **pedicel** (`pod-pedicel`) and persistent **calyx cup** (`pod-calyx`), the split **upper and lower pericarp valves** (`pod-valve-upper`, `pod-valve-lower`, `pod-inner-cavity`) reveal **marginal placentation** with three plump reniform **soybean seeds** (`soybean-seeds`) displaying hilum scars attached via individual curved **funiculi** (`seed-funiculi`).",
+    "parts": {
+      "pod-pedicel": "Curved herbaceous fruiting stalk.",
+      "pod-calyx": "Persistent toothed Fabaceae calyx cup at the pod base.",
+      "pod-valve-upper": "Rear opened dorsal valve of the dehiscent legume.",
+      "pod-valve-lower": "Foreground ventral pod hull cradling the developing seeds.",
+      "pod-inner-cavity": "Smooth pale parchment endocarp lining the pod interior.",
+      "seed-funiculi": "Three curved funicular stalks attaching each seed along the ventral margin.",
+      "soybean-seeds": "Three plump ovoid-reniform soybean seeds with characteristic hilum scars.",
+      "dorsal-suture": "Dorsal carpellary suture ridge along the upper valve.",
+      "seed-pockets": "Subtle spongy endocarp constrictions partitioning individual seed chambers."
+    },
+    "scope": "Canonical Fabaceae legume & marginal placentation diagram for seed-filling, pod-shattering, and protein/oil genetics. Pairs with `soybean-plant` and `root-nodule-section`."
+  },
+  "palettes": [
+    {
+      "id": "fresh-edamame-pod",
+      "name": "Fresh Green Edamame Soybean Pod Palette",
+      "rationale": "Lush chlorophyll-green valves (#4f8a42 rear / #6ba84d front), pale mint inner endocarp (#e6f2cf), plump bright edamame seeds (#9fd164), and darker olive hilum scars (#527336).",
+      "fills": {
+        "pod-pedicel": "#4b7d3e",
+        "pod-valve-upper": "#4f8a42",
+        "pod-valve-lower": "#6ba84d",
+        "pod-inner-cavity": "#e6f2cf",
+        "soybean-seed-1": "#9fd164",
+        "soybean-seed-2": "#9fd164",
+        "soybean-seed-3": "#9fd164",
+        "seed-hilum-1": "#527336",
+        "seed-hilum-2": "#527336",
+        "seed-hilum-3": "#527336",
+        "calyx-cup": "#437538",
+        "dorsal-suture": "#34632c",
+        "seed-pockets": "#b8cc99"
+      }
+    },
+    {
+      "id": "dry-golden-soybean-pod",
+      "name": "Dry Mature Golden Soybean Pod Palette",
+      "rationale": "Dehiscing warm tan valves (#b38d4d / #d4b26a) cradling creamy golden dry soybeans (#f2d683) with espresso hila (#5e3e24).",
+      "fills": {
+        "pod-pedicel": "#8a6d3b",
+        "pod-valve-upper": "#b38d4d",
+        "pod-valve-lower": "#d4b26a",
+        "pod-inner-cavity": "#f5ebd0",
+        "soybean-seed-1": "#f2d683",
+        "soybean-seed-2": "#f2d683",
+        "soybean-seed-3": "#f2d683",
+        "seed-hilum-1": "#5e3e24",
+        "seed-hilum-2": "#5e3e24",
+        "seed-hilum-3": "#5e3e24",
+        "calyx-cup": "#7d6235",
+        "dorsal-suture": "#8a6830",
+        "seed-pockets": "#d6c496"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "soybean-plant",
+      "root-nodule-section"
+    ]
+  }
+}
