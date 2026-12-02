@@ -13,11 +13,12 @@
     "nodal-roots"
   ],
   "description": {
-    "biology": "Pure 2D whole-organ vertical profile of a **monocot fibrous root system** (such as rice, maize, or wheat): a cut basal **stem base** showing concentric leaf-sheath overlap gives rise at its nodal crown to nine slender, similarly proportioned **adventitious (crown) roots** arranged in front and rear tiers. Each adventitious root weaves naturally downward while tapering exponentially to a fine living tip and bearing twenty delicate **secondary lateral rootlets** that form a diffuse, non-dominant fibrous root plume.",
+    "biology": "Pure 2D whole-organ vertical profile of a **monocot fibrous root system** (such as rice, maize, or wheat): a cut basal **stem base** (`stem-base`) showing concentric leaf-sheath overlap gives rise beneath its rounded nodal crown to a two-depth stroke-free sculpted cascade of sinuous **adventitious (crown) roots** (`adventitious-roots`, `adventitious-roots-rear`) tapering continuously to hair-fine living tips and bearing gracefully sweeping **secondary lateral rootlets** (`lateral-roots`) with smooth concave branch axils.",
     "parts": {
-      "stem-base": "Cut monocot culm base with concentric leaf-sheath contour and basal crown node.",
-      "adventitious-roots": "Nine slender, multi-depth crown roots of comparable thickness tapering naturally to fine tips with no dominant taproot.",
-      "lateral-roots": "Twenty delicate second-order branch rootlets radiating from the adventitious roots into a diffuse fibrous mat."
+      "stem-base": "Cut monocot culm base (`culm-base`, `culm-leaf-sheath`) with concentric leaf-sheath contour and rounded basal crown.",
+      "adventitious-roots": "Six slender undulating foreground crown roots of comparable thickness tapering cleanly to needle-fine tips.",
+      "adventitious-roots-rear": "Softer background tier of undulating crown roots and fine rear branchlets adding 3D fibrous density.",
+      "lateral-roots": "Twelve delicate sweeping second-order branch rootlets flaring smoothly off the foreground crown roots."
     },
     "scope": "Includes organ-scale monocot fibrous root architecture with nodal crown base, adventitious crown roots, and fine secondary rootlets. Excludes taproot systems (see root-system-taproot) and cellular histology."
   },
@@ -25,20 +26,13 @@
     {
       "id": "botanical-fibrous-earth",
       "name": "Botanical Monocot Shoot-Base & Earth Root Palette",
-      "rationale": "Shares the warm parchment root palette (#f1e6d0) and earthy tan root caps (#c9a27a) of root-system-taproot, paired with a pale chlorophyll stem-base collar (#b0dbb9).",
+      "rationale": "Nature Plants stroke-free warm earth fibrous root tones (#a0825d foreground crown roots, #a68862 lateral rootlets, #d4c2a3 softer rear depth tier) paired with a fresh chlorophyll monocot culm base (#8ac998 / #b0dbb9).",
       "fills": {
+        "adventitious-roots-rear": "#d4c2a3",
+        "lateral-roots": "#a68862",
+        "adventitious-roots": "#a0825d",
         "culm-base": "#8ac998",
-        "culm-leaf-sheath": "#b0dbb9",
-        "adventitious-root-1": "#f1e6d0",
-        "adventitious-root-2": "#e2d0b0",
-        "adventitious-root-3": "#f1e6d0",
-        "adventitious-root-4": "#e2d0b0",
-        "adventitious-root-5": "#f1e6d0",
-        "adventitious-root-6": "#e2d0b0",
-        "adventitious-root-7": "#f1e6d0",
-        "adventitious-root-8": "#e2d0b0",
-        "adventitious-root-9": "#f1e6d0",
-        "lateral-roots": "#7c6a52"
+        "culm-leaf-sheath": "#b0dbb9"
       }
     }
   ],
