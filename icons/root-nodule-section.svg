@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="root-nodule-section">
+    <g id="host-root">
+      <path id="host-root-cortex" class="fill-accent ink" d="M36 30 C35 94 35 162 36 226 L68 226 C69 162 69 94 68 30 Z" />
+      <path id="host-root-stele" class="fill-deep ink detail" d="M47 30 L47 226 L57 226 L57 30 Z" />
+    </g>
+    <path id="nodule-outer-cortex" class="fill-accent ink" d="M68 94 C82 62 112 46 146 46 C191 46 226 83 226 128 C226 173 191 210 146 210 C112 210 82 194 68 162 Z" />
+    <circle id="nodule-inner-cortex" class="fill ink detail" cx="146" cy="128" r="69" />
+    <g id="nodule-vascular-system">
+      <path id="vascular-arm-top" class="ink detail" fill="none" d="M57 118 C75 110 88 76 114 69 C144 60 182 68 201 96" />
+      <path id="vascular-arm-bottom" class="ink detail" fill="none" d="M57 138 C75 146 88 180 114 187 C144 196 182 188 201 160" />
+      <circle id="nodule-bundle-1" class="fill-deep ink detail" cx="106" cy="81" r="4" />
+      <circle id="nodule-bundle-2" class="fill-deep ink detail" cx="146" cy="66" r="4" />
+      <circle id="nodule-bundle-3" class="fill-deep ink detail" cx="186" cy="81" r="4" />
+      <circle id="nodule-bundle-4" class="fill-deep ink detail" cx="206" cy="112" r="4" />
+      <circle id="nodule-bundle-5" class="fill-deep ink detail" cx="206" cy="144" r="4" />
+      <circle id="nodule-bundle-6" class="fill-deep ink detail" cx="186" cy="175" r="4" />
+      <circle id="nodule-bundle-7" class="fill-deep ink detail" cx="146" cy="190" r="4" />
+      <circle id="nodule-bundle-8" class="fill-deep ink detail" cx="106" cy="175" r="4" />
+    </g>
+    <circle id="bacteroid-zone" class="fill-accent ink detail" cx="146" cy="128" r="53" />
+    <g id="infected-cells">
+      <circle id="infected-cell-1" class="fill-deep ink detail" cx="146" cy="128" r="12" />
+      <circle id="infected-cell-2" class="fill-deep ink detail" cx="146" cy="102" r="11" />
+      <circle id="infected-cell-3" class="fill-deep ink detail" cx="146" cy="154" r="11" />
+      <circle id="infected-cell-4" class="fill-deep ink detail" cx="122" cy="115" r="11" />
+      <circle id="infected-cell-5" class="fill-deep ink detail" cx="122" cy="141" r="11" />
+      <circle id="infected-cell-6" class="fill-deep ink detail" cx="170" cy="115" r="11" />
+      <circle id="infected-cell-7" class="fill-deep ink detail" cx="170" cy="141" r="11" />
+      <circle id="infected-cell-8" class="fill-deep ink detail" cx="134" cy="92" r="8" />
+      <circle id="infected-cell-9" class="fill-deep ink detail" cx="158" cy="92" r="8" />
+      <circle id="infected-cell-10" class="fill-deep ink detail" cx="134" cy="164" r="8" />
+      <circle id="infected-cell-11" class="fill-deep ink detail" cx="158" cy="164" r="8" />
+      <circle id="infected-cell-12" class="fill-deep ink detail" cx="110" cy="128" r="8" />
+      <circle id="infected-cell-13" class="fill-deep ink detail" cx="182" cy="128" r="8" />
+    </g>
+    <g id="uninfected-cells">
+      <circle id="uninfected-cell-1" class="fill ink detail" cx="134" cy="118" r="4" />
+      <circle id="uninfected-cell-2" class="fill ink detail" cx="158" cy="118" r="4" />
+      <circle id="uninfected-cell-3" class="fill ink detail" cx="134" cy="138" r="4" />
+      <circle id="uninfected-cell-4" class="fill ink detail" cx="158" cy="138" r="4" />
+      <circle id="uninfected-cell-5" class="fill ink detail" cx="146" cy="115" r="4" />
+      <circle id="uninfected-cell-6" class="fill ink detail" cx="146" cy="141" r="4" />
+    </g>
+  </g>
+</svg>

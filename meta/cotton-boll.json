@@ -1,0 +1,62 @@
+{
+  "id": "cotton-boll",
+  "name": "Cotton Boll (Opened Gossypium Capsule Emblem)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "cotton",
+    "Gossypium-hirsutum",
+    "cotton-capsule",
+    "cotton-fiber-boll"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of an opened **cotton boll (*Gossypium hirsutum*)**: supported by a woody **pedicel** (`cotton-pedicel`) and three unmistakable deeply laciniate (fringed) green involucral **epicalyx bracts** (`epicalyx-bracts`, `epicalyx-front`), the opened woody pointed **capsule valves** (`capsule-valves`) cradle four billowing locks of snowy **cotton lint** (`cotton-lint`).",
+    "parts": {
+      "cotton-pedicel": "Curved woody fruiting pedicel.",
+      "epicalyx-bracts": "Paired rear deeply laciniate (fringed) green Gossypium involucral bracts.",
+      "capsule-valves": "Opened woody pointed dark-brown carpel burrs.",
+      "cotton-lint": "Four billowing locks of pure cellulose trichome cotton lint.",
+      "epicalyx-front": "Foreground fringed green epicalyx bract cupping the boll base."
+    },
+    "scope": "Species emblem for Gossypium polyploid genomics, cellulose biosynthesis, and fiber crop biology. Pairs with `cotton-ovule-fiber`."
+  },
+  "palettes": [
+    {
+      "id": "white-upland-cotton",
+      "name": "Snow-White Upland Cotton Boll Palette",
+      "rationale": "Pure ivory-white cellulose lint locks (#fcfbf7 front / #eceae1 rear), dry woody brown capsule valves (#785235), and deep laciniate green epicalyx bracts (#4a8748 rear / #5ea156 front).",
+      "fills": {
+        "cotton-pedicel": "#6e5138",
+        "epicalyx-bracts": "#4a8748",
+        "capsule-valves": "#785235",
+        "cotton-lock-top": "#eceae1",
+        "cotton-lock-left": "#f7f6f0",
+        "cotton-lock-right": "#f7f6f0",
+        "cotton-lock-center": "#fcfbf7",
+        "epicalyx-front": "#5ea156"
+      }
+    },
+    {
+      "id": "naturally-brown-cotton",
+      "name": "Naturally Pigmented Brown Cotton Palette",
+      "rationale": "Proanthocyanidin-rich warm tan-camel cotton lint (#cfa87e / #bd9468) for naturally colored cotton research.",
+      "fills": {
+        "cotton-pedicel": "#6e5138",
+        "epicalyx-bracts": "#4a8748",
+        "capsule-valves": "#785235",
+        "cotton-lock-top": "#bd9468",
+        "cotton-lock-left": "#cfa87e",
+        "cotton-lock-right": "#cfa87e",
+        "cotton-lock-center": "#dbb993",
+        "epicalyx-front": "#5ea156"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-ovule-fiber"
+    ]
+  }
+}

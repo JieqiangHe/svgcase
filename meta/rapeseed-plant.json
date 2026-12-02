@@ -1,0 +1,129 @@
+{
+  "id": "rapeseed-plant",
+  "name": "Rapeseed / Canola Plant (Brassica napus)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "rapeseed",
+    "canola",
+    "Brassica-napus",
+    "oilseed-rape"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant botanical schematic of **rapeseed / canola (*Brassica napus*)**: a tapered sculpted taproot (`root-system-front`, `root-system-rear`) below the **soil line** (`soil-line`) supports lyrate-lobed **basal leaves** (`basal-leaf-left`, `basal-leaf-right`), clasping **cauline leaves** (`cauline-leaf-left`, `cauline-leaf-right`), a branching bolting **stem** (`rapeseed-stem`), ascending beaked **siliques** (`rapeseed-siliques`), and terminal clusters of four-petaled golden **cruciform flowers** (`rapeseed-flowers`).",
+    "parts": {
+      "soil-line": "Horizontal soil horizon.",
+      "root-system-rear": "Rear-depth lateral rootlets.",
+      "root-system-front": "Foreground sculpted Brassica taproot and primary laterals.",
+      "basal-leaf-left": "Left lyrate-lobed basal rosette leaf.",
+      "basal-leaf-right": "Right lyrate-lobed basal rosette leaf.",
+      "rapeseed-stem": "Bolting herbaceous main stem.",
+      "branch-left": "Left ascending raceme branch.",
+      "branch-right": "Right ascending raceme branch.",
+      "cauline-leaf-left": "Left clasping cauline stem leaf.",
+      "cauline-leaf-right": "Right clasping cauline stem leaf.",
+      "rapeseed-siliques": "Six ascending slender beaked Brassicaceae siliques.",
+      "rapeseed-flowers": "Five terminal four-petaled golden cruciform blossoms."
+    },
+    "scope": "Whole-plant oilseed Brassicaceae model for polyploid breeding, seed oil synthesis, and silique shatter research. Pairs with `rapeseed-silique` and `silique-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "flowering-canola",
+      "name": "Flowering Golden Canola Palette",
+      "rationale": "Luminous golden-yellow cruciform petals (#f5d042) with warm ochre centers (#c48d21), glaucous Brassica blue-greens (#3f7a44 / #549450), fresh green siliques (#7eb559), and Style A earth-tone taproot (#a0825d / #d4c2a3).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "basal-leaf-left-blade": "#3f7a44",
+        "basal-leaf-right-blade": "#3f7a44",
+        "rapeseed-stem": "#5c944c",
+        "branch-left": "#528744",
+        "branch-right": "#528744",
+        "cauline-leaf-left-blade": "#549450",
+        "cauline-leaf-right-blade": "#549450",
+        "rapeseed-siliques": "#7eb559",
+        "flower-top-p1": "#f5d042",
+        "flower-top-p2": "#f5d042",
+        "flower-top-p3": "#f5d042",
+        "flower-top-p4": "#f5d042",
+        "flower-top-center": "#c48d21",
+        "flower-top-l-p1": "#f5d042",
+        "flower-top-l-p2": "#f5d042",
+        "flower-top-l-p3": "#f5d042",
+        "flower-top-l-p4": "#f5d042",
+        "flower-top-l-center": "#c48d21",
+        "flower-top-r-p1": "#f5d042",
+        "flower-top-r-p2": "#f5d042",
+        "flower-top-r-p3": "#f5d042",
+        "flower-top-r-p4": "#f5d042",
+        "flower-top-r-center": "#c48d21",
+        "flower-left-p1": "#f5d042",
+        "flower-left-p2": "#f5d042",
+        "flower-left-p3": "#f5d042",
+        "flower-left-p4": "#f5d042",
+        "flower-left-center": "#c48d21",
+        "flower-right-p1": "#f5d042",
+        "flower-right-p2": "#f5d042",
+        "flower-right-p3": "#f5d042",
+        "flower-right-p4": "#f5d042",
+        "flower-right-center": "#c48d21"
+      }
+    },
+    {
+      "id": "ripening-silique-canola",
+      "name": "Pod-Ripening Canola Palette",
+      "rationale": "Maturing golden-straw siliques (#d4b457) for late-stage seed-filling and shatter-resistance figures.",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "basal-leaf-left-blade": "#3f7a44",
+        "basal-leaf-right-blade": "#3f7a44",
+        "rapeseed-stem": "#5c944c",
+        "branch-left": "#528744",
+        "branch-right": "#528744",
+        "cauline-leaf-left-blade": "#549450",
+        "cauline-leaf-right-blade": "#549450",
+        "rapeseed-siliques": "#d4b457",
+        "flower-top-p1": "#f5d042",
+        "flower-top-p2": "#f5d042",
+        "flower-top-p3": "#f5d042",
+        "flower-top-p4": "#f5d042",
+        "flower-top-center": "#c48d21",
+        "flower-top-l-p1": "#f5d042",
+        "flower-top-l-p2": "#f5d042",
+        "flower-top-l-p3": "#f5d042",
+        "flower-top-l-p4": "#f5d042",
+        "flower-top-l-center": "#c48d21",
+        "flower-top-r-p1": "#f5d042",
+        "flower-top-r-p2": "#f5d042",
+        "flower-top-r-p3": "#f5d042",
+        "flower-top-r-p4": "#f5d042",
+        "flower-top-r-center": "#c48d21",
+        "flower-left-p1": "#f5d042",
+        "flower-left-p2": "#f5d042",
+        "flower-left-p3": "#f5d042",
+        "flower-left-p4": "#f5d042",
+        "flower-left-center": "#c48d21",
+        "flower-right-p1": "#f5d042",
+        "flower-right-p2": "#f5d042",
+        "flower-right-p3": "#f5d042",
+        "flower-right-p4": "#f5d042",
+        "flower-right-center": "#c48d21"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rapeseed-silique"
+    ],
+    "pairsWith": [
+      "silique-cross-section",
+      "arabidopsis-bolting"
+    ]
+  }
+}

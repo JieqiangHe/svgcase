@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d6681e }
+    .c2 { fill:#f28f36 }
+    .c3 { fill:#c96218 }
+    .c4 { fill:#fad07a }
+    .c5 { fill:#fae4a8 }
+    .s1 { stroke:#cc6d1d }
+    .s2 { stroke:#d49b3b }
+  </style>
+  <g id="carrot-cross-section">
+    <circle id="periderm" class="c1 ink" cx="128" cy="128" r="100" />
+    <circle id="secondary-phloem" class="c2 ink detail" cx="128" cy="128" r="91" />
+    <g id="phloem-rays">
+      <path id="phloem-ray-1" class="ink detail s1" fill="none" d="M128 78 L128 43" />
+      <path id="phloem-ray-2" class="ink detail s1" fill="none" d="M153 85 L166 62" />
+      <path id="phloem-ray-3" class="ink detail s1" fill="none" d="M171 103 L202 86" />
+      <path id="phloem-ray-4" class="ink detail s1" fill="none" d="M178 128 L204 128" />
+      <path id="phloem-ray-5" class="ink detail s1" fill="none" d="M171 153 L202 170" />
+      <path id="phloem-ray-6" class="ink detail s1" fill="none" d="M153 171 L166 194" />
+      <path id="phloem-ray-7" class="ink detail s1" fill="none" d="M128 178 L128 213" />
+      <path id="phloem-ray-8" class="ink detail s1" fill="none" d="M103 171 L90 194" />
+      <path id="phloem-ray-9" class="ink detail s1" fill="none" d="M85 153 L54 170" />
+      <path id="phloem-ray-10" class="ink detail s1" fill="none" d="M78 128 L52 128" />
+      <path id="phloem-ray-11" class="ink detail s1" fill="none" d="M85 103 L54 86" />
+      <path id="phloem-ray-12" class="ink detail s1" fill="none" d="M103 85 L90 62" />
+    </g>
+    <circle id="vascular-cambium" class="c3 ink detail" cx="128" cy="128" r="51" />
+    <circle id="secondary-xylem" class="c4 ink detail" cx="128" cy="128" r="46" />
+    <g id="xylem-rays">
+      <path id="xylem-ray-1" class="ink detail s2" fill="none" d="M128 116 L128 84" />
+      <path id="xylem-ray-2" class="ink detail s2" fill="none" d="M136 120 L159 97" />
+      <path id="xylem-ray-3" class="ink detail s2" fill="none" d="M140 128 L172 128" />
+      <path id="xylem-ray-4" class="ink detail s2" fill="none" d="M136 136 L159 159" />
+      <path id="xylem-ray-5" class="ink detail s2" fill="none" d="M128 140 L128 172" />
+      <path id="xylem-ray-6" class="ink detail s2" fill="none" d="M120 136 L97 159" />
+      <path id="xylem-ray-7" class="ink detail s2" fill="none" d="M116 128 L84 128" />
+      <path id="xylem-ray-8" class="ink detail s2" fill="none" d="M120 120 L97 97" />
+    </g>
+    <path id="primary-xylem" class="c5 ink detail" d="M128 113 C133 113 134 121 137 123 C140 125 143 125 143 128 C143 131 140 131 137 133 C134 135 133 143 128 143 C123 143 122 135 119 133 C116 131 113 131 113 128 C113 125 116 125 119 123 C122 121 123 113 128 113 Z" />
+  </g>
+</svg>

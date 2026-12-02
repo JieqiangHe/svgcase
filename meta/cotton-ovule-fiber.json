@@ -1,0 +1,64 @@
+{
+  "id": "cotton-ovule-fiber",
+  "name": "Cotton Ovule & Fiber Elongation (Single-Cell Trichomes)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "cotton-fiber",
+    "cotton-ovule",
+    "Gossypium-ovule",
+    "lint-fuzz-fibers",
+    "seed-trichome"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal developmental schematic of a **cotton ovule (*Gossypium hirsutum*)** undergoing **single-cell epidermal fiber elongation**: anchored by its **funiculus** (`ovule-funiculus`), the sectioned ovule resolves the **outer integument** (`outer-integument`), **inner integument** (`inner-integument`), **nucellus** (`ovule-nucellus`), and developing **embryo** (`ovule-embryo`), while outer epidermal cells differentiate into streaming long unicellular **lint fibers** (`lint-fibers`) and shorter basal **fuzz fibers** (`fuzz-fibers`).",
+    "parts": {
+      "lint-fibers": "Nine long streaming unicellular cellulose lint trichomes elongating from the ovule epidermis.",
+      "fuzz-fibers": "Eight shorter basal unicellular fuzz fibers along the outer epidermis.",
+      "ovule-funiculus": "Placental stalk supplying nutrients to the developing cotton ovule.",
+      "outer-integument": "Outer seed-coat layer whose epidermal cells initiate cotton fibers.",
+      "inner-integument": "Inner integument encircling the nucellus.",
+      "ovule-nucellus": "Nutritive nucellar tissue surrounding the embryo sac.",
+      "ovule-embryo": "Developing Gossypium embryo at the core of the ovule."
+    },
+    "scope": "Canonical developmental biology diagram for single-cell elongation, MYB-bHLH-WD40 trichome initiation, and secondary cell-wall cellulose deposition. Pairs with `cotton-boll`."
+  },
+  "palettes": [
+    {
+      "id": "developing-green-ovule",
+      "name": "Developing Cotton Ovule & White Lint Palette",
+      "rationale": "Fresh pale-jade outer integument (#94bd77), cream inner integument (#edf5dc), soft green nucellus (#cbe0a6), deep green developing embryo (#5a9450), warm tan funiculus (#8a995c), and crisp slate-white fiber strands (#5a6e63 lint / #8ba393 fuzz).",
+      "fills": {
+        "lint-fibers": "#4f6358",
+        "fuzz-fibers": "#7e9485",
+        "ovule-funiculus": "#789454",
+        "outer-integument": "#94bd77",
+        "inner-integument": "#edf5dc",
+        "ovule-nucellus": "#cbe0a6",
+        "ovule-embryo": "#548c4d"
+      }
+    },
+    {
+      "id": "mature-brown-seed-ovule",
+      "name": "Maturing Brown-Seed Cotton Ovule Palette",
+      "rationale": "Lignifying chestnut seed-coat integuments (#b88a58 / #e6cfa8) for secondary-wall maturation figures.",
+      "fills": {
+        "lint-fibers": "#594c3f",
+        "fuzz-fibers": "#8c7a68",
+        "ovule-funiculus": "#8c6b43",
+        "outer-integument": "#b88a58",
+        "inner-integument": "#f2e4c9",
+        "ovule-nucellus": "#dec69b",
+        "ovule-embryo": "#759e54"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-boll"
+    ]
+  }
+}
