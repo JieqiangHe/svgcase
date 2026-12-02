@@ -9,14 +9,25 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#5fa352 }
-    .c2 { fill:#d13838 }
-    .c3 { fill:#4f8c47 }
+    .c2 { fill:#87a868 }
+    .c3 { fill:#d13838 }
+    .c4 { fill:#4f8c47 }
     .s1 { stroke:#9c2224 }
+    .s2 { stroke:#2f5e2c }
   </style>
   <g id="pepper-whole">
     <path id="pepper-pedicel" class="c1 ink" d="M89 65 C84 48 73 35 58 29 C54 27 56 21 61 22 C78 27 92 42 97 62 Z" />
-    <path id="pepper-body" class="c2 ink" d="M86 67 C68 82 65 112 75 147 C86 186 116 216 164 228 C178 231 190 230 198 224 C188 214 176 196 169 172 C158 135 147 93 125 69 C114 58 97 58 86 67 Z" />
-    <path id="pepper-lobe-seam" class="ink detail s1" fill="none" d="M107 79 C116 116 130 158 159 194 C168 205 178 214 189 221" />
-    <path id="pepper-calyx" class="c3 ink" d="M77 77 C79 65 86 58 97 57 C109 56 121 62 128 73 L118 82 L111 74 L102 85 L94 76 L85 84 Z" />
+    <path id="pedicel-scar" class="c2 ink detail" d="M55 24 C56 21 60 20 62 23 C61 27 57 28 55 24 Z" />
+    <path id="pepper-body" class="c3 ink" d="M86 67 C68 82 65 112 75 147 C86 186 116 216 164 228 C178 231 190 230 198 224 C188 214 176 196 169 172 C158 135 147 93 125 69 C114 58 97 58 86 67 Z" />
+    <g id="pepper-lobes">
+      <path id="pepper-lobe-seam-1" class="ink detail s1" fill="none" d="M107 79 C116 116 130 158 159 194 C168 205 178 214 189 221" />
+      <path id="pepper-lobe-seam-2" class="ink detail s1" fill="none" d="M84 82 C85 118 98 157 125 190 C140 207 159 218 180 225" />
+    </g>
+    <g id="pepper-calyx">
+      <path id="calyx-cup" class="c4 ink" d="M77 77 C79 65 86 58 97 57 C109 56 121 62 128 73 L118 82 L111 74 L102 85 L94 76 L85 84 Z" />
+      <path id="calyx-rib-1" class="ink detail s2" fill="none" d="M97 60 L102 82" />
+      <path id="calyx-rib-2" class="ink detail s2" fill="none" d="M94 61 L86 81" />
+      <path id="calyx-rib-3" class="ink detail s2" fill="none" d="M102 61 L117 79" />
+    </g>
   </g>
 </svg>

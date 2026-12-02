@@ -9,21 +9,28 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#8a7848 }
-    .c2 { fill:#d9b866 }
-    .c3 { fill:#cfb05d }
-    .c4 { fill:#f7f3e4 }
-    .c5 { fill:#4d3221 }
-    .s1 { stroke:#c9bd96 }
+    .c2 { fill:#7d6b3e }
+    .c3 { fill:#d9b866 }
+    .c4 { fill:#cfb05d }
+    .c5 { fill:#c2a253 }
+    .c6 { fill:#f7f3e4 }
+    .c7 { fill:#4d3221 }
+    .s1 { stroke:#a8873d }
+    .s2 { stroke:#c9bd96 }
   </style>
   <g id="rapeseed-silique">
     <path id="silique-pedicel" class="c1 ink" d="M125 206 L124 233 L132 233 L131 206 Z" />
+    <path id="silique-torus" class="c2 ink detail" d="M119 205 C124 211 132 211 137 205 C132 201 124 201 119 205 Z" />
     <g id="silique-valves">
-      <path id="silique-valve-left" class="c2 ink" d="M119 64 C107 92 94 128 73 162 C64 176 55 186 48 190 C57 195 69 190 80 176 C100 148 113 108 122 66 Z" />
-      <path id="silique-valve-right" class="c2 ink" d="M137 64 C149 92 162 128 183 162 C192 176 201 186 208 190 C199 195 187 190 176 176 C156 148 143 108 134 66 Z" />
+      <path id="silique-valve-left" class="c3 ink" d="M119 64 C109 98 97 136 74 168 C64 181 51 187 42 184 C47 195 62 195 77 181 C100 154 114 112 122 66 Z" />
+      <path id="valve-rib-left" class="ink detail s1" fill="none" d="M119 72 C108 110 94 149 69 179 C61 187 53 189 47 188" />
+      <path id="silique-valve-right" class="c3 ink" d="M137 64 C147 98 159 136 182 168 C192 181 205 187 214 184 C209 195 194 195 179 181 C156 154 142 112 134 66 Z" />
+      <path id="valve-rib-right" class="ink detail s1" fill="none" d="M137 72 C148 110 162 149 187 179 C195 187 203 189 209 188" />
     </g>
-    <path id="silique-beak" class="c3 ink" d="M121 66 C123 48 125 34 128 22 C131 34 133 48 135 66 Z" />
-    <path id="false-septum" class="c4 ink" d="M119 64 C114 96 113 168 119 206 L137 206 C143 168 142 96 137 64 Z" />
-    <path id="septum-midline" class="ink detail s1" fill="none" d="M128 66 L128 204" />
+    <path id="silique-beak" class="c4 ink" d="M121 66 C123 48 125 34 128 22 C131 34 133 48 135 66 Z" />
+    <path id="silique-replum" class="c5 ink" d="M118 64 C112 96 111 168 118 206 L138 206 C145 168 144 96 138 64 Z" />
+    <path id="false-septum" class="c6 ink detail" d="M121 68 C116 98 116 166 121 202 L135 202 C140 166 140 98 135 68 Z" />
+    <path id="septum-midline" class="ink detail s2" fill="none" d="M128 69 L128 201" />
     <g id="seed-funiculi">
       <path id="funiculus-1" class="ink detail" fill="none" d="M114 83 Q117 84 120 86" />
       <path id="funiculus-2" class="ink detail" fill="none" d="M142 99 Q139 100 136 102" />
@@ -35,14 +42,14 @@
       <path id="funiculus-8" class="ink detail" fill="none" d="M142 191 Q139 192 136 194" />
     </g>
     <g id="rapeseed-seeds">
-      <circle id="rapeseed-seed-1" class="c5 ink detail" cx="120" cy="86" r="6" />
-      <circle id="rapeseed-seed-2" class="c5 ink detail" cx="136" cy="102" r="6" />
-      <circle id="rapeseed-seed-3" class="c5 ink detail" cx="120" cy="118" r="6" />
-      <circle id="rapeseed-seed-4" class="c5 ink detail" cx="136" cy="134" r="6" />
-      <circle id="rapeseed-seed-5" class="c5 ink detail" cx="120" cy="150" r="6" />
-      <circle id="rapeseed-seed-6" class="c5 ink detail" cx="136" cy="166" r="6" />
-      <circle id="rapeseed-seed-7" class="c5 ink detail" cx="120" cy="182" r="6" />
-      <circle id="rapeseed-seed-8" class="c5 ink detail" cx="136" cy="194" r="6" />
+      <circle id="rapeseed-seed-1" class="c7 ink detail" cx="120" cy="86" r="6" />
+      <circle id="rapeseed-seed-2" class="c7 ink detail" cx="136" cy="102" r="6" />
+      <circle id="rapeseed-seed-3" class="c7 ink detail" cx="120" cy="118" r="6" />
+      <circle id="rapeseed-seed-4" class="c7 ink detail" cx="136" cy="134" r="6" />
+      <circle id="rapeseed-seed-5" class="c7 ink detail" cx="120" cy="150" r="6" />
+      <circle id="rapeseed-seed-6" class="c7 ink detail" cx="136" cy="166" r="6" />
+      <circle id="rapeseed-seed-7" class="c7 ink detail" cx="120" cy="182" r="6" />
+      <circle id="rapeseed-seed-8" class="c7 ink detail" cx="136" cy="194" r="6" />
     </g>
   </g>
 </svg>

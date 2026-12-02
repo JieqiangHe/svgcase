@@ -15,11 +15,14 @@
   "description": {
     "biology": "Pure 2D equatorial cross-section of a **pepper (*Capsicum annuum*)** illustrating Solanaceae **hollow inflated berry** anatomy: a thick three-lobed fleshy **pericarp wall** (`pericarp-wall`) encloses three air-filled **hollow locules** (`hollow-locules`) divided by fleshy capsaicinoid-rich **axile placenta and septal ribs** (`axile-placenta`, `placenta-axis`), which carry clusters of flat discoid **pepper seeds** (`pepper-seeds`).",
     "parts": {
-      "pericarp-wall": "Thick three-lobed glossy fleshy pericarp wall.",
+      "exocarp-skin": "Glossy outer three-lobed Capsicum exocarp epidermis.",
+      "pericarp-wall": "Thick fleshy succulent mesocarp wall.",
+      "pericarp-bundles": "Nine peripheral pericarp vascular bundles embedded in the fleshy wall.",
       "hollow-locules": "Three air-filled hollow berry locules characteristic of Capsicum.",
       "axile-placenta": "Fleshy central axile placenta and three septal ribs where capsaicinoids accumulate.",
       "placenta-axis": "Central axial vascular core uniting the three carpels.",
-      "pepper-seeds": "Nine flat disc-ovoid Capsicum seeds anchored along the axile placenta."
+      "seed-funiculi": "Short funicular stalks anchoring the seeds onto the axile placenta.",
+      "pepper-seeds": "Nine flat disc-ovoid Capsicum seeds clustered along the axile placenta."
     },
     "scope": "Canonical Solanaceae hollow-berry and capsaicinoid-localization cross-section. Pairs with `pepper-whole` and `fruit-tomato-cross-section`."
   },
@@ -29,10 +32,13 @@
       "name": "Ripe Crimson Capsicum Section Palette",
       "rationale": "Glossy capsanthin crimson pericarp (#d43d3d), luminous open hollow locules (#fffaf7), pale blush-cream capsaicin-rich placental ribs (#f7e1d7), and warm straw-gold flat seeds (#f0d484).",
       "fills": {
-        "pericarp-wall": "#d43d3d",
+        "exocarp-skin": "#b8292b",
+        "pericarp-wall": "#e35654",
+        "pericarp-bundles": "#b8292b",
         "hollow-locules": "#fffaf7",
         "axile-placenta": "#f7e1d7",
         "placenta-axis": "#fcf5f0",
+        "seed-funiculi": "#c9a675",
         "pepper-seeds": "#f0d484"
       }
     },
@@ -41,10 +47,13 @@
       "name": "Green Bell / Chili Pepper Section Palette",
       "rationale": "Fresh emerald pericarp (#4c9149) with pale jade-ivory placental ribs (#e8f2dc) and straw seeds (#f0d484).",
       "fills": {
-        "pericarp-wall": "#4c9149",
+        "exocarp-skin": "#367338",
+        "pericarp-wall": "#66ab5e",
+        "pericarp-bundles": "#367338",
         "hollow-locules": "#fbfdf7",
         "axile-placenta": "#e8f2dc",
         "placenta-axis": "#f5faed",
+        "seed-funiculi": "#b5a875",
         "pepper-seeds": "#f0d484"
       }
     }

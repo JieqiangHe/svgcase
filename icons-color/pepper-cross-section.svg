@@ -8,27 +8,52 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d43d3d }
-    .c2 { fill:#fffaf7 }
-    .c3 { fill:#f7e1d7 }
-    .c4 { fill:#fcf5f0 }
-    .c5 { fill:#f0d484 }
+    .c1 { fill:#b8292b }
+    .c2 { fill:#e35654 }
+    .c3 { fill:#fffaf7 }
+    .c4 { fill:#f7e1d7 }
+    .c5 { fill:#fcf5f0 }
+    .c6 { fill:#f0d484 }
+    .s1 { stroke:#c9a675 }
   </style>
   <g id="pepper-cross-section">
-    <path id="pericarp-wall" class="c1 ink" d="M128 29 C137 29 146 29 154 32 C162 35 171 39 177 45 C183 51 186 61 189 69 C193 76 193 84 197 90 C201 97 207 101 212 108 C216 114 224 122 226 130 C228 138 228 148 226 156 C224 165 219 173 215 180 C211 188 206 196 200 202 C193 207 185 213 177 215 C169 217 159 215 150 214 C142 213 135 210 128 210 C121 210 114 213 106 214 C97 215 87 217 79 215 C71 213 63 207 56 202 C50 196 45 188 41 180 C37 173 32 165 30 156 C28 148 28 138 30 130 C32 122 40 114 44 108 C49 101 55 97 59 90 C63 84 63 76 67 69 C70 61 73 51 79 45 C85 39 94 35 102 32 C110 29 119 29 128 29 Z" />
-    <path id="hollow-locules" class="c2 ink detail" d="M128 48 C135 48 143 48 149 50 C156 53 163 56 168 61 C172 66 175 75 177 81 C180 87 180 93 183 98 C186 103 191 107 195 112 C199 117 205 123 207 130 C209 137 209 145 208 151 C206 158 202 165 199 171 C195 177 191 184 186 188 C181 193 174 197 168 199 C161 200 153 198 146 197 C139 196 134 194 128 194 C122 194 117 196 110 197 C103 198 95 200 88 199 C82 197 75 193 70 188 C65 184 61 177 57 171 C54 165 50 158 48 151 C47 145 47 137 49 130 C51 123 57 117 61 112 C65 107 70 103 73 98 C76 93 76 87 79 81 C81 75 84 66 88 61 C93 56 100 53 107 50 C113 48 121 48 128 48 Z" />
-    <path id="axile-placenta" class="c3 ink detail" d="M184 92 L189 101 L159 119 Q151 143 134 162 L133 197 L123 197 L122 162 Q105 143 97 119 L67 101 L72 92 L103 109 Q128 104 153 109 L184 92 Z" />
-    <circle id="placenta-axis" class="c4 ink detail" cx="128" cy="130" r="6" />
+    <path id="exocarp-skin" class="c1 ink" d="M128 27 C134 27 140 28 146 28 C152 29 158 30 163 33 C169 35 174 39 178 43 C182 48 185 54 188 59 C190 64 191 70 193 75 C195 80 196 85 199 89 C201 94 204 97 208 101 C211 105 216 109 219 114 C223 119 226 124 228 130 C230 136 230 142 230 148 C229 154 227 160 225 165 C223 171 220 176 217 181 C214 186 211 192 207 196 C203 201 199 206 194 209 C190 212 184 215 178 217 C172 218 166 218 160 217 C154 217 148 215 143 214 C137 213 133 212 128 212 C123 212 119 213 113 214 C108 215 102 217 96 217 C90 218 84 218 78 217 C72 215 66 212 62 209 C57 206 53 201 49 196 C45 192 42 186 39 181 C36 176 33 171 31 165 C29 160 27 154 26 148 C26 142 26 136 28 130 C30 124 33 119 37 114 C40 109 45 105 48 101 C52 97 55 94 57 89 C60 85 61 80 63 75 C65 70 66 64 68 59 C71 54 74 48 78 43 C82 39 87 35 93 33 C98 30 104 29 110 28 C116 28 122 27 128 27 Z" />
+    <path id="pericarp-wall" class="c2 ink detail" d="M128 34 C134 34 139 34 145 35 C150 36 156 37 161 39 C166 41 171 45 175 49 C179 53 182 58 184 63 C186 68 187 74 189 79 C191 84 192 88 194 92 C197 96 200 99 203 103 C206 107 210 110 214 115 C217 119 220 125 222 130 C223 135 224 141 223 147 C223 152 221 158 219 163 C217 168 214 173 211 178 C208 183 206 188 202 192 C199 196 195 201 190 204 C186 207 180 210 175 211 C169 212 163 212 158 212 C152 211 147 209 142 208 C137 208 133 206 128 206 C123 206 119 208 114 208 C109 209 104 211 98 212 C93 212 87 212 81 211 C76 210 70 207 66 204 C61 201 57 196 54 192 C50 188 48 183 45 178 C42 173 39 168 37 163 C35 158 33 152 33 147 C32 141 33 135 34 130 C36 125 39 119 42 115 C46 110 50 107 53 103 C56 99 59 96 62 92 C64 88 65 84 67 79 C69 74 70 68 72 63 C74 58 77 53 81 49 C85 45 90 41 95 39 C100 37 106 36 111 35 C117 34 122 34 128 34 Z" />
+    <g id="pericarp-bundles">
+      <circle id="pericarp-bundle-1" class="c1" cx="128" cy="41" r="3" />
+      <circle id="pericarp-bundle-2" class="c1" cx="180" cy="69" r="3" />
+      <circle id="pericarp-bundle-3" class="c1" cx="207" cy="116" r="3" />
+      <circle id="pericarp-bundle-4" class="c1" cx="205" cy="174" r="3" />
+      <circle id="pericarp-bundle-5" class="c1" cx="155" cy="205" r="3" />
+      <circle id="pericarp-bundle-6" class="c1" cx="101" cy="205" r="3" />
+      <circle id="pericarp-bundle-7" class="c1" cx="51" cy="174" r="3" />
+      <circle id="pericarp-bundle-8" class="c1" cx="49" cy="116" r="3" />
+      <circle id="pericarp-bundle-9" class="c1" cx="76" cy="69" r="3" />
+    </g>
+    <path id="hollow-locules" class="c3 ink detail" d="M128 49 C133 49 138 49 142 49 C147 50 152 51 156 53 C160 55 164 58 168 61 C171 65 173 70 175 74 C177 78 178 83 179 87 C181 91 182 95 184 98 C185 101 188 104 191 107 C194 110 197 113 200 117 C203 121 206 126 207 130 C209 134 209 140 209 144 C208 149 207 154 205 158 C203 162 201 167 198 171 C196 175 194 179 191 183 C188 186 185 190 181 193 C177 195 172 198 168 199 C163 200 158 199 153 199 C148 198 144 197 140 196 C135 195 132 194 128 194 C124 194 121 195 116 196 C112 197 108 198 103 199 C98 199 93 200 88 199 C84 198 79 195 75 193 C71 190 68 186 65 183 C62 179 60 175 58 171 C55 167 53 162 51 158 C49 154 48 149 47 144 C47 140 47 134 49 130 C50 126 53 121 56 117 C59 113 62 110 65 107 C68 104 71 101 72 98 C74 95 75 91 77 87 C78 83 79 78 81 74 C83 70 85 65 88 61 C92 58 96 55 100 53 C104 51 109 50 114 49 C118 49 123 49 128 49 Z" />
+    <path id="axile-placenta" class="c4 ink detail" d="M182 93 L187 102 L158 120 Q150 142 134 161 L133 195 L123 195 L122 161 Q106 142 98 120 L69 102 L74 93 L104 109 Q128 105 152 109 L182 93 Z" />
+    <circle id="placenta-axis" class="c5 ink detail" cx="128" cy="130" r="6" />
+    <g id="seed-funiculi">
+      <path id="seed-funiculus-1" class="ink detail s1" fill="none" d="M118 108 L113 97" />
+      <path id="seed-funiculus-2" class="ink detail s1" fill="none" d="M128 106 L128 91" />
+      <path id="seed-funiculus-3" class="ink detail s1" fill="none" d="M138 108 L143 97" />
+      <path id="seed-funiculus-4" class="ink detail s1" fill="none" d="M152 133 L164 134" />
+      <path id="seed-funiculus-5" class="ink detail s1" fill="none" d="M149 142 L162 150" />
+      <path id="seed-funiculus-6" class="ink detail s1" fill="none" d="M142 149 L149 159" />
+      <path id="seed-funiculus-7" class="ink detail s1" fill="none" d="M114 149 L107 159" />
+      <path id="seed-funiculus-8" class="ink detail s1" fill="none" d="M107 142 L94 150" />
+      <path id="seed-funiculus-9" class="ink detail s1" fill="none" d="M104 133 L92 134" />
+    </g>
     <g id="pepper-seeds">
-      <path id="pepper-seed-1" class="c5 ink detail" d="M117 105 C108 103 106 96 111 93 C117 91 121 98 117 105 Z" />
-      <path id="pepper-seed-2" class="c5 ink detail" d="M128 100 C121 95 122 87 128 86 C134 87 135 95 128 100 Z" />
-      <path id="pepper-seed-3" class="c5 ink detail" d="M139 105 C135 98 139 91 145 93 C150 96 148 103 139 105 Z" />
-      <path id="pepper-seed-4" class="c5 ink detail" d="M155 133 C161 127 169 129 169 135 C167 141 159 141 155 133 Z" />
-      <path id="pepper-seed-5" class="c5 ink detail" d="M154 144 C162 141 168 146 166 152 C162 156 155 153 154 144 Z" />
-      <path id="pepper-seed-6" class="c5 ink detail" d="M144 152 C152 152 156 159 152 164 C147 166 141 161 144 152 Z" />
-      <path id="pepper-seed-7" class="c5 ink detail" d="M112 152 C115 161 109 166 104 164 C100 159 104 152 112 152 Z" />
-      <path id="pepper-seed-8" class="c5 ink detail" d="M102 144 C101 153 94 156 90 152 C88 146 94 141 102 144 Z" />
-      <path id="pepper-seed-9" class="c5 ink detail" d="M101 133 C97 141 89 141 87 135 C87 129 95 127 101 133 Z" />
+      <path id="pepper-seed-1" class="c6 ink detail" d="M115 103 C107 102 105 93 110 91 C117 89 121 97 115 103 Z" />
+      <path id="pepper-seed-2" class="c6 ink detail" d="M128 98 C120 94 122 84 128 84 C134 84 136 94 128 98 Z" />
+      <path id="pepper-seed-3" class="c6 ink detail" d="M141 103 C135 97 139 89 146 91 C151 93 149 102 141 103 Z" />
+      <path id="pepper-seed-4" class="c6 ink detail" d="M158 133 C163 126 171 128 171 135 C170 141 160 141 158 133 Z" />
+      <path id="pepper-seed-5" class="c6 ink detail" d="M156 147 C164 142 171 148 168 154 C164 159 156 155 156 147 Z" />
+      <path id="pepper-seed-6" class="c6 ink detail" d="M145 154 C153 152 158 160 153 165 C148 168 142 162 145 154 Z" />
+      <path id="pepper-seed-7" class="c6 ink detail" d="M111 154 C114 162 108 168 103 165 C98 160 103 152 111 154 Z" />
+      <path id="pepper-seed-8" class="c6 ink detail" d="M100 147 C100 155 92 159 88 154 C85 148 92 142 100 147 Z" />
+      <path id="pepper-seed-9" class="c6 ink detail" d="M98 133 C96 141 86 141 85 135 C85 128 93 126 98 133 Z" />
     </g>
   </g>
 </svg>

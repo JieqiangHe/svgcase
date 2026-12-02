@@ -15,12 +15,23 @@
     .c5 { fill:#9fd164 }
     .c6 { fill:#527336 }
     .c7 { fill:#6ba84d }
+    .s1 { stroke:#34632c }
+    .s2 { stroke:#b8cc99 }
   </style>
   <g id="soybean-pod">
     <path id="pod-pedicel" class="c1 ink" d="M51 114 C37 110 27 101 23 91 C22 87 27 84 31 87 C37 96 45 103 57 107 Z" />
-    <path id="pod-calyx" class="c2 ink" d="M47 106 C56 102 65 105 70 112 L61 118 L68 126 L56 127 L48 120 Z" />
+    <g id="pod-calyx">
+      <path id="calyx-cup" class="c2 ink" d="M47 106 C56 102 65 105 70 112 L61 118 L68 126 L56 127 L48 120 Z" />
+      <path id="calyx-vein-1" class="ink detail" fill="none" d="M51 112 L64 111" />
+      <path id="calyx-vein-2" class="ink detail" fill="none" d="M52 117 L64 123" />
+    </g>
     <path id="pod-valve-upper" class="c3 ink" d="M56 114 C72 95 96 92 114 103 C128 97 148 98 164 109 C179 104 202 108 218 124 C226 131 232 135 235 135 C228 145 217 156 198 164 C160 179 102 174 56 134 Z" />
+    <path id="dorsal-suture" class="ink detail s1" fill="none" d="M68 106 C98 102 152 106 218 129" />
     <path id="pod-inner-cavity" class="c4 ink detail" d="M64 123 C79 108 99 107 115 115 C131 109 149 112 165 121 C181 117 199 121 213 135 C199 152 178 162 152 164 C118 166 86 151 64 123 Z" />
+    <g id="seed-pockets">
+      <path id="pocket-septum-1" class="ink detail s2" fill="none" d="M116 115 C119 129 118 144 115 155" />
+      <path id="pocket-septum-2" class="ink detail s2" fill="none" d="M165 121 C167 134 166 149 164 159" />
+    </g>
     <g id="seed-funiculi">
       <path id="funiculus-1" class="ink detail" fill="none" d="M90 108 C92 114 94 118 96 121" />
       <path id="funiculus-2" class="ink detail" fill="none" d="M139 112 C140 118 142 122 143 126" />

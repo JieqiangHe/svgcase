@@ -11,13 +11,15 @@
   <g id="root-nodule-section">
     <g id="host-root">
       <path id="host-root-cortex" class="fill-accent ink" d="M36 30 C35 94 35 162 36 226 L68 226 C69 162 69 94 68 30 Z" />
-      <path id="host-root-stele" class="fill-deep ink detail" d="M47 30 L47 226 L57 226 L57 30 Z" />
+      <path id="host-epidermis-line" class="ink detail" fill="none" d="M41 32 L41 224" />
+      <path id="host-root-stele" class="fill-deep ink detail" d="M47 30 L47 226 L58 226 L58 30 Z" />
+      <path id="host-xylem-line" class="ink detail" fill="none" d="M52 32 L52 224" />
     </g>
     <path id="nodule-outer-cortex" class="fill-accent ink" d="M68 94 C82 62 112 46 146 46 C191 46 226 83 226 128 C226 173 191 210 146 210 C112 210 82 194 68 162 Z" />
-    <circle id="nodule-inner-cortex" class="fill ink detail" cx="146" cy="128" r="69" />
+    <circle id="nodule-inner-cortex" class="fill ink detail" cx="146" cy="128" r="70" />
     <g id="nodule-vascular-system">
-      <path id="vascular-arm-top" class="ink detail" fill="none" d="M57 118 C75 110 88 76 114 69 C144 60 182 68 201 96" />
-      <path id="vascular-arm-bottom" class="ink detail" fill="none" d="M57 138 C75 146 88 180 114 187 C144 196 182 188 201 160" />
+      <path id="vascular-arm-top" class="ink detail" fill="none" d="M58 118 C75 110 88 76 114 69 C144 60 182 68 201 96" />
+      <path id="vascular-arm-bottom" class="ink detail" fill="none" d="M58 138 C75 146 88 180 114 187 C144 196 182 188 201 160" />
       <circle id="nodule-bundle-1" class="fill-deep ink detail" cx="106" cy="81" r="4" />
       <circle id="nodule-bundle-2" class="fill-deep ink detail" cx="146" cy="66" r="4" />
       <circle id="nodule-bundle-3" class="fill-deep ink detail" cx="186" cy="81" r="4" />
@@ -27,29 +29,30 @@
       <circle id="nodule-bundle-7" class="fill-deep ink detail" cx="146" cy="190" r="4" />
       <circle id="nodule-bundle-8" class="fill-deep ink detail" cx="106" cy="175" r="4" />
     </g>
-    <circle id="bacteroid-zone" class="fill-accent ink detail" cx="146" cy="128" r="53" />
+    <circle id="oxygen-barrier-ring" class="fill-accent ink detail" cx="146" cy="128" r="55" />
+    <circle id="bacteroid-zone" class="fill-accent ink detail" cx="146" cy="128" r="51" />
     <g id="infected-cells">
-      <circle id="infected-cell-1" class="fill-deep ink detail" cx="146" cy="128" r="12" />
-      <circle id="infected-cell-2" class="fill-deep ink detail" cx="146" cy="102" r="11" />
-      <circle id="infected-cell-3" class="fill-deep ink detail" cx="146" cy="154" r="11" />
-      <circle id="infected-cell-4" class="fill-deep ink detail" cx="122" cy="115" r="11" />
-      <circle id="infected-cell-5" class="fill-deep ink detail" cx="122" cy="141" r="11" />
-      <circle id="infected-cell-6" class="fill-deep ink detail" cx="170" cy="115" r="11" />
-      <circle id="infected-cell-7" class="fill-deep ink detail" cx="170" cy="141" r="11" />
-      <circle id="infected-cell-8" class="fill-deep ink detail" cx="134" cy="92" r="8" />
-      <circle id="infected-cell-9" class="fill-deep ink detail" cx="158" cy="92" r="8" />
-      <circle id="infected-cell-10" class="fill-deep ink detail" cx="134" cy="164" r="8" />
-      <circle id="infected-cell-11" class="fill-deep ink detail" cx="158" cy="164" r="8" />
-      <circle id="infected-cell-12" class="fill-deep ink detail" cx="110" cy="128" r="8" />
-      <circle id="infected-cell-13" class="fill-deep ink detail" cx="182" cy="128" r="8" />
+      <path id="infected-cell-1" class="fill-deep ink detail" d="M157 131 Q157 134 154 136 L149 139 Q146 141 143 139 L138 136 Q135 134 135 131 L135 125 Q135 122 138 120 L143 117 Q146 115 149 117 L154 120 Q157 122 157 125 Z" />
+      <path id="infected-cell-2" class="fill-deep ink detail" d="M181 125 Q183 128 181 131 L179 136 Q177 138 174 138 L168 138 Q165 138 163 136 L161 131 Q159 128 161 125 L163 120 Q165 118 168 118 L174 118 Q177 118 179 120 Z" />
+      <path id="infected-cell-3" class="fill-deep ink detail" d="M166 157 Q164 160 161 160 L156 160 Q152 160 151 157 L148 152 Q146 150 148 147 L151 142 Q152 139 156 139 L161 139 Q164 139 166 142 L169 147 Q170 150 169 152 Z" />
+      <path id="infected-cell-4" class="fill-deep ink detail" d="M131 160 Q128 160 126 157 L123 152 Q122 150 123 147 L126 142 Q128 139 131 139 L136 139 Q140 139 141 142 L144 147 Q146 150 144 152 L141 157 Q140 160 136 160 Z" />
+      <path id="infected-cell-5" class="fill-deep ink detail" d="M111 131 Q109 128 111 125 L113 120 Q115 118 118 118 L124 118 Q127 118 129 120 L131 125 Q133 128 131 131 L129 136 Q127 138 124 138 L118 138 Q115 138 113 136 Z" />
+      <path id="infected-cell-6" class="fill-deep ink detail" d="M126 99 Q128 96 131 96 L136 96 Q140 96 141 99 L144 104 Q146 106 144 109 L141 114 Q140 117 136 117 L131 117 Q128 117 126 114 L123 109 Q122 106 123 104 Z" />
+      <path id="infected-cell-7" class="fill-deep ink detail" d="M161 96 Q164 96 166 99 L169 104 Q170 106 169 109 L166 114 Q164 117 161 117 L156 117 Q152 117 151 114 L148 109 Q146 106 148 104 L151 99 Q152 96 156 96 Z" />
+      <path id="infected-cell-8" class="fill-deep ink detail" d="M188 149 Q188 152 186 154 L180 156 Q178 157 176 155 L172 151 Q170 149 171 146 L174 141 Q176 138 179 139 L184 140 Q187 141 188 144 Z" />
+      <path id="infected-cell-9" class="fill-deep ink detail" d="M148 175 Q146 177 144 175 L139 172 Q136 170 137 167 L139 162 Q140 159 143 159 L149 159 Q152 159 153 162 L155 167 Q156 170 153 172 Z" />
+      <path id="infected-cell-10" class="fill-deep ink detail" d="M106 154 Q104 152 104 149 L104 144 Q105 141 108 140 L113 139 Q116 138 118 141 L121 146 Q122 149 120 151 L116 155 Q114 157 112 156 Z" />
+      <path id="infected-cell-11" class="fill-deep ink detail" d="M104 107 Q104 104 106 102 L112 100 Q114 99 116 101 L120 105 Q122 107 121 110 L118 115 Q116 118 113 117 L108 116 Q105 115 104 112 Z" />
+      <path id="infected-cell-12" class="fill-deep ink detail" d="M144 81 Q146 79 148 81 L153 84 Q156 86 155 89 L153 94 Q152 97 149 97 L143 97 Q140 97 139 94 L137 89 Q136 86 139 84 Z" />
+      <path id="infected-cell-13" class="fill-deep ink detail" d="M186 102 Q188 103 188 107 L188 112 Q187 115 184 116 L179 117 Q176 118 174 115 L171 110 Q170 107 172 105 L176 101 Q178 99 180 100 Z" />
     </g>
     <g id="uninfected-cells">
-      <circle id="uninfected-cell-1" class="fill ink detail" cx="134" cy="118" r="4" />
-      <circle id="uninfected-cell-2" class="fill ink detail" cx="158" cy="118" r="4" />
-      <circle id="uninfected-cell-3" class="fill ink detail" cx="134" cy="138" r="4" />
-      <circle id="uninfected-cell-4" class="fill ink detail" cx="158" cy="138" r="4" />
-      <circle id="uninfected-cell-5" class="fill ink detail" cx="146" cy="115" r="4" />
-      <circle id="uninfected-cell-6" class="fill ink detail" cx="146" cy="141" r="4" />
+      <path id="uninfected-cell-1" class="fill ink detail" d="M169 142 Q169 143 167 144 L164 144 Q162 144 161 143 L160 139 Q159 138 161 137 L163 134 Q164 133 166 134 L169 136 Q171 137 170 138 Z" />
+      <path id="uninfected-cell-2" class="fill ink detail" d="M146 155 Q144 156 143 154 L141 151 Q140 150 141 149 L143 146 Q144 144 146 145 L149 146 Q151 146 151 148 L151 152 Q151 154 149 154 Z" />
+      <path id="uninfected-cell-3" class="fill ink detail" d="M122 141 Q121 140 122 139 L123 135 Q124 134 126 134 L129 134 Q131 135 131 136 L132 140 Q132 141 131 142 L128 144 Q126 145 125 144 Z" />
+      <path id="uninfected-cell-4" class="fill ink detail" d="M123 114 Q123 113 125 112 L128 112 Q130 112 131 113 L132 117 Q133 118 131 119 L129 122 Q128 123 126 122 L123 120 Q121 119 122 118 Z" />
+      <path id="uninfected-cell-5" class="fill ink detail" d="M146 101 Q148 100 149 102 L151 105 Q152 106 151 107 L149 110 Q148 112 146 111 L143 110 Q141 110 141 108 L141 104 Q141 102 143 102 Z" />
+      <path id="uninfected-cell-6" class="fill ink detail" d="M170 115 Q171 116 170 117 L169 121 Q168 122 166 122 L163 122 Q161 121 161 120 L160 116 Q160 115 161 114 L164 112 Q166 111 167 112 Z" />
     </g>
   </g>
 </svg>
