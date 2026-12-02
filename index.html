@@ -673,6 +673,39 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   -webkit-user-drag: none;
 }
 .card-well img.loaded { opacity: 1; }
+.card-tile-tag {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  z-index: 2;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb), var(--sh);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font: 600 9.5px/1 var(--font-mono);
+  color: var(--onb);
+  pointer-events: none;
+}
+.card-tile-tag svg {
+  width: 10px;
+  height: 10px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.grid.compact .card-tile-tag {
+  top: 4px;
+  right: 4px;
+  height: 15px;
+  padding: 0 3.5px;
+}
+.grid.compact .card-tile-tag span { display: none; }
 .card-meta {
   padding: 0 2px 1px;
   min-width: 0;
@@ -962,6 +995,65 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   box-shadow: inset 0 0 0 1px #0005;
 }
 .stage-frame.pure-white .well-dot { background: #ffffff; }
+.stage-frame.tiled {
+  flex-direction: column;
+  gap: 8px;
+}
+.stage-frame.tiled .stage-main {
+  width: 100%;
+  height: 148px;
+  padding: 6px 8px;
+}
+.stage-frame.tiled .stage-main svg {
+  width: 100%;
+  height: 100%;
+}
+.stage-frame.tiled .stage-side {
+  display: none;
+  width: 100%;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+[data-theme="dark"] .stage-frame.tiled .stage-side {
+  display: flex;
+}
+.stage-frame.tiled .stage-thumb,
+.stage-frame.tiled .stage-cap {
+  display: none;
+}
+
+/* Seamless tile repeat bar */
+.tile-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
+}
+.tile-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.tile-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.2;
+}
+.tile-spec {
+  font: 10.5px/1.25 var(--font-mono);
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+#tileSeg button {
+  padding: 0 7.5px;
+  font: 500 11px/1 var(--font-mono);
+}
 
 /* Action buttons */
 .action-row {
@@ -1434,6 +1526,20 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
         </div>
       </div>
 
+      <div id="tileBar" class="tile-bar" hidden>
+        <div class="tile-meta">
+          <span class="tile-label">Seamless repeat</span>
+          <span id="tileSpec" class="tile-spec">Δx = 216 px</span>
+        </div>
+        <div id="tileSeg" class="seg seg-sm" role="group" aria-label="Tile repeat count">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button type="button" data-tiles="1" class="on" aria-pressed="true" title="Single icon (1×)">1×</button>
+          <button type="button" data-tiles="2" aria-pressed="false" title="2× seamless horizontal repeat">2×</button>
+          <button type="button" data-tiles="3" aria-pressed="false" title="3× seamless horizontal repeat">3×</button>
+          <button type="button" data-tiles="4" aria-pressed="false" title="4× seamless horizontal repeat">4×</button>
+        </div>
+      </div>
+
       <div class="action-row">
         <button id="btnCopy" type="button" class="act-btn primary" title="Copy SVG to paste directly into svguest, Illustrator, or Figma (C)">
           <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5"/><path d="M10.5 5.5V4A1.5 1.5 0 0 0 9 2.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg>
@@ -1537,6 +1643,7 @@ const state = {
   renderedCount: 0,
   selectedId: null,
   selectedPaletteId: null, // 'gray' or palette.id
+  tileCount: 1,            // 1..4 for icons declaring meta.tiling
   currentSvg: '',
   pureWhiteWell: false,
   drawerOpen: false
@@ -1550,7 +1657,14 @@ function escHtml(s) {
 }
 
 function fmtRichText(text) {
-  return escHtml(text).replace(/`([^`]+)`/g, '<code>$1</code>');
+  const codeSlots = [];
+  const escaped = escHtml(text).replace(/`([^`]+)`/g, (_, code) => {
+    const idx = codeSlots.push(`<code>${code}</code>`) - 1;
+    return `\u0000${idx}\u0000`;
+  });
+  return escaped
+    .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\u0000(\d+)\u0000/g, (_, idx) => codeSlots[Number(idx)]);
 }
 
 function fmtCategory(slug) {
@@ -1605,6 +1719,7 @@ function syncSegThumbs(animate = false) {
   positionThumb($('editionSeg'), animate);
   positionThumb($('themeSeg'), animate);
   positionThumb($('densitySeg'), animate);
+  if (!$('tileBar').hidden) positionThumb($('tileSeg'), animate);
 }
 
 function savedTheme() {
@@ -1877,6 +1992,48 @@ function applyPaletteToSvg(graySvgText, fillsMap) {
   return new XMLSerializer().serializeToString(root) + '\n';
 }
 
+function composeTiledSvg(singleSvgText, tiling, count) {
+  if (!tiling || count <= 1) return singleSvgText;
+  const doc = new DOMParser().parseFromString(singleSvgText, 'image/svg+xml');
+  const root = doc.documentElement;
+  const origG = Array.from(root.children).find(el => el.tagName && el.tagName.toLowerCase() === 'g');
+  if (!origG) return singleSvgText;
+
+  const isY = tiling.axis === 'y';
+  const step = tiling.step;
+  const totalW = isY ? 256 : 256 + (count - 1) * step;
+  const totalH = isY ? 256 + (count - 1) * step : 256;
+  root.setAttribute('viewBox', `0 0 ${totalW} ${totalH}`);
+  root.setAttribute('width', String(totalW));
+  root.setAttribute('height', String(totalH));
+
+  const svgNs = 'http://www.w3.org/2000/svg';
+  const baseId = origG.getAttribute('id') || 'icon';
+  const wrap = doc.createElementNS(svgNs, 'g');
+  wrap.setAttribute('id', `${baseId}-tiled-${count}x`);
+
+  for (let i = 0; i < count; i++) {
+    const clone = origG.cloneNode(true);
+    const suffix = `-t${i + 1}`;
+    const renameIds = el => {
+      const eid = el.getAttribute && el.getAttribute('id');
+      if (eid) el.setAttribute('id', eid + suffix);
+      if (el.children) {
+        for (let k = 0; k < el.children.length; k++) renameIds(el.children[k]);
+      }
+    };
+    renameIds(clone);
+    if (i > 0) {
+      const tx = isY ? 0 : i * step;
+      const ty = isY ? i * step : 0;
+      clone.setAttribute('transform', `translate(${tx} ${ty})`);
+    }
+    wrap.appendChild(clone);
+  }
+  root.replaceChild(wrap, origG);
+  return new XMLSerializer().serializeToString(root) + '\n';
+}
+
 // ---------- filtering, sidebar & incremental batch rendering ----------
 function filteredItems() {
   const q = state.query.trim().toLowerCase();
@@ -1889,6 +2046,7 @@ function filteredItems() {
       item.id,
       item.name,
       item.kind || '',
+      item.tiling ? 'tile tileable seamless repeat' : '',
       ...(item.categories || []),
       ...(item.aliases || [])
     ].join(' ').toLowerCase();
@@ -2037,8 +2195,11 @@ function createCardEl(item) {
   btn.type = 'button';
   btn.className = 'card' + (state.selectedId === item.id ? ' on' : '');
   btn.dataset.iconId = item.id;
+  const tileBadge = item.tiling
+    ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg><span>Tile</span></span>`
+    : '';
   btn.innerHTML = `
-    <div class="card-well"><img alt="${escHtml(item.name)}" decoding="async"></div>
+    <div class="card-well">${tileBadge}<img alt="${escHtml(item.name)}" decoding="async"></div>
     <div class="card-meta">
       <div class="card-name" title="${escHtml(item.name)}">${escHtml(item.name)}</div>
       <div class="card-id">${escHtml(item.id)}</div>
@@ -2152,10 +2313,15 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   const defaultPal = state.edition === 'gray' ? 'gray' : meta.palettes[0].id;
   const validPal = preferredPalId && (preferredPalId === 'gray' || meta.palettes.some(p => p.id === preferredPalId));
   state.selectedPaletteId = validPal ? preferredPalId : defaultPal;
+  if (!meta.tiling) state.tileCount = 1;
 
   renderStageAndPalettes(meta, graySvg);
   renderParts(meta);
   renderRelations(meta);
+}
+
+function stripTileSuffix(eid) {
+  return eid ? eid.replace(/-t\d+$/, '') : '';
 }
 
 function highlightSvgPart(partId) {
@@ -2170,17 +2336,50 @@ function highlightSvgPart(partId) {
     return;
   }
 
-  const target = svgEl.querySelector('#' + CSS.escape(partId));
-  if (!target) return;
+  const targets = [];
+  svgEl.querySelectorAll('[id]').forEach(el => {
+    if (el.id === partId || stripTileSuffix(el.id) === partId) targets.push(el);
+  });
+  if (!targets.length) return;
   tag.textContent = '#' + partId;
   tag.hidden = false;
 
   svgEl.querySelectorAll('*').forEach(el => {
     const t = el.tagName ? el.tagName.toLowerCase() : '';
     if (!LEAF_SHAPES.has(t) || t === 'g') return;
-    const insideTarget = el === target || target.contains(el);
+    const insideTarget = targets.some(tgt => el === tgt || tgt.contains(el));
     el.classList.toggle('svg-dim', !insideTarget);
   });
+}
+
+function syncTileBarUI(meta, animate = false) {
+  const bar = $('tileBar');
+  const tiling = meta && meta.tiling;
+  if (!tiling) {
+    bar.hidden = true;
+    return;
+  }
+  bar.hidden = false;
+  const count = Math.max(1, Math.min(4, state.tileCount || 1));
+  const seg = $('tileSeg');
+  seg.querySelectorAll('button[data-tiles]').forEach(btn => {
+    const on = Number(btn.dataset.tiles) === count;
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-pressed', String(on));
+  });
+  const isY = tiling.axis === 'y';
+  const totalW = isY ? 256 : 256 + (count - 1) * tiling.step;
+  const totalH = isY ? 256 + (count - 1) * tiling.step : 256;
+  $('tileSpec').textContent = count > 1
+    ? `${count}× · ${totalW}×${totalH} px`
+    : `Δ${tiling.axis} = ${tiling.step} px`;
+  requestAnimationFrame(() => positionThumb(seg, animate));
+}
+
+function copyButtonBaseLabel() {
+  const meta = state.selectedId ? state.metaCache.get(state.selectedId) : null;
+  const n = meta && meta.tiling ? state.tileCount : 1;
+  return n > 1 ? `Copy ${n}× SVG` : 'Copy SVG';
 }
 
 function renderStageAndPalettes(meta, graySvg) {
@@ -2211,8 +2410,14 @@ function renderStageAndPalettes(meta, graySvg) {
   });
 
   const activePal = meta.palettes.find(p => p.id === state.selectedPaletteId) || null;
-  const renderedSvg = activePal ? applyPaletteToSvg(graySvg, activePal.fills) : graySvg;
+  const singleSvg = activePal ? applyPaletteToSvg(graySvg, activePal.fills) : graySvg;
+  const activeCount = meta.tiling ? Math.max(1, Math.min(4, state.tileCount || 1)) : 1;
+  const renderedSvg = activeCount > 1 ? composeTiledSvg(singleSvg, meta.tiling, activeCount) : singleSvg;
   state.currentSvg = renderedSvg;
+
+  $('stageFrame').classList.toggle('tiled', activeCount > 1);
+  syncTileBarUI(meta, false);
+  $('copyLabel').textContent = copyButtonBaseLabel();
 
   const s256 = $('stage256');
   const hoverTag = $('hoverTag');
@@ -2221,7 +2426,7 @@ function renderStageAndPalettes(meta, graySvg) {
   s256.appendChild(hoverTag);
 
   const s64 = $('stage64');
-  s64.innerHTML = `<img src="${toSvgDataUri(renderedSvg)}" alt="${escHtml(meta.name)} 64px preview">`;
+  s64.innerHTML = `<img src="${toSvgDataUri(singleSvg)}" alt="${escHtml(meta.name)} 64px preview">`;
 
   const rEl = $('palRationale');
   const swWrap = $('palSwatches');
@@ -2247,26 +2452,30 @@ function renderStageAndPalettes(meta, graySvg) {
     }
   }
 
-  // Two-way hover from SVG stage -> parts list
+  // Two-way hover from SVG stage -> parts list (supports both 1x and tiled N× IDs)
   const svgEl = s256.querySelector('svg');
   if (svgEl) {
-    const partKeys = Object.keys(meta.description.parts);
+    const partSet = new Set(Object.keys(meta.description.parts));
     svgEl.onmousemove = e => {
       const hit = e.target.closest('[id]');
       if (!hit) return;
       let matchedPart = null;
-      for (const pk of partKeys) {
-        if (hit.id === pk || hit.closest('#' + CSS.escape(pk))) {
-          matchedPart = pk;
+      let cur = hit;
+      while (cur && cur !== svgEl) {
+        const base = stripTileSuffix(cur.id);
+        if (partSet.has(base)) {
+          matchedPart = base;
           break;
         }
+        cur = cur.parentElement;
       }
       const tag = $('hoverTag');
+      const hitBase = stripTileSuffix(hit.id);
       if (matchedPart) {
         tag.textContent = '#' + matchedPart;
         tag.hidden = false;
-      } else if (hit.id && hit.id !== meta.id) {
-        tag.textContent = '#' + hit.id;
+      } else if (hitBase && hitBase !== meta.id && !hitBase.startsWith(`${meta.id}-tiled-`)) {
+        tag.textContent = '#' + hitBase;
         tag.hidden = false;
       } else {
         tag.hidden = true;
@@ -2339,9 +2548,22 @@ function renderRelations(meta) {
 }
 
 // ---------- actions ----------
+function setTileCount(n) {
+  const meta = state.selectedId ? state.metaCache.get(state.selectedId) : null;
+  const graySvg = state.selectedId ? state.grayCache.get(state.selectedId) : null;
+  if (!meta || !meta.tiling || !graySvg) return;
+  const next = Math.max(1, Math.min(4, Number(n) || 1));
+  if (state.tileCount === next) return;
+  state.tileCount = next;
+  renderStageAndPalettes(meta, graySvg);
+  syncTileBarUI(meta, true);
+}
+
 async function copyCurrentSvg() {
   if (!state.selectedId || !state.currentSvg) return;
-  const ok = await copyText(state.currentSvg, `Copied ${state.selectedId}.svg — paste into svguest`);
+  const meta = state.metaCache.get(state.selectedId);
+  const tileSuffix = meta && meta.tiling && state.tileCount > 1 ? `-${state.tileCount}x` : '';
+  const ok = await copyText(state.currentSvg, `Copied ${state.selectedId}${tileSuffix}.svg — paste into svguest`);
   if (ok) {
     const btn = $('btnCopy');
     const lbl = $('copyLabel');
@@ -2349,7 +2571,7 @@ async function copyCurrentSvg() {
     lbl.textContent = 'Copied';
     setTimeout(() => {
       btn.classList.remove('copied');
-      lbl.textContent = 'Copy SVG';
+      lbl.textContent = copyButtonBaseLabel();
     }, 1100);
   }
 }
@@ -2358,11 +2580,12 @@ function downloadCurrentSvg() {
   if (!state.selectedId || !state.currentSvg) return;
   const meta = state.metaCache.get(state.selectedId);
   const defaultPalId = meta && meta.palettes[0] ? meta.palettes[0].id : null;
-  let filename = `${state.selectedId}.svg`;
+  const tileSuffix = meta && meta.tiling && state.tileCount > 1 ? `-${state.tileCount}x` : '';
+  let filename = `${state.selectedId}${tileSuffix}.svg`;
   if (state.selectedPaletteId !== 'gray' && state.selectedPaletteId !== defaultPalId) {
-    filename = `${state.selectedId}-${state.selectedPaletteId}.svg`;
+    filename = `${state.selectedId}-${state.selectedPaletteId}${tileSuffix}.svg`;
   } else if (state.selectedPaletteId === 'gray') {
-    filename = `${state.selectedId}-gray.svg`;
+    filename = `${state.selectedId}-gray${tileSuffix}.svg`;
   }
   const blob = new Blob([state.currentSvg], { type: 'image/svg+xml;charset=utf-8' });
   const url = URL.createObjectURL(blob);
@@ -2550,6 +2773,9 @@ async function init() {
   $('btnLoadMore').onclick = () => appendNextBatch();
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
+  $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
+    btn.onclick = () => setTileCount(Number(btn.dataset.tiles));
+  });
   $('btnCopyCredit').onclick = () => copyText(CREDIT_LINE, 'Copied attribution line');
   $('brandReset').onclick = e => { e.preventDefault(); resetFilters(); };
   $('btnCloseDrawer').onclick = () => setDrawerOpen(false);

@@ -135,7 +135,10 @@ def sync_all():
 
     for icon_id in ordered_ids:
         data = json.loads(meta_files[icon_id].read_text(encoding="utf-8"))
-        index_entries.append({k: data[k] for k in INDEX_KEYS})
+        entry = {k: data[k] for k in INDEX_KEYS}
+        if "tiling" in data:
+            entry["tiling"] = data["tiling"]
+        index_entries.append(entry)
         gray_txt = (REPO / "icons" / f"{icon_id}.svg").read_text(encoding="utf-8")
         col_txt = render_color_svg(gray_txt, data["palettes"][0]["fills"])
         (color_dir / f"{icon_id}.svg").write_text(col_txt, encoding="utf-8")
@@ -204,11 +207,25 @@ def validate(check_bbox=True):
         meta_raw = (REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8")
         assert not CJK_RE.search(meta_raw), f"{stem}: non-English CJK characters in meta"
         meta = json.loads(meta_raw)
-        assert set(meta.keys()) - {"relations"} == {
+        assert set(meta.keys()) - {"relations", "tiling"} == {
             "id", "name", "kind", "categories", "aliases", "description", "palettes",
         }, f"{stem}: unexpected meta keys"
         assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
-        assert manifest_by_id[stem] == {k: meta[k] for k in INDEX_KEYS}
+        expected_manifest = {k: meta[k] for k in INDEX_KEYS}
+        if "tiling" in meta:
+            t = meta["tiling"]
+            assert isinstance(t, dict) and set(t.keys()) == {"axis", "step", "span"}, f"{stem}: invalid tiling keys"
+            assert t["axis"] in {"x", "y"}, f"{stem}: invalid tiling axis"
+            assert isinstance(t["step"], int) and 32 <= t["step"] <= 220, f"{stem}: invalid tiling step"
+            assert (
+                isinstance(t["span"], list)
+                and len(t["span"]) == 2
+                and all(isinstance(v, int) for v in t["span"])
+                and 18 <= t["span"][0] < t["span"][1] <= 238
+                and (t["span"][1] - t["span"][0]) == t["step"]
+            ), f"{stem}: invalid tiling span"
+            expected_manifest["tiling"] = t
+        assert manifest_by_id[stem] == expected_manifest
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
         for pal in meta["palettes"]:
