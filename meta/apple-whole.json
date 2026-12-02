@@ -1,0 +1,59 @@
+{
+  "id": "apple-whole",
+  "name": "Apple (Whole Fruit Emblem)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "apple",
+    "Malus-domestica",
+    "pome",
+    "apple-fruit"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of an intact **apple (*Malus domestica*)** pome: sculpted slightly asymmetric fleshy hypanthium (`apple-body`) tapering smoothly from broad upper shoulders to a contoured basal **calyx basin** (`calyx-basin-rim`, `calyx-remnant`), crowned by a concave **stem-cavity basin** (`stem-basin-rim`), curved woody **pedicel** (`apple-pedicel`), and paired veined ovate **leaves** (`apple-leaf`, `apple-leaf-back`).",
+    "parts": {
+      "apple-pedicel": "Curved woody fruiting pedicel emerging from the stem basin.",
+      "apple-leaf-back": "Smaller secondary leaf tucked behind the pedicel.",
+      "apple-leaf": "Arching ovate-elliptic Malus leaf with midrib and pinnate lateral veins.",
+      "calyx-remnant": "Persistent dried calyx sepals recessed in the basal eye.",
+      "apple-body": "Sculpted fleshy pome exterior with authentic shoulder-to-base taper.",
+      "stem-basin-rim": "Concave stem-cavity indentation encircling the pedicel insertion.",
+      "calyx-basin-rim": "Subtle basal eye depression framing the dried calyx remnant."
+    },
+    "scope": "Simple species emblem for Rosaceae fruit genomics, post-harvest ripening, and orchard schematics. Pairs with `apple-longitudinal` and `apple-cross-section`."
+  },
+  "palettes": [
+    {
+      "id": "crimson-apple",
+      "name": "Crimson Fuji / Gala Apple Palette",
+      "rationale": "Classic scholarly crimson-red pome skin (#c94b45), woody russet stem (#7a5438), muted olive calyx (#736145), and two-tone orchard green foliage (#5a9952 / #42783e).",
+      "fills": {
+        "apple-pedicel": "#7a5438",
+        "apple-leaf-back-blade": "#42783e",
+        "apple-leaf-blade": "#5a9952",
+        "calyx-remnant": "#736145",
+        "apple-body": "#c94b45"
+      }
+    },
+    {
+      "id": "green-apple",
+      "name": "Granny Smith Green Apple Palette",
+      "rationale": "Crisp chartreuse-emerald skin (#98bf54) for non-anthocyanin cultivar comparisons.",
+      "fills": {
+        "apple-pedicel": "#7a5438",
+        "apple-leaf-back-blade": "#3d733a",
+        "apple-leaf-blade": "#538f4c",
+        "calyx-remnant": "#736145",
+        "apple-body": "#98bf54"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "apple-longitudinal",
+      "apple-cross-section"
+    ]
+  }
+}

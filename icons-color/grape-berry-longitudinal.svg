@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#628a48 }
+    .c2 { fill:#587d40 }
+    .c3 { fill:#6e438f }
+    .c4 { fill:#f4eef7 }
+    .c5 { fill:#dfd1eb }
+    .c6 { fill:#85583a }
+    .s1 { stroke:#9c7db5 }
+    .s2 { stroke:#543520 }
+  </style>
+  <g id="grape-berry-longitudinal">
+    <path id="grape-pedicel" class="c1 ink" d="M124 58 C124 44 126 32 132 24 C135 22 139 24 138 29 C133 37 132 47 132 58 Z" />
+    <path id="grape-receptacle" class="c2 ink" d="M115 65 C117 57 122 55 128 55 C134 55 139 57 141 65 C136 72 120 72 115 65 Z" />
+    <path id="exocarp" class="c3 ink" d="M128 65 C89 65 60 99 60 148 C60 197 89 231 128 231 C167 231 196 197 196 148 C196 99 167 65 128 65 Z" />
+    <path id="outer-mesocarp" class="c4 ink detail" d="M128 74 C95 74 69 104 69 148 C69 191 95 222 128 222 C161 222 187 191 187 148 C187 104 161 74 128 74 Z" />
+    <path id="inner-endocarp" class="c5 ink detail" d="M128 96 C106 96 90 118 90 150 C90 182 106 203 128 203 C150 203 166 182 166 150 C166 118 150 96 128 96 Z" />
+    <g id="vascular-brush">
+      <path id="brush-axial" class="ink detail s1" fill="none" d="M128 71 L128 118" />
+      <path id="brush-ovule-left" class="ink detail s1" fill="none" d="M128 92 C121 98 116 106 114 116" />
+      <path id="brush-ovule-right" class="ink detail s1" fill="none" d="M128 92 C135 98 140 106 142 116" />
+      <path id="brush-periph-left" class="ink detail s1" fill="none" d="M123 75 C94 84 78 114 78 148 C78 181 94 206 118 214" />
+      <path id="brush-periph-right" class="ink detail s1" fill="none" d="M133 75 C162 84 178 114 178 148 C178 181 162 206 138 214" />
+    </g>
+    <g id="grape-seeds">
+      <path id="grape-seed-1" class="c6 ink detail" d="M111 116 C100 120 96 136 99 154 C102 167 110 176 115 186 C118 186 121 178 122 167 C124 148 123 122 111 116 Z" />
+      <path id="seed-groove-1" class="ink detail s2" fill="none" d="M110 125 C107 139 109 156 114 174" />
+      <path id="grape-seed-2" class="c6 ink detail" d="M145 116 C156 120 160 136 157 154 C154 167 146 176 141 186 C138 186 135 178 134 167 C132 148 133 122 145 116 Z" />
+      <path id="seed-groove-2" class="ink detail s2" fill="none" d="M146 125 C149 139 147 156 142 174" />
+    </g>
+  </g>
+</svg>

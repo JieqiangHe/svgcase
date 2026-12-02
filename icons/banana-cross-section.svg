@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="banana-cross-section">
+    <path id="banana-peel-outer" class="fill-deep ink" d="M128 26 C138 25 149 31 158 36 C167 40 174 48 182 54 C190 60 199 64 206 71 C214 78 222 87 225 96 C229 106 227 118 225 128 C223 138 218 147 215 156 C212 166 211 176 206 185 C202 194 196 205 188 211 C180 217 168 219 158 220 C148 222 138 220 128 220 C118 220 108 222 98 220 C88 219 76 217 68 211 C60 205 54 194 50 185 C45 176 44 166 41 156 C38 147 33 138 31 128 C29 118 27 106 31 96 C34 87 42 78 50 71 C57 64 66 60 74 54 C82 48 89 40 98 36 C107 31 118 26 128 26 Z" />
+    <g id="peel-vascular-bundles">
+      <circle id="peel-bundle-1" class="fill-deep" cx="128" cy="36" r="3" />
+      <circle id="peel-bundle-2" class="fill-deep" cx="179" cy="57" r="3" />
+      <circle id="peel-bundle-3" class="fill-deep" cx="216" cy="99" r="3" />
+      <circle id="peel-bundle-4" class="fill-deep" cx="211" cy="155" r="3" />
+      <circle id="peel-bundle-5" class="fill-deep" cx="182" cy="203" r="3" />
+      <circle id="peel-bundle-6" class="fill-deep" cx="128" cy="216" r="3" />
+      <circle id="peel-bundle-7" class="fill-deep" cx="74" cy="203" r="3" />
+      <circle id="peel-bundle-8" class="fill-deep" cx="45" cy="155" r="3" />
+      <circle id="peel-bundle-9" class="fill-deep" cx="40" cy="99" r="3" />
+      <circle id="peel-bundle-10" class="fill-deep" cx="77" cy="57" r="3" />
+    </g>
+    <path id="banana-peel-inner" class="fill-accent ink detail" d="M128 43 C136 43 145 47 153 51 C161 55 167 61 173 66 C180 70 188 74 194 80 C199 86 206 94 209 102 C211 110 210 120 209 128 C208 136 204 144 201 152 C199 160 197 168 194 176 C190 183 185 192 178 197 C171 202 161 204 153 205 C145 206 136 205 128 205 C120 205 111 206 103 205 C95 204 85 202 78 197 C71 192 66 183 62 176 C59 168 57 160 55 152 C52 144 48 136 47 128 C46 120 45 110 47 102 C50 94 57 86 62 80 C68 74 76 70 83 66 C89 61 95 55 103 51 C111 47 120 43 128 43 Z" />
+    <path id="banana-pulp" class="fill ink detail" d="M128 60 C136 60 144 60 152 62 C160 65 168 68 174 73 C181 77 188 84 192 91 C196 98 198 107 199 115 C200 124 199 132 197 140 C195 148 191 155 187 162 C183 169 179 176 173 181 C167 187 160 193 153 196 C145 199 136 202 128 202 C120 202 111 199 103 196 C96 193 89 187 83 181 C77 176 73 169 69 162 C65 155 61 148 59 140 C57 132 56 124 57 115 C58 107 60 98 64 91 C68 84 75 77 82 73 C88 68 96 65 104 62 C112 60 120 60 128 60 Z" />
+    <path id="central-placenta" class="fill-accent" d="M128 104 L138 122 L149 140 L128 140 L107 140 L118 122 Z" />
+    <g id="ovule-niches">
+      <circle id="ovule-niche-1" class="fill-accent" cx="119" cy="102" r="7" />
+      <circle id="ovule-niche-2" class="fill-accent" cx="137" cy="102" r="7" />
+      <circle id="ovule-niche-3" class="fill-accent" cx="155" cy="133" r="7" />
+      <circle id="ovule-niche-4" class="fill-accent" cx="146" cy="149" r="7" />
+      <circle id="ovule-niche-5" class="fill-accent" cx="110" cy="149" r="7" />
+      <circle id="ovule-niche-6" class="fill-accent" cx="101" cy="133" r="7" />
+    </g>
+    <g id="carpel-septa">
+      <path id="carpel-septum-1" class="ink detail" fill="none" d="M128 128 L128 60" />
+      <path id="carpel-septum-2" class="ink detail" fill="none" d="M128 128 L187 162" />
+      <path id="carpel-septum-3" class="ink detail" fill="none" d="M128 128 L69 162" />
+    </g>
+    <g id="aborted-ovules">
+      <circle id="aborted-ovule-1" class="solid" cx="119" cy="102" r="3" />
+      <circle id="aborted-ovule-2" class="solid" cx="137" cy="102" r="3" />
+      <circle id="aborted-ovule-3" class="solid" cx="155" cy="133" r="3" />
+      <circle id="aborted-ovule-4" class="solid" cx="146" cy="149" r="3" />
+      <circle id="aborted-ovule-5" class="solid" cx="110" cy="149" r="3" />
+      <circle id="aborted-ovule-6" class="solid" cx="101" cy="133" r="3" />
+    </g>
+  </g>
+</svg>

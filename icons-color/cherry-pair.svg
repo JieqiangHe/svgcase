@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#755338 }
+    .c2 { fill:#52914d }
+    .c3 { fill:#a32433 }
+    .c4 { fill:#cf3a47 }
+    .s1 { stroke:#528c48 }
+  </style>
+  <g id="cherry-pair">
+    <path id="cherry-spur" class="c1 ink" d="M123 32 C125 25 135 24 140 29 C143 34 139 42 133 44 C126 44 121 38 123 32 Z" />
+    <g id="cherry-leaf">
+      <path id="cherry-leaf-blade" class="c2 ink" d="M137 37 C157 25 186 27 211 47 C194 69 164 76 139 58 C134 52 133 43 137 37 Z" />
+      <path id="cherry-leaf-midrib" class="ink detail" fill="none" d="M139 41 C162 43 185 45 207 47" />
+      <path id="cherry-leaf-vein-1" class="ink detail" fill="none" d="M158 42 C164 36 171 33 179 32" />
+      <path id="cherry-leaf-vein-2" class="ink detail" fill="none" d="M177 44 C183 39 190 37 197 37" />
+      <path id="cherry-leaf-vein-3" class="ink detail" fill="none" d="M160 43 C167 51 174 56 183 59" />
+      <path id="cherry-leaf-vein-4" class="ink detail" fill="none" d="M179 44 C186 50 192 53 199 54" />
+    </g>
+    <path id="cherry-pedicel-left" class="ink s1" fill="none" d="M129 43 C112 72 95 100 90 144" />
+    <path id="cherry-pedicel-right" class="ink s1" fill="none" d="M134 44 C139 78 153 108 164 148" />
+    <g id="cherry-left">
+      <path id="cherry-left-body" class="c3 ink" d="M90 144 C73 134 49 144 45 169 C41 196 63 221 90 223 C115 224 135 204 136 177 C137 151 112 135 90 144 Z" />
+      <path id="cherry-left-basin" class="ink detail" fill="none" d="M77 146 C85 151 95 151 103 146" />
+    </g>
+    <g id="cherry-right">
+      <path id="cherry-right-body" class="c4 ink" d="M164 148 C144 137 118 148 116 176 C114 205 137 228 165 228 C194 228 214 204 211 175 C208 147 184 138 164 148 Z" />
+      <path id="cherry-right-basin" class="ink detail" fill="none" d="M150 150 C159 156 170 156 179 150" />
+    </g>
+  </g>
+</svg>

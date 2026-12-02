@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#4c8556 }
+    .c2 { fill:#8e9c64 }
+    .c3 { fill:#f2ebd6 }
+    .c4 { fill:#b5a67c }
+    .c5 { fill:#754c32 }
+    .c6 { fill:#e6d5b8 }
+  </style>
+  <g id="tea-capsule">
+    <g id="persistent-calyx">
+      <path id="calyx-sepal-1" class="c1 ink" d="M157 100 C174 86 191 91 195 100 C200 107 196 124 175 132 Z" />
+      <path id="calyx-sepal-2" class="c1 ink" d="M146 182 C150 204 137 216 128 215 C119 216 106 204 110 182 Z" />
+      <path id="calyx-sepal-3" class="c1 ink" d="M81 132 C60 124 56 107 61 100 C65 91 82 86 99 100 Z" />
+    </g>
+    <path id="capsule-pericarp" class="c2 ink" d="M81 111 A50 50 0 1 1 175 111 A50 50 0 1 1 128 192 A50 50 0 1 1 81 111 Z" />
+    <g id="carpel-septa">
+      <path id="carpel-septum-1" class="ink detail" fill="none" d="M128 138 L175 111" />
+      <path id="carpel-septum-2" class="ink detail" fill="none" d="M128 138 L128 192" />
+      <path id="carpel-septum-3" class="ink detail" fill="none" d="M128 138 L81 111" />
+    </g>
+    <g id="capsule-locules">
+      <circle id="capsule-locule-1" class="c3 ink detail" cx="128" cy="94" r="32" />
+      <circle id="capsule-locule-2" class="c3 ink detail" cx="166" cy="160" r="32" />
+      <circle id="capsule-locule-3" class="c3 ink detail" cx="90" cy="160" r="32" />
+    </g>
+    <circle id="central-columella" class="c4 ink detail" cx="128" cy="138" r="8" />
+    <g id="tea-seeds">
+      <circle id="tea-seed-1" class="c5 ink" cx="128" cy="94" r="22" />
+      <circle id="seed-hilum-1" class="c6 ink detail" cx="128" cy="107" r="4" />
+      <circle id="tea-seed-2" class="c5 ink" cx="166" cy="160" r="22" />
+      <circle id="seed-hilum-2" class="c6 ink detail" cx="155" cy="154" r="4" />
+      <circle id="tea-seed-3" class="c5 ink" cx="90" cy="160" r="22" />
+      <circle id="seed-hilum-3" class="c6 ink detail" cx="101" cy="154" r="4" />
+    </g>
+  </g>
+</svg>
