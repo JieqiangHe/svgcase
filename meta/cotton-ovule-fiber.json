@@ -14,60 +14,55 @@
     "seed-trichome"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal developmental schematic of a **cotton ovule (*Gossypium hirsutum*)** undergoing **single-cell epidermal fiber elongation**: anchored by its **funiculus** (`ovule-funiculus`), the sectioned ovule resolves the **outer integument** (`outer-integument`), **inner integument** (`inner-integument`), **nucellus** (`ovule-nucellus`), and developing **embryo** (`ovule-embryo`), while outer epidermal cells differentiate into streaming long unicellular **lint fibers** (`lint-fibers`) and shorter basal **fuzz fibers** (`fuzz-fibers`).",
+    "biology": "Pure 2D longitudinal developmental schematic of a **cotton ovule (*Gossypium hirsutum*)** undergoing **single-cell epidermal fiber elongation**: anchored by its **funiculus** (`ovule-funiculus`), the sectioned ovule resolves the outer integument's single-cell **epidermal layer** (`outer-integument`, `epidermal-cells`), **inner integument** (`inner-integument`), **nucellus** (`ovule-nucellus`), and developing dicot **embryo** (`ovule-embryo`), blossoming into a softly scalloped billowing cotton **lint cloud** (`lint-halo`) threaded with sweeping unicellular **lint filaments** (`lint-fibers`) and shorter basal **fuzz trichomes** (`fuzz-fibers`).",
     "parts": {
-      "lint-fibers": "Nine long streaming unicellular cellulose lint trichomes elongating from the ovule epidermis.",
-      "fuzz-fibers": "Eight shorter basal unicellular fuzz fibers along the outer epidermis.",
+      "lint-halo": "Softly scalloped billowing cellulose cotton-lint plume enveloping the elongating fibers.",
+      "lint-fibers": "Twelve sweeping silky unicellular lint filaments elongating from single epidermal cells.",
+      "fuzz-fibers": "Six shorter curving unicellular fuzz trichomes along the outer epidermis.",
       "ovule-funiculus": "Placental stalk supplying nutrients to the developing cotton ovule.",
-      "outer-integument": "Outer seed-coat layer whose epidermal cells initiate cotton fibers.",
+      "outer-integument": "Outer seed-coat integument housing the fiber-initiating epidermis.",
+      "epidermal-cells": "Single-cell outer epidermal layer from which individual cotton fibers protrude.",
       "inner-integument": "Inner integument encircling the nucellus.",
       "ovule-nucellus": "Nutritive nucellar tissue surrounding the embryo sac.",
-      "ovule-embryo": "Developing Gossypium embryo at the core of the ovule.",
-      "epidermal-cells": "Single-cell outer integument epidermal layer where individual lint and fuzz fibers differentiate."
+      "ovule-embryo": "Developing Gossypium dicot embryo with emerging cotyledon division."
     },
     "scope": "Canonical developmental biology diagram for single-cell elongation, MYB-bHLH-WD40 trichome initiation, and secondary cell-wall cellulose deposition. Pairs with `cotton-boll`."
   },
   "palettes": [
     {
       "id": "developing-green-ovule",
-      "name": "Developing Cotton Ovule & White Lint Palette",
-      "rationale": "Fresh pale-jade outer integument (#94bd77), cream inner integument (#edf5dc), soft green nucellus (#cbe0a6), deep green developing embryo (#5a9450), warm tan funiculus (#8a995c), and crisp slate-white fiber strands (#5a6e63 lint / #8ba393 fuzz).",
+      "name": "Developing Cotton Ovule & Silky White Lint Palette",
+      "rationale": "Luminous ivory-white billowing cotton-lint halo (#fcfbf7 / #f2efe5) threaded with delicate warm-taupe silky fiber curves (#8f887a lint / #7e8f7e fuzz), fresh green outer integument & epidermis (#8fb870 / #547a42), pale cream inner integument (#edf5dc), soft green nucellus (#c8de9e), and deep emerald developing embryo (#508749).",
       "fills": {
-        "fuzz-fibers": "#7e9485",
-        "ovule-funiculus": "#789454",
-        "outer-integument": "#94bd77",
+        "lint-halo-outer": "#fcfbf7",
+        "lint-halo-inner": "#f2efe5",
+        "lint-fibers": "#8c8678",
+        "fuzz-fibers": "#7e8f7e",
+        "ovule-funiculus": "#738f4f",
+        "outer-integument": "#8fb870",
+        "epidermal-cells": "#547a42",
         "inner-integument": "#edf5dc",
-        "ovule-nucellus": "#cbe0a6",
-        "ovule-embryo": "#548c4d",
-        "lint-ribbon-1": "#eceae0",
-        "lint-ribbon-2": "#fcfbf6",
-        "lint-ribbon-3": "#eceae0",
-        "lint-ribbon-4": "#fcfbf6",
-        "lint-ribbon-5": "#eceae0",
-        "lint-ribbon-6": "#fcfbf6",
-        "lint-ribbon-7": "#eceae0",
-        "epidermal-cells": "#5b8247"
+        "ovule-nucellus": "#c8de9e",
+        "embryo-body": "#508749",
+        "embryo-cotyledon-seam": "#2f572c"
       }
     },
     {
       "id": "mature-brown-seed-ovule",
       "name": "Maturing Brown-Seed Cotton Ovule Palette",
-      "rationale": "Lignifying chestnut seed-coat integuments (#b88a58 / #e6cfa8) for secondary-wall maturation figures.",
+      "rationale": "Lignifying chestnut seed-coat integuments (#b88a58 / #f2e4c9) with naturally pigmented camel-tan cotton plume (#ebd8be / #dfc5a4).",
       "fills": {
-        "fuzz-fibers": "#8c7a68",
+        "lint-halo-outer": "#f2e4cf",
+        "lint-halo-inner": "#e3ccb0",
+        "lint-fibers": "#8c7258",
+        "fuzz-fibers": "#8f7a65",
         "ovule-funiculus": "#8c6b43",
         "outer-integument": "#b88a58",
+        "epidermal-cells": "#7d5a32",
         "inner-integument": "#f2e4c9",
         "ovule-nucellus": "#dec69b",
-        "ovule-embryo": "#759e54",
-        "lint-ribbon-1": "#d4b48c",
-        "lint-ribbon-2": "#e6cba8",
-        "lint-ribbon-3": "#d4b48c",
-        "lint-ribbon-4": "#e6cba8",
-        "lint-ribbon-5": "#d4b48c",
-        "lint-ribbon-6": "#e6cba8",
-        "lint-ribbon-7": "#d4b48c",
-        "epidermal-cells": "#7d5a32"
+        "embryo-body": "#759e54",
+        "embryo-cotyledon-seam": "#4a6e32"
       }
     }
   ],
