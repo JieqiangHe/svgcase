@@ -1,6 +1,6 @@
 {
   "id": "graft-splice",
-  "name": "Splice Graft (Complementary Oblique Slant Cut)",
+  "name": "Splice Graft (Elliptical Oblique Cut & Retained Rootstock Leaf)",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
@@ -13,61 +13,67 @@
     "tomato-grafting"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of **oblique splice (slant) grafting**: matched-diameter **scion** (`scion`) and **rootstock** (`rootstock`) stems are sliced at identical complementary **~50° diagonal angles** (`scion-slant-cut`, `rootstock-slant-cut`), exposing broad elliptical vascular rings (`scion-stele`, `rootstock-stele`) that align face-to-face for tube- or clip-assisted herbaceous grafting in tomato, cucumber, watermelon, and *Nicotiana*.",
+    "biology": "Botanical-plate 2D profile of **herbaceous oblique splice (slant) grafting** (standard for tomato, cucumber, watermelon, and *Nicotiana*): slender matched-diameter **scion** (`scion`) and **rootstock** (`rootstock`, retaining one basal photosynthetic leaf `rootstock-basal-leaf`) are sliced at identical complementary **~35° diagonal angles**, exposing crisp elongated elliptical cut bevels (`scion-slant-cut`, `rootstock-slant-cut`) with matching central vascular rings ready to mate flush.",
     "parts": {
-      "rootstock": "Lower rootstock stem bearing a 50° diagonal upward slant cut and basal axillary bud.",
-      "rootstock-stele": "Central vascular cylinder of the rootstock terminating flush on the cut plane.",
-      "rootstock-slant-cut": "Freshly exposed oblique cut bevel along the rootstock stem.",
-      "scion": "Upper leafy scion stem bearing a matching complementary diagonal cut.",
-      "scion-leaf-left": "Left ovate-acuminate scion leaf.",
-      "scion-leaf-right": "Right ovate-acuminate scion leaf.",
-      "scion-stele": "Central vascular cylinder of the scion aligned with the rootstock stele.",
-      "scion-slant-cut": "Freshly exposed oblique cut bevel along the scion base.",
-      "apical-bud": "Three-primordia shoot apex of the scion."
+      "rootstock": "Slender lower rootstock stem sliced at a long 35° upward slant with a retained basal leaf.",
+      "rootstock-basal-leaf": "Retained lower rootstock leaf/cotyledon supplying basal photoassimilates during healing.",
+      "rootstock-slant-cut": "Elongated elliptical pale cut bevel exposing the rootstock vascular ring.",
+      "scion": "Slender multi-leaf scion shoot bearing a matching complementary diagonal slant cut.",
+      "scion-leaf-lower": "Lower mature scion leaf.",
+      "scion-leaf-mid": "Mid-shoot expanded scion leaf.",
+      "scion-leaf-upper": "Young ascending upper scion leaf.",
+      "scion-slant-cut": "Elongated elliptical pale cut bevel exposing the scion vascular ring.",
+      "apical-bud": "Slender unfolding shoot apex of the scion."
     },
-    "scope": "Complementary oblique-cut splice geometry. Pairs with `graft-cleft`, `graft-whip-tongue`, `graft-union-wrapped`, and `graft-plant-scion-stock`."
+    "scope": "Herbaceous oblique-splice joint geometry. Pairs with `graft-cleft`, `graft-union-wrapped`, `graft-plant-scion-stock`, and `graft-union-reconnected`."
   },
   "palettes": [
     {
       "id": "botanical-scion-rootstock",
-      "name": "Emerald Scion & Warm-Bark Rootstock Palette",
-      "rationale": "Fresh emerald herbaceous scion (#4c9150 / #6cb064) paired with warm olive-tan rootstock (#a8814d / #cfaf7c) and bright pale cream diagonal cut faces (#faf4e1).",
+      "name": "Emerald Scion & Warm-Olive Rootstock Palette",
+      "rationale": "Vibrant emerald scion foliage and stem (#3d7d43 / #6eb062) paired with warm olive-tan rootstock stem (#a67e4f) and olive-sage basal leaf (#788c52) with pale cream elliptical bevels (#faf4e1).",
       "fills": {
-        "rootstock-stem": "#a8814d",
-        "rootstock-stele": "#cfaf7c",
+        "rootstock-stem": "#a67e4f",
         "rootstock-slant-cut": "#faf4e1",
-        "rootstock-node": "#8c693b",
-        "scion-stem": "#6cb064",
-        "scion-stele": "#b3dbab",
+        "rootstock-stele-ring": "#8f7a58",
+        "rootstock-basal-leaf-petiole": "#8c7548",
+        "rootstock-basal-leaf-blade": "#788c52",
+        "scion-stem": "#6eb062",
         "scion-slant-cut": "#faf4e1",
-        "scion-leaf-left-petiole": "#5aa158",
-        "scion-leaf-left-blade": "#4c9150",
-        "scion-leaf-right-petiole": "#5aa158",
-        "scion-leaf-right-blade": "#4c9150",
-        "bud-left": "#7bc26d",
-        "bud-right": "#7bc26d",
-        "bud-center": "#9ede83"
+        "scion-stele-ring": "#69945f",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
       }
     },
     {
       "id": "wt-mutant-reciprocal",
       "name": "WT Emerald Scion vs. Mutant Slate-Violet Rootstock Palette",
-      "rationale": "Reciprocal genotype color coding distinguishing emerald WT scion (#549c59) from violet mutant rootstock (#8271ab).",
+      "rationale": "Reciprocal genotype color coding distinguishing emerald WT scion (#478a4a) from slate-violet mutant rootstock (#8271ab).",
       "fills": {
         "rootstock-stem": "#8271ab",
-        "rootstock-stele": "#b7abdb",
         "rootstock-slant-cut": "#f2eef7",
-        "rootstock-node": "#695991",
-        "scion-stem": "#6eb56c",
-        "scion-stele": "#bee0b6",
-        "scion-slant-cut": "#eef7eb",
-        "scion-leaf-left-petiole": "#5ea65f",
-        "scion-leaf-left-blade": "#549c59",
-        "scion-leaf-right-petiole": "#5ea65f",
-        "scion-leaf-right-blade": "#549c59",
-        "bud-left": "#80c778",
-        "bud-right": "#80c778",
-        "bud-center": "#a3de94"
+        "rootstock-stele-ring": "#7c6ea3",
+        "rootstock-basal-leaf-petiole": "#76669e",
+        "rootstock-basal-leaf-blade": "#998bc2",
+        "scion-stem": "#6eb062",
+        "scion-slant-cut": "#eff7ec",
+        "scion-stele-ring": "#69945f",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
       }
     }
   ],

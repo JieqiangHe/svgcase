@@ -10,37 +10,62 @@
   </style>
   <g id="graft-splice">
     <g id="rootstock">
-      <path id="rootstock-stem" class="fill-deep ink" d="M108 134 L148 182 C149 200 149 218 148 234 L108 234 C107 200 107 166 108 134 Z" />
-      <path id="rootstock-stele" class="fill-accent ink detail" d="M116 144 L140 172 L140 234 L116 234 Z" />
-      <path id="rootstock-slant-cut" class="fill ink detail" d="M108 134 L148 182 L144 187 L108 143 Z" />
-      <path id="rootstock-node" class="fill-deep ink detail" d="M107 208 C100 205 97 198 100 194 C104 196 107 200 108 205 Z" />
+    <g id="rootstock-basal-leaf">
+      <path id="rootstock-basal-leaf-petiole" class="fill-deep ink detail" d="M120 196 L116 195 L112 193 L108 193 L104 192 L100 191 L97 191 L93 190 L90 190 L90 192 L93 193 L96 193 L99 194 L103 195 L107 196 L110 197 L114 199 L118 200 Z" />
+      <path id="rootstock-basal-leaf-blade" class="fill-deep ink" d="M90 191 C80 204 63 200 54 189 C66 178 84 177 90 191 Z" />
+      <path id="rootstock-basal-leaf-midrib" class="ink detail" fill="none" d="M90 191 Q71 190 58 189" />
+      <path id="rootstock-basal-leaf-vein-1" class="ink detail" fill="none" d="M81 190 Q76 194 71 196" />
+      <path id="rootstock-basal-leaf-vein-2" class="ink detail" fill="none" d="M81 190 Q78 185 73 181" />
+      <path id="rootstock-basal-leaf-vein-3" class="ink detail" fill="none" d="M73 189 Q69 193 63 195" />
+      <path id="rootstock-basal-leaf-vein-4" class="ink detail" fill="none" d="M73 189 Q70 185 65 181" />
+      <path id="rootstock-basal-leaf-vein-5" class="ink detail" fill="none" d="M66 188 Q63 191 59 192" />
+      <path id="rootstock-basal-leaf-vein-6" class="ink detail" fill="none" d="M66 188 Q64 185 61 183" />
+    </g>
+      <path id="rootstock-stem" class="fill-deep ink" d="M118 134 L138 172 C139 192 140 212 141 234 L116 234 C117 200 117 166 118 134 Z" />
+      <path id="rootstock-slant-cut" class="fill ink detail" d="M118 134 C126 140 135 156 138 172 C130 167 121 151 118 134 Z" />
+      <path id="rootstock-stele-ring" class="ink detail" fill="none" d="M123 144 C127 148 131 156 133 163 C129 159 125 151 123 144 Z" />
     </g>
     <g id="scion">
-    <g id="scion-leaf-left">
-      <path id="scion-leaf-left-petiole" class="fill-accent ink detail" d="M112 72 L107 70 L103 68 L98 66 L94 64 L91 63 L87 61 L84 60 L80 59 L80 61 L83 62 L86 64 L89 66 L93 67 L97 69 L101 71 L105 74 L110 76 Z" />
-      <path id="scion-leaf-left-blade" class="fill-accent ink" d="M80 60 C63 71 43 59 38 42 C57 33 79 40 80 60 Z" />
-      <path id="scion-leaf-left-midrib" class="ink detail" fill="none" d="M80 60 Q58 50 43 44" />
-      <path id="scion-leaf-left-vein-1" class="ink detail" fill="none" d="M69 55 Q62 57 54 58" />
-      <path id="scion-leaf-left-vein-2" class="ink detail" fill="none" d="M69 55 Q67 47 63 40" />
-      <path id="scion-leaf-left-vein-3" class="ink detail" fill="none" d="M59 50 Q53 52 46 52" />
-      <path id="scion-leaf-left-vein-4" class="ink detail" fill="none" d="M59 50 Q58 43 54 37" />
+    <g id="scion-leaf-lower">
+      <path id="scion-leaf-lower-petiole" class="fill-accent ink detail" d="M124 86 L120 85 L116 83 L112 82 L109 81 L105 80 L102 78 L99 78 L96 77 L96 79 L98 80 L101 81 L104 82 L107 84 L111 85 L114 87 L118 88 L122 90 Z" />
+      <path id="scion-leaf-lower-blade" class="fill-deep ink" d="M96 78 C79 95 55 85 45 67 C65 52 91 55 96 78 Z" />
+      <path id="scion-leaf-lower-midrib" class="ink detail" fill="none" d="M96 78 Q70 72 51 68" />
+      <path id="scion-leaf-lower-vein-1" class="ink detail" fill="none" d="M84 75 Q76 79 68 81" />
+      <path id="scion-leaf-lower-vein-2" class="ink detail" fill="none" d="M84 75 Q80 66 75 59" />
+      <path id="scion-leaf-lower-vein-3" class="ink detail" fill="none" d="M72 71 Q65 76 57 77" />
+      <path id="scion-leaf-lower-vein-4" class="ink detail" fill="none" d="M72 71 Q69 63 63 57" />
+      <path id="scion-leaf-lower-vein-5" class="ink detail" fill="none" d="M62 69 Q57 71 52 72" />
+      <path id="scion-leaf-lower-vein-6" class="ink detail" fill="none" d="M62 69 Q60 63 56 59" />
     </g>
-    <g id="scion-leaf-right">
-      <path id="scion-leaf-right-petiole" class="fill-accent ink detail" d="M146 74 L151 72 L155 69 L159 67 L163 65 L167 64 L170 62 L173 60 L176 59 L176 57 L172 58 L169 59 L165 61 L162 62 L158 64 L153 66 L149 68 L144 70 Z" />
-      <path id="scion-leaf-right-blade" class="fill-accent ink" d="M176 58 C177 37 199 31 218 40 C213 56 193 69 176 58 Z" />
-      <path id="scion-leaf-right-midrib" class="ink detail" fill="none" d="M176 58 Q198 48 213 42" />
-      <path id="scion-leaf-right-vein-1" class="ink detail" fill="none" d="M187 53 Q189 45 193 38" />
-      <path id="scion-leaf-right-vein-2" class="ink detail" fill="none" d="M187 53 Q194 55 202 56" />
-      <path id="scion-leaf-right-vein-3" class="ink detail" fill="none" d="M197 48 Q198 41 202 35" />
-      <path id="scion-leaf-right-vein-4" class="ink detail" fill="none" d="M197 48 Q203 50 210 50" />
+    <g id="scion-leaf-mid">
+      <path id="scion-leaf-mid-petiole" class="fill-accent ink detail" d="M134 75 L138 73 L142 71 L145 69 L149 67 L152 65 L155 64 L158 62 L161 61 L161 59 L157 60 L154 61 L151 62 L147 64 L144 65 L140 67 L136 69 L132 71 Z" />
+      <path id="scion-leaf-mid-blade" class="fill-deep ink" d="M161 60 C164 36 190 32 211 45 C203 63 179 75 161 60 Z" />
+      <path id="scion-leaf-mid-midrib" class="ink detail" fill="none" d="M161 60 Q187 52 205 47" />
+      <path id="scion-leaf-mid-vein-1" class="ink detail" fill="none" d="M173 56 Q176 47 181 40" />
+      <path id="scion-leaf-mid-vein-2" class="ink detail" fill="none" d="M173 56 Q181 60 190 61" />
+      <path id="scion-leaf-mid-vein-3" class="ink detail" fill="none" d="M185 52 Q187 44 192 37" />
+      <path id="scion-leaf-mid-vein-4" class="ink detail" fill="none" d="M185 52 Q192 56 200 57" />
+      <path id="scion-leaf-mid-vein-5" class="ink detail" fill="none" d="M194 48 Q196 43 200 39" />
+      <path id="scion-leaf-mid-vein-6" class="ink detail" fill="none" d="M194 48 Q199 51 205 51" />
     </g>
-      <path id="scion-stem" class="fill-accent ink" d="M128 51 C133 51 137 54 141 60 C148 74 149 92 148 152 L108 104 C107 88 108 74 115 60 C119 54 123 51 128 51 Z" />
-      <path id="scion-stele" class="fill ink detail" d="M122 59 L134 59 C138 78 140 96 140 142 L116 114 C116 96 118 78 122 59 Z" />
-      <path id="scion-slant-cut" class="fill ink detail" d="M108 104 L148 152 L148 143 L112 100 Z" />
+    <g id="scion-leaf-upper">
+      <path id="scion-leaf-upper-petiole" class="fill-accent ink detail" d="M127 56 L124 54 L121 52 L118 51 L116 49 L113 47 L110 46 L108 45 L106 44 L104 46 L107 47 L109 49 L111 50 L114 52 L116 54 L119 55 L122 58 L125 60 Z" />
+      <path id="scion-leaf-upper-blade" class="fill-accent ink" d="M105 45 C90 52 77 39 75 25 C91 21 108 29 105 45 Z" />
+      <path id="scion-leaf-upper-midrib" class="ink detail" fill="none" d="M105 45 Q89 35 78 28" />
+      <path id="scion-leaf-upper-vein-1" class="ink detail" fill="none" d="M98 40 Q92 41 86 41" />
+      <path id="scion-leaf-upper-vein-2" class="ink detail" fill="none" d="M98 40 Q98 33 96 28" />
+      <path id="scion-leaf-upper-vein-3" class="ink detail" fill="none" d="M91 35 Q85 36 80 35" />
+      <path id="scion-leaf-upper-vein-4" class="ink detail" fill="none" d="M91 35 Q91 29 89 24" />
+      <path id="scion-leaf-upper-vein-5" class="ink detail" fill="none" d="M85 31 Q81 31 78 31" />
+      <path id="scion-leaf-upper-vein-6" class="ink detail" fill="none" d="M85 31 Q85 27 84 23" />
+    </g>
+      <path id="scion-stem" class="fill-accent ink" d="M126 42 L130 42 C133 64 136 86 138 146 L118 108 C120 84 123 62 126 42 Z" />
+      <path id="scion-slant-cut" class="fill ink detail" d="M118 108 C126 114 135 130 138 146 C130 141 121 125 118 108 Z" />
+      <path id="scion-stele-ring" class="ink detail" fill="none" d="M123 118 C127 122 131 130 133 137 C129 133 125 125 123 118 Z" />
     <g id="apical-bud">
-      <path id="bud-left" class="fill-accent ink detail" d="M128 53 Q119 47 119 33 Q130 43 128 53 Z" />
-      <path id="bud-right" class="fill-accent ink detail" d="M128 53 Q126 43 137 33 Q137 47 128 53 Z" />
-      <path id="bud-center" class="fill ink detail" d="M128 53 Q123 43 128 28 Q133 43 128 53 Z" />
+      <path id="bud-left" class="fill-accent ink detail" d="M128 43 C121 39 119 32 119 26 C125 29 130 35 128 43 Z" />
+      <path id="bud-right" class="fill-accent ink detail" d="M128 43 C126 35 132 30 138 28 C138 33 135 40 128 43 Z" />
+      <path id="bud-center" class="fill ink detail" d="M128 43 C124 35 126 27 130 21 C132 27 132 35 128 43 Z" />
     </g>
     </g>
   </g>

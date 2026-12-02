@@ -1,6 +1,6 @@
 {
   "id": "graft-t-budding",
-  "name": "T-Budding Graft (Shield Bud Chip & Peeled Rootstock T-Slit)",
+  "name": "T-Budding Graft (Nursery Sapling T-Slit & Shield Bud Chip)",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
@@ -13,49 +13,59 @@
     "citrus-budding"
   ],
   "description": {
-    "biology": "Pure 2D horticultural profile of **T-budding (shield budding)**, the primary propagation technique for citrus, rose, peach, cherry, and apple nursery trees: a crisp **T-shaped bark incision** (`t-incision-top`, `bark-flap-left`, `bark-flap-right`) on an actively slipping **rootstock trunk** (`rootstock-trunk`) peels open to expose the moist **vascular cambium window** (`cambium-window`), paired beside a detached shield-shaped **scion bud chip** (`scion-bud-chip`) carrying its inner cambial bevel (`bud-shield-cambium`), plump **axillary bud** (`scion-axillary-bud`), and finger-grip **petiole stub** (`petiole-stub`).",
+    "biology": "Botanical-plate 2D profile of **T-budding (shield budding)** for citrus, rose, peach, cherry, and apple nursery propagation: a slender young **rootstock sapling** (`rootstock-trunk`, showing lenticels and a pruned side twig spur) carries a crisp **T-shaped bark incision** (`t-incision-top`) with delicately peeled bark flaps (`bark-flap-left`, `bark-flap-right`) exposing the narrow moist **vascular cambium window** (`cambium-window`), poised beside a slim curved **scion shield bud chip** (`scion-bud-chip`) bearing its inner cambial slice, pointed **axillary bud** (`scion-axillary-bud`), and slender trimmed **petiole handle** (`petiole-stub`).",
     "parts": {
-      "rootstock-trunk": "Upright woody rootstock stem prepared with a peeled T-shaped bark incision.",
-      "cambium-window": "Exposed pale moist vascular cambium face inside the opened bark pocket.",
-      "bark-flap-left": "Left triangular bark flap pried open along the vertical stem cut.",
-      "bark-flap-right": "Right triangular bark flap pried open along the vertical stem cut.",
-      "scion-bud-chip": "Detached shield-shaped scion bud piece ready to slide down behind the bark flaps.",
-      "bud-shield-cambium": "Exposed inner cambial surface of the scion shield.",
-      "bud-shield-bark": "Outer green scion bark ridge of the bud shield.",
-      "scion-axillary-bud": "Plump viable axillary scion bud nested above the leaf scar.",
-      "petiole-stub": "Trimmed leaf petiole handle used to insert the bud chip into the T-pocket."
+      "rootstock-trunk": "Slender young woody nursery rootstock sapling prepared with a peeled T-incision.",
+      "cambium-window": "Narrow moist creamy vascular cambium pocket exposed beneath the lifted bark flaps.",
+      "bark-flap-left": "Delicate left bark flap pried gently open along the vertical T-cut.",
+      "bark-flap-right": "Delicate right bark flap pried gently open along the vertical T-cut.",
+      "scion-bud-chip": "Slim boat-shaped detached scion shield bud ready to slide down behind the bark flaps.",
+      "bud-shield-cambium": "Exposed pale inner cambial face of the scion shield.",
+      "bud-shield-bark": "Thin green outer scion bark crest of the shield.",
+      "scion-axillary-bud": "Pointed viable axillary scion bud nested above the petiole base.",
+      "petiole-stub": "Slender trimmed petiole handle used to insert the shield bud into the T-pocket."
     },
-    "scope": "Single-bud shield-grafting geometry contrasting full-shoot stem grafts (`graft-cleft`, `graft-splice`, `graft-whip-tongue`)."
+    "scope": "Single-bud woody shield-grafting profile contrasting stem grafts (`graft-cleft`, `graft-splice`, `graft-whip-tongue`)."
   },
   "palettes": [
     {
       "id": "nursery-citrus-rose-budding",
-      "name": "Nursery Woody-Bark & Emerald Shield-Bud Palette",
-      "rationale": "Warm brown rootstock bark (#8c6442) with lighter upturned inner bark flaps (#b88f63) exposing creamy pale cambium (#faf2dc), contrasted with fresh emerald scion shield bark (#5ea35a), deep green viable bud (#3d7a42), and trimmed petiole stub (#73b868).",
+      "name": "Nursery Sapling Bark & Emerald Shield-Bud Palette",
+      "rationale": "Warm young-sapling bark (#8f6745) with pale upturned inner bark flaps (#bda079) exposing creamy cambium (#faf2dc), contrasted against fresh emerald scion shield bark (#5fa358), deep viable bud (#3d7a42), and slender trimmed petiole handle (#73b567).",
       "fills": {
-        "rootstock-bark": "#8c6442",
-        "bark-flap-left": "#b88f63",
-        "bark-flap-right": "#b88f63",
+        "rootstock-bark": "#8f6745",
+        "rootstock-twig-stub": "#8f6745",
+        "rootstock-twig-cut": "#f5ebd4",
+        "bark-lenticels": "#5c3f27",
+        "bark-flap-left": "#bda079",
+        "bark-flap-right": "#bda079",
         "cambium-window": "#faf2dc",
+        "cambium-grain": "#c9ba9b",
         "bud-shield-cambium": "#f5f7e6",
-        "bud-shield-bark": "#5ea35a",
+        "bud-shield-bark": "#5fa358",
         "scion-axillary-bud": "#3d7a42",
-        "petiole-stub": "#73b868"
+        "petiole-stub": "#73b567",
+        "petiole-cut-end": "#f2f5e4"
       }
     },
     {
       "id": "anthocyanin-bud-contrast",
-      "name": "Rose Anthocyanin-Bud & Olive-Rootstock Palette",
-      "rationale": "Reddish-plum rose scion bud (#8f4463) on green shield bark (#6ca660) contrasting cool taupe rootstock (#8a7d6b).",
+      "name": "Rose Anthocyanin-Bud & Taupe-Rootstock Palette",
+      "rationale": "Plum-rose scion bud (#8f4463) on green shield bark (#6ca660) contrasting cool taupe sapling bark (#8a7d6b).",
       "fills": {
         "rootstock-bark": "#8a7d6b",
+        "rootstock-twig-stub": "#8a7d6b",
+        "rootstock-twig-cut": "#f5efe0",
+        "bark-lenticels": "#5e5446",
         "bark-flap-left": "#b5a692",
         "bark-flap-right": "#b5a692",
         "cambium-window": "#f7f1e1",
+        "cambium-grain": "#c9beab",
         "bud-shield-cambium": "#f5f7e6",
         "bud-shield-bark": "#6ca660",
         "scion-axillary-bud": "#8f4463",
-        "petiole-stub": "#7cb36d"
+        "petiole-stub": "#7cb36d",
+        "petiole-cut-end": "#f2f5e4"
       }
     }
   ],

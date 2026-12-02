@@ -8,72 +8,82 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#9e7447 }
-    .c2 { fill:#5aa158 }
-    .c3 { fill:#4c9150 }
-    .c4 { fill:#6cb064 }
-    .c5 { fill:#7bc26d }
-    .c6 { fill:#9ede83 }
-    .c7 { fill:#f5f7f0 }
-    .c8 { fill:#eef2e6 }
-    .c9 { fill:#dfe6d5 }
-    .c10 { fill:#d47650 }
-    .c11 { fill:#c46643 }
-    .c12 { fill:#e08963 }
-    .c13 { fill:#d6dde3 }
-    .c14 { fill:#5c6670 }
+    .c1 { fill:#7f5b38 }
+    .c2 { fill:#9e754a }
+    .c3 { fill:#52914d }
+    .c4 { fill:#3d7d43 }
+    .c5 { fill:#589952 }
+    .c6 { fill:#478a4a }
+    .c7 { fill:#69ab5d }
+    .c8 { fill:#61a657 }
+    .c9 { fill:#6eb062 }
+    .c10 { fill:#78bd68 }
+    .c11 { fill:#9ad67e }
+    .c12 { fill:#dce5d5 }
+    .c13 { fill:#eef3ea }
+    .c14 { fill:#f5f8f2 }
+    .c15 { fill:#e6ede2 }
+    .s1 { stroke:#785735 }
+    .s2 { stroke:#8fa18a }
   </style>
   <g id="graft-union-wrapped">
     <g id="rootstock-base">
-      <path id="rootstock-stem" class="c1 ink" d="M92 164 L132 164 C133 188 133 212 132 234 L92 234 C91 212 91 188 92 164 Z" />
-      <path id="rootstock-cortex-l" class="ink detail" fill="none" d="M100 166 L100 234" />
-      <path id="rootstock-cortex-r" class="ink detail" fill="none" d="M124 166 L124 234" />
+      <path id="rootstock-node-bud" class="c1 ink detail" d="M137 204 C145 201 149 194 147 189 C142 191 138 195 137 200 Z" />
+      <path id="rootstock-stem" class="c2 ink" d="M119 166 L137 166 C138 190 139 212 140 234 L116 234 C117 212 118 190 119 166 Z" />
+      <path id="rootstock-grain" class="ink detail s1" fill="none" d="M123 178 L122 224 M133 178 L134 224" />
     </g>
     <g id="scion-shoot">
-    <g id="scion-leaf-left">
-      <path id="scion-leaf-left-petiole" class="c2 ink detail" d="M97 78 L92 76 L87 74 L82 72 L78 70 L74 69 L70 67 L66 66 L62 65 L62 67 L65 68 L69 70 L72 72 L77 73 L81 75 L85 77 L90 80 L95 82 Z" />
-      <path id="scion-leaf-left-blade" class="c3 ink" d="M62 66 C46 76 28 65 23 50 C41 41 62 47 62 66 Z" />
-      <path id="scion-leaf-left-midrib" class="ink detail" fill="none" d="M62 66 Q42 57 28 52" />
-      <path id="scion-leaf-left-vein-1" class="ink detail" fill="none" d="M52 61 Q45 64 38 64" />
-      <path id="scion-leaf-left-vein-2" class="ink detail" fill="none" d="M52 61 Q50 54 47 48" />
-      <path id="scion-leaf-left-vein-3" class="ink detail" fill="none" d="M43 57 Q37 59 30 59" />
-      <path id="scion-leaf-left-vein-4" class="ink detail" fill="none" d="M43 57 Q42 51 38 45" />
+    <g id="scion-leaf-lower">
+      <path id="scion-leaf-lower-petiole" class="c3 ink detail" d="M124 86 L120 85 L116 83 L112 82 L109 81 L105 80 L102 78 L99 78 L96 77 L96 79 L98 80 L101 81 L104 82 L107 84 L111 85 L114 87 L118 88 L122 90 Z" />
+      <path id="scion-leaf-lower-blade" class="c4 ink" d="M96 78 C79 95 55 85 45 67 C65 52 91 55 96 78 Z" />
+      <path id="scion-leaf-lower-midrib" class="ink detail" fill="none" d="M96 78 Q70 72 51 68" />
+      <path id="scion-leaf-lower-vein-1" class="ink detail" fill="none" d="M84 75 Q76 79 68 81" />
+      <path id="scion-leaf-lower-vein-2" class="ink detail" fill="none" d="M84 75 Q80 66 75 59" />
+      <path id="scion-leaf-lower-vein-3" class="ink detail" fill="none" d="M72 71 Q65 76 57 77" />
+      <path id="scion-leaf-lower-vein-4" class="ink detail" fill="none" d="M72 71 Q69 63 63 57" />
+      <path id="scion-leaf-lower-vein-5" class="ink detail" fill="none" d="M62 69 Q57 71 52 72" />
+      <path id="scion-leaf-lower-vein-6" class="ink detail" fill="none" d="M62 69 Q60 63 56 59" />
     </g>
-    <g id="scion-leaf-right">
-      <path id="scion-leaf-right-petiole" class="c2 ink detail" d="M129 78 L134 76 L139 73 L143 71 L147 69 L152 68 L155 66 L159 64 L162 63 L162 61 L158 62 L154 63 L150 65 L146 66 L142 68 L137 70 L132 72 L127 74 Z" />
-      <path id="scion-leaf-right-blade" class="c3 ink" d="M162 62 C162 43 183 37 201 46 C196 61 178 72 162 62 Z" />
-      <path id="scion-leaf-right-midrib" class="ink detail" fill="none" d="M162 62 Q182 53 196 48" />
-      <path id="scion-leaf-right-vein-1" class="ink detail" fill="none" d="M172 57 Q174 50 177 44" />
-      <path id="scion-leaf-right-vein-2" class="ink detail" fill="none" d="M172 57 Q179 60 186 60" />
-      <path id="scion-leaf-right-vein-3" class="ink detail" fill="none" d="M181 53 Q182 47 186 41" />
-      <path id="scion-leaf-right-vein-4" class="ink detail" fill="none" d="M181 53 Q187 55 194 55" />
+    <g id="scion-leaf-mid">
+      <path id="scion-leaf-mid-petiole" class="c5 ink detail" d="M134 75 L138 73 L142 71 L145 69 L149 67 L152 65 L155 64 L158 62 L161 61 L161 59 L157 60 L154 61 L151 62 L147 64 L144 65 L140 67 L136 69 L132 71 Z" />
+      <path id="scion-leaf-mid-blade" class="c6 ink" d="M161 60 C164 36 190 32 211 45 C203 63 179 75 161 60 Z" />
+      <path id="scion-leaf-mid-midrib" class="ink detail" fill="none" d="M161 60 Q187 52 205 47" />
+      <path id="scion-leaf-mid-vein-1" class="ink detail" fill="none" d="M173 56 Q176 47 181 40" />
+      <path id="scion-leaf-mid-vein-2" class="ink detail" fill="none" d="M173 56 Q181 60 190 61" />
+      <path id="scion-leaf-mid-vein-3" class="ink detail" fill="none" d="M185 52 Q187 44 192 37" />
+      <path id="scion-leaf-mid-vein-4" class="ink detail" fill="none" d="M185 52 Q192 56 200 57" />
+      <path id="scion-leaf-mid-vein-5" class="ink detail" fill="none" d="M194 48 Q196 43 200 39" />
+      <path id="scion-leaf-mid-vein-6" class="ink detail" fill="none" d="M194 48 Q199 51 205 51" />
     </g>
-      <path id="scion-stem" class="c4 ink" d="M112 51 C117 51 121 54 125 61 C131 73 132 89 132 106 L92 106 C92 89 93 73 99 61 C103 54 107 51 112 51 Z" />
-      <path id="scion-cortex-l" class="ink detail" fill="none" d="M105 63 C101 76 100 90 100 104" />
-      <path id="scion-cortex-r" class="ink detail" fill="none" d="M119 63 C123 76 124 90 124 104" />
+    <g id="scion-leaf-upper">
+      <path id="scion-leaf-upper-petiole" class="c7 ink detail" d="M127 56 L124 54 L121 52 L118 51 L116 49 L113 47 L110 46 L108 45 L106 44 L104 46 L107 47 L109 49 L111 50 L114 52 L116 54 L119 55 L122 58 L125 60 Z" />
+      <path id="scion-leaf-upper-blade" class="c8 ink" d="M105 45 C90 52 77 39 75 25 C91 21 108 29 105 45 Z" />
+      <path id="scion-leaf-upper-midrib" class="ink detail" fill="none" d="M105 45 Q89 35 78 28" />
+      <path id="scion-leaf-upper-vein-1" class="ink detail" fill="none" d="M98 40 Q92 41 86 41" />
+      <path id="scion-leaf-upper-vein-2" class="ink detail" fill="none" d="M98 40 Q98 33 96 28" />
+      <path id="scion-leaf-upper-vein-3" class="ink detail" fill="none" d="M91 35 Q85 36 80 35" />
+      <path id="scion-leaf-upper-vein-4" class="ink detail" fill="none" d="M91 35 Q91 29 89 24" />
+      <path id="scion-leaf-upper-vein-5" class="ink detail" fill="none" d="M85 31 Q81 31 78 31" />
+      <path id="scion-leaf-upper-vein-6" class="ink detail" fill="none" d="M85 31 Q85 27 84 23" />
+    </g>
+      <path id="scion-stem" class="c9 ink" d="M126 42 L130 42 C132 66 135 90 136 116 L120 116 C121 90 124 66 126 42 Z" />
     <g id="apical-bud">
-      <path id="bud-left" class="c5 ink detail" d="M112 53 Q103 47 103 33 Q114 43 112 53 Z" />
-      <path id="bud-right" class="c5 ink detail" d="M112 53 Q110 43 121 33 Q121 47 112 53 Z" />
-      <path id="bud-center" class="c6 ink detail" d="M112 53 Q107 43 112 28 Q117 43 112 53 Z" />
+      <path id="bud-left" class="c10 ink detail" d="M128 43 C121 39 119 32 119 26 C125 29 130 35 128 43 Z" />
+      <path id="bud-right" class="c10 ink detail" d="M128 43 C126 35 132 30 138 28 C138 33 135 40 128 43 Z" />
+      <path id="bud-center" class="c11 ink detail" d="M128 43 C124 35 126 27 130 21 C132 27 132 35 128 43 Z" />
     </g>
     </g>
     <g id="graft-tape-wrap">
-      <path id="tape-band-1" class="c7 ink" d="M86 105 C104 102 122 101 138 103 L139 118 C122 116 104 117 85 120 Z" />
-      <path id="tape-band-2" class="c8 ink" d="M85 119 C103 116 121 115 139 117 L140 133 C122 131 103 132 85 135 Z" />
-      <path id="tape-band-3" class="c7 ink" d="M85 134 C103 131 122 130 140 132 L140 148 C122 146 103 147 85 150 Z" />
-      <path id="tape-band-4" class="c8 ink" d="M85 149 C103 146 122 145 139 147 L138 164 C121 162 103 163 86 166 Z" />
-      <path id="tape-tail" class="c9 ink detail" d="M86 154 L73 164 L78 171 L86 164 Z" />
-      <path id="tape-sheen" class="ink detail" fill="none" d="M95 109 L130 107 M94 124 L131 122 M95 154 L130 152" />
-    </g>
-    <g id="graft-clip">
-      <path id="clip-handle-upper" class="c10 ink" d="M144 127 C158 126 176 120 199 113 C208 110 216 113 217 119 C218 125 212 129 204 130 L158 135 L144 135 Z" />
-      <path id="clip-handle-lower" class="c11 ink" d="M144 145 C158 146 176 152 199 159 C208 162 216 159 217 153 C218 147 212 143 204 142 L158 137 L144 137 Z" />
-      <path id="clip-collar-strap" class="c12 ink" d="M82 127 C102 125 124 125 144 127 C148 128 150 131 150 136 C150 141 148 144 144 145 C124 147 102 147 82 145 C78 144 77 140 77 136 C77 132 78 128 82 127 Z" />
-      <path id="clip-collar-ridge" class="ink detail" fill="none" d="M86 136 C104 135 122 135 140 136" />
-      <path id="clip-grip-upper" class="ink detail" fill="none" d="M192 120 L194 126 M199 118 L201 124 M206 116 L208 122" />
-      <path id="clip-grip-lower" class="ink detail" fill="none" d="M192 152 L194 146 M199 154 L201 148 M206 156 L208 150" />
-      <circle id="clip-spring-pin" class="c13 ink" cx="158" cy="136" r="8" />
-      <circle id="clip-spring-core" class="c14" cx="158" cy="136" r="3" />
+      <path id="tape-tail-upper" class="c12 ink detail" d="M117 156 C106 160 96 166 90 174 L97 179 C103 172 110 167 117 164 Z" />
+      <path id="tape-tail-lower" class="c13 ink detail" d="M117 162 C108 170 101 178 98 188 L105 189 C108 181 113 174 118 168 Z" />
+      <path id="tape-band-1" class="c14" d="M117 116 L139 111 L140 123 L116 128 Z" />
+      <path id="tape-band-2" class="c15" d="M116 128 L140 123 L140 135 L116 140 Z" />
+      <path id="tape-band-3" class="c14" d="M116 140 L140 135 L140 147 L116 152 Z" />
+      <path id="tape-band-4" class="c15" d="M116 152 L140 147 L140 159 L116 164 Z" />
+      <path id="tape-band-5" class="c14" d="M116 164 L140 159 L139 169 L117 171 Z" />
+      <path id="tape-coil-seams" class="ink detail s2" fill="none" d="M116 128 L140 123 M116 140 L140 135 M116 152 L140 147 M116 164 L140 159" />
+      <path id="tape-outer-rim" class="ink" fill="none" d="M117 116 L139 111 C141 130 141 150 139 169 L117 171 C115 152 115 134 117 116 Z" />
+      <path id="tape-knot" class="c12 ink detail" d="M114 154 C117 153 120 155 120 159 C120 163 117 165 114 164 C112 162 112 156 114 154 Z" />
     </g>
   </g>
 </svg>

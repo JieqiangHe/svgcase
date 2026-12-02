@@ -1,6 +1,6 @@
 {
   "id": "graft-union-reconnected",
-  "name": "Reconnected Graft Union (Xylem & Phloem Vascular Bridges)",
+  "name": "Reconnected Graft Union (De Novo Anastomosing Xylem & Phloem)",
   "kind": "complex",
   "categories": [
     "plant-anatomy",
@@ -14,49 +14,71 @@
     "compatible-graft"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal histological cutaway of a **mature, compatible reconnected graft union (7–14 DAG)**: across the healed **callus parenchyma bridge** (`callus-bridge`) uniting **scion** (`scion-cortex`, `scion-pith`) and **rootstock** (`rootstock-cortex`, `rootstock-pith`), de novo vascular differentiation establishes continuous **xylem vessel bridges** (`xylem-bridges`, displaying continuous annular/scalariform secondary-wall thickenings for root-to-shoot water flow) and flanking **phloem sieve-tube bridges** (`phloem-bridges`, displaying continuous sieve plates for systemic photoassimilate, hormone, and mobile RNA transport).",
+    "biology": "CNS-review longitudinal histological cutaway of a **mature, compatible reconnected graft union (7–14 DAG)**: a continuously fused stem silhouette (`union-outline`) unites **scion** (`scion-cortex`, `scion-pith`) and **rootstock** (`rootstock-cortex`, `rootstock-pith`) across residual **healed callus parenchyma** (`callus-bridge`), traversed by sinuous continuous **de novo xylem vessel bridges** (`xylem-bridges`, organically bifurcating and rejoining into twin-stranded anastomosing helical loops around callus islands) and flanking continuous **phloem sieve-tube bridges** (`phloem-bridges`) restoring systemic water, assimilate, hormone, and mobile-RNA transport.",
     "parts": {
-      "scion-cortex": "Upper scion cortical parenchyma fused smoothly along the healed union.",
-      "rootstock-cortex": "Lower rootstock cortical parenchyma fused beneath the union.",
+      "scion-cortex": "Upper stratified scion epidermis and cortex fused seamlessly into the healed union.",
+      "rootstock-cortex": "Lower stratified rootstock epidermis and cortex fused beneath the union.",
       "scion-pith": "Upper scion central pith column.",
       "rootstock-pith": "Lower rootstock central pith column.",
-      "callus-bridge": "Healed polygonal callus parenchyma matrix integrating the graft interface.",
-      "phloem-bridges": "Continuous de novo left and right phloem sieve-tube files with transverse sieve plates crossing the union.",
-      "xylem-bridges": "Continuous de novo left and right lignified xylem vessel bridges with annular thickenings crossing the union."
+      "callus-bridge": "Residual irregular healed callus parenchyma cells framing and enclosed by the vascular bridges.",
+      "phloem-bridges": "Continuous sinuous left and right de novo phloem sieve-tube bridges with transverse sieve plates.",
+      "xylem-bridges": "Continuous sinuous left and right helical xylem bridges with anastomosing de novo side-branch loops."
     },
-    "scope": "Compatible vascular-reconnection benchmark matched 1-to-1 with `graft-union-callus` (pre-reconnection) and `graft-union-incompatible` (necrotic barrier & blockage)."
+    "scope": "Compatible vascular-reconnection histology matched 1-to-1 with `graft-union-callus` (pre-reconnection) and `graft-union-incompatible` (necrotic barrier & deflected vascular whorls)."
   },
   "palettes": [
     {
       "id": "histological-vascular-reconnected",
-      "name": "Botanical Histology (Crimson Xylem & Teal Phloem Bridges)",
-      "rationale": "Continuous crimson-terracotta xylem vessel bridges (#c45b49) and cool slate-teal phloem sieve-tube bridges (#5c9ca6) crossing a healed warm-cream callus bridge (#f5e6ba) between emerald scion (#8ec787) and warm-tan rootstock (#c7ab7c).",
+      "name": "Botanical Histology (Crimson Helical Xylem & Teal Phloem Bridges)",
+      "rationale": "Harmonious *Nature Plants* palette with dark-tinted internal vascular coils: continuous crimson helical xylem bridges and anastomosing loops (#bf5447 / #cc6658 / #752b23) flanked by slate-teal phloem bridges (#538e99 / #2a5963) weaving through healed cream callus (#f5e8c4).",
       "fills": {
-        "scion-cortex": "#8ec787",
-        "rootstock-cortex": "#c7ab7c",
-        "scion-pith": "#f7f4e8",
-        "rootstock-pith": "#f5efe0",
-        "callus-bridge": "#f5e6ba",
-        "phloem-bridge-left": "#5c9ca6",
-        "phloem-bridge-right": "#5c9ca6",
-        "xylem-bridge-left": "#c45b49",
-        "xylem-bridge-right": "#c45b49"
+        "scion-cortex": "#9bc793",
+        "rootstock-cortex": "#cbb189",
+        "epidermis-left": "#6e7a64",
+        "epidermis-right": "#6e7a64",
+        "scion-pith": "#f7f4eb",
+        "rootstock-pith": "#f5efe3",
+        "pith-grain": "#cfc4b0",
+        "callus-bridge": "#f5e8c4",
+        "phloem-bridge-left": "#538e99",
+        "phloem-bridge-right": "#538e99",
+        "phloem-plates-left": "#2a5963",
+        "phloem-plates-right": "#2a5963",
+        "xylem-bridge-left": "#bf5447",
+        "xylem-bridge-right": "#bf5447",
+        "xylem-branch-left": "#cc6658",
+        "xylem-branch-right": "#cc6658",
+        "xylem-coil-left": "#752b23",
+        "xylem-coil-right": "#752b23",
+        "xylem-coil-branch-l": "#752b23",
+        "xylem-coil-branch-r": "#752b23"
       }
     },
     {
       "id": "safranin-fastgreen-reconnected",
       "name": "Safranin-O & Fast-Green Vascular Bridge Palette",
-      "rationale": "Microtome paraffin staining: vivid crimson Safranin-O xylem vessels (#cc4b68) and Fast-Green phloem (#579e8b) uniting emerald-teal scion and rootstock.",
+      "rationale": "Microtome paraffin staining: vivid crimson Safranin-O xylem vessels (#c94d6b / #7d253b) and Fast-Green phloem (#549684 / #2c5e51) uniting sage-teal scion and rootstock.",
       "fills": {
-        "scion-cortex": "#8ac9b4",
-        "rootstock-cortex": "#6ba897",
-        "scion-pith": "#e8f5f0",
-        "rootstock-pith": "#dfeee9",
+        "scion-cortex": "#8ec7b4",
+        "rootstock-cortex": "#71ab9a",
+        "epidermis-left": "#4e7a6d",
+        "epidermis-right": "#4e7a6d",
+        "scion-pith": "#eaf5f1",
+        "rootstock-pith": "#e1efea",
+        "pith-grain": "#b8d1c9",
         "callus-bridge": "#f5e3e8",
-        "phloem-bridge-left": "#579e8b",
-        "phloem-bridge-right": "#579e8b",
-        "xylem-bridge-left": "#cc4b68",
-        "xylem-bridge-right": "#cc4b68"
+        "phloem-bridge-left": "#549684",
+        "phloem-bridge-right": "#549684",
+        "phloem-plates-left": "#2c5e51",
+        "phloem-plates-right": "#2c5e51",
+        "xylem-bridge-left": "#c94d6b",
+        "xylem-bridge-right": "#c94d6b",
+        "xylem-branch-left": "#d4607c",
+        "xylem-branch-right": "#d4607c",
+        "xylem-coil-left": "#7d253b",
+        "xylem-coil-right": "#7d253b",
+        "xylem-coil-branch-l": "#7d253b",
+        "xylem-coil-branch-r": "#7d253b"
       }
     }
   ],
