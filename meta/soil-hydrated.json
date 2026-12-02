@@ -14,31 +14,34 @@
     "field-capacity"
   ],
   "description": {
-    "biology": "Pure 2D cutaway of a **well-watered fertile loam soil profile** at field capacity: a porous **soil matrix** (`soil-matrix`) composed of rounded-polygonal **crumb aggregates** (`soil-aggregates`) interspersed with accessible **capillary pore water films** (`capillary-water`).",
+    "biology": "Pure 2D pedological cutaway of a **well-watered fertile loam soil profile** at field capacity: an organic-rich **humus topsoil rim** (`humus-horizon`) over a porous **soil matrix** (`soil-matrix`) packed with staggered multi-scale **macro- and micro-aggregates** (`soil-aggregates`) and winding inter-aggregate **capillary water films** (`capillary-water`).",
     "parts": {
       "soil-matrix": "Standardized cutaway soil profile block (surface horizon at y = 85).",
-      "soil-aggregates": "Eight rounded-polygonal crumb-structured loam aggregates.",
-      "capillary-water": "Nine capillary water droplets and menisci occupying inter-aggregate pore spaces."
+      "humus-horizon": "Dark organic-matter-rich surface A-horizon rim.",
+      "soil-aggregates": "Thirteen staggered multi-scale rounded-polygonal loam macro- and micro-aggregates.",
+      "capillary-water": "Eight flowing capillary water films and concave menisci occupying winding pore throats."
     },
-    "scope": "Standardized healthy control substrate block matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali`; any rooted plant can be placed directly on the `y = 85` surface."
+    "scope": "Standardized healthy control substrate block matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali`; any rooted plant can sit directly on the `y = 85` surface."
   },
   "palettes": [
     {
       "id": "moist-humus-loam",
       "name": "Moist Rich Loam & Capillary Water Palette",
-      "rationale": "Rich dark humus-brown soil matrix (#8c6d4e) and deeper moist crumb clods (#6e5237) interspersed with clear sky-blue capillary pore water (#72b5de).",
+      "rationale": "Dark humus surface rim (#5c422a), rich moist loam matrix (#8c6d4e), deeper crumb peds (#6e5237), and clear sky-blue capillary pore-water films (#6cb6e0).",
       "fills": {
         "soil-matrix": "#8c6d4e",
+        "humus-horizon": "#5c422a",
         "soil-aggregates": "#6e5237",
-        "capillary-water": "#72b5de"
+        "capillary-water": "#6cb6e0"
       }
     },
     {
       "id": "warm-silt-loam",
       "name": "Warm Silt-Loam Control Palette",
-      "rationale": "Lighter warm earth-brown silt loam (#a68563 / #876949) with turquoise pore water (#68b0bf).",
+      "rationale": "Lighter warm earth-brown silt loam (#a68563 / #876949) with turquoise pore-water films (#68b0bf).",
       "fills": {
         "soil-matrix": "#a68563",
+        "humus-horizon": "#73563a",
         "soil-aggregates": "#876949",
         "capillary-water": "#68b0bf"
       }

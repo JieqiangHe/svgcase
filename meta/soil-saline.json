@@ -1,6 +1,6 @@
 {
   "id": "soil-saline",
-  "name": "Saline Soil Profile (White Salt Efflorescence & NaCl)",
+  "name": "Saline Soil Profile (Crystalline Halite Salt Druse & NaCl)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -13,12 +13,12 @@
     "soil-salinization"
   ],
   "description": {
-    "biology": "Pure 2D cutaway of a **neutral saline soil profile** affected by secondary salinization: a **soil matrix** (`soil-matrix`, `soil-aggregates`) capped along the surface by a jagged white crystalline **salt efflorescence crust** (`salt-efflorescence-crust`), with cubic **halite grains** (`pore-salt-crystals`) and dissolved **`Na+` / `Cl-` ions** (`pore-ions`) in the rhizosphere.",
+    "biology": "Pure 2D pedological cutaway of a **neutral saline soil profile** affected by capillary salinization: a staggered **soil matrix** (`soil-matrix`, `soil-aggregates`) capped along the surface by a sparkling crystalline **halite efflorescence druse** (`salt-efflorescence-crust`), with precipitated **tilted cubic halite grains** (`pore-salt-crystals`) and dissolved **`Na+` / `Cl-` ions** (`pore-ions`) in the rhizosphere.",
     "parts": {
       "soil-matrix": "Standardized cutaway saline soil block.",
-      "soil-aggregates": "Soil aggregates surrounded by hyperosmotic pore solution.",
-      "salt-efflorescence-crust": "Evaporative white crystalline NaCl salt crust capping the soil surface.",
-      "pore-salt-crystals": "Precipitated cubic halite crystals in the upper soil pores.",
+      "soil-aggregates": "Nine staggered multi-scale soil peds.",
+      "salt-efflorescence-crust": "Evaporative white crystalline NaCl druse crust with tilted cubic facets.",
+      "pore-salt-crystals": "Six tilted cubic halite micro-crystals in upper capillary pores.",
       "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions."
     },
     "scope": "Standardized neutral-salinity substrate contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
@@ -26,12 +26,12 @@
   "palettes": [
     {
       "id": "white-crust-saline-soil",
-      "name": "White Salt-Crust Saline Soil Palette",
-      "rationale": "Sparkling mineral-white crystalline salt crust (#fafcfd) over muted grey-brown saline earth (#a89176 / #877158), with amber Na+ (#f2be6b) and sea-teal Cl- (#88c4b8) pore ions.",
+      "name": "Crystalline Halite-Druse Saline Soil Palette",
+      "rationale": "Sparkling mineral-white crystalline salt druse (#fafcfd) over muted grey-brown saline earth (#a89176 / #877158), with amber Na+ (#f2be6b) and sea-teal Cl- (#88c4b8) pore ions.",
       "fills": {
         "soil-matrix": "#a89176",
         "soil-aggregates": "#877158",
-        "salt-efflorescence-crust": "#fafcfd",
+        "crust-body": "#fafcfd",
         "pore-salt-crystals": "#eef4f7",
         "pore-na": "#f2be6b",
         "pore-cl": "#88c4b8"
@@ -44,7 +44,7 @@
       "fills": {
         "soil-matrix": "#9ca19e",
         "soil-aggregates": "#7b827f",
-        "salt-efflorescence-crust": "#ffffff",
+        "crust-body": "#ffffff",
         "pore-salt-crystals": "#e8f0f5",
         "pore-na": "#f2be6b",
         "pore-cl": "#88c4b8"

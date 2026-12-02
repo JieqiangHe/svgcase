@@ -1,6 +1,6 @@
 {
   "id": "plant-control-healthy",
-  "name": "Healthy Control Plant (Turgid Dicot Baseline)",
+  "name": "Healthy Control Plant (Vigorous 3-Tier Dicot Baseline)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -14,61 +14,76 @@
     "wild-type-control"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot baseline schematic under **optimal non-stressed conditions**: an upright turgid **stem** (`plant-stem`) bearing fully expanded chlorophyll-rich **older basal leaves** (`leaf-old-left`, `leaf-old-right`), vigorous **young upper leaves** (`leaf-young-left`, `leaf-young-right`), and an active **apical shoot bud** (`apical-bud`), supported below the **soil line** (`soil-line`) by a balanced foraging **taproot and lateral root system** (`root-system-front`, `root-system-rear`).",
+    "biology": "Pure 2D whole-plant dicot baseline schematic under **optimal non-stressed conditions**: a sinuous tapering **stem** (`plant-stem`) bearing three developmental tiers of turgid ovate-acuminate leaves — **basal older leaves** (`leaf-basal-left`, `leaf-basal-right`), expansive **middle mature leaves** (`leaf-mid-left`, `leaf-mid-right`), and ascending **young upper leaves** (`leaf-young-left`, `leaf-young-right`) — crowned by a three-primordia **apical shoot bud** (`apical-bud`) and anchored below the **soil line** (`soil-line`) by a richly branched **taproot system with root hairs** (`root-system-front`, `root-system-rear`, `root-hairs`).",
     "parts": {
-      "soil-line": "Horizontal soil surface reference at y = 176.",
+      "soil-line": "Undulating soil surface horizon at y = 174.",
+      "root-hairs": "Maturation-zone root hairs along the primary root.",
       "root-system-rear": "Rear-depth secondary lateral roots.",
       "root-system-front": "Foreground sculpted taproot and primary lateral roots.",
-      "plant-stem": "Upright turgid herbaceous stem.",
-      "leaf-old-left": "Mature expanded lower-left dicot leaf.",
-      "leaf-old-right": "Mature expanded lower-right dicot leaf.",
-      "leaf-young-left": "Expanding upper-left young dicot leaf.",
-      "leaf-young-right": "Expanding upper-right young dicot leaf.",
-      "apical-bud": "Active apical shoot meristem and folded young leaves."
+      "leaf-basal-left": "Mature lower-left basal leaf.",
+      "leaf-basal-right": "Mature lower-right basal leaf.",
+      "plant-stem": "Sinuous tapering turgid herbaceous stem.",
+      "leaf-mid-left": "Fully expanded mid-canopy left leaf.",
+      "leaf-mid-right": "Fully expanded mid-canopy right leaf.",
+      "leaf-young-left": "Ascending young upper-left leaf.",
+      "leaf-young-right": "Ascending young upper-right leaf.",
+      "apical-bud": "Three-primordia unfolding shoot apex."
     },
-    "scope": "Matched healthy control chassis for side-by-side comparison against all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
+    "scope": "Matched 3-tier healthy control chassis for side-by-side comparison against all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
   },
   "palettes": [
     {
       "id": "vigorous-emerald-control",
-      "name": "Vigorous Emerald Control Plant Palette",
-      "rationale": "Deep chlorophyll-rich mature leaves (#3f7d42), fresh emerald young upper leaves (#5ba152), tender lime apical bud (#87c768), crisp green stem (#65a152), and Style A earth-tone roots (#a0825d / #d4c2a3).",
+      "name": "Vigorous 3-Tier Emerald Control Palette",
+      "rationale": "Natural developmental chlorophyll gradient from deep forest-green basal leaves (#36733b) through lush emerald middle leaves (#458a46) to fresh young upper leaves (#60a854) and tender lime apex (#8ad16b), over Style A earth-tone roots (#a0825d / #d4c2a3).",
       "fills": {
         "soil-line": "#99856c",
+        "root-hairs": "#bfa98a",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
-        "plant-stem": "#65a152",
-        "leaf-old-left-petiole": "#488546",
-        "leaf-old-left-blade": "#3f7d42",
-        "leaf-old-right-petiole": "#488546",
-        "leaf-old-right-blade": "#3f7d42",
-        "leaf-young-left-petiole": "#5ba152",
-        "leaf-young-left-blade": "#5ba152",
-        "leaf-young-right-petiole": "#5ba152",
-        "leaf-young-right-blade": "#5ba152",
-        "bud-left": "#74b85c",
-        "bud-right": "#92cf72"
+        "plant-stem": "#63a152",
+        "leaf-basal-left-petiole": "#468244",
+        "leaf-basal-left-blade": "#36733b",
+        "leaf-basal-right-petiole": "#468244",
+        "leaf-basal-right-blade": "#36733b",
+        "leaf-mid-left-petiole": "#54964d",
+        "leaf-mid-left-blade": "#458a46",
+        "leaf-mid-right-petiole": "#54964d",
+        "leaf-mid-right-blade": "#458a46",
+        "leaf-young-left-petiole": "#68ad58",
+        "leaf-young-left-blade": "#60a854",
+        "leaf-young-right-petiole": "#68ad58",
+        "leaf-young-right-blade": "#60a854",
+        "bud-left": "#76bd5e",
+        "bud-right": "#76bd5e",
+        "bud-center": "#96d674"
       }
     },
     {
       "id": "glaucous-sage-control",
-      "name": "Cool Sage-Green Control Palette",
-      "rationale": "Slightly cooler blue-green leaf palette (#3b7554 / #54946c) for glaucous crop models.",
+      "name": "Cool Glaucous-Sage Control Palette",
+      "rationale": "Cooler blue-green foliage tones (#356e4e / #498762 / #62a379) for glaucous dicot crops.",
       "fills": {
         "soil-line": "#99856c",
+        "root-hairs": "#bfa98a",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
         "plant-stem": "#589468",
-        "leaf-old-left-petiole": "#3b7554",
-        "leaf-old-left-blade": "#3b7554",
-        "leaf-old-right-petiole": "#3b7554",
-        "leaf-old-right-blade": "#3b7554",
-        "leaf-young-left-petiole": "#54946c",
-        "leaf-young-left-blade": "#54946c",
-        "leaf-young-right-petiole": "#54946c",
-        "leaf-young-right-blade": "#54946c",
-        "bud-left": "#6eb080",
-        "bud-right": "#89c796"
+        "leaf-basal-left-petiole": "#3f7a58",
+        "leaf-basal-left-blade": "#356e4e",
+        "leaf-basal-right-petiole": "#3f7a58",
+        "leaf-basal-right-blade": "#356e4e",
+        "leaf-mid-left-petiole": "#4f8c67",
+        "leaf-mid-left-blade": "#498762",
+        "leaf-mid-right-petiole": "#4f8c67",
+        "leaf-mid-right-blade": "#498762",
+        "leaf-young-left-petiole": "#65a67c",
+        "leaf-young-left-blade": "#62a379",
+        "leaf-young-right-petiole": "#65a67c",
+        "leaf-young-right-blade": "#62a379",
+        "bud-left": "#77b88b",
+        "bud-right": "#77b88b",
+        "bud-center": "#93cf9f"
       }
     }
   ],

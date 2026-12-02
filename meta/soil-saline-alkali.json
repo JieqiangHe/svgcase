@@ -13,11 +13,12 @@
     "saline-sodic-soil"
   ],
   "description": {
-    "biology": "Pure 2D cutaway of a **combined soda saline-alkali soil profile** (Solonetz / saline-sodic soil): sealed at the top by a dense white **soda-salt efflorescence crust** (`soda-salt-crust`), the dispersive clay matrix (`sodic-matrix`) forms compacted round-topped **columnar prisms** (`columnar-clods`) loaded with concurrent **`Na+` ionic toxicity** and **high-pH `OH-` (`pH 9+`) alkalinity** (`saline-alkali-ions`).",
+    "biology": "Pure 2D pedological cutaway of a **combined soda saline-alkali soil profile** (Solonetz / saline-sodic soil): sealed at the surface by a crystalline **soda-salt efflorescence druse** (`soda-salt-crust`), the dispersive clay matrix (`sodic-matrix`) forms five varied-width dome-topped **columnar prisms** (`columnar-clods`) crowned by **bleached alkali caps** (`bleached-dome-caps`) and loaded with concurrent **`Na+` ionic toxicity** and **high-pH `OH-` (`pH 9+`) alkalinity** (`saline-alkali-ions`).",
     "parts": {
       "sodic-matrix": "Compacted dispersive grey-buff sodic soil matrix.",
-      "columnar-clods": "Four characteristic round-topped vertical columnar clay prisms of sodic soils.",
-      "soda-salt-crust": "Thick white Na2CO3/NaHCO3 + NaCl surface efflorescence crust.",
+      "columnar-clods": "Five varied-width round-topped vertical columnar clay prisms with cross-joints.",
+      "bleached-dome-caps": "Whitish alkali-dispersed silica caps crowning each columnar dome.",
+      "soda-salt-crust": "Thick crystalline Na2CO3/NaHCO3 + NaCl surface efflorescence crust.",
       "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers."
     },
     "scope": "Standardized soda saline-alkali substrate combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
@@ -25,12 +26,13 @@
   "palettes": [
     {
       "id": "soda-solonetz-crust",
-      "name": "White-Crusted Soda Saline-Alkali Soil Palette",
-      "rationale": "Stark chalk-white soda-salt surface crust (#fafcfd) sealing compacted grey-taupe columnar clay (#c2bab0 / #9c9286), paired with amber Na+ (#f2be6b) and alkaline violet pH 9+ / OH- (#b8a2e0 / #dfd4f5).",
+      "name": "White-Crusted Soda Saline-Alkali Solonetz Palette",
+      "rationale": "Stark chalk-white soda-salt surface druse (#fafcfd) and bleached dome caps (#edeae4) sealing compacted grey-taupe columnar clay (#c2bab0 / #968b7e), paired with amber Na+ (#f2be6b) and alkaline violet pH 9+ / OH- (#dfd4f5 / #baa4e3).",
       "fills": {
         "sodic-matrix": "#c2bab0",
-        "columnar-clods": "#9c9286",
-        "soda-salt-crust": "#fafcfd",
+        "columnar-clods": "#968b7e",
+        "bleached-dome-caps": "#edeae4",
+        "soda-crust-body": "#fafcfd",
         "sa-soil-ph": "#dfd4f5",
         "sa-soil-na": "#f2be6b",
         "sa-soil-oh": "#baa4e3"
@@ -39,11 +41,12 @@
     {
       "id": "arid-soda-saline-alkali",
       "name": "Arid Songnen-Plain Soda Soil Palette",
-      "rationale": "Pale grey-tan compacted soda clay (#cfc7b8 / #a69c8b) representing northeastern soda steppes.",
+      "rationale": "Pale grey-tan compacted soda clay (#cfc7b8 / #a39887) representing northeastern soda steppes.",
       "fills": {
         "sodic-matrix": "#cfc7b8",
-        "columnar-clods": "#a69c8b",
-        "soda-salt-crust": "#ffffff",
+        "columnar-clods": "#a39887",
+        "bleached-dome-caps": "#f2efe9",
+        "soda-crust-body": "#ffffff",
         "sa-soil-ph": "#dce4f5",
         "sa-soil-na": "#ebb865",
         "sa-soil-oh": "#9db4e0"

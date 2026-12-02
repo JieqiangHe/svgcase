@@ -1,6 +1,6 @@
 {
   "id": "soil-drought-cracked",
-  "name": "Cracked Drought Soil Profile (Desiccated Substrate)",
+  "name": "Cracked Drought Soil Profile (Desiccated Mud-Crust & Fissures)",
   "kind": "base",
   "categories": [
     "abiotic-stress",
@@ -14,33 +14,36 @@
     "parched-soil"
   ],
   "description": {
-    "biology": "Pure 2D cutaway of a **desiccated drought-stressed soil profile**: a baked pale-ochre **parched soil matrix** (`parched-matrix`) with upward-curled surface crust plates split by deep branching V-shaped **shrinkage fissures** (`desiccation-fissures`) and angular **clod fractures** (`dry-fractures`).",
+    "biology": "Pure 2D pedological cutaway of a **desiccated drought-stressed soil profile**: upward-cupped sun-baked **surface mud-crust plates** (`curled-crust-plates`) atop a pale-ochre **parched matrix** (`parched-matrix`), split to the base by deep forked **shrinkage fissures** (`desiccation-fissures`) and a polygonal **subsoil fracture network** (`dry-fractures`) with zero capillary water.",
     "parts": {
-      "parched-matrix": "Water-depleted pale ochre soil block with curled surface plates.",
-      "desiccation-fissures": "Four branching V-shaped vertical shrinkage cracks penetrating deep into the soil.",
-      "dry-fractures": "Internal horizontal desiccation fracture seams."
+      "parched-matrix": "Water-depleted pale ochre desiccated soil block.",
+      "curled-crust-plates": "Three concave sun-baked surface crust plates curled upward at fissure margins.",
+      "desiccation-fissures": "Five forked V-shaped vertical shrinkage cracks penetrating into the deep subsoil.",
+      "dry-fractures": "Polygonal internal shrinkage seams subdividing baked dry clods."
     },
-    "scope": "Standardized drought soil substrate contrasting with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
+    "scope": "Standardized drought soil substrate contrasting directly with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
   },
   "palettes": [
     {
       "id": "parched-ochre-earth",
       "name": "Parched Ochre Desiccated Earth Palette",
-      "rationale": "Sun-baked dry tan-ochre clay (#d9b98b) contrasted with deep shadowed umber shrinkage fissures (#59412b).",
+      "rationale": "Bleached sun-baked surface crust (#ebd7b7), dry tan-ochre clay (#d6b485), and deep shadowed umber shrinkage fissures (#4f3824).",
       "fills": {
-        "parched-matrix": "#d9b98b",
-        "desiccation-fissures": "#59412b",
-        "dry-fractures": "#8c6947"
+        "parched-matrix": "#d6b485",
+        "curled-crust-plates": "#ebd7b7",
+        "desiccation-fissures": "#4f3824",
+        "dry-fractures": "#876443"
       }
     },
     {
       "id": "red-laterite-drought",
       "name": "Arid Terracotta-Loess Drought Palette",
-      "rationale": "Warm dry loess-terracotta soil (#d49e7a) with dark russet fissures (#5e3624).",
+      "rationale": "Warm dry loess-terracotta soil (#d49e7a) with sun-bleached crust (#ebbfa0) and dark russet fissures (#573120).",
       "fills": {
         "parched-matrix": "#d49e7a",
-        "desiccation-fissures": "#5e3624",
-        "dry-fractures": "#8f583e"
+        "curled-crust-plates": "#ebbfa0",
+        "desiccation-fissures": "#573120",
+        "dry-fractures": "#8c553b"
       }
     }
   ],
