@@ -1,6 +1,6 @@
 {
   "id": "soil-drought-cracked",
-  "name": "Cracked Drought Soil Profile (Desiccated Mud-Crust & Fissures)",
+  "name": "Cracked Drought Soil Tile (Seamless Desiccated Horizon)",
   "kind": "base",
   "categories": [
     "abiotic-stress",
@@ -11,17 +11,19 @@
     "cracked-earth",
     "arid-soil",
     "water-deficit-soil",
-    "parched-soil"
+    "tileable-drought-soil"
   ],
   "description": {
-    "biology": "Pure 2D pedological cutaway of a **desiccated drought-stressed soil profile**: upward-cupped sun-baked **surface mud-crust plates** (`curled-crust-plates`) atop a pale-ochre **parched matrix** (`parched-matrix`), split to the base by deep forked **shrinkage fissures** (`desiccation-fissures`) and a polygonal **subsoil fracture network** (`dry-fractures`) with zero capillary water.",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **desiccated drought-stressed soil profile**: wrap-around sun-baked **curled mud-crust plates** (`curled-crust-plates`) over a pale-ochre **parched matrix** (`parched-matrix`), split by deep forked **shrinkage fissures** (`desiccation-fissures`) and a wrap-around polygonal **fracture network** (`dry-fractures`) matching at `y = 128` and `y = 172` across tile boundaries.",
     "parts": {
-      "parched-matrix": "Water-depleted pale ochre desiccated soil block.",
-      "curled-crust-plates": "Three concave sun-baked surface crust plates curled upward at fissure margins.",
+      "parched-matrix": "Open-sided 216 px desiccated ochre soil band (x = 20..236).",
+      "curled-crust-plates": "Sun-baked upward-cupped surface mud-crust plates wrapping across x = 20 / 236.",
       "desiccation-fissures": "Five forked V-shaped vertical shrinkage cracks penetrating into the deep subsoil.",
-      "dry-fractures": "Polygonal internal shrinkage seams subdividing baked dry clods."
+      "dry-fractures": "Wrap-around polygonal shrinkage fractures connecting continuously across adjacent tiles.",
+      "surface-horizon": "Top desiccated surface contour docking at (20, 84) and (236, 84).",
+      "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Standardized drought soil substrate contrasting directly with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
+    "scope": "Repeatable modular drought soil tile (`Δx = 216 px`) contrasting directly with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
   },
   "palettes": [
     {

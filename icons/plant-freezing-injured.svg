@@ -9,7 +9,27 @@
     .detail { stroke-width:1 }
   </style>
   <g id="plant-freezing-injured">
-    <path id="frozen-ground-frost" class="fill ink detail" d="M40 175 L48 168 L60 172 L72 166 L86 172 L102 167 L118 172 L138 167 L154 172 L170 166 L186 172 L200 167 L216 175 Z" />
+    <g id="frozen-ground-frost">
+      <path id="rhizo-band" class="fill" d="M20 174 C52 174 84 176 128 174 C172 176 204 174 236 174 L236 236 L20 236 Z" />
+      <path id="rhizo-rim" class="fill-accent" d="M20 174 C52 174 84 176 128 174 C172 176 204 174 236 174 L236 179 C204 179 172 181 128 179 C84 181 52 179 20 179 Z" />
+      <path id="rhizo-rim-seam" class="ink detail" fill="none" d="M20 179 C52 179 84 181 128 179 C172 181 204 179 236 179" />
+      <g id="rhizo-clods">
+        <path id="rhizo-w1-l" class="fill-accent" d="M20 187 C31 187 39 191 39 197 C38 202 30 205 20 205 Z" />
+        <path id="rhizo-w1-l-rim" class="ink detail" fill="none" d="M20 187 C31 187 39 191 39 197 C38 202 30 205 20 205" />
+        <path id="rhizo-w1-r" class="fill-accent" d="M236 187 C228 187 223 191 223 196 C223 201 228 205 236 205 Z" />
+        <path id="rhizo-w1-r-rim" class="ink detail" fill="none" d="M236 187 C228 187 223 191 223 196 C223 201 228 205 236 205" />
+        <path id="rhizo-w2-l" class="fill-accent" d="M20 213 C26 213 30 217 30 221 C30 226 26 229 20 229 Z" />
+        <path id="rhizo-w2-l-rim" class="ink detail" fill="none" d="M20 213 C26 213 30 217 30 221 C30 226 26 229 20 229" />
+        <path id="rhizo-w2-r" class="fill-accent" d="M236 213 C224 213 215 216 215 222 C216 227 225 229 236 229 Z" />
+        <path id="rhizo-w2-r-rim" class="ink detail" fill="none" d="M236 213 C224 213 215 216 215 222 C216 227 225 229 236 229" />
+        <path id="rhizo-crumb-l" class="fill-accent ink detail" d="M38 220 C39 215 46 213 53 215 C57 217 58 223 54 226 C48 229 39 227 38 220 Z" />
+        <path id="rhizo-crumb-r" class="fill-accent ink detail" d="M199 193 C200 188 207 186 213 188 C217 190 217 196 213 199 C207 201 199 199 199 193 Z" />
+      </g>
+      <path id="rhizo-frost-body" class="fill" d="M20 174 C27 174 33 173 39 172 L46 164 L56 169 L58 172 C66 170 73 170 80 172 L88 164 L98 169 L100 172 C108 171 116 172 124 173 L132 173 C140 172 148 171 156 172 L164 164 L174 169 L176 172 C183 170 190 170 198 172 L206 164 L216 169 L218 172 C224 173 230 174 236 174 L236 176 C192 178 160 175 128 176 C96 175 64 178 20 176 Z" />
+      <path id="rhizo-frost-top" class="ink" fill="none" d="M20 174 C27 174 33 173 39 172 L46 164 L56 169 L58 172 C66 170 73 170 80 172 L88 164 L98 169 L100 172 C108 171 116 172 124 173 L132 173 C140 172 148 171 156 172 L164 164 L174 169 L176 172 C183 170 190 170 198 172 L206 164 L216 169 L218 172 C224 173 230 174 236 174" />
+      <path id="rhizo-frost-bed" class="ink detail" fill="none" d="M20 176 C64 178 96 175 128 176 C160 175 192 178 236 176" />
+      <path id="rhizo-base" class="ink detail" fill="none" d="M20 236 L236 236" />
+    </g>
     <g id="root-system-rear">
       <path id="root-rear-1" class="fill-accent" d="M127 180 L123 183 L120 185 L116 187 L113 189 L109 192 L106 194 L102 196 L99 198 L95 201 L92 203 L88 205 L85 207 L82 210 L86 208 L89 206 L92 204 L96 202 L99 199 L103 197 L106 195 L110 193 L114 191 L118 189 L121 187 L125 186 L129 184 Z" />
       <path id="root-rear-2" class="fill-accent" d="M127 186 L131 188 L135 189 L138 191 L142 193 L146 195 L150 197 L153 199 L157 201 L160 203 L164 205 L167 207 L170 209 L174 211 L171 208 L168 206 L164 204 L161 202 L157 200 L154 198 L150 196 L147 193 L143 191 L140 189 L136 187 L133 185 L129 182 Z" />

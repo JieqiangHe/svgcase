@@ -1,6 +1,6 @@
 {
   "id": "soil-alkaline",
-  "name": "Alkaline Soil Profile (High-pH Calcareous / Carbonate Substrate)",
+  "name": "Alkaline Soil Tile (Seamless High-pH Calcareous Horizon)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -10,18 +10,21 @@
     "alkaline-soil",
     "calcareous-soil",
     "high-pH-soil",
-    "iron-precipitation-soil"
+    "iron-precipitation-soil",
+    "tileable-alkaline-soil"
   ],
   "description": {
-    "biology": "Pure 2D pedological cutaway of a **high-pH alkaline / calcareous soil profile** (`pH > 8.5`): a pale chalky **alkaline marl matrix** (`alkaline-matrix`, `calcareous-aggregates`) studded with botryoidal whitish **carbonate concretions** (`carbonate-nodules`), pore-precipitated insoluble **ferric hydroxide flecks** (`insoluble-iron-flecks`) unavailable to non-strategy-II roots, and **high-pH / `OH-`** rhizosphere markers (`alkaline-ions`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **high-pH alkaline / calcareous soil profile** (`pH > 8.5`): an open-sided chalky **alkaline marl matrix** (`alkaline-matrix`, `calcareous-aggregates`) with C1-continuous wrap-around boundary peds, botryoidal whitish **carbonate concretions** (`carbonate-nodules`), pore-precipitated **ferric hydroxide flecks** (`insoluble-iron-flecks`), and **`pH 9+` / `OH-`** markers (`alkaline-ions`).",
     "parts": {
-      "alkaline-matrix": "Pale chalky gray-tan high-pH calcareous matrix.",
-      "calcareous-aggregates": "Nine staggered multi-scale calcareous peds.",
+      "alkaline-matrix": "Open-sided 216 px calcareous soil band (x = 20..236).",
+      "calcareous-aggregates": "Staggered calcareous peds plus three wrap-around boundary ped pairs at x = 20 / 236.",
       "carbonate-nodules": "Six botryoidal whitish calcium/sodium carbonate concretions.",
       "insoluble-iron-flecks": "Six pore-precipitated insoluble Fe(III) hydroxide mineral flecks.",
-      "alkaline-ions": "Rhizosphere `pH 9+` and `OH-` proton-depletion markers."
+      "alkaline-ions": "Rhizosphere `pH 9+` and `OH-` proton-depletion markers.",
+      "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
+      "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Standardized high-pH alkaline soil substrate contrasting with neutral `soil-saline` and `soil-hydrated`. Pairs with `cue-alkali-ph` and `plant-alkali-chlorosis`."
+    "scope": "Repeatable modular alkaline soil tile (`Δx = 216 px`) contrasting with `soil-saline` and `soil-hydrated`. Pairs with `cue-alkali-ph` and `plant-alkali-chlorosis`."
   },
   "palettes": [
     {

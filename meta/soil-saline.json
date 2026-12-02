@@ -1,6 +1,6 @@
 {
   "id": "soil-saline",
-  "name": "Saline Soil Profile (Crystalline Halite Salt Druse & NaCl)",
+  "name": "Saline Soil Tile (Seamless Crystalline Halite Crust & NaCl)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -10,18 +10,20 @@
     "saline-soil",
     "salt-crust-soil",
     "halomorphic-soil",
-    "soil-salinization"
+    "soil-salinization",
+    "tileable-saline-soil"
   ],
   "description": {
-    "biology": "Pure 2D pedological cutaway of a **neutral saline soil profile** affected by capillary salinization: a staggered **soil matrix** (`soil-matrix`, `soil-aggregates`) capped along the surface by a sparkling crystalline **halite efflorescence druse** (`salt-efflorescence-crust`), with precipitated **tilted cubic halite grains** (`pore-salt-crystals`) and dissolved **`Na+` / `Cl-` ions** (`pore-ions`) in the rhizosphere.",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **neutral saline soil profile**: an open-sided **soil matrix** (`soil-matrix`, `soil-aggregates`) capped by a continuous white crystalline **halite efflorescence druse** (`salt-efflorescence-crust`) that fuses across adjacent tiles without vertical seams, paired with **tilted cubic halite grains** (`pore-salt-crystals`) and **`Na+` / `Cl-` ions** (`pore-ions`).",
     "parts": {
-      "soil-matrix": "Standardized cutaway saline soil block.",
-      "soil-aggregates": "Nine staggered multi-scale soil peds.",
-      "salt-efflorescence-crust": "Evaporative white crystalline NaCl druse crust with tilted cubic facets.",
+      "soil-matrix": "Open-sided 216 px modular saline soil band (x = 20..236).",
+      "soil-aggregates": "Staggered soil peds plus three wrap-around boundary ped pairs at x = 20 / 236.",
+      "salt-efflorescence-crust": "Open-sided crystalline NaCl druse crust docking at (20, 84..94) and (236, 84..94).",
       "pore-salt-crystals": "Six tilted cubic halite micro-crystals in upper capillary pores.",
-      "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions."
+      "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions.",
+      "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Standardized neutral-salinity substrate contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
+    "scope": "Repeatable modular neutral-salinity soil tile (`Δx = 216 px`) contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
   },
   "palettes": [
     {

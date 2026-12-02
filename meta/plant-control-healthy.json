@@ -1,6 +1,6 @@
 {
   "id": "plant-control-healthy",
-  "name": "Healthy Control Plant (Vigorous 3-Tier Dicot Baseline)",
+  "name": "Healthy Control Plant (Seamless 3-Tier Dicot Baseline)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -14,9 +14,9 @@
     "wild-type-control"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot baseline schematic under **optimal non-stressed conditions**: a sinuous tapering **stem** (`plant-stem`) bearing three developmental tiers of turgid ovate-acuminate leaves — **basal older leaves** (`leaf-basal-left`, `leaf-basal-right`), expansive **middle mature leaves** (`leaf-mid-left`, `leaf-mid-right`), and ascending **young upper leaves** (`leaf-young-left`, `leaf-young-right`) — crowned by a three-primordia **apical shoot bud** (`apical-bud`) and anchored below the **soil line** (`soil-line`) by a richly branched **taproot system with root hairs** (`root-system-front`, `root-system-rear`, `root-hairs`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot baseline under **optimal non-stressed conditions**: a sinuous tapering **stem** (`plant-stem`) bearing three developmental tiers of turgid ovate-acuminate leaves (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`) and a three-primordia **apical shoot bud** (`apical-bud`), anchored inside an open-sided **cutaway rhizosphere strip** (`soil-line`, docking at `(20, 174) ↔ (236, 174)`) by a richly branched **taproot system with root hairs** (`root-system-front`, `root-system-rear`, `root-hairs`).",
     "parts": {
-      "soil-line": "Undulating soil surface horizon at y = 174.",
+      "soil-line": "Open-sided 216 px cutaway rhizosphere horizon (x = 20..236, y = 174..236) with wrap-around boundary clods.",
       "root-hairs": "Maturation-zone root hairs along the primary root.",
       "root-system-rear": "Rear-depth secondary lateral roots.",
       "root-system-front": "Foreground sculpted taproot and primary lateral roots.",
@@ -29,15 +29,17 @@
       "leaf-young-right": "Ascending young upper-right leaf.",
       "apical-bud": "Three-primordia unfolding shoot apex."
     },
-    "scope": "Matched 3-tier healthy control chassis for side-by-side comparison against all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
+    "scope": "Repeatable modular field-row plant tile (`Δx = 216 px`) snapping seamlessly side-by-side with itself or all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
   },
   "palettes": [
     {
       "id": "vigorous-emerald-control",
       "name": "Vigorous 3-Tier Emerald Control Palette",
-      "rationale": "Natural developmental chlorophyll gradient from deep forest-green basal leaves (#36733b) through lush emerald middle leaves (#458a46) to fresh young upper leaves (#60a854) and tender lime apex (#8ad16b), over Style A earth-tone roots (#a0825d / #d4c2a3).",
+      "rationale": "Natural developmental chlorophyll gradient from deep forest-green basal leaves (#36733b) through lush emerald middle leaves (#458a46) to fresh young upper leaves (#60a854) and tender lime apex (#96d674), over Style A earth-tone roots (#a0825d / #d4c2a3) in a soft loam cutaway (#f5efe6).",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
         "root-hairs": "#bfa98a",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
@@ -64,7 +66,9 @@
       "name": "Cool Glaucous-Sage Control Palette",
       "rationale": "Cooler blue-green foliage tones (#356e4e / #498762 / #62a379) for glaucous dicot crops.",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
         "root-hairs": "#bfa98a",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",

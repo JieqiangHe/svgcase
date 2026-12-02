@@ -1,6 +1,6 @@
 {
   "id": "plant-drought-wilted",
-  "name": "Drought-Wilted Plant (Shepherd's-Crook Turgor Loss & Deep Roots)",
+  "name": "Drought-Wilted Plant (Seamless Turgor Loss & Deep Roots)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -13,9 +13,9 @@
     "water-deficit-plant"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot phenotype under **drought / water-deficit stress**: systemic loss of cellular turgor produces a classic **shepherd's-crook nodding stem** (`plant-stem`, `apical-bud`), flaccid arched petioles, and **six longitudinally inward-rolled wilted leaves** (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), accompanied below the **soil line** (`soil-line`) by steep narrow-angle **deep taproot foraging** (`root-system-front`, `root-system-rear`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **drought / water-deficit stress**: systemic loss of cellular turgor produces a classic **shepherd's-crook nodding stem** (`plant-stem`, `apical-bud`), flaccid arched petioles, and **six longitudinally inward-rolled wilted leaves** (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), anchored in a cracked open-sided **parched rhizosphere strip** (`soil-line`) by steep narrow-angle **deep taproot foraging** (`root-system-front`, `root-system-rear`).",
     "parts": {
-      "soil-line": "Undulating parched soil surface horizon.",
+      "soil-line": "Open-sided 216 px parched rhizosphere horizon (x = 20..236) with surface shrinkage cracks and wrap-around clods.",
       "root-system-rear": "Steeply angled deep secondary roots.",
       "root-system-front": "Elongated vertical hydrotropic taproot and deep laterals.",
       "leaf-basal-left": "Desiccated rolled lower-left basal leaf.",
@@ -27,15 +27,19 @@
       "leaf-young-right": "Flaccid hanging upper-right young leaf.",
       "apical-bud": "Drooping wilted shoot apex."
     },
-    "scope": "Whole-plant drought phenotype matched directly against `plant-control-healthy`. Pairs with `cue-drought`, `soil-drought-cracked`, and `cell-plasmolysis`."
+    "scope": "Repeatable modular drought plant tile (`Δx = 216 px`) docking seamlessly side-by-side with itself or `plant-control-healthy` for field-row stress transects. Pairs with `cue-drought`, `soil-drought-cracked`, and `cell-plasmolysis`."
   },
   "palettes": [
     {
       "id": "parched-olive-wilted",
       "name": "Drought-Wilted Olive & Parched Straw-Tan Palette",
-      "rationale": "Senescing ochre-tan basal leaves (#b5944c / #d9bd78), dull olive-sage middle leaves (#758f50 / #cfb26e), wilted sage young leaves (#88a15c), and deep foraging earth roots (#a0825d / #d4c2a3).",
+      "rationale": "Senescing ochre-tan basal leaves (#ad914b / #d9bf7c), dull olive-sage middle leaves (#738c4f / #cfb26e), wilted sage young leaves (#859e59), and deep foraging earth roots (#a0825d / #d4c2a3) in a cracked sand-ochre rhizosphere (#f7eedb).",
       "fills": {
-        "soil-line": "#b59b78",
+        "rhizo-band": "#f7eedb",
+        "rhizo-rim": "#ebd7b7",
+        "rhizo-clods": "#e6d0ad",
+        "rhizo-fissure-l": "#593e28",
+        "rhizo-fissure-r": "#593e28",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
         "plant-stem": "#8aa15a",
@@ -67,7 +71,11 @@
       "name": "Severe Desiccation Straw-Ochre Palette",
       "rationale": "Advanced drought desiccation with straw-brown lower foliage (#a67b3d) and yellow-olive upper leaves (#9cab58).",
       "fills": {
-        "soil-line": "#b59b78",
+        "rhizo-band": "#f7eedb",
+        "rhizo-rim": "#ebd7b7",
+        "rhizo-clods": "#e6d0ad",
+        "rhizo-fissure-l": "#593e28",
+        "rhizo-fissure-r": "#593e28",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
         "plant-stem": "#9eab5c",

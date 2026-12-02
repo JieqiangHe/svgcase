@@ -1,6 +1,6 @@
 {
   "id": "plant-freezing-injured",
-  "name": "Freezing-Injured Plant (Sub-Zero Frost & Vitreous Collapse)",
+  "name": "Freezing-Injured Plant (Seamless Sub-Zero Frost & Collapse)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -13,9 +13,9 @@
     "vitreous-water-soaking"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot phenotype under **sub-zero freezing stress (`< 0°C`)**: lethal extracellular ice nucleation and cellular freeze-dehydration cause catastrophic **stem buckling** (`plant-stem`, `apical-bud`) and **six shrunken, folded, vitreous dark-olive leaves** (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), accompanied by six-fold **dendritic rime-frost crystals** (`rime-frost-crystals`) above **frost-crusted ground** (`frozen-ground-frost`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **sub-zero freezing stress (`< 0°C`)**: lethal extracellular ice nucleation and cellular freeze-dehydration cause catastrophic **stem buckling** (`plant-stem`, `apical-bud`) and **six shrunken, folded, vitreous dark-olive leaves** (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), accompanied by six-fold **dendritic rime-frost crystals** (`rime-frost-crystals`) above an open-sided **rime-crusted frozen rhizosphere strip** (`frozen-ground-frost`).",
     "parts": {
-      "frozen-ground-frost": "Frozen soil horizon encrusted with crystalline surface rime ice.",
+      "frozen-ground-frost": "Open-sided 216 px frozen rhizosphere horizon (x = 20..236) encrusted with continuous surface rime ice.",
       "root-system-rear": "Cold-arrested secondary roots.",
       "root-system-front": "Cold-arrested primary and lateral roots.",
       "leaf-basal-left": "Collapsed vitreous lower-left basal leaf.",
@@ -28,15 +28,18 @@
       "apical-bud": "Frost-killed collapsed three-primordia shoot apex.",
       "rime-frost-crystals": "Four six-fold hexagonal dendritic frost crystals around the frozen canopy."
     },
-    "scope": "Whole-plant sub-zero freezing phenotype explicitly contrasted against non-freezing `plant-chilling-injured`. Pairs with `cue-freezing`, `ice-crystal`, and `cell-freezing-ice`."
+    "scope": "Repeatable modular sub-zero freezing phenotype tile (`Δx = 216 px`) explicitly contrasted against non-freezing `plant-chilling-injured`. Pairs with `cue-freezing`, `ice-crystal`, and `cell-freezing-ice`."
   },
   "palettes": [
     {
       "id": "vitreous-frost-collapse",
       "name": "Vitreous Dark-Olive & Glacial Dendritic-Frost Palette",
-      "rationale": "Water-logged vitreous dark slate-olive frost-ruptured tissues (#3f5748 / #314539), sparkling glacial-blue dendritic frost crystals (#427db8 / #d8effa), and cool frozen-earth roots (#998b7a / #c7bdb0).",
+      "rationale": "Water-logged vitreous dark slate-olive frost-ruptured tissues (#3f5748 / #314539), sparkling glacial-blue dendritic frost crystals (#427db8 / #d8effa), and cool frozen-earth roots (#998b7a / #c7bdb0) under icy surface rime (#dff0fa).",
       "fills": {
-        "frozen-ground-frost": "#dff0fa",
+        "rhizo-band": "#ebf3f8",
+        "rhizo-rim": "#d2e2ed",
+        "rhizo-clods": "#d5e1ea",
+        "rhizo-frost-body": "#dff0fa",
         "root-system-rear": "#c7bdb0",
         "root-system-front": "#998b7a",
         "plant-stem": "#3f5748",
@@ -68,9 +71,12 @@
     {
       "id": "post-thaw-necrotic-frost",
       "name": "Post-Thaw Necrotic Frost-Kill Palette",
-      "rationale": "Blackened-brown post-thaw frost necrosis (#4a3f33 / #594e3f) contrasted with cyan frost crystals (#427db8).",
+      "rationale": "Blackened-brown post-thaw frost necrosis (#453a2f / #594e3f) contrasted with cyan frost crystals (#427db8).",
       "fills": {
-        "frozen-ground-frost": "#d8ecf7",
+        "rhizo-band": "#ebeef2",
+        "rhizo-rim": "#d4dce6",
+        "rhizo-clods": "#d6dce3",
+        "rhizo-frost-body": "#d8ecf7",
         "root-system-rear": "#c7bdb0",
         "root-system-front": "#8f7e6d",
         "plant-stem": "#594e3f",

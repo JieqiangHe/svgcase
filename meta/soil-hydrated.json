@@ -1,6 +1,6 @@
 {
   "id": "soil-hydrated",
-  "name": "Hydrated Loam Soil Profile (Well-Watered Control)",
+  "name": "Hydrated Loam Soil Tile (Seamless Well-Watered Horizon)",
   "kind": "base",
   "categories": [
     "abiotic-stress",
@@ -11,17 +11,20 @@
     "well-watered-soil",
     "moist-loam",
     "rhizosphere-control",
-    "field-capacity"
+    "tileable-soil"
   ],
   "description": {
-    "biology": "Pure 2D pedological cutaway of a **well-watered fertile loam soil profile** at field capacity: an organic-rich **humus topsoil rim** (`humus-horizon`) over a porous **soil matrix** (`soil-matrix`) packed with staggered multi-scale **macro- and micro-aggregates** (`soil-aggregates`) and winding inter-aggregate **capillary water films** (`capillary-water`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **well-watered fertile loam soil profile**: an open-sided **humus topsoil band** (`humus-horizon`) and **soil matrix** (`soil-matrix`) with C1-continuous wrap-around boundary peds and staggered **crumb aggregates** (`soil-aggregates`) bridged by concave **capillary water films** (`capillary-water`).",
     "parts": {
-      "soil-matrix": "Standardized cutaway soil profile block (surface horizon at y = 85).",
-      "humus-horizon": "Dark organic-matter-rich surface A-horizon rim.",
-      "soil-aggregates": "Thirteen staggered multi-scale rounded-polygonal loam macro- and micro-aggregates.",
-      "capillary-water": "Eight flowing capillary water films and concave menisci occupying winding pore throats."
+      "soil-matrix": "Open-sided 216 px modular soil matrix band (x = 20..236, y = 84..216).",
+      "humus-horizon": "Continuous organic-rich surface A-horizon band.",
+      "humus-seam": "Internal 1 px transition seam below the humus rim.",
+      "soil-aggregates": "Staggered loam aggregates plus three wrap-around boundary ped pairs at x = 20 / 236.",
+      "capillary-water": "Eight concave capillary water films bridging inter-aggregate pore throats.",
+      "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
+      "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Standardized healthy control substrate block matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali`; any rooted plant can sit directly on the `y = 85` surface."
+    "scope": "Repeatable modular soil tile (`Δx = 216 px`) matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali` to build wide field or gradient transect scenes."
   },
   "palettes": [
     {

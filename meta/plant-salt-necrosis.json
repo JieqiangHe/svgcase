@@ -1,6 +1,6 @@
 {
   "id": "plant-salt-necrosis",
-  "name": "Salt-Stressed Plant (Acropetal Old-Leaf Marginal Salt Burn)",
+  "name": "Salt-Stressed Plant (Seamless Acropetal Old-Leaf Salt Burn)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -13,9 +13,9 @@
     "old-leaf-necrosis"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot phenotype under **neutral `NaCl` salt stress**, capturing the three-tier acropetal gradient of transpiration-driven `Na+` toxicity: **basal oldest leaves** (`leaf-basal-*`) droop with wide russet-brown necrotic 'salt burn' margins, **middle mature leaves** (`leaf-mid-*`) develop incipient tip-and-margin scorch around olive-green centers, while **young upper leaves and the apical bud** (`leaf-young-*`, `apical-bud`) remain green via HKT1/SOS1 `Na+` exclusion, above osmotic-shortened **roots** (`root-system-front`, `root-system-rear`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **neutral `NaCl` salt stress**, capturing the three-tier acropetal gradient of transpiration-driven `Na+` toxicity: **basal oldest leaves** (`leaf-basal-*`) droop with wide russet-brown necrotic 'salt burn' margins, **middle mature leaves** (`leaf-mid-*`) develop incipient tip-and-margin scorch around olive-green centers, while **young upper leaves and the apical bud** (`leaf-young-*`, `apical-bud`) remain green via HKT1/SOS1 `Na+` exclusion, above osmotic-shortened **roots** in a white salt-crusted open-sided **rhizosphere strip** (`soil-line`).",
     "parts": {
-      "soil-line": "Undulating saline soil surface horizon.",
+      "soil-line": "Open-sided 216 px saline rhizosphere horizon (x = 20..236) with wrap-around white salt-druse crust and clods.",
       "root-system-rear": "Shortened secondary lateral roots.",
       "root-system-front": "Moderately shortened taproot and primary laterals.",
       "leaf-basal-left": "Severely salt-burned lower-left leaf with wide necrotic margin.",
@@ -27,15 +27,19 @@
       "leaf-young-right": "Protected green upper-right young leaf.",
       "apical-bud": "Protected green three-primordia shoot apex."
     },
-    "scope": "Diagnostic whole-plant NaCl phenotype explicitly contrasting **old-leaf marginal necrosis** against **young-leaf interveinal chlorosis** in `plant-alkali-chlorosis`. Pairs with `cue-salt-nacl` and `soil-saline`."
+    "scope": "Repeatable modular NaCl phenotype tile (`Δx = 216 px`) explicitly contrasting **old-leaf marginal necrosis** against **young-leaf interveinal chlorosis** in `plant-alkali-chlorosis`. Pairs with `cue-salt-nacl` and `soil-saline`."
   },
   "palettes": [
     {
       "id": "nacl-old-leaf-burn",
       "name": "3-Tier Progressive Salt-Burn & Protected Apex Palette",
-      "rationale": "Deep russet-brown necrotic margins (#ad5324) around chlorotic basal cores (#bdb552), amber-tan incipient margin scorch (#c77432) around olive-green middle blades (#7fa64c), and protected emerald young upper leaves (#5ba352 / #8ad16b).",
+      "rationale": "Deep russet-brown necrotic margins (#ad5324) around chlorotic basal cores (#bdb552), amber-tan incipient margin scorch (#c77432) around olive-green middle blades (#7fa64c), protected emerald young upper leaves (#5ba352 / #8fd16f), and white halite surface crust (#fafcfd).",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#f1eee8",
+        "rhizo-rim": "#dfd6c7",
+        "rhizo-clods": "#ded5c5",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
         "plant-stem": "#6b9e52",
@@ -65,7 +69,11 @@
       "name": "Acute High-Salinity Scorch Palette",
       "rationale": "Darker dry-brown necrotic margins (#8f3f1b) and olive-yellow upper foliage (#8db356).",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#f1eee8",
+        "rhizo-rim": "#dfd6c7",
+        "rhizo-clods": "#ded5c5",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
         "root-system-rear": "#d4c2a3",
         "root-system-front": "#a0825d",
         "plant-stem": "#829e52",

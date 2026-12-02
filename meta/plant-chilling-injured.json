@@ -1,6 +1,6 @@
 {
   "id": "plant-chilling-injured",
-  "name": "Chilling-Injured Plant (4°C Epinasty, Water-Soaking & Anthocyanin Purpling)",
+  "name": "Chilling-Injured Plant (Seamless 4°C Epinasty & Purpling)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -13,9 +13,9 @@
     "4C-plant"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot phenotype under **positive-temperature chilling stress (`4°C`, above freezing)**: characterized by downward **petiole/leaf epinasty** across all three canopy tiers (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), interveinal **water-soaked membrane-leakage blotches** on basal and middle blades, and cold-induced **anthocyanin burgundy-purple pigmentation** along the **stem** (`plant-stem`), petioles, midribs, and **apical bud** (`apical-bud`) — with **zero surface ice crystals**.",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **positive-temperature chilling stress (`4°C`, above freezing)**: characterized by downward **petiole/leaf epinasty** across all three canopy tiers (`leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`), interveinal **water-soaked membrane-leakage blotches** on basal and middle blades, and cold-induced **anthocyanin burgundy-purple pigmentation** along the **stem** (`plant-stem`), petioles, midribs, and **apical bud** (`apical-bud`), anchored in a cool ice-free open-sided **rhizosphere strip** (`soil-line`).",
     "parts": {
-      "soil-line": "Undulating cool soil surface horizon.",
+      "soil-line": "Open-sided 216 px cool ice-free rhizosphere horizon (x = 20..236) with wrap-around clods.",
       "root-system-rear": "Secondary lateral roots.",
       "root-system-front": "Taproot and primary lateral roots.",
       "leaf-basal-left": "Epinastic lower-left leaf with purple petiole and water-soaked lesion.",
@@ -27,15 +27,17 @@
       "leaf-young-right": "Chilled epinastic upper-right leaf with anthocyanin flush.",
       "apical-bud": "Purple-flushed cold-retarded three-primordia shoot apex."
     },
-    "scope": "Whole-plant positive-temperature chilling phenotype explicitly distinguished from sub-zero frost-encrusted `plant-freezing-injured`. Pairs with `cue-chilling` and `membrane-gel-chilling`."
+    "scope": "Repeatable modular 4°C chilling phenotype tile (`Δx = 216 px`) explicitly distinguished from sub-zero frost-encrusted `plant-freezing-injured`. Pairs with `cue-chilling` and `membrane-gel-chilling`."
   },
   "palettes": [
     {
       "id": "anthocyanin-olive-chilling",
       "name": "Chilling Anthocyanin-Purple & Water-Soaked Olive Palette",
-      "rationale": "Cold-induced burgundy-purple anthocyanin stem, petioles & midribs (#853d68), dull chilled sage-olive blades (#65875b / #749668), and darker olive water-soaked blotches (#425e3f).",
+      "rationale": "Cold-induced burgundy-purple anthocyanin stem, petioles & midribs (#853d68), dull chilled sage-olive blades (#7aa16d / #82a874), and dark olive water-soaked blotches (#365236) in cool ice-free soil (#edece7).",
       "fills": {
-        "soil-line": "#8c877e",
+        "rhizo-band": "#edece7",
+        "rhizo-rim": "#d9d6cc",
+        "rhizo-clods": "#dad7cd",
         "root-system-rear": "#cfc4b2",
         "root-system-front": "#998268",
         "plant-stem": "#853d68",
@@ -71,7 +73,9 @@
       "name": "Chilling-Sensitive Pale Yellow-Olive Palette",
       "rationale": "Chilling-induced yellowing (#9eb062) and dark water-soaked patches (#596e3f) for warm-season crops.",
       "fills": {
-        "soil-line": "#8c877e",
+        "rhizo-band": "#edece7",
+        "rhizo-rim": "#d9d6cc",
+        "rhizo-clods": "#dad7cd",
         "root-system-rear": "#cfc4b2",
         "root-system-front": "#998268",
         "plant-stem": "#7a9158",

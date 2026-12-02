@@ -9,7 +9,31 @@
     .detail { stroke-width:1 }
   </style>
   <g id="plant-saline-alkali">
-    <path id="soil-line" class="ink detail" fill="none" d="M40 175 C72 172 102 176 128 174 C154 176 184 172 216 175" />
+    <g id="soil-line">
+      <path id="rhizo-band" class="fill" d="M20 174 C52 174 84 176 128 174 C172 176 204 174 236 174 L236 236 L20 236 Z" />
+      <path id="rhizo-rim" class="fill-accent" d="M20 174 C52 174 84 176 128 174 C172 176 204 174 236 174 L236 179 C204 179 172 181 128 179 C84 181 52 179 20 179 Z" />
+      <path id="rhizo-rim-seam" class="ink detail" fill="none" d="M20 179 C52 179 84 181 128 179 C172 181 204 179 236 179" />
+      <g id="rhizo-clods">
+        <path id="rhizo-w1-l" class="fill-accent" d="M20 187 C31 187 39 191 39 197 C38 202 30 205 20 205 Z" />
+        <path id="rhizo-w1-l-rim" class="ink detail" fill="none" d="M20 187 C31 187 39 191 39 197 C38 202 30 205 20 205" />
+        <path id="rhizo-w1-r" class="fill-accent" d="M236 187 C228 187 223 191 223 196 C223 201 228 205 236 205 Z" />
+        <path id="rhizo-w1-r-rim" class="ink detail" fill="none" d="M236 187 C228 187 223 191 223 196 C223 201 228 205 236 205" />
+        <path id="rhizo-w2-l" class="fill-accent" d="M20 213 C26 213 30 217 30 221 C30 226 26 229 20 229 Z" />
+        <path id="rhizo-w2-l-rim" class="ink detail" fill="none" d="M20 213 C26 213 30 217 30 221 C30 226 26 229 20 229" />
+        <path id="rhizo-w2-r" class="fill-accent" d="M236 213 C224 213 215 216 215 222 C216 227 225 229 236 229 Z" />
+        <path id="rhizo-w2-r-rim" class="ink detail" fill="none" d="M236 213 C224 213 215 216 215 222 C216 227 225 229 236 229" />
+        <path id="rhizo-crumb-l" class="fill-accent ink detail" d="M38 220 C39 215 46 213 53 215 C57 217 58 223 54 226 C48 229 39 227 38 220 Z" />
+        <path id="rhizo-crumb-r" class="fill-accent ink detail" d="M199 193 C200 188 207 186 213 188 C217 190 217 196 213 199 C207 201 199 199 199 193 Z" />
+      </g>
+      <path id="rhizo-crust-l" class="fill" d="M20 174 C27 174 33 173 40 172 L46 165 L54 169 L55 173 C64 171 72 171 80 173 L87 166 L96 170 L97 173 C105 172 112 173 118 174 C96 176 58 176 20 174 Z" />
+      <path id="rhizo-crust-r" class="fill" d="M138 174 C144 173 151 172 159 173 L166 166 L175 170 L176 173 C184 171 192 171 201 173 L208 165 L216 169 L217 172 C223 173 229 174 236 174 C198 176 160 176 138 174 Z" />
+      <path id="rhizo-top-l" class="ink" fill="none" d="M20 174 C27 174 33 173 40 172 L46 165 L54 169 L55 173 C64 171 72 171 80 173 L87 166 L96 170 L97 173 C105 172 112 173 118 174" />
+      <path id="rhizo-top-r" class="ink" fill="none" d="M138 174 C144 173 151 172 159 173 L166 166 L175 170 L176 173 C184 171 192 171 201 173 L208 165 L216 169 L217 172 C223 173 229 174 236 174" />
+      <path id="rhizo-bed-l" class="ink detail" fill="none" d="M20 174 C58 176 96 176 118 174" />
+      <path id="rhizo-bed-r" class="ink detail" fill="none" d="M138 174 C160 176 198 176 236 174" />
+      <path id="rhizo-surface" class="ink" fill="none" d="M118 174 L138 174" />
+      <path id="rhizo-base" class="ink detail" fill="none" d="M20 236 L236 236" />
+    </g>
     <g id="root-system-front">
       <path id="root-front-1" class="fill-deep" d="M123 174 L124 177 L124 179 L125 182 L125 185 L125 188 L125 190 L125 193 L125 196 L125 198 L126 201 L126 204 L126 206 L126 209 L127 206 L127 204 L128 201 L128 199 L129 196 L129 193 L130 191 L130 188 L131 185 L131 182 L132 180 L132 177 L133 174 Z" />
       <path id="root-front-2" class="fill-deep" d="M126 181 L123 183 L120 184 L117 186 L114 187 L111 188 L109 190 L106 191 L103 192 L101 194 L98 195 L96 196 L93 197 L91 199 L94 198 L96 197 L99 196 L102 195 L104 194 L107 193 L110 192 L113 191 L115 190 L118 189 L121 188 L125 187 L128 187 Z" />

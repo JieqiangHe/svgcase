@@ -9,28 +9,32 @@
     .detail { stroke-width:1 }
   </style>
   <g id="soil-drought-cracked">
-    <path id="parched-matrix" class="fill-accent ink" d="M28 82 C42 90 60 90 74 82 L88 83 C108 92 132 92 152 82 L166 83 C184 91 208 90 228 82 L228 208 C228 213 224 216 219 216 L37 216 C32 216 28 213 28 208 Z" />
+    <path id="parched-matrix" class="fill-accent" d="M20 84 C36 84 52 90 68 82 L82 83 C104 92 130 92 150 82 L164 83 C184 91 212 84 236 84 L236 216 L20 216 Z" />
     <g id="curled-crust-plates">
-      <path id="crust-plate-1" class="fill ink detail" d="M30 84 C43 91 59 91 73 84 L71 95 C58 100 44 100 30 94 Z" />
-      <path id="crust-plate-2" class="fill ink detail" d="M89 85 C109 93 131 93 151 84 L148 96 C130 102 110 102 91 96 Z" />
-      <path id="crust-plate-3" class="fill ink detail" d="M167 85 C185 92 207 91 226 84 L226 95 C207 100 186 101 169 96 Z" />
+      <path id="crust-plate-left" class="fill" d="M20 84 C36 84 52 90 68 82 L66 94 C50 99 36 95 20 95 Z" />
+      <path id="crust-seam-left" class="ink detail" fill="none" d="M20 95 C36 95 50 99 66 94 L68 82" />
+      <path id="crust-plate-mid" class="fill ink detail" d="M82 83 C104 92 130 92 150 82 L147 95 C129 101 105 101 84 95 Z" />
+      <path id="crust-plate-right" class="fill" d="M164 83 C184 91 212 84 236 84 L236 95 C212 95 186 100 166 95 Z" />
+      <path id="crust-seam-right" class="ink detail" fill="none" d="M164 83 L166 95 C186 100 212 95 236 95" />
     </g>
     <g id="desiccation-fissures">
-      <path id="fissure-1" class="fill-deep ink detail" d="M73 83 L79 124 L56 158 L77 136 L83 174 L68 204 L88 180 L98 198 L90 166 L89 126 L89 84 Z" />
-      <path id="fissure-2" class="fill-deep ink detail" d="M151 83 L155 128 L128 164 L153 142 L144 208 L160 164 L182 198 L165 150 L164 122 L167 84 Z" />
-      <path id="fissure-3" class="fill-deep ink detail" d="M44 96 L47 130 L37 152 L51 128 L50 97 Z" />
+      <path id="fissure-1" class="fill-deep ink detail" d="M68 82 L75 124 L52 158 L73 136 L79 174 L64 204 L84 180 L94 198 L86 166 L85 126 L82 83 Z" />
+      <path id="fissure-2" class="fill-deep ink detail" d="M150 82 L154 128 L127 164 L152 142 L143 208 L159 164 L181 198 L164 150 L163 122 L164 83 Z" />
+      <path id="fissure-3" class="fill-deep ink detail" d="M38 96 L41 130 L31 152 L45 128 L44 96 Z" />
       <path id="fissure-4" class="fill-deep ink detail" d="M198 97 L202 136 L214 166 L207 134 L205 97 Z" />
-      <path id="fissure-5" class="fill-deep ink detail" d="M116 99 L119 138 L112 162 L123 136 L122 99 Z" />
+      <path id="fissure-5" class="fill-deep ink detail" d="M114 99 L117 138 L110 162 L121 136 L120 99 Z" />
     </g>
     <g id="dry-fractures">
-      <path id="fracture-1" class="ink detail" fill="none" d="M89 124 L118 130 L154 122" />
-      <path id="fracture-2" class="ink detail" fill="none" d="M50 126 L78 122" />
-      <path id="fracture-3" class="ink detail" fill="none" d="M165 126 L201 132" />
-      <path id="fracture-4" class="ink detail" fill="none" d="M36 176 L64 172 L82 174" />
-      <path id="fracture-5" class="ink detail" fill="none" d="M90 168 L118 176 L149 168" />
-      <path id="fracture-6" class="ink detail" fill="none" d="M166 164 L196 172 L222 168" />
-      <path id="fracture-7" class="ink detail" fill="none" d="M106 175 L112 206" />
-      <path id="fracture-8" class="ink detail" fill="none" d="M196 172 L192 206" />
+      <path id="fracture-wrap-l1" class="ink detail" fill="none" d="M20 128 L41 126 L74 122" />
+      <path id="fracture-mid-1" class="ink detail" fill="none" d="M85 124 L116 130 L153 122" />
+      <path id="fracture-wrap-r1" class="ink detail" fill="none" d="M164 125 L202 132 L236 128" />
+      <path id="fracture-wrap-l2" class="ink detail" fill="none" d="M20 172 L52 175 L78 173" />
+      <path id="fracture-mid-2" class="ink detail" fill="none" d="M86 168 L116 176 L148 168" />
+      <path id="fracture-wrap-r2" class="ink detail" fill="none" d="M165 164 L198 174 L236 172" />
+      <path id="fracture-vert-1" class="ink detail" fill="none" d="M106 175 L112 208" />
+      <path id="fracture-vert-2" class="ink detail" fill="none" d="M198 174 L194 208" />
     </g>
+    <path id="surface-horizon" class="ink" fill="none" d="M20 84 C36 84 52 90 68 82 M82 83 C104 92 130 92 150 82 M164 83 C184 91 212 84 236 84" />
+    <path id="subsoil-base" class="ink detail" fill="none" d="M20 216 L236 216" />
   </g>
 </svg>

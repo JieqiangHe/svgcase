@@ -1,6 +1,6 @@
 {
   "id": "soil-saline-alkali",
-  "name": "Saline-Alkali Soil Profile (Compacted Soda-Crust Solonetz)",
+  "name": "Saline-Alkali Soil Tile (Seamless Soda-Crust Solonetz Horizon)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -10,18 +10,20 @@
     "soda-saline-alkali-soil",
     "solonetz",
     "sodic-alkaline-soil",
-    "saline-sodic-soil"
+    "saline-sodic-soil",
+    "tileable-solonetz"
   ],
   "description": {
-    "biology": "Pure 2D pedological cutaway of a **combined soda saline-alkali soil profile** (Solonetz / saline-sodic soil): sealed at the surface by a crystalline **soda-salt efflorescence druse** (`soda-salt-crust`), the dispersive clay matrix (`sodic-matrix`) forms five varied-width dome-topped **columnar prisms** (`columnar-clods`) crowned by **bleached alkali caps** (`bleached-dome-caps`) and loaded with concurrent **`Na+` ionic toxicity** and **high-pH `OH-` (`pH 9+`) alkalinity** (`saline-alkali-ions`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **combined soda saline-alkali soil profile** (Solonetz): sealed by a continuous white crystalline **soda-salt druse** (`soda-salt-crust`), the dispersive matrix (`sodic-matrix`) forms four full interior dome-topped **columnar prisms** plus a split wrap-around fifth column (`columnar-clods`, `bleached-dome-caps`) that fuses across adjacent tiles, loaded with **`pH 9+`, `Na+`, and `OH-`** (`saline-alkali-ions`).",
     "parts": {
-      "sodic-matrix": "Compacted dispersive grey-buff sodic soil matrix.",
-      "columnar-clods": "Five varied-width round-topped vertical columnar clay prisms with cross-joints.",
+      "sodic-matrix": "Open-sided 216 px dispersive sodic soil band (x = 20..236).",
+      "columnar-clods": "Four interior Solonetz dome columns plus one wrap-around column split across x = 20 / 236.",
       "bleached-dome-caps": "Whitish alkali-dispersed silica caps crowning each columnar dome.",
-      "soda-salt-crust": "Thick crystalline Na2CO3/NaHCO3 + NaCl surface efflorescence crust.",
-      "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers."
+      "soda-salt-crust": "Open-sided crystalline Na2CO3/NaHCO3 + NaCl crust docking at (20, 80..93) and (236, 80..93).",
+      "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers.",
+      "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Standardized soda saline-alkali substrate combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
+    "scope": "Repeatable modular soda saline-alkali tile (`Δx = 216 px`) combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
   },
   "palettes": [
     {

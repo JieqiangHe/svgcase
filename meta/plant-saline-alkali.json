@@ -1,6 +1,6 @@
 {
   "id": "plant-saline-alkali",
-  "name": "Saline-Alkali Stressed Plant (Synergistic Necrosis, Chlorosis & Dwarfing)",
+  "name": "Saline-Alkali Stressed Plant (Seamless Synergistic Injury & Dwarfing)",
   "kind": "complex",
   "categories": [
     "abiotic-stress",
@@ -12,9 +12,9 @@
     "combined-salt-alkali-plant"
   ],
   "description": {
-    "biology": "Pure 2D whole-plant dicot phenotype under **synergistic combined saline-alkali stress** (`NaCl + NaHCO3/Na2CO3`): exhibits compacted **internode dwarfing** (`plant-stem`), drooping **basal leaves with wide russet salt-burn necrosis** (`leaf-basal-*`), **dual-damaged middle leaves** combining scorched necrotic tips with chlorotic yellow centers (`leaf-mid-*`), **bleached chlorotic young upper leaves and stunted apex** (`leaf-young-*`, `apical-bud`), and a **severely stunted dark-brown root system** (`root-system-front`, `arrested-root-tips`).",
+    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant dicot phenotype under **synergistic combined saline-alkali stress** (`NaCl + NaHCO3/Na2CO3`): exhibits compacted **internode dwarfing** (`plant-stem`), drooping **basal leaves with wide russet salt-burn necrosis** (`leaf-basal-*`), **dual-damaged middle leaves** combining scorched necrotic tips with chlorotic yellow centers (`leaf-mid-*`), **bleached chlorotic young upper leaves and stunted apex** (`leaf-young-*`, `apical-bud`), and a **severely stunted dark-brown root system** inside a soda-crusted open-sided **rhizosphere strip** (`soil-line`).",
     "parts": {
-      "soil-line": "Undulating saline-alkali soil surface horizon.",
+      "soil-line": "Open-sided 216 px soda saline-alkali rhizosphere horizon (x = 20..236) with wrap-around soda-salt crust and clods.",
       "root-system-front": "Severely stunted and darkened root system.",
       "arrested-root-tips": "Four darkened necrotic root-tip meristem zones.",
       "leaf-basal-left": "Drooping lower-left leaf with severe marginal salt-burn necrosis.",
@@ -26,15 +26,19 @@
       "leaf-young-right": "Dwarfed bleached-yellow chlorotic upper-right leaf.",
       "apical-bud": "Chlorotic growth-inhibited three-primordia shoot apex."
     },
-    "scope": "Synergistic whole-plant phenotype combining the diagnostic symptoms of `plant-salt-necrosis` and `plant-alkali-chlorosis`. Pairs with `cue-saline-alkali` and `soil-saline-alkali`."
+    "scope": "Repeatable modular synergistic phenotype tile (`Δx = 216 px`) combining diagnostic symptoms of `plant-salt-necrosis` and `plant-alkali-chlorosis`. Pairs with `cue-saline-alkali` and `soil-saline-alkali`."
   },
   "palettes": [
     {
       "id": "compound-saline-alkali-injury",
       "name": "Synergistic Salt-Burn & Alkaline-Chlorosis Palette",
-      "rationale": "Dark russet necrotic basal & middle margins (#9c4820 / #b5602c), olive-tan to chlorotic-yellow inner cores (#b5a44c / #e6dc7e), bleached lemon-ivory young leaves (#f7ef9e), and stunted dark-brown roots (#785336 / #422514).",
+      "rationale": "Dark russet necrotic basal & middle margins (#9c4820 / #b5602c), olive-tan to chlorotic-yellow inner cores (#b5a44c / #e6dc7e), bleached lemon-ivory young leaves (#f7ef9e), and stunted dark-brown roots (#785336 / #422514) under white soda crust (#fafcfd).",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#efede6",
+        "rhizo-rim": "#d9d4c7",
+        "rhizo-clods": "#d6d1c3",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
         "root-system-front": "#785336",
         "root-tip-1": "#422514",
         "root-tip-2": "#422514",
@@ -81,7 +85,11 @@
       "name": "Acute Soda-Stress Necrotic & Bleached Palette",
       "rationale": "Severe necrotic brown lower foliage (#823818) and ivory-bleached apex (#fcf7d4).",
       "fills": {
-        "soil-line": "#99856c",
+        "rhizo-band": "#efede6",
+        "rhizo-rim": "#d9d4c7",
+        "rhizo-clods": "#d6d1c3",
+        "rhizo-crust-l": "#fafcfd",
+        "rhizo-crust-r": "#fafcfd",
         "root-system-front": "#6b482e",
         "root-tip-1": "#361d0e",
         "root-tip-2": "#361d0e",
