@@ -10,18 +10,19 @@
 
     .c1 { fill:#f3e8d2 }
     .c2 { fill:#8ac998 }
-    .c3 { fill:#f6d878 }
+    .c3 { fill:#f2cf66 }
+    .s1 { stroke:#9a7420 }
   </style>
   <g id="stamen">
-    <path id="filament" class="c1 ink" d="M121 112 H135 C135 156 137 196 140 230 H116 C119 196 121 156 121 112 Z" />
-    <path id="connective" class="c2 ink" d="M121 40 C123 35 133 35 135 40 V116 C133 121 123 121 121 116 Z" />
+    <path id="filament" class="c1 ink" d="M121 230 L137 230 C134 198 131 166 132 132 C132 122 133 114 134 106 L124 106 C124 114 124 122 124 132 C124 166 123 198 121 230 Z" />
+    <path id="connective" class="c2 ink detail" d="M122 44 Q128 38 134 44 C135 66 135 90 134 112 Q128 116 122 112 C121 90 121 66 122 44 Z" />
     <g id="anther-thecae">
-      <path id="theca-left" class="c3 ink" d="M121 44 C114 28 96 24 88 38 C80 54 80 94 88 112 C96 126 114 124 121 110 Z" />
-      <path id="theca-right" class="c3 ink" d="M135 44 C142 28 160 24 168 38 C176 54 176 94 168 112 C160 126 142 124 135 110 Z" />
+      <path id="theca-left" class="c3 ink" d="M123 44 C119 31 104 26 94 34 C82 44 80 68 83 90 C86 108 98 121 111 119 C118 118 122 111 123 102 C122 82 122 62 123 44 Z" />
+      <path id="theca-right" class="c3 ink" d="M133 44 C137 31 152 26 162 34 C174 44 176 68 173 90 C170 108 158 121 145 119 C138 118 134 111 133 102 C134 82 134 62 133 44 Z" />
     </g>
     <g id="dehiscence-grooves">
-      <path id="stomium-left" class="ink detail" fill="none" d="M98 38 C93 60 93 90 98 112" />
-      <path id="stomium-right" class="ink detail" fill="none" d="M158 38 C163 60 163 90 158 112" />
+      <path id="stomium-left" class="ink detail s1" fill="none" d="M104 31 C96 54 96 92 106 118" />
+      <path id="stomium-right" class="ink detail s1" fill="none" d="M152 31 C160 54 160 92 150 118" />
     </g>
   </g>
 </svg>

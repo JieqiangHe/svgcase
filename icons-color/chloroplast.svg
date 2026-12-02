@@ -17,43 +17,39 @@
     .c7 { fill:#e9c46a }
   </style>
   <g id="chloroplast">
-    <!-- Outer plastid envelope membrane (pure 2D lens cross-section) -->
-    <path id="outer-envelope" class="c1 ink" d="M22 128 C22 70 68 48 128 48 C188 48 234 70 234 128 C234 186 188 208 128 208 C68 208 22 186 22 128 Z" />
-
-    <!-- Inner plastid envelope membrane enclosing chloroplast stroma -->
-    <path id="inner-envelope-stroma" class="c2 ink" d="M32 128 C32 78 74 58 128 58 C182 58 224 78 224 128 C224 178 182 198 128 198 C74 198 32 178 32 128 Z" />
-
-    <!-- Stroma lamellae (fret thylakoid bridges tucked cleanly behind grana via Painter's Algorithm) -->
+    <path id="outer-envelope" class="c1 ink" d="M128 50 C190 50 234 84 234 128 C234 172 190 206 128 206 C66 206 22 172 22 128 C22 84 66 50 128 50 Z" />
+    <path id="inner-envelope-stroma" class="c2 ink detail" d="M128 60 C183 60 223 90 223 128 C223 166 183 196 128 196 C73 196 33 166 33 128 C33 90 73 60 128 60 Z" />
     <g id="stroma-lamellae">
-      <rect id="stroma-lamella-1" class="c3 ink" x="86" y="106" width="30" height="8" rx="4" />
-      <rect id="stroma-lamella-2" class="c3 ink" x="142" y="118" width="30" height="8" rx="4" />
+      <path id="lamella-1" class="c3 ink detail" d="M72 106 Q102 100 130 104 L130 112 Q102 108 72 114 Z" />
+      <path id="lamella-2" class="c3 ink detail" d="M72 132 Q102 138 130 134 L130 142 Q102 146 72 140 Z" />
+      <path id="lamella-3" class="c3 ink detail" d="M128 96 Q156 102 184 106 L184 114 Q156 110 128 104 Z" />
+      <path id="lamella-4" class="c3 ink detail" d="M128 122 Q156 126 184 128 L184 136 Q156 134 128 130 Z" />
     </g>
-
-    <!-- Three side-profile grana stacks of rounded-capsule thylakoid discs (ZERO 2.5D ellipses!) -->
     <g id="granum-1">
-      <rect id="granum-1-sac-1" class="c4 ink" x="52" y="92" width="42" height="12" rx="6" />
-      <rect id="granum-1-sac-2" class="c4 ink" x="52" y="104" width="42" height="12" rx="6" />
-      <rect id="granum-1-sac-3" class="c4 ink" x="52" y="116" width="42" height="12" rx="6" />
-      <rect id="granum-1-sac-4" class="c4 ink" x="52" y="128" width="42" height="12" rx="6" />
+      <rect id="g1-thylakoid-1" class="c4 ink detail" x="55" y="96" width="38" height="10" rx="5" />
+      <rect id="g1-thylakoid-2" class="c4 ink detail" x="52" y="108" width="44" height="10" rx="5" />
+      <rect id="g1-thylakoid-3" class="c4 ink detail" x="52" y="120" width="44" height="10" rx="5" />
+      <rect id="g1-thylakoid-4" class="c4 ink detail" x="55" y="132" width="38" height="10" rx="5" />
     </g>
     <g id="granum-2">
-      <rect id="granum-2-sac-1" class="c4 ink" x="108" y="80" width="42" height="12" rx="6" />
-      <rect id="granum-2-sac-2" class="c4 ink" x="108" y="92" width="42" height="12" rx="6" />
-      <rect id="granum-2-sac-3" class="c4 ink" x="108" y="104" width="42" height="12" rx="6" />
-      <rect id="granum-2-sac-4" class="c4 ink" x="108" y="116" width="42" height="12" rx="6" />
-      <rect id="granum-2-sac-5" class="c4 ink" x="108" y="128" width="42" height="12" rx="6" />
+      <rect id="g2-thylakoid-1" class="c4 ink detail" x="108" y="80" width="40" height="10" rx="5" />
+      <rect id="g2-thylakoid-2" class="c4 ink detail" x="105" y="92" width="46" height="10" rx="5" />
+      <rect id="g2-thylakoid-3" class="c4 ink detail" x="104" y="104" width="48" height="10" rx="5" />
+      <rect id="g2-thylakoid-4" class="c4 ink detail" x="105" y="116" width="46" height="10" rx="5" />
+      <rect id="g2-thylakoid-5" class="c4 ink detail" x="108" y="128" width="40" height="10" rx="5" />
     </g>
     <g id="granum-3">
-      <rect id="granum-3-sac-1" class="c4 ink" x="164" y="92" width="42" height="12" rx="6" />
-      <rect id="granum-3-sac-2" class="c4 ink" x="164" y="104" width="42" height="12" rx="6" />
-      <rect id="granum-3-sac-3" class="c4 ink" x="164" y="116" width="42" height="12" rx="6" />
-      <rect id="granum-3-sac-4" class="c4 ink" x="164" y="128" width="42" height="12" rx="6" />
+      <rect id="g3-thylakoid-1" class="c4 ink detail" x="163" y="98" width="38" height="10" rx="5" />
+      <rect id="g3-thylakoid-2" class="c4 ink detail" x="161" y="110" width="42" height="10" rx="5" />
+      <rect id="g3-thylakoid-3" class="c4 ink detail" x="161" y="122" width="42" height="10" rx="5" />
+      <rect id="g3-thylakoid-4" class="c4 ink detail" x="164" y="134" width="36" height="10" rx="5" />
     </g>
-
-    <!-- Stromal inclusions: lenticular starch grain, closed circular cpDNA ring, and plastoglobules -->
-    <ellipse id="starch-granule" class="c5 ink" cx="84" cy="166" rx="26" ry="11" />
-    <path id="cpdna-ring" class="c6 ink" fill-rule="evenodd" d="M152 153 A13 13 0 1 1 152 179 A13 13 0 1 1 152 153 Z M152 158 A8 8 0 1 0 152 174 A8 8 0 1 0 152 158 Z" />
-    <circle id="plastoglobule-1" class="c7 ink" cx="186" cy="162" r="5" />
-    <circle id="plastoglobule-2" class="c7 ink" cx="198" cy="152" r="4" />
+    <path id="starch-granule" class="c5 ink detail" d="M70 164 C70 154 88 150 103 154 C114 157 116 169 106 175 C94 181 70 176 70 164 Z" />
+    <g id="cpdna-ring">
+      <circle id="cpdna-outer" class="c6 ink detail" cx="152" cy="166" r="11" />
+      <circle id="cpdna-inner" class="c6 ink detail" cx="152" cy="166" r="6" />
+    </g>
+    <circle id="plastoglobule-1" class="c7 ink detail" cx="182" cy="164" r="4" />
+    <circle id="plastoglobule-2" class="c7 ink detail" cx="195" cy="154" r="3" />
   </g>
 </svg>

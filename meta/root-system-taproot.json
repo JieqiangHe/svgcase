@@ -14,16 +14,16 @@
     "root-architecture"
   ],
   "description": {
-    "biology": "Organ-scale 2D longitudinal profile of a canonical eudicot **taproot system** (such as *Arabidopsis thaliana* or *Brassica*): a smoothly tapering **primary root** (`primary-root`) descending from a proximal stem-junction cut encloses a central **vascular stele** (`vascular-stele`) terminating above the apical **root cap** (`root-cap`). Three **lateral roots** (`lateral-roots`) originate endogenously from the pericycle margin of the stele above the maturation zone, emerge through the cortex, curve outward and gravitropically downward, and terminate in **lateral root caps** (`lateral-root-caps`). Closed tubular **root hairs** (`root-hairs`) occupy the differentiation zone behind the elongation region, lengthening progressively away from the root tip.",
+    "biology": "Pure 2D whole-organ vertical profile of a generalized **dicot taproot system**: a tapering, subtly sinuous **primary root** descends from a cut basal collar to a flush streamlined **root cap**, containing a central **vascular stele**. Six acropetally graduated **primary lateral roots** (oldest and longest near the crown, progressively shorter downward) emerge endogenously from the stele and branch into fine **secondary rootlets** tapering to hair-fine living tips. Below the lateral-root zone, delicate maturation-zone **root hairs** radiate along the primary root.",
     "parts": {
-      "primary-root": "Smoothly tapering main vertical taproot body with a flat stem-proximal cut.",
-      "vascular-stele": "Central vascular cylinder terminating cleanly above the root cap.",
-      "root-cap": "Apical protective root cap sheathing the primary root tip.",
-      "lateral-roots": "Three endogenous lateral roots (`lateral-root-1`..`3`) initiating from the stele above the root-hair zone and curving outward and downward.",
-      "lateral-root-caps": "Apical protective root caps (`lateral-cap-1`..`3`) sheathing each lateral root tip.",
-      "root-hairs": "Maturation-zone epidermal root hairs rendered as delicate, closed tapering tubular projections increasing in length acropetally away from the root tip with subtle organic curvature."
+      "primary-root": "Gracefully tapering dominant central taproot descending from the cut shoot-root collar to the meristematic apex.",
+      "vascular-stele": "Slender central vascular cylinder running down the core of the primary root and terminating above the root cap.",
+      "lateral-roots": "Six acropetally graduated primary lateral roots emerging from the stele and tapering to hair-fine tips.",
+      "secondary-roots": "Twelve fine second-order branch rootlets arising from the older lateral roots to establish hierarchical root architecture.",
+      "root-hairs": "Delicate 1D maturation-zone epidermal root hairs radiating along the lower primary root above the elongation zone.",
+      "root-cap": "Flush streamlined protective root cap sheathing the primary root meristematic tip."
     },
-    "scope": "Organ-scale taproot architecture without tissue-layer subdivision (epidermis, cortex, endodermis, and xylem/phloem separation are depicted in `root-tip-longitudinal` and `root-cross-section-dicot`). Pairs with monocot `root-system-fibrous`."
+    "scope": "Includes organ-scale taproot architecture (primary root, stele, multi-order lateral roots, fine maturation-zone root hairs, and streamlined primary root cap). Excludes cellular tissue layers (see root-tip-longitudinal and root-cross-section-dicot) and fibrous monocot systems (see root-system-fibrous)."
   },
   "palettes": [
     {
@@ -33,10 +33,10 @@
       "fills": {
         "primary-root": "#f1e6d0",
         "vascular-stele": "#d9b45f",
-        "root-cap": "#c9a27a",
         "lateral-roots": "#f1e6d0",
-        "lateral-root-caps": "#c9a27a",
-        "root-hairs": "#fbf7ee"
+        "secondary-roots": "#f5ecda",
+        "root-hairs": "#7c6a52",
+        "root-cap": "#c9a27a"
       }
     }
   ],

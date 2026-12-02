@@ -9,30 +9,27 @@
     .detail { stroke-width:1 }
   </style>
   <g id="pistil-longitudinal">
-    <path id="receptacle-base" class="fill-deep ink" d="M98 214 H158 C158 224 146 230 128 230 C110 230 98 224 98 214 Z" />
-    <g id="stigma-papillae">
-      <path id="papilla-1" class="fill ink" d="M94 42 C90 32 95 26 101 28 C105 30 105 36 104 42 Z" />
-      <path id="papilla-2" class="fill ink" d="M108 38 C106 28 112 22 118 25 C121 28 120 34 119 39 Z" />
-      <path id="papilla-3" class="fill ink" d="M123 39 C123 28 128 24 133 28 C134 32 133 36 133 39 Z" />
-      <path id="papilla-4" class="fill ink" d="M137 39 C136 34 135 28 138 25 C144 22 150 28 148 38 Z" />
-      <path id="papilla-5" class="fill ink" d="M152 42 C151 36 151 30 155 28 C161 26 166 32 162 42 Z" />
-    </g>
-    <path id="ovary-style-wall" class="fill-accent ink" d="M92 46 C92 36 112 34 128 40 C144 34 164 36 164 46 C164 58 148 64 142 74 V112 C164 124 176 150 174 178 C172 200 154 216 128 216 C102 216 84 200 82 178 C80 150 92 124 114 112 V74 C108 64 92 58 92 46 Z" />
-    <path id="stigma-cap" class="fill ink" d="M94 46 C94 37 112 35 128 41 C144 35 162 37 162 46 C162 56 146 61 128 60 C110 61 94 56 94 46 Z" />
-    <path id="transmitting-tract" class="fill ink" d="M121 60 H135 V122 H121 Z" />
-    <path id="ovary-locule" class="fill ink" d="M128 122 C150 128 162 150 160 176 C158 194 146 204 128 204 C110 204 98 194 96 176 C94 150 106 128 128 122 Z" />
-    <rect id="placenta" class="fill-accent ink" x="123" y="132" width="10" height="72" rx="4" />
+    <path id="receptacle" class="fill-deep ink" d="M100 202 C108 211 148 211 156 202 C154 212 145 218 139 221 L139 230 L117 230 L117 221 C111 218 102 212 100 202 Z" />
+    <path id="carpel-wall" class="fill-accent ink" d="M113 56 Q128 60 143 56 C140 76 140 96 146 112 C164 128 176 146 176 168 C176 194 156 212 128 212 C100 212 80 194 80 168 C80 146 92 128 110 112 C116 96 116 76 113 56 Z" />
+    <path id="transmitting-tract" class="fill ink detail" d="M121 58 Q128 60 135 58 C133 76 133 98 134 118 Q128 122 122 118 C123 98 123 76 121 58 Z" />
+    <path id="ovary-locule" class="fill ink detail" d="M128 118 C149 124 164 144 164 168 C164 188 148 200 128 200 C108 200 92 188 92 168 C92 144 107 124 128 118 Z" />
+    <path id="placenta" class="fill-accent ink detail" d="M124 119 Q128 120 132 119 C131 142 131 174 133 199 Q128 200 123 199 C125 174 125 142 124 119 Z" />
     <g id="funiculi">
-      <path id="funiculus-1" class="fill-accent ink" d="M123 148 L113 146 V152 L123 153 Z" />
-      <path id="funiculus-2" class="fill-accent ink" d="M133 148 L143 146 V152 L133 153 Z" />
-      <path id="funiculus-3" class="fill-accent ink" d="M123 176 L113 174 V180 L123 181 Z" />
-      <path id="funiculus-4" class="fill-accent ink" d="M133 176 L143 174 V180 L133 181 Z" />
+      <path id="funiculus-1" class="ink detail" fill="none" d="M125 144 Q118 142 115 147" />
+      <path id="funiculus-2" class="ink detail" fill="none" d="M125 172 Q117 170 113 175" />
+      <path id="funiculus-3" class="ink detail" fill="none" d="M131 144 Q138 142 141 147" />
+      <path id="funiculus-4" class="ink detail" fill="none" d="M131 172 Q139 170 143 175" />
     </g>
     <g id="ovules">
-      <ellipse id="ovule-1" class="fill-deep ink" cx="108" cy="150" rx="9" ry="7" />
-      <ellipse id="ovule-2" class="fill-deep ink" cx="148" cy="150" rx="9" ry="7" />
-      <ellipse id="ovule-3" class="fill-deep ink" cx="108" cy="178" rx="9" ry="7" />
-      <ellipse id="ovule-4" class="fill-deep ink" cx="148" cy="178" rx="9" ry="7" />
+      <path id="ovule-1" class="fill-deep ink detail" d="M115 144 C107 141 100 147 101 154 C102 160 110 162 116 158 C120 155 120 147 115 144 Z" />
+      <path id="ovule-2" class="fill-deep ink detail" d="M114 172 C105 169 98 175 99 182 C100 189 109 191 116 186 C120 183 119 175 114 172 Z" />
+      <path id="ovule-3" class="fill-deep ink detail" d="M141 144 C149 141 156 147 155 154 C154 160 146 162 140 158 C136 155 136 147 141 144 Z" />
+      <path id="ovule-4" class="fill-deep ink detail" d="M142 172 C151 169 158 175 157 182 C156 189 147 191 140 186 C136 183 137 175 142 172 Z" />
+      <ellipse id="ovule-sac-1" class="fill ink detail" cx="109" cy="152" rx="4" ry="3" />
+      <ellipse id="ovule-sac-2" class="fill ink detail" cx="108" cy="180" rx="4" ry="3" />
+      <ellipse id="ovule-sac-3" class="fill ink detail" cx="147" cy="152" rx="4" ry="3" />
+      <ellipse id="ovule-sac-4" class="fill ink detail" cx="148" cy="180" rx="4" ry="3" />
     </g>
+    <path id="stigma" class="fill-accent ink" d="M113 56 C104 53 96 47 95 40 C94 34 99 31 104 33 C105 27 112 25 117 29 C120 25 125 27 128 32 C131 27 136 25 139 29 C144 25 151 27 152 33 C157 31 162 34 161 40 C160 47 152 53 143 56 Q128 60 113 56 Z" />
   </g>
 </svg>

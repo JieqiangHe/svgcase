@@ -13,17 +13,17 @@
     "cotyledons-hypocotyl"
   ],
   "description": {
-    "biology": "Pure 2D vertical profile of a light-grown (photomorphogenic) epigeal **dicot seedling** (such as *Arabidopsis thaliana*): two fully expanded, open petiolate **cotyledons** flank a small central **shoot apex bud** atop a straight, upright **hypocotyl** that transitions smoothly into a tapering **primary root** bearing two short **lateral roots**, maturation-zone closed tubular **root hairs**, and an apical **root cap**.",
+    "biology": "Pure 2D vertical profile of a light-grown (photomorphogenic) epigeal **dicot seedling** (such as *Arabidopsis thaliana*): two expanded, gently cupped petiolate **cotyledons** with delicate central midribs flank paired nascent true-leaf primordia (**shoot apex bud**) atop a slender upright **hypocotyl**. The hypocotyl transitions flush and smoothly at the collet into a gracefully tapering **primary root** bearing acropetally graduated **lateral roots**, fine secondary forklets, wispy maturation-zone **root hairs**, and a streamlined apical **root cap**.",
     "parts": {
-      "cotyledons": "Paired expanded petiolate photosynthetic cotyledons (`cotyledon-left`, `cotyledon-right`).",
-      "shoot-apex-bud": "Small emerging apical shoot meristem bud between the cotyledon petioles.",
-      "hypocotyl": "Straight upright light-inhibited embryonic stem meeting the root smoothly.",
-      "primary-root": "Tapering primary taproot axis descending from the hypocotyl junction.",
-      "lateral-roots": "Two short emerging lateral roots (`lateral-root-1`, `lateral-root-2`).",
-      "root-hairs": "Closed tubular root hairs (`root-hair-1`..`6`) along the maturation zone behind the root tip.",
-      "root-cap": "Apical root cap sheathing the primary root tip."
+      "cotyledons": "Paired expanded photomorphogenic obovate cotyledons with slender petioles and delicate central midrib veins.",
+      "shoot-apex-bud": "Paired nascent true-leaf primordia emerging cleanly from the shoot apical meristem axil.",
+      "hypocotyl": "Slender upright embryonic stem axis connecting the cotyledonary node smoothly to the root collet.",
+      "primary-root": "Gracefully sinuous tapering radicle/primary root flowing seamlessly from the hypocotyl base.",
+      "lateral-roots": "Four acropetally graduated tapering lateral roots with two delicate second-order branchlets.",
+      "root-hairs": "Delicate 1D maturation-zone epidermal root hairs radiating along the primary root.",
+      "root-cap": "Flush streamlined apical root cap protecting the primary root meristem."
     },
-    "scope": "Photomorphogenic (light-grown) dicot seedling. Dark-grown skotomorphogenic/etiolated seedlings (`seedling-dicot-dark` with apical hook and closed cotyledons) and monocot seedlings (`seedling-monocot`) belong to separate future icons. Pairs with `seed-arabidopsis-longitudinal` and `root-system-taproot`."
+    "scope": "Includes light-grown epigeal dicot seedling morphology. Excludes dark-grown etiolated seedlings (apical hook, closed cotyledons; reserved for seedling-dicot-dark) and monocot seedlings."
   },
   "palettes": [
     {
@@ -31,12 +31,20 @@
       "name": "Botanical Photomorphogenic Seedling Palette",
       "rationale": "Chlorophyll-green open cotyledons (#8ac998), deep green shoot bud (#5a9e6f), pale green hypocotyl (#b0dbb9), warm root cream primary/lateral roots (#f1e6d0), and earthy tan root cap (#c9a27a).",
       "fills": {
-        "cotyledons": "#8ac998",
+        "cotyledon-left": "#8ac998",
+        "cotyledon-right": "#8ac998",
+        "cotyledon-vein-left": "#3f7350",
+        "cotyledon-vein-right": "#3f7350",
         "shoot-apex-bud": "#5a9e6f",
         "hypocotyl": "#b0dbb9",
         "primary-root": "#f1e6d0",
-        "lateral-roots": "#f1e6d0",
-        "root-hairs": "#fbf7ee",
+        "lateral-root-1": "#f1e6d0",
+        "lateral-root-2": "#f1e6d0",
+        "lateral-root-3": "#f1e6d0",
+        "lateral-root-4": "#f1e6d0",
+        "lateral-branch-1": "#7c6a52",
+        "lateral-branch-2": "#7c6a52",
+        "root-hairs": "#7c6a52",
         "root-cap": "#c9a27a"
       }
     }

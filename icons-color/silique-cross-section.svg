@@ -9,37 +9,37 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#f8faf5 }
-    .c2 { fill:#8ac998 }
-    .c3 { fill:#f6d878 }
-    .c4 { fill:#f3e8d2 }
-    .c5 { fill:#5a9e6f }
-    .c6 { fill:#e8d5a8 }
-    .c7 { fill:#c9a27a }
+    .c2 { fill:#f3e8d2 }
+    .c3 { fill:#e8d5a8 }
+    .c4 { fill:#c9a27a }
+    .c5 { fill:#8ac998 }
+    .c6 { fill:#f6d878 }
+    .c7 { fill:#5a9e6f }
   </style>
   <g id="silique-cross-section">
-    <ellipse id="locule-cavity" class="c1 ink" cx="128" cy="128" rx="92" ry="72" />
-    <g id="valves">
-      <path id="valve-left" class="c2 ink" d="M108 50 C58 56 26 88 26 128 C26 168 58 200 108 206 L112 190 C70 184 44 160 44 128 C44 96 70 72 112 66 Z" />
-      <path id="valve-right" class="c2 ink" d="M148 50 C198 56 230 88 230 128 C230 168 198 200 148 206 L144 190 C186 184 212 160 212 128 C212 96 186 72 144 66 Z" />
-    </g>
-    <g id="dehiscence-zones">
-      <polygon id="dehiscence-zone-1" class="c3 ink" points="108,50 116,49 119,65 112,66" />
-      <polygon id="dehiscence-zone-2" class="c3 ink" points="140,49 148,50 144,66 137,65" />
-      <polygon id="dehiscence-zone-3" class="c3 ink" points="112,190 119,191 116,207 108,206" />
-      <polygon id="dehiscence-zone-4" class="c3 ink" points="137,191 144,190 148,206 140,207" />
-    </g>
-    <rect id="false-septum" class="c4 ink" x="124" y="64" width="8" height="128" />
-    <g id="repla">
-      <path id="replum-top" class="c5 ink" d="M116 49 Q128 45 140 49 L137 66 Q128 69 119 66 Z" />
-      <path id="replum-bottom" class="c5 ink" d="M119 190 Q128 187 137 190 L140 207 Q128 211 116 207 Z" />
-    </g>
+    <path id="locule-cavity" class="c1" d="M128 66 C176 62 214 88 214 128 C214 168 176 194 128 190 C80 194 42 168 42 128 C42 88 80 62 128 66 Z" />
+    <path id="false-septum" class="c2 ink detail" d="M122 68 Q128 69 134 68 C131 86 131 170 134 188 Q128 187 122 188 C125 170 125 86 122 68 Z" />
     <g id="funiculi">
-      <path id="funiculus-left" class="c6 ink" d="M120 66 C108 76 100 88 94 104 L102 108 C108 94 114 82 124 74 Z" />
-      <path id="funiculus-right" class="c6 ink" d="M136 190 C148 180 156 168 162 152 L154 148 C148 162 142 174 132 182 Z" />
+      <path id="funiculus-left" class="c3 ink detail" d="M122 72 C113 84 102 98 94 114 L99 117 C107 101 117 88 125 76 Z" />
+      <path id="funiculus-right" class="c3 ink detail" d="M134 184 C143 172 154 158 162 142 L157 139 C149 155 139 168 131 180 Z" />
     </g>
     <g id="seeds">
-      <ellipse id="seed-left" class="c7 ink" cx="84" cy="128" rx="22" ry="28" />
-      <ellipse id="seed-right" class="c7 ink" cx="172" cy="128" rx="22" ry="28" />
+      <path id="seed-left" class="c4 ink" d="M87 104 C102 104 110 116 109 131 C108 147 97 156 84 155 C70 154 62 142 64 127 C66 113 75 104 87 104 Z" />
+      <path id="seed-right" class="c4 ink" d="M169 152 C154 152 146 140 147 125 C148 109 159 100 172 101 C186 102 194 114 192 129 C190 143 181 152 169 152 Z" />
+    </g>
+    <g id="valves">
+      <path id="valve-left" class="c5 ink" d="M112 52 C64 52 26 84 26 128 C26 172 64 204 112 204 L114 190 C74 190 42 164 42 128 C42 92 74 66 114 66 Z" />
+      <path id="valve-right" class="c5 ink" d="M144 52 C192 52 230 84 230 128 C230 172 192 204 144 204 L142 190 C182 190 214 164 214 128 C214 92 182 66 142 66 Z" />
+    </g>
+    <g id="dehiscence-zones">
+      <path id="dehiscence-tl" class="c6 ink detail" d="M112 52 L120 54 L121 67 L114 66 Z" />
+      <path id="dehiscence-tr" class="c6 ink detail" d="M144 52 L136 54 L135 67 L142 66 Z" />
+      <path id="dehiscence-bl" class="c6 ink detail" d="M112 204 L120 202 L121 189 L114 190 Z" />
+      <path id="dehiscence-br" class="c6 ink detail" d="M144 204 L136 202 L135 189 L142 190 Z" />
+    </g>
+    <g id="repla">
+      <path id="replum-top" class="c7 ink" d="M120 54 Q128 56 136 54 L135 68 Q128 70 121 68 Z" />
+      <path id="replum-bottom" class="c7 ink" d="M120 202 Q128 200 136 202 L135 188 Q128 186 121 188 Z" />
     </g>
   </g>
 </svg>

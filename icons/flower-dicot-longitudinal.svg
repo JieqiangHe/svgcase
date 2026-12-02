@@ -10,30 +10,34 @@
   </style>
   <g id="flower-dicot-longitudinal">
     <g id="petals">
-      <path id="petal-left" class="fill ink" d="M112 178 C78 164 46 130 34 86 C30 68 42 54 58 60 C82 70 100 108 114 166 Z" />
-      <path id="petal-right" class="fill ink" d="M144 178 C178 164 210 130 222 86 C226 68 214 54 198 60 C174 70 156 108 142 166 Z" />
+      <path id="petal-left" class="fill ink" d="M110 184 C84 176 54 146 40 106 C30 78 40 50 60 50 C82 50 102 82 114 132 C117 152 116 172 110 184 Z" />
+      <path id="petal-right" class="fill ink" d="M146 184 C172 176 202 146 216 106 C226 78 216 50 196 50 C174 50 154 82 142 132 C139 152 140 172 146 184 Z" />
+      <path id="petal-vein-left" class="ink detail" fill="none" d="M108 178 C88 148 70 112 58 76" />
+      <path id="petal-vein-right" class="ink detail" fill="none" d="M148 178 C168 148 186 112 198 76" />
     </g>
-    <g id="sepals">
-      <path id="sepal-left" class="fill-accent ink" d="M112 184 C84 188 54 182 36 164 C52 158 82 162 110 174 Z" />
-      <path id="sepal-right" class="fill-accent ink" d="M144 184 C172 188 202 182 220 164 C204 158 174 162 146 174 Z" />
-    </g>
-    <path id="pedicel" class="fill-accent ink" d="M120 190 H136 V232 H120 Z" />
-    <path id="receptacle" class="fill-accent ink" d="M104 178 C108 170 148 170 152 178 C150 188 140 194 128 194 C116 194 106 188 104 178 Z" />
     <g id="stamens">
-      <path id="filament-left" class="fill ink" d="M108 174 C96 144 86 112 84 82 L90 82 C92 110 102 142 114 174 Z" />
-      <path id="anther-left" class="fill-deep ink" d="M76 66 C76 56 84 54 87 60 C90 54 98 56 98 66 C98 78 92 84 87 82 C82 84 76 78 76 66 Z" />
-      <path id="filament-right" class="fill ink" d="M148 174 C160 144 170 112 172 82 L166 82 C164 110 154 142 142 174 Z" />
-      <path id="anther-right" class="fill-deep ink" d="M158 66 C158 56 166 54 169 60 C172 54 180 56 180 66 C180 78 174 84 169 82 C164 84 158 78 158 66 Z" />
+      <path id="filament-left" class="fill ink detail" d="M113 183 C102 156 91 124 85 90 L91 89 C97 122 108 154 118 182 Z" />
+      <path id="filament-right" class="fill ink detail" d="M143 183 C154 156 165 124 171 90 L165 89 C159 122 148 154 138 182 Z" />
+      <path id="anther-left" class="fill-deep ink" d="M83 91 C75 88 71 76 76 66 C80 59 87 61 89 67 C93 61 100 62 102 70 C104 80 97 91 90 92 Q86 93 83 91 Z" />
+      <path id="anther-cleft-left" class="ink detail" fill="none" d="M89 67 Q88 79 87 91" />
+      <path id="anther-right" class="fill-deep ink" d="M173 91 C181 88 185 76 180 66 C176 59 169 61 167 67 C163 61 156 62 154 70 C152 80 159 91 166 92 Q170 93 173 91 Z" />
+      <path id="anther-cleft-right" class="ink detail" fill="none" d="M167 67 Q168 79 169 91" />
     </g>
     <g id="pistil">
-      <path id="pistil-body" class="fill-accent ink" d="M128 48 C134 54 134 84 134 108 C148 118 154 136 152 154 C150 168 140 176 128 176 C116 176 106 168 104 154 C102 136 108 118 122 108 C122 84 122 54 128 48 Z" />
-      <path id="stigma" class="fill ink" d="M112 42 C112 34 122 32 128 38 C134 32 144 34 144 42 C144 50 136 54 128 52 C120 54 112 50 112 42 Z" />
-      <path id="ovary-cavity" class="fill ink" d="M128 118 C140 124 144 140 142 154 C140 164 134 168 128 168 C122 168 116 164 114 154 C112 140 116 124 128 118 Z" />
-      <rect id="placenta" class="fill-accent ink" x="125" y="126" width="6" height="40" rx="2" />
-      <ellipse id="ovule-1" class="fill-deep ink" cx="120" cy="137" rx="5" ry="4" />
-      <ellipse id="ovule-2" class="fill-deep ink" cx="136" cy="137" rx="5" ry="4" />
-      <ellipse id="ovule-3" class="fill-deep ink" cx="120" cy="153" rx="5" ry="4" />
-      <ellipse id="ovule-4" class="fill-deep ink" cx="136" cy="153" rx="5" ry="4" />
+      <path id="pistil-body" class="fill-accent ink" d="M120 56 Q128 59 136 56 C134 76 135 96 140 112 C152 124 158 139 158 155 C158 175 146 188 128 188 C110 188 98 175 98 155 C98 139 104 124 116 112 C121 96 122 76 120 56 Z" />
+      <path id="ovary-cavity" class="fill ink detail" d="M128 119 C142 124 150 138 150 155 C150 170 140 179 128 179 C116 179 106 170 106 155 C106 138 114 124 128 119 Z" />
+      <path id="placenta" class="fill-accent ink detail" d="M126 120 Q128 121 130 120 L131 178 Q128 179 125 178 Z" />
+      <path id="ovule-1" class="fill-deep ink detail" d="M122 138 C116 136 111 140 112 145 C113 150 119 151 123 148 C126 146 126 140 122 138 Z" />
+      <path id="ovule-2" class="fill-deep ink detail" d="M121 157 C115 155 110 160 111 165 C112 170 119 171 123 168 C126 165 125 159 121 157 Z" />
+      <path id="ovule-3" class="fill-deep ink detail" d="M134 138 C140 136 145 140 144 145 C143 150 137 151 133 148 C130 146 130 140 134 138 Z" />
+      <path id="ovule-4" class="fill-deep ink detail" d="M135 157 C141 155 146 160 145 165 C144 170 137 171 133 168 C130 165 131 159 135 157 Z" />
+      <path id="stigma" class="fill-accent ink" d="M120 56 C113 54 107 49 107 43 C107 37 112 35 117 37 C120 33 125 34 128 38 C131 34 136 33 139 37 C144 35 149 37 149 43 C149 49 143 54 136 56 Q128 59 120 56 Z" />
     </g>
+    <g id="sepals">
+      <path id="sepal-left" class="fill-accent ink" d="M104 188 C84 182 56 172 34 166 C44 182 68 194 96 196 C101 196 104 193 104 188 Z" />
+      <path id="sepal-right" class="fill-accent ink" d="M152 188 C172 182 200 172 222 166 C212 182 188 194 160 196 C155 196 152 193 152 188 Z" />
+    </g>
+    <path id="pedicel" class="fill-accent ink" d="M120 198 Q128 202 136 198 C135 210 135 220 136 232 L120 232 C121 220 121 210 120 198 Z" />
+    <path id="receptacle" class="fill-accent ink" d="M96 184 C106 180 150 180 160 184 C156 196 144 203 128 203 C112 203 100 196 96 184 Z" />
   </g>
 </svg>
