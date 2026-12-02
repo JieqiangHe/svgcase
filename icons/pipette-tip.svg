@@ -9,13 +9,20 @@
     .detail { stroke-width:1 }
   </style>
   <g id="pipette-tip">
-    <path id="tip-body" class="fill ink" d="M104 42 H152 L147 92 C143 138 136 188 131 230 H125 C120 188 113 138 109 92 Z" />
-    <path id="collar-band" class="fill-accent ink" d="M104 42 H152 L150 62 H106 Z" />
-    <rect id="tip-rim" class="fill-accent ink" x="98" y="30" width="60" height="12" rx="4" />
+    <path id="tip-body" class="fill ink" d="M104 68 L152 68 L150 74 L148 76 L133 216 L131 228 Q128 231 125 228 L123 216 L108 76 L106 74 Z" />
+    <g id="collar-band">
+      <path id="collar-sleeve" class="fill-accent ink" d="M99 36 L157 36 L152 68 L104 68 Z" />
+      <line id="collar-rib-1" class="ink detail" x1="111" y1="36" x2="114" y2="68" />
+      <line id="collar-rib-2" class="ink detail" x1="122" y1="36" x2="123" y2="68" />
+      <line id="collar-rib-3" class="ink detail" x1="134" y1="36" x2="133" y2="68" />
+      <line id="collar-rib-4" class="ink detail" x1="145" y1="36" x2="142" y2="68" />
+    </g>
+    <path id="tip-rim" class="fill-accent ink" d="M98 26 L158 26 C161 26 163 28 163 31 C163 34 161 36 158 36 L98 36 C95 36 93 34 93 31 C93 28 95 26 98 26 Z" />
     <g id="reference-marks">
-      <line id="ref-mark-1" class="ink detail" x1="118" y1="108" x2="138" y2="108" />
-      <line id="ref-mark-2" class="ink detail" x1="120" y1="148" x2="136" y2="148" />
-      <line id="ref-mark-3" class="ink detail" x1="123" y1="186" x2="133" y2="186" />
+      <line id="ref-mark-1" class="ink detail" x1="133" y1="104" x2="145" y2="104" />
+      <line id="ref-mark-2" class="ink detail" x1="134" y1="132" x2="142" y2="132" />
+      <line id="ref-mark-3" class="ink detail" x1="128" y1="160" x2="139" y2="160" />
+      <line id="ref-mark-4" class="ink detail" x1="129" y1="188" x2="136" y2="188" />
     </g>
   </g>
 </svg>
