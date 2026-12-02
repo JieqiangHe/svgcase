@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="soil-saline-alkali">
+    <path id="sodic-matrix" class="fill-accent ink" d="M28 88 L228 88 L228 210 C228 214 224 216 220 216 L36 216 C32 216 28 214 28 210 Z" />
+    <g id="columnar-clods">
+      <path id="sodic-column-1" class="fill-deep ink detail" d="M36 102 C46 96 64 96 74 102 L72 204 L38 204 Z" />
+      <path id="sodic-column-2" class="fill-deep ink detail" d="M82 104 C92 98 110 98 120 104 L118 204 L84 204 Z" />
+      <path id="sodic-column-3" class="fill-deep ink detail" d="M136 104 C146 98 164 98 174 104 L172 204 L138 204 Z" />
+      <path id="sodic-column-4" class="fill-deep ink detail" d="M182 102 C192 96 210 96 220 102 L218 204 L184 204 Z" />
+    </g>
+    <path id="soda-salt-crust" class="fill ink" d="M26 91 L32 75 L46 80 L58 68 L74 79 L90 70 L106 80 L124 67 L140 79 L158 69 L174 80 L191 68 L208 79 L222 72 L230 91 C194 97 160 95 128 97 C96 95 62 97 26 91 Z" />
+    <g id="saline-alkali-ions">
+      <rect id="sa-soil-ph" class="fill ink" x="96" y="114" width="64" height="26" rx="8" ry="8" />
+    <text id="label-sa-soil-ph" class="solid" x="128" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">pH 9+</text>
+      <circle id="sa-soil-na" class="fill ink" cx="98" cy="174" r="20" />
+    <text id="label-sa-soil-na" class="solid" x="98" y="181" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">Na+</text>
+      <circle id="sa-soil-oh" class="fill ink" cx="158" cy="174" r="20" />
+    <text id="label-sa-soil-oh" class="solid" x="158" y="181" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">OH-</text>
+    </g>
+  </g>
+</svg>

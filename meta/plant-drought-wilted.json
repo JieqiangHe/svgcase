@@ -1,0 +1,84 @@
+{
+  "id": "plant-drought-wilted",
+  "name": "Drought-Wilted Plant (Turgor Loss & Deep Root Foraging)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "wilted-plant",
+    "drought-phenotype",
+    "leaf-rolling",
+    "water-deficit-plant"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **drought / water-deficit stress**: systemic loss of cellular turgor causes a nodding **bowed stem apex** (`plant-stem`, `apical-bud`), flaccid downward-hanging petioles, and **inward-rolled wilted leaf blades** (`leaf-old-left`, `leaf-old-right`, `leaf-young-left`, `leaf-young-right`), accompanied below the **soil line** (`soil-line`) by steep-angled **deep taproot foraging** (`root-system-front`, `root-system-rear`).",
+    "parts": {
+      "soil-line": "Horizontal parched soil surface reference.",
+      "root-system-rear": "Steeply angled deep secondary roots.",
+      "root-system-front": "Elongated vertical taproot foraging for deep moisture.",
+      "plant-stem": "Turgor-depleted nodding herbaceous stem.",
+      "leaf-old-left": "Severely wilted and inward-rolled lower-left leaf with desiccated margin.",
+      "leaf-old-right": "Severely wilted and inward-rolled lower-right leaf.",
+      "leaf-young-left": "Drooping upper-left leaf.",
+      "leaf-young-right": "Drooping upper-right leaf.",
+      "apical-bud": "Wilted nodding shoot apex."
+    },
+    "scope": "Whole-plant drought phenotype matched directly against `plant-control-healthy`. Pairs with `cue-drought`, `soil-drought-cracked`, and `cell-plasmolysis`."
+  },
+  "palettes": [
+    {
+      "id": "parched-olive-wilted",
+      "name": "Drought-Wilted Olive & Parched-Tan Palette",
+      "rationale": "Desaturated dull olive-sage wilted leaves (#789152 / #8da660) with parched straw-tan rolled margins (#cfb06b) and deep earth-tone foraging roots (#a0825d / #d4c2a3).",
+      "fills": {
+        "soil-line": "#b59b78",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#8ca35c",
+        "leaf-old-left-petiole": "#789152",
+        "leaf-old-left-blade": "#789152",
+        "leaf-old-left-roll": "#cfb06b",
+        "leaf-old-right-petiole": "#789152",
+        "leaf-old-right-blade": "#789152",
+        "leaf-old-right-roll": "#cfb06b",
+        "leaf-young-left-petiole": "#8da660",
+        "leaf-young-left-blade": "#8da660",
+        "leaf-young-right-petiole": "#8da660",
+        "leaf-young-right-blade": "#8da660",
+        "apical-bud": "#a4ba6e"
+      }
+    },
+    {
+      "id": "severe-senescent-drought",
+      "name": "Severe Desiccation Senescent Palette",
+      "rationale": "Advanced drought senescence with ochre-yellow lower foliage (#bfa054) and olive-yellow upper leaves (#9eb05c).",
+      "fills": {
+        "soil-line": "#b59b78",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#9eab5c",
+        "leaf-old-left-petiole": "#ab9650",
+        "leaf-old-left-blade": "#bfa054",
+        "leaf-old-left-roll": "#d9bd78",
+        "leaf-old-right-petiole": "#ab9650",
+        "leaf-old-right-blade": "#bfa054",
+        "leaf-old-right-roll": "#d9bd78",
+        "leaf-young-left-petiole": "#9eb05c",
+        "leaf-young-left-blade": "#9eb05c",
+        "leaf-young-right-petiole": "#9eb05c",
+        "leaf-young-right-blade": "#9eb05c",
+        "apical-bud": "#b0bf6b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "cue-drought",
+      "soil-drought-cracked",
+      "cell-plasmolysis"
+    ]
+  }
+}

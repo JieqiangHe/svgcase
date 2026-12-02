@@ -1,0 +1,56 @@
+{
+  "id": "soil-hydrated",
+  "name": "Hydrated Loam Soil Profile (Well-Watered Control)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "control-soil",
+    "well-watered-soil",
+    "moist-loam",
+    "rhizosphere-control",
+    "field-capacity"
+  ],
+  "description": {
+    "biology": "Pure 2D cutaway of a **well-watered fertile loam soil profile** at field capacity: a porous **soil matrix** (`soil-matrix`) composed of rounded-polygonal **crumb aggregates** (`soil-aggregates`) interspersed with accessible **capillary pore water films** (`capillary-water`).",
+    "parts": {
+      "soil-matrix": "Standardized cutaway soil profile block (surface horizon at y = 85).",
+      "soil-aggregates": "Eight rounded-polygonal crumb-structured loam aggregates.",
+      "capillary-water": "Nine capillary water droplets and menisci occupying inter-aggregate pore spaces."
+    },
+    "scope": "Standardized healthy control substrate block matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali`; any rooted plant can be placed directly on the `y = 85` surface."
+  },
+  "palettes": [
+    {
+      "id": "moist-humus-loam",
+      "name": "Moist Rich Loam & Capillary Water Palette",
+      "rationale": "Rich dark humus-brown soil matrix (#8c6d4e) and deeper moist crumb clods (#6e5237) interspersed with clear sky-blue capillary pore water (#72b5de).",
+      "fills": {
+        "soil-matrix": "#8c6d4e",
+        "soil-aggregates": "#6e5237",
+        "capillary-water": "#72b5de"
+      }
+    },
+    {
+      "id": "warm-silt-loam",
+      "name": "Warm Silt-Loam Control Palette",
+      "rationale": "Lighter warm earth-brown silt loam (#a68563 / #876949) with turquoise pore water (#68b0bf).",
+      "fills": {
+        "soil-matrix": "#a68563",
+        "soil-aggregates": "#876949",
+        "capillary-water": "#68b0bf"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-drought-cracked",
+      "soil-saline",
+      "soil-alkaline",
+      "soil-saline-alkali",
+      "plant-control-healthy"
+    ]
+  }
+}

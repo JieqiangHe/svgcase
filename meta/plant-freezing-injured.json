@@ -1,0 +1,84 @@
+{
+  "id": "plant-freezing-injured",
+  "name": "Freezing-Injured Plant (Sub-Zero Frost & Vitreous Collapse)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "freezing-phenotype",
+    "frost-bitten-plant",
+    "sub-zero-injury",
+    "vitreous-water-soaking"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **sub-zero freezing stress (`< 0°C`)**: lethal extracellular ice nucleation and freeze-dehydration cause catastrophic **stem bending** (`plant-stem`, `apical-bud`) and **vitreous dark-olive collapsed leaves** (`leaf-old-left`, `leaf-old-right`, `leaf-young-left`, `leaf-young-right`), encrusted with faceted **hexagonal rime-frost crystals** (`rime-frost-crystals`) above **frost-crusted ground** (`frozen-ground-frost`).",
+    "parts": {
+      "frozen-ground-frost": "Frozen soil horizon encrusted with surface rime ice.",
+      "root-system-rear": "Cold-arrested secondary roots.",
+      "root-system-front": "Cold-arrested primary and lateral roots.",
+      "plant-stem": "Collapsed frost-bitten vitreous stem.",
+      "leaf-old-left": "Collapsed vitreous dark-olive lower-left leaf.",
+      "leaf-old-right": "Collapsed vitreous dark-olive lower-right leaf.",
+      "leaf-young-left": "Collapsed vitreous upper-left leaf.",
+      "leaf-young-right": "Collapsed vitreous upper-right leaf.",
+      "apical-bud": "Frost-killed collapsed shoot apex.",
+      "rime-frost-crystals": "Five faceted six-pointed hexagonal rime-ice crystals on and around the frozen shoot."
+    },
+    "scope": "Whole-plant sub-zero freezing phenotype explicitly contrasted against non-freezing `plant-chilling-injured`. Pairs with `cue-freezing`, `ice-crystal`, and `cell-freezing-ice`."
+  },
+  "palettes": [
+    {
+      "id": "vitreous-frost-collapse",
+      "name": "Vitreous Dark-Olive & Glacial Rime-Frost Palette",
+      "rationale": "Water-logged vitreous dark slate-olive frost-ruptured tissues (#425949 / #354a3c), sparkling glacial-cyan faceted frost crystals (#cdeaf9), and cool frozen-earth roots (#998b7a / #c7bdb0).",
+      "fills": {
+        "frozen-ground-frost": "#dff0fa",
+        "root-system-rear": "#c7bdb0",
+        "root-system-front": "#998b7a",
+        "plant-stem": "#425949",
+        "leaf-old-left-petiole": "#354a3c",
+        "leaf-old-left-blade": "#354a3c",
+        "leaf-old-right-petiole": "#354a3c",
+        "leaf-old-right-blade": "#354a3c",
+        "leaf-young-left-petiole": "#425949",
+        "leaf-young-left-blade": "#425949",
+        "leaf-young-right-petiole": "#425949",
+        "leaf-young-right-blade": "#425949",
+        "apical-bud": "#4a6352",
+        "rime-frost-crystals": "#cdeaf9"
+      }
+    },
+    {
+      "id": "post-thaw-necrotic-frost",
+      "name": "Post-Thaw Necrotic Frost-Kill Palette",
+      "rationale": "Blackened-brown post-thaw frost necrosis (#4f4438) contrasted with residual cyan frost crystals (#bde3f7).",
+      "fills": {
+        "frozen-ground-frost": "#d8ecf7",
+        "root-system-rear": "#c7bdb0",
+        "root-system-front": "#8f7e6d",
+        "plant-stem": "#594e3f",
+        "leaf-old-left-petiole": "#4a3f33",
+        "leaf-old-left-blade": "#4a3f33",
+        "leaf-old-right-petiole": "#4a3f33",
+        "leaf-old-right-blade": "#4a3f33",
+        "leaf-young-left-petiole": "#594e3f",
+        "leaf-young-left-blade": "#594e3f",
+        "leaf-young-right-petiole": "#594e3f",
+        "leaf-young-right-blade": "#594e3f",
+        "apical-bud": "#635746",
+        "rime-frost-crystals": "#bde3f7"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-chilling-injured",
+      "cue-freezing",
+      "ice-crystal",
+      "cell-freezing-ice"
+    ]
+  }
+}

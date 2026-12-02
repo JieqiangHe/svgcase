@@ -1,0 +1,86 @@
+{
+  "id": "plant-control-healthy",
+  "name": "Healthy Control Plant (Turgid Dicot Baseline)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "control-plant",
+    "healthy-seedling",
+    "mock-control",
+    "well-watered-plant",
+    "wild-type-control"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot baseline schematic under **optimal non-stressed conditions**: an upright turgid **stem** (`plant-stem`) bearing fully expanded chlorophyll-rich **older basal leaves** (`leaf-old-left`, `leaf-old-right`), vigorous **young upper leaves** (`leaf-young-left`, `leaf-young-right`), and an active **apical shoot bud** (`apical-bud`), supported below the **soil line** (`soil-line`) by a balanced foraging **taproot and lateral root system** (`root-system-front`, `root-system-rear`).",
+    "parts": {
+      "soil-line": "Horizontal soil surface reference at y = 176.",
+      "root-system-rear": "Rear-depth secondary lateral roots.",
+      "root-system-front": "Foreground sculpted taproot and primary lateral roots.",
+      "plant-stem": "Upright turgid herbaceous stem.",
+      "leaf-old-left": "Mature expanded lower-left dicot leaf.",
+      "leaf-old-right": "Mature expanded lower-right dicot leaf.",
+      "leaf-young-left": "Expanding upper-left young dicot leaf.",
+      "leaf-young-right": "Expanding upper-right young dicot leaf.",
+      "apical-bud": "Active apical shoot meristem and folded young leaves."
+    },
+    "scope": "Matched healthy control chassis for side-by-side comparison against all six abiotic stress phenotypes (`plant-drought-wilted`, `plant-salt-necrosis`, `plant-alkali-chlorosis`, `plant-saline-alkali`, `plant-chilling-injured`, `plant-freezing-injured`)."
+  },
+  "palettes": [
+    {
+      "id": "vigorous-emerald-control",
+      "name": "Vigorous Emerald Control Plant Palette",
+      "rationale": "Deep chlorophyll-rich mature leaves (#3f7d42), fresh emerald young upper leaves (#5ba152), tender lime apical bud (#87c768), crisp green stem (#65a152), and Style A earth-tone roots (#a0825d / #d4c2a3).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#65a152",
+        "leaf-old-left-petiole": "#488546",
+        "leaf-old-left-blade": "#3f7d42",
+        "leaf-old-right-petiole": "#488546",
+        "leaf-old-right-blade": "#3f7d42",
+        "leaf-young-left-petiole": "#5ba152",
+        "leaf-young-left-blade": "#5ba152",
+        "leaf-young-right-petiole": "#5ba152",
+        "leaf-young-right-blade": "#5ba152",
+        "bud-left": "#74b85c",
+        "bud-right": "#92cf72"
+      }
+    },
+    {
+      "id": "glaucous-sage-control",
+      "name": "Cool Sage-Green Control Palette",
+      "rationale": "Slightly cooler blue-green leaf palette (#3b7554 / #54946c) for glaucous crop models.",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#589468",
+        "leaf-old-left-petiole": "#3b7554",
+        "leaf-old-left-blade": "#3b7554",
+        "leaf-old-right-petiole": "#3b7554",
+        "leaf-old-right-blade": "#3b7554",
+        "leaf-young-left-petiole": "#54946c",
+        "leaf-young-left-blade": "#54946c",
+        "leaf-young-right-petiole": "#54946c",
+        "leaf-young-right-blade": "#54946c",
+        "bud-left": "#6eb080",
+        "bud-right": "#89c796"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "plant-drought-wilted",
+      "plant-salt-necrosis",
+      "plant-alkali-chlorosis",
+      "plant-saline-alkali",
+      "plant-chilling-injured",
+      "plant-freezing-injured"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "membrane-gel-chilling",
+  "name": "Chilling-Rigidified Membrane (Gel-Phase Lipid Bilayer)",
+  "kind": "variant",
+  "categories": [
+    "abiotic-stress",
+    "membranes",
+    "plant-cells"
+  ],
+  "aliases": [
+    "membrane-rigidification",
+    "gel-phase-bilayer",
+    "chilling-membrane",
+    "membrane-fluidity-loss"
+  ],
+  "description": {
+    "biology": "Pure 2D cross-section of a **chilling-rigidified phospholipid bilayer** undergoing the liquid-crystalline to **gel-phase transition** at **`4°C`** (`chilling-badge`): inward lateral compression (`lateral-packing-arrows`) packs sixteen **outer and inner polar headgroups** (`outer-leaflet-heads`, `inner-leaflet-heads`) into a dense array while straightening fatty-acyl chains into **rigid all-trans parallel tails** (`rigid-acyl-tails`, `hydrophobic-core`) that trigger plant cold sensors (e.g., COLD1/OSCA).",
+    "parts": {
+      "chilling-badge": "Editable `4°C` chilling-temperature callout badge.",
+      "lateral-packing-arrows": "Opposing arrows denoting lateral lipid condensation and reduced fluidity.",
+      "hydrophobic-core": "Thickened gel-phase hydrophobic interior.",
+      "rigid-acyl-tails": "Straight parallel all-trans fatty-acyl chains lacking fluid cis-kinks.",
+      "outer-leaflet-heads": "Sixteen tightly packed apoplastic-side phospholipid headgroups.",
+      "inner-leaflet-heads": "Sixteen tightly packed cytosolic-side phospholipid headgroups."
+    },
+    "scope": "Matched variant of `membrane-bilayer` illustrating positive-temperature chilling membrane rigidification. Pairs with `membrane-bilayer`, `cue-chilling`, and `plant-chilling-injured`."
+  },
+  "palettes": [
+    {
+      "id": "cool-gel-phase-bilayer",
+      "name": "Chilled Slate-Cyan Gel-Phase Bilayer Palette",
+      "rationale": "Cool icy-cyan polar headgroups (#7ab5d6) and pale frost-tinted hydrophobic core (#edf5fa) contrasting the warm fluid tones of `membrane-bilayer`.",
+      "fills": {
+        "chilling-badge": "#dceef7",
+        "lateral-packing-arrows": "#497fa3",
+        "hydrophobic-core": "#edf5fa",
+        "rigid-acyl-tails": "#4b697d",
+        "outer-leaflet-heads": "#7ab5d6",
+        "inner-leaflet-heads": "#7ab5d6"
+      }
+    },
+    {
+      "id": "gold-headgroup-chilling",
+      "name": "Phospholipid Gold & Cool-Core Comparison Palette",
+      "rationale": "Matches traditional golden-ochre phospholipid heads (#dfb15b) over a cool slate core (#eef4f8) for direct 1:1 membrane comparison.",
+      "fills": {
+        "chilling-badge": "#dceef7",
+        "lateral-packing-arrows": "#497fa3",
+        "hydrophobic-core": "#eef4f8",
+        "rigid-acyl-tails": "#596873",
+        "outer-leaflet-heads": "#dfb15b",
+        "inner-leaflet-heads": "#dfb15b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "membrane-bilayer"
+    ],
+    "pairsWith": [
+      "cue-chilling",
+      "plant-chilling-injured"
+    ]
+  }
+}

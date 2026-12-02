@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9dc284 }
+    .c2 { fill:#f4f8f7 }
+    .c3 { fill:#f5ebd0 }
+    .c4 { fill:#9ecbe6 }
+    .c5 { fill:#877ab5 }
+    .c6 { fill:#4b3f73 }
+    .c7 { fill:#4a8f4d }
+    .s1 { stroke:#7a694c }
+  </style>
+  <g id="cell-plasmolysis">
+    <path id="cell-wall" class="c1 ink" d="M63 49 Q68 36 85 36 L171 36 Q188 36 193 49 L219 115 Q224 128 219 141 L193 207 Q188 220 171 220 L85 220 Q68 220 63 207 L37 141 Q32 128 37 115 Z" />
+    <path id="periplasmic-space" class="c2 ink detail" d="M71 59 Q75 48 90 48 L166 48 Q181 48 185 59 L208 117 Q212 128 208 139 L185 197 Q181 208 166 208 L90 208 Q75 208 71 197 L48 139 Q44 128 48 117 Z" />
+    <g id="hechtian-strands">
+      <path id="hechtian-strand-1" class="ink detail s1" fill="none" d="M94 74 L77 50" />
+      <path id="hechtian-strand-2" class="ink detail s1" fill="none" d="M128 83 L128 48" />
+      <path id="hechtian-strand-3" class="ink detail s1" fill="none" d="M162 74 L179 50" />
+      <path id="hechtian-strand-4" class="ink detail s1" fill="none" d="M174 106 L196 88" />
+      <path id="hechtian-strand-5" class="ink detail s1" fill="none" d="M186 128 L212 128" />
+      <path id="hechtian-strand-6" class="ink detail s1" fill="none" d="M174 150 L196 168" />
+      <path id="hechtian-strand-7" class="ink detail s1" fill="none" d="M162 182 L179 206" />
+      <path id="hechtian-strand-8" class="ink detail s1" fill="none" d="M128 173 L128 208" />
+      <path id="hechtian-strand-9" class="ink detail s1" fill="none" d="M94 182 L77 206" />
+      <path id="hechtian-strand-10" class="ink detail s1" fill="none" d="M70 128 L44 128" />
+    </g>
+    <path id="shrunken-protoplast" class="c3 ink" d="M94 74 C114 86 142 86 162 74 C164 98 172 114 186 128 C172 142 164 158 162 182 C142 170 114 170 94 182 C92 158 84 142 70 128 C84 114 92 98 94 74 Z" />
+    <path id="contracted-vacuole" class="c4 ink detail" d="M122 96 C104 98 95 113 97 131 C99 148 112 160 128 159 C145 158 156 144 154 126 C152 108 139 94 122 96 Z" />
+    <g id="cell-organelles">
+      <circle id="cell-nucleus" class="c5 ink detail" cx="156" cy="152" r="11" />
+      <circle id="cell-nucleolus" class="c6" cx="156" cy="152" r="4" />
+      <ellipse id="chloroplast-1" class="c7 ink detail" cx="96" cy="108" rx="8" ry="5" />
+      <ellipse id="chloroplast-2" class="c7 ink detail" cx="95" cy="148" rx="8" ry="5" />
+      <ellipse id="chloroplast-3" class="c7 ink detail" cx="154" cy="102" rx="8" ry="5" />
+    </g>
+  </g>
+</svg>

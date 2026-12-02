@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cell-freezing-ice">
+    <g id="cell-left">
+      <path id="left-cell-wall" class="fill-accent ink" d="M38 42 L94 40 C102 40 105 46 104 56 C102 82 90 102 90 128 C90 154 102 174 104 200 C105 210 102 216 94 216 L38 214 C30 214 26 208 26 200 L26 56 C26 48 30 42 38 42 Z" />
+      <path id="left-cell-lumen" class="fill ink detail" d="M42 52 L90 50 C94 50 95 54 95 60 C93 84 81 104 81 128 C81 152 93 172 95 196 C95 202 94 206 90 206 L42 204 C37 204 35 200 35 195 L35 61 C35 56 37 52 42 52 Z" />
+      <path id="left-protoplast" class="fill-accent ink" d="M45 76 C56 83 68 80 77 73 C72 98 76 116 70 134 C76 152 74 174 77 190 C65 182 53 184 44 188 C49 164 42 142 47 120 C42 102 47 88 45 76 Z" />
+      <path id="left-vacuole" class="fill ink detail" d="M55 98 C62 100 66 113 64 130 C62 147 59 162 54 164 C49 160 49 143 51 128 C53 113 51 102 55 98 Z" />
+    </g>
+    <g id="cell-right">
+      <path id="right-cell-wall" class="fill-accent ink" d="M162 40 L218 42 C226 42 230 48 230 56 L230 200 C230 208 226 214 218 214 L162 216 C154 216 151 210 152 200 C154 174 166 154 166 128 C166 102 154 82 152 56 C151 46 154 40 162 40 Z" />
+      <path id="right-cell-lumen" class="fill ink detail" d="M166 50 L214 52 C219 52 221 56 221 61 L221 195 C221 200 219 204 214 204 L166 206 C162 206 161 202 161 196 C163 172 175 152 175 128 C175 104 163 84 161 60 C161 54 162 50 166 50 Z" />
+      <path id="right-protoplast" class="fill-accent ink" d="M179 73 C188 80 200 83 211 76 C209 88 214 102 209 120 C214 142 207 164 212 188 C203 184 191 182 179 190 C182 174 180 152 186 134 C180 116 184 98 179 73 Z" />
+      <path id="right-vacuole" class="fill ink detail" d="M201 98 C205 102 203 113 205 128 C207 143 207 160 202 164 C197 162 194 147 192 130 C190 113 194 100 201 98 Z" />
+    </g>
+    <g id="apoplastic-ice-crystals">
+      <path id="ice-prism-1" class="fill-deep ink" d="M128 32 L147 56 L142 96 L114 96 L109 56 Z" />
+      <path id="ice-facet-1" class="ink detail" fill="none" d="M128 32 L128 96 M109 56 L128 66 L147 56" />
+      <path id="ice-prism-2" class="fill-deep ink" d="M114 160 L142 160 L147 200 L128 224 L109 200 Z" />
+      <path id="ice-facet-2" class="ink detail" fill="none" d="M128 160 L128 224 M109 200 L128 190 L147 200" />
+      <path id="ice-prism-center" class="fill ink" d="M128 80 L145 102 L162 114 L149 128 L162 142 L145 154 L128 176 L111 154 L94 142 L107 128 L94 114 L111 102 Z" />
+      <path id="ice-facet-center" class="ink detail" fill="none" d="M128 84 L128 172 M98 114 L158 142 M98 142 L158 114" />
+    </g>
+  </g>
+</svg>

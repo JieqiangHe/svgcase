@@ -1,0 +1,89 @@
+{
+  "id": "plant-chilling-injured",
+  "name": "Chilling-Injured Plant (4°C Epinasty & Anthocyanin Purpling)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "chilling-phenotype",
+    "cold-purpling",
+    "chilling-epinasty",
+    "4C-plant"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **positive-temperature chilling stress (`4°C`, above freezing)**: characterized by downward **petiole/leaf epinasty** (`leaf-old-left`, `leaf-old-right`, `leaf-young-left`, `leaf-young-right`), dull olive **water-soaked membrane-leakage patches** (`water-soaked-patches`), and stress-induced **anthocyanin reddish-purple pigmentation** along the **stem** (`plant-stem`), petioles, and midribs — with **zero surface ice crystals**.",
+    "parts": {
+      "soil-line": "Horizontal cool soil surface reference.",
+      "root-system-rear": "Secondary lateral roots.",
+      "root-system-front": "Taproot and primary lateral roots.",
+      "plant-stem": "Anthocyanin-pigmented purplish-red stem.",
+      "leaf-old-left": "Downward-angled epinastic lower-left leaf with purple petiole/midrib.",
+      "leaf-old-right": "Downward-angled epinastic lower-right leaf with purple petiole/midrib.",
+      "leaf-young-left": "Slightly drooping upper-left leaf.",
+      "leaf-young-right": "Slightly drooping upper-right leaf.",
+      "water-soaked-patches": "Interveinal dark-olive water-soaked chilling lesions caused by membrane phase leakage.",
+      "apical-bud": "Purplish-tinged cold-retarded apical bud."
+    },
+    "scope": "Whole-plant positive-temperature chilling phenotype explicitly distinguished from sub-zero frost-encrusted `plant-freezing-injured`. Pairs with `cue-chilling` and `membrane-gel-chilling`."
+  },
+  "palettes": [
+    {
+      "id": "anthocyanin-olive-chilling",
+      "name": "Chilling Anthocyanin-Purple & Water-Soaked Olive Palette",
+      "rationale": "Cold-induced burgundy-purple anthocyanin stem, petioles & midribs (#87426b), dull chilled sage-olive blades (#688c5e / #789c6b), and darker olive water-soaked patches (#456342).",
+      "fills": {
+        "soil-line": "#8c877e",
+        "root-system-rear": "#cfc4b2",
+        "root-system-front": "#998268",
+        "plant-stem": "#87426b",
+        "leaf-old-left-petiole": "#87426b",
+        "leaf-old-left-blade": "#688c5e",
+        "leaf-old-left-midrib": "#7a3e63",
+        "leaf-old-right-petiole": "#87426b",
+        "leaf-old-right-blade": "#688c5e",
+        "leaf-old-right-midrib": "#7a3e63",
+        "leaf-young-left-petiole": "#87426b",
+        "leaf-young-left-blade": "#789c6b",
+        "leaf-young-left-midrib": "#7a3e63",
+        "leaf-young-right-petiole": "#87426b",
+        "leaf-young-right-blade": "#789c6b",
+        "leaf-young-right-midrib": "#7a3e63",
+        "water-soaked-patches": "#456342",
+        "bud-left": "#87426b",
+        "bud-right": "#789c6b"
+      }
+    },
+    {
+      "id": "chlorotic-chilling-rice-style",
+      "name": "Chilling-Induced Pale Yellowing Palette",
+      "rationale": "Pale yellow-olive chilling chlorosis (#9eb064) for cold-sensitive tropical species lacking strong stem purpling.",
+      "fills": {
+        "soil-line": "#8c877e",
+        "root-system-rear": "#cfc4b2",
+        "root-system-front": "#998268",
+        "plant-stem": "#7b9158",
+        "leaf-old-left-petiole": "#7b9158",
+        "leaf-old-left-blade": "#8ca35c",
+        "leaf-old-right-petiole": "#7b9158",
+        "leaf-old-right-blade": "#8ca35c",
+        "leaf-young-left-petiole": "#96ab5e",
+        "leaf-young-left-blade": "#adbd68",
+        "leaf-young-right-petiole": "#96ab5e",
+        "leaf-young-right-blade": "#adbd68",
+        "water-soaked-patches": "#5d7342",
+        "bud-left": "#9eb064",
+        "bud-right": "#b8c774"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-freezing-injured",
+      "cue-chilling",
+      "membrane-gel-chilling"
+    ]
+  }
+}

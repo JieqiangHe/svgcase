@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d6cebd }
+    .c2 { fill:#b8ae99 }
+    .c3 { fill:#faf8f2 }
+    .c4 { fill:#a84e2c }
+    .c5 { fill:#b59ee0 }
+    .c6 { fill:#d4c7f0 }
+  </style>
+  <g id="soil-alkaline">
+    <path id="alkaline-matrix" class="c1 ink" d="M28 86 C64 83 96 88 128 85 C160 83 194 88 228 85 L228 210 C228 214 224 216 220 216 L36 216 C32 216 28 214 28 210 Z" />
+    <g id="calcareous-aggregates">
+      <path id="alkaline-clod-1" class="c2 ink detail" d="M38 104 Q38 98 50 97 L74 96 Q86 95 87 102 L91 119 Q92 126 82 127 L62 131 Q52 132 49 130 L41 124 Q38 122 38 116 Z" />
+      <path id="alkaline-clod-2" class="c2 ink detail" d="M105 104 Q104 96 116 96 L144 98 Q156 98 155 105 L151 119 Q150 126 140 126 L118 128 Q108 128 107 120 Z" />
+      <path id="alkaline-clod-3" class="c2 ink detail" d="M167 103 Q168 98 180 98 L204 96 Q216 96 216 104 L214 122 Q214 130 204 130 L182 132 Q172 132 170 129 L166 121 Q164 118 165 113 Z" />
+      <path id="alkaline-clod-4" class="c2 ink detail" d="M40 156 Q40 144 52 144 L76 146 Q88 146 89 155 L91 173 Q92 182 88 186 L80 196 Q76 200 68 199 L50 197 Q42 196 42 184 Z" />
+      <path id="alkaline-clod-5" class="c2 ink detail" d="M167 154 Q168 146 179 145 L203 143 Q214 142 214 155 L212 185 Q212 198 203 198 L183 200 Q174 200 172 195 L166 185 Q164 180 165 172 Z" />
+    </g>
+    <g id="carbonate-nodules">
+      <path id="carbonate-1" class="c3 ink detail" d="M92 108 C96 104 102 106 103 112 C103 117 97 120 92 117 C89 114 89 110 92 108 Z" />
+      <path id="carbonate-2" class="c3 ink detail" d="M155 110 C160 107 165 110 165 116 C164 121 158 123 154 119 C152 116 152 112 155 110 Z" />
+      <path id="carbonate-3" class="c3 ink detail" d="M62 135 C67 132 72 135 72 140 C71 144 65 146 61 143 C59 140 59 137 62 135 Z" />
+      <path id="carbonate-4" class="c3 ink detail" d="M185 134 C190 132 195 135 194 140 C193 144 187 146 184 142 C182 139 182 136 185 134 Z" />
+    </g>
+    <g id="insoluble-iron-flecks">
+      <circle id="fe-fleck-1" class="c4" cx="50" cy="108" r="3" />
+      <circle id="fe-fleck-2" class="c4" cx="76" cy="119" r="3" />
+      <circle id="fe-fleck-3" class="c4" cx="139" cy="108" r="3" />
+      <circle id="fe-fleck-4" class="c4" cx="201" cy="118" r="3" />
+      <circle id="fe-fleck-5" class="c4" cx="56" cy="182" r="3" />
+      <circle id="fe-fleck-6" class="c4" cx="196" cy="164" r="3" />
+    </g>
+    <g id="alkaline-ions">
+      <rect id="soil-ph-pill" class="c5 ink" x="97" y="134" width="64" height="28" rx="9" ry="9" />
+    <text id="label-soil-ph" class="solid" x="129" y="154" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">pH 9+</text>
+      <circle id="soil-oh-sphere" class="c6 ink" cx="129" cy="189" r="18" />
+    <text id="label-soil-oh" class="solid" x="129" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">OH-</text>
+    </g>
+  </g>
+</svg>

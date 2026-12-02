@@ -1,0 +1,73 @@
+{
+  "id": "soil-alkaline",
+  "name": "Alkaline Soil Profile (High-pH Calcareous / Carbonate Substrate)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "alkaline-soil",
+    "calcareous-soil",
+    "high-pH-soil",
+    "iron-precipitation-soil"
+  ],
+  "description": {
+    "biology": "Pure 2D cutaway of a **high-pH alkaline / calcareous soil profile** (`pH > 8.5`): a pale chalky **alkaline matrix** (`alkaline-matrix`, `calcareous-aggregates`) containing whitish **carbonate nodules** (`carbonate-nodules`), precipitated insoluble **ferric hydroxide flecks** (`insoluble-iron-flecks`) unavailable to non-strategy-II roots, and **high-pH / `OH-`** rhizosphere markers (`alkaline-ions`).",
+    "parts": {
+      "alkaline-matrix": "Pale chalky gray-tan high-pH soil matrix.",
+      "calcareous-aggregates": "Organic calcareous soil clods buffered by carbonate/bicarbonate.",
+      "carbonate-nodules": "Whitish calcium/sodium carbonate concretions.",
+      "insoluble-iron-flecks": "Precipitated insoluble Fe(III) hydroxide flecks causing alkaline chlorosis.",
+      "alkaline-ions": "Rhizosphere `pH 9+` and `OH-` proton-depletion markers."
+    },
+    "scope": "Standardized high-pH alkaline soil substrate contrasting with neutral `soil-saline` and `soil-hydrated`. Pairs with `cue-alkali-ph` and `plant-alkali-chlorosis`."
+  },
+  "palettes": [
+    {
+      "id": "chalky-calcareous-alkali",
+      "name": "Chalky Calcareous & Violet High-pH Palette",
+      "rationale": "Chalky pale-buff calcareous matrix (#d6cebd / #b8ae99), bright chalk-white carbonate nodules (#faf8f2), rust-ochre precipitated insoluble Fe(III) flecks (#a84e2c), and alkaline lavender pH 9+ / OH- badges (#b59ee0 / #d4c7f0).",
+      "fills": {
+        "alkaline-matrix": "#d6cebd",
+        "calcareous-aggregates": "#b8ae99",
+        "carbonate-nodules": "#faf8f2",
+        "fe-fleck-1": "#a84e2c",
+        "fe-fleck-2": "#a84e2c",
+        "fe-fleck-3": "#a84e2c",
+        "fe-fleck-4": "#a84e2c",
+        "fe-fleck-5": "#a84e2c",
+        "fe-fleck-6": "#a84e2c",
+        "soil-ph-pill": "#b59ee0",
+        "soil-oh-sphere": "#d4c7f0"
+      }
+    },
+    {
+      "id": "cool-ash-alkaline-soil",
+      "name": "Cool Ash-Grey Alkaline Soil Palette",
+      "rationale": "Cool grey-ash calcareous marl (#cfd4d9 / #adb5bd) with slate-blue alkaline indicators (#9bb0de).",
+      "fills": {
+        "alkaline-matrix": "#cfd4d9",
+        "calcareous-aggregates": "#adb5bd",
+        "carbonate-nodules": "#f7f9fa",
+        "fe-fleck-1": "#a84e2c",
+        "fe-fleck-2": "#a84e2c",
+        "fe-fleck-3": "#a84e2c",
+        "fe-fleck-4": "#a84e2c",
+        "fe-fleck-5": "#a84e2c",
+        "fe-fleck-6": "#a84e2c",
+        "soil-ph-pill": "#9bb0de",
+        "soil-oh-sphere": "#c4d3eb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "soil-saline",
+      "soil-saline-alkali",
+      "cue-alkali-ph",
+      "plant-alkali-chlorosis"
+    ]
+  }
+}

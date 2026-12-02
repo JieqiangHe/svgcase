@@ -1,0 +1,111 @@
+{
+  "id": "plant-alkali-chlorosis",
+  "name": "Alkali-Stressed Plant (Young-Leaf Interveinal Chlorosis & Root Arrest)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "alkali-chlorosis",
+    "iron-chlorosis",
+    "high-pH-phenotype",
+    "NaHCO3-plant",
+    "interveinal-chlorosis"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **high-pH alkaline stress (`pH > 8.5`)**: because alkaline rhizosphere pH precipitates insoluble `Fe3+` and neutralizes the plasma-membrane `H+`-ATPase proton gradient (and iron is phloem-immobile), **young upper leaves and the apical bud develop striking pale-yellow interveinal chlorosis with green veins** (`leaf-young-left`, `leaf-young-right`, `apical-bud`) while **older basal leaves remain green** (`leaf-old-left`, `leaf-old-right`), accompanied by **stunted roots with darkened arrested root tips** (`arrested-root-tips`).",
+    "parts": {
+      "soil-line": "Horizontal alkaline soil surface reference.",
+      "root-system-rear": "Stunted secondary roots.",
+      "root-system-front": "Shortened primary and lateral roots.",
+      "arrested-root-tips": "Darkened necrotic root-tip meristem zones arrested by high apoplastic pH.",
+      "plant-stem": "Herbaceous stem.",
+      "leaf-old-left": "Older lower-left leaf retaining green chlorophyll.",
+      "leaf-old-right": "Older lower-right leaf retaining green chlorophyll.",
+      "leaf-young-left": "Chlorotic pale-yellow young upper-left leaf with contrasting green veins.",
+      "leaf-young-right": "Chlorotic pale-yellow young upper-right leaf with contrasting green veins.",
+      "apical-bud": "Pale chlorotic apical shoot bud."
+    },
+    "scope": "Diagnostic whole-plant high-pH alkaline phenotype explicitly contrasting **young-leaf interveinal chlorosis** against **old-leaf marginal necrosis** in `plant-salt-necrosis`. Pairs with `cue-alkali-ph` and `soil-alkaline`."
+  },
+  "palettes": [
+    {
+      "id": "alkaline-interveinal-chlorosis",
+      "name": "Young-Leaf Lemon Chlorosis & Green Old-Leaf Palette",
+      "rationale": "Pale lemon-ivory chlorotic young blades (#f5ea93) threaded with crisp green vascular veins (#3f8242), contrasted against green older basal leaves (#478747) and dark brown arrested root tips (#5c3822).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#cfc0a8",
+        "root-system-front": "#997b58",
+        "root-tip-1": "#5c3822",
+        "root-tip-2": "#5c3822",
+        "root-tip-3": "#5c3822",
+        "plant-stem": "#7eb056",
+        "leaf-old-left-petiole": "#478747",
+        "leaf-old-left-blade": "#478747",
+        "leaf-old-right-petiole": "#478747",
+        "leaf-old-right-blade": "#478747",
+        "leaf-young-left-petiole": "#9ec25e",
+        "leaf-young-left-blade": "#f5ea93",
+        "leaf-young-left-midrib": "#3f8242",
+        "leaf-young-left-vein-1": "#3f8242",
+        "leaf-young-left-vein-2": "#3f8242",
+        "leaf-young-left-vein-3": "#3f8242",
+        "leaf-young-left-vein-4": "#3f8242",
+        "leaf-young-right-petiole": "#9ec25e",
+        "leaf-young-right-blade": "#f5ea93",
+        "leaf-young-right-midrib": "#3f8242",
+        "leaf-young-right-vein-1": "#3f8242",
+        "leaf-young-right-vein-2": "#3f8242",
+        "leaf-young-right-vein-3": "#3f8242",
+        "leaf-young-right-vein-4": "#3f8242",
+        "bud-left": "#f7f0ad",
+        "bud-right": "#faf5c3"
+      }
+    },
+    {
+      "id": "severe-bleached-alkali",
+      "name": "Severe Bleached-Ivory Alkaline Chlorosis Palette",
+      "rationale": "Near-white bleached apical leaves (#faf6d4) under acute pH > 9.5 carbonate stress.",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#cfc0a8",
+        "root-system-front": "#8f6e4d",
+        "root-tip-1": "#4d2c19",
+        "root-tip-2": "#4d2c19",
+        "root-tip-3": "#4d2c19",
+        "plant-stem": "#99b860",
+        "leaf-old-left-petiole": "#588f4c",
+        "leaf-old-left-blade": "#588f4c",
+        "leaf-old-right-petiole": "#588f4c",
+        "leaf-old-right-blade": "#588f4c",
+        "leaf-young-left-petiole": "#bdcf74",
+        "leaf-young-left-blade": "#faf6d4",
+        "leaf-young-left-midrib": "#588f4c",
+        "leaf-young-left-vein-1": "#588f4c",
+        "leaf-young-left-vein-2": "#588f4c",
+        "leaf-young-left-vein-3": "#588f4c",
+        "leaf-young-left-vein-4": "#588f4c",
+        "leaf-young-right-petiole": "#bdcf74",
+        "leaf-young-right-blade": "#faf6d4",
+        "leaf-young-right-midrib": "#588f4c",
+        "leaf-young-right-vein-1": "#588f4c",
+        "leaf-young-right-vein-2": "#588f4c",
+        "leaf-young-right-vein-3": "#588f4c",
+        "leaf-young-right-vein-4": "#588f4c",
+        "bud-left": "#fcf9e1",
+        "bud-right": "#fdfbf0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-salt-necrosis",
+      "plant-saline-alkali",
+      "cue-alkali-ph",
+      "soil-alkaline"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "soil-drought-cracked",
+  "name": "Cracked Drought Soil Profile (Desiccated Substrate)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "drought-soil",
+    "cracked-earth",
+    "arid-soil",
+    "water-deficit-soil",
+    "parched-soil"
+  ],
+  "description": {
+    "biology": "Pure 2D cutaway of a **desiccated drought-stressed soil profile**: a baked pale-ochre **parched soil matrix** (`parched-matrix`) with upward-curled surface crust plates split by deep branching V-shaped **shrinkage fissures** (`desiccation-fissures`) and angular **clod fractures** (`dry-fractures`).",
+    "parts": {
+      "parched-matrix": "Water-depleted pale ochre soil block with curled surface plates.",
+      "desiccation-fissures": "Four branching V-shaped vertical shrinkage cracks penetrating deep into the soil.",
+      "dry-fractures": "Internal horizontal desiccation fracture seams."
+    },
+    "scope": "Standardized drought soil substrate contrasting with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
+  },
+  "palettes": [
+    {
+      "id": "parched-ochre-earth",
+      "name": "Parched Ochre Desiccated Earth Palette",
+      "rationale": "Sun-baked dry tan-ochre clay (#d9b98b) contrasted with deep shadowed umber shrinkage fissures (#59412b).",
+      "fills": {
+        "parched-matrix": "#d9b98b",
+        "desiccation-fissures": "#59412b",
+        "dry-fractures": "#8c6947"
+      }
+    },
+    {
+      "id": "red-laterite-drought",
+      "name": "Arid Terracotta-Loess Drought Palette",
+      "rationale": "Warm dry loess-terracotta soil (#d49e7a) with dark russet fissures (#5e3624).",
+      "fills": {
+        "parched-matrix": "#d49e7a",
+        "desiccation-fissures": "#5e3624",
+        "dry-fractures": "#8f583e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "cue-drought",
+      "plant-drought-wilted"
+    ]
+  }
+}

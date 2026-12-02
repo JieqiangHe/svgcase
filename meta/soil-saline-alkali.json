@@ -1,0 +1,62 @@
+{
+  "id": "soil-saline-alkali",
+  "name": "Saline-Alkali Soil Profile (Compacted Soda-Crust Solonetz)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "soda-saline-alkali-soil",
+    "solonetz",
+    "sodic-alkaline-soil",
+    "saline-sodic-soil"
+  ],
+  "description": {
+    "biology": "Pure 2D cutaway of a **combined soda saline-alkali soil profile** (Solonetz / saline-sodic soil): sealed at the top by a dense white **soda-salt efflorescence crust** (`soda-salt-crust`), the dispersive clay matrix (`sodic-matrix`) forms compacted round-topped **columnar prisms** (`columnar-clods`) loaded with concurrent **`Na+` ionic toxicity** and **high-pH `OH-` (`pH 9+`) alkalinity** (`saline-alkali-ions`).",
+    "parts": {
+      "sodic-matrix": "Compacted dispersive grey-buff sodic soil matrix.",
+      "columnar-clods": "Four characteristic round-topped vertical columnar clay prisms of sodic soils.",
+      "soda-salt-crust": "Thick white Na2CO3/NaHCO3 + NaCl surface efflorescence crust.",
+      "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers."
+    },
+    "scope": "Standardized soda saline-alkali substrate combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
+  },
+  "palettes": [
+    {
+      "id": "soda-solonetz-crust",
+      "name": "White-Crusted Soda Saline-Alkali Soil Palette",
+      "rationale": "Stark chalk-white soda-salt surface crust (#fafcfd) sealing compacted grey-taupe columnar clay (#c2bab0 / #9c9286), paired with amber Na+ (#f2be6b) and alkaline violet pH 9+ / OH- (#b8a2e0 / #dfd4f5).",
+      "fills": {
+        "sodic-matrix": "#c2bab0",
+        "columnar-clods": "#9c9286",
+        "soda-salt-crust": "#fafcfd",
+        "sa-soil-ph": "#dfd4f5",
+        "sa-soil-na": "#f2be6b",
+        "sa-soil-oh": "#baa4e3"
+      }
+    },
+    {
+      "id": "arid-soda-saline-alkali",
+      "name": "Arid Songnen-Plain Soda Soil Palette",
+      "rationale": "Pale grey-tan compacted soda clay (#cfc7b8 / #a69c8b) representing northeastern soda steppes.",
+      "fills": {
+        "sodic-matrix": "#cfc7b8",
+        "columnar-clods": "#a69c8b",
+        "soda-salt-crust": "#ffffff",
+        "sa-soil-ph": "#dce4f5",
+        "sa-soil-na": "#ebb865",
+        "sa-soil-oh": "#9db4e0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "soil-saline",
+      "soil-alkaline",
+      "cue-saline-alkali",
+      "plant-saline-alkali"
+    ]
+  }
+}

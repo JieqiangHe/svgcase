@@ -1,0 +1,62 @@
+{
+  "id": "cue-freezing",
+  "name": "Freezing Stress Cue (Sub-Zero & Ice Nucleation, -4°C)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "freezing-stress",
+    "frost-injury",
+    "sub-zero",
+    "ice-nucleation",
+    "-4C-freezing"
+  ],
+  "description": {
+    "biology": "Pure 2D environmental trigger badge for **sub-zero freezing stress (`< 0°C`)**: a laboratory **thermometer** (`thermometer-glass`, `scale-ticks`) whose **liquid column** (`liquid-column`) drops below the bold `0°C` threshold to editable **`-4°C`** inside an icicle-rimmed **frost badge** (`frost-badge`), paired with a hexagonal **dendritic ice crystal** (`frost-snowflake`) representing lethal apoplastic ice nucleation.",
+    "parts": {
+      "thermometer-glass": "Unified glass capillary stem and bulb.",
+      "liquid-column": "Deep sub-zero indicator column dropped below the 0°C freezing line.",
+      "capillary-bore": "Upper capillary bore.",
+      "scale-ticks": "Graduated ticks highlighting the 0°C threshold above the sub-zero column.",
+      "frost-badge": "Unified icicle-rimmed sub-zero `-4°C` temperature callout badge.",
+      "frost-snowflake": "Six-fold hexagonal dendritic ice crystal denoting sub-zero ice formation."
+    },
+    "scope": "Treatment cue for sub-zero freezing survival assays (e.g., cold acclimation, CBF/ICE1, AFP). Contrasts directly with positive-temperature `cue-chilling`; pairs with `ice-crystal`, `plant-freezing-injured`, and `cell-freezing-ice`."
+  },
+  "palettes": [
+    {
+      "id": "subzero-indigo-frost",
+      "name": "Sub-Zero Glacial Indigo & Frost Palette",
+      "rationale": "Deep sub-zero glacial cobalt-indigo liquid column (#3d5fa8), icy pale-cyan frost badge (#d6ecf7), and crisp glacier-blue snowflake crystal (#4278b5 / #cfe7f5).",
+      "fills": {
+        "thermometer-glass": "#f5f9fc",
+        "liquid-column": "#3d5fa8",
+        "frost-badge": "#d6ecf7",
+        "frost-snowflake": "#4278b5",
+        "frost-core-hex": "#cfe7f5"
+      }
+    },
+    {
+      "id": "arctic-violet-frost",
+      "name": "Arctic Slate-Violet Freezing Palette",
+      "rationale": "Cool arctic violet-blue (#5559a6) distinguishing severe freezing (-8°C / -12°C) treatments.",
+      "fills": {
+        "thermometer-glass": "#f7f7fc",
+        "liquid-column": "#5559a6",
+        "frost-badge": "#dfe2f5",
+        "frost-snowflake": "#5b64ab",
+        "frost-core-hex": "#dadff5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-chilling",
+      "ice-crystal",
+      "plant-freezing-injured",
+      "cell-freezing-ice"
+    ]
+  }
+}

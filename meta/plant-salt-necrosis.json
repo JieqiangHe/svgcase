@@ -1,0 +1,87 @@
+{
+  "id": "plant-salt-necrosis",
+  "name": "Salt-Stressed Plant (Older-Leaf Marginal Salt Burn)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "salt-toxicity-plant",
+    "salt-burn",
+    "NaCl-phenotype",
+    "old-leaf-necrosis"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **neutral `NaCl` salt stress**, illustrating the classic physiological gradient of `Na+` toxicity: transpiration-driven `Na+` accumulation produces **scorched necrotic margins and tips ('salt burn') on older basal leaves** (`leaf-old-left`, `leaf-old-right`), whereas **young upper leaves and the apical bud** (`leaf-young-left`, `leaf-young-right`, `apical-bud`) remain greener via HKT1/SOS1 `Na+` exclusion, accompanied by shortened **lateral roots** (`root-system-front`, `root-system-rear`).",
+    "parts": {
+      "soil-line": "Horizontal saline soil surface reference.",
+      "root-system-rear": "Shortened secondary lateral roots.",
+      "root-system-front": "Moderately shortened taproot and primary laterals.",
+      "plant-stem": "Upright slightly dwarfed stem.",
+      "leaf-old-left": "Older lower-left leaf showing outer necrotic salt-burn margin around olive inner lamina.",
+      "leaf-old-right": "Older lower-right leaf showing outer necrotic salt-burn margin around olive inner lamina.",
+      "leaf-young-left": "Protected greener upper-left young leaf.",
+      "leaf-young-right": "Protected greener upper-right young leaf.",
+      "apical-bud": "Protected green shoot apex."
+    },
+    "scope": "Diagnostic whole-plant NaCl phenotype explicitly contrasting **old-leaf marginal necrosis** against **young-leaf interveinal chlorosis** in `plant-alkali-chlorosis`. Pairs with `cue-salt-nacl` and `soil-saline`."
+  },
+  "palettes": [
+    {
+      "id": "nacl-old-leaf-burn",
+      "name": "Salt-Burn Necrotic Margin & Protected Apex Palette",
+      "rationale": "Scorched russet-amber necrotic old-leaf margins (#bd6b33) surrounding yellowing olive inner blades (#a8b856), contrasted with greener protected young upper leaves (#5ba152 / #7fc462).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#6b9e52",
+        "leaf-old-left-petiole": "#85994c",
+        "leaf-old-left-blade": "#bd6b33",
+        "leaf-old-left-inner": "#a8b856",
+        "leaf-old-right-petiole": "#85994c",
+        "leaf-old-right-blade": "#bd6b33",
+        "leaf-old-right-inner": "#a8b856",
+        "leaf-young-left-petiole": "#5ba152",
+        "leaf-young-left-blade": "#5ba152",
+        "leaf-young-right-petiole": "#5ba152",
+        "leaf-young-right-blade": "#5ba152",
+        "bud-left": "#6fb359",
+        "bud-right": "#89c96b"
+      }
+    },
+    {
+      "id": "severe-salt-scorch",
+      "name": "Severe NaCl Leaf Scorch Palette",
+      "rationale": "Darker dry-brown necrotic margins (#964e26) and chlorotic upper foliage (#8eb356) for acute high-mM NaCl assays.",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a0825d",
+        "plant-stem": "#829e52",
+        "leaf-old-left-petiole": "#8f8545",
+        "leaf-old-left-blade": "#964e26",
+        "leaf-old-left-inner": "#bfa852",
+        "leaf-old-right-petiole": "#8f8545",
+        "leaf-old-right-blade": "#964e26",
+        "leaf-old-right-inner": "#bfa852",
+        "leaf-young-left-petiole": "#82a852",
+        "leaf-young-left-blade": "#8eb356",
+        "leaf-young-right-petiole": "#82a852",
+        "leaf-young-right-blade": "#8eb356",
+        "bud-left": "#96ba5e",
+        "bud-right": "#abcc6e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-alkali-chlorosis",
+      "plant-saline-alkali",
+      "cue-salt-nacl",
+      "soil-saline"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="soil-saline">
+    <path id="soil-matrix" class="fill-accent ink" d="M28 88 L228 88 L228 210 C228 214 224 216 220 216 L36 216 C32 216 28 214 28 210 Z" />
+    <g id="soil-aggregates">
+      <path id="saline-clod-1" class="fill-deep ink detail" d="M39 116 Q38 108 49 107 L71 107 Q82 106 83 114 L85 128 Q86 136 74 137 L52 137 Q40 138 39 130 Z" />
+      <path id="saline-clod-2" class="fill-deep ink detail" d="M95 114 Q96 106 110 107 L136 107 Q150 108 149 116 L149 130 Q148 138 134 137 L108 137 Q94 136 95 128 Z" />
+      <path id="saline-clod-3" class="fill-deep ink detail" d="M161 115 Q160 108 175 107 L201 107 Q216 106 215 114 L215 130 Q214 138 200 137 L176 137 Q162 136 161 129 Z" />
+      <path id="saline-clod-4" class="fill-deep ink detail" d="M43 162 Q42 150 56 151 L82 151 Q96 152 95 164 L95 186 Q94 198 81 198 L57 198 Q44 198 43 186 Z" />
+      <path id="saline-clod-5" class="fill-deep ink detail" d="M161 164 Q160 152 174 151 L198 151 Q212 150 211 162 L211 186 Q210 198 198 198 L174 198 Q162 198 161 186 Z" />
+    </g>
+    <path id="salt-efflorescence-crust" class="fill ink" d="M26 90 L34 76 L44 83 L56 69 L69 81 L83 72 L96 82 L112 68 L126 81 L141 70 L156 82 L171 71 L185 81 L200 69 L214 81 L224 74 L230 90 C196 95 162 93 128 95 C94 93 60 95 26 90 Z" />
+    <g id="pore-salt-crystals">
+      <rect id="salt-grain-1" class="fill ink detail" x="85" y="114" width="10" height="10" />
+      <rect id="salt-grain-2" class="fill ink detail" x="150" y="116" width="10" height="10" />
+      <rect id="salt-grain-3" class="fill ink detail" x="122" y="139" width="11" height="11" />
+    </g>
+    <g id="pore-ions">
+      <circle id="pore-na" class="fill ink" cx="102" cy="178" r="19" />
+    <text id="label-pore-na" class="solid" x="102" y="184" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">Na+</text>
+      <circle id="pore-cl" class="fill ink" cx="152" cy="180" r="20" />
+    <text id="label-pore-cl" class="solid" x="152" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">Cl-</text>
+    </g>
+  </g>
+</svg>

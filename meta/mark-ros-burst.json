@@ -1,0 +1,61 @@
+{
+  "id": "mark-ros-burst",
+  "name": "ROS Oxidative Burst Mark (H2O2 / Superoxide Signaling)",
+  "kind": "base",
+  "categories": [
+    "abiotic-stress",
+    "metabolism",
+    "plant-cells"
+  ],
+  "aliases": [
+    "ROS",
+    "oxidative-stress",
+    "hydrogen-peroxide",
+    "superoxide",
+    "RBOHD-burst"
+  ],
+  "description": {
+    "biology": "Pure 2D attachable callout mark for **reactive oxygen species (`ROS`: `O2.-`, `H2O2`, `1O2`, `.OH`)** accumulation and signaling: a twelve-pointed radiant **outer burst** (`ros-outer-burst`) framing a luminous **inner core** (`ros-inner-core`) and editable **`ROS`** label (`label-ros`).",
+    "parts": {
+      "ros-outer-burst": "Twelve-pointed jagged radiant corona denoting acute oxidative burst.",
+      "ros-inner-core": "Inner high-contrast star core framing the notation.",
+      "label-ros": "Editable `ROS` scientific notation."
+    },
+    "scope": "Universal attachable mark docking onto `chloroplast`, `mitochondrion`, `membrane-bilayer`, or stressed plant cells across drought, salinity, alkali, chilling, freezing, and immune signaling figures."
+  },
+  "palettes": [
+    {
+      "id": "amber-vermilion-ros",
+      "name": "Radiant Vermilion-Amber ROS Burst Palette",
+      "rationale": "High-visibility scholarly coral-vermilion outer corona (#e66549) with luminous warm-gold inner star (#fce494) for instant recognition on organelles and membranes.",
+      "fills": {
+        "ros-outer-burst": "#e66549",
+        "ros-inner-core": "#fce494"
+      }
+    },
+    {
+      "id": "signaling-gold-ros",
+      "name": "Signaling Amber-Gold ROS Wave Palette",
+      "rationale": "Softer amber-ochre corona (#eb9c3d / #fcf0be) for systemic ROS wave signaling (RBOHD) vs lethal damage.",
+      "fills": {
+        "ros-outer-burst": "#eb9c3d",
+        "ros-inner-core": "#fcf0be"
+      }
+    }
+  ],
+  "relations": {
+    "attachesTo": [
+      "chloroplast",
+      "mitochondrion",
+      "membrane-bilayer",
+      "membrane-gel-chilling"
+    ],
+    "pairsWith": [
+      "cue-drought",
+      "cue-salt-nacl",
+      "cue-alkali-ph",
+      "cue-chilling",
+      "cue-freezing"
+    ]
+  }
+}

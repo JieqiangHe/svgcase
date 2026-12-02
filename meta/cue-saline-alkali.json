@@ -1,0 +1,71 @@
+{
+  "id": "cue-saline-alkali",
+  "name": "Saline-Alkali Combined Stress Cue (Na+ + High pH)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "metabolism"
+  ],
+  "aliases": [
+    "saline-alkali",
+    "soda-saline-alkali",
+    "combined-salt-alkali",
+    "NaHCO3-NaCl",
+    "sodic-alkaline"
+  ],
+  "description": {
+    "biology": "Pure 2D synergistic trigger badge for **combined saline-alkali stress** (typical of `Na2CO3 / NaHCO3 + NaCl` soda saline-alkali soils): unites cubic **soda-halite crystals** (`soda-salt-crystals`) and **`Na+` ionic toxicity** (`sa-ion-na`) with a deflected **high-pH alkaline gauge** (`alkali-gauge`, `sa-ph-pill` `pH 9+`) and **`OH-` proton depletion** (`sa-ion-oh`).",
+    "parts": {
+      "alkali-gauge": "High-pH indicator arch and pointer deflected into the strongly basic zone.",
+      "sa-ph-pill": "Editable `pH 9+` alkaline threshold badge.",
+      "soda-salt-crystals": "Cubic salt-soda crystals representing hyperosmotic and sodic crusting.",
+      "sa-ion-na": "Sodium cation (Na+) sphere representing concurrent ionic toxicity.",
+      "sa-ion-oh": "Hydroxide anion (OH-) sphere representing concurrent alkaline pH stress."
+    },
+    "scope": "Synergistic treatment cue for saline-alkali crop tolerance studies, contrasting single-factor `cue-salt-nacl` and `cue-alkali-ph`. Pairs with `soil-saline-alkali` and `plant-saline-alkali`."
+  },
+  "palettes": [
+    {
+      "id": "synergistic-saline-alkali",
+      "name": "Amber Na+ & Violet High-pH Saline-Alkali Palette",
+      "rationale": "Combines the crystalline white halite (#fafcfd / #d9e3eb) and warm amber Na+ (#f0b454) of `cue-salt-nacl` with the alkaline indigo-violet pH gauge and OH- (#7e63b8 / #a188d4) of `cue-alkali-ph`.",
+      "fills": {
+        "sa-zone-neutral": "#84bd71",
+        "sa-zone-mild": "#64abba",
+        "sa-zone-high": "#7e63b8",
+        "sa-hub": "#faf9f5",
+        "sa-ph-pill": "#efeaf7",
+        "sa-cube-back": "#d9e3eb",
+        "sa-cube-front": "#fafcfd",
+        "sa-hopper": "#e4ecf2",
+        "sa-na-sphere": "#f0b454",
+        "sa-oh-sphere": "#a188d4"
+      }
+    },
+    {
+      "id": "chalk-cobalt-saline-alkali",
+      "name": "Mineral Chalk & Cobalt Saline-Alkali Palette",
+      "rationale": "Desaturated mineral gold (#dfb068) and slate-cobalt (#6b84bd) for understated journal headers.",
+      "fills": {
+        "sa-zone-neutral": "#8fb884",
+        "sa-zone-mild": "#749ec2",
+        "sa-zone-high": "#5a78b5",
+        "sa-hub": "#faf9f5",
+        "sa-ph-pill": "#eaeff7",
+        "sa-cube-back": "#dce2e8",
+        "sa-cube-front": "#fafbfc",
+        "sa-hopper": "#e6ebf0",
+        "sa-na-sphere": "#dfb068",
+        "sa-oh-sphere": "#859ad1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-saline-alkali",
+      "plant-saline-alkali",
+      "cue-salt-nacl",
+      "cue-alkali-ph"
+    ]
+  }
+}

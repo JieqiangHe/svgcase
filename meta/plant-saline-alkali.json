@@ -1,0 +1,94 @@
+{
+  "id": "plant-saline-alkali",
+  "name": "Saline-Alkali Stressed Plant (Compound Necrosis, Chlorosis & Dwarfing)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "saline-alkali-phenotype",
+    "soda-stress-plant",
+    "combined-salt-alkali-plant"
+  ],
+  "description": {
+    "biology": "Pure 2D whole-plant dicot phenotype under **synergistic combined saline-alkali stress** (`NaCl + NaHCO3/Na2CO3`): exhibits severe shoot dwarfing, drooping **older basal leaves with scorched necrotic salt-burn margins** (`leaf-old-left`, `leaf-old-right`), **pale yellow chlorotic young upper leaves and apical bud** (`leaf-young-left`, `leaf-young-right`, `apical-bud`), and a **severely stunted dark-brown root system** with necrotic arrested tips (`root-system-front`, `arrested-root-tips`).",
+    "parts": {
+      "soil-line": "Horizontal saline-alkali soil surface reference.",
+      "root-system-front": "Severely stunted and darkened root system.",
+      "arrested-root-tips": "Seamless darkened necrotic root-tip meristem zones.",
+      "plant-stem": "Dwarfed herbaceous stem with shortened internodes.",
+      "leaf-old-left": "Drooping older lower-left leaf with severe marginal salt-burn necrosis.",
+      "leaf-old-right": "Drooping older lower-right leaf with severe marginal salt-burn necrosis.",
+      "leaf-young-left": "Dwarfed pale-yellow chlorotic upper-left leaf.",
+      "leaf-young-right": "Dwarfed pale-yellow chlorotic upper-right leaf.",
+      "apical-bud": "Chlorotic growth-inhibited apical bud."
+    },
+    "scope": "Synergistic whole-plant phenotype combining the diagnostic symptoms of `plant-salt-necrosis` and `plant-alkali-chlorosis`. Pairs with `cue-saline-alkali` and `soil-saline-alkali`."
+  },
+  "palettes": [
+    {
+      "id": "compound-saline-alkali-injury",
+      "name": "Compound Salt-Burn & Alkaline-Chlorosis Palette",
+      "rationale": "Combines russet-brown necrotic margins (#9e4f26) and dull olive inner blades (#a6a850) on older basal leaves with bleached lemon-yellow chlorotic young upper leaves (#f5eb98) and darkened brown roots (#7a5638 / #452816).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-front": "#7a5638",
+        "root-tip-1": "#452816",
+        "root-tip-2": "#452816",
+        "root-tip-3": "#452816",
+        "plant-stem": "#9eb058",
+        "leaf-old-left-petiole": "#8f8545",
+        "leaf-old-left-blade": "#9e4f26",
+        "leaf-old-left-inner": "#aba850",
+        "leaf-old-right-petiole": "#8f8545",
+        "leaf-old-right-blade": "#9e4f26",
+        "leaf-old-right-inner": "#aba850",
+        "leaf-young-left-petiole": "#b8c768",
+        "leaf-young-left-blade": "#f5eb98",
+        "leaf-young-left-midrib": "#688f48",
+        "leaf-young-right-petiole": "#b8c768",
+        "leaf-young-right-blade": "#f5eb98",
+        "leaf-young-right-midrib": "#688f48",
+        "bud-left": "#f7f1b2",
+        "bud-right": "#faf6c8"
+      }
+    },
+    {
+      "id": "acute-soda-injury",
+      "name": "Acute Soda-Stress Senescent Palette",
+      "rationale": "Advanced necrotic brown lower foliage (#853e1e) and ivory-bleached apex (#faf5cf).",
+      "fills": {
+        "soil-line": "#99856c",
+        "root-system-front": "#6e4b30",
+        "root-tip-1": "#3b2010",
+        "root-tip-2": "#3b2010",
+        "root-tip-3": "#3b2010",
+        "plant-stem": "#aba856",
+        "leaf-old-left-petiole": "#856e3b",
+        "leaf-old-left-blade": "#853e1e",
+        "leaf-old-left-inner": "#b8994d",
+        "leaf-old-right-petiole": "#856e3b",
+        "leaf-old-right-blade": "#853e1e",
+        "leaf-old-right-inner": "#b8994d",
+        "leaf-young-left-petiole": "#c4c770",
+        "leaf-young-left-blade": "#faf5cf",
+        "leaf-young-left-midrib": "#7a944e",
+        "leaf-young-right-petiole": "#c4c770",
+        "leaf-young-right-blade": "#faf5cf",
+        "leaf-young-right-midrib": "#7a944e",
+        "bud-left": "#fcf9e3",
+        "bud-right": "#fdfbf0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-salt-necrosis",
+      "plant-alkali-chlorosis",
+      "cue-saline-alkali",
+      "soil-saline-alkali"
+    ]
+  }
+}

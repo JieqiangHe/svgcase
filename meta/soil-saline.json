@@ -1,0 +1,63 @@
+{
+  "id": "soil-saline",
+  "name": "Saline Soil Profile (White Salt Efflorescence & NaCl)",
+  "kind": "complex",
+  "categories": [
+    "abiotic-stress",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "saline-soil",
+    "salt-crust-soil",
+    "halomorphic-soil",
+    "soil-salinization"
+  ],
+  "description": {
+    "biology": "Pure 2D cutaway of a **neutral saline soil profile** affected by secondary salinization: a **soil matrix** (`soil-matrix`, `soil-aggregates`) capped along the surface by a jagged white crystalline **salt efflorescence crust** (`salt-efflorescence-crust`), with cubic **halite grains** (`pore-salt-crystals`) and dissolved **`Na+` / `Cl-` ions** (`pore-ions`) in the rhizosphere.",
+    "parts": {
+      "soil-matrix": "Standardized cutaway saline soil block.",
+      "soil-aggregates": "Soil aggregates surrounded by hyperosmotic pore solution.",
+      "salt-efflorescence-crust": "Evaporative white crystalline NaCl salt crust capping the soil surface.",
+      "pore-salt-crystals": "Precipitated cubic halite crystals in the upper soil pores.",
+      "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions."
+    },
+    "scope": "Standardized neutral-salinity substrate contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
+  },
+  "palettes": [
+    {
+      "id": "white-crust-saline-soil",
+      "name": "White Salt-Crust Saline Soil Palette",
+      "rationale": "Sparkling mineral-white crystalline salt crust (#fafcfd) over muted grey-brown saline earth (#a89176 / #877158), with amber Na+ (#f2be6b) and sea-teal Cl- (#88c4b8) pore ions.",
+      "fills": {
+        "soil-matrix": "#a89176",
+        "soil-aggregates": "#877158",
+        "salt-efflorescence-crust": "#fafcfd",
+        "pore-salt-crystals": "#eef4f7",
+        "pore-na": "#f2be6b",
+        "pore-cl": "#88c4b8"
+      }
+    },
+    {
+      "id": "coastal-saline-soil",
+      "name": "Coastal Grey-Silt Saline Soil Palette",
+      "rationale": "Cool coastal estuarine silt (#9ca19e / #7b827f) capped by bright sea-salt efflorescence (#ffffff).",
+      "fills": {
+        "soil-matrix": "#9ca19e",
+        "soil-aggregates": "#7b827f",
+        "salt-efflorescence-crust": "#ffffff",
+        "pore-salt-crystals": "#e8f0f5",
+        "pore-na": "#f2be6b",
+        "pore-cl": "#88c4b8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "soil-hydrated",
+      "soil-alkaline",
+      "soil-saline-alkali",
+      "cue-salt-nacl",
+      "plant-salt-necrosis"
+    ]
+  }
+}

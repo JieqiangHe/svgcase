@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cue-alkali-ph">
+    <g id="ph-scale-arch">
+      <path id="ph-zone-acid" class="fill ink" d="M42 150 A86 86 0 0 1 67 89 L90 112 A54 54 0 0 0 74 150 Z" />
+      <path id="ph-zone-neutral" class="fill-accent ink" d="M67 89 A86 86 0 0 1 128 64 L128 96 A54 54 0 0 0 90 112 Z" />
+      <path id="ph-zone-mild-alkali" class="fill-accent ink" d="M128 64 A86 86 0 0 1 189 89 L166 112 A54 54 0 0 0 128 96 Z" />
+      <path id="ph-zone-high-alkali" class="fill-deep ink" d="M189 89 A86 86 0 0 1 214 150 L182 150 A54 54 0 0 0 166 112 Z" />
+    </g>
+    <g id="ph-needle">
+      <path id="needle-pointer" class="solid ink detail" d="M124 143 L195 114 L132 157 Z" />
+      <circle id="needle-hub" class="fill ink" cx="128" cy="150" r="11" />
+    </g>
+    <rect id="ph-badge" class="fill ink" x="138" y="24" width="84" height="32" rx="10" ry="10" />
+    <text id="label-ph" class="solid" x="180" y="47" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">pH 9+</text>
+    <g id="ion-hydroxide">
+      <circle id="oh-sphere" class="fill-deep ink" cx="76" cy="200" r="27" />
+    <text id="label-oh" class="solid" x="76" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">OH-</text>
+    </g>
+    <g id="ion-bicarbonate">
+      <rect id="hco3-pill" class="fill-accent ink" x="122" y="176" width="96" height="48" rx="24" ry="24" />
+    <text id="label-hco3" class="solid" x="170" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">HCO3-</text>
+    </g>
+  </g>
+</svg>
