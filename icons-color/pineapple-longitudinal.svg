@@ -8,56 +8,84 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#6e6942 }
-    .c2 { fill:#3c753d }
-    .c3 { fill:#54964c }
-    .c4 { fill:#74b560 }
-    .c5 { fill:#d49932 }
-    .c6 { fill:#fae06b }
-    .c7 { fill:#a66c1c }
-    .c8 { fill:#fbf3c9 }
-    .s1 { stroke:#ccb868 }
+    .c1 { fill:#6b663f }
+    .c2 { fill:#5a7a42 }
+    .c3 { fill:#356b38 }
+    .c4 { fill:#4f9148 }
+    .c5 { fill:#74b85e }
+    .c6 { fill:#cf8e2a }
+    .c7 { fill:#f7d452 }
+    .c8 { fill:#a8691a }
+    .c9 { fill:#fbf2c9 }
+    .s1 { stroke:#ba8722 }
+    .s2 { stroke:#cf9b2e }
+    .s3 { stroke:#c9b363 }
   </style>
   <g id="pineapple-longitudinal">
-    <path id="basal-stem" class="c1 ink" d="M120 227 L120 235 L136 235 L136 227 Z" />
-    <g id="pineapple-crown">
-      <path id="crown-leaf-1" class="c2 ink" d="M114 106 C96 90 77 80 59 81 C71 94 88 106 107 112 Z" />
-      <path id="crown-leaf-2" class="c2 ink" d="M142 106 C160 90 179 80 197 81 C185 94 168 106 149 112 Z" />
-      <path id="crown-leaf-3" class="c2 ink" d="M118 102 C105 74 92 52 76 41 C87 64 98 87 110 107 Z" />
-      <path id="crown-leaf-4" class="c2 ink" d="M138 102 C151 74 164 52 180 41 C169 64 158 87 146 107 Z" />
-      <path id="crown-leaf-5" class="c3 ink" d="M122 104 C114 72 106 45 97 27 C110 47 119 73 127 103 Z" />
-      <path id="crown-leaf-6" class="c3 ink" d="M134 104 C142 72 150 45 159 27 C146 47 137 73 129 103 Z" />
-      <path id="crown-leaf-7" class="c4 ink" d="M122 104 C123 71 125 43 128 21 C131 43 133 71 134 104 Z" />
-      <path id="crown-leaf-8" class="c4 ink" d="M121 106 C106 88 90 72 75 64 C87 82 101 98 117 110 Z" />
-      <path id="crown-leaf-9" class="c4 ink" d="M135 106 C150 88 166 72 181 64 C169 82 155 98 139 110 Z" />
+    <g id="pineapple-base">
+      <path id="basal-stem" class="c1 ink" d="M120 223 L119 234 L137 234 L136 223 Z" />
+      <path id="basal-bract-left" class="c2 ink detail" d="M120 227 C112 227 104 224 97 220 C102 229 110 232 120 232 Z" />
+      <path id="basal-bract-right" class="c2 ink detail" d="M136 227 C144 227 152 224 159 220 C154 229 146 232 136 232 Z" />
     </g>
-    <path id="syncarp-rind" class="c5 ink" d="M106 105 C118 101 138 101 150 105 L180 119 L173 132 L188 138 L181 152 L188 159 L181 174 L188 181 L174 196 L181 202 L161 216 C150 226 140 230 128 230 C116 230 106 226 94 216 L75 202 L82 196 L68 181 L75 174 L68 159 L75 152 L68 138 L83 132 L76 119 L95 114 Z" />
-    <path id="fruitlet-flesh" class="c6 ink detail" d="M128 109 C98 109 80 133 80 166 C80 199 98 222 128 222 C158 222 176 199 176 166 C176 133 158 109 128 109 Z" />
+    <g id="pineapple-crown-back">
+      <path id="crown-leaf-1" class="c3 ink" d="M115 113 C90 92 64 86 44 97 C62 100 81 108 101 119 Z" />
+      <path id="crown-leaf-2" class="c3 ink" d="M141 113 C166 91 192 84 212 95 C194 99 175 108 155 119 Z" />
+      <path id="crown-leaf-3" class="c3 ink" d="M116 111 C100 78 83 51 62 41 C72 67 86 93 105 116 Z" />
+      <path id="crown-leaf-4" class="c3 ink" d="M140 111 C156 77 174 50 194 42 C183 68 169 93 151 116 Z" />
+      <path id="crown-leaf-5" class="c4 ink" d="M115 112 C94 82 71 67 50 71 C67 83 86 99 106 117 Z" />
+      <path id="crown-leaf-6" class="c4 ink" d="M141 112 C162 81 186 65 206 69 C189 82 170 98 150 117 Z" />
+      <path id="crown-leaf-7" class="c4 ink" d="M122 111 C111 75 102 44 92 25 C109 45 120 74 128 110 Z" />
+      <path id="crown-leaf-8" class="c4 ink" d="M134 111 C146 75 155 45 166 27 C148 46 138 74 129 110 Z" />
+      <path id="crown-leaf-9" class="c5 ink" d="M117 111 C118 75 123 44 130 20 C135 45 139 75 139 111 Z" />
+    </g>
+    <path id="syncarp-rind" class="c6 ink" d="M103 115 C114 104 142 104 153 115 Q163 116 170 120 Q170 128 171 132 Q178 133 182 138 Q180 146 179 149 Q185 150 187 154 Q184 162 181 166 Q186 167 188 172 Q184 180 179 183 Q183 184 183 188 Q178 196 171 200 Q175 201 172 206 Q166 214 153 217 C144 228 112 228 103 217 Q90 214 84 206 Q81 201 84 200 Q78 196 73 188 Q73 184 77 183 Q72 180 68 172 Q70 167 74 166 Q72 162 69 154 Q71 150 77 149 Q76 146 74 138 Q78 133 84 132 Q86 128 86 120 Q93 116 103 115 Z" />
+    <path id="fruitlet-flesh" class="c7 ink detail" d="M128 110 C98 110 80 134 80 166 C80 198 98 222 128 222 C158 222 176 198 176 166 C176 134 158 110 128 110 Z" />
     <g id="fused-fruitlets">
-      <path id="fruitlet-septum-1" class="ink detail" fill="none" d="M114 138 L87 131" />
-      <path id="fruitlet-septum-2" class="ink detail" fill="none" d="M142 138 L169 131" />
-      <path id="fruitlet-septum-3" class="ink detail" fill="none" d="M114 158 L79 151" />
-      <path id="fruitlet-septum-4" class="ink detail" fill="none" d="M142 158 L177 151" />
-      <path id="fruitlet-septum-5" class="ink detail" fill="none" d="M114 180 L79 173" />
-      <path id="fruitlet-septum-6" class="ink detail" fill="none" d="M142 180 L177 173" />
-      <path id="fruitlet-septum-7" class="ink detail" fill="none" d="M114 202 L86 195" />
-      <path id="fruitlet-septum-8" class="ink detail" fill="none" d="M142 202 L170 195" />
-      <path id="calyx-cup-1" class="c7 ink detail" d="M97 118 L108 123 L97 128 Z" />
-      <path id="calyx-cup-2" class="c7 ink detail" d="M159 118 L148 123 L159 128 Z" />
-      <path id="calyx-cup-3" class="c7 ink detail" d="M85 137 L96 142 L85 147 Z" />
-      <path id="calyx-cup-4" class="c7 ink detail" d="M171 137 L160 142 L171 147 Z" />
-      <path id="calyx-cup-5" class="c7 ink detail" d="M80 158 L91 163 L80 168 Z" />
-      <path id="calyx-cup-6" class="c7 ink detail" d="M176 158 L165 163 L176 168 Z" />
-      <path id="calyx-cup-7" class="c7 ink detail" d="M83 180 L94 185 L83 190 Z" />
-      <path id="calyx-cup-8" class="c7 ink detail" d="M173 180 L162 185 L173 190 Z" />
-      <path id="calyx-cup-9" class="c7 ink detail" d="M94 201 L105 206 L94 211 Z" />
-      <path id="calyx-cup-10" class="c7 ink detail" d="M162 201 L151 206 L162 211 Z" />
+      <path id="fruitlet-septum-1" class="ink detail s1" fill="none" d="M115 137 Q103 133 91 130" />
+      <path id="fruitlet-septum-2" class="ink detail s1" fill="none" d="M141 137 Q153 133 165 130" />
+      <path id="fruitlet-septum-3" class="ink detail s1" fill="none" d="M115 154 Q99 150 83 147" />
+      <path id="fruitlet-septum-4" class="ink detail s1" fill="none" d="M141 154 Q157 150 173 147" />
+      <path id="fruitlet-septum-5" class="ink detail s1" fill="none" d="M115 171 Q98 167 80 164" />
+      <path id="fruitlet-septum-6" class="ink detail s1" fill="none" d="M141 171 Q158 167 176 164" />
+      <path id="fruitlet-septum-7" class="ink detail s1" fill="none" d="M115 188 Q98 184 82 181" />
+      <path id="fruitlet-septum-8" class="ink detail s1" fill="none" d="M141 188 Q158 184 174 181" />
+      <path id="fruitlet-septum-9" class="ink detail s1" fill="none" d="M115 205 Q102 201 89 198" />
+      <path id="fruitlet-septum-10" class="ink detail s1" fill="none" d="M141 205 Q154 201 167 198" />
+      <path id="fruitlet-trace-1" class="ink detail s2" fill="none" d="M117 128 Q110 126 102 124" />
+      <path id="fruitlet-trace-2" class="ink detail s2" fill="none" d="M139 128 Q146 126 154 124" />
+      <path id="fruitlet-trace-3" class="ink detail s2" fill="none" d="M117 144 Q104 142 90 140" />
+      <path id="fruitlet-trace-4" class="ink detail s2" fill="none" d="M139 144 Q152 142 166 140" />
+      <path id="fruitlet-trace-5" class="ink detail s2" fill="none" d="M117 162 Q102 160 86 158" />
+      <path id="fruitlet-trace-6" class="ink detail s2" fill="none" d="M139 162 Q154 160 170 158" />
+      <path id="fruitlet-trace-7" class="ink detail s2" fill="none" d="M117 178 Q102 176 86 174" />
+      <path id="fruitlet-trace-8" class="ink detail s2" fill="none" d="M139 178 Q154 176 170 174" />
+      <path id="fruitlet-trace-9" class="ink detail s2" fill="none" d="M117 196 Q104 194 90 192" />
+      <path id="fruitlet-trace-10" class="ink detail s2" fill="none" d="M139 196 Q152 194 166 192" />
+      <path id="fruitlet-trace-11" class="ink detail s2" fill="none" d="M117 212 Q110 210 102 208" />
+      <path id="fruitlet-trace-12" class="ink detail s2" fill="none" d="M139 212 Q146 210 154 208" />
+      <path id="calyx-cup-1" class="c8 ink detail" d="M101 120 Q107 124 93 128 Z" />
+      <path id="calyx-cup-2" class="c8 ink detail" d="M155 120 Q149 124 163 128 Z" />
+      <path id="calyx-cup-3" class="c8 ink detail" d="M87 136 Q95 140 84 144 Z" />
+      <path id="calyx-cup-4" class="c8 ink detail" d="M169 136 Q161 140 172 144 Z" />
+      <path id="calyx-cup-5" class="c8 ink detail" d="M81 154 Q91 158 80 162 Z" />
+      <path id="calyx-cup-6" class="c8 ink detail" d="M175 154 Q165 158 176 162 Z" />
+      <path id="calyx-cup-7" class="c8 ink detail" d="M80 170 Q91 174 81 178 Z" />
+      <path id="calyx-cup-8" class="c8 ink detail" d="M176 170 Q165 174 175 178 Z" />
+      <path id="calyx-cup-9" class="c8 ink detail" d="M84 188 Q95 192 87 196 Z" />
+      <path id="calyx-cup-10" class="c8 ink detail" d="M172 188 Q161 192 169 196 Z" />
+      <path id="calyx-cup-11" class="c8 ink detail" d="M93 204 Q107 208 101 212 Z" />
+      <path id="calyx-cup-12" class="c8 ink detail" d="M163 204 Q149 208 155 212 Z" />
     </g>
     <g id="central-peduncle">
-      <path id="peduncle-core" class="c8 ink detail" d="M116 106 C115 144 115 186 117 224 L139 224 C141 186 141 144 140 106 Z" />
-      <path id="core-fiber-1" class="ink detail s1" fill="none" d="M123 111 L123 220" />
-      <path id="core-fiber-2" class="ink detail s1" fill="none" d="M128 109 L128 222" />
-      <path id="core-fiber-3" class="ink detail s1" fill="none" d="M133 111 L133 220" />
+      <path id="peduncle-core" class="c9 ink detail" d="M114 106 C116 124 117 146 117 167 C117 188 116 208 119 224 L137 224 C140 208 139 188 139 167 C139 146 140 124 142 106 C134 104 122 104 114 106 Z" />
+      <path id="core-fiber-1" class="ink detail s3" fill="none" d="M123 108 C123 146 123 186 124 222" />
+      <path id="core-fiber-2" class="ink detail s3" fill="none" d="M128 106 L128 223" />
+      <path id="core-fiber-3" class="ink detail s3" fill="none" d="M133 108 C133 146 133 186 132 222" />
+    </g>
+    <g id="pineapple-crown-front">
+      <path id="crown-leaf-10" class="c5 ink" d="M124 109 C108 90 90 83 72 88 C88 97 101 106 115 113 Z" />
+      <path id="crown-leaf-11" class="c5 ink" d="M132 109 C148 90 166 83 184 88 C168 97 155 106 141 113 Z" />
+      <path id="crown-leaf-12" class="c4 ink" d="M120 107 C124 91 126 78 129 67 C132 78 134 91 137 107 C131 110 125 110 120 107 Z" />
     </g>
   </g>
 </svg>

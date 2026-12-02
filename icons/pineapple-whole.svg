@@ -9,39 +9,71 @@
     .detail { stroke-width:1 }
   </style>
   <g id="pineapple-whole">
-    <g id="pineapple-crown">
-      <path id="crown-leaf-1" class="fill-deep ink" d="M112 108 C92 92 72 82 54 83 C66 96 84 109 104 115 Z" />
-      <path id="crown-leaf-2" class="fill-deep ink" d="M144 108 C164 92 184 82 202 83 C190 96 172 109 152 115 Z" />
-      <path id="crown-leaf-3" class="fill-deep ink" d="M117 104 C103 76 89 53 72 41 C84 65 96 89 109 109 Z" />
-      <path id="crown-leaf-4" class="fill-deep ink" d="M139 104 C153 76 167 53 184 41 C172 65 160 89 147 109 Z" />
-      <path id="crown-leaf-5" class="fill-accent ink" d="M122 106 C113 73 105 46 95 27 C109 47 119 74 127 105 Z" />
-      <path id="crown-leaf-6" class="fill-accent ink" d="M134 106 C143 73 151 46 161 27 C147 47 137 74 129 105 Z" />
-      <path id="crown-leaf-7" class="fill ink" d="M121 106 C122 72 125 44 128 21 C131 44 134 72 135 106 Z" />
-      <path id="crown-leaf-8" class="fill ink" d="M121 108 C105 90 88 73 72 65 C84 84 99 100 116 112 Z" />
-      <path id="crown-leaf-9" class="fill ink" d="M135 108 C151 90 168 73 184 65 C172 84 157 100 140 112 Z" />
+    <g id="pineapple-base">
+      <path id="basal-stem" class="fill-deep ink" d="M121 224 L120 234 L136 234 L135 224 Z" />
+      <path id="basal-bract-left" class="fill-deep ink detail" d="M121 227 C113 227 105 224 98 220 C103 229 111 232 121 232 Z" />
+      <path id="basal-bract-right" class="fill-deep ink detail" d="M135 227 C143 227 151 224 158 220 C153 229 145 232 135 232 Z" />
     </g>
-    <path id="pineapple-body" class="fill-accent ink" d="M100 108 C114 102 142 102 156 108 C167 115 174 126 177 137 C181 146 182 156 181 167 C181 178 179 189 174 199 C167 214 154 226 138 230 C131 232 125 232 118 230 C102 226 89 214 82 199 C77 189 75 178 75 167 C74 156 75 146 79 137 C82 126 89 115 100 108 Z" />
+    <g id="pineapple-crown-back">
+      <path id="crown-leaf-1" class="fill-deep ink" d="M115 113 C90 92 64 86 44 97 C62 100 81 108 101 119 Z" />
+      <path id="crown-leaf-2" class="fill-deep ink" d="M141 113 C166 91 192 84 212 95 C194 99 175 108 155 119 Z" />
+      <path id="crown-leaf-3" class="fill-deep ink" d="M116 111 C100 78 83 51 62 41 C72 67 86 93 105 116 Z" />
+      <path id="crown-leaf-4" class="fill-deep ink" d="M140 111 C156 77 174 50 194 42 C183 68 169 93 151 116 Z" />
+      <path id="crown-leaf-5" class="fill-accent ink" d="M115 112 C94 82 71 67 50 71 C67 83 86 99 106 117 Z" />
+      <path id="crown-leaf-6" class="fill-accent ink" d="M141 112 C162 81 186 65 206 69 C189 82 170 98 150 117 Z" />
+      <path id="crown-leaf-7" class="fill-accent ink" d="M122 111 C111 75 102 44 92 25 C109 45 120 74 128 110 Z" />
+      <path id="crown-leaf-8" class="fill-accent ink" d="M134 111 C146 75 155 45 166 27 C148 46 138 74 129 110 Z" />
+      <path id="crown-leaf-9" class="fill ink" d="M117 111 C118 75 123 44 130 20 C135 45 139 75 139 111 Z" />
+    </g>
+    <path id="pineapple-body" class="fill-accent ink" d="M104 111 C112 105 144 105 152 111 Q167 117 171 127 Q181 134 180 146 Q187 154 184 166 Q187 174 180 186 Q181 194 171 205 Q167 211 152 221 C146 229 110 229 104 221 Q89 211 85 205 Q75 194 76 186 Q69 174 72 166 Q69 154 76 146 Q75 134 85 127 Q89 117 104 111 Z" />
     <g id="fruitlet-eyes">
-      <path id="eye-grid-1" class="ink detail" fill="none" d="M77 150 Q109 125 141 105" />
-      <path id="eye-grid-2" class="ink detail" fill="none" d="M77 177 Q119 144 160 117" />
-      <path id="eye-grid-3" class="ink detail" fill="none" d="M83 198 Q128 170 173 134" />
-      <path id="eye-grid-4" class="ink detail" fill="none" d="M96 215 Q137 189 179 155" />
-      <path id="eye-grid-5" class="ink detail" fill="none" d="M115 227 Q147 208 179 182" />
-      <path id="eye-grid-6" class="ink detail" fill="none" d="M115 105 Q147 125 179 150" />
-      <path id="eye-grid-7" class="ink detail" fill="none" d="M96 117 Q137 144 179 177" />
-      <path id="eye-grid-8" class="ink detail" fill="none" d="M83 134 Q128 170 173 198" />
-      <path id="eye-grid-9" class="ink detail" fill="none" d="M77 155 Q119 189 160 215" />
-      <path id="eye-grid-10" class="ink detail" fill="none" d="M77 182 Q109 208 141 227" />
-      <path id="eye-bract-1" class="ink detail" fill="none" d="M105 130 Q110 123 115 130" />
-      <path id="eye-bract-2" class="ink detail" fill="none" d="M141 130 Q146 123 151 130" />
-      <path id="eye-bract-3" class="ink detail" fill="none" d="M87 154 Q92 147 97 154" />
-      <path id="eye-bract-4" class="ink detail" fill="none" d="M123 154 Q128 147 133 154" />
-      <path id="eye-bract-5" class="ink detail" fill="none" d="M159 154 Q164 147 169 154" />
-      <path id="eye-bract-6" class="ink detail" fill="none" d="M105 180 Q110 173 115 180" />
-      <path id="eye-bract-7" class="ink detail" fill="none" d="M141 180 Q146 173 151 180" />
-      <path id="eye-bract-8" class="ink detail" fill="none" d="M89 204 Q94 197 99 204" />
-      <path id="eye-bract-9" class="ink detail" fill="none" d="M123 206 Q128 199 133 206" />
-      <path id="eye-bract-10" class="ink detail" fill="none" d="M157 204 Q162 197 167 204" />
+      <path id="eye-grid-1" class="ink detail" fill="none" d="M112 108 Q106 111 103 113 Q100 114 98 116 Q96 117 94 119 Q92 120 91 122 Q89 123 88 124 Q86 126 85 127 Q84 129 83 130 L82 131" />
+      <path id="eye-grid-2" class="ink detail" fill="none" d="M119 108 Q110 115 106 119 Q101 122 97 125 Q94 129 90 132 Q87 135 84 138 Q81 141 79 144 Q77 147 75 150 Q74 152 73 155 L72 158" />
+      <path id="eye-grid-3" class="ink detail" fill="none" d="M130 108 Q124 119 119 125 Q114 130 108 135 Q102 140 97 145 Q92 150 87 154 Q83 159 80 163 Q77 168 75 172 Q74 176 74 181 L75 185" />
+      <path id="eye-grid-4" class="ink detail" fill="none" d="M139 108 Q143 123 138 130 Q134 137 126 144 Q119 151 111 157 Q104 164 97 170 Q91 176 88 182 Q84 188 83 194 Q83 200 87 206 L91 212" />
+      <path id="eye-grid-5" class="ink detail" fill="none" d="M145 108 Q161 124 159 132 Q158 140 151 148 Q145 156 137 163 Q128 170 120 178 Q112 185 106 191 Q100 198 99 204 Q97 211 105 217 L112 224" />
+      <path id="eye-grid-6" class="ink detail" fill="none" d="M165 120 Q174 134 174 141 Q173 148 169 155 Q165 162 159 169 Q152 176 144 183 Q137 189 130 195 Q123 201 119 207 Q114 213 116 219 L118 224" />
+      <path id="eye-grid-7" class="ink detail" fill="none" d="M181 147 Q182 158 181 163 Q179 168 176 173 Q172 178 168 183 Q163 188 158 193 Q152 198 147 203 Q141 207 136 212 Q132 216 129 220 L126 224" />
+      <path id="eye-grid-8" class="ink detail" fill="none" d="M184 174 Q182 181 180 184 Q179 187 176 191 Q174 194 171 197 Q168 201 164 204 Q160 207 157 210 Q153 213 149 216 Q144 219 140 222 L136 224" />
+      <path id="eye-grid-9" class="ink detail" fill="none" d="M174 201 Q172 204 171 205 Q169 207 168 208 Q166 210 165 211 Q163 213 161 214 Q159 216 157 217 Q154 219 152 220 Q149 221 146 223 L143 224" />
+      <path id="eye-grid-10" class="ink detail" fill="none" d="M82 201 Q84 204 85 205 Q87 207 88 208 Q90 210 91 211 Q93 213 95 214 Q97 216 99 217 Q102 219 104 220 Q107 221 110 223 L113 224" />
+      <path id="eye-grid-11" class="ink detail" fill="none" d="M72 174 Q74 181 76 184 Q77 187 80 191 Q82 194 85 197 Q88 201 92 204 Q96 207 99 210 Q103 213 107 216 Q112 219 116 222 L120 224" />
+      <path id="eye-grid-12" class="ink detail" fill="none" d="M75 147 Q74 158 75 163 Q77 168 80 173 Q84 178 88 183 Q93 188 98 193 Q104 198 109 203 Q115 207 120 212 Q124 216 127 220 L130 224" />
+      <path id="eye-grid-13" class="ink detail" fill="none" d="M91 120 Q82 134 82 141 Q83 148 87 155 Q91 162 97 169 Q104 176 112 183 Q119 189 126 195 Q133 201 137 207 Q142 213 140 219 L138 224" />
+      <path id="eye-grid-14" class="ink detail" fill="none" d="M111 108 Q95 124 97 132 Q98 140 105 148 Q111 156 119 163 Q128 170 136 178 Q144 185 150 191 Q156 198 157 204 Q159 211 151 217 L144 224" />
+      <path id="eye-grid-15" class="ink detail" fill="none" d="M117 108 Q113 123 118 130 Q122 137 130 144 Q137 151 145 157 Q152 164 159 170 Q165 176 168 182 Q172 188 173 194 Q173 200 169 206 L165 212" />
+      <path id="eye-grid-16" class="ink detail" fill="none" d="M126 108 Q132 119 137 125 Q142 130 148 135 Q154 140 159 145 Q164 150 169 154 Q173 159 176 163 Q179 168 181 172 Q182 176 182 181 L181 185" />
+      <path id="eye-grid-17" class="ink detail" fill="none" d="M137 108 Q146 115 150 119 Q155 122 159 125 Q162 129 166 132 Q169 135 172 138 Q175 141 177 144 Q179 147 181 150 Q182 152 183 155 L184 158" />
+      <path id="eye-grid-18" class="ink detail" fill="none" d="M144 108 Q150 111 153 113 Q156 114 158 116 Q160 117 162 119 Q164 120 165 122 Q167 123 168 124 Q170 126 171 127 Q172 129 173 130 L174 131" />
+      <path id="eye-bract-1" class="fill-deep ink detail" d="M89 201 Q90 194 98 202 L97 208 Z" />
+      <path id="eye-bract-2" class="fill-deep ink detail" d="M105 214 Q105 207 114 215 L114 220 Z" />
+      <path id="eye-bract-3" class="fill-deep ink detail" d="M81 175 Q85 168 91 176 L87 182 Z" />
+      <path id="eye-bract-4" class="fill-deep ink detail" d="M94 189 Q98 182 106 190 L101 196 Z" />
+      <path id="eye-bract-5" class="fill-deep ink detail" d="M109 202 Q114 195 122 203 L116 208 Z" />
+      <path id="eye-bract-6" class="fill-deep ink detail" d="M123 215 Q128 208 133 215 L128 220 Z" />
+      <path id="eye-bract-7" class="fill-deep ink detail" d="M83 148 Q89 140 92 149 L86 155 Z" />
+      <path id="eye-bract-8" class="fill-deep ink detail" d="M91 163 Q98 155 104 163 L97 169 Z" />
+      <path id="eye-bract-9" class="fill-deep ink detail" d="M105 177 Q112 169 120 177 L113 183 Z" />
+      <path id="eye-bract-10" class="fill-deep ink detail" d="M121 190 Q128 182 135 190 L128 196 Z" />
+      <path id="eye-bract-11" class="fill-deep ink detail" d="M134 203 Q142 195 147 202 L140 208 Z" />
+      <path id="eye-bract-12" class="fill-deep ink detail" d="M142 215 Q151 207 151 214 L142 220 Z" />
+      <path id="eye-bract-13" class="fill-deep ink detail" d="M96 135 Q105 126 108 135 L100 142 Z" />
+      <path id="eye-bract-14" class="fill-deep ink detail" d="M105 150 Q113 141 120 150 L112 156 Z" />
+      <path id="eye-bract-15" class="fill-deep ink detail" d="M120 164 Q128 155 136 164 L128 170 Z" />
+      <path id="eye-bract-16" class="fill-deep ink detail" d="M136 177 Q144 169 151 177 L143 183 Z" />
+      <path id="eye-bract-17" class="fill-deep ink detail" d="M150 190 Q158 182 162 189 L155 196 Z" />
+      <path id="eye-bract-18" class="fill-deep ink detail" d="M158 202 Q166 194 167 201 L159 208 Z" />
+      <path id="eye-bract-19" class="fill-deep ink detail" d="M121 136 Q128 127 135 136 L128 143 Z" />
+      <path id="eye-bract-20" class="fill-deep ink detail" d="M136 150 Q143 141 151 150 L144 156 Z" />
+      <path id="eye-bract-21" class="fill-deep ink detail" d="M152 163 Q158 155 165 163 L159 169 Z" />
+      <path id="eye-bract-22" class="fill-deep ink detail" d="M165 176 Q171 168 175 175 L169 182 Z" />
+      <path id="eye-bract-23" class="fill-deep ink detail" d="M148 135 Q151 126 160 135 L156 142 Z" />
+      <path id="eye-bract-24" class="fill-deep ink detail" d="M164 149 Q167 140 173 148 L170 155 Z" />
+    </g>
+    <g id="pineapple-crown-front">
+      <path id="crown-leaf-10" class="fill ink" d="M127 112 C110 92 91 83 72 88 C89 98 102 108 117 116 Z" />
+      <path id="crown-leaf-11" class="fill ink" d="M129 112 C146 92 165 83 184 88 C167 98 154 108 139 116 Z" />
+      <path id="crown-leaf-12" class="fill-accent ink" d="M119 110 C123 93 126 78 129 67 C132 78 135 93 138 110 C132 114 124 114 119 110 Z" />
     </g>
   </g>
 </svg>
