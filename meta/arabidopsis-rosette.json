@@ -1,0 +1,68 @@
+{
+  "id": "arabidopsis-rosette",
+  "name": "Arabidopsis thaliana Vegetative Rosette (Top View)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Arabidopsis-thaliana",
+    "Col-0-rosette",
+    "vegetative-rosette",
+    "spiral-phyllotaxy",
+    "model-dicot",
+    "thale-cress"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down orthographic view of a vegetative **Arabidopsis thaliana** (*Col-0*) rosette organized in canonical **137.5° Fibonacci spiral phyllotaxy**: five mature petiolate **spatulate-obovate outer leaves** (`outer-rosette-leaves`, `outer-midveins`), five expanding **middle rosette leaves** (`mid-rosette-leaves`, `mid-midveins`), and four compact ovate **young inner leaves** (`inner-rosette-leaves`) spiral inward around nascent **leaf primordia** and the central **shoot apical meristem (`SAM`)** (`apical-meristem`).",
+    "parts": {
+      "outer-rosette-leaves": "Five oldest mature spatulate-obovate rosette leaves (`outer-leaf-1`..`5`) with narrow petioles.",
+      "outer-midveins": "Primary midrib veins (`outer-vein-1`..`5`) of the mature outer rosette leaves.",
+      "mid-rosette-leaves": "Five intermediate expanding rosette leaves (`mid-leaf-1`..`5`) nested along the 137.5° spiral.",
+      "mid-midveins": "Primary midrib veins (`mid-vein-1`..`5`) of the middle rosette tier.",
+      "inner-rosette-leaves": "Four young ovate inner rosette leaves (`inner-leaf-1`..`4`) emerging around the apex.",
+      "apical-meristem": "Central shoot apical meristem dome (`meristem-core`) and nascent leaf primordia (`primordium-1`, `primordium-2`)."
+    },
+    "scope": "Vegetative pre-bolting *Arabidopsis* rosette in top view for growth, photosynthesis, and leaf-stress assays; reproductive inflorescence architecture is represented in `arabidopsis-bolting`."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-col0-phyllotaxy",
+      "name": "Col-0 Developmental Phyllotaxy Chlorophyll Palette",
+      "rationale": "Encodes true developmental leaf age across the spiral rosette: deep mature chlorophyll green on outer leaves (#4e8f61), medium herbaceous green on middle leaves (#7ec08d), fresh yellow-green on young inner leaves (#b5df9e), and pale meristematic cream-green at the SAM core (#eef8e3).",
+      "fills": {
+        "outer-rosette-leaves": "#4e8f61",
+        "mid-rosette-leaves": "#7ec08d",
+        "inner-rosette-leaves": "#b5df9e",
+        "primordium-1": "#cde9b8",
+        "primordium-2": "#cde9b8",
+        "meristem-core": "#eef8e3"
+      }
+    },
+    {
+      "id": "arabidopsis-senescence-assay",
+      "name": "Age-Dependent Leaf Senescence & Drought Assay Palette",
+      "rationale": "Depicts classic centrifugal rosette senescence (carotenoid yellowing on oldest outer leaves #e6c267, olive transition on middle leaves #94bd7b, and retained chlorophyll in young inner leaves #76b884).",
+      "fills": {
+        "outer-rosette-leaves": "#e6c267",
+        "mid-rosette-leaves": "#94bd7b",
+        "inner-rosette-leaves": "#76b884",
+        "primordium-1": "#a8d89a",
+        "primordium-2": "#a8d89a",
+        "meristem-core": "#e9f5dc"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "arabidopsis-bolting"
+    ],
+    "pairsWith": [
+      "leaf-cross-section",
+      "chloroplast",
+      "agrobacterium",
+      "auxin-iaa",
+      "abscisic-acid"
+    ]
+  }
+}

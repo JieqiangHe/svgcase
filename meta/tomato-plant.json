@@ -1,0 +1,101 @@
+{
+  "id": "tomato-plant",
+  "name": "Tomato Plant (Solanum lycopersicum, Flowering & Fruiting Truss)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Solanum-lycopersicum",
+    "Micro-Tom",
+    "fruiting-truss",
+    "climacteric-ripening",
+    "pinnate-compound-leaf",
+    "Solanaceae-crop"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of **tomato (*Solanum lycopersicum*)** illustrating sympodial reproductive development and climacteric fruit ripening: a branched **taproot** (`root-system`) and erect **herbaceous stem** (`stem-and-rachises`) bear gracefully arching **odd-pinnately compound leaves** with paired lateral and terminal ovate-pointed leaflets (`compound-leaves-lower`, `compound-leaves-upper`), an upper **flowering cyme** of five-pointed star-shaped yellow Solanaceae corollas with fused **anther cones** (`floral-truss`), and an arched **fruiting truss** (`fruit-truss`) displaying the proximal-to-distal **ripening gradient** across three globose berries (`tomato-fruit-1` ripe, `tomato-fruit-2` breaker, `tomato-fruit-3` immature green) crowned by persistent star **calyces**.",
+    "parts": {
+      "root-system": "Tapering `primary-root` and spreading `lateral-root-1`..`3`.",
+      "stem-and-rachises": "Sympodial `main-stem`, four arching compound-leaf rachises, `floral-cyme-stalk`, and arched `truss-peduncle` with fruiting pedicels.",
+      "compound-leaves-lower": "Lower odd-pinnately compound leaves (`leaflet-ll-*`, `leaflet-lr-*`).",
+      "compound-leaves-upper": "Mid and upper odd-pinnately compound leaves (`leaflet-ml-*`, `leaflet-ur-*`).",
+      "floral-truss": "Five-pointed yellow Solanaceae flowers (`flower-corolla-1`, `flower-corolla-2`) with central `anther-cone-1`/`anther-cone-2` and `flower-bud`.",
+      "fruit-truss": "Three ripening berries (`tomato-fruit-1`..`3`) with persistent star-shaped sepal crowns (`fruit-calyx-1`..`3`)."
+    },
+    "scope": "Primary fleshy-fruit & climacteric ethylene ripening model (*Solanum lycopersicum* / *Micro-Tom*); pairs with `ethylene`, `nicotiana-benthamiana`, `jasmonic-acid`, and `agrobacterium`."
+  },
+  "palettes": [
+    {
+      "id": "tomato-ripening-gradient-truss",
+      "name": "Climacteric Truss Ripening Gradient (Red, Breaker & Green) Palette",
+      "rationale": "Encodes textbook ethylene-driven truss maturation: proximal lycopene-red berry (#d9534f), mid-truss carotenoid-breaker berry (#ec8c56), and distal immature green berry (#b8dc9a) beneath deep green calyces (#4b875a), paired with yellow Solanaceae flowers (#f6d860) and rich compound foliage (#4d8c5f / #76b886).",
+      "fills": {
+        "root-system": "#ece0c8",
+        "rachis-lower-left": "#5b9a6c",
+        "rachis-lower-right": "#5b9a6c",
+        "rachis-mid-left": "#84c290",
+        "rachis-upper-right": "#84c290",
+        "truss-peduncle": "#84c290",
+        "pedicel-fruit-1": "#6ca87a",
+        "pedicel-fruit-2": "#6ca87a",
+        "floral-cyme-stalk": "#84c290",
+        "pedicel-flower-2": "#84c290",
+        "main-stem": "#84c290",
+        "compound-leaves-lower": "#4d8c5f",
+        "compound-leaves-upper": "#76b886",
+        "flower-bud": "#b8dc9a",
+        "flower-corolla-1": "#f6d860",
+        "flower-corolla-2": "#f6d860",
+        "anther-cone-1": "#df9a38",
+        "anther-cone-2": "#df9a38",
+        "tomato-fruit-1": "#d9534f",
+        "tomato-fruit-2": "#ec8c56",
+        "tomato-fruit-3": "#b8dc9a",
+        "fruit-calyx-1": "#4b875a",
+        "fruit-calyx-2": "#4b875a",
+        "fruit-calyx-3": "#4b875a"
+      }
+    },
+    {
+      "id": "tomato-crimson-harvest",
+      "name": "Fully Ripe Crimson Harvest Truss Palette",
+      "rationale": "Shows all three truss berries fully ripened to rich lycopene crimson (#d9534f / #e56d64).",
+      "fills": {
+        "root-system": "#ece0c8",
+        "rachis-lower-left": "#5b9a6c",
+        "rachis-lower-right": "#5b9a6c",
+        "rachis-mid-left": "#84c290",
+        "rachis-upper-right": "#84c290",
+        "truss-peduncle": "#84c290",
+        "pedicel-fruit-1": "#6ca87a",
+        "pedicel-fruit-2": "#6ca87a",
+        "floral-cyme-stalk": "#84c290",
+        "pedicel-flower-2": "#84c290",
+        "main-stem": "#84c290",
+        "compound-leaves-lower": "#4d8c5f",
+        "compound-leaves-upper": "#76b886",
+        "flower-bud": "#b8dc9a",
+        "flower-corolla-1": "#f6d860",
+        "flower-corolla-2": "#f6d860",
+        "anther-cone-1": "#df9a38",
+        "anther-cone-2": "#df9a38",
+        "tomato-fruit-1": "#d9534f",
+        "tomato-fruit-2": "#de5d56",
+        "tomato-fruit-3": "#e56d64",
+        "fruit-calyx-1": "#4b875a",
+        "fruit-calyx-2": "#4b875a",
+        "fruit-calyx-3": "#4b875a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nicotiana-benthamiana",
+      "ethylene",
+      "jasmonic-acid",
+      "agrobacterium",
+      "auxin-iaa"
+    ]
+  }
+}

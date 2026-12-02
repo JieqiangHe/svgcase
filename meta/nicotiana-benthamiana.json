@@ -1,0 +1,86 @@
+{
+  "id": "nicotiana-benthamiana",
+  "name": "Nicotiana benthamiana Plant (Transient Expression Model)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-interactors",
+    "genome-editing"
+  ],
+  "aliases": [
+    "Nicotiana-benthamiana",
+    "agroinfiltration-host",
+    "transient-expression",
+    "tobacco-relative",
+    "VIGS-BiFC-host",
+    "Solanaceae-model"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of **Nicotiana benthamiana** at the 4–6 week vegetative-to-early-flowering stage universally used for syringe/vacuum **agroinfiltration**, transient protein production, `BiFC`, dual-luciferase, and `VIGS` assays: a branched **taproot** (`root-system`) and sturdy **herbaceous stem** (`main-stem`, `petioles`) display staggered tiers of broad, soft, **ovate-acute simple Solanaceae leaf blades** (`leaves-lower`, `leaves-mid`, `leaves-upper`, `leaf-veins`) — each individually selectable for single-click reporter highlighting — crowned by an **apical bud** and slender tubular white **salverform *Nicotiana* flower** (`apical-shoot`).",
+    "parts": {
+      "root-system": "Tapering `primary-root` and four spreading lateral roots (`lateral-root-1`..`4`).",
+      "main-stem": "Erect cylindrical herbaceous Solanaceae stem.",
+      "petioles": "Six staggered ascending leaf stalks (`petiole-lower-left/right`, `petiole-mid-left/right`, `petiole-upper-left/right`).",
+      "leaves-lower": "Older basal ovate leaves (`leaf-lower-left`, `leaf-lower-right`).",
+      "leaves-mid": "Broad, flat-expanded middle target leaves (`leaf-mid-left`, `leaf-mid-right`) optimal for syringe infiltration.",
+      "leaves-upper": "Younger expanding upper leaves (`leaf-upper-left`, `leaf-upper-right`).",
+      "leaf-veins": "Arcuate pinnate midribs and lateral secondary veins.",
+      "apical-shoot": "Axillary `shoot-bud-left`, green `calyx-tube`, and tubular white `nicotiana-corolla`."
+    },
+    "scope": "Workhorse Solanaceae transient-expression host; pairs directly with `agrobacterium`, `plasmid`, `nlr-resistosome`, `receptor-kinase-lrr`, and `tomato-plant`."
+  },
+  "palettes": [
+    {
+      "id": "nicotiana-herbaceous-botanical",
+      "name": "Natural Herbaceous Nicotiana Chlorophyll Palette",
+      "rationale": "Uses soft Solanaceae foliage tones graded from mature lower leaves (#4d8c5f) through broad middle leaves (#76b886) to young upper leaves (#aadba8), paired with an ivory-white tubular flower (#fbfbf7) and cream taproot (#ece0c8).",
+      "fills": {
+        "root-system": "#ece0c8",
+        "petiole-lower-left": "#5d9c6e",
+        "petiole-lower-right": "#5d9c6e",
+        "petiole-mid-left": "#8ac696",
+        "petiole-mid-right": "#8ac696",
+        "petiole-upper-left": "#9cd0a0",
+        "petiole-upper-right": "#9cd0a0",
+        "main-stem": "#8ac696",
+        "leaves-lower": "#4d8c5f",
+        "leaves-mid": "#76b886",
+        "leaves-upper": "#aadba8",
+        "shoot-bud-left": "#9cd0a0",
+        "calyx-tube": "#5d9c6e",
+        "nicotiana-corolla": "#fbfbf7"
+      }
+    },
+    {
+      "id": "nicotiana-agroinfiltration-gfp",
+      "name": "Agroinfiltrated GFP Reporter Leaf Assay Palette",
+      "rationale": "Highlights the expanded right middle target leaf (`leaf-mid-right`) in vivid fluorescent GFP lime-emerald (#80ed6e) against darker un-infiltrated foliage (#457a56 / #5c966d) to illustrate transient expression assays.",
+      "fills": {
+        "root-system": "#e6d8be",
+        "petiole-lower-left": "#457a56",
+        "petiole-lower-right": "#457a56",
+        "petiole-mid-left": "#5c966d",
+        "petiole-mid-right": "#78ce78",
+        "petiole-upper-left": "#6da87d",
+        "petiole-upper-right": "#6da87d",
+        "main-stem": "#6da87d",
+        "leaves-lower": "#457a56",
+        "leaf-mid-left": "#5c966d",
+        "leaf-mid-right": "#80ed6e",
+        "leaves-upper": "#7ab88a",
+        "shoot-bud-left": "#7ab88a",
+        "calyx-tube": "#457a56",
+        "nicotiana-corolla": "#fbfbf7"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agrobacterium",
+      "plasmid",
+      "nlr-resistosome",
+      "receptor-kinase-lrr",
+      "tomato-plant"
+    ]
+  }
+}

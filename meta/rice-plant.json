@@ -1,0 +1,71 @@
+{
+  "id": "rice-plant",
+  "name": "Rice Plant (Oryza sativa, Tillering & Panicle Stage)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Oryza-sativa",
+    "paddy-rice",
+    "rice-panicle",
+    "monocot-model",
+    "tiller-architecture",
+    "flag-leaf"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of **rice (*Oryza sativa*)** at the grain-filling heading stage: a dense **fascicled adventitious root system** (`fibrous-roots-rear`, `fibrous-roots-front`) and compact basal **tillering crown** support flanking grassy **tillers** and a central **fertile culm** (`tillering-culms`), narrow V-angled **leaf blades** culminating in a steep erect photosynthetic **flag leaf** (`leaf-blades-front`), and the hallmark **nodding branched panicle** (`panicle-rachis`) bearing eleven plump, awnless **paddy spikelets** (`panicle-spikelets`).",
+    "parts": {
+      "fibrous-roots-rear": "Background fascicled adventitious roots (`root-rear-1`..`4`).",
+      "fibrous-roots-front": "Foreground fascicled crown roots (`root-front-1`..`5`).",
+      "tillering-culms": "Basal `tillering-crown`, central fertile `culm-main`, and ascending lateral shoots (`tiller-left`, `tiller-right`).",
+      "leaf-blades-front": "Foreground narrow leaf blades (`leaf-front-1`..`3`) and the steep erect `flag-leaf`.",
+      "panicle-rachis": "Gracefully exserted, nodding main panicle axis (`rachis-main`) and lax primary branches (`rachis-branch-1`, `rachis-branch-2`).",
+      "panicle-spikelets": "Eleven plump oblong awnless rice spikelets/caryopses (`spikelet-1`..`11`) anchored along the panicle branches."
+    },
+    "scope": "Whole-plant C3 cereal monocot model (*Oryza sativa*) for yield-trait, tillering (`strigol`), and stress biology; pairs with `wheat-plant` and `maize-plant`."
+  },
+  "palettes": [
+    {
+      "id": "paddy-rice-grain-filling",
+      "name": "Paddy Rice Chlorophyll & Ripening Panicle Gold Palette",
+      "rationale": "Contrasts lush paddy foliage (#4d8c60 lateral tillers, #78b889 front/flag leaf) and sage culms (#8ac494) with warm golden-amber ripening paddy grains (#ecc868) and cream-tan adventitious roots (#e6d7be).",
+      "fills": {
+        "fibrous-roots-rear": "#cbb89d",
+        "fibrous-roots-front": "#e6d7be",
+        "tiller-left": "#4d8c60",
+        "tiller-right": "#4d8c60",
+        "culm-main": "#8ac494",
+        "tillering-crown": "#9fd0a2",
+        "panicle-rachis": "#a6cf8a",
+        "leaf-blades-front": "#78b889",
+        "panicle-spikelets": "#ecc868"
+      }
+    },
+    {
+      "id": "rice-heading-anthesis",
+      "name": "Early Heading Green Spikelet Palette",
+      "rationale": "Depicts newly exserted pre-ripening green spikelets (#c2e09c) at heading/anthesis.",
+      "fills": {
+        "fibrous-roots-rear": "#cbb89d",
+        "fibrous-roots-front": "#e6d7be",
+        "tiller-left": "#48855b",
+        "tiller-right": "#48855b",
+        "culm-main": "#84bf90",
+        "tillering-crown": "#98cca0",
+        "panicle-rachis": "#98cc88",
+        "leaf-blades-front": "#72b484",
+        "panicle-spikelets": "#c2e09c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "wheat-plant",
+      "maize-plant",
+      "strigol",
+      "gibberellin-ga3",
+      "cytokinin-tz"
+    ]
+  }
+}

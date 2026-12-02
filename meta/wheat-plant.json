@@ -1,0 +1,77 @@
+{
+  "id": "wheat-plant",
+  "name": "Bread Wheat Plant (Triticum aestivum, Awned Spike Stage)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Triticum-aestivum",
+    "bread-wheat",
+    "wheat-ear",
+    "awned-spike",
+    "hexaploid-wheat",
+    "temperate-cereal"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical profile of **bread wheat (*Triticum aestivum*)** at the heading/ripening stage: a basal **crown and fibrous root system** (`fibrous-roots-rear`, `fibrous-roots-front`) give rise to flanking grassy tillers and an upright hollow **jointed culm** with swollen **nodes** (`culm-system`), arching linear-lanceolate **leaf blades** including the upper **flag leaf** (`leaf-blades-front`), and a rigid, erect **distichous bearded spike (ear)** composed of thirteen acropetally imbricated **spikelets** (`spikelets`) along a central `spike-rachis` tipped with long upward-sweeping **awns** (`spike-awns`).",
+    "parts": {
+      "fibrous-roots-rear": "Background seminal and nodal fibrous roots (`root-rear-1`..`4`).",
+      "fibrous-roots-front": "Foreground fibrous crown roots (`root-front-1`..`3`).",
+      "culm-system": "Basal `crown-base`, upright `culm-main` with swollen `culm-node-1`/`culm-node-2`, and flanking tillers (`tiller-left`, `tiller-right`).",
+      "leaf-blades-front": "Foreground arching wheat blades (`leaf-front-1`..`3`) and upper `flag-leaf`.",
+      "spike-rachis": "Central erect unbranched spike axis.",
+      "spikelets": "Twelve imbricate alternating lateral spikelets (`spikelet-left-1`..`6`, `spikelet-right-1`..`6`) plus `spikelet-apical`.",
+      "spike-awns": "Thirteen slender upward-sweeping lemma awns (`awn-left-1`..`6`, `awn-right-1`..`6`, `awn-apical`)."
+    },
+    "scope": "Whole-plant Triticeae polyploid cereal model (*Triticum aestivum*), contrasting an erect unbranched bearded spike against the lax nodding awnless panicle of `rice-plant` and monoecious architecture of `maize-plant`."
+  },
+  "palettes": [
+    {
+      "id": "wheat-golden-harvest-flagleaf",
+      "name": "Golden Harvest Ear & Glaucous Flag-Leaf Palette",
+      "rationale": "Pairs glaucous blue-sage wheat foliage (#538e6d rear tillers, #7cb892 front) and straw-sage culms (#9bc89a) with warm harvest-gold imbricate spikelets (#ecc76b) and golden-brown awns (#8c6d32).",
+      "fills": {
+        "fibrous-roots-rear": "#cbb89d",
+        "fibrous-roots-front": "#e6d7be",
+        "tiller-left": "#538e6d",
+        "tiller-right": "#538e6d",
+        "culm-main": "#9bc89a",
+        "culm-node-1": "#7cb892",
+        "culm-node-2": "#7cb892",
+        "crown-base": "#a7cfa4",
+        "leaf-blades-front": "#7cb892",
+        "spike-awns": "#8c6d32",
+        "spike-rachis": "#c9ab5c",
+        "spikelets": "#ecc76b"
+      }
+    },
+    {
+      "id": "wheat-green-anthesis",
+      "name": "Pre-Ripening Green Spike Anthesis Palette",
+      "rationale": "Shows glaucous green wheat ear (#bedc98) prior to senescence for heading-date and vernalization studies.",
+      "fills": {
+        "fibrous-roots-rear": "#cbb89d",
+        "fibrous-roots-front": "#e6d7be",
+        "tiller-left": "#4b8465",
+        "tiller-right": "#4b8465",
+        "culm-main": "#84be92",
+        "culm-node-1": "#6aa880",
+        "culm-node-2": "#6aa880",
+        "crown-base": "#94c69e",
+        "leaf-blades-front": "#74b38c",
+        "spike-awns": "#568259",
+        "spike-rachis": "#8ec084",
+        "spikelets": "#bedc98"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rice-plant",
+      "maize-plant",
+      "gibberellin-ga3",
+      "abscisic-acid"
+    ]
+  }
+}
