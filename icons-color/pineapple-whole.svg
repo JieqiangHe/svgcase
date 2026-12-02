@@ -8,49 +8,46 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#4d8a5c }
-    .c2 { fill:#6db078 }
-    .c3 { fill:#e8b848 }
-    .s1 { stroke:#9e6b1e }
+    .c1 { fill:#3c753d }
+    .c2 { fill:#54964c }
+    .c3 { fill:#74b560 }
+    .c4 { fill:#ebb944 }
+    .s1 { stroke:#9c661c }
   </style>
   <g id="pineapple-whole">
-    <g id="crown-leaves-rear">
-      <path id="crown-rear-1" class="c1 ink detail" d="M114 106 C100 84 82 64 62 56 C80 70 94 88 102 108 Z" />
-      <path id="crown-rear-2" class="c1 ink detail" d="M142 106 C156 84 174 64 194 56 C176 70 162 88 154 108 Z" />
-      <path id="crown-rear-3" class="c1 ink detail" d="M122 104 C114 74 106 46 96 28 C110 48 119 74 126 104 Z" />
-      <path id="crown-rear-4" class="c1 ink detail" d="M134 104 C142 74 150 46 160 28 C146 48 137 74 130 104 Z" />
+    <g id="pineapple-crown">
+      <path id="crown-leaf-1" class="c1 ink" d="M112 108 C92 92 72 82 54 83 C66 96 84 109 104 115 Z" />
+      <path id="crown-leaf-2" class="c1 ink" d="M144 108 C164 92 184 82 202 83 C190 96 172 109 152 115 Z" />
+      <path id="crown-leaf-3" class="c1 ink" d="M117 104 C103 76 89 53 72 41 C84 65 96 89 109 109 Z" />
+      <path id="crown-leaf-4" class="c1 ink" d="M139 104 C153 76 167 53 184 41 C172 65 160 89 147 109 Z" />
+      <path id="crown-leaf-5" class="c2 ink" d="M122 106 C113 73 105 46 95 27 C109 47 119 74 127 105 Z" />
+      <path id="crown-leaf-6" class="c2 ink" d="M134 106 C143 73 151 46 161 27 C147 47 137 74 129 105 Z" />
+      <path id="crown-leaf-7" class="c3 ink" d="M121 106 C122 72 125 44 128 21 C131 44 134 72 135 106 Z" />
+      <path id="crown-leaf-8" class="c3 ink" d="M121 108 C105 90 88 73 72 65 C84 84 99 100 116 112 Z" />
+      <path id="crown-leaf-9" class="c3 ink" d="M135 108 C151 90 168 73 184 65 C172 84 157 100 140 112 Z" />
     </g>
-    <g id="crown-leaves-front">
-      <path id="crown-front-left" class="c2 ink" d="M118 106 C104 82 88 68 68 70 C84 84 96 98 106 110 Z" />
-      <path id="crown-front-right" class="c2 ink" d="M138 106 C152 82 168 68 188 70 C172 84 160 98 150 110 Z" />
-      <path id="crown-center" class="c2 ink" d="M120 106 C121 76 124 44 128 22 C132 44 135 76 136 106 Z" />
-    </g>
-    <ellipse id="pineapple-body" class="c3 ink" cx="128" cy="166" rx="49" ry="65" />
-    <g id="fruitlet-tessellation">
-      <path id="eye-grid-1" class="ink detail s1" fill="none" d="M116 104 L175 154" />
-      <path id="eye-grid-2" class="ink detail s1" fill="none" d="M99 116 L175 180" />
-      <path id="eye-grid-3" class="ink detail s1" fill="none" d="M88 132 L168 200" />
-      <path id="eye-grid-4" class="ink detail s1" fill="none" d="M81 152 L157 216" />
-      <path id="eye-grid-5" class="ink detail s1" fill="none" d="M81 178 L140 228" />
-      <path id="eye-grid-6" class="ink detail s1" fill="none" d="M81 154 L140 104" />
-      <path id="eye-grid-7" class="ink detail s1" fill="none" d="M81 180 L157 116" />
-      <path id="eye-grid-8" class="ink detail s1" fill="none" d="M88 200 L168 132" />
-      <path id="eye-grid-9" class="ink detail s1" fill="none" d="M99 216 L175 152" />
-      <path id="eye-grid-10" class="ink detail s1" fill="none" d="M116 228 L175 178" />
-      <path id="fruitlet-eye-1" class="ink detail s1" fill="none" d="M124 122 Q128 117 132 122" />
-      <path id="fruitlet-eye-2" class="ink detail s1" fill="none" d="M108 138 Q112 133 116 138" />
-      <path id="fruitlet-eye-3" class="ink detail s1" fill="none" d="M140 138 Q144 133 148 138" />
-      <path id="fruitlet-eye-4" class="ink detail s1" fill="none" d="M92 154 Q96 149 100 154" />
-      <path id="fruitlet-eye-5" class="ink detail s1" fill="none" d="M124 154 Q128 149 132 154" />
-      <path id="fruitlet-eye-6" class="ink detail s1" fill="none" d="M156 154 Q160 149 164 154" />
-      <path id="fruitlet-eye-7" class="ink detail s1" fill="none" d="M108 168 Q112 163 116 168" />
-      <path id="fruitlet-eye-8" class="ink detail s1" fill="none" d="M140 168 Q144 163 148 168" />
-      <path id="fruitlet-eye-9" class="ink detail s1" fill="none" d="M92 184 Q96 179 100 184" />
-      <path id="fruitlet-eye-10" class="ink detail s1" fill="none" d="M124 184 Q128 179 132 184" />
-      <path id="fruitlet-eye-11" class="ink detail s1" fill="none" d="M156 184 Q160 179 164 184" />
-      <path id="fruitlet-eye-12" class="ink detail s1" fill="none" d="M108 200 Q112 195 116 200" />
-      <path id="fruitlet-eye-13" class="ink detail s1" fill="none" d="M140 200 Q144 195 148 200" />
-      <path id="fruitlet-eye-14" class="ink detail s1" fill="none" d="M124 216 Q128 211 132 216" />
+    <path id="pineapple-body" class="c4 ink" d="M100 108 C114 102 142 102 156 108 C167 115 174 126 177 137 C181 146 182 156 181 167 C181 178 179 189 174 199 C167 214 154 226 138 230 C131 232 125 232 118 230 C102 226 89 214 82 199 C77 189 75 178 75 167 C74 156 75 146 79 137 C82 126 89 115 100 108 Z" />
+    <g id="fruitlet-eyes">
+      <path id="eye-grid-1" class="ink detail s1" fill="none" d="M77 150 Q109 125 141 105" />
+      <path id="eye-grid-2" class="ink detail s1" fill="none" d="M77 177 Q119 144 160 117" />
+      <path id="eye-grid-3" class="ink detail s1" fill="none" d="M83 198 Q128 170 173 134" />
+      <path id="eye-grid-4" class="ink detail s1" fill="none" d="M96 215 Q137 189 179 155" />
+      <path id="eye-grid-5" class="ink detail s1" fill="none" d="M115 227 Q147 208 179 182" />
+      <path id="eye-grid-6" class="ink detail s1" fill="none" d="M115 105 Q147 125 179 150" />
+      <path id="eye-grid-7" class="ink detail s1" fill="none" d="M96 117 Q137 144 179 177" />
+      <path id="eye-grid-8" class="ink detail s1" fill="none" d="M83 134 Q128 170 173 198" />
+      <path id="eye-grid-9" class="ink detail s1" fill="none" d="M77 155 Q119 189 160 215" />
+      <path id="eye-grid-10" class="ink detail s1" fill="none" d="M77 182 Q109 208 141 227" />
+      <path id="eye-bract-1" class="ink detail s1" fill="none" d="M105 130 Q110 123 115 130" />
+      <path id="eye-bract-2" class="ink detail s1" fill="none" d="M141 130 Q146 123 151 130" />
+      <path id="eye-bract-3" class="ink detail s1" fill="none" d="M87 154 Q92 147 97 154" />
+      <path id="eye-bract-4" class="ink detail s1" fill="none" d="M123 154 Q128 147 133 154" />
+      <path id="eye-bract-5" class="ink detail s1" fill="none" d="M159 154 Q164 147 169 154" />
+      <path id="eye-bract-6" class="ink detail s1" fill="none" d="M105 180 Q110 173 115 180" />
+      <path id="eye-bract-7" class="ink detail s1" fill="none" d="M141 180 Q146 173 151 180" />
+      <path id="eye-bract-8" class="ink detail s1" fill="none" d="M89 204 Q94 197 99 204" />
+      <path id="eye-bract-9" class="ink detail s1" fill="none" d="M123 206 Q128 199 133 206" />
+      <path id="eye-bract-10" class="ink detail s1" fill="none" d="M157 204 Q162 197 167 204" />
     </g>
   </g>
 </svg>

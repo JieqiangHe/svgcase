@@ -8,64 +8,78 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#eb9334 }
+    .c1 { fill:#ea9430 }
     .c2 { fill:#c76e18 }
-    .c3 { fill:#fcf7ea }
-    .c4 { fill:#f7b552 }
-    .c5 { fill:#f7f0dc }
-    .s1 { stroke:#d68624 }
+    .c3 { fill:#fbf5e4 }
+    .c4 { fill:#f5b84c }
+    .c5 { fill:#f7ebd0 }
+    .c6 { fill:#f7eed6 }
+    .s1 { stroke:#d48022 }
   </style>
   <g id="citrus-cross-section">
-    <circle id="flavedo" class="c1 ink" cx="128" cy="128" r="102" />
+    <circle id="flavedo-peel" class="c1 ink" cx="128" cy="128" r="100" />
     <g id="oil-glands">
-      <circle id="flavedo-gland-1" class="c2" cx="220" cy="153" r="3" />
-      <circle id="flavedo-gland-2" class="c2" cx="195" cy="195" r="3" />
-      <circle id="flavedo-gland-3" class="c2" cx="153" cy="220" r="3" />
-      <circle id="flavedo-gland-4" class="c2" cx="103" cy="220" r="3" />
-      <circle id="flavedo-gland-5" class="c2" cx="61" cy="195" r="3" />
-      <circle id="flavedo-gland-6" class="c2" cx="36" cy="153" r="3" />
-      <circle id="flavedo-gland-7" class="c2" cx="36" cy="103" r="3" />
-      <circle id="flavedo-gland-8" class="c2" cx="61" cy="61" r="3" />
-      <circle id="flavedo-gland-9" class="c2" cx="103" cy="36" r="3" />
-      <circle id="flavedo-gland-10" class="c2" cx="153" cy="36" r="3" />
-      <circle id="flavedo-gland-11" class="c2" cx="195" cy="61" r="3" />
-      <circle id="flavedo-gland-12" class="c2" cx="220" cy="103" r="3" />
+      <circle id="oil-gland-1" class="c2" cx="162" cy="40" r="3" />
+      <circle id="oil-gland-2" class="c2" cx="201" cy="71" r="3" />
+      <circle id="oil-gland-3" class="c2" cx="222" cy="133" r="3" />
+      <circle id="oil-gland-4" class="c2" cx="205" cy="180" r="3" />
+      <circle id="oil-gland-5" class="c2" cx="152" cy="219" r="3" />
+      <circle id="oil-gland-6" class="c2" cx="102" cy="217" r="3" />
+      <circle id="oil-gland-7" class="c2" cx="49" cy="179" r="3" />
+      <circle id="oil-gland-8" class="c2" cx="35" cy="131" r="3" />
+      <circle id="oil-gland-9" class="c2" cx="55" cy="69" r="3" />
+      <circle id="oil-gland-10" class="c2" cx="96" cy="41" r="3" />
     </g>
-    <circle id="albedo" class="c3 ink detail" cx="128" cy="128" r="88" />
-    <g id="carpel-segments">
-      <path id="segment-1" class="c4 ink detail" d="M143 134 C166 131 190 133 203 135 Q202 159 185 176 C175 168 157 152 143 134 Z" />
-      <path id="segment-2" class="c4 ink detail" d="M134 143 C152 157 168 175 176 185 Q159 202 135 203 C133 190 131 166 134 143 Z" />
-      <path id="segment-3" class="c4 ink detail" d="M122 143 C125 166 123 190 121 203 Q97 202 80 185 C88 175 104 157 122 143 Z" />
-      <path id="segment-4" class="c4 ink detail" d="M113 134 C99 152 81 168 71 176 Q54 159 53 135 C66 133 90 131 113 134 Z" />
-      <path id="segment-5" class="c4 ink detail" d="M113 122 C90 125 66 123 53 121 Q54 97 71 80 C81 88 99 104 113 122 Z" />
-      <path id="segment-6" class="c4 ink detail" d="M122 113 C104 99 88 81 80 71 Q97 54 121 53 C123 66 125 90 122 113 Z" />
-      <path id="segment-7" class="c4 ink detail" d="M134 113 C131 90 133 66 135 53 Q159 54 176 71 C168 81 152 99 134 113 Z" />
-      <path id="segment-8" class="c4 ink detail" d="M143 122 C157 104 175 88 185 80 Q202 97 203 121 C190 123 166 125 143 122 Z" />
+    <circle id="albedo-pith" class="c3 ink detail" cx="128" cy="128" r="87" />
+    <g id="citrus-segments">
+      <path id="citrus-segment-1" class="c4 ink detail" d="M128 112 C123 106 111 60 115 51 Q128 49 141 51 C145 60 133 106 128 112 Z" />
+      <path id="citrus-segment-2" class="c4 ink detail" d="M137 115 C137 107 154 63 163 58 Q174 64 184 73 C182 83 145 113 137 115 Z" />
+      <path id="citrus-segment-3" class="c4 ink detail" d="M143 123 C147 116 187 91 197 92 Q203 104 205 117 C198 123 150 126 143 123 Z" />
+      <path id="citrus-segment-4" class="c4 ink detail" d="M143 133 C150 130 198 133 205 139 Q203 152 197 164 C187 165 147 140 143 133 Z" />
+      <path id="citrus-segment-5" class="c4 ink detail" d="M137 141 C145 143 182 173 184 183 Q174 192 163 198 C154 193 137 149 137 141 Z" />
+      <path id="citrus-segment-6" class="c4 ink detail" d="M128 144 C133 150 145 196 141 205 Q128 207 115 205 C111 196 123 150 128 144 Z" />
+      <path id="citrus-segment-7" class="c4 ink detail" d="M119 141 C119 149 102 193 93 198 Q82 192 72 183 C74 173 111 143 119 141 Z" />
+      <path id="citrus-segment-8" class="c4 ink detail" d="M113 133 C109 140 69 165 59 164 Q53 152 51 139 C58 133 106 130 113 133 Z" />
+      <path id="citrus-segment-9" class="c4 ink detail" d="M113 123 C106 126 58 123 51 117 Q53 104 59 92 C69 91 109 116 113 123 Z" />
+      <path id="citrus-segment-10" class="c4 ink detail" d="M119 115 C111 113 74 83 72 73 Q82 64 93 58 C102 63 119 107 119 115 Z" />
     </g>
     <g id="juice-vesicles">
-      <path id="juice-vesicle-1" class="ink detail s1" fill="none" d="M197 146 L172 140" />
-      <path id="juice-vesicle-2" class="ink detail s1" fill="none" d="M189 164 L168 151" />
-      <path id="juice-vesicle-3" class="ink detail s1" fill="none" d="M164 189 L151 168" />
-      <path id="juice-vesicle-4" class="ink detail s1" fill="none" d="M146 197 L140 172" />
-      <path id="juice-vesicle-5" class="ink detail s1" fill="none" d="M110 197 L116 172" />
-      <path id="juice-vesicle-6" class="ink detail s1" fill="none" d="M93 189 L105 168" />
-      <path id="juice-vesicle-7" class="ink detail s1" fill="none" d="M67 164 L88 151" />
-      <path id="juice-vesicle-8" class="ink detail s1" fill="none" d="M59 146 L84 140" />
-      <path id="juice-vesicle-9" class="ink detail s1" fill="none" d="M59 110 L84 116" />
-      <path id="juice-vesicle-10" class="ink detail s1" fill="none" d="M67 93 L88 105" />
-      <path id="juice-vesicle-11" class="ink detail s1" fill="none" d="M93 67 L105 88" />
-      <path id="juice-vesicle-12" class="ink detail s1" fill="none" d="M110 59 L116 84" />
-      <path id="juice-vesicle-13" class="ink detail s1" fill="none" d="M146 59 L140 84" />
-      <path id="juice-vesicle-14" class="ink detail s1" fill="none" d="M164 67 L151 88" />
-      <path id="juice-vesicle-15" class="ink detail s1" fill="none" d="M189 93 L168 105" />
-      <path id="juice-vesicle-16" class="ink detail s1" fill="none" d="M197 110 L172 116" />
+      <path id="juice-vesicle-1" class="ink detail s1" fill="none" d="M121 56 Q124 68 126 79" />
+      <path id="juice-vesicle-2" class="ink detail s1" fill="none" d="M128 53 Q128 70 128 86" />
+      <path id="juice-vesicle-3" class="ink detail s1" fill="none" d="M135 56 Q132 68 130 79" />
+      <path id="juice-vesicle-4" class="ink detail s1" fill="none" d="M165 66 Q160 77 155 87" />
+      <path id="juice-vesicle-5" class="ink detail s1" fill="none" d="M172 67 Q162 81 153 94" />
+      <path id="juice-vesicle-6" class="ink detail s1" fill="none" d="M176 74 Q167 81 158 89" />
+      <path id="juice-vesicle-7" class="ink detail s1" fill="none" d="M194 99 Q184 106 174 111" />
+      <path id="juice-vesicle-8" class="ink detail s1" fill="none" d="M199 105 Q184 110 168 115" />
+      <path id="juice-vesicle-9" class="ink detail s1" fill="none" d="M199 112 Q187 113 175 115" />
+      <path id="juice-vesicle-10" class="ink detail s1" fill="none" d="M199 144 Q187 143 175 141" />
+      <path id="juice-vesicle-11" class="ink detail s1" fill="none" d="M199 151 Q184 146 168 141" />
+      <path id="juice-vesicle-12" class="ink detail s1" fill="none" d="M194 157 Q184 150 174 145" />
+      <path id="juice-vesicle-13" class="ink detail s1" fill="none" d="M176 182 Q167 175 158 167" />
+      <path id="juice-vesicle-14" class="ink detail s1" fill="none" d="M172 189 Q162 175 153 162" />
+      <path id="juice-vesicle-15" class="ink detail s1" fill="none" d="M165 190 Q160 179 155 169" />
+      <path id="juice-vesicle-16" class="ink detail s1" fill="none" d="M135 200 Q132 188 130 177" />
+      <path id="juice-vesicle-17" class="ink detail s1" fill="none" d="M128 203 Q128 186 128 170" />
+      <path id="juice-vesicle-18" class="ink detail s1" fill="none" d="M121 200 Q124 188 126 177" />
+      <path id="juice-vesicle-19" class="ink detail s1" fill="none" d="M91 190 Q96 179 101 169" />
+      <path id="juice-vesicle-20" class="ink detail s1" fill="none" d="M84 189 Q94 175 103 162" />
+      <path id="juice-vesicle-21" class="ink detail s1" fill="none" d="M80 182 Q89 175 98 167" />
+      <path id="juice-vesicle-22" class="ink detail s1" fill="none" d="M62 157 Q72 150 82 145" />
+      <path id="juice-vesicle-23" class="ink detail s1" fill="none" d="M57 151 Q72 146 88 141" />
+      <path id="juice-vesicle-24" class="ink detail s1" fill="none" d="M57 144 Q69 143 81 141" />
+      <path id="juice-vesicle-25" class="ink detail s1" fill="none" d="M57 112 Q69 113 81 115" />
+      <path id="juice-vesicle-26" class="ink detail s1" fill="none" d="M57 105 Q72 110 88 115" />
+      <path id="juice-vesicle-27" class="ink detail s1" fill="none" d="M62 99 Q72 106 82 111" />
+      <path id="juice-vesicle-28" class="ink detail s1" fill="none" d="M80 74 Q89 81 98 89" />
+      <path id="juice-vesicle-29" class="ink detail s1" fill="none" d="M84 67 Q94 81 103 94" />
+      <path id="juice-vesicle-30" class="ink detail s1" fill="none" d="M91 66 Q96 77 101 87" />
     </g>
     <g id="citrus-seeds">
-      <path id="citrus-seed-1" class="c5 ink detail" d="M147 136 Q153 144 160 141 Q157 134 147 136 Z" />
-      <path id="citrus-seed-2" class="c5 ink detail" d="M120 147 Q112 153 115 160 Q122 157 120 147 Z" />
-      <path id="citrus-seed-3" class="c5 ink detail" d="M109 120 Q103 112 96 115 Q99 122 109 120 Z" />
-      <path id="citrus-seed-4" class="c5 ink detail" d="M136 109 Q144 103 141 96 Q134 99 136 109 Z" />
+      <path id="citrus-seed-1" class="c5 ink detail" d="M128 107 Q123 99 128 91 Q133 99 128 107 Z" />
+      <path id="citrus-seed-2" class="c5 ink detail" d="M148 134 Q157 132 163 139 Q154 142 148 134 Z" />
+      <path id="citrus-seed-3" class="c5 ink detail" d="M108 134 Q102 142 93 139 Q99 132 108 134 Z" />
     </g>
-    <circle id="central-pith" class="c3 ink detail" cx="128" cy="128" r="11" />
+    <circle id="central-columella" class="c6 ink detail" cx="128" cy="128" r="10" />
   </g>
 </svg>

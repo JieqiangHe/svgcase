@@ -8,35 +8,37 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#6c8754 }
-    .c2 { fill:#c93b44 }
-    .c3 { fill:#f5c8a8 }
-    .c4 { fill:#fcf8eb }
-    .c5 { fill:#dec287 }
-    .c6 { fill:#f7f2e3 }
-    .c7 { fill:#9cb886 }
-    .c8 { fill:#694635 }
-    .s1 { stroke:#536e42 }
+    .c1 { fill:#548a4a }
+    .c2 { fill:#695138 }
+    .c3 { fill:#c9383c }
+    .c4 { fill:#f2b97c }
+    .c5 { fill:#fbf4df }
+    .c6 { fill:#dfc082 }
+    .c7 { fill:#f7f2e1 }
+    .c8 { fill:#8cab68 }
+    .s1 { stroke:#526b39 }
+    .s2 { stroke:#b3965e }
   </style>
   <g id="coffee-cherry-section">
-    <path id="cherry-pedicel" class="c1 ink" d="M124 54 L124 28 Q128 25 132 28 L132 54 Z" />
-    <ellipse id="exocarp-skin" class="c2 ink" cx="128" cy="140" rx="76" ry="88" />
-    <ellipse id="mesocarp-pulp" class="c3 ink detail" cx="128" cy="140" rx="66" ry="78" />
-    <ellipse id="mucilage-layer" class="c4 ink detail" cx="128" cy="140" rx="56" ry="67" />
+    <path id="coffee-pedicel" class="c1 ink" d="M124 49 L124 27 C126 24 130 24 132 27 L132 49 Z" />
+    <path id="calyx-disc" class="c2 ink detail" d="M119 224 C123 233 133 233 137 224 Z" />
+    <path id="exocarp" class="c3 ink" d="M128 47 C82 47 50 85 50 137 C50 189 82 227 128 227 C174 227 206 189 206 137 C206 85 174 47 128 47 Z" />
+    <path id="mesocarp-pulp" class="c4 ink detail" d="M128 57 C89 57 61 91 61 137 C61 183 89 217 128 217 C167 217 195 183 195 137 C195 91 167 57 128 57 Z" />
+    <path id="mucilage-layer" class="c5 ink detail" d="M128 67 C96 67 72 97 72 137 C72 177 96 207 128 207 C160 207 184 177 184 137 C184 97 160 67 128 67 Z" />
     <g id="parchment-endocarp">
-      <path id="parchment-left" class="c5 ink detail" d="M123 82 C98 84 80 108 80 140 C80 172 98 196 123 198 Z" />
-      <path id="parchment-right" class="c5 ink detail" d="M133 82 C158 84 176 108 176 140 C176 172 158 196 133 198 Z" />
+      <path id="parchment-left" class="c6 ink detail" d="M124 77 C100 80 82 105 82 137 C82 169 100 194 124 197 Z" />
+      <path id="parchment-right" class="c6 ink detail" d="M132 77 C156 80 174 105 174 137 C174 169 156 194 132 197 Z" />
     </g>
-    <g id="silverskin-testa">
-      <path id="silverskin-left" class="c6 ink detail" d="M120 89 C101 92 87 113 87 140 C87 167 101 188 120 191 Z" />
-      <path id="silverskin-right" class="c6 ink detail" d="M136 89 C155 92 169 113 169 140 C169 167 155 188 136 191 Z" />
+    <g id="silverskin-perisperm">
+      <path id="silverskin-left" class="c7 ink detail" d="M121 85 C103 89 90 110 90 137 C90 164 103 185 121 189 Z" />
+      <path id="silverskin-right" class="c7 ink detail" d="M135 85 C153 89 166 110 166 137 C166 164 153 185 135 189 Z" />
     </g>
     <g id="coffee-seeds">
-      <path id="coffee-seed-left" class="c7 ink detail" d="M117 95 C102 99 93 117 93 140 C93 163 102 181 117 185 Z" />
-      <path id="coffee-seed-right" class="c7 ink detail" d="M139 95 C154 99 163 117 163 140 C163 163 154 181 139 185 Z" />
-      <path id="seed-fold-left" class="ink detail s1" fill="none" d="M117 140 C110 140 106 133 109 124" />
-      <path id="seed-fold-right" class="ink detail s1" fill="none" d="M139 140 C146 140 150 133 147 124" />
+      <path id="coffee-seed-left" class="c8 ink detail" d="M118 93 C105 97 97 115 97 137 C97 159 105 177 118 181 Z" />
+      <path id="endosperm-fold-left" class="ink detail s1" fill="none" d="M118 124 C110 127 108 137 112 145 C114 149 116 149 118 148" />
+      <path id="coffee-seed-right" class="c8 ink detail" d="M138 93 C151 97 159 115 159 137 C159 159 151 177 138 181 Z" />
+      <path id="endosperm-fold-right" class="ink detail s1" fill="none" d="M138 124 C146 127 148 137 144 145 C142 149 140 149 138 148" />
     </g>
-    <path id="floral-disc" class="c8 ink detail" d="M118 226 Q128 232 138 226 L135 232 Q128 234 121 232 Z" />
+    <path id="carpel-septum" class="ink detail s2" fill="none" d="M128 73 L128 201" />
   </g>
 </svg>

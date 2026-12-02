@@ -1,63 +1,65 @@
 {
   "id": "banana-cross-section",
-  "name": "Banana Cross-Section (Triploid Parthenocarpic Berry)",
+  "name": "Banana Cross-Section (Trilocular Parthenocarpic Berry)",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
   ],
   "aliases": [
-    "banana-section",
+    "banana-slice",
     "Musa-cross-section",
-    "parthenocarpy",
-    "aborted-ovules"
+    "trilocular-berry",
+    "parthenocarpic-ovules"
   ],
   "description": {
-    "biology": "Pure 2D transverse cross-section of a **banana (*Musa* spp.)**, an epigynous **triploid parthenocarpic berry**: displays a subtly five-ridged leathery **outer peel** (`banana-peel`) containing peripheral **vascular bundles** (`peel-vascular`), a fibrous **inner peel lining** (`peel-inner-lining`), creamy starchy **trilocular flesh** (`trilocular-flesh`) divided into three symmetrical 120\u00b0 carpel sectors (`carpel-septa`), and six tiny dark **aborted sterile ovules** (`aborted-ovules`) flanking the central axile placenta.",
+    "biology": "Pure 2D transverse cross-section of a **banana (*Musa acuminata*)** showing monocot trilocular parthenocarpic berry anatomy: a thick five-angled **outer peel** (`banana-peel-outer`) ringed by fibrous **peel vascular bundles** (`peel-vascular-bundles`) and pale **inner peel** (`banana-peel-inner`), enclosing three fused starchy **fleshy carpels** (`banana-pulp`) divided by 120° **carpel septa** (`carpel-septa`) around a triangular **central placenta** (`central-placenta`), with six paired dark **aborted ovules** (`aborted-ovules`) nestled in pale **ovule niches** (`ovule-niches`).",
     "parts": {
-      "banana-peel": "Subtly five-angled outer leathery banana pericarp peel.",
-      "peel-vascular": "Nine peripheral vascular bundle strands embedded within the peel parenchyma.",
-      "peel-inner-lining": "Thin fibrous phloem-bundle layer separating the peel from starchy pulp.",
-      "trilocular-flesh": "Starchy tri-carpellate edible pulp derived from the swollen pericarp.",
-      "carpel-septa": "Three 120\u00b0 radial carpel fusion boundaries meeting at the central axis.",
-      "aborted-ovules": "Six dark undeveloped sterile ovule traces diagnostic of triploid parthenocarpic bananas."
+      "banana-peel-outer": "Thick five-angled outer Musa exocarp/mesocarp peel.",
+      "peel-vascular-bundles": "Ring of ten fibrous peel vascular bundles beneath the exocarp.",
+      "banana-peel-inner": "Pale spongy inner peel layer separating rind from starchy pulp.",
+      "banana-pulp": "Three fused starchy fleshy carpels of the monocot berry.",
+      "central-placenta": "Central three-pointed spongy axial placental zone.",
+      "ovule-niches": "Six pale translucent locule cavities housing the vestigial ovules.",
+      "carpel-septa": "Three 120° Y-shaped septal seams separating the three carpels.",
+      "aborted-ovules": "Six characteristic dark vestigial aborted ovules of triploid parthenocarpic Musa."
     },
-    "scope": "Textbook parthenocarpic berry transverse anatomy for Musa triploidy, seedlessness, and starch-ripening studies. Pairs with `banana-hand`."
+    "scope": "Canonical monocot trilocular berry and triploid parthenocarpy anatomy diagram. Pairs with `banana-hand`."
   },
   "palettes": [
     {
-      "id": "ripe-cavendish-cs",
-      "name": "Ripe Banana Cross-Section Palette",
-      "rationale": "Ripe golden-yellow peel (#f2d45c), olive-amber peel bundles (#bf9c30), pale cream inner lining (#f5ecc8), ivory starchy pulp (#fcf7e1), soft tan septa (#cbb98a), and dark brown aborted ovule traces (#694932).",
+      "id": "ripe-banana-slice",
+      "name": "Ripe Cavendish Banana Slice Palette",
+      "rationale": "Sunlit Cavendish yellow five-angled peel (#f0c948) with warm ochre vascular bundles (#c99a28), pale parchment inner peel (#f7ebbc), creamy-ivory starchy pulp (#fcf7e3), warm cream placenta and ovule niches (#ede0b8), and dark brown aborted ovules (#4a3222).",
       "fills": {
-        "banana-peel": "#f2d45c",
-        "peel-vascular": "#bd9b2e",
-        "peel-inner-lining": "#f2e7bd",
-        "trilocular-flesh": "#fcf7e1",
-        "carpel-septa": "#c9b686",
-        "aborted-ovules": "#694932"
+        "banana-peel-outer": "#f0c948",
+        "peel-vascular-bundles": "#c99a28",
+        "banana-peel-inner": "#f7ebbc",
+        "banana-pulp": "#fcf7e3",
+        "central-placenta": "#ede0b8",
+        "ovule-niches": "#e8d8ab",
+        "carpel-septa": "#b5a06b",
+        "aborted-ovules": "#4a3222"
       }
     },
     {
-      "id": "unripe-green-banana-cs",
-      "name": "Unripe Green Banana Cross-Section Palette",
-      "rationale": "Chlorophyll green peel (#8bc266) with crisp starch-rich ivory pulp (#f7f7e6).",
+      "id": "green-plantain-slice",
+      "name": "Green Plantain Cross-Section Palette",
+      "rationale": "Chlorophyll-green outer peel (#7fa84f) enclosing firm cream-ivory starchy plantain pulp (#f5f0d8).",
       "fills": {
-        "banana-peel": "#8bc266",
-        "peel-vascular": "#598c3c",
-        "peel-inner-lining": "#e6ecc4",
-        "trilocular-flesh": "#f7f7e6",
-        "carpel-septa": "#b8bf96",
-        "aborted-ovules": "#694932"
+        "banana-peel-outer": "#7fa84f",
+        "peel-vascular-bundles": "#587a32",
+        "banana-peel-inner": "#d8e3b8",
+        "banana-pulp": "#f5f0d8",
+        "central-placenta": "#e0d8b4",
+        "ovule-niches": "#d9cfa8",
+        "carpel-septa": "#9c946b",
+        "aborted-ovules": "#4a3222"
       }
     }
   ],
   "relations": {
     "matchedViews": [
       "banana-hand"
-    ],
-    "pairsWith": [
-      "citrus-cross-section",
-      "fruit-tomato-cross-section"
     ]
   }
 }

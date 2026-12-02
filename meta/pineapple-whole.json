@@ -1,7 +1,7 @@
 {
   "id": "pineapple-whole",
-  "name": "Pineapple Fruit (Whole Multiple Syncarp)",
-  "kind": "complex",
+  "name": "Pineapple (Whole Syncarp Emblem)",
+  "kind": "base",
   "categories": [
     "plant-anatomy"
   ],
@@ -9,40 +9,52 @@
     "pineapple",
     "Ananas-comosus",
     "syncarp",
-    "multiple-fruit",
-    "bromeliaceae"
+    "multiple-fruit"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of a whole **pineapple (*Ananas comosus*)**, a Bromeliaceae **multiple fruit (syncarp)** formed by the fusion of dozens of spiral-phyllotaxis berry-like fruitlets around a fleshy axis: displays the ovoid-cylindrical **syncarp body** (`pineapple-body`), diagonal Fibonacci-parastichy **fruitlet eye tessellation** (`fruitlet-tessellation`), and a terminal sword-leaved **vegetative apical crown** (`crown-leaves-rear`, `crown-leaves-front`).",
+    "biology": "Pure 2D botanical profile of an intact **pineapple (*Ananas comosus*)** multiple fruit (syncarp): a barrel-shaped fused sorosis (`pineapple-body`) tessellated by helical diamond **fruitlet eyes and floral bract scales** (`fruitlet-eyes`), topped by a lush three-tiered arching rosette of sword-like **crown bracts** (`pineapple-crown`).",
     "parts": {
-      "pineapple-body": "Ovoid-cylindrical fused multiple fruit body (syncarp).",
-      "fruitlet-tessellation": "Diagonal parastichy diamond grid and bract-scale chevrons marking individual fused fruitlets.",
-      "crown-leaves-rear": "Background sword-shaped Bromeliaceae crown leaves.",
-      "crown-leaves-front": "Foreground arching central rosette leaves crowning the syncarp apex."
+      "pineapple-crown": "Three-tiered arching rosette of nine sword-like Bromeliaceae crown leaves.",
+      "pineapple-body": "Ovoid-cylindrical fused syncarp formed from coalesced berry fruitlets.",
+      "fruitlet-eyes": "Helical diamond fruitlet boundaries with curved apical floral bract scales."
     },
-    "scope": "Whole-fruit species emblem for CAM photosynthesis, bromelain, and Bromeliaceae comparative genomics. Pairs with `pineapple-longitudinal` showing the central fibrous inflorescence core."
+    "scope": "Species emblem for CAM photosynthesis, Bromeliaceae genomics, and tropical fruit biology. Pairs with `pineapple-longitudinal`."
   },
   "palettes": [
     {
-      "id": "golden-ripe-pineapple",
-      "name": "Ripe Golden Pineapple Palette",
-      "rationale": "Golden-amber ripe syncarp (#e8b848) with warm russet fruitlet tessellation (#9e6b1e) and layered Bromeliaceae sword-leaf crown (#4d8a5c rear, #6db078 front).",
+      "id": "golden-pineapple",
+      "name": "Golden-Ripe Pineapple Palette",
+      "rationale": "Sun-ripened golden-amber syncarp (#ebb944) with warm burnt-ochre eye bracts (#a87020) and three-tone layered bromeliad crown greens (#3c753d / #54964c / #74b560).",
       "fills": {
-        "pineapple-body": "#e8b848",
-        "fruitlet-tessellation": "#9e6b1e",
-        "crown-leaves-rear": "#4d8a5c",
-        "crown-leaves-front": "#6db078"
+        "crown-leaf-1": "#3c753d",
+        "crown-leaf-2": "#3c753d",
+        "crown-leaf-3": "#3c753d",
+        "crown-leaf-4": "#3c753d",
+        "crown-leaf-5": "#54964c",
+        "crown-leaf-6": "#54964c",
+        "crown-leaf-7": "#74b560",
+        "crown-leaf-8": "#74b560",
+        "crown-leaf-9": "#74b560",
+        "pineapple-body": "#ebb944",
+        "fruitlet-eyes": "#9c661c"
       }
     },
     {
-      "id": "green-immature-pineapple",
-      "name": "Immature Green Pineapple Palette",
-      "rationale": "Chlorophyll-rich developing green syncarp (#8ab85e) with olive fruitlet grid (#547a35).",
+      "id": "green-shell-pineapple",
+      "name": "Green-Mature Pineapple Palette",
+      "rationale": "Olive-chartreuse shell (#9ab352) for immature or green-skinned pineapple cultivars.",
       "fills": {
-        "pineapple-body": "#8ab85e",
-        "fruitlet-tessellation": "#547a35",
-        "crown-leaves-rear": "#437d52",
-        "crown-leaves-front": "#62a36e"
+        "crown-leaf-1": "#366938",
+        "crown-leaf-2": "#366938",
+        "crown-leaf-3": "#366938",
+        "crown-leaf-4": "#366938",
+        "crown-leaf-5": "#4c8a47",
+        "crown-leaf-6": "#4c8a47",
+        "crown-leaf-7": "#6aa858",
+        "crown-leaf-8": "#6aa858",
+        "crown-leaf-9": "#6aa858",
+        "pineapple-body": "#9ab352",
+        "fruitlet-eyes": "#5e732c"
       }
     }
   ],

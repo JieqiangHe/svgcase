@@ -1,72 +1,60 @@
 {
   "id": "cherry-pair",
-  "name": "Sweet Cherry Pair (Paired Pedicellate Drupes)",
-  "kind": "complex",
+  "name": "Sweet Cherries (Paired Drupes Emblem)",
+  "kind": "base",
   "categories": [
     "plant-anatomy"
   ],
   "aliases": [
     "cherry",
+    "cherries",
     "Prunus-avium",
     "sweet-cherry",
-    "drupe",
-    "stone-fruit"
+    "sour-cherry"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of paired **sweet cherries (*Prunus avium*)**: two plump heart-indented smooth **drupes** (`cherry-left`, `cherry-right`) suspended on slender arching **pedicels** (`cherry-pedicels`) united at a shared woody spur node alongside a single ovate **cherry leaf** (`cherry-leaf-group`).",
+    "biology": "Pure 2D botanical profile of paired **sweet cherries (*Prunus avium*)**: a swollen woody **fruiting spur** (`cherry-spur`) bearing an arching pinnately-veined **cherry leaf** (`cherry-leaf`) and two gracefully S-curved slender **pedicels** (`cherry-pedicel-left`, `cherry-pedicel-right`) suspending two plump, heart-rounded, depth-layered **cherry drupes** (`cherry-left`, `cherry-right`) with concave apical stem basins.",
     "parts": {
-      "cherry-left": "Left plump smooth-skinned cherry drupe with apical stem dimple.",
-      "cherry-right": "Right staggered cherry drupe with apical stem dimple.",
-      "cherry-pedicels": "Paired slender arching green fruiting pedicels joined at the basal woody spur.",
-      "cherry-leaf-group": "Single veined ovate Prunus avium leaf attached to the spur."
+      "cherry-spur": "Woody fruiting node uniting the paired pedicels and leaf.",
+      "cherry-leaf": "Arching elliptic-acuminate Prunus leaf with pinnate lateral veins.",
+      "cherry-pedicel-left": "Gracefully S-curved slender pedicel suspending the rear-left cherry.",
+      "cherry-pedicel-right": "Gracefully S-curved slender pedicel suspending the foreground-right cherry.",
+      "cherry-left": "Rear plump sweet cherry drupe with concave apical stem cavity.",
+      "cherry-right": "Foreground overlapping sweet cherry drupe with concave apical stem cavity."
     },
-    "scope": "Iconic paired-fruit emblem distinguishing cherry instantly from single round fruits. Pairs with `cherry-longitudinal` showing the smooth ovoid endocarp stone."
+    "scope": "Species emblem for Prunus avium anthocyanin, self-incompatibility, and stone-fruit diagrams. Pairs with `cherry-longitudinal`."
   },
   "palettes": [
     {
       "id": "bing-crimson-cherry",
-      "name": "Bing Deep Crimson Cherry Palette",
-      "rationale": "Anthocyanin-rich deep ruby and crimson sweet cherries (#b33040 / #cf4252) with green pedicels (#588c56) and foliage (#66a370).",
+      "name": "Bing / Sweet Ruby Cherry Palette",
+      "rationale": "Two-tone glossy ruby-crimson depth pairing (#a32433 rear / #cf3a47 foreground), fresh orchard green pedicels & leaf (#52914d), and woody spur (#755338).",
       "fills": {
-        "cherry-body-left": "#b33040",
-        "cherry-body-right": "#cf4252",
-        "cherry-dimple-left": "#701a25",
-        "cherry-dimple-right": "#82202d",
-        "pedicel-left": "#588c56",
-        "pedicel-right": "#588c56",
-        "cherry-spur": "#785a3e",
-        "cherry-leaf": "#66a370",
-        "cherry-leaf-midrib": "#315e3a",
-        "cherry-leaf-vein-1": "#315e3a",
-        "cherry-leaf-vein-2": "#315e3a"
+        "cherry-spur": "#755338",
+        "cherry-leaf-blade": "#52914d",
+        "cherry-pedicel-left": "#528c48",
+        "cherry-pedicel-right": "#528c48",
+        "cherry-left-body": "#a32433",
+        "cherry-right-body": "#cf3a47"
       }
     },
     {
-      "id": "rainier-gold-blush-cherry",
-      "name": "Rainier Bicolor Gold-Blush Cherry Palette",
-      "rationale": "Golden-cream and coral-blushed Rainier sweet cherries (#f2c265 / #e87a68).",
+      "id": "rainier-golden-cherry",
+      "name": "Rainier Blush-Gold Cherry Palette",
+      "rationale": "Warm golden-apricot and rose-blush tones (#de8a54 / #f0bd65) representing bicolored Rainier cherries.",
       "fills": {
-        "cherry-body-left": "#e87a68",
-        "cherry-body-right": "#f2c265",
-        "cherry-dimple-left": "#a34638",
-        "cherry-dimple-right": "#b5852c",
-        "pedicel-left": "#588c56",
-        "pedicel-right": "#588c56",
-        "cherry-spur": "#785a3e",
-        "cherry-leaf": "#66a370",
-        "cherry-leaf-midrib": "#315e3a",
-        "cherry-leaf-vein-1": "#315e3a",
-        "cherry-leaf-vein-2": "#315e3a"
+        "cherry-spur": "#755338",
+        "cherry-leaf-blade": "#52914d",
+        "cherry-pedicel-left": "#528c48",
+        "cherry-pedicel-right": "#528c48",
+        "cherry-left-body": "#de8a54",
+        "cherry-right-body": "#f0bd65"
       }
     }
   ],
   "relations": {
     "matchedViews": [
       "cherry-longitudinal"
-    ],
-    "pairsWith": [
-      "peach-whole",
-      "grape-cluster"
     ]
   }
 }

@@ -1,80 +1,48 @@
 {
   "id": "tea-shoot",
-  "name": "Tea Plucking Shoot (One Bud and Two Leaves)",
-  "kind": "complex",
+  "name": "Tea Shoot (One Bud & Two Leaves Emblem)",
+  "kind": "base",
   "categories": [
-    "plant-anatomy",
-    "metabolism"
+    "plant-anatomy"
   ],
   "aliases": [
     "tea",
+    "tea-leaf",
     "Camellia-sinensis",
     "one-bud-two-leaves",
-    "tea-leaf",
-    "pekoe-shoot",
-    "theaceae"
+    "tea-flush"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of the canonical **tea plucking shoot (*Camellia sinensis*)**\u2014known in tea science as **one bud and two leaves**\u2014comprising a rolled tender **apical bud** (`apical-bud`), a finely serrate **first tender leaf** (`tea-leaf-1`), and a larger **second expanding leaf** (`tea-leaf-2`) with camptodromous arcuate venation along a curved tender **shoot stem** (`shoot-stem`). Each leaf position is independently selectable to depict developmental gradients of catechins, L-theanine, and caffeine.",
+    "biology": "Pure 2D botanical profile of the iconic **tea plucking shoot (*Camellia sinensis*)** known as **\"one bud and two leaves\"**: a gracefully S-curving tender green **stem** (`tea-stem`) crowned by a plump slightly arching silver-pekoe **apical bud** (`tea-bud`), a tender half-unfurled **first leaf** (`tea-leaf-1`), and a broader glossy arching **second mature leaf** (`tea-leaf-2`), both exhibiting characteristic *Camellia* finely-serrate margins and looping camptodromous lateral veins.",
     "parts": {
-      "shoot-stem": "Gently curved tender herbaceous green tea shoot axis.",
-      "apical-bud": "Pointed rolled apical pekoe bud with central young-leaf fold seam.",
-      "tea-leaf-1": "Upper first tender finely serrate tea leaf with midrib and arcuate veins.",
-      "tea-leaf-2": "Lower second expanding serrate tea leaf with midrib and arcuate veins."
+      "tea-stem": "Gracefully S-curving tender green plucking stem.",
+      "tea-leaf-1": "Tender upper first leaf with finely serrate margin and arching camptodromous veins.",
+      "tea-leaf-2": "Broader glossy mature second leaf sweeping right with serrate teeth and looping veins.",
+      "tea-bud": "Plump curved silver-pekoe apical bud enclosing the unfurling young leaf."
     },
-    "scope": "Primary species emblem for tea genomics, flavonoid/caffeine/theanine biosynthesis, and cultivar figures. Pairs with `tea-flower` and `tea-capsule`."
+    "scope": "Canonical tea-science emblem for catechin, L-theanine, caffeine, and tea genomics figures. Pairs with `tea-capsule` and `tea-flower`."
   },
   "palettes": [
     {
-      "id": "longjing-fresh-green-tea",
-      "name": "Fresh Longjing Tea Shoot Palette",
-      "rationale": "Natural developmental green progression from pale chartreuse apical bud (#cfe69c) to bright tender first leaf (#84c278) and richer second leaf (#579962).",
+      "id": "spring-green-tea-flush",
+      "name": "Spring Green Tea Flush Palette",
+      "rationale": "Three-tier developmental chlorophyll gradient from luminous silver-lime apical bud (#cbe38a) to fresh tender first leaf (#7bb55c) and deep glossy mature second leaf (#48874b), on a crisp tender stem (#8fc468).",
       "fills": {
-        "shoot-stem": "#8cc27e",
-        "bud-body": "#cfe69c",
-        "bud-fold": "#6d8f4e",
-        "leaf-1-blade": "#84c278",
-        "leaf-2-blade": "#579962",
-        "leaf-1-vein-1": "#3a6e42",
-        "leaf-1-vein-2": "#3a6e42",
-        "leaf-1-vein-3": "#3a6e42",
-        "leaf-1-vein-4": "#3a6e42",
-        "leaf-1-vein-5": "#3a6e42",
-        "leaf-1-vein-6": "#3a6e42",
-        "leaf-1-vein-7": "#3a6e42",
-        "leaf-2-vein-1": "#2b5935",
-        "leaf-2-vein-2": "#2b5935",
-        "leaf-2-vein-3": "#2b5935",
-        "leaf-2-vein-4": "#2b5935",
-        "leaf-2-vein-5": "#2b5935",
-        "leaf-2-vein-6": "#2b5935",
-        "leaf-2-vein-7": "#2b5935"
+        "tea-stem": "#8fc468",
+        "tea-leaf-1-blade": "#7bb55c",
+        "tea-leaf-2-blade": "#48874b",
+        "tea-bud-body": "#cbe38a"
       }
     },
     {
-      "id": "tea-metabolite-gradient",
-      "name": "Albino / High-Theanine Shoot Gradient Palette",
-      "rationale": "Highlights chlorophyll-deficient high-theanine albino/yellowing tea cultivars (e.g. Anji Bai Cha: pale golden-ivory bud #f2e8a8 -> yellow-green leaf 1 #d6db76 -> green leaf 2 #6ea86b).",
+      "id": "albino-golden-tea-flush",
+      "name": "Anji Bai Cha / Golden-Leaf Cultivar Palette",
+      "rationale": "Chlorophyll-deficient pale ivory-gold bud & young shoot (#f0e59c / #d9d173) for albino tea genetics studies.",
       "fills": {
-        "shoot-stem": "#a8c77e",
-        "bud-body": "#f2e8a8",
-        "bud-fold": "#9c9452",
-        "leaf-1-blade": "#d6db76",
-        "leaf-2-blade": "#6ea86b",
-        "leaf-1-vein-1": "#7b853e",
-        "leaf-1-vein-2": "#7b853e",
-        "leaf-1-vein-3": "#7b853e",
-        "leaf-1-vein-4": "#7b853e",
-        "leaf-1-vein-5": "#7b853e",
-        "leaf-1-vein-6": "#7b853e",
-        "leaf-1-vein-7": "#7b853e",
-        "leaf-2-vein-1": "#34633a",
-        "leaf-2-vein-2": "#34633a",
-        "leaf-2-vein-3": "#34633a",
-        "leaf-2-vein-4": "#34633a",
-        "leaf-2-vein-5": "#34633a",
-        "leaf-2-vein-6": "#34633a",
-        "leaf-2-vein-7": "#34633a"
+        "tea-stem": "#b5c470",
+        "tea-leaf-1-blade": "#d9d173",
+        "tea-leaf-2-blade": "#8ca858",
+        "tea-bud-body": "#f0e59c"
       }
     }
   ],
@@ -82,9 +50,6 @@
     "matchedViews": [
       "tea-capsule",
       "tea-flower"
-    ],
-    "pairsWith": [
-      "coffee-bean"
     ]
   }
 }

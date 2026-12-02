@@ -8,33 +8,38 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e3c146 }
-    .c2 { fill:#5c4632 }
-    .c3 { fill:#f0d35c }
-    .c4 { fill:#f7e17c }
-    .c5 { fill:#78ab60 }
-    .c6 { fill:#c8d99c }
-    .s1 { stroke:#a88724 }
-    .s2 { stroke:#b59228 }
-    .s3 { stroke:#bd9a2c }
+    .c1 { fill:#d9ad36 }
+    .c2 { fill:#4a3525 }
+    .c3 { fill:#e8c248 }
+    .c4 { fill:#f2cf57 }
+    .c5 { fill:#fae16e }
+    .c6 { fill:#769e49 }
+    .c7 { fill:#b5c97d }
   </style>
   <g id="banana-hand">
-    <g id="banana-finger-1">
-      <path id="finger-1-body" class="c1 ink" d="M88 68 C100 94 128 118 164 128 C186 134 206 130 220 120 C222 126 218 134 210 142 C188 160 152 162 120 146 C94 134 78 106 76 74 Z" />
-      <path id="finger-1-ridge" class="ink detail s1" fill="none" d="M85 78 C98 110 132 136 172 142 C190 144 205 139 216 130" />
-      <path id="finger-1-tip" class="c2 ink detail" d="M218 120 L224 118 L223 125 L218 126 Z" />
-    </g>
-    <g id="banana-finger-2">
-      <path id="finger-2-body" class="c3 ink" d="M76 72 C80 108 100 144 134 166 C160 182 186 184 208 174 C210 182 204 192 192 198 C164 212 124 206 94 180 C68 158 58 118 64 78 Z" />
-      <path id="finger-2-ridge" class="ink detail s2" fill="none" d="M72 84 C78 126 104 164 144 184 C166 194 186 194 202 184" />
-      <path id="finger-2-tip" class="c2 ink detail" d="M206 174 L212 173 L210 180 L204 180 Z" />
+    <g id="banana-finger-4">
+      <path id="banana-body-4" class="c1 ink" d="M84 62 C95 72 104 88 122 103 C147 123 179 130 205 123 C213 121 218 117 222 115 C224 120 221 129 211 136 C188 153 151 157 118 140 C93 127 79 102 72 74 Z" />
+      <path id="banana-ridge-4" class="ink detail" fill="none" d="M81 71 C97 100 129 128 172 135 C192 138 208 133 217 126" />
+      <path id="banana-tip-4" class="c2 ink detail" d="M217 117 L226 112 L227 118 L219 124 Z" />
     </g>
     <g id="banana-finger-3">
-      <path id="finger-3-body" class="c4 ink" d="M62 76 C56 116 66 160 94 190 C116 214 146 226 174 222 C174 230 164 236 148 236 C114 236 78 214 56 180 C38 150 38 112 52 78 Z" />
-      <path id="finger-3-ridge" class="ink detail s3" fill="none" d="M56 88 C52 132 68 178 102 208 C122 224 146 230 166 226" />
-      <path id="finger-3-tip" class="c2 ink detail" d="M172 222 L178 222 L176 229 L170 228 Z" />
+      <path id="banana-body-3" class="c3 ink" d="M74 71 C83 84 90 104 108 124 C133 152 169 164 200 160 C210 159 216 156 220 153 C222 158 218 168 208 176 C183 193 142 195 107 174 C79 156 66 124 61 84 Z" />
+      <path id="banana-ridge-3" class="ink detail" fill="none" d="M70 81 C83 117 115 153 160 168 C184 176 203 173 214 165" />
+      <path id="banana-tip-3" class="c2 ink detail" d="M214 156 L224 151 L224 158 L216 164 Z" />
     </g>
-    <path id="banana-crown" class="c5 ink" d="M46 42 C52 36 62 34 68 38 C76 48 84 58 94 66 C94 74 86 78 76 80 C64 82 52 80 48 74 C48 64 46 52 46 42 Z" />
-    <path id="crown-cut" class="c6 ink detail" d="M46 42 C52 36 62 34 68 38 C64 44 54 46 46 42 Z" />
+    <g id="banana-finger-2">
+      <path id="banana-body-2" class="c4 ink" d="M62 80 C68 95 72 117 87 141 C111 178 147 196 183 194 C194 193 202 190 207 187 C209 193 204 202 193 209 C165 224 123 221 89 193 C61 170 50 132 48 93 Z" />
+      <path id="banana-ridge-2" class="ink detail" fill="none" d="M58 91 C67 133 95 176 141 197 C167 208 188 206 200 198" />
+      <path id="banana-tip-2" class="c2 ink detail" d="M201 189 L211 185 L211 192 L203 198 Z" />
+    </g>
+    <g id="banana-finger-1">
+      <path id="banana-body-1" class="c5 ink" d="M49 87 C51 105 53 128 65 154 C84 193 118 216 155 218 C168 219 177 217 184 214 C185 219 180 226 168 229 C137 235 97 224 67 192 C42 165 34 126 36 91 Z" />
+      <path id="banana-ridge-1" class="ink detail" fill="none" d="M45 98 C49 144 74 191 117 214 C142 226 164 226 177 220" />
+      <path id="banana-tip-1" class="c2 ink detail" d="M178 215 L187 212 L188 218 L179 223 Z" />
+    </g>
+    <g id="banana-crown">
+      <path id="banana-crown-cushion" class="c6 ink" d="M35 92 C37 77 44 63 50 47 C60 41 73 40 83 46 C87 54 90 63 93 70 C81 80 61 89 35 92 Z" />
+      <path id="banana-crown-cut" class="c7 ink detail" d="M51 47 C60 40 73 39 82 46 C73 53 60 54 51 47 Z" />
+    </g>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 {
   "id": "pear-whole",
-  "name": "Pear Fruit (Whole Pyriform Pome)",
+  "name": "Pear (Whole Pyriform Pome Emblem)",
   "kind": "base",
   "categories": [
     "plant-anatomy"
@@ -8,59 +8,53 @@
   "aliases": [
     "pear",
     "Pyrus-communis",
-    "Pyrus-pyrifolia",
-    "pome",
-    "pyriform-fruit"
+    "Pyrus-bretschneideri",
+    "pyriform-pome"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of a whole **pear (*Pyrus* spp.)**, displaying the unmistakable **pyriform silhouette** (`pear-body`) tapering smoothly from a narrow upper neck into a full lower belly dotted with subtle **skin lenticels** (`pear-lenticels`), topped by a curved woody **pedicel** (`pear-pedicel`) and veined elliptic **leaf** (`pear-leaf-group`), with a persistent distal **calyx remnant** (`pear-calyx`).",
+    "biology": "Pure 2D botanical profile of an intact **pear (*Pyrus communis*)**: graceful slightly asymmetric **pyriform pome** (`pear-body`) with a naturally leaning slender neck sweeping into a full lower belly, soft epidermal **lenticels** (`pear-lenticels`), basal **calyx remnants** (`calyx-remnant`), a curved woody **pedicel** (`pear-pedicel`), and paired glossy **leaves** (`pear-leaf`, `pear-leaf-back`).",
     "parts": {
-      "pear-body": "Classic pyriform pome contour with slender upper neck and broad rounded lower belly.",
-      "pear-lenticels": "Restrained russet skin lenticel pores characteristic of Pyrus epidermis.",
-      "pear-pedicel": "Curved woody fruiting stalk emerging cleanly from the neck apex.",
-      "pear-leaf-group": "Ovate veined Pyrus leaf attached near the pedicel base.",
-      "pear-calyx": "Persistent floral calyx remnant tucked at the basal depression."
+      "pear-pedicel": "Curved woody fruiting stalk with swollen abscission end.",
+      "pear-leaf-back": "Secondary glossy pear leaf emerging behind the stalk.",
+      "pear-leaf": "Arching elliptic foreground Pyrus leaf with curved lateral veins.",
+      "calyx-remnant": "Dried persistent calyx sepals nestled in the basal eye.",
+      "pear-body": "Gracefully asymmetric pyriform pome transitioning from curved neck to full belly.",
+      "pear-neck-collar": "Subtle apical depression around the stem insertion.",
+      "pear-lenticels": "Soft russet epidermal lenticels scattered across the lower belly."
     },
-    "scope": "Whole-fruit emblem for Rosaceae comparative genomics and pear quality studies. Pairs with `pear-longitudinal` showing brachysclereid stone-cell clusters."
+    "scope": "Species emblem for Pyrus lignin/stone-cell research, fruit-shape genetics, and orchard diagrams. Pairs with `pear-longitudinal`."
   },
   "palettes": [
     {
-      "id": "bartlett-green-gold-pear",
-      "name": "Bartlett Green-Gold Pear Palette",
-      "rationale": "Classic European pear yellow-green skin (#c2d46a) with soft olive-russet lenticels (#99a84c) and Rosaceae green foliage (#629e6c).",
+      "id": "bartlett-pear",
+      "name": "Bartlett / Anjou Chartreuse Pear Palette",
+      "rationale": "Luminous yellow-green Bartlett skin (#b6c95b) with soft tonal olive-russet lenticels (#99ab48), deep woody pedicel (#755338), and orchard foliage greens (#55944e / #3f753c).",
       "fills": {
-        "pear-body": "#c2d46a",
-        "pear-lenticels": "#99a84c",
-        "pear-pedicel": "#7d5c3f",
-        "pear-calyx": "#614934",
-        "pear-leaf": "#629e6c",
-        "pear-leaf-midrib": "#315e3a",
-        "pear-leaf-vein-1": "#315e3a",
-        "pear-leaf-vein-2": "#315e3a"
+        "pear-pedicel": "#755338",
+        "pear-leaf-back-blade": "#3f753c",
+        "pear-leaf-blade": "#55944e",
+        "calyx-remnant": "#6e5c42",
+        "pear-body": "#b6c95b",
+        "pear-lenticels": "#99ab48"
       }
     },
     {
-      "id": "asian-sand-pear-russet",
-      "name": "Asian Sand Pear (Pyrus pyrifolia) Amber Palette",
-      "rationale": "Warm golden-russet skin (#d8b068) with deeper russet lenticels (#ae823e) for East Asian Pyrus pyrifolia cultivars.",
+      "id": "asian-golden-pear",
+      "name": "Asian Golden Sand Pear (Pyrus pyrifolia) Palette",
+      "rationale": "Warm golden-ochre Asian pear skin (#dfb65c) with subtle russet freckles (#c29642).",
       "fills": {
-        "pear-body": "#d8b068",
-        "pear-lenticels": "#ae823e",
-        "pear-pedicel": "#7d5c3f",
-        "pear-calyx": "#614934",
-        "pear-leaf": "#5d9868",
-        "pear-leaf-midrib": "#2f5c38",
-        "pear-leaf-vein-1": "#2f5c38",
-        "pear-leaf-vein-2": "#2f5c38"
+        "pear-pedicel": "#755338",
+        "pear-leaf-back-blade": "#3f753c",
+        "pear-leaf-blade": "#55944e",
+        "calyx-remnant": "#6e5c42",
+        "pear-body": "#dfb65c",
+        "pear-lenticels": "#c29642"
       }
     }
   ],
   "relations": {
     "matchedViews": [
       "pear-longitudinal"
-    ],
-    "pairsWith": [
-      "apple-whole"
     ]
   }
 }

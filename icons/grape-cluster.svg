@@ -9,41 +9,38 @@
     .detail { stroke-width:1 }
   </style>
   <g id="grape-cluster">
-    <g id="grape-leaf-group">
-      <path id="grape-leaf" class="fill-accent ink" d="M122 64 C112 46 98 30 78 28 C76 38 72 44 64 44 C52 44 44 54 48 66 C56 70 58 76 54 84 C66 94 86 92 102 82 C110 76 117 70 122 64 Z" />
-      <path id="grape-leaf-vein-1" class="ink detail" fill="none" d="M118 66 C100 58 84 48 76 36" />
-      <path id="grape-leaf-vein-2" class="ink detail" fill="none" d="M108 66 C92 64 74 62 56 60" />
-      <path id="grape-leaf-vein-3" class="ink detail" fill="none" d="M102 72 C88 78 76 82 64 82" />
+    <path id="grape-peduncle" class="fill-deep ink" d="M131 94 C131 70 134 45 140 27 C142 23 148 24 147 29 C142 47 139 70 139 94 Z" />
+    <path id="vine-tendril" class="ink detail" fill="none" d="M142 54 C162 37 188 31 200 45 C210 56 202 74 188 71 C178 69 178 57 186 55 C192 54 195 59 191 63" />
+    <g id="vine-leaf">
+      <path id="vine-leaf-blade" class="fill-accent ink" d="M132 76 C123 60 122 40 105 30 C102 40 97 46 92 46 C81 35 67 32 54 39 C60 50 60 58 55 63 C43 67 38 78 44 90 C57 89 65 93 70 99 C82 105 101 101 113 91 C121 90 128 84 132 76 Z" />
+      <path id="vine-leaf-vein-1" class="ink detail" fill="none" d="M126 76 C110 67 88 53 62 43" />
+      <path id="vine-leaf-vein-2" class="ink detail" fill="none" d="M123 73 C116 60 111 47 105 36" />
+      <path id="vine-leaf-vein-3" class="ink detail" fill="none" d="M119 77 C97 76 74 78 51 84" />
+      <path id="vine-leaf-vein-4" class="ink detail" fill="none" d="M114 82 C101 89 88 94 76 95" />
     </g>
-    <path id="grape-tendril" class="ink detail" fill="none" d="M134 52 C148 36 168 28 182 36 C192 42 190 56 178 58 C168 60 162 50 170 44 C176 40 182 46 178 52" />
-    <g id="grape-peduncle">
-      <path id="peduncle-main" class="fill-deep ink" d="M126 96 C126 70 128 46 134 28 C137 26 141 28 140 32 C135 48 134 70 134 96 Z" />
-      <path id="peduncle-branch-l" class="ink detail" fill="none" d="M128 84 Q108 86 92 96" />
-      <path id="peduncle-branch-r" class="ink detail" fill="none" d="M132 84 Q152 86 168 96" />
-    </g>
-    <g id="berries-rear">
-      <circle id="berry-1" class="fill-deep ink" cx="86" cy="108" r="16" />
-      <circle id="berry-2" class="fill-deep ink" cx="114" cy="100" r="16" />
-      <circle id="berry-3" class="fill-deep ink" cx="146" cy="100" r="16" />
-      <circle id="berry-4" class="fill-deep ink" cx="174" cy="108" r="16" />
-      <circle id="berry-5" class="fill-deep ink" cx="96" cy="136" r="16" />
-      <circle id="berry-6" class="fill-deep ink" cx="164" cy="136" r="16" />
-      <circle id="berry-7" class="fill-deep ink" cx="108" cy="166" r="16" />
-      <circle id="berry-8" class="fill-deep ink" cx="152" cy="166" r="16" />
-    </g>
-    <g id="berries-mid">
-      <circle id="berry-9" class="fill-accent ink" cx="100" cy="114" r="16" />
-      <circle id="berry-10" class="fill-accent ink" cx="130" cy="108" r="16" />
-      <circle id="berry-11" class="fill-accent ink" cx="160" cy="114" r="16" />
-      <circle id="berry-12" class="fill-accent ink" cx="114" cy="142" r="16" />
-      <circle id="berry-13" class="fill-accent ink" cx="146" cy="142" r="16" />
-      <circle id="berry-14" class="fill-accent ink" cx="118" cy="186" r="15" />
-      <circle id="berry-15" class="fill-accent ink" cx="142" cy="186" r="15" />
-    </g>
-    <g id="berries-front">
-      <circle id="berry-16" class="fill ink" cx="130" cy="134" r="16" />
-      <circle id="berry-17" class="fill ink" cx="130" cy="164" r="16" />
-      <circle id="berry-18" class="fill ink" cx="130" cy="212" r="15" />
+    <g id="grape-berries">
+      <circle id="grape-berry-1" class="fill-deep ink" cx="92" cy="108" r="15" />
+      <circle id="grape-berry-2" class="fill-deep ink" cx="178" cy="110" r="15" />
+      <circle id="grape-berry-3" class="fill-deep ink" cx="98" cy="136" r="15" />
+      <circle id="grape-berry-4" class="fill-deep ink" cx="172" cy="138" r="15" />
+      <circle id="grape-berry-5" class="fill-deep ink" cx="110" cy="164" r="14" />
+      <circle id="grape-berry-6" class="fill-deep ink" cx="162" cy="166" r="14" />
+      <circle id="grape-berry-7" class="fill-deep ink" cx="124" cy="190" r="14" />
+      <circle id="grape-berry-8" class="fill-deep ink" cx="150" cy="192" r="14" />
+      <circle id="grape-berry-9" class="fill-accent ink" cx="114" cy="104" r="15" />
+      <circle id="grape-berry-10" class="fill-accent ink" cx="156" cy="106" r="15" />
+      <circle id="grape-berry-11" class="fill-accent ink" cx="135" cy="100" r="15" />
+      <circle id="grape-berry-12" class="fill-accent ink" cx="112" cy="132" r="15" />
+      <circle id="grape-berry-13" class="fill-accent ink" cx="158" cy="134" r="15" />
+      <circle id="grape-berry-14" class="fill-accent ink" cx="134" cy="148" r="15" />
+      <circle id="grape-berry-15" class="fill-accent ink" cx="120" cy="174" r="15" />
+      <circle id="grape-berry-16" class="fill-accent ink" cx="150" cy="176" r="15" />
+      <circle id="grape-berry-17" class="fill-accent ink" cx="136" cy="214" r="15" />
+      <circle id="grape-berry-18" class="fill ink" cx="125" cy="118" r="16" />
+      <circle id="grape-berry-19" class="fill ink" cx="146" cy="122" r="15" />
+      <circle id="grape-berry-20" class="fill ink" cx="122" cy="150" r="15" />
+      <circle id="grape-berry-21" class="fill ink" cx="147" cy="156" r="16" />
+      <circle id="grape-berry-22" class="fill ink" cx="134" cy="188" r="16" />
     </g>
   </g>
 </svg>

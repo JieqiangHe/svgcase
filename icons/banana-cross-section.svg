@@ -9,32 +9,42 @@
     .detail { stroke-width:1 }
   </style>
   <g id="banana-cross-section">
-    <path id="banana-peel" class="fill-deep ink" d="M120 27 Q128 26 136 27 Q144 28 151 31 Q158 35 165 39 Q171 43 177 48 Q183 52 189 57 Q195 61 201 66 Q207 70 213 76 Q218 82 222 89 Q225 96 227 104 Q228 112 227 120 Q226 128 224 135 Q222 143 219 150 Q217 157 215 164 Q213 171 210 178 Q207 186 203 193 Q200 200 194 205 Q188 211 181 214 Q174 218 166 220 Q158 221 151 221 Q143 222 135 222 Q128 222 121 222 Q113 222 105 221 Q98 221 90 220 Q82 218 75 214 Q68 211 62 205 Q56 200 53 193 Q49 186 46 178 Q43 171 41 164 Q39 157 37 150 Q34 143 32 135 Q30 128 29 120 Q28 112 29 104 Q31 96 34 89 Q38 82 43 76 Q49 70 55 66 Q61 61 67 57 Q73 52 79 48 Q85 43 91 39 Q98 35 105 31 Q112 28 120 27 Z" />
-    <g id="peel-vascular">
-      <circle id="peel-bundle-1" class="fill-deep" cx="128" cy="39" r="3" />
-      <circle id="peel-bundle-2" class="fill-deep" cx="185" cy="60" r="3" />
-      <circle id="peel-bundle-3" class="fill-deep" cx="216" cy="113" r="3" />
-      <circle id="peel-bundle-4" class="fill-deep" cx="205" cy="172" r="3" />
-      <circle id="peel-bundle-5" class="fill-deep" cx="158" cy="212" r="3" />
-      <circle id="peel-bundle-6" class="fill-deep" cx="98" cy="212" r="3" />
-      <circle id="peel-bundle-7" class="fill-deep" cx="51" cy="172" r="3" />
-      <circle id="peel-bundle-8" class="fill-deep" cx="40" cy="113" r="3" />
-      <circle id="peel-bundle-9" class="fill-deep" cx="71" cy="60" r="3" />
+    <path id="banana-peel-outer" class="fill-deep ink" d="M128 26 C138 25 149 31 158 36 C167 40 174 48 182 54 C190 60 199 64 206 71 C214 78 222 87 225 96 C229 106 227 118 225 128 C223 138 218 147 215 156 C212 166 211 176 206 185 C202 194 196 205 188 211 C180 217 168 219 158 220 C148 222 138 220 128 220 C118 220 108 222 98 220 C88 219 76 217 68 211 C60 205 54 194 50 185 C45 176 44 166 41 156 C38 147 33 138 31 128 C29 118 27 106 31 96 C34 87 42 78 50 71 C57 64 66 60 74 54 C82 48 89 40 98 36 C107 31 118 26 128 26 Z" />
+    <g id="peel-vascular-bundles">
+      <circle id="peel-bundle-1" class="fill-deep" cx="128" cy="36" r="3" />
+      <circle id="peel-bundle-2" class="fill-deep" cx="179" cy="57" r="3" />
+      <circle id="peel-bundle-3" class="fill-deep" cx="216" cy="99" r="3" />
+      <circle id="peel-bundle-4" class="fill-deep" cx="211" cy="155" r="3" />
+      <circle id="peel-bundle-5" class="fill-deep" cx="182" cy="203" r="3" />
+      <circle id="peel-bundle-6" class="fill-deep" cx="128" cy="216" r="3" />
+      <circle id="peel-bundle-7" class="fill-deep" cx="74" cy="203" r="3" />
+      <circle id="peel-bundle-8" class="fill-deep" cx="45" cy="155" r="3" />
+      <circle id="peel-bundle-9" class="fill-deep" cx="40" cy="99" r="3" />
+      <circle id="peel-bundle-10" class="fill-deep" cx="77" cy="57" r="3" />
     </g>
-    <path id="peel-inner-lining" class="fill-accent ink detail" d="M122 46 Q128 45 134 46 Q141 47 147 48 Q153 50 159 53 Q165 56 170 60 Q175 64 179 68 Q183 73 187 78 Q191 83 194 88 Q197 93 199 98 Q202 104 204 110 Q206 116 207 122 Q208 128 208 134 Q208 141 207 147 Q206 153 204 159 Q202 166 198 171 Q195 177 190 181 Q186 186 181 190 Q176 193 170 196 Q164 199 158 201 Q152 203 146 204 Q140 205 134 205 Q128 205 122 205 Q116 205 110 204 Q104 203 98 201 Q92 199 86 196 Q80 193 75 190 Q70 186 66 181 Q61 177 58 171 Q54 166 52 159 Q50 153 49 147 Q48 141 48 134 Q48 128 49 122 Q50 116 52 110 Q54 104 57 98 Q59 93 62 88 Q65 83 69 78 Q73 73 77 68 Q81 64 86 60 Q91 56 97 53 Q103 50 109 48 Q115 47 122 46 Z" />
-    <path id="trilocular-flesh" class="fill ink detail" d="M122 56 Q128 56 134 56 Q139 57 145 58 Q150 60 155 63 Q160 65 164 69 Q169 72 172 76 Q176 80 180 84 Q183 88 185 93 Q188 97 190 102 Q193 107 194 112 Q196 117 197 123 Q198 128 198 134 Q198 139 197 145 Q196 150 194 156 Q193 161 190 166 Q187 171 183 175 Q179 179 174 182 Q170 185 165 188 Q160 190 154 192 Q149 193 144 194 Q139 195 133 195 Q128 196 123 195 Q117 195 112 194 Q107 193 102 192 Q96 190 91 188 Q86 185 82 182 Q77 179 73 175 Q69 171 66 166 Q63 161 62 156 Q60 150 59 145 Q58 139 58 134 Q58 128 59 123 Q60 117 62 112 Q63 107 66 102 Q68 97 71 93 Q73 88 76 84 Q80 80 84 76 Q87 72 92 69 Q96 65 101 63 Q106 60 111 58 Q117 57 122 56 Z" />
+    <path id="banana-peel-inner" class="fill-accent ink detail" d="M128 43 C136 43 145 47 153 51 C161 55 167 61 173 66 C180 70 188 74 194 80 C199 86 206 94 209 102 C211 110 210 120 209 128 C208 136 204 144 201 152 C199 160 197 168 194 176 C190 183 185 192 178 197 C171 202 161 204 153 205 C145 206 136 205 128 205 C120 205 111 206 103 205 C95 204 85 202 78 197 C71 192 66 183 62 176 C59 168 57 160 55 152 C52 144 48 136 47 128 C46 120 45 110 47 102 C50 94 57 86 62 80 C68 74 76 70 83 66 C89 61 95 55 103 51 C111 47 120 43 128 43 Z" />
+    <path id="banana-pulp" class="fill ink detail" d="M128 60 C136 60 144 60 152 62 C160 65 168 68 174 73 C181 77 188 84 192 91 C196 98 198 107 199 115 C200 124 199 132 197 140 C195 148 191 155 187 162 C183 169 179 176 173 181 C167 187 160 193 153 196 C145 199 136 202 128 202 C120 202 111 199 103 196 C96 193 89 187 83 181 C77 176 73 169 69 162 C65 155 61 148 59 140 C57 132 56 124 57 115 C58 107 60 98 64 91 C68 84 75 77 82 73 C88 68 96 65 104 62 C112 60 120 60 128 60 Z" />
+    <path id="central-placenta" class="fill-accent" d="M128 104 L138 122 L149 140 L128 140 L107 140 L118 122 Z" />
+    <g id="ovule-niches">
+      <circle id="ovule-niche-1" class="fill-accent" cx="119" cy="102" r="7" />
+      <circle id="ovule-niche-2" class="fill-accent" cx="137" cy="102" r="7" />
+      <circle id="ovule-niche-3" class="fill-accent" cx="155" cy="133" r="7" />
+      <circle id="ovule-niche-4" class="fill-accent" cx="146" cy="149" r="7" />
+      <circle id="ovule-niche-5" class="fill-accent" cx="110" cy="149" r="7" />
+      <circle id="ovule-niche-6" class="fill-accent" cx="101" cy="133" r="7" />
+    </g>
     <g id="carpel-septa">
-      <path id="carpel-septum-1" class="ink detail" fill="none" d="M128 128 L128 62" />
-      <path id="carpel-septum-2" class="ink detail" fill="none" d="M128 128 L185 161" />
-      <path id="carpel-septum-3" class="ink detail" fill="none" d="M128 128 L71 161" />
+      <path id="carpel-septum-1" class="ink detail" fill="none" d="M128 128 L128 60" />
+      <path id="carpel-septum-2" class="ink detail" fill="none" d="M128 128 L187 162" />
+      <path id="carpel-septum-3" class="ink detail" fill="none" d="M128 128 L69 162" />
     </g>
     <g id="aborted-ovules">
-      <circle id="aborted-ovule-1" class="solid" cx="140" cy="110" r="3" />
-      <circle id="aborted-ovule-2" class="solid" cx="150" cy="126" r="3" />
-      <circle id="aborted-ovule-3" class="solid" cx="138" cy="148" r="3" />
-      <circle id="aborted-ovule-4" class="solid" cx="118" cy="148" r="3" />
-      <circle id="aborted-ovule-5" class="solid" cx="106" cy="126" r="3" />
-      <circle id="aborted-ovule-6" class="solid" cx="116" cy="110" r="3" />
+      <circle id="aborted-ovule-1" class="solid" cx="119" cy="102" r="3" />
+      <circle id="aborted-ovule-2" class="solid" cx="137" cy="102" r="3" />
+      <circle id="aborted-ovule-3" class="solid" cx="155" cy="133" r="3" />
+      <circle id="aborted-ovule-4" class="solid" cx="146" cy="149" r="3" />
+      <circle id="aborted-ovule-5" class="solid" cx="110" cy="149" r="3" />
+      <circle id="aborted-ovule-6" class="solid" cx="101" cy="133" r="3" />
     </g>
   </g>
 </svg>

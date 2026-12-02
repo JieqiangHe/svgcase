@@ -1,6 +1,6 @@
 {
   "id": "apple-whole",
-  "name": "Apple Fruit (Whole Pome)",
+  "name": "Apple (Whole Fruit Emblem)",
   "kind": "base",
   "categories": [
     "plant-anatomy"
@@ -9,51 +9,44 @@
     "apple",
     "Malus-domestica",
     "pome",
-    "fruit",
-    "rosaceae-fruit"
+    "apple-fruit"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of a whole **apple (*Malus domestica*)**, a classic Rosaceae **pome** (accessory fruit derived largely from the fleshy hypanthium): displays the dimpled apical **stem basin** (`stem-basin`), curved woody **pedicel** (`apple-pedicel`), single veined elliptic **leaf** (`apple-leaf-group`), broad-shouldered **fruit body** (`apple-body`), and recessed basal **persistent calyx remnant** (`calyx-remnant`).",
+    "biology": "Pure 2D botanical profile of an intact **apple (*Malus domestica*)** pome: sculpted slightly asymmetric fleshy hypanthium (`apple-body`) tapering smoothly from broad upper shoulders to a contoured basal **calyx basin** (`calyx-basin-rim`, `calyx-remnant`), crowned by a concave **stem-cavity basin** (`stem-basin-rim`), curved woody **pedicel** (`apple-pedicel`), and paired veined ovate **leaves** (`apple-leaf`, `apple-leaf-back`).",
     "parts": {
-      "apple-body": "Broad-shouldered heart-dimpled pome fruit body with smooth upper cavity and basal depression.",
-      "stem-basin": "Concave apical pedicel cavity marking the insertion point of the fruit stalk.",
-      "apple-pedicel": "Curved woody fruiting stalk emerging from the stem basin.",
-      "apple-leaf-group": "Single elliptic apple leaf with central midrib and arcuate lateral veins.",
-      "calyx-remnant": "Recessed persistent five-sepaled calyx remnant at the distal floral end."
+      "apple-pedicel": "Curved woody fruiting pedicel emerging from the stem basin.",
+      "apple-leaf-back": "Smaller secondary leaf tucked behind the pedicel.",
+      "apple-leaf": "Arching ovate-elliptic Malus leaf with midrib and pinnate lateral veins.",
+      "calyx-remnant": "Persistent dried calyx sepals recessed in the basal eye.",
+      "apple-body": "Sculpted fleshy pome exterior with authentic shoulder-to-base taper.",
+      "stem-basin-rim": "Concave stem-cavity indentation encircling the pedicel insertion.",
+      "calyx-basin-rim": "Subtle basal eye depression framing the dried calyx remnant."
     },
-    "scope": "Simple whole-fruit emblem for phylogenies, domestication diagrams, and comparative crop figures. Pairs with `apple-longitudinal` and `apple-cross-section` for internal pome anatomy."
+    "scope": "Simple species emblem for Rosaceae fruit genomics, post-harvest ripening, and orchard schematics. Pairs with `apple-longitudinal` and `apple-cross-section`."
   },
   "palettes": [
     {
-      "id": "fuji-crimson-apple",
-      "name": "Fuji Crimson Pome Palette",
-      "rationale": "Scholarly anthocyanin crimson peel (#d6554e), woody brown pedicel (#826044), deep calyx remnant (#634c38), and fresh Rosaceae green leaf (#6ca876).",
+      "id": "crimson-apple",
+      "name": "Crimson Fuji / Gala Apple Palette",
+      "rationale": "Classic scholarly crimson-red pome skin (#c94b45), woody russet stem (#7a5438), muted olive calyx (#736145), and two-tone orchard green foliage (#5a9952 / #42783e).",
       "fills": {
-        "apple-body": "#d6554e",
-        "apple-pedicel": "#826044",
-        "calyx-remnant": "#634c38",
-        "apple-leaf": "#6ca876",
-        "apple-leaf-midrib": "#366642",
-        "apple-leaf-vein-1": "#366642",
-        "apple-leaf-vein-2": "#366642",
-        "apple-leaf-vein-3": "#366642",
-        "stem-basin": "#872f2a"
+        "apple-pedicel": "#7a5438",
+        "apple-leaf-back-blade": "#42783e",
+        "apple-leaf-blade": "#5a9952",
+        "calyx-remnant": "#736145",
+        "apple-body": "#c94b45"
       }
     },
     {
-      "id": "granny-smith-green-apple",
-      "name": "Granny Smith Chlorophyll Apple Palette",
-      "rationale": "Chlorophyll-rich green-skin apple cultivar (#91c968) contrasting anthocyanin-free peel genetics.",
+      "id": "green-apple",
+      "name": "Granny Smith Green Apple Palette",
+      "rationale": "Crisp chartreuse-emerald skin (#98bf54) for non-anthocyanin cultivar comparisons.",
       "fills": {
-        "apple-body": "#91c968",
-        "apple-pedicel": "#826044",
-        "calyx-remnant": "#634c38",
-        "apple-leaf": "#5d9968",
-        "apple-leaf-midrib": "#315e3b",
-        "apple-leaf-vein-1": "#315e3b",
-        "apple-leaf-vein-2": "#315e3b",
-        "apple-leaf-vein-3": "#315e3b",
-        "stem-basin": "#56853c"
+        "apple-pedicel": "#7a5438",
+        "apple-leaf-back-blade": "#3d733a",
+        "apple-leaf-blade": "#538f4c",
+        "calyx-remnant": "#736145",
+        "apple-body": "#98bf54"
       }
     }
   ],
@@ -61,10 +54,6 @@
     "matchedViews": [
       "apple-longitudinal",
       "apple-cross-section"
-    ],
-    "pairsWith": [
-      "pear-whole",
-      "peach-whole"
     ]
   }
 }

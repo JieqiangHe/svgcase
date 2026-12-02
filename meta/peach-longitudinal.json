@@ -1,66 +1,66 @@
 {
   "id": "peach-longitudinal",
-  "name": "Peach Longitudinal Section (Drupe & Woody Pit Anatomy)",
+  "name": "Peach Longitudinal Section (Freestone Drupe Anatomy)",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
   ],
   "aliases": [
     "peach-section",
-    "drupe-longitudinal",
-    "Prunus-persica",
-    "endocarp-pit"
+    "drupe-anatomy",
+    "Prunus-persica-section",
+    "stone-fruit-section"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal section of a **peach (*Prunus persica*)**, the textbook Rosaceae **drupe**: a thin velvety **exocarp** (`exocarp`) encloses thick fleshy **mesocarp** (`mesocarp-flesh`) surrounding a heavily lignified, deeply **furrowed woody endocarp pit** (`endocarp-pit`, `pit-furrows`) cut open to reveal the central **stone cavity** (`stone-cavity`) and almond-shaped **seed kernel** (`seed-kernel`).",
+    "biology": "Pure 2D longitudinal cutaway of a **peach (*Prunus persica*)** drupe: velvety coral-blush **exocarp** (`exocarp`), succulent **mesocarp flesh** (`mesocarp-flesh`) with an anthocyanin-rich **inner mesocarp pit halo** (`inner-mesocarp-blush`), and a thick lignified **endocarp stone** (`endocarp-stone`) carved with diagnostic **vermiculate stone furrows** (`stone-furrows`), split open to expose the inner **seed cavity** (`seed-cavity`) and almond-shaped **peach kernel** (`peach-kernel`).",
     "parts": {
-      "peach-stem": "Short woody fruiting pedicel.",
-      "exocarp": "Outer velvety blush fruit skin.",
-      "mesocarp-flesh": "Thick fleshy edible parenchymatous middle pericarp.",
-      "endocarp-pit": "Thick stony lignified inner pericarp (pit/stone) protecting the seed.",
-      "pit-furrows": "Diagnostic corrugated woody grooves and channels across the endocarp stone.",
-      "stone-cavity": "Smooth inner locule chamber within the split woody stone.",
-      "seed-kernel": "Single almond-shaped dicot seed enclosed within the endocarp."
+      "peach-pedicel": "Short woody fruiting pedicel supplying the stone vascular trace.",
+      "exocarp": "Velvety outer drupe exocarp skin.",
+      "mesocarp-flesh": "Thick juicy fleshy mesocarp layer.",
+      "inner-mesocarp-blush": "Anthocyanin-blushed inner mesocarp zone encircling the freestone pit.",
+      "stone-vascular-trace": "Axial vascular strand entering the stone apex.",
+      "endocarp-stone": "Thick lignified woody endocarp shell protecting the single seed.",
+      "stone-furrows": "Characteristic vermiculate pits and grooves carved across the woody peach stone.",
+      "seed-cavity": "Smooth inner endocarp chamber enclosing the papery seed coat.",
+      "peach-kernel": "Plump almond-shaped single embryo kernel."
     },
-    "scope": "Textbook drupe anatomy for endocarp lignification, stone-hardening, and Prunus fruit ripening figures. Pairs with `peach-whole` and `cherry-longitudinal`."
+    "scope": "Canonical fleshy drupe anatomy diagram for endocarp lignification and Prunus fruit ripening. Pairs with `peach-whole`."
   },
   "palettes": [
     {
-      "id": "blush-peach-drupe-anatomy",
-      "name": "Honey Blush Peach Drupe Palette",
-      "rationale": "Coral-rose exocarp (#eb836e), warm cream-apricot mesocarp (#fce3be), woody umber furrowed endocarp (#9e734e / #6b482c), warm tan inner stone cavity (#d6b994), and pale almond seed (#f5ebd4).",
+      "id": "yellow-flesh-peach-section",
+      "name": "Yellow-Flesh Freestone Peach Section Palette",
+      "rationale": "Velvety coral-rose exocarp (#e37e64), succulent golden-apricot mesocarp (#fce0a6), authentic ruby-rose pit blush (#eb9e8a), furrowed walnut-tan woody stone (#9e6b43), toasted testa cavity (#c79a6b), and cream almond kernel (#f5e7c8).",
       "fills": {
-        "peach-stem": "#7a5b3e",
-        "exocarp": "#eb836e",
-        "mesocarp-flesh": "#fce3be",
-        "endocarp-pit": "#a37852",
-        "pit-furrows": "#634125",
-        "stone-cavity": "#d9be9c",
-        "seed-kernel": "#f5ebd4"
+        "peach-pedicel": "#78543a",
+        "exocarp": "#e37e64",
+        "mesocarp-flesh": "#fce0a6",
+        "inner-mesocarp-blush": "#f0a894",
+        "endocarp-stone": "#9e6b43",
+        "stone-furrows": "#5c391f",
+        "seed-cavity": "#c99b6d",
+        "peach-kernel": "#f5e7c8"
       }
     },
     {
-      "id": "yellow-peach-drupe-anatomy",
-      "name": "Yellow-Flesh Peach Drupe Palette",
-      "rationale": "Golden-amber exocarp (#e89f48) with rich carotenoid golden-yellow mesocarp (#f7d174).",
+      "id": "white-flesh-peach-section",
+      "name": "White-Flesh Honey Peach Section Palette",
+      "rationale": "Soft rose-blush skin (#e69a8a), creamy ivory-white flesh (#faf2e6), and delicate rose pit halo (#f0bcc0).",
       "fills": {
-        "peach-stem": "#7a5b3e",
-        "exocarp": "#e89f48",
-        "mesocarp-flesh": "#f7d174",
-        "endocarp-pit": "#9e704a",
-        "pit-furrows": "#5e3c22",
-        "stone-cavity": "#d6b892",
-        "seed-kernel": "#f5ebd4"
+        "peach-pedicel": "#78543a",
+        "exocarp": "#e69a8a",
+        "mesocarp-flesh": "#faf2e6",
+        "inner-mesocarp-blush": "#f0bcc0",
+        "endocarp-stone": "#9e6b43",
+        "stone-furrows": "#5c391f",
+        "seed-cavity": "#c99b6d",
+        "peach-kernel": "#f5e7c8"
       }
     }
   ],
   "relations": {
     "matchedViews": [
       "peach-whole"
-    ],
-    "pairsWith": [
-      "cherry-longitudinal",
-      "mango-longitudinal"
     ]
   }
 }

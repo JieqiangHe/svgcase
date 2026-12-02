@@ -1,47 +1,48 @@
 {
   "id": "coffee-bean",
-  "name": "Coffee Beans (Paired Endosperm Seeds)",
+  "name": "Coffee Beans (Paired Roasted Seeds Emblem)",
   "kind": "base",
   "categories": [
-    "plant-anatomy",
-    "metabolism"
+    "plant-anatomy"
   ],
   "aliases": [
     "coffee",
     "coffee-beans",
     "Coffea-arabica",
-    "arabica",
-    "caffeine-crop"
+    "roasted-coffee",
+    "coffee-seed"
   ],
   "description": {
-    "biology": "Pure 2D botanical view of paired **coffee beans (*Coffea arabica*)**\u2014the plano-convex folded **endosperm seeds** extracted from the coffee cherry\u2014showing two angled ovoid seeds (`coffee-bean-back`, `coffee-bean-front`) each bisected pole-to-pole by the diagnostic sigmoidal **S-shaped ventral center-cut furrow** (`bean-back-crease`, `bean-front-crease`) where the folded endosperm meets the silverskin remnant.",
+    "biology": "Pure 2D botanical pair of **coffee beans (*Coffea arabica* seeds)**: a foreground bean (`coffee-bean-front`) shown in full ventral aspect revealing its smoothly tapered sigmoidal **endosperm center cut** with retained **silverskin (chaff)** trace, paired with an overlapping rear bean (`coffee-bean-back`) angled in oblique three-quarter view to convey authentic planoconvex seed volume.",
     "parts": {
-      "coffee-bean-back": "Rear angled coffee seed showing convex endosperm contour and sigmoidal ventral crease.",
-      "coffee-bean-front": "Foreground angled coffee seed highlighting the diagnostic S-shaped center-cut furrow."
+      "coffee-bean-back": "Rear overlapping coffee seed angled in oblique three-quarter view.",
+      "coffee-bean-front": "Foreground coffee seed displaying the tapered sigmoidal ventral center cut and silverskin."
     },
-    "scope": "Simple coffee seed emblem for caffeine/chlorogenic acid metabolism, Coffea comparative genomics, and phylogenies. Pairs with `coffee-cherry-section` and `coffee-branch`."
+    "scope": "Species emblem for caffeine biosynthesis, Rubiaceae genomics, and beverage metabolomics. Pairs with `coffee-cherry-section` and `coffee-branch`."
   },
   "palettes": [
     {
-      "id": "roasted-arabica-brown",
-      "name": "Medium-Roasted Arabica Coffee Palette",
-      "rationale": "Warm roasted umber-chestnut seeds (#754f38 rear, #8c6247 front) with paler toasted silverskin chaff crease (#d9c5a8).",
+      "id": "medium-roast-arabica",
+      "name": "Medium-Roast Arabica Coffee Palette",
+      "rationale": "Rich chestnut-espresso roast tones (#663e26 rear / #875536 foreground) with pale toasted parchment-chaff center cut (#d6bd98) and deep cocoa silverskin trace (#4a2c1a).",
       "fills": {
-        "bean-back-body": "#754f38",
-        "bean-back-crease": "#d4be9e",
-        "bean-front-body": "#8c6247",
-        "bean-front-crease": "#e3d1b6"
+        "bean-back-body": "#663e26",
+        "bean-back-crease": "#c4a880",
+        "bean-front-body": "#875536",
+        "bean-front-crease": "#d6bd98",
+        "bean-front-silverskin": "#4a2c1a"
       }
     },
     {
-      "id": "raw-green-coffee-seed",
-      "name": "Unroasted Green Arabica Seed Palette",
-      "rationale": "Natural unroasted pale-olive green coffee endosperm (#95b084 rear, #adc79b front) with parchment-cream center crease (#e8e3d0).",
+      "id": "green-unroasted-arabica",
+      "name": "Raw Green Unroasted Coffee Bean Palette",
+      "rationale": "Pale sage-jade green seed tones (#7d9968 / #9eb884) with cream silverskin (#e6dfc5) for pre-roast metabolomics.",
       "fills": {
-        "bean-back-body": "#95b084",
-        "bean-back-crease": "#e3decb",
-        "bean-front-body": "#adc79b",
-        "bean-front-crease": "#ede8d8"
+        "bean-back-body": "#7d9968",
+        "bean-back-crease": "#dbd3b4",
+        "bean-front-body": "#9eb884",
+        "bean-front-crease": "#e8e1c8",
+        "bean-front-silverskin": "#647a52"
       }
     }
   ],
@@ -49,9 +50,6 @@
     "matchedViews": [
       "coffee-cherry-section",
       "coffee-branch"
-    ],
-    "pairsWith": [
-      "tea-shoot"
     ]
   }
 }

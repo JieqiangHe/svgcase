@@ -8,52 +8,57 @@
   "aliases": [
     "apple-section",
     "pome-longitudinal",
-    "hypanthium",
-    "Malus-domestica"
+    "Malus-anatomy",
+    "apple-half"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal anatomical section of an **apple (*Malus domestica*)** illustrating accessory **pome** structure: an anthocyanin **exocarp** (`exocarp`) encloses thick fleshy **hypanthium** tissue (`hypanthium-flesh`) separated from the true ovary by the circumferential vascular **core line** (`core-line`). Inside the core sit paired cartilaginous **endocarp locules** (`endocarp-core`) containing teardrop **seeds** (`apple-seeds`), connected axially to the woody **pedicel** (`apple-pedicel`) above and the persistent **calyx tube** (`calyx-tube`) below.",
+    "biology": "Pure 2D longitudinal cutaway of an **apple (*Malus domestica*)** pome showing canonical Rosaceae false-fruit anatomy: pigmented **exocarp** (`exocarp`), fleshy floral-tube **hypanthium** (`hypanthium-flesh`), a lyre-shaped **vascular core line** (`vascular-core-line`) tracing the hypanthium–ovary boundary from the woody **pedicel** (`apple-pedicel`) to the basal **calyx tube and dried floral remnants** (`calyx-remnant`), and twin cartilaginous **carpel locules** (`endocarp-core`) enclosing teardrop **apple seeds** (`apple-seeds`).",
     "parts": {
-      "apple-pedicel": "Curved woody fruiting pedicel entering the stem basin.",
-      "exocarp": "Outer pigmented fruit peel enclosing the fleshy hypanthium.",
-      "hypanthium-flesh": "Edible parenchymatous flesh derived primarily from the floral tube (hypanthium).",
-      "core-line": "Circumferential vascular bundle boundary separating hypanthium flesh from the true pericarp.",
-      "vascular-axis": "Central axial vascular column connecting pedicel to ovules and floral apex.",
-      "endocarp-core": "Paired leathery-cartilaginous inner endocarp carpel walls.",
-      "apple-seeds": "Paired teardrop-shaped brown seeds nestled within the central locules.",
-      "calyx-tube": "Persistent apical floral tube and sepal remnants opposite the pedicel."
+      "apple-pedicel": "Curved woody fruiting pedicel supplying the axial vascular strand.",
+      "exocarp": "Pigmented outer apple epidermis and cuticle.",
+      "hypanthium-flesh": "Edible fleshy floral-tube hypanthium cortex surrounding the true ovary.",
+      "vascular-core-line": "Lyre-shaped sepal/petal vascular ring delineating the hypanthium–carpel boundary.",
+      "endocarp-core": "Twin cartilaginous parchment carpel chambers flanking the central axis.",
+      "apple-seeds": "Two teardrop glossy chestnut apple pips angled toward the central funiculus.",
+      "calyx-remnant": "Basal persistent calyx tube and dried floral sepal remnants."
     },
-    "scope": "Academic pome longitudinal anatomy for fruit expansion, sugar/malate accumulation, and Rosaceae fruit-type comparisons. Pairs with `apple-whole`, `apple-cross-section`, and `pear-longitudinal`."
+    "scope": "Canonical longitudinal pome diagram for Rosaceae fruit development and botanical teaching figures. Pairs with `apple-whole` and `apple-cross-section`."
   },
   "palettes": [
     {
-      "id": "fuji-pome-anatomy",
-      "name": "Botanical Pome Longitudinal Palette",
-      "rationale": "Crimson exocarp (#d6554e), warm ivory hypanthium flesh (#faf2dc), subtle tan core line (#b89968), parchment cartilaginous endocarp (#e6d7b8), and mahogany seeds (#6e4730).",
+      "id": "crimson-apple-section",
+      "name": "Red Apple Longitudinal Section Palette",
+      "rationale": "Crimson-red exocarp (#c94b45), creamy-ivory hypanthium flesh (#faf3dc), warm parchment core locules (#ebdcb8), subtle tan vascular core line (#b09260), chestnut pips (#6e4429), and woody pedicel & dried calyx (#7a5438).",
       "fills": {
-        "apple-pedicel": "#826044",
-        "exocarp": "#d6554e",
-        "hypanthium-flesh": "#faf2dc",
-        "core-line": "#b89968",
-        "vascular-axis": "#b89968",
-        "endocarp-core": "#e6d7b8",
-        "apple-seeds": "#6e4730",
-        "calyx-tube": "#634c38"
+        "apple-pedicel": "#7a5438",
+        "exocarp": "#c94b45",
+        "hypanthium-flesh": "#faf3dc",
+        "vascular-core-line": "#b09260",
+        "carpel-locule-1": "#ebdcb8",
+        "carpel-locule-2": "#ebdcb8",
+        "central-core-axis": "#9e8256",
+        "apple-seed-1": "#6e4429",
+        "apple-seed-2": "#6e4429",
+        "calyx-tube": "#c7b185",
+        "calyx-sepals": "#735a3c"
       }
     },
     {
-      "id": "granny-smith-pome-anatomy",
-      "name": "Green Apple Pome Anatomy Palette",
-      "rationale": "Green chlorophyll exocarp (#8ec966) with crisp greenish-ivory flesh (#f4f7e4).",
+      "id": "green-apple-section",
+      "name": "Green Apple Longitudinal Section Palette",
+      "rationale": "Crisp Granny Smith green exocarp (#94bd52) framing pale ivory-cream flesh (#f7f5e1).",
       "fills": {
-        "apple-pedicel": "#826044",
-        "exocarp": "#8ec966",
-        "hypanthium-flesh": "#f4f7e4",
-        "core-line": "#9aad76",
-        "vascular-axis": "#9aad76",
-        "endocarp-core": "#dfe6c8",
-        "apple-seeds": "#6e4730",
-        "calyx-tube": "#5c543a"
+        "apple-pedicel": "#7a5438",
+        "exocarp": "#94bd52",
+        "hypanthium-flesh": "#f7f5e1",
+        "vascular-core-line": "#9eab6c",
+        "carpel-locule-1": "#e6e0be",
+        "carpel-locule-2": "#e6e0be",
+        "central-core-axis": "#8d9960",
+        "apple-seed-1": "#6e4429",
+        "apple-seed-2": "#6e4429",
+        "calyx-tube": "#bab38a",
+        "calyx-sepals": "#735a3c"
       }
     }
   ],
@@ -61,10 +66,6 @@
     "matchedViews": [
       "apple-whole",
       "apple-cross-section"
-    ],
-    "pairsWith": [
-      "pear-longitudinal",
-      "peach-longitudinal"
     ]
   }
 }

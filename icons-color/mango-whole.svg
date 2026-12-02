@@ -8,17 +8,26 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#599463 }
-    .c2 { fill:#7a5b3e }
-    .c3 { fill:#f2b342 }
-    .s1 { stroke:#2d5936 }
+    .c1 { fill:#75543a }
+    .c2 { fill:#356b38 }
+    .c3 { fill:#468748 }
+    .c4 { fill:#f0a835 }
   </style>
   <g id="mango-whole">
-    <g id="mango-leaf-group">
-      <path id="mango-leaf" class="c1 ink" d="M136 56 C154 34 184 26 218 36 C202 62 174 74 140 64 Z" />
-      <path id="mango-leaf-midrib" class="ink detail s1" fill="none" d="M140 58 C164 49 188 42 208 38" />
+    <path id="mango-pedicel" class="c1 ink" d="M104 68 C104 49 109 34 118 24 C121 21 126 24 124 29 C117 39 112 52 112 68 Z" />
+    <g id="mango-leaf-back">
+      <path id="mango-leaf-back-blade" class="c2 ink" d="M108 53 C92 38 69 32 45 40 C58 54 80 64 103 60 Z" />
+      <path id="mango-leaf-back-midrib" class="ink detail" fill="none" d="M104 55 C86 48 67 43 49 41" />
     </g>
-    <path id="mango-pedicel" class="c2 ink" d="M128 66 C128 50 130 36 136 26 C139 24 143 26 142 30 C137 40 135 52 135 66 Z" />
-    <path id="mango-body" class="c3 ink" d="M132 62 C100 58 68 80 58 118 C48 160 66 208 106 226 C128 235 156 230 168 216 C174 209 167 201 174 190 C192 162 198 122 184 90 C174 70 154 64 132 62 Z" />
+    <g id="mango-leaf">
+      <path id="mango-leaf-blade" class="c3 ink" d="M114 52 C142 36 184 42 222 76 C198 85 158 81 117 61 Z" />
+      <path id="mango-leaf-midrib" class="ink detail" fill="none" d="M117 55 C152 53 187 58 218 75" />
+      <path id="mango-leaf-vein-1" class="ink detail" fill="none" d="M144 54 C154 50 164 49 175 51" />
+      <path id="mango-leaf-vein-2" class="ink detail" fill="none" d="M169 57 C179 56 188 58 197 62" />
+      <path id="mango-leaf-vein-3" class="ink detail" fill="none" d="M146 55 C156 64 167 69 179 71" />
+      <path id="mango-leaf-vein-4" class="ink detail" fill="none" d="M172 58 C182 65 191 70 201 72" />
+    </g>
+    <path id="mango-body" class="c4 ink" d="M108 66 C80 68 61 95 61 135 C61 178 86 218 123 230 C145 236 168 230 177 215 C182 206 172 197 177 183 C187 156 184 114 163 87 C148 69 129 64 108 66 Z" />
+    <path id="mango-stem-collar" class="ink detail" fill="none" d="M98 69 C104 74 113 74 120 69" />
   </g>
 </svg>

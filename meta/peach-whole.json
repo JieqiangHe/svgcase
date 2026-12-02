@@ -1,6 +1,6 @@
 {
   "id": "peach-whole",
-  "name": "Peach Fruit (Whole Drupe)",
+  "name": "Peach (Whole Drupe Emblem)",
   "kind": "base",
   "categories": [
     "plant-anatomy"
@@ -8,57 +8,47 @@
   "aliases": [
     "peach",
     "Prunus-persica",
-    "drupe",
-    "stone-fruit",
-    "nectarine"
+    "nectarine",
+    "stone-fruit"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of a whole **peach (*Prunus persica*)**, a classic Rosaceae **drupe**: a plump velvety cordate **fruit body** (`peach-body`) tapering to a pointed apical **mucro/beak**, bisected asymmetrically by the diagnostic longitudinal carpel **ventral suture** (`ventral-suture`), topped by a short stem (`peach-stem`) and paired slender **lanceolate leaves** (`peach-leaves`).",
+    "biology": "Pure 2D botanical profile of an intact **peach (*Prunus persica*)** drupe: plump asymmetric heart-ovoid silhouette (`peach-body`) tapering to a subtle **mucronate apex**, traced by an organically curving **ventral suture cleft** (`peach-suture`), topped by a short woody **pedicel** (`peach-pedicel`) and two asymmetrically poised willow-like **lanceolate leaves** (`peach-leaf-left`, `peach-leaf-right`).",
     "parts": {
-      "peach-body": "Cordate-rounded velvety drupe silhouette tapering to a subtle pointed apical beak.",
-      "ventral-suture": "Longitudinal carpel fusion crease curving from the stem cleft to the pointed apex.",
-      "peach-stem": "Short stout woody pedicel.",
-      "peach-leaves": "Paired diagnostic slender lanceolate Prunus persica leaves with central midribs."
+      "peach-pedicel": "Short woody fruiting pedicel attached to the deep stem cavity.",
+      "peach-leaf-left": "Rising upper-left slender lanceolate Prunus leaf.",
+      "peach-leaf-right": "Longer drooping willow-like lanceolate leaf arching gracefully over the right shoulder.",
+      "peach-body": "Plump velvety drupe body tapering to a gently pointed mucronate tip.",
+      "peach-suture": "Gracefully curved ventral carpellary suture running from stem cavity to apex."
     },
-    "scope": "Whole-fruit species emblem for Prunus genomics, fruit softening, and anthocyanin blush studies. Pairs with `peach-longitudinal` showing the lignified furrowed endocarp pit."
+    "scope": "Species emblem for Prunus fruit development, softening, and stone-fruit genomics. Pairs with `peach-longitudinal`."
   },
   "palettes": [
     {
-      "id": "honey-blush-peach",
-      "name": "Honey Blush Peach Palette",
-      "rationale": "Soft rosy-apricot velvety peach skin (#f29b7e) with deeper coral-rose suture crease (#c45d4a) and crisp slender green Prunus foliage (#6ca876 / #528c5d).",
+      "id": "blush-peach",
+      "name": "Sun-Blushed Coral Peach Palette",
+      "rationale": "Warm velvety coral-apricot skin (#eb9673), woody stem (#78543a), and fresh willow-green lanceolate leaves (#529450 / #3f7841).",
       "fills": {
-        "peach-body": "#f29b7e",
-        "ventral-suture": "#b85644",
-        "peach-stem": "#7d5c3f",
-        "peach-leaf-front": "#6ca876",
-        "peach-leaf-back": "#528c5d",
-        "peach-leaf-front-vein": "#32633e",
-        "peach-leaf-back-vein": "#2c5435"
+        "peach-pedicel": "#78543a",
+        "peach-leaf-left-blade": "#3f7841",
+        "peach-leaf-right-blade": "#529450",
+        "peach-body": "#eb9673"
       }
     },
     {
-      "id": "golden-yellow-peach",
-      "name": "Golden Yellow Peach Palette",
-      "rationale": "Carotenoid-rich yellow-fleshed peach (#f4be58) with warm amber suture (#be7b28).",
+      "id": "honey-white-peach",
+      "name": "Asian Honey-White Peach Palette",
+      "rationale": "Delicate cream-blush skin (#f0d3c2) representing white-fleshed Prunus persica cultivars.",
       "fills": {
-        "peach-body": "#f4be58",
-        "ventral-suture": "#be7b28",
-        "peach-stem": "#7d5c3f",
-        "peach-leaf-front": "#6ca876",
-        "peach-leaf-back": "#528c5d",
-        "peach-leaf-front-vein": "#32633e",
-        "peach-leaf-back-vein": "#2c5435"
+        "peach-pedicel": "#78543a",
+        "peach-leaf-left-blade": "#3f7841",
+        "peach-leaf-right-blade": "#529450",
+        "peach-body": "#f0d3c2"
       }
     }
   ],
   "relations": {
     "matchedViews": [
       "peach-longitudinal"
-    ],
-    "pairsWith": [
-      "cherry-pair",
-      "mango-whole"
     ]
   }
 }

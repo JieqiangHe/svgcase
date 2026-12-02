@@ -1,56 +1,59 @@
 {
   "id": "lychee-longitudinal",
-  "name": "Lychee Longitudinal Section (Arillate Fruit Anatomy)",
+  "name": "Lychee Longitudinal Section (Tuberculate Pericarp & Aril)",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
   ],
   "aliases": [
     "lychee-section",
-    "litchi-aril",
-    "Litchi-chinensis",
-    "aril-anatomy"
+    "Litchi-aril",
+    "arillate-fruit",
+    "lychee-anatomy"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal section of a **lychee (*Litchi chinensis*)**, the textbook Sapindaceae **arillate fruit**: a bumpy tuberculate leathery **pericarp** (`pericarp`) with thin papery **inner lining** (`pericarp-lining`) encloses\u2014without fusing to\u2014the thick translucent pearl-white **fleshy aril** (`fleshy-aril`) that initiates from the basal **funiculus** (`funiculus`) and envelops the glossy mahogany **seed** (`lychee-seed`).",
+    "biology": "Pure 2D longitudinal cutaway of a **lychee (*Litchi chinensis*)** illustrating Sapindaceae arillate fruit anatomy: an outer scalloped **tuberculate pericarp shell** (`pericarp-shell`) lined by a thin pale **inner pericarp** (`inner-pericarp`), enclosing a thick pearly translucent **fleshy aril** (`aril-flesh`) that develops upward from the **funiculus** (`funiculus`) around a single glossy mahogany **lychee seed** (`lychee-seed`) marked by an apical **hilum** (`seed-hilum`) and longitudinal raphe seam.",
     "parts": {
-      "lychee-twig": "Woody fruiting pedicel.",
-      "pericarp": "Scalloped tuberculate leathery crimson outer pericarp shell.",
-      "pericarp-lining": "Thin pale papery inner pericarp membrane separating shell from aril.",
-      "fleshy-aril": "Edible translucent pearl-white fleshy aril derived from the funiculus/outer integument.",
-      "funiculus": "Basal ovule-stalk zone where the fleshy aril originates.",
-      "lychee-seed": "Plump ovoid mahogany-brown seed enclosed by the aril.",
-      "seed-cotyledon-seam": "Central longitudinal division between the paired fleshy cotyledons."
+      "lychee-pedicel": "Woody hanging fruiting stalk.",
+      "pericarp-shell": "Scalloped tuberculate leathery outer pericarp shell.",
+      "inner-pericarp": "Thin pale papery inner membrane separating shell from aril.",
+      "aril-flesh": "Edible translucent pearly-white fleshy aril derived from the funiculus.",
+      "funiculus": "Basal seed stalk uniting the pedicel, aril origin, and seed hilum.",
+      "lychee-seed": "Glossy elongated mahogany-brown single seed.",
+      "seed-hilum": "Pale attachment scar at the base of the seed.",
+      "seed-raphe-seam": "Longitudinal seed coat raphe line."
     },
-    "scope": "Essential Sapindaceae aril-development diagram for Nature Genetics lychee/longan genomics and aril sugar-accumulation studies. Pairs with `lychee-whole`."
+    "scope": "Canonical arillate fruit anatomy distinguishing funicular aril flesh from true mesocarp fruits. Pairs with `lychee-whole`."
   },
   "palettes": [
     {
-      "id": "lychee-aril-anatomy",
-      "name": "Botanical Lychee Aril Anatomy Palette",
-      "rationale": "Crimson tuberculate pericarp (#d44c58), pale rose-parchment inner lining (#f5dfe2), luminous translucent pearl-white aril (#fcfaf4), warm tan funiculus (#d4b488), and glossy mahogany seed (#734430).",
+      "id": "crimson-lychee-section",
+      "name": "Crimson Lychee & Pearly Aril Palette",
+      "rationale": "Deep crimson tuberculate shell (#cf3e4c), pale rose-parchment inner lining (#f5d5d6), luminous pearly-white aril (#fafaf7), warm tan funiculus & hilum (#c9a97c), and glossy mahogany seed (#6e3b24).",
       "fills": {
-        "lychee-twig": "#7d5c40",
-        "pericarp": "#d44c58",
-        "pericarp-lining": "#f5dfe2",
-        "fleshy-aril": "#fcfaf4",
-        "funiculus": "#d4b488",
-        "lychee-seed": "#734430",
-        "seed-cotyledon-seam": "#4a2a1c"
+        "lychee-pedicel": "#735238",
+        "pericarp-shell": "#cf3e4c",
+        "inner-pericarp": "#f5d5d6",
+        "aril-flesh": "#fafaf7",
+        "funiculus": "#c9a97c",
+        "lychee-seed": "#6e3b24",
+        "seed-hilum": "#d6bc92",
+        "seed-raphe-seam": "#4a2515"
       }
     },
     {
-      "id": "lychee-aril-highlight",
-      "name": "Aril Expression Highlight Palette",
-      "rationale": "Soft cyan-tinted highlight on the edible aril (#d6eff2) to distinguish aril-specific gene expression from pericarp (#d45c66) and seed (#734430).",
+      "id": "longan-golden-section",
+      "name": "Golden-Tan Longan / Sapindaceae Variant Palette",
+      "rationale": "Warm golden-tan shell (#c99e5b) and dark espresso seed (#4d2d1c) for comparative Litchi/Dimocarpus studies.",
       "fills": {
-        "lychee-twig": "#7d5c40",
-        "pericarp": "#d45c66",
-        "pericarp-lining": "#f5e4e6",
-        "fleshy-aril": "#d6eff2",
-        "funiculus": "#d4b488",
-        "lychee-seed": "#734430",
-        "seed-cotyledon-seam": "#4a2a1c"
+        "lychee-pedicel": "#735238",
+        "pericarp-shell": "#c99e5b",
+        "inner-pericarp": "#efe2c7",
+        "aril-flesh": "#f7f6f0",
+        "funiculus": "#bfa070",
+        "lychee-seed": "#4d2d1c",
+        "seed-hilum": "#d9c49e",
+        "seed-raphe-seam": "#331b0f"
       }
     }
   ],

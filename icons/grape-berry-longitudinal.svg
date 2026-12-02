@@ -9,20 +9,23 @@
     .detail { stroke-width:1 }
   </style>
   <g id="grape-berry-longitudinal">
-    <path id="berry-pedicel" class="fill-deep ink" d="M123 64 C123 48 125 36 130 26 C133 24 137 26 136 30 C132 40 131 50 131 64 Z" />
-    <path id="berry-receptacle" class="fill-deep ink detail" d="M116 74 C118 65 123 61 128 61 C133 61 138 65 140 74 Q128 78 116 74 Z" />
-    <ellipse id="exocarp" class="fill-deep ink" cx="128" cy="152" rx="68" ry="78" />
-    <ellipse id="mesocarp-pulp" class="fill ink detail" cx="128" cy="152" rx="60" ry="70" />
-    <g id="vascular-network">
-      <path id="peripheral-vascular" class="ink detail" fill="none" d="M128 84 C96 90 76 118 76 152 C76 186 98 214 128 218 C158 214 180 186 180 152 C180 118 160 90 128 84" />
-      <path id="vascular-brush-center" class="ink detail" fill="none" d="M128 76 L128 148" />
-      <path id="vascular-brush-left" class="ink detail" fill="none" d="M127 84 Q118 106 114 128" />
-      <path id="vascular-brush-right" class="ink detail" fill="none" d="M129 84 Q138 106 142 128" />
+    <path id="grape-pedicel" class="fill-deep ink" d="M124 58 C124 44 126 32 132 24 C135 22 139 24 138 29 C133 37 132 47 132 58 Z" />
+    <path id="grape-receptacle" class="fill-deep ink" d="M115 65 C117 57 122 55 128 55 C134 55 139 57 141 65 C136 72 120 72 115 65 Z" />
+    <path id="exocarp" class="fill-deep ink" d="M128 65 C89 65 60 99 60 148 C60 197 89 231 128 231 C167 231 196 197 196 148 C196 99 167 65 128 65 Z" />
+    <path id="outer-mesocarp" class="fill ink detail" d="M128 74 C95 74 69 104 69 148 C69 191 95 222 128 222 C161 222 187 191 187 148 C187 104 161 74 128 74 Z" />
+    <path id="inner-endocarp" class="fill-accent ink detail" d="M128 96 C106 96 90 118 90 150 C90 182 106 203 128 203 C150 203 166 182 166 150 C166 118 150 96 128 96 Z" />
+    <g id="vascular-brush">
+      <path id="brush-axial" class="ink detail" fill="none" d="M128 71 L128 118" />
+      <path id="brush-ovule-left" class="ink detail" fill="none" d="M128 92 C121 98 116 106 114 116" />
+      <path id="brush-ovule-right" class="ink detail" fill="none" d="M128 92 C135 98 140 106 142 116" />
+      <path id="brush-periph-left" class="ink detail" fill="none" d="M123 75 C94 84 78 114 78 148 C78 181 94 206 118 214" />
+      <path id="brush-periph-right" class="ink detail" fill="none" d="M133 75 C162 84 178 114 178 148 C178 181 162 206 138 214" />
     </g>
-    <ellipse id="endocarp-zone" class="fill-accent ink detail" cx="128" cy="156" rx="34" ry="44" />
     <g id="grape-seeds">
-      <path id="seed-left" class="fill-deep ink detail" d="M118 124 C107 132 102 148 104 166 C106 178 115 184 121 178 C126 170 125 148 122 132 Z" />
-      <path id="seed-right" class="fill-deep ink detail" d="M138 124 C149 132 154 148 152 166 C150 178 141 184 135 178 C130 170 131 148 134 132 Z" />
+      <path id="grape-seed-1" class="fill-deep ink detail" d="M111 116 C100 120 96 136 99 154 C102 167 110 176 115 186 C118 186 121 178 122 167 C124 148 123 122 111 116 Z" />
+      <path id="seed-groove-1" class="ink detail" fill="none" d="M110 125 C107 139 109 156 114 174" />
+      <path id="grape-seed-2" class="fill-deep ink detail" d="M145 116 C156 120 160 136 157 154 C154 167 146 176 141 186 C138 186 135 178 134 167 C132 148 133 122 145 116 Z" />
+      <path id="seed-groove-2" class="ink detail" fill="none" d="M146 125 C149 139 147 156 142 174" />
     </g>
   </g>
 </svg>
