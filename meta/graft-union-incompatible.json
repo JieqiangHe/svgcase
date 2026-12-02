@@ -1,0 +1,84 @@
+{
+  "id": "graft-union-incompatible",
+  "name": "Incompatible Graft Union (Necrotic Barrier & Vascular Blockage)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "graft-incompatibility",
+    "necrotic-layer",
+    "graft-failure",
+    "vascular-blockage",
+    "scion-overgrowth"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal histological cutaway of an **incompatible graft union**: accumulation of oxidized phenolics forms a thickened dark **necrotic isolation barrier** (`necrotic-barrier`) completely separating scion and rootstock; trapped auxin and photoassimilates trigger characteristic **upper scion hypertrophy/swelling** (`scion-cortex`), while upper **aborted scion vascular strands** (`aborted-scion-vascular`) deflect laterally into blind whorls above the barrier and lower **rootstock vascular bundles** (`blocked-rootstock-vascular`) fail to bridge across sparse **stunted callus** (`stunted-callus`).",
+    "parts": {
+      "scion-cortex": "Swollen hypertrophic upper scion cortex bulging above the blocked graft plane.",
+      "rootstock-cortex": "Narrower resource-starved lower rootstock cortex beneath the barrier.",
+      "scion-pith": "Upper scion pith parenchyma.",
+      "rootstock-pith": "Lower rootstock pith parenchyma.",
+      "stunted-callus": "Sparse disorganized callus pockets unable to fuse across the necrotic wall.",
+      "aborted-scion-vascular": "Deflected blind-ending scion xylem and phloem bundles curling above the barrier.",
+      "blocked-rootstock-vascular": "Terminated rootstock xylem and phloem bundles unable to penetrate upward.",
+      "necrotic-barrier": "Thickened dark phenolic necrotic isolation layer with mechanical cleavage cracks."
+    },
+    "scope": "Incompatible graft-failure histology directly contrasting compatible `graft-union-reconnected` and early-stage `graft-union-callus`."
+  },
+  "palettes": [
+    {
+      "id": "phenolic-necrosis-incompatible",
+      "name": "Phenolic Necrotic Barrier & Blocked Vascular Palette",
+      "rationale": "Stark dark phenolic-umber necrotic isolation barrier (#4a2b1d) with pale cleavage fissures (#a88772), stressed olive-yellow swollen scion cortex (#b8bf75), muted taupe rootstock (#bfa88a), and blocked crimson xylem (#b85242) / teal phloem (#5c949e).",
+      "fills": {
+        "scion-cortex": "#b8bf75",
+        "rootstock-cortex": "#bfa88a",
+        "scion-pith": "#f5f1de",
+        "rootstock-pith": "#f2ece0",
+        "stunted-callus": "#e6d8b5",
+        "scion-phloem-left": "#5c949e",
+        "scion-phloem-right": "#5c949e",
+        "stock-phloem-left": "#5c949e",
+        "stock-phloem-right": "#5c949e",
+        "scion-xylem-left": "#b85242",
+        "scion-xylem-right": "#b85242",
+        "stock-xylem-left": "#b85242",
+        "stock-xylem-right": "#b85242",
+        "necrotic-layer": "#4a2b1d",
+        "necrotic-fissures": "#b0907b"
+      }
+    },
+    {
+      "id": "safranin-incompatible-stain",
+      "name": "Safranin-O & Dark-Tannin Microtome Palette",
+      "rationale": "Histochemical tannin/phenolic brown-black necrotic barrier (#3d2629) blocking crimson Safranin-O xylem vessels (#c74664) in paraffin sections.",
+      "fills": {
+        "scion-cortex": "#a6c7ad",
+        "rootstock-cortex": "#7ca699",
+        "scion-pith": "#edf2eb",
+        "rootstock-pith": "#e3ede9",
+        "stunted-callus": "#e8d8dc",
+        "scion-phloem-left": "#579e8b",
+        "scion-phloem-right": "#579e8b",
+        "stock-phloem-left": "#579e8b",
+        "stock-phloem-right": "#579e8b",
+        "scion-xylem-left": "#c74664",
+        "scion-xylem-right": "#c74664",
+        "stock-xylem-left": "#c74664",
+        "stock-xylem-right": "#c74664",
+        "necrotic-layer": "#3d2629",
+        "necrotic-fissures": "#a68a8d"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-union-reconnected",
+      "graft-union-callus",
+      "graft-hypocotyl-seedling",
+      "graft-cleft"
+    ]
+  }
+}

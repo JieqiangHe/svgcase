@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8ec787 }
+    .c2 { fill:#c7ab7c }
+    .c3 { fill:#f7f4e8 }
+    .c4 { fill:#f5efe0 }
+    .c5 { fill:#f5e6ba }
+    .c6 { fill:#5c9ca6 }
+    .c7 { fill:#c45b49 }
+  </style>
+  <g id="graft-union-reconnected">
+    <path id="scion-cortex" class="c1" d="M56 24 L200 24 C200 62 201 94 208 116 C210 124 210 128 210 128 L46 128 C46 128 46 124 48 116 C55 94 56 62 56 24 Z" />
+    <path id="rootstock-cortex" class="c2" d="M46 128 L210 128 C210 128 210 132 208 140 C201 162 200 194 200 232 L56 232 C56 194 55 162 48 140 C46 132 46 128 46 128 Z" />
+    <path id="scion-pith" class="c3 ink detail" d="M104 24 L152 24 L152 104 L104 104 Z" />
+    <path id="rootstock-pith" class="c4 ink detail" d="M104 152 L152 152 L152 232 L104 232 Z" />
+    <g id="callus-bridge">
+      <path id="healed-callus-1" class="c5 ink detail" d="M109 106 Q108 102 113 102 L123 100 Q128 100 128 104 L130 114 Q130 118 126 118 L116 120 Q112 120 111 116 Z" />
+      <path id="healed-callus-2" class="c5 ink detail" d="M128 104 Q128 100 133 100 L143 102 Q148 102 148 106 L146 116 Q146 120 142 120 L132 118 Q128 118 128 114 Z" />
+      <path id="healed-callus-3" class="c5 ink detail" d="M107 124 Q107 120 112 120 L121 118 Q126 118 126 122 L128 132 Q128 136 123 136 L114 138 Q109 138 109 134 Z" />
+      <path id="healed-callus-4" class="c5 ink detail" d="M126 122 Q126 118 132 118 L143 120 Q149 120 149 124 L147 134 Q147 138 142 138 L131 136 Q126 136 126 132 Z" />
+      <path id="healed-callus-5" class="c5 ink detail" d="M108 142 Q108 138 113 138 L123 136 Q128 136 128 140 L129 150 Q129 154 124 154 L115 154 Q110 154 110 150 Z" />
+      <path id="healed-callus-6" class="c5 ink detail" d="M128 140 Q128 136 133 136 L143 138 Q148 138 148 142 L146 150 Q146 154 141 154 L132 154 Q127 154 127 150 Z" />
+      <path id="healed-callus-7" class="c5 ink detail" d="M49 113 Q50 108 55 108 L65 106 Q70 106 70 111 L68 123 Q68 128 63 128 L52 128 Q47 128 48 123 Z" />
+      <path id="healed-callus-8" class="c5 ink detail" d="M48 133 Q47 128 52 128 L63 128 Q68 128 68 133 L70 145 Q70 150 65 150 L55 148 Q50 148 49 143 Z" />
+      <path id="healed-callus-9" class="c5 ink detail" d="M186 111 Q186 106 191 106 L201 108 Q206 108 207 113 L208 123 Q209 128 204 128 L193 128 Q188 128 188 123 Z" />
+      <path id="healed-callus-10" class="c5 ink detail" d="M188 133 Q188 128 193 128 L204 128 Q209 128 208 133 L207 143 Q206 148 201 148 L191 150 Q186 150 186 145 Z" />
+    </g>
+    <g id="phloem-bridges">
+      <path id="phloem-bridge-left" class="c6 ink" d="M74 24 L88 24 C88 76 82 104 82 128 C82 152 88 180 88 232 L74 232 C74 180 68 152 68 128 C68 104 74 76 74 24 Z" />
+      <path id="phloem-plates-left" class="ink detail" fill="none" d="M75 40 L87 40 M75 56 L87 56 M75 72 L87 72 M75 88 L87 88 M70 104 L81 104 M70 120 L81 120 M70 136 L81 136 M70 152 L81 152 M75 168 L87 168 M75 184 L87 184 M75 200 L87 200 M75 216 L87 216" />
+      <path id="phloem-bridge-right" class="c6 ink" d="M168 24 L182 24 C182 76 188 104 188 128 C188 152 182 180 182 232 L168 232 C168 180 174 152 174 128 C174 104 168 76 168 24 Z" />
+      <path id="phloem-plates-right" class="ink detail" fill="none" d="M169 40 L181 40 M169 56 L181 56 M169 72 L181 72 M169 88 L181 88 M175 104 L186 104 M175 120 L186 120 M175 136 L186 136 M175 152 L186 152 M169 168 L181 168 M169 184 L181 184 M169 200 L181 200 M169 216 L181 216" />
+    </g>
+    <g id="xylem-bridges">
+      <path id="xylem-bridge-left" class="c7 ink" d="M88 24 L104 24 C104 76 108 104 108 128 C108 152 104 180 104 232 L88 232 C88 180 82 152 82 128 C82 104 88 76 88 24 Z" />
+      <path id="xylem-bars-left" class="ink detail" fill="none" d="M88 34 L103 31 M88 46 L103 43 M88 58 L103 55 M88 70 L103 67 M88 82 L103 79 M84 94 L106 91 M84 106 L106 103 M84 118 L106 115 M84 130 L106 127 M84 142 L106 139 M84 154 L106 151 M88 166 L103 163 M88 178 L103 175 M88 190 L103 187 M88 202 L103 199 M88 214 L103 211 M88 226 L103 223" />
+      <path id="xylem-bridge-right" class="c7 ink" d="M152 24 L168 24 C168 76 174 104 174 128 C174 152 168 180 168 232 L152 232 C152 180 148 152 148 128 C148 104 152 76 152 24 Z" />
+      <path id="xylem-bars-right" class="ink detail" fill="none" d="M153 34 L167 31 M153 46 L167 43 M153 58 L167 55 M153 70 L167 67 M153 82 L167 79 M150 94 L172 91 M150 106 L172 103 M150 118 L172 115 M150 130 L172 127 M150 142 L172 139 M150 154 L172 151 M153 166 L167 163 M153 178 L167 175 M153 190 L167 187 M153 202 L167 199 M153 214 L167 211 M153 226 L167 223" />
+    </g>
+    <path id="union-outline" class="ink" fill="none" d="M56 24 L200 24 C200 62 201 94 208 116 C210 124 210 132 208 140 C201 162 200 194 200 232 L56 232 C56 194 55 162 48 140 C46 132 46 124 48 116 C55 94 56 62 56 24 Z" />
+  </g>
+</svg>

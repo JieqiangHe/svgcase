@@ -1,0 +1,72 @@
+{
+  "id": "graft-union-reconnected",
+  "name": "Reconnected Graft Union (Xylem & Phloem Vascular Bridges)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "vascular-reconnection",
+    "graft-healing",
+    "xylem-bridge",
+    "phloem-bridge",
+    "compatible-graft"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal histological cutaway of a **mature, compatible reconnected graft union (7–14 DAG)**: across the healed **callus parenchyma bridge** (`callus-bridge`) uniting **scion** (`scion-cortex`, `scion-pith`) and **rootstock** (`rootstock-cortex`, `rootstock-pith`), de novo vascular differentiation establishes continuous **xylem vessel bridges** (`xylem-bridges`, displaying continuous annular/scalariform secondary-wall thickenings for root-to-shoot water flow) and flanking **phloem sieve-tube bridges** (`phloem-bridges`, displaying continuous sieve plates for systemic photoassimilate, hormone, and mobile RNA transport).",
+    "parts": {
+      "scion-cortex": "Upper scion cortical parenchyma fused smoothly along the healed union.",
+      "rootstock-cortex": "Lower rootstock cortical parenchyma fused beneath the union.",
+      "scion-pith": "Upper scion central pith column.",
+      "rootstock-pith": "Lower rootstock central pith column.",
+      "callus-bridge": "Healed polygonal callus parenchyma matrix integrating the graft interface.",
+      "phloem-bridges": "Continuous de novo left and right phloem sieve-tube files with transverse sieve plates crossing the union.",
+      "xylem-bridges": "Continuous de novo left and right lignified xylem vessel bridges with annular thickenings crossing the union."
+    },
+    "scope": "Compatible vascular-reconnection benchmark matched 1-to-1 with `graft-union-callus` (pre-reconnection) and `graft-union-incompatible` (necrotic barrier & blockage)."
+  },
+  "palettes": [
+    {
+      "id": "histological-vascular-reconnected",
+      "name": "Botanical Histology (Crimson Xylem & Teal Phloem Bridges)",
+      "rationale": "Continuous crimson-terracotta xylem vessel bridges (#c45b49) and cool slate-teal phloem sieve-tube bridges (#5c9ca6) crossing a healed warm-cream callus bridge (#f5e6ba) between emerald scion (#8ec787) and warm-tan rootstock (#c7ab7c).",
+      "fills": {
+        "scion-cortex": "#8ec787",
+        "rootstock-cortex": "#c7ab7c",
+        "scion-pith": "#f7f4e8",
+        "rootstock-pith": "#f5efe0",
+        "callus-bridge": "#f5e6ba",
+        "phloem-bridge-left": "#5c9ca6",
+        "phloem-bridge-right": "#5c9ca6",
+        "xylem-bridge-left": "#c45b49",
+        "xylem-bridge-right": "#c45b49"
+      }
+    },
+    {
+      "id": "safranin-fastgreen-reconnected",
+      "name": "Safranin-O & Fast-Green Vascular Bridge Palette",
+      "rationale": "Microtome paraffin staining: vivid crimson Safranin-O xylem vessels (#cc4b68) and Fast-Green phloem (#579e8b) uniting emerald-teal scion and rootstock.",
+      "fills": {
+        "scion-cortex": "#8ac9b4",
+        "rootstock-cortex": "#6ba897",
+        "scion-pith": "#e8f5f0",
+        "rootstock-pith": "#dfeee9",
+        "callus-bridge": "#f5e3e8",
+        "phloem-bridge-left": "#579e8b",
+        "phloem-bridge-right": "#579e8b",
+        "xylem-bridge-left": "#cc4b68",
+        "xylem-bridge-right": "#cc4b68"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-union-callus",
+      "graft-union-incompatible",
+      "graft-hypocotyl-seedling",
+      "graft-plant-scion-stock",
+      "vascular-bundle-dicot"
+    ]
+  }
+}

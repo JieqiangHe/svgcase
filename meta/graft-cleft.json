@@ -1,0 +1,78 @@
+{
+  "id": "graft-cleft",
+  "name": "Cleft Graft (V-Wedge Scion & Split Rootstock)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "cleft-grafting",
+    "wedge-graft",
+    "split-graft",
+    "scion-rootstock-cleft"
+  ],
+  "description": {
+    "biology": "Pure 2D botanical profile of **cleft (wedge) grafting**: an upper leafy **scion** (`scion`, `scion-leaf-left`, `scion-leaf-right`, `apical-bud`) whittled into a symmetrical double-bevel **V-wedge** (`scion-wedge-cut`) aligns directly above a vertically split **V-cleft rootstock** (`rootstock`, `rootstock-cleft-cut`), maximizing bilateral vascular cambium alignment for rapid callus bridging in herbaceous crops (*Solanaceae*, *Cucurbitaceae*) and woody fruit trees.",
+    "parts": {
+      "rootstock": "Lower rootstock stem split axially into a receiving V-cleft.",
+      "rootstock-stele": "Inner vascular cylinder and pith column of the rootstock.",
+      "rootstock-cleft-cut": "Freshly exposed inner cambial and xylem faces lining the V-cleft.",
+      "scion": "Upper detached scion shoot bearing paired foliage, apical bud, and V-wedge cut.",
+      "scion-leaf-left": "Left ovate-acuminate scion leaf.",
+      "scion-leaf-right": "Right ovate-acuminate scion leaf.",
+      "scion-wedge-cut": "Symmetrical beveled wood surface trimmed to seat tightly inside the cleft.",
+      "apical-bud": "Three-primordia unfolding shoot apex of the scion."
+    },
+    "scope": "Surgical joint geometry for cleft/wedge grafting. Pairs with `graft-splice`, `graft-whip-tongue`, `graft-t-budding`, `graft-union-wrapped`, and longitudinal histology views (`graft-union-callus`, `graft-union-reconnected`)."
+  },
+  "palettes": [
+    {
+      "id": "botanical-scion-rootstock",
+      "name": "Emerald Scion & Warm-Bark Rootstock Palette",
+      "rationale": "Fresh chlorophyll-emerald scion shoot and leaves (#4c9150 / #6cb064 / #8ad175) with pale cream bevel wood (#f7f0dc), clearly differentiated from earthy cinnamon-olive rootstock bark (#9e7447 / #c9a675) and inner cleft cut (#f5ebd2).",
+      "fills": {
+        "rootstock-stem": "#9e7447",
+        "rootstock-stele": "#c9a675",
+        "rootstock-cleft-cut": "#f5ebd2",
+        "scion-stem": "#6cb064",
+        "scion-wedge-cut": "#f7f0dc",
+        "scion-leaf-left-petiole": "#5aa158",
+        "scion-leaf-left-blade": "#4c9150",
+        "scion-leaf-right-petiole": "#5aa158",
+        "scion-leaf-right-blade": "#4c9150",
+        "bud-left": "#7bc26d",
+        "bud-right": "#7bc26d",
+        "bud-center": "#9ede83"
+      }
+    },
+    {
+      "id": "wt-mutant-reciprocal",
+      "name": "WT Emerald Scion vs. Mutant Slate-Violet Rootstock Palette",
+      "rationale": "High-contrast genotype palette (*Cell* / *The Plant Cell* convention) distinguishing WT green scion (#549c59) from mutant slate-violet rootstock (#8271ab / #b7abdb) in reciprocal grafting assays.",
+      "fills": {
+        "rootstock-stem": "#8271ab",
+        "rootstock-stele": "#b7abdb",
+        "rootstock-cleft-cut": "#f2eef7",
+        "scion-stem": "#6eb56c",
+        "scion-wedge-cut": "#eef7eb",
+        "scion-leaf-left-petiole": "#5ea65f",
+        "scion-leaf-left-blade": "#549c59",
+        "scion-leaf-right-petiole": "#5ea65f",
+        "scion-leaf-right-blade": "#549c59",
+        "bud-left": "#80c778",
+        "bud-right": "#80c778",
+        "bud-center": "#a3de94"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-splice",
+      "graft-whip-tongue",
+      "graft-t-budding",
+      "graft-union-wrapped",
+      "graft-union-callus",
+      "graft-union-reconnected"
+    ]
+  }
+}

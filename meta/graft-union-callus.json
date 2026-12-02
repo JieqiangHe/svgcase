@@ -1,0 +1,133 @@
+{
+  "id": "graft-union-callus",
+  "name": "Graft Union Callus Proliferation (Early Longitudinal Section)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells"
+  ],
+  "aliases": [
+    "graft-callus",
+    "wound-healing-graft",
+    "early-graft-union",
+    "callus-bridge",
+    "graft-adhesion"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal histological cutaway of an **early-stage graft union (2–4 DAG, pre-reconnection)**: upper **scion cortex, pith, and severed xylem/phloem bundles** (`scion-cortex`, `scion-pith`, `scion-vascular`) adhere to the lower **rootstock tissues** (`rootstock-cortex`, `rootstock-pith`, `rootstock-vascular`) across thin marginal wound remnants (`wound-interface`) as a packed mass of actively dividing **callus parenchyma cells** (`callus-cushion`) proliferates to bridge the wound gap prior to de novo vascular differentiation.",
+    "parts": {
+      "scion-cortex": "Upper scion cortical parenchyma expanding gently near the cut surface.",
+      "rootstock-cortex": "Lower rootstock cortical parenchyma beneath the graft plane.",
+      "scion-pith": "Central scion pith parenchyma.",
+      "rootstock-pith": "Central rootstock pith parenchyma.",
+      "scion-vascular": "Severed upper scion phloem (sieve plates) and xylem (annular wall thickenings) terminating above the callus.",
+      "rootstock-vascular": "Severed lower rootstock phloem and xylem terminating below the callus.",
+      "wound-interface": "Thin marginal dark wound-cut remnants along the outer graft junction.",
+      "callus-cushion": "Fifteen packed rounded-polygonal dividing callus cells with prominent meristematic nuclei bridging scion and rootstock."
+    },
+    "scope": "Early callus-proliferation stage matched 1-to-1 with `graft-union-reconnected` (compatible mature vascular bridge) and `graft-union-incompatible` (necrotic barrier & vascular blockage)."
+  },
+  "palettes": [
+    {
+      "id": "histological-callus-gold",
+      "name": "Botanical Histology (Emerald Scion, Warm Stock & Golden Callus)",
+      "rationale": "Textbook plant histology colors: emerald scion cortex (#8ec787), warm tan-olive rootstock cortex (#c7ab7c), pale cream pith (#f7f4e8), crimson-terracotta lignified xylem (#c45b49), slate-teal phloem (#5c9ca6), and active pale-amber dividing callus cells (#f7e4a8) with golden-brown nuclei (#b8863b).",
+      "fills": {
+        "scion-cortex": "#8ec787",
+        "rootstock-cortex": "#c7ab7c",
+        "scion-pith": "#f7f4e8",
+        "rootstock-pith": "#f5efe0",
+        "scion-phloem-left": "#5c9ca6",
+        "scion-phloem-right": "#5c9ca6",
+        "stock-phloem-left": "#5c9ca6",
+        "stock-phloem-right": "#5c9ca6",
+        "scion-xylem-left": "#c45b49",
+        "scion-xylem-right": "#c45b49",
+        "stock-xylem-left": "#c45b49",
+        "stock-xylem-right": "#c45b49",
+        "wound-margin-left": "#6e4630",
+        "wound-margin-right": "#6e4630",
+        "callus-cell-1": "#f7e4a8",
+        "callus-cell-2": "#f7e4a8",
+        "callus-cell-3": "#f7e4a8",
+        "callus-cell-4": "#f7e4a8",
+        "callus-cell-5": "#f7e4a8",
+        "callus-cell-6": "#f7e4a8",
+        "callus-cell-7": "#f7e4a8",
+        "callus-cell-8": "#f7e4a8",
+        "callus-cell-9": "#f7e4a8",
+        "callus-cell-10": "#f7e4a8",
+        "callus-cell-11": "#f7e4a8",
+        "callus-cell-12": "#f7e4a8",
+        "callus-cell-13": "#f7e4a8",
+        "callus-cell-14": "#f7e4a8",
+        "callus-cell-15": "#f7e4a8",
+        "callus-nucleus-1": "#b8863b",
+        "callus-nucleus-2": "#b8863b",
+        "callus-nucleus-3": "#b8863b",
+        "callus-nucleus-4": "#b8863b",
+        "callus-nucleus-5": "#b8863b",
+        "callus-nucleus-6": "#b8863b",
+        "callus-nucleus-7": "#b8863b",
+        "callus-nucleus-8": "#b8863b",
+        "callus-nucleus-9": "#b8863b",
+        "callus-nucleus-10": "#b8863b"
+      }
+    },
+    {
+      "id": "safranin-fastgreen-stain",
+      "name": "Safranin-O & Fast-Green Paraffin Microtome Palette",
+      "rationale": "Classic paraffin-section histological staining: crimson-pink Safranin-O lignified xylem (#cc4b68), blue-green Fast-Green parenchyma/phloem (#7cbda8 / #579e8b), and soft rose-cream meristematic callus (#f5dce2).",
+      "fills": {
+        "scion-cortex": "#8ac9b4",
+        "rootstock-cortex": "#6ba897",
+        "scion-pith": "#e8f5f0",
+        "rootstock-pith": "#dfeee9",
+        "scion-phloem-left": "#579e8b",
+        "scion-phloem-right": "#579e8b",
+        "stock-phloem-left": "#579e8b",
+        "stock-phloem-right": "#579e8b",
+        "scion-xylem-left": "#cc4b68",
+        "scion-xylem-right": "#cc4b68",
+        "stock-xylem-left": "#cc4b68",
+        "stock-xylem-right": "#cc4b68",
+        "wound-margin-left": "#7a2c40",
+        "wound-margin-right": "#7a2c40",
+        "callus-cell-1": "#f5dce2",
+        "callus-cell-2": "#f5dce2",
+        "callus-cell-3": "#f5dce2",
+        "callus-cell-4": "#f5dce2",
+        "callus-cell-5": "#f5dce2",
+        "callus-cell-6": "#f5dce2",
+        "callus-cell-7": "#f5dce2",
+        "callus-cell-8": "#f5dce2",
+        "callus-cell-9": "#f5dce2",
+        "callus-cell-10": "#f5dce2",
+        "callus-cell-11": "#f5dce2",
+        "callus-cell-12": "#f5dce2",
+        "callus-cell-13": "#f5dce2",
+        "callus-cell-14": "#f5dce2",
+        "callus-cell-15": "#f5dce2",
+        "callus-nucleus-1": "#a83856",
+        "callus-nucleus-2": "#a83856",
+        "callus-nucleus-3": "#a83856",
+        "callus-nucleus-4": "#a83856",
+        "callus-nucleus-5": "#a83856",
+        "callus-nucleus-6": "#a83856",
+        "callus-nucleus-7": "#a83856",
+        "callus-nucleus-8": "#a83856",
+        "callus-nucleus-9": "#a83856",
+        "callus-nucleus-10": "#a83856"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-union-reconnected",
+      "graft-union-incompatible",
+      "graft-hypocotyl-seedling",
+      "graft-cleft",
+      "graft-union-wrapped"
+    ]
+  }
+}

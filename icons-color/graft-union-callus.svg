@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8ec787 }
+    .c2 { fill:#c7ab7c }
+    .c3 { fill:#f7f4e8 }
+    .c4 { fill:#f5efe0 }
+    .c5 { fill:#5c9ca6 }
+    .c6 { fill:#c45b49 }
+    .c7 { fill:#6e4630 }
+    .c8 { fill:#f7e4a8 }
+    .c9 { fill:#b8863b }
+  </style>
+  <g id="graft-union-callus">
+    <path id="scion-cortex" class="c1 ink" d="M56 24 L200 24 C200 62 201 94 210 116 L212 128 L44 128 L46 116 C55 94 56 62 56 24 Z" />
+    <path id="rootstock-cortex" class="c2 ink" d="M44 128 L212 128 L210 140 C201 162 200 194 200 232 L56 232 C56 194 55 162 46 140 Z" />
+    <path id="scion-pith" class="c3 ink detail" d="M104 24 L152 24 L152 102 L104 102 Z" />
+    <path id="rootstock-pith" class="c4 ink detail" d="M104 154 L152 154 L152 232 L104 232 Z" />
+    <g id="scion-vascular">
+      <path id="scion-phloem-left" class="c5 ink detail" d="M74 24 L88 24 L88 102 Q81 105 74 102 Z" />
+      <path id="scion-sieve-l" class="ink detail" fill="none" d="M75 40 L87 40 M75 56 L87 56 M75 72 L87 72 M75 88 L87 88" />
+      <path id="scion-xylem-left" class="c6 ink detail" d="M88 24 L104 24 L104 101 Q96 105 88 101 Z" />
+      <path id="scion-xylem-bars-l" class="ink detail" fill="none" d="M89 34 L103 31 M89 46 L103 43 M89 58 L103 55 M89 70 L103 67 M89 82 L103 79 M89 94 L103 91" />
+      <path id="scion-xylem-right" class="c6 ink detail" d="M152 24 L168 24 L168 101 Q160 105 152 101 Z" />
+      <path id="scion-xylem-bars-r" class="ink detail" fill="none" d="M153 34 L167 31 M153 46 L167 43 M153 58 L167 55 M153 70 L167 67 M153 82 L167 79 M153 94 L167 91" />
+      <path id="scion-phloem-right" class="c5 ink detail" d="M168 24 L182 24 L182 102 Q175 105 168 102 Z" />
+      <path id="scion-sieve-r" class="ink detail" fill="none" d="M169 40 L181 40 M169 56 L181 56 M169 72 L181 72 M169 88 L181 88" />
+    </g>
+    <g id="rootstock-vascular">
+      <path id="stock-phloem-left" class="c5 ink detail" d="M74 154 Q81 151 88 154 L88 232 L74 232 Z" />
+      <path id="stock-sieve-l" class="ink detail" fill="none" d="M75 168 L87 168 M75 184 L87 184 M75 200 L87 200 M75 216 L87 216" />
+      <path id="stock-xylem-left" class="c6 ink detail" d="M88 155 Q96 151 104 155 L104 232 L88 232 Z" />
+      <path id="stock-xylem-bars-l" class="ink detail" fill="none" d="M89 166 L103 163 M89 178 L103 175 M89 190 L103 187 M89 202 L103 199 M89 214 L103 211 M89 226 L103 223" />
+      <path id="stock-xylem-right" class="c6 ink detail" d="M152 155 Q160 151 168 155 L168 232 L152 232 Z" />
+      <path id="stock-xylem-bars-r" class="ink detail" fill="none" d="M153 166 L167 163 M153 178 L167 175 M153 190 L167 187 M153 202 L167 199 M153 214 L167 211 M153 226 L167 223" />
+      <path id="stock-phloem-right" class="c5 ink detail" d="M168 154 Q175 151 182 154 L182 232 L168 232 Z" />
+      <path id="stock-sieve-r" class="ink detail" fill="none" d="M169 168 L181 168 M169 184 L181 184 M169 200 L181 200 M169 216 L181 216" />
+    </g>
+    <g id="wound-interface">
+      <path id="wound-margin-left" class="c7" d="M44 126 L56 125 L56 131 L44 130 Z" />
+      <path id="wound-margin-right" class="c7" d="M200 125 L212 126 L212 130 L200 131 Z" />
+    </g>
+    <g id="callus-cushion">
+      <path id="callus-cell-1" class="c8 ink detail" d="M61 105 Q62 102 67 101 L77 99 Q82 98 83 102 L87 110 Q88 114 84 116 L76 120 Q72 122 68 120 L60 116 Q56 114 57 111 Z" />
+      <path id="callus-cell-2" class="c8 ink detail" d="M84 102 Q84 98 90 98 L102 97 Q108 97 109 101 L111 111 Q112 115 108 117 L100 120 Q96 122 93 120 L85 116 Q82 114 82 110 Z" />
+      <path id="callus-cell-3" class="c8 ink detail" d="M110 101 Q110 97 117 97 L131 97 Q138 97 139 101 L141 111 Q142 115 138 117 L128 120 Q124 122 120 120 L112 117 Q108 115 108 111 Z" />
+      <path id="callus-cell-4" class="c8 ink detail" d="M140 101 Q140 97 146 97 L160 98 Q166 98 167 102 L169 110 Q170 114 166 116 L156 120 Q152 122 149 120 L141 117 Q138 115 138 111 Z" />
+      <path id="callus-cell-5" class="c8 ink detail" d="M168 102 Q168 98 174 99 L186 101 Q192 102 193 105 L197 112 Q198 115 194 117 L186 120 Q182 122 178 120 L170 116 Q166 114 166 110 Z" />
+      <path id="callus-cell-6" class="c8 ink detail" d="M48 120 Q48 117 52 117 L62 116 Q66 116 67 120 L71 130 Q72 134 69 136 L61 139 Q58 141 55 139 L49 133 Q46 131 46 128 Z" />
+      <path id="callus-cell-7" class="c8 ink detail" d="M68 122 Q68 118 74 118 L88 117 Q94 117 95 122 L97 131 Q98 136 94 137 L84 141 Q80 142 77 140 L69 136 Q66 134 66 130 Z" />
+      <path id="callus-cell-8" class="c8 ink detail" d="M96 122 Q96 117 103 117 L117 117 Q124 117 125 122 L127 132 Q128 137 123 138 L113 141 Q108 142 105 141 L97 137 Q94 136 94 131 Z" />
+      <path id="callus-cell-9" class="c8 ink detail" d="M126 122 Q126 117 133 117 L147 117 Q154 117 155 122 L157 131 Q158 136 154 137 L144 141 Q140 142 136 141 L128 138 Q124 137 124 132 Z" />
+      <path id="callus-cell-10" class="c8 ink detail" d="M156 122 Q156 117 163 117 L177 118 Q184 118 185 122 L187 130 Q188 134 184 136 L174 140 Q170 142 166 141 L158 137 Q154 136 154 131 Z" />
+      <path id="callus-cell-11" class="c8 ink detail" d="M186 120 Q186 116 191 116 L201 118 Q206 118 207 121 L209 128 Q210 131 207 133 L201 139 Q198 141 195 139 L187 136 Q184 134 184 130 Z" />
+      <path id="callus-cell-12" class="c8 ink detail" d="M61 139 Q62 136 68 136 L82 137 Q88 137 89 141 L91 151 Q92 155 87 156 L77 157 Q72 158 68 156 L60 151 Q56 149 57 146 Z" />
+      <path id="callus-cell-13" class="c8 ink detail" d="M90 141 Q90 137 98 137 L116 138 Q124 138 124 143 L126 152 Q126 157 120 157 L108 158 Q102 158 99 157 L91 156 Q88 155 88 151 Z" />
+      <path id="callus-cell-14" class="c8 ink detail" d="M126 143 Q126 138 134 138 L152 137 Q160 137 161 141 L163 151 Q164 155 159 156 L147 157 Q142 158 138 158 L128 157 Q124 157 124 152 Z" />
+      <path id="callus-cell-15" class="c8 ink detail" d="M162 141 Q162 137 169 137 L185 136 Q192 136 193 139 L197 146 Q198 149 194 151 L186 156 Q182 158 177 157 L165 156 Q160 155 160 151 Z" />
+      <circle id="callus-nucleus-1" class="c9" cx="73" cy="111" r="3" />
+      <circle id="callus-nucleus-2" class="c9" cx="100" cy="110" r="3" />
+      <circle id="callus-nucleus-3" class="c9" cx="126" cy="110" r="3" />
+      <circle id="callus-nucleus-4" class="c9" cx="154" cy="110" r="3" />
+      <circle id="callus-nucleus-5" class="c9" cx="83" cy="130" r="3" />
+      <circle id="callus-nucleus-6" class="c9" cx="112" cy="130" r="3" />
+      <circle id="callus-nucleus-7" class="c9" cx="142" cy="130" r="3" />
+      <circle id="callus-nucleus-8" class="c9" cx="171" cy="130" r="3" />
+      <circle id="callus-nucleus-9" class="c9" cx="108" cy="148" r="3" />
+      <circle id="callus-nucleus-10" class="c9" cx="144" cy="148" r="3" />
+    </g>
+  </g>
+</svg>
