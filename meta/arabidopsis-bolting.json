@@ -1,0 +1,113 @@
+{
+  "id": "arabidopsis-bolting",
+  "name": "Arabidopsis thaliana Bolting Reproductive Plant",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Arabidopsis-thaliana",
+    "bolting-Arabidopsis",
+    "floral-dip-plant",
+    "silique-raceme",
+    "inflorescence-bolt",
+    "Brassicaceae-model"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical botanical profile of reproductive **Arabidopsis thaliana** (*Col-0*) at the bolting and silique-maturation stage: a slender **taproot system** (`root-system`) and basal **spatulate vegetative rosette** (`rosette-leaves-rear`, `rosette-leaves-front`) support an erect **primary inflorescence bolt** and axillary **paraclade lateral branch** (`inflorescence-stems`) subtended by sessile **cauline leaves** (`cauline-leaves`), transitioning above into an authentic **ebracteate acropetal raceme** of ascending two-valved **linear siliques** (`pedicels`, `siliques`) crowned by corymbose **four-petaled white flowers and buds** (`floral-cluster`).",
+    "parts": {
+      "root-system": "Tapering primary taproot (`primary-root`) and four arched lateral roots (`lateral-root-1`..`4`).",
+      "rosette-leaves-rear": "Older basal spatulate rosette leaves (`rosette-rear-1`, `rosette-rear-2`) behind the stem collar.",
+      "rosette-leaves-front": "Foreground basal spatulate rosette leaves (`rosette-front-1`..`4`).",
+      "inflorescence-stems": "Erect primary inflorescence bolt (`main-stem`) and ascending axillary paraclade (`lateral-branch`).",
+      "cauline-leaves": "Sessile elliptical cauline leaves (`cauline-leaf-1`, `cauline-leaf-2`) restricted to lower branch nodes.",
+      "pedicels": "Slender floral/fruiting stalks (`pedicel-1`..`6`) along the ebracteate raceme.",
+      "siliques": "Six slender ascending linear Brassicaceae silique seed pods (`silique-1`..`6`).",
+      "floral-cluster": "Apical corymbose clusters of cruciform 4-petaled flowers (`flower-1`..`3`), floral centers, and unopened buds (`floral-bud-1`, `floral-bud-2`)."
+    },
+    "scope": "Whole reproductive *Arabidopsis* plant for flowering-time, floral-dip transformation, and seed-set schematics; vegetative rosette top view is provided in `arabidopsis-rosette`."
+  },
+  "palettes": [
+    {
+      "id": "plantcell-arabidopsis-bolting",
+      "name": "Col-0 Green Raceme & Ivory Blossom Palette",
+      "rationale": "Pairs mature chlorophyll rosette foliage (#4e8f61 / #78b889) and fresh stem green (#88c494) with bright lime-jade developing siliques (#b2dc90), crisp ivory-white Brassicaceae petals (#fbfbf7) around pollen-gold centers (#e9c46a), and warm cream roots (#ede1c9).",
+      "fills": {
+        "rosette-leaves-rear": "#4f8d63",
+        "rosette-leaves-front": "#78b889",
+        "rosette-front-3": "#92cb9e",
+        "rosette-front-4": "#92cb9e",
+        "rosette-vein-1": "#356645",
+        "rosette-vein-2": "#356645",
+        "inflorescence-stems": "#88c494",
+        "cauline-leaves": "#78b889",
+        "pedicels": "#4d7c59",
+        "siliques": "#b2dc90",
+        "floral-bud-1": "#c5e4a8",
+        "floral-bud-2": "#c5e4a8",
+        "floral-bud-3": "#c5e4a8",
+        "floral-bud-4": "#c5e4a8",
+        "flower-1": "#faf9f3",
+        "flower-center-1": "#e6c064",
+        "flower-2": "#faf9f3",
+        "flower-center-2": "#e6c064",
+        "flower-3": "#faf9f3",
+        "flower-center-3": "#e6c064",
+        "flower-4": "#faf9f3",
+        "flower-center-4": "#e6c064",
+        "flower-5": "#faf9f3",
+        "flower-center-5": "#e6c064",
+        "flower-6": "#faf9f3",
+        "flower-center-6": "#e6c064",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a38560"
+      }
+    },
+    {
+      "id": "arabidopsis-seed-ripening",
+      "name": "Mature Golden Silique Harvest Stage Palette",
+      "rationale": "Highlights desiccating golden-straw mature siliques (#e5c46d) and late-stage olive rosette leaves (#8ab478) used in seed-harvest and shattering studies.",
+      "fills": {
+        "rosette-leaves-rear": "#5f8f5a",
+        "rosette-leaves-front": "#8ab874",
+        "rosette-front-3": "#9ec686",
+        "rosette-front-4": "#9ec686",
+        "rosette-vein-1": "#356645",
+        "rosette-vein-2": "#356645",
+        "inflorescence-stems": "#9ec27e",
+        "cauline-leaves": "#8ab874",
+        "pedicels": "#4d7c59",
+        "siliques": "#dfc06c",
+        "floral-bud-1": "#c5e4a8",
+        "floral-bud-2": "#c5e4a8",
+        "floral-bud-3": "#c5e4a8",
+        "floral-bud-4": "#c5e4a8",
+        "flower-1": "#faf9f3",
+        "flower-center-1": "#e6c064",
+        "flower-2": "#faf9f3",
+        "flower-center-2": "#e6c064",
+        "flower-3": "#faf9f3",
+        "flower-center-3": "#e6c064",
+        "flower-4": "#faf9f3",
+        "flower-center-4": "#e6c064",
+        "flower-5": "#faf9f3",
+        "flower-center-5": "#e6c064",
+        "flower-6": "#faf9f3",
+        "flower-center-6": "#e6c064",
+        "root-system-rear": "#d4c2a3",
+        "root-system-front": "#a38560"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "arabidopsis-rosette"
+    ],
+    "pairsWith": [
+      "agrobacterium",
+      "gibberellin-ga3",
+      "auxin-iaa",
+      "crispr-cas9"
+    ]
+  }
+}
