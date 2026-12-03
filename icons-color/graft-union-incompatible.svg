@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#bcc47c }
+    .c2 { fill:#c4ae92 }
+    .c3 { fill:#f5f2e1 }
+    .c4 { fill:#f2ede2 }
+    .c5 { fill:#e8dcb8 }
+    .c6 { fill:#538b96 }
+    .c7 { fill:#b85245 }
+    .c8 { fill:#4f3021 }
+    .s1 { stroke:#787a5e }
+    .s2 { stroke:#cfc4b0 }
+    .s3 { stroke:#2a5963 }
+    .s4 { stroke:#752b23 }
+    .s5 { stroke:#b39582 }
+  </style>
+  <g id="graft-union-incompatible">
+    <path id="scion-cortex" class="c1 ink" d="M70 24 L186 24 C186 58 193 80 201 102 C205 113 200 123 190 125 C168 123 146 126 128 125 C110 124 88 126 66 125 C54 123 48 113 52 100 C61 78 70 56 70 24 Z" />
+    <path id="rootstock-cortex" class="c2 ink" d="M72 133 L184 133 C180 158 179 192 179 232 L77 232 C77 192 76 158 72 133 Z" />
+    <path id="epidermis-lines" class="ink detail s1" fill="none" d="M77 24 C77 56 68 82 59 108 M179 24 C179 56 187 82 194 108 M83 140 C83 170 83 200 83 232 M173 140 C173 170 173 200 173 232" />
+    <path id="scion-pith" class="c3 ink detail" d="M113 24 L143 24 L143 102 L113 102 Z" />
+    <path id="rootstock-pith" class="c4 ink detail" d="M114 135 C123 133 133 133 142 135 L142 232 L114 232 Z" />
+    <path id="pith-grain" class="ink detail s2" fill="none" d="M128 28 L128 96 M128 144 L128 228" />
+    <g id="stunted-callus">
+      <path id="stunted-callus-1" class="c5 ink detail" d="M114 106 Q114 102 118 101 L124 101 Q128 100 128 104 L129 109 Q129 113 124 113 L119 114 Q114 114 114 110 Z" />
+      <path id="stunted-callus-2" class="c5 ink detail" d="M128 104 Q128 100 133 101 L138 102 Q143 103 143 107 L142 111 Q142 115 138 114 L133 114 Q129 113 129 109 Z" />
+      <path id="stunted-callus-3" class="c5 ink detail" d="M116 116 Q116 113 120 113 L126 113 Q130 113 130 116 L129 120 Q129 123 125 123 L119 123 Q115 123 115 120 Z" />
+      <path id="stunted-callus-4" class="c5 ink detail" d="M130 116 Q130 113 134 113 L138 114 Q142 114 142 117 L141 120 Q141 123 137 123 L133 123 Q129 123 129 120 Z" />
+    </g>
+    <g id="aborted-scion-vascular">
+      <path id="scion-phloem-left" class="c6 ink detail" d="M94 24 L102 24 C102 64 98 92 84 110 C77 118 66 118 63 111 C71 106 81 94 87 72 C92 56 94 40 94 24 Z" />
+      <path id="scion-sieve-l" class="ink detail s3" fill="none" d="M95 40 L101 40 M94 56 L100 56 M90 72 L96 74 M83 89 L89 93" />
+      <path id="scion-xylem-left" class="c7 ink detail" d="M102 24 L113 24 C113 68 111 94 101 111 C95 119 82 121 77 115 C84 109 94 98 99 76 C101 60 102 42 102 24 Z" />
+      <path id="scion-xylem-coil-l" class="ink detail s4" fill="none" d="M104 28 C104 33 111 33 111 38 C111 43 104 43 104 48 C104 53 111 53 111 58 C111 63 104 63 104 68 C104 73 111 73 111 78 C111 83 103 84 102 89 C100 94 106 97 103 102 C100 106 94 106 92 111 C90 115 84 114 81 116" />
+      <path id="scion-xylem-right" class="c7 ink detail" d="M143 24 L154 24 C154 42 155 60 157 76 C162 98 172 109 179 115 C174 121 161 119 155 111 C145 94 143 68 143 24 Z" />
+      <path id="scion-xylem-coil-r" class="ink detail s4" fill="none" d="M152 28 C152 33 145 33 145 38 C145 43 152 43 152 48 C152 53 145 53 145 58 C145 63 152 63 152 68 C152 73 145 73 145 78 C145 83 153 84 154 89 C156 94 150 97 153 102 C156 106 162 106 164 111 C166 115 172 114 175 116" />
+      <path id="scion-phloem-right" class="c6 ink detail" d="M154 24 L162 24 C162 40 164 56 169 72 C175 94 185 106 193 111 C190 118 179 118 172 110 C158 92 154 64 154 24 Z" />
+      <path id="scion-sieve-r" class="ink detail s3" fill="none" d="M155 40 L161 40 M156 56 L162 56 M160 74 L166 72 M167 93 L173 89" />
+    </g>
+    <g id="blocked-rootstock-vascular">
+      <path id="stock-phloem-left" class="c6 ink detail" d="M96 141 C98 138 101 138 104 141 L104 232 L96 232 Z" />
+      <path id="stock-sieve-l" class="ink detail s3" fill="none" d="M97 160 L103 160 M97 176 L103 176 M97 192 L103 192 M97 208 L103 208" />
+      <path id="stock-xylem-left" class="c7 ink detail" d="M104 141 C107 138 111 138 114 141 L114 232 L104 232 Z" />
+      <path id="stock-xylem-coil-l" class="ink detail s4" fill="none" d="M106 144 C106 146 112 146 112 149 C112 152 106 152 106 154 C106 156 112 156 112 159 C112 162 106 162 106 164 C106 166 112 166 112 169 C112 172 106 172 106 174 C106 176 112 176 112 179 C112 182 106 182 106 184 C106 186 112 186 112 188 C112 190 106 190 106 193 C106 196 112 196 112 198 C112 200 106 200 106 203 C106 206 112 206 112 208 C112 210 106 210 106 213 C106 216 112 216 112 218 C112 220 106 220 106 223 C106 226 112 226 112 228" />
+      <path id="stock-xylem-right" class="c7 ink detail" d="M142 141 C145 138 149 138 152 141 L152 232 L142 232 Z" />
+      <path id="stock-xylem-coil-r" class="ink detail s4" fill="none" d="M144 144 C144 146 150 146 150 149 C150 152 144 152 144 154 C144 156 150 156 150 159 C150 162 144 162 144 164 C144 166 150 166 150 169 C150 172 144 172 144 174 C144 176 150 176 150 179 C150 182 144 182 144 184 C144 186 150 186 150 188 C150 190 144 190 144 193 C144 196 150 196 150 198 C150 200 144 200 144 203 C144 206 150 206 150 208 C150 210 144 210 144 213 C144 216 150 216 150 218 C150 220 144 220 144 223 C144 226 150 226 150 228" />
+      <path id="stock-phloem-right" class="c6 ink detail" d="M152 141 C155 138 158 138 160 141 L160 232 L152 232 Z" />
+      <path id="stock-sieve-r" class="ink detail s3" fill="none" d="M153 160 L159 160 M153 176 L159 176 M153 192 L159 192 M153 208 L159 208" />
+    </g>
+    <g id="necrotic-barrier">
+      <path id="necrotic-layer" class="c8 ink detail" d="M66 125 C84 128 100 122 118 125 C136 128 154 122 172 125 C180 126 186 124 191 125 L184 133 C170 130 152 135 134 132 C116 135 98 130 82 133 L72 133 Z" />
+      <path id="necrotic-fissures" class="ink detail s5" fill="none" d="M80 129 L106 127 M118 130 L146 128 M158 129 L179 128" />
+    </g>
+  </g>
+</svg>

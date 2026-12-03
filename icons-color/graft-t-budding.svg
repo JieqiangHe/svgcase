@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8f6745 }
+    .c2 { fill:#f5ebd4 }
+    .c3 { fill:#faf2dc }
+    .c4 { fill:#bda079 }
+    .c5 { fill:#f5f7e6 }
+    .c6 { fill:#5fa358 }
+    .c7 { fill:#3d7a42 }
+    .c8 { fill:#73b567 }
+    .c9 { fill:#f2f5e4 }
+    .s1 { stroke:#5c3f27 }
+    .s2 { stroke:#c9ba9b }
+  </style>
+  <g id="graft-t-budding">
+    <g id="rootstock-trunk">
+      <path id="rootstock-twig-stub" class="c1 ink" d="M72 62 C62 57 54 50 50 43 L58 39 C62 45 67 50 73 53 Z" />
+      <path id="rootstock-twig-cut" class="c2 ink detail" d="M50 43 L58 39 L57 42 L51 45 Z" />
+      <path id="rootstock-bark" class="c1 ink" d="M71 24 C84 23 96 23 109 24 C110 92 112 162 114 232 L66 232 C68 162 70 92 71 24 Z" />
+      <path id="bark-lenticels" class="ink detail s1" fill="none" d="M78 44 L86 44 M94 62 L102 62 M76 78 L84 78 M78 192 L86 192 M93 208 L101 208 M75 218 L83 218" />
+      <path id="cambium-window" class="c3 ink detail" d="M78 95 L102 95 C101 122 97 146 90 166 C83 146 79 122 78 95 Z" />
+      <path id="cambium-grain" class="ink detail s2" fill="none" d="M90 99 L90 160 M85 101 L86 146 M95 101 L94 146" />
+      <path id="bark-flap-left" class="c4 ink detail" d="M71 95 L78 95 C82 102 86 108 88 114 C84 132 84 150 90 166 C75 150 67 124 68 103 C68 98 69 96 71 95 Z" />
+      <path id="bark-flap-right" class="c4 ink detail" d="M109 95 L102 95 C98 102 94 108 92 114 C96 132 96 150 90 166 C105 150 113 124 112 103 C112 98 111 96 109 95 Z" />
+      <path id="t-incision-top" class="ink" fill="none" d="M70 95 Q90 97 110 95" />
+      <path id="t-incision-tip" class="ink detail" fill="none" d="M90 166 L90 173" />
+    </g>
+    <g id="scion-bud-chip">
+      <path id="bud-shield-cambium" class="c5 ink" d="M162 88 C154 106 152 126 153 144 C154 156 158 165 163 170 C169 158 171 142 171 128 C171 112 168 98 162 88 Z" />
+      <path id="bud-shield-bark" class="c6 ink" d="M162 88 C171 98 176 112 176 129 C176 146 171 160 163 170 C167 156 168 142 168 128 C168 113 166 99 162 88 Z" />
+      <path id="scion-axillary-bud" class="c7 ink" d="M175 126 C186 120 193 110 191 99 C183 103 177 110 174 119 Z" />
+      <path id="scion-bud-scale" class="ink detail" fill="none" d="M176 122 C182 118 186 112 188 105" />
+      <path id="petiole-stub" class="c8 ink" d="M175 128 C187 129 199 134 210 140 L207 146 C196 140 185 136 174 135 Z" />
+      <path id="petiole-cut-end" class="c9 ink detail" d="M210 140 C212 141 211 145 207 146 C207 143 208 141 210 140 Z" />
+    </g>
+  </g>
+</svg>

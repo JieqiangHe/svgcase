@@ -1,0 +1,87 @@
+{
+  "id": "graft-cleft",
+  "name": "Cleft Graft (Leafy Scion V-Wedge & Split Rootstock)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "cleft-grafting",
+    "wedge-graft",
+    "split-graft",
+    "scion-rootstock-cleft"
+  ],
+  "description": {
+    "biology": "Botanical-plate 2D profile of **cleft (wedge) grafting**: a slender, multi-leaf herbaceous **scion** (`scion`, `scion-leaf-lower`, `scion-leaf-mid`, `scion-leaf-upper`, `apical-bud`) pared at its base into a symmetrical double-bevel **V-wedge** (`scion-wedge-cut`) aligns cleanly above an organic axially split **V-cleft rootstock** (`rootstock`, `rootstock-cleft-left`, `rootstock-cleft-right`), maximizing bilateral cambial contact for rapid callus bridging.",
+    "parts": {
+      "rootstock": "Organic gently flaring rootstock stem split axially into a receiving V-cleft with a basal axillary bud.",
+      "rootstock-cleft-left": "Left exposed pale inner sapwood and cambium wall of the V-cleft.",
+      "rootstock-cleft-right": "Right exposed pale inner sapwood and cambium wall of the V-cleft.",
+      "scion": "Slender tapering leafy scion shoot with staggered ovate leaves, shoot apex, and pared V-wedge base.",
+      "scion-leaf-lower": "Lower mature ovate-acuminate scion leaf.",
+      "scion-leaf-mid": "Mid-shoot expanded scion leaf.",
+      "scion-leaf-upper": "Young ascending upper scion leaf.",
+      "scion-wedge-cut": "Long double-beveled creamy inner xylem wedge cut to seat tightly inside the rootstock cleft.",
+      "apical-bud": "Slender unfolding terminal shoot apex of the scion."
+    },
+    "scope": "Botanical cleft/wedge joint profile. Pairs with `graft-splice`, `graft-whip-tongue`, `graft-t-budding`, `graft-union-wrapped`, and longitudinal union histology (`graft-union-callus`, `graft-union-reconnected`)."
+  },
+  "palettes": [
+    {
+      "id": "botanical-scion-rootstock",
+      "name": "Emerald Scion & Warm-Bark Rootstock Palette",
+      "rationale": "Harmonious botanical palette matching `plant-control-healthy`: rich emerald scion leaves (#3d7d43 / #5ca356) and slender green stem (#6eb062) with creamy bevel wood (#f7f1de), contrasted against warm cinnamon-olive rootstock (#9e754a) and pale cleft walls (#f5ebd4).",
+      "fills": {
+        "rootstock-stem": "#9e754a",
+        "rootstock-node-bud": "#7f5b38",
+        "rootstock-cleft-left": "#f5ebd4",
+        "rootstock-cleft-right": "#f5ebd4",
+        "rootstock-grain": "#785735",
+        "scion-stem": "#6eb062",
+        "scion-wedge-cut": "#f7f1de",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
+      }
+    },
+    {
+      "id": "wt-mutant-reciprocal",
+      "name": "WT Emerald Scion vs. Mutant Slate-Violet Rootstock Palette",
+      "rationale": "Reciprocal genotype convention (*Cell* / *The Plant Cell*): emerald WT scion (#478a4a) contrasted with muted slate-violet mutant rootstock (#8271ab).",
+      "fills": {
+        "rootstock-stem": "#8271ab",
+        "rootstock-node-bud": "#67578c",
+        "rootstock-cleft-left": "#f2eef7",
+        "rootstock-cleft-right": "#f2eef7",
+        "rootstock-grain": "#615385",
+        "scion-stem": "#6eb062",
+        "scion-wedge-cut": "#eff7ec",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-splice",
+      "graft-whip-tongue",
+      "graft-t-budding",
+      "graft-union-wrapped",
+      "graft-union-callus",
+      "graft-union-reconnected"
+    ]
+  }
+}

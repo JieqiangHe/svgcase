@@ -1,0 +1,122 @@
+{
+  "id": "graft-plant-scion-stock",
+  "name": "Grafted Whole Dicot Plant (Seamless Scion-Rootstock Tile)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "abiotic-stress"
+  ],
+  "aliases": [
+    "grafted-plant",
+    "scion-rootstock-plant",
+    "vegetable-grafting",
+    "tube-graft-plant",
+    "tileable-grafted-plant"
+  ],
+  "description": {
+    "biology": "Botanical-plate 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** whole-plant schematic of an established **grafted dicot crop**: a vigorous three-tier **scion canopy** (`scion-stem`, `leaf-basal-*`, `leaf-mid-*`, `leaf-young-*`, `apical-bud`) united at an oblique splice junction inside a sleek **translucent silicone grafting sleeve** (`graft-sleeve`) onto a contrasting **rootstock stem** (`rootstock-stem`) and dense foraging **rootstock root system** (`root-system-front`, `root-system-rear`, `root-hairs`) anchored in an open-sided **cutaway rhizosphere strip** (`soil-line`).",
+    "parts": {
+      "soil-line": "Open-sided 216 px cutaway rhizosphere horizon (x = 20..236, y = 174..236) matching all abiotic-stress plant tiles.",
+      "root-hairs": "Dense maturation-zone root hairs along the vigorous rootstock taproot.",
+      "root-system-rear": "Rear-depth secondary rootstock lateral roots.",
+      "root-system-front": "Foreground sculpted taproot and robust lateral roots of the rootstock.",
+      "rootstock-stem": "Sturdy contrasting lower rootstock stem supporting the oblique splice junction.",
+      "scion-stem": "Sinuous tapering emerald scion stem rising above the graft union.",
+      "graft-sleeve": "Sleek translucent split silicone grafting sleeve exposing the oblique scion-rootstock union seam.",
+      "leaf-basal-left": "Mature lower-left scion leaf.",
+      "leaf-basal-right": "Mature lower-right scion leaf.",
+      "leaf-mid-left": "Expanded mid-canopy left scion leaf.",
+      "leaf-mid-right": "Expanded mid-canopy right scion leaf.",
+      "leaf-young-left": "Ascending young upper-left scion leaf.",
+      "leaf-young-right": "Ascending young upper-right scion leaf.",
+      "apical-bud": "Three-primordia unfolding scion shoot apex."
+    },
+    "scope": "Repeatable field-row grafted plant tile (`Δx = 216 px`) snapping seamlessly beside itself or any `plant-*` abiotic stress phenotype (`plant-control-healthy`, `plant-salt-necrosis`, `plant-drought-wilted`) to illustrate rootstock-conferred vigor or stress resilience."
+  },
+  "palettes": [
+    {
+      "id": "vigorous-grafted-crop",
+      "name": "Emerald Scion, Warm-Bark Rootstock & Clear Silicone Sleeve Palette",
+      "rationale": "Harmonious botanical palette matching `plant-control-healthy`: vigorous 3-tier emerald scion (#36733b / #458a46 / #60a854 / #96d674) joined inside a sleek icy-clear silicone grafting tube (#e3f1f7) onto a warm cinnamon-bark rootstock stem (#a67e4f) and vigorous Style A roots (#94734d / #cfba99).",
+      "fills": {
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
+        "root-hairs": "#b8a07e",
+        "root-system-rear": "#cfba99",
+        "root-system-front": "#94734d",
+        "rootstock-stem": "#a67e4f",
+        "scion-stem": "#63a152",
+        "sleeve-body": "#e3f1f7",
+        "sleeve-inner-scion": "#78b567",
+        "sleeve-inner-stock": "#b58e62",
+        "leaf-basal-left-petiole": "#468244",
+        "leaf-basal-left-blade": "#36733b",
+        "leaf-basal-right-petiole": "#468244",
+        "leaf-basal-right-blade": "#36733b",
+        "leaf-mid-left-petiole": "#54964d",
+        "leaf-mid-left-blade": "#458a46",
+        "leaf-mid-right-petiole": "#54964d",
+        "leaf-mid-right-blade": "#458a46",
+        "leaf-young-left-petiole": "#68ad58",
+        "leaf-young-left-blade": "#60a854",
+        "leaf-young-right-petiole": "#68ad58",
+        "leaf-young-right-blade": "#60a854",
+        "bud-left": "#76bd5e",
+        "bud-right": "#76bd5e",
+        "bud-center": "#96d674"
+      }
+    },
+    {
+      "id": "wt-mutant-whole-graft",
+      "name": "WT Green Scion & Tolerant Violet-Rootstock Palette",
+      "rationale": "Reciprocal genotype schematic highlighting emerald scion (#458a46) grafted onto genetically distinct slate-violet rootstock stem and roots (#8271ab / #7b6c9e / #bfb6d4).",
+      "fills": {
+        "rhizo-band": "#f5efe6",
+        "rhizo-rim": "#dfd1bc",
+        "rhizo-clods": "#e3d6c1",
+        "root-hairs": "#9b8eb5",
+        "root-system-rear": "#bfb6d4",
+        "root-system-front": "#7b6c9e",
+        "rootstock-stem": "#8271ab",
+        "scion-stem": "#63a152",
+        "sleeve-body": "#e6f2f7",
+        "sleeve-inner-scion": "#78b567",
+        "sleeve-inner-stock": "#9787bd",
+        "leaf-basal-left-petiole": "#468244",
+        "leaf-basal-left-blade": "#36733b",
+        "leaf-basal-right-petiole": "#468244",
+        "leaf-basal-right-blade": "#36733b",
+        "leaf-mid-left-petiole": "#54964d",
+        "leaf-mid-left-blade": "#458a46",
+        "leaf-mid-right-petiole": "#54964d",
+        "leaf-mid-right-blade": "#458a46",
+        "leaf-young-left-petiole": "#68ad58",
+        "leaf-young-left-blade": "#60a854",
+        "leaf-young-right-petiole": "#68ad58",
+        "leaf-young-right-blade": "#60a854",
+        "bud-left": "#76bd5e",
+        "bud-right": "#76bd5e",
+        "bud-center": "#96d674"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-salt-necrosis",
+      "plant-drought-wilted",
+      "graft-hypocotyl-seedling",
+      "graft-union-wrapped",
+      "graft-union-reconnected"
+    ]
+  },
+  "tiling": {
+    "axis": "x",
+    "step": 216,
+    "span": [
+      20,
+      236
+    ]
+  }
+}

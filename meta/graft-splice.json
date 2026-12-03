@@ -1,0 +1,89 @@
+{
+  "id": "graft-splice",
+  "name": "Splice Graft (Elliptical Oblique Cut & Retained Rootstock Leaf)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "splice-grafting",
+    "slant-graft",
+    "tube-graft",
+    "herbaceous-graft",
+    "tomato-grafting"
+  ],
+  "description": {
+    "biology": "Botanical-plate 2D profile of **herbaceous oblique splice (slant) grafting** (standard for tomato, cucumber, watermelon, and *Nicotiana*): slender matched-diameter **scion** (`scion`) and **rootstock** (`rootstock`, retaining one basal photosynthetic leaf `rootstock-basal-leaf`) are sliced at identical complementary **~35° diagonal angles**, exposing crisp elongated elliptical cut bevels (`scion-slant-cut`, `rootstock-slant-cut`) with matching central vascular rings ready to mate flush.",
+    "parts": {
+      "rootstock": "Slender lower rootstock stem sliced at a long 35° upward slant with a retained basal leaf.",
+      "rootstock-basal-leaf": "Retained lower rootstock leaf/cotyledon supplying basal photoassimilates during healing.",
+      "rootstock-slant-cut": "Elongated elliptical pale cut bevel exposing the rootstock vascular ring.",
+      "scion": "Slender multi-leaf scion shoot bearing a matching complementary diagonal slant cut.",
+      "scion-leaf-lower": "Lower mature scion leaf.",
+      "scion-leaf-mid": "Mid-shoot expanded scion leaf.",
+      "scion-leaf-upper": "Young ascending upper scion leaf.",
+      "scion-slant-cut": "Elongated elliptical pale cut bevel exposing the scion vascular ring.",
+      "apical-bud": "Slender unfolding shoot apex of the scion."
+    },
+    "scope": "Herbaceous oblique-splice joint geometry. Pairs with `graft-cleft`, `graft-union-wrapped`, `graft-plant-scion-stock`, and `graft-union-reconnected`."
+  },
+  "palettes": [
+    {
+      "id": "botanical-scion-rootstock",
+      "name": "Emerald Scion & Warm-Olive Rootstock Palette",
+      "rationale": "Vibrant emerald scion foliage and stem (#3d7d43 / #6eb062) paired with warm olive-tan rootstock stem (#a67e4f) and olive-sage basal leaf (#788c52) with pale cream elliptical bevels (#faf4e1).",
+      "fills": {
+        "rootstock-stem": "#a67e4f",
+        "rootstock-slant-cut": "#faf4e1",
+        "rootstock-stele-ring": "#8f7a58",
+        "rootstock-basal-leaf-petiole": "#8c7548",
+        "rootstock-basal-leaf-blade": "#788c52",
+        "scion-stem": "#6eb062",
+        "scion-slant-cut": "#faf4e1",
+        "scion-stele-ring": "#69945f",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
+      }
+    },
+    {
+      "id": "wt-mutant-reciprocal",
+      "name": "WT Emerald Scion vs. Mutant Slate-Violet Rootstock Palette",
+      "rationale": "Reciprocal genotype color coding distinguishing emerald WT scion (#478a4a) from slate-violet mutant rootstock (#8271ab).",
+      "fills": {
+        "rootstock-stem": "#8271ab",
+        "rootstock-slant-cut": "#f2eef7",
+        "rootstock-stele-ring": "#7c6ea3",
+        "rootstock-basal-leaf-petiole": "#76669e",
+        "rootstock-basal-leaf-blade": "#998bc2",
+        "scion-stem": "#6eb062",
+        "scion-slant-cut": "#eff7ec",
+        "scion-stele-ring": "#69945f",
+        "scion-leaf-lower-petiole": "#52914d",
+        "scion-leaf-lower-blade": "#3d7d43",
+        "scion-leaf-mid-petiole": "#589952",
+        "scion-leaf-mid-blade": "#478a4a",
+        "scion-leaf-upper-petiole": "#69ab5d",
+        "scion-leaf-upper-blade": "#61a657",
+        "bud-left": "#78bd68",
+        "bud-right": "#78bd68",
+        "bud-center": "#9ad67e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "graft-cleft",
+      "graft-whip-tongue",
+      "graft-union-wrapped",
+      "graft-plant-scion-stock",
+      "graft-union-reconnected"
+    ]
+  }
+}

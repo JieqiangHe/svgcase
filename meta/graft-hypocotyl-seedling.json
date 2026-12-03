@@ -1,0 +1,84 @@
+{
+  "id": "graft-hypocotyl-seedling",
+  "name": "Hypocotyl Micrografted Seedling (Arabidopsis / Dicot)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "labware"
+  ],
+  "aliases": [
+    "arabidopsis-grafting",
+    "micrografting",
+    "hypocotyl-graft",
+    "reciprocal-graft",
+    "silicone-collar-graft"
+  ],
+  "description": {
+    "biology": "Botanical-plate 2D profile of **hypocotyl micrografting** in a light-grown dicot seedling (e.g., *Arabidopsis thaliana*, matched 1-to-1 with `seedling-dicot-light`): a genotype-A **scion** (`scion-cotyledons`, `scion-shoot-apex`, `scion-hypocotyl`) is butt-joined cleanly inside a slim split translucent **silicone micro-tubing collar** (`silicone-collar`) onto a contrasting genotype-B **rootstock** (`rootstock-hypocotyl`, `rootstock-roots-front`, `rootstock-roots-rear`, `root-hairs`, `root-cap`) for reciprocal long-distance signaling and mobile RNA/protein assays.",
+    "parts": {
+      "scion-cotyledons": "Paired expanded photomorphogenic scion cotyledons with central midribs.",
+      "scion-shoot-apex": "Nascent true-leaf primordia emerging at the scion shoot apical meristem.",
+      "scion-hypocotyl": "Slender upper scion hypocotyl entering the silicone micro-tubing collar.",
+      "silicone-collar": "Slim split translucent silicone micro-tubing enclosing the transverse butt-graft seam.",
+      "rootstock-hypocotyl": "Slender lower contrasting rootstock hypocotyl tapering flush into the root collet.",
+      "rootstock-roots-front": "Foreground Style A sculpted rootstock taproot and graduated lateral roots.",
+      "rootstock-roots-rear": "Rear-depth secondary rootstock laterals.",
+      "root-hairs": "Delicate maturation-zone epidermal root hairs along the primary root.",
+      "root-cap": "Flush streamlined root cap sheathing the rootstock meristem."
+    },
+    "scope": "Model-plant seedling micrografting schematic matched 1-to-1 to `seedling-dicot-light`. Pairs with `graft-union-callus`, `graft-union-reconnected`, and `graft-plant-scion-stock`."
+  },
+  "palettes": [
+    {
+      "id": "arabidopsis-micrograft-emerald-amber",
+      "name": "Emerald Scion & Warm-Amber Rootstock Micrograft Palette",
+      "rationale": "Chlorophyll-emerald scion cotyledons and hypocotyl (#6eb878 / #9ad49f) joined inside a slim translucent icy-blue silicone micro-tube (#e0f0f8) onto warm ochre-amber rootstock hypocotyl (#d4a759) and Style A earth-tone roots (#a0825d / #d4c2a3).",
+      "fills": {
+        "cotyledon-left": "#6eb878",
+        "cotyledon-right": "#6eb878",
+        "cotyledon-vein-left": "#396e45",
+        "cotyledon-vein-right": "#396e45",
+        "scion-shoot-apex": "#4a8f58",
+        "scion-hypocotyl": "#9ad49f",
+        "collar-body": "#e0f0f8",
+        "collar-inner-scion": "#8bc792",
+        "collar-inner-stock": "#cca058",
+        "rootstock-hypocotyl": "#d4a759",
+        "rootstock-roots-rear": "#d4c2a3",
+        "rootstock-roots-front": "#a0825d",
+        "root-hairs": "#9b8264",
+        "root-cap": "#7f6140"
+      }
+    },
+    {
+      "id": "wt-mutant-micrograft-violet",
+      "name": "WT Green Scion vs. Mutant Violet Rootstock Palette",
+      "rationale": "Standard reciprocal-graft genotype coding: emerald WT scion (#68b373) grafted onto muted lavender-violet mutant rootstock (#9b8bc4 / #8272a3 / #c3bad6).",
+      "fills": {
+        "cotyledon-left": "#68b373",
+        "cotyledon-right": "#68b373",
+        "cotyledon-vein-left": "#366b41",
+        "cotyledon-vein-right": "#366b41",
+        "scion-shoot-apex": "#488c56",
+        "scion-hypocotyl": "#95cf9b",
+        "collar-body": "#e6f1f8",
+        "collar-inner-scion": "#86c28e",
+        "collar-inner-stock": "#9e8ec4",
+        "rootstock-hypocotyl": "#9b8bc4",
+        "rootstock-roots-rear": "#c3bad6",
+        "rootstock-roots-front": "#8272a3",
+        "root-hairs": "#9284ad",
+        "root-cap": "#645682"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "seedling-dicot-light",
+      "graft-union-callus",
+      "graft-union-reconnected",
+      "graft-union-incompatible",
+      "graft-plant-scion-stock"
+    ]
+  }
+}
