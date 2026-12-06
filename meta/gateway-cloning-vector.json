@@ -1,0 +1,57 @@
+{
+  "id": "gateway-cloning-vector",
+  "name": "Gateway Recombination Cloning Vector (attB1 / attB2)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "genome-editing",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "gateway-cloning",
+    "lr-clonase",
+    "bp-clonase",
+    "attb",
+    "entry-vector",
+    "destination-vector",
+    "recombination-plasmid"
+  ],
+  "description": {
+    "biology": "Canonical circular **Gateway site-specific recombination cloning vector**: a double-stranded circular plasmid backbone (`plasmid-ring`, `ori-site`, `marker-arc`) carries the recombined **Gene of Interest** (`goi-arc`, `GOI`) flanked seamlessly by directional **`attB1` and `attB2` recombination sites** (`att-left`, `att-right`, editable to `attL`/`attR`).",
+    "parts": {
+      "plasmid-ring": "Circular double-stranded Gateway plasmid DNA backbone.",
+      "goi-arc": "Inserted Gene of Interest (`GOI`) coding cassette.",
+      "att-left": "Upstream `attB1` (or `attL1`/`attR1`) phage-lambda recombination site.",
+      "att-right": "Downstream `attB2` (or `attL2`/`attR2`) recombination site.",
+      "marker-arc": "Bacterial antibiotic resistance selection cassette (`SpecR` / `KanR` / `AmpR`).",
+      "ori-site": "Plasmid replication origin (`ori`) landmark.",
+      "label-att1": "Editable `attB1` recombination site label (`12 px`).",
+      "label-goi": "Editable `GOI` insert label (`14 px`).",
+      "label-att2": "Editable `attB2` recombination site label (`12 px`)."
+    },
+    "scope": "Gateway recombination cloning plasmid (complements generic `plasmid` and `golden-gate-assembly`); pairs with `tdna-binary-vector`, `golden-gate-assembly`, `restriction-digest-ends`, and `plasmid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gateway-vector",
+      "name": "Mineral Plate Blue Plasmid, Gold attB Sites & Teal GOI",
+      "rationale": "Renders the circular DNA backbone in pale mineral blue (`#e7edf3`), `attB1`/`attB2` recombination sites in mineral yellow (`#cdb779`), the recombined `GOI` in mineral teal (`#c2dbd8`), and antibiotic marker in violet (`#ccc5d8`).",
+      "fills": {
+        "plasmid-ring": "#e7edf3",
+        "goi-arc": "#c2dbd8",
+        "att-left": "#cdb779",
+        "att-right": "#cdb779",
+        "marker-arc": "#ccc5d8",
+        "ori-site": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tdna-binary-vector",
+      "golden-gate-assembly",
+      "restriction-digest-ends",
+      "plasmid"
+    ]
+  }
+}

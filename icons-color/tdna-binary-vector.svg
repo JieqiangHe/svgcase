@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c8867e }
+    .c2 { fill:#ccc5d8 }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#9da3aa }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#662a23 }
+    .c2.ink { stroke:#51406e }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#3c444d }
+  </style>
+  <g id="tdna-binary-vector">
+    <line id="dna-backbone" class="ink s1" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <path id="tss-arrow" class="ink s2" fill="none" d="M114 114 V90 H136 M130 84 L136 90 L130 96" />
+    <rect id="left-border" class="c1 ink" x="26" y="106" width="20" height="44" rx="4" />
+    <rect id="selection-marker" class="c2 ink" x="52" y="114" width="32" height="28" rx="4" />
+    <rect id="promoter-block" class="c3 ink" x="90" y="114" width="28" height="28" rx="4" />
+    <path id="goi-cds" class="c4 ink" d="M126 108 H168 L184 128 L168 148 H126 A4 4 0 0 1 122 144 V112 A4 4 0 0 1 126 108 Z" />
+    <path id="terminator-block" class="c5 ink" d="M190 112 H204 V120 H200 V144 H194 V120 H190 Z" />
+    <rect id="right-border" class="c1 ink" x="210" y="106" width="20" height="44" rx="4" />
+    <text id="label-lb" class="solid" x="36" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">LB</text>
+    <text id="label-goi" class="solid" x="150" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">GOI</text>
+    <text id="label-rb" class="solid" x="220" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RB</text>
+  </g>
+</svg>

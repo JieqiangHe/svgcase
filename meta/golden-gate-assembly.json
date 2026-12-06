@@ -1,0 +1,63 @@
+{
+  "id": "golden-gate-assembly",
+  "name": "Golden Gate (Type IIS / MoClo) Scarless Modular Assembly",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "genome-editing",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "golden-gate",
+    "moclo",
+    "bsai",
+    "type-iis",
+    "modular-cloning",
+    "scarless-assembly",
+    "gibson-assembly"
+  ],
+  "description": {
+    "biology": "Canonical **Golden Gate (Type IIS `BsaI` / MoClo) one-pot scarless modular DNA assembly**: three standardized transcriptional units (**Promoter** `part-promoter`, **CDS** `part-cds`, **Terminator** `part-terminator`) digested by a Type IIS endonuclease (`bsai-cut-1`, `bsai-cut-2`) expose unique, directional **4-nt stepped sticky-end fusion overhangs** (`overhang-1..4`) that ligate seamlessly in predefined order.",
+    "parts": {
+      "part-promoter": "Upstream standardized Promoter DNA module (`Pro`).",
+      "part-cds": "Central standardized Coding Sequence module (`CDS`).",
+      "part-terminator": "Downstream standardized Terminator module (`Ter`).",
+      "overhang-1": "4-nt upper sticky overhang on the Promoter module.",
+      "overhang-2": "Complementary 4-nt lower sticky overhang on the CDS module.",
+      "overhang-3": "4-nt upper sticky overhang on the CDS module.",
+      "overhang-4": "Complementary 4-nt lower sticky overhang on the Terminator module.",
+      "bsai-cut-1": "First Type IIS (`BsaI`) scarless junction indicator.",
+      "bsai-cut-2": "Second Type IIS (`BsaI`) scarless junction indicator.",
+      "label-pro": "Editable `Pro` promoter label (`12 px`).",
+      "label-cds": "Editable `CDS` coding label (`12 px`).",
+      "label-ter": "Editable `Ter` terminator label (`12 px`)."
+    },
+    "scope": "Golden Gate / MoClo multi-part DNA assembly module; pairs with `tdna-binary-vector`, `gateway-cloning-vector`, `restriction-digest-ends`, and `promoter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-golden-gate",
+      "name": "Mineral Plate Blue Pro, Teal CDS, Violet Ter & Gold Overhangs",
+      "rationale": "Distinguishes Promoter (`#c0cedd`), CDS (`#c2dbd8`), and Terminator (`#9f93b4`) modules while color-coding the paired 4-nt fusion overhangs in matching yellow (`#f7f2e3`) and ochre (`#f5ece5`) pairs with crimson cut indicators.",
+      "fills": {
+        "part-promoter": "#c0cedd",
+        "part-cds": "#c2dbd8",
+        "part-terminator": "#9f93b4",
+        "overhang-1": "#f7f2e3",
+        "overhang-2": "#f7f2e3",
+        "overhang-3": "#f5ece5",
+        "overhang-4": "#f5ece5",
+        "bsai-cut-1": "#c8867e",
+        "bsai-cut-2": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tdna-binary-vector",
+      "gateway-cloning-vector",
+      "restriction-digest-ends",
+      "promoter"
+    ]
+  }
+}

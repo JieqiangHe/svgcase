@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#c1dcc9 }
+    .c5 { fill:#e7dab6 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#9a813c }
+    .s3 { stroke:#606b76 }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#38764a }
+    .c5.ink { stroke:#8b6f22 }
+  </style>
+  <g id="tissue-culture-callus">
+    <path id="dish-body" class="c1" d="M36 154 H220 V204 A12 12 0 0 1 208 216 H48 A12 12 0 0 1 36 204 Z" />
+    <path id="agar-medium" class="c2" d="M36 172 H220 V204 A12 12 0 0 1 208 216 H48 A12 12 0 0 1 36 204 Z" />
+    <line id="agar-surface" class="ink detail s1" fill="none" x1="36" y1="172" x2="220" y2="172" />
+    <path id="shoot-left" class="c3 ink" d="M98 134 C82 118 68 98 72 78 C88 86 100 106 104 126 Z" />
+    <path id="shoot-center-left" class="c3 ink" d="M126 124 C112 96 106 66 122 46 C132 68 134 98 130 124 Z" />
+    <path id="shoot-center-right" class="c4 ink" d="M128 124 C138 96 150 74 166 66 C158 92 146 112 132 126 Z" />
+    <path id="shoot-right" class="c4 ink" d="M156 134 C170 116 184 102 194 92 C188 112 174 128 160 138 Z" />
+    <path id="callus-mound" class="c5 ink" d="M68 172 C64 156 72 140 88 136 C94 122 112 116 128 122 C144 116 162 122 168 136 C184 140 192 156 188 172 Z" />
+    <path id="callus-folds" class="ink detail s2" fill="none" d="M88 148 C96 156 108 158 116 152 M126 134 C122 144 128 156 140 160 M152 144 C162 146 168 156 166 166" />
+    <path id="dish-wall" class="ink s3" fill="none" d="M28 154 H36 V204 A12 12 0 0 0 48 216 H208 A12 12 0 0 0 220 204 V154 H228" />
+  </g>
+</svg>

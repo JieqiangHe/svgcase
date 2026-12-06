@@ -1,0 +1,61 @@
+{
+  "id": "tdna-binary-vector",
+  "name": "Agrobacterium T-DNA Binary Vector Cassette",
+  "kind": "complex",
+  "categories": [
+    "genome-editing",
+    "genomic-tracks",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "t-dna",
+    "binary-vector",
+    "pcambia",
+    "plant-transformation-vector",
+    "lb-rb",
+    "overexpression-vector"
+  ],
+  "description": {
+    "biology": "Canonical *Agrobacterium tumefaciens* **T-DNA binary vector transfer cassette** aligned along `y = 128`: twin `25 bp` imperfect direct repeats (**Left Border** `left-border` `LB` and **Right Border** `right-border` `RB`) bracket a plant antibiotic/herbicide **selection marker** (`selection-marker`, e.g. `HygR`/`KanR`/`Bar`), target **promoter** (`promoter-block`, `tss-arrow`), **gene of interest** (`goi-cds`, `GOI`), and **transcriptional terminator** (`terminator-block`, e.g. `NOS`/`35S Ter`).",
+    "parts": {
+      "dna-backbone": "Linearized T-DNA vector DNA axis (`y = 128`).",
+      "left-border": "Left `25 bp` T-DNA border repeat (`LB`).",
+      "selection-marker": "Plant transgenic selection cassette (e.g. `HygR` / `KanR` / `Bar`).",
+      "promoter-block": "Plant expression promoter (e.g. `35S` / `UBQ10` / native promoter).",
+      "tss-arrow": "Transcription initiation arrow above the promoter.",
+      "goi-cds": "Directional coding sequence arrow for the Gene of Interest (`GOI`).",
+      "terminator-block": "Transcriptional terminator T-stop element.",
+      "right-border": "Right `25 bp` T-DNA border repeat (`RB`) initiating strand transfer.",
+      "label-lb": "Editable `LB` border notation (`12 px`).",
+      "label-goi": "Editable `GOI` gene-of-interest notation (`14 px`).",
+      "label-rb": "Editable `RB` border notation (`12 px`)."
+    },
+    "scope": "Plant Agrobacterium T-DNA binary vector module; pairs with `agrobacterium`, `arabidopsis-floral-dip`, `agroinfiltration-leaf`, `gateway-cloning-vector`, and `golden-gate-assembly`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tdna-cassette",
+      "name": "Mineral Plate Crimson Borders, Violet Marker & Teal GOI",
+      "rationale": "Frames the T-DNA transfer borders (`LB`/`RB`) in mineral crimson (`#c8867e`), selection marker in violet (`#ccc5d8`), promoter in blue (`#c0cedd`), target `GOI` in teal (`#c2dbd8`), and terminator in neutral slate (`#9da3aa`).",
+      "fills": {
+        "dna-backbone": "#606b76",
+        "tss-arrow": "#4b698b",
+        "left-border": "#c8867e",
+        "right-border": "#c8867e",
+        "selection-marker": "#ccc5d8",
+        "promoter-block": "#c0cedd",
+        "goi-cds": "#c2dbd8",
+        "terminator-block": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agrobacterium",
+      "arabidopsis-floral-dip",
+      "agroinfiltration-leaf",
+      "gateway-cloning-vector",
+      "golden-gate-assembly"
+    ]
+  }
+}

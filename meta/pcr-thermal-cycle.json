@@ -1,0 +1,53 @@
+{
+  "id": "pcr-thermal-cycle",
+  "name": "PCR Three-Step Thermal Cycling Profile (95 / 58 / 72°C)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "labware",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "pcr-cycle",
+    "thermal-profile",
+    "denaturation-annealing-extension",
+    "pcr-program",
+    "thermocycling"
+  ],
+  "description": {
+    "biology": "Canonical three-step **PCR thermal cycling temperature profile** (`plot-axes`, `cycle-ramp`): high-temperature double-strand **denaturation** (`step-denature`, `95°C`), low-temperature primer **annealing** (`step-anneal`, `58°C`), and optimal polymerase **extension** (`step-extend`, `72°C`).",
+    "parts": {
+      "plot-axes": "Block temperature (y) and cycling time (x) axes.",
+      "cycle-ramp": "Continuous thermal ramp polyline linking the three PCR cycling plateaus.",
+      "step-denature": "High-temperature dsDNA denaturation plateau (`95°C`).",
+      "step-anneal": "Lower-temperature primer annealing plateau (`58°C`).",
+      "step-extend": "DNA polymerase extension plateau (`72°C`).",
+      "label-denature": "Editable `95°C` denaturation temperature label (`12 px`).",
+      "label-anneal": "Editable `58°C` annealing temperature label (`12 px`).",
+      "label-extend": "Editable `72°C` extension temperature label (`12 px`)."
+    },
+    "scope": "Standard PCR thermal cycling profile emblem; pairs with `thermal-cycler`, `pcr-tube-strip`, `qpcr-amplification-curve`, and `dna-polymerase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pcr-thermal",
+      "name": "Mineral Plate Thermal Crimson, Cool Blue & Extension Teal",
+      "rationale": "Encodes hot denaturation (`95°C`) in mineral crimson (`#c8867e`), cool primer annealing (`58°C`) in mineral blue (`#c0cedd`), and enzymatic extension (`72°C`) in mineral teal (`#c2dbd8`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "cycle-ramp": "#606b76",
+        "step-denature": "#c8867e",
+        "step-anneal": "#c0cedd",
+        "step-extend": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "thermal-cycler",
+      "pcr-tube-strip",
+      "qpcr-amplification-curve",
+      "dna-polymerase"
+    ]
+  }
+}

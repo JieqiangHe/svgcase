@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="qpcr-melt-curve">
+    <line id="tm-guide" class="ink detail" fill="none" x1="156" y1="44" x2="156" y2="186" />
+    <path id="peak-dimer" class="fill ink" d="M54 186 C66 186 72 158 82 158 C92 158 98 186 110 186 Z" />
+    <path id="peak-specific" class="fill-accent ink" d="M116 186 C132 186 142 66 156 66 C170 66 180 186 196 186 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="44" x2="36" y2="186" />
+      <line id="x-axis" class="ink" fill="none" x1="32" y1="186" x2="224" y2="186" />
+      <line id="tick-tm" class="ink detail" fill="none" x1="156" y1="186" x2="156" y2="192" />
+    </g>
+    <text id="label-tm" class="solid" x="156" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Tm</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c8867e }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#f5ece5 }
+    .c1.ink { stroke:#662a23 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#987a1f }
+    .c6.ink { stroke:#8d562a }
+  </style>
+  <g id="golden-gate-assembly">
+    <polygon id="bsai-cut-1" class="c1 ink detail" points="80,82 92,82 86,96" />
+    <polygon id="bsai-cut-2" class="c1 ink detail" points="164,82 176,82 170,96" />
+    <path id="part-promoter" class="c2 ink" d="M28 104 H80 A2 2 0 0 1 82 106 V126 H70 V152 H28 A4 4 0 0 1 24 148 V108 A4 4 0 0 1 28 104 Z" />
+    <path id="part-cds" class="c3 ink" d="M104 104 H162 A2 2 0 0 1 164 106 V126 H152 V152 H94 A2 2 0 0 1 92 150 V130 H104 Z" />
+    <path id="part-terminator" class="c4 ink" d="M186 104 H228 A4 4 0 0 1 232 108 V148 A4 4 0 0 1 228 152 H176 A2 2 0 0 1 174 150 V130 H186 Z" />
+    <rect id="overhang-1" class="c5 ink detail" x="70" y="106" width="10" height="18" rx="1" />
+    <rect id="overhang-2" class="c5 ink detail" x="94" y="132" width="10" height="18" rx="1" />
+    <rect id="overhang-3" class="c6 ink detail" x="152" y="106" width="10" height="18" rx="1" />
+    <rect id="overhang-4" class="c6 ink detail" x="176" y="132" width="10" height="18" rx="1" />
+    <text id="label-pro" class="solid" x="48" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Pro</text>
+    <text id="label-cds" class="solid" x="128" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CDS</text>
+    <text id="label-ter" class="solid" x="208" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ter</text>
+  </g>
+</svg>

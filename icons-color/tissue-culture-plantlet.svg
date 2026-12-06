@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#d4c2a3 }
+    .c4 { fill:#a0825d }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#c1dcc9 }
+    .c7 { fill:#cbcfd2 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#606b76 }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#38764a }
+    .c7.ink { stroke:#4c5862 }
+  </style>
+  <g id="tissue-culture-plantlet">
+    <path id="tube-body" class="c1" d="M72 48 H184 V212 A14 14 0 0 1 170 226 H86 A14 14 0 0 1 72 212 Z" />
+    <path id="agar-medium" class="c2" d="M72 154 H184 V212 A14 14 0 0 1 170 226 H86 A14 14 0 0 1 72 212 Z" />
+    <line id="agar-surface" class="ink detail s1" fill="none" x1="72" y1="154" x2="184" y2="154" />
+    <path id="roots-bg" class="c3" d="M126 154 C118 168 106 184 96 196 C108 188 118 176 126 164 Z M130 154 C138 168 150 184 160 196 C148 188 138 176 130 164 Z" />
+    <path id="roots-fg" class="c4" d="M126 154 H130 C130 174 134 192 142 208 C132 194 128 182 128 174 C126 186 122 200 116 212 C120 194 124 176 126 154 Z" />
+    <line id="plantlet-stem" class="ink s2" fill="none" x1="128" y1="86" x2="128" y2="154" />
+    <path id="leaf-lower-left" class="c5 ink" d="M128 134 C110 124 92 124 86 136 C98 144 114 142 128 138 Z" />
+    <path id="leaf-lower-right" class="c5 ink" d="M128 134 C146 124 164 124 170 136 C158 144 142 142 128 138 Z" />
+    <path id="leaf-upper-left" class="c6 ink" d="M128 108 C112 92 98 84 92 94 C98 108 112 114 128 112 Z" />
+    <path id="leaf-upper-right" class="c6 ink" d="M128 108 C144 92 158 84 164 94 C158 108 144 114 128 112 Z" />
+    <path id="leaf-apex" class="c6 ink" d="M128 96 C120 82 122 68 128 62 C134 68 136 82 128 96 Z" />
+    <path id="tube-wall" class="ink s3" fill="none" d="M72 48 H184 V212 A14 14 0 0 1 170 226 H86 A14 14 0 0 1 72 212 Z" />
+    <rect id="tube-cap" class="c7 ink" x="66" y="28" width="124" height="22" rx="6" />
+  </g>
+</svg>

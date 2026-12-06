@@ -1,0 +1,62 @@
+{
+  "id": "tissue-culture-callus",
+  "name": "Plant Tissue Culture Callus & Shoot Organogenesis",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "plant-cells",
+    "labware"
+  ],
+  "aliases": [
+    "callus",
+    "tissue-culture",
+    "shoot-regeneration",
+    "organogenesis",
+    "somatic-embryogenesis",
+    "ms-medium"
+  ],
+  "description": {
+    "biology": "Canonical **plant tissue culture callus induction and adventitious shoot regeneration**: a sterile side-profile culture dish (`dish-wall`, `dish-body`) filled with solid **MS agar medium** (`agar-medium`, `agar-surface`) supports a friable, nodular **embryogenic callus mass** (`callus-mound`, `callus-folds`) undergoing cytokinin-induced **de novo shoot organogenesis** (`shoot-left`, `shoot-center-*`, `shoot-right`).",
+    "parts": {
+      "dish-body": "Sterile culture dish interior.",
+      "dish-wall": "Side-profile glass/plastic Petri culture vessel outline.",
+      "agar-medium": "Solid Murashige & Skoog (MS) nutrient agar layer.",
+      "agar-surface": "Horizontal agar medium top surface.",
+      "callus-mound": "Multi-lobed dedifferentiated plant callus mass.",
+      "callus-folds": "Subtle nodular surface lobe creases on the callus.",
+      "shoot-left": "Left regenerating adventitious shoot leaf.",
+      "shoot-center-left": "Central primary regenerating micro-shoot.",
+      "shoot-center-right": "Paired regenerating shoot leaf.",
+      "shoot-right": "Right emergent micro-shoot leaf."
+    },
+    "scope": "In vitro plant callus induction & shoot regeneration stage; pairs with `tissue-culture-plantlet`, `culture-jar-plant`, `cytokinin-tz`, `auxin-iaa`, and `tdna-binary-vector`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-callus-shoot",
+      "name": "Mineral Plate Cream Callus, Agar Tint & Regenerating Sage Shoots",
+      "rationale": "Renders the dish in neutral (`#ebedef`), MS agar in pale blue-ivory (`#e7edf3`), nodular embryogenic callus in warm mineral yellow (`#e7dab6`), and regenerating shoots in fresh mineral greens (`#8bbb9a`/`#c1dcc9`).",
+      "fills": {
+        "dish-body": "#ebedef",
+        "dish-wall": "#606b76",
+        "agar-medium": "#e7edf3",
+        "agar-surface": "#4b698b",
+        "callus-mound": "#e7dab6",
+        "callus-folds": "#9a813c",
+        "shoot-left": "#8bbb9a",
+        "shoot-center-left": "#8bbb9a",
+        "shoot-center-right": "#c1dcc9",
+        "shoot-right": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tissue-culture-plantlet",
+      "culture-jar-plant",
+      "cytokinin-tz",
+      "auxin-iaa",
+      "tdna-binary-vector"
+    ]
+  }
+}

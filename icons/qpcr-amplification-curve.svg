@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="qpcr-amplification-curve">
+    <line id="threshold-line" class="ink detail" fill="none" x1="36" y1="132" x2="224" y2="132" />
+    <path id="curve-high" class="ink" fill="none" d="M40 182 H64 C78 182 82 152 88 132 C94 110 100 62 118 62 H220" />
+    <path id="curve-mid" class="ink" fill="none" d="M40 182 H102 C116 182 120 152 126 132 C132 110 138 62 156 62 H220" />
+    <path id="curve-low" class="ink" fill="none" d="M40 182 H140 C154 182 158 152 164 132 C170 110 176 62 194 62 H220" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="44" x2="36" y2="188" />
+      <line id="x-axis" class="ink" fill="none" x1="32" y1="188" x2="224" y2="188" />
+    </g>
+    <circle id="ct-dot-1" class="fill-deep ink" cx="88" cy="132" r="5" />
+    <circle id="ct-dot-2" class="fill-accent ink" cx="126" cy="132" r="5" />
+    <circle id="ct-dot-3" class="fill ink" cx="164" cy="132" r="5" />
+    <text id="label-ct" class="solid" x="52" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ct</text>
+  </g>
+</svg>

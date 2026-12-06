@@ -1,0 +1,56 @@
+{
+  "id": "arabidopsis-floral-dip",
+  "name": "Arabidopsis Agrobacterium Floral Dip Transformation",
+  "kind": "complex",
+  "categories": [
+    "genome-editing",
+    "plant-interactors",
+    "labware"
+  ],
+  "aliases": [
+    "floral-dip",
+    "arabidopsis-transformation",
+    "agrobacterium-dip",
+    "transgenic-arabidopsis",
+    "clough-bent"
+  ],
+  "description": {
+    "biology": "Canonical ***Arabidopsis thaliana* Agrobacterium-mediated floral dip transformation** (Clough & Bent): an inverted bolting inflorescence (`floral-stem`, `cauline-leaf-*`) submerges its cluster of unopened floral buds (`flower-buds`) head-first inside a beaker (`beaker-wall`, `beaker-glass`) containing *Agrobacterium tumefaciens* + sucrose/Silwet L-77 inoculation suspension (`agro-suspension`, `liquid-meniscus`).",
+    "parts": {
+      "beaker-glass": "Glass floral-dip inoculation vessel interior.",
+      "beaker-wall": "Beaker silhouette with pouring lip.",
+      "agro-suspension": "*Agrobacterium* T-DNA suspension containing sucrose and Silwet L-77 surfactant.",
+      "liquid-meniscus": "Curved liquid surface meniscus of the bacterial suspension.",
+      "floral-stem": "Inverted bolting *Arabidopsis* inflorescence stem and pedicels.",
+      "cauline-leaf-left": "Left inverted cauline leaf above the suspension rim.",
+      "cauline-leaf-right": "Right inverted cauline leaf above the suspension rim.",
+      "flower-buds": "Five unopened *Arabidopsis* floral buds submerged in the *Agrobacterium* inoculum."
+    },
+    "scope": "*Arabidopsis* germline genetic transformation apparatus; pairs with `arabidopsis-bolting`, `agrobacterium`, `tdna-binary-vector`, and `beaker`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-floral-dip",
+      "name": "Mineral Plate Sage Inflorescence & Inoculum Blue",
+      "rationale": "Renders the glass beaker in quiet neutral (`#ebedef`), *Agrobacterium* inoculation suspension in mineral blue (`#c0cedd`), inverted *Arabidopsis* stem/leaves in mineral green (`#c1dcc9`/`#4b8b5e`), and submerged floral buds in warm cream (`#f7f2e3`).",
+      "fills": {
+        "beaker-glass": "#ebedef",
+        "beaker-wall": "#606b76",
+        "agro-suspension": "#c0cedd",
+        "liquid-meniscus": "#4b698b",
+        "floral-stem": "#4b8b5e",
+        "cauline-leaf-left": "#c1dcc9",
+        "cauline-leaf-right": "#c1dcc9",
+        "flower-buds": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "arabidopsis-bolting",
+      "agrobacterium",
+      "tdna-binary-vector",
+      "beaker"
+    ]
+  }
+}

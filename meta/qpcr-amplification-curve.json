@@ -1,0 +1,58 @@
+{
+  "id": "qpcr-amplification-curve",
+  "name": "RT-qPCR Sigmoidal Amplification Curves & Ct Threshold",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "nucleic-acids",
+    "labware"
+  ],
+  "aliases": [
+    "qpcr",
+    "rt-qpcr",
+    "amplification-curve",
+    "ct-value",
+    "cq-threshold",
+    "real-time-pcr"
+  ],
+  "description": {
+    "biology": "Canonical **RT-qPCR real-time fluorescence amplification plot** (Fluorescence vs PCR Cycle): three dilution/expression-level sigmoidal curves (`curve-high`, `curve-mid`, `curve-low`) lift exponentially off baseline and cross the horizontal **fluorescence threshold** (`threshold-line`) at distinct **cycle threshold (`Ct`)** coordinates (`ct-dot-1..3`, lower `Ct` indicating higher starting transcript abundance) before entering the plateau phase.",
+    "parts": {
+      "plot-axes": "Relative fluorescence (y) and PCR cycle number (x) coordinate axes.",
+      "threshold-line": "Horizontal exponential-phase fluorescence threshold line.",
+      "curve-high": "High-abundance sample amplification sigmoid crossing earliest (lowest `Ct`).",
+      "curve-mid": "Moderate-abundance sample amplification sigmoid.",
+      "curve-low": "Low-abundance sample amplification sigmoid crossing latest (highest `Ct`).",
+      "ct-dot-1": "`Ct` intersection marker for the high-abundance curve.",
+      "ct-dot-2": "`Ct` intersection marker for the moderate-abundance curve.",
+      "ct-dot-3": "`Ct` intersection marker for the low-abundance curve.",
+      "label-ct": "Editable `Ct` threshold notation (`12 px`)."
+    },
+    "scope": "RT-qPCR expression validation readout emblem; pairs with `qpcr-melt-curve`, `pcr-thermal-cycle`, `qpcr-system`, and `reverse-transcriptase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-qpcr-curves",
+      "name": "Mineral Plate Teal, Blue & Violet Sigmoids with Ochre Threshold",
+      "rationale": "Separates the three dilution curves cleanly in mineral teal (`#4d8981`), blue (`#4b698b`), and violet (`#655681`), crossed by a warm ochre threshold line (`#98623e`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "threshold-line": "#98623e",
+        "curve-high": "#4d8981",
+        "ct-dot-1": "#8db9b3",
+        "curve-mid": "#4b698b",
+        "ct-dot-2": "#c0cedd",
+        "curve-low": "#655681",
+        "ct-dot-3": "#ece9f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "qpcr-melt-curve",
+      "pcr-thermal-cycle",
+      "qpcr-system",
+      "reverse-transcriptase"
+    ]
+  }
+}

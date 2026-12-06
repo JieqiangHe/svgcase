@@ -1,0 +1,48 @@
+{
+  "id": "qpcr-melt-curve",
+  "name": "RT-qPCR Dissociation Melting Curve (Tm Specificity)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "melt-curve",
+    "melting-curve",
+    "dissociation-curve",
+    "tm-peak",
+    "primer-specificity",
+    "qpcr-qc"
+  ],
+  "description": {
+    "biology": "Canonical **RT-qPCR SYBR Green dissociation / melting curve** (`-dF/dT` vs Temperature): a single sharp, tall high-temperature **specific amplicon peak** (`peak-specific`) centered on the amplicon melting temperature (`tm-guide`, `Tm`) verifies primer specificity in contrast to a minor low-temperature **primer-dimer bump** (`peak-dimer`).",
+    "parts": {
+      "plot-axes": "Negative fluorescence derivative `-dF/dT` (y) and temperature (x) axes.",
+      "tm-guide": "Vertical reference guide marking the specific amplicon melting temperature (`Tm`).",
+      "peak-specific": "Sharp, single high-temperature specific PCR amplicon dissociation peak.",
+      "peak-dimer": "Minor low-temperature non-specific primer-dimer reference peak.",
+      "label-tm": "Editable `Tm` melting-temperature notation (`12 px`)."
+    },
+    "scope": "RT-qPCR primer specificity QC emblem; pairs with `qpcr-amplification-curve`, `qpcr-system`, and `pcr-thermal-cycle`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-melt-teal",
+      "name": "Mineral Plate Specific Teal Peak & Minor Dimer Tint",
+      "rationale": "Highlights the specific single amplicon peak in mineral teal (`#c2dbd8`) while keeping the low-temperature primer-dimer reference subtle in pale red tint (`#f5e7e6`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "tm-guide": "#9da3aa",
+        "peak-specific": "#c2dbd8",
+        "peak-dimer": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "qpcr-amplification-curve",
+      "qpcr-system",
+      "pcr-thermal-cycle"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "restriction-digest-ends",
+  "name": "Restriction Enzyme Staggered Sticky-End Cleavage",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "genome-editing"
+  ],
+  "aliases": [
+    "restriction-digest",
+    "sticky-ends",
+    "cohesive-ends",
+    "ecori",
+    "bamhi",
+    "restriction-enzyme",
+    "endonuclease"
+  ],
+  "description": {
+    "biology": "Canonical **Type II restriction endonuclease staggered DNA cleavage** (`EcoRI` / `BamHI` / `HindIII`): asymmetric phosphodiester cuts (`cut-top`, `cut-bottom`) split a palindromic double-stranded DNA duplex into left (`frag-left-*`, `rungs-left`) and right (`frag-right-*`, `rungs-right`) restriction fragments displaying complementary single-stranded **cohesive sticky overhangs** ready for T4 DNA ligation.",
+    "parts": {
+      "frag-left-top": "Upper `5′ → 3′` strand of the left cleaved DNA fragment.",
+      "frag-left-bot": "Lower `3′ → 5′` strand of the left fragment extending into a cohesive overhang.",
+      "rungs-left": "Paired duplex rungs and unpaired overhang base ticks on the left fragment.",
+      "frag-right-top": "Upper `5′ → 3′` strand of the right fragment carrying the complementary `5′` sticky overhang.",
+      "frag-right-bot": "Lower `3′ → 5′` strand of the right cleaved fragment.",
+      "rungs-right": "Paired duplex rungs and unpaired overhang base ticks on the right fragment.",
+      "cut-top": "Upper-strand staggered restriction cleavage indicator.",
+      "cut-bottom": "Lower-strand staggered restriction cleavage indicator.",
+      "label-5p": "Editable `5′` upper-strand polarity marker (`12 px`).",
+      "label-3p": "Editable `3′` upper-strand polarity marker (`12 px`)."
+    },
+    "scope": "Restriction cloning & cohesive-end cleavage module; pairs with `golden-gate-assembly`, `gateway-cloning-vector`, `dna-duplex`, and `plasmid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sticky-ends",
+      "name": "Mineral Plate Blue/Teal Cleaved Duplex & Crimson Cuts",
+      "rationale": "Distinguishes the two cleaved restriction fragments in mineral blue (`#c0cedd`) and mineral teal (`#8db9b3`) with crimson staggered cleavage indicators (`#c8867e`).",
+      "fills": {
+        "frag-left-top": "#c0cedd",
+        "frag-left-bot": "#c0cedd",
+        "rungs-left": "#4b698b",
+        "frag-right-top": "#8db9b3",
+        "frag-right-bot": "#8db9b3",
+        "rungs-right": "#4d8981",
+        "cut-top": "#c8867e",
+        "cut-bottom": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "golden-gate-assembly",
+      "gateway-cloning-vector",
+      "dna-duplex",
+      "plasmid"
+    ]
+  }
+}
