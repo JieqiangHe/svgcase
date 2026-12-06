@@ -335,7 +335,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   fill: currentColor;
 }
 
-/* Compact sliding toggle variant (used for grid density inside center toolbar) */
+/* Compact sliding toggle variant (used for tile repeat selector in inspector) */
 .seg-sm {
   height: 26px;
   border-radius: 6px;
@@ -346,13 +346,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 .seg-sm button {
   height: 20px;
   border-radius: 4px;
-}
-.seg-sm.seg-icon button {
-  width: 24px;
-}
-.seg-sm button svg {
-  width: 12.5px;
-  height: 12.5px;
 }
 
 /* ---------- 3-pane fixed-viewport workbench ---------- */
@@ -564,12 +557,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   border-color: var(--onb);
   color: var(--fg);
 }
-.grid-tools {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
 
 /* Single-row horizontal category strip shown when left sidebar collapses (<= 1040px) */
 .compact-cats {
@@ -637,29 +624,20 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 /* ---------- icon grid ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
-  gap: 10px;
-}
-.grid.compact {
-  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
   gap: 8px;
 }
 .card {
-  padding: 9px;
+  padding: 8px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 9px;
   background: var(--btn);
   box-shadow: inset 0 0 0 1px var(--btnb);
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
   text-align: left;
   cursor: pointer;
-}
-.grid.compact .card {
-  padding: 7px;
-  gap: 5px;
-  border-radius: 8px;
 }
 .card:hover {
   background: var(--btn);
@@ -677,9 +655,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   box-shadow: inset 0 0 0 1px var(--well-line);
   overflow: hidden;
 }
-.grid.compact .card-well {
-  border-radius: 5px;
-}
 .card-well img {
   position: absolute;
   inset: 8%;
@@ -695,11 +670,11 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 .card-well img.loaded { opacity: 1; }
 .card-tile-tag {
   position: absolute;
-  top: 5px;
-  right: 5px;
+  top: 4px;
+  right: 4px;
   z-index: 2;
-  height: 17px;
-  padding: 0 5px;
+  height: 16px;
+  padding: 0 4px;
   border-radius: 4px;
   background: var(--btn);
   box-shadow: inset 0 0 0 1px var(--btnb), var(--sh);
@@ -719,40 +694,18 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.grid.compact .card-tile-tag {
-  top: 4px;
-  right: 4px;
-  height: 15px;
-  padding: 0 3.5px;
-}
-.grid.compact .card-tile-tag span { display: none; }
 .card-meta {
   padding: 0 2px 1px;
   min-width: 0;
 }
 .card-name {
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 500;
-  line-height: 1.32;
+  line-height: 1.28;
   color: var(--fg);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-.grid.compact .card-name {
-  font-size: 11px;
-  line-height: 1.25;
-}
-.card-id {
-  margin-top: 1px;
-  font: 10.5px/1.3 var(--font-mono);
-  color: var(--t3);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.grid.compact .card-id {
-  display: none;
 }
 .card-match {
   margin-top: 3px;
@@ -766,10 +719,10 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   align-items: center;
   max-width: 100%;
   min-width: 0;
-  height: 17px;
-  padding: 0 5px;
+  height: 16px;
+  padding: 0 4.5px;
   border-radius: 4px;
-  font: 500 10px/1 var(--font-mono);
+  font: 500 9.5px/1 var(--font-mono);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -788,14 +741,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   flex: none;
   font: 500 9.5px/1 var(--font-mono);
   color: var(--t3);
-}
-.grid.compact .card-match {
-  margin-top: 2px;
-}
-.grid.compact .card-match-pill {
-  height: 15px;
-  padding: 0 4px;
-  font-size: 9.5px;
 }
 
 .empty-state {
@@ -877,11 +822,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 .page-status {
   font-size: 11.5px;
   color: var(--t3);
-  font-variant-numeric: tabular-nums;
-}
-#pageSizeSeg button {
-  padding: 0 7px;
-  font: 500 11px/1 var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
 .inline-footer {
@@ -1485,8 +1425,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   .seg.seg-icon button { width: 26px; padding: 0; }
   .seg-single { margin-left: auto; }
   .seg-single .gh-link { width: 26px; }
-  .grid { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); }
-  .grid.compact { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
   .back-top { right: 14px; bottom: 14px; }
 }
 </style>
@@ -1568,23 +1507,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
           <span id="gridTitle" class="grid-title">All elements</span>
           <span id="gridCount" class="grid-count"></span>
           <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
-        </div>
-        <div class="grid-tools">
-          <div id="pageSizeSeg" class="seg seg-sm" role="group" aria-label="Items per page" title="Elements per page">
-            <span class="seg-thumb" aria-hidden="true"></span>
-            <button type="button" data-size="24" class="on" aria-pressed="true" title="24 elements per page">24</button>
-            <button type="button" data-size="36" aria-pressed="false" title="36 elements per page">36</button>
-            <button type="button" data-size="48" aria-pressed="false" title="48 elements per page">48</button>
-          </div>
-          <div id="densitySeg" class="seg seg-sm seg-icon" role="group" aria-label="Grid density">
-            <span class="seg-thumb" aria-hidden="true"></span>
-            <button id="densStandard" type="button" class="on" aria-pressed="true" title="Standard grid view" aria-label="Standard grid view">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1"/><rect x="9" y="2.2" width="4.8" height="4.8" rx="1"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1"/><rect x="9" y="9" width="4.8" height="4.8" rx="1"/></svg>
-            </button>
-            <button id="densCompact" type="button" aria-pressed="false" title="Compact grid view" aria-label="Compact grid view">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="2" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="2" width="2.8" height="2.8" rx=".6"/><rect x="2" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="6.6" width="2.8" height="2.8" rx=".6"/><rect x="2" y="11.2" width="2.8" height="2.8" rx=".6"/><rect x="6.6" y="11.2" width="2.8" height="2.8" rx=".6"/><rect x="11.2" y="11.2" width="2.8" height="2.8" rx=".6"/></svg>
-            </button>
-          </div>
         </div>
       </div>
 
@@ -1711,7 +1633,7 @@ const ACRONYMS = new Set(['dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trn
 const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon', 'text']);
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
 const LEAF_SHAPES = new Set(['path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'text']);
-const PAGE_SIZES = [24, 36, 48];
+const PAGE_SIZE = 24;
 const CATEGORY_ORDER = [
   'plants-crops',
   'plant-anatomy',
@@ -1746,19 +1668,6 @@ const $ = id => document.getElementById(id);
 const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SD = matchMedia('(prefers-color-scheme: dark)');
 
-function savedDensity() {
-  try { return localStorage.scDensity === 'compact' ? 'compact' : 'standard'; } catch (_) { return 'standard'; }
-}
-
-function savedPageSize() {
-  try {
-    const n = Number(localStorage.scPageSize);
-    return PAGE_SIZES.includes(n) ? n : 24;
-  } catch (_) {
-    return 24;
-  }
-}
-
 function savedSidebarCollapsed() {
   try { return localStorage.scSidebarCollapsed === '1'; } catch (_) { return false; }
 }
@@ -1779,8 +1688,6 @@ const state = {
   edition: 'gray',         // 'gray' | 'color'
   category: 'all',
   query: '',
-  density: savedDensity(), // 'standard' | 'compact'
-  pageSize: savedPageSize(),
   sidebarCollapsed: savedSidebarCollapsed(),
   page: 1,
   filtered: [],
@@ -1862,8 +1769,6 @@ function positionThumb(seg, animate = true) {
 function syncSegThumbs(animate = false) {
   positionThumb($('editionSeg'), animate);
   positionThumb($('themeSeg'), animate);
-  positionThumb($('pageSizeSeg'), animate);
-  positionThumb($('densitySeg'), animate);
   if (!$('tileBar').hidden) positionThumb($('tileSeg'), animate);
 }
 
@@ -2909,7 +2814,7 @@ function updateGridHeader() {
 }
 
 function totalPages() {
-  return Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
+  return Math.max(1, Math.ceil(state.filtered.length / PAGE_SIZE));
 }
 
 function buildPageNumbers(current, total) {
@@ -2939,8 +2844,8 @@ function renderPager() {
     return;
   }
 
-  const start = (state.page - 1) * state.pageSize + 1;
-  const end = Math.min(total, state.page * state.pageSize);
+  const start = (state.page - 1) * PAGE_SIZE + 1;
+  const end = Math.min(total, state.page * PAGE_SIZE);
   if (pages <= 1) {
     nav.hidden = true;
     statusEl.textContent = total === state.manifest.length
@@ -2995,7 +2900,7 @@ function createCardEl(item) {
   btn.className = 'card' + (state.selectedId === item.id ? ' on' : '');
   btn.dataset.iconId = item.id;
   const tileBadge = item.tiling
-    ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg><span>Tile</span></span>`
+    ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg></span>`
     : '';
   let matchBadge = '';
   const match = state.query.trim() ? state.matchById.get(item.id) : null;
@@ -3017,8 +2922,7 @@ function createCardEl(item) {
   btn.innerHTML = `
     <div class="card-well">${tileBadge}<img alt="${escHtml(item.name)}" decoding="async"></div>
     <div class="card-meta">
-      <div class="card-name" title="${escHtml(item.name)}">${escHtml(item.name)}</div>
-      <div class="card-id">${escHtml(item.id)}</div>
+      <div class="card-name" title="${escHtml(item.name)} (${escHtml(item.id)})">${escHtml(item.name)}</div>
       ${matchBadge}
     </div>
   `;
@@ -3050,8 +2954,8 @@ function renderCurrentPage(resetScroll = false) {
     return;
   }
 
-  const start = (state.page - 1) * state.pageSize;
-  const slice = state.filtered.slice(start, start + state.pageSize);
+  const start = (state.page - 1) * PAGE_SIZE;
+  const slice = state.filtered.slice(start, start + PAGE_SIZE);
   const frag = document.createDocumentFragment();
   const imgsToObserve = [];
 
@@ -3076,7 +2980,7 @@ function ensureIconVisiblePage(iconId) {
   if (!iconId) return;
   const idx = state.filtered.findIndex(item => item.id === iconId);
   if (idx < 0) return;
-  const targetPage = Math.floor(idx / state.pageSize) + 1;
+  const targetPage = Math.floor(idx / PAGE_SIZE) + 1;
   if (targetPage !== state.page) {
     state.page = targetPage;
     renderCurrentPage(true);
@@ -3465,38 +3369,6 @@ function setEdition(ed) {
   if (state.selectedId) selectIcon(state.selectedId);
 }
 
-function setDensity(dens, animate = true) {
-  const next = dens === 'compact' ? 'compact' : 'standard';
-  state.density = next;
-  $('iconGrid').classList.toggle('compact', next === 'compact');
-  $('densStandard').classList.toggle('on', next === 'standard');
-  $('densCompact').classList.toggle('on', next === 'compact');
-  $('densStandard').setAttribute('aria-pressed', String(next === 'standard'));
-  $('densCompact').setAttribute('aria-pressed', String(next === 'compact'));
-  positionThumb($('densitySeg'), animate);
-  try { localStorage.scDensity = next; } catch (_) {}
-  updateBackTop();
-}
-
-function setPageSize(size, animate = true, rerender = true) {
-  const next = PAGE_SIZES.includes(Number(size)) ? Number(size) : 24;
-  const changed = state.pageSize !== next;
-  const prevFirstIdx = (state.page - 1) * state.pageSize;
-  state.pageSize = next;
-  const seg = $('pageSizeSeg');
-  seg.querySelectorAll('button[data-size]').forEach(btn => {
-    const on = Number(btn.dataset.size) === next;
-    btn.classList.toggle('on', on);
-    btn.setAttribute('aria-pressed', String(on));
-  });
-  positionThumb(seg, animate);
-  try { localStorage.scPageSize = String(next); } catch (_) {}
-  if (rerender && changed) {
-    state.page = Math.floor(prevFirstIdx / next) + 1;
-    renderCurrentPage(true);
-  }
-}
-
 function updateBackTop() {
   const pane = $('catalogPane');
   $('btnBackTop').hidden = pane.scrollTop < 360;
@@ -3517,7 +3389,7 @@ function resetFilters() {
 function stepSelection(delta, byRow = false) {
   if (!state.filtered.length) return;
   let globalIdx = state.filtered.findIndex(item => item.id === state.selectedId);
-  if (globalIdx < 0) globalIdx = (state.page - 1) * state.pageSize;
+  if (globalIdx < 0) globalIdx = (state.page - 1) * PAGE_SIZE;
 
   let step = delta;
   if (byRow) {
@@ -3533,7 +3405,7 @@ function stepSelection(delta, byRow = false) {
   const nextGlobal = Math.max(0, Math.min(state.filtered.length - 1, globalIdx + step));
   if (nextGlobal === globalIdx && state.selectedId) return;
   const targetItem = state.filtered[nextGlobal];
-  const targetPage = Math.floor(nextGlobal / state.pageSize) + 1;
+  const targetPage = Math.floor(nextGlobal / PAGE_SIZE) + 1;
   if (targetPage !== state.page) {
     state.page = targetPage;
     renderCurrentPage(true);
@@ -3627,8 +3499,6 @@ function setSidebarCollapsed(collapsed) {
 // ---------- init ----------
 async function init() {
   applyTheme(document.documentElement.dataset.theme === 'dark', false);
-  setDensity(state.density, false);
-  setPageSize(state.pageSize, false, false);
   setSidebarCollapsed(state.sidebarCollapsed);
   positionThumb($('editionSeg'), false);
   addEventListener('resize', () => {
@@ -3645,11 +3515,6 @@ async function init() {
   $('themeDark').onclick = () => setTheme(true);
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
-  $('densStandard').onclick = () => setDensity('standard', true);
-  $('densCompact').onclick = () => setDensity('compact', true);
-  $('pageSizeSeg').querySelectorAll('button[data-size]').forEach(btn => {
-    btn.onclick = () => setPageSize(Number(btn.dataset.size), true, true);
-  });
   $('btnToggleSidebar').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
   $('btnClearFilters').onclick = resetFilters;
   $('btnCopy').onclick = copyCurrentSvg;
