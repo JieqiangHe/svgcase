@@ -16,14 +16,15 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   | `icons/{id}.svg` | canonical **Mineral Plate · Mono** source |
   | `icons-color/{id}.svg` | auto-generated **Mineral Plate · Color** edition |
   | `meta/{id}.json` | per-icon metadata |
-  | `manifest.json` | auto-generated search index |
+  | `manifest.json` | auto-generated lightweight catalog index |
+  | `search-index.json` | auto-generated full-text part + biology search index |
   | `index.html` | zero-build static catalog |
   | `scripts/sync_repo.py` | sync + validation |
   | `skills/svgcase-mineral-plate/` | portable design skill: `SKILL.md`, `DESIGN.md`, `PROMPT.md` |
   | `logo/` | brand marks |
 
-- **Single source of truth**: edit only `icons/*.svg` and `meta/*.json`. Never hand-edit `icons-color/*.svg` or `manifest.json`; `scripts/sync_repo.py --sync` regenerates both from the grayscale artwork plus `palettes[0]`.
-- **Preview the catalog**: `index.html` fetches `manifest.json`, `meta/*.json`, and `icons/*.svg`, so `file://` fails in Chromium (CORS). Serve the repo root and open `http://127.0.0.1:8765/index.html`:
+- **Single source of truth**: edit only `icons/*.svg` and `meta/*.json`. Never hand-edit `icons-color/*.svg`, `manifest.json`, or `search-index.json`; `scripts/sync_repo.py --sync` regenerates all three from the grayscale artwork plus `meta/`.
+- **Preview the catalog**: `index.html` fetches `manifest.json`, `search-index.json`, `meta/*.json`, and `icons/*.svg`, so `file://` fails in Chromium (CORS). Serve the repo root and open `http://127.0.0.1:8765/index.html`:
 
   ```bash
   python -m http.server 8765 --bind 127.0.0.1
@@ -31,7 +32,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
   The catalog UI is English-only, with a warm paper Light/Dark theme matching `ocrp`. Features:
 
-  - search by id / name / category / alias / `tileable` (`/` or `F`);
+  - tiered part-aware search across id / name / category / alias / `tileable` / `#part` ids & descriptions / biology / scope / palettes (`/` or `F`), with client-side Chinese→English bio term expansion, matched-part card badges, and automatic SVG + parts-list spotlighting;
   - kind and category filters;
   - Grayscale / Color toggle (`G`);
   - Copy SVG (`C`) and download `.svg` (`D`);
@@ -45,7 +46,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   1. Draw `icons/{id}.svg` following `DESIGN.md`. Write `meta/{id}.json` in English. Every `description.parts` key and every `palettes[].fills` key must match an existing SVG `#id`.
   2. Regenerate: `python scripts/sync_repo.py --sync`.
   3. Validate: `python scripts/sync_repo.py` (details below). Add `--no-browser` to skip the bbox check.
-  4. Commit `icons/`, `meta/`, `icons-color/`, and `manifest.json` together in one change. Remove `scripts/__pycache__/`. Never commit raster previews or scratch scripts.
+  4. Commit `icons/`, `meta/`, `icons-color/`, `manifest.json`, and `search-index.json` together in one change. Remove `scripts/__pycache__/`. Never commit raster previews or scratch scripts.
 - **Use in figures**: `icons/` and `icons-color/` share identical `#id` hierarchies. Paste or drag them into svguest, Illustrator, Figma, Inkscape, or PowerPoint and recolor parts individually. Port-locked families snap together:
   - genomic tracks (`promoter`, `exon`, `intron`, `cds-arrow`, `terminator`);
   - tileable `soil-*` / abiotic-stress `plant-*` strips.
@@ -74,6 +75,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - `relations`: list-valued keys `pairsWith`, `formsComplexes`, `components`, `matchedViews`, `attachesTo`, `acceptsMarks`, `docksInto`. Optional `anchorPort` is an object `{ "id": "<svg-id>", "x": <int>, "y": <int> }`, never a plain string.
   - `tiling`: `{ "axis": "x" | "y", "step": 216, "span": [20, 236] }`.
 - **`manifest.json`**: `{ "id", "name", "kind", "categories", "aliases", "tiling"? }`, synchronized from `meta/`.
+- **`search-index.json`**: compact `{ "<id>": { "p": { "<part-id>": "<desc>" }, "b": "<biology>", "s": "<scope>", "l": ["<palette-name>"] } }`, synchronized from `meta/` for part-aware catalog search.
 - **Ids**: every `id` (file stem and root `<g id>`) is globally unique and matches `^[a-z][a-z0-9]*(-[a-z0-9]+)*$`, using 1–4 tokens with no numeric prefix.
   - Use singular nouns unless the concept is inherently plural (`paired-end-reads`, `homologous-chromosomes`).
   - Never create separate files for rotation or mirroring.
@@ -115,7 +117,7 @@ The Mineral Plate language was finalized after most icons were drawn. Until migr
 - `python scripts/sync_repo.py --sync && python scripts/sync_repo.py` checks:
   - XML well-formedness, the verbatim style block, and the id regex;
   - integer geometry and English-only metadata;
-  - `icons/ ↔ meta/ ↔ manifest.json ↔ icons-color/` consistency;
+  - `icons/ ↔ meta/ ↔ manifest.json ↔ search-index.json ↔ icons-color/` consistency;
   - palette hex values, `parts` / `fills` ↔ `#id` correspondence, relation targets, and `tiling` metadata;
   - with Playwright + Chromium, root `getBBox()` within `[18, 238]`.
 - **Previews**: render `256×256` and `64×64` previews, plus `Δx = 216` multi-tile strips for tileable icons, in scratch space. Run the `DESIGN.md` §13 checklist. Check for:

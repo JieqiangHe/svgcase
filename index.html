@@ -213,7 +213,7 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   pointer-events: none;
 }
 .search-input {
-  width: 168px;
+  width: 204px;
   height: 30px;
   padding: 0 28px 0 27px;
   border-radius: 7px;
@@ -734,6 +734,49 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
 .grid.compact .card-id {
   display: none;
 }
+.card-match {
+  margin-top: 3px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.card-match-pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-width: 0;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 4px;
+  font: 500 10px/1 var(--font-mono);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-match-pill.part {
+  background: var(--on);
+  box-shadow: inset 0 0 0 1px var(--onb);
+  color: var(--onb);
+}
+.card-match-pill.meta {
+  background: var(--bar);
+  box-shadow: inset 0 0 0 1px var(--line);
+  color: var(--h4);
+}
+.card-match-more {
+  flex: none;
+  font: 500 9.5px/1 var(--font-mono);
+  color: var(--t3);
+}
+.grid.compact .card-match {
+  margin-top: 2px;
+}
+.grid.compact .card-match-pill {
+  height: 15px;
+  padding: 0 4px;
+  font-size: 9.5px;
+}
 
 .empty-state {
   grid-column: 1 / -1;
@@ -1216,10 +1259,18 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   box-shadow: inset 0 0 0 1px var(--onb);
   color: var(--fg);
 }
+.part-row.match {
+  background: var(--on);
+  box-shadow: inset 2.5px 0 0 0 var(--onb), inset 0 0 0 1px var(--onb);
+  color: var(--fg);
+}
 .part-id {
   font: 600 11px/1.3 var(--font-mono);
   color: var(--fg);
   margin-right: 6px;
+}
+.part-row.match .part-id {
+  color: var(--onb);
 }
 
 /* Biology & Scope */
@@ -1435,7 +1486,7 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
 
         <div class="search-wrap">
           <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="m10.3 10.3 3.2 3.2"/></svg>
-          <input id="searchInput" type="text" class="search-input" placeholder="Search icons…" autocomplete="off" spellcheck="false" aria-label="Search icons">
+          <input id="searchInput" type="text" class="search-input" placeholder="Search icons, parts…" autocomplete="off" spellcheck="false" aria-label="Search icons, parts, and biology">
           <kbd id="searchKbd" class="search-kbd">/</kbd>
           <button id="searchClear" type="button" class="search-clear" title="Clear search (Esc)" aria-label="Clear search" hidden>×</button>
         </div>
@@ -1628,6 +1679,10 @@ function savedDensity() {
 const state = {
   manifest: [],
   byId: new Map(),
+  searchIndex: null,
+  searchDocs: [],
+  matchById: new Map(),
+  spotlightActive: false,
   categoryOrder: [],
   metaCache: new Map(),
   grayCache: new Map(),
@@ -2085,24 +2140,500 @@ function composeTiledSvg(singleSvgText, tiling, count) {
   return new XMLSerializer().serializeToString(root) + '\n';
 }
 
+// ---------- part-aware full-text search, relevance ranking & ZH→EN bio glossary ----------
+const BIO_LEMMA = {
+  mitochondria: 'mitochondrion', stomata: 'stoma', cristae: 'crista', grana: 'granum',
+  nuclei: 'nucleus', nucleoli: 'nucleolus', plasmodesmata: 'plasmodesma',
+  lamellae: 'lamella', papillae: 'papilla', helices: 'helix', matrices: 'matrix',
+  apices: 'apex', leaves: 'leaf', ovaries: 'ovary', cortices: 'cortex',
+  calyces: 'calyx', hyphae: 'hypha', bacteria: 'bacterium', fungi: 'fungus',
+  funiculi: 'funiculus', flagella: 'flagellum', cilia: 'cilium', radii: 'radius',
+  peds: 'ped', spores: 'spore', grafting: 'graft', grafted: 'graft',
+  chlorotic: 'chlorosis', necrotic: 'necrosis', wilting: 'wilted',
+  chilled: 'chilling', frozen: 'freezing', salinity: 'saline', alkalinity: 'alkali',
+  methylated: 'methyl', methylation: 'methyl', acetylated: 'acetyl', acetylation: 'acetyl',
+  phosphorylated: 'phospho', phosphorylation: 'phospho',
+  ubiquitination: 'ubiquitin', ubiquitinated: 'ubiquitin'
+};
+
+const NEG_SCOPE_RE = /\b(pairs?\s+(?:directly\s+)?with|reserved\s+for|provided\s+as\s+separate|separate\s+icons?|companion\s+icons?|contrast\s+with|distinguish(?:ing)?\b|rather\s+than|excluded|omitted|not\s+included|synthesized\s+by|consumed\s+by|donates)\b/i;
+
+const ZH_STOP = new Set(['的', '和', '与', '及', '中', '里', '内', '上', '下', '图', '图标', '元素', '示意', '模型', '结构']);
+
+const ZH_TERMS = {
+  '植物解剖': ['plant-anatomy'], '植物细胞': ['plant-cells'], '植物互作': ['plant-interactors'],
+  '非生物胁迫': ['abiotic-stress'], '表观遗传': ['epigenetics'], '表观': ['epigenetics'],
+  '核酸': ['nucleic-acids'], '染色质': ['chromatin'], '基因编辑': ['genome-editing'],
+  '基因组轨道': ['genomic-tracks'], '实验器材': ['labware'], '生物信息': ['bioinformatics'],
+  '生信': ['bioinformatics'], '转录': ['transcription'], '翻译': ['translation'],
+  '代谢': ['metabolism'], '拼接': ['tileable'], '平铺': ['tileable'], '无缝': ['tileable'],
+  '横切': ['cross-section', 'cross section'], '纵切': ['longitudinal'], '剖面': ['section', 'cutaway'],
+  '切片': ['section'], '整体': ['whole'],
+
+  '叶绿体': ['chloroplast'], '线粒体': ['mitochondrion'], '细胞核': ['nucleus'],
+  '核仁': ['nucleolus'], '核孔': ['nuclear pore'], '核膜': ['nuclear envelope'],
+  '内质网': ['endoplasmic-reticulum', 'endoplasmic reticulum', 'er'],
+  '高尔基体': ['golgi'], '液泡': ['vacuole'], '液泡膜': ['tonoplast'],
+  '胞间连丝': ['plasmodesma'], '质壁分离': ['plasmolysis'], '质膜': ['plasma membrane'],
+  '细胞膜': ['membrane', 'plasma membrane'], '细胞壁': ['cell wall'], '脂双层': ['membrane-bilayer', 'bilayer'],
+  '微管': ['microtubule'], '微管蛋白': ['tubulin'], '细胞': ['cell'],
+  '类囊体': ['thylakoid'], '基粒': ['granum', 'grana'], '基质': ['stroma', 'matrix'],
+  '质体小球': ['plastoglobule'], '线粒体嵴': ['crista'], '嵴': ['crista'],
+  '冰晶': ['ice-crystal', 'ice'], '结冰': ['freezing', 'ice'],
+
+  '双螺旋': ['dna-b-helix', 'helix'], '双链': ['duplex'], '单链': ['single-strand'],
+  '环状': ['circrna', 'plasmid'], '质粒': ['plasmid'], '核小体': ['nucleosome'],
+  '组蛋白': ['histone'], '连接组蛋白': ['h1'], '染色质重塑': ['chromatin-remodeler', 'remodeler'],
+  '异染色质': ['chromatin-closed'], '常染色质': ['chromatin-open'], '无核小体区': ['nfr'],
+  '碱基对': ['base-pair'], '碱基': ['base'], '腺嘌呤': ['adenine'], '胞嘧啶': ['cytosine'],
+  '鸟嘌呤': ['guanine'], '胸腺嘧啶': ['thymine'], '尿嘧啶': ['uracil'],
+  '嘌呤': ['purine'], '嘧啶': ['pyrimidine'], '假尿苷': ['pseudouridine'], '肌苷': ['inosine'],
+  '甲基转移酶': ['methyltransferase'], '甲基化': ['methylation', 'methyl', '5mc', 'm6a'],
+  '去甲基化': ['eraser', 'demethylase'], '甲基': ['methyl', 'me'],
+  '乙酰化': ['acetylation', 'acetyl', 'ac'], '磷酸化': ['phosphorylation', 'phospho'],
+  '泛素化': ['ubiquitin', 'polyub'], '泛素': ['ubiquitin', 'polyub'],
+  '糖基化': ['glycan', 'glcnac'], '棕榈酰化': ['palmitoylation'], '异戊二烯化': ['prenylation'],
+  '亚硝基化': ['nitrosylation'], '二硫键': ['disulfide'], '巴豆酰化': ['crotonyl'],
+  '乳酸化': ['lactyl'], '琥珀酰化': ['succinyl'], '瓜氨酸化': ['citrulline'],
+  '修饰': ['modification', 'mark', 'ptm'], '标记': ['mark'],
+  '读码器': ['reader'], '写码器': ['writer'], '擦除器': ['eraser'],
+  '加帽': ['m7g', 'cap'], '帽子': ['cap'], '多聚腺苷酸': ['poly-a', 'polya'],
+
+  '启动子': ['promoter'], '增强子': ['enhancer'], '外显子': ['exon'], '内含子': ['intron'],
+  '终止子': ['terminator'], '编码区': ['cds'], '转录因子': ['transcription-factor', 'transcription factor'],
+  '中介体': ['mediator'], '聚合酶': ['polymerase', 'pol'], '解旋酶': ['helicase'],
+  '核糖体': ['ribosome'], '剪接体': ['spliceosome'], '剪接': ['splice', 'spliceosome'],
+  '蛋白酶体': ['proteasome'], '滑动钳': ['pcna', 'clamp'], '抗病小体': ['resistosome', 'nlr'],
+  '受体激酶': ['receptor-kinase', 'lrr'], '受体': ['receptor'], '激酶': ['kinase'],
+  '单碱基编辑': ['base-editor'], '先导编辑': ['prime-editor'], '引导编辑': ['prime-editor'],
+  '切割': ['cleavage', 'cut'], '切口': ['nick', 'cleavage'], '酶': ['enzyme', 'synthase', 'polymerase', 'transferase'],
+  '合酶': ['synthase'], '蛋白': ['protein'], '亚基': ['subunit'], '结构域': ['domain'],
+  '活性氧': ['ros'], '双端测序': ['paired-end-reads'],
+
+  '植物激素': ['hormone', 'auxin', 'abscisic', 'gibberellin', 'cytokinin', 'ethylene', 'jasmonic', 'salicylic', 'brassinolide', 'strigol'],
+  '激素': ['hormone', 'auxin', 'abscisic', 'gibberellin', 'cytokinin', 'ethylene', 'jasmonic', 'salicylic', 'brassinolide', 'strigol'],
+  '生长素': ['auxin', 'iaa'], '脱落酸': ['abscisic', 'aba'], '赤霉素': ['gibberellin', 'ga3'],
+  '细胞分裂素': ['cytokinin'], '乙烯': ['ethylene'], '茉莉酸': ['jasmonic', 'jasmonoyl'],
+  '水杨酸': ['salicylic'], '油菜素内酯': ['brassinolide'], '独脚金内酯': ['strigol'],
+  '褪黑素': ['melatonin'],
+
+  '维管束': ['vascular-bundle', 'vascular'], '维管': ['vascular'],
+  '木质部': ['xylem'], '韧皮部': ['phloem'], '形成层': ['cambium'],
+  '表皮': ['epidermis', 'epidermal'], '内皮层': ['endodermis'], '皮层': ['cortex'],
+  '中柱鞘': ['pericycle'], '中柱': ['stele'], '凯氏带': ['casparian'],
+  '角质层': ['cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
+  '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔': ['stoma'],
+  '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
+  '叶片': ['leaf'], '叶子': ['leaf'], '叶': ['leaf'],
+  '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['lateral'], '根毛': ['root-hair', 'root hair'],
+  '根冠': ['root-cap', 'root cap'], '根尖': ['root-tip', 'root tip'], '根瘤': ['nodule'],
+  '根系': ['root'], '根': ['root'], '分生组织': ['meristem'], '茎尖': ['shoot-apex', 'shoot apex'],
+  '茎': ['stem'], '幼苗': ['seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
+  '花序': ['floral', 'flower'], '花程式': ['floral-diagram'], '花图式': ['floral-diagram'],
+  '花药': ['anther'], '花丝': ['filament'], '雄蕊': ['stamen'], '雌蕊': ['pistil'],
+  '柱头': ['stigma'], '花柱': ['style'], '子房': ['ovary'], '胚珠': ['ovule'],
+  '胚囊': ['embryo-sac', 'embryo sac'], '珠柄': ['funiculus'], '种脐': ['hilum'],
+  '胎座': ['placenta'], '心皮': ['carpel'], '花瓣': ['petal'], '萼片': ['sepal', 'calyx'],
+  '花萼': ['calyx', 'sepal'], '花托': ['receptacle'], '花梗': ['pedicel'], '花粉': ['pollen'],
+  '花': ['flower', 'floral'],
+  '外果皮': ['exocarp'], '中果皮': ['mesocarp'], '内果皮': ['endocarp'], '果皮': ['pericarp', 'exocarp', 'mesocarp', 'endocarp'],
+  '果肉': ['mesocarp', 'flesh', 'pulp'], '假种皮': ['aril'], '果核': ['endocarp', 'pit'],
+  '角果': ['silique'], '豆荚': ['pod'], '颖果': ['caryopsis'], '蒴果': ['capsule'],
+  '棉铃': ['cotton-boll', 'boll'], '棉纤维': ['cotton-ovule-fiber', 'fiber'],
+  '种皮': ['seed-coat', 'seed coat', 'testa'], '胚乳': ['endosperm'], '子叶': ['cotyledon'],
+  '胚根': ['radicle'], '胚': ['embryo'], '种子': ['seed'], '果实': ['fruit'], '块茎': ['tuber'],
+  '双子叶': ['dicot'], '单子叶': ['monocot'], '农杆菌': ['agrobacterium'],
+
+  '嫁接': ['graft'], '接穗': ['scion'], '砧木': ['rootstock', 'stock'], '愈伤组织': ['callus'],
+  '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['whip-tongue'],
+  '芽接': ['budding'], '贴接': ['splice'],
+
+  '拟南芥': ['arabidopsis'], '水稻': ['rice'], '小麦': ['wheat'], '玉米': ['maize'],
+  '番茄': ['tomato'], '西红柿': ['tomato'], '大豆': ['soybean'], '黄豆': ['soybean'],
+  '油菜': ['rapeseed'], '棉花': ['cotton'], '本氏烟': ['nicotiana', 'benthamiana'], '烟草': ['nicotiana', 'benthamiana'],
+  '马铃薯': ['potato'], '土豆': ['potato'], '洋葱': ['onion'], '胡萝卜': ['carrot'],
+  '黄瓜': ['cucumber'], '辣椒': ['pepper'], '苹果': ['apple'], '梨': ['pear'], '桃子': ['peach'], '桃': ['peach'],
+  '樱桃': ['cherry'], '葡萄': ['grape'], '草莓': ['strawberry'], '西瓜': ['watermelon'],
+  '香蕉': ['banana'], '柑橘': ['citrus'], '橘子': ['citrus'], '橙子': ['citrus'],
+  '芒果': ['mango'], '荔枝': ['lychee'], '菠萝': ['pineapple'], '凤梨': ['pineapple'],
+  '咖啡': ['coffee'], '茶树': ['tea'], '茶叶': ['tea'], '茶': ['tea'], '植物': ['plant'],
+
+  '盐碱': ['saline-alkali'], '盐胁迫': ['salt', 'saline'], '碱胁迫': ['alkali', 'alkaline'],
+  '盐害': ['salt', 'saline'], '碱害': ['alkali', 'alkaline'], '干旱': ['drought'],
+  '冷害': ['chilling'], '低温': ['chilling'], '冻害': ['freezing'], '胁迫': ['stress'],
+  '失绿': ['chlorosis'], '黄化': ['chlorosis'], '坏死': ['necrosis'], '萎蔫': ['wilted', 'drought'],
+  '土壤': ['soil'], '土': ['soil'], '团聚体': ['ped'], '盐结皮': ['halite', 'crust'], '裂隙': ['cracked', 'fissure'],
+
+  '离心机': ['microcentrifuge'], '离心管': ['centrifuge-tube', 'microcentrifuge-tube'],
+  '转子': ['rotor'], '移液器': ['pipette', 'micropipette'], '移液枪': ['pipette', 'micropipette'],
+  '多道移液器': ['multichannel-pipette'], '排枪': ['multichannel-pipette'],
+  '枪头盒': ['pipette-tip-box'], '枪头': ['pipette-tip'], '吸头': ['pipette-tip'],
+  '孔板': ['microplate-96well', 'plate'], '酶标板': ['microplate-96well'],
+  '离心柱': ['spin-column'], '纯化柱': ['spin-column'], '八连管': ['pcr-tube-strip'],
+  '培养皿': ['petri-dish', 'petri'], '组培瓶': ['culture-jar'], '烧杯': ['beaker'],
+  '三角瓶': ['flask-erlenmeyer', 'flask'], '锥形瓶': ['flask-erlenmeyer', 'flask'],
+  '试剂瓶': ['reagent-bottle'], '注射器': ['syringe'], '针筒': ['syringe'],
+  '镊子': ['forceps', 'tweezers'], '手术刀': ['scalpel'], '研钵': ['mortar', 'pestle'],
+  '载玻片': ['microscope-slide', 'slide'], '显微镜': ['microscope'], '天平': ['analytical-balance', 'balance'],
+  '摇床': ['shaker'], '灭菌锅': ['autoclave'], '高压灭菌': ['autoclave'],
+  '超净台': ['laminar-flow-hood', 'laminar'], '超净工作台': ['laminar-flow-hood'],
+  '培养箱': ['growth-chamber'], '超低温冰箱': ['freezer-ultra-low'], '冰箱': ['freezer'],
+  '液氮罐': ['liquid-nitrogen-dewar', 'dewar'], '液氮': ['liquid-nitrogen-dewar'],
+  '研磨仪': ['bead-mill-homogenizer', 'homogenizer'], '电泳槽': ['electrophoresis-tank'],
+  '电泳': ['electrophoresis', 'agarose'], '琼脂糖': ['agarose'], '凝胶': ['gel'],
+  '基因枪': ['gene-gun'], '酶标仪': ['plate-reader'], '测序仪': ['sequencer'], '测序': ['sequencer', 'reads'],
+  '纳米孔': ['nanopore'], '质谱': ['lc-ms-system', 'lc-ms'], '光合仪': ['photosynthesis-meter'],
+  '荧光定量': ['qpcr-system', 'qpcr'], '热循环仪': ['thermal-cycler'],
+  '育苗盘': ['seedling-tray-plug'], '穴盘': ['seedling-tray-plug'], '花盆': ['pot-nursery', 'pot'],
+  '弯月面': ['meniscus'], '液面': ['meniscus'], '管': ['tube'], '瓶': ['bottle', 'flask', 'jar']
+};
+const ZH_KEYS = Object.keys(ZH_TERMS).sort((a, b) => b.length - a.length);
+
+function normSearchText(s) {
+  return String(s || '')
+    .toLowerCase()
+    .replace(/[′’'`]/g, "'")
+    .replace(/[–—]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function stemSearchToken(tok) {
+  const out = [tok];
+  if (BIO_LEMMA[tok]) out.push(BIO_LEMMA[tok]);
+  if (tok.length >= 5 && tok.endsWith('ies')) out.push(tok.slice(0, -3) + 'y');
+  else if (tok.length >= 4 && tok.endsWith('s') && !tok.endsWith('ss') && !tok.endsWith('us') && !tok.endsWith('is')) {
+    out.push(tok.slice(0, -1));
+  }
+  if (tok === "5'") out.push('5p');
+  if (tok === "3'") out.push('3p');
+  if (tok === '5p') out.push("5'");
+  if (tok === '3p') out.push("3'");
+  return out;
+}
+
+function tokenizeSearchSet(s) {
+  const clean = normSearchText(s);
+  const set = new Set();
+  if (!clean) return set;
+  for (const chunk of clean.split(/[^a-z0-9'+°-]+/).filter(Boolean)) {
+    for (const st of stemSearchToken(chunk)) set.add(st);
+    if (chunk.includes('-')) {
+      const sub = chunk.split('-').filter(Boolean);
+      for (const p of sub) for (const st of stemSearchToken(p)) set.add(st);
+      const col = sub.join('');
+      if (col.length >= 3) for (const st of stemSearchToken(col)) set.add(st);
+    }
+    if (/[+-]$/.test(chunk) && chunk.length >= 2) set.add(chunk.slice(0, -1));
+  }
+  for (const m of clean.matchAll(/[a-z0-9]+\([a-z0-9]+\)[a-z0-9]*/g)) {
+    set.add(m[0].replace(/[()]/g, ''));
+  }
+  return set;
+}
+
+function cleanScopeText(s) {
+  return String(s || '')
+    .split(/(?<=[.;])\s+/)
+    .filter(c => !NEG_SCOPE_RE.test(c))
+    .join(' ');
+}
+
+function buildSearchDocs() {
+  const idxMap = state.searchIndex || {};
+  state.searchDocs = state.manifest.map((item, idxPos) => {
+    const entry = idxMap[item.id] || null;
+    const idStr = normSearchText(item.id);
+    const nameStr = normSearchText(item.name);
+    const mainNameStr = nameStr.split('(')[0].trim();
+    const aliasStrs = (item.aliases || []).map(normSearchText);
+    const idTokSet = tokenizeSearchSet(idStr);
+    const nameTokSet = tokenizeSearchSet(nameStr);
+    const mainTitleSet = new Set([...idTokSet, ...tokenizeSearchSet(mainNameStr)]);
+    const aliasTokSet = new Set();
+    for (const a of aliasStrs) for (const t of tokenizeSearchSet(a)) aliasTokSet.add(t);
+    const catStr = [
+      item.kind || '',
+      ...(item.categories || []),
+      item.tiling ? 'tile tileable seamless repeat' : ''
+    ].join(' ');
+    const catSet = tokenizeSearchSet(catStr);
+
+    const parts = [];
+    if (entry && entry.p) {
+      for (const [pid, desc] of Object.entries(entry.p)) {
+        const idToks = tokenizeSearchSet(pid);
+        const descToks = tokenizeSearchSet(desc);
+        parts.push({
+          id: pid,
+          idLow: pid.toLowerCase(),
+          idFlat: pid.toLowerCase().replace(/-/g, ''),
+          idToks,
+          idTokList: Array.from(idToks),
+          descToks,
+          descTokList: Array.from(descToks)
+        });
+      }
+    }
+    const bioSet = tokenizeSearchSet(entry && entry.b ? entry.b : '');
+    const scopeSet = tokenizeSearchSet(cleanScopeText(entry && entry.s ? entry.s : ''));
+    const palSet = tokenizeSearchSet(entry && entry.l ? entry.l.join(' ') : '');
+
+    return {
+      item,
+      idxPos,
+      idStr,
+      idFlat: idStr.replace(/-/g, ''),
+      nameStr,
+      aliasSet: new Set(aliasStrs),
+      aliasJoined: aliasStrs.join(' '),
+      idTokSet,
+      idTokList: Array.from(idTokSet),
+      nameTokSet,
+      nameTokList: Array.from(nameTokSet),
+      mainTitleSet,
+      aliasTokSet,
+      aliasTokList: Array.from(aliasTokSet),
+      catSet,
+      catList: Array.from(catSet),
+      parts,
+      bioSet,
+      bioList: Array.from(bioSet),
+      scopeSet,
+      scopeList: Array.from(scopeSet),
+      palSet,
+      palList: Array.from(palSet)
+    };
+  });
+}
+
+function parseSearchQuery(raw) {
+  const groups = [];
+  const runs = String(raw || '').trim().match(/[\u3400-\u9fff]+|[^\u3400-\u9fff\s]+/g) || [];
+  for (const run of runs) {
+    if (/^[\u3400-\u9fff]+$/.test(run)) {
+      let i = 0;
+      let literalBuf = '';
+      while (i < run.length) {
+        let hit = null;
+        for (const k of ZH_KEYS) {
+          if (run.startsWith(k, i)) { hit = k; break; }
+        }
+        if (hit) {
+          if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
+          groups.push({ variants: ZH_TERMS[hit], partOnly: false });
+          i += hit.length;
+        } else if (ZH_STOP.has(run[i])) {
+          if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
+          i += 1;
+        } else {
+          literalBuf += run[i];
+          i += 1;
+        }
+      }
+      if (literalBuf) groups.push({ variants: [literalBuf], partOnly: false });
+    } else {
+      const partOnly = run.startsWith('#') && run.length > 1;
+      const body = normSearchText(partOnly ? run.slice(1) : run);
+      if (!body) continue;
+      const vars = new Set(stemSearchToken(body));
+      if (body.includes('-')) {
+        const col = body.replace(/-/g, '');
+        if (col.length >= 3) vars.add(col);
+      }
+      if (/[()]/.test(body)) vars.add(body.replace(/[()]/g, ''));
+      groups.push({ variants: Array.from(vars), partOnly });
+    }
+  }
+  return groups;
+}
+
+function scoreSingleToken(doc, v, partOnly, singleGroup) {
+  let idScore = 0;
+  let mainTitleHit = false;
+  let primary = 0;
+  if (!partOnly) {
+    if (singleGroup && (doc.idStr === v || doc.nameStr === v)) { idScore = 1000; primary = 1000; mainTitleHit = true; }
+    else if (singleGroup && doc.aliasSet.has(v)) { primary = 650; }
+    else if (doc.idTokSet.has(v)) { idScore = 480; primary = 480; mainTitleHit = true; }
+    else if (doc.nameTokSet.has(v)) { primary = 420; mainTitleHit = doc.mainTitleSet.has(v); }
+    else if (doc.aliasTokSet.has(v)) { primary = 300; }
+    else if (v.length >= 2 && doc.idTokList.some(t => t.startsWith(v))) { idScore = 270; primary = 270; mainTitleHit = true; }
+    else if (v.length >= 2 && doc.nameTokList.some(t => t.startsWith(v))) { primary = 240; mainTitleHit = true; }
+    else if (v.length >= 3 && doc.aliasTokList.some(t => t.startsWith(v))) { primary = 210; }
+    else if (doc.catSet.has(v) || (v.length >= 3 && doc.catList.some(t => t.startsWith(v)))) { primary = 190; }
+    else if (v.length >= 4 && (doc.idFlat.includes(v) || doc.nameStr.includes(v) || doc.aliasJoined.includes(v))) { primary = 150; }
+  }
+
+  let bestPart = 0;
+  let bestPartIdHit = 0;
+  const partHits = new Map();
+  for (const p of doc.parts) {
+    let ps = 0;
+    if (p.idLow === v) ps = 150;
+    else if (p.idToks.has(v)) ps = 130;
+    else if (v.length >= 4 && p.idTokList.some(t => t.startsWith(v))) ps = 95;
+    else if (p.descToks.has(v)) ps = 85;
+    else if (v.length >= 2 && p.idTokList.some(t => t.startsWith(v))) ps = 70;
+    else if (v.length >= 4 && p.idFlat.includes(v)) ps = 75;
+    else if (v.length >= 4 && p.descTokList.some(t => t.startsWith(v))) ps = 42;
+    if (ps > 0) {
+      partHits.set(p.id, ps);
+      if (ps > bestPart) bestPart = ps;
+      if (ps >= 95 && ps > bestPartIdHit) bestPartIdHit = ps;
+    }
+  }
+
+  let secondary = 0;
+  let secSource = null;
+  if (!partOnly) {
+    if (doc.bioSet.has(v)) { secondary = 26; secSource = 'biology'; }
+    else if (v.length >= 4 && doc.bioList.some(t => t.startsWith(v))) { secondary = 18; secSource = 'biology'; }
+    else if (doc.palSet.has(v)) { secondary = 18; secSource = 'palette'; }
+    else if (v.length >= 4 && doc.palList.some(t => t.startsWith(v))) { secondary = 13; secSource = 'palette'; }
+    else if (doc.scopeSet.has(v)) { secondary = 12; secSource = 'scope'; }
+    else if (v.length >= 4 && doc.scopeList.some(t => t.startsWith(v))) { secondary = 9; secSource = 'scope'; }
+  }
+
+  const best = Math.max(primary, bestPart, secondary);
+  return { best, idScore, mainTitleHit, primary, bestPart, bestPartIdHit, secondary, secSource, partHits };
+}
+
+function scoreVariant(doc, variant, partOnly, singleGroup) {
+  if (!variant.includes(' ')) return scoreSingleToken(doc, variant, partOnly, singleGroup);
+  const words = variant.split(/\s+/).filter(Boolean);
+  let totalBest = 0;
+  let minId = Infinity;
+  let minPrimary = Infinity;
+  let allMainTitle = true;
+  let minBest = Infinity;
+  let secSource = null;
+  let combinedPartHits = null;
+  for (const w of words) {
+    const r = scoreSingleToken(doc, w, partOnly, false);
+    if (r.best === 0) {
+      return { best: 0, idScore: 0, mainTitleHit: false, primary: 0, bestPart: 0, bestPartIdHit: 0, secondary: 0, secSource: null, partHits: new Map() };
+    }
+    totalBest += r.best;
+    minId = Math.min(minId, r.idScore);
+    minPrimary = Math.min(minPrimary, r.primary);
+    allMainTitle = allMainTitle && r.mainTitleHit;
+    minBest = Math.min(minBest, r.best);
+    if (!secSource && r.secSource) secSource = r.secSource;
+    if (combinedPartHits === null) {
+      combinedPartHits = new Map(r.partHits);
+    } else {
+      const next = new Map();
+      for (const [pid, sc] of combinedPartHits) {
+        if (r.partHits.has(pid)) next.set(pid, sc + r.partHits.get(pid));
+      }
+      combinedPartHits = next;
+    }
+  }
+  const bestPart = combinedPartHits && combinedPartHits.size ? Math.max(...combinedPartHits.values()) : 0;
+  return {
+    best: Math.round(totalBest / words.length) + (bestPart ? 20 : 0),
+    idScore: minId === Infinity ? 0 : minId,
+    mainTitleHit: allMainTitle,
+    primary: minPrimary === Infinity ? 0 : minPrimary,
+    bestPart,
+    bestPartIdHit: bestPart >= 140 ? bestPart : 0,
+    secondary: minBest,
+    secSource,
+    partHits: combinedPartHits || new Map()
+  };
+}
+
 // ---------- filtering, sidebar & incremental batch rendering ----------
 function filteredItems() {
-  const q = state.query.trim().toLowerCase();
-  const terms = q ? q.split(/\s+/) : [];
-  return state.manifest.filter(item => {
-    if (state.kind !== 'all' && item.kind !== state.kind) return false;
-    if (state.category !== 'all' && !item.categories.includes(state.category)) return false;
-    if (!terms.length) return true;
-    const hay = [
-      item.id,
-      item.name,
-      item.kind || '',
-      item.tiling ? 'tile tileable seamless repeat' : '',
-      ...(item.categories || []),
-      ...(item.aliases || [])
-    ].join(' ').toLowerCase();
-    return terms.every(t => hay.includes(t));
-  });
+  state.matchById.clear();
+  const q = state.query.trim();
+  const groups = q ? parseSearchQuery(q) : [];
+
+  if (!groups.length) {
+    return state.manifest.filter(item => {
+      if (state.kind !== 'all' && item.kind !== state.kind) return false;
+      if (state.category !== 'all' && !item.categories.includes(state.category)) return false;
+      return true;
+    });
+  }
+
+  const fullNorm = normSearchText(q);
+  const singleGroup = groups.length === 1;
+  const scored = [];
+
+  for (const doc of state.searchDocs) {
+    const item = doc.item;
+    if (state.kind !== 'all' && item.kind !== state.kind) continue;
+    if (state.category !== 'all' && !item.categories.includes(state.category)) continue;
+
+    let total = 0;
+    let allPrimary = true;
+    let partFocusedGroup = false;
+    let secSource = null;
+    const focusedPartScores = new Map();
+    const allPartScores = new Map();
+    const partGroupCount = new Map();
+    let ok = true;
+
+    for (const g of groups) {
+      let bestG = null;
+      for (const v of g.variants) {
+        const r = scoreVariant(doc, v, g.partOnly, singleGroup);
+        if (r.best > 0 && (!bestG || r.best > bestG.best)) bestG = r;
+      }
+      if (!bestG) { ok = false; break; }
+      total += bestG.best;
+
+      const isPartFocused = g.partOnly
+        || (bestG.primary === 0 && bestG.bestPart > 0)
+        || (bestG.primary < 600 && !bestG.mainTitleHit && bestG.bestPartIdHit > 0);
+
+      if (bestG.primary === 0) {
+        allPrimary = false;
+        if (!secSource && bestG.secSource) secSource = bestG.secSource;
+      }
+      if (isPartFocused) partFocusedGroup = true;
+
+      for (const [pid, sc] of bestG.partHits) {
+        allPartScores.set(pid, (allPartScores.get(pid) || 0) + sc);
+        partGroupCount.set(pid, (partGroupCount.get(pid) || 0) + 1);
+        if (isPartFocused) {
+          focusedPartScores.set(pid, (focusedPartScores.get(pid) || 0) + sc);
+        }
+      }
+    }
+    if (!ok) continue;
+
+    if (groups.length > 1) {
+      if (allPrimary) total += 350;
+      if (doc.idStr === fullNorm || doc.nameStr === fullNorm || doc.aliasSet.has(fullNorm)) total += 500;
+      for (const cnt of partGroupCount.values()) {
+        if (cnt === groups.length) { total += 120; break; }
+      }
+    }
+
+    const srcPartMap = focusedPartScores.size ? focusedPartScores : allPartScores;
+    let rankedParts = Array.from(srcPartMap.entries()).sort((a, b) => b[1] - a[1]);
+    if (rankedParts.length > 1 && rankedParts[0][1] >= 120) {
+      const cutoff = Math.max(95, rankedParts[0][1] - 35);
+      rankedParts = rankedParts.filter(([, sc]) => sc >= cutoff);
+    }
+    const matchedParts = rankedParts.map(([pid]) => pid);
+    const highlightOnOpen = matchedParts.length > 0 && partFocusedGroup;
+    const badgeSource = highlightOnOpen ? 'part' : (!allPrimary && secSource ? secSource : 'primary');
+
+    state.matchById.set(item.id, {
+      score: total,
+      highlightOnOpen,
+      badgeSource,
+      matchedParts
+    });
+    scored.push({ item, score: total, idxPos: doc.idxPos });
+  }
+
+  scored.sort((a, b) => (b.score - a.score) || (a.idxPos - b.idxPos));
+  return scored.map(s => s.item);
 }
 
 function renderFilters() {
@@ -2249,11 +2780,29 @@ function createCardEl(item) {
   const tileBadge = item.tiling
     ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg><span>Tile</span></span>`
     : '';
+  let matchBadge = '';
+  const match = state.query.trim() ? state.matchById.get(item.id) : null;
+  if (match && match.badgeSource === 'part' && match.matchedParts.length) {
+    const first = match.matchedParts[0];
+    const extra = match.matchedParts.length > 1
+      ? `<span class="card-match-more">+${match.matchedParts.length - 1}</span>`
+      : '';
+    const tip = 'Matched part: ' + match.matchedParts.map(p => '#' + p).join(', ');
+    matchBadge = `<div class="card-match" title="${escHtml(tip)}"><span class="card-match-pill part">#${escHtml(first)}</span>${extra}</div>`;
+  } else if (match && match.badgeSource !== 'primary') {
+    const label = match.badgeSource === 'biology'
+      ? 'in biology'
+      : match.badgeSource === 'palette'
+        ? 'in palette'
+        : 'in scope';
+    matchBadge = `<div class="card-match" title="Matched ${label}"><span class="card-match-pill meta">${label}</span></div>`;
+  }
   btn.innerHTML = `
     <div class="card-well">${tileBadge}<img alt="${escHtml(item.name)}" decoding="async"></div>
     <div class="card-meta">
       <div class="card-name" title="${escHtml(item.name)}">${escHtml(item.name)}</div>
       <div class="card-id">${escHtml(item.id)}</div>
+      ${matchBadge}
     </div>
   `;
   btn.onclick = () => selectIcon(item.id, null, { openDrawer: true });
@@ -2369,30 +2918,38 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   renderStageAndPalettes(meta, graySvg);
   renderParts(meta);
   renderRelations(meta);
+  applySearchSpotlight(meta.id, true);
 }
 
 function stripTileSuffix(eid) {
   return eid ? eid.replace(/-t\d+$/, '') : '';
 }
 
-function highlightSvgPart(partId) {
+function highlightSvgParts(partIds, isSpotlight = false) {
   const stage = $('stage256');
   const svgEl = stage.querySelector('svg');
   const tag = $('hoverTag');
   if (!svgEl) return;
 
-  if (!partId) {
+  const list = !partIds ? [] : (Array.isArray(partIds) ? partIds : [partIds]).filter(Boolean);
+  if (!list.length) {
+    state.spotlightActive = false;
     svgEl.querySelectorAll('.svg-dim').forEach(el => el.classList.remove('svg-dim'));
     tag.hidden = true;
     return;
   }
 
+  const wanted = new Set(list);
   const targets = [];
   svgEl.querySelectorAll('[id]').forEach(el => {
-    if (el.id === partId || stripTileSuffix(el.id) === partId) targets.push(el);
+    if (wanted.has(el.id) || wanted.has(stripTileSuffix(el.id))) targets.push(el);
   });
-  if (!targets.length) return;
-  tag.textContent = '#' + partId;
+  if (!targets.length) {
+    state.spotlightActive = false;
+    return;
+  }
+  state.spotlightActive = Boolean(isSpotlight);
+  tag.textContent = list.length > 1 ? `#${list[0]} (+${list.length - 1})` : `#${list[0]}`;
   tag.hidden = false;
 
   svgEl.querySelectorAll('*').forEach(el => {
@@ -2401,6 +2958,30 @@ function highlightSvgPart(partId) {
     const insideTarget = targets.some(tgt => el === tgt || tgt.contains(el));
     el.classList.toggle('svg-dim', !insideTarget);
   });
+}
+
+function highlightSvgPart(partId) {
+  highlightSvgParts(partId ? [partId] : null, false);
+}
+
+function applySearchSpotlight(iconId, allowStageSpotlight = false) {
+  const list = $('partsList');
+  const match = state.query.trim() ? state.matchById.get(iconId) : null;
+  const matchedSet = new Set(match && match.matchedParts ? match.matchedParts : []);
+  let firstMatchRow = null;
+  list.querySelectorAll('.part-row').forEach(row => {
+    const isHit = matchedSet.has(row.dataset.partId);
+    row.classList.toggle('match', isHit);
+    if (isHit && !firstMatchRow) firstMatchRow = row;
+  });
+  if (firstMatchRow) {
+    list.scrollTop = Math.max(0, firstMatchRow.offsetTop - list.offsetTop - 6);
+  }
+  if (allowStageSpotlight && match && match.highlightOnOpen && match.matchedParts.length) {
+    highlightSvgParts(match.matchedParts, true);
+  } else if (!state.query.trim() && state.spotlightActive) {
+    highlightSvgParts(null, false);
+  }
 }
 
 function syncTileBarUI(meta, animate = false) {
@@ -2465,6 +3046,7 @@ function renderStageAndPalettes(meta, graySvg) {
   const activeCount = meta.tiling ? Math.max(1, Math.min(4, state.tileCount || 1)) : 1;
   const renderedSvg = activeCount > 1 ? composeTiledSvg(singleSvg, meta.tiling, activeCount) : singleSvg;
   state.currentSvg = renderedSvg;
+  state.spotlightActive = false;
 
   $('stageFrame').classList.toggle('tiled', activeCount > 1);
   syncTileBarUI(meta, false);
@@ -2507,6 +3089,9 @@ function renderStageAndPalettes(meta, graySvg) {
   const svgEl = s256.querySelector('svg');
   if (svgEl) {
     const partSet = new Set(Object.keys(meta.description.parts));
+    svgEl.onmouseenter = () => {
+      if (state.spotlightActive) highlightSvgParts(null, false);
+    };
     svgEl.onmousemove = e => {
       const hit = e.target.closest('[id]');
       if (!hit) return;
@@ -2703,6 +3288,7 @@ function resetFilters() {
   $('searchKbd').hidden = false;
   renderFilters();
   renderGrid(true);
+  if (state.selectedId) applySearchSpotlight(state.selectedId, false);
 }
 
 function stepSelection(delta, byRow = false) {
@@ -2748,6 +3334,7 @@ addEventListener('keydown', e => {
         $('searchClear').hidden = true;
         $('searchKbd').hidden = false;
         renderGrid(true);
+        if (state.selectedId) applySearchSpotlight(state.selectedId, false);
       } else {
         input.blur();
       }
@@ -2853,6 +3440,7 @@ async function init() {
     searchClear.hidden = !hasVal;
     searchKbd.hidden = hasVal;
     renderGrid(true);
+    if (state.selectedId) applySearchSpotlight(state.selectedId, false);
   };
   searchClear.onclick = () => {
     searchInput.value = '';
@@ -2860,6 +3448,7 @@ async function init() {
     searchClear.hidden = true;
     searchKbd.hidden = false;
     renderGrid(true);
+    if (state.selectedId) applySearchSpotlight(state.selectedId, false);
     searchInput.focus();
   };
 
@@ -2875,15 +3464,29 @@ async function init() {
     const diff = totalCatCounts.get(b) - totalCatCounts.get(a);
     return diff !== 0 ? diff : a.localeCompare(b);
   });
+  buildSearchDocs();
 
   renderFilters();
   renderGrid(true);
+
+  // Load full part + biology search index asynchronously so first paint stays instant
+  const searchIndexPromise = fetchText(`${API_BASE}/search-index.json`)
+    .then(txt => {
+      state.searchIndex = JSON.parse(txt);
+      buildSearchDocs();
+      if (state.query.trim()) {
+        renderGrid(false);
+        if (state.selectedId) applySearchSpotlight(state.selectedId, true);
+      }
+    })
+    .catch(() => {});
 
   const hashId = decodeURIComponent(location.hash.slice(1));
   const initialId = state.byId.has(hashId)
     ? hashId
     : (state.byId.has('base-pair-gc') ? 'base-pair-gc' : (state.manifest[0] && state.manifest[0].id));
   if (initialId) await selectIcon(initialId);
+  await searchIndexPromise;
 
   addEventListener('hashchange', () => {
     const hid = decodeURIComponent(location.hash.slice(1));

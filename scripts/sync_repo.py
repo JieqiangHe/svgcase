@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Repository sync & validation tool: syncs manifest.json + icons-color/*.svg from icons/*.svg and meta/*.json."""
+"""Repository sync & validation tool: syncs manifest.json, search-index.json, and icons-color/*.svg from icons/*.svg and meta/*.json."""
 import argparse
 import json
 import math
@@ -11,6 +11,7 @@ REPO = Path(__file__).resolve().parent.parent
 ID_RE = re.compile(r"^[a-z][a-z0-9]*(-[a-z0-9]+)*$")
 HEX_RE = re.compile(r"^#[0-9a-f]{6}$")
 CJK_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\u3000-\u303f\uff00-\uffef]")
+MD_STRIP_RE = re.compile(r"[`*]")
 EXPECTED_STYLE = """.ink { stroke:#1a1a1a; stroke-width:2;
            stroke-linecap:round; stroke-linejoin:round }
     .solid { fill:#1a1a1a }
@@ -179,8 +180,23 @@ def render_color_svg(gray_svg_text: str, fills_map: dict[str, str]) -> str:
     return out
 
 
+def clean_search_text(text: str) -> str:
+    return MD_STRIP_RE.sub("", text).strip()
+
+
+def build_search_entry(meta: dict) -> dict:
+    """Compact per-icon full-text payload for catalog part-aware search."""
+    return {
+        "p": {pid: clean_search_text(desc) for pid, desc in meta["description"]["parts"].items()},
+        "b": clean_search_text(meta["description"]["biology"]),
+        "s": clean_search_text(meta["description"]["scope"]),
+        "l": [p["name"] for p in meta["palettes"]],
+    }
+
+
 def sync_all():
     manifest_path = REPO / "manifest.json"
+    search_index_path = REPO / "search-index.json"
     existing_order = []
     if manifest_path.exists():
         existing = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -192,6 +208,7 @@ def sync_all():
     ]
 
     index_entries = []
+    search_entries = {}
     color_dir = REPO / "icons-color"
     color_dir.mkdir(exist_ok=True)
 
@@ -201,6 +218,7 @@ def sync_all():
         if "tiling" in data:
             entry["tiling"] = data["tiling"]
         index_entries.append(entry)
+        search_entries[icon_id] = build_search_entry(data)
         gray_txt = (REPO / "icons" / f"{icon_id}.svg").read_text(encoding="utf-8")
         col_txt = render_color_svg(gray_txt, data["palettes"][0]["fills"])
         (color_dir / f"{icon_id}.svg").write_text(col_txt, encoding="utf-8")
@@ -209,7 +227,11 @@ def sync_all():
         json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Synced manifest.json and icons-color/*.svg ({len(index_entries)} icons)")
+    search_index_path.write_text(
+        json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Synced manifest.json, search-index.json, and icons-color/*.svg ({len(index_entries)} icons)")
 
 
 def validate(check_bbox=True):
@@ -226,6 +248,9 @@ def validate(check_bbox=True):
     manifest = json.loads((REPO / "manifest.json").read_text(encoding="utf-8"))
     manifest_by_id = {m["id"]: m for m in manifest}
     assert set(manifest_by_id.keys()) == all_icon_ids, "manifest.json vs icons/ mismatch"
+
+    search_index = json.loads((REPO / "search-index.json").read_text(encoding="utf-8"))
+    assert set(search_index.keys()) == all_icon_ids, "search-index.json vs icons/ mismatch"
 
     ns = "{http://www.w3.org/2000/svg}"
     for p in svg_files:
@@ -288,6 +313,7 @@ def validate(check_bbox=True):
             ), f"{stem}: invalid tiling span"
             expected_manifest["tiling"] = t
         assert manifest_by_id[stem] == expected_manifest
+        assert search_index[stem] == build_search_entry(meta), f"{stem}: search-index.json out of sync"
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
         for pal in meta["palettes"]:
