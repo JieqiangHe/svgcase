@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f3eb }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#f7f2e3 }
+    .c5 { fill:#c1dcc9 }
+    .c1.ink { stroke:#37804b }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#987a1f }
+    .c5.ink { stroke:#38764a }
+  </style>
+  <g id="stoma-grass-dumbbell">
+    <path id="subsidiary-left" class="c1 ink" d="M84 62 C52 72 34 98 34 128 C34 158 52 184 84 194 C94 176 98 154 98 128 C98 102 94 80 84 62 Z" />
+    <path id="subsidiary-right" class="c1 ink" d="M172 62 C204 72 222 98 222 128 C222 158 204 184 172 194 C162 176 158 154 158 128 C158 102 162 80 172 62 Z" />
+    <rect id="stomatal-pore" class="c2 ink" x="120" y="76" width="16" height="104" rx="8" />
+    <path id="guard-cell-left" class="c3 ink" d="M128 38 C100 38 78 52 78 72 C78 88 92 98 102 104 V152 C92 158 78 168 78 184 C78 204 100 218 128 218 V180 C120 176 120 166 120 152 V104 C120 90 120 80 128 76 Z" />
+    <path id="guard-cell-right" class="c3 ink" d="M128 38 C156 38 178 52 178 72 C178 88 164 98 154 104 V152 C164 158 178 168 178 184 C178 204 156 218 128 218 V180 C136 176 136 166 136 152 V104 C136 90 136 80 128 76 Z" />
+    <g id="guard-nuclei">
+      <path id="nucleus-left" class="c4 ink detail" d="M106 66 C114 66 116 74 114 82 L114 174 C116 182 114 190 106 190 C98 190 96 182 102 174 L106 160 V96 L102 82 C96 74 98 66 106 66 Z" />
+      <path id="nucleus-right" class="c4 ink detail" d="M150 66 C142 66 140 74 142 82 L142 174 C140 182 142 190 150 190 C158 190 160 182 154 174 L150 160 V96 L154 82 C160 74 158 66 150 66 Z" />
+    </g>
+    <g id="subsidiary-nuclei">
+      <ellipse id="sub-nucleus-left" class="c5 ink detail" cx="62" cy="128" rx="10" ry="14" />
+      <ellipse id="sub-nucleus-right" class="c5 ink detail" cx="194" cy="128" rx="10" ry="14" />
+    </g>
+  </g>
+</svg>

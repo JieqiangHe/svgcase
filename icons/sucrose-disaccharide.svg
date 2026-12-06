@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="sucrose-disaccharide">
+    <polygon id="glucose-cushion" class="fill-accent" points="50,94 90,94 108,124 90,154 50,154 32,124" />
+    <polygon id="fructose-cushion" class="fill" points="186,94 224,122 210,160 162,160 148,122" />
+    <path id="glucose-ring-bonds" class="ink" fill="none" d="M78 94 H50 L32 124 L50 154 H90 L108 124 L98 106" />
+    <path id="fructose-ring-bonds" class="ink" fill="none" d="M174 103 L148 122 L162 160 H210 L224 122 L198 103" />
+    <path id="glycosidic-bridge" class="ink" fill="none" d="M108 124 L120 140 M136 140 L148 122" />
+    <circle id="glycosidic-oxygen" class="fill-deep ink" cx="128" cy="146" r="11" />
+    <g id="exocyclic-stems">
+      <line id="glc-c6-stem" class="ink" fill="none" x1="50" y1="94" x2="38" y2="70" />
+      <line id="glc-c4-stem" class="ink" fill="none" x1="32" y1="124" x2="26" y2="124" />
+      <line id="glc-c3-stem" class="ink" fill="none" x1="50" y1="154" x2="40" y2="176" />
+      <line id="glc-c2-stem" class="ink" fill="none" x1="90" y1="154" x2="98" y2="176" />
+      <line id="fru-c1-stem" class="ink" fill="none" x1="148" y1="122" x2="144" y2="92" />
+      <line id="fru-c6-stem" class="ink" fill="none" x1="224" y1="122" x2="226" y2="92" />
+      <line id="fru-c3-stem" class="ink" fill="none" x1="162" y1="160" x2="154" y2="180" />
+      <line id="fru-c4-stem" class="ink" fill="none" x1="210" y1="160" x2="218" y2="180" />
+    </g>
+    <g id="hydroxyl-tips">
+      <circle id="tip-1" class="fill-deep ink detail" cx="35" cy="64" r="6" />
+      <circle id="tip-8" class="fill-deep ink detail" cx="24" cy="124" r="5" />
+      <circle id="tip-2" class="fill-deep ink detail" cx="36" cy="182" r="6" />
+      <circle id="tip-3" class="fill-deep ink detail" cx="101" cy="182" r="6" />
+      <circle id="tip-4" class="fill-deep ink detail" cx="143" cy="86" r="6" />
+      <circle id="tip-5" class="fill-deep ink detail" cx="226" cy="86" r="6" />
+      <circle id="tip-6" class="fill-deep ink detail" cx="151" cy="186" r="6" />
+      <circle id="tip-7" class="fill-deep ink detail" cx="221" cy="186" r="6" />
+    </g>
+    <text id="label-o-glc" class="solid" x="90" y="99" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">O</text>
+    <text id="label-o-fru" class="solid" x="186" y="100" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">O</text>
+    <text id="label-o-bridge" class="solid" x="128" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">O</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "id": "mitotic-spindle-metaphase",
+  "name": "Mitotic Spindle (Metaphase Plate)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "mitosis",
+    "metaphase",
+    "spindle",
+    "mitotic spindle",
+    "metaphase plate",
+    "centrosome",
+    "kinetochore",
+    "sister chromatids",
+    "cell cycle",
+    "chromosome segregation"
+  ],
+  "description": {
+    "biology": "Bipolar **mitotic spindle** at metaphase inside the dividing cell cortex: opposite **spindle poles** nucleate astral and kinetochore microtubules that bi-orient four condensed X-shaped **metaphase chromosomes** along the equatorial metaphase plate via paired **kinetochores**.",
+    "parts": {
+      "cell-cortex": "Outer plasma membrane boundary of the dividing eukaryotic cell.",
+      "spindle-fibers": "Symmetric interpolar and kinetochore microtubule bundles connecting poles to the equator.",
+      "aster-rays": "Short astral microtubules radiating from each spindle pole toward the cortex.",
+      "spindle-poles": "Opposing microtubule-organizing poles anchoring the bipolar spindle.",
+      "metaphase-chromosomes": "Four condensed sister-chromatid pairs aligned along the central metaphase plate.",
+      "kinetochores": "Centromeric protein complexes mediating bipolar microtubule attachment."
+    },
+    "scope": "Shows canonical metaphase bi-orientation; pair with `cell-plate-phragmoplast`, `chromosomal-crossover`, and `microtubule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mitosis",
+      "name": "Mineral Mitosis Palette",
+      "rationale": "Neutral light cell cortex, teal spindle microtubules, ochre spindle poles, blue condensed chromosomes, and red kinetochores.",
+      "fills": {
+        "cell-cortex": "#ebedef",
+        "spindle-fibers": "#4d8981",
+        "aster-rays": "#8db9b3",
+        "spindle-poles": "#c89c7e",
+        "metaphase-chromosomes": "#c0cedd",
+        "kinetochores": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cell-plate-phragmoplast",
+      "microtubule",
+      "chromosomal-crossover"
+    ]
+  }
+}

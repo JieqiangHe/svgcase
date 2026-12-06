@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="photosystem-i">
+    <rect id="thylakoid-left" class="fill ink" x="22" y="104" width="40" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" fill="none" x1="26" y1="128" x2="60" y2="128" />
+    <rect id="thylakoid-right" class="fill ink" x="194" y="104" width="40" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" fill="none" x1="196" y1="128" x2="230" y2="128" />
+    <path id="lhci-belt" class="fill-accent ink" d="M60 92 C60 82 74 80 86 86 V170 C74 176 60 172 60 160 Z" />
+    <rect id="psaa-core" class="fill-deep ink" x="84" y="84" width="54" height="88" rx="12" />
+    <rect id="psab-core" class="fill-accent ink" x="138" y="84" width="56" height="88" rx="12" />
+    <path id="pc-docking-pocket" class="fill ink" d="M114 84 C118 68 158 68 162 84 Z" />
+    <circle id="plastocyanin" class="fill-accent ink" cx="138" cy="54" r="14" />
+    <path id="stromal-ridge" class="fill-deep ink" d="M96 170 H180 C180 194 162 204 138 204 C114 204 96 194 96 170 Z" />
+    <circle id="ferredoxin" class="fill-accent ink" cx="178" cy="214" r="16" />
+    <polygon id="p700-pair" class="fill ink" points="138,108 150,124 138,140 126,124" />
+    <text id="label-psi" class="solid" x="132" y="191" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">PSI</text>
+    <text id="label-pc" class="solid" x="138" y="58" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PC</text>
+    <text id="label-fd" class="solid" x="178" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Fd</text>
+  </g>
+</svg>

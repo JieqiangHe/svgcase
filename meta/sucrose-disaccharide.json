@@ -1,0 +1,54 @@
+{
+  "id": "sucrose-disaccharide",
+  "name": "Sucrose Disaccharide (Glucose–Fructose)",
+  "kind": "complex",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "sucrose",
+    "disaccharide",
+    "phloem sugar",
+    "source-sink transport",
+    "glucose",
+    "fructose",
+    "glycosidic bond",
+    "photosynthate",
+    "SWEET transporter",
+    "SUT"
+  ],
+  "description": {
+    "biology": "Non-reducing plant transport disaccharide **sucrose** (alpha-D-glucopyranosyl-(1->2)-beta-D-fructofuranoside): a six-membered **glucose pyranose** ring on the left coupled via a central **alpha-1,2-glycosidic oxygen bridge** to a five-membered **fructose furanose** ring on the right.",
+    "parts": {
+      "glucose-cushion": "Left six-membered alpha-D-glucopyranose ring fill.",
+      "fructose-cushion": "Right five-membered beta-D-fructofuranose ring fill.",
+      "glucose-ring-bonds": "Glucopyranose covalent ring skeleton.",
+      "fructose-ring-bonds": "Fructofuranose covalent ring skeleton.",
+      "glycosidic-bridge": "C1–O–C2 alpha-1,2-glycosidic linkage joining the two monosaccharides.",
+      "glycosidic-oxygen": "Bridging glycosidic oxygen atom.",
+      "exocyclic-stems": "Exocyclic hydroxymethyl and hydroxyl carbon-oxygen bonds.",
+      "hydroxyl-tips": "Terminal hydroxyl oxygen nodes on both sugar rings."
+    },
+    "scope": "Primary phloem-transported sugar; pair with `glucose-ring`, `starch-granule`, and `vascular-bundle-dicot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sucrose",
+      "name": "Mineral Sucrose Palette",
+      "rationale": "Differentiates hexose glucose (yellow-2) from pentose fructose (green-1) across an ochre-red glycosidic oxygen bridge.",
+      "fills": {
+        "glucose-cushion": "#e7dab6",
+        "fructose-cushion": "#e8f3eb",
+        "glycosidic-oxygen": "#e3caba",
+        "hydroxyl-tips": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "glucose-ring",
+      "starch-granule",
+      "vascular-bundle-dicot"
+    ]
+  }
+}

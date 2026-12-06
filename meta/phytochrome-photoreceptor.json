@@ -1,0 +1,56 @@
+{
+  "id": "phytochrome-photoreceptor",
+  "name": "Phytochrome Photoreceptor Dimer (PhyA / PhyB)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "phytochrome",
+    "PhyA",
+    "PhyB",
+    "red light receptor",
+    "far-red light",
+    "Pr",
+    "Pfr",
+    "phytochromobilin",
+    "GAF domain",
+    "photomorphogenesis",
+    "shade avoidance"
+  ],
+  "description": {
+    "biology": "Plant red / far-red **phytochrome (PhyA / PhyB)** homodimer in 2D orthographic domain architecture: paired C-terminal **HKRD** dimerization stalks and central **PAS** hinge domains support twin arched N-terminal **photosensory modules (PSM: PAS–GAF–PHY)**, each housing a covalently bound linear tetrapyrrole **phytochromobilin chromophore** inside a horizontal GAF binding cleft.",
+    "parts": {
+      "hkrd-dimer-stalk": "Paired C-terminal histidine-kinase-related dimerization (HKRD) domains.",
+      "pas-hinge-domains": "Central PAS-A/PAS-B regulatory hinge domains linking sensory and output modules.",
+      "photosensory-modules": "Twin arched N-terminal photosensory lobes (PAS–GAF–PHY) sensing red/far-red light.",
+      "gaf-pockets": "Horizontal tetrapyrrole-binding GAF clefts.",
+      "phytochromobilin-chromophores": "Covalently bound linear tetrapyrrole chromophores undergoing Pr/Pfr photoisomerization."
+    },
+    "scope": "Standalone plant red/far-red photoreceptor; pair with `cryptochrome-photoreceptor`, `cue-light-sun`, and `seedling-etiolated-dark`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-phytochrome",
+      "name": "Mineral Phytochrome Palette",
+      "rationale": "Teal photosensory lobes, blue PAS hinge domains, violet HKRD dimerization stalks, and coral-red linear phytochromobilin chromophores.",
+      "fills": {
+        "hkrd-left": "#9f93b4",
+        "hkrd-right": "#ccc5d8",
+        "pas-left": "#c0cedd",
+        "pas-right": "#c0cedd",
+        "psm-left": "#c2dbd8",
+        "psm-right": "#c2dbd8",
+        "gaf-left": "#e8f2f1",
+        "gaf-right": "#e8f2f1",
+        "chromophore-left": "#c8867e",
+        "chromophore-right": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cryptochrome-photoreceptor"
+    ]
+  }
+}

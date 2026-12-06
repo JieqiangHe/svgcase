@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cue-heat-stress">
+    <path id="thermometer-glass" class="fill ink" d="M62 46 C62 37 68 31 76 31 C84 31 90 37 90 46 L90 174 A26 26 0 1 1 62 174 Z" />
+    <path id="mercury-column" class="fill-deep ink detail" d="M69 58 L83 58 L83 177 A18 18 0 1 1 69 177 Z" />
+    <g id="scale-ticks">
+      <line id="tick-1" class="ink detail" fill="none" x1="90" y1="62" x2="100" y2="62" />
+      <line id="tick-2" class="ink detail" fill="none" x1="90" y1="88" x2="98" y2="88" />
+      <line id="tick-3" class="ink detail" fill="none" x1="90" y1="114" x2="100" y2="114" />
+      <line id="tick-4" class="ink detail" fill="none" x1="90" y1="140" x2="98" y2="140" />
+    </g>
+    <rect id="temp-badge" class="fill-accent ink" x="120" y="42" width="102" height="38" rx="10" />
+    <text id="label-temp" class="solid" x="171" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">42°C</text>
+    <g id="heat-waves">
+      <path id="heat-wave-1" class="ink" fill="none" d="M138 206 C128 190 148 174 138 156 C128 140 148 124 138 108" />
+      <path id="heat-wave-2" class="ink" fill="none" d="M170 206 C160 190 180 174 170 156 C160 140 180 124 170 108" />
+      <path id="heat-wave-3" class="ink" fill="none" d="M202 206 C192 190 212 174 202 156 C192 140 212 124 202 108" />
+    </g>
+    <g id="heat-wave-tips">
+      <polygon id="wave-tip-1" class="solid" points="133,112 138,101 143,112" />
+      <polygon id="wave-tip-2" class="solid" points="165,112 170,101 175,112" />
+      <polygon id="wave-tip-3" class="solid" points="197,112 202,101 207,112" />
+    </g>
+  </g>
+</svg>

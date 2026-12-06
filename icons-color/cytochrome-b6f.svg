@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#ccc5d8 }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#e2bfbb }
+    .c5 { fill:#c89c7e }
+    .c6 { fill:#ebedef }
+    .c7 { fill:#cdb779 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#51406e }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#81352c }
+    .c5.ink { stroke:#663e23 }
+    .c6.ink { stroke:#4c5c6c }
+    .c7.ink { stroke:#6a561f }
+  </style>
+  <g id="cytochrome-b6f">
+    <rect id="thylakoid-left" class="c1 ink" x="22" y="104" width="48" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" fill="none" x1="26" y1="128" x2="68" y2="128" />
+    <rect id="thylakoid-right" class="c1 ink" x="186" y="104" width="48" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" fill="none" x1="188" y1="128" x2="230" y2="128" />
+    <path id="cyt-b6-left" class="c2 ink" d="M68 88 C68 80 78 78 96 82 L114 96 V164 C114 172 104 174 84 170 C72 168 68 160 68 148 Z" />
+    <path id="cyt-b6-right" class="c3 ink" d="M188 88 C188 80 178 78 160 82 L142 96 V164 C142 172 152 174 172 170 C184 168 188 160 188 148 Z" />
+    <path id="cyt-f-left" class="c4 ink" d="M68 86 C64 60 80 46 98 52 C108 56 112 72 106 86 Z" />
+    <path id="cyt-f-right" class="c4 ink" d="M188 86 C192 60 176 46 158 52 C148 56 144 72 150 86 Z" />
+    <circle id="rieske-left" class="c5 ink" cx="110" cy="70" r="13" />
+    <circle id="rieske-right" class="c5 ink" cx="146" cy="70" r="13" />
+    <rect id="quinone-cavity" class="c6 ink detail" x="114" y="100" width="28" height="58" rx="8" />
+    <circle id="pq-cofactor" class="c7 ink" cx="128" cy="128" r="9" />
+    <path id="proton-pump-arrow" class="ink" fill="none" d="M128 206 V174" />
+    <polygon id="proton-pump-tip" class="solid" points="124,178 128,170 132,178" />
+    <text id="label-b6f" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Cyt b6f</text>
+    <text id="label-hplus" class="solid" x="148" y="196" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+  </g>
+</svg>

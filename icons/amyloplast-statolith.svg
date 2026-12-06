@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="amyloplast-statolith">
+    <ellipse id="outer-envelope" class="fill-accent ink" cx="128" cy="128" rx="94" ry="72" />
+    <ellipse id="inner-envelope" class="fill ink" cx="128" cy="128" rx="84" ry="62" />
+    <g id="starch-grains">
+      <path id="starch-grain-1" class="fill-accent ink" d="M58 118 C58 92 80 82 102 92 C116 98 118 122 110 142 C102 156 78 158 66 146 C58 138 58 128 58 118 Z" />
+      <path id="starch-grain-2" class="fill ink" d="M110 112 C110 86 136 80 154 94 C166 104 166 128 154 144 C144 156 118 156 112 138 C108 128 110 120 110 112 Z" />
+      <path id="starch-grain-3" class="fill-accent ink" d="M158 112 C162 88 188 86 198 106 C206 120 202 144 188 154 C174 164 158 152 156 134 C154 126 156 118 158 112 Z" />
+      <path id="starch-grain-4" class="fill-deep ink" d="M84 156 C100 146 142 146 168 156 C178 162 170 180 146 184 C120 188 90 184 82 172 C78 164 80 160 84 156 Z" />
+    </g>
+    <g id="grain-hilums">
+      <circle id="hilum-1" class="fill ink detail" cx="84" cy="120" r="8" />
+      <circle id="hilum-2" class="fill-accent ink detail" cx="136" cy="118" r="8" />
+      <circle id="hilum-3" class="fill ink detail" cx="180" cy="124" r="8" />
+      <ellipse id="hilum-4" class="fill-accent ink detail" cx="128" cy="168" rx="14" ry="5" />
+    </g>
+  </g>
+</svg>

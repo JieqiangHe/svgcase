@@ -1,0 +1,53 @@
+{
+  "id": "calmodulin-ca2",
+  "name": "Calmodulin (CaM) with Four EF-Hand Ca2+ Ions",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "calmodulin",
+    "CaM",
+    "Ca2+",
+    "calcium sensor",
+    "EF-hand",
+    "calcium signaling",
+    "CBL",
+    "CDPK",
+    "CPK",
+    "second messenger",
+    "calcium binding"
+  ],
+  "description": {
+    "biology": "Dumbbell-shaped eukaryotic calcium sensor **Calmodulin (CaM)** in its Ca2+-loaded conformation: globular **N-terminal** and **C-terminal lobes** linked by a central **alpha-helical linker**, each lobe containing two **EF-hand** helix-loop-helix pockets coordinating four **Ca2+ ions** total.",
+    "parts": {
+      "central-helix-linker": "Central flexible alpha-helical tether connecting the two EF-hand lobes.",
+      "cam-n-lobe": "N-terminal globular domain housing EF-hands 1 and 2.",
+      "cam-c-lobe": "C-terminal globular domain housing EF-hands 3 and 4.",
+      "ef-hand-pockets": "Four canonical EF-hand calcium-coordinating loop cavities.",
+      "calcium-ions": "Four coordinated divalent Ca2+ signaling ions."
+    },
+    "scope": "Canonical calcium signaling sensor; pair with `ion-channel-gated`, `gpcr-receptor`, and `mapk-kinase-cascade`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-calmodulin",
+      "name": "Mineral Calcium Sensor Palette",
+      "rationale": "Teal N- and C-terminal EF-hand lobes across a deeper teal central helix, with bright ochre-orange Ca2+ ions inside pale pockets.",
+      "fills": {
+        "central-helix-linker": "#8db9b3",
+        "cam-n-lobe": "#c2dbd8",
+        "cam-c-lobe": "#c2dbd8",
+        "ef-hand-pockets": "#e8f2f1",
+        "calcium-ions": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ion-channel-gated",
+      "gpcr-receptor",
+      "mapk-kinase-cascade"
+    ]
+  }
+}

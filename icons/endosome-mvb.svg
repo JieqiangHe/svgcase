@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="endosome-mvb">
+    <path id="mvb-limiting-membrane" class="fill-accent ink" d="M128 34 C182 34 222 72 222 128 C222 184 182 222 128 222 C74 222 34 184 34 128 C34 102 44 78 60 62 C68 54 78 60 82 68 C86 76 96 74 96 64 C96 54 90 46 98 40 C108 36 118 34 128 34 Z" />
+    <path id="mvb-lumen" class="fill ink detail" d="M128 44 C176 44 212 78 212 128 C212 178 176 212 128 212 C80 212 44 178 44 128 C44 106 52 86 64 72 C70 66 76 74 82 80 C90 88 106 82 106 66 C106 58 102 52 106 48 C114 45 120 44 128 44 Z" />
+    <g id="escrt-budding-collar">
+      <circle id="escrt-left" class="fill-deep ink detail" cx="72" cy="64" r="6" />
+      <circle id="escrt-right" class="fill-deep ink detail" cx="98" cy="54" r="6" />
+    </g>
+    <g id="intraluminal-vesicles">
+      <circle id="ilv-1" class="fill-accent ink" cx="144" cy="82" r="18" />
+      <circle id="ilv-2" class="fill-deep ink" cx="182" cy="112" r="16" />
+      <circle id="ilv-3" class="fill-accent ink" cx="92" cy="118" r="18" />
+      <circle id="ilv-4" class="fill-deep ink" cx="136" cy="134" r="17" />
+      <circle id="ilv-5" class="fill-accent ink" cx="176" cy="160" r="15" />
+      <circle id="ilv-6" class="fill-accent ink" cx="94" cy="166" r="16" />
+      <circle id="ilv-7" class="fill-deep ink" cx="136" cy="182" r="14" />
+    </g>
+  </g>
+</svg>

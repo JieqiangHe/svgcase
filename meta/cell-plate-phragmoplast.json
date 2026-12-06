@@ -1,0 +1,61 @@
+{
+  "id": "cell-plate-phragmoplast",
+  "name": "Plant Cell Plate & Phragmoplast (Cytokinesis)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "cytokinesis",
+    "cell plate",
+    "phragmoplast",
+    "plant cell division",
+    "telophase",
+    "Golgi vesicles",
+    "daughter nuclei",
+    "septum"
+  ],
+  "description": {
+    "biology": "Plant cytokinesis in telophase showing two reformed **daughter nuclei**, bipolar **phragmoplast microtubules** facing the equatorial plane, and centrifugally expanding **cell plate** built by fusion of **Golgi-derived vesicles** moving outward toward the parental cell wall.",
+    "parts": {
+      "parent-cell-wall": "Rigid parental cell wall enclosing the dividing plant cell.",
+      "parent-plasma-membrane": "Parental plasma membrane lining the interior of the cell wall.",
+      "cytoplasm-interior": "Shared cytoplasmic space prior to completion of cytokinesis.",
+      "phragmoplast-microtubules": "Opposing antiparallel microtubule arrays guiding vesicles to the division plane.",
+      "daughter-nucleus-left": "Left daughter nucleus with reformed envelope and nucleolus.",
+      "daughter-nucleus-right": "Right daughter nucleus with reformed envelope and nucleolus.",
+      "cell-plate-sheet": "Central fused tubular-vesicular cell plate forming the nascent cross-wall.",
+      "fusing-vesicles": "Golgi-derived secretory vesicles aligning and fusing at the expanding plate margins."
+    },
+    "scope": "Depicts centrifugal plant cytokinesis; pair with `mitotic-spindle-metaphase`, `plant-cell-overview`, and `plant-cell-wall-layers`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cytokinesis",
+      "name": "Mineral Cytokinesis Palette",
+      "rationale": "Matches plant-cell-overview with green cell wall, pale cytoplasm, violet daughter nuclei, teal phragmoplast rails, and warm yellow/orange nascent cell plate and fusing vesicles.",
+      "fills": {
+        "parent-cell-wall": "#8bbb9a",
+        "parent-plasma-membrane": "#c1dcc9",
+        "cytoplasm-interior": "#e8f3eb",
+        "phragmoplast-microtubules": "#4d8981",
+        "nuc-left-envelope": "#ccc5d8",
+        "nuc-left-nucleolus": "#9f93b4",
+        "nuc-right-envelope": "#ccc5d8",
+        "nuc-right-nucleolus": "#9f93b4",
+        "cell-plate-sheet": "#e7dab6",
+        "vesicle-top-1": "#c89c7e",
+        "vesicle-bot-1": "#c89c7e",
+        "vesicle-top-2": "#e3caba",
+        "vesicle-bot-2": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mitotic-spindle-metaphase",
+      "plant-cell-overview",
+      "plant-cell-wall-layers"
+    ]
+  }
+}

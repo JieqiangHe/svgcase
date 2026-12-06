@@ -1,0 +1,59 @@
+{
+  "id": "dna-damage-dsb",
+  "name": "DNA Double-Strand Break (DSB Lesion)",
+  "kind": "variant",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "DSB",
+    "double-strand break",
+    "DNA damage",
+    "DNA cleavage",
+    "NHEJ",
+    "HDR",
+    "homologous recombination",
+    "CRISPR cut",
+    "DNA repair",
+    "gamma-H2AX",
+    "genotoxic stress"
+  ],
+  "description": {
+    "biology": "Double-stranded DNA bearing a **double-strand break (DSB)** port-aligned to `dna-duplex`: both antiparallel phosphodiester backbones are severed across a central **cleavage gap** marked by a sharp red **lesion bolt**, representing Cas9/Cas12a cleavage or genotoxic DNA damage triggering NHEJ or HDR repair.",
+    "parts": {
+      "left-rungs": "Intact hydrogen-bonded base pairs on the left DNA fragment.",
+      "right-rungs": "Intact hydrogen-bonded base pairs on the right DNA fragment.",
+      "left-dna-fragment": "Upstream broken duplex segment with severed 3′/5′ termini.",
+      "right-dna-fragment": "Downstream broken duplex segment with severed 5′/3′ termini.",
+      "dsb-lesion-bolt": "Sharp double-strand break cleavage cue striking the central gap.",
+      "cleavage-sparks": "Lower fracture indicator lines beneath the break site."
+    },
+    "scope": "DNA lesion variant of `dna-duplex`; pair with `crispr-cas9`, `crispr-cas12a`, `holliday-junction`, and `restriction-digest-ends`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dsb",
+      "name": "Mineral DNA Break Palette",
+      "rationale": "DNA blue-2 / blue-1 antiparallel strands severed by a stark red-3 cleavage bolt.",
+      "fills": {
+        "left-top-strand": "#c0cedd",
+        "left-bot-strand": "#e7edf3",
+        "right-top-strand": "#c0cedd",
+        "right-bot-strand": "#e7edf3",
+        "dsb-lesion-bolt": "#c8867e",
+        "cleavage-sparks": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dna-duplex"
+    ],
+    "pairsWith": [
+      "crispr-cas9",
+      "crispr-cas12a",
+      "holliday-junction",
+      "restriction-digest-ends"
+    ]
+  }
+}

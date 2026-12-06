@@ -1,0 +1,58 @@
+{
+  "id": "cue-heat-stress",
+  "name": "Heat Stress Cue (High Temperature 42°C)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "heat stress",
+    "high temperature",
+    "thermal stress",
+    "heat shock",
+    "42C",
+    "warming",
+    "thermotolerance",
+    "HSP",
+    "abiotic stress cue"
+  ],
+  "description": {
+    "biology": "High-temperature **heat stress cue** matching `cue-chilling` (`4°C`) and `cue-freezing` (`-4°C`): a high-filled mercury **thermometer**, a bold **`42°C`** temperature badge, and three upward rising **thermal convection waves**.",
+    "parts": {
+      "thermometer-glass": "Outer glass thermometer bulb and stem matching the cold-cue thermometer proportions.",
+      "mercury-column": "Elevated red liquid column indicating acute heat stress.",
+      "scale-ticks": "Thermometer stem calibration marks.",
+      "temp-badge": "Rounded temperature readout badge displaying 42°C.",
+      "heat-waves": "Three rising sinusoidal thermal convection waves.",
+      "heat-wave-tips": "Upward arrowheads denoting rising heat flux."
+    },
+    "scope": "High-temperature counterpart in the `cue-*` abiotic-stress badge suite; pair with `cue-drought`, `cue-chilling`, and `cue-freezing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-heat-stress",
+      "name": "Mineral Heat Stress Palette",
+      "rationale": "Neutral glass stem, red-3 high mercury column, warm red-2 temperature badge, and deep red-4 rising heat waves.",
+      "fills": {
+        "thermometer-glass": "#ebedef",
+        "mercury-column": "#c8867e",
+        "temp-badge": "#e2bfbb",
+        "heat-waves": "#98473e",
+        "wave-tip-1": "#98473e",
+        "wave-tip-2": "#98473e",
+        "wave-tip-3": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cue-chilling",
+      "cue-freezing"
+    ],
+    "pairsWith": [
+      "cue-drought",
+      "cue-light-sun",
+      "plant-drought-wilted"
+    ]
+  }
+}

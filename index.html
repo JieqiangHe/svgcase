@@ -2132,8 +2132,8 @@ const ZH_STOP = new Set(['的', '和', '与', '及', '中', '里', '内', '上',
 const ZH_TERMS = {
   '作物': ['plants-crops'], '果蔬': ['plants-crops'], '植物解剖': ['plant-anatomy'],
   '植物细胞': ['cells-membranes', 'plant-protoplast'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
-  '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section'],
-  '非生物胁迫': ['abiotic stress', 'drought', 'salt', 'alkali', 'chilling', 'freezing'],
+  '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section', 'mycorrhiza-arbuscule'],
+  '非生物胁迫': ['abiotic stress', 'drought', 'salt', 'alkali', 'chilling', 'freezing', 'heat'],
   '表观遗传': ['epigenetics'], '表观': ['epigenetics'],
   '核酸': ['nucleic-acids'], '染色质': ['chromatin'], '基因编辑': ['genome editing', 'crispr'],
   '基因组轨道': ['genomic track'], '小分子': ['molecules-marks'], '实验器材': ['labware'],
@@ -2145,11 +2145,11 @@ const ZH_TERMS = {
   '切片': ['section'], '整体': ['whole'],
 
   '叶绿体': ['chloroplast'], '线粒体': ['mitochondrion'], '细胞核': ['nucleus'],
-  '核仁': ['nucleolus'], '核孔': ['nuclear pore'], '核膜': ['nuclear envelope'],
+  '核仁': ['nucleolus'], '核孔': ['nuclear-transport-importin', 'nuclear pore'], '核膜': ['nuclear envelope'],
   '内质网': ['endoplasmic-reticulum', 'endoplasmic reticulum', 'er'],
   '高尔基体': ['golgi'], '液泡': ['vacuole'], '液泡膜': ['tonoplast'],
   '胞间连丝': ['plasmodesma'], '质壁分离': ['plasmolysis'], '质膜': ['plasma membrane'],
-  '细胞膜': ['membrane', 'plasma membrane'], '细胞壁': ['cell wall'], '脂双层': ['membrane-bilayer', 'bilayer'],
+  '细胞膜': ['membrane', 'plasma membrane'], '细胞壁': ['plant-cell-wall-layers', 'cell wall'], '脂双层': ['membrane-bilayer', 'bilayer'],
   '微管': ['microtubule'], '微管蛋白': ['tubulin'], '细胞': ['cell'],
   '类囊体': ['thylakoid'], '基粒': ['granum', 'grana'], '基质': ['stroma', 'matrix'],
   '质体小球': ['plastoglobule'], '线粒体嵴': ['crista'], '嵴': ['crista'],
@@ -2230,19 +2230,19 @@ const ZH_TERMS = {
   '重亚硫酸盐': ['bisulfite-conversion-site', 'bisulfite', 'wgbs'], '亚硫酸氢盐': ['bisulfite-conversion-site', 'bisulfite', 'wgbs'],
   '脱氨基': ['bisulfite-conversion-site', 'deamination'],
   '空间转录组': ['spatial-capture-slide', 'spatial-transcriptomics'], '捕获芯片': ['spatial-capture-slide', 'capture-array'],
-  '蛋白纳米孔': ['nanopore-protein-pore', 'nanopore'], '马达蛋白': ['nanopore-protein-pore', 'motor-protein'],
+  '蛋白纳米孔': ['nanopore-protein-pore', 'nanopore'], '马达蛋白': ['kinesin-motor-protein', 'nanopore-protein-pore', 'motor-protein'],
   '核糖体足迹': ['ribosome-footprint-rpfs', 'ribo-codon-periodicity', 'ribo-seq'],
   '翻译组': ['ribosome-footprint-rpfs', 'ribo-codon-periodicity', 'translatome'],
   '三核苷酸周期': ['ribo-codon-periodicity', 'triplet-periodicity'], '读框': ['ribo-codon-periodicity', 'reading-frame'],
   '降维': ['single-cell-umap-cluster', 'umap'], '细胞图谱': ['single-cell-umap-cluster', 'cell-atlas'],
   '酵母双杂交': ['y2h-interaction-complex', 'y2h'], '酵母双杂': ['y2h-interaction-complex', 'y2h'],
   '双分子荧光互补': ['bifc-split-yfp', 'bifc'],
-  '双荧光素酶': ['dual-luc-reporter', 'dual-luc'], '荧光素酶': ['dual-luc-reporter', 'luciferase'],
+  '双荧光素酶': ['dual-luc-reporter', 'dual-luc'], '荧光素酶': ['tag-luciferase', 'dual-luc-reporter', 'luciferase'],
   '凝胶迁移': ['emsa-gel-shift', 'emsa'], '电泳迁移': ['emsa-gel-shift', 'emsa'],
   '下拉实验': ['gst-pulldown-bead', 'pull-down'], '亲和纯化': ['affinity-chromatography-column', 'gst-pulldown-bead', 'affinity'],
   '免疫共沉淀': ['coip-protein-complex', 'co-ip'], '共免疫沉淀': ['coip-protein-complex', 'co-ip'],
   '原生质体': ['plant-protoplast', 'protoplast'],
-  '亚细胞定位': ['plant-protoplast', 'agroinfiltration-leaf', 'bifc-split-yfp'],
+  '亚细胞定位': ['tag-gfp', 'plant-protoplast', 'agroinfiltration-leaf', 'bifc-split-yfp'],
   '瞬时表达': ['agroinfiltration-leaf', 'plant-protoplast', 'dual-luc-reporter'],
   '瞬时转化': ['agroinfiltration-leaf', 'plant-protoplast'],
   '烟草注射': ['agroinfiltration-leaf', 'agroinfiltration'], '农杆菌注射': ['agroinfiltration-leaf', 'agroinfiltration'],
@@ -2289,7 +2289,7 @@ const ZH_TERMS = {
   '氨酰合成酶': ['aminoacyl-trna-synthetase', 'aars'], '伴侣蛋白': ['chaperonin-barrel-groel', 'er-unfolded-protein-upr', 'chaperonin'],
   '分子伴侣': ['chaperonin-barrel-groel', 'chaperone'], '折叠桶': ['chaperonin-barrel-groel', 'groel'],
   '信号肽': ['srp-translocon-targeting', 'protein-domain-architecture', 'signal-peptide'], '易位子': ['srp-translocon-targeting', 'sec61'],
-  '泛素连接酶': ['ubiquitin-e1-e2-e3', 'e3-ligase'], '泛素化级联': ['ubiquitin-e1-e2-e3'],
+  '泛素连接酶': ['scf-ubiquitin-ligase', 'ubiquitin-e1-e2-e3', 'e3-ligase'], '泛素化级联': ['ubiquitin-e1-e2-e3'],
   '内质网应激': ['er-unfolded-protein-upr', 'er-stress'], '未折叠蛋白': ['er-unfolded-protein-upr', 'upr'],
   '相分离': ['llps-protein-condensate', 'p-body', 'llps'], '液液相分离': ['llps-protein-condensate', 'llps'], '凝聚体': ['llps-protein-condensate', 'p-body', 'condensate'],
   '蛋白结构域': ['protein-domain-architecture', 'domain'], '异源二聚体': ['protein-heterodimer-complex', 'heterodimer'],
@@ -2310,7 +2310,7 @@ const ZH_TERMS = {
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
   '叶片': ['leaf'], '叶子': ['leaf'], '叶': ['leaf'],
-  '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['lateral'], '根毛': ['root-hair', 'root hair'],
+  '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['root-lateral-primordium', 'lateral'], '根毛': ['root-hair', 'root hair'],
   '根冠': ['root-cap', 'root cap'], '根尖': ['root-tip', 'root tip'], '根瘤': ['nodule'],
   '根系': ['root'], '根': ['root'], '分生组织': ['meristem'], '茎尖': ['shoot-apex', 'shoot apex'],
   '茎': ['stem'], '幼苗': ['seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
@@ -2370,9 +2370,57 @@ const ZH_TERMS = {
   '纳米孔': ['nanopore'], '质谱': ['lc-ms-system', 'lc-ms'], '光合仪': ['photosynthesis-meter'],
   '荧光定量': ['qpcr-system', 'qpcr'], '热循环仪': ['thermal-cycler'],
   '育苗盘': ['seedling-tray-plug'], '穴盘': ['seedling-tray-plug'], '花盆': ['pot-nursery', 'pot'],
-  '弯月面': ['meniscus'], '液面': ['meniscus'], '管': ['tube'], '瓶': ['bottle', 'flask', 'jar']
+  '弯月面': ['meniscus'], '液面': ['meniscus'], '管': ['tube'], '瓶': ['bottle', 'flask', 'jar'],
+
+  '胞质分裂': ['cell-plate-phragmoplast', 'cytokinesis'], '细胞板': ['cell-plate-phragmoplast', 'cell plate'],
+  '成膜体': ['cell-plate-phragmoplast', 'phragmoplast'], '有丝分裂': ['mitotic-spindle-metaphase', 'mitosis'],
+  '纺锤体': ['mitotic-spindle-metaphase', 'spindle'], '动粒': ['mitotic-spindle-metaphase', 'kinetochore'],
+  '微丝': ['actin-filament', 'microfilament'], '肌动蛋白': ['actin-filament', 'actin'],
+  '驱动蛋白': ['kinesin-motor-protein', 'kinesin'], '多泡体': ['endosome-mvb', 'mvb'],
+  '晚期内体': ['endosome-mvb', 'endosome'], '有色体': ['chromoplast-carotenoid', 'chromoplast'],
+  '类胡萝卜素': ['chromoplast-carotenoid', 'carotenoid'], '淀粉体': ['amyloplast-statolith', 'amyloplast'],
+  '平衡石': ['amyloplast-statolith', 'statolith'], '动物细胞': ['animal-cell-overview', 'animal cell'],
+  '原核细胞': ['prokaryotic-cell-bacterium', 'prokaryote'], '细菌': ['prokaryotic-cell-bacterium', 'agrobacterium', 'bacterium'],
+  '大肠杆菌': ['prokaryotic-cell-bacterium', 'e. coli'],
+
+  '光合作用': ['photosystem-ii', 'photosystem-i', 'cytochrome-b6f', 'light-harvesting-complex', 'chloroplast'],
+  '光合': ['photosystem-ii', 'photosystem-i', 'cytochrome-b6f', 'light-harvesting-complex', 'photosynthesis'],
+  '光系统': ['photosystem-ii', 'photosystem-i'], '放氧复合体': ['photosystem-ii', 'oec'],
+  '细胞色素': ['cytochrome-b6f', 'cytochrome'], '捕光复合体': ['light-harvesting-complex', 'lhcii'],
+  '捕光天线': ['light-harvesting-complex', 'antenna'], '光敏色素': ['phytochrome-photoreceptor', 'phytochrome'],
+  '隐花色素': ['cryptochrome-photoreceptor', 'cryptochrome'], '蓝光受体': ['cryptochrome-photoreceptor'],
+  '红光受体': ['phytochrome-photoreceptor'], '叶绿素': ['chlorophyll-molecule', 'chlorophyll'],
+  '葡萄糖': ['glucose-ring', 'glucose'], '蔗糖': ['sucrose-disaccharide', 'sucrose'],
+  '淀粉粒': ['starch-granule', 'starch'], '淀粉': ['starch-granule', 'amyloplast-statolith', 'starch'],
+
+  '哑铃型气孔': ['stoma-grass-dumbbell'], '禾本科气孔': ['stoma-grass-dumbbell'],
+  '黄化苗': ['seedling-etiolated-dark', 'etiolated'], '顶端弯钩': ['seedling-etiolated-dark', 'apical hook'],
+  '暗形态建成': ['seedling-etiolated-dark', 'skotomorphogenesis'],
+  '种子萌发': ['seed-germination-radicle', 'germination'], '萌发': ['seed-germination-radicle', 'germination'],
+  '花粉管': ['pollen-tube-ovule', 'pollen tube'], '双受精': ['pollen-tube-ovule', 'fertilization'],
+  '心形胚': ['embryo-heart-stage', 'heart-stage'], '胚柄': ['embryo-heart-stage', 'suspensor'],
+  '表皮毛': ['leaf-trichome-arabidopsis', 'trichome'], '侧根原基': ['root-lateral-primordium', 'lrp'],
+  '丛枝菌根': ['mycorrhiza-arbuscule', 'mycorrhiza'], '菌根': ['mycorrhiza-arbuscule', 'mycorrhiza'],
+  '光照': ['cue-light-sun', 'light'], '太阳': ['cue-light-sun', 'sunlight'],
+  '高温': ['cue-heat-stress', 'heat'], '热胁迫': ['cue-heat-stress', 'heat stress'], '热激': ['cue-heat-stress', 'heat shock'],
+
+  'G蛋白偶联受体': ['gpcr-receptor', 'gpcr'], '七次跨膜': ['gpcr-receptor', 'gpcr'],
+  'G蛋白': ['gpcr-receptor', 'g protein'], '钙调蛋白': ['calmodulin-ca2', 'calmodulin'],
+  '钙信号': ['calmodulin-ca2', 'calcium'], '信号级联': ['mapk-kinase-cascade', 'mapk'],
+  '核输入': ['nuclear-transport-importin', 'nuclear import'], '核质转运': ['nuclear-transport-importin', 'nuclear transport'],
+  '输入蛋白': ['nuclear-transport-importin', 'importin'], '绿色荧光蛋白': ['tag-gfp', 'gfp'],
+  '荧光蛋白': ['tag-gfp', 'bifc-split-yfp', 'fluorescent'], '荧光标签': ['tag-gfp', 'tag-luciferase'],
+  '发夹': ['mirna-hairpin', 'hairpin'], '茎环': ['mirna-hairpin', 'stem-loop'],
+  '小干扰RNA': ['sirna-duplex', 'sirna'], '微RNA': ['mirna-hairpin', 'mirna'], 'RNA干扰': ['sirna-duplex', 'mirna-hairpin', 'rnai'],
+  '蛋白偶联受体': ['gpcr-receptor', 'gpcr'], '损伤': ['dna-damage-dsb', 'damage'], '修复': ['dna-damage-dsb', 'repair'],
+  '双链断裂': ['dna-damage-dsb', 'dsb'], 'DNA损伤': ['dna-damage-dsb', 'dna damage'], 'DNA修复': ['dna-damage-dsb', 'dna repair'],
+  '细胞骨架': ['actin-filament', 'microtubule', 'cytoskeleton'], '质体': ['chloroplast', 'chromoplast-carotenoid', 'amyloplast-statolith', 'plastid'],
+  '蛋白降解': ['scf-ubiquitin-ligase', 'proteasome-26s', 'ubiquitin-e1-e2-e3']
 };
-const ZH_KEYS = Object.keys(ZH_TERMS).sort((a, b) => b.length - a.length);
+const ZH_TERMS_LOW = Object.fromEntries(
+  Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])
+);
+const ZH_KEYS = Object.keys(ZH_TERMS_LOW).sort((a, b) => b.length - a.length);
 
 function normSearchText(s) {
   return String(s || '')
@@ -2492,43 +2540,54 @@ function buildSearchDocs() {
   });
 }
 
+function pushAsciiRun(run, groups) {
+  const partOnly = run.startsWith('#') && run.length > 1;
+  const body = normSearchText(partOnly ? run.slice(1) : run);
+  if (!body) return;
+  const vars = new Set(stemSearchToken(body));
+  if (body.includes('-')) {
+    const col = body.replace(/-/g, '');
+    if (col.length >= 3) vars.add(col);
+  }
+  if (/[()]/.test(body)) vars.add(body.replace(/[()]/g, ''));
+  groups.push({ variants: Array.from(vars), partOnly });
+}
+
 function parseSearchQuery(raw) {
   const groups = [];
-  const runs = String(raw || '').trim().match(/[\u3400-\u9fff]+|[^\u3400-\u9fff\s]+/g) || [];
-  for (const run of runs) {
-    if (/^[\u3400-\u9fff]+$/.test(run)) {
-      let i = 0;
-      let literalBuf = '';
-      while (i < run.length) {
-        let hit = null;
-        for (const k of ZH_KEYS) {
-          if (run.startsWith(k, i)) { hit = k; break; }
-        }
-        if (hit) {
-          if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
-          groups.push({ variants: ZH_TERMS[hit], partOnly: false });
-          i += hit.length;
-        } else if (ZH_STOP.has(run[i])) {
-          if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
-          i += 1;
-        } else {
-          literalBuf += run[i];
-          i += 1;
-        }
-      }
-      if (literalBuf) groups.push({ variants: [literalBuf], partOnly: false });
-    } else {
-      const partOnly = run.startsWith('#') && run.length > 1;
-      const body = normSearchText(partOnly ? run.slice(1) : run);
-      if (!body) continue;
-      const vars = new Set(stemSearchToken(body));
-      if (body.includes('-')) {
-        const col = body.replace(/-/g, '');
-        if (col.length >= 3) vars.add(col);
-      }
-      if (/[()]/.test(body)) vars.add(body.replace(/[()]/g, ''));
-      groups.push({ variants: Array.from(vars), partOnly });
+  const chunks = String(raw || '').trim().split(/\s+/).filter(Boolean);
+  for (const chunk of chunks) {
+    if (!/[\u3400-\u9fff]/.test(chunk)) {
+      pushAsciiRun(chunk, groups);
+      continue;
     }
+    const low = chunk.toLowerCase();
+    let i = 0;
+    let literalBuf = '';
+    while (i < low.length) {
+      let hit = null;
+      for (const k of ZH_KEYS) {
+        if (low.startsWith(k, i)) { hit = k; break; }
+      }
+      if (hit) {
+        if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
+        groups.push({ variants: ZH_TERMS_LOW[hit], partOnly: false });
+        i += hit.length;
+      } else if (!/[\u3400-\u9fff]/.test(low[i])) {
+        if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
+        let j = i + 1;
+        while (j < low.length && !/[\u3400-\u9fff]/.test(low[j])) j++;
+        pushAsciiRun(chunk.slice(i, j), groups);
+        i = j;
+      } else if (ZH_STOP.has(low[i])) {
+        if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
+        i += 1;
+      } else {
+        literalBuf += low[i];
+        i += 1;
+      }
+    }
+    if (literalBuf) groups.push({ variants: [literalBuf], partOnly: false });
   }
   return groups;
 }

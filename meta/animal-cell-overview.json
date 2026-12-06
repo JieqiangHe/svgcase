@@ -1,0 +1,70 @@
+{
+  "id": "animal-cell-overview",
+  "name": "Animal Cell Overview (Eukaryotic Cutaway)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "animal cell",
+    "eukaryotic cell",
+    "mammalian cell",
+    "cell overview",
+    "centrosome",
+    "lysosome",
+    "organelles",
+    "cell cutaway"
+  ],
+  "description": {
+    "biology": "Canonical eukaryotic **animal cell** 2D cutaway contrasting directly with `plant-cell-overview`: flexible rounded **plasma membrane** (no rigid cell wall, no chloroplasts, no central vacuole) enclosing a central **nucleus** with **nucleolus**, perinuclear **rough ER**, paired-centriole **centrosome**, **Golgi stack**, two **mitochondria**, **lysosomes**, and a **peroxisome**.",
+    "parts": {
+      "plasma-membrane": "Flexible outer plasma membrane defining the organic animal cell contour.",
+      "cytoplasm": "Cytosolic interior bathing all membrane-bound organelles.",
+      "cell-er": "Perinuclear endoplasmic reticulum cisternae curving around the nucleus.",
+      "cell-nucleus": "Central spherical nucleus storing eukaryotic chromatin.",
+      "cell-nucleolus": "Dense ribosome-biogenesis core within the nucleus.",
+      "centrosome": "Orthogonal pair of centrioles serving as the animal microtubule-organizing center.",
+      "cell-golgi": "Stacked Golgi cisternae mediating secretory sorting.",
+      "mitochondrion-1": "Upper-right aerobic mitochondrion with folded inner cristae.",
+      "mitochondrion-2": "Lower-left mitochondrion with internal cristae.",
+      "lysosome-1": "Larger acidic digestive lysosome in the lower cytoplasm.",
+      "lysosome-2": "Secondary endolysosomal vesicle on the left.",
+      "peroxisome-dot": "Oxidative peroxisome organelle near the right cortex."
+    },
+    "scope": "Matched eukaryotic companion to `plant-cell-overview` and `prokaryotic-cell-bacterium`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-animal-cell",
+      "name": "Mineral Eukaryotic Cell Palette",
+      "rationale": "Soft blue plasma membrane and cytoplasm, violet nucleus, teal ER, ochre Golgi and lysosomes, yellow centrosome, and coral-red mitochondria.",
+      "fills": {
+        "plasma-membrane": "#c0cedd",
+        "cytoplasm": "#e7edf3",
+        "cell-er": "#4d8981",
+        "cell-nucleus": "#ccc5d8",
+        "cell-nucleolus": "#9f93b4",
+        "centrosome": "#cdb779",
+        "cell-golgi": "#98623e",
+        "mito1-body": "#e2bfbb",
+        "mito2-body": "#e2bfbb",
+        "lysosome-1": "#e3caba",
+        "lysosome-2": "#e7dab6",
+        "peroxisome-dot": "#8db9b3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "plant-cell-overview",
+      "prokaryotic-cell-bacterium"
+    ],
+    "components": [
+      "nucleus",
+      "mitochondrion",
+      "golgi-apparatus",
+      "endoplasmic-reticulum",
+      "peroxisome"
+    ]
+  }
+}

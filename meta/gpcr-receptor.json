@@ -1,0 +1,63 @@
+{
+  "id": "gpcr-receptor",
+  "name": "G-Protein-Coupled Receptor (7-TM GPCR & Gαβγ)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "GPCR",
+    "7TM receptor",
+    "seven-transmembrane",
+    "G protein",
+    "heterotrimeric G protein",
+    "G-alpha",
+    "G-beta",
+    "G-gamma",
+    "signal transduction",
+    "membrane receptor"
+  ],
+  "description": {
+    "biology": "Canonical seven-transmembrane **G-protein-coupled receptor (GPCR)** spanning the **plasma membrane** (extracellular side up, cytosol down): seven serpentine **TM1–TM7 alpha-helices** joined by continuous extracellular and intracellular loops bind an extracellular **ligand** above and couple to the cytosolic **heterotrimeric G-protein (Gα, Gβ, Gγ)** below.",
+    "parts": {
+      "pm-left": "Left flanking plasma membrane lipid bilayer.",
+      "pm-right": "Right flanking plasma membrane lipid bilayer.",
+      "gpcr-loops": "Extracellular N-terminus, alternating extracellular/intracellular connecting loops, and cytosolic C-terminal tail.",
+      "tm-helices": "Seven serpentine transmembrane alpha-helices (TM1–TM7).",
+      "gpcr-ligand": "Extracellular signaling ligand docked in the orthosteric pocket.",
+      "g-protein-trimer": "Cytosolic heterotrimeric G-protein complex (Gα, Gβ, Gγ)."
+    },
+    "scope": "Seven-transmembrane receptor complex complementing single-pass `receptor-kinase-lrr` and intracellular `nlr-resistosome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gpcr",
+      "name": "Mineral GPCR Signaling Palette",
+      "rationale": "Alternating teal-2/teal-3 serpentine helices across a yellow plasma membrane, ochre extracellular ligand, violet Gα, blue Gβ, and coral-red Gγ.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-right": "#f7f2e3",
+        "gpcr-loops": "#4d8981",
+        "tm-1": "#c2dbd8",
+        "tm-2": "#8db9b3",
+        "tm-3": "#c2dbd8",
+        "tm-4": "#8db9b3",
+        "tm-5": "#c2dbd8",
+        "tm-6": "#8db9b3",
+        "tm-7": "#c2dbd8",
+        "gpcr-ligand": "#c89c7e",
+        "g-alpha": "#ccc5d8",
+        "g-beta": "#c0cedd",
+        "g-gamma": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "membrane-bilayer",
+      "calmodulin-ca2",
+      "mapk-kinase-cascade"
+    ]
+  }
+}

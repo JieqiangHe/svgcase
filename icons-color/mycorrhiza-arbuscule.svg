@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d4c2a3 }
+    .c2 { fill:#e8f3eb }
+    .c3 { fill:#e3caba }
+    .c4 { fill:#f7f2e3 }
+    .c5 { fill:#c89c7e }
+    .c6 { fill:#ccc5d8 }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#72582b }
+    .c2.ink { stroke:#37804b }
+    .c3.ink { stroke:#834d2a }
+    .c4.ink { stroke:#987a1f }
+    .c5.ink { stroke:#663e23 }
+    .c6.ink { stroke:#51406e }
+  </style>
+  <g id="mycorrhiza-arbuscule">
+    <rect id="cortical-cell-wall" class="c1 ink" x="48" y="38" width="174" height="180" rx="18" />
+    <rect id="host-cytoplasm" class="c2 ink" x="60" y="50" width="150" height="156" rx="12" />
+    <path id="intercellular-hypha" class="c3 ink" d="M30 38 H44 V218 H30 Z" />
+    <path id="periarbuscular-space" class="c4 ink detail" d="M60 116 C82 90 116 68 158 70 C186 72 198 96 196 128 C198 160 186 184 158 186 C116 188 82 166 60 140 Z" />
+    <path id="arbuscule-trunk" class="c5 ink" d="M44 120 H88 C94 120 96 124 96 128 C96 132 94 136 88 136 H44 Z" />
+    <g id="arbuscule-branches">
+      <path id="branch-upper-main" class="ink s1" fill="none" d="M90 124 C108 106 126 94 150 86" />
+      <path id="branch-upper-1" class="ink s1" fill="none" d="M114 106 C118 92 126 82 138 78" />
+      <path id="branch-upper-2" class="ink s1" fill="none" d="M132 94 C146 94 162 96 176 92" />
+      <path id="branch-upper-3" class="ink s1" fill="none" d="M144 88 C156 80 166 78 178 80" />
+      <path id="branch-mid-main" class="ink s1" fill="none" d="M94 128 H158" />
+      <path id="branch-mid-1" class="ink s1" fill="none" d="M126 128 C140 118 156 114 178 114" />
+      <path id="branch-mid-2" class="ink s1" fill="none" d="M126 128 C140 138 156 142 178 142" />
+      <path id="branch-mid-3" class="ink s1" fill="none" d="M158 128 L182 128" />
+      <path id="branch-lower-main" class="ink s1" fill="none" d="M90 132 C108 150 126 162 150 170" />
+      <path id="branch-lower-1" class="ink s1" fill="none" d="M114 150 C118 164 126 174 138 178" />
+      <path id="branch-lower-2" class="ink s1" fill="none" d="M132 162 C146 162 162 160 176 164" />
+      <path id="branch-lower-3" class="ink s1" fill="none" d="M144 168 C156 176 166 178 178 176" />
+    </g>
+    <g id="arbuscule-tips">
+      <circle id="tip-u1" class="c5 ink detail" cx="140" cy="78" r="4" />
+      <circle id="tip-u2" class="c5 ink detail" cx="178" cy="80" r="4" />
+      <circle id="tip-u3" class="c5 ink detail" cx="178" cy="92" r="4" />
+      <circle id="tip-m1" class="c5 ink detail" cx="180" cy="114" r="4" />
+      <circle id="tip-m2" class="c5 ink detail" cx="184" cy="128" r="4" />
+      <circle id="tip-m3" class="c5 ink detail" cx="180" cy="142" r="4" />
+      <circle id="tip-l1" class="c5 ink detail" cx="178" cy="164" r="4" />
+      <circle id="tip-l2" class="c5 ink detail" cx="178" cy="176" r="4" />
+      <circle id="tip-l3" class="c5 ink detail" cx="140" cy="178" r="4" />
+    </g>
+    <circle id="host-nucleus" class="c6 ink" cx="88" cy="76" r="14" />
+  </g>
+</svg>

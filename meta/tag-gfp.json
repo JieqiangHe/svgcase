@@ -1,0 +1,78 @@
+{
+  "id": "tag-gfp",
+  "name": "Green Fluorescent Protein Tag (GFP β-Barrel)",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "GFP",
+    "eGFP",
+    "YFP",
+    "mCherry",
+    "RFP",
+    "fluorescent protein",
+    "reporter tag",
+    "beta-barrel",
+    "chromophore",
+    "subcellular localization",
+    "fusion tag",
+    "confocal"
+  ],
+  "description": {
+    "biology": "Canonical 11-stranded **Green Fluorescent Protein (GFP) beta-barrel** reporter tag: vertical antiparallel **beta-sheet staves** shield a central coaxial **alpha-helix** bearing the autocatalytic **Ser65–Tyr66–Gly67 chromophore**, emitting radial fluorescence rays above. Includes alternate **mCherry/RFP** and **YFP** palettes.",
+    "parts": {
+      "emission-rays": "Radial fluorescence emission rays above the barrel.",
+      "barrel-shell": "Protective cylindrical beta-barrel protein shell.",
+      "beta-strands": "Representative antiparallel beta-sheet staves forming the barrel wall.",
+      "central-helix": "Coaxial internal alpha-helix anchoring the chromophore.",
+      "gfp-chromophore": "Internal p-hydroxybenzylidene-imidazolinone fluorescent chromophore."
+    },
+    "scope": "Standalone intact fluorescent fusion tag; pair with `bifc-split-yfp`, `tag-luciferase`, and `dual-luc-reporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gfp",
+      "name": "Mineral GFP Green Palette",
+      "rationale": "Herbarium green-2 barrel with deeper green-3 beta-staves, glowing yellow-1 chromophore, and green-4 emission rays.",
+      "fills": {
+        "emission-rays": "#4b8b5e",
+        "barrel-shell": "#c1dcc9",
+        "beta-strands": "#8bbb9a",
+        "central-helix": "#e8f3eb",
+        "gfp-chromophore": "#f7f2e3"
+      }
+    },
+    {
+      "id": "mineral-mcherry",
+      "name": "Mineral mCherry / RFP Palette",
+      "rationale": "Red-2/red-3 beta-barrel variant for mCherry, mRFP, or tdTomato dual-color colocalization figures.",
+      "fills": {
+        "emission-rays": "#98473e",
+        "barrel-shell": "#e2bfbb",
+        "beta-strands": "#c8867e",
+        "central-helix": "#f5e7e6",
+        "gfp-chromophore": "#f5ece5"
+      }
+    },
+    {
+      "id": "mineral-yfp",
+      "name": "Mineral YFP / Venus Palette",
+      "rationale": "Warm yellow-2/yellow-3 barrel variant for eYFP, Venus, or Citrine fluorescent fusions.",
+      "fills": {
+        "emission-rays": "#9a813c",
+        "barrel-shell": "#e7dab6",
+        "beta-strands": "#cdb779",
+        "central-helix": "#f7f2e3",
+        "gfp-chromophore": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "bifc-split-yfp",
+      "tag-luciferase",
+      "dual-luc-reporter"
+    ]
+  }
+}

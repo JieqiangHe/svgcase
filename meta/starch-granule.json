@@ -1,0 +1,59 @@
+{
+  "id": "starch-granule",
+  "name": "Starch Granule (Concentric Growth Rings & Lamellae)",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "starch",
+    "starch granule",
+    "amylose",
+    "amylopectin",
+    "hilum",
+    "growth rings",
+    "crystalline lamellae",
+    "storage carbohydrate",
+    "endosperm",
+    "tuber"
+  ],
+  "description": {
+    "biology": "Cross-section of a semicrystalline **plant starch granule** showing eccentric alternating amorphous and semicrystalline **growth rings** radiating from the central **hilum**, with a lower-right cutaway wedge exposing radial **amylopectin** double-helical cluster lamellae.",
+    "parts": {
+      "growth-shell-outer": "Outermost starch granule perimeter shell.",
+      "growth-shell-4": "Fourth concentric alternating growth ring.",
+      "growth-shell-3": "Third concentric alternating growth ring.",
+      "growth-shell-2": "Second concentric alternating growth ring.",
+      "growth-shell-1": "Innermost growth ring surrounding the hilum.",
+      "granule-hilum": "Eccentric nucleation hilum core where granule deposition initiates.",
+      "crystalline-wedge": "Cutaway sector highlighting radial semicrystalline blocklet organization.",
+      "amylopectin-rays": "Radial amylopectin cluster chains extending outward from the hilum."
+    },
+    "scope": "Standalone carbohydrate storage granule; pair with `amyloplast-statolith`, `glucose-ring`, `sucrose-disaccharide`, and `potato-tuber-section`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-starch",
+      "name": "Mineral Starch Granule Palette",
+      "rationale": "Alternates soft cream yellow-1 and warm earth-1/earth-2 concentric growth shells with a deeper earth-3 crystalline cutaway wedge.",
+      "fills": {
+        "growth-shell-outer": "#d4c2a3",
+        "growth-shell-4": "#f7f2e3",
+        "growth-shell-3": "#efe6d6",
+        "growth-shell-2": "#f7f2e3",
+        "growth-shell-1": "#e7dab6",
+        "granule-hilum": "#a0825d",
+        "crystalline-wedge": "#e3caba",
+        "amylopectin-rays": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "amyloplast-statolith",
+      "glucose-ring",
+      "sucrose-disaccharide",
+      "potato-tuber-section"
+    ]
+  }
+}

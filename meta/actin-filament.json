@@ -1,0 +1,86 @@
+{
+  "id": "actin-filament",
+  "name": "Actin Filament (F-Actin Microfilament)",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "F-actin",
+    "G-actin",
+    "microfilament",
+    "cytoskeleton",
+    "actin cytoskeleton",
+    "barbed end",
+    "pointed end",
+    "cytoplasmic streaming"
+  ],
+  "description": {
+    "biology": "Polarized two-stranded right-handed helical **F-actin microfilament** polymerized from globular **G-actin** subunits, oriented vertically with the fast-growing **(+) barbed end** up and the **(-) pointed end** down, matching the orientation and polarity notation of `microtubule`.",
+    "parts": {
+      "f-actin-helix": "Intertwined double-helical filament of globular actin monomers in true front-to-back occlusion.",
+      "label-barbed-plus": "Plus (+) barbed-end polarity notation.",
+      "label-pointed-minus": "Minus (-) pointed-end polarity notation."
+    },
+    "scope": "Standalone cytoskeletal polymer matching `microtubule`; pair with `kinesin-motor-protein` and `plant-cell-overview`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-actin",
+      "name": "Mineral Teal Cytoskeleton Palette",
+      "rationale": "Alternates teal-1 and teal-2 across the two intertwined protofilaments to preserve clear helical crossover readability.",
+      "fills": {
+        "actin-a-1": "#e8f2f1",
+        "actin-a-2": "#e8f2f1",
+        "actin-a-3": "#e8f2f1",
+        "actin-a-4": "#e8f2f1",
+        "actin-a-5": "#e8f2f1",
+        "actin-a-6": "#e8f2f1",
+        "actin-a-7": "#e8f2f1",
+        "actin-a-8": "#e8f2f1",
+        "actin-a-9": "#e8f2f1",
+        "actin-b-1": "#c2dbd8",
+        "actin-b-2": "#c2dbd8",
+        "actin-b-3": "#c2dbd8",
+        "actin-b-4": "#c2dbd8",
+        "actin-b-5": "#c2dbd8",
+        "actin-b-6": "#c2dbd8",
+        "actin-b-7": "#c2dbd8",
+        "actin-b-8": "#c2dbd8",
+        "actin-b-9": "#c2dbd8"
+      }
+    },
+    {
+      "id": "mineral-ochre-actin",
+      "name": "Mineral Ochre Actin Palette",
+      "rationale": "Warm ochre two-tone palette for contrasting F-actin against teal or blue microtubules in dual-cytoskeleton figures.",
+      "fills": {
+        "actin-a-1": "#f5ece5",
+        "actin-a-2": "#f5ece5",
+        "actin-a-3": "#f5ece5",
+        "actin-a-4": "#f5ece5",
+        "actin-a-5": "#f5ece5",
+        "actin-a-6": "#f5ece5",
+        "actin-a-7": "#f5ece5",
+        "actin-a-8": "#f5ece5",
+        "actin-a-9": "#f5ece5",
+        "actin-b-1": "#e3caba",
+        "actin-b-2": "#e3caba",
+        "actin-b-3": "#e3caba",
+        "actin-b-4": "#e3caba",
+        "actin-b-5": "#e3caba",
+        "actin-b-6": "#e3caba",
+        "actin-b-7": "#e3caba",
+        "actin-b-8": "#e3caba",
+        "actin-b-9": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microtubule",
+      "plant-cell-overview",
+      "animal-cell-overview"
+    ]
+  }
+}

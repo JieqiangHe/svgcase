@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d4c2a3 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#efe6d6 }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#a0825d }
+    .c6 { fill:#e3caba }
+    .s1 { stroke:#6e5638 }
+    .c1.ink { stroke:#72582b }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#8d692b }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#473723 }
+    .c6.ink { stroke:#834d2a }
+  </style>
+  <g id="starch-granule">
+    <ellipse id="growth-shell-outer" class="c1 ink" cx="128" cy="128" rx="94" ry="82" />
+    <ellipse id="growth-shell-4" class="c2 ink detail" cx="124" cy="126" rx="76" ry="66" />
+    <ellipse id="growth-shell-3" class="c3 ink detail" cx="120" cy="124" rx="58" ry="50" />
+    <ellipse id="growth-shell-2" class="c2 ink detail" cx="116" cy="122" rx="40" ry="34" />
+    <ellipse id="growth-shell-1" class="c4 ink detail" cx="112" cy="120" rx="22" ry="18" />
+    <circle id="granule-hilum" class="c5 ink" cx="108" cy="118" r="7" />
+    <path id="crystalline-wedge" class="c6 ink" d="M108 118 L216 146 C206 184 170 208 128 210 Z" />
+    <g id="amylopectin-rays">
+      <line id="amyl-ray-1" class="ink detail s1" fill="none" x1="126" y1="130" x2="206" y2="156" />
+      <line id="amyl-ray-2" class="ink detail s1" fill="none" x1="122" y1="136" x2="192" y2="176" />
+      <line id="amyl-ray-3" class="ink detail s1" fill="none" x1="118" y1="140" x2="170" y2="194" />
+      <line id="amyl-ray-4" class="ink detail s1" fill="none" x1="114" y1="142" x2="146" y2="204" />
+    </g>
+  </g>
+</svg>

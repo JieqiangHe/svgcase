@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gpcr-receptor">
+    <rect id="pm-left" class="fill ink" x="22" y="82" width="44" height="44" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="26" y1="104" x2="64" y2="104" />
+    <rect id="pm-right" class="fill ink" x="190" y="82" width="44" height="44" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="192" y1="104" x2="230" y2="104" />
+    <g id="gpcr-loops">
+      <path id="n-term-tail" class="ink" fill="none" d="M72 74 C66 56 54 48 44 52" />
+      <path id="ecl-1" class="ink" fill="none" d="M90 74 C92 58 106 58 108 74" />
+      <path id="ecl-2" class="ink" fill="none" d="M126 74 C128 56 142 56 144 74" />
+      <path id="ecl-3" class="ink" fill="none" d="M162 74 C164 58 178 58 180 74" />
+      <path id="icl-1" class="ink" fill="none" d="M72 134 C74 148 88 148 90 134" />
+      <path id="icl-2" class="ink" fill="none" d="M108 134 C110 154 124 154 126 134" />
+      <path id="icl-3" class="ink" fill="none" d="M144 134 C146 150 160 150 162 134" />
+      <path id="c-term-tail" class="ink" fill="none" d="M180 134 C186 150 202 152 214 146" />
+    </g>
+    <g id="tm-helices">
+      <rect id="tm-1" class="fill-accent ink" x="65" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-2" class="fill-deep ink" x="83" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-3" class="fill-accent ink" x="101" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-4" class="fill-deep ink" x="119" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-5" class="fill-accent ink" x="137" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-6" class="fill-deep ink" x="155" y="72" width="14" height="64" rx="6" />
+      <rect id="tm-7" class="fill-accent ink" x="173" y="72" width="14" height="64" rx="6" />
+    </g>
+    <circle id="gpcr-ligand" class="fill-deep ink" cx="128" cy="48" r="14" />
+    <g id="g-protein-trimer">
+      <path id="g-alpha" class="fill-accent ink" d="M74 172 C74 156 90 148 110 150 C128 152 138 164 136 184 C134 202 120 214 100 214 C82 214 74 196 74 172 Z" />
+      <circle id="g-beta" class="fill-deep ink" cx="154" cy="186" r="24" />
+      <path id="g-gamma" class="fill ink" d="M168 156 C182 154 196 164 198 180 C200 194 190 206 178 202 C176 188 176 172 168 156 Z" />
+    </g>
+    <text id="label-ga" class="solid" x="105" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Gα</text>
+    <text id="label-gb" class="solid" x="154" y="190" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Gβ</text>
+    <text id="label-gg" class="solid" x="187" y="184" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Gγ</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="kinesin-motor-protein">
+    <g id="microtubule-track">
+      <rect id="mt-alpha-1" class="fill ink" x="28" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-beta-2" class="fill-accent ink" x="53" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-3" class="fill ink" x="78" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-beta-4" class="fill-accent ink" x="103" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-5" class="fill ink" x="128" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-beta-6" class="fill-accent ink" x="153" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-7" class="fill ink" x="178" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-beta-8" class="fill-accent ink" x="203" y="180" width="25" height="18" rx="5" />
+      <rect id="mt-beta-9" class="fill-accent ink" x="28" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-10" class="fill ink" x="53" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-beta-11" class="fill-accent ink" x="78" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-12" class="fill ink" x="103" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-beta-13" class="fill-accent ink" x="128" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-14" class="fill ink" x="153" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-beta-15" class="fill-accent ink" x="178" y="198" width="25" height="18" rx="5" />
+      <rect id="mt-alpha-16" class="fill ink" x="203" y="198" width="25" height="18" rx="5" />
+    </g>
+    <g id="cargo-vesicle">
+      <circle id="vesicle-membrane" class="fill-accent ink" cx="144" cy="64" r="30" />
+      <circle id="vesicle-lumen" class="fill ink detail" cx="144" cy="64" r="22" />
+    </g>
+    <path id="coiled-coil-stalk" class="fill-deep ink" d="M122 146 C122 128 130 114 139 94 L149 94 C140 116 132 130 132 146 Z" />
+    <path id="tail-light-chains" class="fill-deep ink" d="M126 90 C134 97 154 97 162 90 C158 100 130 100 126 90 Z" />
+    <g id="neck-linkers">
+      <path id="neck-rear" class="ink" fill="none" d="M124 146 C114 148 106 152 100 158" />
+      <path id="neck-lead" class="ink" fill="none" d="M130 146 C140 148 148 152 154 158" />
+    </g>
+    <g id="motor-heads">
+      <ellipse id="motor-head-rear" class="fill-accent ink" cx="92" cy="166" rx="18" ry="13" />
+      <ellipse id="motor-head-lead" class="fill-deep ink" cx="160" cy="166" rx="18" ry="13" />
+    </g>
+    <path id="motion-arrow" class="ink" fill="none" d="M62 122 C76 112 96 112 108 120" />
+    <polygon id="motion-arrow-tip" class="solid" points="104,114 112,122 102,123" />
+    <text id="label-minus" class="solid" x="34" y="232" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">(-)</text>
+    <text id="label-plus" class="solid" x="222" y="232" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">(+)</text>
+  </g>
+</svg>

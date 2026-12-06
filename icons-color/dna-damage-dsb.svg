@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#c8867e }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#365c82 }
+    .c3.ink { stroke:#662a23 }
+  </style>
+  <g id="dna-damage-dsb">
+    <g id="left-rungs">
+      <line id="left-bp-1" class="ink detail" fill="none" x1="46" y1="115" x2="46" y2="141" />
+      <line id="left-bp-2" class="ink detail" fill="none" x1="60" y1="115" x2="60" y2="141" />
+      <line id="left-bp-3" class="ink detail" fill="none" x1="74" y1="115" x2="74" y2="141" />
+      <line id="left-bp-4" class="ink detail" fill="none" x1="88" y1="115" x2="88" y2="141" />
+      <line id="left-bp-5" class="ink detail" fill="none" x1="102" y1="115" x2="102" y2="141" />
+    </g>
+    <g id="right-rungs">
+      <line id="right-bp-1" class="ink detail" fill="none" x1="154" y1="115" x2="154" y2="141" />
+      <line id="right-bp-2" class="ink detail" fill="none" x1="168" y1="115" x2="168" y2="141" />
+      <line id="right-bp-3" class="ink detail" fill="none" x1="182" y1="115" x2="182" y2="141" />
+      <line id="right-bp-4" class="ink detail" fill="none" x1="196" y1="115" x2="196" y2="141" />
+      <line id="right-bp-5" class="ink detail" fill="none" x1="210" y1="115" x2="210" y2="141" />
+    </g>
+    <g id="left-dna-fragment">
+      <path id="left-top-strand" class="c1 ink" d="M36 107 H112 L106 115 H36 C34 115 34 107 36 107 Z" />
+      <path id="left-bot-strand" class="c2 ink" d="M36 141 H104 L110 149 H36 C34 149 34 141 36 141 Z" />
+    </g>
+    <g id="right-dna-fragment">
+      <path id="right-top-strand" class="c1 ink" d="M148 107 H220 C222 107 222 115 220 115 H142 Z" />
+      <path id="right-bot-strand" class="c2 ink" d="M144 141 H220 C222 141 222 149 220 149 H150 Z" />
+    </g>
+    <polygon id="dsb-lesion-bolt" class="c3 ink" points="134,54 116,96 130,96 120,136 144,88 130,88" />
+    <g id="cleavage-sparks">
+      <line id="spark-left" class="ink s1" fill="none" x1="116" y1="164" x2="110" y2="178" />
+      <line id="spark-mid" class="ink s1" fill="none" x1="128" y1="166" x2="128" y2="182" />
+      <line id="spark-right" class="ink s1" fill="none" x1="140" y1="164" x2="146" y2="178" />
+    </g>
+    <text id="label-dsb" class="solid" x="128" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">DSB</text>
+    <text id="label-5p-l" class="solid" x="24" y="115" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-3p-r" class="solid" x="232" y="115" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

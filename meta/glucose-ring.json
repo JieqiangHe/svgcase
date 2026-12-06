@@ -1,0 +1,48 @@
+{
+  "id": "glucose-ring",
+  "name": "D-Glucose (Glucopyranose Ring)",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "glucose",
+    "D-glucose",
+    "glucopyranose",
+    "hexose",
+    "monosaccharide",
+    "sugar",
+    "carbohydrate",
+    "photosynthate",
+    "glycolysis",
+    "carbon metabolism"
+  ],
+  "description": {
+    "biology": "Planar skeletal projection of **D-glucopyranose (D-glucose)**: regular six-membered pyranose ring with the ring **O5 oxygen**, exocyclic **C6-CH2OH** primary alcohol arm, and outward **C1–C4 hydroxyl oxygen nodes** cleanly radiating at 120° angles for 64 px legibility.",
+    "parts": {
+      "pyranose-cushion": "Six-membered glucopyranose ring fill.",
+      "pyranose-ring": "C1–C5–O5 pyranose carbon-oxygen ring skeleton.",
+      "substituent-bonds": "Exocyclic C5–C6 and C1–C4 hydroxyl covalent bonds.",
+      "hydroxyl-nodes": "Five hydroxyl oxygen centers (C1, C2, C3, C4, C6)."
+    },
+    "scope": "Core monosaccharide unit; pair with `sucrose-disaccharide`, `starch-granule`, and `atp-molecule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-glucose",
+      "name": "Mineral Carbohydrate Palette",
+      "rationale": "Warm yellow-2 hexose ring cushion with coral-red hydroxyl oxygen nodes for immediate chemical group readability.",
+      "fills": {
+        "pyranose-cushion": "#e7dab6",
+        "hydroxyl-nodes": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sucrose-disaccharide",
+      "starch-granule",
+      "atp-molecule"
+    ]
+  }
+}

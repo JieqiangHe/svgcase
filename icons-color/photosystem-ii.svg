@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#e3caba }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#e8f3eb }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#834d2a }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#37804b }
+  </style>
+  <g id="photosystem-ii">
+    <rect id="thylakoid-left" class="c1 ink" x="22" y="104" width="44" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" fill="none" x1="26" y1="128" x2="64" y2="128" />
+    <rect id="thylakoid-right" class="c1 ink" x="190" y="104" width="44" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" fill="none" x1="192" y1="128" x2="230" y2="128" />
+    <path id="antenna-cp43" class="c2 ink" d="M62 94 C62 84 74 82 88 86 V170 C74 174 62 170 62 158 Z" />
+    <path id="antenna-cp47" class="c2 ink" d="M194 94 C194 84 182 82 168 86 V170 C182 174 194 170 194 158 Z" />
+    <rect id="subunit-d1" class="c3 ink" x="86" y="84" width="42" height="88" rx="12" />
+    <rect id="subunit-d2" class="c4 ink" x="128" y="84" width="42" height="88" rx="12" />
+    <path id="oec-extrinsic-cap" class="c5 ink" d="M88 84 C92 60 110 52 128 52 C146 52 164 60 168 84 Z" />
+    <circle id="mn-cluster" class="c6 ink" cx="110" cy="70" r="10" />
+    <polygon id="p680-pair" class="c7 ink" points="128,108 140,124 128,140 116,124" />
+    <path id="water-split-arrow" class="ink" fill="none" d="M74 36 C82 54 94 60 100 62" />
+    <polygon id="water-split-tip" class="solid" points="97,57 104,63 95,65" />
+    <text id="label-psii" class="solid" x="128" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">PSII</text>
+    <text id="label-oec" class="solid" x="145" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">OEC</text>
+    <text id="label-h2o" class="solid" x="56" y="38" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H2O</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "id": "photosystem-i",
+  "name": "Photosystem I (PSI–LHCI & Ferredoxin)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PSI",
+    "photosystem I",
+    "P700",
+    "PsaA",
+    "PsaB",
+    "LHCI",
+    "ferredoxin",
+    "Fd",
+    "plastocyanin",
+    "PC",
+    "thylakoid",
+    "NADPH",
+    "photosynthesis"
+  ],
+  "description": {
+    "biology": "Transmembrane **Photosystem I (PSI)** reaction-center supercomplex in the **thylakoid bilayer** (`y = 104..152`, lumen up, stroma down): asymmetric **PsaA/PsaB** core heterodimer housing the **P700** chlorophyll dimer, flanked on one side by the crescent **LHCI** antenna belt, with luminal **plastocyanin (PC)** electron donor docking at top and the stromal **PsaC/D/E ridge** delivering electrons to **ferredoxin (Fd)** below.",
+    "parts": {
+      "thylakoid-left": "Left flanking thylakoid lipid bilayer.",
+      "thylakoid-right": "Right flanking thylakoid lipid bilayer.",
+      "lhci-belt": "Unilateral light-harvesting complex I (LHCI) antenna belt.",
+      "psaa-core": "PsaA core reaction-center subunit.",
+      "psab-core": "PsaB core reaction-center subunit.",
+      "pc-docking-pocket": "Luminal PsaF/N docking site accepting electrons from plastocyanin.",
+      "plastocyanin": "Luminal copper-containing soluble electron carrier plastocyanin (PC).",
+      "stromal-ridge": "Stromal PsaC/D/E peripheral subunit ridge housing Fe4S4 clusters.",
+      "ferredoxin": "Stromal soluble iron-sulfur electron acceptor ferredoxin (Fd).",
+      "p700-pair": "P700 primary chlorophyll reaction-center pair."
+    },
+    "scope": "Port-aligned thylakoid membrane complex (`y = 104..152`); pair with `photosystem-ii`, `cytochrome-b6f`, and `atp-synthase-chloroplast`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-psi",
+      "name": "Mineral Thylakoid PSI Palette",
+      "rationale": "Teal PsaA/PsaB core, green LHCI belt, blue copper plastocyanin at top, violet stromal ridge, and coral-red ferredoxin below.",
+      "fills": {
+        "thylakoid-left": "#f7f2e3",
+        "thylakoid-right": "#f7f2e3",
+        "lhci-belt": "#c1dcc9",
+        "psaa-core": "#8db9b3",
+        "psab-core": "#c2dbd8",
+        "pc-docking-pocket": "#e8f2f1",
+        "plastocyanin": "#c0cedd",
+        "stromal-ridge": "#9f93b4",
+        "ferredoxin": "#e2bfbb",
+        "p700-pair": "#e8f3eb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "photosystem-ii",
+      "cytochrome-b6f",
+      "atp-synthase-chloroplast",
+      "chloroplast"
+    ]
+  }
+}

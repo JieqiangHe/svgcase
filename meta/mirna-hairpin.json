@@ -1,0 +1,51 @@
+{
+  "id": "mirna-hairpin",
+  "name": "Pre-miRNA Stem-Loop Hairpin (2-nt 3′ Overhang)",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "miRNA",
+    "pre-miRNA",
+    "microRNA",
+    "miRNA hairpin",
+    "stem-loop",
+    "DCL1",
+    "Dicer substrate",
+    "non-coding RNA",
+    "sRNA",
+    "small RNA",
+    "guide strand"
+  ],
+  "description": {
+    "biology": "Secondary structure of a precursor **microRNA (pre-miRNA) stem-loop hairpin**: an upper **apical terminal loop** transitions into an imperfect double-stranded stem highlighting the mature **5′ guide strand** (carrying a signature internal mismatch bulge) paired against the **3′ passenger (miRNA*) strand** ending in a characteristic **2-nt 3′ overhang**.",
+    "parts": {
+      "stem-rungs": "Watson–Crick and wobble base-pair rungs stabilizing the pre-miRNA stem.",
+      "apical-loop": "Unpaired terminal hairpin loop excised by Dicer / DCL1.",
+      "guide-strand": "Mature miRNA guide strand segment with characteristic internal bulge.",
+      "passenger-strand": "Complementary miRNA* passenger strand terminating in a 2-nt 3′ overhang."
+    },
+    "scope": "Precursor microRNA stem-loop; pair with `dicer`, `sirna-duplex`, and `argonaute-risc`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mirna",
+      "name": "Mineral Small-RNA Palette",
+      "rationale": "RNA red family across tones: red-3 mature guide strand, red-1 passenger strand, and ochre-2 apical loop slated for cleavage.",
+      "fills": {
+        "apical-loop": "#e3caba",
+        "guide-strand": "#c8867e",
+        "passenger-strand": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dicer",
+      "sirna-duplex",
+      "argonaute-risc",
+      "srna-length-profile"
+    ]
+  }
+}
