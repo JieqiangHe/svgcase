@@ -1,0 +1,330 @@
+# Mineral Plate — svgcase Design Language
+
+**Mineral Plate** is the house illustration style of the svgcase scientific vector library. "Mineral" names the desaturated mineral palette (ochre, malachite, lapis, clay). "Plate" refers to the full-page illustration plates of scientific monographs: precise, quiet, and ready for publication.
+
+This document is **tool-agnostic and normative**. It applies to:
+
+- icons authored in the svgcase repository;
+- any AI agent asked to draw publication-style biology figures (for example svguest SVG Chat).
+
+Repository workflow, file layout, metadata schema, and validation live in the root `AGENTS.md`.
+
+> Decisions in this document were calibrated through four review rounds (2026-12):
+>
+> - **R1**: palette character A2 + tonal outline B2.
+> - **R2**: token set T1, role mapping, label tiers L2 + cap.
+> - **R3**: detail density D2 by default, canvas fill C2 + optical correction.
+> - **R4**: do/don't calibration.
+
+---
+
+## 1. Principles
+
+1. **Science first.** Topology, stoichiometry, polarity, handedness, and membrane sidedness must be biologically correct. Decoration never overrides structure.
+2. **Quiet surfaces.** Use flat fills with no lighting, gradients, gloss, or shadows. Tone encodes *structure* (hierarchy, occlusion, pigment depth), never light direction.
+3. **One object per plate.** Each SVG depicts a single reusable object, component, mark, stable complex, or repeatable tile. Never draw a multi-step pathway scene.
+4. **Every part is editable.** Each biological part is one closed, named shape that can be recolored with a single click.
+5. **Legible at 64 px.** If a detail disappears or turns to noise at `64×64`, remove it.
+6. **Composable.** Shared axes, heights, and tile ports let icons snap together into figures. Reuse earlier icons where proportions agree, but do not force Lego-brick reuse when natural proportions differ.
+
+## 2. Editions
+
+| Edition | Folder | Fills | Outlines | Use |
+|---|---|---|---|---|
+| **Mineral Plate · Mono** | `icons/` | 4-tone grayscale | `#1a1a1a` (`2 px` / `1 px`) | canonical geometry source; print-safe |
+| **Mineral Plate · Color** | `icons-color/` | Mineral tokens (§5) | **tonal**: a darker shade of each part's own fill (§6) | publication figures |
+
+Both editions share identical geometry and an identical `#id` hierarchy.
+
+## 3. Canvas & composition
+
+- **Canvas**: `viewBox="0 0 256 256" width="256" height="256"`. The safe area is `16..240`. Geometric `getBBox()` must stay within `[18, 238]`, so `2 px` strokes stay inside the safe area.
+- **Orientation**:
+  - Sequences and tracks run left → right, `5′ → 3′`.
+  - Transmembrane proteins put the extracellular / apoplastic / luminal side **up** and the cytosolic / stromal side **down**.
+  - Standalone helices and tubules stand vertically on `x = 128`.
+- **Canvas fill rule (C2 + optical correction)**. Measure the root group's bounding box and use the aspect ratio (long side ÷ short side):
+
+  | Shape | Aspect | Long side |
+  |---|---|---|
+  | Compact (cells, organelles, complexes, round fruits) | `< 1.5` | **85–88 %** of the safe area (`188–194 px`) |
+  | Elongated (tubes, pipettes, single leaves, helices, whole plants) | `≥ 1.5` | `194–220 px`, up to the full safe area |
+
+  Elongated shapes may fill more because a thin object reads visually smaller than a round one at the same height.
+
+  **Exempt:** port-locked modules keep their fixed ports (§10): genomic tracks, lipid bilayers, flat duplexes, and seamless tiles.
+
+  **Legacy:** existing icons (median 93 %) are not resized retroactively; apply the rule to new icons.
+- **Centering**: center standalone objects optically on `(128, 128)`. Port-locked modules follow their ports instead.
+
+## 4. Mono: four-tone grayscale
+
+Every Mono SVG embeds this exact `<style>` block:
+
+```css
+.ink { stroke:#1a1a1a; stroke-width:2;
+       stroke-linecap:round; stroke-linejoin:round }
+.solid { fill:#1a1a1a }
+.fill { fill:#ffffff }
+.fill-accent { fill:#d8d8d8 }
+.fill-deep { fill:#8f8f8f }
+.detail { stroke-width:1 }
+```
+
+| Tone | Class | Meaning |
+|---|---|---|
+| `#ffffff` | `.fill` | primary lumen, stroma / matrix, main foreground domain, bleached / chlorotic tissue, soil bed behind roots |
+| `#d8d8d8` | `.fill-accent` | membrane envelope, thylakoid, secondary subunit, modification highlight, mid-ground layer, young foliage, rear roots |
+| `#8f8f8f` | `.fill-deep` | deep internal structure (nucleolus, plastoglobule), rear occluded layer, mature foliage, foreground roots, pigmented stems |
+| `#1a1a1a` | `.ink` / `.solid` | outlines, `1 px` details, text, small solid markers |
+
+Do not skip tone levels without a semantic reason. Mono files carry no inline color or `style` attributes. The only exception is `fill="none"`.
+
+## 5. Color: Mineral tokens (T1 "Herbarium")
+
+The palette has 9 families with 4 tones each. Tone names are 1-indexed: `-1` tint, `-2` light, `-3` mid, `-4` deep. Fills in the Color edition **must** come from this table. The only exceptions are `#ffffff` and ink-dark text or markers.
+
+| Family | `-1` tint | `-2` light | `-3` mid | `-4` deep |
+|---|---|---|---|---|
+| green | `#e8f3eb` | `#c1dcc9` | `#8bbb9a` | `#4b8b5e` |
+| teal | `#e8f2f1` | `#c2dbd8` | `#8db9b3` | `#4d8981` |
+| blue | `#e7edf3` | `#c0cedd` | `#89a1bd` | `#4b698b` |
+| violet | `#ece9f1` | `#ccc5d8` | `#9f93b4` | `#655681` |
+| red | `#f5e7e6` | `#e2bfbb` | `#c8867e` | `#98473e` |
+| orange (ochre) | `#f5ece5` | `#e3caba` | `#c89c7e` | `#98623e` |
+| yellow | `#f7f2e3` | `#e7dab6` | `#cdb779` | `#9a813c` |
+| earth | `#efe6d6` | `#d4c2a3` | `#a0825d` | `#6e5638` |
+| neutral | `#ebedef` | `#cbcfd2` | `#9da3aa` | `#606b76` |
+
+Tokens are generated in HSL. Lightness is fixed at L = `0.93 / 0.81 / 0.64 / 0.42`. Hue and saturation per family:
+
+- green 138° (S 0.26–0.30), teal 172° (0.24–0.28), blue 212° (0.28–0.32);
+- violet 262° (0.18–0.22), red 6° (0.40–0.42), orange 24° (0.40–0.45);
+- yellow 44° (0.44–0.55), neutral 210° (0.07–0.10);
+- earth is hand-fixed (the approved root and soil tones).
+
+### 5.1 Role → family mapping
+
+| Biological role | Family |
+|---|---|
+| DNA, chromatin DNA, exons / gene bodies | **blue** |
+| RNA, cleavage sites, stress signals, damage | **red** |
+| Protein subunits (assign in order) | **teal → violet → blue** |
+| Membrane lipids, ATP and small molecules, label badges | **yellow** |
+| Covalent marks, histone octamer core | **orange** |
+| Chloroplasts, leaves, living plant tissue (young = light, mature = deep) | **green** |
+| Roots, soil, seed coats, woody stems | **earth** |
+| Glassware, plastic consumables, instrument housings | **neutral** (liquids: `blue-2`) |
+
+### 5.2 Tone parity
+
+Map Mono tones to Color tones so that hierarchy survives recoloring:
+
+| Mono | Color |
+|---|---|
+| `.fill` | tone `-1` (or `#ffffff`) |
+| `.fill-accent` | tone `-2` |
+| `.fill-deep` | tone `-3` |
+| solid markers | tone `-4` |
+
+Neighboring parts of the same family must differ by at least one tone step.
+
+### 5.3 Converting legacy colors (A2 mineral remap)
+
+To convert an arbitrary authored color into the Mineral character, convert to HSL and keep the hue:
+
+- Skip the color if `s < 0.06`, `l < 0.16`, or `l > 0.975`.
+- Otherwise set `s′ = 0.10 + 0.30·s` and `l′ = clamp(0.24 + 0.70·l, 0, 0.95)`.
+- Then snap the result to the nearest token:
+  - choose the family by hue;
+  - use **earth** for hue 18–50° with `s < 0.42`;
+  - use **neutral** for `s < 0.12`;
+  - choose the tone by lightness: `> 0.86 → -1`, `> 0.70 → -2`, `> 0.48 → -3`, otherwise `-4`.
+
+## 6. Outlines & line weights
+
+- **Mono**: outer physical silhouettes use `.ink` (`2 px`, `#1a1a1a`). Internal boundaries inside one continuous body use `.ink.detail` (`1 px`).
+- **Color: tonal outline (B2)**. Each stroked part's outline is a darker shade of its own fill. Keep the hue and set:
+  - `s = min(1, s_fill · 1.1 + 0.05)`;
+  - `l = clamp(l_fill · 0.42, 0.10, 0.36)`.
+
+  Examples:
+  - `green-2 #c1dcc9` → `#38764a`;
+  - `orange-2 #e3caba` → `#834d2a`;
+  - `blue-2 #c0cedd` → `#365678`;
+  - `neutral-1 #ebedef` → `#4c5c6c`.
+
+  Parts left in grayscale use `#4a4a4a`. Text and `.solid` markers stay ink-dark unless explicitly tokenized.
+- Use round caps and round joins everywhere.
+- Open paths (`fill="none"`) are reserved for physical 1D entities:
+  - single strands, polypeptide chains, filaments, bonds, baselines, arrows;
+  - organ-scale fine botanical filaments (root hairs, fine veins, funiculi);
+  - open rims of seamless tiles.
+
+## 7. Geometry & detail density
+
+- **Default density is D2 "standard"**: textbook-level detail, typically 4–12 editable parts.
+- **D3 "rich"** is allowed only when internal structure *is* the identity: anatomical sections (leaf / stem / root cross-sections, flower and fruit longitudinal sections, tissue histology).
+- **D1 "minimal"** is used for attachable marks, tags, small molecules, cues, and arrows that are routinely shown tiny.
+- **64 px test**: every detail must remain distinguishable at `64×64`, or be removed. Use clear schematic counts:
+  - 3–5 thylakoids per granum;
+  - 4–6 transmembrane cylinders;
+  - 3–6 cristae;
+  - 3–6 vein pairs.
+- **Clearance**: keep at least `4 px` between non-touching strokes. Adjacent parts either separate by at least `4 px` or overlap by at least `6 px`. Never let grazing tangents trap slivers under `3 px`.
+- **Dots**: standalone dots need `r ≥ 3`.
+- **Integer coordinates only.** No `scale()`. `translate()` is allowed only for multi-tile exports.
+- **Precision tiers**:
+  - Modular tracks and geometric symbols snap to the `4 px` grid.
+  - Organic contours use concise `1 px` integers. **G1 tangent continuity (no kinks)** and correct bond or symmetry angles take priority over grid snapping.
+- **Unified silhouettes**: each solid part is one closed path carrying both fill and stroke. Continuous bodies flow as one contour, with recolorable zones joined by shared tangents or `1 px` seams. Never stack raw `<rect>` / `<ellipse>` / `<circle>` primitives with `2 px` borders cutting across continuous tissue.
+
+  Exceptions:
+  - stroke-free organ-scale root silhouettes (§11.1);
+  - seamless tile fill + open rim pairs.
+- **Endpoints**: membranes, rungs, rootlets, and veins terminate exactly on their parent contour or tuck behind a foreground part. No dangling or overshooting ends.
+- **Closure**: circular molecules (plasmid, cpDNA, mtDNA, circRNA) are closed shapes.
+
+## 8. Projection
+
+- **Default**: pure 2D orthographic cross-section or profile. Use it for cells, organelles, membranes, enzymes, ribosomes, tissues, whole plants, soils, chemical structures, and tracks.
+- **Exception**: a coherent 2.5D oblique view, only when helical wrapping or barrel topology cannot be shown in 2D (nucleosome, B-DNA, microtubule, proteasome). Keep one ellipse ratio `ry/rx ≈ 0.30–0.35` throughout.
+- **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D tube).
+
+## 9. Labels
+
+- Labels are optional editable `<text>` elements using only short canonical notation:
+  - bases: `A T C G U`;
+  - strand ends: `5′ 3′`;
+  - domains and factors: `Cas9`, `Pol II`, `CTD`, `TF`;
+  - covalent marks: `P`, `Me`, `Ac`, `Ub`, `m6A`, `5mC`;
+  - ions and conditions: `Na+`, `Cl-`, `pH 9+`, `4°C`.
+- **Size tiers (L2)**: `24` (identity badge), `14` (domain or part label), `12` (polarity and minor marks). Use no other sizes.
+- **Cap**: at most **3** label groups per plate. A `5′ / 3′` polarity pair counts as one group, and so do the sequence letters along one strand.
+- **No captions or prose**: no "DRACH motif", "5-Methylcytosine (CpG)", or multi-word descriptions. These belong in metadata or figure legends.
+- Font: `font-family="Liberation Sans, Arial, sans-serif" font-weight="700"`, `text-anchor` set to `middle | start | end`, `class="solid"`.
+
+## 10. Composable ports
+
+- **Genomic tracks**: axis `y = 128`; gene body / exon height `48 px` (`y = 104..152`); 4 px grid.
+- **Lipid bilayer**: `y = 104..152`. **Flat dsDNA duplex**: `y = 118..138`.
+- **Seamless horizontal tiles**: `Δx = 216`, `x = 20..236`.
+  - No vertical borders at the cut edges.
+  - Horizontal tangents (`dy/dx = 0`) and identical `y` at both ends.
+  - Boundary units are sliced flush at both ends.
+- **Tile docking**:
+  - soil strips: surface `84`, crust seam `94`, base `216`, ped bands `100..126`, `138..166`, `178..206`;
+  - field-row plant strips: surface `174`, rim `179`, base `236`, clods `187..205`, `213..229`. Keep `#rhizo-band` as `.fill` in Mono so rear roots stay legible.
+
+## 11. Scientific benchmarks
+
+### 11.1 Cells, organelles & plant organs
+
+- **Membranes**: distinguish double-membrane compartments (chloroplast, mitochondrion, nucleus, autophagosome) from single-membrane ones (vacuole, ER, Golgi, peroxisome, vesicle).
+- **Mitochondrion**: cristae are continuous invaginations of one closed inner membrane, never floating islands.
+- **Nuclear pores**: outer and inner nuclear membranes fuse at the pores to form open channels.
+- **Plasmodesmata**: the plasma membrane runs continuously through them.
+- **Grana**: drawn as side-profile stacks of rounded thylakoid sacs.
+- **Cell walls and histological rings**: packed rounded-polygonal cells with staggered anticlinal walls. Never dartboard spokes or necklaces of identical circles.
+- **Organ-scale roots**: stroke-free sculpted brush silhouettes in two depth tones (foreground `earth-3 #a0825d`, rear `earth-2 #d4c2a3`). Draw them with:
+  - concave Y-axil flares;
+  - exponential taper down to needle tips (intermediate half-width `≥ 0.58 px`);
+  - flush stroke-free root caps;
+  - `1 px` earth-toned root hairs anchored on the primary root spline.
+
+  Proportions: dicot collet width matches the stem 1:1, and mature plants have a shoot-to-root ratio of about 80:20.
+- **Whole plants**: each leaf's petiole, blade, and veins share one local Z-layer.
+
+### 11.2 Crops, fruits & storage organs
+
+- Pair external emblems (`-whole`) with botanical sections (`-longitudinal` / `-cross-section`).
+- Sections show true pericarp layers, placentation, carpels, tunics, or nodes.
+- Keep silhouettes clean: no floating flakes or unexplained scars.
+- Curve surface grids (pineapple, maize cob) along the organ.
+
+### 11.3 Abiotic stress & pedology
+
+- **Salt (`NaCl`)**: acropetal old-leaf marginal necrosis, a protected green apex, and a tilted halite druse crust (`Na+` / `Cl-`).
+- **Alkali (`pH > 8.5`)**: young-leaf interveinal Fe-chlorosis (green veins on ivory blades), darkened arrested root tips, `CaCO3` nodules, and `Fe(OH)3` flecks.
+- **Combined saline-alkali**: internode dwarfing, dual-damaged middle leaves, and Solonetz dome-topped columns.
+- **Chilling (`4°C`)**: no ice, epinasty, anthocyanin purpling, water-soaked blotches, and an ordered gel-phase membrane.
+- **Freezing (`< 0°C`)**: collapse, apoplastic ice, and 6-fold hexagonal dendrites (never 5-pointed stars).
+- **Soils**: staggered rounded-polygonal peds with capillary menisci, tilted crystalline druses, cupped mud-crust plates with forked fissures, and varied-width Solonetz domes.
+
+### 11.4 Nucleic acids & chromatin
+
+- **B-DNA**: right-handed, with alternating major and minor grooves and true front/rear occlusion.
+- **Nucleosome**:
+  - a `147 bp` duplex ribbon wraps a squat `~2:1` octamer in `~1.67` left-handed turns;
+  - linker DNA sits on the dyad side;
+  - all 8 histones are countable and individually selectable (two tiers of 4);
+  - tails and H1 are reserved for variants.
+
+### 11.5 Proteins, membranes & metabolites
+
+- **Machines** show their signature architecture:
+  - ribosome: subunits flank the mRNA channel, with E/P/A sites;
+  - enzyme: catalytic cleft;
+  - channel / transporter: central pore or V-shaped cavity.
+- **Stoichiometry and boundaries**: canonical subunit counts, each subunit a closed selectable shape. Generalized schematics need not match species-specific atomic coordinates, but they must carry authentic polarity, signature cavities, and true membrane / lumen topology. Never draw empty geometric shells.
+- **Bilayers** butt against transmembrane domains without gaps.
+- **Metabolites** use `120°` / `108°` skeletal angles and inset double bonds.
+
+## 12. Do / Don't
+
+| Don't | Do |
+|---|---|
+| Black `2 px` outlines on colored fills | Tonal outlines derived from each fill |
+| Saturated UI colors (Tailwind `#f97316`, `#1d4ed8`) | Mineral tokens with tone parity |
+| Gloss arcs, crescent shadows, gradients | Flat fills; tone means structure |
+| Cristae drawn as detached capsules | One continuous folded inner membrane |
+| D3 detail on small objects (ridges, specks at 32 px) | D2 detail that survives 64 px |
+| Captions and many labels | At most 3 short notation labels in the L2 tiers |
+| Compact shapes filling 100 % next to slim ones | Compact 85–88 %, elongated up to 100 % |
+| Veins or rungs overshooting their parent outline | Endpoints anchored on the parent contour |
+| 2.5D elliptical lid on a 2D tube | One projection per plate |
+
+**Banned AI anti-patterns**:
+
+- cloud outlines with floating eggs;
+- Pac-Man wedge circles;
+- guitar-pick blobs with eyebrow lines;
+- pizza-slice / dartboard wheels;
+- stacked primitives with cross-cutting seams;
+- double-outlined sausage or crab-claw roots, rubber-noodle roots with matchstick caps;
+- centipede-leg root hairs;
+- brick-wall soils and castle-battlement crusts;
+- 5-pointed snowflakes;
+- detached flakes and scars;
+- barcode transmembrane bundles;
+- giant ball-and-stick marbles;
+- stick-figure tRNAs.
+
+## 13. Pre-flight checklist
+
+1. One object; correct topology, polarity, stoichiometry, and sidedness.
+2. One projection mode.
+3. Within `[18, 238]`; canvas fill rule met (or port-locked).
+4. Integer coordinates, G1-smooth curves, no dangling ends, clearance rules met.
+5. Every part is a closed, uniquely named `#id` shape. No gradients, filters, clip shading, or stray strokes.
+6. Mono uses the verbatim style block with tones by semantics. Color uses tokens only, tone parity, and tonal outlines.
+7. Labels: at most 3, sizes 24 / 14 / 12, notation only.
+8. Renders legibly at `64×64` in both editions.
+
+---
+
+## 中文摘要
+
+**Mineral Plate（矿物图版）** 是 svgcase 的统一插图风格：低饱和矿物色、同色系深色描边、平涂不打光、结构科学准确、每个部件可单独改色、64 px 下仍清晰。
+
+- **两个版本**：Mono 是 4 级灰度源文件，黑色描边；Color 用 T1 标本馆色板（9 色系 × 4 深浅），描边取各部件填充色的同色深色。
+- **配色**：
+  - DNA 蓝，RNA 红；
+  - 蛋白亚基按青、紫、蓝依次使用；
+  - 脂与小分子黄，修饰标记橙赭；
+  - 活体植物绿，根土褐；
+  - 器材中性灰，液体浅蓝。
+- **细节**：默认标准档（D2）。剖面解剖图可以用丰富档（D3），标记和小分子用极简档（D1）。64 px 下看不清的细节一律删掉。
+- **画面占比**：紧凑形状最长边占安全区 85–88%，细长形状可以撑满。基因组轨道、脂双层、拼接横条等靠固定坐标对接的模块不受此限。
+- **文字**：最多 3 个标签，字号只用 24 / 14 / 12，不写说明性图注。
+- **投影**：默认纯 2D 剖面。只有螺旋缠绕或桶状结构才用统一的 2.5D 斜视，同一张图不混用。
