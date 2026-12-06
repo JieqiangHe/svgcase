@@ -105,7 +105,7 @@ These rules are enforced or relied on by `scripts/sync_repo.py` and by `index.ht
 
 The Mineral Plate language was finalized after most icons were drawn. Until migration is done:
 
-- **Tonal outlines (B2)**: `sync_repo.py` still emits black `.ink` strokes in `icons-color/`. Tonal stroke emission, mirrored in `applyPaletteToSvg`, is pending.
+- **Tonal outlines (B2)**: implemented. `sync_repo.py` (`tonal_outline`) and `index.html` (`tonalOutline`) both append `.cN.ink { stroke: … }` per recolored fill, and `#4a4a4a` for leftover grayscale `.ink` parts. The two functions must stay bit-identical (same operation order); re-test parity after any edit.
 - **Palettes**: legacy `palettes` contain about 990 distinct hexes, including Tailwind defaults. They are not yet snapped to Mineral tokens. Any palette you touch must be migrated to tokens.
 - **Labels**: legacy text uses sizes `9–28`. Move to the `24 / 14 / 12` tiers, at most 3 labels, when editing an icon.
 - **Canvas fill**: legacy icons (median long side 93 % of the safe area) are not resized. The C2 rule applies to new icons.

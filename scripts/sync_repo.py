@@ -2,6 +2,7 @@
 """Repository sync & validation tool: syncs manifest.json + icons-color/*.svg from icons/*.svg and meta/*.json."""
 import argparse
 import json
+import math
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -33,6 +34,48 @@ RELATION_LIST_KEYS = {
     "pairsWith", "formsComplexes", "components", "matchedViews",
     "attachesTo", "acceptsMarks", "docksInto",
 }
+
+
+NEUTRAL_OUTLINE = "#4a4a4a"
+
+
+def tonal_outline(hex_color: str) -> str:
+    """Mineral Plate B2 outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36].
+
+    Operation order mirrors `tonalOutline` in index.html exactly so both engines emit identical hexes.
+    """
+    r, g, b = (int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    mx, mn = max(r, g, b), min(r, g, b)
+    l = (mx + mn) / 2
+    h = s = 0.0
+    if mx != mn:
+        d = mx - mn
+        s = d / (mx + mn) if l <= 0.5 else d / (2 - mx - mn)
+        if mx == r:
+            h = ((g - b) / d + (6 if g < b else 0)) / 6
+        elif mx == g:
+            h = ((b - r) / d + 2) / 6
+        else:
+            h = ((r - g) / d + 4) / 6
+    l2 = max(0.10, min(0.36, l * 0.42))
+    s2 = min(1, s * 1.1 + 0.05)
+    m2 = l2 * (1 + s2) if l2 <= 0.5 else l2 + s2 - l2 * s2
+    m1 = 2 * l2 - m2
+
+    def v(hue):
+        if hue < 0:
+            hue += 1
+        if hue > 1:
+            hue -= 1
+        if hue < 1 / 6:
+            return m1 + (m2 - m1) * hue * 6
+        if hue < 0.5:
+            return m2
+        if hue < 2 / 3:
+            return m1 + (m2 - m1) * (2 / 3 - hue) * 6
+        return m1
+
+    return "#" + "".join(f"{math.floor(c * 255 + 0.5):02x}" for c in (v(h + 1 / 3), v(h), v(h - 1 / 3)))
 
 
 def render_color_svg(gray_svg_text: str, fills_map: dict[str, str]) -> str:
@@ -89,8 +132,27 @@ def render_color_svg(gray_svg_text: str, fills_map: dict[str, str]) -> str:
         if h not in stroke_hex_to_cls:
             stroke_hex_to_cls[h] = f"s{len(stroke_hex_to_cls) + 1}"
 
+    # Mineral Plate tonal outlines (DESIGN.md §6): stroked filled parts take a darker shade of their own fill.
+    inked_fill_hex: set[str] = set()
+    gray_inked_left = False
+    for d in root.iter():
+        t = d.tag.replace(ns, "")
+        cls = set(d.attrib.get("class", "").split())
+        if t not in FILLABLE_TAGS or d.attrib.get("fill") == "none" or "ink" not in cls:
+            continue
+        eid = d.attrib.get("id", "")
+        if eid in resolved_fill_hex:
+            inked_fill_hex.add(resolved_fill_hex[eid])
+        elif cls & GRAY_FILL_CLASSES:
+            gray_inked_left = True
+
     extra_css = "".join(f"\n    .{cls} {{ fill:{hx} }}" for hx, cls in fill_hex_to_cls.items())
     extra_css += "".join(f"\n    .{cls} {{ stroke:{hx} }}" for hx, cls in stroke_hex_to_cls.items())
+    if gray_inked_left:
+        extra_css += f"\n    .fill.ink, .fill-accent.ink, .fill-deep.ink {{ stroke:{NEUTRAL_OUTLINE} }}"
+    extra_css += "".join(
+        f"\n    .{cls}.ink {{ stroke:{tonal_outline(hx)} }}" for hx, cls in fill_hex_to_cls.items() if hx in inked_fill_hex
+    )
     out = gray_svg_text.replace("  </style>", f"{extra_css}\n  </style>", 1)
 
     for eid, hx in resolved_fill_hex.items():
