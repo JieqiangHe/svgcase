@@ -1,0 +1,54 @@
+{
+  "id": "gst-pulldown-bead",
+  "name": "GST Affinity Resin Pull-Down Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "labware"
+  ],
+  "aliases": [
+    "gst-pulldown",
+    "pull-down",
+    "affinity-pulldown",
+    "glutathione-beads",
+    "his-pulldown",
+    "in-vitro-ppi"
+  ],
+  "description": {
+    "biology": "Canonical in vitro **GST affinity pull-down complex**: a glutathione Sepharose/agarose resin microsphere (`resin-bead`, `resin-core`) immobilizes a **GST-tagged Bait fusion protein** (`gst-tag`, `bait-protein`), which directly captures its interacting **His- or FLAG-tagged Prey partner** (`prey-protein`, `epitope-tag`) for elution and immunoblot verification.",
+    "parts": {
+      "resin-bead": "Porous glutathione agarose/Sepharose affinity resin bead (`r = 30`).",
+      "resin-core": "Inner cross-linked agarose bead matrix core.",
+      "gst-tag": "Immobilized Glutathione S-Transferase (`GST`) affinity capture tag.",
+      "bait-protein": "Recombinant Bait protein fused to `GST`.",
+      "prey-protein": "Captured recombinant Prey partner protein bound directly to Bait.",
+      "epitope-tag": "Detection affinity tag (`His`, editable to `FLAG` or `MBP`) on the Prey protein.",
+      "label-gst": "Editable `GST` affinity tag notation (`12 px`).",
+      "label-his": "Editable `His` detection tag notation (`12 px`)."
+    },
+    "scope": "In vitro affinity pull-down complex (distinct from antibody-mediated `coip-protein-complex`); pairs with `western-blot-membrane`, `coip-protein-complex`, `y2h-interaction-complex`, and `bifc-split-yfp`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gst-pulldown",
+      "name": "Mineral Plate Resin Ochre, GST Gold, Teal Bait & Violet Prey",
+      "rationale": "Encodes the glutathione resin bead in pale earth (`#efe6d6`/`#d4c2a3`), `GST` tag in mineral yellow (`#e7dab6`), Bait in mineral teal (`#c2dbd8`), Prey in mineral violet (`#9f93b4`), and `His` epitope tag in crimson (`#e2bfbb`).",
+      "fills": {
+        "resin-bead": "#efe6d6",
+        "resin-core": "#d4c2a3",
+        "gst-tag": "#e7dab6",
+        "bait-protein": "#c2dbd8",
+        "prey-protein": "#9f93b4",
+        "epitope-tag": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "western-blot-membrane",
+      "coip-protein-complex",
+      "y2h-interaction-complex",
+      "bifc-split-yfp"
+    ]
+  }
+}

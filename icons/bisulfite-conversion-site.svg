@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="bisulfite-conversion-site">
+    <line id="me-stem-top" class="ink" fill="none" x1="84" y1="74" x2="84" y2="58" />
+    <line id="me-stem-bot" class="ink" fill="none" x1="84" y1="194" x2="84" y2="210" />
+    <rect id="strand-top" class="fill ink" x="30" y="84" width="196" height="10" rx="5" />
+    <rect id="strand-bottom" class="fill ink" x="30" y="172" width="196" height="10" rx="5" />
+    <rect id="base-5mc-top" class="fill-deep ink" x="68" y="72" width="32" height="34" rx="6" />
+    <rect id="base-c-top" class="fill-accent ink" x="156" y="72" width="32" height="34" rx="6" />
+    <polygon id="me-badge-top" class="fill-accent ink" points="84,26 100,35 100,53 84,62 68,53 68,35" />
+    <path id="arrow-protected" class="fill-accent ink" d="M80 116 H88 V138 H96 L84 152 L72 138 H80 Z" />
+    <path id="arrow-deaminated" class="fill-deep ink" d="M168 116 H176 V138 H184 L172 152 L160 138 H168 Z" />
+    <rect id="base-5mc-bottom" class="fill-deep ink" x="68" y="160" width="32" height="34" rx="6" />
+    <rect id="base-u-bottom" class="fill-deep ink" x="156" y="160" width="32" height="34" rx="6" />
+    <circle id="me-dot-bottom" class="fill-accent ink detail" cx="84" cy="214" r="6" />
+    <text id="label-me" class="solid" x="84" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Me</text>
+    <text id="label-c1" class="solid" x="84" y="94" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-c2" class="solid" x="172" y="94" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-c3" class="solid" x="84" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-u" class="solid" x="172" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">U</text>
+  </g>
+</svg>

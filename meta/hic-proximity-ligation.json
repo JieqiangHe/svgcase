@@ -1,0 +1,58 @@
+{
+  "id": "hic-proximity-ligation",
+  "name": "Hi-C / 3C Biotinylated Proximity Ligation Junction",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "proximity-ligation",
+    "3c-ligation",
+    "hic-chimera",
+    "biotin-junction",
+    "chimeric-fragment",
+    "hic-library"
+  ],
+  "description": {
+    "biology": "Canonical **Hi-C / 3C proximity ligation chimeric junction**: two spatially adjacent restriction-digested chromatin DNA fragments (`frag-left`, `frag-right`) held together by a formaldehyde-crosslinked protein bridge (`protein-bridge`, `crosslink-left`, `crosslink-right`) undergo end fill-in and blunt-end proximity ligation (`ligation-seam`), incorporating a **biotin tag** (`biotin-badge`, `Bio`) directly at the chimeric junction for streptavidin bead capture.",
+    "parts": {
+      "frag-left": "First chromatin restriction DNA fragment entering the chimeric junction.",
+      "frag-right": "Second spatially proximal chromatin DNA fragment ligated at the junction.",
+      "ligation-seam": "Blunt-end chimeric ligation junction joining the two distant loci.",
+      "biotin-stem": "Linker attaching the biotin enrichment mark to the filled-in junction.",
+      "biotin-badge": "Hexagonal biotin affinity badge (`Bio`) for streptavidin pulldown.",
+      "protein-bridge": "Crosslinked chromatin-associated protein complex mediating 3D proximity.",
+      "crosslink-left": "Left formaldehyde protein–DNA crosslink (`×`).",
+      "crosslink-right": "Right formaldehyde protein–DNA crosslink (`×`).",
+      "label-bio": "Editable `Bio` biotin marker (`12 px`)."
+    },
+    "scope": "Hi-C / 3C / Micro-C proximity-ligation library prep intermediate; pairs with `hic-contact-matrix`, `chromatin-loop-cohesin`, `magnetic-bead-ip`, and `library-fragment-indexed`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hic-ligation",
+      "name": "Mineral Plate Blue/Teal Chimera & Biotin Gold",
+      "rationale": "Distinguishes the two distant genomic loci in mineral blue (`#c0cedd`) and mineral teal (`#8db9b3`), marks the junction biotin in mineral yellow (`#f7f2e3`), protein bridge in ochre (`#e3caba`), and formaldehyde crosslinks in crimson (`#98473e`).",
+      "fills": {
+        "frag-left": "#c0cedd",
+        "frag-right": "#8db9b3",
+        "ligation-seam": "#606b76",
+        "biotin-stem": "#9a813c",
+        "biotin-badge": "#f7f2e3",
+        "protein-bridge": "#e3caba",
+        "crosslink-left": "#98473e",
+        "crosslink-right": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-contact-matrix",
+      "chromatin-loop-cohesin",
+      "magnetic-bead-ip",
+      "library-fragment-indexed"
+    ]
+  }
+}

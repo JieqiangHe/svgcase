@@ -1,0 +1,66 @@
+{
+  "id": "gus-stained-leaf",
+  "name": "GUS (X-Gluc) Histochemical Reporter Stained Leaf",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy",
+    "transcription",
+    "epigenetics"
+  ],
+  "aliases": [
+    "gus-staining",
+    "x-gluc",
+    "beta-glucuronidase",
+    "promoter-gus",
+    "histochemical-staining",
+    "reporter-leaf"
+  ],
+  "description": {
+    "biology": "Canonical **GUS (`β-glucuronidase`, X-Gluc) histochemical promoter-activity reporter leaf**: an ethanol-destained dicot leaf (`leaf-blade`, `leaf-petiole`) exhibits classic **indigo-blue X-Gluc precipitate** concentrated along the vascular network (`gus-midrib`, `gus-veins`), diffusing into adjacent mesophyll (`gus-stain-halo`) and accumulating strongly at the leaf apex/hydathode (`gus-apex-stain`).",
+    "parts": {
+      "leaf-blade": "Ethanol-cleared dicot leaf blade silhouette.",
+      "leaf-petiole": "Leaf petiole base.",
+      "gus-stain-halo": "Diffused indigo-blue X-Gluc reporter staining zone across the central lamina.",
+      "gus-apex-stain": "Intense indigo-blue X-Gluc accumulation at the hydathode / apical meristematic tip.",
+      "gus-midrib": "Strongly stained vascular midrib bundle.",
+      "gus-veins": "Four pairs of indigo-stained lateral vascular veins."
+    },
+    "scope": "Plant promoter::GUS spatial expression validation emblem; pairs with `dual-luc-reporter`, `promoter`, `arabidopsis-rosette`, and `agroinfiltration-leaf`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gus-cleared",
+      "name": "Mineral Plate Ethanol-Cleared Ivory & Indigo X-Gluc",
+      "rationale": "Depicts authentic ethanol-destained leaf tissue in pale sage ivory (`#e8f3eb`) contrasting sharply with mineral-blue indigo X-Gluc staining (`#c0cedd` halo, `#89a1bd` apex, `#4b698b` vasculature).",
+      "fills": {
+        "leaf-blade": "#e8f3eb",
+        "leaf-petiole": "#c1dcc9",
+        "gus-stain-halo": "#c0cedd",
+        "gus-apex-stain": "#89a1bd",
+        "gus-midrib": "#4b698b",
+        "gus-veins": "#4b698b"
+      }
+    },
+    {
+      "id": "mineral-gus-living",
+      "name": "Mineral Plate Living Sage Lamina & Indigo X-Gluc",
+      "rationale": "Alternative unbleached green leaf lamina (`#c1dcc9`) with deep mineral-blue GUS vascular staining (`#89a1bd` / `#4b698b`).",
+      "fills": {
+        "leaf-blade": "#c1dcc9",
+        "leaf-petiole": "#8bbb9a",
+        "gus-stain-halo": "#c0cedd",
+        "gus-apex-stain": "#89a1bd",
+        "gus-midrib": "#4b698b",
+        "gus-veins": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dual-luc-reporter",
+      "promoter",
+      "arabidopsis-rosette",
+      "agroinfiltration-leaf"
+    ]
+  }
+}

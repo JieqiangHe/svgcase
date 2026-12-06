@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="hic-proximity-ligation">
+    <line id="biotin-stem" class="ink" fill="none" x1="128" y1="90" x2="128" y2="70" />
+    <path id="frag-left" class="fill-accent ink" d="M128 84 C82 84 48 106 48 142 C48 168 62 184 82 192 L86 182 C70 176 60 162 60 142 C60 114 88 96 128 96 Z" />
+    <path id="frag-right" class="fill-deep ink" d="M128 84 C174 84 208 106 208 142 C208 168 194 184 174 192 L170 182 C186 176 196 162 196 142 C196 114 168 96 128 96 Z" />
+    <line id="ligation-seam" class="ink detail" fill="none" x1="128" y1="84" x2="128" y2="96" />
+    <polygon id="biotin-badge" class="fill ink" points="128,32 146,42 146,62 128,72 110,62 110,42" />
+    <path id="protein-bridge" class="fill-accent ink" d="M104 188 C104 174 114 166 128 166 C142 166 152 174 152 188 C152 200 142 208 128 208 C114 208 104 200 104 188 Z" />
+    <path id="crosslink-left" class="ink" fill="none" d="M88 182 L98 192 M98 182 L88 192" />
+    <path id="crosslink-right" class="ink" fill="none" d="M158 182 L168 192 M168 182 L158 192" />
+    <text id="label-bio" class="solid" x="128" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Bio</text>
+  </g>
+</svg>

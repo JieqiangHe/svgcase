@@ -1,0 +1,60 @@
+{
+  "id": "ribosome-footprint-rpfs",
+  "name": "Ribo-seq Ribosome-Protected mRNA Footprint (RPF)",
+  "kind": "complex",
+  "categories": [
+    "translation",
+    "rna-modifications",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "ribo-seq",
+    "ribosome-profiling",
+    "rpf",
+    "ribosome-footprint",
+    "rnase-i-digestion",
+    "translatome"
+  ],
+  "description": {
+    "biology": "Canonical **Ribo-seq (ribosome profiling) RNase footprinting complex**: an actively translating eukaryotic **80S ribosome** (`subunit-60s`, `subunit-40s`) shields a **`~30 nt` ribosome-protected mRNA fragment (RPF)** (`rpf-fragment`) inside its mRNA channel while exogenous **RNase I** (`rnase-cut-left`, `rnase-cut-right`) digests exposed flanking `5′` and `3′` mRNA regions (`mrna-flank-left`, `mrna-flank-right`).",
+    "parts": {
+      "subunit-60s": "Large `60S` ribosomal subunit forming the upper catalytic dome.",
+      "subunit-40s": "Small `40S` ribosomal subunit cradling the mRNA decoding channel.",
+      "rpf-fragment": "Protected `~30 nt` ribosome-protected mRNA footprint (`RPF`) preserved for sequencing.",
+      "mrna-flank-left": "Exposed upstream `5′` mRNA segment cleaved away by RNase I.",
+      "mrna-flank-right": "Exposed downstream `3′` mRNA segment cleaved away by RNase I.",
+      "rnase-cut-left": "Upstream RNase I nuclease cleavage indicator.",
+      "rnase-cut-right": "Downstream RNase I nuclease cleavage indicator.",
+      "rpf-bracket": "Dimension bracket spanning the protected footprint width.",
+      "label-5p": "Editable `5′` mRNA polarity marker (`12 px`).",
+      "label-3p": "Editable `3′` mRNA polarity marker (`12 px`).",
+      "label-rpf": "Editable `~30 nt RPF` footprint length cue (`12 px`)."
+    },
+    "scope": "Ribo-seq ribosome-profiling nuclease digestion complex; pairs with `ribo-codon-periodicity`, `ribosome-80s-cutaway`, `srna-adapter-ligation`, and `library-fragment-indexed`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-riboseq-rpf",
+      "name": "Mineral Plate Teal Ribosome & Crimson RPF",
+      "rationale": "Renders the 80S ribosome in mineral teal (`#c2dbd8`/`#e8f2f1`), highlights the protected ~30 nt RPF in deeper mineral crimson (`#c8867e`) contrasting against pale cleaved mRNA flanks (`#f5e7e6`), and marks RNase cuts in ochre (`#c89c7e`).",
+      "fills": {
+        "subunit-60s": "#c2dbd8",
+        "subunit-40s": "#e8f2f1",
+        "rpf-fragment": "#c8867e",
+        "mrna-flank-left": "#f5e7e6",
+        "mrna-flank-right": "#f5e7e6",
+        "rnase-cut-left": "#c89c7e",
+        "rnase-cut-right": "#c89c7e",
+        "rpf-bracket": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ribo-codon-periodicity",
+      "ribosome-80s-cutaway",
+      "srna-adapter-ligation",
+      "library-fragment-indexed"
+    ]
+  }
+}

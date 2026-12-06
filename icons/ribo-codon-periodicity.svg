@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ribo-codon-periodicity">
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="48" x2="36" y2="184" />
+      <line id="x-axis" class="ink" fill="none" x1="32" y1="184" x2="224" y2="184" />
+    </g>
+    <g id="frame-0-bars">
+      <path id="f0-1" class="fill-deep ink" d="M48 64 H58 A2 2 0 0 1 60 66 V184 H46 V66 A2 2 0 0 1 48 64 Z" />
+      <path id="f0-2" class="fill-deep ink" d="M108 72 H118 A2 2 0 0 1 120 74 V184 H106 V74 A2 2 0 0 1 108 72 Z" />
+      <path id="f0-3" class="fill-deep ink" d="M168 68 H178 A2 2 0 0 1 180 70 V184 H166 V70 A2 2 0 0 1 168 68 Z" />
+    </g>
+    <g id="frame-1-bars">
+      <path id="f1-1" class="fill-accent ink" d="M68 150 H78 A2 2 0 0 1 80 152 V184 H66 V152 A2 2 0 0 1 68 150 Z" />
+      <path id="f1-2" class="fill-accent ink" d="M128 154 H138 A2 2 0 0 1 140 156 V184 H126 V156 A2 2 0 0 1 128 154 Z" />
+      <path id="f1-3" class="fill-accent ink" d="M188 148 H198 A2 2 0 0 1 200 150 V184 H186 V150 A2 2 0 0 1 188 148 Z" />
+    </g>
+    <g id="frame-2-bars">
+      <path id="f2-1" class="fill ink" d="M88 162 H98 A2 2 0 0 1 100 164 V184 H86 V164 A2 2 0 0 1 88 162 Z" />
+      <path id="f2-2" class="fill ink" d="M148 160 H158 A2 2 0 0 1 160 162 V184 H146 V162 A2 2 0 0 1 148 160 Z" />
+      <path id="f2-3" class="fill ink" d="M208 164 H218 A2 2 0 0 1 220 166 V184 H206 V166 A2 2 0 0 1 208 164 Z" />
+    </g>
+    <path id="period-bracket" class="ink detail" fill="none" d="M53 56 V48 H113 V56" />
+    <text id="label-3nt" class="solid" x="83" y="42" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3 nt</text>
+    <text id="label-frame" class="solid" x="133" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Frame 0</text>
+  </g>
+</svg>

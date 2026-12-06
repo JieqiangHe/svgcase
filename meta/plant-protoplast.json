@@ -1,0 +1,60 @@
+{
+  "id": "plant-protoplast",
+  "name": "Isolated Plant Mesophyll Protoplast",
+  "kind": "complex",
+  "categories": [
+    "plant-cells",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "protoplast",
+    "mesophyll-protoplast",
+    "peg-transformation",
+    "subcellular-localization",
+    "transient-expression-cell"
+  ],
+  "description": {
+    "biology": "Canonical wall-less spherical **plant mesophyll protoplast** released by cellulase/macerozyme digestion for PEG-mediated transient transformation, GFP subcellular localization, BiFC, and Dual-LUC assays: a smooth circular **plasma membrane** (`plasma-membrane`) without a rigid cell wall encloses a large eccentric **central vacuole** (`central-vacuole`), peripheral **nucleus** with **nucleolus** (`nucleus`, `nucleolus`), and five lens-shaped peripheral **chloroplasts** (`chloroplast-1..5`, `thylakoid-lines`).",
+    "parts": {
+      "plasma-membrane": "Smooth spherical plasma membrane and pale cytosol of the wall-less protoplast.",
+      "central-vacuole": "Large eccentric translucent tonoplast-bound central vacuole.",
+      "nucleus": "Peripheral eukaryotic cell nucleus displaced by the central vacuole.",
+      "nucleolus": "Dense subnuclear nucleolus.",
+      "chloroplast-1": "Upper-left peripheral mesophyll chloroplast.",
+      "chloroplast-2": "Mid-left peripheral mesophyll chloroplast.",
+      "chloroplast-3": "Lower-left peripheral mesophyll chloroplast.",
+      "chloroplast-4": "Lower-right peripheral mesophyll chloroplast.",
+      "chloroplast-5": "Mid-right peripheral mesophyll chloroplast.",
+      "thylakoid-lines": "Schematic internal thylakoid lamellae inside the five chloroplasts."
+    },
+    "scope": "Wall-less isolated plant protoplast for subcellular localization and transient assays; pairs with `bifc-split-yfp`, `dual-luc-reporter`, `agroinfiltration-leaf`, `chloroplast`, and `nucleus`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-protoplast-sage",
+      "name": "Mineral Plate Cytosol Tint, Blue Vacuole & Green Chloroplasts",
+      "rationale": "Encodes the wall-less cytoplasm in pale sage (`#e8f3eb`), central vacuole in translucent ice blue (`#e7edf3`), nucleus in mineral violet (`#ccc5d8`/`#9f93b4`), and chloroplasts in living mid green (`#8bbb9a`).",
+      "fills": {
+        "plasma-membrane": "#e8f3eb",
+        "central-vacuole": "#e7edf3",
+        "nucleus": "#ccc5d8",
+        "nucleolus": "#9f93b4",
+        "chloroplast-1": "#8bbb9a",
+        "chloroplast-2": "#8bbb9a",
+        "chloroplast-3": "#8bbb9a",
+        "chloroplast-4": "#8bbb9a",
+        "chloroplast-5": "#8bbb9a",
+        "thylakoid-lines": "#4b8b5e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "bifc-split-yfp",
+      "dual-luc-reporter",
+      "agroinfiltration-leaf",
+      "chloroplast",
+      "nucleus"
+    ]
+  }
+}

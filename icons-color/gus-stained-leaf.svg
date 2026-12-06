@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c1dcc9 }
+    .c2 { fill:#e8f3eb }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#89a1bd }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#38764a }
+    .c2.ink { stroke:#37804b }
+  </style>
+  <g id="gus-stained-leaf">
+    <path id="leaf-petiole" class="c1 ink" d="M124 196 H132 L134 226 H122 Z" />
+    <path id="leaf-blade" class="c2 ink" d="M128 28 C166 44 194 88 192 138 C190 176 164 198 128 200 C92 198 66 176 64 138 C62 88 90 44 128 28 Z" />
+    <path id="gus-stain-halo" class="c3" d="M128 42 C152 60 172 94 170 132 C168 158 152 176 128 184 C104 176 88 158 86 132 C84 94 104 60 128 42 Z" />
+    <path id="gus-apex-stain" class="c4" d="M128 36 C142 50 150 68 146 86 C142 98 134 104 128 104 C122 104 114 98 110 86 C106 68 114 50 128 36 Z" />
+    <path id="gus-midrib" class="ink s1" fill="none" d="M128 44 V198" />
+    <g id="gus-veins">
+      <path id="gv-l1" class="ink detail s1" fill="none" d="M128 78 C116 74 104 68 96 62" />
+      <path id="gv-r1" class="ink detail s1" fill="none" d="M128 78 C140 74 152 68 160 62" />
+      <path id="gv-l2" class="ink detail s1" fill="none" d="M128 112 C110 106 94 98 82 88" />
+      <path id="gv-r2" class="ink detail s1" fill="none" d="M128 112 C146 106 162 98 174 88" />
+      <path id="gv-l3" class="ink detail s1" fill="none" d="M128 148 C110 142 94 132 82 122" />
+      <path id="gv-r3" class="ink detail s1" fill="none" d="M128 148 C146 142 162 132 174 122" />
+      <path id="gv-l4" class="ink detail s1" fill="none" d="M128 178 C114 174 102 166 94 158" />
+      <path id="gv-r4" class="ink detail s1" fill="none" d="M128 178 C142 174 154 166 162 158" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#9da3aa }
+    .c6 { fill:#ebedef }
+    .c7 { fill:#c0cedd }
+    .s1 { stroke:#4b8b5e }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#4c5862 }
+    .c5.ink { stroke:#3c444d }
+    .c6.ink { stroke:#4c5c6c }
+    .c7.ink { stroke:#365678 }
+  </style>
+  <g id="agroinfiltration-leaf">
+    <path id="leaf-petiole" class="c1 ink" d="M24 214 L52 192 L58 200 L30 220 Z" />
+    <path id="leaf-blade" class="c2 ink" d="M50 196 C32 162 42 114 82 94 C118 76 168 88 200 108 C182 152 152 194 114 206 C86 214 62 208 50 196 Z" />
+    <path id="leaf-midrib" class="ink s1" fill="none" d="M52 196 C92 168 140 138 194 110" />
+    <g id="leaf-veins">
+      <path id="lv-1" class="ink detail s1" fill="none" d="M84 172 C74 150 74 130 82 112" />
+      <path id="lv-2" class="ink detail s1" fill="none" d="M114 152 C108 130 112 112 122 98" />
+      <path id="lv-3" class="ink detail s1" fill="none" d="M98 164 C116 172 134 176 150 174" />
+      <path id="lv-4" class="ink detail s1" fill="none" d="M138 138 C152 146 166 148 178 144" />
+    </g>
+    <ellipse id="infiltrated-zone" class="c3 ink detail" cx="122" cy="148" rx="30" ry="22" />
+    <path id="syringe-plunger-rod" class="c4 ink" d="M170 84 L206 48 L216 58 L180 94 Z" />
+    <path id="syringe-plunger-cap" class="c5 ink" d="M198 42 L204 36 L228 60 L222 66 Z" />
+    <path id="syringe-nozzle" class="c6 ink" d="M120 142 L130 132 L138 140 L128 150 Z" />
+    <path id="syringe-barrel" class="c6 ink" d="M124 126 L176 74 L196 94 L144 146 Z" />
+    <path id="syringe-liquid" class="c7 ink detail" d="M124 126 L152 98 L172 118 L144 146 Z" />
+    <path id="syringe-flange" class="c5 ink" d="M170 68 L174 64 L206 96 L202 100 Z" />
+  </g>
+</svg>

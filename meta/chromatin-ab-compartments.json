@@ -1,0 +1,60 @@
+{
+  "id": "chromatin-ab-compartments",
+  "name": "Hi-C A/B Chromatin Compartment Eigenvector Track",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "ab-compartments",
+    "compartment-a-b",
+    "hic-pc1",
+    "eigenvector-track",
+    "euchromatin-heterochromatin-track"
+  ],
+  "description": {
+    "biology": "Canonical Hi-C **first principal component (PC1) A/B compartment eigenvector profile** centered on the zero baseline (`zero-axis`): positive **A-compartment** peaks (`comp-a-1`, `comp-a-2`, active gene-rich euchromatin) alternate with negative **B-compartment** troughs (`comp-b-1`, `comp-b-2`, inactive heterochromatin), projected onto a segmented genomic compartment track below (`seg-a-*`, `seg-b-*`).",
+    "parts": {
+      "plot-axes": "Signed PC1 eigenvector y-axis and `0` compartment-switch horizontal baseline.",
+      "comp-a-1": "First positive active A-compartment eigenvector domain.",
+      "comp-b-1": "First negative inactive B-compartment eigenvector domain.",
+      "comp-a-2": "Second positive active A-compartment eigenvector domain.",
+      "comp-b-2": "Second negative inactive B-compartment eigenvector domain.",
+      "seg-a-1": "Genomic A-compartment segment bar aligned beneath `comp-a-1`.",
+      "seg-b-1": "Genomic B-compartment segment bar aligned beneath `comp-b-1`.",
+      "seg-a-2": "Genomic A-compartment segment bar aligned beneath `comp-a-2`.",
+      "seg-b-2": "Genomic B-compartment segment bar aligned beneath `comp-b-2`.",
+      "label-a": "Editable `A` active compartment signifier (`14 px`).",
+      "label-b": "Editable `B` inactive compartment signifier (`14 px`)."
+    },
+    "scope": "3D genome A/B compartment analysis plot; pairs with `hic-contact-matrix`, `chromatin-open-nfr`, `chromatin-closed-array`, and `chromosome-ideogram`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ab-red-blue",
+      "name": "Mineral Plate Active Crimson A & Inactive Blue B",
+      "rationale": "Adopts the standard 3D-genome red/blue A/B convention in Mineral Plate tones: open A compartments in mineral red (`#e2bfbb`), closed B compartments in mineral blue (`#89a1bd`), and neutral slate axes.",
+      "fills": {
+        "plot-axes": "#606b76",
+        "comp-a-1": "#e2bfbb",
+        "comp-a-2": "#e2bfbb",
+        "seg-a-1": "#e2bfbb",
+        "seg-a-2": "#e2bfbb",
+        "comp-b-1": "#89a1bd",
+        "comp-b-2": "#89a1bd",
+        "seg-b-1": "#89a1bd",
+        "seg-b-2": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-contact-matrix",
+      "chromatin-open-nfr",
+      "chromatin-closed-array",
+      "chromosome-ideogram"
+    ]
+  }
+}

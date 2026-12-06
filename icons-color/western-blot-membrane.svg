@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#9f93b4 }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#cbcfd2 }
+    .c8 { fill:#9da3aa }
+    .c9 { fill:#606b76 }
+    .s1 { stroke:#9da3aa }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#403456 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#4c5862 }
+    .c8.ink { stroke:#3c444d }
+    .c9.ink { stroke:#262d34 }
+  </style>
+  <g id="western-blot-membrane">
+    <rect id="membrane-sheet" class="c1 ink" x="30" y="44" width="196" height="168" rx="6" />
+    <line id="panel-divider" class="ink detail s1" fill="none" x1="84" y1="138" x2="216" y2="138" />
+    <rect id="marker-1" class="c2 ink detail" x="46" y="74" width="24" height="8" rx="2" />
+    <rect id="marker-2" class="c3 ink detail" x="46" y="98" width="24" height="8" rx="2" />
+    <rect id="marker-3" class="c4 ink detail" x="46" y="122" width="24" height="8" rx="2" />
+    <rect id="marker-4" class="c5 ink detail" x="46" y="148" width="24" height="8" rx="2" />
+    <rect id="marker-5" class="c6 ink detail" x="46" y="174" width="24" height="8" rx="2" />
+    <rect id="target-band-1" class="c7 ink detail" x="92" y="98" width="30" height="8" rx="4" />
+    <rect id="target-band-2" class="c8 ink" x="136" y="96" width="32" height="10" rx="5" />
+    <rect id="target-band-3" class="c9 ink" x="180" y="94" width="34" height="14" rx="6" />
+    <rect id="ctrl-band-1" class="c9 ink" x="90" y="166" width="34" height="12" rx="5" />
+    <rect id="ctrl-band-2" class="c9 ink" x="135" y="166" width="34" height="12" rx="5" />
+    <rect id="ctrl-band-3" class="c9 ink" x="180" y="166" width="34" height="12" rx="5" />
+    <text id="label-kda" class="solid" x="58" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">kDa</text>
+  </g>
+</svg>

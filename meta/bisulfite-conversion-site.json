@@ -1,0 +1,71 @@
+{
+  "id": "bisulfite-conversion-site",
+  "name": "WGBS / EM-seq Bisulfite Conversion (5mC vs C→U)",
+  "kind": "complex",
+  "categories": [
+    "epigenetics",
+    "nucleic-acids",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "wgbs",
+    "bs-seq",
+    "em-seq",
+    "bisulfite-conversion",
+    "sodium-bisulfite",
+    "cytosine-deamination",
+    "dna-methylation-seq"
+  ],
+  "description": {
+    "biology": "Canonical **Whole-Genome Bisulfite Sequencing (WGBS) / EM-seq cytosine conversion** readout: on the original genomic DNA strand (`strand-top`), **5-methylcytosine (`5mC`)** (`base-5mc-top`, `me-badge-top`) resists chemical/enzymatic deamination (`arrow-protected`) and stays read as **`C`** (`base-5mc-bottom`), whereas **unmethylated cytosine** (`base-c-top`) is selectively deaminated (`arrow-deaminated`) into **uracil (`U`)** (`base-u-bottom`, sequenced as `T`).",
+    "parts": {
+      "strand-top": "Untreated original genomic DNA strand backbone.",
+      "strand-bottom": "Bisulfite- or EM-seq-converted DNA strand backbone.",
+      "base-5mc-top": "Methylated cytosine (`5mC`) site on the input DNA.",
+      "me-badge-top": "Hexagonal `5′-methyl` (`Me`) covalent modification badge.",
+      "me-stem-top": "Covalent linkage anchoring the `Me` badge to cytosine.",
+      "base-c-top": "Unmethylated cytosine (`C`) site on the input DNA.",
+      "arrow-protected": "Preservation arrow showing `5mC` remains protected as `C`.",
+      "arrow-deaminated": "Deamination arrow showing unmethylated `C` converts to `U`.",
+      "base-5mc-bottom": "Protected cytosine (`C`) retained after treatment.",
+      "me-stem-bot": "Retained methyl bond marker beneath the protected cytosine.",
+      "me-dot-bottom": "Compact indicator of preserved methylation status.",
+      "base-u-bottom": "Deaminated uracil (`U`) base readout (amplified as `T`).",
+      "label-me": "Editable `Me` methyl group notation (`12 px`).",
+      "label-c1": "Input methylated `C` base letter (`14 px`).",
+      "label-c2": "Input unmethylated `C` base letter (`14 px`).",
+      "label-c3": "Preserved `C` base letter (`14 px`).",
+      "label-u": "Converted `U` base letter (`14 px`)."
+    },
+    "scope": "WGBS / BS-seq / EM-seq conversion principle module; pairs with `dna-5mc-site`, `methylation-track`, `library-fragment-indexed`, and `dna-methyltransferase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-wgbs-conversion",
+      "name": "Mineral Plate Protected Blue 5mC & Converted Crimson U",
+      "rationale": "Encodes genomic DNA and protected `5mC` in mineral blue (`#e7edf3`/`#89a1bd`), the `Me` mark in mineral ochre (`#e3caba`), and bisulfite-deaminated `U` plus its conversion arrow in mineral red (`#c8867e`).",
+      "fills": {
+        "strand-top": "#e7edf3",
+        "strand-bottom": "#e7edf3",
+        "base-5mc-top": "#89a1bd",
+        "base-5mc-bottom": "#89a1bd",
+        "base-c-top": "#c0cedd",
+        "me-badge-top": "#e3caba",
+        "me-stem-top": "#98623e",
+        "me-stem-bot": "#98623e",
+        "me-dot-bottom": "#e3caba",
+        "arrow-protected": "#c0cedd",
+        "arrow-deaminated": "#c8867e",
+        "base-u-bottom": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dna-5mc-site",
+      "methylation-track",
+      "library-fragment-indexed",
+      "dna-methyltransferase"
+    ]
+  }
+}

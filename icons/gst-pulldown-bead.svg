@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gst-pulldown-bead">
+    <circle id="resin-bead" class="fill ink" cx="56" cy="134" r="30" />
+    <circle id="resin-core" class="fill-accent ink detail" cx="56" cy="134" r="18" />
+    <rect id="gst-tag" class="fill-accent ink" x="86" y="118" width="40" height="32" rx="6" />
+    <path id="bait-protein" class="fill-accent ink" d="M126 102 C126 96 134 92 152 92 H172 C176 92 178 96 176 102 C168 112 164 122 164 134 C164 146 168 156 176 166 C178 172 176 176 172 176 H152 C134 176 126 172 126 166 Z" />
+    <path id="prey-protein" class="fill-deep ink" d="M188 102 H214 C222 102 228 110 228 122 V146 C228 158 222 166 214 166 H188 C184 166 180 162 178 156 C172 148 170 142 170 134 C170 126 172 120 178 112 C180 106 184 102 188 102 Z" />
+    <rect id="epitope-tag" class="fill-deep ink" x="194" y="82" width="28" height="20" rx="5" />
+    <text id="label-gst" class="solid" x="106" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">GST</text>
+    <text id="label-his" class="solid" x="208" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">His</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "id": "hic-contact-matrix",
+  "name": "Hi-C Contact Matrix & TAD Heatmap",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "hi-c",
+    "hic-heatmap",
+    "tad",
+    "topologically-associating-domain",
+    "contact-map",
+    "3d-genome",
+    "micro-c"
+  ],
+  "description": {
+    "biology": "Canonical 45°-rotated **Hi-C / Micro-C triangular chromatin contact frequency heatmap** displaying two self-interacting **Topologically Associating Domains** (`tad-boundary-left`, `tad-boundary-right`, `tad-bar-left`, `tad-bar-right`) enriched in local intra-TAD interactions (`diagonal-contacts`, `intra-tad-contacts`), depleted across the inter-TAD insulator boundary (`inter-tad-contacts`), and crowned by intense focal corner **chromatin loop dots** (`loop-dot-left`, `loop-dot-right`).",
+    "parts": {
+      "inter-tad-contacts": "Low-frequency inter-TAD background chromatin contact bins.",
+      "intra-tad-contacts": "Elevated intra-TAD interaction frequency bins.",
+      "diagonal-contacts": "High-intensity short-range diagonal contact bins.",
+      "loop-dot-left": "Focal corner enrichment dot marking a stabilized chromatin loop anchoring TAD 1.",
+      "loop-dot-right": "Focal corner enrichment dot marking a stabilized chromatin loop anchoring TAD 2.",
+      "matrix-frame": "Outer triangular Hi-C heatmap boundary.",
+      "tad-boundary-left": "Highlighted triangle outline delimiting TAD 1.",
+      "tad-boundary-right": "Highlighted triangle outline delimiting TAD 2.",
+      "tad-bar-left": "Genomic coordinate span bar for TAD 1.",
+      "tad-bar-right": "Genomic coordinate span bar for TAD 2.",
+      "label-tad1": "Editable `TAD 1` notation (`12 px`).",
+      "label-tad2": "Editable `TAD 2` notation (`12 px`)."
+    },
+    "scope": "3D genome Hi-C / Micro-C contact matrix and TAD structure emblem; pairs with `chromatin-loop-cohesin`, `chromatin-ab-compartments`, `hic-proximity-ligation`, and `chip-peak-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hic-crimson",
+      "name": "Mineral Plate Hi-C Crimson Contact Ramp",
+      "rationale": "Uses the classic white-to-crimson Hi-C frequency ramp mapped to Mineral Plate red tokens (`#f5e7e6` → `#e2bfbb` → `#c8867e` → `#98473e`), pairing cool blue/teal genomic TAD coordinate bars underneath.",
+      "fills": {
+        "inter-tad-contacts": "#f5e7e6",
+        "intra-tad-contacts": "#e2bfbb",
+        "diagonal-contacts": "#c8867e",
+        "loop-dot-left": "#98473e",
+        "loop-dot-right": "#98473e",
+        "matrix-frame": "#606b76",
+        "tad-boundary-left": "#4b698b",
+        "tad-boundary-right": "#4d8981",
+        "tad-bar-left": "#c0cedd",
+        "tad-bar-right": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chromatin-loop-cohesin",
+      "chromatin-ab-compartments",
+      "hic-proximity-ligation",
+      "chip-peak-track"
+    ]
+  }
+}

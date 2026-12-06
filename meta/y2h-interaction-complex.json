@@ -1,0 +1,64 @@
+{
+  "id": "y2h-interaction-complex",
+  "name": "Yeast Two-Hybrid (Y2H) GAL4 Reconstitution Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "transcription",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "y2h",
+    "yeast-two-hybrid",
+    "gal4-bd-ad",
+    "bait-prey",
+    "protein-interaction",
+    "ppi-assay"
+  ],
+  "description": {
+    "biology": "Canonical **Yeast Two-Hybrid (Y2H) GAL4 transcription-factor reconstitution complex**: the **GAL4 DNA-binding domain** (`gal4-bd`, `BD`) docks onto the upstream activating sequence (`uas-site`, `UAS`) and presents the fused **Bait protein** (`bait-protein`); direct physical binding by the **Prey protein** (`prey-protein`) recruits its fused **GAL4 activation domain** (`gal4-ad`, `AD`), initiating transcription (`tss-arrow`) of the downstream reporter gene (`reporter-gene`).",
+    "parts": {
+      "promoter-dna": "Minimal yeast promoter dsDNA backbone.",
+      "uas-site": "Upstream Activating Sequence (`UAS`) bound by `GAL4-BD`.",
+      "reporter-gene": "Downstream auxotrophic/colorimetric reporter gene (`HIS3`/`ADE2`/`lacZ`).",
+      "tss-arrow": "Activated transcription start arrow induced upon Bait–Prey reconstitution.",
+      "gal4-bd": "GAL4 DNA-binding domain (`BD`) anchored on `UAS`.",
+      "linker-bd": "Flexible fusion linker connecting `GAL4-BD` to the Bait protein.",
+      "bait-protein": "Bait protein fused to `GAL4-BD` with complementary binding pocket.",
+      "prey-protein": "Interacting Prey protein docked into the Bait protein.",
+      "linker-ad": "Flexible fusion linker connecting the Prey protein to `GAL4-AD`.",
+      "gal4-ad": "GAL4 transcriptional activation domain (`AD`) poised to recruit Pol II.",
+      "label-bd": "Editable `BD` domain notation (`12 px`).",
+      "label-ad": "Editable `AD` domain notation (`12 px`).",
+      "label-uas": "Editable `UAS` motif notation (`12 px`)."
+    },
+    "scope": "Classic Y2H protein–protein interaction validation module; pairs with `bifc-split-yfp`, `coip-protein-complex`, `gst-pulldown-bead`, and `dual-luc-reporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-y2h-gal4",
+      "name": "Mineral Plate Teal Bait, Violet Prey & Ochre AD",
+      "rationale": "Encodes promoter DNA in mineral blue (`#e7edf3`), `GAL4-BD` in mid blue (`#89a1bd`), `UAS` in yellow (`#e7dab6`), Bait in teal (`#c2dbd8`), Prey in violet (`#9f93b4`), `GAL4-AD` in ochre (`#e3caba`), and the active reporter gene in sage green (`#c1dcc9`).",
+      "fills": {
+        "promoter-dna": "#e7edf3",
+        "uas-site": "#e7dab6",
+        "reporter-gene": "#c1dcc9",
+        "tss-arrow": "#4b8b5e",
+        "gal4-bd": "#89a1bd",
+        "linker-bd": "#606b76",
+        "bait-protein": "#c2dbd8",
+        "prey-protein": "#9f93b4",
+        "linker-ad": "#606b76",
+        "gal4-ad": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "bifc-split-yfp",
+      "coip-protein-complex",
+      "gst-pulldown-bead",
+      "dual-luc-reporter"
+    ]
+  }
+}

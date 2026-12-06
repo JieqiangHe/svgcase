@@ -1,0 +1,57 @@
+{
+  "id": "coip-protein-complex",
+  "name": "Co-Immunoprecipitation (Co-IP) Protein Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "co-ip",
+    "coip",
+    "co-immunoprecipitation",
+    "in-vivo-ppi",
+    "protein-pulldown",
+    "ip-complex"
+  ],
+  "description": {
+    "biology": "Canonical in vivo **Co-Immunoprecipitation (Co-IP)** protein–protein interaction pulldown complex: a Protein A/G magnetic bead (`ip-bead`, `protein-ag`) immobilizes an **anti-tag IgG antibody** (`anti-tag-igg`) that captures the **epitope-tagged Bait protein A** (`epitope-tag`, `bait-protein`), thereby co-precipitating its native physiological binding partner **Prey protein B** (`prey-protein`).",
+    "parts": {
+      "ip-bead": "Protein A/G paramagnetic capture bead (`r = 28`).",
+      "ip-bead-core": "Inner superparamagnetic iron-oxide bead core.",
+      "protein-ag": "Surface Protein A/G ligand anchoring the IgG Fc stem.",
+      "anti-tag-igg": "Upright Y-shaped anti-epitope IgG antibody capturing the tagged bait.",
+      "epitope-tag": "Epitope tag (e.g. `FLAG` / `GFP` / `MYC`) fused to Bait protein A.",
+      "bait-protein": "Immunoprecipitated Bait protein (`A`) recognized by the antibody.",
+      "prey-protein": "Co-immunoprecipitated native partner protein (`B`) bound to Bait.",
+      "label-bait": "Editable `A` bait protein notation (`14 px`).",
+      "label-prey": "Editable `B` co-precipitated partner notation (`14 px`)."
+    },
+    "scope": "In vivo Co-IP protein interaction complex (complements `gst-pulldown-bead` and `western-blot-membrane`); pairs with `western-blot-membrane`, `antibody-igg`, `magnetic-bead-ip`, and `bifc-split-yfp`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-coip-complex",
+      "name": "Mineral Plate Earth Bead, Violet IgG, Teal A & Blue B",
+      "rationale": "Encodes the Protein A/G bead in mineral earth (`#d4c2a3`/`#a0825d`), anti-tag IgG in mineral violet (`#ccc5d8`), epitope tag in mineral yellow (`#f7f2e3`), Bait A in teal (`#c2dbd8`), and co-precipitated partner B in blue (`#89a1bd`).",
+      "fills": {
+        "ip-bead": "#d4c2a3",
+        "ip-bead-core": "#a0825d",
+        "protein-ag": "#cdb779",
+        "anti-tag-igg": "#ccc5d8",
+        "epitope-tag": "#f7f2e3",
+        "bait-protein": "#c2dbd8",
+        "prey-protein": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "western-blot-membrane",
+      "antibody-igg",
+      "magnetic-bead-ip",
+      "bifc-split-yfp",
+      "gst-pulldown-bead"
+    ]
+  }
+}

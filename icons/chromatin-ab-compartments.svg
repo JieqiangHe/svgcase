@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chromatin-ab-compartments">
+    <path id="comp-a-1" class="fill-accent ink" d="M44 114 C52 114 58 56 70 56 C82 56 88 114 96 114 Z" />
+    <path id="comp-b-1" class="fill-deep ink" d="M96 114 C104 114 110 166 122 166 C134 166 140 114 148 114 Z" />
+    <path id="comp-a-2" class="fill-accent ink" d="M148 114 C154 114 160 66 170 66 C180 66 186 114 192 114 Z" />
+    <path id="comp-b-2" class="fill-deep ink" d="M192 114 C198 114 202 158 210 158 C218 158 220 114 224 114 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="38" y1="48" x2="38" y2="174" />
+      <line id="zero-axis" class="ink" fill="none" x1="34" y1="114" x2="226" y2="114" />
+    </g>
+    <path id="seg-a-1" class="fill-accent ink" d="M48 188 H96 V206 H48 A4 4 0 0 1 44 202 V192 A4 4 0 0 1 48 188 Z" />
+    <rect id="seg-b-1" class="fill-deep ink" x="96" y="188" width="52" height="18" />
+    <rect id="seg-a-2" class="fill-accent ink" x="148" y="188" width="44" height="18" />
+    <path id="seg-b-2" class="fill-deep ink" d="M192 188 H220 A4 4 0 0 1 224 192 V202 A4 4 0 0 1 220 206 H192 Z" />
+    <text id="label-a" class="solid" x="26" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="26" y="152" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+  </g>
+</svg>

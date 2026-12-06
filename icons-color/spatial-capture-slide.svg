@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#e8f3eb }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#e3caba }
+    .c7 { fill:#8db9b3 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#37804b }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#834d2a }
+    .c7.ink { stroke:#2f5a54 }
+  </style>
+  <g id="spatial-capture-slide">
+    <rect id="slide-glass" class="c1 ink" x="24" y="54" width="208" height="148" rx="8" />
+    <rect id="slide-label" class="c2 ink detail" x="34" y="66" width="42" height="124" rx="4" />
+    <g id="slide-barcode">
+      <line id="bc-1" class="ink detail s1" fill="none" x1="42" y1="90" x2="68" y2="90" />
+      <line id="bc-2" class="ink s1" fill="none" x1="42" y1="102" x2="68" y2="102" />
+      <line id="bc-3" class="ink detail s1" fill="none" x1="42" y1="114" x2="68" y2="114" />
+      <line id="bc-4" class="ink s1" fill="none" x1="42" y1="126" x2="68" y2="126" />
+      <line id="bc-5" class="ink detail s1" fill="none" x1="42" y1="138" x2="68" y2="138" />
+    </g>
+    <rect id="capture-frame" class="c3 ink detail" x="88" y="66" width="132" height="124" rx="4" />
+    <path id="tissue-section" class="c4 ink detail" d="M154 78 C184 78 206 98 206 128 C206 156 186 178 154 178 C122 178 102 158 102 128 C102 98 124 78 154 78 Z" />
+    <g id="spots-outer">
+      <circle id="sp-o1" class="c5 ink detail" cx="122" cy="96" r="6" />
+      <circle id="sp-o2" class="c5 ink detail" cx="186" cy="96" r="6" />
+      <circle id="sp-o3" class="c5 ink detail" cx="114" cy="128" r="6" />
+      <circle id="sp-o4" class="c5 ink detail" cx="194" cy="128" r="6" />
+      <circle id="sp-o5" class="c5 ink detail" cx="122" cy="160" r="6" />
+      <circle id="sp-o6" class="c5 ink detail" cx="186" cy="160" r="6" />
+    </g>
+    <g id="spots-mid">
+      <circle id="sp-m1" class="c6 ink detail" cx="154" cy="96" r="6" />
+      <circle id="sp-m2" class="c6 ink detail" cx="134" cy="116" r="6" />
+      <circle id="sp-m3" class="c6 ink detail" cx="174" cy="116" r="6" />
+      <circle id="sp-m4" class="c6 ink detail" cx="134" cy="144" r="6" />
+      <circle id="sp-m5" class="c6 ink detail" cx="174" cy="144" r="6" />
+      <circle id="sp-m6" class="c6 ink detail" cx="154" cy="160" r="6" />
+    </g>
+    <g id="spots-core">
+      <circle id="sp-c1" class="c7 ink detail" cx="154" cy="120" r="6" />
+      <circle id="sp-c2" class="c7 ink detail" cx="154" cy="138" r="6" />
+    </g>
+  </g>
+</svg>

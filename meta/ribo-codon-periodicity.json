@@ -1,0 +1,53 @@
+{
+  "id": "ribo-codon-periodicity",
+  "name": "Ribo-seq 3-nt Triplet Codon Periodicity Profile",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "translation",
+    "rna-modifications"
+  ],
+  "aliases": [
+    "triplet-periodicity",
+    "3nt-periodicity",
+    "p-site-phasing",
+    "ribo-seq-qc",
+    "reading-frame",
+    "orf-translation"
+  ],
+  "description": {
+    "biology": "Hallmark **Ribo-seq 3-nucleotide sub-codon periodicity QC profile** proving active in-frame translation: mapped ribosome P-site reads pile up strongly at **Frame 0** (`frame-0-bars`) every `3 nt` (`period-bracket`, `3 nt`) across consecutive codons, while **Frame +1** (`frame-1-bars`) and **Frame +2** (`frame-2-bars`) remain low.",
+    "parts": {
+      "plot-axes": "P-site read density (y) and nucleotide codon position (x) axes.",
+      "frame-0-bars": "Dominant in-frame (`Frame 0`) P-site peaks repeating every 3 nucleotides.",
+      "frame-1-bars": "Minor `Frame +1` background read bars.",
+      "frame-2-bars": "Minor `Frame +2` background read bars.",
+      "period-bracket": "Dimension bracket highlighting the 3-nucleotide codon step between adjacent Frame 0 peaks.",
+      "label-3nt": "Editable `3 nt` periodicity notation (`12 px`).",
+      "label-frame": "Editable `Frame 0` reading-frame notation (`12 px`)."
+    },
+    "scope": "Downstream Ribo-seq active-translation QC plot; pairs with `ribosome-footprint-rpfs`, `ribosome-80s-cutaway`, `metagene-m6a-profile`, and `srna-length-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ribo-3nt",
+      "name": "Mineral Plate Frame-0 Teal & Off-Frame Warm Neutral",
+      "rationale": "Highlights active in-frame `Frame 0` peaks in mineral teal (`#8db9b3`) while separating `Frame +1` (`#e3caba`) and `Frame +2` (`#ebedef`) as quiet off-frame background.",
+      "fills": {
+        "plot-axes": "#606b76",
+        "period-bracket": "#606b76",
+        "frame-0-bars": "#8db9b3",
+        "frame-1-bars": "#e3caba",
+        "frame-2-bars": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ribosome-footprint-rpfs",
+      "ribosome-80s-cutaway",
+      "metagene-m6a-profile",
+      "srna-length-profile"
+    ]
+  }
+}

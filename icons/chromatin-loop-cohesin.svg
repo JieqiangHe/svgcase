@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chromatin-loop-cohesin">
+    <path id="cohesin-back" class="fill ink" d="M88 148 C88 132 104 128 128 128 C152 128 168 132 168 148 H156 C156 140 144 138 128 138 C112 138 100 140 100 148 Z" />
+    <path id="dna-loop-strand" class="fill-accent ink" d="M28 184 H92 C98 184 102 180 102 172 V146 C102 136 96 130 88 122 C74 108 66 94 66 78 C66 48 94 36 128 36 C162 36 190 48 190 78 C190 94 182 108 168 122 C160 130 154 136 154 146 V172 C154 180 158 184 164 184 H228 V194 H164 C150 194 144 186 144 172 V146 C144 132 152 124 160 116 C172 104 180 92 180 78 C180 56 156 46 128 46 C100 46 76 56 76 78 C76 92 84 104 96 116 C104 124 112 132 112 146 V172 C112 186 106 194 92 194 H28 Z" />
+    <path id="cohesin-front" class="fill-deep ink" d="M88 148 H100 C100 156 112 160 128 160 C144 160 156 156 156 148 H168 C168 164 152 170 128 170 C104 170 88 164 88 148 Z" />
+    <rect id="enhancer-site" class="fill-accent ink" x="56" y="64" width="28" height="28" rx="6" />
+    <rect id="promoter-site" class="fill-accent ink" x="172" y="64" width="28" height="28" rx="6" />
+    <path id="ctcf-left" class="fill-deep ink" d="M62 176 H86 L98 189 L86 202 H62 A4 4 0 0 1 58 198 V180 A4 4 0 0 1 62 176 Z" />
+    <path id="ctcf-right" class="fill-deep ink" d="M194 176 H170 L158 189 L170 202 H194 A4 4 0 0 0 198 198 V180 A4 4 0 0 0 194 176 Z" />
+    <text id="label-enh" class="solid" x="70" y="83" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E</text>
+    <text id="label-pro" class="solid" x="186" y="83" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">P</text>
+    <text id="label-ctcf" class="solid" x="128" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CTCF</text>
+  </g>
+</svg>

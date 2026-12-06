@@ -1,0 +1,67 @@
+{
+  "id": "western-blot-membrane",
+  "name": "Western Blot Immunoblot PVDF Membrane",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "proteins"
+  ],
+  "aliases": [
+    "western-blot",
+    "immunoblot",
+    "pvdf-membrane",
+    "protein-ladder",
+    "loading-control",
+    "actin-control"
+  ],
+  "description": {
+    "biology": "Canonical **Western blot (immunoblot) PVDF/nitrocellulose membrane** (`membrane-sheet`) combining a left five-band pre-stained **protein molecular-weight ladder** (`marker-1..5`, `kDa`) with three sample lanes split across an upper **target-protein immunoblot** (`target-band-1..3`, illustrating progressive enrichment or induction) and a lower uniform **loading-control panel** (`ctrl-band-1..3`, e.g. Actin / Tubulin / Rubisco).",
+    "parts": {
+      "membrane-sheet": "PVDF or nitrocellulose protein transfer membrane.",
+      "panel-divider": "Horizontal divider separating target immunoblot and loading-control panels.",
+      "marker-1": "High-molecular-weight pre-stained ladder band.",
+      "marker-2": "Upper-mid pre-stained ladder band.",
+      "marker-3": "Mid-range pre-stained ladder band.",
+      "marker-4": "Lower-mid pre-stained ladder band.",
+      "marker-5": "Low-molecular-weight pre-stained ladder band.",
+      "target-band-1": "Lane 1 faint / baseline target protein immunoblot band.",
+      "target-band-2": "Lane 2 moderate target protein immunoblot band.",
+      "target-band-3": "Lane 3 strongly enriched target protein immunoblot band.",
+      "ctrl-band-1": "Lane 1 uniform loading-control band.",
+      "ctrl-band-2": "Lane 2 uniform loading-control band.",
+      "ctrl-band-3": "Lane 3 uniform loading-control band.",
+      "label-kda": "Editable `kDa` molecular-weight ladder unit (`12 px`)."
+    },
+    "scope": "Protein validation immunoblot readout for Co-IP, GST pull-down, and expression assays; pairs with `coip-protein-complex`, `gst-pulldown-bead`, `antibody-igg`, and `electrophoresis-tank`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-western-blot",
+      "name": "Mineral Plate PVDF Paper, Pre-Stained Ladder & Ink Bands",
+      "rationale": "Renders the membrane in quiet paper neutral (`#ebedef`), pre-stained protein markers across Mineral Plate violet/blue/teal/green/ochre, and chemiluminescent immunoblot bands in graded mineral slate (`#cbcfd2` → `#9da3aa` → `#606b76`).",
+      "fills": {
+        "membrane-sheet": "#ebedef",
+        "panel-divider": "#9da3aa",
+        "marker-1": "#9f93b4",
+        "marker-2": "#89a1bd",
+        "marker-3": "#8db9b3",
+        "marker-4": "#8bbb9a",
+        "marker-5": "#c89c7e",
+        "target-band-1": "#cbcfd2",
+        "target-band-2": "#9da3aa",
+        "target-band-3": "#606b76",
+        "ctrl-band-1": "#606b76",
+        "ctrl-band-2": "#606b76",
+        "ctrl-band-3": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "coip-protein-complex",
+      "gst-pulldown-bead",
+      "antibody-igg",
+      "electrophoresis-tank"
+    ]
+  }
+}

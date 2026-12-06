@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="hic-contact-matrix">
+    <g id="inter-tad-contacts">
+      <polygon id="bg-bin-1" class="fill ink detail" points="96,98 112,114 96,130 80,114" />
+      <polygon id="bg-bin-2" class="fill ink detail" points="112,82 128,98 112,114 96,98" />
+      <polygon id="bg-bin-3" class="fill ink detail" points="128,66 144,82 128,98 112,82" />
+      <polygon id="bg-bin-4" class="fill ink detail" points="112,114 128,130 112,146 96,130" />
+      <polygon id="bg-bin-5" class="fill ink detail" points="128,98 144,114 128,130 112,114" />
+      <polygon id="bg-bin-6" class="fill ink detail" points="144,82 160,98 144,114 128,98" />
+      <polygon id="bg-bin-7" class="fill ink detail" points="128,130 144,146 128,162 112,146" />
+      <polygon id="bg-bin-8" class="fill ink detail" points="144,114 160,130 144,146 128,130" />
+      <polygon id="bg-bin-9" class="fill ink detail" points="160,98 176,114 160,130 144,114" />
+    </g>
+    <g id="intra-tad-contacts">
+      <polygon id="tad-bin-1" class="fill-accent ink detail" points="64,130 80,146 64,162 48,146" />
+      <polygon id="tad-bin-2" class="fill-accent ink detail" points="96,130 112,146 96,162 80,146" />
+      <polygon id="tad-bin-3" class="fill-accent ink detail" points="160,130 176,146 160,162 144,146" />
+      <polygon id="tad-bin-4" class="fill-accent ink detail" points="192,130 208,146 192,162 176,146" />
+    </g>
+    <g id="diagonal-contacts">
+      <polygon id="diag-bin-1" class="fill-deep ink detail" points="32,162 48,146 64,162" />
+      <polygon id="diag-bin-2" class="fill-deep ink detail" points="64,162 80,146 96,162" />
+      <polygon id="diag-bin-3" class="fill-deep ink detail" points="96,162 112,146 128,162" />
+      <polygon id="diag-bin-4" class="fill-deep ink detail" points="128,162 144,146 160,162" />
+      <polygon id="diag-bin-5" class="fill-deep ink detail" points="160,162 176,146 192,162" />
+      <polygon id="diag-bin-6" class="fill-deep ink detail" points="192,162 208,146 224,162" />
+    </g>
+    <polygon id="loop-dot-left" class="fill-deep ink detail" points="80,114 96,130 80,146 64,130" />
+    <polygon id="loop-dot-right" class="fill-deep ink detail" points="176,114 192,130 176,146 160,130" />
+    <polygon id="matrix-frame" class="ink" fill="none" points="32,162 128,66 224,162" />
+    <polyline id="tad-boundary-left" class="ink" fill="none" points="32,162 80,114 128,162" />
+    <polyline id="tad-boundary-right" class="ink" fill="none" points="128,162 176,114 224,162" />
+    <rect id="tad-bar-left" class="fill-accent ink" x="32" y="176" width="92" height="16" rx="4" />
+    <rect id="tad-bar-right" class="fill-accent ink" x="132" y="176" width="92" height="16" rx="4" />
+    <text id="label-tad1" class="solid" x="78" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TAD 1</text>
+    <text id="label-tad2" class="solid" x="178" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TAD 2</text>
+  </g>
+</svg>

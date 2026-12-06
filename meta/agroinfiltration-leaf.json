@@ -1,0 +1,64 @@
+{
+  "id": "agroinfiltration-leaf",
+  "name": "Tobacco Leaf Agroinfiltration (Needleless Syringe)",
+  "kind": "complex",
+  "categories": [
+    "plant-interactors",
+    "plant-anatomy",
+    "labware"
+  ],
+  "aliases": [
+    "agroinfiltration",
+    "tobacco-infiltration",
+    "nicotiana-infiltration",
+    "transient-expression",
+    "leaf-injection",
+    "syringe-infiltration"
+  ],
+  "description": {
+    "biology": "Canonical ***Nicotiana benthamiana* needleless-syringe leaf agroinfiltration** assay: a tilted needleless syringe (`syringe-barrel`, `syringe-liquid`, `syringe-plunger-*`, `syringe-nozzle`) presses its blunt tip flush against the lamina of an ovate tobacco leaf (`leaf-blade`, `leaf-midrib`, `leaf-veins`), forcing *Agrobacterium tumefaciens* suspension into the intercellular mesophyll air spaces to form a visible water-soaked **infiltrated zone** (`infiltrated-zone`).",
+    "parts": {
+      "leaf-blade": "Ovate *Nicotiana benthamiana* leaf lamina.",
+      "leaf-petiole": "Supporting leaf petiole.",
+      "leaf-midrib": "Central leaf midrib vein.",
+      "leaf-veins": "Lateral secondary leaf veins.",
+      "infiltrated-zone": "Translucent water-soaked mesophyll zone infiltrated with *Agrobacterium* suspension.",
+      "syringe-barrel": "Transparent cylindrical needleless syringe barrel.",
+      "syringe-liquid": "*Agrobacterium* infiltration buffer volume inside the lower barrel.",
+      "syringe-nozzle": "Blunt needleless Luer tip pressed flush against the leaf epidermis.",
+      "syringe-flange": "Syringe finger-grip collar.",
+      "syringe-plunger-rod": "Syringe plunger shaft.",
+      "syringe-plunger-cap": "Plunger thumb-press cap."
+    },
+    "scope": "Plant transient expression, BiFC, Dual-LUC, and LCI leaf agroinfiltration module; pairs with `nicotiana-benthamiana`, `agrobacterium`, `syringe-needleless`, `bifc-split-yfp`, and `dual-luc-reporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-agroinfiltration",
+      "name": "Mineral Plate Tobacco Green & Syringe Neutral",
+      "rationale": "Renders the leaf in mineral sage green (`#c1dcc9`/`#8bbb9a`), water-soaked infiltrated patch in pale teal (`#e8f2f1`), syringe hardware in mineral neutrals (`#ebedef`/`#cbcfd2`/`#9da3aa`), and Agrobacterium buffer in soft mineral blue (`#c0cedd`).",
+      "fills": {
+        "leaf-blade": "#c1dcc9",
+        "leaf-petiole": "#8bbb9a",
+        "leaf-midrib": "#4b8b5e",
+        "leaf-veins": "#4b8b5e",
+        "infiltrated-zone": "#e8f2f1",
+        "syringe-barrel": "#ebedef",
+        "syringe-nozzle": "#ebedef",
+        "syringe-liquid": "#c0cedd",
+        "syringe-plunger-rod": "#cbcfd2",
+        "syringe-flange": "#9da3aa",
+        "syringe-plunger-cap": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nicotiana-benthamiana",
+      "agrobacterium",
+      "syringe-needleless",
+      "bifc-split-yfp",
+      "dual-luc-reporter"
+    ]
+  }
+}

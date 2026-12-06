@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#9f93b4 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#403456 }
+  </style>
+  <g id="bifc-split-yfp">
+    <g id="emission-rays">
+      <line id="ray-1" class="ink s1" fill="none" x1="88" y1="54" x2="76" y2="38" />
+      <line id="ray-2" class="ink s1" fill="none" x1="108" y1="46" x2="104" y2="28" />
+      <line id="ray-3" class="ink s1" fill="none" x1="128" y1="44" x2="128" y2="26" />
+      <line id="ray-4" class="ink s1" fill="none" x1="148" y1="46" x2="152" y2="28" />
+      <line id="ray-5" class="ink s1" fill="none" x1="168" y1="54" x2="180" y2="38" />
+    </g>
+    <path id="linker-left" class="ink s2" fill="none" d="M102 128 C102 146 86 146 86 164" />
+    <path id="linker-right" class="ink s2" fill="none" d="M154 128 C154 146 170 146 170 164" />
+    <path id="yfp-n-half" class="c1 ink" d="M90 56 H128 L124 80 L132 104 L128 128 H90 C80 128 76 112 76 92 C76 72 80 56 90 56 Z" />
+    <path id="yfp-c-half" class="c2 ink" d="M128 56 H166 C176 56 180 72 180 92 C180 112 176 128 166 128 H128 L132 104 L124 80 Z" />
+    <path id="protein-a" class="c3 ink" d="M46 174 C46 164 56 158 76 158 H118 C122 158 124 162 122 168 C116 174 112 180 112 188 C112 196 116 202 122 208 C124 214 122 218 118 218 H76 C56 218 46 212 46 202 Z" />
+    <path id="protein-b" class="c4 ink" d="M138 158 H180 C200 158 210 164 210 174 V202 C210 212 200 218 180 218 H138 C134 218 130 214 128 208 C122 202 120 196 120 188 C120 180 122 174 128 168 C130 162 134 158 138 158 Z" />
+    <text id="label-nyfp" class="solid" x="102" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">nYFP</text>
+    <text id="label-cyfp" class="solid" x="155" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">cYFP</text>
+  </g>
+</svg>

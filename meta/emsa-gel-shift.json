@@ -1,0 +1,62 @@
+{
+  "id": "emsa-gel-shift",
+  "name": "EMSA Electrophoretic Mobility Shift Assay Gel",
+  "kind": "complex",
+  "categories": [
+    "transcription",
+    "nucleic-acids",
+    "labware"
+  ],
+  "aliases": [
+    "emsa",
+    "gel-shift",
+    "mobility-shift",
+    "dna-protein-binding",
+    "cold-competitor",
+    "native-page"
+  ],
+  "description": {
+    "biology": "Canonical **EMSA (Electrophoretic Mobility Shift Assay)** native PAGE gel slab (`gel-slab`, `gel-wells`) illustrating direct protein–DNA binding and specificity competition across three lanes: **Lane 1** (labeled probe alone: strong lower `band-free-1`), **Lane 2** (`+ TF` protein: prominent retarded upper shifted DNA–protein complex `band-shift-2` with depleted `band-free-2`), and **Lane 3** (`+ TF + cold competitor`: attenuated `band-shift-3` and restored `band-free-3`).",
+    "parts": {
+      "gel-slab": "Vertical native polyacrylamide electrophoresis gel matrix.",
+      "gel-wells": "Three top sample-loading wells corresponding to Probe, `+TF`, and `+Competitor` lanes.",
+      "band-shift-2": "Strong upper retarded DNA–protein shifted complex band in Lane 2.",
+      "band-shift-3": "Competitor-attenuated upper shifted complex band in Lane 3.",
+      "band-free-1": "Strong unbound labeled DNA probe band in Lane 1.",
+      "band-free-2": "Depleted unbound free DNA probe band in Lane 2.",
+      "band-free-3": "Restored unbound free DNA probe band in Lane 3.",
+      "pointer-shift": "Side indicator line pointing to the shifted complex mobility level.",
+      "pointer-free": "Side indicator line pointing to the free probe mobility level.",
+      "label-shift": "Editable `Shift` retarded-band notation (`12 px`).",
+      "label-free": "Editable `Free` probe-band notation (`12 px`)."
+    },
+    "scope": "In vitro TF–DNA binding EMSA gel emblem; pairs with `transcription-factor`, `chip-crosslinked-tf`, `dual-luc-reporter`, `motif-sequence-logo`, and `electrophoresis-tank`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-emsa-teal-blue",
+      "name": "Mineral Plate Gel Neutral, Shifted Teal & Free Probe Blue",
+      "rationale": "Renders the native gel slab in pale neutral (`#ebedef`), the retarded TF–DNA shifted complex in mineral teal (`#4d8981`/`#c2dbd8`), and unbound free DNA probe bands in mineral blue (`#4b698b`/`#c0cedd`).",
+      "fills": {
+        "gel-slab": "#ebedef",
+        "gel-wells": "#cbcfd2",
+        "band-shift-2": "#4d8981",
+        "band-shift-3": "#c2dbd8",
+        "band-free-1": "#4b698b",
+        "band-free-2": "#c0cedd",
+        "band-free-3": "#4b698b",
+        "pointer-shift": "#4d8981",
+        "pointer-free": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transcription-factor",
+      "chip-crosslinked-tf",
+      "dual-luc-reporter",
+      "motif-sequence-logo",
+      "electrophoresis-tank"
+    ]
+  }
+}

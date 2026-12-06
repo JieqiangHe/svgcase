@@ -1,0 +1,79 @@
+{
+  "id": "nanopore-protein-pore",
+  "name": "Nanopore Transmembrane Protein Pore Sequencing",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "nucleic-acids",
+    "proteins",
+    "membranes"
+  ],
+  "aliases": [
+    "nanopore-sequencing",
+    "ont",
+    "direct-rna-seq",
+    "protein-nanopore",
+    "ionic-squiggle",
+    "long-read-pore"
+  ],
+  "description": {
+    "biology": "Canonical **Oxford Nanopore (ONT) direct DNA / RNA sequencing mechanism**: a transmembrane **protein nanopore channel** (`pore-left`, `pore-right`) embedded in an insulating polymer/lipid bilayer (`bilayer-core-*`, `lipid-heads-*`) works with a docked **helicase motor enzyme** (`motor-protein`) to ratchet a single-stranded nucleic acid (`ss-strand`, `strand-bases`) base-by-base through the central pore constriction, generating characteristic stepped **ionic current squiggles** (`current-squiggle`).",
+    "parts": {
+      "bilayer-core-left": "Left insulating membrane hydrophobic core.",
+      "bilayer-core-right": "Right insulating membrane hydrophobic core.",
+      "lipid-heads-left": "Left membrane polar headgroup layers.",
+      "lipid-heads-right": "Right membrane polar headgroup layers.",
+      "pore-left": "Left transmembrane protein nanopore barrel wall.",
+      "pore-right": "Right transmembrane protein nanopore barrel wall forming the sensing constriction.",
+      "motor-protein": "Processive helicase / ratcheting motor protein perched atop the pore mouth.",
+      "ss-strand": "Single-stranded DNA or RNA molecule translocating straight through the nanopore.",
+      "strand-bases": "Sequential nucleobase ticks passing through the pore reader head.",
+      "current-squiggle": "Characteristic stepped picoampere ionic current readout below the pore."
+    },
+    "scope": "Molecular Nanopore direct DNA/RNA sequencing complex (complements hardware `sequencer-nanopore`); pairs with `sequencer-nanopore`, `long-read-alignment`, `membrane-bilayer`, and `rna-m6a-site`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-nanopore-dna",
+      "name": "Mineral Plate Teal Pore, Violet Motor & Blue DNA",
+      "rationale": "Encodes the transmembrane protein pore in mineral teal (`#c2dbd8`), ratcheting motor in violet (`#9f93b4`), lipid bilayer in yellow (`#f7f2e3`/`#e7dab6`), DNA strand in mineral blue (`#4b698b`), and current squiggle in deep teal (`#4d8981`).",
+      "fills": {
+        "bilayer-core-left": "#f7f2e3",
+        "bilayer-core-right": "#f7f2e3",
+        "lipid-heads-left": "#e7dab6",
+        "lipid-heads-right": "#e7dab6",
+        "pore-left": "#c2dbd8",
+        "pore-right": "#c2dbd8",
+        "motor-protein": "#9f93b4",
+        "ss-strand": "#4b698b",
+        "strand-bases": "#4b698b",
+        "current-squiggle": "#4d8981"
+      }
+    },
+    {
+      "id": "mineral-nanopore-direct-rna",
+      "name": "Mineral Plate Direct RNA-seq Crimson Strand",
+      "rationale": "Recolors the translocating strand and base ticks in mineral red (`#98473e`) to represent Oxford Nanopore Direct RNA sequencing.",
+      "fills": {
+        "bilayer-core-left": "#f7f2e3",
+        "bilayer-core-right": "#f7f2e3",
+        "lipid-heads-left": "#e7dab6",
+        "lipid-heads-right": "#e7dab6",
+        "pore-left": "#c2dbd8",
+        "pore-right": "#c2dbd8",
+        "motor-protein": "#9f93b4",
+        "ss-strand": "#98473e",
+        "strand-bases": "#98473e",
+        "current-squiggle": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-nanopore",
+      "long-read-alignment",
+      "membrane-bilayer",
+      "rna-m6a-site"
+    ]
+  }
+}

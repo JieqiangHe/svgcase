@@ -1,0 +1,59 @@
+{
+  "id": "chromatin-loop-cohesin",
+  "name": "3D Chromatin Loop Extrusion (Cohesin & Convergent CTCF)",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "transcription",
+    "epigenetics"
+  ],
+  "aliases": [
+    "chromatin-loop",
+    "cohesin-ring",
+    "ctcf-insulator",
+    "loop-extrusion",
+    "enhancer-promoter-loop",
+    "3c-loop"
+  ],
+  "description": {
+    "biology": "Canonical **3D chromatin loop extrusion complex**: a topological **cohesin ring** (`cohesin-back`, `cohesin-front`) encircles both base stems of an extruded dsDNA loop (`dna-loop-strand`), stalled at two **convergently oriented CTCF boundary blocks** (`ctcf-left` `▶` and `ctcf-right` `◀`) to bring a distal **enhancer** (`enhancer-site`, `E`) into spatial proximity with its target **promoter** (`promoter-site`, `P`).",
+    "parts": {
+      "dna-loop-strand": "Continuous extruded double-stranded chromatin DNA loop.",
+      "cohesin-back": "Rear upper arc of the SMC1/SMC3/RAD21 cohesin ring passing behind the loop stems.",
+      "cohesin-front": "Front lower clasp of the cohesin ring encircling the loop base.",
+      "ctcf-left": "Left inward-pointing (`▶`) convergent CTCF boundary insulator.",
+      "ctcf-right": "Right inward-pointing (`◀`) convergent CTCF boundary insulator.",
+      "enhancer-site": "Distal cis-regulatory enhancer element (`E`) on the extruded loop.",
+      "promoter-site": "Target gene promoter (`P`) positioned inside the same insulated loop.",
+      "label-enh": "Editable `E` enhancer marker (`14 px`).",
+      "label-pro": "Editable `P` promoter marker (`14 px`).",
+      "label-ctcf": "Editable `CTCF` anchor notation (`12 px`)."
+    },
+    "scope": "3D genome chromatin loop / TAD anchor complex; pairs with `hic-contact-matrix`, `hic-proximity-ligation`, `enhancer`, `promoter`, and `mediator`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-loop-cohesin",
+      "name": "Mineral Plate DNA Blue, Cohesin Gold & CTCF Violet",
+      "rationale": "Encodes extruded DNA in mineral blue (`#c0cedd`), topological cohesin ring in mineral yellow (`#e7dab6`/`#cdb779`), convergent CTCF blocks in mineral violet (`#9f93b4`), enhancer in ochre (`#e3caba`), and promoter in mineral green (`#c1dcc9`).",
+      "fills": {
+        "dna-loop-strand": "#c0cedd",
+        "cohesin-back": "#e7dab6",
+        "cohesin-front": "#cdb779",
+        "ctcf-left": "#9f93b4",
+        "ctcf-right": "#9f93b4",
+        "enhancer-site": "#e3caba",
+        "promoter-site": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-contact-matrix",
+      "hic-proximity-ligation",
+      "enhancer",
+      "promoter",
+      "mediator"
+    ]
+  }
+}

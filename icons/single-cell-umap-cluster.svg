@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="single-cell-umap-cluster">
+    <ellipse id="halo-1" class="fill" cx="84" cy="84" rx="28" ry="24" />
+    <ellipse id="halo-2" class="fill" cx="174" cy="78" rx="30" ry="24" />
+    <ellipse id="halo-3" class="fill" cx="106" cy="148" rx="30" ry="22" />
+    <ellipse id="halo-4" class="fill" cx="182" cy="146" rx="28" ry="24" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="42" x2="36" y2="192" />
+      <line id="x-axis" class="ink" fill="none" x1="32" y1="192" x2="224" y2="192" />
+    </g>
+    <g id="cluster-1">
+      <circle id="c1-1" class="fill-accent ink detail" cx="72" cy="78" r="5" />
+      <circle id="c1-2" class="fill-accent ink detail" cx="88" cy="72" r="5" />
+      <circle id="c1-3" class="fill-accent ink detail" cx="98" cy="86" r="5" />
+      <circle id="c1-4" class="fill-accent ink detail" cx="80" cy="96" r="5" />
+      <circle id="c1-5" class="fill-accent ink detail" cx="68" cy="92" r="5" />
+    </g>
+    <g id="cluster-2">
+      <circle id="c2-1" class="fill-deep ink detail" cx="160" cy="74" r="5" />
+      <circle id="c2-2" class="fill-deep ink detail" cx="176" cy="68" r="5" />
+      <circle id="c2-3" class="fill-deep ink detail" cx="192" cy="78" r="5" />
+      <circle id="c2-4" class="fill-deep ink detail" cx="182" cy="90" r="5" />
+      <circle id="c2-5" class="fill-deep ink detail" cx="164" cy="88" r="5" />
+    </g>
+    <g id="cluster-3">
+      <circle id="c3-1" class="fill ink detail" cx="90" cy="146" r="5" />
+      <circle id="c3-2" class="fill ink detail" cx="106" cy="138" r="5" />
+      <circle id="c3-3" class="fill ink detail" cx="122" cy="146" r="5" />
+      <circle id="c3-4" class="fill ink detail" cx="112" cy="158" r="5" />
+      <circle id="c3-5" class="fill ink detail" cx="96" cy="160" r="5" />
+    </g>
+    <g id="cluster-4">
+      <circle id="c4-1" class="fill-accent ink detail" cx="170" cy="140" r="5" />
+      <circle id="c4-2" class="fill-accent ink detail" cx="186" cy="134" r="5" />
+      <circle id="c4-3" class="fill-accent ink detail" cx="196" cy="148" r="5" />
+      <circle id="c4-4" class="fill-accent ink detail" cx="184" cy="160" r="5" />
+      <circle id="c4-5" class="fill-accent ink detail" cx="168" cy="154" r="5" />
+    </g>
+    <text id="label-umap" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UMAP</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="coip-protein-complex">
+    <path id="anti-tag-igg" class="fill-accent ink" d="M98 166 V136 L74 110 A6 6 0 0 1 84 102 L104 124 L124 102 A6 6 0 0 1 134 110 L110 136 V166 Z" />
+    <circle id="ip-bead" class="fill-accent ink" cx="104" cy="196" r="28" />
+    <circle id="ip-bead-core" class="fill-deep ink detail" cx="104" cy="196" r="17" />
+    <rect id="protein-ag" class="fill-deep ink detail" x="94" y="162" width="20" height="10" rx="3" />
+    <rect id="epitope-tag" class="fill ink" x="90" y="92" width="28" height="20" rx="5" />
+    <path id="bait-protein" class="fill-accent ink" d="M52 50 C52 40 62 34 86 34 H126 C130 34 132 38 130 44 C122 52 118 58 118 66 C118 74 122 80 130 88 C132 94 130 98 126 98 H86 C62 98 52 92 52 82 Z" />
+    <path id="prey-protein" class="fill-deep ink" d="M142 38 H186 C198 38 206 46 206 58 V74 C206 86 198 94 186 94 H142 C138 94 134 90 132 84 C126 78 124 72 124 66 C124 60 126 54 132 48 C134 42 138 38 142 38 Z" />
+    <text id="label-bait" class="solid" x="86" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-prey" class="solid" x="168" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+  </g>
+</svg>

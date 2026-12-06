@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#4d8981 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#4b698b }
+    .c6 { fill:#c0cedd }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#1d3d39 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#1c2c3e }
+    .c6.ink { stroke:#365678 }
+  </style>
+  <g id="emsa-gel-shift">
+    <rect id="gel-slab" class="c1 ink" x="30" y="34" width="154" height="188" rx="6" />
+    <g id="gel-wells">
+      <rect id="well-1" class="c2 ink detail" x="44" y="48" width="30" height="10" rx="2" />
+      <rect id="well-2" class="c2 ink detail" x="92" y="48" width="30" height="10" rx="2" />
+      <rect id="well-3" class="c2 ink detail" x="140" y="48" width="30" height="10" rx="2" />
+    </g>
+    <rect id="band-shift-2" class="c3 ink" x="92" y="90" width="30" height="12" rx="4" />
+    <rect id="band-shift-3" class="c4 ink detail" x="144" y="93" width="22" height="6" rx="3" />
+    <rect id="band-free-1" class="c5 ink" x="44" y="186" width="30" height="12" rx="4" />
+    <rect id="band-free-2" class="c6 ink detail" x="96" y="189" width="22" height="6" rx="3" />
+    <rect id="band-free-3" class="c5 ink" x="140" y="186" width="30" height="12" rx="4" />
+    <line id="pointer-shift" class="ink detail s1" fill="none" x1="184" y1="96" x2="194" y2="96" />
+    <line id="pointer-free" class="ink detail s2" fill="none" x1="184" y1="192" x2="194" y2="192" />
+    <text id="label-shift" class="solid" x="198" y="100" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Shift</text>
+    <text id="label-free" class="solid" x="198" y="196" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Free</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+{
+  "id": "bifc-split-yfp",
+  "name": "BiFC Split-YFP Fluorescence Complementation Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "plant-cells"
+  ],
+  "aliases": [
+    "bifc",
+    "split-yfp",
+    "bimolecular-fluorescence-complementation",
+    "nyfp-cyfp",
+    "lci-split",
+    "protein-interaction"
+  ],
+  "description": {
+    "biology": "Canonical **Bimolecular Fluorescence Complementation (BiFC / split-YFP)** interaction complex: physical docking between **Protein A** (`protein-a`) and **Protein B** (`protein-b`) brings their flexibly tethered N-terminal (`yfp-n-half`, `nYFP`) and C-terminal (`yfp-c-half`, `cYFP`) non-fluorescent split-YFP fragments into tight complementation, reconstituting the functional fluorescent β-barrel emitting yellow fluorescence (`emission-rays`).",
+    "parts": {
+      "protein-a": "First interacting plant protein fused to `nYFP`.",
+      "protein-b": "Second interacting partner protein fused to `cYFP`.",
+      "linker-left": "Flexible peptide linker connecting Protein A to `nYFP`.",
+      "linker-right": "Flexible peptide linker connecting Protein B to `cYFP`.",
+      "yfp-n-half": "N-terminal split-YFP fragment (`nYFP`) forming the left half of the β-barrel.",
+      "yfp-c-half": "C-terminal split-YFP fragment (`cYFP`) completing the fluorescent β-barrel.",
+      "emission-rays": "Five radial yellow fluorescence emission rays from the reconstituted fluorophore.",
+      "label-nyfp": "Editable `nYFP` fragment notation (`12 px`).",
+      "label-cyfp": "Editable `cYFP` fragment notation (`12 px`)."
+    },
+    "scope": "In planta BiFC / split-YFP (or split-LUC LCI) interaction module; pairs with `agroinfiltration-leaf`, `plant-protoplast`, `y2h-interaction-complex`, and `coip-protein-complex`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-bifc-yfp",
+      "name": "Mineral Plate Reconstituted Gold YFP & Teal/Violet Partners",
+      "rationale": "Encodes the reconstituted split-YFP barrel in two adjacent mineral yellow tones (`#f7f2e3` / `#e7dab6`) with deep gold emission rays (`#9a813c`), pairing interacting proteins in mineral teal (`#c2dbd8`) and violet (`#9f93b4`).",
+      "fills": {
+        "yfp-n-half": "#f7f2e3",
+        "yfp-c-half": "#e7dab6",
+        "emission-rays": "#9a813c",
+        "linker-left": "#606b76",
+        "linker-right": "#606b76",
+        "protein-a": "#c2dbd8",
+        "protein-b": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agroinfiltration-leaf",
+      "plant-protoplast",
+      "y2h-interaction-complex",
+      "coip-protein-complex"
+    ]
+  }
+}

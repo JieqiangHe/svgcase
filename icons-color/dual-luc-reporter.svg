@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#606b76 }
+    .s3 { stroke:#4b698b }
+    .s4 { stroke:#655681 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+  </style>
+  <g id="dual-luc-reporter">
+    <g id="luc-rays">
+      <line id="lr-1" class="ink s1" fill="none" x1="138" y1="74" x2="128" y2="58" />
+      <line id="lr-2" class="ink s1" fill="none" x1="154" y1="68" x2="152" y2="50" />
+      <line id="lr-3" class="ink s1" fill="none" x1="170" y1="68" x2="172" y2="50" />
+      <line id="lr-4" class="ink s1" fill="none" x1="186" y1="74" x2="196" y2="58" />
+    </g>
+    <line id="luc-backbone" class="ink s2" fill="none" x1="28" y1="108" x2="228" y2="108" />
+    <path id="luc-tss-arrow" class="ink s3" fill="none" d="M104 108 V78 H122 M116 72 L122 78 L116 84" />
+    <rect id="target-promoter" class="c1 ink" x="38" y="92" width="60" height="32" rx="4" />
+    <rect id="firefly-luc" class="c2 ink" x="122" y="86" width="84" height="44" rx="6" />
+    <line id="ren-backbone" class="ink s2" fill="none" x1="28" y1="186" x2="228" y2="186" />
+    <path id="ren-tss-arrow" class="ink s4" fill="none" d="M104 186 V158 H122 M116 152 L122 158 L116 164" />
+    <rect id="prom-35s" class="c3 ink" x="38" y="172" width="60" height="28" rx="4" />
+    <rect id="renilla-luc" class="c4 ink" x="122" y="168" width="76" height="36" rx="6" />
+    <text id="label-luc" class="solid" x="164" y="113" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">LUC</text>
+    <text id="label-35s" class="solid" x="68" y="190" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">35S</text>
+    <text id="label-ren" class="solid" x="160" y="191" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">REN</text>
+  </g>
+</svg>

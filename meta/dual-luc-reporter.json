@@ -1,0 +1,63 @@
+{
+  "id": "dual-luc-reporter",
+  "name": "Dual-Luciferase (Dual-LUC / REN) Reporter Cassette",
+  "kind": "complex",
+  "categories": [
+    "transcription",
+    "genomic-tracks",
+    "proteins"
+  ],
+  "aliases": [
+    "dual-luc",
+    "luciferase-assay",
+    "firefly-luc",
+    "renilla-ren",
+    "transient-transactivation",
+    "pGreenII-0800"
+  ],
+  "description": {
+    "biology": "Canonical **Dual-Luciferase (`LUC`/`REN`) transient transcriptional transactivation reporter cassette** (e.g. `pGreenII 0800-LUC`): the upper experimental track places a **target gene promoter** (`target-promoter`, `luc-tss-arrow`) upstream of **Firefly luciferase** (`firefly-luc`, `LUC`, emitting bioluminescence `luc-rays`), paired with the lower constitutive **`CaMV 35S::Renilla`** internal normalization cassette (`prom-35s`, `renilla-luc`, `REN`).",
+    "parts": {
+      "luc-backbone": "Upper experimental reporter construct DNA backbone.",
+      "target-promoter": "Test cis-regulatory target promoter driving Firefly `LUC`.",
+      "luc-tss-arrow": "Transcription start arrow of the target promoter.",
+      "firefly-luc": "Firefly luciferase (`LUC`) reporter coding sequence.",
+      "luc-rays": "Bioluminescence emission rays signifying promoter activation.",
+      "ren-backbone": "Lower internal-reference cassette DNA backbone.",
+      "prom-35s": "Constitutive `CaMV 35S` control promoter.",
+      "ren-tss-arrow": "Transcription start arrow of the `35S` internal control.",
+      "renilla-luc": "Renilla luciferase (`REN`) internal normalization coding sequence.",
+      "label-luc": "Editable `LUC` reporter notation (`14 px`).",
+      "label-35s": "Editable `35S` promoter notation (`12 px`).",
+      "label-ren": "Editable `REN` control notation (`14 px`)."
+    },
+    "scope": "Plant Dual-LUC transactivation assay reporter cassette; pairs with `agroinfiltration-leaf`, `plant-protoplast`, `transcription-factor`, `emsa-gel-shift`, and `plate-reader`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dual-luc",
+      "name": "Mineral Plate Firefly Gold LUC & Control Teal REN",
+      "rationale": "Highlights Firefly `LUC` and its bioluminescence in mineral yellow (`#f7f2e3`/`#9a813c`) driven by a mineral blue target promoter (`#c0cedd`), contrasting with the violet `35S` (`#9f93b4`) + teal `REN` (`#c2dbd8`) internal reference.",
+      "fills": {
+        "luc-backbone": "#606b76",
+        "ren-backbone": "#606b76",
+        "luc-tss-arrow": "#4b698b",
+        "ren-tss-arrow": "#655681",
+        "target-promoter": "#c0cedd",
+        "firefly-luc": "#f7f2e3",
+        "luc-rays": "#9a813c",
+        "prom-35s": "#9f93b4",
+        "renilla-luc": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agroinfiltration-leaf",
+      "plant-protoplast",
+      "transcription-factor",
+      "emsa-gel-shift",
+      "plate-reader"
+    ]
+  }
+}

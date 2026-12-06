@@ -1,0 +1,59 @@
+{
+  "id": "single-cell-umap-cluster",
+  "name": "Single-Cell UMAP / t-SNE Cluster Embedding",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "plant-cells"
+  ],
+  "aliases": [
+    "umap",
+    "tsne",
+    "scrna-seq-cluster",
+    "cell-atlas",
+    "seurat-umap",
+    "single-cell-clustering"
+  ],
+  "description": {
+    "biology": "Canonical **single-cell RNA-seq / ATAC-seq UMAP dimensionality-reduction embedding**: individual cells projected onto 2D UMAP coordinates (`plot-axes`) partition into four transcriptionally distinct **cell-type clusters** (`cluster-1..4`) highlighted by subtle density halos (`halo-1..4`).",
+    "parts": {
+      "plot-axes": "UMAP 1 (x) and UMAP 2 (y) embedding coordinate axes.",
+      "halo-1": "Density contour halo for cell cluster 1.",
+      "halo-2": "Density contour halo for cell cluster 2.",
+      "halo-3": "Density contour halo for cell cluster 3.",
+      "halo-4": "Density contour halo for cell cluster 4.",
+      "cluster-1": "Upper-left single-cell population (e.g. epidermal / lineage 1).",
+      "cluster-2": "Upper-right single-cell population (e.g. mesophyll / lineage 2).",
+      "cluster-3": "Lower-left single-cell population (e.g. vascular / lineage 3).",
+      "cluster-4": "Lower-right single-cell population (e.g. meristematic / lineage 4).",
+      "label-umap": "Editable `UMAP` embedding label (`12 px`)."
+    },
+    "scope": "Downstream scRNA-seq / scATAC-seq / spatial clustering emblem; pairs with `single-cell-droplet`, `spatial-capture-slide`, `heatmap-cluster`, and `volcano-plot-emblem`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-umap-quad",
+      "name": "Mineral Plate 4-Lineage Cell Atlas",
+      "rationale": "Separates the four cell clusters cleanly across four distinct Mineral Plate families: teal (`#8db9b3`), green (`#8bbb9a`), ochre (`#c89c7e`), and violet (`#9f93b4`), each backed by its `-1` tint halo.",
+      "fills": {
+        "plot-axes": "#606b76",
+        "halo-1": "#e8f2f1",
+        "cluster-1": "#8db9b3",
+        "halo-2": "#e8f3eb",
+        "cluster-2": "#8bbb9a",
+        "halo-3": "#f5ece5",
+        "cluster-3": "#c89c7e",
+        "halo-4": "#ece9f1",
+        "cluster-4": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-droplet",
+      "spatial-capture-slide",
+      "heatmap-cluster",
+      "volcano-plot-emblem"
+    ]
+  }
+}

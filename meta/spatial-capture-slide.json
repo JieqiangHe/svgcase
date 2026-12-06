@@ -1,0 +1,57 @@
+{
+  "id": "spatial-capture-slide",
+  "name": "Spatial Transcriptomics Barcoded Capture Slide",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "labware",
+    "plant-cells"
+  ],
+  "aliases": [
+    "spatial-transcriptomics",
+    "visium",
+    "stereo-seq",
+    "slide-seq",
+    "spatial-barcodes",
+    "capture-array"
+  ],
+  "description": {
+    "biology": "Canonical **spatial transcriptomics (Visium / Stereo-seq) barcoded capture slide**: an optical glass slide (`slide-glass`, `slide-label`, `slide-barcode`) frames a square spatially indexed capture area (`capture-frame`) overlaid with a mounted tissue cross-section (`tissue-section`) whose concentric expression domains are captured by spatially barcoded oligo(dT) spot arrays (`spots-core`, `spots-mid`, `spots-outer`).",
+    "parts": {
+      "slide-glass": "Glass spatial transcriptomics slide body.",
+      "slide-label": "Frosted identification label end of the capture slide.",
+      "slide-barcode": "Slide tracking barcode stripes.",
+      "capture-frame": "Fiducial capture array window holding spatially barcoded spots.",
+      "tissue-section": "Mounted histological tissue section contour on the capture array.",
+      "spots-core": "Central spatial capture spots marking inner core/vascular expression domain.",
+      "spots-mid": "Intermediate spatial capture spots marking middle/cortex expression domain.",
+      "spots-outer": "Peripheral spatial capture spots marking outer/epidermal expression domain."
+    },
+    "scope": "Spatial transcriptomics capture slide & spot-array emblem; pairs with `single-cell-umap-cluster`, `single-cell-droplet`, `oligo-dt-bead`, and `microscope-slide`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-spatial-visium",
+      "name": "Mineral Plate Slide Neutral & 3-Domain Spatial Spots",
+      "rationale": "Keeps the glass slide quiet in mineral neutrals (`#ebedef`/`#cbcfd2`) and tissue tint in pale sage (`#e8f3eb`), highlighting the three concentric spatial expression domains in teal (`#8db9b3`), ochre (`#e3caba`), and violet (`#ccc5d8`).",
+      "fills": {
+        "slide-glass": "#ebedef",
+        "slide-label": "#cbcfd2",
+        "slide-barcode": "#606b76",
+        "capture-frame": "#ffffff",
+        "tissue-section": "#e8f3eb",
+        "spots-core": "#8db9b3",
+        "spots-mid": "#e3caba",
+        "spots-outer": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-umap-cluster",
+      "single-cell-droplet",
+      "oligo-dt-bead",
+      "microscope-slide"
+    ]
+  }
+}

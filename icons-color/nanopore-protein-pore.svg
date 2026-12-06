@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#9f93b4 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4d8981 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#403456 }
+  </style>
+  <g id="nanopore-protein-pore">
+    <rect id="bilayer-core-left" class="c1 ink detail" x="26" y="122" width="66" height="22" />
+    <rect id="bilayer-core-right" class="c1 ink detail" x="164" y="122" width="66" height="22" />
+    <g id="lipid-heads-left">
+      <circle id="lh-l1" class="c2 ink detail" cx="34" cy="120" r="6" />
+      <circle id="lh-l2" class="c2 ink detail" cx="50" cy="120" r="6" />
+      <circle id="lh-l3" class="c2 ink detail" cx="66" cy="120" r="6" />
+      <circle id="lh-l4" class="c2 ink detail" cx="82" cy="120" r="6" />
+      <circle id="lh-l5" class="c2 ink detail" cx="34" cy="146" r="6" />
+      <circle id="lh-l6" class="c2 ink detail" cx="50" cy="146" r="6" />
+      <circle id="lh-l7" class="c2 ink detail" cx="66" cy="146" r="6" />
+      <circle id="lh-l8" class="c2 ink detail" cx="82" cy="146" r="6" />
+    </g>
+    <g id="lipid-heads-right">
+      <circle id="lh-r1" class="c2 ink detail" cx="174" cy="120" r="6" />
+      <circle id="lh-r2" class="c2 ink detail" cx="190" cy="120" r="6" />
+      <circle id="lh-r3" class="c2 ink detail" cx="206" cy="120" r="6" />
+      <circle id="lh-r4" class="c2 ink detail" cx="222" cy="120" r="6" />
+      <circle id="lh-r5" class="c2 ink detail" cx="174" cy="146" r="6" />
+      <circle id="lh-r6" class="c2 ink detail" cx="190" cy="146" r="6" />
+      <circle id="lh-r7" class="c2 ink detail" cx="206" cy="146" r="6" />
+      <circle id="lh-r8" class="c2 ink detail" cx="222" cy="146" r="6" />
+    </g>
+    <path id="pore-left" class="c3 ink" d="M90 100 C90 92 98 88 108 88 H118 C114 102 114 114 118 128 C120 136 120 144 116 154 L114 166 H98 L94 146 C90 132 90 116 90 100 Z" />
+    <path id="pore-right" class="c3 ink" d="M166 100 C166 92 158 88 148 88 H138 C142 102 142 114 138 128 C136 136 136 144 140 154 L142 166 H158 L162 146 C166 132 166 116 166 100 Z" />
+    <g id="strand-bases">
+      <line id="nb-1" class="ink detail s1" fill="none" x1="128" y1="34" x2="136" y2="34" />
+      <line id="nb-2" class="ink detail s1" fill="none" x1="128" y1="98" x2="136" y2="98" />
+      <line id="nb-3" class="ink detail s1" fill="none" x1="128" y1="114" x2="136" y2="114" />
+      <line id="nb-4" class="ink detail s1" fill="none" x1="128" y1="130" x2="136" y2="130" />
+      <line id="nb-5" class="ink detail s1" fill="none" x1="128" y1="146" x2="136" y2="146" />
+      <line id="nb-6" class="ink detail s1" fill="none" x1="128" y1="162" x2="136" y2="162" />
+    </g>
+    <line id="ss-strand" class="ink s1" fill="none" x1="128" y1="26" x2="128" y2="178" />
+    <path id="motor-protein" class="c4 ink" d="M100 66 C100 50 112 44 128 44 C144 44 156 50 156 66 C156 78 148 84 138 84 H118 C108 84 100 78 100 66 Z" />
+    <path id="current-squiggle" class="ink s2" fill="none" d="M52 208 H74 V196 H94 V218 H114 V200 H136 V222 H158 V194 H180 V210 H204" />
+  </g>
+</svg>

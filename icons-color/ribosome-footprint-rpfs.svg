@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#f5e7e6 }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#c89c7e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#8c322c }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#663e23 }
+  </style>
+  <g id="ribosome-footprint-rpfs">
+    <path id="subunit-60s" class="c1 ink" d="M76 124 C74 78 96 52 128 52 C160 52 182 78 180 124 C180 128 174 130 166 130 H90 C82 130 76 128 76 124 Z" />
+    <path id="subunit-40s" class="c2 ink" d="M84 146 H172 C176 146 178 152 176 160 C172 180 154 192 128 192 C102 192 84 180 80 160 C78 152 80 146 84 146 Z" />
+    <rect id="mrna-flank-left" class="c3 ink" x="28" y="133" width="38" height="10" rx="5" />
+    <rect id="rpf-fragment" class="c4 ink" x="78" y="132" width="100" height="12" rx="4" />
+    <rect id="mrna-flank-right" class="c3 ink" x="190" y="133" width="38" height="10" rx="5" />
+    <polygon id="rnase-cut-left" class="c5 ink detail" points="66,114 78,114 72,128" />
+    <polygon id="rnase-cut-right" class="c5 ink detail" points="178,114 190,114 184,128" />
+    <path id="rpf-bracket" class="ink detail s1" fill="none" d="M78 198 V204 H178 V198" />
+    <text id="label-5p" class="solid" x="34" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="222" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+    <text id="label-rpf" class="solid" x="128" y="220" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">~30 nt RPF</text>
+  </g>
+</svg>
