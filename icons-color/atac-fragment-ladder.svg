@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ece9f1 }
+    .c4 { fill:#f5ece5 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#554177 }
+    .c4.ink { stroke:#8d562a }
+  </style>
+  <g id="atac-fragment-ladder">
+    <path id="peak-nfr" class="c1 ink" d="M44 188 C54 188 58 58 68 58 C78 58 82 188 92 188 Z" />
+    <path id="peak-mono" class="c2 ink" d="M92 188 C102 188 106 98 116 98 C126 98 130 188 140 188 Z" />
+    <path id="peak-di" class="c3 ink" d="M140 188 C148 188 152 136 160 136 C168 136 172 188 180 188 Z" />
+    <path id="peak-tri" class="c4 ink" d="M180 188 C188 188 192 160 200 160 C208 160 212 188 220 188 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s1" fill="none" x1="36" y1="48" x2="36" y2="188" />
+      <line id="x-axis" class="ink s1" fill="none" x1="32" y1="188" x2="224" y2="188" />
+      <line id="tick-nfr" class="ink detail s1" fill="none" x1="68" y1="188" x2="68" y2="194" />
+      <line id="tick-1n" class="ink detail s1" fill="none" x1="116" y1="188" x2="116" y2="194" />
+      <line id="tick-2n" class="ink detail s1" fill="none" x1="160" y1="188" x2="160" y2="194" />
+      <line id="tick-3n" class="ink detail s1" fill="none" x1="200" y1="188" x2="200" y2="194" />
+    </g>
+    <text id="label-nfr" class="solid" x="68" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">NFR</text>
+    <text id="label-1n" class="solid" x="116" y="88" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">1N</text>
+    <text id="label-2n" class="solid" x="160" y="126" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">2N</text>
+  </g>
+</svg>

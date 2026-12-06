@@ -1,0 +1,65 @@
+{
+  "id": "tn5-transposome",
+  "name": "Tn5 Transposome Complex (ATAC-seq Tagmentation)",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "bioinformatics",
+    "proteins",
+    "epigenetics"
+  ],
+  "aliases": [
+    "atac-seq",
+    "tn5",
+    "transposase",
+    "tagmentation",
+    "nextera",
+    "cut-and-tag-tn5"
+  ],
+  "description": {
+    "biology": "Canonical hyperactive **Tn5 transposase homodimer** (`tn5-subunit-left`, `tn5-subunit-right`) loaded with two double-stranded 19 bp Mosaic End (`me-dsdna-left`, `me-dsdna-right`) elements extended into overhanging Illumina `i5` and `i7` sequencing adapters (`adapter-i5`, `adapter-i7`), positioning its DDE catalytic pockets (`catalytic-core-*`) above a central target-DNA cleavage saddle (`cleavage-site-*`) for simultaneous ATAC-seq fragmentation and adapter insertion.",
+    "parts": {
+      "tn5-subunit-left": "Left hyperactive Tn5 transposase monomer forming half of the dimeric DNA-binding saddle.",
+      "tn5-subunit-right": "Right hyperactive Tn5 transposase monomer paired across the dimer interface.",
+      "catalytic-core-left": "Left DDE catalytic active-site core.",
+      "catalytic-core-right": "Right DDE catalytic active-site core.",
+      "me-dsdna-left": "Left 19 bp Mosaic End (ME) recognition duplex gripped by the left monomer.",
+      "me-dsdna-right": "Right 19 bp Mosaic End (ME) recognition duplex gripped by the right monomer.",
+      "adapter-i5": "Overhanging 5′ `i5` (Read 1) Illumina sequencing adapter DNA arm.",
+      "adapter-i7": "Overhanging 3′ `i7` (Read 2) Illumina sequencing adapter DNA arm.",
+      "cleavage-site-left": "Left staggered 9 bp target-DNA cleavage indicator.",
+      "cleavage-site-right": "Right staggered 9 bp target-DNA cleavage indicator.",
+      "label-i5": "Editable `i5` adapter notation (`12 px`).",
+      "label-i7": "Editable `i7` adapter notation (`12 px`).",
+      "label-tn5": "Editable `Tn5` complex identity notation (`14 px`)."
+    },
+    "scope": "ATAC-seq / CUT&Tag tagmentation enzyme complex; pairs with `chromatin-open-nfr`, `library-fragment-indexed`, `atac-fragment-ladder`, and `chip-peak-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-atac-tn5",
+      "name": "Mineral Plate Teal Tn5 & Blue/Crimson Adapters",
+      "rationale": "Renders the Tn5 homodimer in mineral teal (`#c2dbd8`/`#e8f2f1`), Mosaic End repeats in pale yellow (`#f7f2e3`), `i5` adapter in mineral blue (`#89a1bd`), `i7` adapter in mineral red (`#c8867e`), and cleavage cues in deep crimson (`#c8867e`).",
+      "fills": {
+        "tn5-subunit-left": "#c2dbd8",
+        "tn5-subunit-right": "#c2dbd8",
+        "catalytic-core-left": "#e8f2f1",
+        "catalytic-core-right": "#e8f2f1",
+        "me-dsdna-left": "#f7f2e3",
+        "me-dsdna-right": "#f7f2e3",
+        "adapter-i5": "#89a1bd",
+        "adapter-i7": "#c8867e",
+        "cleavage-site-left": "#c8867e",
+        "cleavage-site-right": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chromatin-open-nfr",
+      "library-fragment-indexed",
+      "atac-fragment-ladder",
+      "chip-peak-track"
+    ]
+  }
+}

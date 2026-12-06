@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chip-crosslinked-tf">
+    <g id="dna-rungs">
+      <line id="dna-rung-1" class="ink detail" fill="none" x1="48" y1="186" x2="48" y2="198" />
+      <line id="dna-rung-2" class="ink detail" fill="none" x1="68" y1="186" x2="68" y2="198" />
+      <line id="dna-rung-3" class="ink detail" fill="none" x1="88" y1="186" x2="88" y2="198" />
+      <line id="dna-rung-4" class="ink detail" fill="none" x1="168" y1="186" x2="168" y2="198" />
+      <line id="dna-rung-5" class="ink detail" fill="none" x1="188" y1="186" x2="188" y2="198" />
+      <line id="dna-rung-6" class="ink detail" fill="none" x1="208" y1="186" x2="208" y2="198" />
+    </g>
+    <rect id="dna-strand-top" class="fill ink" x="32" y="178" width="192" height="8" rx="4" />
+    <rect id="dna-strand-bottom" class="fill ink" x="32" y="198" width="192" height="8" rx="4" />
+    <rect id="tf-motif-site" class="fill-accent ink" x="98" y="176" width="60" height="32" rx="4" />
+    <path id="crosslink-mark" class="ink" fill="none" d="M121 158 L135 172 M135 158 L121 172" />
+    <path id="tf-protein" class="fill-accent ink" d="M84 132 C84 110 102 100 128 100 C154 100 172 110 172 132 C172 146 162 154 146 154 H110 C94 154 84 146 84 132 Z" />
+    <path id="anti-tf-igg" class="fill-deep ink" d="M122 30 A6 6 0 0 1 134 30 V60 L160 90 A6 6 0 0 1 150 98 L128 74 L106 98 A6 6 0 0 1 96 90 L122 60 Z" />
+    <text id="label-tf" class="solid" x="128" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">TF</text>
+  </g>
+</svg>

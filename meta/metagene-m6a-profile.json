@@ -1,0 +1,58 @@
+{
+  "id": "metagene-m6a-profile",
+  "name": "MeRIP-seq (m6A) Stop-Codon Metagene Profile",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "rna-modifications",
+    "epigenetics"
+  ],
+  "aliases": [
+    "m6a-metagene",
+    "guitar-plot",
+    "metaplotr",
+    "stop-codon-peak",
+    "merip-distribution",
+    "epitranscriptome-metagene"
+  ],
+  "description": {
+    "biology": "Hallmark **MeRIP-seq (m6A-seq) Guitar / MetaPlotR metagene distribution**: across normalized mRNA transcript segments (`region-utr5`, `region-cds`, `region-utr3`) separated by Start and Stop codon guides (`boundary-guides`), the `m6A` enrichment density (`m6a-density-curve`) rises sharply to its signature peak immediately flanking the **stop codon / 3′ UTR junction** (`x = 164`), standing clear above the flat Input RNA baseline (`input-baseline`).",
+    "parts": {
+      "plot-axes": "m6A peak density (y) and normalized transcript position (x) axes.",
+      "boundary-guides": "Vertical Start codon (`x = 76`) and Stop codon (`x = 164`) transcript landmarks.",
+      "m6a-density-curve": "Signature m6A metagene density curve peaking sharply at the stop codon.",
+      "input-baseline": "Flat background Input RNA-seq reference curve.",
+      "region-utr5": "Normalized `5′ UTR` schematic bar along the x-axis.",
+      "region-cds": "Normalized `CDS` coding sequence bar along the x-axis.",
+      "region-utr3": "Normalized `3′ UTR` schematic bar along the x-axis.",
+      "label-5p": "Editable `5′` UTR label (`12 px`).",
+      "label-cds": "Editable `CDS` label (`12 px`).",
+      "label-3p": "Editable `3′` UTR label (`12 px`)."
+    },
+    "scope": "Downstream MeRIP-seq / m6A-seq metagene distribution plot; pairs with `merip-m6a-ip`, `rna-m6a-site`, `motif-sequence-logo`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-m6a-metagene",
+      "name": "Mineral Plate m6A Crimson Peak & Transcript Blue",
+      "rationale": "Highlights the hallmark stop-codon m6A peak in mineral red (`#e2bfbb`) above a mineral blue transcript track (`#89a1bd` CDS, `#e7edf3` UTRs) and muted slate Input line.",
+      "fills": {
+        "plot-axes": "#606b76",
+        "boundary-guides": "#9da3aa",
+        "input-baseline": "#606b76",
+        "m6a-density-curve": "#e2bfbb",
+        "region-utr5": "#e7edf3",
+        "region-cds": "#89a1bd",
+        "region-utr3": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "merip-m6a-ip",
+      "rna-m6a-site",
+      "motif-sequence-logo",
+      "metaplot-tss-profile"
+    ]
+  }
+}

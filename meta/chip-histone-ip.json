@@ -1,0 +1,72 @@
+{
+  "id": "chip-histone-ip",
+  "name": "ChIP-seq Histone Modification & Anti-PTM IgG",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "histone-chip-seq",
+    "chip-seq-histone",
+    "h3k4me3-chip",
+    "h3k27me3-chip",
+    "cut-and-run",
+    "cut-and-tag"
+  ],
+  "description": {
+    "biology": "Canonical **histone-modification ChIP-seq / CUT&Tag target complex** (pure 2D elevation matching `chromatin-open-nfr`): a mononucleosome core (`histone-core`) wrapped by `147 bp` dsDNA (`dna-wrap-ring`, `linker-dna`) extends a flexible N-terminal **histone H3 tail** (`histone-tail`) bearing a covalent **methylation / acetylation mark** (`ptm-badge`, `Me`), specifically bound by an **anti-histone-PTM IgG antibody** (`anti-ptm-igg`).",
+    "parts": {
+      "linker-dna": "Entering and exiting sheared nucleosomal linker dsDNA.",
+      "dna-wrap-ring": "Double-stranded DNA gyre wrapped around the histone octamer.",
+      "histone-core": "Central histone octamer core (`2 × H2A, H2B, H3, H4`).",
+      "dyad-seam": "Subtle DNA crossover seam at the nucleosome dyad base.",
+      "histone-tail": "Disordered N-terminal histone H3 tail projecting from the octamer.",
+      "ptm-badge": "Hexagonal covalent histone PTM epitope (`Me`, editable to `Ac` or `P`).",
+      "anti-ptm-igg": "Anti-histone-PTM Y-shaped IgG antibody gripping the modified tail epitope.",
+      "label-me": "Editable `Me` PTM notation (`12 px`, editable to `Ac`)."
+    },
+    "scope": "Histone ChIP-seq / CUT&Tag immunoprecipitation complex (distinct from `chip-crosslinked-tf`); pairs with `mnase-nuclease`, `magnetic-bead-ip`, `antibody-igg`, `chip-peak-track`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chip-histone",
+      "name": "Mineral Plate Octamer Ochre, DNA Blue & Anti-Me Violet",
+      "rationale": "Encodes wrapped DNA in mineral blue (`#c0cedd`/`#e7edf3`), histone core in mineral ochre (`#c89c7e`), PTM mark in mineral red (`#e2bfbb`), and anti-PTM IgG in mineral violet (`#ccc5d8`).",
+      "fills": {
+        "linker-dna": "#e7edf3",
+        "dna-wrap-ring": "#c0cedd",
+        "dyad-seam": "#4b698b",
+        "histone-core": "#c89c7e",
+        "histone-tail": "#98623e",
+        "ptm-badge": "#e2bfbb",
+        "anti-ptm-igg": "#ccc5d8"
+      }
+    },
+    {
+      "id": "mineral-chip-h3k4me3-green",
+      "name": "Mineral Plate Active H3K4me3 Sage Epitope",
+      "rationale": "Marks active-promoter histone PTMs (H3K4me3 / H3K27ac) in mineral green (`#c1dcc9`) while keeping octamer ochre and DNA blue.",
+      "fills": {
+        "linker-dna": "#e7edf3",
+        "dna-wrap-ring": "#c0cedd",
+        "dyad-seam": "#4b698b",
+        "histone-core": "#c89c7e",
+        "histone-tail": "#98623e",
+        "ptm-badge": "#c1dcc9",
+        "anti-ptm-igg": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mnase-nuclease",
+      "magnetic-bead-ip",
+      "antibody-igg",
+      "chip-peak-track",
+      "metaplot-tss-profile",
+      "chip-crosslinked-tf"
+    ]
+  }
+}

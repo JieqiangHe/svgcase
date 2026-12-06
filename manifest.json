@@ -5098,5 +5098,368 @@
       "rna-seq-volcano",
       "metabolomics-volcano"
     ]
+  },
+  {
+    "id": "antibody-igg",
+    "name": "Immunoglobulin G Antibody (IgG)",
+    "kind": "base",
+    "categories": [
+      "proteins",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "igg",
+      "antibody",
+      "primary-antibody",
+      "chip-antibody",
+      "anti-m6a",
+      "immunoprecipitation"
+    ]
+  },
+  {
+    "id": "atac-fragment-ladder",
+    "name": "ATAC-seq / MNase-seq Nucleosome Fragment Ladder",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "chromatin",
+      "epigenetics"
+    ],
+    "aliases": [
+      "insert-size-distribution",
+      "atac-qc",
+      "bioanalyzer-ladder",
+      "nucleosome-periodicity",
+      "mnase-ladder",
+      "nfr-peak"
+    ]
+  },
+  {
+    "id": "chip-crosslinked-tf",
+    "name": "ChIP-seq Crosslinked Transcription Factor & IgG",
+    "kind": "complex",
+    "categories": [
+      "chromatin",
+      "transcription",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "tf-chip-seq",
+      "chip-seq-tf",
+      "formaldehyde-crosslink",
+      "chromatin-immunoprecipitation",
+      "tf-pulldown"
+    ]
+  },
+  {
+    "id": "chip-histone-ip",
+    "name": "ChIP-seq Histone Modification & Anti-PTM IgG",
+    "kind": "complex",
+    "categories": [
+      "chromatin",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "histone-chip-seq",
+      "chip-seq-histone",
+      "h3k4me3-chip",
+      "h3k27me3-chip",
+      "cut-and-run",
+      "cut-and-tag"
+    ]
+  },
+  {
+    "id": "dnase-i-nuclease",
+    "name": "DNase I Endonuclease (DNase-seq)",
+    "kind": "base",
+    "categories": [
+      "chromatin",
+      "proteins",
+      "nucleic-acids",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "dnase-seq",
+      "dnase-i",
+      "dhs",
+      "hypersensitive-site",
+      "endonuclease",
+      "deoxyribonuclease"
+    ]
+  },
+  {
+    "id": "footprinting-profile",
+    "name": "Digital Genomic Footprinting Profile (DNase / ATAC)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "chromatin",
+      "epigenetics",
+      "transcription"
+    ],
+    "aliases": [
+      "tf-footprint",
+      "dnase-footprinting",
+      "atac-footprinting",
+      "tobias",
+      "cleavage-profile",
+      "protected-motif"
+    ]
+  },
+  {
+    "id": "igv-sashimi-plot",
+    "name": "RNA-seq Alternative Splicing Sashimi Plot",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "genomic-tracks",
+      "transcription"
+    ],
+    "aliases": [
+      "sashimi-plot",
+      "alternative-splicing",
+      "exon-skipping",
+      "rna-seq-coverage",
+      "splice-junction",
+      "rmats"
+    ]
+  },
+  {
+    "id": "library-fragment-indexed",
+    "name": "Dual-Indexed NGS Sequencing Library Construct",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "nucleic-acids",
+      "genomic-tracks"
+    ],
+    "aliases": [
+      "ngs-library",
+      "illumina-library",
+      "p5-p7",
+      "i5-i7",
+      "indexed-fragment",
+      "sequencing-library",
+      "adapter-barcoded"
+    ]
+  },
+  {
+    "id": "magnetic-bead-ip",
+    "name": "Protein A/G Magnetic Bead for IP (ChIP / MeRIP)",
+    "kind": "complex",
+    "categories": [
+      "labware",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "protein-a-bead",
+      "protein-g-bead",
+      "dynabeads",
+      "magnetic-beads",
+      "pulldown-bead",
+      "immunoprecipitation-bead"
+    ]
+  },
+  {
+    "id": "merip-m6a-ip",
+    "name": "MeRIP-seq (m6A-seq) Antibody Capture Complex",
+    "kind": "complex",
+    "categories": [
+      "rna-modifications",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "merip-seq",
+      "m6a-seq",
+      "anti-m6a-ip",
+      "m6a-pulldown",
+      "epitranscriptome-ip"
+    ]
+  },
+  {
+    "id": "metagene-m6a-profile",
+    "name": "MeRIP-seq (m6A) Stop-Codon Metagene Profile",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "rna-modifications",
+      "epigenetics"
+    ],
+    "aliases": [
+      "m6a-metagene",
+      "guitar-plot",
+      "metaplotr",
+      "stop-codon-peak",
+      "merip-distribution",
+      "epitranscriptome-metagene"
+    ]
+  },
+  {
+    "id": "metaplot-tss-profile",
+    "name": "TSS Enrichment Metaplot (ChIP / ATAC / MNase)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "genomic-tracks",
+      "epigenetics"
+    ],
+    "aliases": [
+      "metaplot",
+      "tss-enrichment",
+      "deeptools-plotprofile",
+      "average-profile",
+      "chip-metaplot",
+      "atac-tss"
+    ]
+  },
+  {
+    "id": "mnase-nuclease",
+    "name": "Micrococcal Nuclease (MNase-seq)",
+    "kind": "base",
+    "categories": [
+      "chromatin",
+      "proteins",
+      "nucleic-acids",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "mnase-seq",
+      "mnase",
+      "micrococcal-nuclease",
+      "nucleosome-positioning",
+      "linker-digestion"
+    ]
+  },
+  {
+    "id": "motif-sequence-logo",
+    "name": "Sequence Motif Logo (HOMER / MEME Position Weight Matrix)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "transcription",
+      "epigenetics",
+      "rna-modifications"
+    ],
+    "aliases": [
+      "sequence-logo",
+      "weblogo",
+      "homer-motif",
+      "meme-motif",
+      "pwm",
+      "consensus-motif",
+      "drach-motif",
+      "tf-binding-motif"
+    ]
+  },
+  {
+    "id": "oligo-dt-bead",
+    "name": "Oligo(dT) Magnetic Bead Capturing Poly(A) mRNA",
+    "kind": "complex",
+    "categories": [
+      "labware",
+      "nucleic-acids",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "oligo-dt",
+      "polya-selection",
+      "mrna-enrichment",
+      "rna-seq-capture",
+      "polya-bead"
+    ]
+  },
+  {
+    "id": "reverse-transcriptase",
+    "name": "Reverse Transcriptase (RT / cDNA Synthesis)",
+    "kind": "complex",
+    "categories": [
+      "proteins",
+      "nucleic-acids",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "rt-pcr",
+      "cdna-synthesis",
+      "reverse-transcription",
+      "rna-dependent-dna-polymerase",
+      "superscript"
+    ]
+  },
+  {
+    "id": "sonicator-probe",
+    "name": "Ultrasonic Chromatin Shearing Sonicator Probe",
+    "kind": "complex",
+    "categories": [
+      "labware",
+      "chromatin",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "sonication",
+      "chromatin-shearing",
+      "bioruptor",
+      "covaris",
+      "fragmentation",
+      "ultrasonic-probe"
+    ]
+  },
+  {
+    "id": "srna-adapter-ligation",
+    "name": "Small RNA 5′ / 3′ Adapter Ligation (sRNA-seq)",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids",
+      "rna-modifications",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "srna-seq",
+      "mirna-seq",
+      "small-rna-library",
+      "adapter-ligation",
+      "t4-rna-ligase",
+      "sirna-library"
+    ]
+  },
+  {
+    "id": "srna-length-profile",
+    "name": "sRNA-seq Read-Length Distribution (21 / 24 nt)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "rna-modifications",
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "srna-length",
+      "21nt-24nt",
+      "mirna-sirna-distribution",
+      "small-rna-profile",
+      "rddm-24nt"
+    ]
+  },
+  {
+    "id": "tn5-transposome",
+    "name": "Tn5 Transposome Complex (ATAC-seq Tagmentation)",
+    "kind": "complex",
+    "categories": [
+      "chromatin",
+      "bioinformatics",
+      "proteins",
+      "epigenetics"
+    ],
+    "aliases": [
+      "atac-seq",
+      "tn5",
+      "transposase",
+      "tagmentation",
+      "nextera",
+      "cut-and-tag-tn5"
+    ]
   }
 ]

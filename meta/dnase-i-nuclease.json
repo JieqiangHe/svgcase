@@ -1,0 +1,55 @@
+{
+  "id": "dnase-i-nuclease",
+  "name": "DNase I Endonuclease (DNase-seq)",
+  "kind": "base",
+  "categories": [
+    "chromatin",
+    "proteins",
+    "nucleic-acids",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "dnase-seq",
+    "dnase-i",
+    "dhs",
+    "hypersensitive-site",
+    "endonuclease",
+    "deoxyribonuclease"
+  ],
+  "description": {
+    "biology": "Canonical pancreatic **DNase I endonuclease** for DNase-seq chromatin accessibility profiling: a smooth bilobed globular α/β fold (`dnase-body`, `catalytic-domain`) forms a concave minor-groove DNA-binding cleft housing catalytic `Mg2+` and `Ca2+` divalent metal cofactors (`cofactor-mg`, `cofactor-ca`) poised to cleave exposed DNase I hypersensitive sites (`cleavage-nick-1`, `cleavage-nick-2`).",
+    "parts": {
+      "dnase-body": "Globular bilobed DNase I polypeptide enclosing the concave DNA-binding cleft.",
+      "catalytic-domain": "Upper α/β-sandwich catalytic core domain.",
+      "cofactor-mg": "Catalytic `Mg2+` cofactor ion coordinated in the active cleft.",
+      "cofactor-ca": "Structural/catalytic `Ca2+` cofactor ion coordinated in the active cleft.",
+      "cleavage-nick-1": "Left phosphodiester cleavage indicator inside the DNA groove.",
+      "cleavage-nick-2": "Right phosphodiester cleavage indicator inside the DNA groove.",
+      "label-dnase": "Editable `DNase I` enzyme notation (`14 px`)."
+    },
+    "scope": "Standalone DNase-seq endonuclease; pairs with `chromatin-open-nfr`, `footprinting-profile`, `chip-peak-track`, and `mnase-nuclease`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dnase-teal",
+      "name": "Mineral Plate Enzyme Teal & Metal Amber",
+      "rationale": "Renders the DNase I body in mineral teal (`#c2dbd8`/`#e8f2f1`), divalent metal cofactors in mineral yellow (`#cdb779`), and cleavage indicators in mineral red (`#c8867e`).",
+      "fills": {
+        "dnase-body": "#c2dbd8",
+        "catalytic-domain": "#e8f2f1",
+        "cofactor-mg": "#cdb779",
+        "cofactor-ca": "#c89c7e",
+        "cleavage-nick-1": "#c8867e",
+        "cleavage-nick-2": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chromatin-open-nfr",
+      "footprinting-profile",
+      "chip-peak-track",
+      "mnase-nuclease"
+    ]
+  }
+}

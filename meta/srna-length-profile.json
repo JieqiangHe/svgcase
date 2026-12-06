@@ -1,0 +1,57 @@
+{
+  "id": "srna-length-profile",
+  "name": "sRNA-seq Read-Length Distribution (21 / 24 nt)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "rna-modifications",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "srna-length",
+    "21nt-24nt",
+    "mirna-sirna-distribution",
+    "small-rna-profile",
+    "rddm-24nt"
+  ],
+  "description": {
+    "biology": "Hallmark plant **small RNA-seq (sRNA-seq) read-length distribution** across `20–25 nt`: prominent bimodal peaks at **21 nt** (`bar-21nt`, canonical DCL1/DCL4 miRNAs and tasiRNAs) and **24 nt** (`bar-24nt`, canonical DCL3 heterochromatic siRNAs driving RdDM) stand well above minor `20 / 22 / 23 / 25 nt` background classes.",
+    "parts": {
+      "plot-axes": "Read abundance (y) and small-RNA length in nucleotides (x) axes.",
+      "bar-20nt": "20 nt small RNA size class bar.",
+      "bar-21nt": "Dominant 21 nt miRNA / tasiRNA abundance peak.",
+      "bar-22nt": "Secondary 22 nt phasiRNA-triggering small RNA class bar.",
+      "bar-23nt": "23 nt small RNA size class bar.",
+      "bar-24nt": "Dominant 24 nt hc-siRNA (RdDM) abundance peak.",
+      "bar-25nt": "25 nt small RNA size class bar.",
+      "label-21": "Editable `21` nt tick label (`12 px`).",
+      "label-24": "Editable `24` nt tick label (`12 px`).",
+      "label-nt": "Editable `nt` length unit label (`12 px`)."
+    },
+    "scope": "Downstream sRNA-seq length-distribution emblem; pairs with `srna-adapter-ligation`, `argonaute-risc`, `dicer`, and `methylation-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-srna-bimodal",
+      "name": "Mineral Plate 21 nt Teal & 24 nt Ochre",
+      "rationale": "Highlights the signature 21 nt miRNA peak in mineral teal (`#8db9b3`) and 24 nt hc-siRNA peak in mineral ochre (`#c89c7e`), keeping background size classes quiet in light neutral (`#ebedef`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "bar-20nt": "#ebedef",
+        "bar-22nt": "#ebedef",
+        "bar-23nt": "#ebedef",
+        "bar-25nt": "#ebedef",
+        "bar-21nt": "#8db9b3",
+        "bar-24nt": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "srna-adapter-ligation",
+      "argonaute-risc",
+      "dicer",
+      "methylation-track"
+    ]
+  }
+}

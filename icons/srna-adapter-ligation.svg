@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="srna-adapter-ligation">
+    <g id="srna-ticks">
+      <line id="st-1" class="ink detail" fill="none" x1="92" y1="146" x2="92" y2="154" />
+      <line id="st-2" class="ink detail" fill="none" x1="106" y1="146" x2="106" y2="154" />
+      <line id="st-3" class="ink detail" fill="none" x1="120" y1="146" x2="120" y2="154" />
+      <line id="st-4" class="ink detail" fill="none" x1="136" y1="146" x2="136" y2="154" />
+      <line id="st-5" class="ink detail" fill="none" x1="150" y1="146" x2="150" y2="154" />
+      <line id="st-6" class="ink detail" fill="none" x1="164" y1="146" x2="164" y2="154" />
+    </g>
+    <line id="lig-stem-5p" class="ink detail" fill="none" x1="76" y1="112" x2="76" y2="96" />
+    <line id="lig-stem-3p" class="ink detail" fill="none" x1="180" y1="112" x2="180" y2="96" />
+    <path id="adapter-5p" class="fill-accent ink" d="M28 112 H76 V144 H28 A4 4 0 0 1 24 140 V116 A4 4 0 0 1 28 112 Z" />
+    <rect id="srna-insert" class="fill-deep ink" x="76" y="108" width="104" height="38" rx="3" />
+    <path id="adapter-3p" class="fill-accent ink" d="M180 112 H228 A4 4 0 0 1 232 116 V140 A4 4 0 0 1 228 144 H180 Z" />
+    <circle id="ligation-5p" class="fill ink" cx="76" cy="90" r="7" />
+    <circle id="ligation-3p" class="fill ink" cx="180" cy="90" r="7" />
+    <text id="label-ad5" class="solid" x="50" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′ Ad</text>
+    <text id="label-srna" class="solid" x="128" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">sRNA</text>
+    <text id="label-ad3" class="solid" x="206" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′ Ad</text>
+  </g>
+</svg>

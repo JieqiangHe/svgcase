@@ -1,0 +1,56 @@
+{
+  "id": "oligo-dt-bead",
+  "name": "Oligo(dT) Magnetic Bead Capturing Poly(A) mRNA",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "nucleic-acids",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "oligo-dt",
+    "polya-selection",
+    "mrna-enrichment",
+    "rna-seq-capture",
+    "polya-bead"
+  ],
+  "description": {
+    "biology": "Canonical **poly(A)+ mRNA selection** for eukaryotic RNA-seq with antiparallel strand polarity: a paramagnetic bead (`bead-body`, `bead-core`) covalently conjugated to the `5′` end of a single-stranded **oligo(dT) DNA probe** (`oligo-dt-strand`, `5′ → 3′` left-to-right) hybridizes via Watson–Crick `T:A` base-pair rungs (`base-rungs`) to the antiparallel `3′ poly(A)` tail (`mrna-polya-tail`, `3′ ← 5′`) of a captured eukaryotic mRNA (`mrna-body`) arching from the `5′` side of the tail to its `5′ m7G` cap (`m7g-cap`).",
+    "parts": {
+      "bead-body": "Paramagnetic capture microsphere (`r = 32`).",
+      "bead-core": "Inner iron-oxide bead core (`r = 20`).",
+      "oligo-dt-strand": "Immobilized `5′ → 3′` single-stranded DNA oligo(dT) capture probe.",
+      "base-rungs": "Six Watson–Crick `T:A` hydrogen-bond rungs hybridizing the tail to the probe.",
+      "mrna-polya-tail": "Captured antiparallel `3′ poly(A)` homopolymer tail of the mRNA transcript.",
+      "mrna-body": "Single-stranded mRNA transcript body emerging from the `5′` side of the poly(A) tail.",
+      "m7g-cap": "5′ `m7G` cap structure marking an intact eukaryotic mRNA.",
+      "label-polya": "Editable `poly(A)` notation (`12 px`).",
+      "label-dt": "Editable `oligo(dT)` notation (`12 px`)."
+    },
+    "scope": "RNA-seq poly(A) mRNA enrichment module; pairs with `mrna`, `reverse-transcriptase`, `library-fragment-indexed`, and `magnetic-bead-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-polya-capture",
+      "name": "Mineral Plate Bead Neutral, DNA Blue & mRNA Crimson",
+      "rationale": "Follows Mineral Plate roles: paramagnetic bead in earth/neutral (`#9da3aa`/`#cbcfd2`), oligo(dT) DNA in mineral blue (`#c0cedd`), captured mRNA and poly(A) tail in mineral red (`#e2bfbb`/`#98473e`), and `m7G` cap in pale yellow (`#f7f2e3`).",
+      "fills": {
+        "bead-body": "#9da3aa",
+        "bead-core": "#cbcfd2",
+        "oligo-dt-strand": "#c0cedd",
+        "base-rungs": "#606b76",
+        "mrna-polya-tail": "#e2bfbb",
+        "mrna-body": "#98473e",
+        "m7g-cap": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mrna",
+      "reverse-transcriptase",
+      "library-fragment-indexed",
+      "magnetic-bead-ip"
+    ]
+  }
+}

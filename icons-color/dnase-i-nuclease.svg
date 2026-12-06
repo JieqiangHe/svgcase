@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#cdb779 }
+    .c4 { fill:#c89c7e }
+    .c5 { fill:#c8867e }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#6a561f }
+    .c4.ink { stroke:#663e23 }
+    .c5.ink { stroke:#662a23 }
+  </style>
+  <g id="dnase-i-nuclease">
+    <path id="dnase-body" class="c1 ink" d="M128 42 C176 42 214 78 214 126 C214 164 196 188 176 188 C162 188 156 174 156 154 C156 136 144 126 128 126 C112 126 100 136 100 154 C100 174 94 188 80 188 C60 188 42 164 42 126 C42 78 80 42 128 42 Z" />
+    <path id="catalytic-domain" class="c2 ink detail" d="M128 58 C158 58 182 76 186 104 C168 112 150 112 128 112 C106 112 88 112 70 104 C74 76 98 58 128 58 Z" />
+    <circle id="cofactor-mg" class="c3 ink" cx="112" cy="126" r="7" />
+    <circle id="cofactor-ca" class="c4 ink" cx="144" cy="126" r="7" />
+    <polygon id="cleavage-nick-1" class="c5 ink detail" points="110,152 120,152 115,166" />
+    <polygon id="cleavage-nick-2" class="c5 ink detail" points="136,152 146,152 141,166" />
+    <text id="label-dnase" class="solid" x="128" y="92" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">DNase I</text>
+  </g>
+</svg>

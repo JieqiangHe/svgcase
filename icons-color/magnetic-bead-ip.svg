@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#d4c2a3 }
+    .c3 { fill:#a0825d }
+    .c4 { fill:#cdb779 }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#72582b }
+    .c3.ink { stroke:#473723 }
+    .c4.ink { stroke:#6a561f }
+  </style>
+  <g id="magnetic-bead-ip">
+    <path id="igg-top" class="c1 ink" d="M123 86 V64 L106 46 A5 5 0 0 1 114 40 L128 54 L142 40 A5 5 0 0 1 150 46 L133 64 V86 Z" />
+    <path id="igg-left" class="c1 ink" d="M88 122 L70 112 L62 88 A5 5 0 0 0 52 92 L60 112 L40 120 A5 5 0 0 0 44 130 L66 122 L84 132 Z" />
+    <path id="igg-right" class="c1 ink" d="M168 122 L186 112 L194 88 A5 5 0 0 1 204 92 L196 112 L216 120 A5 5 0 0 1 212 130 L190 122 L172 132 Z" />
+    <circle id="bead-outer" class="c2 ink" cx="128" cy="146" r="46" />
+    <circle id="bead-core" class="c3 ink detail" cx="128" cy="146" r="30" />
+    <rect id="protein-ag-top" class="c4 ink detail" x="118" y="92" width="20" height="10" rx="3" />
+    <circle id="protein-ag-left" class="c4 ink detail" cx="84" cy="126" r="6" />
+    <circle id="protein-ag-right" class="c4 ink detail" cx="172" cy="126" r="6" />
+  </g>
+</svg>

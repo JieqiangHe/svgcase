@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2bfbb }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#89a1bd }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#81352c }
+    .c2.ink { stroke:#365c82 }
+    .c3.ink { stroke:#2c435d }
+  </style>
+  <g id="metagene-m6a-profile">
+    <g id="boundary-guides">
+      <line id="start-guide" class="ink detail s1" fill="none" x1="76" y1="42" x2="76" y2="176" />
+      <line id="stop-guide" class="ink detail s1" fill="none" x1="164" y1="42" x2="164" y2="176" />
+    </g>
+    <path id="m6a-density-curve" class="c1 ink" d="M40 176 V164 C56 164 66 154 76 148 C108 134 140 116 164 66 C182 108 196 156 218 164 V176 Z" />
+    <path id="input-baseline" class="ink detail s2" fill="none" d="M40 164 C76 156 120 152 164 154 C190 156 206 162 218 166" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s2" fill="none" x1="36" y1="42" x2="36" y2="176" />
+      <line id="x-axis" class="ink s2" fill="none" x1="32" y1="176" x2="222" y2="176" />
+    </g>
+    <rect id="region-utr5" class="c2 ink" x="40" y="186" width="36" height="10" rx="2" />
+    <rect id="region-cds" class="c3 ink" x="76" y="182" width="88" height="18" rx="3" />
+    <rect id="region-utr3" class="c2 ink" x="164" y="186" width="54" height="10" rx="2" />
+    <text id="label-5p" class="solid" x="58" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-cds" class="solid" x="120" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CDS</text>
+    <text id="label-3p" class="solid" x="191" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

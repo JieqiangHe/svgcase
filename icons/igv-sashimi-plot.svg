@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="igv-sashimi-plot">
+    <path id="arc-skip" class="ink" fill="none" d="M55 114 C55 40 201 40 201 114" />
+    <path id="arc-incl-1" class="ink" fill="none" d="M70 116 C76 80 108 80 114 140" />
+    <path id="arc-incl-2" class="ink" fill="none" d="M142 140 C148 80 180 80 186 116" />
+    <path id="cov-exon-1" class="fill-accent ink" d="M32 164 V116 C40 106 70 106 78 116 V164 Z" />
+    <path id="cov-exon-2" class="fill ink" d="M106 164 V138 C114 130 142 130 150 138 V164 Z" />
+    <path id="cov-exon-3" class="fill-accent ink" d="M178 164 V116 C186 106 216 106 224 116 V164 Z" />
+    <line id="cov-baseline" class="ink" fill="none" x1="28" y1="164" x2="228" y2="164" />
+    <line id="intron-backbone" class="ink" fill="none" x1="28" y1="194" x2="228" y2="194" />
+    <rect id="exon-1" class="fill-deep ink" x="32" y="182" width="46" height="24" rx="4" />
+    <rect id="exon-2" class="fill-accent ink" x="106" y="182" width="44" height="24" rx="4" />
+    <rect id="exon-3" class="fill-deep ink" x="178" y="182" width="46" height="24" rx="4" />
+  </g>
+</svg>

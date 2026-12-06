@@ -1,0 +1,54 @@
+{
+  "id": "atac-fragment-ladder",
+  "name": "ATAC-seq / MNase-seq Nucleosome Fragment Ladder",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "chromatin",
+    "epigenetics"
+  ],
+  "aliases": [
+    "insert-size-distribution",
+    "atac-qc",
+    "bioanalyzer-ladder",
+    "nucleosome-periodicity",
+    "mnase-ladder",
+    "nfr-peak"
+  ],
+  "description": {
+    "biology": "Hallmark **ATAC-seq / MNase-seq fragment-size periodicity QC distribution** (~200 bp nucleosomal phasing): a sharp tallest `< 100 bp` **nucleosome-free region** peak (`peak-nfr`, `NFR`) is followed by periodically decaying **mononucleosome** (~200 bp, `peak-mono`, `1N`), **dinucleosome** (~400 bp, `peak-di`, `2N`), and **trinucleosome** (~600 bp, `peak-tri`) peaks.",
+    "parts": {
+      "plot-axes": "Fragment density (y) and insert-size bp (x) axes with periodic ladder ticks.",
+      "peak-nfr": "Sharp `< 100 bp` nucleosome-free open-chromatin fragment peak.",
+      "peak-mono": "First nucleosomal repeat peak (`~200 bp`, mononucleosome `1N`).",
+      "peak-di": "Second nucleosomal repeat peak (`~400 bp`, dinucleosome `2N`).",
+      "peak-tri": "Third nucleosomal repeat peak (`~600 bp`, trinucleosome `3N`).",
+      "label-nfr": "Editable `NFR` peak notation (`12 px`).",
+      "label-1n": "Editable `1N` mononucleosome notation (`12 px`).",
+      "label-2n": "Editable `2N` dinucleosome notation (`12 px`)."
+    },
+    "scope": "ATAC-seq / MNase-seq Bioanalyzer / insert-size QC plot; pairs with `tn5-transposome`, `mnase-nuclease`, `nucleosome`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-atac-ladder",
+      "name": "Mineral Plate Periodic Teal-Blue-Violet Ladder",
+      "rationale": "Distinguishes open-chromatin NFR fragments in mineral teal (`#c2dbd8`) from phased 1N/2N/3N nucleosomal peaks in blue (`#c0cedd`), violet (`#ece9f1`), and ochre (`#f5ece5`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "peak-nfr": "#c2dbd8",
+        "peak-mono": "#c0cedd",
+        "peak-di": "#ece9f1",
+        "peak-tri": "#f5ece5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tn5-transposome",
+      "mnase-nuclease",
+      "nucleosome",
+      "metaplot-tss-profile"
+    ]
+  }
+}

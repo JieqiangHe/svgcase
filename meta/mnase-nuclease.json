@@ -1,0 +1,53 @@
+{
+  "id": "mnase-nuclease",
+  "name": "Micrococcal Nuclease (MNase-seq)",
+  "kind": "base",
+  "categories": [
+    "chromatin",
+    "proteins",
+    "nucleic-acids",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "mnase-seq",
+    "mnase",
+    "micrococcal-nuclease",
+    "nucleosome-positioning",
+    "linker-digestion"
+  ],
+  "description": {
+    "biology": "Canonical **Micrococcal Nuclease (MNase)** for MNase-seq nucleosome-positioning and native ChIP-seq: a compact OB-fold globular endo-exonuclease (`mnase-body`, `ob-fold-domain`) coordinating an essential catalytic **`Ca2+` ion** (`cofactor-ca`) inside its active channel, digesting exposed linker DNA (`trim-cut-left`, `trim-cut-right`) flush up to protected nucleosome core particles.",
+    "parts": {
+      "mnase-body": "Compact globular MNase catalytic body enclosing the narrow linker-DNA digestion pocket.",
+      "ob-fold-domain": "Upper oligonucleotide/oligosaccharide-binding (OB-fold) core subdomain.",
+      "cofactor-ca": "Essential catalytic `Ca2+` ion required for MNase activity.",
+      "trim-cut-left": "Left exonucleolytic trimming indicator facing inward toward the pocket.",
+      "trim-cut-right": "Right exonucleolytic trimming indicator facing inward toward the pocket.",
+      "label-mnase": "Editable `MNase` enzyme notation (`14 px`).",
+      "label-ca": "Editable `Ca2+` cofactor dependency cue (`12 px`)."
+    },
+    "scope": "Standalone MNase-seq / native-ChIP nuclease; visually distinct from `dnase-i-nuclease` and pairs with `nucleosome`, `atac-fragment-ladder`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mnase-violet",
+      "name": "Mineral Plate Enzyme Violet & Calcium Amber",
+      "rationale": "Distinguishes MNase in mineral violet (`#ccc5d8`/`#ece9f1`) from teal `dnase-i-nuclease`, highlighting its essential `Ca2+` cofactor in mineral yellow (`#cdb779`) and trimming cuts in mineral red (`#c8867e`).",
+      "fills": {
+        "mnase-body": "#ccc5d8",
+        "ob-fold-domain": "#ece9f1",
+        "cofactor-ca": "#cdb779",
+        "trim-cut-left": "#c8867e",
+        "trim-cut-right": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nucleosome",
+      "atac-fragment-ladder",
+      "metaplot-tss-profile",
+      "dnase-i-nuclease"
+    ]
+  }
+}

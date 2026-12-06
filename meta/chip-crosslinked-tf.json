@@ -1,0 +1,58 @@
+{
+  "id": "chip-crosslinked-tf",
+  "name": "ChIP-seq Crosslinked Transcription Factor & IgG",
+  "kind": "complex",
+  "categories": [
+    "chromatin",
+    "transcription",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "tf-chip-seq",
+    "chip-seq-tf",
+    "formaldehyde-crosslink",
+    "chromatin-immunoprecipitation",
+    "tf-pulldown"
+  ],
+  "description": {
+    "biology": "Canonical **TF ChIP-seq immunoprecipitated complex**: a sheared double-stranded DNA fragment (`dna-strand-top`, `dna-strand-bottom`, `dna-rungs`) carrying a cis-regulatory binding motif (`tf-motif-site`) is formaldehyde-crosslinked (`crosslink-mark`, `×`) to its bound **transcription factor** (`tf-protein`), which is recognized and captured by an **anti-TF IgG antibody** (`anti-tf-igg`) with its Fc tail oriented upward for magnetic bead pulldown.",
+    "parts": {
+      "dna-strand-top": "Upper sheared dsDNA strand (`5′ → 3′`).",
+      "dna-strand-bottom": "Lower complementary dsDNA strand.",
+      "dna-rungs": "Flanking Watson–Crick base-pair rungs.",
+      "tf-motif-site": "Highlighted cis-regulatory DNA motif bound by the transcription factor.",
+      "crosslink-mark": "Covalent formaldehyde (`HCHO`) protein–DNA crosslink symbol (`×`).",
+      "tf-protein": "Globular transcription factor protein bound above the DNA motif.",
+      "anti-tf-igg": "Docked anti-TF Y-shaped IgG antibody gripping the transcription factor.",
+      "label-tf": "Editable `TF` notation (`14 px`)."
+    },
+    "scope": "TF ChIP-seq immunoprecipitation complex (distinct from `chip-histone-ip`); pairs with `sonicator-probe`, `magnetic-bead-ip`, `antibody-igg`, `chip-peak-track`, and `motif-sequence-logo`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chip-tf",
+      "name": "Mineral Plate DNA Blue, TF Teal & IgG Violet",
+      "rationale": "Encodes DNA in mineral blue (`#e7edf3`), motif in yellow (`#e7dab6`), formaldehyde crosslink in crimson (`#98473e`), transcription factor in mineral teal (`#c2dbd8`), and anti-TF IgG in mineral violet (`#ccc5d8`).",
+      "fills": {
+        "dna-strand-top": "#e7edf3",
+        "dna-strand-bottom": "#e7edf3",
+        "dna-rungs": "#4b698b",
+        "tf-motif-site": "#e7dab6",
+        "crosslink-mark": "#98473e",
+        "tf-protein": "#c2dbd8",
+        "anti-tf-igg": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sonicator-probe",
+      "magnetic-bead-ip",
+      "antibody-igg",
+      "chip-peak-track",
+      "motif-sequence-logo",
+      "chip-histone-ip"
+    ]
+  }
+}

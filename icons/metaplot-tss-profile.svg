@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="metaplot-tss-profile">
+    <line id="tss-guide" class="ink detail" fill="none" x1="128" y1="48" x2="128" y2="188" />
+    <path id="curve-treatment" class="fill-accent ink" d="M40 188 V164 C78 164 102 60 128 60 C154 60 178 164 216 164 V188 Z" />
+    <path id="curve-control" class="fill ink" d="M40 188 V172 C82 172 104 138 128 138 C152 138 174 172 216 172 V188 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="48" x2="36" y2="188" />
+      <line id="x-axis" class="ink" fill="none" x1="32" y1="188" x2="224" y2="188" />
+      <line id="tick-tss" class="ink detail" fill="none" x1="128" y1="188" x2="128" y2="194" />
+    </g>
+    <text id="label-tss" class="solid" x="128" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TSS</text>
+  </g>
+</svg>

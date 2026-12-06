@@ -1,0 +1,61 @@
+{
+  "id": "metaplot-tss-profile",
+  "name": "TSS Enrichment Metaplot (ChIP / ATAC / MNase)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "genomic-tracks",
+    "epigenetics"
+  ],
+  "aliases": [
+    "metaplot",
+    "tss-enrichment",
+    "deeptools-plotprofile",
+    "average-profile",
+    "chip-metaplot",
+    "atac-tss"
+  ],
+  "description": {
+    "biology": "Canonical deepTools **genome-wide TSS enrichment metaplot** aggregating normalized signal across all promoters centered on the **Transcription Start Site** (`tss-guide`, `TSS`): a sharp enriched IP / accessibility signal profile (`curve-treatment`) rises prominently above a flatter Input / control baseline (`curve-control`).",
+    "parts": {
+      "plot-axes": "Signal enrichment (y) and distance-from-TSS (x) coordinate axes.",
+      "tss-guide": "Vertical reference guide anchored at the centered `TSS` coordinate (`x = 128`).",
+      "curve-treatment": "Enriched ChIP-seq / ATAC-seq / treatment signal profile peaking at the TSS.",
+      "curve-control": "Lower Input / IgG / control baseline signal profile.",
+      "label-tss": "Editable `TSS` center coordinate notation (`12 px`)."
+    },
+    "scope": "Downstream TSS aggregation profile for ChIP-seq, ATAC-seq, DNase-seq, and MNase-seq; pairs with `chip-peak-track`, `atac-fragment-ladder`, `metagene-m6a-profile`, and `heatmap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tss-teal-neutral",
+      "name": "Mineral Plate Enriched Teal & Control Warm Gray",
+      "rationale": "Renders the enriched signal peak in mineral teal (`#c2dbd8`) over a soft neutral-warm Input baseline (`#f5ece5`) with muted slate axes.",
+      "fills": {
+        "plot-axes": "#606b76",
+        "tss-guide": "#9da3aa",
+        "curve-treatment": "#c2dbd8",
+        "curve-control": "#f5ece5"
+      }
+    },
+    {
+      "id": "mineral-tss-violet-blue",
+      "name": "Mineral Plate Dual-Condition Violet & Blue",
+      "rationale": "Two-condition contrast pairing Condition A in mineral violet (`#ccc5d8`) with Condition B in pale mineral blue (`#e7edf3`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "tss-guide": "#9da3aa",
+        "curve-treatment": "#ccc5d8",
+        "curve-control": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-peak-track",
+      "atac-fragment-ladder",
+      "metagene-m6a-profile",
+      "heatmap-cluster"
+    ]
+  }
+}

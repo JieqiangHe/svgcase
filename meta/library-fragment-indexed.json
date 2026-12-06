@@ -1,0 +1,60 @@
+{
+  "id": "library-fragment-indexed",
+  "name": "Dual-Indexed NGS Sequencing Library Construct",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "nucleic-acids",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "ngs-library",
+    "illumina-library",
+    "p5-p7",
+    "i5-i7",
+    "indexed-fragment",
+    "sequencing-library",
+    "adapter-barcoded"
+  ],
+  "description": {
+    "biology": "Canonical **Illumina dual-indexed paired-end sequencing library molecule** along `y = 128` (`x = 24..232`): symmetric `P5` (`p5-adapter`) and `P7` (`p7-adapter`) flow-cell capture tails flank sample barcode indices (`i5-index`, `i7-index`) and sequencing primer binding sites (`read1-primer`, `read2-primer`) bracketing the central genomic DNA or cDNA library insert (`dna-insert`).",
+    "parts": {
+      "p5-adapter": "5′ `P5` flow-cell oligo grafting sequence.",
+      "i5-index": "5′ `i5` sample demultiplexing barcode index.",
+      "read1-primer": "Read 1 sequencing primer binding site (Rd1 SP).",
+      "dna-insert": "Central genomic DNA, chromatin, or cDNA library insert fragment.",
+      "read2-primer": "Read 2 sequencing primer binding site (Rd2 SP).",
+      "i7-index": "3′ `i7` sample demultiplexing barcode index.",
+      "p7-adapter": "3′ `P7` flow-cell oligo grafting sequence.",
+      "label-p5": "Editable `P5` adapter notation (`12 px`).",
+      "label-insert": "Editable `Insert` notation (`14 px`).",
+      "label-p7": "Editable `P7` adapter notation (`12 px`)."
+    },
+    "scope": "Universal final NGS library molecule shared by ATAC-seq, DNase-seq, MNase-seq, ChIP-seq, RNA-seq, sRNA-seq, and MeRIP-seq; pairs with `sequencer-ngs`, `paired-end-reads`, `tn5-transposome`, and `reverse-transcriptase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-illumina-construct",
+      "name": "Mineral Plate Teal P5, Blue Insert & Violet P7",
+      "rationale": "Color-codes the symmetric P5/Rd1 arm in mineral teal (`#8db9b3`/`#e8f2f1`), P7/Rd2 arm in mineral violet (`#9f93b4`/`#ece9f1`), dual indices in yellow/ochre (`#e7dab6`/`#e3caba`), and the DNA insert in mineral blue (`#c0cedd`).",
+      "fills": {
+        "p5-adapter": "#8db9b3",
+        "i5-index": "#e7dab6",
+        "read1-primer": "#e8f2f1",
+        "dna-insert": "#c0cedd",
+        "read2-primer": "#ece9f1",
+        "i7-index": "#e3caba",
+        "p7-adapter": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-ngs",
+      "paired-end-reads",
+      "tn5-transposome",
+      "reverse-transcriptase",
+      "srna-adapter-ligation"
+    ]
+  }
+}

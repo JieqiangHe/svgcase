@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2bfbb }
+    .c2 { fill:#f5e7e6 }
+    .c3 { fill:#c89c7e }
+    .c4 { fill:#c2dbd8 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#81352c }
+    .c2.ink { stroke:#8c322c }
+    .c3.ink { stroke:#663e23 }
+    .c4.ink { stroke:#3a746d }
+  </style>
+  <g id="merip-m6a-ip">
+    <g id="rna-base-ticks">
+      <line id="base-tick-1" class="ink detail s1" fill="none" x1="56" y1="184" x2="56" y2="176" />
+      <line id="base-tick-2" class="ink detail s1" fill="none" x1="80" y1="184" x2="80" y2="176" />
+      <line id="base-tick-3" class="ink detail s1" fill="none" x1="104" y1="184" x2="104" y2="176" />
+      <line id="base-tick-4" class="ink detail s1" fill="none" x1="152" y1="184" x2="152" y2="176" />
+      <line id="base-tick-5" class="ink detail s1" fill="none" x1="176" y1="184" x2="176" y2="176" />
+      <line id="base-tick-6" class="ink detail s1" fill="none" x1="200" y1="184" x2="200" y2="176" />
+    </g>
+    <line id="m6a-stem" class="ink s2" fill="none" x1="128" y1="176" x2="128" y2="154" />
+    <rect id="mrna-fragment" class="c1 ink" x="40" y="184" width="176" height="10" rx="5" />
+    <rect id="adenosine-base" class="c2 ink" x="118" y="174" width="20" height="20" rx="4" />
+    <polygon id="m6a-badge" class="c3 ink" points="128,112 148,123 148,145 128,156 108,145 108,123" />
+    <path id="anti-m6a-igg" class="c4 ink" d="M122 34 A6 6 0 0 1 134 34 V66 L160 98 A6 6 0 0 1 150 106 L128 80 L106 106 A6 6 0 0 1 96 98 L122 66 Z" />
+    <text id="label-m6a" class="solid" x="128" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">m6A</text>
+    <text id="label-5p" class="solid" x="28" y="193" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="228" y="193" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

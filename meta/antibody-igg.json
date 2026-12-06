@@ -1,0 +1,75 @@
+{
+  "id": "antibody-igg",
+  "name": "Immunoglobulin G Antibody (IgG)",
+  "kind": "base",
+  "categories": [
+    "proteins",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "igg",
+    "antibody",
+    "primary-antibody",
+    "chip-antibody",
+    "anti-m6a",
+    "immunoprecipitation"
+  ],
+  "description": {
+    "biology": "Canonical Y-shaped **IgG immunoglobulin** stoichiometry (`H2L2`): two identical heavy chains (`heavy-chain-left`, `heavy-chain-right`) form the vertical **Fc** stem, flexible hinge, and inner **Fab** arms, paired externally with two flush parallel light chains (`light-chain-left`, `light-chain-right`), covalently linked by inter-chain disulfide bridges (`hinge-disulfides`), and capped at both VH and VL tips by variable antigen-binding **Fv paratopes** (`paratope-*`, `vl-paratope-*`).",
+    "parts": {
+      "heavy-chain-left": "Left IgG heavy chain (Fc constant stem + CH1 inner Fab arm).",
+      "heavy-chain-right": "Right IgG heavy chain (Fc constant stem + CH1 inner Fab arm).",
+      "light-chain-left": "Left IgG light chain (CL outer Fab constant domain).",
+      "light-chain-right": "Right IgG light chain (CL outer Fab constant domain).",
+      "hinge-disulfides": "Inter-chain disulfide bonds linking the heavy-chain hinge and heavy–light Fab arms.",
+      "paratope-left": "Left heavy-chain variable (`VH`) antigen-binding tip.",
+      "paratope-right": "Right heavy-chain variable (`VH`) antigen-binding tip.",
+      "vl-paratope-left": "Left light-chain variable (`VL`) antigen-binding tip flush with `VH`.",
+      "vl-paratope-right": "Right light-chain variable (`VL`) antigen-binding tip flush with `VH`."
+    },
+    "scope": "Universal reusable IgG antibody for ChIP-seq (TF & histone), MeRIP-seq (anti-m6A), Co-IP, and immunoblotting; pairs with `magnetic-bead-ip`, `chip-crosslinked-tf`, `chip-histone-ip`, and `merip-m6a-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-igg-violet",
+      "name": "Mineral Plate Immunoglobulin Violet",
+      "rationale": "Encodes heavy chains in light mineral violet (`#ccc5d8`), light chains in pale tint (`#ece9f1`), paired VH/VL variable paratope tips in mid violet (`#9f93b4`), and disulfide links in mineral yellow (`#9a813c`).",
+      "fills": {
+        "heavy-chain-left": "#ccc5d8",
+        "heavy-chain-right": "#ccc5d8",
+        "light-chain-left": "#ece9f1",
+        "light-chain-right": "#ece9f1",
+        "paratope-left": "#9f93b4",
+        "paratope-right": "#9f93b4",
+        "vl-paratope-left": "#9f93b4",
+        "vl-paratope-right": "#9f93b4",
+        "hinge-disulfides": "#9a813c"
+      }
+    },
+    {
+      "id": "mineral-igg-teal",
+      "name": "Mineral Plate Antibody Teal (Dual-IP Contrast)",
+      "rationale": "Mineral teal variant (`#c2dbd8` / `#e8f2f1` / `#8db9b3`) for pairing a second distinct antibody (e.g. anti-m6A or secondary antibody) alongside a violet primary IgG.",
+      "fills": {
+        "heavy-chain-left": "#c2dbd8",
+        "heavy-chain-right": "#c2dbd8",
+        "light-chain-left": "#e8f2f1",
+        "light-chain-right": "#e8f2f1",
+        "paratope-left": "#8db9b3",
+        "paratope-right": "#8db9b3",
+        "vl-paratope-left": "#8db9b3",
+        "vl-paratope-right": "#8db9b3",
+        "hinge-disulfides": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "magnetic-bead-ip",
+      "chip-crosslinked-tf",
+      "chip-histone-ip",
+      "merip-m6a-ip"
+    ]
+  }
+}

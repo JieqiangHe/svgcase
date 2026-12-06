@@ -1,0 +1,58 @@
+{
+  "id": "magnetic-bead-ip",
+  "name": "Protein A/G Magnetic Bead for IP (ChIP / MeRIP)",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "protein-a-bead",
+    "protein-g-bead",
+    "dynabeads",
+    "magnetic-beads",
+    "pulldown-bead",
+    "immunoprecipitation-bead"
+  ],
+  "description": {
+    "biology": "Canonical **Protein A/G paramagnetic immunoprecipitation microsphere** (`bead-outer`, `bead-core`) coated with Fc-binding Protein A/G ligands (`protein-ag-*`) orienting three IgG antibodies (`igg-top`, `igg-left`, `igg-right`) radially outward for magnetic pulldown of crosslinked chromatin (ChIP-seq) or m6A-modified RNA fragments (MeRIP-seq).",
+    "parts": {
+      "bead-outer": "Polymer-coated outer surface of the paramagnetic capture bead (`r = 46`).",
+      "bead-core": "Inner superparamagnetic iron-oxide core (`r = 30`).",
+      "protein-ag-top": "Upper surface Protein A/G Fc-docking ligand.",
+      "protein-ag-left": "Left surface Protein A/G Fc-docking ligand.",
+      "protein-ag-right": "Right surface Protein A/G Fc-docking ligand.",
+      "igg-top": "Top Fc-docked IgG antibody with outward-facing Fab arms.",
+      "igg-left": "Left Fc-docked IgG antibody.",
+      "igg-right": "Right Fc-docked IgG antibody."
+    },
+    "scope": "Magnetic IP capture bead; pairs with `antibody-igg`, `chip-crosslinked-tf`, `chip-histone-ip`, `merip-m6a-ip`, and `oligo-dt-bead`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dynabead-earth",
+      "name": "Mineral Plate Paramagnetic Earth & Violet IgG",
+      "rationale": "Renders the paramagnetic iron-oxide bead in mineral earth tones (`#d4c2a3` / `#a0825d`), Protein A/G anchors in mineral yellow (`#cdb779`), and radially bound IgG antibodies in mineral violet (`#ccc5d8`).",
+      "fills": {
+        "bead-outer": "#d4c2a3",
+        "bead-core": "#a0825d",
+        "protein-ag-top": "#cdb779",
+        "protein-ag-left": "#cdb779",
+        "protein-ag-right": "#cdb779",
+        "igg-top": "#ccc5d8",
+        "igg-left": "#ccc5d8",
+        "igg-right": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "antibody-igg",
+      "chip-crosslinked-tf",
+      "chip-histone-ip",
+      "merip-m6a-ip",
+      "oligo-dt-bead"
+    ]
+  }
+}

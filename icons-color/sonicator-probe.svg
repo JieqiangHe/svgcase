@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#cbcfd2 }
+    .c4 { fill:#9da3aa }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#4c5862 }
+    .c4.ink { stroke:#3c444d }
+  </style>
+  <g id="sonicator-probe">
+    <path id="tube-body" class="c1" d="M84 96 H172 V164 Q172 178 164 190 L140 222 Q128 234 116 222 L92 190 Q84 178 84 164 Z" />
+    <path id="sample-liquid" class="c2" d="M84 128 Q128 134 172 128 V164 Q172 178 164 190 L140 222 Q128 234 116 222 L92 190 Q84 178 84 164 Z" />
+    <path id="meniscus" class="ink detail s1" fill="none" d="M84 128 Q128 134 172 128" />
+    <g id="sound-waves">
+      <path id="wave-1" class="ink detail s2" fill="none" d="M114 166 Q128 176 142 166" />
+      <path id="wave-2" class="ink s2" fill="none" d="M104 176 Q128 190 152 176" />
+      <path id="wave-3" class="ink detail s2" fill="none" d="M98 188 Q128 204 158 188" />
+    </g>
+    <g id="sheared-fragments">
+      <line id="frag-1" class="ink s1" fill="none" x1="108" y1="202" x2="122" y2="206" />
+      <line id="frag-2" class="ink s1" fill="none" x1="134" y1="206" x2="148" y2="201" />
+      <line id="frag-3" class="ink s1" fill="none" x1="120" y1="216" x2="136" y2="216" />
+    </g>
+    <path id="tube-wall" class="ink s3" fill="none" d="M84 96 H172 V164 Q172 178 164 190 L140 222 Q128 234 116 222 L92 190 Q84 178 84 164 Z" />
+    <rect id="tube-rim" class="c1 ink" x="78" y="88" width="100" height="10" rx="4" />
+    <rect id="sonicator-collar" class="c3 ink" x="104" y="24" width="48" height="26" rx="4" />
+    <path id="sonicator-horn" class="c4 ink" d="M112 50 H144 L138 78 V154 A4 4 0 0 1 134 158 H122 A4 4 0 0 1 118 154 V78 Z" />
+  </g>
+</svg>

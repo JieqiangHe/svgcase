@@ -1,0 +1,56 @@
+{
+  "id": "merip-m6a-ip",
+  "name": "MeRIP-seq (m6A-seq) Antibody Capture Complex",
+  "kind": "complex",
+  "categories": [
+    "rna-modifications",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "merip-seq",
+    "m6a-seq",
+    "anti-m6a-ip",
+    "m6a-pulldown",
+    "epitranscriptome-ip"
+  ],
+  "description": {
+    "biology": "Canonical **MeRIP-seq (m6A-seq)** immunoprecipitation capture complex: a fragmented ~100 nt single-stranded mRNA (`mrna-fragment`, `rna-base-ticks`) bearing an internal **N6-methyladenosine** mark (`adenosine-base`, `m6a-badge`) is specifically bound by a docked **anti-m6A IgG antibody** (`anti-m6a-igg`) oriented Fc-upward for magnetic bead pulldown.",
+    "parts": {
+      "mrna-fragment": "Chemically fragmented ~100 nt single-stranded mRNA substrate (`5′ → 3′`).",
+      "rna-base-ticks": "Unmodified flanking nucleotide base ticks along the mRNA fragment.",
+      "adenosine-base": "Modified adenosine nucleotide inside the consensus `DRACH` motif.",
+      "m6a-stem": "Covalent linkage connecting the adenosine to the `m6A` epitope badge.",
+      "m6a-badge": "Hexagonal `m6A` modification badge matching `rna-m6a-site`.",
+      "anti-m6a-igg": "Docked anti-m6A Y-shaped IgG antibody gripping the methylated epitope.",
+      "label-m6a": "Editable `m6A` notation (`12 px`).",
+      "label-5p": "Editable `5′` RNA polarity marker (`12 px`).",
+      "label-3p": "Editable `3′` RNA polarity marker (`12 px`)."
+    },
+    "scope": "MeRIP-seq / m6A-seq enrichment complex; pairs with `rna-m6a-site`, `magnetic-bead-ip`, `reverse-transcriptase`, `metagene-m6a-profile`, and `motif-sequence-logo`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-merip-m6a",
+      "name": "Mineral Plate mRNA Crimson, m6A Ochre & IgG Teal",
+      "rationale": "Encodes the mRNA strand in mineral red (`#e2bfbb`), the `m6A` modification epitope in mineral ochre (`#c89c7e`), and the anti-m6A IgG in contrasting mineral teal (`#c2dbd8`).",
+      "fills": {
+        "mrna-fragment": "#e2bfbb",
+        "rna-base-ticks": "#98473e",
+        "adenosine-base": "#f5e7e6",
+        "m6a-stem": "#98623e",
+        "m6a-badge": "#c89c7e",
+        "anti-m6a-igg": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-m6a-site",
+      "magnetic-bead-ip",
+      "reverse-transcriptase",
+      "metagene-m6a-profile",
+      "motif-sequence-logo"
+    ]
+  }
+}

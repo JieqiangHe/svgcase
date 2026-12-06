@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chip-histone-ip">
+    <rect id="linker-dna" class="fill ink" x="28" y="182" width="164" height="10" rx="5" />
+    <path id="histone-tail" class="ink" fill="none" d="M126 142 C140 130 148 120 154 112" />
+    <circle id="dna-wrap-ring" class="fill-accent ink" cx="104" cy="164" r="36" />
+    <circle id="histone-core" class="fill-deep ink" cx="104" cy="164" r="24" />
+    <path id="dyad-seam" class="ink detail" fill="none" d="M90 194 H118" />
+    <polygon id="ptm-badge" class="fill-accent ink" points="160,88 176,97 176,115 160,124 144,115 144,97" />
+    <path id="anti-ptm-igg" class="fill-deep ink" d="M221 52 A5 5 0 0 0 214 45 L195 64 L163 71 A5 5 0 0 0 166 81 L191 75 L185 100 A5 5 0 0 0 195 103 L202 71 Z" />
+    <text id="label-me" class="solid" x="160" y="110" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Me</text>
+  </g>
+</svg>

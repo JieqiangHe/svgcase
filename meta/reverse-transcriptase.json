@@ -1,0 +1,52 @@
+{
+  "id": "reverse-transcriptase",
+  "name": "Reverse Transcriptase (RT / cDNA Synthesis)",
+  "kind": "complex",
+  "categories": [
+    "proteins",
+    "nucleic-acids",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "rt-pcr",
+    "cdna-synthesis",
+    "reverse-transcription",
+    "rna-dependent-dna-polymerase",
+    "superscript"
+  ],
+  "description": {
+    "biology": "Canonical **reverse transcriptase (RT)** catalytic complex polymerizing a complementary `5′ → 3′` nascent **cDNA strand** (`nascent-cdna`, growing left-to-right) along an antiparallel single-stranded **RNA template** (`rna-template`): upper palm/fingers (`rt-palm-fingers`) and lower thumb (`rt-thumb`) domains cradle the RNA:cDNA heteroduplex (`hybrid-rungs`).",
+    "parts": {
+      "rt-palm-fingers": "Upper palm and fingers polymerase catalytic domain of reverse transcriptase.",
+      "rt-thumb": "Lower thumb / RNase H nucleic-acid clamp domain.",
+      "rna-template": "Single-stranded RNA template running horizontally through the catalytic cleft.",
+      "nascent-cdna": "Newly synthesized `5′ → 3′` complementary DNA (cDNA) arrow extending rightward.",
+      "hybrid-rungs": "Five RNA:cDNA heteroduplex base-pair rungs behind the active site.",
+      "label-rna": "Editable `RNA` template notation (`12 px`).",
+      "label-cdna": "Editable `cDNA` nascent strand notation (`12 px`)."
+    },
+    "scope": "First-strand cDNA synthesis complex for RNA-seq, sRNA-seq, and MeRIP-seq; pairs with `oligo-dt-bead`, `srna-adapter-ligation`, `merip-m6a-ip`, and `library-fragment-indexed`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-rt-teal",
+      "name": "Mineral Plate RT Teal, RNA Crimson & cDNA Blue",
+      "rationale": "Strictly obeys Mineral Plate biological role colors: RT enzyme in mineral teal (`#c2dbd8`/`#e8f2f1`), RNA template in mineral red (`#c8867e`), and nascent cDNA in mineral blue (`#c0cedd`).",
+      "fills": {
+        "rt-palm-fingers": "#c2dbd8",
+        "rt-thumb": "#e8f2f1",
+        "rna-template": "#c8867e",
+        "nascent-cdna": "#c0cedd",
+        "hybrid-rungs": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "oligo-dt-bead",
+      "srna-adapter-ligation",
+      "merip-m6a-ip",
+      "library-fragment-indexed"
+    ]
+  }
+}

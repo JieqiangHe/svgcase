@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mnase-nuclease">
+    <path id="mnase-body" class="fill-accent ink" d="M128 42 C174 42 208 74 208 118 C208 158 188 186 164 190 C154 192 150 180 150 162 C150 144 142 136 128 136 C114 136 106 144 106 162 C106 180 102 192 92 190 C68 186 48 158 48 118 C48 74 82 42 128 42 Z" />
+    <path id="ob-fold-domain" class="fill ink detail" d="M128 58 C156 58 178 76 180 104 C164 114 146 114 128 114 C110 114 92 114 76 104 C78 76 100 58 128 58 Z" />
+    <circle id="cofactor-ca" class="fill-deep ink" cx="128" cy="134" r="9" />
+    <polygon id="trim-cut-left" class="fill-deep ink detail" points="114,162 122,154 122,170" />
+    <polygon id="trim-cut-right" class="fill-deep ink detail" points="142,162 134,154 134,170" />
+    <text id="label-mnase" class="solid" x="128" y="92" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">MNase</text>
+    <text id="label-ca" class="solid" x="128" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ca2+</text>
+  </g>
+</svg>

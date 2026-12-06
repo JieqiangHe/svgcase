@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f5ece5 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#c89c7e }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#606b76 }
+    .s3 { stroke:#4b698b }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#663e23 }
+  </style>
+  <g id="footprinting-profile">
+    <rect id="footprint-zone" class="c1" x="108" y="54" width="40" height="122" />
+    <g id="footprint-guides">
+      <line id="fp-guide-left" class="ink detail s1" fill="none" x1="108" y1="54" x2="108" y2="176" />
+      <line id="fp-guide-right" class="ink detail s1" fill="none" x1="148" y1="54" x2="148" y2="176" />
+    </g>
+    <path id="cleavage-profile" class="c2 ink" d="M44 176 C66 176 74 56 90 56 C104 56 106 146 116 146 H140 C150 146 152 56 166 56 C182 56 190 176 212 176 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s2" fill="none" x1="36" y1="48" x2="36" y2="176" />
+      <line id="x-axis" class="ink s2" fill="none" x1="32" y1="176" x2="224" y2="176" />
+    </g>
+    <line id="dna-axis" class="ink s3" fill="none" x1="44" y1="200" x2="212" y2="200" />
+    <rect id="tf-motif-box" class="c3 ink" x="108" y="188" width="40" height="24" rx="4" />
+    <text id="label-tf" class="solid" x="128" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TF</text>
+  </g>
+</svg>

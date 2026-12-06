@@ -1,0 +1,64 @@
+{
+  "id": "igv-sashimi-plot",
+  "name": "RNA-seq Alternative Splicing Sashimi Plot",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "genomic-tracks",
+    "transcription"
+  ],
+  "aliases": [
+    "sashimi-plot",
+    "alternative-splicing",
+    "exon-skipping",
+    "rna-seq-coverage",
+    "splice-junction",
+    "rmats"
+  ],
+  "description": {
+    "biology": "Canonical IGV / ggsashimi **RNA-seq alternative splicing Sashimi plot** illustrating cassette exon skipping: three bottom exons (`exon-1`, cassette `exon-2`, `exon-3`) align directly beneath their RNA-seq read coverage pileups (`cov-exon-1..3`), joined above by curved exon-inclusion junction arcs (`arc-incl-1`, `arc-incl-2`) and a tall overarching exon-skipping junction arc (`arc-skip`).",
+    "parts": {
+      "exon-1": "Upstream constitutive exon.",
+      "exon-2": "Central alternatively spliced cassette exon.",
+      "exon-3": "Downstream constitutive exon.",
+      "intron-backbone": "Intronic baseline linking the three exons.",
+      "cov-baseline": "RNA-seq coverage zero-read baseline.",
+      "cov-exon-1": "RNA-seq read coverage histogram over constitutive `exon-1`.",
+      "cov-exon-2": "Reduced RNA-seq coverage histogram over the skipped cassette `exon-2`.",
+      "cov-exon-3": "RNA-seq read coverage histogram over constitutive `exon-3`.",
+      "arc-incl-1": "Splice-junction read arc supporting inclusion of `exon-2` from `exon-1`.",
+      "arc-incl-2": "Splice-junction read arc supporting inclusion of `exon-2` into `exon-3`.",
+      "arc-skip": "Overarching splice-junction arc directly linking `exon-1` to `exon-3` (exon skipping)."
+    },
+    "scope": "Downstream RNA-seq splicing & coverage Sashimi emblem; pairs with `spliceosome`, `pre-mrna`, `exon`, `intron`, and `volcano-plot-emblem`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sashimi-teal-crimson",
+      "name": "Mineral Plate Coverage Teal, Cassette Ochre & Skip Crimson",
+      "rationale": "Renders constitutive exons in mineral blue (`#89a1bd`) and their coverage in mineral teal (`#c2dbd8`), the cassette exon in mineral ochre (`#e3caba`/`#f5ece5`), inclusion arcs in teal (`#4d8981`), and the skipping junction arc in mineral crimson (`#98473e`).",
+      "fills": {
+        "exon-1": "#89a1bd",
+        "exon-3": "#89a1bd",
+        "exon-2": "#e3caba",
+        "intron-backbone": "#606b76",
+        "cov-baseline": "#606b76",
+        "cov-exon-1": "#c2dbd8",
+        "cov-exon-3": "#c2dbd8",
+        "cov-exon-2": "#f5ece5",
+        "arc-incl-1": "#4d8981",
+        "arc-incl-2": "#4d8981",
+        "arc-skip": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spliceosome",
+      "pre-mrna",
+      "exon",
+      "intron",
+      "volcano-plot-emblem"
+    ]
+  }
+}

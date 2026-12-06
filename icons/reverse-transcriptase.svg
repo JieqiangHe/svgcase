@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="reverse-transcriptase">
+    <path id="rt-palm-fingers" class="fill-accent ink" d="M84 116 C82 78 104 54 136 54 C166 54 188 76 188 112 C188 124 180 132 168 134 H96 C88 134 84 126 84 116 Z" />
+    <path id="rt-thumb" class="fill ink" d="M90 144 H168 C178 144 184 152 182 164 C178 188 158 202 132 202 C104 202 86 184 86 158 C86 150 88 144 90 144 Z" />
+    <g id="hybrid-rungs">
+      <line id="hyb-rung-1" class="ink detail" fill="none" x1="56" y1="122" x2="56" y2="142" />
+      <line id="hyb-rung-2" class="ink detail" fill="none" x1="74" y1="122" x2="74" y2="142" />
+      <line id="hyb-rung-3" class="ink detail" fill="none" x1="92" y1="122" x2="92" y2="142" />
+      <line id="hyb-rung-4" class="ink detail" fill="none" x1="110" y1="122" x2="110" y2="142" />
+      <line id="hyb-rung-5" class="ink detail" fill="none" x1="128" y1="122" x2="128" y2="142" />
+    </g>
+    <rect id="rna-template" class="fill-deep ink" x="32" y="112" width="192" height="10" rx="5" />
+    <path id="nascent-cdna" class="fill-accent ink" d="M40 142 H136 V136 L152 147 L136 158 V152 H40 A5 5 0 0 1 40 142 Z" />
+    <text id="label-rna" class="solid" x="206" y="102" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RNA</text>
+    <text id="label-cdna" class="solid" x="56" y="176" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">cDNA</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="oligo-dt-bead">
+    <g id="base-rungs">
+      <line id="rung-1" class="ink detail" fill="none" x1="116" y1="130" x2="116" y2="148" />
+      <line id="rung-2" class="ink detail" fill="none" x1="132" y1="130" x2="132" y2="148" />
+      <line id="rung-3" class="ink detail" fill="none" x1="148" y1="130" x2="148" y2="148" />
+      <line id="rung-4" class="ink detail" fill="none" x1="164" y1="130" x2="164" y2="148" />
+      <line id="rung-5" class="ink detail" fill="none" x1="180" y1="130" x2="180" y2="148" />
+      <line id="rung-6" class="ink detail" fill="none" x1="196" y1="130" x2="196" y2="148" />
+    </g>
+    <path id="mrna-body" class="ink" fill="none" d="M206 125 C228 125 228 72 190 72 H72" />
+    <circle id="bead-body" class="fill-deep ink" cx="62" cy="153" r="32" />
+    <circle id="bead-core" class="fill-accent ink detail" cx="62" cy="153" r="20" />
+    <rect id="oligo-dt-strand" class="fill-accent ink" x="94" y="148" width="114" height="10" rx="5" />
+    <rect id="mrna-polya-tail" class="fill-accent ink" x="106" y="120" width="102" height="10" rx="5" />
+    <circle id="m7g-cap" class="fill ink" cx="62" cy="72" r="9" />
+    <text id="label-polya" class="solid" x="157" y="110" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">poly(A)</text>
+    <text id="label-dt" class="solid" x="157" y="176" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">oligo(dT)</text>
+  </g>
+</svg>

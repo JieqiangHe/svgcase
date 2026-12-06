@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="antibody-igg">
+    <g id="hinge-disulfides">
+      <line id="hinge-ss-1" class="ink" fill="none" x1="124" y1="142" x2="132" y2="142" />
+      <line id="hinge-ss-2" class="ink" fill="none" x1="124" y1="152" x2="132" y2="152" />
+      <line id="fab-ss-left" class="ink detail" fill="none" x1="85" y1="97" x2="80" y2="102" />
+      <line id="fab-ss-right" class="ink detail" fill="none" x1="171" y1="97" x2="176" y2="102" />
+    </g>
+    <path id="heavy-chain-left" class="fill-accent ink" d="M116 222 A8 8 0 0 1 108 214 V136 C108 124 102 114 94 106 L58 70 A8 8 0 0 1 70 58 L112 100 C120 108 124 120 124 134 V214 A8 8 0 0 1 116 222 Z" />
+    <path id="heavy-chain-right" class="fill-accent ink" d="M140 222 A8 8 0 0 0 148 214 V136 C148 124 154 114 162 106 L198 70 A8 8 0 0 0 186 58 L144 100 C136 108 132 120 132 134 V214 A8 8 0 0 0 140 222 Z" />
+    <path id="light-chain-left" class="fill ink" d="M84 106 A6 6 0 0 1 76 114 L45 83 L53 75 Z" />
+    <path id="light-chain-right" class="fill ink" d="M172 106 A6 6 0 0 0 180 114 L211 83 L203 75 Z" />
+    <path id="paratope-left" class="fill-deep ink" d="M58 70 L70 58 L60 48 A8 8 0 0 0 48 60 Z" />
+    <path id="paratope-right" class="fill-deep ink" d="M198 70 L186 58 L196 48 A8 8 0 0 1 208 60 Z" />
+    <path id="vl-paratope-left" class="fill-deep ink" d="M45 83 L53 75 L43 65 A6 6 0 0 0 35 73 Z" />
+    <path id="vl-paratope-right" class="fill-deep ink" d="M211 83 L203 75 L213 65 A6 6 0 0 1 221 73 Z" />
+  </g>
+</svg>

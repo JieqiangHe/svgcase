@@ -1,0 +1,61 @@
+{
+  "id": "motif-sequence-logo",
+  "name": "Sequence Motif Logo (HOMER / MEME Position Weight Matrix)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "transcription",
+    "epigenetics",
+    "rna-modifications"
+  ],
+  "aliases": [
+    "sequence-logo",
+    "weblogo",
+    "homer-motif",
+    "meme-motif",
+    "pwm",
+    "consensus-motif",
+    "drach-motif",
+    "tf-binding-motif"
+  ],
+  "description": {
+    "biology": "Canonical **information-content sequence motif logo** (HOMER / MEME / WebLogo, `0–2 bits` scale) depicting a 5-position consensus (`[G/A]-G-A-C-[T/C]`, matching the `RRACH` m6A / cis-regulatory core): vector nucleotide glyphs scale vertically by bit conservation across positions `1..5`, with minor alternative bases stacked at degenerate flanking positions (`pos1-base-a`, `pos5-base-c`).",
+    "parts": {
+      "plot-axes": "Information content (`0–2 bits`) y-axis and motif position x-axis.",
+      "pos1-base-g": "Position 1 dominant Guanine (`G`) vector glyph.",
+      "pos1-base-a": "Position 1 minor Adenine (`A`) stacked glyph.",
+      "pos2-base-g": "Position 2 highly conserved Guanine (`G`) vector glyph.",
+      "pos3-base-a": "Position 3 invariant Adenine (`A`) vector glyph.",
+      "pos4-base-c": "Position 4 invariant Cytosine (`C`) vector glyph.",
+      "pos5-base-t": "Position 5 dominant Thymine / Uracil (`T`) vector glyph.",
+      "pos5-base-c": "Position 5 minor Cytosine (`C`) stacked glyph.",
+      "label-bits": "Editable `2` bits maximum y-axis scale mark (`12 px`)."
+    },
+    "scope": "Downstream motif-discovery logo for ChIP-seq (TF), ATAC-seq, DNase-seq, and MeRIP-seq (`DRACH`); pairs with `chip-crosslinked-tf`, `merip-m6a-ip`, `footprinting-profile`, and `chip-peak-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-weblogo-acgt",
+      "name": "Mineral Plate Classic ACGT WebLogo",
+      "rationale": "Adapts the universal WebLogo nucleotide palette into Mineral Plate tokens: Adenine in mineral green (`#8bbb9a`/`#e8f3eb`), Cytosine in mineral blue (`#c0cedd`/`#e7edf3`), Guanine in mineral yellow (`#e7dab6`), and Thymine/Uracil in mineral red (`#c8867e`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "pos1-base-a": "#e8f3eb",
+        "pos3-base-a": "#8bbb9a",
+        "pos1-base-g": "#e7dab6",
+        "pos2-base-g": "#e7dab6",
+        "pos4-base-c": "#c0cedd",
+        "pos5-base-c": "#e7edf3",
+        "pos5-base-t": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-crosslinked-tf",
+      "merip-m6a-ip",
+      "footprinting-profile",
+      "chip-peak-track"
+    ]
+  }
+}

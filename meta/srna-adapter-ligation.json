@@ -1,0 +1,60 @@
+{
+  "id": "srna-adapter-ligation",
+  "name": "Small RNA 5′ / 3′ Adapter Ligation (sRNA-seq)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids",
+    "rna-modifications",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "srna-seq",
+    "mirna-seq",
+    "small-rna-library",
+    "adapter-ligation",
+    "t4-rna-ligase",
+    "sirna-library"
+  ],
+  "description": {
+    "biology": "Canonical **sRNA-seq (miRNA / siRNA) sequential adapter ligation** construct along `y = 128`: a `21–24 nt` small RNA insert (`srna-insert`, `srna-ticks`) carrying `5′-P` and `3′-OH` termini (`ligation-5p`, `ligation-3p`) is ligated flush to flanking **`5′` RNA** (`adapter-5p`) and **`3′` pre-adenylated RNA** (`adapter-3p`) sequencing adapters prior to reverse transcription.",
+    "parts": {
+      "adapter-5p": "Ligated 5′ RNA sequencing adapter (`5′ Ad`).",
+      "srna-insert": "Central 21–24 nt small RNA insert (miRNA / siRNA).",
+      "srna-ticks": "Schematic nucleotide ruler ticks beneath the small RNA insert.",
+      "adapter-3p": "Ligated 3′ pre-adenylated RNA sequencing adapter (`3′ Ad`).",
+      "ligation-5p": "T4 RNA Ligase 1 `5′-phosphate` ligation junction marker.",
+      "ligation-3p": "T4 RNA Ligase 2 (truncated) `3′-OH` ligation junction marker.",
+      "lig-stem-5p": "Locator tick anchoring the 5′ ligation marker.",
+      "lig-stem-3p": "Locator tick anchoring the 3′ ligation marker.",
+      "label-ad5": "Editable `5′ Ad` notation (`12 px`).",
+      "label-srna": "Editable `sRNA` notation (`14 px`).",
+      "label-ad3": "Editable `3′ Ad` notation (`12 px`)."
+    },
+    "scope": "sRNA-seq adapter ligation library intermediate; pairs with `reverse-transcriptase`, `library-fragment-indexed`, `srna-length-profile`, and `argonaute-risc`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-srna-ligation",
+      "name": "Mineral Plate sRNA Crimson & Teal/Violet Adapters",
+      "rationale": "Encodes the small RNA insert in mineral red (`#e2bfbb`), flanking 5′/3′ adapters in teal (`#c2dbd8`) and violet (`#ccc5d8`), and ligation junctions in pale yellow (`#f7f2e3`).",
+      "fills": {
+        "adapter-5p": "#c2dbd8",
+        "adapter-3p": "#ccc5d8",
+        "srna-insert": "#e2bfbb",
+        "srna-ticks": "#98473e",
+        "ligation-5p": "#f7f2e3",
+        "ligation-3p": "#f7f2e3",
+        "lig-stem-5p": "#9a813c",
+        "lig-stem-3p": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "reverse-transcriptase",
+      "library-fragment-indexed",
+      "srna-length-profile",
+      "argonaute-risc"
+    ]
+  }
+}

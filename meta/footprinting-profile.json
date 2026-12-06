@@ -1,0 +1,55 @@
+{
+  "id": "footprinting-profile",
+  "name": "Digital Genomic Footprinting Profile (DNase / ATAC)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "chromatin",
+    "epigenetics",
+    "transcription"
+  ],
+  "aliases": [
+    "tf-footprint",
+    "dnase-footprinting",
+    "atac-footprinting",
+    "tobias",
+    "cleavage-profile",
+    "protected-motif"
+  ],
+  "description": {
+    "biology": "Canonical **DNase-seq / ATAC-seq digital genomic footprinting** signal profile (TOBIAS / HINT-ATAC): elevated flanking Tn5 or DNase I cleavage shoulders (`cleavage-profile`) plunge into a sharp protected central trough (`footprint-zone`, `footprint-guides`) directly over a protein-occupied **transcription factor motif** (`tf-motif-box`, `TF`) on the genomic axis (`dna-axis`).",
+    "parts": {
+      "plot-axes": "Normalized Tn5 / DNase I cut-rate (y) and motif-centered bp (x) axes.",
+      "footprint-zone": "Shaded central protection column spanning the occluded TF motif.",
+      "footprint-guides": "Vertical flanking boundary guides aligning the protection trough with the TF motif.",
+      "cleavage-profile": "Bimodal cut-frequency curve with tall flanking cleavage shoulders and a deep central protection trough.",
+      "dna-axis": "Underlying genomic DNA coordinate line beneath the footprint.",
+      "tf-motif-box": "Occupied transcription factor binding motif aligned directly beneath the protection trough.",
+      "label-tf": "Editable `TF` occupied-motif notation (`12 px`)."
+    },
+    "scope": "Downstream DNase-seq / ATAC-seq footprinting emblem; pairs with `dnase-i-nuclease`, `tn5-transposome`, `motif-sequence-logo`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-footprint-teal-ochre",
+      "name": "Mineral Plate Cleavage Teal & Protected Ochre",
+      "rationale": "Renders flanking cleavage shoulders in mineral teal (`#c2dbd8`) contrasting with the pale ochre protection column (`#f5ece5`) and occupied TF motif block (`#c89c7e`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "dna-axis": "#4b698b",
+        "footprint-zone": "#f5ece5",
+        "footprint-guides": "#9da3aa",
+        "cleavage-profile": "#c2dbd8",
+        "tf-motif-box": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dnase-i-nuclease",
+      "tn5-transposome",
+      "motif-sequence-logo",
+      "metaplot-tss-profile"
+    ]
+  }
+}

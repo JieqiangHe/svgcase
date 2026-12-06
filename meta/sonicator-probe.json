@@ -1,0 +1,59 @@
+{
+  "id": "sonicator-probe",
+  "name": "Ultrasonic Chromatin Shearing Sonicator Probe",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "chromatin",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "sonication",
+    "chromatin-shearing",
+    "bioruptor",
+    "covaris",
+    "fragmentation",
+    "ultrasonic-probe"
+  ],
+  "description": {
+    "biology": "Canonical **ultrasonic chromatin / DNA shearing microtip** (`sonicator-collar`, `sonicator-horn`) submerged into a conical sample tube (`tube-wall`, `sample-liquid`, `meniscus`) generating focused acoustic cavitation wave fronts (`sound-waves`) that shear crosslinked chromatin or RNA into uniform sequencing-length fragments (`sheared-fragments`).",
+    "parts": {
+      "sonicator-collar": "Upper transducer coupling collar of the ultrasonic probe.",
+      "sonicator-horn": "Tapered titanium microtip horn delivering acoustic energy into the sample.",
+      "tube-rim": "Upper lip of the conical sample tube.",
+      "tube-body": "Translucent sample tube interior above the meniscus.",
+      "tube-wall": "Conical tube outer wall silhouette.",
+      "sample-liquid": "Aqueous lysis / shearing buffer volume.",
+      "meniscus": "Curved liquid–air meniscus.",
+      "sound-waves": "Three concentric acoustic cavitation wave arcs radiating from the microtip.",
+      "sheared-fragments": "Short sheared `200–500 bp` chromatin/DNA fragments at the bottom of the tube."
+    },
+    "scope": "Ultrasonic fragmentation apparatus for ChIP-seq chromatin shearing and RNA fragmentation; pairs with `microcentrifuge-tube`, `chip-crosslinked-tf`, `chip-histone-ip`, and `merip-m6a-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sonicator-neutral",
+      "name": "Mineral Plate Titanium Probe & Buffer Blue",
+      "rationale": "Renders the labware tube and titanium probe in mineral neutrals (`#ebedef` / `#cbcfd2` / `#9da3aa`), buffer in pale blue (`#e7edf3`), acoustic waves in mineral teal (`#4d8981`), and sheared DNA fragments in mineral blue (`#4b698b`).",
+      "fills": {
+        "tube-body": "#ebedef",
+        "tube-rim": "#ebedef",
+        "tube-wall": "#606b76",
+        "sonicator-collar": "#cbcfd2",
+        "sonicator-horn": "#9da3aa",
+        "sample-liquid": "#e7edf3",
+        "meniscus": "#4b698b",
+        "sound-waves": "#4d8981",
+        "sheared-fragments": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "chip-crosslinked-tf",
+      "chip-histone-ip",
+      "merip-m6a-ip"
+    ]
+  }
+}
