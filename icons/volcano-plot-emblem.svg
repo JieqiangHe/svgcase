@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="volcano-plot-emblem">
+    <g id="threshold-lines">
+      <line id="fc-cutoff-left" class="ink detail" fill="none" x1="96" y1="44" x2="96" y2="210" />
+      <line id="fc-cutoff-right" class="ink detail" fill="none" x1="160" y1="44" x2="160" y2="210" />
+      <line id="pval-cutoff" class="ink detail" fill="none" x1="36" y1="144" x2="216" y2="144" />
+    </g>
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="38" x2="36" y2="210" />
+      <line id="x-axis" class="ink" fill="none" x1="36" y1="210" x2="220" y2="210" />
+      <line id="x-zero-tick" class="ink detail" fill="none" x1="128" y1="210" x2="128" y2="216" />
+    </g>
+    <g id="nonsig-points">
+      <circle id="ns-1" class="fill ink detail" cx="128" cy="194" r="5" />
+      <circle id="ns-2" class="fill ink detail" cx="112" cy="182" r="5" />
+      <circle id="ns-3" class="fill ink detail" cx="144" cy="180" r="5" />
+      <circle id="ns-4" class="fill ink detail" cx="126" cy="166" r="5" />
+      <circle id="ns-5" class="fill ink detail" cx="108" cy="158" r="5" />
+      <circle id="ns-6" class="fill ink detail" cx="148" cy="160" r="5" />
+    </g>
+    <g id="down-points">
+      <circle id="down-1" class="fill-accent ink" cx="82" cy="124" r="6" />
+      <circle id="down-2" class="fill-accent ink" cx="66" cy="102" r="6" />
+      <circle id="down-3" class="fill-accent ink" cx="78" cy="76" r="6" />
+      <circle id="down-4" class="fill-accent ink" cx="54" cy="62" r="6" />
+    </g>
+    <g id="up-points">
+      <circle id="up-1" class="fill-deep ink" cx="174" cy="126" r="6" />
+      <circle id="up-2" class="fill-deep ink" cx="190" cy="106" r="6" />
+      <circle id="up-3" class="fill-deep ink" cx="176" cy="84" r="6" />
+      <circle id="up-4" class="fill-deep ink" cx="204" cy="72" r="6" />
+      <circle id="up-5" class="fill-deep ink" cx="194" cy="52" r="6" />
+    </g>
+    <text id="label-p" class="solid" x="26" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-fc" class="solid" x="212" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">FC</text>
+  </g>
+</svg>

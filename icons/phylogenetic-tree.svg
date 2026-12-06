@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="phylogenetic-tree">
+    <g id="branch-root">
+      <path id="root-stem" class="ink" fill="none" d="M32 140 H60" />
+      <path id="crown-stem" class="ink" fill="none" d="M60 140 V96 H104" />
+    </g>
+    <g id="branch-clade-a">
+      <path id="clade-a-stem" class="ink" fill="none" d="M104 96 V66 H148" />
+      <path id="clade-a-tips" class="ink" fill="none" d="M204 48 H148 V84 H188" />
+    </g>
+    <g id="branch-clade-b">
+      <path id="clade-b-stem" class="ink" fill="none" d="M104 96 V142 H136" />
+      <path id="clade-b-tips" class="ink" fill="none" d="M200 124 H136 V160 H180" />
+    </g>
+    <path id="branch-outgroup" class="ink" fill="none" d="M60 140 V196 H204" />
+    <path id="scale-bar" class="ink detail" fill="none" d="M32 214 H80 M32 210 V218 M80 210 V218" />
+    <circle id="node-root" class="fill ink" cx="60" cy="140" r="4" />
+    <circle id="node-crown" class="fill ink" cx="104" cy="96" r="4" />
+    <circle id="node-clade-a" class="fill ink" cx="148" cy="66" r="4" />
+    <circle id="node-clade-b" class="fill ink" cx="136" cy="142" r="4" />
+    <circle id="taxon-1" class="fill-accent ink" cx="212" cy="48" r="8" />
+    <circle id="taxon-2" class="fill-deep ink" cx="196" cy="84" r="8" />
+    <circle id="taxon-3" class="fill-accent ink" cx="208" cy="124" r="8" />
+    <circle id="taxon-4" class="fill-deep ink" cx="188" cy="160" r="8" />
+    <circle id="taxon-5" class="fill ink" cx="212" cy="196" r="8" />
+  </g>
+</svg>

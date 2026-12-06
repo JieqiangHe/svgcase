@@ -1,0 +1,79 @@
+{
+  "id": "sv-inversion",
+  "name": "Structural Variant: Chromosomal Inversion (SV)",
+  "kind": "complex",
+  "categories": [
+    "genomic-tracks",
+    "bioinformatics",
+    "chromatin"
+  ],
+  "aliases": [
+    "inversion",
+    "chromosomal-inversion",
+    "structural-variant",
+    "balanced-inversion",
+    "syri-inversion"
+  ],
+  "description": {
+    "biology": "Canonical SyRI / *Nature Genetics* pairwise comparison of a **balanced chromosomal inversion**: conserved left and right flanking blocks (`ref-flank-*` ↔ `alt-flank-*`) align collinearly via vertical ribbons (`ribbon-left`, `ribbon-right`), while the central inverted interval reverses orientation (`→` on reference `ref-inv-segment` vs `←` on inverted haplotype `alt-inv-segment`) connected by crossed S-curve inversion ribbons (`ribbon-inv-back`, `ribbon-inv-front`).",
+    "parts": {
+      "ref-backbone": "Upper reference haplotype axis (`y = 68`).",
+      "alt-backbone": "Lower inverted haplotype axis (`y = 188`).",
+      "ref-flank-left": "Upstream collinear flanking block on the reference haplotype.",
+      "ref-inv-segment": "Forward-oriented (`→`) central genomic segment on the reference haplotype.",
+      "ref-flank-right": "Downstream collinear flanking block on the reference haplotype.",
+      "alt-flank-left": "Upstream collinear flanking block on the alternate haplotype.",
+      "alt-inv-segment": "Reverse-complemented (`←`) inverted segment on the alternate haplotype.",
+      "alt-flank-right": "Downstream collinear flanking block on the alternate haplotype.",
+      "ribbon-left": "Collinear vertical alignment ribbon linking the upstream flanking blocks.",
+      "ribbon-right": "Collinear vertical alignment ribbon linking the downstream flanking blocks.",
+      "ribbon-inv-back": "Rear crossing synteny ribbon mapping the 5′ half of the reference segment to the 3′ half of the inverted allele.",
+      "ribbon-inv-front": "Front crossing synteny ribbon mapping the 3′ half of the reference segment to the 5′ half of the inverted allele."
+    },
+    "scope": "Pairwise structural-variant inversion schematic; pairs with `sv-deletion`, `synteny-blocks`, `long-read-alignment`, and `chromosome-ideogram`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-syri-inversion",
+      "name": "Mineral Plate Collinear Blue & Inversion Ochre",
+      "rationale": "Follows SyRI / comparative genomics convention: collinear flanks in mineral blue (`#c0cedd` / `#e7edf3`) and the inverted segment and crossed ribbons in warm mineral orange-ochre (`#c89c7e` / `#e3caba` / `#f5ece5`).",
+      "fills": {
+        "ref-flank-left": "#c0cedd",
+        "ref-flank-right": "#c0cedd",
+        "alt-flank-left": "#c0cedd",
+        "alt-flank-right": "#c0cedd",
+        "ribbon-left": "#e7edf3",
+        "ribbon-right": "#e7edf3",
+        "ref-inv-segment": "#c89c7e",
+        "alt-inv-segment": "#c89c7e",
+        "ribbon-inv-back": "#f5ece5",
+        "ribbon-inv-front": "#e3caba"
+      }
+    },
+    {
+      "id": "mineral-red-inversion",
+      "name": "Mineral Plate Crimson Inversion Alert",
+      "rationale": "Emphasizes a pathogenic or recombination-suppressing inversion in mineral red (`#c8867e` / `#e2bfbb` / `#f5e7e6`).",
+      "fills": {
+        "ref-flank-left": "#c0cedd",
+        "ref-flank-right": "#c0cedd",
+        "alt-flank-left": "#c0cedd",
+        "alt-flank-right": "#c0cedd",
+        "ribbon-left": "#e7edf3",
+        "ribbon-right": "#e7edf3",
+        "ref-inv-segment": "#c8867e",
+        "alt-inv-segment": "#c8867e",
+        "ribbon-inv-back": "#f5e7e6",
+        "ribbon-inv-front": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sv-deletion",
+      "synteny-blocks",
+      "long-read-alignment",
+      "chromosome-ideogram"
+    ]
+  }
+}

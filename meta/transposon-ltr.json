@@ -1,0 +1,73 @@
+{
+  "id": "transposon-ltr",
+  "name": "LTR Retrotransposon (Gypsy / Copia Element)",
+  "kind": "complex",
+  "categories": [
+    "genomic-tracks",
+    "chromatin",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "ltr-rt",
+    "retrotransposon",
+    "gypsy",
+    "copia",
+    "transposable-element",
+    "te-element",
+    "tsd"
+  ],
+  "description": {
+    "biology": "Canonical plant **Class I Long Terminal Repeat (LTR) retrotransposon** (*Ty3/Gypsy* or *Ty1/Copia*) aligned to the `y = 128` genomic track: flanking 5 bp **Target Site Duplications** (`tsd-left`, `tsd-right`) bracket two direct-repeat directional **LTR** terminal arrow-boxes (`ltr-5p`, `ltr-3p`, `48 px` tall) enclosing the internal `gag` structural capsid and `pol` enzymatic polyprotein coding domains (`gag-domain`, `pol-domain`), separated by short PBS and PPT backbone spacers.",
+    "parts": {
+      "dna-backbone": "Horizontal host genomic DNA backbone (`y = 128`) including PBS and PPT spacers between the LTRs and internal polyprotein.",
+      "tsd-left": "Upstream 5 bp host Target Site Duplication flanking the insertion.",
+      "ltr-5p": "Direct-repeat 5′ Long Terminal Repeat directional arrow (`48 px` tall) containing promoter/enhancer motifs.",
+      "gag-domain": "Internal `gag` structural capsid coding segment.",
+      "pol-domain": "Internal `pol` enzymatic polyprotein segment (protease, integrase, reverse transcriptase, RNase H).",
+      "ltr-3p": "Identical direct-repeat 3′ Long Terminal Repeat directional arrow (`48 px` tall).",
+      "tsd-right": "Downstream 5 bp host Target Site Duplication flanking the insertion.",
+      "label-ltr-5p": "Editable `5′ LTR` direct-repeat label (`12 px`).",
+      "label-gag": "Editable `gag` capsid domain label (`12 px`).",
+      "label-pol": "Editable `pol` polyprotein domain label (`12 px`).",
+      "label-ltr-3p": "Editable `3′ LTR` direct-repeat label (`12 px`)."
+    },
+    "scope": "Intact autonomous LTR retrotransposon module on the `y = 128` track; pairs with `methylation-track`, `chromatin-closed-array`, `exon`, and `synteny-blocks`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ochre-te",
+      "name": "Mineral Plate Ochre Retrotransposon",
+      "rationale": "Uses mineral orange-ochre (`#c89c7e` LTRs, `#f5ece5` gag, `#e3caba` pol) with pale yellow TSDs (`#f7f2e3`) to distinguish repetitive transposable elements cleanly from blue host exons.",
+      "fills": {
+        "tsd-left": "#f7f2e3",
+        "tsd-right": "#f7f2e3",
+        "ltr-5p": "#c89c7e",
+        "ltr-3p": "#c89c7e",
+        "gag-domain": "#f5ece5",
+        "pol-domain": "#e3caba"
+      }
+    },
+    {
+      "id": "mineral-violet-gypsy",
+      "name": "Mineral Plate Violet Gypsy / Copia Contrast",
+      "rationale": "Alternative mineral violet ramp (`#9f93b4` / `#ccc5d8` / `#ece9f1`) for comparing two distinct TE superfamilies (e.g. Copia in ochre vs Gypsy in violet) on the same track.",
+      "fills": {
+        "tsd-left": "#f7f2e3",
+        "tsd-right": "#f7f2e3",
+        "ltr-5p": "#9f93b4",
+        "ltr-3p": "#9f93b4",
+        "gag-domain": "#ece9f1",
+        "pol-domain": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "methylation-track",
+      "chromatin-closed-array",
+      "exon",
+      "synteny-blocks"
+    ]
+  }
+}

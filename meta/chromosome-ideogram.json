@@ -1,0 +1,75 @@
+{
+  "id": "chromosome-ideogram",
+  "name": "Metaphase Chromosome Ideogram (p/q Arms & G-Bands)",
+  "kind": "base",
+  "categories": [
+    "chromatin",
+    "bioinformatics",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "karyotype",
+    "chromosome",
+    "ideogram",
+    "g-banding",
+    "centromere",
+    "telomere",
+    "linkage-group"
+  ],
+  "description": {
+    "biology": "Canonical vertical **submetacentric chromosome ideogram** centered on `x = 128`: a rounded short **p-arm** (`p-arm`, top) and long **q-arm** (`q-arm`, bottom) meet at a pinched primary **centromere** constriction (`centromere`), subdivided by five independently recolorable **cytogenetic G-bands / heterochromatin stripes** (`p-band-1..2`, `q-band-1..3`) with rounded telomeric caps.",
+    "parts": {
+      "p-arm": "Short chromosome arm (`p`, petite) with rounded telomere cap.",
+      "q-arm": "Long chromosome arm (`q`) with rounded telomere cap.",
+      "centromere": "Primary constriction joining the p- and q-arms (kinetochore attachment locus).",
+      "p-band-1": "Distal dark G-band on the short p-arm.",
+      "p-band-2": "Proximal light G-band on the short p-arm.",
+      "q-band-1": "Proximal light G-band on the long q-arm.",
+      "q-band-2": "Central dark G-band / heterochromatin block on the long q-arm.",
+      "q-band-3": "Subtelomeric light G-band on the long q-arm.",
+      "label-p": "Editable `p` short-arm cytogenetic notation (`14 px`).",
+      "label-q": "Editable `q` long-arm cytogenetic notation (`14 px`)."
+    },
+    "scope": "Single vertical chromosome karyotype / linkage-group ideogram; pairs with `synteny-blocks`, `sv-inversion`, `sv-deletion`, and `nucleosome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cytogenetic-blue",
+      "name": "Mineral Plate Cytogenetic Blue & Crimson Centromere",
+      "rationale": "Encodes euchromatic chromosome arms in pale mineral blue (`#e7edf3`), G-bands in stepped mid/deep mineral blues (`#c0cedd` / `#89a1bd`), and the centromere constriction in mineral red (`#c8867e`).",
+      "fills": {
+        "p-arm": "#e7edf3",
+        "q-arm": "#e7edf3",
+        "p-band-1": "#89a1bd",
+        "q-band-2": "#89a1bd",
+        "p-band-2": "#c0cedd",
+        "q-band-1": "#c0cedd",
+        "q-band-3": "#c0cedd",
+        "centromere": "#c8867e"
+      }
+    },
+    {
+      "id": "mineral-plant-green",
+      "name": "Mineral Plate Botanical Karyotype Sage",
+      "rationale": "Sage-green karyotype variant (`#e8f3eb` / `#c1dcc9` / `#8bbb9a`) with ochre centromere (`#c89c7e`) for distinguishing subgenomes (e.g. A vs B subgenome in polyploid crops).",
+      "fills": {
+        "p-arm": "#e8f3eb",
+        "q-arm": "#e8f3eb",
+        "p-band-1": "#8bbb9a",
+        "q-band-2": "#8bbb9a",
+        "p-band-2": "#c1dcc9",
+        "q-band-1": "#c1dcc9",
+        "q-band-3": "#c1dcc9",
+        "centromere": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "synteny-blocks",
+      "sv-inversion",
+      "sv-deletion",
+      "nucleosome"
+    ]
+  }
+}

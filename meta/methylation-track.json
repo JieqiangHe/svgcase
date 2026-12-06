@@ -1,0 +1,68 @@
+{
+  "id": "methylation-track",
+  "name": "WGBS DNA Methylation & DMR Track",
+  "kind": "complex",
+  "categories": [
+    "genomic-tracks",
+    "epigenetics",
+    "bioinformatics"
+  ],
+  "aliases": [
+    "wgbs",
+    "bs-seq",
+    "bisulfite-seq",
+    "dmr",
+    "5mc-track",
+    "cg-chg-chh",
+    "methylome"
+  ],
+  "description": {
+    "biology": "Canonical whole-genome bisulfite sequencing (**WGBS / BS-seq**) cytosine methylation browser track aligned to the exact `x = 36` / `y = 176` coordinates of `chip-peak-track`: nine single-base lollipop bars display a hypomethylated promoter dip (`hypo-sites`, ~15–25% mC) transitioning sharply into a hypermethylated gene-body or transposon **Differentially Methylated Region** (`hyper-sites`, ~80–95% mC) underscored by a called `DMR` interval bar (`dmr-bar`).",
+    "parts": {
+      "track-axes": "0–100% methylation-fraction y-axis (`x = 36`) and genomic coordinate baseline (`y = 176`).",
+      "hypo-stems": "Short vertical fraction stems across the hypomethylated region.",
+      "hyper-stems": "Tall vertical fraction stems across the hypermethylated DMR.",
+      "hypo-sites": "Four unmethylated / lowly methylated cytosine lollipop heads (`hypo-site-1..4`).",
+      "hyper-sites": "Five highly methylated cytosine lollipop heads (`hyper-site-1..5`).",
+      "dmr-bar": "Differentially Methylated Region interval bar (`y = 192..204`) spanning the hypermethylated cluster.",
+      "label-dmr": "Editable `DMR` notation (`12 px`, editable to `CG`, `CHG`, or `CHH`)."
+    },
+    "scope": "Browser-scale DNA methylation level track; stacks vertically with `chip-peak-track` and pairs with `dna-5mc-site`, `dna-methylation-contexts`, and `transposon-ltr`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-wgbs-crimson",
+      "name": "Mineral Plate Methylome Crimson (5mC)",
+      "rationale": "Encodes hypomethylated cytosines in pale mineral red (`#f5e7e6`) and hypermethylated 5mC sites in deep mineral red (`#c8867e`) with a light-red DMR bar (`#e2bfbb`).",
+      "fills": {
+        "track-axes": "#606b76",
+        "hypo-stems": "#9da3aa",
+        "hypo-sites": "#f5e7e6",
+        "hyper-stems": "#98473e",
+        "hyper-sites": "#c8867e",
+        "dmr-bar": "#e2bfbb"
+      }
+    },
+    {
+      "id": "mineral-cg-blue",
+      "name": "Mineral Plate CG-Context Blue",
+      "rationale": "Standard plant methylome CG-context blue (`#89a1bd` / `#c0cedd` / `#e7edf3`) for multi-track CG (blue) / CHG (teal) / CHH (crimson) panels.",
+      "fills": {
+        "track-axes": "#606b76",
+        "hypo-stems": "#9da3aa",
+        "hypo-sites": "#e7edf3",
+        "hyper-stems": "#4b698b",
+        "hyper-sites": "#89a1bd",
+        "dmr-bar": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-peak-track",
+      "dna-5mc-site",
+      "dna-methylation-contexts",
+      "transposon-ltr"
+    ]
+  }
+}

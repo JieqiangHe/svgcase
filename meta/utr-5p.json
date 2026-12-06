@@ -1,0 +1,65 @@
+{
+  "id": "utr-5p",
+  "name": "5′ Untranslated Region & Start Codon (5′ UTR)",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids",
+    "transcription"
+  ],
+  "aliases": [
+    "5p-utr",
+    "5-prime-utr",
+    "leader-sequence",
+    "start-codon",
+    "atg-junction",
+    "gff3-utr"
+  ],
+  "description": {
+    "biology": "Canonical UCSC / IGV / GFF3 **5′ untranslated region (5′ UTR)** genomic track module aligned to the shared `y = 128` axis: a half-height (`24 px`) non-coding 5′ leader (`utr-5p-box`) meets the full-height (`48 px`) protein-coding exon (`cds-start-exon`) flush at the translation initiation site (`ATG`, `start-codon-badge`).",
+    "parts": {
+      "dna-backbone": "Horizontal genomic coordinate axis locked at `y = 128` (`x = 24..232`) for end-to-end track snapping.",
+      "utr-5p-box": "Half-height (`24 px`) 5′ untranslated leader region upstream of the start codon.",
+      "cds-start-exon": "Full-height (`48 px`) initial coding sequence (CDS) exon aligned flush with `exon` and `cds-arrow`.",
+      "start-codon-stem": "Vertical locator pin anchoring the translation start badge at the UTR–CDS boundary.",
+      "start-codon-badge": "Rounded initiation codon callout badge above the boundary.",
+      "label-atg": "Editable `ATG` start codon notation (`12 px`).",
+      "label-5p": "Editable `5′` strand polarity marker (`12 px`)."
+    },
+    "scope": "Port-locked 5′ UTR gene-model building block (`y = 128`, `48 px` CDS / `24 px` UTR); pairs directly with `promoter`, `exon`, `intron`, `cds-arrow`, `utr-3p`, and `terminator`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-genome-blue",
+      "name": "Mineral Plate Genomic Blue & Start-Green",
+      "rationale": "Follows Mineral Plate genomic-track conventions: light mineral blue (`#c0cedd`) for the non-coding 5′ UTR stepping up to mid mineral blue (`#89a1bd`) for the coding CDS, paired with pale sage (`#e8f3eb`) for the `ATG` translation-start badge.",
+      "fills": {
+        "utr-5p-box": "#c0cedd",
+        "cds-start-exon": "#89a1bd",
+        "start-codon-badge": "#e8f3eb",
+        "start-codon-stem": "#4b8b5e"
+      }
+    },
+    {
+      "id": "mineral-amber-badge",
+      "name": "Mineral Plate Blue Track & Amber Start Badge",
+      "rationale": "Uses mineral yellow (`#f7f2e3`) for the `ATG` start-codon callout badge when green is reserved for upstream promoter TSS arrows.",
+      "fills": {
+        "utr-5p-box": "#c0cedd",
+        "cds-start-exon": "#89a1bd",
+        "start-codon-badge": "#f7f2e3",
+        "start-codon-stem": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "promoter",
+      "exon",
+      "intron",
+      "cds-arrow",
+      "utr-3p",
+      "terminator"
+    ]
+  }
+}

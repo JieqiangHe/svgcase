@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="sv-inversion">
+    <path id="ribbon-left" class="fill ink detail" d="M28 80 H72 V176 H28 Z" />
+    <path id="ribbon-right" class="fill ink detail" d="M184 80 H228 V176 H184 Z" />
+    <path id="ribbon-inv-back" class="fill ink detail" d="M84 80 H116 C116 118 172 138 172 176 H140 C140 138 84 118 84 80 Z" />
+    <path id="ribbon-inv-front" class="fill-accent ink detail" d="M140 80 H172 C172 118 116 138 116 176 H84 C84 138 140 118 140 80 Z" />
+    <line id="ref-backbone" class="ink" fill="none" x1="24" y1="68" x2="232" y2="68" />
+    <line id="alt-backbone" class="ink" fill="none" x1="24" y1="188" x2="232" y2="188" />
+    <rect id="ref-flank-left" class="fill-accent ink" x="28" y="56" width="44" height="24" rx="4" />
+    <path id="ref-inv-segment" class="fill-deep ink" d="M88 56 H156 L172 68 L156 80 H88 A4 4 0 0 1 84 76 V60 A4 4 0 0 1 88 56 Z" />
+    <rect id="ref-flank-right" class="fill-accent ink" x="184" y="56" width="44" height="24" rx="4" />
+    <rect id="alt-flank-left" class="fill-accent ink" x="28" y="176" width="44" height="24" rx="4" />
+    <path id="alt-inv-segment" class="fill-deep ink" d="M168 176 H100 L84 188 L100 200 H168 A4 4 0 0 0 172 196 V180 A4 4 0 0 0 168 176 Z" />
+    <rect id="alt-flank-right" class="fill-accent ink" x="184" y="176" width="44" height="24" rx="4" />
+  </g>
+</svg>

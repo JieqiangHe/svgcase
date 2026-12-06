@@ -1,0 +1,63 @@
+{
+  "id": "single-cell-droplet",
+  "name": "Single-Cell Microfluidic Droplet (scRNA-seq GEM)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "plant-cells",
+    "labware"
+  ],
+  "aliases": [
+    "scrna-seq",
+    "gem-droplet",
+    "10x-genomics",
+    "drop-seq",
+    "protoplast-droplet",
+    "single-cell-barcoding"
+  ],
+  "description": {
+    "biology": "Canonical **microfluidic Gel Bead-in-Emulsion (GEM) droplet** for droplet-based single-cell RNA-seq (10x Genomics / Drop-seq): a surfactant-stabilized oil shell (`oil-shell`) encloses an aqueous reaction droplet (`aqueous-lumen`) co-encapsulating one barcoded hydrogel bead (`gel-bead`, `oligo-barcode-1..3` carrying cell-barcode + UMI + poly(dT) capture oligos) alongside one isolated cell or plant protoplast (`captured-cell`, `cell-nucleus`) releasing mRNA transcripts (`mrna-transcripts`) for reverse transcription.",
+    "parts": {
+      "oil-shell": "Outer partitioning oil-surfactant emulsion shell (`r = 94`).",
+      "aqueous-lumen": "Inner aqueous lysis and reverse-transcription reaction droplet (`r = 82`).",
+      "gel-bead": "Dissolvable barcoded hydrogel bead (`r = 24`).",
+      "gel-bead-core": "Concentric hydrogel matrix core inside the bead.",
+      "oligo-stems": "Three poly(dT) capture oligonucleotide linkers projecting from the bead surface.",
+      "oligo-barcode-1": "Upper cell-barcode / UMI tag segment.",
+      "oligo-barcode-2": "Central cell-barcode / UMI tag segment.",
+      "oligo-barcode-3": "Lower cell-barcode / UMI tag segment.",
+      "captured-cell": "Single encapsulated cell or plant protoplast (`r = 26`).",
+      "cell-nucleus": "Nucleus inside the encapsulated cell.",
+      "mrna-transcripts": "Wavy cellular mRNA strands diffusing toward the barcoded capture oligos."
+    },
+    "scope": "Single-cell droplet encapsulation unit; pairs with `sequencer-ngs`, `mrna`, `heatmap-cluster`, and `volcano-plot-emblem`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gem-protoplast",
+      "name": "Mineral Plate Oil-Emulsion & Plant Protoplast",
+      "rationale": "Follows Mineral Plate biological roles: pale yellow lipid/oil shell (`#f7f2e3`), pure white aqueous interior, teal barcoded hydrogel bead (`#c2dbd8`/`#e8f2f1`), sage-green plant protoplast (`#c1dcc9`) with violet nucleus (`#ccc5d8`), and mineral red mRNA strands (`#98473e`).",
+      "fills": {
+        "oil-shell": "#f7f2e3",
+        "aqueous-lumen": "#ffffff",
+        "gel-bead": "#c2dbd8",
+        "gel-bead-core": "#e8f2f1",
+        "oligo-stems": "#4d8981",
+        "oligo-barcode-1": "#c89c7e",
+        "oligo-barcode-2": "#89a1bd",
+        "oligo-barcode-3": "#9f93b4",
+        "captured-cell": "#c1dcc9",
+        "cell-nucleus": "#ccc5d8",
+        "mrna-transcripts": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-ngs",
+      "mrna",
+      "heatmap-cluster",
+      "volcano-plot-emblem"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#ccc5d8 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#98473e }
+    .c2.ink { stroke:#365c82 }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#51406e }
+  </style>
+  <g id="long-read-alignment">
+    <rect id="repeat-column" class="c1" x="104" y="52" width="48" height="140" />
+    <g id="ref-ticks">
+      <line id="ref-tick-1" class="ink detail s1" fill="none" x1="36" y1="44" x2="36" y2="52" />
+      <line id="ref-tick-2" class="ink detail s1" fill="none" x1="68" y1="44" x2="68" y2="52" />
+      <line id="ref-tick-3" class="ink detail s1" fill="none" x1="100" y1="44" x2="100" y2="52" />
+      <line id="ref-tick-4" class="ink detail s1" fill="none" x1="128" y1="44" x2="128" y2="52" />
+      <line id="ref-tick-5" class="ink detail s1" fill="none" x1="156" y1="44" x2="156" y2="52" />
+      <line id="ref-tick-6" class="ink detail s1" fill="none" x1="188" y1="44" x2="188" y2="52" />
+      <line id="ref-tick-7" class="ink detail s1" fill="none" x1="220" y1="44" x2="220" y2="52" />
+    </g>
+    <rect id="reference-genome" class="c2 ink" x="24" y="52" width="208" height="16" rx="4" />
+    <rect id="ref-repeat-region" class="c3 ink" x="104" y="52" width="48" height="16" />
+    <polygon id="long-read-1" class="c4 ink" points="24,84 210,84 220,92 210,100 24,100" />
+    <polygon id="long-read-2" class="c5 ink" points="232,112 46,112 36,120 46,128 232,128" />
+    <polygon id="long-read-3" class="c4 ink" points="28,140 218,140 228,148 218,156 28,156" />
+    <polygon id="long-read-4" class="c5 ink" points="216,168 34,168 24,176 34,184 216,184" />
+    <g id="indel-ticks">
+      <line id="indel-tick-1" class="ink detail s2" fill="none" x1="76" y1="86" x2="76" y2="98" />
+      <line id="indel-tick-2" class="ink detail s2" fill="none" x1="176" y1="114" x2="176" y2="126" />
+      <line id="indel-tick-3" class="ink detail s2" fill="none" x1="128" y1="142" x2="128" y2="154" />
+      <line id="indel-tick-4" class="ink detail s2" fill="none" x1="90" y1="170" x2="90" y2="182" />
+    </g>
+    <text id="label-5p" class="solid" x="30" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="226" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#e8f3eb }
+    .s1 { stroke:#4b8b5e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#37804b }
+  </style>
+  <g id="utr-5p">
+    <line id="dna-backbone" class="ink" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <line id="start-codon-stem" class="ink s1" fill="none" x1="140" y1="104" x2="140" y2="76" />
+    <path id="utr-5p-box" class="c1 ink" d="M44 116 H140 V140 H44 A4 4 0 0 1 40 136 V120 A4 4 0 0 1 44 116 Z" />
+    <path id="cds-start-exon" class="c2 ink" d="M140 104 H212 A4 4 0 0 1 216 108 V148 A4 4 0 0 1 212 152 H140 Z" />
+    <rect id="start-codon-badge" class="c3 ink" x="120" y="54" width="40" height="22" rx="4" />
+    <text id="label-atg" class="solid" x="140" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ATG</text>
+    <text id="label-5p" class="solid" x="30" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+  </g>
+</svg>

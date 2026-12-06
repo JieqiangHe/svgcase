@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="network-hub">
+    <g id="module-edges">
+      <line id="mod-edge-1" class="ink detail" fill="none" x1="64" y1="72" x2="144" y2="48" />
+      <line id="mod-edge-2" class="ink detail" fill="none" x1="64" y1="72" x2="48" y2="148" />
+      <line id="mod-edge-3" class="ink detail" fill="none" x1="206" y1="98" x2="188" y2="192" />
+      <line id="mod-edge-4" class="ink detail" fill="none" x1="188" y1="192" x2="98" y2="208" />
+    </g>
+    <g id="hub-edges">
+      <line id="hub-edge-1" class="ink" fill="none" x1="128" y1="128" x2="64" y2="72" />
+      <line id="hub-edge-2" class="ink" fill="none" x1="128" y1="128" x2="144" y2="48" />
+      <line id="hub-edge-3" class="ink" fill="none" x1="128" y1="128" x2="48" y2="148" />
+      <line id="hub-edge-4" class="ink" fill="none" x1="128" y1="128" x2="206" y2="98" />
+      <line id="hub-edge-5" class="ink" fill="none" x1="128" y1="128" x2="188" y2="192" />
+      <line id="hub-edge-6" class="ink" fill="none" x1="128" y1="128" x2="98" y2="208" />
+    </g>
+    <circle id="hub-node" class="fill-deep ink" cx="128" cy="128" r="22" />
+    <g id="module-a-nodes">
+      <circle id="node-1" class="fill-accent ink" cx="64" cy="72" r="14" />
+      <circle id="node-2" class="fill-accent ink" cx="144" cy="48" r="13" />
+      <circle id="node-3" class="fill ink" cx="48" cy="148" r="13" />
+    </g>
+    <g id="module-b-nodes">
+      <circle id="node-4" class="fill-accent ink" cx="206" cy="98" r="14" />
+      <circle id="node-5" class="fill-accent ink" cx="188" cy="192" r="15" />
+      <circle id="node-6" class="fill ink" cx="98" cy="208" r="12" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "id": "utr-3p",
+  "name": "3′ Untranslated Region & Stop Codon (3′ UTR)",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "nucleic-acids",
+    "transcription"
+  ],
+  "aliases": [
+    "3p-utr",
+    "3-prime-utr",
+    "trailer-sequence",
+    "stop-codon",
+    "polyadenylation-site",
+    "gff3-utr"
+  ],
+  "description": {
+    "biology": "Canonical UCSC / IGV / GFF3 **3′ untranslated region (3′ UTR)** genomic track module aligned to the shared `y = 128` axis: the terminal full-height (`48 px`) CDS exon (`cds-end-exon`) stops at a translation termination codon (`TAA`, `stop-codon-badge`) and steps down flush to a half-height (`24 px`) 3′ UTR (`utr-3p-box`) carrying a downstream polyadenylation cleavage signal (`pA`).",
+    "parts": {
+      "dna-backbone": "Horizontal genomic coordinate axis locked at `y = 128` (`x = 24..232`).",
+      "cds-end-exon": "Full-height (`48 px`) terminal coding sequence exon upstream of the stop codon.",
+      "utr-3p-box": "Half-height (`24 px`) 3′ untranslated trailer sequence downstream of the stop codon.",
+      "stop-codon-stem": "Vertical locator pin marking the CDS–3′ UTR stop junction.",
+      "stop-codon-badge": "Rounded stop-codon callout badge (`TAA`, editable to `TAG` or `TGA`).",
+      "polya-stem": "Vertical tick linking the 3′ polyadenylation cleavage site to its callout.",
+      "polya-badge": "Rounded poly(A) cleavage / polyadenylation signal badge.",
+      "label-stop": "Editable `TAA` termination codon notation (`12 px`).",
+      "label-polya": "Editable `pA` polyadenylation signal notation (`12 px`).",
+      "label-3p": "Editable `3′` strand polarity marker (`12 px`)."
+    },
+    "scope": "Port-locked 3′ UTR gene-model building block (`y = 128`, `48 px` CDS / `24 px` UTR); mirror companion to `utr-5p`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-genome-blue-stop",
+      "name": "Mineral Plate Genomic Blue & Crimson Stop",
+      "rationale": "Matches `utr-5p` blue coding/non-coding hierarchy (`#89a1bd` CDS, `#c0cedd` UTR) with pale mineral red (`#f5e7e6`) for the `TAA` stop badge and mineral yellow (`#f7f2e3`) for the `pA` polyadenylation signal.",
+      "fills": {
+        "cds-end-exon": "#89a1bd",
+        "utr-3p-box": "#c0cedd",
+        "stop-codon-badge": "#f5e7e6",
+        "stop-codon-stem": "#98473e",
+        "polya-badge": "#f7f2e3",
+        "polya-stem": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "utr-5p",
+      "exon",
+      "intron",
+      "cds-arrow",
+      "terminator",
+      "mrna"
+    ]
+  }
+}

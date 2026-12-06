@@ -1,0 +1,54 @@
+{
+  "id": "network-hub",
+  "name": "Gene Regulatory / PPI Hub Network",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "transcription",
+    "proteins"
+  ],
+  "aliases": [
+    "grn",
+    "ppi-network",
+    "wgcna",
+    "co-expression-network",
+    "hub-gene",
+    "interactome",
+    "cytoscape"
+  ],
+  "description": {
+    "biology": "Canonical **gene regulatory (GRN), WGCNA co-expression, or protein–protein interaction (PPI) hub network**: a prominent central hub regulator (`hub-node`, `r = 22`) connects via primary `2 px` edges (`hub-edges`) to six organically placed peripheral targets partitioned into two functional modules (`module-a-nodes`, `module-b-nodes`) linked internally by `1 px` co-module edges (`module-edges`).",
+    "parts": {
+      "hub-node": "Central high-degree hub gene or master transcription factor node (`r = 22`).",
+      "hub-edges": "Six primary `2 px` interaction edges radiating from the central hub.",
+      "module-edges": "Four secondary `1 px` intra-module co-expression / interaction edges.",
+      "module-a-nodes": "Upper-left functional target module (`node-1`, `node-2`, `node-3`).",
+      "module-b-nodes": "Lower-right functional target module (`node-4`, `node-5`, `node-6`)."
+    },
+    "scope": "Compact scale-free biological interaction module; pairs with `transcription-factor`, `heatmap-cluster`, `volcano-plot-emblem`, and `phylogenetic-tree`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hub-ochre-modules",
+      "name": "Mineral Plate Ochre Hub & Teal/Blue Modules",
+      "rationale": "Highlights the central hub regulator in warm mineral ochre (`#c89c7e`), contrasting against two distinct downstream gene modules in mineral teal (`#c2dbd8`) and mineral blue (`#c0cedd`).",
+      "fills": {
+        "hub-edges": "#606b76",
+        "module-edges": "#9da3aa",
+        "hub-node": "#c89c7e",
+        "module-a-nodes": "#c2dbd8",
+        "node-3": "#e8f2f1",
+        "module-b-nodes": "#c0cedd",
+        "node-6": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transcription-factor",
+      "heatmap-cluster",
+      "volcano-plot-emblem",
+      "phylogenetic-tree"
+    ]
+  }
+}

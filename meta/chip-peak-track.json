@@ -1,0 +1,68 @@
+{
+  "id": "chip-peak-track",
+  "name": "ChIP-seq / ATAC-seq Signal Peak Track",
+  "kind": "complex",
+  "categories": [
+    "genomic-tracks",
+    "epigenetics",
+    "bioinformatics",
+    "chromatin"
+  ],
+  "aliases": [
+    "chip-seq",
+    "atac-seq",
+    "cut-and-tag",
+    "bigwig-track",
+    "macs2-peak",
+    "coverage-track",
+    "chromatin-accessibility"
+  ],
+  "description": {
+    "biology": "Canonical IGV / UCSC **ChIP-seq, ATAC-seq, or CUT&Tag signal coverage track** (`x = 36..228`, baseline `y = 176`): a y-axis read-depth scale and significance cutoff line (`signal-threshold`) frame two smooth enrichment peaks (`peak-primary`, `peak-secondary`) paired directly above their called peak interval bars (`called-peak-bar-1`, `called-peak-bar-2`, `y = 192..204`). Shares exact axis coordinates with `methylation-track` for vertical multi-omic track stacking.",
+    "parts": {
+      "track-axes": "Left signal-depth y-axis (`x = 36`) with scale ticks and horizontal genomic baseline (`y = 176`).",
+      "signal-threshold": "Horizontal enrichment / FDR cutoff threshold line (`y = 140`).",
+      "peak-primary": "Major narrow enrichment signal peak (e.g. TF binding site, H3K4me3, or accessible promoter).",
+      "peak-secondary": "Lower adjacent enrichment signal peak (e.g. distal enhancer or secondary binding motif).",
+      "called-peak-bar-1": "Primary peak-caller interval bar (MACS2 narrowPeak) aligned beneath the major peak.",
+      "called-peak-bar-2": "Secondary peak-caller interval bar aligned beneath the minor peak."
+    },
+    "scope": "Browser coverage wiggle + called-peak track; shares `x = 36` / `y = 176` coordinates with `methylation-track` and pairs with `promoter`, `enhancer`, and `chromatin-open-nfr`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-atac-teal",
+      "name": "Mineral Plate Epigenomic Teal Peaks",
+      "rationale": "Renders chromatin-accessibility / TF ChIP-seq signal in mineral teal (`#c2dbd8` primary peak, `#e8f2f1` secondary peak, `#8db9b3` called-peak interval bar) with muted slate threshold.",
+      "fills": {
+        "peak-primary": "#c2dbd8",
+        "peak-secondary": "#e8f2f1",
+        "called-peak-bar-1": "#8db9b3",
+        "called-peak-bar-2": "#c2dbd8",
+        "signal-threshold": "#9da3aa",
+        "track-axes": "#606b76"
+      }
+    },
+    {
+      "id": "mineral-h3k27me3-violet",
+      "name": "Mineral Plate H3K27me3 Repressive Violet",
+      "rationale": "Alternative mineral violet ramp (`#ccc5d8` / `#ece9f1` / `#9f93b4`) for repressive histone modification ChIP-seq tracks (e.g. H3K27me3 / H3K9me2).",
+      "fills": {
+        "peak-primary": "#ccc5d8",
+        "peak-secondary": "#ece9f1",
+        "called-peak-bar-1": "#9f93b4",
+        "called-peak-bar-2": "#ccc5d8",
+        "signal-threshold": "#9da3aa",
+        "track-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "methylation-track",
+      "promoter",
+      "enhancer",
+      "chromatin-open-nfr"
+    ]
+  }
+}

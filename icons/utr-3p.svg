@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="utr-3p">
+    <line id="dna-backbone" class="ink" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <line id="stop-codon-stem" class="ink" fill="none" x1="116" y1="104" x2="116" y2="76" />
+    <line id="polya-stem" class="ink" fill="none" x1="196" y1="140" x2="196" y2="156" />
+    <path id="cds-end-exon" class="fill-deep ink" d="M44 104 H116 V152 H44 A4 4 0 0 1 40 148 V108 A4 4 0 0 1 44 104 Z" />
+    <path id="utr-3p-box" class="fill-accent ink" d="M116 116 H212 A4 4 0 0 1 216 120 V136 A4 4 0 0 1 212 140 H116 Z" />
+    <rect id="stop-codon-badge" class="fill ink" x="96" y="54" width="40" height="22" rx="4" />
+    <rect id="polya-badge" class="fill ink" x="180" y="156" width="32" height="22" rx="4" />
+    <text id="label-stop" class="solid" x="116" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TAA</text>
+    <text id="label-polya" class="solid" x="196" y="171" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pA</text>
+    <text id="label-3p" class="solid" x="226" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

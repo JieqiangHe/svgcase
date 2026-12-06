@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="transposon-ltr">
+    <line id="dna-backbone" class="ink" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <rect id="tsd-left" class="fill ink" x="28" y="120" width="8" height="16" rx="2" />
+    <path id="ltr-5p" class="fill-deep ink" d="M44 104 H72 L84 128 L72 152 H44 A4 4 0 0 1 40 148 V108 A4 4 0 0 1 44 104 Z" />
+    <path id="gag-domain" class="fill ink" d="M92 112 H124 V144 H92 A4 4 0 0 1 88 140 V116 A4 4 0 0 1 92 112 Z" />
+    <path id="pol-domain" class="fill-accent ink" d="M124 112 H164 A4 4 0 0 1 168 116 V140 A4 4 0 0 1 164 144 H124 Z" />
+    <path id="ltr-3p" class="fill-deep ink" d="M176 104 H204 L216 128 L204 152 H176 A4 4 0 0 1 172 148 V108 A4 4 0 0 1 176 104 Z" />
+    <rect id="tsd-right" class="fill ink" x="220" y="120" width="8" height="16" rx="2" />
+    <text id="label-ltr-5p" class="solid" x="62" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′ LTR</text>
+    <text id="label-gag" class="solid" x="106" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">gag</text>
+    <text id="label-pol" class="solid" x="146" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pol</text>
+    <text id="label-ltr-3p" class="solid" x="194" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′ LTR</text>
+  </g>
+</svg>

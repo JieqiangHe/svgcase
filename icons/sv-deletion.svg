@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="sv-deletion">
+    <path id="ribbon-left" class="fill ink detail" d="M28 80 H84 C84 118 128 138 128 176 H72 C72 138 28 118 28 80 Z" />
+    <path id="ribbon-right" class="fill ink detail" d="M172 80 H228 C228 118 184 138 184 176 H128 C128 138 172 118 172 80 Z" />
+    <path id="deletion-bracket" class="ink detail" fill="none" d="M92 48 V40 H164 V48" />
+    <line id="ref-backbone" class="ink" fill="none" x1="24" y1="68" x2="232" y2="68" />
+    <line id="alt-backbone" class="ink" fill="none" x1="52" y1="188" x2="204" y2="188" />
+    <rect id="ref-flank-left" class="fill-accent ink" x="28" y="56" width="56" height="24" rx="4" />
+    <rect id="deleted-segment" class="fill-deep ink" x="92" y="56" width="72" height="24" rx="4" />
+    <rect id="ref-flank-right" class="fill-accent ink" x="172" y="56" width="56" height="24" rx="4" />
+    <path id="alt-flank-left" class="fill-accent ink" d="M76 176 H128 V200 H76 A4 4 0 0 1 72 196 V180 A4 4 0 0 1 76 176 Z" />
+    <path id="alt-flank-right" class="fill-accent ink" d="M128 176 H180 A4 4 0 0 1 184 180 V196 A4 4 0 0 1 180 200 H128 Z" />
+    <line id="breakpoint-scar" class="ink" fill="none" x1="128" y1="168" x2="128" y2="208" />
+    <text id="label-del" class="solid" x="128" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DEL</text>
+  </g>
+</svg>

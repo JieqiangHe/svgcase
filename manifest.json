@@ -4808,5 +4808,295 @@
       "gradient-pcr",
       "amplification-cycler"
     ]
+  },
+  {
+    "id": "chip-peak-track",
+    "name": "ChIP-seq / ATAC-seq Signal Peak Track",
+    "kind": "complex",
+    "categories": [
+      "genomic-tracks",
+      "epigenetics",
+      "bioinformatics",
+      "chromatin"
+    ],
+    "aliases": [
+      "chip-seq",
+      "atac-seq",
+      "cut-and-tag",
+      "bigwig-track",
+      "macs2-peak",
+      "coverage-track",
+      "chromatin-accessibility"
+    ]
+  },
+  {
+    "id": "chromosome-ideogram",
+    "name": "Metaphase Chromosome Ideogram (p/q Arms & G-Bands)",
+    "kind": "base",
+    "categories": [
+      "chromatin",
+      "bioinformatics",
+      "genomic-tracks"
+    ],
+    "aliases": [
+      "karyotype",
+      "chromosome",
+      "ideogram",
+      "g-banding",
+      "centromere",
+      "telomere",
+      "linkage-group"
+    ]
+  },
+  {
+    "id": "heatmap-cluster",
+    "name": "Clustered Expression Heatmap (DEG Matrix)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics"
+    ],
+    "aliases": [
+      "heatmap",
+      "rna-seq-heatmap",
+      "expression-matrix",
+      "hierarchical-clustering",
+      "z-score-heatmap",
+      "deg-heatmap"
+    ]
+  },
+  {
+    "id": "long-read-alignment",
+    "name": "Long-Read Alignment Pileup (PacBio HiFi / ONT)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "nucleic-acids",
+      "genomic-tracks"
+    ],
+    "aliases": [
+      "pacbio-hifi",
+      "ont-reads",
+      "nanopore-reads",
+      "t2t-assembly",
+      "long-reads",
+      "third-generation-sequencing"
+    ]
+  },
+  {
+    "id": "methylation-track",
+    "name": "WGBS DNA Methylation & DMR Track",
+    "kind": "complex",
+    "categories": [
+      "genomic-tracks",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "wgbs",
+      "bs-seq",
+      "bisulfite-seq",
+      "dmr",
+      "5mc-track",
+      "cg-chg-chh",
+      "methylome"
+    ]
+  },
+  {
+    "id": "network-hub",
+    "name": "Gene Regulatory / PPI Hub Network",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "transcription",
+      "proteins"
+    ],
+    "aliases": [
+      "grn",
+      "ppi-network",
+      "wgcna",
+      "co-expression-network",
+      "hub-gene",
+      "interactome",
+      "cytoscape"
+    ]
+  },
+  {
+    "id": "phylogenetic-tree",
+    "name": "Rooted Phylogenetic Tree (Phylogram)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics"
+    ],
+    "aliases": [
+      "phylogram",
+      "cladogram",
+      "evolutionary-tree",
+      "gene-family-tree",
+      "iq-tree",
+      "ortholog-tree",
+      "dendrogram"
+    ]
+  },
+  {
+    "id": "single-cell-droplet",
+    "name": "Single-Cell Microfluidic Droplet (scRNA-seq GEM)",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "plant-cells",
+      "labware"
+    ],
+    "aliases": [
+      "scrna-seq",
+      "gem-droplet",
+      "10x-genomics",
+      "drop-seq",
+      "protoplast-droplet",
+      "single-cell-barcoding"
+    ]
+  },
+  {
+    "id": "snp-marker",
+    "name": "SNP / Single-Nucleotide Variant Marker",
+    "kind": "base",
+    "categories": [
+      "genomic-tracks",
+      "bioinformatics",
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "snv",
+      "snp",
+      "point-mutation",
+      "gwas-locus",
+      "qtl-marker",
+      "allele-substitution"
+    ]
+  },
+  {
+    "id": "sv-deletion",
+    "name": "Structural Variant: Genomic Deletion (SV / PAV)",
+    "kind": "complex",
+    "categories": [
+      "genomic-tracks",
+      "bioinformatics",
+      "chromatin"
+    ],
+    "aliases": [
+      "deletion",
+      "pav",
+      "presence-absence-variation",
+      "structural-variant",
+      "indel-deletion",
+      "cnv-loss"
+    ]
+  },
+  {
+    "id": "sv-inversion",
+    "name": "Structural Variant: Chromosomal Inversion (SV)",
+    "kind": "complex",
+    "categories": [
+      "genomic-tracks",
+      "bioinformatics",
+      "chromatin"
+    ],
+    "aliases": [
+      "inversion",
+      "chromosomal-inversion",
+      "structural-variant",
+      "balanced-inversion",
+      "syri-inversion"
+    ]
+  },
+  {
+    "id": "synteny-blocks",
+    "name": "Macro-Synteny & Collinearity Ribbons",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics",
+      "genomic-tracks",
+      "chromatin"
+    ],
+    "aliases": [
+      "collinearity",
+      "mcscanx",
+      "jcvi-synteny",
+      "comparative-genomics",
+      "synteny-ribbon",
+      "genome-alignment"
+    ]
+  },
+  {
+    "id": "transposon-ltr",
+    "name": "LTR Retrotransposon (Gypsy / Copia Element)",
+    "kind": "complex",
+    "categories": [
+      "genomic-tracks",
+      "chromatin",
+      "epigenetics",
+      "bioinformatics"
+    ],
+    "aliases": [
+      "ltr-rt",
+      "retrotransposon",
+      "gypsy",
+      "copia",
+      "transposable-element",
+      "te-element",
+      "tsd"
+    ]
+  },
+  {
+    "id": "utr-3p",
+    "name": "3′ Untranslated Region & Stop Codon (3′ UTR)",
+    "kind": "base",
+    "categories": [
+      "genomic-tracks",
+      "nucleic-acids",
+      "transcription"
+    ],
+    "aliases": [
+      "3p-utr",
+      "3-prime-utr",
+      "trailer-sequence",
+      "stop-codon",
+      "polyadenylation-site",
+      "gff3-utr"
+    ]
+  },
+  {
+    "id": "utr-5p",
+    "name": "5′ Untranslated Region & Start Codon (5′ UTR)",
+    "kind": "base",
+    "categories": [
+      "genomic-tracks",
+      "nucleic-acids",
+      "transcription"
+    ],
+    "aliases": [
+      "5p-utr",
+      "5-prime-utr",
+      "leader-sequence",
+      "start-codon",
+      "atg-junction",
+      "gff3-utr"
+    ]
+  },
+  {
+    "id": "volcano-plot-emblem",
+    "name": "Differential Expression Volcano Plot Emblem",
+    "kind": "complex",
+    "categories": [
+      "bioinformatics"
+    ],
+    "aliases": [
+      "volcano-plot",
+      "deg",
+      "differential-expression",
+      "deseq2",
+      "fold-change",
+      "rna-seq-volcano",
+      "metabolomics-volcano"
+    ]
   }
 ]

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="chip-peak-track">
+    <line id="signal-threshold" class="ink detail" fill="none" x1="36" y1="140" x2="228" y2="140" />
+    <path id="peak-secondary" class="fill ink" d="M148 176 C162 176 170 112 184 112 C198 112 206 176 220 176 Z" />
+    <path id="peak-primary" class="fill-accent ink" d="M48 176 C68 176 78 56 98 56 C118 56 128 176 148 176 Z" />
+    <g id="track-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="56" x2="36" y2="176" />
+      <line id="y-tick-top" class="ink detail" fill="none" x1="30" y1="56" x2="36" y2="56" />
+      <line id="y-tick-mid" class="ink detail" fill="none" x1="30" y1="116" x2="36" y2="116" />
+      <line id="x-baseline" class="ink" fill="none" x1="30" y1="176" x2="228" y2="176" />
+    </g>
+    <rect id="called-peak-bar-1" class="fill-deep ink" x="68" y="192" width="60" height="12" rx="4" />
+    <rect id="called-peak-bar-2" class="fill-accent ink" x="166" y="192" width="36" height="12" rx="4" />
+  </g>
+</svg>

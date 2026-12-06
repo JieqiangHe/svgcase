@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="heatmap-cluster">
+    <g id="col-dendrogram">
+      <path id="col-tree-1" class="ink" fill="none" d="M98 74 V54 H134 V74" />
+      <path id="col-tree-2" class="ink" fill="none" d="M170 74 V58 H206 V74" />
+      <path id="col-tree-root" class="ink" fill="none" d="M116 54 V36 H188 V58" />
+    </g>
+    <g id="row-dendrogram">
+      <path id="row-tree-1" class="ink" fill="none" d="M74 98 H54 V134 H74" />
+      <path id="row-tree-2" class="ink" fill="none" d="M74 170 H58 V206 H74" />
+      <path id="row-tree-root" class="ink" fill="none" d="M54 116 H36 V188 H58" />
+    </g>
+    <g id="tier-high">
+      <rect id="cell-1-1" class="fill-deep ink detail" x="82" y="82" width="32" height="32" rx="4" />
+      <rect id="cell-2-2" class="fill-deep ink detail" x="118" y="118" width="32" height="32" rx="4" />
+      <rect id="cell-3-3" class="fill-deep ink detail" x="154" y="154" width="32" height="32" rx="4" />
+      <rect id="cell-4-4" class="fill-deep ink detail" x="190" y="190" width="32" height="32" rx="4" />
+    </g>
+    <g id="tier-mid-high">
+      <rect id="cell-1-2" class="fill-accent ink detail" x="118" y="82" width="32" height="32" rx="4" />
+      <rect id="cell-2-1" class="fill-accent ink detail" x="82" y="118" width="32" height="32" rx="4" />
+      <rect id="cell-3-4" class="fill-accent ink detail" x="190" y="154" width="32" height="32" rx="4" />
+      <rect id="cell-4-3" class="fill-accent ink detail" x="154" y="190" width="32" height="32" rx="4" />
+    </g>
+    <g id="tier-mid-low">
+      <rect id="cell-1-4" class="fill ink detail" x="190" y="82" width="32" height="32" rx="4" />
+      <rect id="cell-2-3" class="fill ink detail" x="154" y="118" width="32" height="32" rx="4" />
+      <rect id="cell-3-2" class="fill ink detail" x="118" y="154" width="32" height="32" rx="4" />
+      <rect id="cell-4-1" class="fill ink detail" x="82" y="190" width="32" height="32" rx="4" />
+    </g>
+    <g id="tier-low">
+      <rect id="cell-1-3" class="fill ink detail" x="154" y="82" width="32" height="32" rx="4" />
+      <rect id="cell-2-4" class="fill ink detail" x="190" y="118" width="32" height="32" rx="4" />
+      <rect id="cell-3-1" class="fill ink detail" x="82" y="154" width="32" height="32" rx="4" />
+      <rect id="cell-4-2" class="fill ink detail" x="118" y="190" width="32" height="32" rx="4" />
+    </g>
+  </g>
+</svg>

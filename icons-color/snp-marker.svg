@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c8867e }
+    .c3 { fill:#e2bfbb }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#98473e }
+    .s3 { stroke:#606b76 }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#662a23 }
+    .c3.ink { stroke:#81352c }
+  </style>
+  <g id="snp-marker">
+    <g id="coord-ticks">
+      <line id="tick-1" class="ink detail s1" fill="none" x1="36" y1="136" x2="36" y2="144" />
+      <line id="tick-2" class="ink detail s1" fill="none" x1="68" y1="136" x2="68" y2="144" />
+      <line id="tick-3" class="ink detail s1" fill="none" x1="100" y1="136" x2="100" y2="144" />
+      <line id="tick-4" class="ink detail s1" fill="none" x1="156" y1="136" x2="156" y2="144" />
+      <line id="tick-5" class="ink detail s1" fill="none" x1="188" y1="136" x2="188" y2="144" />
+      <line id="tick-6" class="ink detail s1" fill="none" x1="220" y1="136" x2="220" y2="144" />
+    </g>
+    <line id="marker-stem" class="ink s2" fill="none" x1="128" y1="116" x2="128" y2="92" />
+    <rect id="ref-track" class="c1 ink" x="24" y="120" width="208" height="16" rx="4" />
+    <rect id="variant-locus" class="c2 ink" x="122" y="116" width="12" height="24" rx="2" />
+    <rect id="snp-badge" class="c3 ink" x="96" y="56" width="64" height="36" rx="10" />
+    <rect id="ref-allele" class="c1 ink" x="88" y="160" width="28" height="24" rx="4" />
+    <path id="allele-arrow" class="ink detail s3" fill="none" d="M120 172 H136 M132 168 L136 172 L132 176" />
+    <rect id="alt-allele" class="c3 ink" x="140" y="160" width="28" height="24" rx="4" />
+    <text id="label-snp" class="solid" x="128" y="79" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">SNP</text>
+    <text id="label-ref" class="solid" x="102" y="176" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A</text>
+    <text id="label-alt" class="solid" x="154" y="176" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">G</text>
+  </g>
+</svg>

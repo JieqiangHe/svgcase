@@ -1,0 +1,64 @@
+{
+  "id": "heatmap-cluster",
+  "name": "Clustered Expression Heatmap (DEG Matrix)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics"
+  ],
+  "aliases": [
+    "heatmap",
+    "rna-seq-heatmap",
+    "expression-matrix",
+    "hierarchical-clustering",
+    "z-score-heatmap",
+    "deg-heatmap"
+  ],
+  "description": {
+    "biology": "Canonical **hierarchically clustered expression heatmap** schematic (`4 × 4` z-score gene-by-sample matrix): top sample clustering (`col-dendrogram`) and left gene clustering (`row-dendrogram`) frame two co-expressed diagonal gene modules partitioned into four independently recolorable expression tiers (`tier-high`, `tier-mid-high`, `tier-mid-low`, `tier-low`), with every individual matrix tile (`cell-1-1..4-4`) also selectable.",
+    "parts": {
+      "col-dendrogram": "Top hierarchical clustering dendrogram grouping the four sample columns into two replicates/conditions.",
+      "row-dendrogram": "Left hierarchical clustering dendrogram grouping the four gene rows into two co-expression modules.",
+      "tier-high": "Strongly up-regulated expression tiles (`cell-1-1`, `cell-2-2`, `cell-3-3`, `cell-4-4`).",
+      "tier-mid-high": "Moderately up-regulated expression tiles (`cell-1-2`, `cell-2-1`, `cell-3-4`, `cell-4-3`).",
+      "tier-mid-low": "Baseline / slightly low expression tiles (`cell-1-4`, `cell-2-3`, `cell-3-2`, `cell-4-1`).",
+      "tier-low": "Strongly down-regulated expression tiles (`cell-1-3`, `cell-2-4`, `cell-3-1`, `cell-4-2`)."
+    },
+    "scope": "Compact omics differential-expression heatmap emblem; pairs with `volcano-plot-emblem`, `network-hub`, `single-cell-droplet`, and `phylogenetic-tree`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-diverging-red-blue",
+      "name": "Mineral Plate Diverging Blue–Red Z-Score",
+      "rationale": "Publication-standard colorblind-friendly diverging scale in Mineral Plate tokens: mineral blue (`#89a1bd` low, `#e7edf3` mid-low) to warm mineral ochre/red (`#e3caba` mid-high, `#c8867e` high).",
+      "fills": {
+        "col-dendrogram": "#606b76",
+        "row-dendrogram": "#606b76",
+        "tier-high": "#c8867e",
+        "tier-mid-high": "#e3caba",
+        "tier-mid-low": "#e7edf3",
+        "tier-low": "#89a1bd"
+      }
+    },
+    {
+      "id": "mineral-sequential-teal",
+      "name": "Mineral Plate Sequential Teal Abundance",
+      "rationale": "Single-hue sequential teal ramp (`#e8f2f1` → `#c2dbd8` → `#8db9b3` → `#4d8981`) for non-negative TPM/FPKM or metabolomics abundance matrices.",
+      "fills": {
+        "col-dendrogram": "#606b76",
+        "row-dendrogram": "#606b76",
+        "tier-high": "#4d8981",
+        "tier-mid-high": "#8db9b3",
+        "tier-mid-low": "#c2dbd8",
+        "tier-low": "#e8f2f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "volcano-plot-emblem",
+      "network-hub",
+      "single-cell-droplet",
+      "phylogenetic-tree"
+    ]
+  }
+}

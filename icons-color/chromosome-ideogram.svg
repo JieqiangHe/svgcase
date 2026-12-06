@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#c8867e }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#662a23 }
+  </style>
+  <g id="chromosome-ideogram">
+    <path id="p-arm" class="c1 ink" d="M102 50 A26 26 0 0 1 154 50 V88 C154 96 146 101 142 102 H114 C110 101 102 96 102 88 Z" />
+    <path id="q-arm" class="c1 ink" d="M114 118 H142 C146 119 154 124 154 132 V206 A26 26 0 0 1 102 206 V132 C102 124 110 119 114 118 Z" />
+    <rect id="p-band-1" class="c2 ink detail" x="103" y="50" width="50" height="16" />
+    <rect id="p-band-2" class="c3 ink detail" x="103" y="72" width="50" height="12" />
+    <rect id="q-band-1" class="c3 ink detail" x="103" y="136" width="50" height="16" />
+    <rect id="q-band-2" class="c2 ink detail" x="103" y="162" width="50" height="20" />
+    <rect id="q-band-3" class="c3 ink detail" x="103" y="190" width="50" height="12" />
+    <path id="centromere" class="c4 ink" d="M114 102 H142 C138 107 138 113 142 118 H114 C118 113 118 107 114 102 Z" />
+    <text id="label-p" class="solid" x="82" y="68" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">p</text>
+    <text id="label-q" class="solid" x="82" y="178" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">q</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "sv-deletion",
+  "name": "Structural Variant: Genomic Deletion (SV / PAV)",
+  "kind": "complex",
+  "categories": [
+    "genomic-tracks",
+    "bioinformatics",
+    "chromatin"
+  ],
+  "aliases": [
+    "deletion",
+    "pav",
+    "presence-absence-variation",
+    "structural-variant",
+    "indel-deletion",
+    "cnv-loss"
+  ],
+  "description": {
+    "biology": "Canonical pairwise comparison of a **genomic deletion / presence–absence variation (PAV)**: on the upper reference haplotype (`y = 68`), an excised central locus (`deleted-segment`, bracketed `DEL`) sits between conserved flanks (`ref-flank-left`, `ref-flank-right`); smooth converging ribbons (`ribbon-left`, `ribbon-right`) join the flanking blocks directly at a single fused breakpoint junction (`breakpoint-scar`) on the shorter alternate haplotype (`y = 188`).",
+    "parts": {
+      "ref-backbone": "Upper reference haplotype axis (`y = 68`).",
+      "alt-backbone": "Lower shortened deletion-allele axis (`y = 188`).",
+      "ref-flank-left": "Upstream conserved flanking block on the reference haplotype.",
+      "deleted-segment": "Excised central sequence present in reference and absent in the deletion allele.",
+      "ref-flank-right": "Downstream conserved flanking block on the reference haplotype.",
+      "deletion-bracket": "Span bracket demarcating the excised genomic interval.",
+      "ribbon-left": "Converging synteny ribbon linking the upstream flanking blocks.",
+      "ribbon-right": "Converging synteny ribbon linking the downstream flanking blocks.",
+      "alt-flank-left": "Upstream flanking block fused directly to the downstream flank at `x = 128`.",
+      "alt-flank-right": "Downstream flanking block fused directly to the upstream flank at `x = 128`.",
+      "breakpoint-scar": "Vertical breakpoint junction line marking the deletion fusion seam.",
+      "label-del": "Editable `DEL` deletion notation (`12 px`, editable to `PAV`)."
+    },
+    "scope": "Pairwise structural-variant deletion / PAV schematic; companion to `sv-inversion`, `snp-marker`, and `long-read-alignment`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-deletion-crimson",
+      "name": "Mineral Plate Collinear Blue & Excised Crimson",
+      "rationale": "Encodes conserved flanks in mineral blue (`#c0cedd` / `#e7edf3`) and the deleted segment, span bracket, and fused breakpoint scar in mineral red (`#c8867e` / `#98473e`).",
+      "fills": {
+        "ref-flank-left": "#c0cedd",
+        "ref-flank-right": "#c0cedd",
+        "alt-flank-left": "#c0cedd",
+        "alt-flank-right": "#c0cedd",
+        "ribbon-left": "#e7edf3",
+        "ribbon-right": "#e7edf3",
+        "deleted-segment": "#c8867e",
+        "deletion-bracket": "#98473e",
+        "breakpoint-scar": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sv-inversion",
+      "snp-marker",
+      "long-read-alignment",
+      "synteny-blocks"
+    ]
+  }
+}

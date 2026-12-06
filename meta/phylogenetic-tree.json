@@ -1,0 +1,67 @@
+{
+  "id": "phylogenetic-tree",
+  "name": "Rooted Phylogenetic Tree (Phylogram)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics"
+  ],
+  "aliases": [
+    "phylogram",
+    "cladogram",
+    "evolutionary-tree",
+    "gene-family-tree",
+    "iq-tree",
+    "ortholog-tree",
+    "dendrogram"
+  ],
+  "description": {
+    "biology": "Canonical **rooted rectangular phylogram** depicting five terminal taxa (`taxon-1..5`) with unequal evolutionary branch lengths: a basal root splits a single outgroup (`branch-outgroup`, `taxon-5`) from two sister crown clades (`branch-clade-a` and `branch-clade-b`), with explicit internal ancestral / bootstrap nodes (`node-root`, `node-crown`, `node-clade-a`, `node-clade-b`) and a lower-left substitution scale bar (`scale-bar`).",
+    "parts": {
+      "branch-root": "Root stem and basal crown-clade trunk.",
+      "branch-clade-a": "Upper monophyletic sister clade branches leading to `taxon-1` and `taxon-2`.",
+      "branch-clade-b": "Lower monophyletic sister clade branches leading to `taxon-3` and `taxon-4`.",
+      "branch-outgroup": "Basal outgroup lineage leading to `taxon-5`.",
+      "scale-bar": "Evolutionary distance / substitutions-per-site scale bar.",
+      "node-root": "Root ancestral divergence node.",
+      "node-crown": "Crown clade most-recent common ancestor (MRCA) node.",
+      "node-clade-a": "Internal ancestral / bootstrap node for Clade A.",
+      "node-clade-b": "Internal ancestral / bootstrap node for Clade B.",
+      "taxon-1": "Upper Clade A terminal taxon / gene tip.",
+      "taxon-2": "Lower Clade A terminal taxon / gene tip.",
+      "taxon-3": "Upper Clade B terminal taxon / gene tip.",
+      "taxon-4": "Lower Clade B terminal taxon / gene tip.",
+      "taxon-5": "Basal outgroup terminal taxon tip."
+    },
+    "scope": "Reusable 5-taxon rooted phylogram emblem; pairs with `synteny-blocks`, `heatmap-cluster`, and `network-hub`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-clade-teal-ochre",
+      "name": "Mineral Plate Two-Clade Teal & Ochre",
+      "rationale": "Color-codes Clade A in mineral teal (`#c2dbd8`/`#8db9b3`/`#4d8981`), Clade B in mineral ochre (`#e3caba`/`#c89c7e`/`#98623e`), and the basal outgroup and trunk in muted neutral slate (`#ebedef`/`#606b76`).",
+      "fills": {
+        "branch-root": "#606b76",
+        "branch-outgroup": "#9da3aa",
+        "scale-bar": "#606b76",
+        "node-root": "#ebedef",
+        "node-crown": "#ebedef",
+        "branch-clade-a": "#4d8981",
+        "node-clade-a": "#e8f2f1",
+        "taxon-1": "#c2dbd8",
+        "taxon-2": "#8db9b3",
+        "branch-clade-b": "#98623e",
+        "node-clade-b": "#f5ece5",
+        "taxon-3": "#e3caba",
+        "taxon-4": "#c89c7e",
+        "taxon-5": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "synteny-blocks",
+      "heatmap-cluster",
+      "network-hub"
+    ]
+  }
+}

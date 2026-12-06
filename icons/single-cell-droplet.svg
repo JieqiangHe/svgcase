@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="single-cell-droplet">
+    <circle id="oil-shell" class="fill-accent ink" cx="128" cy="128" r="94" />
+    <circle id="aqueous-lumen" class="fill ink detail" cx="128" cy="128" r="82" />
+    <g id="oligo-stems">
+      <line id="oligo-stem-1" class="ink detail" fill="none" x1="104" y1="110" x2="132" y2="110" />
+      <line id="oligo-stem-2" class="ink detail" fill="none" x1="108" y1="128" x2="136" y2="128" />
+      <line id="oligo-stem-3" class="ink detail" fill="none" x1="104" y1="146" x2="132" y2="146" />
+    </g>
+    <g id="mrna-transcripts">
+      <path id="mrna-1" class="ink" fill="none" d="M134 114 Q140 109 144 114 T154 114" />
+      <path id="mrna-2" class="ink" fill="none" d="M138 128 Q143 123 148 128 T156 128" />
+      <path id="mrna-3" class="ink" fill="none" d="M134 142 Q140 137 144 142 T154 142" />
+    </g>
+    <circle id="gel-bead" class="fill-deep ink" cx="84" cy="128" r="24" />
+    <circle id="gel-bead-core" class="fill-accent ink detail" cx="84" cy="128" r="14" />
+    <rect id="oligo-barcode-1" class="fill-deep ink detail" x="112" y="107" width="12" height="6" rx="2" />
+    <rect id="oligo-barcode-2" class="fill-deep ink detail" x="114" y="125" width="12" height="6" rx="2" />
+    <rect id="oligo-barcode-3" class="fill-deep ink detail" x="112" y="143" width="12" height="6" rx="2" />
+    <circle id="captured-cell" class="fill-accent ink" cx="176" cy="128" r="26" />
+    <circle id="cell-nucleus" class="fill-deep ink detail" cx="182" cy="124" r="10" />
+  </g>
+</svg>

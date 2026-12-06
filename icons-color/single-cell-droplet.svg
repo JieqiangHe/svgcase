@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#e8f2f1 }
+    .c5 { fill:#c89c7e }
+    .c6 { fill:#89a1bd }
+    .c7 { fill:#9f93b4 }
+    .c8 { fill:#c1dcc9 }
+    .c9 { fill:#ccc5d8 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#3b7c76 }
+    .c5.ink { stroke:#663e23 }
+    .c6.ink { stroke:#2c435d }
+    .c7.ink { stroke:#403456 }
+    .c8.ink { stroke:#38764a }
+    .c9.ink { stroke:#51406e }
+  </style>
+  <g id="single-cell-droplet">
+    <circle id="oil-shell" class="c1 ink" cx="128" cy="128" r="94" />
+    <circle id="aqueous-lumen" class="c2 ink detail" cx="128" cy="128" r="82" />
+    <g id="oligo-stems">
+      <line id="oligo-stem-1" class="ink detail s1" fill="none" x1="104" y1="110" x2="132" y2="110" />
+      <line id="oligo-stem-2" class="ink detail s1" fill="none" x1="108" y1="128" x2="136" y2="128" />
+      <line id="oligo-stem-3" class="ink detail s1" fill="none" x1="104" y1="146" x2="132" y2="146" />
+    </g>
+    <g id="mrna-transcripts">
+      <path id="mrna-1" class="ink s2" fill="none" d="M134 114 Q140 109 144 114 T154 114" />
+      <path id="mrna-2" class="ink s2" fill="none" d="M138 128 Q143 123 148 128 T156 128" />
+      <path id="mrna-3" class="ink s2" fill="none" d="M134 142 Q140 137 144 142 T154 142" />
+    </g>
+    <circle id="gel-bead" class="c3 ink" cx="84" cy="128" r="24" />
+    <circle id="gel-bead-core" class="c4 ink detail" cx="84" cy="128" r="14" />
+    <rect id="oligo-barcode-1" class="c5 ink detail" x="112" y="107" width="12" height="6" rx="2" />
+    <rect id="oligo-barcode-2" class="c6 ink detail" x="114" y="125" width="12" height="6" rx="2" />
+    <rect id="oligo-barcode-3" class="c7 ink detail" x="112" y="143" width="12" height="6" rx="2" />
+    <circle id="captured-cell" class="c8 ink" cx="176" cy="128" r="26" />
+    <circle id="cell-nucleus" class="c9 ink detail" cx="182" cy="124" r="10" />
+  </g>
+</svg>

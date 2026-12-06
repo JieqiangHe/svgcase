@@ -1,0 +1,52 @@
+{
+  "id": "volcano-plot-emblem",
+  "name": "Differential Expression Volcano Plot Emblem",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics"
+  ],
+  "aliases": [
+    "volcano-plot",
+    "deg",
+    "differential-expression",
+    "deseq2",
+    "fold-change",
+    "rna-seq-volcano",
+    "metabolomics-volcano"
+  ],
+  "description": {
+    "biology": "Canonical **differential-expression volcano plot** emblem plotting statistical significance (`P`, −log10 adjusted P-value) against fold change (`FC`, log2 fold change): three significance cutoff lines (`threshold-lines`) partition non-significant background genes (`nonsig-points`, bottom center) from significantly down-regulated (`down-points`, upper left) and up-regulated (`up-points`, upper right) features.",
+    "parts": {
+      "plot-axes": "L-shaped fold-change (x) and significance (y) axes with zero-FC center tick.",
+      "threshold-lines": "Fold-change (`fc-cutoff-left`, `fc-cutoff-right`) and significance (`pval-cutoff`) threshold guides.",
+      "nonsig-points": "Six non-significant background points clustered below the significance threshold.",
+      "down-points": "Four significantly down-regulated features in the upper-left quadrant.",
+      "up-points": "Five significantly up-regulated features in the upper-right quadrant.",
+      "label-p": "Editable `P` significance-axis notation (`12 px`).",
+      "label-fc": "Editable `FC` fold-change axis notation (`12 px`)."
+    },
+    "scope": "Schematic omics DEG volcano emblem; pairs with `heatmap-cluster`, `network-hub`, `single-cell-droplet`, and `sequencer-ngs`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-deg-blue-red",
+      "name": "Mineral Plate DEG Down-Blue & Up-Crimson",
+      "rationale": "Standard transcriptomics / proteomics convention in Mineral Plate tokens: down-regulated features in mineral blue (`#89a1bd`), up-regulated features in mineral red (`#c8867e`), and non-significant background in light neutral gray (`#cbcfd2`).",
+      "fills": {
+        "plot-axes": "#606b76",
+        "threshold-lines": "#9da3aa",
+        "nonsig-points": "#cbcfd2",
+        "down-points": "#89a1bd",
+        "up-points": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "heatmap-cluster",
+      "network-hub",
+      "single-cell-droplet",
+      "sequencer-ngs"
+    ]
+  }
+}

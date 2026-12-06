@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="synteny-blocks">
+    <path id="ribbon-conserved-1" class="fill ink detail" d="M44 68 H84 C84 114 88 142 88 188 H48 C48 142 44 114 44 68 Z" />
+    <path id="ribbon-conserved-2" class="fill ink detail" d="M148 68 H208 C208 114 160 142 160 188 H100 C100 142 148 114 148 68 Z" />
+    <path id="ribbon-translocated" class="fill-accent ink detail" d="M96 68 H136 C136 114 212 142 212 188 H172 C172 142 96 114 96 68 Z" />
+    <rect id="chr-top" class="fill ink" x="32" y="48" width="192" height="20" rx="8" />
+    <rect id="chr-bottom" class="fill ink" x="32" y="188" width="192" height="20" rx="8" />
+    <rect id="top-block-1" class="fill-accent ink" x="44" y="48" width="40" height="20" rx="3" />
+    <rect id="top-block-2" class="fill-deep ink" x="96" y="48" width="40" height="20" rx="3" />
+    <rect id="top-block-3" class="fill-accent ink" x="148" y="48" width="60" height="20" rx="3" />
+    <rect id="bot-block-1" class="fill-accent ink" x="48" y="188" width="40" height="20" rx="3" />
+    <rect id="bot-block-2" class="fill-accent ink" x="100" y="188" width="60" height="20" rx="3" />
+    <rect id="bot-block-3" class="fill-deep ink" x="172" y="188" width="40" height="20" rx="3" />
+  </g>
+</svg>

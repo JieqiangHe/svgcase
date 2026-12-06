@@ -1,0 +1,63 @@
+{
+  "id": "synteny-blocks",
+  "name": "Macro-Synteny & Collinearity Ribbons",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "genomic-tracks",
+    "chromatin"
+  ],
+  "aliases": [
+    "collinearity",
+    "mcscanx",
+    "jcvi-synteny",
+    "comparative-genomics",
+    "synteny-ribbon",
+    "genome-alignment"
+  ],
+  "description": {
+    "biology": "Canonical MCScanX / JCVI comparative-genomics **macro-synteny** schematic linking two homologous chromosomes (`chr-top`, `chr-bottom`): two collinear orthologous gene blocks connect via parallel smooth Bézier ribbons (`ribbon-conserved-1`, `ribbon-conserved-2`), while a third rearranged block crosses diagonally (`ribbon-translocated`) to illustrate intrachromosomal translocation.",
+    "parts": {
+      "chr-top": "Upper reference species chromosome bar (`y = 48..68`).",
+      "chr-bottom": "Lower query species chromosome bar (`y = 188..208`).",
+      "top-block-1": "First conserved syntenic block on the upper chromosome.",
+      "top-block-2": "Rearranged / translocated block on the upper chromosome.",
+      "top-block-3": "Large conserved syntenic block on the upper chromosome.",
+      "bot-block-1": "Orthologous counterpart of `top-block-1` on the lower chromosome.",
+      "bot-block-2": "Orthologous counterpart of `top-block-3` on the lower chromosome.",
+      "bot-block-3": "Relocated orthologous counterpart of `top-block-2` on the lower chromosome.",
+      "ribbon-conserved-1": "Parallel collinearity ribbon connecting the left conserved blocks.",
+      "ribbon-conserved-2": "Parallel collinearity ribbon connecting the large conserved blocks.",
+      "ribbon-translocated": "Crossing collinearity ribbon highlighting the translocated genomic block."
+    },
+    "scope": "Pairwise macro-synteny ribbon module; pairs with `chromosome-ideogram`, `sv-inversion`, `sv-deletion`, and `phylogenetic-tree`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-jcvi-synteny",
+      "name": "Mineral Plate JCVI Collinear Blue/Teal & Ochre",
+      "rationale": "Neutral mineral chromosome bars (`#ebedef`) frame conserved syntenic blocks in mineral blue and teal (`#c0cedd`/`#e7edf3`, `#c2dbd8`/`#e8f2f1`), with the translocated block and crossing ribbon highlighted in mineral ochre (`#c89c7e`/`#e3caba`).",
+      "fills": {
+        "chr-top": "#ebedef",
+        "chr-bottom": "#ebedef",
+        "top-block-1": "#c0cedd",
+        "bot-block-1": "#c0cedd",
+        "ribbon-conserved-1": "#e7edf3",
+        "top-block-3": "#c2dbd8",
+        "bot-block-2": "#c2dbd8",
+        "ribbon-conserved-2": "#e8f2f1",
+        "top-block-2": "#c89c7e",
+        "bot-block-3": "#c89c7e",
+        "ribbon-translocated": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chromosome-ideogram",
+      "sv-inversion",
+      "sv-deletion",
+      "phylogenetic-tree"
+    ]
+  }
+}

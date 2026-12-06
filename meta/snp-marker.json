@@ -1,0 +1,76 @@
+{
+  "id": "snp-marker",
+  "name": "SNP / Single-Nucleotide Variant Marker",
+  "kind": "base",
+  "categories": [
+    "genomic-tracks",
+    "bioinformatics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "snv",
+    "snp",
+    "point-mutation",
+    "gwas-locus",
+    "qtl-marker",
+    "allele-substitution"
+  ],
+  "description": {
+    "biology": "Canonical **single-nucleotide polymorphism (SNP / SNV)** genomic locus marker centered on the `y = 128` coordinate track: a graduated reference bar (`ref-track`, `coord-ticks`) highlights the single substituted base column (`variant-locus`), topped by an anchored `SNP` callout pin (`snp-badge`) and paired below with the reference-to-alternate allele transition (`A` → `G`).",
+    "parts": {
+      "ref-track": "Horizontal reference genome coordinate bar centered at `y = 128` (`x = 24..232`).",
+      "coord-ticks": "Coordinate ruler ticks along the underside of the reference bar.",
+      "variant-locus": "Highlighted single-base polymorphic column spanning the reference bar.",
+      "marker-stem": "Vertical locator stem linking the polymorphic locus to the callout badge.",
+      "snp-badge": "Rounded `SNP` marker callout badge.",
+      "ref-allele": "Reference allele base tile.",
+      "allele-arrow": "Directional substitution arrow from reference to alternate allele.",
+      "alt-allele": "Alternate / derived allele base tile.",
+      "label-snp": "Editable `SNP` notation (`14 px`, editable to `SNV` or `QTL`).",
+      "label-ref": "Editable reference nucleotide letter (`12 px`).",
+      "label-alt": "Editable alternate nucleotide letter (`12 px`)."
+    },
+    "scope": "Point-variant marker on the shared `y = 128` track; pairs with `paired-end-reads`, `exon`, `base-editor`, and `sv-deletion`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gwas-crimson",
+      "name": "Mineral Plate Reference Blue & Variant Crimson",
+      "rationale": "Encodes reference DNA in pale mineral blue (`#e7edf3`) and the alternate SNP allele / pin in mineral red (`#c8867e` / `#e2bfbb`), preserving tonal parity.",
+      "fills": {
+        "ref-track": "#e7edf3",
+        "ref-allele": "#e7edf3",
+        "coord-ticks": "#4b698b",
+        "variant-locus": "#c8867e",
+        "snp-badge": "#e2bfbb",
+        "alt-allele": "#e2bfbb",
+        "marker-stem": "#98473e",
+        "allele-arrow": "#606b76"
+      }
+    },
+    {
+      "id": "mineral-qtl-amber",
+      "name": "Mineral Plate GWAS Amber Highlight",
+      "rationale": "Highlights quantitative trait / GWAS lead SNPs in mineral yellow-ochre (`#cdb779` / `#e7dab6`) when crimson is reserved for loss-of-function deletions.",
+      "fills": {
+        "ref-track": "#e7edf3",
+        "ref-allele": "#e7edf3",
+        "coord-ticks": "#4b698b",
+        "variant-locus": "#cdb779",
+        "snp-badge": "#e7dab6",
+        "alt-allele": "#e7dab6",
+        "marker-stem": "#9a813c",
+        "allele-arrow": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "paired-end-reads",
+      "exon",
+      "base-editor",
+      "sv-deletion",
+      "sv-inversion"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "long-read-alignment",
+  "name": "Long-Read Alignment Pileup (PacBio HiFi / ONT)",
+  "kind": "complex",
+  "categories": [
+    "bioinformatics",
+    "nucleic-acids",
+    "genomic-tracks"
+  ],
+  "aliases": [
+    "pacbio-hifi",
+    "ont-reads",
+    "nanopore-reads",
+    "t2t-assembly",
+    "long-reads",
+    "third-generation-sequencing"
+  ],
+  "description": {
+    "biology": "Canonical **PacBio HiFi / Oxford Nanopore long-read alignment pileup** companion to `paired-end-reads`: beneath a graduated reference genome bar (`reference-genome`, `ref-ticks`) containing a central tandem repeat or structural-variant span (`ref-repeat-region`, `repeat-column`), four continuous strand-oriented single-molecule reads (`long-read-1..4`, forward `+` and reverse `−`) bridge the entire repetitive region without mate-pair insert gaps, carrying scattered single-base mismatch/indel ticks (`indel-ticks`).",
+    "parts": {
+      "reference-genome": "Horizontal reference genome coordinate bar (`y = 52..68`).",
+      "ref-ticks": "Genomic coordinate ticks along the top of the reference bar.",
+      "ref-repeat-region": "Highlighted repetitive or structural-variant interval on the reference track.",
+      "repeat-column": "Subtle vertical highlight column spanning the repeat interval across the read pileup.",
+      "long-read-1": "Continuous forward (`+` strand) long read spanning the entire repeat locus.",
+      "long-read-2": "Continuous reverse (`−` strand) long read spanning the entire repeat locus.",
+      "long-read-3": "Continuous forward (`+` strand) long read bridging the repeat locus.",
+      "long-read-4": "Continuous reverse (`−` strand) long read bridging the repeat locus.",
+      "indel-ticks": "Four scattered sequencing error / small indel tick marks along the long reads.",
+      "label-5p": "Editable `5′` polarity marker (`12 px`).",
+      "label-3p": "Editable `3′` polarity marker (`12 px`)."
+    },
+    "scope": "Long-read single-molecule alignment schematic (HiFi / ONT / T2T assembly); pairs directly with `sequencer-nanopore`, `paired-end-reads`, `sv-inversion`, and `sv-deletion`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-t2t-teal-violet",
+      "name": "Mineral Plate Strand-Specific Teal & Violet Long Reads",
+      "rationale": "Distinguishes forward (`+`) reads in mineral teal (`#c2dbd8`) from reverse (`−`) reads in mineral violet (`#ccc5d8`) across a pale yellow repeat column (`#f7f2e3`) and blue reference bar (`#e7edf3`).",
+      "fills": {
+        "reference-genome": "#e7edf3",
+        "ref-ticks": "#4b698b",
+        "ref-repeat-region": "#e7dab6",
+        "repeat-column": "#f7f2e3",
+        "long-read-1": "#c2dbd8",
+        "long-read-3": "#c2dbd8",
+        "long-read-2": "#ccc5d8",
+        "long-read-4": "#ccc5d8",
+        "indel-ticks": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-nanopore",
+      "paired-end-reads",
+      "sv-inversion",
+      "sv-deletion"
+    ]
+  }
+}
