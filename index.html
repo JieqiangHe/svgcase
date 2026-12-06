@@ -147,7 +147,7 @@ code {
 }
 
 /* ---------- motion ---------- */
-button, .card, .side-item, .side-toggle, .side-collapse-btn, .cat-pill, .pal-btn, .part-row, .rel-card, .swatch-chip {
+button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-card, .swatch-chip {
   transition: background-color .15s, color .15s, border-color .15s, box-shadow .16s, opacity .15s;
 }
 ::view-transition-old(root), ::view-transition-new(root) {
@@ -396,7 +396,7 @@ button, .card, .side-item, .side-toggle, .side-collapse-btn, .cat-pill, .pal-btn
   gap: 5px;
 }
 .side-head {
-  padding: 0 4px 0 8px;
+  padding: 0 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -406,50 +406,24 @@ button, .card, .side-item, .side-toggle, .side-collapse-btn, .cat-pill, .pal-btn
   text-transform: uppercase;
   color: var(--t3);
 }
-.side-head-right {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
 .side-head em {
   font-style: normal;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
-}
-.side-collapse-btn {
-  width: 20px;
-  height: 20px;
-  border: 1px solid transparent;
-  border-radius: 5px;
-  background: transparent;
-  color: var(--t3);
-  display: grid;
-  place-items: center;
-}
-.side-collapse-btn:hover {
-  background: var(--btnh);
-  color: var(--fg);
-}
-.side-collapse-btn svg {
-  width: 13px;
-  height: 13px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
 .side-toggle {
   position: relative;
   flex: none;
   width: 26px;
   height: 26px;
+  padding: 0;
   border: 1px solid var(--btnb);
   border-radius: 6px;
   background: var(--btn);
   color: var(--h4);
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   box-shadow: var(--sh);
 }
 .side-toggle:hover {
@@ -474,6 +448,7 @@ button, .card, .side-item, .side-toggle, .side-collapse-btn, .cat-pill, .pal-btn
   background: var(--onb);
 }
 .side-toggle svg {
+  display: block;
   width: 14px;
   height: 14px;
   fill: none;
@@ -1579,15 +1554,7 @@ button, .card, .side-item, .side-toggle, .side-collapse-btn, .cat-pill, .pal-btn
   <main id="workbench" class="workbench">
     <aside id="sidebar" class="sidebar" aria-label="Filters">
       <div class="side-sec">
-        <div class="side-head">
-          <span>Categories</span>
-          <div class="side-head-right">
-            <em id="catCount"></em>
-            <button id="btnHideSidebar" type="button" class="side-collapse-btn" title="Hide categories sidebar (B)" aria-label="Hide categories sidebar">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>
-            </button>
-          </div>
-        </div>
+        <div class="side-head"><span>Categories</span><em id="catCount"></em></div>
         <nav id="catList" class="side-list" aria-label="Categories"></nav>
       </div>
     </aside>
@@ -3684,7 +3651,6 @@ async function init() {
     btn.onclick = () => setPageSize(Number(btn.dataset.size), true, true);
   });
   $('btnToggleSidebar').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
-  $('btnHideSidebar').onclick = () => setSidebarCollapsed(true);
   $('btnClearFilters').onclick = resetFilters;
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
