@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="aquaporin-channel">
+    <rect id="pm-left" class="fill ink" x="24" y="104" width="54" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="76" y2="128" />
+    <rect id="pm-right" class="fill ink" x="178" y="104" width="54" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="180" y1="128" x2="228" y2="128" />
+    <rect id="tm-outer-left" class="fill-deep ink" x="74" y="92" width="18" height="72" rx="8" />
+    <rect id="tm-outer-right" class="fill-deep ink" x="164" y="92" width="18" height="72" rx="8" />
+    <path id="pore-wall-left" class="fill-accent ink" d="M90 82 H109 C114 82 115 90 115 102 C116 114 120 120 120 128 C120 136 116 142 115 154 C115 166 114 174 109 174 H90 C86 174 86 168 86 158 V98 C86 88 86 82 90 82 Z" />
+    <path id="pore-wall-right" class="fill-accent ink" d="M166 82 H147 C142 82 141 90 141 102 C140 114 136 120 136 128 C136 136 140 142 141 154 C141 166 142 174 147 174 H166 C170 174 170 168 170 158 V98 C170 88 170 82 166 82 Z" />
+    <path id="npa-loop-left" class="fill ink detail" d="M104 112 C114 114 118 120 118 128 C118 136 114 142 104 144 C100 136 100 120 104 112 Z" />
+    <path id="npa-loop-right" class="fill ink detail" d="M152 112 C142 114 138 120 138 128 C138 136 142 142 152 144 C156 136 156 120 152 112 Z" />
+    <path id="water-flow-arrow" class="ink" fill="none" d="M128 36 V218" />
+    <polygon id="water-arrow-top" class="solid" points="124,42 128,32 132,42" />
+    <polygon id="water-arrow-bot" class="solid" points="124,214 128,224 132,214" />
+    <g id="water-molecules">
+      <circle id="water-1" class="fill-accent ink" cx="128" cy="64" r="8" />
+      <circle id="water-2" class="fill-accent ink" cx="128" cy="96" r="7" />
+      <circle id="water-3" class="fill-accent ink" cx="128" cy="160" r="7" />
+      <circle id="water-4" class="fill-accent ink" cx="128" cy="192" r="8" />
+    </g>
+    <text id="label-h2o" class="solid" x="158" y="68" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H2O</text>
+  </g>
+</svg>

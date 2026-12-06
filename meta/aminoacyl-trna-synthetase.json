@@ -1,0 +1,70 @@
+{
+  "id": "aminoacyl-trna-synthetase",
+  "name": "Aminoacyl-tRNA Synthetase (aaRS) Charging L-Form tRNA",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "aminoacyl-trna synthetase",
+    "aars",
+    "trna charging",
+    "aminoacylation",
+    "genetic code",
+    "translation",
+    "trna"
+  ],
+  "description": {
+    "biology": "Two-domain **aminoacyl-tRNA synthetase (`aaRS`)** catalyzing ATP-dependent charging of a cognate L-form `tRNA` (`#docked-trna`). The upper catalytic aminoacylation domain (`#aars-catalytic-domain`) positions `ATP` (`#atp-pocket`) and the cognate amino acid (`#amino-acid-cargo`, `AA`) onto the `3′` CCA acceptor arm, while the lower anticodon-binding domain (`#aars-anticodon-domain`) proofreads the three anticodon bases (`#trna-anticodon-ticks`).",
+    "parts": {
+      "aars-catalytic-domain": "Upper catalytic aminoacylation domain with ATP and amino acid pockets.",
+      "aars-anticodon-domain": "Lower anticodon-recognition proofreading domain.",
+      "aars-hinge-linker": "Inter-domain structural hinge connecting catalytic and anticodon domains.",
+      "docked-trna": "Cognate L-form tRNA cradled across both enzyme domains.",
+      "trna-anticodon-ticks": "Three anticodon bases docked in the lower recognition pocket.",
+      "atp-pocket": "Bound ATP cofactor activating the amino acid to aminoacyl-AMP.",
+      "amino-acid-cargo": "Cognate amino acid (`AA`) transferred to the 3′ tRNA acceptor end.",
+      "label-atp": "Energy cofactor label `ATP`.",
+      "label-aa": "Amino acid notation `AA`."
+    },
+    "scope": "Enzyme-bound tRNA charging complex; pairs with standalone `trna-l-form`, `trna-cloverleaf`, and `ribosome-80s-cutaway`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-aars",
+      "name": "Mineral aaRS Complex",
+      "rationale": "Teal catalytic domain and blue anticodon domain cradling a crimson-tinted L-form tRNA with yellow ATP and ochre amino acid.",
+      "fills": {
+        "aars-catalytic-domain": "#c2dbd8",
+        "aars-anticodon-domain": "#89a1bd",
+        "aars-hinge-linker": "#8db9b3",
+        "docked-trna": "#f5e7e6",
+        "trna-anticodon-ticks": "#98473e",
+        "atp-pocket": "#e7dab6",
+        "amino-acid-cargo": "#c89c7e"
+      }
+    },
+    {
+      "id": "violet-aars",
+      "name": "Violet & Teal aaRS",
+      "rationale": "Violet catalytic lobe and teal anticodon domain for multi-enzyme translation figures.",
+      "fills": {
+        "aars-catalytic-domain": "#ccc5d8",
+        "aars-anticodon-domain": "#8db9b3",
+        "aars-hinge-linker": "#9f93b4",
+        "docked-trna": "#f5e7e6",
+        "trna-anticodon-ticks": "#98473e",
+        "atp-pocket": "#e7dab6",
+        "amino-acid-cargo": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "trna-l-form",
+      "trna-cloverleaf",
+      "atp-molecule",
+      "polysome-translation"
+    ]
+  }
+}

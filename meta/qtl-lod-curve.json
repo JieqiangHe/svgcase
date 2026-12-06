@@ -1,0 +1,74 @@
+{
+  "id": "qtl-lod-curve",
+  "name": "QTL Linkage Mapping LOD Profile & Support Interval",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "qtl",
+    "lod curve",
+    "lod score",
+    "linkage mapping",
+    "interval mapping",
+    "genetic map",
+    "bsa-seq",
+    "molecular breeding",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Quantitative trait locus (`QTL`) interval mapping scan displaying the continuous `LOD` score curve (`#lod-scan-curve`) over a horizontal centimorgan (`cM`) genetic linkage map (`#linkage-map-chr`, `#linkage-markers`). A major QTL peak (`#qtl-peak-marker`, `#lod-peak-fill`) rises sharply above the permutation significance threshold (`#lod-threshold`), aligned directly above its 1.5-LOD confidence support interval (`#qtl-interval-bar`).",
+    "parts": {
+      "lod-peak-fill": "Shaded significant QTL region exceeding the LOD threshold.",
+      "lod-threshold": "Horizontal permutation LOD significance threshold.",
+      "lod-scan-curve": "Continuous interval-mapping LOD score profile along the linkage group.",
+      "qtl-peak-marker": "Summit dot marking the peak QTL genetic position.",
+      "plot-axes": "LOD score y-axis and linkage-distance x-axis.",
+      "qtl-interval-bar": "1.5-LOD confidence support interval spanning the candidate QTL region.",
+      "linkage-map-chr": "Horizontal linkage group / chromosome genetic map bar.",
+      "linkage-markers": "Six genetic markers (SSR / SNP bins) spaced along the linkage map.",
+      "label-lod": "Y-axis notation `LOD`.",
+      "label-qtl": "Major locus label `QTL`."
+    },
+    "scope": "Classic QTL interval mapping profile; pairs with `genetic-cross-pedigree`, `gwas-manhattan-plot`, and `chromosomal-crossover`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-qtl-lod",
+      "name": "Mineral QTL LOD Scan",
+      "rationale": "Lapis blue linkage map and scan profile with crimson-red QTL peak fill, summit marker, and support interval.",
+      "fills": {
+        "lod-peak-fill": "#f5e7e6",
+        "lod-threshold": "#98623e",
+        "lod-scan-curve": "#4b698b",
+        "qtl-peak-marker": "#c8867e",
+        "plot-axes": "#606b76",
+        "qtl-interval-bar": "#c8867e",
+        "linkage-map-chr": "#c0cedd",
+        "linkage-markers": "#4b698b"
+      }
+    },
+    {
+      "id": "agronomic-green-qtl",
+      "name": "Agronomic Trait QTL",
+      "rationale": "Green linkage map and teal scan curve highlighting an ochre-orange agronomic QTL.",
+      "fills": {
+        "lod-peak-fill": "#f5ece5",
+        "lod-threshold": "#98623e",
+        "lod-scan-curve": "#4d8981",
+        "qtl-peak-marker": "#c89c7e",
+        "plot-axes": "#606b76",
+        "qtl-interval-bar": "#c89c7e",
+        "linkage-map-chr": "#c1dcc9",
+        "linkage-markers": "#4b8b5e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "genetic-cross-pedigree",
+      "gwas-manhattan-plot",
+      "chromosomal-crossover"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gwas-manhattan-plot",
+  "name": "GWAS Manhattan Plot (Genome-Wide Association Peaks)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "manhattan plot",
+    "gwas",
+    "genome-wide association",
+    "association mapping",
+    "snp peak",
+    "bonferroni threshold",
+    "bioinformatics",
+    "population genetics"
+  ],
+  "description": {
+    "biology": "Genome-wide association study (GWAS) Manhattan plot plotting `-log10(P)` values across five alternating chromosomes (`#chr-bars`). Background SNP variants alternate between odd (`#chr-odd-snps`) and even (`#chr-even-snps`) chromosomes below the genome-wide significance threshold (`#sig-threshold`), while two candidate QTL/GWAS peaks (`#significant-hits`) tower above the threshold on chromosomes 2 and 4.",
+    "parts": {
+      "sig-threshold": "Horizontal genome-wide Bonferroni / permutation significance threshold line.",
+      "chr-odd-snps": "Background SNP markers on odd-numbered chromosomes (Chr1, Chr3, Chr5).",
+      "chr-even-snps": "Background SNP markers on even-numbered chromosomes (Chr2, Chr4).",
+      "significant-hits": "Genome-wide significant lead SNP association peaks above threshold.",
+      "plot-axes": "Orthogonal y-axis (`-log10 P`) and genomic chromosome x-axis.",
+      "chr-bars": "Alternating chromosome track bars below the x-axis.",
+      "label-logp": "Y-axis significance notation `P`.",
+      "label-chr": "X-axis chromosome notation `Chr`."
+    },
+    "scope": "Iconic GWAS Manhattan plot emblem; pairs with `gwas-qq-plot`, `ld-heatmap-triangle`, and `qtl-lod-curve`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-manhattan",
+      "name": "Mineral GWAS Manhattan",
+      "rationale": "Alternating lapis blue and teal chromosome blocks with crimson-red genome-wide significant peaks and threshold.",
+      "fills": {
+        "sig-threshold": "#98473e",
+        "chr-odd-snps": "#c0cedd",
+        "chr-even-snps": "#c2dbd8",
+        "significant-hits": "#c8867e",
+        "plot-axes": "#606b76",
+        "chr-bar-1": "#c0cedd",
+        "chr-bar-3": "#c0cedd",
+        "chr-bar-5": "#c0cedd",
+        "chr-bar-2": "#c2dbd8",
+        "chr-bar-4": "#c2dbd8"
+      }
+    },
+    {
+      "id": "neutral-highlight-manhattan",
+      "name": "Slate & Ochre Association",
+      "rationale": "Alternating neutral-slate chromosomes spotlighting ochre-orange candidate loci.",
+      "fills": {
+        "sig-threshold": "#98623e",
+        "chr-odd-snps": "#cbcfd2",
+        "chr-even-snps": "#c0cedd",
+        "significant-hits": "#c89c7e",
+        "plot-axes": "#606b76",
+        "chr-bar-1": "#cbcfd2",
+        "chr-bar-3": "#cbcfd2",
+        "chr-bar-5": "#cbcfd2",
+        "chr-bar-2": "#c0cedd",
+        "chr-bar-4": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gwas-qq-plot",
+      "ld-heatmap-triangle",
+      "qtl-lod-curve"
+    ]
+  }
+}

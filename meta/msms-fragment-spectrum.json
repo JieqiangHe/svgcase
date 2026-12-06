@@ -1,0 +1,69 @@
+{
+  "id": "msms-fragment-spectrum",
+  "name": "Tandem MS/MS (MS2) Fragment Ion Spectrum (m/z)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ms/ms",
+    "ms2",
+    "mass spectrum",
+    "fragment spectrum",
+    "proteomics",
+    "metabolomics",
+    "b-ion",
+    "y-ion",
+    "m/z",
+    "mass spectrometry"
+  ],
+  "description": {
+    "biology": "Centroided tandem mass spectrometry (`MS2` / `MS/MS`) fragmentation spectrum plotting relative fragment ion abundance across mass-to-charge ratio (`m/z`). Complementary N-terminal `b`-ion fragments (`#b-ion-peaks`) and C-terminal `y`-ion fragments (`#y-ion-peaks`) allow de novo peptide sequencing or metabolite structure elucidation from consecutive mass intervals (`#mass-gap-bracket`), alongside the unfragmented precursor ion peak (`#precursor-peak`, `#precursor-diamond`).",
+    "parts": {
+      "b-ion-peaks": "Four N-terminal `b`-series fragment ion centroid bars.",
+      "y-ion-peaks": "Five C-terminal `y`-series fragment ion centroid bars including the base peak.",
+      "precursor-peak": "Residual intact precursor ion `[M+H]+` stem.",
+      "precursor-diamond": "Diamond annotation marking the isolated precursor ion `m/z`.",
+      "mass-gap-bracket": "Inter-peak mass-difference bracket linking consecutive fragment ions.",
+      "plot-axes": "Relative intensity y-axis and `m/z` x-axis.",
+      "label-ms2": "Spectrum tier notation `MS2`.",
+      "label-mz": "Mass-to-charge x-axis notation `m/z`."
+    },
+    "scope": "Tandem MS/MS fragmentation spectrum emblem; pairs with `lcms-chromatogram-peaks`, `tryptic-peptide-digestion`, and `lc-ms-system`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-msms",
+      "name": "Mineral b/y-Ion Spectrum",
+      "rationale": "Standard proteomics blue b-ions and crimson y-ions with an ochre precursor diamond.",
+      "fills": {
+        "b-ion-peaks": "#c0cedd",
+        "y-ion-peaks": "#c8867e",
+        "precursor-peak": "#f5ece5",
+        "precursor-diamond": "#c89c7e",
+        "mass-gap-bracket": "#606b76",
+        "plot-axes": "#606b76"
+      }
+    },
+    {
+      "id": "metabolite-ms2",
+      "name": "Metabolomics Fragment Palette",
+      "rationale": "Teal and violet diagnostic fragment series with golden precursor marker.",
+      "fills": {
+        "b-ion-peaks": "#c2dbd8",
+        "y-ion-peaks": "#9f93b4",
+        "precursor-peak": "#f7f2e3",
+        "precursor-diamond": "#cdb779",
+        "mass-gap-bracket": "#606b76",
+        "plot-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "lcms-chromatogram-peaks",
+      "tryptic-peptide-digestion",
+      "lc-ms-system"
+    ]
+  }
+}

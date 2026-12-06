@@ -1,0 +1,83 @@
+{
+  "id": "llps-protein-condensate",
+  "name": "Liquid-Liquid Phase Separation (LLPS) Protein Condensate",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "llps",
+    "phase separation",
+    "biomolecular condensate",
+    "intrinsically disordered region",
+    "idr",
+    "prion-like domain",
+    "droplet fusion",
+    "membraneless organelle"
+  ],
+  "description": {
+    "biology": "Liquid–liquid phase separation (`LLPS`) transition from dispersed dilute-phase multivalent proteins carrying flexible intrinsically disordered regions (`#dilute-monomers`, `#dilute-idr-tails`) into a dense coalescing membraneless liquid condensate droplet (`#condensate-droplet`) cross-linked by weak multivalent IDR interactions (`#dense-idr-mesh`, `#dense-scaffold-nodes`), including an actively fusing upper-left satellite microdroplet.",
+    "parts": {
+      "dilute-idr-tails": "Flexible intrinsically disordered region (IDR) tails on dispersed monomers.",
+      "dilute-monomers": "Three dispersed dilute-phase multivalent protein monomers.",
+      "phase-arrow": "Phase-transition arrow from dilute solution to condensed droplet.",
+      "phase-arrow-tip": "Arrowhead pointing into the dense droplet.",
+      "condensate-droplet": "Coalescing dense-phase liquid droplet with a fusing upper-left satellite bud.",
+      "dense-idr-mesh": "Percolated dynamic IDR sticker-and-spacer crosslinks inside the condensate.",
+      "dense-scaffold-nodes": "Concentrated folded scaffold protein domains inside the dense phase.",
+      "label-llps": "Phase-separation notation `LLPS`."
+    },
+    "scope": "Generic protein LLPS phase-separation transition; complements RNA-specific `p-body`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-llps",
+      "name": "Mineral Phase Condensate",
+      "rationale": "Pale violet liquid phase boundary concentrating teal and blue multivalent protein domains linked by ochre IDR tethers.",
+      "fills": {
+        "dilute-idr-tails": "#98623e",
+        "dense-idr-mesh": "#98623e",
+        "mono-1": "#c2dbd8",
+        "mono-2": "#89a1bd",
+        "mono-3": "#c2dbd8",
+        "phase-arrow": "#606b76",
+        "phase-arrow-tip": "#606b76",
+        "condensate-droplet": "#ece9f1",
+        "cond-1": "#c2dbd8",
+        "cond-2": "#89a1bd",
+        "cond-3": "#89a1bd",
+        "cond-4": "#c2dbd8",
+        "cond-5": "#c2dbd8",
+        "cond-sat": "#89a1bd"
+      }
+    },
+    {
+      "id": "nuclear-condensate-blue",
+      "name": "Transcriptional Condensate",
+      "rationale": "Pale-blue nuclear droplet concentrating violet and ochre coactivator proteins.",
+      "fills": {
+        "dilute-idr-tails": "#655681",
+        "dense-idr-mesh": "#655681",
+        "mono-1": "#ccc5d8",
+        "mono-2": "#c89c7e",
+        "mono-3": "#ccc5d8",
+        "phase-arrow": "#606b76",
+        "phase-arrow-tip": "#606b76",
+        "condensate-droplet": "#e7edf3",
+        "cond-1": "#ccc5d8",
+        "cond-2": "#c89c7e",
+        "cond-3": "#c89c7e",
+        "cond-4": "#ccc5d8",
+        "cond-5": "#ccc5d8",
+        "cond-sat": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "p-body",
+      "mediator",
+      "transcription-factor"
+    ]
+  }
+}

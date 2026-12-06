@@ -1,0 +1,58 @@
+{
+  "id": "protein-heterodimer-complex",
+  "name": "Protein Heterodimer / Homodimer Interaction Complex (A–B)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "heterodimer",
+    "homodimer",
+    "protein dimer",
+    "protein-protein interaction",
+    "ppi",
+    "dimerization",
+    "binding interface",
+    "protein complex"
+  ],
+  "description": {
+    "biology": "Reversible globular **protein heterodimer** (`#subunit-a`, `#subunit-b`) interlocking along a shape-complementary S-curved binding interface stabilized by non-covalent hydrogen bonds and electrostatic salt bridges (`#interface-contacts`). Recoloring both subunits identically converts the plate cleanly into a symmetric **homodimer**.",
+    "parts": {
+      "subunit-a": "Left globular protein partner (`A`) with complementary binding pocket and bulge.",
+      "subunit-b": "Right globular protein partner (`B`) interlocking along the complementary interface.",
+      "interface-contacts": "Four non-covalent binding contacts across the dimerization interface.",
+      "label-a": "Subunit identity label `A`.",
+      "label-b": "Subunit identity label `B`."
+    },
+    "scope": "Generic protein dimerization complex; pairs with `y2h-interaction-complex`, `bifc-split-yfp`, and `coip-protein-complex`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-heterodimer",
+      "name": "Mineral A–B Heterodimer",
+      "rationale": "Teal subunit A interlocked with violet subunit B across ochre-orange non-covalent binding contacts.",
+      "fills": {
+        "subunit-a": "#c2dbd8",
+        "subunit-b": "#9f93b4",
+        "interface-contacts": "#98623e"
+      }
+    },
+    {
+      "id": "mineral-homodimer-blue",
+      "name": "Symmetric Blue Homodimer",
+      "rationale": "Matching lapis blue subunits for homodimerization diagrams.",
+      "fills": {
+        "subunit-a": "#c0cedd",
+        "subunit-b": "#c0cedd",
+        "interface-contacts": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "y2h-interaction-complex",
+      "bifc-split-yfp",
+      "coip-protein-complex"
+    ]
+  }
+}

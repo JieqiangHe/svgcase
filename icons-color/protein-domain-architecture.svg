@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#ccc5d8 }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#51406e }
+  </style>
+  <g id="protein-domain-architecture">
+    <rect id="polypeptide-bar" class="c1 ink" x="38" y="122" width="180" height="12" rx="6" />
+    <rect id="domain-sp" class="c2 ink" x="46" y="110" width="18" height="36" rx="5" />
+    <polygon id="domain-dbd" class="c3 ink" points="74,104 106,104 116,128 106,152 74,152" />
+    <rect id="domain-catalytic" class="c4 ink" x="124" y="100" width="52" height="56" rx="12" />
+    <rect id="domain-cterm" class="c5 ink" x="184" y="108" width="28" height="40" rx="6" />
+    <g id="cterm-coils">
+      <line id="cc-1" class="ink detail s1" fill="none" x1="193" y1="108" x2="193" y2="148" />
+      <line id="cc-2" class="ink detail s1" fill="none" x1="203" y1="108" x2="203" y2="148" />
+    </g>
+    <line id="ptm-stem" class="ink s2" fill="none" x1="150" y1="100" x2="150" y2="82" />
+    <circle id="ptm-phospho" class="c2 ink" cx="150" cy="70" r="13" />
+    <text id="label-n" class="solid" x="26" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">N</text>
+    <text id="label-c" class="solid" x="230" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-p" class="solid" x="150" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="enrichment-bubble-plot">
+    <g id="pathway-labels">
+      <rect id="term-bar-1" class="fill-accent ink detail" x="28" y="60" width="38" height="10" rx="3" />
+      <rect id="term-bar-2" class="fill-accent ink detail" x="36" y="90" width="30" height="10" rx="3" />
+      <rect id="term-bar-3" class="fill-accent ink detail" x="24" y="120" width="42" height="10" rx="3" />
+      <rect id="term-bar-4" class="fill-accent ink detail" x="34" y="150" width="32" height="10" rx="3" />
+      <rect id="term-bar-5" class="fill-accent ink detail" x="40" y="180" width="26" height="10" rx="3" />
+    </g>
+    <g id="row-guides">
+      <line id="guide-1" class="ink detail" fill="none" x1="74" y1="65" x2="220" y2="65" />
+      <line id="guide-2" class="ink detail" fill="none" x1="74" y1="95" x2="220" y2="95" />
+      <line id="guide-3" class="ink detail" fill="none" x1="74" y1="125" x2="220" y2="125" />
+      <line id="guide-4" class="ink detail" fill="none" x1="74" y1="155" x2="220" y2="155" />
+      <line id="guide-5" class="ink detail" fill="none" x1="74" y1="185" x2="220" y2="185" />
+    </g>
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="74" y1="42" x2="74" y2="206" />
+      <line id="x-axis" class="ink" fill="none" x1="74" y1="206" x2="222" y2="206" />
+    </g>
+    <circle id="bubble-1" class="fill-deep ink" cx="196" cy="65" r="16" />
+    <circle id="bubble-2" class="fill-deep ink" cx="168" cy="95" r="13" />
+    <circle id="bubble-3" class="fill-accent ink" cx="144" cy="125" r="11" />
+    <circle id="bubble-4" class="fill-accent ink" cx="122" cy="155" r="9" />
+    <circle id="bubble-5" class="fill ink" cx="102" cy="185" r="7" />
+    <text id="label-go" class="solid" x="48" y="42" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">GO</text>
+    <text id="label-ratio" class="solid" x="200" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ratio</text>
+  </g>
+</svg>

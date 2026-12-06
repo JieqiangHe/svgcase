@@ -1,0 +1,71 @@
+{
+  "id": "chaperonin-barrel-groel",
+  "name": "Chaperonin Folding Barrel (GroEL / HSP60 & GroES Cap)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "chaperonin",
+    "groel",
+    "groes",
+    "hsp60",
+    "hsp10",
+    "cpn60",
+    "protein folding",
+    "chaperone",
+    "anfinsen cage"
+  ],
+  "description": {
+    "biology": "Coherent 2.5D oblique barrel schematic (`ry/rx ≈ 0.32`, matching `proteasome-26s`) of the double-ring **GroEL / HSP60 / Cpn60 chaperonin** capped by its heptameric **GroES / HSP10 lid** (`#groes-cap-dome`). Back-to-back cis (`#cis-ring-wall`) and trans (`#trans-ring-wall`) rings enclose a cutaway hydrophilic **Anfinsen folding chamber** (`#folding-cavity-cutaway`) shielding a nascent polypeptide substrate (`#folded-substrate`) as it folds into its native state.",
+    "parts": {
+      "trans-ring-wall": "Lower trans heptameric GroEL / HSP60 ring.",
+      "equatorial-seam": "Equatorial ATP-binding interface joining cis and trans rings.",
+      "cis-ring-wall": "Upper cis GroEL / HSP60 folding chamber ring.",
+      "folding-cavity-cutaway": "Cutaway window exposing the encapsulated hydrophilic folding chamber.",
+      "folded-substrate": "Encapsulated client protein folding inside the cis chamber.",
+      "cis-top-rim": "Apical rim of the cis ring contacting the co-chaperonin lid.",
+      "groes-cap-dome": "Domed heptameric GroES / HSP10 co-chaperonin cap sealing the chamber.",
+      "label-cap": "Co-chaperonin lid label `GroES`.",
+      "label-barrel": "Chaperonin ring label `GroEL`."
+    },
+    "scope": "Encapsulated chaperonin folding complex; pairs with `proteasome-26s` and `polysome-translation`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chaperonin",
+      "name": "Mineral GroEL–GroES",
+      "rationale": "Teal stacked cis/trans chaperonin rings capped by a violet GroES lid, isolating an ochre folding substrate inside a bright chamber.",
+      "fills": {
+        "trans-ring-wall": "#8db9b3",
+        "equatorial-seam": "#e8f2f1",
+        "cis-ring-wall": "#c2dbd8",
+        "cis-top-rim": "#e8f2f1",
+        "folding-cavity-cutaway": "#ffffff",
+        "folded-substrate": "#e3caba",
+        "groes-cap-dome": "#ccc5d8"
+      }
+    },
+    {
+      "id": "chloroplast-cpn60",
+      "name": "Chloroplast Cpn60 / RuBisCO Chaperonin",
+      "rationale": "Green-teal plastid chaperonin barrel folding a blue client subunit.",
+      "fills": {
+        "trans-ring-wall": "#8bbb9a",
+        "equatorial-seam": "#e8f3eb",
+        "cis-ring-wall": "#c1dcc9",
+        "cis-top-rim": "#e8f3eb",
+        "folding-cavity-cutaway": "#ffffff",
+        "folded-substrate": "#c0cedd",
+        "groes-cap-dome": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proteasome-26s",
+      "polysome-translation",
+      "rubisco-l8s8"
+    ]
+  }
+}

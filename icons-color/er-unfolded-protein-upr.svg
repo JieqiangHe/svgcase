@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#e7dab6 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#8b6f22 }
+  </style>
+  <g id="er-unfolded-protein-upr">
+    <rect id="er-mem-left" class="c1 ink" x="24" y="104" width="76" height="48" rx="8" />
+    <line id="er-mem-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="98" y2="128" />
+    <rect id="er-mem-right" class="c1 ink" x="156" y="104" width="76" height="48" rx="8" />
+    <line id="er-mem-right-mid" class="ink detail s1" fill="none" x1="158" y1="128" x2="228" y2="128" />
+    <g id="misfolded-proteins">
+      <path id="misfold-1" class="ink s2" fill="none" d="M36 48 C44 36 56 42 52 52 C48 60 64 62 70 50 C76 42 70 34 78 32" />
+      <path id="misfold-2" class="ink s2" fill="none" d="M180 54 C188 42 204 46 196 60 C190 70 206 78 214 66" />
+    </g>
+    <path id="bip-chaperone" class="c2 ink" d="M36 74 C36 62 50 58 64 62 C78 66 84 78 76 88 C68 98 44 96 38 86 C36 82 36 78 36 74 Z" />
+    <path id="upr-luminal-left" class="c3 ink" d="M92 64 C92 50 104 42 116 44 C124 46 126 56 126 70 V98 H100 C94 98 92 84 92 64 Z" />
+    <path id="upr-luminal-right" class="c3 ink" d="M164 64 C164 50 152 42 140 44 C132 46 130 56 130 70 V98 H156 C162 98 164 84 164 64 Z" />
+    <rect id="upr-tm-left" class="c4 ink" x="100" y="96" width="22" height="64" rx="8" />
+    <rect id="upr-tm-right" class="c4 ink" x="134" y="96" width="22" height="64" rx="8" />
+    <path id="upr-effector-left" class="c5 ink" d="M84 176 C84 164 96 158 112 158 C122 158 126 164 126 176 V202 C126 212 118 218 106 218 C92 218 84 210 84 196 Z" />
+    <path id="upr-effector-right" class="c5 ink" d="M172 176 C172 164 160 158 144 158 C134 158 130 164 130 176 V202 C130 212 138 218 150 218 C164 218 172 210 172 196 Z" />
+    <circle id="upr-phospho-left" class="c6 ink" cx="84" cy="204" r="12" />
+    <circle id="upr-phospho-right" class="c6 ink" cx="172" cy="204" r="12" />
+    <text id="label-bip" class="solid" x="58" y="83" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">BiP</text>
+    <text id="label-p1" class="solid" x="84" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p2" class="solid" x="172" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+  </g>
+</svg>

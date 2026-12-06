@@ -1,0 +1,78 @@
+{
+  "id": "box-violin-plot",
+  "name": "Comparative Violin & Boxplot with Significance Bracket",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "violin plot",
+    "boxplot",
+    "box plot",
+    "distribution plot",
+    "statistical comparison",
+    "phenotype distribution",
+    "p-value bracket",
+    "statistics"
+  ],
+  "description": {
+    "biology": "Three-group comparative distribution plot combining smooth kernel density **violin hulls** (`#violin-1`..`#violin-3`) with embedded interquartile range **boxplots** (`#iqr-box-1`..`#iqr-box-3`), median crossbars (`#median-bars`), whiskers (`#whiskers`), and an overhead statistical significance bracket (`#sig-bracket`, `**`).",
+    "parts": {
+      "violin-1": "Group 1 kernel density violin envelope (control / baseline).",
+      "violin-2": "Group 2 bimodal kernel density violin envelope (intermediate treatment).",
+      "violin-3": "Group 3 elevated kernel density violin envelope (high expression / mutant).",
+      "whiskers": "Vertical range whiskers inside each violin.",
+      "iqr-box-1": "Group 1 interquartile range (25th–75th percentile) box.",
+      "iqr-box-2": "Group 2 interquartile range box.",
+      "iqr-box-3": "Group 3 interquartile range box.",
+      "median-bars": "Horizontal median lines across the three IQR boxes.",
+      "sig-bracket": "Pairwise statistical significance comparison bracket.",
+      "plot-axes": "Quantitative response y-axis and group x-axis.",
+      "label-sig": "Statistical significance marker `**`."
+    },
+    "scope": "Combined violin and boxplot distribution emblem; pairs with `pca-scatter-plot` and `volcano-plot-emblem`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-violin-triad",
+      "name": "Mineral 3-Group Violin",
+      "rationale": "Blue, teal, and ochre-orange light density envelopes paired with deep tonal IQR boxes.",
+      "fills": {
+        "violin-1": "#e7edf3",
+        "iqr-box-1": "#89a1bd",
+        "violin-2": "#e8f2f1",
+        "iqr-box-2": "#8db9b3",
+        "violin-3": "#f5ece5",
+        "iqr-box-3": "#c89c7e",
+        "whiskers": "#606b76",
+        "median-bars": "#ffffff",
+        "sig-bracket": "#606b76",
+        "plot-axes": "#606b76"
+      }
+    },
+    {
+      "id": "wt-mutant-violin",
+      "name": "WT vs Mutant Comparison",
+      "rationale": "Green wild-type, yellow heterozygote, and crimson mutant phenotype distributions.",
+      "fills": {
+        "violin-1": "#e8f3eb",
+        "iqr-box-1": "#8bbb9a",
+        "violin-2": "#f7f2e3",
+        "iqr-box-2": "#cdb779",
+        "violin-3": "#f5e7e6",
+        "iqr-box-3": "#c8867e",
+        "whiskers": "#606b76",
+        "median-bars": "#ffffff",
+        "sig-bracket": "#606b76",
+        "plot-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pca-scatter-plot",
+      "volcano-plot-emblem",
+      "correlation-matrix-plot"
+    ]
+  }
+}

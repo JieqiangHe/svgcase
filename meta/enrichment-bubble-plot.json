@@ -1,0 +1,73 @@
+{
+  "id": "enrichment-bubble-plot",
+  "name": "GO / KEGG Functional Enrichment Bubble Plot",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "go enrichment",
+    "kegg pathway",
+    "bubble plot",
+    "dot plot",
+    "gene ontology",
+    "pathway enrichment",
+    "gsea",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Gene Ontology (`GO`) / `KEGG` functional pathway enrichment dot/bubble plot ranking five biological pathways (`#pathway-labels`) by gene enrichment ratio (`Ratio`) along the x-axis. Bubble diameter scales with enriched gene count while fill tone encodes adjusted significance (`p.adjust`) from top enriched pathways (`#bubble-1`, `#bubble-2`) down to modest hits (`#bubble-5`).",
+    "parts": {
+      "pathway-labels": "Five schematic left-aligned pathway term bars.",
+      "row-guides": "Five horizontal guide rules aligning each pathway with its enrichment bubble.",
+      "plot-axes": "Pathway y-axis and GeneRatio x-axis.",
+      "bubble-1": "Top-ranked highest-count, highest-significance pathway bubble.",
+      "bubble-2": "Second highly enriched pathway bubble.",
+      "bubble-3": "Mid-tier enriched pathway bubble.",
+      "bubble-4": "Moderate enrichment pathway bubble.",
+      "bubble-5": "Lowest-count background enriched term bubble.",
+      "label-go": "Enrichment ontology notation `GO`.",
+      "label-ratio": "Horizontal axis notation `Ratio`."
+    },
+    "scope": "GO/KEGG functional enrichment dot plot; pairs with `volcano-plot-emblem`, `venn-diagram-three`, and `heatmap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-enrichment-ramp",
+      "name": "Mineral Red-to-Blue p.adjust",
+      "rationale": "Classic clusterProfiler significance gradient snapped to Mineral tokens (red-3 → orange-2 → yellow-2 → blue-2 → blue-1).",
+      "fills": {
+        "pathway-labels": "#cbcfd2",
+        "row-guides": "#9da3aa",
+        "plot-axes": "#606b76",
+        "bubble-1": "#c8867e",
+        "bubble-2": "#c89c7e",
+        "bubble-3": "#e7dab6",
+        "bubble-4": "#c0cedd",
+        "bubble-5": "#e7edf3"
+      }
+    },
+    {
+      "id": "teal-violet-enrichment",
+      "name": "Violet-to-Teal Significance",
+      "rationale": "Violet-to-teal sequential significance ramp for multi-omics enrichment figures.",
+      "fills": {
+        "pathway-labels": "#cbcfd2",
+        "row-guides": "#9da3aa",
+        "plot-axes": "#606b76",
+        "bubble-1": "#9f93b4",
+        "bubble-2": "#ccc5d8",
+        "bubble-3": "#c0cedd",
+        "bubble-4": "#c2dbd8",
+        "bubble-5": "#e8f2f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "volcano-plot-emblem",
+      "venn-diagram-three",
+      "heatmap-cluster"
+    ]
+  }
+}

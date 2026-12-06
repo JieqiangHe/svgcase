@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="elisa-sandwich-assay">
+    <path id="well-liquid" class="fill" d="M54 92 H202 V190 C202 204 190 212 174 212 H82 C66 212 54 204 54 190 Z" />
+    <path id="well-wall" class="fill-accent ink" d="M36 62 H54 V190 C54 204 66 212 82 212 H174 C190 212 202 204 202 190 V62 H220 V74 H212 V192 C212 212 194 224 174 224 H82 C62 224 44 212 44 192 V74 H36 Z" />
+    <line id="liquid-surface" class="ink detail" fill="none" x1="54" y1="92" x2="202" y2="92" />
+    <path id="capture-antibody" class="ink" fill="none" d="M128 210 V174 M128 178 L108 158 M128 178 L148 158" />
+    <path id="capture-fab-arms" class="ink detail" fill="none" d="M112 172 L100 160 M144 172 L156 160" />
+    <polygon id="target-antigen" class="fill-deep ink" points="128,128 144,137 144,155 128,164 112,155 112,137" />
+    <path id="detection-antibody" class="ink" fill="none" d="M128 84 V116 M128 112 L108 132 M128 112 L148 132" />
+    <path id="detection-fab-arms" class="ink detail" fill="none" d="M112 118 L100 130 M144 118 L156 130" />
+    <circle id="hrp-enzyme" class="fill-deep ink" cx="128" cy="68" r="16" />
+    <g id="colorimetric-rays">
+      <line id="ray-1" class="ink" fill="none" x1="128" y1="42" x2="128" y2="32" />
+      <line id="ray-2" class="ink" fill="none" x1="106" y1="52" x2="96" y2="44" />
+      <line id="ray-3" class="ink" fill="none" x1="150" y1="52" x2="160" y2="44" />
+      <line id="ray-4" class="ink" fill="none" x1="102" y1="74" x2="90" y2="76" />
+      <line id="ray-5" class="ink" fill="none" x1="154" y1="74" x2="166" y2="76" />
+    </g>
+    <text id="label-hrp" class="solid" x="128" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">E</text>
+  </g>
+</svg>

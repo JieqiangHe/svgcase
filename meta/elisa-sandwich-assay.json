@@ -1,0 +1,78 @@
+{
+  "id": "elisa-sandwich-assay",
+  "name": "Sandwich ELISA Microplate Well Assay (Antibody-Antigen-HRP)",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "elisa",
+    "sandwich elisa",
+    "immunoassay",
+    "enzyme-linked immunosorbent assay",
+    "hrp",
+    "colorimetric assay",
+    "antibody capture",
+    "quantification"
+  ],
+  "description": {
+    "biology": "Cross-section of a single polystyrene microplate well (`#well-wall`) performing a quantitative **sandwich ELISA**. An immobilized capture antibody (`#capture-antibody`) binds the target analyte antigen (`#target-antigen`), which is recognized from above by an enzyme-linked detection antibody (`#detection-antibody`) conjugated to horseradish peroxidase (`#hrp-enzyme`, `E`), catalyzing chromogenic substrate development (`#well-liquid`, `#colorimetric-rays`).",
+    "parts": {
+      "well-liquid": "Colorimetric TMB / pNPP chromogenic reaction solution inside the well.",
+      "well-wall": "Cross-sectional polystyrene microplate well walls and rim.",
+      "liquid-surface": "Meniscus boundary of the colorimetric substrate solution.",
+      "capture-antibody": "Surface-adsorbed Y-shaped capture IgG antibody.",
+      "capture-fab-arms": "Light-chain Fab arms of the capture antibody.",
+      "target-antigen": "Captured target protein or phytohormone antigen sandwiched between antibodies.",
+      "detection-antibody": "Inverted enzyme-linked detection IgG antibody binding a second epitope.",
+      "detection-fab-arms": "Light-chain Fab arms of the detection antibody.",
+      "hrp-enzyme": "Conjugated reporter enzyme (HRP / AP) linked to the detection antibody Fc stem.",
+      "colorimetric-rays": "Five radial colorimetric / absorbance signal emission cues.",
+      "label-hrp": "Canonical enzyme reporter notation `E`."
+    },
+    "scope": "Single-well sandwich ELISA cross-section; pairs with `microplate-96well`, `plate-reader`, and `antibody-igg`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-elisa-tmb",
+      "name": "Mineral Colorimetric ELISA",
+      "rationale": "Neutral polystyrene well filled with yellow TMB stop-solution, lapis capture IgG, crimson target antigen, teal detection IgG, and ochre-gold reporter enzyme.",
+      "fills": {
+        "well-liquid": "#f7f2e3",
+        "well-wall": "#cbcfd2",
+        "liquid-surface": "#9a813c",
+        "capture-antibody": "#4b698b",
+        "capture-fab-arms": "#4b698b",
+        "target-antigen": "#c8867e",
+        "detection-antibody": "#4d8981",
+        "detection-fab-arms": "#4d8981",
+        "hrp-enzyme": "#e3caba",
+        "colorimetric-rays": "#9a813c"
+      }
+    },
+    {
+      "id": "elisa-blue-tmb",
+      "name": "Pre-Stop Blue TMB ELISA",
+      "rationale": "Pale-blue chromogenic TMB well solution with violet detection antibody.",
+      "fills": {
+        "well-liquid": "#e7edf3",
+        "well-wall": "#cbcfd2",
+        "liquid-surface": "#4b698b",
+        "capture-antibody": "#4b698b",
+        "capture-fab-arms": "#4b698b",
+        "target-antigen": "#c89c7e",
+        "detection-antibody": "#655681",
+        "detection-fab-arms": "#655681",
+        "hrp-enzyme": "#e7dab6",
+        "colorimetric-rays": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microplate-96well",
+      "plate-reader",
+      "antibody-igg"
+    ]
+  }
+}

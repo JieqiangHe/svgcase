@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ld-heatmap-triangle">
+    <rect id="genomic-bar" class="fill-accent ink" x="32" y="50" width="192" height="18" rx="6" />
+    <g id="snp-markers">
+      <line id="snp-tick-1" class="ink" fill="none" x1="44" y1="50" x2="44" y2="68" />
+      <line id="snp-tick-2" class="ink" fill="none" x1="68" y1="50" x2="68" y2="68" />
+      <line id="snp-tick-3" class="ink" fill="none" x1="98" y1="50" x2="98" y2="68" />
+      <line id="snp-tick-4" class="ink" fill="none" x1="150" y1="50" x2="150" y2="68" />
+      <line id="snp-tick-5" class="ink" fill="none" x1="184" y1="50" x2="184" y2="68" />
+      <line id="snp-tick-6" class="ink" fill="none" x1="212" y1="50" x2="212" y2="68" />
+    </g>
+    <g id="snp-connectors">
+      <line id="snp-link-1" class="ink detail" fill="none" x1="44" y1="68" x2="48" y2="96" />
+      <line id="snp-link-2" class="ink detail" fill="none" x1="68" y1="68" x2="80" y2="96" />
+      <line id="snp-link-3" class="ink detail" fill="none" x1="98" y1="68" x2="112" y2="96" />
+      <line id="snp-link-4" class="ink detail" fill="none" x1="150" y1="68" x2="144" y2="96" />
+      <line id="snp-link-5" class="ink detail" fill="none" x1="184" y1="68" x2="176" y2="96" />
+      <line id="snp-link-6" class="ink detail" fill="none" x1="212" y1="68" x2="208" y2="96" />
+    </g>
+    <g id="ld-low-cells">
+      <polygon id="ld-lo-1" class="fill ink detail" points="96,128 112,144 96,160 80,144" />
+      <polygon id="ld-lo-2" class="fill ink detail" points="112,144 128,160 112,176 96,160" />
+      <polygon id="ld-lo-3" class="fill ink detail" points="128,160 144,176 128,192 112,176" />
+      <polygon id="ld-lo-4" class="fill ink detail" points="112,112 128,128 112,144 96,128" />
+      <polygon id="ld-lo-5" class="fill ink detail" points="128,128 144,144 128,160 112,144" />
+      <polygon id="ld-lo-6" class="fill ink detail" points="144,144 160,160 144,176 128,160" />
+      <polygon id="ld-lo-7" class="fill ink detail" points="144,112 160,128 144,144 128,128" />
+      <polygon id="ld-lo-8" class="fill ink detail" points="160,128 176,144 160,160 144,144" />
+    </g>
+    <g id="ld-mid-cells">
+      <polygon id="ld-mid-1" class="fill-accent ink detail" points="80,112 96,128 80,144 64,128" />
+      <polygon id="ld-mid-2" class="fill-accent ink detail" points="128,96 144,112 128,128 112,112" />
+      <polygon id="ld-mid-3" class="fill-accent ink detail" points="176,112 192,128 176,144 160,128" />
+    </g>
+    <g id="ld-high-cells">
+      <polygon id="ld-hi-1" class="fill-deep ink detail" points="32,96 64,96 48,112" />
+      <polygon id="ld-hi-2" class="fill-deep ink detail" points="64,96 80,112 64,128 48,112" />
+      <polygon id="ld-hi-3" class="fill-deep ink detail" points="64,96 96,96 80,112" />
+      <polygon id="ld-hi-4" class="fill-deep ink detail" points="96,96 112,112 96,128 80,112" />
+      <polygon id="ld-hi-5" class="fill-deep ink detail" points="96,96 128,96 112,112" />
+      <polygon id="ld-hi-6" class="fill-deep ink detail" points="128,96 160,96 144,112" />
+      <polygon id="ld-hi-7" class="fill-deep ink detail" points="160,96 176,112 160,128 144,112" />
+      <polygon id="ld-hi-8" class="fill-deep ink detail" points="160,96 192,96 176,112" />
+      <polygon id="ld-hi-9" class="fill-deep ink detail" points="192,96 208,112 192,128 176,112" />
+      <polygon id="ld-hi-10" class="fill-deep ink detail" points="192,96 224,96 208,112" />
+    </g>
+    <polygon id="ld-frame" class="ink" fill="none" points="32,96 224,96 128,192" />
+    <polyline id="hap-block-left" class="ink" fill="none" points="32,96 80,144 128,96" />
+    <polyline id="hap-block-right" class="ink" fill="none" points="128,96 176,144 224,96" />
+    <text id="label-r2" class="solid" x="206" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">r²</text>
+  </g>
+</svg>

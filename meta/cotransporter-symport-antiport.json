@@ -1,0 +1,89 @@
+{
+  "id": "cotransporter-symport-antiport",
+  "name": "Secondary Active Antiporter / Cotransporter (H+/Na+ Exchanger)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "antiporter",
+    "symporter",
+    "cotransporter",
+    "exchanger",
+    "sos1",
+    "nhx",
+    "na+/h+ antiporter",
+    "secondary active transport",
+    "solute carrier"
+  ],
+  "description": {
+    "biology": "Secondary active membrane exchanger (such as plant `SOS1` / `NHX` `Na+/H+` antiporters) aligned to the `y=104..152` bilayer port. Paired transmembrane carrier lobes (`#carrier-left-lobe`, `#carrier-right-lobe`) flank a rocking central septum (`#carrier-center-gate`), coupling inward proton motive force (`H+` moving down into the cytosol) to outward uphill extrusion of a counter-solute (`Na+` moving up into the apoplast).",
+    "parts": {
+      "pm-left": "Left flanking phospholipid bilayer (`y=104..152`).",
+      "pm-left-mid": "Left bilayer hydrophobic mid-plane seam.",
+      "pm-right": "Right flanking phospholipid bilayer (`y=104..152`).",
+      "pm-right-mid": "Right bilayer hydrophobic mid-plane seam.",
+      "carrier-left-lobe": "Left transmembrane carrier bundle framing the proton influx channel.",
+      "carrier-center-gate": "Central rocking septum separating the coupled translocation pathways.",
+      "carrier-right-lobe": "Right transmembrane carrier bundle framing the solute efflux channel.",
+      "influx-arrow": "Downward proton-motive driving flux path.",
+      "influx-arrow-tip": "Downward influx arrowhead.",
+      "driving-ion": "Driving proton (`H+`) badge entering from the apoplast.",
+      "efflux-arrow": "Upward coupled solute export path.",
+      "efflux-arrow-tip": "Upward efflux arrowhead.",
+      "counter-solute": "Exported counter-ion (`Na+`) badge extruded from the cytosol.",
+      "label-hplus": "Driving ion notation `H+`.",
+      "label-solute": "Counter-transported ion notation `Na+`."
+    },
+    "scope": "Coupled antiporter exchanger schematic (flip `#efflux-arrow` or edit labels for symporter diagrams); pairs with `proton-pump-atpase` and `membrane-bilayer`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-antiporter",
+      "name": "Mineral SOS1 Antiporter",
+      "rationale": "Teal carrier lobes with deep-teal central gate in a yellow bilayer, red H+ driving influx, and blue Na+ counter-efflux.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "carrier-left-lobe": "#c2dbd8",
+        "carrier-right-lobe": "#c2dbd8",
+        "carrier-center-gate": "#8db9b3",
+        "influx-arrow": "#98473e",
+        "influx-arrow-tip": "#98473e",
+        "driving-ion": "#e2bfbb",
+        "efflux-arrow": "#4b698b",
+        "efflux-arrow-tip": "#4b698b",
+        "counter-solute": "#e7edf3"
+      }
+    },
+    {
+      "id": "mineral-symporter-ochre",
+      "name": "Ochre Nutrient Exchanger",
+      "rationale": "Blue carrier lobes with violet central gate and warm ochre counter-solute.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "carrier-left-lobe": "#c0cedd",
+        "carrier-right-lobe": "#c0cedd",
+        "carrier-center-gate": "#9f93b4",
+        "influx-arrow": "#98473e",
+        "influx-arrow-tip": "#98473e",
+        "driving-ion": "#e2bfbb",
+        "efflux-arrow": "#98623e",
+        "efflux-arrow-tip": "#98623e",
+        "counter-solute": "#f5ece5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proton-pump-atpase",
+      "membrane-bilayer",
+      "cue-salt-nacl"
+    ]
+  }
+}

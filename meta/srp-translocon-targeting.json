@@ -1,0 +1,95 @@
+{
+  "id": "srp-translocon-targeting",
+  "name": "SRP Co-Translational Targeting & Sec61 ER Translocon",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "srp",
+    "signal recognition particle",
+    "sec61",
+    "translocon",
+    "signal peptide",
+    "co-translational translocation",
+    "rough er",
+    "secretory pathway",
+    "translation"
+  ],
+  "description": {
+    "biology": "Co-translational secretory protein translocation into the endoplasmic reticulum (ER). A cytosolic `80S` ribosome (`#ribosome-40s`, `#ribosome-60s`) translating mRNA (`#mrna-line`) is targeted by the signal recognition particle (`#srp-complex`, `SRP`) docking onto its ER membrane receptor (`#srp-receptor`), threading the hydrophobic N-terminal **signal peptide** (`#signal-peptide`) and nascent polypeptide (`#nascent-chain`) through the gated `Sec61` translocon channel (`#sec61-left`, `#sec61-right`) into the ER lumen.",
+    "parts": {
+      "er-mem-left": "Left ER phospholipid bilayer segment.",
+      "er-mem-left-mid": "Left ER bilayer mid-leaflet seam.",
+      "er-mem-mid": "Central ER bilayer segment between Sec61 and the SRP receptor.",
+      "er-mem-mid-line": "Central ER bilayer mid-leaflet seam.",
+      "er-mem-right": "Right ER phospholipid bilayer segment.",
+      "er-mem-right-mid": "Right ER bilayer mid-leaflet seam.",
+      "sec61-left": "Left channel wall of the Sec61 protein-conducting translocon.",
+      "sec61-right": "Right channel wall of the Sec61 protein-conducting translocon.",
+      "srp-receptor": "ER-membrane SRP receptor (SR) docking the targeting particle.",
+      "mrna-line": "mRNA template bound between ribosomal subunits.",
+      "ribosome-40s": "Small 40S ribosomal subunit.",
+      "ribosome-60s": "Large 60S ribosomal subunit docked flush atop the Sec61 translocon.",
+      "srp-complex": "Elongated ribonucleoprotein signal recognition particle (SRP).",
+      "nascent-chain": "Elongating nascent polypeptide threading into the ER lumen.",
+      "signal-peptide": "Hydrophobic N-terminal signal peptide helix emerging into the lumen.",
+      "label-srp": "Targeting particle notation `SRP`.",
+      "label-sec61": "Translocon channel notation `Sec61`."
+    },
+    "scope": "Co-translational SRP/Sec61 ER translocation assembly; pairs with `endoplasmic-reticulum` and `er-unfolded-protein-upr`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-srp-sec61",
+      "name": "Mineral SRP–Sec61 Complex",
+      "rationale": "Yellow ER bilayer, teal Sec61 translocon, blue SRP receptor, violet SRP particle, sage-teal ribosome, and crimson signal peptide.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-mid": "#f7f2e3",
+        "er-mem-mid-line": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "sec61-left": "#c0cedd",
+        "sec61-right": "#c0cedd",
+        "srp-receptor": "#89a1bd",
+        "mrna-line": "#98473e",
+        "ribosome-40s": "#c2dbd8",
+        "ribosome-60s": "#8db9b3",
+        "srp-complex": "#ccc5d8",
+        "nascent-chain": "#98623e",
+        "signal-peptide": "#c8867e"
+      }
+    },
+    {
+      "id": "violet-ribosome-srp",
+      "name": "Violet Ribosome & Teal Sec61",
+      "rationale": "Alternating violet ribosome and teal translocon for secretory pathway diagrams.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-mid": "#f7f2e3",
+        "er-mem-mid-line": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "sec61-left": "#c2dbd8",
+        "sec61-right": "#c2dbd8",
+        "srp-receptor": "#8db9b3",
+        "mrna-line": "#98473e",
+        "ribosome-40s": "#ccc5d8",
+        "ribosome-60s": "#9f93b4",
+        "srp-complex": "#c0cedd",
+        "nascent-chain": "#98623e",
+        "signal-peptide": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "endoplasmic-reticulum",
+      "er-unfolded-protein-upr",
+      "polysome-translation"
+    ]
+  }
+}

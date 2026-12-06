@@ -1,0 +1,82 @@
+{
+  "id": "translation-initiation-complex",
+  "name": "Closed-Loop 48S Translation Initiation Complex (eIF4F / PABP)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "translation initiation",
+    "eif4f",
+    "eif4e",
+    "eif4g",
+    "pabp",
+    "43s pic",
+    "48s complex",
+    "closed-loop mrna",
+    "start codon",
+    "translation"
+  ],
+  "description": {
+    "biology": "Eukaryotic cap-dependent **closed-loop translation initiation complex** (`48S` / `eIF4F`). The `5′` `m7G` cap (`#m7g-cap-bead`) bound by `eIF4E` (`#eif4e-cap-binder`) is bridged via `eIF4G` (`#eif4g-bridge`) to `PABP` (`#pabp-protein`) on the `3′` poly(A) tail (`#polya-beads`), circularizing the mRNA (`#mrna-closed-loop`). Below, the `40S` small ribosomal subunit (`#subunit-40s`) locates the `AUG` start codon with `eIF2` (`#eif2-factor`) and initiator `Met-tRNAi` (`#initiator-trna`, `#met-amino-acid`).",
+    "parts": {
+      "mrna-closed-loop": "Circularized mRNA transcript tethered from 5′ cap to 3′ poly(A) tail.",
+      "eif4g-bridge": "eIF4G scaffold bridging eIF4E at the 5′ cap to PABP at the 3′ tail.",
+      "eif4e-cap-binder": "eIF4E cap-binding initiation factor.",
+      "m7g-cap-bead": "5′ `m7G` cap structure.",
+      "pabp-protein": "Poly(A)-binding protein (PABP) bound to the 3′ poly(A) tail.",
+      "polya-beads": "3′ poly(A) tail adenosine residues.",
+      "subunit-40s": "40S small ribosomal subunit positioned on the start codon.",
+      "initiator-trna": "Initiator `tRNAi` base-paired to the `AUG` start codon.",
+      "met-amino-acid": "Initiator methionine (`Met`) attached to the tRNA acceptor stem.",
+      "eif2-factor": "eIF2-GTP ternary complex factor delivering Met-tRNAi.",
+      "label-40s": "Small ribosomal subunit label `40S`.",
+      "label-aug": "Start codon notation `AUG`."
+    },
+    "scope": "Cap-dependent eukaryotic translation initiation complex; pairs with `polysome-translation`, `mrna`, and `rna-m7g-cap`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-initiation",
+      "name": "Mineral 48S Initiation Complex",
+      "rationale": "Crimson circularized mRNA, violet eIF4E, blue eIF4G, ochre PABP, teal 40S subunit, green Met-tRNAi, and yellow cap/Met badges.",
+      "fills": {
+        "mrna-closed-loop": "#98473e",
+        "eif4g-bridge": "#c0cedd",
+        "eif4e-cap-binder": "#9f93b4",
+        "m7g-cap-bead": "#e7dab6",
+        "pabp-protein": "#c89c7e",
+        "polya-beads": "#e2bfbb",
+        "subunit-40s": "#c2dbd8",
+        "initiator-trna": "#8bbb9a",
+        "met-amino-acid": "#e7dab6",
+        "eif2-factor": "#ccc5d8"
+      }
+    },
+    {
+      "id": "blue-initiation",
+      "name": "Cool Blue Translation Complex",
+      "rationale": "Harmonized blue-teal initiation factors with warm yellow highlights.",
+      "fills": {
+        "mrna-closed-loop": "#98473e",
+        "eif4g-bridge": "#c2dbd8",
+        "eif4e-cap-binder": "#89a1bd",
+        "m7g-cap-bead": "#e7dab6",
+        "pabp-protein": "#9f93b4",
+        "polya-beads": "#e2bfbb",
+        "subunit-40s": "#c0cedd",
+        "initiator-trna": "#c89c7e",
+        "met-amino-acid": "#e7dab6",
+        "eif2-factor": "#e8f2f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "polysome-translation",
+      "mrna",
+      "rna-m7g-cap",
+      "trna-l-form"
+    ]
+  }
+}

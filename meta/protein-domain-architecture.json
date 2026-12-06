@@ -1,0 +1,77 @@
+{
+  "id": "protein-domain-architecture",
+  "name": "Linear Protein Domain Architecture & Truncation Map (N → C)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protein domains",
+    "domain architecture",
+    "pfam",
+    "smart",
+    "ibs",
+    "truncation map",
+    "signal peptide",
+    "coiled-coil",
+    "conserved motif",
+    "n-terminus",
+    "c-terminus"
+  ],
+  "description": {
+    "biology": "Canonical linear protein domain architecture diagram running `N`-terminus to `C`-terminus (`#polypeptide-bar`, Pfam / SMART / IBS convention). Displays four modular conserved domains—an N-terminal signal peptide (`#domain-sp`), a directional binding domain (`#domain-dbd`), a central catalytic core (`#domain-catalytic`) carrying an active-site PTM lollipop (`#ptm-phospho`, `P`), and a C-terminal coiled-coil / oligomerization domain (`#domain-cterm`).",
+    "parts": {
+      "polypeptide-bar": "Linear primary amino acid backbone spanning N-terminus to C-terminus.",
+      "domain-sp": "N-terminal signal peptide or transit peptide motif.",
+      "domain-dbd": "Pentagonal DNA-binding or ligand-recognition domain.",
+      "domain-catalytic": "Central globular catalytic / kinase domain.",
+      "domain-cterm": "C-terminal coiled-coil or protein-interaction domain.",
+      "cterm-coils": "Helical repeat striations marking a coiled-coil motif.",
+      "ptm-stem": "Lollipop attachment stem anchoring a phosphorylation site.",
+      "ptm-phospho": "Phosphorylation PTM lollipop (`P`) on the catalytic domain.",
+      "label-n": "N-terminus polarity label `N`.",
+      "label-c": "C-terminus polarity label `C`.",
+      "label-p": "Phosphorylation site notation `P`."
+    },
+    "scope": "Reusable linear multi-domain protein schematic; pairs with `cds-arrow`, `mark-phospho`, and `y2h-interaction-complex`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pfam-domains",
+      "name": "Mineral Pfam / IBS Domains",
+      "rationale": "Neutral polypeptide backbone carrying distinct yellow signal peptide, teal binding domain, lapis blue catalytic core, violet coiled-coil, and yellow P lollipop.",
+      "fills": {
+        "polypeptide-bar": "#cbcfd2",
+        "domain-sp": "#e7dab6",
+        "domain-dbd": "#c2dbd8",
+        "domain-catalytic": "#89a1bd",
+        "domain-cterm": "#ccc5d8",
+        "cterm-coils": "#655681",
+        "ptm-stem": "#98623e",
+        "ptm-phospho": "#e7dab6"
+      }
+    },
+    {
+      "id": "tf-domain-palette",
+      "name": "Transcription Factor Domains",
+      "rationale": "Green-teal DNA-binding domain with ochre activation domain for TF deletion constructs.",
+      "fills": {
+        "polypeptide-bar": "#cbcfd2",
+        "domain-sp": "#f5ece5",
+        "domain-dbd": "#c1dcc9",
+        "domain-catalytic": "#8db9b3",
+        "domain-cterm": "#e3caba",
+        "cterm-coils": "#98623e",
+        "ptm-stem": "#98473e",
+        "ptm-phospho": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transcription-factor",
+      "mark-phospho",
+      "y2h-interaction-complex"
+    ]
+  }
+}

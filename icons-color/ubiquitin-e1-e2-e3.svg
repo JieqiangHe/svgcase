@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#98623e }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#e8f3eb }
+    .c6 { fill:#e3caba }
+    .c7 { fill:#c89c7e }
+    .s1 { stroke:#98623e }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#37804b }
+    .c6.ink { stroke:#834d2a }
+    .c7.ink { stroke:#663e23 }
+  </style>
+  <g id="ubiquitin-e1-e2-e3">
+    <path id="transfer-e1-e2" class="ink s1" fill="none" d="M72 86 C82 64 98 56 114 58" />
+    <polygon id="tip-e1-e2" class="c1" points="110,54 119,59 109,62" />
+    <path id="transfer-e2-sub" class="ink s1" fill="none" d="M122 110 C118 122 122 130 130 134" />
+    <polygon id="tip-e2-sub" class="c1" points="126,136 136,136 130,128" />
+    <path id="e1-enzyme" class="c2 ink" d="M32 132 C32 108 48 98 68 100 C84 102 92 116 90 136 C88 156 76 168 58 168 C40 168 32 152 32 132 Z" />
+    <path id="e2-enzyme" class="c3 ink" d="M104 82 C104 66 116 56 132 56 C148 56 158 68 158 84 C158 100 146 110 130 110 C114 110 104 98 104 82 Z" />
+    <path id="e3-ligase" class="c4 ink" d="M156 78 C184 74 214 90 222 124 C230 158 214 198 182 212 C156 222 124 214 114 196 C108 184 116 172 128 176 C144 182 168 184 182 170 C196 156 196 126 184 110 C176 100 164 98 154 96 C148 94 148 80 156 78 Z" />
+    <path id="target-substrate" class="c5 ink" d="M124 144 C124 130 138 122 154 126 C168 130 176 142 174 156 C172 170 158 176 142 174 C130 172 124 160 124 144 Z" />
+    <circle id="ub-on-e1" class="c6 ink" cx="62" cy="94" r="11" />
+    <circle id="ub-on-e2" class="c6 ink" cx="132" cy="48" r="11" />
+    <circle id="ub-chain-1" class="c7 ink" cx="150" cy="120" r="9" />
+    <circle id="ub-chain-2" class="c7 ink" cx="162" cy="106" r="9" />
+    <text id="label-e1" class="solid" x="61" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E1</text>
+    <text id="label-e2" class="solid" x="131" y="88" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E2</text>
+    <text id="label-e3" class="solid" x="205" y="148" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E3</text>
+  </g>
+</svg>

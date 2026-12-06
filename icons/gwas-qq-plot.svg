@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gwas-qq-plot">
+    <polygon id="qq-ci-band" class="fill-accent" points="42,210 212,110 212,82 42,204" />
+    <line id="qq-diagonal" class="ink" fill="none" x1="42" y1="210" x2="212" y2="96" />
+    <g id="qq-null-points">
+      <circle id="qq-null-1" class="fill-accent ink" cx="56" cy="200" r="5" />
+      <circle id="qq-null-2" class="fill-accent ink" cx="74" cy="188" r="5" />
+      <circle id="qq-null-3" class="fill-accent ink" cx="92" cy="176" r="5" />
+      <circle id="qq-null-4" class="fill-accent ink" cx="110" cy="164" r="5" />
+      <circle id="qq-null-5" class="fill-accent ink" cx="128" cy="152" r="5" />
+      <circle id="qq-null-6" class="fill-accent ink" cx="146" cy="140" r="5" />
+      <circle id="qq-null-7" class="fill-accent ink" cx="162" cy="128" r="5" />
+    </g>
+    <g id="qq-significant-tail">
+      <circle id="qq-tail-1" class="fill-deep ink" cx="176" cy="108" r="6" />
+      <circle id="qq-tail-2" class="fill-deep ink" cx="188" cy="84" r="6" />
+      <circle id="qq-tail-3" class="fill-deep ink" cx="198" cy="62" r="6" />
+      <circle id="qq-tail-4" class="fill-deep ink" cx="206" cy="42" r="6" />
+    </g>
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="42" y1="36" x2="42" y2="210" />
+      <line id="x-axis" class="ink" fill="none" x1="42" y1="210" x2="218" y2="210" />
+    </g>
+    <text id="label-obs" class="solid" x="42" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Obs</text>
+    <text id="label-exp" class="solid" x="206" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Exp</text>
+  </g>
+</svg>

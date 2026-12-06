@@ -1,0 +1,73 @@
+{
+  "id": "pangenome-pav-matrix",
+  "name": "Pan-Genome Presence/Absence Variation (PAV) Matrix",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pangenome",
+    "pan-genome",
+    "pav",
+    "presence absence variation",
+    "core genome",
+    "dispensable genome",
+    "shell genes",
+    "cloud genes",
+    "comparative genomics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Pan-genome gene-family presence/absence variation (`PAV`) matrix across five accessions (rows) partitioned into three top-level classes: **Core** gene families (`#core-genes`, present in 100% of accessions), **Shell / Dispensable** gene families (`#shell-genes`, variably present across accessions alongside empty `#absent-genes` cells), and accession-specific **Private / Cloud** PAV loci (`#private-genes`).",
+    "parts": {
+      "header-core": "Core pan-genome partition header bar.",
+      "header-shell": "Shell / dispensable pan-genome partition header bar.",
+      "header-private": "Private / cloud PAV partition header bar.",
+      "absent-genes": "Empty cells indicating gene absence in a given accession.",
+      "core-genes": "Universal core genes present across all five genomes.",
+      "shell-genes": "Dispensable shell genes shared by a subset of accessions.",
+      "private-genes": "Lineage-specific private PAV genes unique to single accessions.",
+      "label-core": "Core genome partition label `Core`.",
+      "label-shell": "Dispensable partition label `Shell`.",
+      "label-pav": "Private variation label `PAV`."
+    },
+    "scope": "Pan-genome PAV gene-matrix emblem; complements `sv-deletion`, `circos-collinearity-ring`, and `heatmap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pangenome",
+      "name": "Mineral Pan-Genome PAV",
+      "rationale": "Green universal core genes, lapis blue dispensable shell genes, ochre-orange private PAV loci, and crisp white absent slots.",
+      "fills": {
+        "header-core": "#8bbb9a",
+        "core-genes": "#8bbb9a",
+        "header-shell": "#c0cedd",
+        "shell-genes": "#c0cedd",
+        "header-private": "#c89c7e",
+        "private-genes": "#c89c7e",
+        "absent-genes": "#ebedef"
+      }
+    },
+    {
+      "id": "teal-violet-pangenome",
+      "name": "Teal & Violet Pan-Genome",
+      "rationale": "Teal core, violet shell, and crimson private genes for comparative crop genomics figures.",
+      "fills": {
+        "header-core": "#8db9b3",
+        "core-genes": "#8db9b3",
+        "header-shell": "#ccc5d8",
+        "shell-genes": "#ccc5d8",
+        "header-private": "#c8867e",
+        "private-genes": "#c8867e",
+        "absent-genes": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "circos-collinearity-ring",
+      "sv-deletion",
+      "heatmap-cluster"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "admixture-structure-bar",
+  "name": "ADMIXTURE / STRUCTURE Population Ancestry Barplot (K=3)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "admixture",
+    "structure plot",
+    "population structure",
+    "ancestry proportions",
+    "introgression",
+    "subpopulations",
+    "population genetics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Population genetics `ADMIXTURE` / `STRUCTURE` stacked membership barplot (`K = 3` ancestral clusters) across twelve accessions grouped into three subpopulations (`#subpop-brackets`). Each vertical bar sums to 100% ancestry across clusters `#ancestry-k1`, `#ancestry-k2`, and `#ancestry-k3`, displaying both pure founder genotypes and admixed introgression individuals at subpopulation boundaries.",
+    "parts": {
+      "ancestry-k1": "Ancestral cluster 1 membership proportions across accessions.",
+      "ancestry-k2": "Ancestral cluster 2 membership proportions across accessions.",
+      "ancestry-k3": "Ancestral cluster 3 membership proportions across accessions.",
+      "subpop-brackets": "Three bottom grouping brackets delimiting subpopulations.",
+      "plot-frame": "Outer plot frame enclosing the 100% stacked ancestry bars.",
+      "label-k": "Cluster count notation `K = 3`."
+    },
+    "scope": "Stacked population-structure barplot emblem; pairs with `pca-scatter-plot`, `phylogenetic-tree`, and `haplotype-network`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-admixture",
+      "name": "Mineral 3-Cluster Ancestry",
+      "rationale": "Distinct teal, ochre-orange, and violet ancestral clusters for effortless visual separation across subpopulations.",
+      "fills": {
+        "ancestry-k1": "#8db9b3",
+        "ancestry-k2": "#e3caba",
+        "ancestry-k3": "#ccc5d8",
+        "subpop-brackets": "#606b76",
+        "plot-frame": "#606b76"
+      }
+    },
+    {
+      "id": "crop-germplasm-k3",
+      "name": "Germplasm Landrace Palette",
+      "rationale": "Botanical green, golden yellow, and lapis blue clusters for crop domestication and landrace studies.",
+      "fills": {
+        "ancestry-k1": "#8bbb9a",
+        "ancestry-k2": "#e7dab6",
+        "ancestry-k3": "#c0cedd",
+        "subpop-brackets": "#606b76",
+        "plot-frame": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phylogenetic-tree",
+      "haplotype-network",
+      "gwas-manhattan-plot"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#c8867e }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .s3 { stroke:#98623e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#662a23 }
+  </style>
+  <g id="srp-translocon-targeting">
+    <rect id="er-mem-left" class="c1 ink" x="24" y="138" width="60" height="44" rx="8" />
+    <line id="er-mem-left-mid" class="ink detail s1" fill="none" x1="28" y1="160" x2="82" y2="160" />
+    <rect id="er-mem-mid" class="c1 ink" x="134" y="138" width="38" height="44" rx="4" />
+    <line id="er-mem-mid-line" class="ink detail s1" fill="none" x1="136" y1="160" x2="170" y2="160" />
+    <rect id="er-mem-right" class="c1 ink" x="200" y="138" width="32" height="44" rx="8" />
+    <line id="er-mem-right-mid" class="ink detail s1" fill="none" x1="202" y1="160" x2="228" y2="160" />
+    <rect id="sec61-left" class="c2 ink" x="82" y="132" width="20" height="56" rx="7" />
+    <rect id="sec61-right" class="c2 ink" x="116" y="132" width="20" height="56" rx="7" />
+    <rect id="srp-receptor" class="c3 ink" x="172" y="120" width="28" height="68" rx="9" />
+    <path id="mrna-line" class="ink s2" fill="none" d="M40 94 H158" />
+    <path id="ribosome-40s" class="c4 ink" d="M62 72 C62 56 82 44 109 44 C136 44 156 56 156 72 C156 84 142 90 109 90 C76 90 62 84 62 72 Z" />
+    <path id="ribosome-60s" class="c5 ink" d="M58 100 C58 94 74 92 109 92 C144 92 160 94 160 100 C160 124 140 136 109 136 C78 136 58 124 58 100 Z" />
+    <path id="srp-complex" class="c6 ink" d="M148 86 L192 104 C200 108 200 120 190 122 L144 106 C136 102 140 84 148 86 Z" />
+    <path id="nascent-chain" class="ink s3" fill="none" d="M109 124 V194 C109 208 98 214 90 212" />
+    <rect id="signal-peptide" class="c7 ink" x="103" y="182" width="12" height="26" rx="5" />
+    <text id="label-srp" class="solid" x="184" y="92" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SRP</text>
+    <text id="label-sec61" class="solid" x="56" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Sec61</text>
+  </g>
+</svg>

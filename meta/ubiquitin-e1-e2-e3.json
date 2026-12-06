@@ -1,0 +1,88 @@
+{
+  "id": "ubiquitin-e1-e2-e3",
+  "name": "Ubiquitin Conjugation Cascade (E1–E2–E3 Ligase Complex)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "ubiquitination",
+    "e1 e2 e3",
+    "e3 ligase",
+    "scf complex",
+    "ring ligase",
+    "ubiquitin cascade",
+    "protein degradation",
+    "ups",
+    "epigenetics"
+  ],
+  "description": {
+    "biology": "Enzymatic `E1–E2–E3` **ubiquitination machinery** catalyzing covalent transfer of ubiquitin (`#ub-on-e1`, `#ub-on-e2`) onto a target protein substrate (`#target-substrate`). The ubiquitin-activating enzyme (`#e1-enzyme`, `E1`) passes activated ubiquitin to the conjugating enzyme (`#e2-enzyme`, `E2`), which docks into the curved C-shaped **E3 ubiquitin ligase** scaffold (`#e3-ligase`, e.g., `SCF` / `CRL` / `RING`) cradling the substrate to assemble a polyubiquitin chain (`#ub-chain-1`, `#ub-chain-2`).",
+    "parts": {
+      "transfer-e1-e2": "Curved transthioesterification transfer arrow from E1 to E2.",
+      "tip-e1-e2": "Arrowhead pointing onto E2.",
+      "transfer-e2-sub": "Ubiquitin ligation arrow from E2 to the E3-bound substrate.",
+      "tip-e2-sub": "Arrowhead pointing onto the substrate.",
+      "e1-enzyme": "Ubiquitin-activating enzyme (E1).",
+      "e2-enzyme": "Ubiquitin-conjugating enzyme (E2).",
+      "e3-ligase": "C-shaped RING / Cullin-RING E3 ubiquitin ligase scaffold.",
+      "target-substrate": "Target protein substrate recruited by E3 for polyubiquitination.",
+      "ub-on-e1": "Activated ubiquitin thioester bound to E1.",
+      "ub-on-e2": "Ubiquitin thioester loaded on E2.",
+      "ub-chain-1": "Proximal ubiquitin conjugated to a substrate lysine.",
+      "ub-chain-2": "Distal ubiquitin elongating the polyubiquitin chain.",
+      "label-e1": "Activating enzyme notation `E1`.",
+      "label-e2": "Conjugating enzyme notation `E2`.",
+      "label-e3": "Ubiquitin ligase notation `E3`."
+    },
+    "scope": "E1-E2-E3 ubiquitin conjugation complex; pairs with `proteasome-26s`, `polyub-k48`, `polyub-k63`, and `mark-ubiquitin`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ubiquitin-cascade",
+      "name": "Mineral E1–E2–E3 Cascade",
+      "rationale": "Teal E1, blue E2, and violet C-shaped E3 ligase transferring ochre-orange ubiquitin beads onto a sage-green target substrate.",
+      "fills": {
+        "transfer-e1-e2": "#98623e",
+        "tip-e1-e2": "#98623e",
+        "transfer-e2-sub": "#98623e",
+        "tip-e2-sub": "#98623e",
+        "e1-enzyme": "#c2dbd8",
+        "e2-enzyme": "#c0cedd",
+        "e3-ligase": "#9f93b4",
+        "target-substrate": "#e8f3eb",
+        "ub-on-e1": "#e3caba",
+        "ub-on-e2": "#e3caba",
+        "ub-chain-1": "#c89c7e",
+        "ub-chain-2": "#c89c7e"
+      }
+    },
+    {
+      "id": "plant-scf-hormone",
+      "name": "Plant SCF Hormonal E3 Ligase",
+      "rationale": "Green-teal E3 scaffold for TIR1/COI1 plant hormone degradation pathways.",
+      "fills": {
+        "transfer-e1-e2": "#9a813c",
+        "tip-e1-e2": "#9a813c",
+        "transfer-e2-sub": "#9a813c",
+        "tip-e2-sub": "#9a813c",
+        "e1-enzyme": "#c0cedd",
+        "e2-enzyme": "#c2dbd8",
+        "e3-ligase": "#8bbb9a",
+        "target-substrate": "#f5e7e6",
+        "ub-on-e1": "#e7dab6",
+        "ub-on-e2": "#e7dab6",
+        "ub-chain-1": "#cdb779",
+        "ub-chain-2": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proteasome-26s",
+      "polyub-k48",
+      "polyub-k63",
+      "mark-ubiquitin"
+    ]
+  }
+}

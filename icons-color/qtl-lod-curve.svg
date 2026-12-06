@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f5e7e6 }
+    .c2 { fill:#c8867e }
+    .c3 { fill:#c0cedd }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4b698b }
+    .s3 { stroke:#606b76 }
+    .c2.ink { stroke:#662a23 }
+    .c3.ink { stroke:#365678 }
+  </style>
+  <g id="qtl-lod-curve">
+    <path id="lod-peak-fill" class="c1" d="M114 114 C122 102 128 52 142 52 C156 52 162 102 170 114 Z" />
+    <line id="lod-threshold" class="ink detail s1" fill="none" x1="38" y1="114" x2="222" y2="114" />
+    <path id="lod-scan-curve" class="ink s2" fill="none" d="M38 164 C54 162 64 148 76 148 C88 148 96 160 106 144 C118 124 128 52 142 52 C156 52 166 124 178 146 C188 162 198 158 220 162" />
+    <circle id="qtl-peak-marker" class="c2 ink" cx="142" cy="52" r="6" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s3" fill="none" x1="38" y1="38" x2="38" y2="176" />
+      <line id="x-axis" class="ink s3" fill="none" x1="38" y1="176" x2="222" y2="176" />
+    </g>
+    <rect id="qtl-interval-bar" class="c2 ink" x="122" y="184" width="40" height="8" rx="4" />
+    <rect id="linkage-map-chr" class="c3 ink" x="38" y="200" width="184" height="16" rx="7" />
+    <g id="linkage-markers">
+      <line id="lm-1" class="ink detail s2" fill="none" x1="56" y1="200" x2="56" y2="216" />
+      <line id="lm-2" class="ink detail s2" fill="none" x1="86" y1="200" x2="86" y2="216" />
+      <line id="lm-3" class="ink detail s2" fill="none" x1="122" y1="200" x2="122" y2="216" />
+      <line id="lm-4" class="ink detail s2" fill="none" x1="142" y1="200" x2="142" y2="216" />
+      <line id="lm-5" class="ink detail s2" fill="none" x1="168" y1="200" x2="168" y2="216" />
+      <line id="lm-6" class="ink detail s2" fill="none" x1="198" y1="200" x2="198" y2="216" />
+    </g>
+    <text id="label-lod" class="solid" x="38" y="32" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">LOD</text>
+    <text id="label-qtl" class="solid" x="174" y="62" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">QTL</text>
+  </g>
+</svg>

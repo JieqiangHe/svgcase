@@ -1,0 +1,97 @@
+{
+  "id": "plant-cell-overview",
+  "name": "Plant Cell Cross-Section (Complete Eukaryotic Schematic)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "plant cell",
+    "eukaryotic cell",
+    "cell wall",
+    "central vacuole",
+    "organelles",
+    "mesophyll cell",
+    "parenchyma cell",
+    "cell overview"
+  ],
+  "description": {
+    "biology": "Complete orthographic cross-section of a canonical plant parenchyma / mesophyll cell. A rigid beveled primary cell wall (`#cell-wall`) perforated by three plasmodesmata channels (`#plasmodesmata-pores`) encloses the continuous plasma membrane (`#plasma-membrane`), cytoplasm (`#cytoplasm`), a large turgid central vacuole (`#central-vacuole`), nucleus with nucleolus (`#cell-nucleus`, `#cell-nucleolus`) flanked by rough endoplasmic reticulum (`#cell-er`), two grana-bearing chloroplasts (`#cell-chloroplast-1`, `#cell-chloroplast-2`), a mitochondrion (`#cell-mitochondrion`), Golgi cisternae (`#cell-golgi`), and a peroxisome (`#cell-peroxisome`).",
+    "parts": {
+      "cell-wall": "Rigid beveled cellulose primary cell wall.",
+      "plasma-membrane": "Plasma membrane lining the interior face of the cell wall.",
+      "cytoplasm": "Peripheral cytosol layer housing cell organelles.",
+      "plasmodesmata-pores": "Three symplastic plasmodesmata channels traversing the cell wall.",
+      "central-vacuole": "Large turgid central vacuole bounded by a single tonoplast.",
+      "cell-er": "Perinuclear endoplasmic reticulum cisternae.",
+      "cell-nucleus": "Double-enveloped cell nucleus.",
+      "cell-nucleolus": "Dense spherical nucleolus inside the nucleus.",
+      "cell-chloroplast-1": "Upper-left chloroplast with stacked thylakoid grana.",
+      "cell-chloroplast-2": "Lower-right chloroplast with stacked thylakoid grana.",
+      "cell-mitochondrion": "Cytosolic mitochondrion with folded inner cristae.",
+      "cell-golgi": "Polarized Golgi apparatus cisternal stack.",
+      "cell-peroxisome": "Single-membrane peroxisome adjacent to the chloroplast."
+    },
+    "scope": "Complete whole-cell overview emblem; use standalone `chloroplast`, `mitochondrion`, `nucleus`, `vacuole`, `golgi-apparatus`, `endoplasmic-reticulum`, `peroxisome`, and `plasmodesma` for zoomed organelle schematics."
+  },
+  "palettes": [
+    {
+      "id": "mineral-plant-cell",
+      "name": "Mineral Plant Cell",
+      "rationale": "Deep-green cell wall, warm yellow plasma membrane, pale-green cytoplasm, pale-blue central vacuole, violet nucleus, mid-green chloroplasts, ochre mitochondrion, and teal ER/Golgi.",
+      "fills": {
+        "cell-wall": "#8bbb9a",
+        "plasma-membrane": "#e7dab6",
+        "cytoplasm": "#e8f3eb",
+        "plasmodesmata-pores": "#f7f2e3",
+        "central-vacuole": "#e7edf3",
+        "cell-er": "#4d8981",
+        "cell-nucleus": "#ccc5d8",
+        "cell-nucleolus": "#9f93b4",
+        "cp1-body": "#c1dcc9",
+        "cp1-grana": "#4b8b5e",
+        "cp2-body": "#c1dcc9",
+        "cp2-grana": "#4b8b5e",
+        "mito-body": "#e3caba",
+        "mito-crista": "#98623e",
+        "cell-golgi": "#4d8981",
+        "cell-peroxisome": "#cdb779"
+      }
+    },
+    {
+      "id": "mineral-cell-muted",
+      "name": "Quiet Botanical Cell",
+      "rationale": "Earth-toned cell wall with softened pastel organelles for dense multi-cell pathway diagrams.",
+      "fills": {
+        "cell-wall": "#a0825d",
+        "plasma-membrane": "#e7dab6",
+        "cytoplasm": "#e8f3eb",
+        "plasmodesmata-pores": "#f7f2e3",
+        "central-vacuole": "#e8f2f1",
+        "cell-er": "#4b698b",
+        "cell-nucleus": "#ccc5d8",
+        "cell-nucleolus": "#9f93b4",
+        "cp1-body": "#c1dcc9",
+        "cp1-grana": "#4b8b5e",
+        "cp2-body": "#c1dcc9",
+        "cp2-grana": "#4b8b5e",
+        "mito-body": "#e2bfbb",
+        "mito-crista": "#98473e",
+        "cell-golgi": "#4b698b",
+        "cell-peroxisome": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "chloroplast",
+      "mitochondrion",
+      "nucleus",
+      "vacuole",
+      "golgi-apparatus",
+      "endoplasmic-reticulum",
+      "peroxisome",
+      "plasmodesma"
+    ]
+  }
+}

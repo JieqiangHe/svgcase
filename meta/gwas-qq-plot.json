@@ -1,0 +1,62 @@
+{
+  "id": "gwas-qq-plot",
+  "name": "GWAS Quantile-Quantile Plot (Q-Q Calibration)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "qq plot",
+    "quantile-quantile plot",
+    "gwas qc",
+    "genomic inflation",
+    "p-value calibration",
+    "bioinformatics",
+    "statistics"
+  ],
+  "description": {
+    "biology": "Quantile-Quantile (`Q-Q`) plot comparing observed `-log10(P)` statistics (`Obs`) against expected null uniform quantiles (`Exp`). Null test statistics (`#qq-null-points`) track tightly along the identity diagonal (`#qq-diagonal`) inside the 95% confidence envelope (`#qq-ci-band`), demonstrating controlled population stratification, while true causal association signals (`#qq-significant-tail`) peel sharply upward at the upper-right tail.",
+    "parts": {
+      "qq-ci-band": "Shaded 95% null confidence interval envelope around the diagonal.",
+      "qq-diagonal": "Expected null `y = x` reference diagonal line.",
+      "qq-null-points": "Calibrated background SNP quantiles adhering to the null diagonal.",
+      "qq-significant-tail": "Upper-right significant association tail deviating above the null expectation.",
+      "plot-axes": "Observed (`y`) and expected (`x`) quantile plot axes.",
+      "label-obs": "Y-axis observed quantile notation `Obs`.",
+      "label-exp": "X-axis expected quantile notation `Exp`."
+    },
+    "scope": "Well-calibrated GWAS Q-Q plot emblem; pairs directly with `gwas-manhattan-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-qq",
+      "name": "Mineral Q-Q Plot",
+      "rationale": "Neutral confidence band, blue calibrated null quantiles, and crimson-red true-positive tail deviation.",
+      "fills": {
+        "qq-ci-band": "#ebedef",
+        "qq-diagonal": "#98473e",
+        "qq-null-points": "#c0cedd",
+        "qq-significant-tail": "#c8867e",
+        "plot-axes": "#606b76"
+      }
+    },
+    {
+      "id": "teal-qq",
+      "name": "Teal & Ochre Q-Q Plot",
+      "rationale": "Teal background quantiles with ochre-orange significant tail.",
+      "fills": {
+        "qq-ci-band": "#ebedef",
+        "qq-diagonal": "#98623e",
+        "qq-null-points": "#c2dbd8",
+        "qq-significant-tail": "#c89c7e",
+        "plot-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gwas-manhattan-plot",
+      "ld-heatmap-triangle"
+    ]
+  }
+}

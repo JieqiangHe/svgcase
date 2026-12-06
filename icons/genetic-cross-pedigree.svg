@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="genetic-cross-pedigree">
+    <g id="pedigree-lines">
+      <line id="parent-join" class="ink" fill="none" x1="100" y1="56" x2="168" y2="56" />
+      <line id="p-to-f1" class="ink" fill="none" x1="134" y1="56" x2="134" y2="108" />
+      <line id="f1-to-bar" class="ink" fill="none" x1="134" y1="146" x2="134" y2="170" />
+      <path id="f2-fork" class="ink" fill="none" d="M62 184 V170 H206 V184 M110 170 V184 M158 170 V184" />
+    </g>
+    <path id="cross-symbol" class="ink" fill="none" d="M129 36 L139 46 M139 36 L129 46" />
+    <circle id="parent-1" class="fill-deep ink" cx="84" cy="56" r="18" />
+    <circle id="parent-2" class="fill-accent ink" cx="184" cy="56" r="18" />
+    <g id="f1-hybrid">
+      <path id="f1-left" class="fill-deep ink" d="M134 108 A19 19 0 0 0 134 146 Z" />
+      <path id="f1-right" class="fill-accent ink" d="M134 108 A19 19 0 0 1 134 146 Z" />
+    </g>
+    <circle id="f2-hom-1" class="fill-deep ink" cx="62" cy="199" r="15" />
+    <g id="f2-het-1">
+      <path id="f2-h1-l" class="fill-deep ink" d="M110 184 A15 15 0 0 0 110 214 Z" />
+      <path id="f2-h1-r" class="fill-accent ink" d="M110 184 A15 15 0 0 1 110 214 Z" />
+    </g>
+    <g id="f2-het-2">
+      <path id="f2-h2-l" class="fill-deep ink" d="M158 184 A15 15 0 0 0 158 214 Z" />
+      <path id="f2-h2-r" class="fill-accent ink" d="M158 184 A15 15 0 0 1 158 214 Z" />
+    </g>
+    <circle id="f2-hom-2" class="fill-accent ink" cx="206" cy="199" r="15" />
+    <text id="label-p" class="solid" x="34" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">P</text>
+    <text id="label-f1" class="solid" x="34" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">F1</text>
+    <text id="label-f2" class="solid" x="34" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">F2</text>
+  </g>
+</svg>

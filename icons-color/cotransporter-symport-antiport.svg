@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#98473e }
+    .c5 { fill:#e2bfbb }
+    .c6 { fill:#4b698b }
+    .c7 { fill:#e7edf3 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .s3 { stroke:#4b698b }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#81352c }
+    .c7.ink { stroke:#365c82 }
+  </style>
+  <g id="cotransporter-symport-antiport">
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="44" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="66" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="188" y="104" width="44" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="190" y1="128" x2="228" y2="128" />
+    <path id="carrier-left-lobe" class="c2 ink" d="M66 92 C66 82 74 78 84 78 H92 C98 78 100 88 98 104 L94 152 C92 168 96 178 86 178 H76 C68 178 66 170 66 160 Z" />
+    <path id="carrier-center-gate" class="c3 ink" d="M118 82 H138 C142 82 144 92 142 108 L138 148 C136 164 134 174 128 174 C122 174 120 164 118 148 L114 108 C112 92 114 82 118 82 Z" />
+    <path id="carrier-right-lobe" class="c2 ink" d="M190 92 C190 82 182 78 172 78 H164 C158 78 156 88 158 104 L162 152 C164 168 160 178 170 178 H180 C188 178 190 170 190 160 Z" />
+    <path id="influx-arrow" class="ink s2" fill="none" d="M106 66 V208" />
+    <polygon id="influx-arrow-tip" class="c4" points="102,204 106,214 110,204" />
+    <circle id="driving-ion" class="c5 ink" cx="106" cy="48" r="14" />
+    <path id="efflux-arrow" class="ink s3" fill="none" d="M150 190 V48" />
+    <polygon id="efflux-arrow-tip" class="c6" points="146,52 150,42 154,52" />
+    <circle id="counter-solute" class="c7 ink" cx="150" cy="208" r="14" />
+    <text id="label-hplus" class="solid" x="106" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+    <text id="label-solute" class="solid" x="150" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Na+</text>
+  </g>
+</svg>

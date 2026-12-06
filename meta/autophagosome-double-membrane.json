@@ -1,0 +1,82 @@
+{
+  "id": "autophagosome-double-membrane",
+  "name": "Autophagosome (Double-Membrane ATG8/LC3 Organelle)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "autophagosome",
+    "autophagy",
+    "atg8",
+    "lc3",
+    "mitophagy",
+    "aggrephagy",
+    "double membrane",
+    "macroautophagy"
+  ],
+  "description": {
+    "biology": "Mature **double-membrane** autophagosome cross-section distinguishing outer (`#outer-membrane`) and inner (`#inner-membrane-lumen`) limiting membranes separated by a narrow intermembrane space (`#intermembrane-space`). Conjugated `ATG8 / LC3` lipidated markers decorate both the cytosolic (`#atg8-outer-markers`) and luminal (`#atg8-inner-markers`) faces, enclosing sequestered cytosolic cargo: a damaged mitochondrion (`#cargo-mitochondrion`), a ubiquitinated protein aggregate (`#cargo-aggregate`), and cytosolic macromolecules destined for vacuolar/lysosomal degradation.",
+    "parts": {
+      "outer-membrane": "Outer autophagosomal limiting membrane.",
+      "intermembrane-space": "Narrow lumen separating outer and inner autophagosomal membranes.",
+      "inner-membrane-lumen": "Inner autophagosomal membrane enclosing the sequestered cytosolic cavity.",
+      "atg8-outer-markers": "Six outer-leaflet lipidated ATG8 / LC3-PE docking markers.",
+      "atg8-inner-markers": "Three inner-leaflet ATG8 / LC3 cargo-receptor tethering markers.",
+      "cargo-mitochondrion": "Engulfed damaged mitochondrion (mitophagy cargo) with folded cristae.",
+      "cargo-aggregate": "Sequestered misfolded protein aggregate (aggrephagy cargo).",
+      "cargo-ub-1": "First ubiquitin tag marking the protein aggregate.",
+      "cargo-ub-2": "Second ubiquitin tag marking the protein aggregate.",
+      "cargo-ribosome-1": "Sequestered cytosolic macromolecule / ribosome granule (1).",
+      "cargo-ribosome-2": "Sequestered cytosolic macromolecule / ribosome granule (2)."
+    },
+    "scope": "Mature double-membrane autophagosome; contrasts structurally with single-membrane `peroxisome` and `vacuole`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-autophagosome",
+      "name": "Mineral Autophagosome",
+      "rationale": "Teal double membrane with ochre ATG8/LC3 markers enclosing a crimson-orange damaged mitochondrion and violet ubiquitinated aggregate.",
+      "fills": {
+        "outer-membrane": "#c2dbd8",
+        "intermembrane-space": "#e8f2f1",
+        "inner-membrane-lumen": "#ffffff",
+        "atg8-outer-markers": "#c89c7e",
+        "atg8-inner-markers": "#c89c7e",
+        "cargo-mito-outer": "#e2bfbb",
+        "cargo-mito-cristae": "#f5e7e6",
+        "cargo-aggregate": "#9f93b4",
+        "cargo-ub-1": "#e7dab6",
+        "cargo-ub-2": "#e7dab6",
+        "cargo-ribosome-1": "#c0cedd",
+        "cargo-ribosome-2": "#c0cedd"
+      }
+    },
+    {
+      "id": "mineral-autophagy-violet",
+      "name": "Violet Autophagosome",
+      "rationale": "Violet double membrane for pairing next to green chloroplasts and blue vacuoles.",
+      "fills": {
+        "outer-membrane": "#ccc5d8",
+        "intermembrane-space": "#ece9f1",
+        "inner-membrane-lumen": "#ffffff",
+        "atg8-outer-markers": "#c89c7e",
+        "atg8-inner-markers": "#c89c7e",
+        "cargo-mito-outer": "#e3caba",
+        "cargo-mito-cristae": "#f5ece5",
+        "cargo-aggregate": "#89a1bd",
+        "cargo-ub-1": "#e7dab6",
+        "cargo-ub-2": "#e7dab6",
+        "cargo-ribosome-1": "#c2dbd8",
+        "cargo-ribosome-2": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "vacuole",
+      "mitochondrion",
+      "proteasome-26s"
+    ]
+  }
+}

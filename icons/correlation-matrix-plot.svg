@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="correlation-matrix-plot">
+    <g id="upper-grid-bg">
+      <rect id="up-bg-1-2" class="fill ink detail" x="86" y="44" width="42" height="42" />
+      <rect id="up-bg-1-3" class="fill ink detail" x="128" y="44" width="42" height="42" />
+      <rect id="up-bg-1-4" class="fill ink detail" x="170" y="44" width="42" height="42" />
+      <rect id="up-bg-2-3" class="fill ink detail" x="128" y="86" width="42" height="42" />
+      <rect id="up-bg-2-4" class="fill ink detail" x="170" y="86" width="42" height="42" />
+      <rect id="up-bg-3-4" class="fill ink detail" x="170" y="128" width="42" height="42" />
+    </g>
+    <g id="diagonal-cells">
+      <rect id="diag-1" class="fill-accent ink detail" x="44" y="44" width="42" height="42" />
+      <rect id="diag-2" class="fill-accent ink detail" x="86" y="86" width="42" height="42" />
+      <rect id="diag-3" class="fill-accent ink detail" x="128" y="128" width="42" height="42" />
+      <rect id="diag-4" class="fill-accent ink detail" x="170" y="170" width="42" height="42" />
+    </g>
+    <g id="pos-strong-tiles">
+      <rect id="lo-tile-2-1" class="fill-deep ink detail" x="44" y="86" width="42" height="42" />
+      <rect id="lo-tile-3-2" class="fill-deep ink detail" x="86" y="128" width="42" height="42" />
+    </g>
+    <g id="pos-mod-tiles">
+      <rect id="lo-tile-3-1" class="fill-accent ink detail" x="44" y="128" width="42" height="42" />
+    </g>
+    <g id="neg-strong-tiles">
+      <rect id="lo-tile-4-1" class="fill-deep ink detail" x="44" y="170" width="42" height="42" />
+      <rect id="lo-tile-4-3" class="fill-deep ink detail" x="128" y="170" width="42" height="42" />
+    </g>
+    <g id="neg-mod-tiles">
+      <rect id="lo-tile-4-2" class="fill-accent ink detail" x="86" y="170" width="42" height="42" />
+    </g>
+    <g id="pos-strong-circles">
+      <circle id="up-dot-1-2" class="fill-deep ink" cx="107" cy="65" r="14" />
+      <circle id="up-dot-2-3" class="fill-deep ink" cx="149" cy="107" r="14" />
+    </g>
+    <g id="pos-mod-circles">
+      <circle id="up-dot-1-3" class="fill-accent ink detail" cx="149" cy="65" r="9" />
+    </g>
+    <g id="neg-strong-circles">
+      <circle id="up-dot-1-4" class="fill-deep ink" cx="191" cy="65" r="14" />
+      <circle id="up-dot-3-4" class="fill-deep ink" cx="191" cy="149" r="14" />
+    </g>
+    <g id="neg-mod-circles">
+      <circle id="up-dot-2-4" class="fill-accent ink detail" cx="191" cy="107" r="9" />
+    </g>
+    <rect id="matrix-border" class="ink" fill="none" x="44" y="44" width="168" height="168" rx="4" />
+  </g>
+</svg>

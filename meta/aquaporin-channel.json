@@ -1,0 +1,91 @@
+{
+  "id": "aquaporin-channel",
+  "name": "Aquaporin Water Channel (PIP / TIP Hourglass Pore)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "aquaporin",
+    "aqp",
+    "water channel",
+    "pip",
+    "tip",
+    "water transport",
+    "npa motif",
+    "osmosis",
+    "transmembrane channel"
+  ],
+  "description": {
+    "biology": "Cross-section of a major intrinsic protein (MIP) aquaporin embedded in the standard `48 px` lipid bilayer (`y=104..152`, apoplast/extracellular side up, cytosol down). Flanking transmembrane helices surround paired hourglass channel walls (`#pore-wall-left`, `#pore-wall-right`) carrying opposing half-helix NPA constriction loops (`#npa-loop-left`, `#npa-loop-right`) that enforce single-file bidirectional water (`H2O`) transport while excluding protons and ions.",
+    "parts": {
+      "pm-left": "Left flanking phospholipid bilayer (`y=104..152` port-locked).",
+      "pm-left-mid": "Hydrophobic mid-leaflet seam of the left bilayer.",
+      "pm-right": "Right flanking phospholipid bilayer (`y=104..152` port-locked).",
+      "pm-right-mid": "Hydrophobic mid-leaflet seam of the right bilayer.",
+      "tm-outer-left": "Left outer transmembrane alpha-helix bundle.",
+      "tm-outer-right": "Right outer transmembrane alpha-helix bundle.",
+      "pore-wall-left": "Left hourglass aquaporin pore-lining wall.",
+      "pore-wall-right": "Right hourglass aquaporin pore-lining wall.",
+      "npa-loop-left": "Left inward-dipping NPA-motif selectivity loop.",
+      "npa-loop-right": "Right inward-dipping NPA-motif selectivity loop.",
+      "water-flow-arrow": "Bidirectional osmotic water flux axis through the central pore.",
+      "water-arrow-top": "Upward water efflux arrowhead.",
+      "water-arrow-bot": "Downward water influx arrowhead.",
+      "water-molecules": "Single-file column of four water molecules traversing the channel.",
+      "label-h2o": "Chemical notation `H2O` marking transported water."
+    },
+    "scope": "Standalone transmembrane aquaporin monomer cross-section aligned to the `y=104..152` lipid bilayer port; pairs with `membrane-bilayer` and `vacuole`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-aquaporin",
+      "name": "Mineral Aquaporin",
+      "rationale": "Yellow bilayer lipids, teal aquaporin helices with light NPA constriction loops, and lapis blue single-file water molecules.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tm-outer-left": "#8db9b3",
+        "tm-outer-right": "#8db9b3",
+        "pore-wall-left": "#c2dbd8",
+        "pore-wall-right": "#c2dbd8",
+        "npa-loop-left": "#e8f2f1",
+        "npa-loop-right": "#e8f2f1",
+        "water-flow-arrow": "#4b698b",
+        "water-arrow-top": "#4b698b",
+        "water-arrow-bot": "#4b698b",
+        "water-molecules": "#c0cedd"
+      }
+    },
+    {
+      "id": "tonoplast-tip",
+      "name": "Tonoplast TIP Channel",
+      "rationale": "Violet aquaporin channel body for tonoplast intrinsic proteins paired with pale blue vacuolar water flux.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tm-outer-left": "#9f93b4",
+        "tm-outer-right": "#9f93b4",
+        "pore-wall-left": "#ccc5d8",
+        "pore-wall-right": "#ccc5d8",
+        "npa-loop-left": "#ece9f1",
+        "npa-loop-right": "#ece9f1",
+        "water-flow-arrow": "#4b698b",
+        "water-arrow-top": "#4b698b",
+        "water-arrow-bot": "#4b698b",
+        "water-molecules": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "vacuole",
+      "ion-channel-gated"
+    ]
+  }
+}

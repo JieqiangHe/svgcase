@@ -1,0 +1,92 @@
+{
+  "id": "polysome-translation",
+  "name": "Polysome (Polyribosome) Translating mRNA (5′ → 3′)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "polysome",
+    "polyribosome",
+    "translation",
+    "elongation",
+    "nascent polypeptide",
+    "ribosomes",
+    "mrna translation",
+    "polysome profiling"
+  ],
+  "description": {
+    "biology": "Active eukaryotic **polysome (polyribosome)** with three `80S` ribosomes (`#ribosome-1`..`#ribosome-3`, each showing `60S` large dome over `40S` small subunit) translating a single capped, polyadenylated mRNA transcript (`#mrna-strand`) in the `5′ → 3′` direction. Progressively longer nascent polypeptide chains (`#peptide-short`, `#peptide-medium`, `#peptide-long`, `#nascent-fold`) emerge from the `60S` exit tunnel along the transcript.",
+    "parts": {
+      "mrna-strand": "Single-stranded mRNA template threading left-to-right (`5′ → 3′`).",
+      "mrna-cap": "5′ `m7G` cap protecting the mRNA 5′ end.",
+      "polya-tail": "3′ poly(A) adenosine tail beads.",
+      "peptide-short": "Short nascent polypeptide emerging from the 5′-proximal ribosome.",
+      "pep-tip-1": "N-terminus of the short nascent peptide.",
+      "peptide-medium": "Elongating nascent polypeptide on the central ribosome.",
+      "pep-tip-2": "N-terminus of the medium nascent peptide.",
+      "peptide-long": "Long nascent polypeptide emerging from the 3′-proximal ribosome.",
+      "nascent-fold": "Co-translationally folded N-terminal globular domain.",
+      "ribosome-1": "First (5′-proximal) translating 80S ribosome.",
+      "ribosome-2": "Second (central) translating 80S ribosome.",
+      "ribosome-3": "Third (3′-proximal) translating 80S ribosome.",
+      "label-5p": "5′ polarity label `5′`.",
+      "label-3p": "3′ polarity label `3′`."
+    },
+    "scope": "Multi-ribosome polysome assembly; complements single zoomed `ribosome-80s-cutaway` and `ribosome-footprint-rpfs`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-polysome",
+      "name": "Mineral Polysome",
+      "rationale": "Crimson mRNA strand with yellow 5′ cap, teal 60S/40S ribosomes, and ochre-orange elongating nascent polypeptides.",
+      "fills": {
+        "mrna-strand": "#98473e",
+        "mrna-cap": "#e7dab6",
+        "polya-tail": "#e2bfbb",
+        "peptide-short": "#98623e",
+        "pep-tip-1": "#c89c7e",
+        "peptide-medium": "#98623e",
+        "pep-tip-2": "#c89c7e",
+        "peptide-long": "#98623e",
+        "nascent-fold": "#e3caba",
+        "ribo-1-60s": "#c2dbd8",
+        "ribo-1-40s": "#8db9b3",
+        "ribo-2-60s": "#c2dbd8",
+        "ribo-2-40s": "#8db9b3",
+        "ribo-3-60s": "#c2dbd8",
+        "ribo-3-40s": "#8db9b3"
+      }
+    },
+    {
+      "id": "violet-polysome",
+      "name": "Violet Ribosome Polysome",
+      "rationale": "Violet 80S ribosomes translating crimson mRNA into blue nascent chains.",
+      "fills": {
+        "mrna-strand": "#98473e",
+        "mrna-cap": "#e7dab6",
+        "polya-tail": "#e2bfbb",
+        "peptide-short": "#4b698b",
+        "pep-tip-1": "#89a1bd",
+        "peptide-medium": "#4b698b",
+        "pep-tip-2": "#89a1bd",
+        "peptide-long": "#4b698b",
+        "nascent-fold": "#c0cedd",
+        "ribo-1-60s": "#ccc5d8",
+        "ribo-1-40s": "#9f93b4",
+        "ribo-2-60s": "#ccc5d8",
+        "ribo-2-40s": "#9f93b4",
+        "ribo-3-60s": "#ccc5d8",
+        "ribo-3-40s": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ribosome-80s-surface",
+      "mrna",
+      "translation-initiation-complex",
+      "ribosome-footprint-rpfs"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "ion-channel-gated",
+  "name": "Voltage-Gated Ion Channel (Open Pore & Selectivity Filter)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "ion channel",
+    "voltage-gated channel",
+    "potassium channel",
+    "calcium channel",
+    "k+ channel",
+    "ca2+ channel",
+    "selectivity filter",
+    "gated channel",
+    "membrane transport"
+  ],
+  "description": {
+    "biology": "Cross-section of an open voltage-gated cation channel (`Shaker` / plant `AKT1` / `KAT1` family) aligned to the `y=104..152` bilayer port. Peripheral S4 voltage-sensor domains (`#vsd-left`, `#vsd-right`) carry positive gating-charge marks (`+`) flanking paired pore-forming subunits (`#pore-subunit-left`, `#pore-subunit-right`) that define an extracellular selectivity filter, a central aqueous vestibule, and open cytosolic activation gates (`#gate-domain-left`, `#gate-domain-right`).",
+    "parts": {
+      "pm-left": "Left flanking phospholipid bilayer (`y=104..152`).",
+      "pm-left-mid": "Left bilayer hydrophobic mid-plane seam.",
+      "pm-right": "Right flanking phospholipid bilayer (`y=104..152`).",
+      "pm-right-mid": "Right bilayer hydrophobic mid-plane seam.",
+      "vsd-left": "Left voltage-sensing transmembrane domain (S1–S4).",
+      "vsd-right": "Right voltage-sensing transmembrane domain (S1–S4).",
+      "vsd-marks-left": "Positively charged S4 arginine/lysine voltage-sensor residues (left).",
+      "vsd-marks-right": "Positively charged S4 arginine/lysine voltage-sensor residues (right).",
+      "pore-subunit-left": "Left pore-forming S5–P–S6 subunit with selectivity filter and vestibule.",
+      "pore-subunit-right": "Right pore-forming S5–P–S6 subunit with selectivity filter and vestibule.",
+      "gate-domain-left": "Left cytosolic regulatory / activation gate domain.",
+      "gate-domain-right": "Right cytosolic regulatory / activation gate domain.",
+      "ion-conduct-arrow": "Downward electrochemical ion conductance trajectory.",
+      "ion-arrow-tip": "Arrowhead indicating inward ion flux into the cytosol.",
+      "conducted-ions": "Three hydrated/coordinated cations traversing the open selectivity filter and vestibule.",
+      "label-ion": "Canonical ion label `K+` (re-editable to `Ca2+`, `Na+`, or `Cl-`)."
+    },
+    "scope": "Open conducting state of a gated ion channel; pairs with `membrane-bilayer`, `aquaporin-channel`, and `proton-pump-atpase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-potassium-channel",
+      "name": "Mineral Potassium Channel",
+      "rationale": "Violet pore and voltage-sensor domains embedded in a warm yellow lipid bilayer, conducting ochre-orange cations.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "vsd-left": "#9f93b4",
+        "vsd-right": "#9f93b4",
+        "vsd-marks-left": "#655681",
+        "vsd-marks-right": "#655681",
+        "pore-subunit-left": "#ccc5d8",
+        "pore-subunit-right": "#ccc5d8",
+        "gate-domain-left": "#ece9f1",
+        "gate-domain-right": "#ece9f1",
+        "ion-conduct-arrow": "#98623e",
+        "ion-arrow-tip": "#98623e",
+        "conducted-ions": "#c89c7e"
+      }
+    },
+    {
+      "id": "calcium-signaling-channel",
+      "name": "Calcium Signaling Channel",
+      "rationale": "Blue channel architecture conducting crimson-red Ca2+ stress-signaling ions.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "vsd-left": "#89a1bd",
+        "vsd-right": "#89a1bd",
+        "vsd-marks-left": "#4b698b",
+        "vsd-marks-right": "#4b698b",
+        "pore-subunit-left": "#c0cedd",
+        "pore-subunit-right": "#c0cedd",
+        "gate-domain-left": "#e7edf3",
+        "gate-domain-right": "#e7edf3",
+        "ion-conduct-arrow": "#98473e",
+        "ion-arrow-tip": "#98473e",
+        "conducted-ions": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "aquaporin-channel",
+      "proton-pump-atpase"
+    ]
+  }
+}

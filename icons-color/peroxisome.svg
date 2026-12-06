@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#c0cedd }
+    .c6 { fill:#89a1bd }
+    .c7 { fill:#e3caba }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#365c82 }
+    .c5.ink { stroke:#365678 }
+    .c6.ink { stroke:#2c435d }
+    .c7.ink { stroke:#834d2a }
+  </style>
+  <g id="peroxisome">
+    <circle id="peroxisome-membrane" class="c1 ink" cx="128" cy="128" r="86" />
+    <circle id="peroxisome-matrix" class="c2 ink detail" cx="128" cy="128" r="74" />
+    <g id="pex-receptors">
+      <rect id="pex-top" class="c3 ink" x="118" y="36" width="20" height="22" rx="6" />
+      <rect id="pex-bot" class="c3 ink" x="118" y="198" width="20" height="22" rx="6" />
+      <rect id="pex-left" class="c3 ink" x="36" y="118" width="22" height="20" rx="6" />
+      <rect id="pex-right" class="c3 ink" x="198" y="118" width="22" height="20" rx="6" />
+    </g>
+    <g id="catalase-crystalloid">
+      <polygon id="crystal-top" class="c4 ink" points="128,88 164,108 128,128 92,108" />
+      <polygon id="crystal-left" class="c5 ink" points="92,108 128,128 128,168 92,148" />
+      <polygon id="crystal-right" class="c6 ink" points="164,108 128,128 128,168 164,148" />
+    </g>
+    <g id="oxidase-enzymes">
+      <circle id="enzyme-1" class="c7 ink detail" cx="84" cy="84" r="7" />
+      <circle id="enzyme-2" class="c7 ink detail" cx="172" cy="84" r="7" />
+      <circle id="enzyme-3" class="c7 ink detail" cx="84" cy="172" r="7" />
+      <circle id="enzyme-4" class="c7 ink detail" cx="172" cy="172" r="7" />
+    </g>
+  </g>
+</svg>

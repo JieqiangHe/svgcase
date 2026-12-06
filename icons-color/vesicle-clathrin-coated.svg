@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#ece9f1 }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#e7dab6 }
+    .c6 { fill:#f7f2e3 }
+    .c7 { fill:#c8867e }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#554177 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#8b6f22 }
+    .c6.ink { stroke:#987a1f }
+    .c7.ink { stroke:#662a23 }
+  </style>
+  <g id="vesicle-clathrin-coated">
+    <polygon id="clathrin-outer-cage" class="c1 ink" points="128,36 174,48 208,82 220,128 208,174 174,208 128,220 82,208 48,174 36,128 48,82 82,48" />
+    <polygon id="clathrin-inner-ring" class="c2 ink detail" points="128,56 164,66 190,92 200,128 190,164 164,190 128,200 92,190 66,164 56,128 66,92 92,66" />
+    <g id="clathrin-struts">
+      <line id="cage-strut-1" class="ink s1" fill="none" x1="128" y1="56" x2="128" y2="36" />
+      <line id="cage-strut-2" class="ink s1" fill="none" x1="164" y1="66" x2="174" y2="48" />
+      <line id="cage-strut-3" class="ink s1" fill="none" x1="190" y1="92" x2="208" y2="82" />
+      <line id="cage-strut-4" class="ink s1" fill="none" x1="200" y1="128" x2="220" y2="128" />
+      <line id="cage-strut-5" class="ink s1" fill="none" x1="190" y1="164" x2="208" y2="174" />
+      <line id="cage-strut-6" class="ink s1" fill="none" x1="164" y1="190" x2="174" y2="208" />
+      <line id="cage-strut-7" class="ink s1" fill="none" x1="128" y1="200" x2="128" y2="220" />
+      <line id="cage-strut-8" class="ink s1" fill="none" x1="92" y1="190" x2="82" y2="208" />
+      <line id="cage-strut-9" class="ink s1" fill="none" x1="66" y1="164" x2="48" y2="174" />
+      <line id="cage-strut-10" class="ink s1" fill="none" x1="56" y1="128" x2="36" y2="128" />
+      <line id="cage-strut-11" class="ink s1" fill="none" x1="66" y1="92" x2="48" y2="82" />
+      <line id="cage-strut-12" class="ink s1" fill="none" x1="92" y1="66" x2="82" y2="48" />
+    </g>
+    <g id="clathrin-hubs">
+      <circle id="triskelion-hub-1" class="c3 ink" cx="128" cy="36" r="6" />
+      <circle id="triskelion-hub-2" class="c3 ink" cx="208" cy="82" r="6" />
+      <circle id="triskelion-hub-3" class="c3 ink" cx="208" cy="174" r="6" />
+      <circle id="triskelion-hub-4" class="c3 ink" cx="128" cy="220" r="6" />
+      <circle id="triskelion-hub-5" class="c3 ink" cx="48" cy="174" r="6" />
+      <circle id="triskelion-hub-6" class="c3 ink" cx="48" cy="82" r="6" />
+    </g>
+    <g id="ap2-adaptors">
+      <circle id="adaptor-1" class="c4 ink" cx="160" cy="73" r="7" />
+      <circle id="adaptor-2" class="c4 ink" cx="192" cy="128" r="7" />
+      <circle id="adaptor-3" class="c4 ink" cx="160" cy="183" r="7" />
+      <circle id="adaptor-4" class="c4 ink" cx="96" cy="183" r="7" />
+      <circle id="adaptor-5" class="c4 ink" cx="64" cy="128" r="7" />
+      <circle id="adaptor-6" class="c4 ink" cx="96" cy="73" r="7" />
+    </g>
+    <circle id="vesicle-membrane" class="c5 ink" cx="128" cy="128" r="56" />
+    <circle id="vesicle-lumen" class="c6 ink detail" cx="128" cy="128" r="46" />
+    <g id="cargo-receptors">
+      <path id="receptor-1" class="ink s2" fill="none" d="M128 82 V96 M123 100 L128 96 L133 100" />
+      <path id="receptor-2" class="ink s2" fill="none" d="M174 128 H160 M156 123 L160 128 L156 133" />
+      <path id="receptor-3" class="ink s2" fill="none" d="M128 174 V160 M123 156 L128 160 L133 156" />
+      <path id="receptor-4" class="ink s2" fill="none" d="M82 128 H96 M100 123 L96 128 L100 133" />
+    </g>
+    <g id="luminal-cargo">
+      <circle id="cargo-1" class="c7 ink" cx="128" cy="107" r="7" />
+      <circle id="cargo-2" class="c7 ink" cx="149" cy="128" r="7" />
+      <circle id="cargo-3" class="c7 ink" cx="128" cy="149" r="7" />
+      <circle id="cargo-4" class="c7 ink" cx="107" cy="128" r="7" />
+    </g>
+  </g>
+</svg>

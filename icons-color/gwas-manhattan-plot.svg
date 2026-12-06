@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#c8867e }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#662a23 }
+  </style>
+  <g id="gwas-manhattan-plot">
+    <line id="sig-threshold" class="ink detail s1" fill="none" x1="36" y1="98" x2="224" y2="98" />
+    <g id="chr-odd-snps">
+      <circle id="chr-odd-1" class="c1 ink detail" cx="48" cy="192" r="5" />
+      <circle id="chr-odd-2" class="c1 ink detail" cx="56" cy="178" r="5" />
+      <circle id="chr-odd-3" class="c1 ink detail" cx="64" cy="186" r="5" />
+      <circle id="chr-odd-4" class="c1 ink detail" cx="72" cy="168" r="5" />
+      <circle id="chr-odd-5" class="c1 ink detail" cx="52" cy="162" r="5" />
+      <circle id="chr-odd-6" class="c1 ink detail" cx="68" cy="152" r="5" />
+      <circle id="chr-odd-7" class="c1 ink detail" cx="124" cy="190" r="5" />
+      <circle id="chr-odd-8" class="c1 ink detail" cx="132" cy="174" r="5" />
+      <circle id="chr-odd-9" class="c1 ink detail" cx="140" cy="184" r="5" />
+      <circle id="chr-odd-10" class="c1 ink detail" cx="146" cy="164" r="5" />
+      <circle id="chr-odd-11" class="c1 ink detail" cx="128" cy="156" r="5" />
+      <circle id="chr-odd-12" class="c1 ink detail" cx="138" cy="144" r="5" />
+      <circle id="chr-odd-13" class="c1 ink detail" cx="196" cy="188" r="5" />
+      <circle id="chr-odd-14" class="c1 ink detail" cx="204" cy="176" r="5" />
+      <circle id="chr-odd-15" class="c1 ink detail" cx="212" cy="186" r="5" />
+      <circle id="chr-odd-16" class="c1 ink detail" cx="218" cy="168" r="5" />
+      <circle id="chr-odd-17" class="c1 ink detail" cx="202" cy="158" r="5" />
+      <circle id="chr-odd-18" class="c1 ink detail" cx="214" cy="150" r="5" />
+    </g>
+    <g id="chr-even-snps">
+      <circle id="chr-even-1" class="c2 ink detail" cx="84" cy="190" r="5" />
+      <circle id="chr-even-2" class="c2 ink detail" cx="92" cy="172" r="5" />
+      <circle id="chr-even-3" class="c2 ink detail" cx="102" cy="184" r="5" />
+      <circle id="chr-even-4" class="c2 ink detail" cx="110" cy="168" r="5" />
+      <circle id="chr-even-5" class="c2 ink detail" cx="88" cy="150" r="5" />
+      <circle id="chr-even-6" class="c2 ink detail" cx="106" cy="146" r="5" />
+      <circle id="chr-even-7" class="c2 ink detail" cx="96" cy="128" r="5" />
+      <circle id="chr-even-8" class="c2 ink detail" cx="100" cy="114" r="5" />
+      <circle id="chr-even-9" class="c2 ink detail" cx="158" cy="190" r="5" />
+      <circle id="chr-even-10" class="c2 ink detail" cx="166" cy="174" r="5" />
+      <circle id="chr-even-11" class="c2 ink detail" cx="176" cy="184" r="5" />
+      <circle id="chr-even-12" class="c2 ink detail" cx="184" cy="166" r="5" />
+      <circle id="chr-even-13" class="c2 ink detail" cx="164" cy="152" r="5" />
+      <circle id="chr-even-14" class="c2 ink detail" cx="178" cy="142" r="5" />
+      <circle id="chr-even-15" class="c2 ink detail" cx="172" cy="124" r="5" />
+      <circle id="chr-even-16" class="c2 ink detail" cx="170" cy="110" r="5" />
+    </g>
+    <g id="significant-hits">
+      <circle id="gwas-hit-1" class="c3 ink" cx="96" cy="86" r="6" />
+      <circle id="gwas-hit-2" class="c3 ink" cx="99" cy="68" r="6" />
+      <circle id="gwas-hit-3" class="c3 ink" cx="97" cy="50" r="6" />
+      <circle id="gwas-hit-4" class="c3 ink" cx="172" cy="86" r="6" />
+      <circle id="gwas-hit-5" class="c3 ink" cx="171" cy="70" r="6" />
+    </g>
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s2" fill="none" x1="36" y1="40" x2="36" y2="206" />
+      <line id="x-axis" class="ink s2" fill="none" x1="36" y1="206" x2="224" y2="206" />
+    </g>
+    <g id="chr-bars">
+      <rect id="chr-bar-1" class="c1 ink detail" x="44" y="210" width="32" height="6" rx="2" />
+      <rect id="chr-bar-2" class="c2 ink detail" x="80" y="210" width="34" height="6" rx="2" />
+      <rect id="chr-bar-3" class="c1 ink detail" x="118" y="210" width="32" height="6" rx="2" />
+      <rect id="chr-bar-4" class="c2 ink detail" x="154" y="210" width="34" height="6" rx="2" />
+      <rect id="chr-bar-5" class="c1 ink detail" x="192" y="210" width="30" height="6" rx="2" />
+    </g>
+    <text id="label-logp" class="solid" x="26" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-chr" class="solid" x="212" y="230" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Chr</text>
+  </g>
+</svg>

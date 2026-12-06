@@ -1,0 +1,70 @@
+{
+  "id": "venn-diagram-three",
+  "name": "Three-Set Venn Diagram (7 Independent Regions)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "venn diagram",
+    "set intersection",
+    "deg overlap",
+    "multi-omics overlap",
+    "three-way venn",
+    "bioinformatics",
+    "statistics"
+  ],
+  "description": {
+    "biology": "Symmetric three-set Venn diagram (`A`, `B`, `C`) built from seven mathematically exact, independently editable non-overlapping closed arc regions (zero opacity hacks): three unique set lobes (`#set-a-only`, `#set-b-only`, `#set-c-only`), three pairwise intersections (`#overlap-ab`, `#overlap-bc`, `#overlap-ca`), and the central triple intersection core (`#overlap-abc`) highlighting shared candidate genes or metabolites.",
+    "parts": {
+      "set-a-only": "Elements unique to set A (top lobe).",
+      "set-b-only": "Elements unique to set B (bottom-left lobe).",
+      "set-c-only": "Elements unique to set C (bottom-right lobe).",
+      "overlap-ab": "Pairwise intersection exclusive to sets A and B.",
+      "overlap-bc": "Pairwise intersection exclusive to sets B and C.",
+      "overlap-ca": "Pairwise intersection exclusive to sets C and A.",
+      "overlap-abc": "Central triple intersection shared across all three sets (`A ∩ B ∩ C`).",
+      "label-a": "Set label `A`.",
+      "label-b": "Set label `B`.",
+      "label-c": "Set label `C`."
+    },
+    "scope": "Three-way Venn diagram emblem with individually recolorable sub-regions; pairs with `volcano-plot-emblem` and `enrichment-bubble-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-venn-triad",
+      "name": "Mineral 3-Set Venn",
+      "rationale": "Blue, teal, and yellow outer lobes blending cleanly into violet, green, and orange pairwise intersections around a crimson shared core.",
+      "fills": {
+        "set-a-only": "#e7edf3",
+        "set-b-only": "#e8f2f1",
+        "set-c-only": "#f7f2e3",
+        "overlap-ab": "#ccc5d8",
+        "overlap-bc": "#c1dcc9",
+        "overlap-ca": "#e3caba",
+        "overlap-abc": "#c8867e"
+      }
+    },
+    {
+      "id": "monochrome-blue-venn",
+      "name": "Sequential Blue Overlap",
+      "rationale": "Single-hue depth progression from pale outer lobes to deep lapis shared core.",
+      "fills": {
+        "set-a-only": "#e7edf3",
+        "set-b-only": "#e7edf3",
+        "set-c-only": "#e7edf3",
+        "overlap-ab": "#c0cedd",
+        "overlap-bc": "#c0cedd",
+        "overlap-ca": "#c0cedd",
+        "overlap-abc": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "volcano-plot-emblem",
+      "enrichment-bubble-plot",
+      "pangenome-pav-matrix"
+    ]
+  }
+}

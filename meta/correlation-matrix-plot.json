@@ -1,0 +1,80 @@
+{
+  "id": "correlation-matrix-plot",
+  "name": "Pairwise Correlation Matrix (Mixed Corrplot)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "correlation matrix",
+    "corrplot",
+    "pearson correlation",
+    "spearman correlation",
+    "metabolite correlation",
+    "co-expression",
+    "statistics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Four-by-four mixed pairwise correlation matrix (`corrplot` style) summarizing positive and negative Pearson/Spearman correlations (`r`) across samples, traits, or metabolites. The upper triangle encodes magnitude and sign as area-scaled colored circles (`#pos-strong-circles`, `#neg-strong-circles`), the diagonal marks self-identity tiles (`#diagonal-cells`), and the lower triangle mirrors correlation strength as shaded heatmap tiles.",
+    "parts": {
+      "upper-grid-bg": "Clean grid cells framing the upper-triangle correlation circles.",
+      "diagonal-cells": "Four self-correlation (`r = 1`) identity diagonal blocks.",
+      "pos-strong-tiles": "Lower-triangle strong positive correlation heat tiles.",
+      "pos-mod-tiles": "Lower-triangle moderate positive correlation heat tile.",
+      "neg-strong-tiles": "Lower-triangle strong negative correlation heat tiles.",
+      "neg-mod-tiles": "Lower-triangle moderate negative correlation heat tile.",
+      "pos-strong-circles": "Upper-triangle large strong-positive correlation circles.",
+      "pos-mod-circles": "Upper-triangle medium moderate-positive correlation circle.",
+      "neg-strong-circles": "Upper-triangle large strong-negative correlation circles.",
+      "neg-mod-circles": "Upper-triangle medium moderate-negative correlation circle.",
+      "matrix-border": "Outer square frame of the correlation matrix."
+    },
+    "scope": "Symmetric pairwise correlation matrix emblem; complements hierarchical `heatmap-cluster` and `network-hub`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-diverging-corr",
+      "name": "Mineral Blue / Crimson Corrplot",
+      "rationale": "Diverging lapis blue (positive `r`) and crimson red (negative `r`) across a neutral diagonal.",
+      "fills": {
+        "upper-grid-bg": "#ffffff",
+        "diagonal-cells": "#ebedef",
+        "pos-strong-tiles": "#89a1bd",
+        "pos-strong-circles": "#89a1bd",
+        "pos-mod-tiles": "#e7edf3",
+        "pos-mod-circles": "#c0cedd",
+        "neg-strong-tiles": "#c8867e",
+        "neg-strong-circles": "#c8867e",
+        "neg-mod-tiles": "#f5e7e6",
+        "neg-mod-circles": "#e2bfbb",
+        "matrix-border": "#606b76"
+      }
+    },
+    {
+      "id": "teal-ochre-corr",
+      "name": "Teal / Ochre Diverging",
+      "rationale": "Colorblind-safe teal vs ochre-orange diverging correlation ramp.",
+      "fills": {
+        "upper-grid-bg": "#ffffff",
+        "diagonal-cells": "#ebedef",
+        "pos-strong-tiles": "#8db9b3",
+        "pos-strong-circles": "#8db9b3",
+        "pos-mod-tiles": "#e8f2f1",
+        "pos-mod-circles": "#c2dbd8",
+        "neg-strong-tiles": "#c89c7e",
+        "neg-strong-circles": "#c89c7e",
+        "neg-mod-tiles": "#f5ece5",
+        "neg-mod-circles": "#e3caba",
+        "matrix-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "heatmap-cluster",
+      "pca-scatter-plot",
+      "box-violin-plot"
+    ]
+  }
+}

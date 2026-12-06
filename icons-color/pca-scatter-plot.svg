@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#f5ece5 }
+    .c4 { fill:#ece9f1 }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#9f93b4 }
+    .s1 { stroke:#9da3aa }
+    .c1.ink { stroke:#605757 }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#8d562a }
+    .c4.ink { stroke:#554177 }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#403456 }
+  </style>
+  <g id="pca-scatter-plot">
+    <rect id="plot-box" class="c1 ink" x="38" y="38" width="180" height="170" rx="4" />
+    <g id="zero-axes">
+      <line id="zero-v" class="ink detail s1" fill="none" x1="128" y1="38" x2="128" y2="208" />
+      <line id="zero-h" class="ink detail s1" fill="none" x1="38" y1="123" x2="218" y2="123" />
+    </g>
+    <ellipse id="hull-group-1" class="c2 ink detail" cx="80" cy="80" rx="30" ry="24" />
+    <ellipse id="hull-group-2" class="c3 ink detail" cx="88" cy="164" rx="34" ry="24" />
+    <ellipse id="hull-group-3" class="c4 ink detail" cx="176" cy="116" rx="28" ry="38" />
+    <g id="points-group-1">
+      <circle id="p1-1" class="c5 ink" cx="68" cy="74" r="6" />
+      <circle id="p1-2" class="c5 ink" cx="84" cy="68" r="6" />
+      <circle id="p1-3" class="c5 ink" cx="94" cy="84" r="6" />
+      <circle id="p1-4" class="c5 ink" cx="76" cy="92" r="6" />
+    </g>
+    <g id="points-group-2">
+      <circle id="p2-1" class="c6 ink" cx="70" cy="162" r="6" />
+      <circle id="p2-2" class="c6 ink" cx="86" cy="152" r="6" />
+      <circle id="p2-3" class="c6 ink" cx="104" cy="164" r="6" />
+      <circle id="p2-4" class="c6 ink" cx="88" cy="176" r="6" />
+    </g>
+    <g id="points-group-3">
+      <circle id="p3-1" class="c7 ink" cx="172" cy="94" r="6" />
+      <circle id="p3-2" class="c7 ink" cx="186" cy="112" r="6" />
+      <circle id="p3-3" class="c7 ink" cx="168" cy="126" r="6" />
+      <circle id="p3-4" class="c7 ink" cx="182" cy="140" r="6" />
+    </g>
+    <text id="label-pc2" class="solid" x="38" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PC2</text>
+    <text id="label-pc1" class="solid" x="204" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PC1</text>
+  </g>
+</svg>

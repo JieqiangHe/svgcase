@@ -1,0 +1,83 @@
+{
+  "id": "genetic-cross-pedigree",
+  "name": "Mendelian Genetic Cross & F2 Segregation Pedigree (P → F1 → F2)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "genetic cross",
+    "f2 population",
+    "f1 hybrid",
+    "mendelian segregation",
+    "breeding pedigree",
+    "mapping population",
+    "genetics",
+    "1:2:1 ratio"
+  ],
+  "description": {
+    "biology": "Classical Mendelian biparental cross and `F2` segregating mapping population schematic (`P → F1 → F2`). Contrasting homozygous parents (`#parent-1` `AA`, `#parent-2` `aa`) cross (`×`) to yield a uniformly heterozygous half-split `F1` hybrid (`#f1-hybrid` `Aa`), whose self-pollination segregates in the canonical `1 : 2 : 1` genotypic ratio (`AA : Aa : aa`) across the `F2` generation.",
+    "parts": {
+      "pedigree-lines": "Descent and segregation branching lines from P to F1 and F2.",
+      "cross-symbol": "Hybridization cross symbol (`×`) between parental lines.",
+      "parent-1": "Homozygous donor / maternal parent (`AA`).",
+      "parent-2": "Homozygous recipient / paternal parent (`aa`).",
+      "f1-hybrid": "Heterozygous `F1` hybrid (`Aa`) displaying split parental alleles.",
+      "f2-hom-1": "Homozygous `AA` F2 segregant (1/4).",
+      "f2-het-1": "First heterozygous `Aa` F2 segregant (1/4).",
+      "f2-het-2": "Second heterozygous `Aa` F2 segregant (1/4).",
+      "f2-hom-2": "Homozygous `aa` F2 segregant (1/4).",
+      "label-p": "Parental generation notation `P`.",
+      "label-f1": "First filial hybrid notation `F1`.",
+      "label-f2": "Second filial segregating generation notation `F2`."
+    },
+    "scope": "Biparental genetic cross and 1:2:1 segregation schematic; pairs with `qtl-lod-curve` and `chromosomal-crossover`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mendelian-cross",
+      "name": "Mineral Biparental Cross",
+      "rationale": "Contrasting lapis blue and warm ochre-orange parental alleles making heterozygous F1/F2 halves unmistakable.",
+      "fills": {
+        "pedigree-lines": "#606b76",
+        "cross-symbol": "#606b76",
+        "parent-1": "#89a1bd",
+        "parent-2": "#e3caba",
+        "f1-left": "#89a1bd",
+        "f1-right": "#e3caba",
+        "f2-hom-1": "#89a1bd",
+        "f2-h1-l": "#89a1bd",
+        "f2-h1-r": "#e3caba",
+        "f2-h2-l": "#89a1bd",
+        "f2-h2-r": "#e3caba",
+        "f2-hom-2": "#e3caba"
+      }
+    },
+    {
+      "id": "botanical-pea-cross",
+      "name": "Botanical Green / Gold Cross",
+      "rationale": "Classic botanical green and yellow parental alleles for plant breeding and genetics figures.",
+      "fills": {
+        "pedigree-lines": "#606b76",
+        "cross-symbol": "#606b76",
+        "parent-1": "#8bbb9a",
+        "parent-2": "#e7dab6",
+        "f1-left": "#8bbb9a",
+        "f1-right": "#e7dab6",
+        "f2-hom-1": "#8bbb9a",
+        "f2-h1-l": "#8bbb9a",
+        "f2-h1-r": "#e7dab6",
+        "f2-h2-l": "#8bbb9a",
+        "f2-h2-r": "#e7dab6",
+        "f2-hom-2": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "qtl-lod-curve",
+      "chromosomal-crossover",
+      "gwas-manhattan-plot"
+    ]
+  }
+}

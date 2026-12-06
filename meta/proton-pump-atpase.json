@@ -1,0 +1,93 @@
+{
+  "id": "proton-pump-atpase",
+  "name": "Plasma Membrane H+-ATPase Proton Pump (P-Type AHA)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "proton pump",
+    "h+-atpase",
+    "p-type atpase",
+    "aha1",
+    "aha2",
+    "pm h+-atpase",
+    "acid growth",
+    "proton gradient",
+    "active transport"
+  ],
+  "description": {
+    "biology": "Plant plasma-membrane P-type `H+`-ATPase (`AHA` family) aligned to the `y=104..152` bilayer port (apoplast up, cytosol down). A multi-pass transmembrane bundle (`#tm-domain`) pumps protons (`H+`, `#proton-badge`) out of the cytosol to acidify the apoplast and energize secondary transport, driven by three canonical cytosolic catalytic domains: the actuator **A-domain** (`#actuator-domain`), central phosphorylation **P-domain** (`#phospho-domain`) bearing the covalent aspartyl-phosphate (`#phospho-aspartate`), and nucleotide-binding **N-domain** (`#nucleotide-domain`, `ATP`).",
+    "parts": {
+      "pm-left": "Left flanking plasma membrane bilayer (`y=104..152`).",
+      "pm-left-mid": "Left bilayer hydrophobic mid-leaflet seam.",
+      "pm-right": "Right flanking plasma membrane bilayer (`y=104..152`).",
+      "pm-right-mid": "Right bilayer hydrophobic mid-leaflet seam.",
+      "tm-domain": "Transmembrane 10-helix proton translocation bundle (`M1–M10`).",
+      "actuator-domain": "Cytosolic A (actuator) domain driving dephosphorylation.",
+      "nucleotide-domain": "Cytosolic N (nucleotide-binding) domain binding ATP.",
+      "phospho-domain": "Central cytosolic P (phosphorylation) catalytic domain.",
+      "phospho-aspartate": "Covalent phospho-aspartate (`P`) catalytic intermediate badge.",
+      "proton-pump-arrow": "Upward electrogenic proton extrusion vector into the apoplast.",
+      "proton-arrow-tip": "Upward proton extrusion arrowhead.",
+      "proton-badge": "Extruded apoplastic proton (`H+`) emblem.",
+      "label-hplus": "Proton notation `H+`.",
+      "label-p": "Phosphorylation intermediate mark `P`.",
+      "label-atp": "Nucleotide cofactor label `ATP`."
+    },
+    "scope": "Plasma-membrane P-type H+-ATPase; distinct from the rotary F-type `atp-synthase-chloroplast` and vacuolar V-ATPase inside `vacuole`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-proton-pump",
+      "name": "Mineral P-Type H+-ATPase",
+      "rationale": "Teal transmembrane bundle, blue P-domain, violet N-domain, light-teal A-domain, yellow bilayer and P badge, and crimson exported H+.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tm-helix-1": "#8db9b3",
+        "tm-helix-4": "#8db9b3",
+        "tm-helix-2": "#c2dbd8",
+        "tm-helix-3": "#c2dbd8",
+        "actuator-domain": "#e8f2f1",
+        "phospho-domain": "#89a1bd",
+        "nucleotide-domain": "#ccc5d8",
+        "phospho-aspartate": "#e7dab6",
+        "proton-pump-arrow": "#98473e",
+        "proton-arrow-tip": "#98473e",
+        "proton-badge": "#e2bfbb"
+      }
+    },
+    {
+      "id": "plant-aha-green",
+      "name": "Botanical AHA Proton Pump",
+      "rationale": "Sage-green transmembrane helices for plasma membrane acid-growth signaling diagrams.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tm-helix-1": "#8bbb9a",
+        "tm-helix-4": "#8bbb9a",
+        "tm-helix-2": "#c1dcc9",
+        "tm-helix-3": "#c1dcc9",
+        "actuator-domain": "#e8f3eb",
+        "phospho-domain": "#8db9b3",
+        "nucleotide-domain": "#c0cedd",
+        "phospho-aspartate": "#e7dab6",
+        "proton-pump-arrow": "#98473e",
+        "proton-arrow-tip": "#98473e",
+        "proton-badge": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "cotransporter-symport-antiport",
+      "atp-molecule"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e2bfbb }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#f5ece5 }
+    .c5 { fill:#c8867e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#81352c }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#8d562a }
+    .c5.ink { stroke:#662a23 }
+  </style>
+  <g id="lcms-chromatogram-peaks">
+    <path id="peak-1-area" class="c1 ink" d="M52 204 C62 204 66 130 74 130 C82 130 86 204 96 204 Z" />
+    <path id="peak-2-area" class="c2 ink" d="M92 204 C104 204 108 56 118 56 C128 56 132 204 144 204 Z" />
+    <path id="peak-3-area" class="c3 ink" d="M140 204 C150 204 154 106 164 106 C174 106 178 204 188 204 Z" />
+    <path id="peak-4-area" class="c4 ink" d="M180 204 C190 204 194 148 202 148 C210 148 214 204 222 204 Z" />
+    <circle id="target-peak-dot" class="c5 ink" cx="118" cy="56" r="6" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s1" fill="none" x1="38" y1="40" x2="38" y2="204" />
+      <line id="x-axis" class="ink s1" fill="none" x1="38" y1="204" x2="224" y2="204" />
+    </g>
+    <text id="label-tic" class="solid" x="38" y="32" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TIC</text>
+    <text id="label-rt" class="solid" x="214" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RT</text>
+  </g>
+</svg>

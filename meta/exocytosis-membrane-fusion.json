@@ -1,0 +1,85 @@
+{
+  "id": "exocytosis-membrane-fusion",
+  "name": "Exocytosis & SNARE-Mediated Membrane Fusion Pore",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "exocytosis",
+    "endocytosis",
+    "membrane fusion",
+    "omega figure",
+    "secretion",
+    "snare complex",
+    "secretory vesicle",
+    "vesicle fusion"
+  ],
+  "description": {
+    "biology": "Continuous omega-profile exocytic fusion pore between a secretory vesicle and the plasma membrane (extracellular / apoplastic space up, cytosol down). One seamless lipid bilayer (`#omega-membrane-outer`) curves without breaks into the open fusion cavity (`#omega-cavity-lumen`), zippered at the neck by paired v-SNARE / t-SNARE four-helix bundles (`#snare-left`, `#snare-right`), releasing soluble cargo granules (`#secreted-cargo`) outward.",
+    "parts": {
+      "omega-membrane-outer": "Continuous omega-shaped lipid bilayer spanning plasma membrane and fused vesicle.",
+      "omega-cavity-lumen": "Open secretory vesicle lumen continuous with the extracellular space.",
+      "omega-bilayer-mid": "Continuous hydrophobic mid-leaflet seam tracing the omega fusion contour.",
+      "snare-left": "Left trans-SNARE zippering complex at the fusion neck.",
+      "snare-right": "Right trans-SNARE zippering complex at the fusion neck.",
+      "release-arrow": "Outward cargo secretion vector through the open fusion pore.",
+      "release-arrow-tip": "Upward secretion arrowhead.",
+      "secreted-cargo": "Six secretory cargo granules transitioning from vesicle lumen to apoplast."
+    },
+    "scope": "Omega-stage exocytic fusion pore (reverse arrow direction in figures to depict endocytic budding); pairs with `vesicle-clathrin-coated` and `golgi-apparatus`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-exocytosis",
+      "name": "Mineral Exocytosis",
+      "rationale": "Continuous yellow lipid bilayer, teal and violet SNARE bundles clamping the neck, and warm crimson-orange released cargo.",
+      "fills": {
+        "omega-membrane-outer": "#e7dab6",
+        "omega-cavity-lumen": "#ffffff",
+        "omega-bilayer-mid": "#9a813c",
+        "v-snare-left": "#9f93b4",
+        "v-snare-right": "#9f93b4",
+        "t-snare-left": "#c2dbd8",
+        "t-snare-right": "#c2dbd8",
+        "release-arrow": "#98473e",
+        "release-arrow-tip": "#98473e",
+        "cargo-in-1": "#c8867e",
+        "cargo-in-2": "#c8867e",
+        "cargo-pore": "#c8867e",
+        "cargo-out-1": "#e3caba",
+        "cargo-out-2": "#e3caba",
+        "cargo-out-3": "#e3caba"
+      }
+    },
+    {
+      "id": "botanical-secretion",
+      "name": "Cell-Wall Pectin Secretion",
+      "rationale": "Green secretory cargo for apoplastic cell-wall polysaccharide deposition.",
+      "fills": {
+        "omega-membrane-outer": "#e7dab6",
+        "omega-cavity-lumen": "#ffffff",
+        "omega-bilayer-mid": "#9a813c",
+        "v-snare-left": "#89a1bd",
+        "v-snare-right": "#89a1bd",
+        "t-snare-left": "#c2dbd8",
+        "t-snare-right": "#c2dbd8",
+        "release-arrow": "#4b8b5e",
+        "release-arrow-tip": "#4b8b5e",
+        "cargo-in-1": "#8bbb9a",
+        "cargo-in-2": "#8bbb9a",
+        "cargo-pore": "#8bbb9a",
+        "cargo-out-1": "#c1dcc9",
+        "cargo-out-2": "#c1dcc9",
+        "cargo-out-3": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "vesicle-clathrin-coated",
+      "golgi-apparatus",
+      "membrane-bilayer"
+    ]
+  }
+}

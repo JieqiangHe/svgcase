@@ -1,0 +1,66 @@
+{
+  "id": "chromosomal-crossover",
+  "name": "Meiotic Chromosomal Crossover & Chiasma Recombination",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "crossover",
+    "chiasma",
+    "meiosis",
+    "homologous recombination",
+    "bivalent",
+    "tetrad",
+    "genetic linkage",
+    "chromatin"
+  ],
+  "description": {
+    "biology": "Meiotic prophase I bivalent (tetrad) showing reciprocal **chromosomal crossover** at a central chiasma between non-sister chromatids of paired homologous chromosomes. Two outer chromatids (`#chromatid-outer-left`, `#chromatid-outer-right`) remain parental, while the two inner chromatids cross with clean front-over-back occlusion to form a central X-shaped chiasma (`#chromatid-cross-rear`, `#chromatid-cross-front`), held in sister pairs by paired centromeres (`#centromere-left`, `#centromere-right`).",
+    "parts": {
+      "chromatid-outer-left": "Non-recombinant outer maternal sister chromatid.",
+      "chromatid-outer-right": "Non-recombinant outer paternal sister chromatid.",
+      "chromatid-cross-rear": "Inner maternal chromatid passing behind at the central chiasma.",
+      "chromatid-cross-front": "Inner paternal chromatid crossing in front at the central chiasma.",
+      "centromere-left": "Primary centromere constriction joining maternal sister chromatids.",
+      "centromere-right": "Primary centromere constriction joining paternal sister chromatids."
+    },
+    "scope": "Meiotic bivalent chiasma crossover schematic; complements molecular `holliday-junction` and `chromosome-ideogram`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-crossover",
+      "name": "Mineral Homolog Crossover",
+      "rationale": "Blue maternal and ochre-orange paternal homologs cleanly exposing reciprocal arm exchange at the chiasma.",
+      "fills": {
+        "chromatid-outer-left": "#89a1bd",
+        "chromatid-cross-rear": "#89a1bd",
+        "chromatid-outer-right": "#e3caba",
+        "chromatid-cross-front": "#e3caba",
+        "centromere-left": "#e7edf3",
+        "centromere-right": "#f5ece5"
+      }
+    },
+    {
+      "id": "violet-teal-crossover",
+      "name": "Teal & Violet Recombination",
+      "rationale": "Teal and violet homologous chromatids for cytogenetics and meiosis slides.",
+      "fills": {
+        "chromatid-outer-left": "#8db9b3",
+        "chromatid-cross-rear": "#8db9b3",
+        "chromatid-outer-right": "#ccc5d8",
+        "chromatid-cross-front": "#ccc5d8",
+        "centromere-left": "#e8f2f1",
+        "centromere-right": "#ece9f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "holliday-junction",
+      "chromosome-ideogram",
+      "genetic-cross-pedigree",
+      "qtl-lod-curve"
+    ]
+  }
+}

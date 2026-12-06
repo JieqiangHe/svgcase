@@ -1,0 +1,68 @@
+{
+  "id": "peroxisome",
+  "name": "Peroxisome / Glyoxysome (Single Membrane & Catalase Core)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "peroxisome",
+    "glyoxysome",
+    "catalase",
+    "photorespiration",
+    "beta-oxidation",
+    "ros detoxification",
+    "pex",
+    "crystalloid core",
+    "single membrane"
+  ],
+  "description": {
+    "biology": "Single-membrane spherical plant peroxisome / glyoxysome cross-section housing a faceted **crystalline catalase core** (`#catalase-crystalloid`) inside the oxidative enzyme matrix (`#peroxisome-matrix`). Four transmembrane peroxin (`PEX`) docking/importomer plugs (`#pex-receptors`) span the single lipid membrane (`#peroxisome-membrane`), while matrix oxidase complexes (`#oxidase-enzymes`) mediate photorespiration, fatty-acid beta-oxidation, jasmonate biosynthesis, and `H2O2` scavenging.",
+    "parts": {
+      "peroxisome-membrane": "Single phospholipid limiting membrane.",
+      "peroxisome-matrix": "Dense oxidative enzyme matrix lumen.",
+      "pex-receptors": "Four transmembrane peroxin (PEX) matrix-protein import complexes.",
+      "catalase-crystalloid": "Three-faceted crystalline catalase core (diagnostic plant peroxisome hallmark).",
+      "oxidase-enzymes": "Four soluble matrix oxidase / beta-oxidation enzyme complexes."
+    },
+    "scope": "Standalone single-membrane peroxisome organelle; pairs with `chloroplast`, `mitochondrion`, and `mark-ros-burst` in photorespiration and ROS pathways."
+  },
+  "palettes": [
+    {
+      "id": "mineral-peroxisome",
+      "name": "Mineral Peroxisome",
+      "rationale": "Warm yellow single membrane and matrix surrounding a three-tone lapis blue crystalline catalase prism and teal PEX import receptors.",
+      "fills": {
+        "peroxisome-membrane": "#e7dab6",
+        "peroxisome-matrix": "#f7f2e3",
+        "pex-receptors": "#8db9b3",
+        "crystal-top": "#e7edf3",
+        "crystal-left": "#c0cedd",
+        "crystal-right": "#89a1bd",
+        "oxidase-enzymes": "#e3caba"
+      }
+    },
+    {
+      "id": "glyoxysome-ochre",
+      "name": "Seed Glyoxysome",
+      "rationale": "Ochre-earth membrane with violet crystalline core for germinating-seed lipid mobilization figures.",
+      "fills": {
+        "peroxisome-membrane": "#e3caba",
+        "peroxisome-matrix": "#f5ece5",
+        "pex-receptors": "#8bbb9a",
+        "crystal-top": "#ece9f1",
+        "crystal-left": "#ccc5d8",
+        "crystal-right": "#9f93b4",
+        "oxidase-enzymes": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chloroplast",
+      "mitochondrion",
+      "mark-ros-burst",
+      "plant-cell-overview"
+    ]
+  }
+}

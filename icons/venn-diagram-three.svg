@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="venn-diagram-three">
+    <path id="set-a-only" class="fill ink" d="M70 100 A58 58 0 1 1 186 100 A58 58 0 0 0 128 104 A58 58 0 0 0 70 100 Z" />
+    <path id="set-b-only" class="fill ink" d="M128 200 A58 58 0 1 1 70 100 A58 58 0 0 0 102 148 A58 58 0 0 0 128 200 Z" />
+    <path id="set-c-only" class="fill ink" d="M186 100 A58 58 0 1 1 128 200 A58 58 0 0 0 154 148 A58 58 0 0 0 186 100 Z" />
+    <path id="overlap-ab" class="fill-accent ink" d="M70 100 A58 58 0 0 1 128 104 A58 58 0 0 0 102 148 A58 58 0 0 1 70 100 Z" />
+    <path id="overlap-bc" class="fill-accent ink" d="M128 200 A58 58 0 0 1 102 148 A58 58 0 0 0 154 148 A58 58 0 0 1 128 200 Z" />
+    <path id="overlap-ca" class="fill-accent ink" d="M186 100 A58 58 0 0 1 154 148 A58 58 0 0 0 128 104 A58 58 0 0 1 186 100 Z" />
+    <path id="overlap-abc" class="fill-deep ink" d="M154 148 A58 58 0 0 1 102 148 A58 58 0 0 1 128 104 A58 58 0 0 1 154 148 Z" />
+    <text id="label-a" class="solid" x="128" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="72" y="172" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+    <text id="label-c" class="solid" x="184" y="172" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+  </g>
+</svg>

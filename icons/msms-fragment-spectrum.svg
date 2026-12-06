@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="msms-fragment-spectrum">
+    <g id="b-ion-peaks">
+      <rect id="b-ion-1" class="fill-accent ink" x="55" y="134" width="6" height="70" rx="2" />
+      <rect id="b-ion-2" class="fill-accent ink" x="81" y="96" width="6" height="108" rx="2" />
+      <rect id="b-ion-3" class="fill-accent ink" x="115" y="122" width="6" height="82" rx="2" />
+      <rect id="b-ion-4" class="fill-accent ink" x="141" y="150" width="6" height="54" rx="2" />
+    </g>
+    <g id="y-ion-peaks">
+      <rect id="y-ion-1" class="fill-deep ink" x="67" y="158" width="6" height="46" rx="2" />
+      <rect id="y-ion-2" class="fill-deep ink" x="99" y="72" width="6" height="132" rx="2" />
+      <rect id="y-ion-3" class="fill-deep ink" x="129" y="54" width="6" height="150" rx="2" />
+      <rect id="y-ion-4" class="fill-deep ink" x="161" y="86" width="6" height="118" rx="2" />
+      <rect id="y-ion-5" class="fill-deep ink" x="183" y="118" width="6" height="86" rx="2" />
+    </g>
+    <rect id="precursor-peak" class="fill ink" x="205" y="138" width="6" height="66" rx="2" />
+    <polygon id="precursor-diamond" class="fill-accent ink" points="208,118 216,126 208,134 200,126" />
+    <path id="mass-gap-bracket" class="ink detail" fill="none" d="M102 64 V46 H132 V48" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="38" y1="40" x2="38" y2="204" />
+      <line id="x-axis" class="ink" fill="none" x1="38" y1="204" x2="224" y2="204" />
+    </g>
+    <text id="label-ms2" class="solid" x="38" y="32" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MS2</text>
+    <text id="label-mz" class="solid" x="210" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">m/z</text>
+  </g>
+</svg>

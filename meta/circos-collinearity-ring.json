@@ -1,0 +1,78 @@
+{
+  "id": "circos-collinearity-ring",
+  "name": "Circos Genome Collinearity & Synteny Chord Ring",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "circos",
+    "collinearity",
+    "whole-genome duplication",
+    "wgd",
+    "synteny",
+    "chord diagram",
+    "polyploidy",
+    "comparative genomics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Circular `Circos` comparative genomics plot displaying six curved chromosome ideogram arcs (`#chr-arc-1`..`#chr-arc-6`) linked across the interior by four quadratic-Bezier collinearity ribbons (`#synteny-chord-1`..`#synteny-chord-4`) representing whole-genome duplication (WGD) paralogous blocks, homeologous subgenome pairs, or inter-chromosomal translocations.",
+    "parts": {
+      "chr-arc-1": "Chromosome 1 outer ideogram arc.",
+      "chr-arc-2": "Chromosome 2 outer ideogram arc.",
+      "chr-arc-3": "Chromosome 3 outer ideogram arc.",
+      "chr-arc-4": "Chromosome 4 outer ideogram arc.",
+      "chr-arc-5": "Chromosome 5 outer ideogram arc.",
+      "chr-arc-6": "Chromosome 6 outer ideogram arc.",
+      "synteny-chord-1": "Major collinearity ribbon linking Chr 1 and Chr 4.",
+      "synteny-chord-2": "Major collinearity ribbon linking Chr 2 and Chr 5.",
+      "synteny-chord-3": "Major collinearity ribbon linking Chr 3 and Chr 6.",
+      "synteny-chord-4": "Adjacent inter-chromosomal translocation ribbon linking Chr 1 and Chr 2."
+    },
+    "scope": "Circular genome-wide Circos collinearity diagram; complements linear pairwise `synteny-blocks`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-circos",
+      "name": "Mineral Circos Spectrum",
+      "rationale": "Six distinct Herbarium Mineral chromosome arcs connected by light tonal collinearity chords.",
+      "fills": {
+        "chr-arc-1": "#c0cedd",
+        "chr-arc-2": "#8db9b3",
+        "chr-arc-3": "#c1dcc9",
+        "chr-arc-4": "#cdb779",
+        "chr-arc-5": "#e3caba",
+        "chr-arc-6": "#9f93b4",
+        "synteny-chord-1": "#e7edf3",
+        "synteny-chord-2": "#e8f2f1",
+        "synteny-chord-3": "#ece9f1",
+        "synteny-chord-4": "#e2bfbb"
+      }
+    },
+    {
+      "id": "subgenome-ab-circos",
+      "name": "Allopolyploid A/B Subgenome",
+      "rationale": "Blue A-subgenome and ochre B-subgenome chromosome halves linked by homeologous chords.",
+      "fills": {
+        "chr-arc-1": "#c0cedd",
+        "chr-arc-2": "#89a1bd",
+        "chr-arc-3": "#c0cedd",
+        "chr-arc-4": "#e3caba",
+        "chr-arc-5": "#c89c7e",
+        "chr-arc-6": "#e3caba",
+        "synteny-chord-1": "#e7edf3",
+        "synteny-chord-2": "#f5ece5",
+        "synteny-chord-3": "#e8f2f1",
+        "synteny-chord-4": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "synteny-blocks",
+      "chromosome-ideogram",
+      "pangenome-pav-matrix"
+    ]
+  }
+}

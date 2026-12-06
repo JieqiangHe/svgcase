@@ -1,0 +1,69 @@
+{
+  "id": "lcms-chromatogram-peaks",
+  "name": "LC-MS / HPLC Chromatogram Elution Peaks (TIC / EIC)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "chromatogram",
+    "lc-ms",
+    "hplc",
+    "uhplc",
+    "tic",
+    "eic",
+    "retention time",
+    "metabolomics",
+    "analytical chemistry",
+    "elution peak"
+  ],
+  "description": {
+    "biology": "Liquid chromatography–mass spectrometry (`LC-MS` / `HPLC`) total or extracted ion chromatogram plotting detector signal intensity (`TIC`) against chromatographic retention time (`RT`). Four resolved Gaussian analyte peaks (`#peak-1-area`..`#peak-4-area`) elute sequentially along the baseline, spotlighting a dominant target metabolite peak (`#peak-2-area`, `#target-peak-dot`).",
+    "parts": {
+      "peak-1-area": "Early-eluting polar analyte peak.",
+      "peak-2-area": "Dominant target metabolite elution peak.",
+      "peak-3-area": "Mid-retention secondary analyte peak.",
+      "peak-4-area": "Late-eluting hydrophobic analyte peak.",
+      "target-peak-dot": "Apex retention-time marker on the primary analyte peak.",
+      "plot-axes": "Intensity y-axis (`TIC`) and retention-time x-axis (`RT`).",
+      "label-tic": "Y-axis signal notation `TIC`.",
+      "label-rt": "X-axis retention-time notation `RT`."
+    },
+    "scope": "Chromatographic elution trace emblem; pairs with `lc-ms-system` and `msms-fragment-spectrum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chromatogram",
+      "name": "Mineral LC-MS Chromatogram",
+      "rationale": "Teal, lapis blue, and ochre companion peaks framing a crimson-red target metabolite peak.",
+      "fills": {
+        "peak-1-area": "#c2dbd8",
+        "peak-2-area": "#e2bfbb",
+        "peak-3-area": "#c0cedd",
+        "peak-4-area": "#f5ece5",
+        "target-peak-dot": "#c8867e",
+        "plot-axes": "#606b76"
+      }
+    },
+    {
+      "id": "eic-overlay-blue",
+      "name": "Blue-Gold EIC Overlay",
+      "rationale": "Cool blue background peaks spotlighting a warm golden-ochre extracted ion peak.",
+      "fills": {
+        "peak-1-area": "#e7edf3",
+        "peak-2-area": "#e3caba",
+        "peak-3-area": "#c0cedd",
+        "peak-4-area": "#e8f2f1",
+        "target-peak-dot": "#c89c7e",
+        "plot-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "lc-ms-system",
+      "msms-fragment-spectrum",
+      "pca-scatter-plot"
+    ]
+  }
+}

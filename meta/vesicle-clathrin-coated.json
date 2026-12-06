@@ -1,0 +1,74 @@
+{
+  "id": "vesicle-clathrin-coated",
+  "name": "Clathrin-Coated Transport Vesicle (CCV)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "clathrin",
+    "clathrin-coated vesicle",
+    "ccv",
+    "endocytosis",
+    "vesicle trafficking",
+    "ap-2 adaptor",
+    "triskelion",
+    "secretory vesicle"
+  ],
+  "description": {
+    "biology": "Pure 2D cross-section of a single-membrane clathrin-coated vesicle (`CCV`) mediating endocytosis and trans-Golgi trafficking. A dodecagonal polygonal clathrin cage (`#clathrin-outer-cage`, `#clathrin-struts`, `#clathrin-hubs`) links via six AP-2/AP-1 adaptor complexes (`#ap2-adaptors`) to the single lipid bilayer (`#vesicle-membrane`), enclosing transmembrane cargo receptors (`#cargo-receptors`) bound to luminal cargo ligands (`#luminal-cargo`).",
+    "parts": {
+      "clathrin-outer-cage": "Outer polygonal clathrin triskelion protein lattice shell.",
+      "clathrin-inner-ring": "Inner facet boundary of the clathrin cage.",
+      "clathrin-struts": "Twelve radial polygonal clathrin leg struts.",
+      "clathrin-hubs": "Six alternating triskelion vertex hubs along the outer coat.",
+      "ap2-adaptors": "Six adaptor protein (AP-2 / AP-1) complexes bridging coat to membrane.",
+      "vesicle-membrane": "Single phospholipid vesicle bilayer envelope.",
+      "vesicle-lumen": "Aqueous vesicle interior cavity.",
+      "cargo-receptors": "Four transmembrane cargo receptors projecting into the lumen.",
+      "luminal-cargo": "Four receptor-bound soluble cargo molecules packaged for transport."
+    },
+    "scope": "Free clathrin-coated vesicle cross-section; pairs with `exocytosis-membrane-fusion` and `golgi-apparatus`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-clathrin",
+      "name": "Mineral Clathrin Vesicle",
+      "rationale": "Violet polygonal clathrin lattice, teal AP-2 adaptors, warm yellow single lipid membrane, blue receptors, and crimson cargo.",
+      "fills": {
+        "clathrin-outer-cage": "#ccc5d8",
+        "clathrin-inner-ring": "#ece9f1",
+        "clathrin-struts": "#655681",
+        "clathrin-hubs": "#9f93b4",
+        "ap2-adaptors": "#c2dbd8",
+        "vesicle-membrane": "#e7dab6",
+        "vesicle-lumen": "#f7f2e3",
+        "cargo-receptors": "#4b698b",
+        "luminal-cargo": "#c8867e"
+      }
+    },
+    {
+      "id": "cop-vesicle-teal",
+      "name": "COPI / COPII Coat Palette",
+      "rationale": "Teal outer coat with ochre cargo for ER-to-Golgi vesicular transport diagrams.",
+      "fills": {
+        "clathrin-outer-cage": "#c2dbd8",
+        "clathrin-inner-ring": "#e8f2f1",
+        "clathrin-struts": "#4d8981",
+        "clathrin-hubs": "#8db9b3",
+        "ap2-adaptors": "#c0cedd",
+        "vesicle-membrane": "#e7dab6",
+        "vesicle-lumen": "#f7f2e3",
+        "cargo-receptors": "#655681",
+        "luminal-cargo": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "exocytosis-membrane-fusion",
+      "golgi-apparatus",
+      "endoplasmic-reticulum"
+    ]
+  }
+}

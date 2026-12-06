@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#9f93b4 }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#403456 }
+  </style>
+  <g id="protein-heterodimer-complex">
+    <path id="subunit-a" class="c1 ink" d="M76 58 C100 52 122 64 122 84 C122 96 112 104 112 116 C112 128 128 134 128 148 C128 164 120 178 110 190 C94 202 66 200 48 184 C32 168 30 132 36 102 C42 78 56 64 76 58 Z" />
+    <path id="subunit-b" class="c2 ink" d="M180 58 C156 52 134 64 134 84 C134 96 124 104 124 116 C124 128 140 134 140 148 C140 164 132 178 142 190 C158 202 186 200 204 184 C220 168 222 132 216 102 C210 78 196 64 180 58 Z" />
+    <g id="interface-contacts">
+      <line id="contact-1" class="ink s1" fill="none" x1="122" y1="84" x2="134" y2="84" />
+      <line id="contact-2" class="ink s1" fill="none" x1="112" y1="116" x2="124" y2="116" />
+      <line id="contact-3" class="ink s1" fill="none" x1="128" y1="148" x2="140" y2="148" />
+      <line id="contact-4" class="ink s1" fill="none" x1="120" y1="176" x2="134" y2="176" />
+    </g>
+    <text id="label-a" class="solid" x="78" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="180" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">B</text>
+  </g>
+</svg>

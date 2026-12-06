@@ -1,0 +1,93 @@
+{
+  "id": "tryptic-peptide-digestion",
+  "name": "Trypsin Proteolytic Digestion & Tryptic Peptides (LC-MS/MS)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "trypsin",
+    "tryptic digestion",
+    "proteolytic cleavage",
+    "peptides",
+    "bottom-up proteomics",
+    "proteomics",
+    "lysine",
+    "arginine"
+  ],
+  "description": {
+    "biology": "Bottom-up proteomics enzymatic digestion showing a three-domain parent polypeptide (`#domain-n`, `#domain-mid`, `#domain-c`) cleaved at exposed Lys/Arg linker junctions (`#cleavage-cuts`) by bilobed serine endoprotease trypsin (`#trypsin-protease`), yielding discrete color-matched tryptic peptides (`#peptide-1`..`#peptide-3`) bearing basic C-terminal `K`/`R` residues for `LC-MS/MS` ionization.",
+    "parts": {
+      "polypeptide-backbone": "Flexible inter-domain polypeptide linker connecting parent protein domains.",
+      "domain-n": "N-terminal parent protein domain.",
+      "domain-mid": "Central parent protein domain.",
+      "domain-c": "C-terminal parent protein domain.",
+      "cleavage-cuts": "Two proteolytic cleavage planes at internal Lys/Arg sites.",
+      "trypsin-protease": "Bilobed serine protease trypsin cradling the first cleavage linker.",
+      "digest-arrow": "Downward proteolysis arrow from intact protein to tryptic peptides.",
+      "digest-arrow-tip": "Downward digestion arrowhead.",
+      "peptide-1": "First tryptic peptide fragment terminating in lysine (`K`).",
+      "peptide-2": "Second tryptic peptide fragment terminating in arginine (`R`).",
+      "peptide-3": "Third tryptic peptide fragment terminating in lysine (`K`).",
+      "label-k": "C-terminal lysine residue `K`.",
+      "label-r1": "C-terminal arginine residue `R`.",
+      "label-r2": "C-terminal lysine residue `K`."
+    },
+    "scope": "Bottom-up tryptic digestion module; bridges sample prep to `lcms-chromatogram-peaks` and `msms-fragment-spectrum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tryptic-digest",
+      "name": "Mineral Bottom-Up Proteomics",
+      "rationale": "Color-matched teal, blue, and violet parent domains cleaved by an ochre bilobed trypsin protease into corresponding peptides capped with yellow K/R residues.",
+      "fills": {
+        "polypeptide-backbone": "#606b76",
+        "domain-n": "#c2dbd8",
+        "domain-mid": "#c0cedd",
+        "domain-c": "#ccc5d8",
+        "cleavage-cuts": "#98473e",
+        "trypsin-lobe-left": "#c89c7e",
+        "trypsin-lobe-right": "#c89c7e",
+        "trypsin-hinge": "#e3caba",
+        "digest-arrow": "#606b76",
+        "digest-arrow-tip": "#606b76",
+        "pep1-chain": "#c2dbd8",
+        "pep2-chain": "#c0cedd",
+        "pep3-chain": "#ccc5d8",
+        "pep1-kr": "#e7dab6",
+        "pep2-kr": "#e7dab6",
+        "pep3-kr": "#e7dab6"
+      }
+    },
+    {
+      "id": "uniform-peptide-blue",
+      "name": "Uniform Blue Peptide Series",
+      "rationale": "Consistent lapis blue polypeptide and derived peptides with crimson bilobed protease.",
+      "fills": {
+        "polypeptide-backbone": "#4b698b",
+        "domain-n": "#c0cedd",
+        "domain-mid": "#e7edf3",
+        "domain-c": "#c0cedd",
+        "cleavage-cuts": "#98473e",
+        "trypsin-lobe-left": "#c8867e",
+        "trypsin-lobe-right": "#c8867e",
+        "trypsin-hinge": "#e2bfbb",
+        "digest-arrow": "#606b76",
+        "digest-arrow-tip": "#606b76",
+        "pep1-chain": "#c0cedd",
+        "pep2-chain": "#e7edf3",
+        "pep3-chain": "#c0cedd",
+        "pep1-kr": "#e3caba",
+        "pep2-kr": "#e3caba",
+        "pep3-kr": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "msms-fragment-spectrum",
+      "lcms-chromatogram-peaks",
+      "affinity-chromatography-column"
+    ]
+  }
+}

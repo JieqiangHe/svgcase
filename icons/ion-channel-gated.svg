@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ion-channel-gated">
+    <rect id="pm-left" class="fill ink" x="24" y="104" width="44" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="66" y2="128" />
+    <rect id="pm-right" class="fill ink" x="188" y="104" width="44" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="190" y1="128" x2="228" y2="128" />
+    <rect id="vsd-left" class="fill-deep ink" x="66" y="92" width="22" height="72" rx="9" />
+    <rect id="vsd-right" class="fill-deep ink" x="168" y="92" width="22" height="72" rx="9" />
+    <path id="vsd-marks-left" class="ink detail" fill="none" d="M73 114 H81 M77 110 V118 M73 128 H81 M77 124 V132 M73 142 H81 M77 138 V146" />
+    <path id="vsd-marks-right" class="ink detail" fill="none" d="M175 114 H183 M179 110 V118 M175 128 H183 M179 124 V132 M175 142 H183 M179 138 V146" />
+    <path id="pore-subunit-left" class="fill-accent ink" d="M90 78 H108 C114 78 118 86 118 102 V120 C118 128 112 134 112 142 C112 152 118 160 112 174 C108 182 96 184 90 176 C86 170 86 160 86 146 V94 C86 84 86 78 90 78 Z" />
+    <path id="pore-subunit-right" class="fill-accent ink" d="M166 78 H148 C142 78 138 86 138 102 V120 C138 128 144 134 144 142 C144 152 138 160 144 174 C148 182 160 184 166 176 C170 170 170 160 170 146 V94 C170 84 170 78 166 78 Z" />
+    <rect id="gate-domain-left" class="fill ink" x="74" y="180" width="38" height="24" rx="10" />
+    <rect id="gate-domain-right" class="fill ink" x="144" y="180" width="38" height="24" rx="10" />
+    <path id="ion-conduct-arrow" class="ink" fill="none" d="M128 38 V214" />
+    <polygon id="ion-arrow-tip" class="solid" points="124,210 128,220 132,210" />
+    <g id="conducted-ions">
+      <circle id="ion-1" class="fill-deep ink" cx="128" cy="54" r="9" />
+      <circle id="ion-2" class="fill-deep ink" cx="128" cy="140" r="8" />
+      <circle id="ion-3" class="fill-deep ink" cx="128" cy="192" r="9" />
+    </g>
+    <text id="label-ion" class="solid" x="158" y="58" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">K+</text>
+  </g>
+</svg>

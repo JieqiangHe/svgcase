@@ -1,0 +1,75 @@
+{
+  "id": "ld-heatmap-triangle",
+  "name": "Linkage Disequilibrium (LD) Triangle Heatmap",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ld heatmap",
+    "linkage disequilibrium",
+    "haploview",
+    "ld block",
+    "haplotype block",
+    "r2",
+    "gwas",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Haploview-style pairwise linkage disequilibrium (`r²`) triangular heatmap anchored beneath a physical SNP coordinate bar (`#genomic-bar`). Six polymorphic SNP sites (`#snp-markers`) map via leader lines (`#snp-connectors`) to the downward diamond grid, resolving two tight high-LD haplotype blocks (`#hap-block-left`, `#hap-block-right`, `#ld-high-cells`) separated by a recombination hotspot of low pairwise LD (`#ld-low-cells`).",
+    "parts": {
+      "genomic-bar": "Physical chromosome segment bar above the LD matrix.",
+      "snp-markers": "Six polymorphic SNP marker positions along the chromosome bar.",
+      "snp-connectors": "Mapping leader lines linking physical SNP positions to matrix columns.",
+      "ld-low-cells": "Low-LD inter-block marker pairs across a recombination hotspot.",
+      "ld-mid-cells": "Moderate pairwise LD cells.",
+      "ld-high-cells": "Strong pairwise LD (`r² ≈ 1`) haplotype block cells.",
+      "ld-frame": "Outer inverted triangular boundary of the pairwise LD matrix.",
+      "hap-block-left": "Left haplotype block triangular boundary.",
+      "hap-block-right": "Right haplotype block triangular boundary.",
+      "label-r2": "LD statistic notation `r²`."
+    },
+    "scope": "Downward Haploview LD heatmap with top SNP bar; distinct from upward `hic-contact-matrix` TAD pyramid."
+  },
+  "palettes": [
+    {
+      "id": "mineral-haploview-red",
+      "name": "Mineral Haploview Crimson",
+      "rationale": "Blue genomic track above a white-to-crimson LD scale highlighting two crisp haplotype blocks.",
+      "fills": {
+        "genomic-bar": "#c0cedd",
+        "snp-markers": "#4b698b",
+        "snp-connectors": "#606b76",
+        "ld-low-cells": "#ffffff",
+        "ld-mid-cells": "#e2bfbb",
+        "ld-high-cells": "#c8867e",
+        "ld-frame": "#98473e",
+        "hap-block-left": "#98473e",
+        "hap-block-right": "#98473e"
+      }
+    },
+    {
+      "id": "mineral-ld-ochre",
+      "name": "Warm Ochre LD Scale",
+      "rationale": "Ochre-gold LD intensity ramp paired with teal chromosome track.",
+      "fills": {
+        "genomic-bar": "#c2dbd8",
+        "snp-markers": "#4d8981",
+        "snp-connectors": "#606b76",
+        "ld-low-cells": "#ffffff",
+        "ld-mid-cells": "#e3caba",
+        "ld-high-cells": "#c89c7e",
+        "ld-frame": "#98623e",
+        "hap-block-left": "#98623e",
+        "hap-block-right": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gwas-manhattan-plot",
+      "gwas-qq-plot",
+      "haplotype-network"
+    ]
+  }
+}

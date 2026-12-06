@@ -1,0 +1,80 @@
+{
+  "id": "haplotype-network",
+  "name": "Median-Joining Haplotype Network (PopART / TCS)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "haplotype network",
+    "tcs network",
+    "median-joining",
+    "popart",
+    "domestication",
+    "genealogy",
+    "population genetics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Median-joining / TCS haplotype genealogy network showing frequency-scaled circular haplotype nodes linked by mutational steps (`#mutation-ticks`) and an inferred ancestral median vector (`#median-vector`). Pie-chart wedges inside major shared haplotypes (`#hap-hub`, `#hap-node-left`, `#hap-node-right`) encode geographic or subpopulation allele frequencies across three lineages.",
+    "parts": {
+      "network-branches": "Genealogical edges connecting ancestral and derived haplotypes.",
+      "mutation-ticks": "Perpendicular hatch marks indicating single-nucleotide mutational steps.",
+      "median-vector": "Solid inferred unsampled/extinct ancestral median vector node.",
+      "hap-hub": "Large high-frequency ancestral central haplotype shared by three populations.",
+      "hap-node-left": "Medium derived two-population haplotype (upper-left).",
+      "hap-node-right": "Medium derived two-population haplotype (upper-right).",
+      "hap-tip-top": "Private derived tip haplotype (top).",
+      "hap-tip-bl": "Derived lineage-specific haplotype (bottom-left).",
+      "hap-tip-br": "Derived lineage-specific haplotype (bottom-right)."
+    },
+    "scope": "Population haplotype genealogy emblem; pairs with `admixture-structure-bar` and `phylogenetic-tree`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-haplotype",
+      "name": "Mineral 3-Population Haplotype",
+      "rationale": "Matching teal, ochre-orange, and violet population slices aligned with `admixture-structure-bar`.",
+      "fills": {
+        "network-branches": "#606b76",
+        "mutation-ticks": "#606b76",
+        "hub-slice-1": "#8db9b3",
+        "hub-slice-2": "#e3caba",
+        "hub-slice-3": "#ccc5d8",
+        "left-slice-1": "#e3caba",
+        "left-slice-2": "#8db9b3",
+        "right-slice-1": "#ccc5d8",
+        "right-slice-2": "#e3caba",
+        "hap-tip-top": "#8db9b3",
+        "hap-tip-bl": "#e3caba",
+        "hap-tip-br": "#ccc5d8"
+      }
+    },
+    {
+      "id": "wild-cultivated-hap",
+      "name": "Wild vs Cultivated Domestication",
+      "rationale": "Green wild progenitor, yellow landrace, and blue elite cultivar wedges.",
+      "fills": {
+        "network-branches": "#606b76",
+        "mutation-ticks": "#606b76",
+        "hub-slice-1": "#8bbb9a",
+        "hub-slice-2": "#e7dab6",
+        "hub-slice-3": "#c0cedd",
+        "left-slice-1": "#e7dab6",
+        "left-slice-2": "#8bbb9a",
+        "right-slice-1": "#c0cedd",
+        "right-slice-2": "#e7dab6",
+        "hap-tip-top": "#8bbb9a",
+        "hap-tip-bl": "#e7dab6",
+        "hap-tip-br": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "admixture-structure-bar",
+      "phylogenetic-tree",
+      "ld-heatmap-triangle"
+    ]
+  }
+}

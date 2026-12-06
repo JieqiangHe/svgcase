@@ -1,0 +1,94 @@
+{
+  "id": "er-unfolded-protein-upr",
+  "name": "ER Stress & Unfolded Protein Response Sensor (IRE1 / BiP)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "upr",
+    "unfolded protein response",
+    "er stress",
+    "ire1",
+    "perk",
+    "bip",
+    "hsp70",
+    "misfolded protein",
+    "chaperone",
+    "abiotic stress"
+  ],
+  "description": {
+    "biology": "Endoplasmic reticulum unfolded protein response (`UPR`) transmembrane stress sensor (`IRE1` / `PERK` dimer) aligned to the `y=104..152` ER lipid bilayer port (ER lumen up, cytosol down). Accumulation of luminal misfolded proteins (`#misfolded-proteins`) titrates the `BiP / HSP70` chaperone (`#bip-chaperone`) away from the luminal sensing domains (`#upr-luminal-left`, `#upr-luminal-right`), triggering sensor dimerization across the ER membrane (`#upr-tm-left`, `#upr-tm-right`) and trans-autophosphorylation (`P`) of the cytosolic kinase/RNase effector domains (`#upr-effector-left`, `#upr-effector-right`).",
+    "parts": {
+      "er-mem-left": "Left flanking ER phospholipid bilayer (`y=104..152`).",
+      "er-mem-left-mid": "Left ER bilayer mid-leaflet seam.",
+      "er-mem-right": "Right flanking ER phospholipid bilayer (`y=104..152`).",
+      "er-mem-right-mid": "Right ER bilayer mid-leaflet seam.",
+      "misfolded-proteins": "Tangled unfolded / misfolded luminal polypeptide chains triggering ER stress.",
+      "bip-chaperone": "Luminal BiP (GRP78 / HSP70) chaperone titrated onto misfolded proteins.",
+      "upr-luminal-left": "Left dimerized IRE1 / PERK luminal stress-sensing domain.",
+      "upr-luminal-right": "Right dimerized IRE1 / PERK luminal stress-sensing domain.",
+      "upr-tm-left": "Left single-pass ER transmembrane helix.",
+      "upr-tm-right": "Right single-pass ER transmembrane helix.",
+      "upr-effector-left": "Left cytosolic kinase / RNase effector domain.",
+      "upr-effector-right": "Right cytosolic kinase / RNase effector domain.",
+      "upr-phospho-left": "Left cytosolic trans-autophosphorylation (`P`) badge.",
+      "upr-phospho-right": "Right cytosolic trans-autophosphorylation (`P`) badge.",
+      "label-bip": "Chaperone notation `BiP`.",
+      "label-p1": "Left phosphorylation notation `P`.",
+      "label-p2": "Right phosphorylation notation `P`."
+    },
+    "scope": "Activated ER-membrane UPR sensor dimer; pairs with `endoplasmic-reticulum`, `srp-translocon-targeting`, and `chaperonin-barrel-groel`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-upr-sensor",
+      "name": "Mineral IRE1 UPR Sensor",
+      "rationale": "Yellow ER bilayer, crimson misfolded chains, blue BiP chaperone, violet IRE1 luminal/TM domains, teal cytosolic kinase/RNase domains, and yellow P badges.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "misfolded-proteins": "#98473e",
+        "bip-chaperone": "#c0cedd",
+        "upr-luminal-left": "#ccc5d8",
+        "upr-luminal-right": "#ccc5d8",
+        "upr-tm-left": "#9f93b4",
+        "upr-tm-right": "#9f93b4",
+        "upr-effector-left": "#c2dbd8",
+        "upr-effector-right": "#c2dbd8",
+        "upr-phospho-left": "#e7dab6",
+        "upr-phospho-right": "#e7dab6"
+      }
+    },
+    {
+      "id": "heat-stress-upr",
+      "name": "Thermal ER Stress Palette",
+      "rationale": "Ochre-tinted effector domains for heat-shock and plant ER-stress signaling pathways.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "misfolded-proteins": "#98473e",
+        "bip-chaperone": "#c2dbd8",
+        "upr-luminal-left": "#c0cedd",
+        "upr-luminal-right": "#c0cedd",
+        "upr-tm-left": "#89a1bd",
+        "upr-tm-right": "#89a1bd",
+        "upr-effector-left": "#e3caba",
+        "upr-effector-right": "#e3caba",
+        "upr-phospho-left": "#e7dab6",
+        "upr-phospho-right": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "endoplasmic-reticulum",
+      "srp-translocon-targeting",
+      "chaperonin-barrel-groel"
+    ]
+  }
+}

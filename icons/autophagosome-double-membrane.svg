@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="autophagosome-double-membrane">
+    <circle id="outer-membrane" class="fill-accent ink" cx="128" cy="128" r="88" />
+    <circle id="intermembrane-space" class="fill ink detail" cx="128" cy="128" r="76" />
+    <circle id="inner-membrane-lumen" class="fill ink" cx="128" cy="128" r="68" />
+    <g id="atg8-outer-markers">
+      <circle id="atg8-out-1" class="fill-deep ink" cx="128" cy="38" r="8" />
+      <circle id="atg8-out-2" class="fill-deep ink" cx="206" cy="83" r="8" />
+      <circle id="atg8-out-3" class="fill-deep ink" cx="206" cy="173" r="8" />
+      <circle id="atg8-out-4" class="fill-deep ink" cx="128" cy="218" r="8" />
+      <circle id="atg8-out-5" class="fill-deep ink" cx="50" cy="173" r="8" />
+      <circle id="atg8-out-6" class="fill-deep ink" cx="50" cy="83" r="8" />
+    </g>
+    <g id="atg8-inner-markers">
+      <circle id="atg8-in-1" class="fill-deep ink detail" cx="183" cy="96" r="6" />
+      <circle id="atg8-in-2" class="fill-deep ink detail" cx="128" cy="192" r="6" />
+      <circle id="atg8-in-3" class="fill-deep ink detail" cx="73" cy="96" r="6" />
+    </g>
+    <g id="cargo-mitochondrion">
+      <rect id="cargo-mito-outer" class="fill-accent ink" x="80" y="92" width="58" height="32" rx="16" />
+      <path id="cargo-mito-cristae" class="fill ink detail" d="M92 98 H96 V112 H102 V98 H108 V112 H114 V98 H120 C128 98 132 103 132 108 C132 113 128 118 120 118 H92 C86 118 86 98 92 98 Z" />
+    </g>
+    <path id="cargo-aggregate" class="fill-deep ink" d="M126 142 C136 134 152 136 158 146 C164 156 156 170 144 172 C132 174 118 166 118 156 C118 150 120 146 126 142 Z" />
+    <circle id="cargo-ub-1" class="fill-accent ink detail" cx="158" cy="144" r="5" />
+    <circle id="cargo-ub-2" class="fill-accent ink detail" cx="164" cy="156" r="5" />
+    <circle id="cargo-ribosome-1" class="fill-accent ink detail" cx="94" cy="146" r="6" />
+    <circle id="cargo-ribosome-2" class="fill-accent ink detail" cx="104" cy="164" r="6" />
+  </g>
+</svg>

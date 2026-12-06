@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="tryptic-peptide-digestion">
+    <path id="polypeptide-backbone" class="ink" fill="none" d="M84 74 H172" />
+    <rect id="domain-n" class="fill-accent ink" x="34" y="54" width="54" height="40" rx="18" />
+    <rect id="domain-mid" class="fill ink" x="102" y="52" width="52" height="44" rx="18" />
+    <rect id="domain-c" class="fill-accent ink" x="168" y="54" width="54" height="40" rx="18" />
+    <g id="cleavage-cuts">
+      <line id="cut-site-1" class="ink" fill="none" x1="95" y1="42" x2="95" y2="96" />
+      <line id="cut-site-2" class="ink" fill="none" x1="161" y1="42" x2="161" y2="96" />
+    </g>
+    <g id="trypsin-protease">
+      <path id="trypsin-lobe-left" class="fill-deep ink" d="M74 114 C74 102 82 96 90 98 C94 100 94 108 94 114 C94 122 86 126 80 124 C76 122 74 118 74 114 Z" />
+      <path id="trypsin-lobe-right" class="fill-deep ink" d="M116 114 C116 102 108 96 100 98 C96 100 96 108 96 114 C96 122 104 126 110 124 C114 122 116 118 116 114 Z" />
+      <rect id="trypsin-hinge" class="fill-accent ink" x="82" y="114" width="26" height="14" rx="7" />
+    </g>
+    <path id="digest-arrow" class="ink" fill="none" d="M128 112 V154" />
+    <polygon id="digest-arrow-tip" class="solid" points="124,150 128,160 132,150" />
+    <g id="peptide-1">
+      <rect id="pep1-chain" class="fill-accent ink" x="34" y="176" width="44" height="18" rx="9" />
+      <circle id="pep1-kr" class="fill-deep ink" cx="84" cy="185" r="10" />
+    </g>
+    <g id="peptide-2">
+      <rect id="pep2-chain" class="fill ink" x="106" y="198" width="46" height="18" rx="9" />
+      <circle id="pep2-kr" class="fill-deep ink" cx="158" cy="207" r="10" />
+    </g>
+    <g id="peptide-3">
+      <rect id="pep3-chain" class="fill-accent ink" x="164" y="174" width="44" height="18" rx="9" />
+      <circle id="pep3-kr" class="fill-deep ink" cx="214" cy="183" r="10" />
+    </g>
+    <text id="label-k" class="solid" x="84" y="189" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">K</text>
+    <text id="label-r1" class="solid" x="158" y="211" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">R</text>
+    <text id="label-r2" class="solid" x="214" y="187" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">K</text>
+  </g>
+</svg>

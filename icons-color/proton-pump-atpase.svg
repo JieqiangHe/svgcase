@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#e8f2f1 }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#89a1bd }
+    .c7 { fill:#e7dab6 }
+    .c8 { fill:#98473e }
+    .c9 { fill:#e2bfbb }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#3b7c76 }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#2c435d }
+    .c7.ink { stroke:#8b6f22 }
+    .c9.ink { stroke:#81352c }
+  </style>
+  <g id="proton-pump-atpase">
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="58" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="80" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="174" y="104" width="58" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="176" y1="128" x2="228" y2="128" />
+    <g id="tm-domain">
+      <rect id="tm-helix-1" class="c2 ink" x="80" y="96" width="21" height="64" rx="8" />
+      <rect id="tm-helix-2" class="c3 ink" x="101" y="94" width="22" height="68" rx="8" />
+      <rect id="tm-helix-3" class="c3 ink" x="133" y="94" width="22" height="68" rx="8" />
+      <rect id="tm-helix-4" class="c2 ink" x="155" y="96" width="21" height="64" rx="8" />
+    </g>
+    <rect id="actuator-domain" class="c4 ink" x="66" y="168" width="42" height="38" rx="14" />
+    <rect id="nucleotide-domain" class="c5 ink" x="148" y="168" width="44" height="38" rx="14" />
+    <rect id="phospho-domain" class="c6 ink" x="102" y="162" width="52" height="52" rx="16" />
+    <circle id="phospho-aspartate" class="c7 ink" cx="102" cy="208" r="13" />
+    <path id="proton-pump-arrow" class="ink s2" fill="none" d="M128 156 V66" />
+    <polygon id="proton-arrow-tip" class="c8" points="124,70 128,60 132,70" />
+    <circle id="proton-badge" class="c9 ink" cx="128" cy="42" r="15" />
+    <text id="label-hplus" class="solid" x="128" y="46" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+    <text id="label-p" class="solid" x="102" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-atp" class="solid" x="170" y="191" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ATP</text>
+  </g>
+</svg>

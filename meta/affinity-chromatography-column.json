@@ -1,0 +1,82 @@
+{
+  "id": "affinity-chromatography-column",
+  "name": "Affinity Chromatography Purification Column (His-Tag / GST)",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "affinity chromatography",
+    "purification column",
+    "his-tag column",
+    "ni-nta",
+    "gst column",
+    "fplc",
+    "gravity column",
+    "protein purification",
+    "resin"
+  ],
+  "description": {
+    "biology": "Vertical affinity chromatography purification column (`Ni-NTA` His-tag, `GST`, or `Protein A/G` resin) packed with immobilized agarose beads (`#affinity-resin-beads`) capturing tagged target proteins (`#bound-target-proteins`) beneath an elution buffer column (`#buffer-liquid`). A porous bottom frit (`#porous-frit`) retains the resin bed above a manual stopcock valve (`#stopcock-valve`) releasing purified eluate drops (`#eluate-drop`).",
+    "parts": {
+      "column-barrel": "Borosilicate / polypropylene cylindrical chromatography column barrel.",
+      "buffer-liquid": "Mobile-phase wash or elution buffer above the packed resin bed.",
+      "buffer-meniscus": "Upper concave liquid buffer meniscus.",
+      "resin-matrix-bg": "Interstitial buffer volume inside the packed bed.",
+      "affinity-resin-beads": "Packed bed of ligand-conjugated agarose affinity resin beads.",
+      "bound-target-proteins": "Affinity-captured target protein molecules bound to resin beads.",
+      "porous-frit": "Porous bottom support frit retaining the resin bed.",
+      "column-cap": "Top flanged column inlet collar.",
+      "stopcock-valve": "Outlet flow-control stopcock body.",
+      "stopcock-knob": "Stopcock valve turn handle.",
+      "eluate-drop": "Purified protein eluate droplet emerging from the column tip."
+    },
+    "scope": "Gravity / FPLC affinity purification column; distinct from microcentrifuge `spin-column` and batch `gst-pulldown-bead`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-affinity-column",
+      "name": "Mineral Ni-NTA Column",
+      "rationale": "Neutral glass housing, pale-blue elution buffer, teal Ni-NTA agarose beads capturing ochre-orange target proteins, and crimson stopcock handle.",
+      "fills": {
+        "column-barrel": "#ffffff",
+        "column-cap": "#9da3aa",
+        "buffer-liquid": "#e7edf3",
+        "buffer-meniscus": "#4b698b",
+        "resin-matrix-bg": "#e8f2f1",
+        "affinity-resin-beads": "#c2dbd8",
+        "bound-target-proteins": "#c89c7e",
+        "porous-frit": "#ebedef",
+        "stopcock-valve": "#9da3aa",
+        "stopcock-knob": "#c8867e",
+        "eluate-drop": "#c0cedd"
+      }
+    },
+    {
+      "id": "gst-resin-column",
+      "name": "Glutathione / Violet Resin",
+      "rationale": "Violet affinity resin beads with golden eluted protein droplet.",
+      "fills": {
+        "column-barrel": "#ffffff",
+        "column-cap": "#9da3aa",
+        "buffer-liquid": "#e7edf3",
+        "buffer-meniscus": "#4b698b",
+        "resin-matrix-bg": "#ece9f1",
+        "affinity-resin-beads": "#ccc5d8",
+        "bound-target-proteins": "#cdb779",
+        "porous-frit": "#ebedef",
+        "stopcock-valve": "#9da3aa",
+        "stopcock-knob": "#8db9b3",
+        "eluate-drop": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gst-pulldown-bead",
+      "spin-column",
+      "tryptic-peptide-digestion",
+      "western-blot-membrane"
+    ]
+  }
+}

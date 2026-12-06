@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#98473e }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#e3caba }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#834d2a }
+  </style>
+  <g id="exocytosis-membrane-fusion">
+    <path id="omega-membrane-outer" class="c1 ink" d="M26 106 H96 C108 106 112 114 106 126 C88 136 78 152 80 172 C82 198 102 216 128 216 C154 216 174 198 176 172 C178 152 168 136 150 126 C144 114 148 106 160 106 H230 C234 106 234 126 230 126 H166 C182 138 192 154 190 176 C188 208 162 230 128 230 C94 230 68 208 66 176 C64 154 74 138 90 126 H26 C22 126 22 106 26 106 Z" />
+    <path id="omega-cavity-lumen" class="c2" d="M112 106 H144 C142 118 148 128 156 134 C170 144 176 158 174 174 C172 196 152 214 128 214 C104 214 84 196 82 174 C80 158 86 144 100 134 C108 128 114 118 112 106 Z" />
+    <path id="omega-bilayer-mid" class="ink detail s1" fill="none" d="M28 116 H98 C108 116 110 122 102 130 C84 140 74 156 74 174 C76 204 98 222 128 222 C158 222 180 204 182 174 C182 156 172 140 154 130 C146 122 148 116 158 116 H228" />
+    <g id="snare-left">
+      <rect id="v-snare-left" class="c3 ink" x="58" y="130" width="24" height="9" rx="4" />
+      <rect id="t-snare-left" class="c4 ink" x="58" y="140" width="24" height="9" rx="4" />
+    </g>
+    <g id="snare-right">
+      <rect id="v-snare-right" class="c3 ink" x="174" y="130" width="24" height="9" rx="4" />
+      <rect id="t-snare-right" class="c4 ink" x="174" y="140" width="24" height="9" rx="4" />
+    </g>
+    <path id="release-arrow" class="ink s2" fill="none" d="M128 144 V80" />
+    <polygon id="release-arrow-tip" class="c5" points="124,84 128,74 132,84" />
+    <g id="secreted-cargo">
+      <circle id="cargo-in-1" class="c6 ink" cx="108" cy="176" r="9" />
+      <circle id="cargo-in-2" class="c6 ink" cx="148" cy="178" r="9" />
+      <circle id="cargo-pore" class="c6 ink" cx="128" cy="116" r="9" />
+      <circle id="cargo-out-1" class="c7 ink" cx="100" cy="60" r="9" />
+      <circle id="cargo-out-2" class="c7 ink" cx="128" cy="40" r="9" />
+      <circle id="cargo-out-3" class="c7 ink" cx="156" cy="60" r="9" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "id": "pca-scatter-plot",
+  "name": "Principal Component Analysis (PCA) Score Scatter Plot",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pca",
+    "principal component analysis",
+    "scatter plot",
+    "dimensionality reduction",
+    "ordination",
+    "metabolomics",
+    "transcriptomics",
+    "bioinformatics"
+  ],
+  "description": {
+    "biology": "Principal component analysis (`PCA`) score plot projecting replicate samples from three experimental conditions (`#points-group-1`..`#points-group-3`) onto orthogonal `PC1` and `PC2` variance axes across centered zero crosshairs (`#zero-axes`), enclosed by 95% confidence ellipses (`#hull-group-1`..`#hull-group-3`).",
+    "parts": {
+      "plot-box": "Framed Cartesian PCA coordinate plane.",
+      "zero-axes": "Centered orthogonal origin reference lines (`PC1 = 0`, `PC2 = 0`).",
+      "hull-group-1": "95% confidence ellipse enclosing cluster 1 (upper-left).",
+      "hull-group-2": "95% confidence ellipse enclosing cluster 2 (lower-left).",
+      "hull-group-3": "95% confidence ellipse enclosing cluster 3 (right).",
+      "points-group-1": "Four biological replicates in experimental group 1.",
+      "points-group-2": "Four biological replicates in experimental group 2.",
+      "points-group-3": "Four biological replicates in experimental group 3.",
+      "label-pc2": "Second principal component label `PC2`.",
+      "label-pc1": "First principal component label `PC1`."
+    },
+    "scope": "PCA ordination scatter emblem with confidence ellipses; complements nonlinear `single-cell-umap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pca-triad",
+      "name": "Mineral 3-Group PCA",
+      "rationale": "Teal, ochre-orange, and violet clusters with matching `-1` tint confidence hulls on clean paper white.",
+      "fills": {
+        "plot-box": "#ffffff",
+        "zero-axes": "#9da3aa",
+        "hull-group-1": "#e8f2f1",
+        "points-group-1": "#8db9b3",
+        "hull-group-2": "#f5ece5",
+        "points-group-2": "#c89c7e",
+        "hull-group-3": "#ece9f1",
+        "points-group-3": "#9f93b4"
+      }
+    },
+    {
+      "id": "treatment-control-pca",
+      "name": "Control / Stress / Recovery",
+      "rationale": "Green control, crimson stress, and blue recovery ordination clusters.",
+      "fills": {
+        "plot-box": "#ffffff",
+        "zero-axes": "#9da3aa",
+        "hull-group-1": "#e8f3eb",
+        "points-group-1": "#8bbb9a",
+        "hull-group-2": "#f5e7e6",
+        "points-group-2": "#c8867e",
+        "hull-group-3": "#e7edf3",
+        "points-group-3": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "volcano-plot-emblem",
+      "heatmap-cluster",
+      "single-cell-umap-cluster",
+      "enrichment-bubble-plot"
+    ]
+  }
+}

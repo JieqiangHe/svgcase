@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#f7f2e3 }
+    .c5 { fill:#e7edf3 }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#9f93b4 }
+    .c8 { fill:#c1dcc9 }
+    .c9 { fill:#e3caba }
+    .c10 { fill:#cdb779 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#98623e }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#987a1f }
+    .c5.ink { stroke:#365c82 }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#403456 }
+    .c8.ink { stroke:#38764a }
+    .c9.ink { stroke:#834d2a }
+    .c10.ink { stroke:#6a561f }
+  </style>
+  <g id="plant-cell-overview">
+    <path id="cell-wall" class="c1 ink" d="M62 28 H194 L228 62 V194 L194 228 H62 L28 194 V62 Z" />
+    <path id="plasma-membrane" class="c2 ink" d="M68 40 H188 L216 68 V188 L188 216 H68 L40 188 V68 Z" />
+    <path id="cytoplasm" class="c3 ink detail" d="M72 46 H184 L210 72 V184 L184 210 H72 L46 184 V72 Z" />
+    <g id="plasmodesmata-pores">
+      <rect id="pd-top" class="c4 ink detail" x="124" y="28" width="8" height="18" rx="2" />
+      <rect id="pd-left" class="c4 ink detail" x="28" y="124" width="18" height="8" rx="2" />
+      <rect id="pd-right" class="c4 ink detail" x="210" y="124" width="18" height="8" rx="2" />
+    </g>
+    <path id="central-vacuole" class="c5 ink" d="M108 58 C144 54 196 66 198 106 C200 138 184 156 154 156 C132 156 124 142 114 134 C100 122 86 116 86 94 C86 72 94 60 108 58 Z" />
+    <g id="cell-er">
+      <path id="er-arc-1" class="ink s1" fill="none" d="M58 148 C62 132 76 122 94 124" />
+      <path id="er-arc-2" class="ink s1" fill="none" d="M64 154 C68 140 80 132 94 134" />
+    </g>
+    <circle id="cell-nucleus" class="c6 ink" cx="88" cy="170" r="28" />
+    <circle id="cell-nucleolus" class="c7 ink" cx="82" cy="166" r="10" />
+    <g id="cell-chloroplast-1">
+      <ellipse id="cp1-body" class="c8 ink" cx="68" cy="86" rx="14" ry="24" />
+      <path id="cp1-grana" class="ink detail s2" fill="none" d="M62 78 H74 M60 86 H76 M62 94 H74" />
+    </g>
+    <g id="cell-chloroplast-2">
+      <ellipse id="cp2-body" class="c8 ink" cx="174" cy="186" rx="24" ry="14" />
+      <path id="cp2-grana" class="ink detail s2" fill="none" d="M166 180 V192 M174 178 V194 M182 180 V192" />
+    </g>
+    <g id="cell-mitochondrion">
+      <rect id="mito-body" class="c9 ink" x="122" y="178" width="24" height="14" rx="7" />
+      <path id="mito-crista" class="ink detail s3" fill="none" d="M127 185 L131 181 L135 189 L139 181 L142 185" />
+    </g>
+    <g id="cell-golgi">
+      <path id="golgi-1" class="ink s1" fill="none" d="M126 164 Q138 158 150 164" />
+      <path id="golgi-2" class="ink s1" fill="none" d="M128 170 Q138 165 148 170" />
+    </g>
+    <circle id="cell-peroxisome" class="c10 ink detail" cx="194" cy="158" r="8" />
+  </g>
+</svg>

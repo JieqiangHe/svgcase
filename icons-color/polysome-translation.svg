@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#e2bfbb }
+    .c3 { fill:#c89c7e }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#c2dbd8 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#81352c }
+    .c3.ink { stroke:#663e23 }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#3a746d }
+  </style>
+  <g id="polysome-translation">
+    <path id="mrna-strand" class="ink s1" fill="none" d="M38 164 C84 156 172 156 210 164" />
+    <circle id="mrna-cap" class="c1 ink" cx="34" cy="165" r="7" />
+    <g id="polya-tail">
+      <circle id="polya-1" class="c2 ink detail" cx="212" cy="165" r="4" />
+      <circle id="polya-2" class="c2 ink detail" cx="220" cy="167" r="4" />
+      <circle id="polya-3" class="c2 ink detail" cx="228" cy="169" r="4" />
+    </g>
+    <path id="peptide-short" class="ink s2" fill="none" d="M74 134 C72 122 80 116 78 106" />
+    <circle id="pep-tip-1" class="c3 ink" cx="78" cy="102" r="5" />
+    <path id="peptide-medium" class="ink s2" fill="none" d="M128 132 C122 116 138 108 130 92 C126 84 132 76 138 74" />
+    <circle id="pep-tip-2" class="c3 ink" cx="140" cy="72" r="6" />
+    <path id="peptide-long" class="ink s2" fill="none" d="M182 134 C174 116 194 106 184 90 C176 76 196 68 188 54" />
+    <path id="nascent-fold" class="c4 ink" d="M174 44 C178 34 198 34 202 44 C206 54 196 64 186 62 C176 60 170 52 174 44 Z" />
+    <g id="ribosome-1">
+      <path id="ribo-1-40s" class="c5 ink" d="M54 166 C54 162 64 162 74 162 C84 162 94 162 94 166 C94 178 86 184 74 184 C62 184 54 178 54 166 Z" />
+      <path id="ribo-1-60s" class="c6 ink" d="M52 162 C50 146 60 132 74 132 C88 132 98 146 96 162 Z" />
+    </g>
+    <g id="ribosome-2">
+      <path id="ribo-2-40s" class="c5 ink" d="M108 163 C108 159 118 159 128 159 C138 159 148 159 148 163 C148 175 140 181 128 181 C116 181 108 175 108 163 Z" />
+      <path id="ribo-2-60s" class="c6 ink" d="M106 159 C104 143 114 129 128 129 C142 129 152 143 150 159 Z" />
+    </g>
+    <g id="ribosome-3">
+      <path id="ribo-3-40s" class="c5 ink" d="M162 166 C162 162 172 162 182 162 C192 162 202 162 202 166 C202 178 194 184 182 184 C170 184 162 178 162 166 Z" />
+      <path id="ribo-3-60s" class="c6 ink" d="M160 162 C158 146 168 132 182 132 C196 132 206 146 204 162 Z" />
+    </g>
+    <text id="label-5p" class="solid" x="34" y="188" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="220" y="188" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′</text>
+  </g>
+</svg>

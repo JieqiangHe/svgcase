@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="abc-transporter">
+    <rect id="pm-left" class="fill ink" x="24" y="104" width="52" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="74" y2="128" />
+    <rect id="pm-right" class="fill ink" x="180" y="104" width="52" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="182" y1="128" x2="228" y2="128" />
+    <path id="tmd-left" class="fill-accent ink" d="M74 96 C74 86 82 80 92 80 H102 C108 80 112 88 114 102 L122 146 C124 156 120 164 110 166 H88 C78 166 74 158 74 148 Z" />
+    <path id="tmd-right" class="fill-accent ink" d="M182 96 C182 86 174 80 164 80 H154 C148 80 144 88 142 102 L134 146 C132 156 136 164 146 166 H168 C178 166 182 158 182 148 Z" />
+    <rect id="nbd-left" class="fill-deep ink" x="72" y="166" width="52" height="46" rx="16" />
+    <rect id="nbd-right" class="fill-deep ink" x="132" y="166" width="52" height="46" rx="16" />
+    <rect id="atp-cassette" class="fill ink" x="104" y="178" width="48" height="22" rx="8" />
+    <polygon id="cargo-substrate" class="fill-deep ink" points="128,48 139,56 139,68 128,76 117,68 117,56" />
+    <path id="export-arrow" class="ink" fill="none" d="M128 118 V86" />
+    <polygon id="export-arrow-tip" class="solid" points="124,90 128,80 132,90" />
+    <text id="label-atp" class="solid" x="128" y="193" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ATP</text>
+  </g>
+</svg>

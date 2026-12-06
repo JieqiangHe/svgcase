@@ -1,0 +1,85 @@
+{
+  "id": "abc-transporter",
+  "name": "ABC Transporter (ATP-Binding Cassette Exporter)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "abc transporter",
+    "atp-binding cassette",
+    "multidrug exporter",
+    "auxin efflux",
+    "abcb",
+    "abcg",
+    "active transport",
+    "nbd",
+    "tmd"
+  ],
+  "description": {
+    "biology": "Outward-facing ATP-binding cassette (ABC) transporter aligned to the `y=104..152` lipid bilayer port. Twin transmembrane domains (`#tmd-left`, `#tmd-right`) form a V-shaped substrate translocation cavity opening toward the apoplast/extracellular space (up), coupled to two cytosolic nucleotide-binding domains (`#nbd-left`, `#nbd-right`) dimerized around bound `ATP` (`#atp-cassette`) to drive active export of small-molecule cargo (`#cargo-substrate`).",
+    "parts": {
+      "pm-left": "Left flanking phospholipid bilayer (`y=104..152`).",
+      "pm-left-mid": "Left bilayer mid-leaflet seam.",
+      "pm-right": "Right flanking phospholipid bilayer (`y=104..152`).",
+      "pm-right-mid": "Right bilayer mid-leaflet seam.",
+      "tmd-left": "Left transmembrane domain (TMD1) forming the left wall of the V-shaped export cavity.",
+      "tmd-right": "Right transmembrane domain (TMD2) forming the right wall of the V-shaped export cavity.",
+      "nbd-left": "Left cytosolic nucleotide-binding domain (NBD1).",
+      "nbd-right": "Right cytosolic nucleotide-binding domain (NBD2).",
+      "atp-cassette": "Bound ATP dimer-interface cassette sandwiched between NBD1 and NBD2.",
+      "cargo-substrate": "Hexagonal small-molecule substrate (hormone, metabolite, or xenobiotic) exported outward.",
+      "export-arrow": "Active outward substrate translocation arrow.",
+      "export-arrow-tip": "Upward export arrowhead.",
+      "label-atp": "Canonical energy cofactor label `ATP`."
+    },
+    "scope": "Outward-facing ABC exporter state; pairs with `membrane-bilayer`, `atp-molecule`, and `proton-pump-atpase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-abc-exporter",
+      "name": "Mineral ABC Exporter",
+      "rationale": "Teal transmembrane domains over blue cytosolic NBDs, yellow ATP cassette and lipid bilayer, and crimson exported cargo.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tmd-left": "#c2dbd8",
+        "tmd-right": "#c2dbd8",
+        "nbd-left": "#89a1bd",
+        "nbd-right": "#89a1bd",
+        "atp-cassette": "#e7dab6",
+        "cargo-substrate": "#c8867e",
+        "export-arrow": "#98473e",
+        "export-arrow-tip": "#98473e"
+      }
+    },
+    {
+      "id": "plant-abcb-auxin",
+      "name": "Plant ABCB Auxin Exporter",
+      "rationale": "Green-teal plant transmembrane domains exporting ochre-orange phytohormone cargo.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tmd-left": "#c1dcc9",
+        "tmd-right": "#c1dcc9",
+        "nbd-left": "#8db9b3",
+        "nbd-right": "#8db9b3",
+        "atp-cassette": "#e7dab6",
+        "cargo-substrate": "#c89c7e",
+        "export-arrow": "#98623e",
+        "export-arrow-tip": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "atp-molecule",
+      "proton-pump-atpase"
+    ]
+  }
+}

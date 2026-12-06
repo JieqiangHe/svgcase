@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#e7edf3 }
+    .c4 { fill:#f5ece5 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#365c82 }
+    .c4.ink { stroke:#8d562a }
+  </style>
+  <g id="chromosomal-crossover">
+    <path id="chromatid-outer-left" class="c1 ink" d="M58 46 A11 11 0 0 1 80 46 V84 C80 94 74 96 74 102 C74 108 80 110 80 120 V210 A11 11 0 0 1 58 210 V120 C58 110 64 108 64 102 C64 96 58 94 58 84 Z" />
+    <path id="chromatid-outer-right" class="c2 ink" d="M176 46 A11 11 0 0 1 198 46 V84 C198 94 192 96 192 102 C192 108 198 110 198 120 V210 A11 11 0 0 1 176 210 V120 C176 110 182 108 182 102 C182 96 176 94 176 84 Z" />
+    <path id="chromatid-cross-rear" class="c1 ink" d="M84 46 A11 11 0 0 1 106 46 V84 C106 94 100 96 100 102 C100 108 106 110 106 120 V130 C106 146 172 164 172 196 V210 A11 11 0 0 1 150 210 V196 C150 178 84 160 84 130 V120 C84 110 90 108 90 102 C90 96 84 94 84 84 Z" />
+    <path id="chromatid-cross-front" class="c2 ink" d="M150 46 A11 11 0 0 1 172 46 V84 C172 94 166 96 166 102 C166 108 172 110 172 120 V130 C172 160 106 178 106 196 V210 A11 11 0 0 1 84 210 V196 C84 164 150 146 150 130 V120 C150 110 156 108 156 102 C156 96 150 94 150 84 Z" />
+    <circle id="centromere-left" class="c3 ink" cx="82" cy="102" r="9" />
+    <circle id="centromere-right" class="c4 ink" cx="174" cy="102" r="9" />
+  </g>
+</svg>
