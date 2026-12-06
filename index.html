@@ -1542,10 +1542,6 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   <main class="workbench">
     <aside id="sidebar" class="sidebar" aria-label="Filters">
       <div class="side-sec">
-        <div class="side-head"><span>Type</span></div>
-        <div id="kindFilter" class="kind-grid" role="group" aria-label="Element type"></div>
-      </div>
-      <div class="side-sec">
         <div class="side-head"><span>Categories</span><em id="catCount"></em></div>
         <nav id="catList" class="side-list" aria-label="Categories"></nav>
       </div>
@@ -1702,12 +1698,26 @@ const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon', 'text'
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
 const LEAF_SHAPES = new Set(['path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'text']);
 const PAGE_SIZES = [24, 36, 48];
-const KIND_LABELS = [
-  ['all', 'All'],
-  ['base', 'Base'],
-  ['complex', 'Complex'],
-  ['variant', 'Variant']
+const CATEGORY_ORDER = [
+  'plants-crops',
+  'plant-anatomy',
+  'cells-membranes',
+  'nucleic-acids',
+  'proteins',
+  'molecules-marks',
+  'labware',
+  'omics-charts'
 ];
+const CATEGORY_LABELS = {
+  'plants-crops': 'Plants & Crops',
+  'plant-anatomy': 'Plant Anatomy',
+  'cells-membranes': 'Cells & Membranes',
+  'nucleic-acids': 'Nucleic Acids',
+  'proteins': 'Proteins & Complexes',
+  'molecules-marks': 'Molecules & Marks',
+  'labware': 'Labware & Assays',
+  'omics-charts': 'Omics & Charts'
+};
 const REL_LABELS = {
   pairsWith: 'Pairs with',
   matchedViews: 'Matched view',
@@ -1749,7 +1759,6 @@ const state = {
   uriCache: new Map(),
   inflightSvg: new Map(),
   edition: 'gray',         // 'gray' | 'color'
-  kind: 'all',             // 'all' | 'base' | 'complex' | 'variant'
   category: 'all',
   query: '',
   density: savedDensity(), // 'standard' | 'compact'
@@ -1784,6 +1793,7 @@ function fmtRichText(text) {
 
 function fmtCategory(slug) {
   if (slug === 'all') return 'All';
+  if (Object.prototype.hasOwnProperty.call(CATEGORY_LABELS, slug)) return CATEGORY_LABELS[slug];
   return slug.split('-').map((w, i) => {
     if (ACRONYMS.has(w)) return w === 'mrna' ? 'mRNA' : w === 'trna' ? 'tRNA' : w === 'ncrna' ? 'ncRNA' : w.toUpperCase();
     return i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w;
@@ -2222,12 +2232,17 @@ const NEG_SCOPE_RE = /\b(pairs?\s+(?:directly\s+)?with|reserved\s+for|provided\s
 const ZH_STOP = new Set(['的', '和', '与', '及', '中', '里', '内', '上', '下', '图', '图标', '元素', '示意', '模型', '结构']);
 
 const ZH_TERMS = {
-  '植物解剖': ['plant-anatomy'], '植物细胞': ['plant-cells'], '植物互作': ['plant-interactors'],
-  '非生物胁迫': ['abiotic-stress'], '表观遗传': ['epigenetics'], '表观': ['epigenetics'],
-  '核酸': ['nucleic-acids'], '染色质': ['chromatin'], '基因编辑': ['genome-editing'],
-  '基因组轨道': ['genomic-tracks'], '实验器材': ['labware'], '生物信息': ['bioinformatics'],
-  '生信': ['bioinformatics'], '转录': ['transcription'], '翻译': ['translation'],
-  '代谢': ['metabolism'], '拼接': ['tileable'], '平铺': ['tileable'], '无缝': ['tileable'],
+  '作物': ['plants-crops'], '果蔬': ['plants-crops'], '植物解剖': ['plant-anatomy'],
+  '植物细胞': ['cells-membranes', 'plant-protoplast'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
+  '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section'],
+  '非生物胁迫': ['abiotic stress', 'drought', 'salt', 'alkali', 'chilling', 'freezing'],
+  '表观遗传': ['epigenetics'], '表观': ['epigenetics'],
+  '核酸': ['nucleic-acids'], '染色质': ['chromatin'], '基因编辑': ['genome editing', 'crispr'],
+  '基因组轨道': ['genomic track'], '小分子': ['molecules-marks'], '实验器材': ['labware'],
+  '耗材': ['labware'], '仪器': ['labware'], '组学': ['omics-charts'], '图表': ['omics-charts'],
+  '生物信息': ['omics-charts', 'bioinformatics'], '生信': ['omics-charts', 'bioinformatics'],
+  '转录': ['transcription'], '翻译': ['translation'], '代谢': ['metabolism'],
+  '拼接': ['tileable'], '平铺': ['tileable'], '无缝': ['tileable'],
   '横切': ['cross-section', 'cross section'], '纵切': ['longitudinal'], '剖面': ['section', 'cutaway'],
   '切片': ['section'], '整体': ['whole'],
 
@@ -2492,8 +2507,8 @@ function buildSearchDocs() {
     const aliasTokSet = new Set();
     for (const a of aliasStrs) for (const t of tokenizeSearchSet(a)) aliasTokSet.add(t);
     const catStr = [
-      item.kind || '',
       ...(item.categories || []),
+      ...(item.categories || []).map(fmtCategory),
       item.tiling ? 'tile tileable seamless repeat' : ''
     ].join(' ');
     const catSet = tokenizeSearchSet(catStr);
@@ -2690,11 +2705,9 @@ function filteredItems() {
   const groups = q ? parseSearchQuery(q) : [];
 
   if (!groups.length) {
-    return state.manifest.filter(item => {
-      if (state.kind !== 'all' && item.kind !== state.kind) return false;
-      if (state.category !== 'all' && !item.categories.includes(state.category)) return false;
-      return true;
-    });
+    return state.manifest.filter(item => (
+      state.category === 'all' || item.categories.includes(state.category)
+    ));
   }
 
   const fullNorm = normSearchText(q);
@@ -2703,7 +2716,6 @@ function filteredItems() {
 
   for (const doc of state.searchDocs) {
     const item = doc.item;
-    if (state.kind !== 'all' && item.kind !== state.kind) continue;
     if (state.category !== 'all' && !item.categories.includes(state.category)) continue;
 
     let total = 0;
@@ -2776,35 +2788,13 @@ function filteredItems() {
 }
 
 function renderFilters() {
-  const kindCounts = { all: state.manifest.length, base: 0, complex: 0, variant: 0 };
   const catCounts = new Map();
-  let kindTotal = 0;
+  const total = state.manifest.length;
 
   for (const item of state.manifest) {
-    if (Object.prototype.hasOwnProperty.call(kindCounts, item.kind)) kindCounts[item.kind]++;
-    if (state.kind === 'all' || item.kind === state.kind) {
-      kindTotal++;
-      for (const c of item.categories) {
-        catCounts.set(c, (catCounts.get(c) || 0) + 1);
-      }
+    for (const c of item.categories) {
+      catCounts.set(c, (catCounts.get(c) || 0) + 1);
     }
-  }
-
-  // Left sidebar: element kind (2x2 grid)
-  const kindWrap = $('kindFilter');
-  kindWrap.replaceChildren();
-  for (const [key, label] of KIND_LABELS) {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'kind-btn' + (state.kind === key ? ' on' : '');
-    btn.innerHTML = `<span>${label}</span><em>${kindCounts[key] || 0}</em>`;
-    btn.onclick = () => {
-      if (state.kind === key) return;
-      state.kind = key;
-      renderFilters();
-      renderGrid(true);
-    };
-    kindWrap.appendChild(btn);
   }
 
   // Left sidebar: vertical category list
@@ -2814,7 +2804,7 @@ function renderFilters() {
   catList.replaceChildren();
 
   for (const slug of slugs) {
-    const n = slug === 'all' ? kindTotal : (catCounts.get(slug) || 0);
+    const n = slug === 'all' ? total : (catCounts.get(slug) || 0);
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'side-item' + (state.category === slug ? ' on' : '') + (n === 0 && slug !== 'all' ? ' dim' : '');
@@ -2828,29 +2818,11 @@ function renderFilters() {
     catList.appendChild(btn);
   }
 
-  // <= 1040px single-row horizontal ribbon (kind pills + separator + category pills)
+  // <= 1040px single-row horizontal category ribbon
   const ribbon = $('compactCats');
   ribbon.replaceChildren();
-  for (const [key, label] of KIND_LABELS) {
-    if (key === 'all') continue;
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'cat-pill' + (state.kind === key ? ' on' : '');
-    btn.innerHTML = `<span>${label}</span><em>${kindCounts[key] || 0}</em>`;
-    btn.onclick = () => {
-      state.kind = state.kind === key ? 'all' : key;
-      renderFilters();
-      renderGrid(true);
-    };
-    ribbon.appendChild(btn);
-  }
-  const sep = document.createElement('span');
-  sep.className = 'cat-sep';
-  sep.setAttribute('aria-hidden', 'true');
-  ribbon.appendChild(sep);
-
   for (const slug of slugs) {
-    const n = slug === 'all' ? kindTotal : (catCounts.get(slug) || 0);
+    const n = slug === 'all' ? total : (catCounts.get(slug) || 0);
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'cat-pill' + (state.category === slug ? ' on' : '');
@@ -2869,19 +2841,13 @@ function updateGridHeader() {
   const total = state.manifest.length;
   const matched = state.filtered.length;
   const q = state.query.trim();
-  const hasFilter = state.category !== 'all' || state.kind !== 'all' || q.length > 0;
+  const hasFilter = state.category !== 'all' || q.length > 0;
 
   let title = 'All elements';
   if (q) {
     title = `Results for “${q}”`;
-  } else {
-    const parts = [];
-    if (state.category !== 'all') parts.push(fmtCategory(state.category));
-    if (state.kind !== 'all') {
-      const kLabel = KIND_LABELS.find(([k]) => k === state.kind)?.[1] || state.kind;
-      parts.push(state.category === 'all' ? `${kLabel} elements` : kLabel);
-    }
-    if (parts.length) title = parts.join(' · ');
+  } else if (state.category !== 'all') {
+    title = fmtCategory(state.category);
   }
 
   $('gridTitle').textContent = title;
@@ -3487,7 +3453,6 @@ function updateBackTop() {
 function resetFilters() {
   state.query = '';
   state.category = 'all';
-  state.kind = 'all';
   const input = $('searchInput');
   input.value = '';
   $('searchClear').hidden = true;
@@ -3672,10 +3637,11 @@ async function init() {
       totalCatCounts.set(c, (totalCatCounts.get(c) || 0) + 1);
     }
   }
-  state.categoryOrder = Array.from(totalCatCounts.keys()).sort((a, b) => {
-    const diff = totalCatCounts.get(b) - totalCatCounts.get(a);
-    return diff !== 0 ? diff : a.localeCompare(b);
-  });
+  const presentCats = Array.from(totalCatCounts.keys());
+  state.categoryOrder = [
+    ...CATEGORY_ORDER.filter(c => totalCatCounts.has(c)),
+    ...presentCats.filter(c => !CATEGORY_ORDER.includes(c)).sort()
+  ];
   buildSearchDocs();
 
   renderFilters();

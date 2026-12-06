@@ -31,6 +31,10 @@ GRAY_FILL_CLASSES = {"fill", "fill-accent", "fill-deep"}
 COLOR_ATTRS = {"fill", "stroke", "style", "stop-color", "flood-color"}
 INDEX_KEYS = ("id", "name", "kind", "categories", "aliases")
 VALID_KINDS = {"base", "complex", "variant"}
+VALID_CATEGORIES = {
+    "plants-crops", "plant-anatomy", "cells-membranes", "nucleic-acids",
+    "proteins", "molecules-marks", "labware", "omics-charts",
+}
 RELATION_LIST_KEYS = {
     "pairsWith", "formsComplexes", "components", "matchedViews",
     "attachesTo", "acceptsMarks", "docksInto",
@@ -298,6 +302,11 @@ def validate(check_bbox=True):
             "id", "name", "kind", "categories", "aliases", "description", "palettes",
         }, f"{stem}: unexpected meta keys"
         assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
+        assert (
+            isinstance(meta["categories"], list)
+            and len(meta["categories"]) == 1
+            and meta["categories"][0] in VALID_CATEGORIES
+        ), f"{stem}: categories must be a 1-element list in VALID_CATEGORIES, got {meta['categories']}"
         expected_manifest = {k: meta[k] for k in INDEX_KEYS}
         if "tiling" in meta:
             t = meta["tiling"]

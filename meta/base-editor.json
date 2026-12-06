@@ -3,10 +3,7 @@
   "name": "CRISPR Base Editor (CBE / ABE Deaminase-nCas9)",
   "kind": "complex",
   "categories": [
-    "genome-editing",
-    "proteins",
-    "nucleic-acids",
-    "epigenetics"
+    "proteins"
   ],
   "aliases": [
     "CBE",
@@ -14,7 +11,9 @@
     "cytosine-base-editor",
     "adenine-base-editor",
     "APOBEC-nCas9",
-    "TadA-nCas9"
+    "TadA-nCas9",
+    "genome editing",
+    "epigenetics"
   ],
   "description": {
     "biology": "Canonical *Nature* / *Nature Biotechnology* schematic of a **CRISPR Base Editor** (`CBE` or `ABE`; Komor *et al.* *Nature* 2016; Gaudelli *et al.* *Nature* 2017): an evolved single-stranded DNA cytidine or deoxyadenosine `Deaminase` domain (`deaminase-domain`, `APOBEC` / `TadA*`) tethered via a flexible peptide linker (`fusion-linker`) to `D10A` Cas9 nickase (`ncas9-body`) acts on the **intact** displaced non-target `ssDNA` bubble (`displaced-ssdna`) inside a narrow activity window (`edited-base`) to catalyze **DSB-free `C → T` (via `U`) or `A → G` (via `I`) transition edits** (`label-edit`), while `nCas9` introduces a single nick (`nick-cut`) on the sgRNA-paired target strand (`target-dna-5p`, `target-dna-3p`) to bias cellular mismatch repair.",

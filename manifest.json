@@ -31,7 +31,7 @@
     "name": "Nucleosome",
     "kind": "complex",
     "categories": [
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "NCP",
@@ -86,14 +86,14 @@
     "name": "80S Ribosome (Cutaway)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "translation"
+      "proteins"
     ],
     "aliases": [
       "ribosome-cutaway",
       "ribosome-epa-sites",
       "80S-ribosome-cutaway",
-      "translating-ribosome-scaffold"
+      "translating-ribosome-scaffold",
+      "translation"
     ]
   },
   {
@@ -101,14 +101,14 @@
     "name": "80S Ribosome (Surface)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "translation"
+      "proteins"
     ],
     "aliases": [
       "ribosome",
       "80S-ribosome",
       "ribosome-exterior",
-      "cytosolic-ribosome"
+      "cytosolic-ribosome",
+      "translation"
     ]
   },
   {
@@ -190,9 +190,7 @@
     "name": "Acetyl Modification Mark (Ac)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "rna-modifications",
-      "proteins"
+      "molecules-marks"
     ],
     "aliases": [
       "Ac",
@@ -201,7 +199,9 @@
       "Kac",
       "H3K27ac",
       "H3K9ac",
-      "ac4C"
+      "ac4C",
+      "epigenetics",
+      "rna modification"
     ]
   },
   {
@@ -209,8 +209,7 @@
     "name": "Methyl Modification Mark (Me)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "rna-modifications"
+      "molecules-marks"
     ],
     "aliases": [
       "Me",
@@ -219,7 +218,9 @@
       "5mC",
       "m6A",
       "H3K27me3",
-      "H3K4me3"
+      "H3K4me3",
+      "epigenetics",
+      "rna modification"
     ]
   },
   {
@@ -227,9 +228,7 @@
     "name": "Phosphorylation Mark (P)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics",
-      "nucleic-acids"
+      "molecules-marks"
     ],
     "aliases": [
       "P",
@@ -240,7 +239,8 @@
       "pSer",
       "pThr",
       "pTyr",
-      "H3S10ph"
+      "H3S10ph",
+      "epigenetics"
     ]
   },
   {
@@ -248,8 +248,7 @@
     "name": "Ubiquitin Mark (Ub)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "molecules-marks"
     ],
     "aliases": [
       "Ub",
@@ -257,7 +256,8 @@
       "ubiquitination",
       "ubiquitylation",
       "H2AK119ub",
-      "H2Bub1"
+      "H2Bub1",
+      "epigenetics"
     ]
   },
   {
@@ -307,7 +307,6 @@
     "name": "Directional CDS / Gene Arrow",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
@@ -315,7 +314,8 @@
       "ORF",
       "gene-arrow",
       "coding-sequence",
-      "terminal-exon"
+      "terminal-exon",
+      "genomic track"
     ]
   },
   {
@@ -323,14 +323,14 @@
     "name": "Exon",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
       "exon",
       "coding-exon",
       "constitutive-exon",
-      "cassette-exon"
+      "cassette-exon",
+      "genomic track"
     ]
   },
   {
@@ -338,14 +338,14 @@
     "name": "Intron & Splice Junction",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
       "intron",
       "splice-junction",
       "splicing-caret",
-      "GU-AG-intron"
+      "GU-AG-intron",
+      "genomic track"
     ]
   },
   {
@@ -353,7 +353,6 @@
     "name": "Promoter & TSS",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
@@ -362,7 +361,8 @@
       "transcription-start-site",
       "TATA-box",
       "35S-promoter",
-      "Ubi-promoter"
+      "Ubi-promoter",
+      "genomic track"
     ]
   },
   {
@@ -370,7 +370,6 @@
     "name": "Transcriptional Terminator",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
@@ -379,7 +378,8 @@
       "OCS-terminator",
       "HSP-terminator",
       "polyA-signal",
-      "transcription-stop"
+      "transcription-stop",
+      "genomic track"
     ]
   },
   {
@@ -387,14 +387,14 @@
     "name": "Antiparallel dsDNA Duplex",
     "kind": "base",
     "categories": [
-      "nucleic-acids",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "dsDNA",
       "linear-DNA",
       "DNA-ladder",
-      "antiparallel-DNA"
+      "antiparallel-DNA",
+      "transcription"
     ]
   },
   {
@@ -402,15 +402,16 @@
     "name": "Cis-Regulatory Enhancer",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
-      "transcription",
-      "epigenetics"
+      "nucleic-acids"
     ],
     "aliases": [
       "enhancer",
       "CRE",
       "cis-regulatory-element",
-      "super-enhancer"
+      "super-enhancer",
+      "genomic track",
+      "transcription",
+      "epigenetics"
     ]
   },
   {
@@ -418,14 +419,14 @@
     "name": "RNA Polymerase II (Cleft)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "transcription"
+      "proteins"
     ],
     "aliases": [
       "Pol-II-cleft",
       "RPB1-RPB2",
       "RNAPII-clamp",
-      "crab-claw-Pol-II"
+      "crab-claw-Pol-II",
+      "transcription"
     ]
   },
   {
@@ -433,15 +434,15 @@
     "name": "RNA Polymerase II (Dome)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "transcription"
+      "proteins"
     ],
     "aliases": [
       "rna-pol-ii",
       "Pol-II",
       "RNAPII",
       "RNA-polymerase-II",
-      "CTD"
+      "CTD",
+      "transcription"
     ]
   },
   {
@@ -449,9 +450,7 @@
     "name": "RNA Polymerase II (Elongating)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "transcription",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "elongation-complex",
@@ -465,8 +464,7 @@
     "name": "Transcription Factor (DBD + AD)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "transcription"
+      "proteins"
     ],
     "aliases": [
       "TF",
@@ -481,15 +479,15 @@
     "name": "Closed Heterochromatin (HP1 Array)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "closed-chromatin-array",
       "ATAC-seq-closed",
       "inaccessible-chromatin",
-      "HP1-array"
+      "HP1-array",
+      "epigenetics",
+      "genomic track"
     ]
   },
   {
@@ -497,15 +495,15 @@
     "name": "Closed Heterochromatin (Compacted Fiber)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics"
+      "nucleic-acids"
     ],
     "aliases": [
       "chromatin-closed",
       "heterochromatin",
       "compacted-chromatin",
       "H3K9me3",
-      "HP1-chromatin"
+      "HP1-chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -513,16 +511,16 @@
     "name": "Open Euchromatin (10-nm Fiber)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "chromatin-open",
       "euchromatin",
       "beads-on-a-string",
       "active-chromatin",
-      "H3K27ac-chromatin"
+      "H3K27ac-chromatin",
+      "epigenetics",
+      "transcription"
     ]
   },
   {
@@ -530,17 +528,17 @@
     "name": "Open Chromatin (Accessible NFR)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "genomic-tracks",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "NFR",
       "nucleosome-free-region",
       "ATAC-seq-open",
       "accessible-chromatin",
-      "NDR"
+      "NDR",
+      "epigenetics",
+      "genomic track",
+      "transcription"
     ]
   },
   {
@@ -548,10 +546,7 @@
     "name": "ATP-Dependent Chromatin Remodeler (SWI/SNF)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "chromatin",
-      "epigenetics",
-      "transcription"
+      "proteins"
     ],
     "aliases": [
       "SWI-SNF",
@@ -561,7 +556,9 @@
       "ISWI",
       "INO80",
       "SWR1",
-      "chromatin-remodeler"
+      "chromatin-remodeler",
+      "epigenetics",
+      "transcription"
     ]
   },
   {
@@ -569,15 +566,15 @@
     "name": "Mediator Coactivator Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "transcription",
-      "chromatin"
+      "proteins"
     ],
     "aliases": [
       "Mediator",
       "MED",
       "coactivator-bridge",
-      "enhancer-promoter-bridge"
+      "enhancer-promoter-bridge",
+      "transcription",
+      "chromatin"
     ]
   },
   {
@@ -585,16 +582,16 @@
     "name": "Precursor mRNA (pre-mRNA)",
     "kind": "base",
     "categories": [
-      "nucleic-acids",
-      "rna-modifications",
-      "transcription",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "pre-mRNA",
       "hnRNA",
       "primary-transcript",
-      "unspliced-mRNA"
+      "unspliced-mRNA",
+      "rna modification",
+      "transcription",
+      "genomic track"
     ]
   },
   {
@@ -602,8 +599,6 @@
     "name": "m6A Reader Protein (YTH Domain)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "proteins"
     ],
     "aliases": [
@@ -615,7 +610,9 @@
       "YTHDC1",
       "ECT2",
       "ECT3",
-      "CPSF30-L"
+      "CPSF30-L",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -623,8 +620,6 @@
     "name": "m6A Writer Complex (METTL3-METTL14-WTAP)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "proteins"
     ],
     "aliases": [
@@ -633,7 +628,9 @@
       "METTL14",
       "WTAP",
       "MTA-MTB-FIP37",
-      "MAC-complex"
+      "MAC-complex",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -641,16 +638,15 @@
     "name": "Catalytic Spliceosome & Intron Lariat",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "nucleic-acids",
-      "transcription"
+      "proteins"
     ],
     "aliases": [
       "spliceosome",
       "snRNP",
       "U2-U5-U6",
       "intron-lariat",
-      "splicing-complex"
+      "splicing-complex",
+      "transcription"
     ]
   },
   {
@@ -658,9 +654,7 @@
     "name": "Circular RNA (Back-Spliced Exonic Ring)",
     "kind": "base",
     "categories": [
-      "nucleic-acids",
-      "rna-modifications",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "circRNA",
@@ -668,7 +662,9 @@
       "back-splicing",
       "back-splice-junction",
       "BSJ",
-      "circular-RNA"
+      "circular-RNA",
+      "rna modification",
+      "transcription"
     ]
   },
   {
@@ -676,9 +672,7 @@
     "name": "Processing Body / Biomolecular RNP Condensate (LLPS)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "proteins",
-      "translation"
+      "cells-membranes"
     ],
     "aliases": [
       "p-body-condensate",
@@ -686,7 +680,9 @@
       "stress-granule",
       "biomolecular-condensate",
       "LLPS-droplet",
-      "RNP-granule"
+      "RNP-granule",
+      "rna modification",
+      "translation"
     ]
   },
   {
@@ -694,16 +690,16 @@
     "name": "Three-Stranded R-Loop (RNA:DNA Hybrid & Displaced ssDNA)",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "chromatin",
-      "transcription",
-      "epigenetics"
+      "nucleic-acids"
     ],
     "aliases": [
       "R-loop",
       "RNA-DNA-hybrid",
       "DRIP-seq",
-      "displaced-ssDNA"
+      "displaced-ssDNA",
+      "chromatin",
+      "transcription",
+      "epigenetics"
     ]
   },
   {
@@ -711,8 +707,6 @@
     "name": "m6A Eraser Dioxygenase (FTO / ALKBH5)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "proteins"
     ],
     "aliases": [
@@ -722,7 +716,9 @@
       "ALKBH10B",
       "ALKBH9B",
       "m6A-demethylase",
-      "AlkB-dioxygenase"
+      "AlkB-dioxygenase",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -730,10 +726,7 @@
     "name": "CRISPR Base Editor (CBE / ABE Deaminase-nCas9)",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "proteins",
-      "nucleic-acids",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "CBE",
@@ -741,7 +734,9 @@
       "cytosine-base-editor",
       "adenine-base-editor",
       "APOBEC-nCas9",
-      "TadA-nCas9"
+      "TadA-nCas9",
+      "genome editing",
+      "epigenetics"
     ]
   },
   {
@@ -749,9 +744,7 @@
     "name": "CRISPR-Cas12a (Cpf1) Complex (5' PAM Staggered Cut)",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "Cas12a",
@@ -760,7 +753,8 @@
       "AsCas12a",
       "5p-TTTV-PAM",
       "staggered-DSB",
-      "sticky-end-CRISPR"
+      "sticky-end-CRISPR",
+      "genome editing"
     ]
   },
   {
@@ -768,9 +762,7 @@
     "name": "CRISPR-Cas9 Endonuclease Complex (3' PAM Blunt DSB)",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "SpCas9",
@@ -778,7 +770,8 @@
       "CRISPR-Cas9",
       "HNH-RuvC",
       "3p-NGG-PAM",
-      "blunt-DSB"
+      "blunt-DSB",
+      "genome editing"
     ]
   },
   {
@@ -786,9 +779,7 @@
     "name": "CRISPR Prime Editor (nCas9-RT & pegRNA)",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "PE2",
@@ -796,7 +787,8 @@
       "prime-editing",
       "pegRNA",
       "nCas9-MMLV-RT",
-      "epegRNA"
+      "epegRNA",
+      "genome editing"
     ]
   },
   {
@@ -804,10 +796,7 @@
     "name": "Argonaute-RISC Silencing Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "rna-modifications",
-      "translation",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "AGO2",
@@ -816,7 +805,10 @@
       "RISC",
       "miRNA-RISC",
       "siRNA-slicer",
-      "RNAi"
+      "RNAi",
+      "rna modification",
+      "translation",
+      "epigenetics"
     ]
   },
   {
@@ -824,9 +816,7 @@
     "name": "Dicer / DCL RNase III Endonuclease",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "rna-modifications",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "Dicer",
@@ -834,7 +824,9 @@
       "DCL4",
       "RNase-III",
       "siRNA-biogenesis",
-      "miRNA-processing"
+      "miRNA-processing",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -842,10 +834,7 @@
     "name": "DNA Methyltransferase (DNMT / DRM2 Base-Flipping)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "proteins",
-      "nucleic-acids",
-      "chromatin"
+      "proteins"
     ],
     "aliases": [
       "DNMT1",
@@ -854,7 +843,9 @@
       "MET1",
       "CMT3",
       "DRM2",
-      "5mC-writer"
+      "5mC-writer",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -862,15 +853,16 @@
     "name": "Chromatosome (Linker Histone H1-Bound Nucleosome)",
     "kind": "variant",
     "categories": [
-      "chromatin",
-      "epigenetics"
+      "nucleic-acids"
     ],
     "aliases": [
       "chromatosome",
       "linker-histone-H1",
       "H1-nucleosome",
       "H5",
-      "166bp-nucleosome"
+      "166bp-nucleosome",
+      "chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -878,9 +870,7 @@
     "name": "Modified Nucleosome with Histone Tail PTMs",
     "kind": "variant",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "proteins"
+      "nucleic-acids"
     ],
     "aliases": [
       "histone-code",
@@ -889,7 +879,9 @@
       "H3K4me3",
       "H3K27ac",
       "H3S10ph",
-      "H2Bub1"
+      "H2Bub1",
+      "chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -897,8 +889,7 @@
     "name": "MCM2-7 Replicative Helicase Hexamer",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "MCM2-7",
@@ -913,8 +904,7 @@
     "name": "Replicative Right-Hand DNA Polymerase (with Exo)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "Pol-delta",
@@ -944,8 +934,7 @@
     "name": "PCNA Homotrimeric Sliding Clamp",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "nucleic-acids"
+      "proteins"
     ],
     "aliases": [
       "PCNA",
@@ -960,8 +949,7 @@
     "name": "Circular Plasmid Expression Vector",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "plasmid-vector",
@@ -969,7 +957,8 @@
       "binary-vector",
       "pCAMBIA",
       "pUC19",
-      "cloning-vector"
+      "cloning-vector",
+      "genomic track"
     ]
   },
   {
@@ -977,9 +966,7 @@
     "name": "Chloroplast (Double Envelope & Grana Thylakoids)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "metabolism",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "chloroplast",
@@ -987,7 +974,8 @@
       "thylakoid-granum",
       "stroma",
       "cpDNA",
-      "photosynthesis-organelle"
+      "photosynthesis-organelle",
+      "metabolism"
     ]
   },
   {
@@ -995,9 +983,7 @@
     "name": "Golgi Apparatus (Polarized Cis-to-Trans Stack)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "proteins",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "Golgi-stack",
@@ -1013,9 +999,7 @@
     "name": "Mitochondrion (Continuous Cristae Inner Membrane)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "metabolism",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "mitochondrion",
@@ -1023,7 +1007,8 @@
       "cristae",
       "inner-mitochondrial-membrane",
       "mtDNA",
-      "OXPHOS"
+      "OXPHOS",
+      "metabolism"
     ]
   },
   {
@@ -1031,9 +1016,7 @@
     "name": "Cell Nucleus (Double Envelope, Nuclear Pores & Nucleolus)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "chromatin",
-      "epigenetics"
+      "cells-membranes"
     ],
     "aliases": [
       "nucleus",
@@ -1041,7 +1024,9 @@
       "nuclear-pore-complex",
       "NPC",
       "nucleolus",
-      "chromocenter"
+      "chromocenter",
+      "chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -1049,8 +1034,7 @@
     "name": "Plant Central Vacuole & Tonoplast",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "vacuole",
@@ -1067,10 +1051,7 @@
     "name": "Endoplasmic Reticulum (Continuous RER & SER Network)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "proteins",
-      "translation",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "ER",
@@ -1078,7 +1059,8 @@
       "RER",
       "smooth-ER",
       "SER",
-      "endomembrane-network"
+      "endomembrane-network",
+      "translation"
     ]
   },
   {
@@ -1086,8 +1068,7 @@
     "name": "Dicot Leaf Cross-Section (Mesophyll, Vein & Stoma)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "leaf-anatomy",
@@ -1103,8 +1084,7 @@
     "name": "Microtubule (Hollow α/β-Tubulin Protofilament Lattice)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "microtubule",
@@ -1120,9 +1100,7 @@
     "name": "Plasmodesma & Cell Wall (Continuous PM & Desmotubule)",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "plant-anatomy",
-      "membranes"
+      "cells-membranes"
     ],
     "aliases": [
       "plasmodesmata",
@@ -1138,8 +1116,7 @@
     "name": "26S Proteasome (19S Cap & 20S Barrel)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "proteasome",
@@ -1147,7 +1124,8 @@
       "20S-core-particle",
       "19S-regulatory-particle",
       "UPS",
-      "ubiquitin-proteasome"
+      "ubiquitin-proteasome",
+      "epigenetics"
     ]
   },
   {
@@ -1155,17 +1133,15 @@
     "name": "Chloroplast CF0CF1 ATP Synthase",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "membranes",
-      "metabolism",
-      "plant-cells"
+      "proteins"
     ],
     "aliases": [
       "CF0CF1",
       "ATP-synthase",
       "rotary-ATPase",
       "photophosphorylation",
-      "c14-ring"
+      "c14-ring",
+      "metabolism"
     ]
   },
   {
@@ -1173,8 +1149,7 @@
     "name": "Phospholipid Bilayer (Standard 48 px Track)",
     "kind": "base",
     "categories": [
-      "membranes",
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "lipid-bilayer",
@@ -1188,9 +1163,7 @@
     "name": "Plant NLR Resistosome Pentamer (ZAR1 Wheel)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "plant-interactors",
-      "membranes"
+      "proteins"
     ],
     "aliases": [
       "ZAR1-resistosome",
@@ -1206,9 +1179,7 @@
     "name": "Plant LRR Receptor-Like Kinase (LRR-RLK)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "membranes",
-      "plant-interactors"
+      "proteins"
     ],
     "aliases": [
       "LRR-RLK",
@@ -1225,9 +1196,7 @@
     "name": "RuBisCO Hexadecamer (Form I L8S8 Holoenzyme)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "metabolism",
-      "plant-cells"
+      "proteins"
     ],
     "aliases": [
       "RuBisCO",
@@ -1235,7 +1204,8 @@
       "L8S8",
       "ribulose-bisphosphate-carboxylase",
       "Calvin-cycle",
-      "carbon-fixation"
+      "carbon-fixation",
+      "metabolism"
     ]
   },
   {
@@ -1243,9 +1213,7 @@
     "name": "Agrobacterium tumefaciens & Ti Plasmid T-DNA System",
     "kind": "complex",
     "categories": [
-      "plant-interactors",
-      "nucleic-acids",
-      "genome-editing"
+      "cells-membranes"
     ],
     "aliases": [
       "Agrobacterium-tumefaciens",
@@ -1253,7 +1221,8 @@
       "Ti-plasmid",
       "T-DNA",
       "vir-genes",
-      "T4SS"
+      "T4SS",
+      "genome editing"
     ]
   },
   {
@@ -1261,15 +1230,15 @@
     "name": "Adenosine 5'-Triphosphate (ATP)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "nucleic-acids"
+      "molecules-marks"
     ],
     "aliases": [
       "ATP",
       "adenosine-triphosphate",
       "energy-currency",
       "phosphoanhydride",
-      "ribonucleotide"
+      "ribonucleotide",
+      "metabolism"
     ]
   },
   {
@@ -1277,8 +1246,7 @@
     "name": "Auxin (Indole-3-Acetic Acid, IAA)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "IAA",
@@ -1286,7 +1254,8 @@
       "indole-3-acetic-acid",
       "phytohormone",
       "TIR1-AFB",
-      "polar-auxin-transport"
+      "polar-auxin-transport",
+      "metabolism"
     ]
   },
   {
@@ -1310,8 +1279,7 @@
     "name": "Paired-End Sequencing Reads Alignment (IGV Pileup)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "genomic-tracks"
+      "omics-charts"
     ],
     "aliases": [
       "paired-end-NGS",
@@ -1319,7 +1287,9 @@
       "BAM-alignment",
       "IGV-pileup",
       "Read1-Read2",
-      "insert-size"
+      "insert-size",
+      "bioinformatics",
+      "genomic track"
     ]
   },
   {
@@ -1327,8 +1297,7 @@
     "name": "Abscisic Acid ((+)-ABA)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "ABA",
@@ -1336,7 +1305,8 @@
       "S-ABA",
       "phytohormone",
       "PYR-PYL-RCAR",
-      "stomatal-closure"
+      "stomatal-closure",
+      "metabolism"
     ]
   },
   {
@@ -1344,8 +1314,7 @@
     "name": "Brassinolide (BL, Brassinosteroid)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "BL",
@@ -1353,7 +1322,8 @@
       "brassinolide",
       "brassinosteroid",
       "BRI1",
-      "phytohormone"
+      "phytohormone",
+      "metabolism"
     ]
   },
   {
@@ -1361,8 +1331,7 @@
     "name": "Cytokinin (trans-Zeatin, tZ)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "tZ",
@@ -1371,7 +1340,8 @@
       "cytokinin",
       "CK",
       "phytohormone",
-      "AHK-receptor"
+      "AHK-receptor",
+      "metabolism"
     ]
   },
   {
@@ -1379,8 +1349,7 @@
     "name": "Ethylene (C2H4, ET)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "ET",
@@ -1389,7 +1358,8 @@
       "C2H4",
       "phytohormone",
       "ETR1",
-      "fruit-ripening"
+      "fruit-ripening",
+      "metabolism"
     ]
   },
   {
@@ -1397,8 +1367,7 @@
     "name": "Gibberellin (Gibberellic Acid, GA3)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "GA3",
@@ -1406,7 +1375,8 @@
       "gibberellin",
       "gibberellic-acid",
       "phytohormone",
-      "GID1-DELLA"
+      "GID1-DELLA",
+      "metabolism"
     ]
   },
   {
@@ -1414,9 +1384,7 @@
     "name": "Jasmonic Acid ((-)-JA)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy",
-      "plant-interactors"
+      "molecules-marks"
     ],
     "aliases": [
       "JA",
@@ -1424,7 +1392,8 @@
       "jasmonate",
       "oxylipin",
       "phytohormone",
-      "wounding-defense"
+      "wounding-defense",
+      "metabolism"
     ]
   },
   {
@@ -1432,9 +1401,7 @@
     "name": "Jasmonoyl-L-Isoleucine ((+)-7-iso-JA-Ile)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy",
-      "plant-interactors"
+      "molecules-marks"
     ],
     "aliases": [
       "JA-Ile",
@@ -1442,7 +1409,8 @@
       "jasmonoyl-isoleucine",
       "COI1-JAZ",
       "jasmonate-conjugate",
-      "phytohormone"
+      "phytohormone",
+      "metabolism"
     ]
   },
   {
@@ -1450,8 +1418,7 @@
     "name": "Phytomelatonin (Melatonin)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy"
+      "molecules-marks"
     ],
     "aliases": [
       "melatonin",
@@ -1459,7 +1426,8 @@
       "N-acetyl-5-methoxytryptamine",
       "indoleamine",
       "PMTR1",
-      "phytohormone"
+      "phytohormone",
+      "metabolism"
     ]
   },
   {
@@ -1467,9 +1435,7 @@
     "name": "Salicylic Acid (SA, 2-Hydroxybenzoic Acid)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy",
-      "plant-interactors"
+      "molecules-marks"
     ],
     "aliases": [
       "SA",
@@ -1477,7 +1443,8 @@
       "2-hydroxybenzoic-acid",
       "SAR",
       "NPR1",
-      "phytohormone"
+      "phytohormone",
+      "metabolism"
     ]
   },
   {
@@ -1485,9 +1452,7 @@
     "name": "Strigol (SL, Strigolactone)",
     "kind": "base",
     "categories": [
-      "metabolism",
-      "plant-anatomy",
-      "plant-interactors"
+      "molecules-marks"
     ],
     "aliases": [
       "SL",
@@ -1496,7 +1461,8 @@
       "GR24",
       "D14",
       "shoot-branching",
-      "phytohormone"
+      "phytohormone",
+      "metabolism"
     ]
   },
   {
@@ -1504,8 +1470,6 @@
     "name": "ac4C RNA Modification Site (N4-Acetylcytidine)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1513,7 +1477,8 @@
       "N4-acetylcytidine",
       "NAT10",
       "RNA-acetylation",
-      "cytidine-acetylation"
+      "cytidine-acetylation",
+      "epigenetics"
     ]
   },
   {
@@ -1521,16 +1486,15 @@
     "name": "N4-Acetylcytidine Chemical Structure (ac4C)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "ac4C",
       "N4-acetylcytidine",
       "NAT10-product",
-      "ac4C-structure"
+      "ac4C-structure",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1538,8 +1502,6 @@
     "name": "Inosine RNA Editing Site (A-to-I, ADAR)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1548,7 +1510,9 @@
       "ADAR",
       "ADAR1",
       "RNA-editing",
-      "hypoxanthine"
+      "hypoxanthine",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1556,16 +1520,15 @@
     "name": "Inosine Chemical Structure (I, A-to-I Editing)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "inosine",
       "hypoxanthine",
       "A-to-I",
-      "ADAR-product"
+      "ADAR-product",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1573,8 +1536,6 @@
     "name": "m1A RNA Modification Site (N1-Methyladenosine)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1583,7 +1544,8 @@
       "TRMT6",
       "TRMT61A",
       "ALKBH3",
-      "tRNA-m1A"
+      "tRNA-m1A",
+      "epigenetics"
     ]
   },
   {
@@ -1591,16 +1553,15 @@
     "name": "N1-Methyladenosine Chemical Structure (m1A)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "m1A",
       "N1-methyladenosine",
       "m1A-structure",
-      "cationic-adenosine"
+      "cationic-adenosine",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1608,8 +1569,6 @@
     "name": "m5C RNA Modification Site (5-Methylcytidine)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1618,7 +1577,8 @@
       "NSUN2",
       "TRDMT1",
       "ALYREF",
-      "RNA-m5C"
+      "RNA-m5C",
+      "epigenetics"
     ]
   },
   {
@@ -1626,16 +1586,15 @@
     "name": "5-Methylcytidine Chemical Structure (m5C)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "m5C",
       "5-methylcytidine",
       "m5C-structure",
-      "NSUN2-product"
+      "NSUN2-product",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1643,8 +1602,6 @@
     "name": "m6A RNA Modification Site (DRACH Motif)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1653,7 +1610,8 @@
       "DRACH",
       "GGACU",
       "RNA-methylation",
-      "m6A-site"
+      "m6A-site",
+      "epigenetics"
     ]
   },
   {
@@ -1661,16 +1619,15 @@
     "name": "N6-Methyladenosine Chemical Structure (m6A)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "m6A",
       "N6-methyladenosine",
       "m6A-structure",
-      "epitranscriptomics-chemistry"
+      "epitranscriptomics-chemistry",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1678,10 +1635,7 @@
     "name": "5' m7G RNA Cap & Triphosphate Bridge (m7GpppN)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "translation"
+      "nucleic-acids"
     ],
     "aliases": [
       "m7G-cap",
@@ -1689,7 +1643,10 @@
       "m7GpppN",
       "eIF4E-cap",
       "capping",
-      "7-methylguanosine"
+      "7-methylguanosine",
+      "rna modification",
+      "epigenetics",
+      "translation"
     ]
   },
   {
@@ -1697,17 +1654,16 @@
     "name": "N7-Methylguanosine Chemical Structure (m7G)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism",
-      "translation"
+      "molecules-marks"
     ],
     "aliases": [
       "m7G",
       "7-methylguanosine",
       "m7G-structure",
-      "cap-base"
+      "cap-base",
+      "rna modification",
+      "epigenetics",
+      "translation"
     ]
   },
   {
@@ -1715,8 +1671,6 @@
     "name": "2'-O-Methylation RNA Site (2'-O-Me / Nm)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1726,7 +1680,9 @@
       "fibrillarin",
       "HEN1",
       "box-C-D-snoRNA",
-      "ribose-methylation"
+      "ribose-methylation",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1734,17 +1690,16 @@
     "name": "2'-O-Methylribonucleoside Chemical Structure (2'-O-Me / Nm)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "2p-O-Me",
       "Nm",
       "2-O-methylribose",
       "Haworth-ribose",
-      "HEN1-methylation"
+      "HEN1-methylation",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1752,8 +1707,6 @@
     "name": "Pseudouridine RNA Modification Site (Ψ)",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -1762,7 +1715,8 @@
       "PUS",
       "DKC1",
       "uridine-isomerization",
-      "mRNA-vaccine"
+      "mRNA-vaccine",
+      "epigenetics"
     ]
   },
   {
@@ -1770,16 +1724,15 @@
     "name": "Pseudouridine Chemical Structure (Ψ)",
     "kind": "base",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Psi",
       "pseudouridine",
       "C-glycoside",
-      "uridine-isomer"
+      "uridine-isomer",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -1787,15 +1740,15 @@
     "name": "5caC DNA Modification Lollipop Site (TET Step 3)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "5caC",
       "5-carboxylcytosine",
       "TET-terminal-oxidation",
-      "TDG-BER"
+      "TDG-BER",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -1803,15 +1756,14 @@
     "name": "5-Carboxylcytosine Chemical Structure (5caC)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "5caC",
       "5-carboxylcytosine",
       "TET-step-3",
-      "5cadC"
+      "5cadC",
+      "epigenetics"
     ]
   },
   {
@@ -1819,15 +1771,15 @@
     "name": "5fC DNA Modification Lollipop Site (TET Step 2)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "5fC",
       "5-formylcytosine",
       "TET-oxidation",
-      "TDG-substrate"
+      "TDG-substrate",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -1835,15 +1787,14 @@
     "name": "5-Formylcytosine Chemical Structure (5fC)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "5fC",
       "5-formylcytosine",
       "TET-step-2",
-      "5fdC"
+      "5fdC",
+      "epigenetics"
     ]
   },
   {
@@ -1851,9 +1802,7 @@
     "name": "5hmC DNA Modification Lollipop Site (TET Step 1)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "5hmC",
@@ -1861,7 +1810,9 @@
       "TET1",
       "TET2",
       "TET3",
-      "active-demethylation"
+      "active-demethylation",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -1869,15 +1820,14 @@
     "name": "5-Hydroxymethylcytosine Chemical Structure (5hmC)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "5hmC",
       "5-hydroxymethylcytosine",
       "TET-step-1",
-      "5hmdC"
+      "5hmdC",
+      "epigenetics"
     ]
   },
   {
@@ -1885,10 +1835,7 @@
     "name": "5mC DNA Methylation Lollipop Site (CpG)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "5mC",
@@ -1896,7 +1843,10 @@
       "CpG-methylation",
       "methylated-lollipop",
       "DNMT",
-      "MET1"
+      "MET1",
+      "epigenetics",
+      "chromatin",
+      "genomic track"
     ]
   },
   {
@@ -1904,15 +1854,14 @@
     "name": "5-Methylcytosine Chemical Structure (5mC)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "5mC",
       "5-methylcytosine",
       "5mdC",
-      "DNA-methylation-chemistry"
+      "DNA-methylation-chemistry",
+      "epigenetics"
     ]
   },
   {
@@ -1920,16 +1869,16 @@
     "name": "6mA DNA Methylation Lollipop Site (N6-Methyladenine)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "6mA",
       "N6-mA",
       "N6-methyladenine",
       "Dam-methylation",
-      "N6-methyldeoxyadenosine"
+      "N6-methyldeoxyadenosine",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -1937,16 +1886,15 @@
     "name": "N6-Methyladenine Chemical Structure (6mA)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "6mA",
       "N6-mA",
       "N6-methyladenine",
       "6mdA",
-      "Dam-product"
+      "Dam-product",
+      "epigenetics"
     ]
   },
   {
@@ -1954,10 +1902,7 @@
     "name": "DNA Methylation Contexts (Unmethylated vs CG / CHG / CHH)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "chromatin",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "CG-CHG-CHH",
@@ -1965,7 +1910,10 @@
       "bisulfite-lollipop",
       "RdDM",
       "MET1-CMT3-DRM2",
-      "plant-DNA-methylation"
+      "plant-DNA-methylation",
+      "epigenetics",
+      "chromatin",
+      "genomic track"
     ]
   },
   {
@@ -1973,17 +1921,16 @@
     "name": "Acetyl-Lysine Chemical Structure (Kac)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Kac",
       "acetyl-lysine",
       "H3K27ac-chemistry",
       "H3K9ac-chemistry",
-      "HAT-product"
+      "HAT-product",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -1991,17 +1938,16 @@
     "name": "Crotonyl-Lysine Chemical Structure (Kcr)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Kcr",
       "crotonyl-lysine",
       "trans-crotonyl",
       "YEATS-ligand",
-      "H3K18cr-chemistry"
+      "H3K18cr-chemistry",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2009,17 +1955,15 @@
     "name": "L-Lactyl-Lysine Chemical Structure (Kla)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Kla",
       "lactyl-lysine",
       "L-lactylation",
       "H3K18la-chemistry",
-      "glycolysis-epigenetics"
+      "glycolysis-epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2027,17 +1971,16 @@
     "name": "Trimethyl-Lysine Chemical Structure (Kme3)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Kme3",
       "trimethyl-lysine",
       "H3K4me3-chemistry",
       "H3K27me3-chemistry",
-      "quaternary-ammonium"
+      "quaternary-ammonium",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2045,17 +1988,16 @@
     "name": "Succinyl-Lysine Chemical Structure (Ksucc)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Ksucc",
       "succinyl-lysine",
       "H3K122succ-chemistry",
       "charge-reversal",
-      "succinyl-CoA"
+      "succinyl-CoA",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2063,9 +2005,7 @@
     "name": "Arginine Dimethylation Mark (Rme2a / Rme2s)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins"
+      "molecules-marks"
     ],
     "aliases": [
       "Rme2",
@@ -2076,7 +2016,9 @@
       "PRMT1",
       "PRMT5",
       "H3R2me2",
-      "H4R3me2"
+      "H4R3me2",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2084,9 +2026,7 @@
     "name": "Citrullination Modification Mark (Cit / Deimination)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins"
+      "molecules-marks"
     ],
     "aliases": [
       "Cit",
@@ -2096,7 +2036,9 @@
       "PAD4",
       "PADI4",
       "H3Cit",
-      "NETosis"
+      "NETosis",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2104,10 +2046,7 @@
     "name": "Crotonylation Modification Mark (Cr / Kcr)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Cr",
@@ -2116,7 +2055,9 @@
       "crotonylation",
       "H3K18cr",
       "H3K9cr",
-      "histone-crotonylation"
+      "histone-crotonylation",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2124,9 +2065,7 @@
     "name": "Dimethylation Modification Cluster (Me2)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins"
+      "molecules-marks"
     ],
     "aliases": [
       "Me2",
@@ -2136,7 +2075,9 @@
       "H3K9me2",
       "H3K4me2",
       "H3K27me2",
-      "H3K36me2"
+      "H3K36me2",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2144,10 +2085,7 @@
     "name": "Lactylation Modification Mark (La / Kla)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "La",
@@ -2155,7 +2093,9 @@
       "lactyl",
       "lactylation",
       "H3K18la",
-      "histone-lactylation"
+      "histone-lactylation",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2163,10 +2103,7 @@
     "name": "Succinylation Modification Mark (Suc / Ksucc)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "Suc",
@@ -2174,7 +2111,9 @@
       "succinyl",
       "succinylation",
       "H3K122succ",
-      "histone-succinylation"
+      "histone-succinylation",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2182,9 +2121,7 @@
     "name": "Trimethylation Modification Cluster (Me3)",
     "kind": "base",
     "categories": [
-      "epigenetics",
-      "chromatin",
-      "proteins"
+      "molecules-marks"
     ],
     "aliases": [
       "Me3",
@@ -2194,7 +2131,9 @@
       "H3K4me3",
       "H3K27me3",
       "H3K9me3",
-      "H3K36me3"
+      "H3K36me3",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2202,8 +2141,7 @@
     "name": "NEDDylation Modification Mark (NEDD8 / RUB1)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "molecules-marks"
     ],
     "aliases": [
       "NEDD8",
@@ -2211,7 +2149,8 @@
       "NEDDylation",
       "Cullin-RING",
       "SCF-complex",
-      "CSN-deneddylation"
+      "CSN-deneddylation",
+      "epigenetics"
     ]
   },
   {
@@ -2219,9 +2158,7 @@
     "name": "SUMOylation Modification Mark (SUMO)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics",
-      "chromatin"
+      "molecules-marks"
     ],
     "aliases": [
       "SUMO",
@@ -2230,7 +2167,9 @@
       "SUMO3",
       "SUMOylation",
       "SIZ1",
-      "ubiquitin-like"
+      "ubiquitin-like",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2238,8 +2177,7 @@
     "name": "K48-Linked Polyubiquitin Chain (Proteasomal Degradation)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "molecules-marks"
     ],
     "aliases": [
       "Poly-Ub",
@@ -2247,7 +2185,8 @@
       "K48-ubiquitin",
       "polyubiquitination",
       "UPS",
-      "degron"
+      "degron",
+      "epigenetics"
     ]
   },
   {
@@ -2255,15 +2194,15 @@
     "name": "K63-Linked Polyubiquitin Chain (Signaling & Repair)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "molecules-marks"
     ],
     "aliases": [
       "K63-polyUb",
       "K63-ubiquitin",
       "signaling-ubiquitin",
       "NFkB-ubiquitin",
-      "endocytosis-Ub"
+      "endocytosis-Ub",
+      "epigenetics"
     ]
   },
   {
@@ -2271,8 +2210,7 @@
     "name": "Disulfide Bond Bridge (Cys-S-S-Cys)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "disulfide",
@@ -2288,9 +2226,7 @@
     "name": "GPI Membrane Anchor (Glycosylphosphatidylinositol)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "membranes",
-      "plant-cells"
+      "molecules-marks"
     ],
     "aliases": [
       "GPI-anchor",
@@ -2304,9 +2240,7 @@
     "name": "N-Linked Glycan Tree (SNFG Complex Biantennary)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "membranes",
-      "plant-cells"
+      "molecules-marks"
     ],
     "aliases": [
       "N-glycan",
@@ -2322,9 +2256,7 @@
     "name": "O-GlcNAc Modification Mark (SNFG Blue Square)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "O-GlcNAc",
@@ -2333,7 +2265,8 @@
       "OGA",
       "SECRET-AGENT",
       "SEC",
-      "SNFG-GlcNAc"
+      "SNFG-GlcNAc",
+      "epigenetics"
     ]
   },
   {
@@ -2341,9 +2274,7 @@
     "name": "S-Palmitoylation Lipid Anchor (S-Acylation, C16)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "membranes",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "palmitoylation",
@@ -2359,9 +2290,7 @@
     "name": "Poly(ADP-Ribose) Branched Chain (PARylation)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "epigenetics",
-      "chromatin"
+      "molecules-marks"
     ],
     "aliases": [
       "PAR",
@@ -2369,7 +2298,9 @@
       "ADP-ribosylation",
       "PARP1",
       "PARG",
-      "DNA-damage-response"
+      "DNA-damage-response",
+      "epigenetics",
+      "chromatin"
     ]
   },
   {
@@ -2377,9 +2308,7 @@
     "name": "C-Terminal Prenylation Lipid Anchor (Farnesyl C15)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "membranes",
-      "metabolism"
+      "molecules-marks"
     ],
     "aliases": [
       "prenylation",
@@ -2395,9 +2324,7 @@
     "name": "S-Nitrosylation Redox Mark (S-NO / SNO)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "metabolism",
-      "plant-interactors"
+      "molecules-marks"
     ],
     "aliases": [
       "SNO",
@@ -2413,8 +2340,7 @@
     "name": "Dicot Primary Root Cross-Section (Arabidopsis-Type, Diarch)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "root-cross-section",
@@ -2461,8 +2387,7 @@
     "name": "Root Tip Longitudinal Section (Arabidopsis-Type)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "root-apical-meristem",
@@ -2478,8 +2403,7 @@
     "name": "Shoot Apex Longitudinal Section (SAM & Leaf Primordia)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "shoot-apical-meristem",
@@ -2495,8 +2419,7 @@
     "name": "Dicot Primary Stem Cross-Section",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "dicot-stem",
@@ -2511,8 +2434,7 @@
     "name": "Monocot Stem Cross-Section (Maize-Type)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "monocot-stem",
@@ -2526,8 +2448,7 @@
     "name": "Open Collateral Vascular Bundle (Dicot Stem)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "open-collateral-bundle",
@@ -2542,8 +2463,7 @@
     "name": "Anther Cross-Section (Four Locules)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "anther-section",
@@ -2589,8 +2509,7 @@
     "name": "Anatropous Ovule with Polygonum-Type Embryo Sac",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "anatropous-ovule",
@@ -2620,7 +2539,7 @@
     "name": "Tricellular Tricolpate Pollen Grain",
     "kind": "complex",
     "categories": [
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "tricellular-pollen",
@@ -2729,8 +2648,7 @@
     "name": "Kidney-Type Stoma, Closed (Surface View)",
     "kind": "variant",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "stoma-closed",
@@ -2745,8 +2663,7 @@
     "name": "Kidney-Type Stoma, Open (Surface View)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "stoma-open",
@@ -2761,8 +2678,7 @@
     "name": "Agarose Gel (Wells, Ladder & Lanes)",
     "kind": "base",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "gel-electrophoresis",
@@ -2865,7 +2781,7 @@
     "name": "Arabidopsis thaliana Bolting Reproductive Plant",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Arabidopsis-thaliana",
@@ -2881,7 +2797,7 @@
     "name": "Arabidopsis thaliana Vegetative Rosette (Top View)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Arabidopsis-thaliana",
@@ -2897,7 +2813,7 @@
     "name": "Maize Plant (Zea mays, Tassel & Silking Ear Stage)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Zea-mays",
@@ -2913,9 +2829,7 @@
     "name": "Nicotiana benthamiana Plant (Transient Expression Model)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-interactors",
-      "genome-editing"
+      "plants-crops"
     ],
     "aliases": [
       "Nicotiana-benthamiana",
@@ -2923,7 +2837,8 @@
       "transient-expression",
       "tobacco-relative",
       "VIGS-BiFC-host",
-      "Solanaceae-model"
+      "Solanaceae-model",
+      "genome editing"
     ]
   },
   {
@@ -2931,7 +2846,7 @@
     "name": "Rice Plant (Oryza sativa, Tillering & Panicle Stage)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Oryza-sativa",
@@ -2947,7 +2862,7 @@
     "name": "Tomato Plant (Solanum lycopersicum, Flowering & Fruiting Truss)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Solanum-lycopersicum",
@@ -2963,7 +2878,7 @@
     "name": "Bread Wheat Plant (Triticum aestivum, Awned Spike Stage)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "Triticum-aestivum",
@@ -2979,7 +2894,7 @@
     "name": "Apple (Whole Fruit Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "apple",
@@ -2993,7 +2908,7 @@
     "name": "Banana Hand (Musa acuminata Cluster)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "banana",
@@ -3008,7 +2923,7 @@
     "name": "Sweet Cherries (Paired Drupes Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "cherry",
@@ -3023,7 +2938,7 @@
     "name": "Citrus Fruit (Whole Hesperidium Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "citrus",
@@ -3038,7 +2953,7 @@
     "name": "Coffee Beans (Paired Roasted Seeds Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "coffee",
@@ -3053,7 +2968,7 @@
     "name": "Grape Cluster (Vitis vinifera Panicle)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "grape",
@@ -3068,7 +2983,7 @@
     "name": "Lychee (Whole Tuberculate Fruit Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "lychee",
@@ -3082,7 +2997,7 @@
     "name": "Mango (Whole Beaked Drupe Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "mango",
@@ -3095,7 +3010,7 @@
     "name": "Peach (Whole Drupe Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "peach",
@@ -3109,7 +3024,7 @@
     "name": "Pear (Whole Pyriform Pome Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pear",
@@ -3123,7 +3038,7 @@
     "name": "Pineapple (Whole Syncarp Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pineapple",
@@ -3137,7 +3052,7 @@
     "name": "Tea Shoot (One Bud & Two Leaves Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "tea",
@@ -3152,7 +3067,7 @@
     "name": "Apple Cross-Section (Pentamerous Star Core)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "apple-transverse",
@@ -3166,7 +3081,7 @@
     "name": "Apple Longitudinal Section (Pome Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "apple-section",
@@ -3180,7 +3095,7 @@
     "name": "Banana Cross-Section (Trilocular Parthenocarpic Berry)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "banana-slice",
@@ -3194,7 +3109,7 @@
     "name": "Cherry Longitudinal Section (Smooth Drupe Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "cherry-section",
@@ -3208,7 +3123,7 @@
     "name": "Citrus Cross-Section (Hesperidium Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "orange-slice",
@@ -3222,7 +3137,7 @@
     "name": "Coffee Fruiting Branch (Asynchronous Ripening Glomerules)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "coffee-twig",
@@ -3236,7 +3151,7 @@
     "name": "Coffee Cherry Section (Six-Layer Bi-Seeded Drupe)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "coffee-cherry",
@@ -3250,7 +3165,7 @@
     "name": "Grape Berry Longitudinal Section (True Berry Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "grape-section",
@@ -3264,7 +3179,7 @@
     "name": "Lychee Longitudinal Section (Tuberculate Pericarp & Aril)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "lychee-section",
@@ -3278,7 +3193,7 @@
     "name": "Mango Longitudinal Section (Fibrous Drupe Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "mango-section",
@@ -3292,7 +3207,7 @@
     "name": "Peach Longitudinal Section (Freestone Drupe Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "peach-section",
@@ -3306,7 +3221,7 @@
     "name": "Pear Longitudinal Section (Pome & Stone Cells)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pear-section",
@@ -3320,7 +3235,7 @@
     "name": "Pineapple Longitudinal Section (Syncarp Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pineapple-section",
@@ -3334,7 +3249,7 @@
     "name": "Tea Fruit Capsule (Three-Lobed Loculicidal Capsule)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "tea-fruit",
@@ -3349,7 +3264,7 @@
     "name": "Tea Flower (Camellia sinensis Blossom)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "camellia-flower",
@@ -3363,7 +3278,7 @@
     "name": "Cucumber Cross-Section (Tricarpellate Parietal Placentation)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "cucumber-slice",
@@ -3377,7 +3292,7 @@
     "name": "Cucumber (Whole Warty Pepo Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "cucumber",
@@ -3391,7 +3306,7 @@
     "name": "Pepper Cross-Section (Hollow Berry & Axile Placenta)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pepper-slice",
@@ -3406,7 +3321,7 @@
     "name": "Chili Pepper (Whole Capsicum Berry Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "pepper",
@@ -3421,7 +3336,7 @@
     "name": "Strawberry Longitudinal Section (Aggregate Accessory Fruit)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "strawberry-section",
@@ -3435,7 +3350,7 @@
     "name": "Strawberry (Whole Aggregate Accessory Fruit Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "strawberry",
@@ -3450,7 +3365,7 @@
     "name": "Watermelon Cross-Section (Pepo & Tricarpellate Scrolls)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "watermelon-slice",
@@ -3464,7 +3379,7 @@
     "name": "Watermelon (Whole Striped Pepo Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "watermelon",
@@ -3478,7 +3393,7 @@
     "name": "Carrot Cross-Section (Storage Taproot Secondary Growth)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "carrot-slice",
@@ -3492,7 +3407,7 @@
     "name": "Carrot (Whole Conical Storage Taproot Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "carrot",
@@ -3506,7 +3421,7 @@
     "name": "Cotton Boll (Opened Gossypium Capsule Emblem)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "cotton",
@@ -3520,8 +3435,7 @@
     "name": "Cotton Ovule & Fiber Elongation (Single-Cell Trichomes)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plants-crops"
     ],
     "aliases": [
       "cotton-fiber",
@@ -3536,7 +3450,7 @@
     "name": "Onion Longitudinal Section (Tunicate Bulb Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "onion-section",
@@ -3550,7 +3464,7 @@
     "name": "Onion Bulb (Whole Tunicate Bulb Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "onion",
@@ -3564,7 +3478,7 @@
     "name": "Potato Tuber (Modified Underground Stem Emblem)",
     "kind": "base",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "potato",
@@ -3578,7 +3492,7 @@
     "name": "Potato Tuber Section (Underground Stem Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "potato-section",
@@ -3592,7 +3506,7 @@
     "name": "Rapeseed / Canola Plant (Brassica napus)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "rapeseed",
@@ -3606,7 +3520,7 @@
     "name": "Rapeseed Silique (Dehiscent Brassicaceae Pod & Replum)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "silique-longitudinal",
@@ -3621,8 +3535,7 @@
     "name": "Legume Root Nodule Section (Symbiotic Nitrogen Fixation)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-interactors"
+      "plant-anatomy"
     ],
     "aliases": [
       "root-nodule",
@@ -3637,8 +3550,7 @@
     "name": "Soybean Plant (Glycine max w/ Symbiotic Root Nodules)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-interactors"
+      "plants-crops"
     ],
     "aliases": [
       "soybean",
@@ -3652,7 +3564,7 @@
     "name": "Soybean Pod (Opened Fabaceae Legume Anatomy)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy"
+      "plants-crops"
     ],
     "aliases": [
       "legume-pod",
@@ -3667,14 +3579,14 @@
     "name": "Apoplastic Ice Nucleation & Cellular Freeze-Dehydration",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "extracellular-ice",
       "apoplastic-freezing",
       "freeze-dehydration",
-      "frost-cell-injury"
+      "frost-cell-injury",
+      "abiotic stress"
     ]
   },
   {
@@ -3682,15 +3594,15 @@
     "name": "Cellular Plasmolysis (Hyperosmotic Protoplast Retraction)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "plasmolysis",
       "osmotic-shrinkage",
       "hechtian-strands",
       "hyperosmotic-stress",
-      "water-loss-cell"
+      "water-loss-cell",
+      "abiotic stress"
     ]
   },
   {
@@ -3698,8 +3610,7 @@
     "name": "Alkali Stress Cue (High pH, OH- & HCO3-)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
-      "metabolism"
+      "plant-anatomy"
     ],
     "aliases": [
       "alkali-stress",
@@ -3707,7 +3618,8 @@
       "alkaline-stress",
       "NaHCO3",
       "Na2CO3",
-      "carbonate-stress"
+      "carbonate-stress",
+      "abiotic stress"
     ]
   },
   {
@@ -3715,7 +3627,6 @@
     "name": "Chilling Stress Cue (Positive Low Temperature, 4°C)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -3723,7 +3634,8 @@
       "cold-stress",
       "4C-chilling",
       "chilling-injury",
-      "non-freezing-cold"
+      "non-freezing-cold",
+      "abiotic stress"
     ]
   },
   {
@@ -3731,7 +3643,6 @@
     "name": "Drought Stress Cue (Arid Sun & Water Deficit)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -3739,7 +3650,8 @@
       "water-deficit",
       "arid-stress",
       "dehydration-cue",
-      "osmotic-drought"
+      "osmotic-drought",
+      "abiotic stress"
     ]
   },
   {
@@ -3747,7 +3659,6 @@
     "name": "Freezing Stress Cue (Sub-Zero & Ice Nucleation, -4°C)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -3755,7 +3666,8 @@
       "frost-injury",
       "sub-zero",
       "ice-nucleation",
-      "-4C-freezing"
+      "-4C-freezing",
+      "abiotic stress"
     ]
   },
   {
@@ -3763,15 +3675,15 @@
     "name": "Saline-Alkali Combined Stress Cue (Na+ + High pH)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
-      "metabolism"
+      "plant-anatomy"
     ],
     "aliases": [
       "saline-alkali",
       "soda-saline-alkali",
       "combined-salt-alkali",
       "NaHCO3-NaCl",
-      "sodic-alkaline"
+      "sodic-alkaline",
+      "abiotic stress"
     ]
   },
   {
@@ -3779,15 +3691,15 @@
     "name": "Salt Stress Cue (Neutral NaCl & Halite Crystals)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
-      "metabolism"
+      "plant-anatomy"
     ],
     "aliases": [
       "salt-stress",
       "NaCl",
       "salinity",
       "halite-crystal",
-      "ionic-stress"
+      "ionic-stress",
+      "abiotic stress"
     ]
   },
   {
@@ -3795,14 +3707,15 @@
     "name": "Hexagonal Ice Crystal (Dendritic Frost Snowflake)",
     "kind": "base",
     "categories": [
-      "abiotic-stress"
+      "plant-anatomy"
     ],
     "aliases": [
       "snowflake",
       "frost-crystal",
       "ice-nucleation",
       "sub-zero-ice",
-      "cryobiology"
+      "cryobiology",
+      "abiotic stress"
     ]
   },
   {
@@ -3810,16 +3723,15 @@
     "name": "ROS Oxidative Burst Mark (H2O2 / Superoxide Signaling)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
-      "metabolism",
-      "plant-cells"
+      "molecules-marks"
     ],
     "aliases": [
       "ROS",
       "oxidative-stress",
       "hydrogen-peroxide",
       "superoxide",
-      "RBOHD-burst"
+      "RBOHD-burst",
+      "abiotic stress"
     ]
   },
   {
@@ -3827,15 +3739,14 @@
     "name": "Chilling-Rigidified Membrane (Gel-Phase Lipid Bilayer)",
     "kind": "variant",
     "categories": [
-      "abiotic-stress",
-      "membranes",
-      "plant-cells"
+      "cells-membranes"
     ],
     "aliases": [
       "membrane-rigidification",
       "gel-phase-bilayer",
       "chilling-membrane",
-      "membrane-fluidity-loss"
+      "membrane-fluidity-loss",
+      "abiotic stress"
     ]
   },
   {
@@ -3843,7 +3754,6 @@
     "name": "Alkali-Stressed Plant (Seamless Young-Leaf Interveinal Chlorosis)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -3851,7 +3761,8 @@
       "iron-chlorosis",
       "high-pH-phenotype",
       "NaHCO3-plant",
-      "interveinal-chlorosis"
+      "interveinal-chlorosis",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3867,14 +3778,14 @@
     "name": "Chilling-Injured Plant (Seamless 4°C Epinasty & Purpling)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
       "chilling-phenotype",
       "cold-purpling",
       "chilling-epinasty",
-      "4C-plant"
+      "4C-plant",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3890,7 +3801,6 @@
     "name": "Healthy Control Plant (Seamless 3-Tier Dicot Baseline)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -3898,7 +3808,8 @@
       "healthy-seedling",
       "mock-control",
       "well-watered-plant",
-      "wild-type-control"
+      "wild-type-control",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3914,14 +3825,14 @@
     "name": "Drought-Wilted Plant (Seamless Turgor Loss & Deep Roots)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
       "wilted-plant",
       "drought-phenotype",
       "leaf-rolling",
-      "water-deficit-plant"
+      "water-deficit-plant",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3937,14 +3848,14 @@
     "name": "Freezing-Injured Plant (Seamless Sub-Zero Frost & Collapse)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
       "freezing-phenotype",
       "frost-bitten-plant",
       "sub-zero-injury",
-      "vitreous-water-soaking"
+      "vitreous-water-soaking",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3960,13 +3871,13 @@
     "name": "Saline-Alkali Stressed Plant (Seamless Synergistic Injury & Dwarfing)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
       "saline-alkali-phenotype",
       "soda-stress-plant",
-      "combined-salt-alkali-plant"
+      "combined-salt-alkali-plant",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -3982,14 +3893,14 @@
     "name": "Salt-Stressed Plant (Seamless Acropetal Old-Leaf Salt Burn)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
       "salt-toxicity-plant",
       "salt-burn",
       "NaCl-phenotype",
-      "old-leaf-necrosis"
+      "old-leaf-necrosis",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4005,7 +3916,6 @@
     "name": "Alkaline Soil Tile (Seamless High-pH Calcareous Horizon)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -4013,7 +3923,8 @@
       "calcareous-soil",
       "high-pH-soil",
       "iron-precipitation-soil",
-      "tileable-alkaline-soil"
+      "tileable-alkaline-soil",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4029,7 +3940,6 @@
     "name": "Cracked Drought Soil Tile (Seamless Desiccated Horizon)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -4037,7 +3947,8 @@
       "cracked-earth",
       "arid-soil",
       "water-deficit-soil",
-      "tileable-drought-soil"
+      "tileable-drought-soil",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4053,7 +3964,6 @@
     "name": "Hydrated Loam Soil Tile (Seamless Well-Watered Horizon)",
     "kind": "base",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -4061,7 +3971,8 @@
       "well-watered-soil",
       "moist-loam",
       "rhizosphere-control",
-      "tileable-soil"
+      "tileable-soil",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4077,7 +3988,6 @@
     "name": "Saline Soil Tile (Seamless Crystalline Halite Crust & NaCl)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -4085,7 +3995,8 @@
       "salt-crust-soil",
       "halomorphic-soil",
       "soil-salinization",
-      "tileable-saline-soil"
+      "tileable-saline-soil",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4101,7 +4012,6 @@
     "name": "Saline-Alkali Soil Tile (Seamless Soda-Crust Solonetz Horizon)",
     "kind": "complex",
     "categories": [
-      "abiotic-stress",
       "plant-anatomy"
     ],
     "aliases": [
@@ -4109,7 +4019,8 @@
       "solonetz",
       "sodic-alkaline-soil",
       "saline-sodic-soil",
-      "tileable-solonetz"
+      "tileable-solonetz",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4139,8 +4050,7 @@
     "name": "Hypocotyl Micrografted Seedling (Arabidopsis / Dicot)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "labware"
+      "plant-anatomy"
     ],
     "aliases": [
       "arabidopsis-grafting",
@@ -4155,15 +4065,15 @@
     "name": "Grafted Whole Dicot Plant (Seamless Scion-Rootstock Tile)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "abiotic-stress"
+      "plant-anatomy"
     ],
     "aliases": [
       "grafted-plant",
       "scion-rootstock-plant",
       "vegetable-grafting",
       "tube-graft-plant",
-      "tileable-grafted-plant"
+      "tileable-grafted-plant",
+      "abiotic stress"
     ],
     "tiling": {
       "axis": "x",
@@ -4209,8 +4119,7 @@
     "name": "Graft Union Callus Proliferation (Early Longitudinal Section)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "graft-callus",
@@ -4225,8 +4134,7 @@
     "name": "Incompatible Graft Union (Hypertrophic Scion & Phenolic Barrier)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "graft-incompatibility",
@@ -4241,8 +4149,7 @@
     "name": "Reconnected Graft Union (De Novo Anastomosing Xylem & Phloem)",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells"
+      "plant-anatomy"
     ],
     "aliases": [
       "vascular-reconnection",
@@ -4257,8 +4164,7 @@
     "name": "Parafilm-Wrapped Active Graft Union",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "labware"
+      "plant-anatomy"
     ],
     "aliases": [
       "grafting-tape",
@@ -4407,8 +4313,7 @@
     "name": "8-Tube PCR Strip with Flat Optical Caps",
     "kind": "base",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "pcr-strip",
@@ -4452,8 +4357,7 @@
     "name": "Experimental Plant Pot with Soil & Saucer",
     "kind": "base",
     "categories": [
-      "labware",
-      "plant-anatomy"
+      "labware"
     ],
     "aliases": [
       "plant-pot",
@@ -4513,8 +4417,7 @@
     "name": "Silica Spin Column in Collection Tube",
     "kind": "complex",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "dna-extraction-column",
@@ -4574,8 +4477,7 @@
     "name": "Horizontal Gel Electrophoresis Tank",
     "kind": "complex",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "gel-box",
@@ -4605,15 +4507,15 @@
     "name": "Biolistic Particle Delivery System (Gene Gun)",
     "kind": "complex",
     "categories": [
-      "labware",
-      "genome-editing"
+      "labware"
     ],
     "aliases": [
       "biolistic-gene-gun",
       "pds-1000",
       "particle-bombardment",
       "plant-transformation",
-      "gold-microparticles"
+      "gold-microparticles",
+      "genome editing"
     ]
   },
   {
@@ -4621,15 +4523,15 @@
     "name": "Plant Growth Chamber (LED Climate Incubator)",
     "kind": "complex",
     "categories": [
-      "labware",
-      "abiotic-stress"
+      "labware"
     ],
     "aliases": [
       "climate-chamber",
       "plant-incubator",
       "conviron",
       "percival-chamber",
-      "photoperiod-chamber"
+      "photoperiod-chamber",
+      "abiotic stress"
     ]
   },
   {
@@ -4652,8 +4554,7 @@
     "name": "UHPLC / LC-MS Mass Spectrometry System",
     "kind": "complex",
     "categories": [
-      "labware",
-      "metabolism"
+      "labware"
     ],
     "aliases": [
       "lc-ms",
@@ -4661,7 +4562,8 @@
       "mass-spectrometer",
       "metabolomics",
       "proteomics-ms",
-      "phytohormone-lcms"
+      "phytohormone-lcms",
+      "metabolism"
     ]
   },
   {
@@ -4699,8 +4601,7 @@
     "name": "Portable Photosynthesis System (LI-6800 Style)",
     "kind": "complex",
     "categories": [
-      "labware",
-      "abiotic-stress"
+      "labware"
     ],
     "aliases": [
       "li-6800",
@@ -4708,7 +4609,8 @@
       "gas-exchange-system",
       "irga",
       "fluorometer",
-      "photosynthesis-analyzer"
+      "photosynthesis-analyzer",
+      "abiotic stress"
     ]
   },
   {
@@ -4731,8 +4633,7 @@
     "name": "Real-Time qPCR Optical System",
     "kind": "base",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "rt-qpcr",
@@ -4747,16 +4648,15 @@
     "name": "Pocket Nanopore Sequencer (MinION Style)",
     "kind": "base",
     "categories": [
-      "labware",
-      "bioinformatics",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "minion",
       "oxford-nanopore",
       "ont-sequencer",
       "long-read-sequencer",
-      "nanopore-flowcell"
+      "nanopore-flowcell",
+      "bioinformatics"
     ]
   },
   {
@@ -4764,9 +4664,7 @@
     "name": "High-Throughput Benchtop NGS Sequencer",
     "kind": "base",
     "categories": [
-      "labware",
-      "bioinformatics",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "ngs-sequencer",
@@ -4775,7 +4673,8 @@
       "nextseq",
       "miseq",
       "dna-sequencer",
-      "rna-seq-machine"
+      "rna-seq-machine",
+      "bioinformatics"
     ]
   },
   {
@@ -4798,8 +4697,7 @@
     "name": "PCR Thermal Cycler",
     "kind": "base",
     "categories": [
-      "labware",
-      "nucleic-acids"
+      "labware"
     ],
     "aliases": [
       "pcr-machine",
@@ -4814,10 +4712,7 @@
     "name": "ChIP-seq / ATAC-seq Signal Peak Track",
     "kind": "complex",
     "categories": [
-      "genomic-tracks",
-      "epigenetics",
-      "bioinformatics",
-      "chromatin"
+      "omics-charts"
     ],
     "aliases": [
       "chip-seq",
@@ -4826,7 +4721,10 @@
       "bigwig-track",
       "macs2-peak",
       "coverage-track",
-      "chromatin-accessibility"
+      "chromatin-accessibility",
+      "genomic track",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -4834,9 +4732,7 @@
     "name": "Metaphase Chromosome Ideogram (p/q Arms & G-Bands)",
     "kind": "base",
     "categories": [
-      "chromatin",
-      "bioinformatics",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "karyotype",
@@ -4845,7 +4741,10 @@
       "g-banding",
       "centromere",
       "telomere",
-      "linkage-group"
+      "linkage-group",
+      "chromatin",
+      "bioinformatics",
+      "genomic track"
     ]
   },
   {
@@ -4853,7 +4752,7 @@
     "name": "Clustered Expression Heatmap (DEG Matrix)",
     "kind": "complex",
     "categories": [
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "heatmap",
@@ -4861,7 +4760,8 @@
       "expression-matrix",
       "hierarchical-clustering",
       "z-score-heatmap",
-      "deg-heatmap"
+      "deg-heatmap",
+      "bioinformatics"
     ]
   },
   {
@@ -4869,9 +4769,7 @@
     "name": "Long-Read Alignment Pileup (PacBio HiFi / ONT)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "nucleic-acids",
-      "genomic-tracks"
+      "omics-charts"
     ],
     "aliases": [
       "pacbio-hifi",
@@ -4879,7 +4777,9 @@
       "nanopore-reads",
       "t2t-assembly",
       "long-reads",
-      "third-generation-sequencing"
+      "third-generation-sequencing",
+      "bioinformatics",
+      "genomic track"
     ]
   },
   {
@@ -4887,9 +4787,7 @@
     "name": "WGBS DNA Methylation & DMR Track",
     "kind": "complex",
     "categories": [
-      "genomic-tracks",
-      "epigenetics",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "wgbs",
@@ -4898,7 +4796,10 @@
       "dmr",
       "5mc-track",
       "cg-chg-chh",
-      "methylome"
+      "methylome",
+      "genomic track",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -4906,9 +4807,7 @@
     "name": "Gene Regulatory / PPI Hub Network",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "transcription",
-      "proteins"
+      "omics-charts"
     ],
     "aliases": [
       "grn",
@@ -4917,7 +4816,9 @@
       "co-expression-network",
       "hub-gene",
       "interactome",
-      "cytoscape"
+      "cytoscape",
+      "bioinformatics",
+      "transcription"
     ]
   },
   {
@@ -4925,7 +4826,7 @@
     "name": "Rooted Phylogenetic Tree (Phylogram)",
     "kind": "complex",
     "categories": [
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "phylogram",
@@ -4934,7 +4835,8 @@
       "gene-family-tree",
       "iq-tree",
       "ortholog-tree",
-      "dendrogram"
+      "dendrogram",
+      "bioinformatics"
     ]
   },
   {
@@ -4942,9 +4844,7 @@
     "name": "Single-Cell Microfluidic Droplet (scRNA-seq GEM)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "plant-cells",
-      "labware"
+      "omics-charts"
     ],
     "aliases": [
       "scrna-seq",
@@ -4952,7 +4852,8 @@
       "10x-genomics",
       "drop-seq",
       "protoplast-droplet",
-      "single-cell-barcoding"
+      "single-cell-barcoding",
+      "bioinformatics"
     ]
   },
   {
@@ -4960,8 +4861,6 @@
     "name": "SNP / Single-Nucleotide Variant Marker",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
-      "bioinformatics",
       "nucleic-acids"
     ],
     "aliases": [
@@ -4970,7 +4869,9 @@
       "point-mutation",
       "gwas-locus",
       "qtl-marker",
-      "allele-substitution"
+      "allele-substitution",
+      "genomic track",
+      "bioinformatics"
     ]
   },
   {
@@ -4978,9 +4879,7 @@
     "name": "Structural Variant: Genomic Deletion (SV / PAV)",
     "kind": "complex",
     "categories": [
-      "genomic-tracks",
-      "bioinformatics",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "deletion",
@@ -4988,7 +4887,10 @@
       "presence-absence-variation",
       "structural-variant",
       "indel-deletion",
-      "cnv-loss"
+      "cnv-loss",
+      "genomic track",
+      "bioinformatics",
+      "chromatin"
     ]
   },
   {
@@ -4996,16 +4898,17 @@
     "name": "Structural Variant: Chromosomal Inversion (SV)",
     "kind": "complex",
     "categories": [
-      "genomic-tracks",
-      "bioinformatics",
-      "chromatin"
+      "nucleic-acids"
     ],
     "aliases": [
       "inversion",
       "chromosomal-inversion",
       "structural-variant",
       "balanced-inversion",
-      "syri-inversion"
+      "syri-inversion",
+      "genomic track",
+      "bioinformatics",
+      "chromatin"
     ]
   },
   {
@@ -5013,9 +4916,7 @@
     "name": "Macro-Synteny & Collinearity Ribbons",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "genomic-tracks",
-      "chromatin"
+      "omics-charts"
     ],
     "aliases": [
       "collinearity",
@@ -5023,7 +4924,10 @@
       "jcvi-synteny",
       "comparative-genomics",
       "synteny-ribbon",
-      "genome-alignment"
+      "genome-alignment",
+      "bioinformatics",
+      "genomic track",
+      "chromatin"
     ]
   },
   {
@@ -5031,10 +4935,7 @@
     "name": "LTR Retrotransposon (Gypsy / Copia Element)",
     "kind": "complex",
     "categories": [
-      "genomic-tracks",
-      "chromatin",
-      "epigenetics",
-      "bioinformatics"
+      "nucleic-acids"
     ],
     "aliases": [
       "ltr-rt",
@@ -5043,7 +4944,11 @@
       "copia",
       "transposable-element",
       "te-element",
-      "tsd"
+      "tsd",
+      "genomic track",
+      "chromatin",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5051,9 +4956,7 @@
     "name": "3′ Untranslated Region & Stop Codon (3′ UTR)",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
-      "nucleic-acids",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "3p-utr",
@@ -5061,7 +4964,9 @@
       "trailer-sequence",
       "stop-codon",
       "polyadenylation-site",
-      "gff3-utr"
+      "gff3-utr",
+      "genomic track",
+      "transcription"
     ]
   },
   {
@@ -5069,9 +4974,7 @@
     "name": "5′ Untranslated Region & Start Codon (5′ UTR)",
     "kind": "base",
     "categories": [
-      "genomic-tracks",
-      "nucleic-acids",
-      "transcription"
+      "nucleic-acids"
     ],
     "aliases": [
       "5p-utr",
@@ -5079,7 +4982,9 @@
       "leader-sequence",
       "start-codon",
       "atg-junction",
-      "gff3-utr"
+      "gff3-utr",
+      "genomic track",
+      "transcription"
     ]
   },
   {
@@ -5087,7 +4992,7 @@
     "name": "Differential Expression Volcano Plot Emblem",
     "kind": "complex",
     "categories": [
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "volcano-plot",
@@ -5096,7 +5001,8 @@
       "deseq2",
       "fold-change",
       "rna-seq-volcano",
-      "metabolomics-volcano"
+      "metabolomics-volcano",
+      "bioinformatics"
     ]
   },
   {
@@ -5104,9 +5010,7 @@
     "name": "Immunoglobulin G Antibody (IgG)",
     "kind": "base",
     "categories": [
-      "proteins",
-      "epigenetics",
-      "bioinformatics"
+      "proteins"
     ],
     "aliases": [
       "igg",
@@ -5114,7 +5018,9 @@
       "primary-antibody",
       "chip-antibody",
       "anti-m6a",
-      "immunoprecipitation"
+      "immunoprecipitation",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5122,9 +5028,7 @@
     "name": "ATAC-seq / MNase-seq Nucleosome Fragment Ladder",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "chromatin",
-      "epigenetics"
+      "omics-charts"
     ],
     "aliases": [
       "insert-size-distribution",
@@ -5132,7 +5036,10 @@
       "bioanalyzer-ladder",
       "nucleosome-periodicity",
       "mnase-ladder",
-      "nfr-peak"
+      "nfr-peak",
+      "bioinformatics",
+      "chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -5140,17 +5047,16 @@
     "name": "ChIP-seq Crosslinked Transcription Factor & IgG",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "transcription",
-      "epigenetics",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "tf-chip-seq",
       "chip-seq-tf",
       "formaldehyde-crosslink",
       "chromatin-immunoprecipitation",
-      "tf-pulldown"
+      "tf-pulldown",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5158,9 +5064,7 @@
     "name": "ChIP-seq Histone Modification & Anti-PTM IgG",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "histone-chip-seq",
@@ -5168,7 +5072,10 @@
       "h3k4me3-chip",
       "h3k27me3-chip",
       "cut-and-run",
-      "cut-and-tag"
+      "cut-and-tag",
+      "chromatin",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5176,10 +5083,7 @@
     "name": "DNase I Endonuclease (DNase-seq)",
     "kind": "base",
     "categories": [
-      "chromatin",
-      "proteins",
-      "nucleic-acids",
-      "bioinformatics"
+      "proteins"
     ],
     "aliases": [
       "dnase-seq",
@@ -5187,7 +5091,9 @@
       "dhs",
       "hypersensitive-site",
       "endonuclease",
-      "deoxyribonuclease"
+      "deoxyribonuclease",
+      "chromatin",
+      "bioinformatics"
     ]
   },
   {
@@ -5195,10 +5101,7 @@
     "name": "Digital Genomic Footprinting Profile (DNase / ATAC)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "chromatin",
-      "epigenetics",
-      "transcription"
+      "omics-charts"
     ],
     "aliases": [
       "tf-footprint",
@@ -5206,7 +5109,11 @@
       "atac-footprinting",
       "tobias",
       "cleavage-profile",
-      "protected-motif"
+      "protected-motif",
+      "bioinformatics",
+      "chromatin",
+      "epigenetics",
+      "transcription"
     ]
   },
   {
@@ -5214,9 +5121,7 @@
     "name": "RNA-seq Alternative Splicing Sashimi Plot",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "genomic-tracks",
-      "transcription"
+      "omics-charts"
     ],
     "aliases": [
       "sashimi-plot",
@@ -5224,7 +5129,10 @@
       "exon-skipping",
       "rna-seq-coverage",
       "splice-junction",
-      "rmats"
+      "rmats",
+      "bioinformatics",
+      "genomic track",
+      "transcription"
     ]
   },
   {
@@ -5232,9 +5140,7 @@
     "name": "Dual-Indexed NGS Sequencing Library Construct",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "nucleic-acids",
-      "genomic-tracks"
+      "omics-charts"
     ],
     "aliases": [
       "ngs-library",
@@ -5243,7 +5149,9 @@
       "i5-i7",
       "indexed-fragment",
       "sequencing-library",
-      "adapter-barcoded"
+      "adapter-barcoded",
+      "bioinformatics",
+      "genomic track"
     ]
   },
   {
@@ -5251,9 +5159,7 @@
     "name": "Protein A/G Magnetic Bead for IP (ChIP / MeRIP)",
     "kind": "complex",
     "categories": [
-      "labware",
-      "epigenetics",
-      "bioinformatics"
+      "labware"
     ],
     "aliases": [
       "protein-a-bead",
@@ -5261,7 +5167,9 @@
       "dynabeads",
       "magnetic-beads",
       "pulldown-bead",
-      "immunoprecipitation-bead"
+      "immunoprecipitation-bead",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5269,16 +5177,17 @@
     "name": "MeRIP-seq (m6A-seq) Antibody Capture Complex",
     "kind": "complex",
     "categories": [
-      "rna-modifications",
-      "epigenetics",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "merip-seq",
       "m6a-seq",
       "anti-m6a-ip",
       "m6a-pulldown",
-      "epitranscriptome-ip"
+      "epitranscriptome-ip",
+      "rna modification",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5286,9 +5195,7 @@
     "name": "MeRIP-seq (m6A) Stop-Codon Metagene Profile",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "rna-modifications",
-      "epigenetics"
+      "omics-charts"
     ],
     "aliases": [
       "m6a-metagene",
@@ -5296,7 +5203,10 @@
       "metaplotr",
       "stop-codon-peak",
       "merip-distribution",
-      "epitranscriptome-metagene"
+      "epitranscriptome-metagene",
+      "bioinformatics",
+      "rna modification",
+      "epigenetics"
     ]
   },
   {
@@ -5304,9 +5214,7 @@
     "name": "TSS Enrichment Metaplot (ChIP / ATAC / MNase)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "genomic-tracks",
-      "epigenetics"
+      "omics-charts"
     ],
     "aliases": [
       "metaplot",
@@ -5314,7 +5222,10 @@
       "deeptools-plotprofile",
       "average-profile",
       "chip-metaplot",
-      "atac-tss"
+      "atac-tss",
+      "bioinformatics",
+      "genomic track",
+      "epigenetics"
     ]
   },
   {
@@ -5322,17 +5233,16 @@
     "name": "Micrococcal Nuclease (MNase-seq)",
     "kind": "base",
     "categories": [
-      "chromatin",
-      "proteins",
-      "nucleic-acids",
-      "bioinformatics"
+      "proteins"
     ],
     "aliases": [
       "mnase-seq",
       "mnase",
       "micrococcal-nuclease",
       "nucleosome-positioning",
-      "linker-digestion"
+      "linker-digestion",
+      "chromatin",
+      "bioinformatics"
     ]
   },
   {
@@ -5340,10 +5250,7 @@
     "name": "Sequence Motif Logo (HOMER / MEME Position Weight Matrix)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "transcription",
-      "epigenetics",
-      "rna-modifications"
+      "omics-charts"
     ],
     "aliases": [
       "sequence-logo",
@@ -5353,7 +5260,11 @@
       "pwm",
       "consensus-motif",
       "drach-motif",
-      "tf-binding-motif"
+      "tf-binding-motif",
+      "bioinformatics",
+      "transcription",
+      "epigenetics",
+      "rna modification"
     ]
   },
   {
@@ -5361,16 +5272,15 @@
     "name": "Oligo(dT) Magnetic Bead Capturing Poly(A) mRNA",
     "kind": "complex",
     "categories": [
-      "labware",
-      "nucleic-acids",
-      "bioinformatics"
+      "labware"
     ],
     "aliases": [
       "oligo-dt",
       "polya-selection",
       "mrna-enrichment",
       "rna-seq-capture",
-      "polya-bead"
+      "polya-bead",
+      "bioinformatics"
     ]
   },
   {
@@ -5378,16 +5288,15 @@
     "name": "Reverse Transcriptase (RT / cDNA Synthesis)",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "nucleic-acids",
-      "bioinformatics"
+      "proteins"
     ],
     "aliases": [
       "rt-pcr",
       "cdna-synthesis",
       "reverse-transcription",
       "rna-dependent-dna-polymerase",
-      "superscript"
+      "superscript",
+      "bioinformatics"
     ]
   },
   {
@@ -5395,9 +5304,7 @@
     "name": "Ultrasonic Chromatin Shearing Sonicator Probe",
     "kind": "complex",
     "categories": [
-      "labware",
-      "chromatin",
-      "bioinformatics"
+      "labware"
     ],
     "aliases": [
       "sonication",
@@ -5405,7 +5312,8 @@
       "bioruptor",
       "covaris",
       "fragmentation",
-      "ultrasonic-probe"
+      "ultrasonic-probe",
+      "bioinformatics"
     ]
   },
   {
@@ -5413,9 +5321,7 @@
     "name": "Small RNA 5′ / 3′ Adapter Ligation (sRNA-seq)",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "rna-modifications",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "srna-seq",
@@ -5423,7 +5329,9 @@
       "small-rna-library",
       "adapter-ligation",
       "t4-rna-ligase",
-      "sirna-library"
+      "sirna-library",
+      "rna modification",
+      "bioinformatics"
     ]
   },
   {
@@ -5431,16 +5339,16 @@
     "name": "sRNA-seq Read-Length Distribution (21 / 24 nt)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "rna-modifications",
-      "nucleic-acids"
+      "omics-charts"
     ],
     "aliases": [
       "srna-length",
       "21nt-24nt",
       "mirna-sirna-distribution",
       "small-rna-profile",
-      "rddm-24nt"
+      "rddm-24nt",
+      "bioinformatics",
+      "rna modification"
     ]
   },
   {
@@ -5448,10 +5356,7 @@
     "name": "Tn5 Transposome Complex (ATAC-seq Tagmentation)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "bioinformatics",
-      "proteins",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "atac-seq",
@@ -5459,7 +5364,10 @@
       "transposase",
       "tagmentation",
       "nextera",
-      "cut-and-tag-tn5"
+      "cut-and-tag-tn5",
+      "chromatin",
+      "bioinformatics",
+      "epigenetics"
     ]
   },
   {
@@ -5467,8 +5375,6 @@
     "name": "Tobacco Leaf Agroinfiltration (Needleless Syringe)",
     "kind": "complex",
     "categories": [
-      "plant-interactors",
-      "plant-anatomy",
       "labware"
     ],
     "aliases": [
@@ -5485,8 +5391,7 @@
     "name": "BiFC Split-YFP Fluorescence Complementation Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "plant-cells"
+      "proteins"
     ],
     "aliases": [
       "bifc",
@@ -5502,9 +5407,7 @@
     "name": "WGBS / EM-seq Bisulfite Conversion (5mC vs C→U)",
     "kind": "complex",
     "categories": [
-      "epigenetics",
-      "nucleic-acids",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "wgbs",
@@ -5513,7 +5416,9 @@
       "bisulfite-conversion",
       "sodium-bisulfite",
       "cytosine-deamination",
-      "dna-methylation-seq"
+      "dna-methylation-seq",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5521,16 +5426,16 @@
     "name": "Hi-C A/B Chromatin Compartment Eigenvector Track",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "chromatin",
-      "epigenetics"
+      "omics-charts"
     ],
     "aliases": [
       "ab-compartments",
       "compartment-a-b",
       "hic-pc1",
       "eigenvector-track",
-      "euchromatin-heterochromatin-track"
+      "euchromatin-heterochromatin-track",
+      "bioinformatics",
+      "epigenetics"
     ]
   },
   {
@@ -5538,9 +5443,7 @@
     "name": "3D Chromatin Loop Extrusion (Cohesin & Convergent CTCF)",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "transcription",
-      "epigenetics"
+      "nucleic-acids"
     ],
     "aliases": [
       "chromatin-loop",
@@ -5548,7 +5451,9 @@
       "ctcf-insulator",
       "loop-extrusion",
       "enhancer-promoter-loop",
-      "3c-loop"
+      "3c-loop",
+      "transcription",
+      "epigenetics"
     ]
   },
   {
@@ -5556,8 +5461,7 @@
     "name": "Co-Immunoprecipitation (Co-IP) Protein Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "epigenetics"
+      "proteins"
     ],
     "aliases": [
       "co-ip",
@@ -5565,7 +5469,8 @@
       "co-immunoprecipitation",
       "in-vivo-ppi",
       "protein-pulldown",
-      "ip-complex"
+      "ip-complex",
+      "epigenetics"
     ]
   },
   {
@@ -5573,9 +5478,7 @@
     "name": "Dual-Luciferase (Dual-LUC / REN) Reporter Cassette",
     "kind": "complex",
     "categories": [
-      "transcription",
-      "genomic-tracks",
-      "proteins"
+      "nucleic-acids"
     ],
     "aliases": [
       "dual-luc",
@@ -5583,7 +5486,9 @@
       "firefly-luc",
       "renilla-ren",
       "transient-transactivation",
-      "pGreenII-0800"
+      "pGreenII-0800",
+      "transcription",
+      "genomic track"
     ]
   },
   {
@@ -5591,8 +5496,6 @@
     "name": "EMSA Electrophoretic Mobility Shift Assay Gel",
     "kind": "complex",
     "categories": [
-      "transcription",
-      "nucleic-acids",
       "labware"
     ],
     "aliases": [
@@ -5601,7 +5504,8 @@
       "mobility-shift",
       "dna-protein-binding",
       "cold-competitor",
-      "native-page"
+      "native-page",
+      "transcription"
     ]
   },
   {
@@ -5609,8 +5513,7 @@
     "name": "GST Affinity Resin Pull-Down Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "labware"
+      "proteins"
     ],
     "aliases": [
       "gst-pulldown",
@@ -5626,9 +5529,7 @@
     "name": "GUS (X-Gluc) Histochemical Reporter Stained Leaf",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "transcription",
-      "epigenetics"
+      "labware"
     ],
     "aliases": [
       "gus-staining",
@@ -5636,7 +5537,9 @@
       "beta-glucuronidase",
       "promoter-gus",
       "histochemical-staining",
-      "reporter-leaf"
+      "reporter-leaf",
+      "transcription",
+      "epigenetics"
     ]
   },
   {
@@ -5644,9 +5547,7 @@
     "name": "Hi-C Contact Matrix & TAD Heatmap",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "chromatin",
-      "epigenetics"
+      "omics-charts"
     ],
     "aliases": [
       "hi-c",
@@ -5655,7 +5556,10 @@
       "topologically-associating-domain",
       "contact-map",
       "3d-genome",
-      "micro-c"
+      "micro-c",
+      "bioinformatics",
+      "chromatin",
+      "epigenetics"
     ]
   },
   {
@@ -5663,9 +5567,7 @@
     "name": "Hi-C / 3C Biotinylated Proximity Ligation Junction",
     "kind": "complex",
     "categories": [
-      "chromatin",
-      "epigenetics",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "proximity-ligation",
@@ -5673,7 +5575,10 @@
       "hic-chimera",
       "biotin-junction",
       "chimeric-fragment",
-      "hic-library"
+      "hic-library",
+      "chromatin",
+      "epigenetics",
+      "bioinformatics"
     ]
   },
   {
@@ -5681,10 +5586,7 @@
     "name": "Nanopore Transmembrane Protein Pore Sequencing",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "nucleic-acids",
-      "proteins",
-      "membranes"
+      "omics-charts"
     ],
     "aliases": [
       "nanopore-sequencing",
@@ -5692,7 +5594,8 @@
       "direct-rna-seq",
       "protein-nanopore",
       "ionic-squiggle",
-      "long-read-pore"
+      "long-read-pore",
+      "bioinformatics"
     ]
   },
   {
@@ -5700,8 +5603,7 @@
     "name": "Isolated Plant Mesophyll Protoplast",
     "kind": "complex",
     "categories": [
-      "plant-cells",
-      "plant-anatomy"
+      "cells-membranes"
     ],
     "aliases": [
       "protoplast",
@@ -5716,9 +5618,7 @@
     "name": "Ribo-seq 3-nt Triplet Codon Periodicity Profile",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "translation",
-      "rna-modifications"
+      "omics-charts"
     ],
     "aliases": [
       "triplet-periodicity",
@@ -5726,7 +5626,9 @@
       "p-site-phasing",
       "ribo-seq-qc",
       "reading-frame",
-      "orf-translation"
+      "orf-translation",
+      "bioinformatics",
+      "rna modification"
     ]
   },
   {
@@ -5734,9 +5636,7 @@
     "name": "Ribo-seq Ribosome-Protected mRNA Footprint (RPF)",
     "kind": "complex",
     "categories": [
-      "translation",
-      "rna-modifications",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "ribo-seq",
@@ -5744,7 +5644,10 @@
       "rpf",
       "ribosome-footprint",
       "rnase-i-digestion",
-      "translatome"
+      "translatome",
+      "translation",
+      "rna modification",
+      "bioinformatics"
     ]
   },
   {
@@ -5752,8 +5655,7 @@
     "name": "Single-Cell UMAP / t-SNE Cluster Embedding",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "plant-cells"
+      "omics-charts"
     ],
     "aliases": [
       "umap",
@@ -5761,7 +5663,8 @@
       "scrna-seq-cluster",
       "cell-atlas",
       "seurat-umap",
-      "single-cell-clustering"
+      "single-cell-clustering",
+      "bioinformatics"
     ]
   },
   {
@@ -5769,9 +5672,7 @@
     "name": "Spatial Transcriptomics Barcoded Capture Slide",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "labware",
-      "plant-cells"
+      "labware"
     ],
     "aliases": [
       "spatial-transcriptomics",
@@ -5779,7 +5680,8 @@
       "stereo-seq",
       "slide-seq",
       "spatial-barcodes",
-      "capture-array"
+      "capture-array",
+      "bioinformatics"
     ]
   },
   {
@@ -5787,8 +5689,7 @@
     "name": "Western Blot Immunoblot PVDF Membrane",
     "kind": "complex",
     "categories": [
-      "labware",
-      "proteins"
+      "labware"
     ],
     "aliases": [
       "western-blot",
@@ -5804,9 +5705,7 @@
     "name": "Yeast Two-Hybrid (Y2H) GAL4 Reconstitution Complex",
     "kind": "complex",
     "categories": [
-      "proteins",
-      "transcription",
-      "bioinformatics"
+      "proteins"
     ],
     "aliases": [
       "y2h",
@@ -5814,7 +5713,9 @@
       "gal4-bd-ad",
       "bait-prey",
       "protein-interaction",
-      "ppi-assay"
+      "ppi-assay",
+      "transcription",
+      "bioinformatics"
     ]
   },
   {
@@ -5822,8 +5723,6 @@
     "name": "Arabidopsis Agrobacterium Floral Dip Transformation",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "plant-interactors",
       "labware"
     ],
     "aliases": [
@@ -5831,7 +5730,8 @@
       "arabidopsis-transformation",
       "agrobacterium-dip",
       "transgenic-arabidopsis",
-      "clough-bent"
+      "clough-bent",
+      "genome editing"
     ]
   },
   {
@@ -5839,9 +5739,7 @@
     "name": "Gateway Recombination Cloning Vector (attB1 / attB2)",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "genome-editing",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "gateway-cloning",
@@ -5850,7 +5748,9 @@
       "attb",
       "entry-vector",
       "destination-vector",
-      "recombination-plasmid"
+      "recombination-plasmid",
+      "genome editing",
+      "genomic track"
     ]
   },
   {
@@ -5858,9 +5758,7 @@
     "name": "Golden Gate (Type IIS / MoClo) Scarless Modular Assembly",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "genome-editing",
-      "genomic-tracks"
+      "nucleic-acids"
     ],
     "aliases": [
       "golden-gate",
@@ -5869,7 +5767,9 @@
       "type-iis",
       "modular-cloning",
       "scarless-assembly",
-      "gibson-assembly"
+      "gibson-assembly",
+      "genome editing",
+      "genomic track"
     ]
   },
   {
@@ -5877,16 +5777,15 @@
     "name": "PCR Three-Step Thermal Cycling Profile (95 / 58 / 72°C)",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "labware",
-      "bioinformatics"
+      "omics-charts"
     ],
     "aliases": [
       "pcr-cycle",
       "thermal-profile",
       "denaturation-annealing-extension",
       "pcr-program",
-      "thermocycling"
+      "thermocycling",
+      "bioinformatics"
     ]
   },
   {
@@ -5894,9 +5793,7 @@
     "name": "RT-qPCR Sigmoidal Amplification Curves & Ct Threshold",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "nucleic-acids",
-      "labware"
+      "omics-charts"
     ],
     "aliases": [
       "qpcr",
@@ -5904,7 +5801,8 @@
       "amplification-curve",
       "ct-value",
       "cq-threshold",
-      "real-time-pcr"
+      "real-time-pcr",
+      "bioinformatics"
     ]
   },
   {
@@ -5912,8 +5810,7 @@
     "name": "RT-qPCR Dissociation Melting Curve (Tm Specificity)",
     "kind": "complex",
     "categories": [
-      "bioinformatics",
-      "nucleic-acids"
+      "omics-charts"
     ],
     "aliases": [
       "melt-curve",
@@ -5921,7 +5818,8 @@
       "dissociation-curve",
       "tm-peak",
       "primer-specificity",
-      "qpcr-qc"
+      "qpcr-qc",
+      "bioinformatics"
     ]
   },
   {
@@ -5929,8 +5827,7 @@
     "name": "Restriction Enzyme Staggered Sticky-End Cleavage",
     "kind": "complex",
     "categories": [
-      "nucleic-acids",
-      "genome-editing"
+      "nucleic-acids"
     ],
     "aliases": [
       "restriction-digest",
@@ -5939,7 +5836,8 @@
       "ecori",
       "bamhi",
       "restriction-enzyme",
-      "endonuclease"
+      "endonuclease",
+      "genome editing"
     ]
   },
   {
@@ -5947,8 +5845,6 @@
     "name": "Agrobacterium T-DNA Binary Vector Cassette",
     "kind": "complex",
     "categories": [
-      "genome-editing",
-      "genomic-tracks",
       "nucleic-acids"
     ],
     "aliases": [
@@ -5957,7 +5853,9 @@
       "pcambia",
       "plant-transformation-vector",
       "lb-rb",
-      "overexpression-vector"
+      "overexpression-vector",
+      "genome editing",
+      "genomic track"
     ]
   },
   {
@@ -5965,8 +5863,6 @@
     "name": "Plant Tissue Culture Callus & Shoot Organogenesis",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
-      "plant-cells",
       "labware"
     ],
     "aliases": [
@@ -5983,7 +5879,6 @@
     "name": "In Vitro Regenerated Plantlet Rooting in Culture Tube",
     "kind": "complex",
     "categories": [
-      "plant-anatomy",
       "labware"
     ],
     "aliases": [

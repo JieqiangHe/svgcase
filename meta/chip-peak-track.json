@@ -3,10 +3,7 @@
   "name": "ChIP-seq / ATAC-seq Signal Peak Track",
   "kind": "complex",
   "categories": [
-    "genomic-tracks",
-    "epigenetics",
-    "bioinformatics",
-    "chromatin"
+    "omics-charts"
   ],
   "aliases": [
     "chip-seq",
@@ -15,7 +12,10 @@
     "bigwig-track",
     "macs2-peak",
     "coverage-track",
-    "chromatin-accessibility"
+    "chromatin-accessibility",
+    "genomic track",
+    "epigenetics",
+    "bioinformatics"
   ],
   "description": {
     "biology": "Canonical IGV / UCSC **ChIP-seq, ATAC-seq, or CUT&Tag signal coverage track** (`x = 36..228`, baseline `y = 176`): a y-axis read-depth scale and significance cutoff line (`signal-threshold`) frame two smooth enrichment peaks (`peak-primary`, `peak-secondary`) paired directly above their called peak interval bars (`called-peak-bar-1`, `called-peak-bar-2`, `y = 192..204`). Shares exact axis coordinates with `methylation-track` for vertical multi-omic track stacking.",

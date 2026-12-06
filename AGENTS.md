@@ -33,7 +33,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   The catalog UI is English-only, with a warm paper Light/Dark theme matching `ocrp`. Features:
 
   - tiered part-aware search across id / name / category / alias / `tileable` / `#part` ids & descriptions / biology / scope / palettes (`/` or `F`), with client-side Chinese→English bio term expansion, matched-part card badges, and automatic SVG + parts-list spotlighting;
-  - kind and category filters;
+  - single-assignment category filter across the 8 canonical categories;
   - Grayscale / Color toggle (`G`);
   - Copy SVG (`C`) and download `.svg` (`D`);
   - palette switcher (`1`–`9`) with rationale and `#id → #hex` chips;
@@ -56,9 +56,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
 ## Scope
 
-- **Categories**: author original elements from scratch across the canonical categories. Reuse an existing slug before inventing a new one:
+- **Categories**: assign every icon to **exactly 1** primary category from the 8 canonical orthogonal slugs (put cross-cutting pathway/topic terms such as `epigenetics`, `transcription`, `abiotic stress`, `genome editing`, or `bioinformatics` in `aliases`):
 
-  `plant-anatomy`, `plant-cells`, `plant-interactors`, `abiotic-stress`, `epigenetics`, `nucleic-acids`, `chromatin`, `rna-modifications`, `transcription`, `translation`, `proteins`, `membranes`, `metabolism`, `genomic-tracks`, `genome-editing`, `labware`, `bioinformatics`.
+  `plants-crops`, `plant-anatomy`, `cells-membranes`, `nucleic-acids`, `proteins`, `molecules-marks`, `labware`, `omics-charts`.
 - **Originality**: never copy or trace Bioicons, published figures, or incompatible third-party assets.
 - **One object per SVG**: an object, component, attachable mark, stable complex, or repeatable tile. Never a pathway scene.
 - **Language**: metadata, catalog UI, and docs are in English. The only exception is the short Chinese summary at the end of `DESIGN.md`.
@@ -66,7 +66,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 ## File Layout, Naming & Metadata
 
 - **`meta/{id}.json`** schema: `{ "id", "name", "kind", "categories", "aliases", "description": { "biology", "parts", "scope" }, "palettes", "relations", "tiling" }`.
-  - `kind` is `"base" | "complex" | "variant"`. `relations` and `tiling` are optional.
+  - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 8 canonical slugs. `relations` and `tiling` are optional.
   - Write `description` and palette `rationale` in concise plain English Markdown. Use only `` `code` ``, `**bold**`, and plain Unicode (`Na+`, `pH 9+`, `4°C`, `5′`). Never use LaTeX (`$...$`, `\text{}`): `index.html` cannot render it, and Python strings corrupt it.
   - `biology`: structural topology, stoichiometry, polarity, and hallmarks.
   - `parts`: SVG `#id` → biological role.

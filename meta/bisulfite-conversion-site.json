@@ -3,9 +3,7 @@
   "name": "WGBS / EM-seq Bisulfite Conversion (5mC vs C→U)",
   "kind": "complex",
   "categories": [
-    "epigenetics",
-    "nucleic-acids",
-    "bioinformatics"
+    "omics-charts"
   ],
   "aliases": [
     "wgbs",
@@ -14,7 +12,9 @@
     "bisulfite-conversion",
     "sodium-bisulfite",
     "cytosine-deamination",
-    "dna-methylation-seq"
+    "dna-methylation-seq",
+    "epigenetics",
+    "bioinformatics"
   ],
   "description": {
     "biology": "Canonical **Whole-Genome Bisulfite Sequencing (WGBS) / EM-seq cytosine conversion** readout: on the original genomic DNA strand (`strand-top`), **5-methylcytosine (`5mC`)** (`base-5mc-top`, `me-badge-top`) resists chemical/enzymatic deamination (`arrow-protected`) and stays read as **`C`** (`base-5mc-bottom`), whereas **unmethylated cytosine** (`base-c-top`) is selectively deaminated (`arrow-deaminated`) into **uracil (`U`)** (`base-u-bottom`, sequenced as `T`).",

@@ -3,8 +3,7 @@
   "name": "Paired-End Sequencing Reads Alignment (IGV Pileup)",
   "kind": "complex",
   "categories": [
-    "bioinformatics",
-    "genomic-tracks"
+    "omics-charts"
   ],
   "aliases": [
     "paired-end-NGS",
@@ -12,7 +11,9 @@
     "BAM-alignment",
     "IGV-pileup",
     "Read1-Read2",
-    "insert-size"
+    "insert-size",
+    "bioinformatics",
+    "genomic track"
   ],
   "description": {
     "biology": "Canonical *Nature Genetics* / *Integrative Genomics Viewer (`IGV`)* `4 px`-grid genomic alignment schematic of **Illumina Paired-End (`FR`) Sequencing Reads**: beneath a **reference genome coordinate bar** (`reference-genome`, `ref-ticks`) carrying a called **single-nucleotide variant / edit locus** (`ref-snp-locus`, `variant-column`), **three staggered mate-pair rows** align in inward-facing `5′ → 3′` orientation — forward **`Read 1`** arrows (`read1-pair-1`..`3`) on the left connected across unsequenced **fragment insert bridges** (`insert-bridges`) to reverse-complement **`Read 2`** arrows (`read2-pair-1`..`3`) on the right.",
