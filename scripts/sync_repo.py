@@ -291,7 +291,13 @@ def validate(check_bbox=True):
                 if attr in el.attrib:
                     assert attr == "fill" and el.attrib[attr] == "none"
 
-        attrs = re.findall(r'\b(?:d|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height)="([^"]+)"', txt)
+        for tag_m in re.finditer(r"<([a-zA-Z0-9]+)\b([^>]*?)>", txt):
+            if 'class="' in tag_m.group(2):
+                assert re.search(r'\bid="[^"]+"\s+class="[^"]+"', tag_m.group(2)), (
+                    f"{stem}: element <{tag_m.group(1)}> must place id=\"...\" immediately before class=\"...\""
+                )
+
+        attrs = re.findall(r'\b(?:d|points|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height)="([^"]+)"', txt)
         nums = [float(n) for a in attrs for n in re.findall(r"-?\d+(?:\.\d+)?", a)]
         assert all(n == int(n) for n in nums), f"{stem}: non-integer coordinate"
 
@@ -301,6 +307,7 @@ def validate(check_bbox=True):
         assert set(meta.keys()) - {"relations", "tiling"} == {
             "id", "name", "kind", "categories", "aliases", "description", "palettes",
         }, f"{stem}: unexpected meta keys"
+        assert meta["id"] == stem, f"{stem}: meta.id={meta['id']!r} mismatch"
         assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
         assert (
             isinstance(meta["categories"], list)
@@ -325,20 +332,34 @@ def validate(check_bbox=True):
         assert search_index[stem] == build_search_entry(meta), f"{stem}: search-index.json out of sync"
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
-        for pal in meta["palettes"]:
+        assert meta["palettes"], f"{stem}: empty palettes list"
+        seen_pal_ids = set()
+        for idx, pal in enumerate(meta["palettes"]):
             assert set(pal.keys()) == {"id", "name", "rationale", "fills"}
+            assert ID_RE.match(pal["id"]) and pal["id"] not in seen_pal_ids, f"{stem}: invalid/duplicate palette id {pal['id']!r}"
+            seen_pal_ids.add(pal["id"])
             for fid, hexv in pal["fills"].items():
                 assert fid in seen_ids and HEX_RE.match(hexv)
+            rendered = render_color_svg(txt, pal["fills"])
+            if idx == 0:
+                col_txt = (REPO / "icons-color" / f"{stem}.svg").read_text(encoding="utf-8")
+                assert col_txt == rendered, f"{stem}: icons-color out of sync"
         if "relations" in meta:
             for rk, rv in meta["relations"].items():
                 if rk == "anchorPort":
-                    assert rv["id"] in seen_ids
+                    assert (
+                        isinstance(rv, dict)
+                        and set(rv.keys()) == {"id", "x", "y"}
+                        and rv["id"] in seen_ids
+                        and isinstance(rv["x"], int)
+                        and isinstance(rv["y"], int)
+                    ), f"{stem}: invalid anchorPort {rv!r}"
                 elif rk in RELATION_LIST_KEYS:
+                    assert isinstance(rv, list) and len(rv) == len(set(rv)), f"{stem}: duplicate relation targets in {rk}"
                     for t in rv:
-                        assert t in all_icon_ids
-
-        col_txt = (REPO / "icons-color" / f"{stem}.svg").read_text(encoding="utf-8")
-        assert col_txt == render_color_svg(txt, meta["palettes"][0]["fills"]), f"{stem}: icons-color out of sync"
+                        assert t in all_icon_ids and t != stem, f"{stem}: invalid/self relation target {t!r}"
+                else:
+                    raise AssertionError(f"{stem}: unknown relation key {rk!r}")
 
     if check_bbox:
         from playwright.sync_api import sync_playwright

@@ -33,8 +33,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   The catalog UI is English-only, with a warm paper Light/Dark theme matching `ocrp`. Features:
 
   - tiered part-aware search across id / name / category / alias / `tileable` / `#part` ids & descriptions / biology / scope / palettes (`/` or `F`), with client-side Chinese→English bio term expansion, matched-part card badges, and automatic SVG + parts-list spotlighting;
-  - single-assignment category filter across the 8 canonical categories;
-  - Grayscale / Color toggle (`G`);
+  - collapsible single-assignment category rail across the 8 canonical categories (collapsed by default; toggle with `B`);
+  - compact 24-per-page card grid (`[` / `]` pagination);
+  - Grayscale / Color toggle (`G`) and Light / Dark theme toggle (`T`);
   - Copy SVG (`C`) and download `.svg` (`D`);
   - palette switcher (`1`–`9`) with rationale and `#id → #hex` chips;
   - 256 px + 64 px previews;

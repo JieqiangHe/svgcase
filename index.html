@@ -358,46 +358,46 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   transition: grid-template-columns .2s cubic-bezier(.2, .8, .2, 1);
 }
 .workbench.side-collapsed {
-  grid-template-columns: 0px minmax(0, 1fr) 388px;
+  grid-template-columns: 42px minmax(0, 1fr) 388px;
 }
 
 /* ---------- left sidebar (categories) ---------- */
 .sidebar {
   min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
+  overflow: hidden;
   background: var(--side);
   border-right: 1px solid var(--line);
-  padding: 12px 10px 18px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  transition: opacity .16s ease, padding .2s cubic-bezier(.2, .8, .2, 1);
 }
-.workbench.side-collapsed .sidebar {
-  padding-left: 0;
-  padding-right: 0;
-  border-right-width: 0;
-  opacity: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.side-sec {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.side-head {
-  padding: 0 8px;
+.side-bar {
+  flex: none;
+  height: 42px;
+  padding: 0 8px 0 14px;
+  border-bottom: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 6px;
+}
+.workbench.side-collapsed .side-bar {
+  padding: 0;
+  justify-content: center;
+}
+.side-head {
+  min-width: 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: var(--t3);
+  white-space: nowrap;
+}
+.workbench.side-collapsed .side-head {
+  display: none;
 }
 .side-head em {
   font-style: normal;
@@ -450,11 +450,23 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+.side-toggle-mobile {
+  display: none;
+}
 
 .side-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 8px 10px 18px;
   display: flex;
   flex-direction: column;
   gap: 1px;
+}
+.workbench.side-collapsed .side-list {
+  display: none;
 }
 .side-item {
   width: 100%;
@@ -513,7 +525,8 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 
 .grid-bar {
   flex: none;
-  padding: 8px 18px;
+  height: 42px;
+  padding: 0 18px;
   border-bottom: 1px solid var(--line);
   background: var(--view);
   display: flex;
@@ -558,7 +571,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   color: var(--fg);
 }
 
-/* Single-row horizontal category strip shown when left sidebar collapses (<= 1040px) */
+/* Single-row horizontal category strip shown on narrow screens (<= 1040px) */
 .compact-cats {
   display: none;
   flex: none;
@@ -604,13 +617,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   font-variant-numeric: tabular-nums;
 }
 .cat-pill.on em { color: var(--onb); }
-.cat-sep {
-  flex: none;
-  width: 1px;
-  height: 14px;
-  margin: 0 3px;
-  background: var(--line);
-}
 
 .catalog-pane {
   flex: 1;
@@ -621,21 +627,21 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   padding: 14px 18px 48px;
 }
 
-/* ---------- icon grid ---------- */
+/* ---------- icon grid (compact layout) ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   gap: 8px;
 }
 .card {
-  padding: 8px;
+  padding: 7px;
   border: 0;
-  border-radius: 9px;
+  border-radius: 8px;
   background: var(--btn);
   box-shadow: inset 0 0 0 1px var(--btnb);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
   text-align: left;
   cursor: pointer;
 }
@@ -650,7 +656,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   position: relative;
   width: 100%;
   padding-top: 100%;
-  border-radius: 6px;
+  border-radius: 5px;
   background: var(--well);
   box-shadow: inset 0 0 0 1px var(--well-line);
   overflow: hidden;
@@ -673,8 +679,8 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   top: 4px;
   right: 4px;
   z-index: 2;
-  height: 16px;
-  padding: 0 4px;
+  height: 15px;
+  padding: 0 3.5px;
   border-radius: 4px;
   background: var(--btn);
   box-shadow: inset 0 0 0 1px var(--btnb), var(--sh);
@@ -699,16 +705,16 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   min-width: 0;
 }
 .card-name {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 500;
-  line-height: 1.28;
+  line-height: 1.25;
   color: var(--fg);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 .card-match {
-  margin-top: 3px;
+  margin-top: 2px;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -719,8 +725,8 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   align-items: center;
   max-width: 100%;
   min-width: 0;
-  height: 16px;
-  padding: 0 4.5px;
+  height: 15px;
+  padding: 0 4px;
   border-radius: 4px;
   font: 500 9.5px/1 var(--font-mono);
   white-space: nowrap;
@@ -823,15 +829,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   font-size: 11.5px;
   color: var(--t3);
   font-variant-numeric: tabular-nums;
-}
-.inline-footer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 4px 12px;
-  font-size: 11px;
-  color: var(--t3);
 }
 
 /* Floating Back-to-Top button inside center pane */
@@ -1349,23 +1346,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   color: var(--t3);
 }
 
-.link-btn {
-  padding: 0;
-  border: 0;
-  border-radius: 2px;
-  background: none;
-  color: inherit;
-  font-size: inherit;
-  text-decoration: underline;
-  text-decoration-color: var(--line);
-  text-underline-offset: 3px;
-}
-.link-btn:hover {
-  background: none;
-  color: var(--fg);
-  text-decoration-color: var(--fg);
-}
-
 /* Toast pill (ocrp #mUndo style) */
 .toast {
   position: fixed;
@@ -1390,6 +1370,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 @media (max-width: 1040px) {
   .workbench, .workbench.side-collapsed { grid-template-columns: minmax(0, 1fr) 340px; }
   .sidebar { display: none; }
+  .side-toggle-mobile { display: inline-flex; }
   .compact-cats { display: flex; }
   .workbench.side-collapsed .compact-cats { display: none; }
   .stage-main { width: 182px; height: 182px; }
@@ -1425,7 +1406,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   .seg.seg-icon button { width: 26px; padding: 0; }
   .seg-single { margin-left: auto; }
   .seg-single .gh-link { width: 26px; }
-  .grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); }
   .back-top { right: 14px; bottom: 14px; }
 }
 </style>
@@ -1490,18 +1471,21 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
     </div>
   </header>
 
-  <main id="workbench" class="workbench">
-    <aside id="sidebar" class="sidebar" aria-label="Filters">
-      <div class="side-sec">
+  <main id="workbench" class="workbench side-collapsed">
+    <aside id="sidebar" class="sidebar" aria-label="Categories">
+      <div class="side-bar">
         <div class="side-head"><span>Categories</span><em id="catCount"></em></div>
-        <nav id="catList" class="side-list" aria-label="Categories"></nav>
+        <button id="btnToggleSidebar" type="button" class="side-toggle collapsed" title="Show categories (B)" aria-label="Toggle categories" aria-expanded="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.7" width="11.6" height="10.6" rx="1.8"/><path d="M6.2 2.7v10.6"/></svg>
+        </button>
       </div>
+      <nav id="catList" class="side-list" aria-label="Categories"></nav>
     </aside>
 
     <div id="catalogWrap" class="catalog-wrap">
       <div class="grid-bar">
         <div class="grid-status">
-          <button id="btnToggleSidebar" type="button" class="side-toggle" title="Toggle categories sidebar (B)" aria-label="Toggle categories sidebar" aria-expanded="true">
+          <button id="btnToggleCatsMobile" type="button" class="side-toggle side-toggle-mobile collapsed" title="Show categories (B)" aria-label="Toggle categories" aria-expanded="false">
             <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.7" width="11.6" height="10.6" rx="1.8"/><path d="M6.2 2.7v10.6"/></svg>
           </button>
           <span id="gridTitle" class="grid-title">All elements</span>
@@ -1518,11 +1502,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
           <div class="pager-wrap">
             <nav id="pagerNav" class="pager" aria-label="Pagination" hidden></nav>
             <div id="pageStatus" class="page-status"></div>
-          </div>
-          <div class="inline-footer">
-            <span>svgcase · Scientific assets for <a href="https://www.svguest.online/" target="_blank" rel="noopener">svguest</a></span>
-            <span>Free for non-commercial academic figures (<button id="btnCopyCredit" type="button" class="link-btn" title="Copy required attribution line for external tools">Copy credit</button>)</span>
-            <span><a href="./LICENSE.md" target="_blank" rel="noopener">Asset License</a> · © 2026 Jieqiang He</span>
           </div>
         </footer>
       </div>
@@ -1628,7 +1607,6 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 
 // ---------- endpoints (static repo root or hosted API e.g. case.svguest.online) ----------
 const API_BASE = (window.SVGCASE_BASE || '.').replace(/\/+$/, '');
-const CREDIT_LINE = 'Icons via svgcase (https://www.svguest.online)';
 const ACRONYMS = new Set(['dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trna', 'ncrna']);
 const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon', 'text']);
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
@@ -1668,10 +1646,6 @@ const $ = id => document.getElementById(id);
 const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SD = matchMedia('(prefers-color-scheme: dark)');
 
-function savedSidebarCollapsed() {
-  try { return localStorage.scSidebarCollapsed === '1'; } catch (_) { return false; }
-}
-
 const state = {
   manifest: [],
   byId: new Map(),
@@ -1688,7 +1662,7 @@ const state = {
   edition: 'gray',         // 'gray' | 'color'
   category: 'all',
   query: '',
-  sidebarCollapsed: savedSidebarCollapsed(),
+  sidebarCollapsed: true,
   page: 1,
   filtered: [],
   selectedId: null,
@@ -2810,7 +2784,9 @@ function updateGridHeader() {
   $('gridTitle').textContent = title;
   $('gridCount').textContent = hasFilter ? `${matched} / ${total}` : String(total);
   $('btnClearFilters').hidden = !hasFilter;
-  $('btnToggleSidebar').classList.toggle('has-cat', state.sidebarCollapsed && state.category !== 'all');
+  const showDot = state.sidebarCollapsed && state.category !== 'all';
+  $('btnToggleSidebar').classList.toggle('has-cat', showDot);
+  $('btnToggleCatsMobile').classList.toggle('has-cat', showDot);
 }
 
 function totalPages() {
@@ -2834,9 +2810,11 @@ function buildPageNumbers(current, total) {
 function renderPager() {
   const total = state.filtered.length;
   const pages = totalPages();
+  const footer = $('gridFooter');
   const nav = $('pagerNav');
   const statusEl = $('pageStatus');
   nav.replaceChildren();
+  footer.hidden = !total;
 
   if (!total) {
     nav.hidden = true;
@@ -3488,16 +3466,23 @@ addEventListener('keydown', e => {
 function setSidebarCollapsed(collapsed) {
   state.sidebarCollapsed = Boolean(collapsed);
   $('workbench').classList.toggle('side-collapsed', state.sidebarCollapsed);
-  const btn = $('btnToggleSidebar');
-  btn.classList.toggle('collapsed', state.sidebarCollapsed);
-  btn.classList.toggle('has-cat', state.sidebarCollapsed && state.category !== 'all');
-  btn.setAttribute('aria-expanded', String(!state.sidebarCollapsed));
-  btn.title = state.sidebarCollapsed ? 'Show categories sidebar (B)' : 'Hide categories sidebar (B)';
-  try { localStorage.scSidebarCollapsed = state.sidebarCollapsed ? '1' : '0'; } catch (_) {}
+  const showDot = state.sidebarCollapsed && state.category !== 'all';
+  const tip = state.sidebarCollapsed ? 'Show categories (B)' : 'Hide categories (B)';
+  for (const btn of [$('btnToggleSidebar'), $('btnToggleCatsMobile')]) {
+    btn.classList.toggle('collapsed', state.sidebarCollapsed);
+    btn.classList.toggle('has-cat', showDot);
+    btn.setAttribute('aria-expanded', String(!state.sidebarCollapsed));
+    btn.title = tip;
+  }
 }
 
 // ---------- init ----------
 async function init() {
+  try {
+    localStorage.removeItem('scSidebarCollapsed');
+    localStorage.removeItem('scDensity');
+    localStorage.removeItem('scPageSize');
+  } catch (_) {}
   applyTheme(document.documentElement.dataset.theme === 'dark', false);
   setSidebarCollapsed(state.sidebarCollapsed);
   positionThumb($('editionSeg'), false);
@@ -3516,13 +3501,13 @@ async function init() {
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
   $('btnToggleSidebar').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
+  $('btnToggleCatsMobile').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
   $('btnClearFilters').onclick = resetFilters;
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
   $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
     btn.onclick = () => setTileCount(Number(btn.dataset.tiles));
   });
-  $('btnCopyCredit').onclick = () => copyText(CREDIT_LINE, 'Copied attribution line');
   $('brandReset').onclick = e => { e.preventDefault(); resetFilters(); };
   $('btnCloseDrawer').onclick = () => setDrawerOpen(false);
   $('drawerBackdrop').onclick = () => setDrawerOpen(false);
