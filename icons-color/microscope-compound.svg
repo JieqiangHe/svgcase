@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#334155 }
+    .c3 { fill:#bae6fd }
+    .c4 { fill:#475569 }
+    .c5 { fill:#e0f2fe }
+    .c6 { fill:#cbd5e1 }
+    .c7 { fill:#e2e8f0 }
+    .c8 { fill:#3b82f6 }
+  </style>
+  <g id="microscope-compound">
+    <path id="microscope-base" class="c1 ink" d="M58 198 H198 C203 198 206 202 206 207 V220 C206 225 202 228 197 228 H59 C54 228 50 225 50 220 V207 C50 202 53 198 58 198 Z" />
+    <rect id="base-trim" class="c2 ink detail" x="50" y="218" width="156" height="10" rx="3" />
+    <path id="illuminator-lens" class="c3 ink" d="M98 198 C100 186 128 186 130 198 Z" />
+    <path id="microscope-arm" class="c1 ink" d="M142 66 H172 C188 66 198 84 198 118 V198 H164 V120 C164 98 158 88 142 88 Z" />
+    <path id="condenser" class="c4 ink" d="M98 152 H130 L124 172 H104 Z" />
+    <rect id="mechanical-stage" class="c2 ink" x="68" y="142" width="98" height="10" rx="2" />
+    <rect id="stage-slide" class="c5 ink detail" x="80" y="136" width="66" height="6" rx="1" />
+    <g id="objectives">
+      <path id="objective-left" class="c6 ink" d="M94 98 L104 102 L96 124 L86 120 Z" />
+      <path id="objective-center" class="c7 ink" d="M108 100 H120 V128 H108 Z" />
+      <path id="objective-right" class="c6 ink" d="M124 102 L134 98 L142 120 L132 124 Z" />
+      <rect id="objective-band" class="c8" x="109" y="118" width="10" height="4" />
+    </g>
+    <path id="nosepiece" class="c4 ink" d="M90 88 H138 C142 96 138 102 132 102 H96 C90 102 86 96 90 88 Z" />
+    <path id="eyepiece-tube" class="c6 ink" d="M74 36 L90 26 L112 60 L96 70 Z" />
+    <path id="eyepiece-cup" class="c2 ink" d="M68 32 L88 20 L94 28 L74 40 Z" />
+    <path id="optical-head" class="c1 ink" d="M96 56 H148 C154 56 158 60 158 66 V82 C158 86 154 88 148 88 H94 C88 88 86 84 88 78 Z" />
+    <g id="focus-knobs">
+      <circle id="coarse-focus" class="c6 ink" cx="178" cy="172" r="15" />
+      <circle id="fine-focus" class="c8 ink" cx="178" cy="172" r="7" />
+    </g>
+  </g>
+</svg>

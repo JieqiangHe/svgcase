@@ -1,0 +1,83 @@
+{
+  "id": "qpcr-system",
+  "name": "Real-Time qPCR Optical System",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "rt-qpcr",
+    "real-time-pcr",
+    "quantstudio",
+    "cfx-qpcr",
+    "fluorescence-pcr"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **real-time quantitative PCR (qPCR / RT-qPCR) optical instrument**: a tall upper **fluorescence scanning head** (`optical-head`, `status-light-bar`) sits over a motorized **plate-loading bay** (`plate-bay-door`) and a wide front **touchscreen display** (`lcd-display`) plotting three staggered **sigmoidal fluorescence amplification curves** (`amp-curve-1`..`3`) crossing a horizontal **Ct threshold line** (`ct-threshold`).",
+    "parts": {
+      "optical-head": "Upper LED/photodiode fluorescence excitation and detection housing.",
+      "status-light-bar": "Illuminated front run-status light bar.",
+      "plate-bay-door": "Motorized front tray door loading 96/384-well optical plates or strips.",
+      "qpcr-chassis": "Lower thermal-block and touchscreen chassis.",
+      "lcd-display": "Wide touchscreen displaying real-time fluorescence amplification curves.",
+      "ct-threshold": "Horizontal fluorescence quantification threshold line (Ct / Cq).",
+      "amp-curve-1": "Early-Ct high-abundance target amplification curve.",
+      "amp-curve-2": "Mid-Ct reference amplification curve.",
+      "amp-curve-3": "Late-Ct low-abundance target amplification curve."
+    },
+    "scope": "Optical real-time qPCR instrument contrasting end-point `thermal-cycler`. Pairs with `microplate-96well` and `pcr-tube-strip`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-qpcr-multichannel",
+      "name": "Nat. Protocols Multi-Channel qPCR Fluorescence Palette",
+      "rationale": "Clean white/slate optical instrument (#f8fafc / #e2e8f0), cyan status bar (#06b6d4), dark bezel (#1e293b), and three classic qPCR fluorophore curves: SYBR green (#16a34a), FAM blue (#2563eb), and ROX coral (#dc2626).",
+      "fills": {
+        "qpcr-chassis": "#f8fafc",
+        "optical-head": "#e2e8f0",
+        "status-light-bar": "#06b6d4",
+        "plate-bay-door": "#f1f5f9",
+        "bay-slot": "#94a3b8",
+        "screen-bezel": "#1e293b",
+        "lcd-display": "#f8fafc",
+        "plot-axes": "#64748b",
+        "ct-threshold": "#94a3b8",
+        "amp-curve-1": "#16a34a",
+        "amp-curve-2": "#2563eb",
+        "amp-curve-3": "#dc2626",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "dark-mode-fluorescence-screen",
+      "name": "Dark-Screen Fluorescence Monitor Palette",
+      "rationale": "Dark navy optical monitor (#0f172a) highlighting luminous emerald, sky, and amber amplification curves.",
+      "fills": {
+        "qpcr-chassis": "#f8fafc",
+        "optical-head": "#e2e8f0",
+        "status-light-bar": "#3b82f6",
+        "plate-bay-door": "#f1f5f9",
+        "bay-slot": "#94a3b8",
+        "screen-bezel": "#334155",
+        "lcd-display": "#0f172a",
+        "plot-axes": "#64748b",
+        "ct-threshold": "#94a3b8",
+        "amp-curve-1": "#4ade80",
+        "amp-curve-2": "#38bdf8",
+        "amp-curve-3": "#fbbf24",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "thermal-cycler",
+      "microplate-96well",
+      "pcr-tube-strip",
+      "multichannel-pipette"
+    ]
+  }
+}

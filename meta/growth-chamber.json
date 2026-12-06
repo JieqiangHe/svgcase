@@ -1,0 +1,131 @@
+{
+  "id": "growth-chamber",
+  "name": "Plant Growth Chamber (LED Climate Incubator)",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "abiotic-stress"
+  ],
+  "aliases": [
+    "climate-chamber",
+    "plant-incubator",
+    "conviron",
+    "percival-chamber",
+    "photoperiod-chamber"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a reach-in **controlled-environment plant growth chamber**: an upper **controller header** (`controller-header`, `climate-lcd`, editable `22°C · 16h` photoperiod readout) crowns an insulated **cabinet** (`chamber-body`) with a large glass **observation window** (`chamber-window`) revealing two illuminated **LED light bars** (`led-bar-top`, `led-bar-mid`) and wire **shelves** (`shelf-top`, `shelf-bottom`) cultivating six potted experimental seedlings (`shelf-plants-top`, `shelf-plants-bottom`).",
+    "parts": {
+      "chamber-body": "Insulated reach-in climate chamber cabinet.",
+      "controller-header": "Upper temperature, humidity, and photoperiod control fascia.",
+      "climate-lcd": "Digital climate display showing editable `22°C · 16h` setpoint.",
+      "chamber-window": "Glass observation door showing the illuminated plant growth shelves.",
+      "led-bar-top": "Upper shelf full-spectrum LED grow-light bar.",
+      "led-bar-mid": "Lower shelf full-spectrum LED grow-light bar.",
+      "shelf-plants-top": "Three potted seedlings growing on the upper shelf.",
+      "shelf-plants-bottom": "Three potted seedlings growing on the lower shelf."
+    },
+    "scope": "Controlled-environment plant growth chamber for photoperiod, chilling (`4°C`), heat, or drought assays. Pairs with `pot-nursery`, `seedling-tray-plug`, and `culture-jar-plant`."
+  },
+  "palettes": [
+    {
+      "id": "daylight-led-growth-chamber",
+      "name": "Warm-Daylight LED Growth Chamber Palette",
+      "rationale": "Clean white-enamel chamber (#f8fafc), cool slate header (#e2e8f0), warm glowing daylight LED bars (#fef08a), soft bright interior (#fffef5), terracotta pots (#c27855), and vibrant emerald seedlings (#4c9452).",
+      "fills": {
+        "chamber-body": "#f8fafc",
+        "controller-header": "#e2e8f0",
+        "climate-lcd": "#e0f2fe",
+        "ctrl-led-1": "#22c55e",
+        "ctrl-led-2": "#ffffff",
+        "ctrl-led-3": "#ffffff",
+        "chamber-window": "#fffef5",
+        "led-bar-top": "#fef08a",
+        "led-bar-mid": "#fef08a",
+        "shelf-top": "#94a3b8",
+        "shelf-bottom": "#94a3b8",
+        "door-handle": "#64748b",
+        "foot-left": "#475569",
+        "foot-right": "#475569",
+        "plant-t1-pot": "#c27855",
+        "plant-t1-leaf-l": "#4c9452",
+        "plant-t1-leaf-r": "#4c9452",
+        "plant-t1-shoot": "#7bc474",
+        "plant-t2-pot": "#c27855",
+        "plant-t2-leaf-l": "#4c9452",
+        "plant-t2-leaf-r": "#4c9452",
+        "plant-t2-shoot": "#7bc474",
+        "plant-t3-pot": "#c27855",
+        "plant-t3-leaf-l": "#4c9452",
+        "plant-t3-leaf-r": "#4c9452",
+        "plant-t3-shoot": "#7bc474",
+        "plant-b1-pot": "#c27855",
+        "plant-b1-leaf-l": "#4c9452",
+        "plant-b1-leaf-r": "#4c9452",
+        "plant-b1-shoot": "#7bc474",
+        "plant-b2-pot": "#c27855",
+        "plant-b2-leaf-l": "#4c9452",
+        "plant-b2-leaf-r": "#4c9452",
+        "plant-b2-shoot": "#7bc474",
+        "plant-b3-pot": "#c27855",
+        "plant-b3-leaf-l": "#4c9452",
+        "plant-b3-leaf-r": "#4c9452",
+        "plant-b3-shoot": "#7bc474"
+      }
+    },
+    {
+      "id": "red-blue-horticulture-led",
+      "name": "Red/Blue Horticultural LED Spectrum Chamber Palette",
+      "rationale": "Soft magenta-violet red/blue PAR horticultural LED glow (#f5d0fe / #fdf4ff) for vertical-farm or photomorphogenesis studies.",
+      "fills": {
+        "chamber-body": "#f8fafc",
+        "controller-header": "#e2e8f0",
+        "climate-lcd": "#e0f2fe",
+        "ctrl-led-1": "#a855f7",
+        "ctrl-led-2": "#ffffff",
+        "ctrl-led-3": "#ffffff",
+        "chamber-window": "#fdf4ff",
+        "led-bar-top": "#f0abfc",
+        "led-bar-mid": "#f0abfc",
+        "shelf-top": "#94a3b8",
+        "shelf-bottom": "#94a3b8",
+        "door-handle": "#64748b",
+        "foot-left": "#475569",
+        "foot-right": "#475569",
+        "plant-t1-pot": "#c27855",
+        "plant-t1-leaf-l": "#4c9452",
+        "plant-t1-leaf-r": "#4c9452",
+        "plant-t1-shoot": "#7bc474",
+        "plant-t2-pot": "#c27855",
+        "plant-t2-leaf-l": "#4c9452",
+        "plant-t2-leaf-r": "#4c9452",
+        "plant-t2-shoot": "#7bc474",
+        "plant-t3-pot": "#c27855",
+        "plant-t3-leaf-l": "#4c9452",
+        "plant-t3-leaf-r": "#4c9452",
+        "plant-t3-shoot": "#7bc474",
+        "plant-b1-pot": "#c27855",
+        "plant-b1-leaf-l": "#4c9452",
+        "plant-b1-leaf-r": "#4c9452",
+        "plant-b1-shoot": "#7bc474",
+        "plant-b2-pot": "#c27855",
+        "plant-b2-leaf-l": "#4c9452",
+        "plant-b2-leaf-r": "#4c9452",
+        "plant-b2-shoot": "#7bc474",
+        "plant-b3-pot": "#c27855",
+        "plant-b3-leaf-l": "#4c9452",
+        "plant-b3-leaf-r": "#4c9452",
+        "plant-b3-shoot": "#7bc474"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pot-nursery",
+      "seedling-tray-plug",
+      "culture-jar-plant",
+      "plant-control-healthy",
+      "plant-chilling-injured"
+    ]
+  }
+}

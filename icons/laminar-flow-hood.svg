@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="laminar-flow-hood">
+    <rect id="stand-leg-left" class="fill-deep ink" x="40" y="176" width="14" height="54" rx="2" />
+    <rect id="stand-leg-right" class="fill-deep ink" x="202" y="176" width="14" height="54" rx="2" />
+    <rect id="stand-crossbar" class="fill-accent ink" x="54" y="204" width="148" height="10" />
+    <path id="hood-chassis" class="fill ink" d="M36 26 H220 C225 26 228 30 228 35 V176 H28 V35 C28 30 31 26 36 26 Z" />
+    <path id="hepa-header" class="fill-accent ink" d="M36 26 H220 C225 26 228 30 228 35 V66 H28 V35 C28 30 31 26 36 26 Z" />
+    <rect id="airflow-lcd" class="fill ink detail" x="44" y="38" width="60" height="18" rx="3" />
+    <g id="hepa-grille">
+      <line id="hepa-slot-1" class="ink detail" x1="118" y1="41" x2="174" y2="41" />
+      <line id="hepa-slot-2" class="ink detail" x1="118" y1="47" x2="174" y2="47" />
+      <line id="hepa-slot-3" class="ink detail" x1="118" y1="53" x2="174" y2="53" />
+    </g>
+    <circle id="uv-indicator" class="fill-deep ink detail" cx="194" cy="47" r="5" />
+    <circle id="fan-indicator" class="fill ink detail" cx="210" cy="47" r="5" />
+    <rect id="sterile-chamber" class="fill ink" x="40" y="66" width="176" height="98" />
+    <rect id="glass-sash" class="fill-accent ink" x="40" y="66" width="176" height="60" />
+    <rect id="sash-handle" class="fill-deep ink detail" x="100" y="122" width="56" height="7" rx="3" />
+    <g id="laminar-airflow">
+      <path id="air-1" class="ink detail" fill="none" d="M84 78 V112 M79 106 L84 113 L89 106" />
+      <path id="air-2" class="ink detail" fill="none" d="M128 78 V112 M123 106 L128 113 L133 106" />
+      <path id="air-3" class="ink detail" fill="none" d="M172 78 V112 M167 106 L172 113 L177 106" />
+    </g>
+    <rect id="work-deck" class="fill-accent ink" x="28" y="160" width="200" height="16" rx="2" />
+  </g>
+</svg>

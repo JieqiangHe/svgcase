@@ -1,0 +1,96 @@
+{
+  "id": "bead-mill-homogenizer",
+  "name": "Bead-Mill Tissue Homogenizer (TissueLyser)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "tissuelyser",
+    "bead-beater",
+    "tissue-grinder-mill",
+    "homogenizer",
+    "mixer-mill"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a high-throughput **dual-arm bead-mill tissue homogenizer** (TissueLyser / mixer mill) used to rapidly pulverize frozen plant leaves, roots, and seeds with steel beads inside 2 mL microtubes: a central **oscillating motor tower** (`motor-tower`, `lcd-hz`, `hz-label`) mounted on an anti-vibration **plinth** (`base-plinth`) drives symmetric left and right **adapter clamping blocks** (`adapter-left`, `adapter-right`) locked by outer handwheels (`clamp-wheel-l`, `clamp-wheel-r`).",
+    "parts": {
+      "motor-tower": "Central high-frequency linear oscillating drive tower.",
+      "lcd-hz": "Digital oscillation-frequency readout showing editable `30 Hz`.",
+      "adapter-left": "Left 2 mL microtube cryo-adapter rack with locking wheel.",
+      "adapter-right": "Right 2 mL microtube cryo-adapter rack with locking wheel.",
+      "base-plinth": "Weighted anti-vibration benchtop base."
+    },
+    "scope": "Automated high-throughput tissue grinding instrument contrasting manual `mortar-pestle`. Pairs with `liquid-nitrogen-dewar`, `microcentrifuge-tube`, and `spin-column`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-tissuelyser-blue",
+      "name": "Nat. Protocols Slate & Cobalt TissueLyser Palette",
+      "rationale": "Clean white tower (#f8fafc), cobalt crown trim (#3b82f6), anodized blue-slate cryo-adapter blocks (#93c5fd / #cbd5e1), dark locking handwheels (#475569), icy-aqua LCD (#e0f2fe), and emerald Run key (#22c55e).",
+      "fills": {
+        "motor-tower": "#f8fafc",
+        "tower-top-trim": "#3b82f6",
+        "lcd-hz": "#e0f2fe",
+        "btn-run": "#22c55e",
+        "btn-stop": "#ef4444",
+        "tower-vents": "#94a3b8",
+        "drive-arm-left": "#64748b",
+        "drive-arm-right": "#64748b",
+        "adapter-l-block": "#93c5fd",
+        "adapter-r-block": "#93c5fd",
+        "tube-l-cap-1": "#ffffff",
+        "tube-l-cap-2": "#ffffff",
+        "tube-r-cap-1": "#ffffff",
+        "tube-r-cap-2": "#ffffff",
+        "clamp-wheel-l": "#475569",
+        "clamp-wheel-r": "#475569",
+        "adapter-l-seam": "#3b82f6",
+        "adapter-r-seam": "#3b82f6",
+        "shake-arc-left": "#64748b",
+        "shake-arc-right": "#64748b",
+        "base-plinth": "#e2e8f0",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "stainless-cryo-mill",
+      "name": "Brushed Steel & Titanium Cryo-Mill Palette",
+      "rationale": "Industrial steel cryo-grinding blocks (#cbd5e1) with slate tower trim (#475569).",
+      "fills": {
+        "motor-tower": "#f8fafc",
+        "tower-top-trim": "#475569",
+        "lcd-hz": "#dcfce7",
+        "btn-run": "#10b981",
+        "btn-stop": "#f87171",
+        "tower-vents": "#94a3b8",
+        "drive-arm-left": "#64748b",
+        "drive-arm-right": "#64748b",
+        "adapter-l-block": "#cbd5e1",
+        "adapter-r-block": "#cbd5e1",
+        "tube-l-cap-1": "#ffffff",
+        "tube-l-cap-2": "#ffffff",
+        "tube-r-cap-1": "#ffffff",
+        "tube-r-cap-2": "#ffffff",
+        "clamp-wheel-l": "#334155",
+        "clamp-wheel-r": "#334155",
+        "adapter-l-seam": "#64748b",
+        "adapter-r-seam": "#64748b",
+        "shake-arc-left": "#64748b",
+        "shake-arc-right": "#64748b",
+        "base-plinth": "#e2e8f0",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mortar-pestle",
+      "liquid-nitrogen-dewar",
+      "microcentrifuge-tube",
+      "spin-column"
+    ]
+  }
+}

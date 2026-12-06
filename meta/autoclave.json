@@ -1,0 +1,86 @@
+{
+  "id": "autoclave",
+  "name": "Vertical Steam Sterilizer / Autoclave",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "steam-sterilizer",
+    "sterilizer",
+    "pressure-autoclave",
+    "media-sterilization",
+    "121c-autoclave"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a top-loading **vertical laboratory steam autoclave** for sterilizing growth media, tips, and glassware at `121°C` / `15 psi`: a heavy **pressure lid** (`pressure-lid`) with a top **locking handwheel** (`lock-wheel`) and analog **steam pressure gauge** (`pressure-gauge`) seals an insulated **sterilizer cabinet** (`autoclave-body`) featuring a digital `121°C` **control panel** (`control-panel`, `temp-lcd`, `temp-label`) and lower exhaust louver panel (`lower-panel`).",
+    "parts": {
+      "lock-wheel": "Top mechanical pressure-lid locking bar.",
+      "pressure-gauge": "Analog steam pressure dial gauge (`psi` / `MPa`).",
+      "pressure-lid": "Heavy stainless steel hinged pressure-vessel cover.",
+      "autoclave-body": "Insulated vertical cylindrical/cabinet steam chamber housing.",
+      "control-panel": "Recessed sterilization cycle controller showing editable `121°C`.",
+      "lower-panel": "Lower steam-exhaust and maintenance panel."
+    },
+    "scope": "Laboratory media and consumable steam sterilizer. Pairs directly with `reagent-bottle`, `flask-erlenmeyer`, `culture-jar-plant`, and `laminar-flow-hood`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-autoclave-steel",
+      "name": "Nat. Protocols Stainless & Amber-Heat Autoclave Palette",
+      "rationale": "Enamel-white housing (#f8fafc), brushed stainless lid (#cbd5e1), heat-alert amber-orange seal and dial needle (#f59e0b / #dc2626), warm backlit `121°C` screen (#fef3c7), and emerald Start button (#22c55e).",
+      "fills": {
+        "autoclave-body": "#f8fafc",
+        "pressure-lid": "#cbd5e1",
+        "lid-seal-band": "#f59e0b",
+        "lock-stem": "#64748b",
+        "lock-wheel": "#475569",
+        "gauge-stem": "#64748b",
+        "gauge-dial": "#ffffff",
+        "gauge-arc": "#94a3b8",
+        "gauge-needle": "#dc2626",
+        "control-panel": "#e2e8f0",
+        "temp-lcd": "#fef3c7",
+        "btn-cycle-start": "#22c55e",
+        "btn-cycle-vent": "#ffffff",
+        "lower-panel": "#eef2f6",
+        "drain-vents": "#94a3b8",
+        "caster-left": "#334155",
+        "caster-right": "#334155"
+      }
+    },
+    {
+      "id": "clinical-blue-autoclave",
+      "name": "Clinical Slate & Cobalt Sterilizer Palette",
+      "rationale": "Cool cobalt accent seal (#3b82f6) and icy-blue LCD (#e0f2fe) matching benchtop molecular instruments.",
+      "fills": {
+        "autoclave-body": "#f8fafc",
+        "pressure-lid": "#cbd5e1",
+        "lid-seal-band": "#3b82f6",
+        "lock-stem": "#64748b",
+        "lock-wheel": "#475569",
+        "gauge-stem": "#64748b",
+        "gauge-dial": "#ffffff",
+        "gauge-arc": "#94a3b8",
+        "gauge-needle": "#dc2626",
+        "control-panel": "#e2e8f0",
+        "temp-lcd": "#e0f2fe",
+        "btn-cycle-start": "#3b82f6",
+        "btn-cycle-vent": "#ffffff",
+        "lower-panel": "#eef2f6",
+        "drain-vents": "#94a3b8",
+        "caster-left": "#334155",
+        "caster-right": "#334155"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "reagent-bottle",
+      "flask-erlenmeyer",
+      "culture-jar-plant",
+      "pipette-tip-box",
+      "laminar-flow-hood"
+    ]
+  }
+}

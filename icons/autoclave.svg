@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="autoclave">
+    <rect id="caster-left" class="fill-deep ink" x="62" y="218" width="20" height="12" rx="4" />
+    <rect id="caster-right" class="fill-deep ink" x="174" y="218" width="20" height="12" rx="4" />
+    <rect id="autoclave-body" class="fill ink" x="50" y="76" width="156" height="142" rx="8" />
+    <path id="pressure-lid" class="fill-accent ink" d="M62 52 H194 C202 52 206 58 206 66 V78 H50 V66 C50 58 54 52 62 52 Z" />
+    <rect id="lid-seal-band" class="fill-deep ink" x="46" y="72" width="164" height="10" rx="3" />
+    <rect id="lock-stem" class="fill-deep ink" x="122" y="34" width="12" height="18" />
+    <rect id="lock-wheel" class="fill-deep ink" x="92" y="26" width="72" height="10" rx="5" />
+    <g id="pressure-gauge">
+      <rect id="gauge-stem" class="fill-deep ink" x="182" y="48" width="8" height="8" />
+      <circle id="gauge-dial" class="fill ink" cx="186" cy="38" r="13" />
+      <path id="gauge-arc" class="ink detail" fill="none" d="M178 42 A9 9 0 1 1 194 42" />
+      <line id="gauge-needle" class="ink" x1="186" y1="38" x2="192" y2="32" />
+    </g>
+    <rect id="control-panel" class="fill-accent ink detail" x="64" y="96" width="128" height="58" rx="6" />
+    <rect id="temp-lcd" class="fill ink" x="74" y="106" width="76" height="36" rx="4" />
+    <text id="temp-label" class="solid" x="112" y="130" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">121°C</text>
+    <g id="cycle-buttons">
+      <circle id="btn-cycle-start" class="fill-deep ink detail" cx="171" cy="116" r="7" />
+      <circle id="btn-cycle-vent" class="fill ink detail" cx="171" cy="136" r="7" />
+    </g>
+    <rect id="lower-panel" class="fill-accent ink detail" x="64" y="168" width="128" height="36" rx="4" />
+    <g id="drain-vents">
+      <line id="dvent-1" class="ink detail" x1="78" y1="180" x2="178" y2="180" />
+      <line id="dvent-2" class="ink detail" x1="78" y1="192" x2="178" y2="192" />
+    </g>
+  </g>
+</svg>

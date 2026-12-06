@@ -1,0 +1,91 @@
+{
+  "id": "photosynthesis-meter",
+  "name": "Portable Photosynthesis System (LI-6800 Style)",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "abiotic-stress"
+  ],
+  "aliases": [
+    "li-6800",
+    "li-6400",
+    "gas-exchange-system",
+    "irga",
+    "fluorometer",
+    "photosynthesis-analyzer"
+  ],
+  "description": {
+    "biology": "Pure 2D schematic of a **portable open-path infrared gas-exchange photosynthesis system** (LI-6800 / LI-6400 style) used in crop physiology and abiotic-stress research to quantify net CO2 assimilation (`Pn`), stomatal conductance (`gs`), transpiration, and chlorophyll fluorescence (`Fv/Fm`): a rugged field **console** (`console-body`, `console-lcd`, plotting a light-response / `A-Ci` saturation curve `aci-curve`) connects via an **umbilical gas/sensor cable** (`umbilical-cable`) to a handheld **IRGA leaf-chamber head** (`leaf-chamber-head`, `led-light-head`, `irga-lower-jaw`) clamping a living **leaf** (`clamped-leaf`).",
+    "parts": {
+      "console-body": "Rugged portable field gas-exchange console with top carrying handle.",
+      "console-lcd": "Graphic field screen plotting a photosynthetic `A-Ci` or light-response curve.",
+      "console-keypad": "Field navigation keys and measurement log button.",
+      "umbilical-cable": "Gas-line and electronic sensor umbilical linking console to sensor head.",
+      "led-light-head": "Upper programmable red/blue LED light-source and fluorometer head.",
+      "irga-lower-jaw": "Lower infrared gas analyzer cuvette jaw and ergonomic grip.",
+      "clamped-leaf": "Intact living botanical leaf sealed inside the gas-exchange leaf chamber."
+    },
+    "scope": "Field and greenhouse plant-physiology gas-exchange instrument. Pairs directly with `plant-control-healthy`, `plant-drought-wilted`, `stomata-open`, and `chloroplast`."
+  },
+  "palettes": [
+    {
+      "id": "licor-field-emerald",
+      "name": "Field-Console Slate & Living Emerald Leaf Palette",
+      "rationale": "Rugged slate-white console and sensor head (#f8fafc / #cbd5e1), dark grip and bezel (#334155 / #475569), luminous green photosynthesis curve (#16a34a) on pale screen (#f0fdf4), warm LED cuvette glow (#fde68a), and vivid emerald clamped leaf (#4c9452).",
+      "fills": {
+        "umbilical-cable": "#475569",
+        "console-handle": "#475569",
+        "console-body": "#f8fafc",
+        "console-bezel": "#334155",
+        "console-lcd": "#f0fdf4",
+        "aci-axes": "#64748b",
+        "aci-curve": "#16a34a",
+        "ckey-1": "#cbd5e1",
+        "ckey-2": "#cbd5e1",
+        "ckey-3": "#cbd5e1",
+        "ckey-log": "#22c55e",
+        "irga-grip": "#475569",
+        "irga-lower-jaw": "#cbd5e1",
+        "clamped-leaf": "#4c9452",
+        "clamped-leaf-midrib": "#27572c",
+        "led-light-head": "#f8fafc",
+        "cuvette-window": "#fde68a",
+        "head-fin": "#3b82f6"
+      }
+    },
+    {
+      "id": "cobalt-field-analyzer",
+      "name": "Cobalt-Trim Field Gas Analyzer Palette",
+      "rationale": "Cobalt-accented console trim (#3b82f6) and icy-cyan display (#e0f2fe) harmonizing with benchtop instruments.",
+      "fills": {
+        "umbilical-cable": "#475569",
+        "console-handle": "#3b82f6",
+        "console-body": "#f8fafc",
+        "console-bezel": "#334155",
+        "console-lcd": "#e0f2fe",
+        "aci-axes": "#64748b",
+        "aci-curve": "#16a34a",
+        "ckey-1": "#cbd5e1",
+        "ckey-2": "#cbd5e1",
+        "ckey-3": "#cbd5e1",
+        "ckey-log": "#3b82f6",
+        "irga-grip": "#334155",
+        "irga-lower-jaw": "#cbd5e1",
+        "clamped-leaf": "#4c9452",
+        "clamped-leaf-midrib": "#27572c",
+        "led-light-head": "#f8fafc",
+        "cuvette-window": "#bae6fd",
+        "head-fin": "#3b82f6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-control-healthy",
+      "plant-drought-wilted",
+      "stoma-kidney-open",
+      "stoma-kidney-closed",
+      "chloroplast"
+    ]
+  }
+}

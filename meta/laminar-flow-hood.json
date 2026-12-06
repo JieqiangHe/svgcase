@@ -1,0 +1,81 @@
+{
+  "id": "laminar-flow-hood",
+  "name": "Laminar Flow Clean Bench / Biosafety Cabinet",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "clean-bench",
+    "biosafety-cabinet",
+    "bsc",
+    "tissue-culture-hood",
+    "sterile-hood"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a sterile **vertical laminar-flow clean bench / biosafety cabinet** used for aseptic plant tissue culture, transformation, and microbial plating: an upper **HEPA filter plenum** (`hepa-header`, `hepa-grille`, `airflow-lcd`) drives uniform sterile **downward laminar airflow** (`laminar-airflow`) behind a clear sliding **front glass sash** (`glass-sash`, `sash-handle`) above a stainless steel **sterile work deck** (`work-deck`) supported by a steel stand (`stand-leg-left`, `stand-leg-right`, `stand-crossbar`).",
+    "parts": {
+      "hepa-header": "Upper HEPA filtration plenum and UV/fan control fascia.",
+      "glass-sash": "Sliding clear tempered-glass front viewing sash.",
+      "laminar-airflow": "Three vertical arrows denoting sterile HEPA-filtered downward laminar airflow.",
+      "sterile-chamber": "Aseptic work chamber interior.",
+      "work-deck": "Brushed stainless steel sterile bench surface.",
+      "stand-leg-left": "Left tubular steel support leg.",
+      "stand-leg-right": "Right tubular steel support leg."
+    },
+    "scope": "Aseptic workstation for plant tissue culture and sterile plating. Pairs with `culture-jar-plant`, `petri-dish-side`, `forceps-tweezers`, and `scalpel-blade`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-clean-bench",
+      "name": "Nat. Protocols Clean Bench & Sky-Sash Palette",
+      "rationale": "Clean enamel-white cabinet (#f8fafc), cool slate HEPA header and stainless work deck (#e2e8f0 / #cbd5e1), translucent icy-aqua glass sash (#e0f2fe) with blue laminar airflow vectors (#3b82f6), and violet UV-lamp indicator (#8b5cf6).",
+      "fills": {
+        "hood-chassis": "#f8fafc",
+        "hepa-header": "#e2e8f0",
+        "airflow-lcd": "#dcfce7",
+        "hepa-grille": "#64748b",
+        "uv-indicator": "#8b5cf6",
+        "fan-indicator": "#22c55e",
+        "sterile-chamber": "#ffffff",
+        "glass-sash": "#e0f2fe",
+        "sash-handle": "#64748b",
+        "laminar-airflow": "#3b82f6",
+        "work-deck": "#cbd5e1",
+        "stand-leg-left": "#475569",
+        "stand-leg-right": "#475569",
+        "stand-crossbar": "#94a3b8"
+      }
+    },
+    {
+      "id": "uv-sterilization-mode",
+      "name": "UV-C Sterilization Mode Cabinet Palette",
+      "rationale": "Soft violet germicidal UV-C glow inside the closed sterile sash (#ede9fe / #7c3aed) depicting pre-use sterilization.",
+      "fills": {
+        "hood-chassis": "#f8fafc",
+        "hepa-header": "#e2e8f0",
+        "airflow-lcd": "#f3e8ff",
+        "hepa-grille": "#64748b",
+        "uv-indicator": "#7c3aed",
+        "fan-indicator": "#cbd5e1",
+        "sterile-chamber": "#faf5ff",
+        "glass-sash": "#ede9fe",
+        "sash-handle": "#64748b",
+        "laminar-airflow": "#7c3aed",
+        "work-deck": "#cbd5e1",
+        "stand-leg-left": "#475569",
+        "stand-leg-right": "#475569",
+        "stand-crossbar": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "culture-jar-plant",
+      "petri-dish-side",
+      "forceps-tweezers",
+      "scalpel-blade",
+      "autoclave"
+    ]
+  }
+}

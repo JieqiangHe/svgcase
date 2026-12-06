@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#bae6fd }
+    .c4 { fill:#3b82f6 }
+    .c5 { fill:#dbeafe }
+    .c6 { fill:#64748b }
+    .c7 { fill:#cbd5e1 }
+    .c8 { fill:#e0f2fe }
+    .c9 { fill:#22c55e }
+    .c10 { fill:#e2e8f0 }
+    .c11 { fill:#ffffff }
+    .c12 { fill:#1e293b }
+    .c13 { fill:#f0f9ff }
+    .s1 { stroke:#334155 }
+    .s2 { stroke:#64748b }
+    .s3 { stroke:#2563eb }
+  </style>
+  <g id="lc-ms-system">
+    <rect id="foot-lc-l" class="c1 ink" x="34" y="212" width="16" height="8" rx="2" />
+    <rect id="foot-lc-r" class="c1 ink" x="86" y="212" width="16" height="8" rx="2" />
+    <rect id="foot-ms-l" class="c1 ink" x="132" y="212" width="16" height="8" rx="2" />
+    <rect id="foot-ms-r" class="c1 ink" x="206" y="212" width="16" height="8" rx="2" />
+    <path id="esi-capillary" class="ink s1" fill="none" d="M108 118 H126" />
+    <g id="uhplc-tower">
+      <path id="solvent-a-body" class="c2 ink" d="M40 50 H52 V56 C52 60 58 62 58 68 V84 H34 V68 C34 62 40 60 40 56 Z" />
+      <path id="solvent-a-liq" class="c3 ink detail" d="M35 70 H57 V83 H35 Z" />
+      <rect id="solvent-a-cap" class="c4 ink" x="39" y="42" width="14" height="8" rx="2" />
+      <path id="solvent-b-body" class="c2 ink" d="M78 50 H90 V56 C90 60 96 62 96 68 V84 H72 V68 C72 62 78 60 78 56 Z" />
+      <path id="solvent-b-liq" class="c5 ink detail" d="M73 68 H95 V83 H73 Z" />
+      <rect id="solvent-b-cap" class="c6 ink" x="77" y="42" width="14" height="8" rx="2" />
+      <rect id="solvent-tray" class="c7 ink" x="26" y="84" width="82" height="10" rx="2" />
+      <rect id="lc-pump" class="c2 ink" x="26" y="94" width="82" height="36" rx="3" />
+      <rect id="pump-lcd" class="c8 ink detail" x="34" y="104" width="44" height="16" rx="2" />
+      <circle id="pump-led" class="c9 ink detail" cx="92" cy="112" r="4" />
+      <rect id="lc-autosampler" class="c2 ink" x="26" y="130" width="82" height="42" rx="3" />
+      <rect id="vial-window" class="c10 ink detail" x="36" y="139" width="62" height="24" rx="2" />
+      <line id="vial-ticks" class="ink detail s2" x1="48" y1="145" x2="48" y2="157" />
+      <line id="vial-ticks-2" class="ink detail s2" x1="60" y1="145" x2="60" y2="157" />
+      <line id="vial-ticks-3" class="ink detail s2" x1="72" y1="145" x2="72" y2="157" />
+      <line id="vial-ticks-4" class="ink detail s2" x1="84" y1="145" x2="84" y2="157" />
+      <rect id="lc-oven" class="c10 ink" x="26" y="172" width="82" height="40" rx="3" />
+      <rect id="column-bar" class="c11 ink detail" x="36" y="186" width="62" height="12" rx="3" />
+    </g>
+    <g id="ms-analyzer">
+      <rect id="ms-chassis" class="c2 ink" x="124" y="66" width="106" height="146" rx="8" />
+      <rect id="ms-top-trim" class="c4 ink" x="124" y="66" width="106" height="14" rx="5" />
+      <rect id="ms-bezel" class="c12 ink" x="134" y="90" width="86" height="62" rx="5" />
+      <rect id="ms-screen" class="c13 ink detail" x="139" y="95" width="76" height="52" rx="2" />
+      <path id="ms-axes" class="ink detail s2" fill="none" d="M146 102 V140 H209" />
+      <path id="ms-peaks" class="ink s3" fill="none" d="M154 140 V128 M164 140 V116 M174 140 V132 M182 140 V104 M192 140 V120 M202 140 V131" />
+      <rect id="esi-source-bay" class="c10 ink detail" x="134" y="162" width="86" height="38" rx="4" />
+      <circle id="esi-port" class="c11 ink" cx="156" cy="181" r="10" />
+      <circle id="esi-core" class="c4" cx="156" cy="181" r="4" />
+      <text id="mz-label" class="solid" x="195" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">m/z</text>
+    </g>
+  </g>
+</svg>

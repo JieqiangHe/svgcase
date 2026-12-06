@@ -1,0 +1,80 @@
+{
+  "id": "sequencer-nanopore",
+  "name": "Pocket Nanopore Sequencer (MinION Style)",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "bioinformatics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "minion",
+    "oxford-nanopore",
+    "ont-sequencer",
+    "long-read-sequencer",
+    "nanopore-flowcell"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down architectural schematic of a portable **USB long-read nanopore sequencer** (Oxford Nanopore MinION style) used for T2T plant genome assembly, direct RNA sequencing, and native methylation calling: a compact matte **pocket chassis** (`minion-chassis`, `usb-plug`) docks a removable **flow-cell cartridge** (`flowcell-cartridge`) containing the upper **priming and SpotON sample ports** (`priming-port`, `spoton-port`), central microfluidic **nanopore sensor array chip** (`sensor-array-frame`, `nanopore-sensors`), and lower **waste channel** (`waste-channel`).",
+    "parts": {
+      "minion-chassis": "Compact portable USB nanopore sequencer body with lateral cooling fins.",
+      "flowcell-cartridge": "Removable single-use nanopore sequencing flow cell.",
+      "priming-port": "Buffer priming port for flow-cell conditioning.",
+      "spoton-port": "Dropwise DNA/RNA library loading inlet.",
+      "sensor-array-frame": "ASIC microchip frame housing the nanopore sensor membrane.",
+      "nanopore-sensors": "4 x 4 schematic array of biological nanopore sensing channels.",
+      "waste-channel": "Lower fluidic waste reservoir.",
+      "usb-plug": "High-speed USB-C data and power connector."
+    },
+    "scope": "Portable long-read nanopore sequencer contrasting benchtop short-read `sequencer-ngs`. Pairs with `dna-b-helix`, `mrna`, and `spin-column`."
+  },
+  "palettes": [
+    {
+      "id": "ont-charcoal-gold-chip",
+      "name": "Charcoal Chassis & Gold Nanopore ASIC Palette",
+      "rationale": "Signature matte charcoal housing (#334155), crisp white flow-cell deck (#f8fafc), cyan-teal SpotON loading port (#06b6d4), and gleaming amber-gold silicon nanopore sensor array (#f59e0b / #fef3c7).",
+      "fills": {
+        "minion-chassis": "#334155",
+        "chassis-fins": "#94a3b8",
+        "flowcell-cartridge": "#f8fafc",
+        "priming-bay": "#e2e8f0",
+        "priming-port": "#ffffff",
+        "spoton-port": "#06b6d4",
+        "inlet-channel": "#64748b",
+        "sensor-array-frame": "#fef3c7",
+        "nanopore-sensors": "#f59e0b",
+        "waste-channel": "#bae6fd",
+        "usb-plug": "#475569",
+        "usb-cable": "#334155"
+      }
+    },
+    {
+      "id": "slate-cyan-nanopore",
+      "name": "Nat. Protocols Slate & Cyan Microfluidic Palette",
+      "rationale": "Cool slate chassis (#475569) with cobalt-cyan nanopore sensor array (#3b82f6 / #dbeafe).",
+      "fills": {
+        "minion-chassis": "#475569",
+        "chassis-fins": "#94a3b8",
+        "flowcell-cartridge": "#f8fafc",
+        "priming-bay": "#e2e8f0",
+        "priming-port": "#ffffff",
+        "spoton-port": "#3b82f6",
+        "inlet-channel": "#64748b",
+        "sensor-array-frame": "#dbeafe",
+        "nanopore-sensors": "#3b82f6",
+        "waste-channel": "#cbd5e1",
+        "usb-plug": "#334155",
+        "usb-cable": "#334155"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-ngs",
+      "spin-column",
+      "dna-b-helix",
+      "mrna",
+      "micropipette"
+    ]
+  }
+}

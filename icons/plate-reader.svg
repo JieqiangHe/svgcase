@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="plate-reader">
+    <rect id="foot-left" class="fill-deep ink" x="44" y="210" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="fill-deep ink" x="184" y="210" width="24" height="10" rx="3" />
+    <path id="reader-chassis" class="fill ink" d="M40 52 H206 C213 52 218 57 218 64 V202 C218 207 214 210 209 210 H37 C32 210 28 207 28 202 V64 C28 57 33 52 40 52 Z" />
+    <rect id="optical-fascia" class="fill-accent ink" x="28" y="52" width="190" height="22" rx="6" />
+    <circle id="status-led" class="fill-deep ink detail" cx="46" cy="63" r="4" />
+    <rect id="screen-bezel" class="fill-deep ink" x="42" y="86" width="96" height="62" rx="5" />
+    <rect id="lcd-spectrum" class="fill ink detail" x="47" y="91" width="86" height="52" rx="3" />
+    <path id="spec-axes" class="ink detail" fill="none" d="M55 98 V136 H125" />
+    <path id="spec-peak" class="ink" fill="none" d="M56 135 C66 135 72 128 78 110 C84 96 90 96 96 114 C102 128 110 135 124 135" />
+    <g id="vent-slots">
+      <line id="vent-1" class="ink detail" x1="154" y1="94" x2="202" y2="94" />
+      <line id="vent-2" class="ink detail" x1="154" y1="106" x2="202" y2="106" />
+      <line id="vent-3" class="ink detail" x1="154" y1="118" x2="202" y2="118" />
+      <line id="vent-4" class="ink detail" x1="154" y1="130" x2="202" y2="130" />
+    </g>
+    <rect id="tray-bay-slot" class="fill-deep ink" x="42" y="162" width="164" height="32" rx="4" />
+    <rect id="plate-carrier" class="fill-accent ink" x="112" y="176" width="116" height="14" rx="3" />
+    <g id="loaded-plate">
+      <rect id="loaded-plate-body" class="fill ink" x="122" y="160" width="96" height="16" rx="2" />
+      <rect id="loaded-well-1" class="fill-accent ink detail" x="130" y="164" width="10" height="9" />
+      <rect id="loaded-well-2" class="fill-accent ink detail" x="148" y="164" width="10" height="9" />
+      <rect id="loaded-well-3" class="fill-accent ink detail" x="166" y="164" width="10" height="9" />
+      <rect id="loaded-well-4" class="fill-accent ink detail" x="184" y="164" width="10" height="9" />
+      <rect id="loaded-well-5" class="fill-accent ink detail" x="200" y="164" width="10" height="9" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#e2e8f0 }
+    .c4 { fill:#64748b }
+    .c5 { fill:#f59e0b }
+    .c6 { fill:#334155 }
+    .c7 { fill:#f0f9ff }
+    .c8 { fill:#cbd5e1 }
+    .c9 { fill:#22c55e }
+    .s1 { stroke:#94a3b8 }
+    .s2 { stroke:#dc2626 }
+  </style>
+  <g id="thermal-cycler">
+    <rect id="foot-left" class="c1 ink" x="44" y="210" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="c1 ink" x="188" y="210" width="24" height="10" rx="3" />
+    <path id="cycler-chassis" class="c2 ink" d="M36 104 H220 C225 104 228 108 228 113 V200 C228 206 223 210 217 210 H39 C33 210 28 206 28 200 V113 C28 108 31 104 36 104 Z" />
+    <path id="heated-lid" class="c3 ink" d="M50 54 H206 C213 54 218 60 219 67 L222 104 H34 L37 67 C38 60 43 54 50 54 Z" />
+    <rect id="lid-handle" class="c4 ink" x="88" y="66" width="80" height="14" rx="5" />
+    <rect id="thermal-block-seam" class="c5 ink" x="34" y="96" width="188" height="10" rx="2" />
+    <rect id="screen-bezel" class="c6 ink" x="42" y="118" width="124" height="78" rx="6" />
+    <rect id="lcd-display" class="c7 ink detail" x="48" y="124" width="112" height="66" rx="3" />
+    <line id="trace-baseline" class="ink detail s1" x1="56" y1="180" x2="152" y2="180" />
+    <path id="pcr-temp-curve" class="ink s2" fill="none" d="M56 172 H68 L74 136 H94 L100 166 H118 L124 148 H142 L148 172" />
+    <g id="cycler-keypad">
+      <rect id="key-1" class="c8 ink detail" x="176" y="122" width="16" height="14" rx="3" />
+      <rect id="key-2" class="c8 ink detail" x="198" y="122" width="16" height="14" rx="3" />
+      <rect id="key-3" class="c8 ink detail" x="176" y="142" width="16" height="14" rx="3" />
+      <rect id="key-4" class="c8 ink detail" x="198" y="142" width="16" height="14" rx="3" />
+      <rect id="key-run" class="c9 ink detail" x="176" y="164" width="38" height="28" rx="4" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="microcentrifuge">
+    <rect id="foot-left" class="fill-deep ink" x="48" y="206" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="fill-deep ink" x="184" y="206" width="24" height="10" rx="3" />
+    <path id="chassis-body" class="fill ink" d="M36 106 H220 C224 106 226 110 226 114 V196 C226 202 221 206 215 206 H41 C35 206 30 202 30 196 V114 C30 110 32 106 36 106 Z" />
+    <path id="centrifuge-lid" class="fill-accent ink" d="M54 68 C78 60 178 60 202 68 L220 106 H36 Z" />
+    <rect id="lid-viewport" class="fill ink detail" x="108" y="72" width="40" height="10" rx="4" />
+    <rect id="lid-seam-trim" class="fill-deep ink" x="30" y="102" width="196" height="8" rx="2" />
+    <rect id="control-fascia" class="fill-accent ink detail" x="42" y="120" width="172" height="74" rx="8" />
+    <rect id="lcd-screen" class="fill ink" x="54" y="132" width="96" height="34" rx="4" />
+    <text id="rpm-label" class="solid" x="102" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">12000</text>
+    <g id="control-buttons">
+      <rect id="btn-start" class="fill-deep ink detail" x="56" y="174" width="26" height="12" rx="3" />
+      <rect id="btn-short" class="fill ink detail" x="89" y="174" width="26" height="12" rx="3" />
+      <rect id="btn-open" class="fill ink detail" x="122" y="174" width="26" height="12" rx="3" />
+    </g>
+    <g id="rotor-dial">
+      <circle id="dial-outer" class="fill ink" cx="184" cy="157" r="20" />
+      <circle id="dial-hub" class="fill-deep ink detail" cx="184" cy="157" r="6" />
+      <circle id="rotor-slot-1" class="fill-accent" cx="184" cy="144" r="3" />
+      <circle id="rotor-slot-2" class="fill-accent" cx="195" cy="151" r="3" />
+      <circle id="rotor-slot-3" class="fill-accent" cx="195" cy="163" r="3" />
+      <circle id="rotor-slot-4" class="fill-accent" cx="184" cy="170" r="3" />
+      <circle id="rotor-slot-5" class="fill-accent" cx="173" cy="163" r="3" />
+      <circle id="rotor-slot-6" class="fill-accent" cx="173" cy="151" r="3" />
+    </g>
+  </g>
+</svg>

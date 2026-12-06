@@ -1,0 +1,85 @@
+{
+  "id": "analytical-balance",
+  "name": "Precision Analytical Balance",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "lab-balance",
+    "analytical-scale",
+    "weighing-scale",
+    "microbalance",
+    "tare-scale"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **precision laboratory analytical balance**: a clear borosilicate **glass draft shield** (`draft-shield-glass`, `door-handle-left`, `door-handle-right`) encloses a stainless steel **weighing pan** (`weighing-pan`, `pan-stem`) mounted atop a sloped **electronic console** (`balance-base`) displaying an editable digital mass readout (`lcd-screen`, `mass-readout`) beside Tare, Calibration, and Power buttons (`balance-keys`).",
+    "parts": {
+      "draft-shield-glass": "Clear borosilicate glass enclosure blocking air currents during micro-weighing.",
+      "shield-top-frame": "Upper structural frame crowning the draft shield.",
+      "weighing-pan": "Brushed stainless steel circular weighing pan.",
+      "balance-base": "Sloped electronic balance housing.",
+      "lcd-screen": "Backlit digital display showing editable `0.00 g` mass readout.",
+      "balance-keys": "Tare, calibration, and power buttons."
+    },
+    "scope": "Laboratory analytical balance for reagent weighing and fresh/dry plant biomass measurement. Pairs with `beaker`, `reagent-bottle`, and `mortar-pestle`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-analytical-balance",
+      "name": "Nat. Protocols Glass Shield & Slate Balance Palette",
+      "rationale": "Clear icy-white glass shield (#f8fafc), brushed stainless weighing pan and frame (#cbd5e1), soft slate-white base (#e2e8f0), luminous pale-cyan LCD (#e0f2fe), and cobalt Tare key (#3b82f6).",
+      "fills": {
+        "draft-shield-glass": "#f8fafc",
+        "shield-top-frame": "#cbd5e1",
+        "shield-frame-l": "#94a3b8",
+        "shield-frame-r": "#94a3b8",
+        "door-handle-left": "#64748b",
+        "door-handle-right": "#64748b",
+        "weighing-pan": "#cbd5e1",
+        "pan-stem": "#94a3b8",
+        "pan-ring-base": "#94a3b8",
+        "balance-base": "#e2e8f0",
+        "console-fold": "#94a3b8",
+        "lcd-screen": "#e0f2fe",
+        "key-tare": "#3b82f6",
+        "key-cal": "#ffffff",
+        "key-power": "#ffffff",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "emerald-screen-balance",
+      "name": "White-Enamel & Mint-LCD Balance Palette",
+      "rationale": "Enamel-white housing (#f1f5f9) with classic backlit green-mint LCD screen (#dcfce7) and emerald Tare key (#10b981).",
+      "fills": {
+        "draft-shield-glass": "#ffffff",
+        "shield-top-frame": "#cbd5e1",
+        "shield-frame-l": "#94a3b8",
+        "shield-frame-r": "#94a3b8",
+        "door-handle-left": "#64748b",
+        "door-handle-right": "#64748b",
+        "weighing-pan": "#cbd5e1",
+        "pan-stem": "#94a3b8",
+        "pan-ring-base": "#94a3b8",
+        "balance-base": "#f1f5f9",
+        "console-fold": "#94a3b8",
+        "lcd-screen": "#dcfce7",
+        "key-tare": "#10b981",
+        "key-cal": "#ffffff",
+        "key-power": "#ffffff",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "reagent-bottle",
+      "flask-erlenmeyer",
+      "mortar-pestle"
+    ]
+  }
+}

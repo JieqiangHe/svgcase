@@ -1,0 +1,87 @@
+{
+  "id": "plate-reader",
+  "name": "Multimode Microplate Reader",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "elisa-reader",
+    "spectrophotometer",
+    "microplate-reader",
+    "absorbance-reader",
+    "biotek-synergy"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a benchtop **multimode microplate reader (absorbance / fluorescence / luminescence spectrophotometer)**: a chamfered **optical housing** (`reader-chassis`, `optical-fascia`) features a graphic **absorbance spectrum display** (`lcd-spectrum`, `spec-peak`), side **cooling louvers** (`vent-slots`), and an open **motorized plate carrier** (`tray-bay-slot`, `plate-carrier`) presenting a loaded **96-well microplate** (`loaded-plate`).",
+    "parts": {
+      "reader-chassis": "Benchtop multimode optical plate reader housing.",
+      "optical-fascia": "Upper status bezel and monochromator cover.",
+      "lcd-spectrum": "Graphic display plotting a UV-Vis absorbance spectrum curve.",
+      "tray-bay-slot": "Dark optical chamber access bay.",
+      "plate-carrier": "Motorized sliding microplate shuttle drawer.",
+      "loaded-plate": "Side profile of a 96-well assay plate seated on the carrier."
+    },
+    "scope": "Microplate spectrophotometer for ELISA, enzyme kinetics, ROS/chlorophyll, and protein Bradford/BCA assays. Pairs with `microplate-96well` and `multichannel-pipette`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-plate-reader",
+      "name": "Nat. Protocols Slate & Cobalt-Spectrum Plate Reader Palette",
+      "rationale": "Clean white enclosure (#f8fafc), cool slate fascia and tray (#cbd5e1), dark bay recess (#334155), cobalt absorbance curve (#2563eb), emerald ready LED (#22c55e), and sky-filled assay wells (#60a5fa).",
+      "fills": {
+        "reader-chassis": "#f8fafc",
+        "optical-fascia": "#e2e8f0",
+        "status-led": "#22c55e",
+        "screen-bezel": "#334155",
+        "lcd-spectrum": "#f0f9ff",
+        "spec-axes": "#64748b",
+        "spec-peak": "#2563eb",
+        "vent-slots": "#94a3b8",
+        "tray-bay-slot": "#334155",
+        "plate-carrier": "#cbd5e1",
+        "loaded-plate-body": "#ffffff",
+        "loaded-well-1": "#3b82f6",
+        "loaded-well-2": "#60a5fa",
+        "loaded-well-3": "#93c5fd",
+        "loaded-well-4": "#bae6fd",
+        "loaded-well-5": "#dbeafe",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "violet-fluorescence-reader",
+      "name": "Violet-Fluorescence Multimode Reader Palette",
+      "rationale": "Spectrofluorometric violet trace (#7c3aed) and amber/violet assay wells for fluorescence/luminescence assays.",
+      "fills": {
+        "reader-chassis": "#f8fafc",
+        "optical-fascia": "#e2e8f0",
+        "status-led": "#38bdf8",
+        "screen-bezel": "#334155",
+        "lcd-spectrum": "#faf5ff",
+        "spec-axes": "#64748b",
+        "spec-peak": "#7c3aed",
+        "vent-slots": "#94a3b8",
+        "tray-bay-slot": "#334155",
+        "plate-carrier": "#cbd5e1",
+        "loaded-plate-body": "#ffffff",
+        "loaded-well-1": "#8b5cf6",
+        "loaded-well-2": "#a78bfa",
+        "loaded-well-3": "#c4b5fd",
+        "loaded-well-4": "#ddd6fe",
+        "loaded-well-5": "#ede9fe",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microplate-96well",
+      "multichannel-pipette",
+      "pipette-tip-box",
+      "pcr-tube-strip"
+    ]
+  }
+}

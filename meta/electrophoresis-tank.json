@@ -1,0 +1,81 @@
+{
+  "id": "electrophoresis-tank",
+  "name": "Horizontal Gel Electrophoresis Tank",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "gel-box",
+    "gel-rig",
+    "agarose-gel-tank",
+    "dna-electrophoresis",
+    "sub-cell"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical cutaway elevation of a **horizontal submarine agarose gel electrophoresis tank**: a clear acrylic **buffer chamber** (`tank-body`) filled with TAE/TBE **running buffer** (`running-buffer`) submerges a raised central **gel casting tray** (`gel-platform`) holding a multi-well **agarose gel slab** (`agarose-slab`, `gel-wells`), sealed by a safety **lid** (`tank-lid`) fitted with left **cathode (`-`)** and right **anode (`+`)** electrode terminals and power leads (`terminal-cathode`, `terminal-anode`, `lead-cathode`, `lead-anode`).",
+    "parts": {
+      "tank-body": "Clear acrylic horizontal electrophoresis buffer chamber.",
+      "running-buffer": "Submarine TAE or TBE conductive running buffer.",
+      "gel-platform": "Raised central gel-tray bridge separating anode and cathode buffer reservoirs.",
+      "agarose-slab": "Submerged horizontal agarose gel with sample loading wells.",
+      "tank-lid": "Safety acrylic cover lid isolating high-voltage electrodes.",
+      "terminal-cathode": "Negative black cathode electrode terminal (`-`).",
+      "terminal-anode": "Positive red anode electrode terminal (`+`).",
+      "lead-cathode": "Negative high-voltage power lead.",
+      "lead-anode": "Positive high-voltage power lead."
+    },
+    "scope": "Horizontal DNA/RNA submarine gel rig. Pairs directly with `agarose-gel`, `thermal-cycler`, and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-electrophoresis-rig",
+      "name": "Nat. Protocols Clear Acrylic & Red/Black Electrode Palette",
+      "rationale": "Standard laboratory safety polarity coding: charcoal-black cathode (`-`, #334155) and crimson anode (`+`, #dc2626), clear acrylic tank and gel tray (#f8fafc), cool sky running buffer (#bae6fd), and translucent frosted agarose slab (#e0f2fe) with blue loading dye wells (#3b82f6).",
+      "fills": {
+        "tank-body": "#f8fafc",
+        "buffer-meniscus": "#60a5fa",
+        "running-buffer": "#bae6fd",
+        "electrode-post-neg": "#475569",
+        "electrode-post-pos": "#dc2626",
+        "gel-platform": "#ffffff",
+        "agarose-slab": "#e0f2fe",
+        "gel-wells": "#3b82f6",
+        "tank-lid": "#e2e8f0",
+        "terminal-cathode": "#334155",
+        "terminal-anode": "#dc2626",
+        "lead-cathode": "#334155",
+        "lead-anode": "#dc2626"
+      }
+    },
+    {
+      "id": "slate-monochrome-rig",
+      "name": "Minimal Slate & Cobalt Gel Rig Palette",
+      "rationale": "Subdued cool slate electrodes (#475569 / #3b82f6) for muted publication schematics.",
+      "fills": {
+        "tank-body": "#f8fafc",
+        "buffer-meniscus": "#60a5fa",
+        "running-buffer": "#dbeafe",
+        "electrode-post-neg": "#64748b",
+        "electrode-post-pos": "#3b82f6",
+        "gel-platform": "#ffffff",
+        "agarose-slab": "#eff6ff",
+        "gel-wells": "#2563eb",
+        "tank-lid": "#e2e8f0",
+        "terminal-cathode": "#475569",
+        "terminal-anode": "#3b82f6",
+        "lead-cathode": "#475569",
+        "lead-anode": "#3b82f6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agarose-gel",
+      "thermal-cycler",
+      "micropipette",
+      "pcr-tube-strip"
+    ]
+  }
+}

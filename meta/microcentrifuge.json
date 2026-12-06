@@ -1,0 +1,90 @@
+{
+  "id": "microcentrifuge",
+  "name": "Benchtop Microcentrifuge",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "centrifuge",
+    "tabletop-centrifuge",
+    "eppendorf-centrifuge",
+    "microfuge",
+    "spin-down"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a compact **benchtop microcentrifuge** for 1.5/2.0 mL microcentrifuge tubes and silica spin columns: a gently domed hinged **safety lid** (`centrifuge-lid`, `lid-viewport`) latches onto an ergonomic **chassis** (`chassis-body`) with a front **control fascia** (`control-fascia`) housing a digital RPM **LCD readout** (`lcd-screen`, `rpm-label`), tactile **control buttons** (`control-buttons`), and an iconic 6-slot **rotor speed dial** (`rotor-dial`).",
+    "parts": {
+      "centrifuge-lid": "Domed hinged rotor chamber lid with central viewport.",
+      "lid-seam-trim": "Accent seal strip along the lid-to-chassis latch seam.",
+      "chassis-body": "Compact benchtop microcentrifuge main housing.",
+      "control-fascia": "Recessed front operator panel.",
+      "lcd-screen": "Digital speed/time display screen showing editable `12000` RPM.",
+      "control-buttons": "Start, short-spin, and lid-release buttons.",
+      "rotor-dial": "Rotary speed dial patterned after a fixed-angle microtube rotor."
+    },
+    "scope": "Standard benchtop microfuge. Pairs directly with `microcentrifuge-tube`, `spin-column`, and `pcr-tube-strip`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-microcentrifuge-blue",
+      "name": "Nat. Protocols White & Cobalt Microfuge Palette",
+      "rationale": "Clean enamel-white housing (#f8fafc), cool frosted lid and fascia (#e2e8f0 / #cbd5e1), signature cobalt accent trim and start key (#3b82f6), and pale icy-aqua digital LCD (#e0f2fe).",
+      "fills": {
+        "chassis-body": "#f8fafc",
+        "centrifuge-lid": "#e2e8f0",
+        "lid-viewport": "#cbd5e1",
+        "lid-seam-trim": "#3b82f6",
+        "control-fascia": "#eef2f6",
+        "lcd-screen": "#e0f2fe",
+        "btn-start": "#3b82f6",
+        "btn-short": "#ffffff",
+        "btn-open": "#ffffff",
+        "dial-outer": "#ffffff",
+        "dial-hub": "#64748b",
+        "rotor-slot-1": "#93c5fd",
+        "rotor-slot-2": "#93c5fd",
+        "rotor-slot-3": "#93c5fd",
+        "rotor-slot-4": "#93c5fd",
+        "rotor-slot-5": "#93c5fd",
+        "rotor-slot-6": "#93c5fd",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "teal-benchtop-centrifuge",
+      "name": "Clinical Slate & Emerald-Teal Centrifuge Palette",
+      "rationale": "Muted slate-white chassis (#f1f5f9) with crisp emerald-teal trim (#10b981) and mint LCD (#d1fae5).",
+      "fills": {
+        "chassis-body": "#f8fafc",
+        "centrifuge-lid": "#e2e8f0",
+        "lid-viewport": "#cbd5e1",
+        "lid-seam-trim": "#10b981",
+        "control-fascia": "#f1f5f9",
+        "lcd-screen": "#d1fae5",
+        "btn-start": "#10b981",
+        "btn-short": "#ffffff",
+        "btn-open": "#ffffff",
+        "dial-outer": "#ffffff",
+        "dial-hub": "#475569",
+        "rotor-slot-1": "#6ee7b7",
+        "rotor-slot-2": "#6ee7b7",
+        "rotor-slot-3": "#6ee7b7",
+        "rotor-slot-4": "#6ee7b7",
+        "rotor-slot-5": "#6ee7b7",
+        "rotor-slot-6": "#6ee7b7",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "spin-column",
+      "pcr-tube-strip",
+      "micropipette"
+    ]
+  }
+}

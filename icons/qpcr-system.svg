@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="qpcr-system">
+    <rect id="foot-left" class="fill-deep ink" x="46" y="214" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="fill-deep ink" x="186" y="214" width="24" height="10" rx="3" />
+    <path id="qpcr-chassis" class="fill ink" d="M36 104 H220 C224 104 226 108 226 112 V204 C226 210 221 214 215 214 H41 C35 214 30 210 30 204 V112 C30 108 32 104 36 104 Z" />
+    <path id="optical-head" class="fill-accent ink" d="M52 38 H204 C211 38 216 44 217 51 L220 104 H36 L39 51 C40 44 45 38 52 38 Z" />
+    <rect id="status-light-bar" class="fill-deep ink detail" x="72" y="54" width="112" height="8" rx="4" />
+    <rect id="plate-bay-door" class="fill ink" x="58" y="82" width="140" height="22" rx="3" />
+    <line id="bay-slot" class="ink detail" x1="76" y1="93" x2="180" y2="93" />
+    <rect id="screen-bezel" class="fill-deep ink" x="44" y="116" width="168" height="86" rx="6" />
+    <rect id="lcd-display" class="fill ink detail" x="50" y="122" width="156" height="74" rx="3" />
+    <path id="plot-axes" class="ink detail" fill="none" d="M62 132 V186 H196" />
+    <path id="ct-threshold" class="ink detail" fill="none" d="M64 164 H192" />
+    <path id="amp-curve-1" class="ink" fill="none" d="M64 184 C84 184 94 183 102 162 C110 140 120 134 192 134" />
+    <path id="amp-curve-2" class="ink" fill="none" d="M64 184 C102 184 114 183 122 164 C130 144 140 139 192 139" />
+    <path id="amp-curve-3" class="ink" fill="none" d="M64 184 C124 184 138 183 146 167 C154 150 164 146 192 146" />
+  </g>
+</svg>

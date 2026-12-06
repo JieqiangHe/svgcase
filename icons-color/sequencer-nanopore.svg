@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#334155 }
+    .c3 { fill:#f8fafc }
+    .c4 { fill:#e2e8f0 }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#06b6d4 }
+    .c7 { fill:#fef3c7 }
+    .c8 { fill:#f59e0b }
+    .c9 { fill:#bae6fd }
+    .s1 { stroke:#334155 }
+    .s2 { stroke:#64748b }
+    .s3 { stroke:#94a3b8 }
+  </style>
+  <g id="sequencer-nanopore">
+    <rect id="usb-plug" class="c1 ink" x="114" y="198" width="28" height="16" rx="3" />
+    <path id="usb-cable" class="ink s1" fill="none" d="M128 214 V230" />
+    <rect id="minion-chassis" class="c2 ink" x="64" y="26" width="128" height="174" rx="14" />
+    <rect id="flowcell-cartridge" class="c3 ink" x="76" y="38" width="104" height="150" rx="8" />
+    <rect id="priming-bay" class="c4 ink detail" x="88" y="48" width="80" height="36" rx="5" />
+    <circle id="priming-port" class="c5 ink" cx="110" cy="66" r="8" />
+    <circle id="spoton-port" class="c6 ink" cx="146" cy="66" r="8" />
+    <line id="inlet-channel" class="ink detail s2" x1="128" y1="84" x2="128" y2="102" />
+    <rect id="sensor-array-frame" class="c7 ink" x="96" y="100" width="64" height="62" rx="4" />
+    <g id="nanopore-sensors">
+      <rect id="sensor-1" class="c8 ink detail" x="104" y="108" width="9" height="8" rx="1" />
+      <rect id="sensor-2" class="c8 ink detail" x="117" y="108" width="9" height="8" rx="1" />
+      <rect id="sensor-3" class="c8 ink detail" x="130" y="108" width="9" height="8" rx="1" />
+      <rect id="sensor-4" class="c8 ink detail" x="143" y="108" width="9" height="8" rx="1" />
+      <rect id="sensor-5" class="c8 ink detail" x="104" y="120" width="9" height="8" rx="1" />
+      <rect id="sensor-6" class="c8 ink detail" x="117" y="120" width="9" height="8" rx="1" />
+      <rect id="sensor-7" class="c8 ink detail" x="130" y="120" width="9" height="8" rx="1" />
+      <rect id="sensor-8" class="c8 ink detail" x="143" y="120" width="9" height="8" rx="1" />
+      <rect id="sensor-9" class="c8 ink detail" x="104" y="132" width="9" height="8" rx="1" />
+      <rect id="sensor-10" class="c8 ink detail" x="117" y="132" width="9" height="8" rx="1" />
+      <rect id="sensor-11" class="c8 ink detail" x="130" y="132" width="9" height="8" rx="1" />
+      <rect id="sensor-12" class="c8 ink detail" x="143" y="132" width="9" height="8" rx="1" />
+      <rect id="sensor-13" class="c8 ink detail" x="104" y="144" width="9" height="8" rx="1" />
+      <rect id="sensor-14" class="c8 ink detail" x="117" y="144" width="9" height="8" rx="1" />
+      <rect id="sensor-15" class="c8 ink detail" x="130" y="144" width="9" height="8" rx="1" />
+      <rect id="sensor-16" class="c8 ink detail" x="143" y="144" width="9" height="8" rx="1" />
+    </g>
+    <rect id="waste-channel" class="c9 ink detail" x="96" y="170" width="64" height="10" rx="4" />
+    <g id="chassis-fins">
+      <line id="fin-l1" class="ink detail s3" x1="68" y1="74" x2="72" y2="74" />
+      <line id="fin-l2" class="ink detail s3" x1="68" y1="90" x2="72" y2="90" />
+      <line id="fin-l3" class="ink detail s3" x1="68" y1="106" x2="72" y2="106" />
+      <line id="fin-l4" class="ink detail s3" x1="68" y1="122" x2="72" y2="122" />
+      <line id="fin-r1" class="ink detail s3" x1="184" y1="74" x2="188" y2="74" />
+      <line id="fin-r2" class="ink detail s3" x1="184" y1="90" x2="188" y2="90" />
+      <line id="fin-r3" class="ink detail s3" x1="184" y1="106" x2="188" y2="106" />
+      <line id="fin-r4" class="ink detail s3" x1="184" y1="122" x2="188" y2="122" />
+    </g>
+  </g>
+</svg>

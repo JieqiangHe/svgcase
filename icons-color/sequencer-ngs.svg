@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#06b6d4 }
+    .c4 { fill:#1e293b }
+    .c5 { fill:#22c55e }
+    .c6 { fill:#3b82f6 }
+    .c7 { fill:#f59e0b }
+    .c8 { fill:#ef4444 }
+    .c9 { fill:#e2e8f0 }
+    .c10 { fill:#e0f2fe }
+    .c11 { fill:#64748b }
+    .s1 { stroke:#64748b }
+    .s2 { stroke:#0284c7 }
+  </style>
+  <g id="sequencer-ngs">
+    <rect id="sequencer-plinth" class="c1 ink" x="42" y="206" width="172" height="14" rx="4" />
+    <rect id="sequencer-body" class="c2 ink" x="28" y="46" width="200" height="162" rx="12" />
+    <rect id="status-light-bar" class="c3 ink detail" x="44" y="62" width="168" height="8" rx="4" />
+    <rect id="monitor-bezel" class="c4 ink" x="42" y="84" width="108" height="74" rx="6" />
+    <rect id="monitor-screen" class="c2 ink detail" x="48" y="90" width="96" height="62" rx="3" />
+    <g id="basecall-bars">
+      <rect id="bar-a" class="c5 ink detail" x="56" y="114" width="14" height="30" rx="2" />
+      <rect id="bar-c" class="c6 ink detail" x="76" y="102" width="14" height="42" rx="2" />
+      <rect id="bar-g" class="c7 ink detail" x="96" y="122" width="14" height="22" rx="2" />
+      <rect id="bar-t" class="c8 ink detail" x="116" y="108" width="14" height="36" rx="2" />
+    </g>
+    <rect id="reagent-bay" class="c9 ink detail" x="42" y="168" width="108" height="26" rx="4" />
+    <line id="reagent-handle" class="ink detail s1" x1="76" y1="181" x2="116" y2="181" />
+    <rect id="flowcell-door" class="c9 ink" x="160" y="84" width="54" height="110" rx="6" />
+    <rect id="flowcell-window" class="c10 ink detail" x="170" y="96" width="34" height="54" rx="3" />
+    <g id="flowcell-lanes">
+      <line id="lane-1" class="ink detail s2" x1="178" y1="104" x2="178" y2="142" />
+      <line id="lane-2" class="ink detail s2" x1="187" y1="104" x2="187" y2="142" />
+      <line id="lane-3" class="ink detail s2" x1="196" y1="104" x2="196" y2="142" />
+    </g>
+    <rect id="door-pull" class="c11 ink detail" x="178" y="166" width="18" height="16" rx="3" />
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="photosynthesis-meter">
+    <path id="umbilical-cable" class="ink" fill="none" d="M122 174 C140 174 136 208 162 208 C178 208 182 194 182 178" />
+    <path id="console-handle" class="fill-deep ink" d="M52 68 V54 C52 48 56 44 62 44 H88 C94 44 98 48 98 54 V68 H90 V54 H60 V68 Z" />
+    <rect id="console-body" class="fill ink" x="26" y="66" width="98" height="144" rx="10" />
+    <rect id="console-bezel" class="fill-deep ink" x="34" y="76" width="82" height="66" rx="5" />
+    <rect id="console-lcd" class="fill ink detail" x="39" y="81" width="72" height="56" rx="3" />
+    <path id="aci-axes" class="ink detail" fill="none" d="M47 89 V129 H103" />
+    <path id="aci-curve" class="ink" fill="none" d="M48 127 C56 106 70 95 101 94" />
+    <g id="console-keypad">
+      <rect id="ckey-1" class="fill-accent ink detail" x="40" y="152" width="20" height="14" rx="3" />
+      <rect id="ckey-2" class="fill-accent ink detail" x="66" y="152" width="20" height="14" rx="3" />
+      <rect id="ckey-3" class="fill-accent ink detail" x="92" y="152" width="20" height="14" rx="3" />
+      <rect id="ckey-log" class="fill-deep ink detail" x="40" y="174" width="72" height="22" rx="4" />
+    </g>
+    <g id="leaf-chamber-head">
+      <path id="irga-grip" class="fill-deep ink" d="M170 132 H192 L188 178 C187 182 184 184 180 184 C176 184 173 182 172 178 Z" />
+      <rect id="irga-lower-jaw" class="fill-accent ink" x="150" y="114" width="60" height="20" rx="4" />
+      <path id="clamped-leaf" class="fill-accent ink" d="M144 108 C164 96 198 94 228 106 C214 120 176 122 144 108 Z" />
+      <path id="clamped-leaf-midrib" class="ink detail" fill="none" d="M150 108 Q188 105 220 107" />
+      <path id="led-light-head" class="fill ink" d="M158 70 H202 C207 70 210 74 210 79 V102 H150 V79 C150 74 153 70 158 70 Z" />
+      <rect id="cuvette-window" class="fill-accent ink detail" x="160" y="96" width="40" height="8" rx="2" />
+      <rect id="head-fin" class="fill-deep ink detail" x="166" y="76" width="28" height="10" rx="2" />
+    </g>
+  </g>
+</svg>

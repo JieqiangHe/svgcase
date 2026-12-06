@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#cbd5e1 }
+    .c4 { fill:#64748b }
+    .c5 { fill:#94a3b8 }
+    .c6 { fill:#e2e8f0 }
+    .c7 { fill:#e0f2fe }
+    .c8 { fill:#3b82f6 }
+    .c9 { fill:#ffffff }
+    .s1 { stroke:#94a3b8 }
+  </style>
+  <g id="analytical-balance">
+    <rect id="foot-left" class="c1 ink" x="48" y="218" width="20" height="8" rx="3" />
+    <rect id="foot-right" class="c1 ink" x="188" y="218" width="20" height="8" rx="3" />
+    <rect id="draft-shield-glass" class="c2 ink" x="56" y="26" width="144" height="126" rx="4" />
+    <rect id="shield-top-frame" class="c3 ink" x="52" y="24" width="152" height="10" rx="3" />
+    <line id="shield-frame-l" class="ink detail s1" x1="66" y1="34" x2="66" y2="152" />
+    <line id="shield-frame-r" class="ink detail s1" x1="190" y1="34" x2="190" y2="152" />
+    <rect id="door-handle-left" class="c4 ink detail" x="48" y="76" width="8" height="28" rx="3" />
+    <rect id="door-handle-right" class="c4 ink detail" x="200" y="76" width="8" height="28" rx="3" />
+    <rect id="pan-stem" class="c5 ink" x="120" y="140" width="16" height="12" />
+    <rect id="weighing-pan" class="c3 ink" x="82" y="130" width="92" height="10" rx="4" />
+    <rect id="pan-ring-base" class="c5 ink detail" x="104" y="146" width="48" height="6" rx="2" />
+    <path id="balance-base" class="c6 ink" d="M48 152 H208 L222 174 V210 C222 215 218 218 213 218 H43 C38 218 34 215 34 210 V174 Z" />
+    <line id="console-fold" class="ink detail s1" x1="36" y1="172" x2="220" y2="172" />
+    <rect id="lcd-screen" class="c7 ink" x="50" y="180" width="106" height="28" rx="4" />
+    <text id="mass-readout" class="solid" x="103" y="200" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">0.00 g</text>
+    <g id="balance-keys">
+      <rect id="key-tare" class="c8 ink detail" x="166" y="182" width="20" height="24" rx="3" />
+      <rect id="key-cal" class="c9 ink detail" x="192" y="182" width="18" height="10" rx="2" />
+      <rect id="key-power" class="c9 ink detail" x="192" y="196" width="18" height="10" rx="2" />
+    </g>
+  </g>
+</svg>

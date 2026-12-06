@@ -1,0 +1,87 @@
+{
+  "id": "sequencer-ngs",
+  "name": "High-Throughput Benchtop NGS Sequencer",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "bioinformatics",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "ngs-sequencer",
+    "illumina",
+    "novaseq",
+    "nextseq",
+    "miseq",
+    "dna-sequencer",
+    "rna-seq-machine"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a modern **high-throughput short-read next-generation sequencing (NGS) instrument** (Illumina-style benchtop chassis): a sculpted **housing** (`sequencer-body`) with an illuminated **status light bar** (`status-light-bar`) frames a left **touchscreen monitor** (`monitor-screen`) displaying 4-channel **A/C/G/T base-call metrics** (`basecall-bars`), a lower **SBS reagent cartridge bay** (`reagent-bay`), and a right **flow-cell loading compartment** (`flowcell-door`, `flowcell-window`, `flowcell-lanes`).",
+    "parts": {
+      "sequencer-body": "Sculpted benchtop short-read NGS instrument enclosure.",
+      "status-light-bar": "Horizontal glowing run-progress light bar.",
+      "monitor-screen": "Touchscreen interface displaying 4-channel sequencing base-call bars.",
+      "basecall-bars": "Four color-coded nucleotide fluorescence intensity bars (A, C, G, T).",
+      "reagent-bay": "Lower sequencing-by-synthesis (SBS) reagent cartridge drawer.",
+      "flowcell-door": "Right optical flow-cell loading bay door with inspection window.",
+      "flowcell-lanes": "Parallel patterned sequencing flow-cell lanes."
+    },
+    "scope": "Short-read Illumina-style NGS sequencer for RNA-seq, WGS, ChIP-seq, ATAC-seq, and WGBS workflows. Contrasts long-read `sequencer-nanopore`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-ngs-illumina",
+      "name": "Nat. Protocols Clean White & 4-Color SBS Sequencer Palette",
+      "rationale": "Modern clinical white chassis (#f8fafc), luminous cyan run bar (#06b6d4), dark bezel (#1e293b), canonical 4-base fluorescence bars (emerald A #22c55e, cobalt C #3b82f6, amber G #f59e0b, crimson T #ef4444), and icy-aqua flow-cell lanes (#e0f2fe / #0284c7).",
+      "fills": {
+        "sequencer-body": "#f8fafc",
+        "sequencer-plinth": "#475569",
+        "status-light-bar": "#06b6d4",
+        "monitor-bezel": "#1e293b",
+        "monitor-screen": "#f8fafc",
+        "bar-a": "#22c55e",
+        "bar-c": "#3b82f6",
+        "bar-g": "#f59e0b",
+        "bar-t": "#ef4444",
+        "reagent-bay": "#e2e8f0",
+        "reagent-handle": "#64748b",
+        "flowcell-door": "#e2e8f0",
+        "flowcell-window": "#e0f2fe",
+        "flowcell-lanes": "#0284c7",
+        "door-pull": "#64748b"
+      }
+    },
+    {
+      "id": "cobalt-monochrome-ngs",
+      "name": "Minimal Cobalt & Slate NGS Sequencer Palette",
+      "rationale": "Subdued monochrome cobalt/slate graphic palette for distraction-free multi-omics pipeline figures.",
+      "fills": {
+        "sequencer-body": "#f8fafc",
+        "sequencer-plinth": "#334155",
+        "status-light-bar": "#3b82f6",
+        "monitor-bezel": "#1e293b",
+        "monitor-screen": "#f0f9ff",
+        "bar-a": "#2563eb",
+        "bar-c": "#3b82f6",
+        "bar-g": "#60a5fa",
+        "bar-t": "#93c5fd",
+        "reagent-bay": "#e2e8f0",
+        "reagent-handle": "#64748b",
+        "flowcell-door": "#e2e8f0",
+        "flowcell-window": "#dbeafe",
+        "flowcell-lanes": "#2563eb",
+        "door-pull": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-nanopore",
+      "pcr-tube-strip",
+      "spin-column",
+      "paired-end-reads",
+      "dna-b-helix"
+    ]
+  }
+}

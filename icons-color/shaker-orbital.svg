@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#475569 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#fde68a }
+    .c4 { fill:#cbd5e1 }
+    .c5 { fill:#64748b }
+    .c6 { fill:#e0f2fe }
+    .c7 { fill:#93c5fd }
+    .s1 { stroke:#64748b }
+  </style>
+  <g id="shaker-orbital">
+    <rect id="foot-left" class="c1 ink" x="44" y="214" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="c1 ink" x="188" y="214" width="24" height="10" rx="3" />
+    <g id="shaker-flask-left">
+      <path id="flask-l-body" class="c2 ink" d="M80 48 H98 V70 L120 116 C122 121 119 126 114 126 H64 C59 126 56 121 58 116 L80 70 Z" />
+      <path id="flask-l-liquid" class="c3 ink detail" d="M68 96 Q89 102 110 96 L120 116 C122 121 119 126 114 126 H64 C59 126 56 121 58 116 Z" />
+      <rect id="flask-l-rim" class="c4 ink" x="77" y="42" width="24" height="6" rx="3" />
+      <path id="clamp-l" class="c5 ink detail" d="M58 112 H66 V126 H58 Z M112 112 H120 V126 H112 Z" />
+    </g>
+    <g id="shaker-flask-right">
+      <path id="flask-r-body" class="c2 ink" d="M158 48 H176 V70 L198 116 C200 121 197 126 192 126 H142 C137 126 134 121 136 116 L158 70 Z" />
+      <path id="flask-r-liquid" class="c3 ink detail" d="M146 96 Q167 90 188 96 L198 116 C200 121 197 126 192 126 H142 C137 126 134 121 136 116 Z" />
+      <rect id="flask-r-rim" class="c4 ink" x="155" y="42" width="24" height="6" rx="3" />
+      <path id="clamp-r" class="c5 ink detail" d="M136 112 H144 V126 H136 Z M190 112 H198 V126 H190 Z" />
+    </g>
+    <path id="motion-arc-left" class="ink detail s1" fill="none" d="M36 92 C30 100 30 112 36 120" />
+    <path id="motion-arc-right" class="ink detail s1" fill="none" d="M220 92 C226 100 226 112 220 120" />
+    <rect id="drive-pillar-left" class="c5 ink" x="68" y="138" width="16" height="12" />
+    <rect id="drive-pillar-right" class="c5 ink" x="172" y="138" width="16" height="12" />
+    <rect id="shaker-platform" class="c4 ink" x="34" y="126" width="188" height="12" rx="4" />
+    <path id="shaker-base" class="c2 ink" d="M36 150 H220 C225 150 228 154 228 159 V204 C228 210 223 214 217 214 H39 C33 214 28 210 28 204 V159 C28 154 31 150 36 150 Z" />
+    <rect id="lcd-rpm" class="c6 ink" x="44" y="166" width="76" height="32" rx="4" />
+    <text id="rpm-text" class="solid" x="82" y="188" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">200</text>
+    <g id="control-knobs">
+      <circle id="knob-speed" class="c7 ink" cx="154" cy="182" r="14" />
+      <line id="knob-speed-ptr" class="ink" x1="154" y1="182" x2="162" y2="173" />
+      <circle id="knob-timer" class="c4 ink" cx="196" cy="182" r="14" />
+      <line id="knob-timer-ptr" class="ink" x1="196" y1="182" x2="188" y2="173" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+{
+  "id": "microscope-compound",
+  "name": "Compound Optical / Fluorescence Microscope",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "microscope",
+    "light-microscope",
+    "fluorescence-microscope",
+    "brightfield-microscope",
+    "upright-microscope"
+  ],
+  "description": {
+    "biology": "Pure 2D side-elevation architectural schematic of an upright **compound brightfield / fluorescence research microscope**: an angled **eyepiece** (`eyepiece-cup`, `eyepiece-tube`) and **optical prism head** (`optical-head`) crown a revolving **nosepiece** (`nosepiece`) carrying three **objective lenses** (`objectives`) focused directly onto a **glass slide** (`stage-slide`) on the **mechanical stage** (`mechanical-stage`), aligned coaxially with the **Abbe condenser** (`condenser`) and base **illuminator lens** (`illuminator-lens`) along an arched **C-arm** (`microscope-arm`) with coaxial **focus knobs** (`focus-knobs`).",
+    "parts": {
+      "eyepiece-cup": "Ocular rubber eyecup at top of eyepiece tube.",
+      "eyepiece-tube": "Angled binocular observation tube.",
+      "optical-head": "Optical prism and fluorescence filter turret housing.",
+      "nosepiece": "Revolving multi-objective turret.",
+      "objectives": "Three parfocal objective lenses aligned over the specimen.",
+      "mechanical-stage": "X-Y mechanical stage supporting the glass microscope slide.",
+      "stage-slide": "Mounted glass specimen slide under the central objective.",
+      "condenser": "Sub-stage Abbe optical condenser.",
+      "illuminator-lens": "Base transmitted-light collector lens.",
+      "microscope-arm": "Ergonomic C-frame microscope stand arm.",
+      "focus-knobs": "Coaxial coarse and fine Z-focus knobs.",
+      "microscope-base": "Weighted anti-vibration illumination base."
+    },
+    "scope": "Research compound microscope for cellular, stomatal, and histological imaging. Pairs directly with `microscope-slide` and all plant-cell/anatomy icons."
+  },
+  "palettes": [
+    {
+      "id": "natprot-microscope-slate",
+      "name": "Nat. Protocols White-Enamel & Slate Microscope Palette",
+      "rationale": "Iconic Zeiss/Olympus upright research microscope finish: enamel white arm, head, and base (#f8fafc), dark anodized stage and nosepiece (#334155 / #475569), brushed chrome objectives (#cbd5e1) with 40x blue objective ring (#3b82f6), and glowing sky-aqua collector lens (#bae6fd).",
+      "fills": {
+        "microscope-base": "#f8fafc",
+        "base-trim": "#334155",
+        "illuminator-lens": "#bae6fd",
+        "microscope-arm": "#f8fafc",
+        "condenser": "#475569",
+        "mechanical-stage": "#334155",
+        "stage-slide": "#e0f2fe",
+        "objective-left": "#cbd5e1",
+        "objective-center": "#e2e8f0",
+        "objective-right": "#cbd5e1",
+        "objective-band": "#3b82f6",
+        "nosepiece": "#475569",
+        "eyepiece-tube": "#cbd5e1",
+        "eyepiece-cup": "#334155",
+        "optical-head": "#f8fafc",
+        "coarse-focus": "#cbd5e1",
+        "fine-focus": "#3b82f6"
+      }
+    },
+    {
+      "id": "fluorescence-emerald-microscope",
+      "name": "GFP Fluorescence Excitation Microscope Palette",
+      "rationale": "Emerald-accented excitation ring and illuminated collector (#10b981 / #a7f3d0) for GFP/confocal workflows.",
+      "fills": {
+        "microscope-base": "#f8fafc",
+        "base-trim": "#334155",
+        "illuminator-lens": "#a7f3d0",
+        "microscope-arm": "#f8fafc",
+        "condenser": "#475569",
+        "mechanical-stage": "#334155",
+        "stage-slide": "#d1fae5",
+        "objective-left": "#cbd5e1",
+        "objective-center": "#e2e8f0",
+        "objective-right": "#cbd5e1",
+        "objective-band": "#10b981",
+        "nosepiece": "#475569",
+        "eyepiece-tube": "#cbd5e1",
+        "eyepiece-cup": "#334155",
+        "optical-head": "#f8fafc",
+        "coarse-focus": "#cbd5e1",
+        "fine-focus": "#10b981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microscope-slide",
+      "scalpel-blade",
+      "forceps-tweezers",
+      "cell-plasmolysis",
+      "stoma-kidney-open"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "freezer-ultra-low",
+  "name": "Ultra-Low Temperature Freezer (-80°C)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "ult-freezer",
+    "minus-80-freezer",
+    "deep-freezer",
+    "sample-storage-freezer",
+    "cryo-freezer"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of an upright **`-80°C` ultra-low temperature (ULT) laboratory freezer** for long-term archival storage of snap-frozen plant tissues, RNA/DNA, proteins, and glycerol stocks: a heavily insulated **cabinet and door** (`freezer-cabinet`, `freezer-door`) with an eye-level **`-80°C` digital monitor** (`temp-bezel`, `temp-screen`, `temp-readout`), central frost **emblem** (`frost-emblem`), heavy right-side **compression cam-latch handle** (`latch-plate`, `latch-lever`), and lower cascade-compressor **ventilation grille** (`compressor-bay`).",
+    "parts": {
+      "freezer-cabinet": "Vacuum-insulated upright ultra-low temperature cabinet.",
+      "temp-screen": "Eye-level digital controller showing editable `-80°C` setpoint.",
+      "frost-emblem": "Cryogenic frost crystal emblem on the main door.",
+      "latch-plate": "Heavy right-hand compression cam-latch locking handle.",
+      "compressor-bay": "Lower dual-stage cascade compressor ventilation grille."
+    },
+    "scope": "Long-term `-80°C` biospecimen cold-storage freezer. Pairs with `liquid-nitrogen-dewar`, `microcentrifuge-tube`, and `centrifuge-tube-conical`."
+  },
+  "palettes": [
+    {
+      "id": "cryo-ice-ult-freezer",
+      "name": "Enamel-White & Cryo-Blue -80°C Freezer Palette",
+      "rationale": "Clean enamel-white insulated cabinet (#f8fafc), dark slate monitor bezel (#334155) with luminous cryo-blue `-80°C` display (#bae6fd), icy-blue snowflake emblem (#38bdf8), and steel compressor bay (#e2e8f0).",
+      "fills": {
+        "freezer-cabinet": "#f8fafc",
+        "freezer-door": "#ffffff",
+        "temp-bezel": "#334155",
+        "temp-screen": "#bae6fd",
+        "frost-1": "#38bdf8",
+        "frost-2": "#38bdf8",
+        "frost-3": "#38bdf8",
+        "frost-hub": "#e0f2fe",
+        "latch-plate": "#cbd5e1",
+        "latch-lever": "#3b82f6",
+        "compressor-bay": "#e2e8f0",
+        "compressor-vents": "#64748b",
+        "caster-left": "#334155",
+        "caster-right": "#334155"
+      }
+    },
+    {
+      "id": "clinical-slate-ult-freezer",
+      "name": "Cool Slate & Deep-Cobalt ULT Freezer Palette",
+      "rationale": "Light brushed slate cabinet (#f1f5f9) with deep cobalt handle (#2563eb) and cool cyan display (#e0f2fe).",
+      "fills": {
+        "freezer-cabinet": "#f1f5f9",
+        "freezer-door": "#f8fafc",
+        "temp-bezel": "#1e293b",
+        "temp-screen": "#e0f2fe",
+        "frost-1": "#2563eb",
+        "frost-2": "#2563eb",
+        "frost-3": "#2563eb",
+        "frost-hub": "#dbeafe",
+        "latch-plate": "#cbd5e1",
+        "latch-lever": "#2563eb",
+        "compressor-bay": "#cbd5e1",
+        "compressor-vents": "#475569",
+        "caster-left": "#334155",
+        "caster-right": "#334155"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "liquid-nitrogen-dewar",
+      "microcentrifuge-tube",
+      "centrifuge-tube-conical",
+      "bead-mill-homogenizer"
+    ]
+  }
+}

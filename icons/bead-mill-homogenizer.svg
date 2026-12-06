@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="bead-mill-homogenizer">
+    <rect id="foot-left" class="fill-deep ink" x="56" y="212" width="24" height="10" rx="3" />
+    <rect id="foot-right" class="fill-deep ink" x="176" y="212" width="24" height="10" rx="3" />
+    <rect id="base-plinth" class="fill-accent ink" x="46" y="188" width="164" height="24" rx="5" />
+    <rect id="drive-arm-left" class="fill-deep ink" x="62" y="106" width="28" height="14" />
+    <rect id="drive-arm-right" class="fill-deep ink" x="166" y="106" width="28" height="14" />
+    <g id="adapter-left">
+      <rect id="adapter-l-block" class="fill-accent ink" x="34" y="84" width="32" height="58" rx="4" />
+      <rect id="tube-l-cap-1" class="fill ink detail" x="40" y="76" width="9" height="8" rx="2" />
+      <rect id="tube-l-cap-2" class="fill ink detail" x="52" y="76" width="9" height="8" rx="2" />
+      <rect id="clamp-wheel-l" class="fill-deep ink" x="24" y="98" width="10" height="30" rx="3" />
+      <line id="adapter-l-seam" class="ink detail" x1="36" y1="113" x2="64" y2="113" />
+    </g>
+    <g id="adapter-right">
+      <rect id="adapter-r-block" class="fill-accent ink" x="190" y="84" width="32" height="58" rx="4" />
+      <rect id="tube-r-cap-1" class="fill ink detail" x="195" y="76" width="9" height="8" rx="2" />
+      <rect id="tube-r-cap-2" class="fill ink detail" x="207" y="76" width="9" height="8" rx="2" />
+      <rect id="clamp-wheel-r" class="fill-deep ink" x="222" y="98" width="10" height="30" rx="3" />
+      <line id="adapter-r-seam" class="ink detail" x1="192" y1="113" x2="220" y2="113" />
+    </g>
+    <path id="shake-arc-left" class="ink detail" fill="none" d="M36 64 Q50 58 64 64" />
+    <path id="shake-arc-right" class="ink detail" fill="none" d="M192 64 Q206 58 220 64" />
+    <path id="motor-tower" class="fill ink" d="M92 52 H164 C169 52 172 56 172 61 V188 H84 V61 C84 56 87 52 92 52 Z" />
+    <rect id="tower-top-trim" class="fill-deep ink" x="84" y="52" width="88" height="14" rx="4" />
+    <rect id="lcd-hz" class="fill-accent ink" x="96" y="82" width="64" height="30" rx="4" />
+    <text id="hz-label" class="solid" x="128" y="103" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="15" font-weight="700">30 Hz</text>
+    <g id="tower-buttons">
+      <rect id="btn-run" class="fill-deep ink detail" x="98" y="124" width="26" height="16" rx="3" />
+      <rect id="btn-stop" class="fill ink detail" x="132" y="124" width="26" height="16" rx="3" />
+    </g>
+    <g id="tower-vents">
+      <line id="tvent-1" class="ink detail" x1="100" y1="156" x2="156" y2="156" />
+      <line id="tvent-2" class="ink detail" x1="100" y1="166" x2="156" y2="166" />
+      <line id="tvent-3" class="ink detail" x1="100" y1="176" x2="156" y2="176" />
+    </g>
+  </g>
+</svg>

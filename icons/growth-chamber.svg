@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="growth-chamber">
+    <rect id="foot-left" class="fill-deep ink" x="58" y="220" width="20" height="10" rx="3" />
+    <rect id="foot-right" class="fill-deep ink" x="178" y="220" width="20" height="10" rx="3" />
+    <rect id="chamber-body" class="fill ink" x="46" y="24" width="164" height="196" rx="8" />
+    <path id="controller-header" class="fill-accent ink" d="M54 24 H202 C207 24 210 27 210 32 V56 H46 V32 C46 27 49 24 54 24 Z" />
+    <rect id="climate-lcd" class="fill ink detail" x="58" y="32" width="90" height="16" rx="3" />
+    <text id="climate-temp" class="solid" x="103" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="700">22°C · 16h</text>
+    <circle id="ctrl-led-1" class="fill-deep ink detail" cx="166" cy="40" r="4" />
+    <circle id="ctrl-led-2" class="fill ink detail" cx="180" cy="40" r="4" />
+    <circle id="ctrl-led-3" class="fill ink detail" cx="194" cy="40" r="4" />
+    <rect id="chamber-window" class="fill ink" x="58" y="66" width="140" height="142" rx="4" />
+    <rect id="led-bar-top" class="fill-accent ink detail" x="66" y="72" width="124" height="8" rx="3" />
+    <rect id="led-bar-mid" class="fill-accent ink detail" x="66" y="142" width="124" height="8" rx="3" />
+    <rect id="shelf-top" class="fill-deep ink detail" x="60" y="132" width="136" height="6" />
+    <rect id="shelf-bottom" class="fill-deep ink detail" x="60" y="200" width="136" height="6" />
+    <g id="shelf-plants-top">
+      <path id="plant-t1-pot" class="fill-deep ink detail" d="M74 118 H94 L91 132 H77 Z" />
+      <path id="plant-t1-leaf-l" class="fill-accent ink detail" d="M84 118 C79 108 70 107 69 113 C72 118 79 118 84 118 Z" />
+      <path id="plant-t1-leaf-r" class="fill-accent ink detail" d="M84 118 C89 108 98 107 99 113 C96 118 89 118 84 118 Z" />
+      <path id="plant-t1-shoot" class="fill ink detail" d="M84 118 C81 110 82 103 84 101 C86 103 87 110 84 118 Z" />
+      <path id="plant-t2-pot" class="fill-deep ink detail" d="M118 118 H138 L135 132 H121 Z" />
+      <path id="plant-t2-leaf-l" class="fill-accent ink detail" d="M128 118 C123 108 114 107 113 113 C116 118 123 118 128 118 Z" />
+      <path id="plant-t2-leaf-r" class="fill-accent ink detail" d="M128 118 C133 108 142 107 143 113 C140 118 133 118 128 118 Z" />
+      <path id="plant-t2-shoot" class="fill ink detail" d="M128 118 C125 110 126 103 128 101 C130 103 131 110 128 118 Z" />
+      <path id="plant-t3-pot" class="fill-deep ink detail" d="M162 118 H182 L179 132 H165 Z" />
+      <path id="plant-t3-leaf-l" class="fill-accent ink detail" d="M172 118 C167 108 158 107 157 113 C160 118 167 118 172 118 Z" />
+      <path id="plant-t3-leaf-r" class="fill-accent ink detail" d="M172 118 C177 108 186 107 187 113 C184 118 177 118 172 118 Z" />
+      <path id="plant-t3-shoot" class="fill ink detail" d="M172 118 C169 110 170 103 172 101 C174 103 175 110 172 118 Z" />
+    </g>
+    <g id="shelf-plants-bottom">
+      <path id="plant-b1-pot" class="fill-deep ink detail" d="M74 186 H94 L91 200 H77 Z" />
+      <path id="plant-b1-leaf-l" class="fill-accent ink detail" d="M84 186 C79 176 70 175 69 181 C72 186 79 186 84 186 Z" />
+      <path id="plant-b1-leaf-r" class="fill-accent ink detail" d="M84 186 C89 176 98 175 99 181 C96 186 89 186 84 186 Z" />
+      <path id="plant-b1-shoot" class="fill ink detail" d="M84 186 C81 178 82 171 84 169 C86 171 87 178 84 186 Z" />
+      <path id="plant-b2-pot" class="fill-deep ink detail" d="M118 186 H138 L135 200 H121 Z" />
+      <path id="plant-b2-leaf-l" class="fill-accent ink detail" d="M128 186 C123 176 114 175 113 181 C116 186 123 186 128 186 Z" />
+      <path id="plant-b2-leaf-r" class="fill-accent ink detail" d="M128 186 C133 176 142 175 143 181 C140 186 133 186 128 186 Z" />
+      <path id="plant-b2-shoot" class="fill ink detail" d="M128 186 C125 178 126 171 128 169 C130 171 131 178 128 186 Z" />
+      <path id="plant-b3-pot" class="fill-deep ink detail" d="M162 186 H182 L179 200 H165 Z" />
+      <path id="plant-b3-leaf-l" class="fill-accent ink detail" d="M172 186 C167 176 158 175 157 181 C160 186 167 186 172 186 Z" />
+      <path id="plant-b3-leaf-r" class="fill-accent ink detail" d="M172 186 C177 176 186 175 187 181 C184 186 177 186 172 186 Z" />
+      <path id="plant-b3-shoot" class="fill ink detail" d="M172 186 C169 178 170 171 172 169 C174 171 175 178 172 186 Z" />
+    </g>
+    <rect id="door-handle" class="fill-deep ink detail" x="202" y="110" width="6" height="44" rx="2" />
+  </g>
+</svg>

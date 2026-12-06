@@ -1,0 +1,89 @@
+{
+  "id": "shaker-orbital",
+  "name": "Benchtop Orbital Shaker with Culture Flasks",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "orbital-shaker",
+    "incubator-shaker",
+    "culture-shaker",
+    "flask-shaker",
+    "agitation-shaker"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **benchtop orbital culture shaker** used for *Agrobacterium*, *E. coli*, yeast, and plant cell suspension growth: an upper aluminum **shaking platform** (`shaker-platform`) mounted on eccentric **drive pillars** clamps two swirling **Erlenmeyer flasks** (`shaker-flask-left`, `shaker-flask-right`) atop a heavy **motor base** (`shaker-base`) with digital RPM readout (`lcd-rpm`, `rpm-text`) and rotary **speed/timer knobs** (`control-knobs`).",
+    "parts": {
+      "shaker-flask-left": "Left clamped Erlenmeyer flask with swirling liquid culture.",
+      "shaker-flask-right": "Right clamped Erlenmeyer flask with swirling liquid culture.",
+      "shaker-platform": "Brushed aluminum flask-clamping shaking deck.",
+      "shaker-base": "Heavy low-profile orbital drive base.",
+      "lcd-rpm": "Digital orbital speed display showing editable `200` RPM.",
+      "control-knobs": "Rotary speed and timer control dials."
+    },
+    "scope": "Orbital shaking apparatus for microbial and plant suspension cultures. Pairs with `flask-erlenmeyer`, `reagent-bottle`, and `petri-dish-top`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-orbital-shaker-lb",
+      "name": "Nat. Protocols Orbital Shaker & Golden LB Culture Palette",
+      "rationale": "Clean white motor housing (#f8fafc), brushed aluminum deck (#cbd5e1), icy-blue digital display (#e0f2fe), cobalt knobs (#93c5fd), and classic translucent amber LB bacterial broth (#fde68a) inside clear flasks.",
+      "fills": {
+        "flask-l-body": "#f8fafc",
+        "flask-l-liquid": "#fde68a",
+        "flask-l-rim": "#cbd5e1",
+        "clamp-l": "#64748b",
+        "flask-r-body": "#f8fafc",
+        "flask-r-liquid": "#fde68a",
+        "flask-r-rim": "#cbd5e1",
+        "clamp-r": "#64748b",
+        "motion-arc-left": "#64748b",
+        "motion-arc-right": "#64748b",
+        "drive-pillar-left": "#64748b",
+        "drive-pillar-right": "#64748b",
+        "shaker-platform": "#cbd5e1",
+        "shaker-base": "#f8fafc",
+        "lcd-rpm": "#e0f2fe",
+        "knob-speed": "#93c5fd",
+        "knob-timer": "#cbd5e1",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "suspension-culture-emerald",
+      "name": "Plant Cell Suspension & Sky-Buffer Shaker Palette",
+      "rationale": "Botanical emerald-mint suspension culture (#bbf7d0) and clear sky buffer (#bae6fd) for plant suspension assays.",
+      "fills": {
+        "flask-l-body": "#f8fafc",
+        "flask-l-liquid": "#bbf7d0",
+        "flask-l-rim": "#cbd5e1",
+        "clamp-l": "#64748b",
+        "flask-r-body": "#f8fafc",
+        "flask-r-liquid": "#bae6fd",
+        "flask-r-rim": "#cbd5e1",
+        "clamp-r": "#64748b",
+        "motion-arc-left": "#64748b",
+        "motion-arc-right": "#64748b",
+        "drive-pillar-left": "#64748b",
+        "drive-pillar-right": "#64748b",
+        "shaker-platform": "#cbd5e1",
+        "shaker-base": "#f8fafc",
+        "lcd-rpm": "#dcfce7",
+        "knob-speed": "#86efac",
+        "knob-timer": "#cbd5e1",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "flask-erlenmeyer",
+      "reagent-bottle",
+      "petri-dish-top",
+      "beaker"
+    ]
+  }
+}

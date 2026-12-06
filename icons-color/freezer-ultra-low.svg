@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#334155 }
+    .c2 { fill:#f8fafc }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#bae6fd }
+    .c5 { fill:#e0f2fe }
+    .c6 { fill:#cbd5e1 }
+    .c7 { fill:#3b82f6 }
+    .c8 { fill:#e2e8f0 }
+    .s1 { stroke:#38bdf8 }
+    .s2 { stroke:#64748b }
+  </style>
+  <g id="freezer-ultra-low">
+    <rect id="caster-left" class="c1 ink" x="66" y="220" width="20" height="10" rx="3" />
+    <rect id="caster-right" class="c1 ink" x="170" y="220" width="20" height="10" rx="3" />
+    <rect id="freezer-cabinet" class="c2 ink" x="54" y="24" width="148" height="196" rx="8" />
+    <rect id="freezer-door" class="c3 ink detail" x="60" y="30" width="136" height="146" rx="4" />
+    <rect id="temp-bezel" class="c1 ink" x="68" y="38" width="120" height="36" rx="5" />
+    <rect id="temp-screen" class="c4 ink detail" x="74" y="43" width="108" height="26" rx="3" />
+    <text id="temp-readout" class="solid" x="128" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">-80°C</text>
+    <g id="frost-emblem">
+      <line id="frost-1" class="ink detail s1" x1="118" y1="100" x2="118" y2="144" />
+      <line id="frost-2" class="ink detail s1" x1="99" y1="111" x2="137" y2="133" />
+      <line id="frost-3" class="ink detail s1" x1="137" y1="111" x2="99" y2="133" />
+      <circle id="frost-hub" class="c5 ink detail" cx="118" cy="122" r="5" />
+    </g>
+    <rect id="latch-plate" class="c6 ink" x="176" y="92" width="18" height="62" rx="4" />
+    <rect id="latch-lever" class="c7 ink" x="181" y="102" width="8" height="42" rx="3" />
+    <rect id="compressor-bay" class="c8 ink" x="64" y="184" width="128" height="28" rx="4" />
+    <g id="compressor-vents">
+      <line id="cvent-1" class="ink detail s2" x1="74" y1="192" x2="182" y2="192" />
+      <line id="cvent-2" class="ink detail s2" x1="74" y1="198" x2="182" y2="198" />
+      <line id="cvent-3" class="ink detail s2" x1="74" y1="204" x2="182" y2="204" />
+    </g>
+  </g>
+</svg>

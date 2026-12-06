@@ -1,0 +1,84 @@
+{
+  "id": "thermal-cycler",
+  "name": "PCR Thermal Cycler",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "pcr-machine",
+    "thermocycler",
+    "pcr-cycler",
+    "gradient-pcr",
+    "amplification-cycler"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a benchtop **PCR thermal cycler**: an upper hinged **heated lid** (`heated-lid`, `lid-handle`) clamps over the Peltier **thermal block seam** (`thermal-block-seam`) above a main **console chassis** (`cycler-chassis`) displaying the canonical **3-step PCR temperature profile** (denaturation, annealing, extension: `pcr-temp-curve`) on a framed graphic **LCD display** (`lcd-display`) beside an operator **keypad** (`cycler-keypad`).",
+    "parts": {
+      "heated-lid": "Insulated hinged heated lid preventing reaction evaporation.",
+      "lid-handle": "Pressure-clamping central lid latch bar.",
+      "thermal-block-seam": "Heated 96-well Peltier block seam indicator.",
+      "cycler-chassis": "Main benchtop thermal cycler housing.",
+      "lcd-display": "Graphic programming screen displaying the 3-step PCR thermal profile.",
+      "pcr-temp-curve": "Iconic denaturation-annealing-extension temperature step trace.",
+      "cycler-keypad": "Navigation buttons and primary run key."
+    },
+    "scope": "End-point PCR thermal cycler contrasting optical `qpcr-system`. Pairs with `pcr-tube-strip`, `microplate-96well`, and `agarose-gel`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-thermal-cycler",
+      "name": "Nat. Protocols Slate & Crimson-Trace PCR Cycler Palette",
+      "rationale": "Clean white chassis (#f8fafc), cool slate heated lid (#e2e8f0) with warm-amber hot-block trim (#f59e0b), crisp dark bezel (#334155) framing a sky-white screen (#f0f9ff) and vivid thermal-red 3-step PCR trace (#dc2626).",
+      "fills": {
+        "cycler-chassis": "#f8fafc",
+        "heated-lid": "#e2e8f0",
+        "lid-handle": "#64748b",
+        "thermal-block-seam": "#f59e0b",
+        "screen-bezel": "#334155",
+        "lcd-display": "#f0f9ff",
+        "trace-baseline": "#94a3b8",
+        "pcr-temp-curve": "#dc2626",
+        "key-1": "#cbd5e1",
+        "key-2": "#cbd5e1",
+        "key-3": "#cbd5e1",
+        "key-4": "#cbd5e1",
+        "key-run": "#22c55e",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    },
+    {
+      "id": "cobalt-benchtop-cycler",
+      "name": "Cobalt-Trim Benchtop PCR Cycler Palette",
+      "rationale": "Cool cobalt instrument trim (#3b82f6) and blue thermal profile trace (#2563eb).",
+      "fills": {
+        "cycler-chassis": "#f8fafc",
+        "heated-lid": "#e2e8f0",
+        "lid-handle": "#3b82f6",
+        "thermal-block-seam": "#60a5fa",
+        "screen-bezel": "#334155",
+        "lcd-display": "#f0f9ff",
+        "trace-baseline": "#94a3b8",
+        "pcr-temp-curve": "#2563eb",
+        "key-1": "#cbd5e1",
+        "key-2": "#cbd5e1",
+        "key-3": "#cbd5e1",
+        "key-4": "#cbd5e1",
+        "key-run": "#3b82f6",
+        "foot-left": "#475569",
+        "foot-right": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "qpcr-system",
+      "pcr-tube-strip",
+      "microplate-96well",
+      "agarose-gel",
+      "electrophoresis-tank"
+    ]
+  }
+}

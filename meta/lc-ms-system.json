@@ -1,0 +1,117 @@
+{
+  "id": "lc-ms-system",
+  "name": "UHPLC / LC-MS Mass Spectrometry System",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "metabolism"
+  ],
+  "aliases": [
+    "lc-ms",
+    "hplc-ms",
+    "mass-spectrometer",
+    "metabolomics",
+    "proteomics-ms",
+    "phytohormone-lcms"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a coupled **UHPLC / LC-MS mass spectrometry system** used for plant metabolomics, phytohormone quantification (ABA, IAA, JA, SA), and proteomics: the left **UHPLC modular stack** (`uhplc-tower`) integrates dual **mobile-phase solvent bottles** (`solvent-a-body`, `solvent-b-body`), **binary pump** (`lc-pump`), **vial autosampler** (`lc-autosampler`), and **column oven** (`lc-oven`) linked via an **ESI capillary** (`esi-capillary`) to the right **mass analyzer** (`ms-analyzer`) displaying sharp **`m/z` mass-spectrum peaks** (`ms-peaks`) above the **ESI ion-source port** (`esi-source-bay`, `mz-label`).",
+    "parts": {
+      "uhplc-tower": "Stacked UHPLC mobile-phase solvent tray, binary pump, autosampler, and column oven.",
+      "esi-capillary": "Transfer capillary delivering chromatographic eluent into the mass spectrometer.",
+      "ms-analyzer": "Mass spectrometer housing with ESI ion source and vacuum analyzer.",
+      "ms-screen": "Live mass-spectrum display plotting vertical `m/z` ion intensity peaks.",
+      "esi-source-bay": "Electrospray ionization (ESI) chamber bay with `m/z` label."
+    },
+    "scope": "Coupled chromatography-mass spectrometry system for metabolomics, phytohormone profiling, and proteomics. Pairs with `reagent-bottle`, `spin-column`, `mortar-pestle`, and phytohormone structures."
+  },
+  "palettes": [
+    {
+      "id": "natprot-lcms-cobalt",
+      "name": "Nat. Protocols UHPLC & Mass-Spec Cobalt Palette",
+      "rationale": "Clean enamel-white modular towers (#f8fafc), cobalt MS top trim and solvent caps (#3b82f6), sky-aqua water/acetonitrile mobile phases (#bae6fd / #dbeafe), dark bezel (#1e293b) with sharp cobalt `m/z` spectrum peaks (#2563eb), and emerald pump ready LED (#22c55e).",
+      "fills": {
+        "esi-capillary": "#334155",
+        "solvent-a-body": "#f8fafc",
+        "solvent-a-liq": "#bae6fd",
+        "solvent-a-cap": "#3b82f6",
+        "solvent-b-body": "#f8fafc",
+        "solvent-b-liq": "#dbeafe",
+        "solvent-b-cap": "#64748b",
+        "solvent-tray": "#cbd5e1",
+        "lc-pump": "#f8fafc",
+        "pump-lcd": "#e0f2fe",
+        "pump-led": "#22c55e",
+        "lc-autosampler": "#f8fafc",
+        "vial-window": "#e2e8f0",
+        "vial-ticks": "#64748b",
+        "vial-ticks-2": "#64748b",
+        "vial-ticks-3": "#64748b",
+        "vial-ticks-4": "#64748b",
+        "lc-oven": "#e2e8f0",
+        "column-bar": "#ffffff",
+        "ms-chassis": "#f8fafc",
+        "ms-top-trim": "#3b82f6",
+        "ms-bezel": "#1e293b",
+        "ms-screen": "#f0f9ff",
+        "ms-axes": "#64748b",
+        "ms-peaks": "#2563eb",
+        "esi-source-bay": "#e2e8f0",
+        "esi-port": "#ffffff",
+        "esi-core": "#3b82f6",
+        "foot-lc-l": "#475569",
+        "foot-lc-r": "#475569",
+        "foot-ms-l": "#475569",
+        "foot-ms-r": "#475569"
+      }
+    },
+    {
+      "id": "metabolomics-emerald-lcms",
+      "name": "Metabolomics Teal & Crimson-Peak LC-MS Palette",
+      "rationale": "Teal instrument trim (#0d9488) with vivid crimson mass-spectrum peaks (#dc2626) for metabolomics figures.",
+      "fills": {
+        "esi-capillary": "#334155",
+        "solvent-a-body": "#f8fafc",
+        "solvent-a-liq": "#ccfbf1",
+        "solvent-a-cap": "#0d9488",
+        "solvent-b-body": "#f8fafc",
+        "solvent-b-liq": "#e0f2fe",
+        "solvent-b-cap": "#64748b",
+        "solvent-tray": "#cbd5e1",
+        "lc-pump": "#f8fafc",
+        "pump-lcd": "#ccfbf1",
+        "pump-led": "#10b981",
+        "lc-autosampler": "#f8fafc",
+        "vial-window": "#e2e8f0",
+        "vial-ticks": "#64748b",
+        "vial-ticks-2": "#64748b",
+        "vial-ticks-3": "#64748b",
+        "vial-ticks-4": "#64748b",
+        "lc-oven": "#e2e8f0",
+        "column-bar": "#ffffff",
+        "ms-chassis": "#f8fafc",
+        "ms-top-trim": "#0d9488",
+        "ms-bezel": "#1e293b",
+        "ms-screen": "#fff5f5",
+        "ms-axes": "#64748b",
+        "ms-peaks": "#dc2626",
+        "esi-source-bay": "#e2e8f0",
+        "esi-port": "#ffffff",
+        "esi-core": "#0d9488",
+        "foot-lc-l": "#475569",
+        "foot-lc-r": "#475569",
+        "foot-ms-l": "#475569",
+        "foot-ms-r": "#475569"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "reagent-bottle",
+      "mortar-pestle",
+      "bead-mill-homogenizer",
+      "spin-column",
+      "microcentrifuge"
+    ]
+  }
+}

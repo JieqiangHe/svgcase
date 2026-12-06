@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#bae6fd }
+    .c3 { fill:#475569 }
+    .c4 { fill:#dc2626 }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#e0f2fe }
+    .c7 { fill:#3b82f6 }
+    .c8 { fill:#e2e8f0 }
+    .c9 { fill:#334155 }
+    .s1 { stroke:#334155 }
+    .s2 { stroke:#dc2626 }
+    .s3 { stroke:#60a5fa }
+  </style>
+  <g id="electrophoresis-tank">
+    <path id="lead-cathode" class="ink s1" fill="none" d="M68 68 C68 50 48 48 34 54" />
+    <path id="lead-anode" class="ink s2" fill="none" d="M188 68 C188 50 208 48 222 54" />
+    <path id="tank-body" class="c1 ink" d="M34 104 H222 V208 C222 213 218 216 213 216 H43 C38 216 34 213 34 208 Z" />
+    <path id="buffer-meniscus" class="ink detail s3" fill="none" d="M36 138 Q128 134 220 138" />
+    <path id="running-buffer" class="c2 ink" d="M34 138 Q128 142 222 138 V208 C222 213 218 216 213 216 H43 C38 216 34 213 34 208 Z" />
+    <rect id="electrode-post-neg" class="c3 ink detail" x="50" y="106" width="8" height="92" rx="2" />
+    <rect id="electrode-post-pos" class="c4 ink detail" x="198" y="106" width="8" height="92" rx="2" />
+    <path id="gel-platform" class="c5 ink" d="M76 172 H180 V216 H166 V186 H90 V216 H76 Z" />
+    <rect id="agarose-slab" class="c6 ink" x="80" y="152" width="96" height="20" rx="3" />
+    <g id="gel-wells">
+      <rect id="gel-well-1" class="c7 ink detail" x="92" y="152" width="8" height="9" />
+      <rect id="gel-well-2" class="c7 ink detail" x="110" y="152" width="8" height="9" />
+      <rect id="gel-well-3" class="c7 ink detail" x="128" y="152" width="8" height="9" />
+      <rect id="gel-well-4" class="c7 ink detail" x="146" y="152" width="8" height="9" />
+      <rect id="gel-well-5" class="c7 ink detail" x="160" y="152" width="8" height="9" />
+    </g>
+    <path id="tank-lid" class="c8 ink" d="M34 88 H222 C226 88 228 91 228 95 V104 H28 V95 C28 91 30 88 34 88 Z" />
+    <rect id="terminal-cathode" class="c9 ink" x="56" y="68" width="24" height="20" rx="4" />
+    <rect id="terminal-anode" class="c4 ink" x="176" y="68" width="24" height="20" rx="4" />
+    <text id="polarity-neg" class="solid" x="94" y="83" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">-</text>
+    <text id="polarity-pos" class="solid" x="162" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700">+</text>
+  </g>
+</svg>

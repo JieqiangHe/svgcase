@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gene-gun">
+    <rect id="helium-inlet" class="fill-deep ink" x="116" y="24" width="24" height="40" rx="3" />
+    <rect id="helium-collar" class="fill-accent ink" x="104" y="54" width="48" height="10" rx="2" />
+    <g id="helium-gauge">
+      <line id="hgauge-pipe" class="ink" x1="140" y1="42" x2="162" y2="42" />
+      <circle id="hgauge-dial" class="fill ink" cx="176" cy="42" r="14" />
+      <line id="hgauge-needle" class="ink" x1="176" y1="42" x2="183" y2="35" />
+    </g>
+    <rect id="bombardment-chamber" class="fill ink" x="48" y="64" width="160" height="138" rx="8" />
+    <rect id="chamber-viewport" class="fill-accent ink" x="64" y="76" width="128" height="114" rx="5" />
+    <path id="launch-nozzle" class="fill-deep ink" d="M106 78 H150 L142 96 H114 Z" />
+    <rect id="stopping-screen" class="fill ink detail" x="108" y="102" width="40" height="5" rx="1" />
+    <g id="gold-particles">
+      <circle id="particle-1" class="fill-deep" cx="128" cy="116" r="3" />
+      <circle id="particle-2" class="fill-deep" cx="116" cy="128" r="3" />
+      <circle id="particle-3" class="fill-deep" cx="140" cy="128" r="3" />
+      <circle id="particle-4" class="fill-deep" cx="104" cy="142" r="3" />
+      <circle id="particle-5" class="fill-deep" cx="128" cy="140" r="3" />
+      <circle id="particle-6" class="fill-deep" cx="152" cy="142" r="3" />
+    </g>
+    <rect id="target-shelf" class="fill-deep ink detail" x="70" y="174" width="116" height="6" rx="2" />
+    <path id="target-dish" class="fill ink detail" d="M88 158 H168 V171 C168 173 166 174 164 174 H92 C90 174 88 173 88 171 Z" />
+    <path id="target-callus" class="fill-accent ink detail" d="M104 168 C108 158 118 156 128 160 C138 156 148 158 152 168 Z" />
+    <rect id="gun-base" class="fill-accent ink" x="42" y="202" width="172" height="26" rx="5" />
+    <rect id="btn-vacuum" class="fill ink detail" x="58" y="210" width="44" height="10" rx="3" />
+    <rect id="btn-fire" class="fill-deep ink detail" x="154" y="210" width="44" height="10" rx="3" />
+  </g>
+</svg>

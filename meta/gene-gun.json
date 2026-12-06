@@ -1,0 +1,86 @@
+{
+  "id": "gene-gun",
+  "name": "Biolistic Particle Delivery System (Gene Gun)",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "genome-editing"
+  ],
+  "aliases": [
+    "biolistic-gene-gun",
+    "pds-1000",
+    "particle-bombardment",
+    "plant-transformation",
+    "gold-microparticles"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a benchtop **biolistic particle delivery system (PDS-1000/He gene gun)** for DNA/RNP delivery into recalcitrant plant calli, embryos, and chloroplasts: a high-pressure **helium inlet and pressure gauge** (`helium-inlet`, `helium-gauge`) sit atop a thick-walled **vacuum bombardment chamber** (`bombardment-chamber`, `chamber-viewport`) showing the upper **rupture-disc launch nozzle** (`launch-nozzle`, `stopping-screen`) accelerating DNA-coated **gold microprojectiles** (`gold-particles`) downward onto a **Petri dish of plant explants** (`target-dish`, `target-callus`) above the Vacuum/Fire control base (`gun-base`).",
+    "parts": {
+      "helium-inlet": "High-pressure helium cylinder manifold feeding the rupture disc.",
+      "helium-gauge": "Analog helium pressure dial (`psi`).",
+      "bombardment-chamber": "Vacuum chamber housing.",
+      "chamber-viewport": "Clear thick acrylic vacuum viewing door.",
+      "launch-nozzle": "Rupture-disc and macrocarrier launch assembly.",
+      "gold-particles": "Cone of DNA/CRISPR-RNP-coated gold or tungsten microprojectiles.",
+      "target-dish": "Target Petri dish seated on the adjustable shelf.",
+      "target-callus": "Plant callus or immature embryo explants undergoing bombardment.",
+      "gun-base": "Lower control panel with Vacuum and Fire switches."
+    },
+    "scope": "Biolistic plant transformation and chloroplast/CRISPR RNP bombardment apparatus. Pairs with `petri-dish-side`, `culture-jar-plant`, `plasmid`, and `crispr-cas9`."
+  },
+  "palettes": [
+    {
+      "id": "biolistic-gold-particles",
+      "name": "Nat. Protocols Vacuum Chamber & Gold-Microprojectile Palette",
+      "rationale": "Clean enamel-white chamber (#f8fafc), cool translucent acrylic interior (#f0f9ff), gleaming metallic gold DNA-coated microprojectiles (#d97706), living emerald target plant callus (#4ade80), cobalt Vacuum button (#3b82f6), and crimson Fire switch (#dc2626).",
+      "fills": {
+        "helium-inlet": "#64748b",
+        "helium-collar": "#cbd5e1",
+        "hgauge-dial": "#ffffff",
+        "hgauge-needle": "#dc2626",
+        "bombardment-chamber": "#f8fafc",
+        "chamber-viewport": "#f0f9ff",
+        "launch-nozzle": "#475569",
+        "stopping-screen": "#cbd5e1",
+        "gold-particles": "#d97706",
+        "target-shelf": "#64748b",
+        "target-dish": "#ffffff",
+        "target-callus": "#4ade80",
+        "gun-base": "#e2e8f0",
+        "btn-vacuum": "#3b82f6",
+        "btn-fire": "#dc2626"
+      }
+    },
+    {
+      "id": "tungsten-slate-gene-gun",
+      "name": "Tungsten-Particle & Slate Chamber Palette",
+      "rationale": "Muted charcoal tungsten microparticles (#475569) with emerald callus and cobalt pressure trim.",
+      "fills": {
+        "helium-inlet": "#3b82f6",
+        "helium-collar": "#cbd5e1",
+        "hgauge-dial": "#ffffff",
+        "hgauge-needle": "#2563eb",
+        "bombardment-chamber": "#f8fafc",
+        "chamber-viewport": "#f1f5f9",
+        "launch-nozzle": "#475569",
+        "stopping-screen": "#cbd5e1",
+        "gold-particles": "#475569",
+        "target-shelf": "#64748b",
+        "target-dish": "#ffffff",
+        "target-callus": "#5fa865",
+        "gun-base": "#e2e8f0",
+        "btn-vacuum": "#3b82f6",
+        "btn-fire": "#f59e0b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "petri-dish-side",
+      "culture-jar-plant",
+      "plasmid",
+      "crispr-cas9",
+      "laminar-flow-hood"
+    ]
+  }
+}
