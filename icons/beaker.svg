@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="beaker">
+    <path id="beaker-body" class="fill ink" d="M46 46 H202 C206 46 208 50 206 54 L200 60 V210 C200 220 192 228 182 228 H74 C64 228 56 220 56 210 V64 L44 54 C42 50 43 46 46 46 Z" />
+    <path id="meniscus-back" class="ink detail" fill="none" d="M56 120 Q128 111 200 120" />
+    <path id="beaker-liquid" class="fill-accent ink" d="M56 120 Q128 129 200 120 V210 C200 220 192 228 182 228 H74 C64 228 56 220 56 210 Z" />
+    <path id="beaker-rim" class="fill-accent ink" d="M46 46 H202 C206 46 208 50 206 54 L200 58 H56 L44 52 C42 49 43 46 46 46 Z" />
+    <g id="graduation-marks">
+      <line id="grad-spine" class="ink detail" x1="184" y1="78" x2="184" y2="202" />
+      <line id="grad-mark-1" class="ink detail" x1="164" y1="84" x2="184" y2="84" />
+      <line id="grad-mark-2" class="ink detail" x1="172" y1="112" x2="184" y2="112" />
+      <line id="grad-mark-3" class="ink detail" x1="164" y1="140" x2="184" y2="140" />
+      <line id="grad-mark-4" class="ink detail" x1="172" y1="168" x2="184" y2="168" />
+      <line id="grad-mark-5" class="ink detail" x1="164" y1="196" x2="184" y2="196" />
+    </g>
+  </g>
+</svg>

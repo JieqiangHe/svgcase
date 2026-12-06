@@ -1,0 +1,64 @@
+{
+  "id": "microscope-slide",
+  "name": "Microscope Slide with Frosted End & Coverslip",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "glass-slide",
+    "histology-slide",
+    "coverslip",
+    "tissue-slide",
+    "microscopy-slide"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down architectural schematic of a standard `75 × 25 mm` **borosilicate glass microscope slide**: a clear rectangular **slide body** (`slide-glass`) with a left-hand **frosted writing end** (`frosted-end`, `slide-label-lines`) holds a square translucent **glass coverslip** (`coverslip`) sealing a stained **mounted tissue section** (`mounted-specimen`) for brightfield or fluorescence microscopy.",
+    "parts": {
+      "slide-glass": "Standard 75 x 25 mm clear borosilicate microscope slide.",
+      "frosted-end": "Sandblasted opaque left writing tab for sample annotation.",
+      "slide-label-lines": "Three annotation lines on the frosted tab.",
+      "coverslip": "Ultra-thin square glass coverslip mounted over the specimen.",
+      "mounted-specimen": "Stained histological cross-section mounted beneath the coverslip."
+    },
+    "scope": "Histology and fluorescence slide preparation icon. Pairs directly with `scalpel-blade`, `forceps-tweezers`, and all cross-section/longitudinal anatomy icons."
+  },
+  "palettes": [
+    {
+      "id": "natprot-slide-safranin",
+      "name": "Clear Borosilicate Slide & Safranin-Stained Section Palette",
+      "rationale": "Clear glass slide (#f8fafc), cool frosted end (#cbd5e1), pale aqua coverslip sheen (#e0f2fe), and classic Safranin-O rose-crimson stained plant section (#d96683 / #f9d5df).",
+      "fills": {
+        "slide-glass": "#f8fafc",
+        "frosted-end": "#cbd5e1",
+        "slide-label-lines": "#64748b",
+        "coverslip": "#e0f2fe",
+        "coverslip-sheen": "#60a5fa",
+        "specimen-outer": "#d96683",
+        "specimen-core": "#f9d5df"
+      }
+    },
+    {
+      "id": "gfp-fluorescence-slide",
+      "name": "Botanical Emerald / GFP Tissue Section Palette",
+      "rationale": "Fresh emerald leaf/stem specimen (#5fa865 / #d1fae5) for live-cell or GFP confocal imaging workflows.",
+      "fills": {
+        "slide-glass": "#f8fafc",
+        "frosted-end": "#cbd5e1",
+        "slide-label-lines": "#64748b",
+        "coverslip": "#e0f2fe",
+        "coverslip-sheen": "#60a5fa",
+        "specimen-outer": "#5fa865",
+        "specimen-core": "#d1fae5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "scalpel-blade",
+      "forceps-tweezers",
+      "stem-cross-section-dicot",
+      "root-cross-section-dicot"
+    ]
+  }
+}

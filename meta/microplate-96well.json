@@ -1,0 +1,75 @@
+{
+  "id": "microplate-96well",
+  "name": "96-Well Microplate (Top View)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "96-well-plate",
+    "elisa-plate",
+    "assay-plate",
+    "microtiter-plate",
+    "qpcr-plate"
+  ],
+  "description": {
+    "biology": "Pure 2D top-down architectural schematic of a standard ANSI/SLAS **96-well microplate**: an outer skirted **plate frame** (`plate-frame`) with the canonical **top-left A1 orientation chamfer** encloses a recessed **well deck** (`plate-deck`) carrying all **8 × 12 = 96 individually addressable wells** grouped by row (`row-a`..`row-h`, `well-a1`..`well-h12`) for ELISA, enzyme kinetics, qPCR, or serial dilutions.",
+    "parts": {
+      "plate-frame": "Outer ANSI/SLAS skirted frame with top-left A1 orientation notch.",
+      "plate-deck": "Recessed optical plate surface.",
+      "row-a": "Top row of 12 assay wells (A1–A12).",
+      "row-b": "Second row of 12 assay wells (B1–B12).",
+      "row-c": "Third row of 12 assay wells (C1–C12).",
+      "row-d": "Fourth row of 12 assay wells (D1–D12).",
+      "row-e": "Fifth row of 12 assay wells (E1–E12).",
+      "row-f": "Sixth row of 12 assay wells (F1–F12).",
+      "row-g": "Seventh row of 12 assay wells (G1–G12).",
+      "row-h": "Bottom row of 12 assay wells (H1–H12)."
+    },
+    "scope": "Standard 96-well microtiter assay plate. Pairs directly with `multichannel-pipette`, `pipette-tip-box`, and `pcr-tube-strip`."
+  },
+  "palettes": [
+    {
+      "id": "serial-dilution-sky",
+      "name": "Serial Dilution Cobalt-to-Clear Palette",
+      "rationale": "Clean Nat. Protocols slate frame (#e2e8f0 / #f8fafc) with a smooth row-wise colorimetric dilution gradient from rich cobalt (#3b82f6) through sky blue (#93c5fd / #dbeafe) to empty clear wells (#ffffff).",
+      "fills": {
+        "plate-frame": "#e2e8f0",
+        "plate-deck": "#f8fafc",
+        "row-a": "#3b82f6",
+        "row-b": "#60a5fa",
+        "row-c": "#93c5fd",
+        "row-d": "#bae6fd",
+        "row-e": "#dbeafe",
+        "row-f": "#f1f5f9",
+        "row-g": "#ffffff",
+        "row-h": "#ffffff"
+      }
+    },
+    {
+      "id": "elisa-amber-tmb",
+      "name": "ELISA Colorimetric Gold-to-Clear Palette",
+      "rationale": "Classic TMB/H2SO4 stopped ELISA absorbance gradient from deep amber (#d97706) through gold (#fbbf24 / #fde68a) to blank wells.",
+      "fills": {
+        "plate-frame": "#e2e8f0",
+        "plate-deck": "#f8fafc",
+        "row-a": "#d97706",
+        "row-b": "#f59e0b",
+        "row-c": "#fbbf24",
+        "row-d": "#fcd34d",
+        "row-e": "#fde68a",
+        "row-f": "#fef3c7",
+        "row-g": "#ffffff",
+        "row-h": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multichannel-pipette",
+      "pipette-tip-box",
+      "pcr-tube-strip",
+      "micropipette"
+    ]
+  }
+}

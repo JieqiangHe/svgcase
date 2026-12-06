@@ -1,0 +1,70 @@
+{
+  "id": "pipette-tip-box",
+  "name": "Pipette Tip Rack Box (Open 96-Tip Box)",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "tip-box",
+    "tip-rack",
+    "filter-tip-box",
+    "pipette-tips-rack",
+    "96-tip-box"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of an open **96-tip pipette tip rack box**: a hinged transparent **dust lid** (`box-lid`, `lid-clasp`) flips open behind a color-coded **tip wafer deck** (`tip-wafer-deck`) supporting an 8-tip front row (`rack-tip-collars`, `rack-tip-bodies`) spaced on an exact `24 px` pitch matching `multichannel-pipette` and `pcr-tube-strip`, suspended inside a clear autoclavable **storage base box** (`box-base`).",
+    "parts": {
+      "box-lid": "Hinged clear polycarbonate flip-top dust cover raised behind the rack.",
+      "lid-clasp": "Front snap-clasp tab centered on the raised lid.",
+      "tip-wafer-deck": "Color-coded polypropylene 96-hole wafer plate identifying tip volume range.",
+      "rack-tip-collars": "Eight protruding tip collars ready for single- or 8-channel loading.",
+      "rack-tip-bodies": "Eight tapered filter pipette tips visible through the clear box wall.",
+      "box-base": "Clear autoclavable lower rack housing with front latch notch."
+    },
+    "scope": "Open sterile pipette tip rack aligned on the shared 24 px 8-channel pitch with `multichannel-pipette` and `pcr-tube-strip`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-tipbox-blue",
+      "name": "Blue Wafer (1000 uL / Standard) Tip Rack Palette",
+      "rationale": "Standard laboratory cobalt-blue tip wafer (#3b82f6), crisp translucent polycarbonate lid and base (#f8fafc / #eef4fa), and clean natural-clear tips (#ffffff).",
+      "fills": {
+        "box-lid": "#eef4fa",
+        "lid-clasp": "#cbd5e1",
+        "lid-ridge": "#94a3b8",
+        "box-base": "#f8fafc",
+        "rack-tip-bodies": "#ffffff",
+        "rack-tip-collars": "#e2e8f0",
+        "tip-wafer-deck": "#3b82f6",
+        "box-latch-notch": "#93c5fd",
+        "box-foot-line": "#94a3b8"
+      }
+    },
+    {
+      "id": "tipbox-amber-200ul",
+      "name": "Yellow-Amber Wafer (200 uL) Tip Rack Palette",
+      "rationale": "Classic yellow-gold 200 uL tip wafer coding (#f59e0b / #fde68a) inside clear polycarbonate rack.",
+      "fills": {
+        "box-lid": "#f1f5f9",
+        "lid-clasp": "#cbd5e1",
+        "lid-ridge": "#94a3b8",
+        "box-base": "#f8fafc",
+        "rack-tip-bodies": "#ffffff",
+        "rack-tip-collars": "#fef3c7",
+        "tip-wafer-deck": "#f59e0b",
+        "box-latch-notch": "#fcd34d",
+        "box-foot-line": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multichannel-pipette",
+      "micropipette",
+      "pipette-tip",
+      "microplate-96well",
+      "pcr-tube-strip"
+    ]
+  }
+}

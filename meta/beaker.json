@@ -1,0 +1,60 @@
+{
+  "id": "beaker",
+  "name": "Graduated Borosilicate Beaker",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "glass-beaker",
+    "griffin-beaker",
+    "lab-beaker",
+    "buffer-beaker",
+    "solution-vessel"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of a **Griffin low-form borosilicate laboratory beaker**: a rolled top **rim** with a left-projecting pouring spout (`beaker-rim`), straight cylindrical **beaker body** (`beaker-body`), right-aligned etched **graduation marks** (`graduation-marks`), and wall-to-wall aqueous **liquid** (`beaker-liquid`) topped by a concave **meniscus** (`meniscus-back`).",
+    "parts": {
+      "beaker-body": "Clear flat-bottomed borosilicate glass beaker vessel with left pouring lip.",
+      "beaker-rim": "Rolled upper glass rim and pouring spout lip.",
+      "meniscus-back": "Rear concave meniscus waterline arc.",
+      "beaker-liquid": "Flush wall-to-wall aqueous reagent, buffer, or extract.",
+      "graduation-marks": "Etched vertical graduation spine and five volumetric ticks without numerals."
+    },
+    "scope": "Standard graduated beaker harmonized with `flask-erlenmeyer` and `reagent-bottle` for solution prep and assay schematics."
+  },
+  "palettes": [
+    {
+      "id": "natprot-labware-beaker",
+      "name": "Nat. Protocols Clear Glass & Sky Buffer Palette",
+      "rationale": "Matches `flask-erlenmeyer` palette: clear glass (#f8fafc), frosted slate rim (#cbd5e1), sky-blue aqueous solution (#bae6fd) with cobalt meniscus (#60a5fa), and slate ticks (#64748b).",
+      "fills": {
+        "beaker-body": "#f8fafc",
+        "beaker-rim": "#cbd5e1",
+        "meniscus-back": "#60a5fa",
+        "beaker-liquid": "#bae6fd",
+        "graduation-marks": "#64748b"
+      }
+    },
+    {
+      "id": "chlorophyll-extract-beaker",
+      "name": "Plant Extract Emerald Solution Palette",
+      "rationale": "Translucent botanical green extract (#bbf7d0 / #4ade80) for plant pigment or leaf-homogenate workflows.",
+      "fills": {
+        "beaker-body": "#f8fafc",
+        "beaker-rim": "#cbd5e1",
+        "meniscus-back": "#4ade80",
+        "beaker-liquid": "#bbf7d0",
+        "graduation-marks": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "flask-erlenmeyer",
+      "reagent-bottle",
+      "micropipette",
+      "mortar-pestle"
+    ]
+  }
+}

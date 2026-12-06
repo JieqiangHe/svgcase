@@ -1,0 +1,64 @@
+{
+  "id": "mortar-pestle",
+  "name": "Porcelain Mortar & Pestle",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "mortar-and-pestle",
+    "tissue-grinder",
+    "liquid-nitrogen-grinding",
+    "ceramic-mortar",
+    "homogenization"
+  ],
+  "description": {
+    "biology": "Pure 2D side-profile schematic of a heavy-walled **glazed porcelain mortar and pestle**, the standard wet-lab apparatus for liquid-nitrogen snap-frozen plant tissue grinding prior to DNA, RNA, protein, or metabolite extraction: a sturdy pedestal-footed **mortar bowl** (`mortar-bowl`, `mortar-foot`) with a left pouring lip cradles **ground tissue powder** (`ground-sample`) beneath a diagonal bulb-handled **ceramic pestle** (`pestle-body`).",
+    "parts": {
+      "mortar-bowl": "Heavy thick-walled glazed porcelain grinding bowl with left pouring lip.",
+      "mortar-foot": "Sturdy flat ceramic pedestal base ring.",
+      "mortar-interior": "Recessed unglazed inner grinding cavity.",
+      "ground-sample": "Finely ground frozen plant tissue or leaf powder.",
+      "pestle-body": "Diagonal glazed porcelain pestle with ergonomic bulbous grip handle."
+    },
+    "scope": "Manual tissue-grinding porcelain mortar and pestle. Pairs directly with `liquid-nitrogen-dewar`, `spin-column`, and `microcentrifuge-tube`."
+  },
+  "palettes": [
+    {
+      "id": "porcelain-chlorophyll-powder",
+      "name": "White Porcelain & Ground Leaf-Powder Palette",
+      "rationale": "Clean glazed lab porcelain (#f8fafc / #e2e8f0), shaded ceramic interior (#cbd5e1), and fine emerald-green frozen ground plant leaf powder (#86efac).",
+      "fills": {
+        "mortar-bowl": "#f8fafc",
+        "mortar-foot": "#e2e8f0",
+        "mortar-interior": "#cbd5e1",
+        "mortar-lip-line": "#94a3b8",
+        "ground-sample": "#86efac",
+        "pestle-body": "#eef2f6",
+        "pestle-collar": "#94a3b8"
+      }
+    },
+    {
+      "id": "porcelain-clean-empty",
+      "name": "Clean Porcelain & Pale Cryo-Powder Palette",
+      "rationale": "Neutral pale frosted powder (#e0f2fe) for root, seed, or non-chlorophyllous tissue homogenization.",
+      "fills": {
+        "mortar-bowl": "#f8fafc",
+        "mortar-foot": "#e2e8f0",
+        "mortar-interior": "#cbd5e1",
+        "mortar-lip-line": "#94a3b8",
+        "ground-sample": "#e0f2fe",
+        "pestle-body": "#eef2f6",
+        "pestle-collar": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "liquid-nitrogen-dewar",
+      "spin-column",
+      "microcentrifuge-tube",
+      "beaker"
+    ]
+  }
+}

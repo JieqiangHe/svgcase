@@ -1,0 +1,74 @@
+{
+  "id": "pot-nursery",
+  "name": "Experimental Plant Pot with Soil & Saucer",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "plant-pot",
+    "nursery-pot",
+    "flower-pot",
+    "terracotta-pot",
+    "greenhouse-pot"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a reusable **greenhouse / growth-chamber experimental plant pot**: a tapered **pot body** (`pot-body`) with a rolled **rim** (`pot-rim`), front genotype **sample label** (`pot-tag`), and drainage **saucer** (`pot-saucer`) filled with gently mounded **potting substrate** (`soil-mound`) dotted with white **perlite flecks** (`perlite-flecks`) ready to seat any model plant or crop icon at `y = 68`.",
+    "parts": {
+      "soil-mound": "Organic peat-vermiculite potting substrate filling the pot.",
+      "perlite-flecks": "Three white aeration perlite granules in the potting mix.",
+      "pot-rim": "Rolled structural upper collar of the plant pot.",
+      "pot-body": "Tapered nursery pot container.",
+      "pot-tag": "Front sample/genotype labeling sticker on the pot wall.",
+      "pot-saucer": "Shallow lower irrigation and drainage catch tray."
+    },
+    "scope": "Empty potted-soil container designed to compose seamlessly beneath `arabidopsis-rosette`, `tomato-plant`, `rice-plant`, or grafted crops."
+  },
+  "palettes": [
+    {
+      "id": "terracotta-greenhouse-pot",
+      "name": "Scholarly Terracotta Clay & Peat-Perlite Palette",
+      "rationale": "Classic botanical terracotta clay pot (#d18560 / #bf724e / #a85f3e) with rich peat potting soil (#755a44), white perlite (#f8fafc), and clean sample tag (#ffffff).",
+      "fills": {
+        "soil-mound": "#755a44",
+        "perlite-flecks": "#f8fafc",
+        "pot-rim": "#d18560",
+        "pot-body": "#bf724e",
+        "pot-collar-shadow": "#945032",
+        "pot-saucer": "#a85f3e",
+        "pot-tag": "#ffffff",
+        "tag-lines": "#94a3b8"
+      }
+    },
+    {
+      "id": "black-plastic-nursery-pot",
+      "name": "Greenhouse Charcoal-Plastic Nursery Pot Palette",
+      "rationale": "Modern dark slate-charcoal nursery plastic pot (#475569 / #64748b) used in Arabidopsis and crop phenotyping facilities.",
+      "fills": {
+        "soil-mound": "#755a44",
+        "perlite-flecks": "#f8fafc",
+        "pot-rim": "#64748b",
+        "pot-body": "#475569",
+        "pot-collar-shadow": "#334155",
+        "pot-saucer": "#334155",
+        "pot-tag": "#ffffff",
+        "tag-lines": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "soil-mound",
+      "x": 128,
+      "y": 68
+    },
+    "pairsWith": [
+      "seedling-tray-plug",
+      "culture-jar-plant",
+      "arabidopsis-rosette",
+      "tomato-plant",
+      "plant-control-healthy"
+    ]
+  }
+}

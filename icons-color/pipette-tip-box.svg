@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#eef4fa }
+    .c2 { fill:#cbd5e1 }
+    .c3 { fill:#f8fafc }
+    .c4 { fill:#ffffff }
+    .c5 { fill:#e2e8f0 }
+    .c6 { fill:#3b82f6 }
+    .c7 { fill:#93c5fd }
+    .s1 { stroke:#94a3b8 }
+  </style>
+  <g id="pipette-tip-box">
+    <path id="box-lid" class="c1 ink" d="M40 30 H216 C221 30 225 34 225 39 L221 104 H35 L31 39 C31 34 35 30 40 30 Z" />
+    <rect id="lid-clasp" class="c2 ink detail" x="108" y="30" width="40" height="9" rx="2" />
+    <line id="lid-ridge" class="ink detail s1" x1="42" y1="48" x2="214" y2="48" />
+    <path id="box-base" class="c3 ink" d="M32 116 H224 V216 C224 222 219 226 213 226 H43 C37 226 32 222 32 216 Z" />
+    <g id="rack-tip-bodies">
+      <path id="tip-body-1" class="c4 ink detail" d="M39 116 H49 L46 198 C45 202 43 202 42 198 Z" />
+      <path id="tip-body-2" class="c4 ink detail" d="M63 116 H73 L70 198 C69 202 67 202 66 198 Z" />
+      <path id="tip-body-3" class="c4 ink detail" d="M87 116 H97 L94 198 C93 202 91 202 90 198 Z" />
+      <path id="tip-body-4" class="c4 ink detail" d="M111 116 H121 L118 198 C117 202 115 202 114 198 Z" />
+      <path id="tip-body-5" class="c4 ink detail" d="M135 116 H145 L142 198 C141 202 139 202 138 198 Z" />
+      <path id="tip-body-6" class="c4 ink detail" d="M159 116 H169 L166 198 C165 202 163 202 162 198 Z" />
+      <path id="tip-body-7" class="c4 ink detail" d="M183 116 H193 L190 198 C189 202 187 202 186 198 Z" />
+      <path id="tip-body-8" class="c4 ink detail" d="M207 116 H217 L214 198 C213 202 211 202 210 198 Z" />
+    </g>
+    <g id="rack-tip-collars">
+      <rect id="tip-collar-1" class="c5 ink detail" x="38" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-2" class="c5 ink detail" x="62" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-3" class="c5 ink detail" x="86" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-4" class="c5 ink detail" x="110" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-5" class="c5 ink detail" x="134" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-6" class="c5 ink detail" x="158" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-7" class="c5 ink detail" x="182" y="94" width="12" height="10" rx="2" />
+      <rect id="tip-collar-8" class="c5 ink detail" x="206" y="94" width="12" height="10" rx="2" />
+    </g>
+    <rect id="tip-wafer-deck" class="c6 ink" x="28" y="104" width="200" height="12" rx="3" />
+    <rect id="box-latch-notch" class="c7 ink detail" x="108" y="105" width="40" height="10" rx="2" />
+    <line id="box-foot-line" class="ink detail s1" x1="36" y1="214" x2="220" y2="214" />
+  </g>
+</svg>

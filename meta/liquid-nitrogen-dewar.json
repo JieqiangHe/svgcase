@@ -1,0 +1,72 @@
+{
+  "id": "liquid-nitrogen-dewar",
+  "name": "Liquid Nitrogen Cryogenic Dewar Tank",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "ln2-tank",
+    "cryo-dewar",
+    "nitrogen-tank",
+    "snap-freeze",
+    "liquid-nitrogen"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **vacuum-insulated aluminum cryogenic liquid nitrogen (LN2) Dewar tank** used for instantaneous snap-freezing of plant tissues (`-196°C`) prior to RNA, protein, or metabolite extraction: an **insulated neck plug** (`insulated-plug`) and dual arched **carrying handles** (`handle-left`, `handle-right`) surmount a domed **Dewar tank** (`dewar-tank`) seated on a protective **rubber base bumper** (`dewar-base-bumper`) and marked with a cryogenic **LN2 band** (`cryo-band`, `cryo-emblem`, `ln2-label`).",
+    "parts": {
+      "insulated-plug": "Insulated high-density foam neck stopper sealing the Dewar.",
+      "neck-collar": "Reinforced aluminum neck ring.",
+      "handle-left": "Left arched carrying handle.",
+      "handle-right": "Right arched carrying handle.",
+      "dewar-tank": "Double-walled vacuum-insulated aluminum cryogenic vessel.",
+      "cryo-band": "Horizontal cryogenic identification stripe.",
+      "cryo-emblem": "Six-ray cryogenic frost emblem.",
+      "ln2-label": "Bold editable `LN2` liquid nitrogen designation.",
+      "dewar-base-bumper": "Shock-absorbing lower protective foot ring."
+    },
+    "scope": "Laboratory liquid-nitrogen Dewar tank for tissue snap-freezing workflows. Pairs directly with `mortar-pestle`, `microcentrifuge-tube`, and `spin-column`."
+  },
+  "palettes": [
+    {
+      "id": "aluminum-cryo-dewar",
+      "name": "Brushed Aluminum & Cryo-Blue LN2 Dewar Palette",
+      "rationale": "Classic spun-aluminum Dewar body (#f1f5f9), icy-blue cryogenic identification band (#bae6fd / #0284c7), dark slate protective bumper and handles (#475569 / #64748b), and crisp dark `LN2` lettering.",
+      "fills": {
+        "dewar-tank": "#f1f5f9",
+        "shoulder-seam": "#94a3b8",
+        "neck-collar": "#cbd5e1",
+        "insulated-plug": "#3b82f6",
+        "handle-left": "#64748b",
+        "handle-right": "#64748b",
+        "dewar-base-bumper": "#475569",
+        "cryo-band": "#bae6fd",
+        "cryo-emblem": "#0284c7"
+      }
+    },
+    {
+      "id": "white-clinical-dewar",
+      "name": "Enamel-White & Cobalt Cryo Dewar Palette",
+      "rationale": "Clean enamel-white lab finish (#ffffff) with cobalt-blue plug and band (#dbeafe / #2563eb).",
+      "fills": {
+        "dewar-tank": "#ffffff",
+        "shoulder-seam": "#94a3b8",
+        "neck-collar": "#e2e8f0",
+        "insulated-plug": "#2563eb",
+        "handle-left": "#94a3b8",
+        "handle-right": "#94a3b8",
+        "dewar-base-bumper": "#334155",
+        "cryo-band": "#dbeafe",
+        "cryo-emblem": "#2563eb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mortar-pestle",
+      "microcentrifuge-tube",
+      "spin-column",
+      "centrifuge-tube-conical"
+    ]
+  }
+}

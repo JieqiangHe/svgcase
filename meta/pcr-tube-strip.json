@@ -1,0 +1,62 @@
+{
+  "id": "pcr-tube-strip",
+  "name": "8-Tube PCR Strip with Flat Optical Caps",
+  "kind": "base",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "pcr-strip",
+    "eight-tube-strip",
+    "qpcr-strip",
+    "pcr-tubes",
+    "0.2ml-pcr-strip"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of an **8-tube 0.2 mL PCR strip**: eight thin-walled conical **PCR tubes** (`pcr-tubes`, `pcr-tube-1`..`8`) linked by a rigid horizontal **tube bridge** (`tube-linker-bar`) on an exact `24 px` pitch matching `multichannel-pipette` and `pipette-tip-box`, sealed by an 8-cap flat optical **cap strip** (`cap-linker-bar`, `pcr-caps`) and holding colored **PCR master-mix droplets** (`pcr-reactions`).",
+    "parts": {
+      "cap-linker-bar": "Upper flexible strip linking all eight flat optical PCR caps.",
+      "pcr-caps": "Eight snap-fit flat optical tube caps (`pcr-cap-1`..`8`).",
+      "tube-linker-bar": "Continuous horizontal bridge uniting the eight PCR tube rims.",
+      "pcr-tubes": "Eight thin-walled tapered 0.2 mL polypropylene PCR tubes (`pcr-tube-1`..`8`).",
+      "pcr-reactions": "Eight conical bottom PCR/qPCR reaction mixtures (`pcr-liquid-1`..`8`)."
+    },
+    "scope": "8-tube PCR/qPCR strip aligned on a shared 24 px 8-channel pitch with `multichannel-pipette` and `pipette-tip-box`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-pcr-strip-sky",
+      "name": "Nat. Protocols Clear Strip & Sky Master-Mix Palette",
+      "rationale": "Clear thin-walled polypropylene tubes (#f8fafc), cool-slate linkers and caps (#e2e8f0 / #cbd5e1), and translucent sky-blue PCR master mix (#bae6fd).",
+      "fills": {
+        "cap-linker-bar": "#e2e8f0",
+        "pcr-caps": "#cbd5e1",
+        "tube-linker-bar": "#e2e8f0",
+        "pcr-tubes": "#f8fafc",
+        "pcr-reactions": "#bae6fd"
+      }
+    },
+    {
+      "id": "sybr-green-qpcr-strip",
+      "name": "SYBR Green qPCR Master-Mix Palette",
+      "rationale": "Luminous mint-green SYBR qPCR reaction master mix (#a7f3d0) inside clear optical tubes.",
+      "fills": {
+        "cap-linker-bar": "#e2e8f0",
+        "pcr-caps": "#cbd5e1",
+        "tube-linker-bar": "#e2e8f0",
+        "pcr-tubes": "#f8fafc",
+        "pcr-reactions": "#a7f3d0"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multichannel-pipette",
+      "pipette-tip-box",
+      "microplate-96well",
+      "microcentrifuge-tube",
+      "agarose-gel"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="scalpel-blade">
+    <path id="surgical-blade" class="fill ink" d="M124 156 H139 V220 C139 227 136 232 132 232 C121 224 114 206 116 184 L120 166 Z" />
+    <path id="blade-bevel" class="ink detail" fill="none" d="M122 184 C121 202 126 218 134 226" />
+    <rect id="blade-slot" class="fill-deep ink detail" x="128" y="164" width="5" height="14" rx="2" />
+    <path id="handle-neck" class="fill-deep ink" d="M119 144 H137 L135 160 H121 Z" />
+    <path id="scalpel-handle" class="fill-accent ink" d="M128 24 C135 24 140 29 140 36 V136 C140 141 138 144 135 144 H121 C118 144 116 141 116 136 V36 C116 29 121 24 128 24 Z" />
+    <rect id="handle-fuller" class="fill ink detail" x="124" y="42" width="8" height="58" rx="4" />
+    <g id="handle-grips">
+      <line id="grip-1" class="ink detail" x1="120" y1="112" x2="136" y2="112" />
+      <line id="grip-2" class="ink detail" x1="120" y1="120" x2="136" y2="120" />
+      <line id="grip-3" class="ink detail" x1="120" y1="128" x2="136" y2="128" />
+      <line id="grip-4" class="ink detail" x1="120" y1="136" x2="136" y2="136" />
+    </g>
+  </g>
+</svg>

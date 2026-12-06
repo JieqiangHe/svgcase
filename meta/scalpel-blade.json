@@ -1,0 +1,72 @@
+{
+  "id": "scalpel-blade",
+  "name": "Surgical / Grafting Scalpel (No. 3 Handle & Curved Blade)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "scalpel",
+    "grafting-knife",
+    "dissecting-blade",
+    "razor-blade",
+    "explant-knife"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical profile of a **stainless steel surgical / plant-grafting scalpel**: a flat brushed No. 3 **scalpel handle** (`scalpel-handle`, `handle-fuller`, `handle-grips`) tapers via a stepped mounting **neck** (`handle-neck`) into a replaceable curved No. 10 **surgical blade** (`surgical-blade`, `blade-bevel`, `blade-slot`) for clean explant excision, hypocotyl micrografting cuts, and hand-sectioning.",
+    "parts": {
+      "scalpel-handle": "Brushed stainless steel No. 3 flat surgical handle.",
+      "handle-fuller": "Recessed central channel along the upper handle.",
+      "handle-grips": "Four horizontal tactile finger-grip ridges near the blade tang.",
+      "handle-neck": "Stepped tang collar locking the replaceable blade.",
+      "surgical-blade": "Curved carbon/stainless steel No. 10 surgical cutting blade.",
+      "blade-bevel": "Honed razor bevel running along the curved cutting edge.",
+      "blade-slot": "Keyhole mounting slot securing the blade to the tang."
+    },
+    "scope": "Precision dissecting and grafting scalpel oriented downward to pair with `forceps-tweezers`, `graft-cleft`, `graft-splice`, and `culture-jar-plant`."
+  },
+  "palettes": [
+    {
+      "id": "stainless-surgical-scalpel",
+      "name": "Surgical Brushed Stainless Scalpel Palette",
+      "rationale": "Bright polished steel blade (#f8fafc), brushed stainless handle (#cbd5e1), darker mounting tang (#94a3b8), and crisp slate fuller/grip accents (#64748b).",
+      "fills": {
+        "scalpel-handle": "#cbd5e1",
+        "handle-fuller": "#e2e8f0",
+        "handle-grips": "#475569",
+        "handle-neck": "#94a3b8",
+        "surgical-blade": "#f8fafc",
+        "blade-bevel": "#94a3b8",
+        "blade-slot": "#64748b"
+      }
+    },
+    {
+      "id": "disposable-blue-scalpel",
+      "name": "Sterile Blue-Handle Disposable Scalpel Palette",
+      "rationale": "Sterile single-use cobalt-blue polymer handle (#3b82f6 / #60a5fa) fitted with a bright steel blade (#f8fafc).",
+      "fills": {
+        "scalpel-handle": "#3b82f6",
+        "handle-fuller": "#60a5fa",
+        "handle-grips": "#1d4ed8",
+        "handle-neck": "#94a3b8",
+        "surgical-blade": "#f8fafc",
+        "blade-bevel": "#94a3b8",
+        "blade-slot": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "surgical-blade",
+      "x": 132,
+      "y": 232
+    },
+    "pairsWith": [
+      "forceps-tweezers",
+      "graft-cleft",
+      "graft-splice",
+      "culture-jar-plant",
+      "microscope-slide"
+    ]
+  }
+}

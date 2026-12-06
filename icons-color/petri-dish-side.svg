@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#bae6fd }
+    .c3 { fill:#e2e8f0 }
+    .s1 { stroke:#60a5fa }
+    .s2 { stroke:#94a3b8 }
+  </style>
+  <g id="petri-dish-side">
+    <path id="dish-base" class="c1 ink" d="M40 114 H216 V166 C216 172 211 176 205 176 H51 C45 176 40 172 40 166 Z" />
+    <path id="agar-surface" class="ink detail s1" fill="none" d="M42 142 Q128 137 214 142" />
+    <path id="agar-layer" class="c2 ink" d="M40 142 Q128 147 216 142 V166 C216 172 211 176 205 176 H51 C45 176 40 172 40 166 Z" />
+    <path id="dish-lid" class="c3 ink" d="M34 84 H222 C227 84 230 88 230 93 V148 H223 V98 H33 V148 H26 V93 C26 88 29 84 34 84 Z" />
+    <line id="lid-edge-line" class="ink detail s2" x1="42" y1="91" x2="214" y2="91" />
+  </g>
+</svg>

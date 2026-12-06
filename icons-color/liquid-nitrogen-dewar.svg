@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#64748b }
+    .c2 { fill:#f1f5f9 }
+    .c3 { fill:#475569 }
+    .c4 { fill:#cbd5e1 }
+    .c5 { fill:#3b82f6 }
+    .c6 { fill:#bae6fd }
+    .s1 { stroke:#94a3b8 }
+    .s2 { stroke:#0284c7 }
+  </style>
+  <g id="liquid-nitrogen-dewar">
+    <path id="handle-left" class="c1 ink" d="M106 48 H76 C68 48 64 54 64 62 V80 H72 V64 C72 58 75 56 80 56 H106 Z" />
+    <path id="handle-right" class="c1 ink" d="M150 48 H180 C188 48 192 54 192 62 V80 H184 V64 C184 58 181 56 176 56 H150 Z" />
+    <path id="dewar-tank" class="c2 ink" d="M108 44 H148 V66 C148 76 196 80 198 108 V216 H58 V108 C60 80 108 76 108 66 Z" />
+    <path id="shoulder-seam" class="ink detail s1" fill="none" d="M60 106 H196" />
+    <rect id="dewar-base-bumper" class="c3 ink" x="54" y="214" width="148" height="16" rx="5" />
+    <rect id="neck-collar" class="c4 ink" x="102" y="38" width="52" height="8" rx="3" />
+    <rect id="insulated-plug" class="c5 ink" x="108" y="24" width="40" height="14" rx="4" />
+    <rect id="cryo-band" class="c6 ink detail" x="58" y="130" width="140" height="58" />
+    <g id="cryo-emblem">
+      <line id="cryo-axis-1" class="ink detail s2" x1="86" y1="145" x2="86" y2="173" />
+      <line id="cryo-axis-2" class="ink detail s2" x1="74" y1="152" x2="98" y2="166" />
+      <line id="cryo-axis-3" class="ink detail s2" x1="98" y1="152" x2="74" y2="166" />
+    </g>
+    <text id="ln2-label" class="solid" x="144" y="167" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">LN2</text>
+  </g>
+</svg>

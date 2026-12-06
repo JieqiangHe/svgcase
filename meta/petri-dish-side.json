@@ -1,0 +1,60 @@
+{
+  "id": "petri-dish-side",
+  "name": "Petri Dish with Agar (Side Profile)",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "agar-plate-side",
+    "culture-plate-side",
+    "ms-agar-plate",
+    "petri-plate-profile"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile cutaway of a **sterile Petri dish** matched directly with `petri-dish-top`: a wider overhanging clear **upper lid** (`dish-lid`) vents cleanly over a flat-bottomed **base dish** (`dish-base`) poured with a solidified horizontal **agar medium layer** (`agar-layer`, `agar-surface`), leaving clear sterile headspace for colonies, callus, or agar-grown seedlings.",
+    "parts": {
+      "dish-base": "Flat-bottomed clear lower Petri dish container.",
+      "agar-surface": "Rear surface contour of the solidified agar slab.",
+      "agar-layer": "Poured solid nutrient agar bed (MS, LB, or PDA medium).",
+      "dish-lid": "Single-piece overhanging clear upper lid creating a sterile gas-exchange gap."
+    },
+    "scope": "Matched side-profile companion to `petri-dish-top`. Ideal for stacking plates or seating seedlings/colonies on agar."
+  },
+  "palettes": [
+    {
+      "id": "natprot-petri-sky",
+      "name": "Nat. Protocols Clear Dish & Sky Agar Palette",
+      "rationale": "Exact palette match to `petri-dish-top`: clear polystyrene dish (#f8fafc), cool-slate lid (#e2e8f0), and translucent sky-blue agar slab (#bae6fd / #60a5fa).",
+      "fills": {
+        "dish-base": "#f8fafc",
+        "agar-surface": "#60a5fa",
+        "agar-layer": "#bae6fd",
+        "dish-lid": "#e2e8f0",
+        "lid-edge-line": "#94a3b8"
+      }
+    },
+    {
+      "id": "lb-amber-agar",
+      "name": "Warm Amber LB / MS-Sucrose Agar Palette",
+      "rationale": "Classic translucent pale amber LB or MS plant-culture agar (#fde68a / #d97706).",
+      "fills": {
+        "dish-base": "#f8fafc",
+        "agar-surface": "#d97706",
+        "agar-layer": "#fde68a",
+        "dish-lid": "#e2e8f0",
+        "lid-edge-line": "#94a3b8"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "petri-dish-top"
+    ],
+    "pairsWith": [
+      "culture-jar-plant",
+      "flask-erlenmeyer",
+      "seedling-dicot-light"
+    ]
+  }
+}

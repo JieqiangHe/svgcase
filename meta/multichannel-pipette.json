@@ -1,0 +1,76 @@
+{
+  "id": "multichannel-pipette",
+  "name": "8-Channel Air-Displacement Micropipette",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "8-channel-pipette",
+    "multichannel-pipettor",
+    "plate-pipette",
+    "high-throughput-pipette"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical front-profile schematic of an **8-channel air-displacement micropipette** matched directly with `micropipette`: an ergonomic upper **handle body** (`handle-body`), **plunger** (`plunger-button`), **finger hook** (`finger-hook`), and **volume window** (`volume-window`) flare into a wide **8-channel manifold head** (`manifold-head`), horizontal **ejector bar** (`ejector-bar`), and **8 tip-mounting cones** (`tip-cones`, `tip-cone-1`..`8`) aligned on an exact `24 px` pitch matching `pcr-tube-strip` and `pipette-tip-box`.",
+    "parts": {
+      "plunger-button": "Upper thumb-actuated multi-channel dispensing plunger.",
+      "finger-hook": "Curved ergonomic finger rest projecting from the upper handle.",
+      "handle-body": "Contoured main micropipette housing.",
+      "volume-window": "Framed volumetric indicator window.",
+      "ejector-button": "Thumb-actuated tip-ejector release button.",
+      "manifold-head": "Flared 8-channel piston manifold distributing uniform air displacement.",
+      "ejector-bar": "Full-width horizontal bar that ejects all eight tips simultaneously.",
+      "tip-cones": "Eight parallel tip-mounting cones (`tip-cone-1`..`8`) aligned on a 24 px pitch."
+    },
+    "scope": "8-channel companion to `micropipette`. Aligns 1-to-1 above `pcr-tube-strip`, `pipette-tip-box`, and `microplate-96well`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-multichannel-slate",
+      "name": "Nat. Protocols Frost-Slate 8-Channel Palette",
+      "rationale": "Exact match to `micropipette.json`: crisp white handle and manifold (#f8fafc), cool-slate hook, ejector bar, and window (#cbd5e1), and deeper slate plunger and 8 tip cones (#94a3b8).",
+      "fills": {
+        "plunger-button": "#94a3b8",
+        "plunger-rod": "#cbd5e1",
+        "finger-hook": "#cbd5e1",
+        "handle-body": "#f8fafc",
+        "volume-window": "#cbd5e1",
+        "window-dividers": "#64748b",
+        "ejector-button": "#94a3b8",
+        "ejector-shaft": "#cbd5e1",
+        "manifold-head": "#f8fafc",
+        "manifold-seam": "#94a3b8",
+        "ejector-bar": "#cbd5e1",
+        "tip-cones": "#94a3b8"
+      }
+    },
+    {
+      "id": "blue-accent-pipettor",
+      "name": "Cobalt-Cap Ergonomic Pipettor Palette",
+      "rationale": "Signature cobalt volume-coded plunger and ejector bar (#3b82f6 / #93c5fd) for 20–200 uL multichannel assays.",
+      "fills": {
+        "plunger-button": "#3b82f6",
+        "plunger-rod": "#cbd5e1",
+        "finger-hook": "#93c5fd",
+        "handle-body": "#f8fafc",
+        "volume-window": "#e2e8f0",
+        "window-dividers": "#64748b",
+        "ejector-button": "#3b82f6",
+        "ejector-shaft": "#cbd5e1",
+        "manifold-head": "#f8fafc",
+        "manifold-seam": "#94a3b8",
+        "ejector-bar": "#93c5fd",
+        "tip-cones": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "micropipette",
+      "pipette-tip-box",
+      "pcr-tube-strip",
+      "microplate-96well"
+    ]
+  }
+}

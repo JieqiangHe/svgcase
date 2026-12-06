@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="multichannel-pipette">
+    <rect id="ejector-button" class="fill-deep ink" x="103" y="42" width="12" height="16" rx="3" />
+    <path id="ejector-shaft" class="fill-accent ink" d="M107 58 H115 V138 H109 Z" />
+    <path id="finger-hook" class="fill-accent ink" d="M142 46 H166 C174 46 178 52 176 59 C174 65 166 66 158 64 L142 60 Z" />
+    <rect id="plunger-rod" class="fill-accent ink" x="122" y="34" width="12" height="14" />
+    <rect id="plunger-button" class="fill-deep ink" x="115" y="24" width="26" height="10" rx="4" />
+    <path id="handle-body" class="fill ink" d="M114 46 H142 C146 66 147 100 144 128 L140 136 H116 L112 128 C110 100 112 66 114 46 Z" />
+    <rect id="volume-window" class="fill-accent ink" x="120" y="68" width="16" height="34" rx="3" />
+    <g id="window-dividers">
+      <line id="window-bar-1" class="ink detail" x1="122" y1="80" x2="134" y2="80" />
+      <line id="window-bar-2" class="ink detail" x1="122" y1="90" x2="134" y2="90" />
+    </g>
+    <path id="manifold-head" class="fill ink" d="M114 136 H142 L218 152 C222 153 224 156 224 160 V176 H32 V160 C32 156 34 153 38 152 Z" />
+    <line id="manifold-seam" class="ink detail" x1="38" y1="164" x2="218" y2="164" />
+    <rect id="ejector-bar" class="fill-accent ink" x="32" y="176" width="192" height="10" rx="2" />
+    <g id="tip-cones">
+      <path id="tip-cone-1" class="fill-deep ink" d="M39 186 H49 L47 228 H41 Z" />
+      <path id="tip-cone-2" class="fill-deep ink" d="M63 186 H73 L71 228 H65 Z" />
+      <path id="tip-cone-3" class="fill-deep ink" d="M87 186 H97 L95 228 H89 Z" />
+      <path id="tip-cone-4" class="fill-deep ink" d="M111 186 H121 L119 228 H113 Z" />
+      <path id="tip-cone-5" class="fill-deep ink" d="M135 186 H145 L143 228 H137 Z" />
+      <path id="tip-cone-6" class="fill-deep ink" d="M159 186 H169 L167 228 H161 Z" />
+      <path id="tip-cone-7" class="fill-deep ink" d="M183 186 H193 L191 228 H185 Z" />
+      <path id="tip-cone-8" class="fill-deep ink" d="M207 186 H217 L215 228 H209 Z" />
+    </g>
+  </g>
+</svg>

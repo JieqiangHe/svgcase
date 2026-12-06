@@ -1,0 +1,63 @@
+{
+  "id": "forceps-tweezers",
+  "name": "Fine-Tip Precision Laboratory Forceps",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "tweezers",
+    "forceps",
+    "dumont-forceps",
+    "dissecting-tweezers",
+    "micro-forceps"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical profile of **Dumont-style fine-tip stainless steel laboratory forceps (tweezers)** used for sterile seedling transfer, floral emasculation, micrografting, and tissue dissection: a welded spring **heel** (`forceps-heel`) joins symmetric brushed-steel **arms** (`forceps-arm-left`, `forceps-arm-right`) etched with tactile **grip serrations** (`grip-serrations`) that taper smoothly to precision needle-fine working tips.",
+    "parts": {
+      "forceps-heel": "Welded spring-tension upper arch joining both arms.",
+      "forceps-arm-left": "Left tapered stainless steel forceps blade.",
+      "forceps-arm-right": "Right tapered stainless steel forceps blade.",
+      "grip-serrations": "Horizontal tactile finger-grip ridges etched along both mid-arms."
+    },
+    "scope": "Precision dissecting and seedling-handling forceps oriented downward to compose with `petri-dish-side`, `culture-jar-plant`, and `graft-hypocotyl-seedling`."
+  },
+  "palettes": [
+    {
+      "id": "brushed-stainless-forceps",
+      "name": "Brushed Stainless Steel Forceps Palette",
+      "rationale": "Clean surgical stainless steel arms (#cbd5e1), darker forged heel (#94a3b8), and crisp slate serration lines (#475569).",
+      "fills": {
+        "forceps-heel": "#94a3b8",
+        "forceps-arm-left": "#cbd5e1",
+        "forceps-arm-right": "#cbd5e1",
+        "grip-serrations": "#475569"
+      }
+    },
+    {
+      "id": "titanium-blue-forceps",
+      "name": "Anodized Titanium-Slate Micro-Forceps Palette",
+      "rationale": "Subtle cool anodized blue-steel finish (#93c5fd / #64748b) distinguishing non-magnetic titanium micro-forceps.",
+      "fills": {
+        "forceps-heel": "#64748b",
+        "forceps-arm-left": "#bfdbfe",
+        "forceps-arm-right": "#bfdbfe",
+        "grip-serrations": "#334155"
+      }
+    }
+  ],
+  "relations": {
+    "anchorPort": {
+      "id": "forceps-arm-left",
+      "x": 128,
+      "y": 232
+    },
+    "pairsWith": [
+      "scalpel-blade",
+      "culture-jar-plant",
+      "petri-dish-side",
+      "graft-hypocotyl-seedling",
+      "microscope-slide"
+    ]
+  }
+}

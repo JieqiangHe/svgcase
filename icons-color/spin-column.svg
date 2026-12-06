@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#dbeafe }
+    .c3 { fill:#e2e8f0 }
+    .c4 { fill:#cbd5e1 }
+    .c5 { fill:#94a3b8 }
+    .c6 { fill:#ffffff }
+    .c7 { fill:#bae6fd }
+    .c8 { fill:#64748b }
+    .c9 { fill:#60a5fa }
+    .s1 { stroke:#93c5fd }
+    .s2 { stroke:#3b82f6 }
+    .s3 { stroke:#94a3b8 }
+  </style>
+  <g id="spin-column">
+    <path id="collection-tube" class="c1 ink" d="M84 66 H172 V190 C172 214 152 230 128 230 C104 230 84 214 84 190 Z" />
+    <path id="filtrate-meniscus" class="ink detail s1" fill="none" d="M86 196 Q128 191 170 196" />
+    <path id="filtrate-liquid" class="c2 ink" d="M86 196 Q128 202 170 196 C168 216 150 230 128 230 C106 230 88 216 86 196 Z" />
+    <rect id="collection-rim" class="c3 ink" x="78" y="62" width="100" height="8" rx="3" />
+    <path id="column-cap-hinge" class="ink" fill="none" d="M84 50 C78 44 79 34 86 32" />
+    <path id="column-cap" class="c4 ink" d="M88 26 H134 C138 26 140 29 140 32 V36 C140 39 138 40 134 40 H90 C86 40 84 38 84 34 V30 C84 27 86 26 88 26 Z" />
+    <rect id="column-cap-plug" class="c5 ink detail" x="96" y="40" width="32" height="5" rx="2" />
+    <path id="column-body" class="c6 ink" d="M94 58 H162 V146 C162 154 154 160 144 162 L136 180 H120 L112 162 C102 160 94 154 94 146 Z" />
+    <path id="lysate-meniscus" class="ink detail s2" fill="none" d="M96 96 Q128 91 160 96" />
+    <path id="lysate-liquid" class="c7 ink" d="M96 96 Q128 102 160 96 V136 H96 Z" />
+    <rect id="silica-membrane" class="c6 ink" x="96" y="136" width="64" height="12" rx="2" />
+    <g id="membrane-pores">
+      <line id="pore-1" class="ink detail s3" x1="104" y1="142" x2="112" y2="142" />
+      <line id="pore-2" class="ink detail s3" x1="118" y1="142" x2="126" y2="142" />
+      <line id="pore-3" class="ink detail s3" x1="132" y1="142" x2="140" y2="142" />
+      <line id="pore-4" class="ink detail s3" x1="146" y1="142" x2="152" y2="142" />
+    </g>
+    <rect id="retaining-ring" class="c8 ink detail" x="98" y="148" width="60" height="6" rx="2" />
+    <rect id="column-flange" class="c9 ink" x="78" y="50" width="100" height="10" rx="3" />
+  </g>
+</svg>

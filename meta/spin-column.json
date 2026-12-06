@@ -1,0 +1,81 @@
+{
+  "id": "spin-column",
+  "name": "Silica Spin Column in Collection Tube",
+  "kind": "complex",
+  "categories": [
+    "labware",
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "dna-extraction-column",
+    "rna-spin-column",
+    "miniprep-column",
+    "purification-column",
+    "qiagen-column"
+  ],
+  "description": {
+    "biology": "Pure 2D longitudinal cutaway profile of a **silica-membrane nucleic acid spin column** seated inside a 2 mL **collection tube** (`collection-tube`, `collection-rim`): an open hinged **column cap** (`column-cap`) and seated **loading flange** (`column-flange`) frame the upper **column body** (`column-body`) holding clarified **lysate/wash buffer** (`lysate-liquid`) above a porous white **silica binding membrane** (`silica-membrane`, `retaining-ring`), with centrifuged **flow-through filtrate** (`filtrate-liquid`) pooling in the lower tube.",
+    "parts": {
+      "collection-tube": "Outer 2 mL clear polypropylene centrifugation collection tube.",
+      "collection-rim": "Upper flange rim of the collection tube.",
+      "filtrate-liquid": "Flow-through wash or purified eluate pooling at the bottom of the collection tube.",
+      "column-cap": "Hinged snap cap flipped open for loading lysate or wash buffer.",
+      "column-flange": "Color-coded upper rim flange suspending the spin basket inside the collection tube.",
+      "column-body": "Inner tapered spin-column basket with open lower elution nozzle.",
+      "lysate-liquid": "Upper clarified plant lysate, binding buffer, or ethanol wash solution.",
+      "silica-membrane": "Porous white silica-gel nucleic acid binding filter disc.",
+      "retaining-ring": "Polypropylene O-ring securing the silica membrane."
+    },
+    "scope": "DNA/RNA extraction and plasmid miniprep spin-column assembly. Pairs with `microcentrifuge-tube`, `mortar-pestle`, and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "natprot-spin-column-teal",
+      "name": "Nat. Protocols Spin Column (Teal Collar & Sky Buffer)",
+      "rationale": "Iconic spin-column color coding: teal-blue upper collar (#60a5fa), crisp white silica membrane (#ffffff) with slate O-ring (#64748b), clear polypropylene walls (#f8fafc), and translucent lysate/filtrate liquids (#bae6fd / #dbeafe).",
+      "fills": {
+        "collection-tube": "#f8fafc",
+        "collection-rim": "#e2e8f0",
+        "filtrate-meniscus": "#93c5fd",
+        "filtrate-liquid": "#dbeafe",
+        "column-cap": "#cbd5e1",
+        "column-cap-plug": "#94a3b8",
+        "column-flange": "#60a5fa",
+        "column-body": "#ffffff",
+        "lysate-meniscus": "#3b82f6",
+        "lysate-liquid": "#bae6fd",
+        "silica-membrane": "#ffffff",
+        "membrane-pores": "#94a3b8",
+        "retaining-ring": "#64748b"
+      }
+    },
+    {
+      "id": "rna-column-rose-collar",
+      "name": "RNA Extraction Spin Column (Rose Collar & Amber Lysate)",
+      "rationale": "Classic pink/rose RNA-column collar (#f472b6) distinguishing RNA columns from blue DNA columns in dual-prep workflows.",
+      "fills": {
+        "collection-tube": "#f8fafc",
+        "collection-rim": "#e2e8f0",
+        "filtrate-meniscus": "#fbbf24",
+        "filtrate-liquid": "#fef3c7",
+        "column-cap": "#f9a8d4",
+        "column-cap-plug": "#ec4899",
+        "column-flange": "#f472b6",
+        "column-body": "#ffffff",
+        "lysate-meniscus": "#d97706",
+        "lysate-liquid": "#fde68a",
+        "silica-membrane": "#ffffff",
+        "membrane-pores": "#94a3b8",
+        "retaining-ring": "#64748b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "mortar-pestle",
+      "micropipette",
+      "pcr-tube-strip"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "culture-jar-plant",
+  "name": "Plant Tissue Culture Jar (Magenta Vessel with MS Agar)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "magenta-box",
+    "tissue-culture-jar",
+    "plant-culture-vessel",
+    "ms-medium-jar",
+    "micropropagation-jar"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a sterile **plant tissue culture vessel (Magenta box / glass culture jar)**: a clear straight-walled **culture jar** (`jar-body`) topped by a slip-fit **sterile lid** (`jar-lid`) fitted with a central **microporous gas-exchange filter vent** (`filter-vent`), poured at the base with solidified **MS agar growth medium** (`ms-agar-bed`), leaving open sterile headspace ready to seat seedlings, regenerated shoots, or callus explants.",
+    "parts": {
+      "jar-body": "Clear autoclavable polycarbonate or glass tissue culture chamber.",
+      "ms-agar-bed": "Solidified Murashige-Skoog (MS) nutrient agar layer.",
+      "agar-meniscus": "Rear surface contour of the translucent MS agar bed.",
+      "jar-lid": "Overhanging sterile lid preventing microbial contamination.",
+      "filter-vent": "Microporous PTFE filter patch enabling sterile gas exchange."
+    },
+    "scope": "Empty sterile plant tissue-culture container ready to compose with `seedling-dicot-light`, `graft-hypocotyl-seedling`, or regenerants."
+  },
+  "palettes": [
+    {
+      "id": "ms-agar-mint-magenta",
+      "name": "Translucent MS Agar & Frosted Lid Palette",
+      "rationale": "Clean polycarbonate vessel (#f8fafc), cool frosted lid (#cbd5e1), crisp white PTFE vent (#ffffff), and translucent pale-mint plant MS agar medium (#d1fae5 / #34d399).",
+      "fills": {
+        "jar-body": "#f8fafc",
+        "agar-meniscus": "#34d399",
+        "ms-agar-bed": "#d1fae5",
+        "jar-bevel-left": "#cbd5e1",
+        "jar-bevel-right": "#cbd5e1",
+        "jar-lid": "#cbd5e1",
+        "lid-seam": "#94a3b8",
+        "filter-vent": "#ffffff"
+      }
+    },
+    {
+      "id": "ms-agar-sky-blue",
+      "name": "Nat. Protocols Clear Glass & Sky Agar Palette",
+      "rationale": "Matches `petri-dish-side` & `flask-erlenmeyer`: sky-blue agar bed (#bae6fd / #60a5fa) and slate lid (#cbd5e1).",
+      "fills": {
+        "jar-body": "#f8fafc",
+        "agar-meniscus": "#60a5fa",
+        "ms-agar-bed": "#bae6fd",
+        "jar-bevel-left": "#cbd5e1",
+        "jar-bevel-right": "#cbd5e1",
+        "jar-lid": "#cbd5e1",
+        "lid-seam": "#94a3b8",
+        "filter-vent": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "petri-dish-side",
+      "pot-nursery",
+      "forceps-tweezers",
+      "scalpel-blade",
+      "seedling-dicot-light"
+    ]
+  }
+}

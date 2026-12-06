@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f8fafc }
+    .c2 { fill:#cbd5e1 }
+    .c3 { fill:#e0f2fe }
+    .c4 { fill:#d96683 }
+    .c5 { fill:#f9d5df }
+    .s1 { stroke:#64748b }
+    .s2 { stroke:#60a5fa }
+  </style>
+  <g id="microscope-slide">
+    <rect id="slide-glass" class="c1 ink" x="24" y="86" width="208" height="84" rx="4" />
+    <path id="frosted-end" class="c2 ink" d="M28 86 H74 V170 H28 C25 170 24 168 24 166 V90 C24 88 25 86 28 86 Z" />
+    <g id="slide-label-lines">
+      <line id="slide-line-1" class="ink detail s1" x1="34" y1="108" x2="64" y2="108" />
+      <line id="slide-line-2" class="ink detail s1" x1="34" y1="124" x2="64" y2="124" />
+      <line id="slide-line-3" class="ink detail s1" x1="34" y1="140" x2="56" y2="140" />
+    </g>
+    <rect id="coverslip" class="c3 ink detail" x="114" y="92" width="72" height="72" rx="2" />
+    <g id="mounted-specimen">
+      <path id="specimen-outer" class="c4 ink detail" d="M132 128 C132 115 140 108 150 108 C161 108 169 116 168 128 C168 140 160 148 149 148 C138 148 132 140 132 128 Z" />
+      <circle id="specimen-core" class="c5 ink detail" cx="150" cy="128" r="8" />
+    </g>
+    <line id="coverslip-sheen" class="ink detail s2" x1="170" y1="98" x2="180" y2="108" />
+  </g>
+</svg>

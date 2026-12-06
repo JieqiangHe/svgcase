@@ -1,0 +1,71 @@
+{
+  "id": "reagent-bottle",
+  "name": "GL45 Screw-Cap Reagent / Media Bottle",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "media-bottle",
+    "duran-bottle",
+    "buffer-bottle",
+    "blue-cap-bottle",
+    "glass-bottle"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical front elevation of a standard **GL45 borosilicate laboratory reagent/media bottle**: a ribbed polypropylene **screw cap** (`screw-cap`, `cap-ribs`) and anti-drip **pouring ring** (`pouring-ring`) seal a curved-shoulder **bottle body** (`bottle-body`) featuring etched volumetric **graduation marks** (`graduation-marks`), a frosted **writing label** (`bottle-label`), and aqueous sterile **buffer or growth medium** (`bottle-liquid`).",
+    "parts": {
+      "screw-cap": "Iconic ribbed GL45 autoclavable polypropylene screw cap.",
+      "cap-ribs": "Vertical knurled grip ridges on the screw cap.",
+      "pouring-ring": "Anti-drip polypropylene collar below the cap.",
+      "bottle-body": "Clear borosilicate glass media bottle with curved shoulders.",
+      "meniscus-back": "Rear concave liquid meniscus arc.",
+      "bottle-liquid": "Sterile aqueous buffer, stock reagent, or MS/LB growth medium.",
+      "bottle-label": "Frosted rectangular glass labeling field.",
+      "graduation-marks": "Five right-aligned volumetric graduation ticks."
+    },
+    "scope": "Autoclavable GL45 buffer and culture-media bottle matching `flask-erlenmeyer` and `beaker`."
+  },
+  "palettes": [
+    {
+      "id": "gl45-cobalt-cap",
+      "name": "Iconic GL45 Blue-Cap & Clear Glass Palette",
+      "rationale": "Universally recognized laboratory Duran/Pyrex GL45 blue screw cap (#3b82f6) and collar (#60a5fa), clear glass (#f8fafc), sky-blue sterile buffer (#bae6fd), and crisp white label (#ffffff).",
+      "fills": {
+        "screw-cap": "#3b82f6",
+        "cap-ribs": "#1d4ed8",
+        "pouring-ring": "#60a5fa",
+        "bottle-body": "#f8fafc",
+        "meniscus-back": "#60a5fa",
+        "bottle-liquid": "#bae6fd",
+        "bottle-label": "#ffffff",
+        "label-lines": "#94a3b8",
+        "graduation-marks": "#64748b"
+      }
+    },
+    {
+      "id": "amber-light-sensitive",
+      "name": "Amber Light-Sensitive Reagent Bottle Palette",
+      "rationale": "UV-blocking amber borosilicate glass (#e6b97a / #c99249) for photosensitive reagents such as phytohormones or antibiotics.",
+      "fills": {
+        "screw-cap": "#3b82f6",
+        "cap-ribs": "#1d4ed8",
+        "pouring-ring": "#60a5fa",
+        "bottle-body": "#f3d8ad",
+        "meniscus-back": "#b87a30",
+        "bottle-liquid": "#d9a359",
+        "bottle-label": "#fffdf7",
+        "label-lines": "#9c8260",
+        "graduation-marks": "#7d5b2d"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "flask-erlenmeyer",
+      "culture-jar-plant",
+      "petri-dish-side"
+    ]
+  }
+}

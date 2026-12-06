@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="reagent-bottle">
+    <path id="bottle-body" class="fill ink" d="M104 64 H152 V76 C152 88 188 94 190 118 V214 C190 223 183 230 174 230 H82 C73 230 66 223 66 214 V118 C68 94 104 88 104 76 Z" />
+    <path id="meniscus-back" class="ink detail" fill="none" d="M66 136 Q128 128 190 136" />
+    <path id="bottle-liquid" class="fill-accent ink" d="M66 136 Q128 144 190 136 V214 C190 223 183 230 174 230 H82 C73 230 66 223 66 214 Z" />
+    <rect id="bottle-label" class="fill ink detail" x="78" y="152" width="60" height="44" rx="4" />
+    <g id="label-lines">
+      <line id="label-line-1" class="ink detail" x1="86" y1="166" x2="128" y2="166" />
+      <line id="label-line-2" class="ink detail" x1="86" y1="176" x2="122" y2="176" />
+      <line id="label-line-3" class="ink detail" x1="86" y1="186" x2="114" y2="186" />
+    </g>
+    <g id="graduation-marks">
+      <line id="grad-mark-1" class="ink detail" x1="162" y1="120" x2="180" y2="120" />
+      <line id="grad-mark-2" class="ink detail" x1="168" y1="142" x2="180" y2="142" />
+      <line id="grad-mark-3" class="ink detail" x1="162" y1="164" x2="180" y2="164" />
+      <line id="grad-mark-4" class="ink detail" x1="168" y1="186" x2="180" y2="186" />
+      <line id="grad-mark-5" class="ink detail" x1="162" y1="208" x2="180" y2="208" />
+    </g>
+    <rect id="pouring-ring" class="fill-accent ink" x="98" y="56" width="60" height="8" rx="3" />
+    <rect id="screw-cap" class="fill-deep ink" x="94" y="26" width="68" height="30" rx="5" />
+    <g id="cap-ribs">
+      <line id="cap-rib-1" class="ink detail" x1="106" y1="30" x2="106" y2="52" />
+      <line id="cap-rib-2" class="ink detail" x1="117" y1="30" x2="117" y2="52" />
+      <line id="cap-rib-3" class="ink detail" x1="128" y1="30" x2="128" y2="52" />
+      <line id="cap-rib-4" class="ink detail" x1="139" y1="30" x2="139" y2="52" />
+      <line id="cap-rib-5" class="ink detail" x1="150" y1="30" x2="150" y2="52" />
+    </g>
+  </g>
+</svg>
