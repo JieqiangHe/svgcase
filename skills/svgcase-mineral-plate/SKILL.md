@@ -1,0 +1,38 @@
+---
+name: svgcase-mineral-plate
+description: Draw or edit scientific vector illustrations (molecules, chromatin, proteins, membranes, cells, organelles, plant anatomy, crops, abiotic stress, labware, genomic tracks) in the svgcase "Mineral Plate" style — 256×256 composable SVG plates with 4-tone grayscale structure, desaturated Mineral color tokens, and tonal outlines. Use when authoring svgcase icons, or when a user asks for publication-style biology figure elements in svguest.
+---
+
+# svgcase · Mineral Plate
+
+**Mineral Plate** is a calm, publication-grade biology illustration style in the tradition of *Nature* / *Cell* / *Science* review figures. Every part can be edited and recolored on its own, and plates are designed to be composed into figures.
+
+## Files in this skill
+
+- [`DESIGN.md`](DESIGN.md) — the full normative specification. Read it before drawing:
+  - token table and role mapping;
+  - outline formula;
+  - canvas fill rule;
+  - detail density;
+  - scientific benchmarks;
+  - do/don't list and checklist.
+- [`PROMPT.md`](PROMPT.md) — a condensed system-prompt version for chat-based SVG generation (svguest SVG Chat).
+
+## Quick rules
+
+1. **Canvas**: `viewBox="0 0 256 256"`.
+   - Keep geometry inside `[18, 238]`, with integer coordinates and no `scale()`.
+   - Compact shapes fill 85–88 % of the safe area; elongated shapes may fill up to 100 %.
+2. **Projection**: one per plate. Use 2D orthographic profiles; use 2.5D oblique only for helical wrapping or barrel topology.
+3. **Parts**: one closed path per part, each with a unique kebab-case `#id`. No gradients, filters, `<clipPath>` shading, gloss arcs, or dangling strokes.
+4. **Mono edition**: use the verbatim `.ink / .solid / .fill / .fill-accent / .fill-deep / .detail` style block. Tones encode structure, never light.
+5. **Color edition**:
+   - fills come only from the 9 × 4 Mineral tokens, with tone parity to Mono;
+   - outlines are **tonal** (a darker shade of each fill), not black.
+6. **Detail**: D2 standard by default. Use D3 only for anatomical sections and D1 for marks or small molecules. Remove anything unreadable at 64 px.
+7. **Labels**: at most 3, sizes `24 / 14 / 12` only, canonical notation only (`5′`, `Cas9`, `m6A`, `Na+`), never captions.
+8. **Science first**: correct topology, stoichiometry, polarity, handedness, and membrane sidedness. See `DESIGN.md` §11.
+
+## In the svgcase repository
+
+Follow the root `AGENTS.md`: edit only `icons/*.svg` + `meta/*.json`, then run `python scripts/sync_repo.py --sync && python scripts/sync_repo.py`.
