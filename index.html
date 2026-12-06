@@ -611,7 +611,7 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
-  padding: 14px 18px 28px;
+  padding: 14px 18px 48px;
 }
 
 /* ---------- icon grid ---------- */
@@ -789,10 +789,6 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
 }
 .empty-state p { margin: 0 0 10px; font-size: 13px; }
 
-.load-sentinel {
-  height: 1px;
-  width: 100%;
-}
 .grid-footer {
   margin-top: 18px;
   padding-top: 14px;
@@ -800,24 +796,73 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   text-align: center;
   font-size: 11.5px;
   color: var(--h4);
 }
-.batch-row {
-  display: inline-flex;
+.pager-wrap {
+  display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 8px;
+}
+.pager {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.page-btn {
+  min-width: 28px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--btnb);
+  background: var(--btn);
+  color: var(--h4);
+  font: 500 11.5px/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.page-btn:hover:not(:disabled) {
+  border-color: var(--t3);
+  color: var(--fg);
+}
+.page-btn.on {
+  background: var(--on);
+  border-color: var(--onb);
+  color: var(--fg);
+  font-weight: 600;
+}
+.page-btn:disabled {
+  opacity: .42;
+  cursor: default;
+}
+.page-btn.nav {
+  font-family: var(--font-sans);
+  padding: 0 9px;
+}
+.page-gap {
+  min-width: 20px;
+  text-align: center;
+  font: 500 11px/1 var(--font-mono);
+  color: var(--t3);
+  user-select: none;
+}
+.page-status {
   font-size: 11.5px;
   color: var(--t3);
   font-variant-numeric: tabular-nums;
 }
-.load-more-btn {
-  height: 24px;
-  padding: 0 10px;
-  font-size: 11.5px;
-  font-weight: 500;
+#pageSizeSeg button {
+  padding: 0 7px;
+  font: 500 11px/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 .inline-footer {
   display: flex;
@@ -1514,6 +1559,12 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
           <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
         </div>
         <div class="grid-tools">
+          <div id="pageSizeSeg" class="seg seg-sm" role="group" aria-label="Items per page" title="Elements per page">
+            <span class="seg-thumb" aria-hidden="true"></span>
+            <button type="button" data-size="24" class="on" aria-pressed="true" title="24 elements per page">24</button>
+            <button type="button" data-size="36" aria-pressed="false" title="36 elements per page">36</button>
+            <button type="button" data-size="48" aria-pressed="false" title="48 elements per page">48</button>
+          </div>
           <div id="densitySeg" class="seg seg-sm seg-icon" role="group" aria-label="Grid density">
             <span class="seg-thumb" aria-hidden="true"></span>
             <button id="densStandard" type="button" class="on" aria-pressed="true" title="Standard grid view" aria-label="Standard grid view">
@@ -1530,11 +1581,10 @@ button, .card, .side-item, .kind-btn, .cat-pill, .pal-btn, .part-row, .rel-card,
 
       <div id="catalogPane" class="catalog-pane">
         <section id="iconGrid" class="grid" aria-label="Icon catalog"></section>
-        <div id="loadSentinel" class="load-sentinel" aria-hidden="true"></div>
         <footer id="gridFooter" class="grid-footer">
-          <div class="batch-row">
-            <span id="batchStatus"></span>
-            <button id="btnLoadMore" type="button" class="load-more-btn" hidden>Load more</button>
+          <div class="pager-wrap">
+            <nav id="pagerNav" class="pager" aria-label="Pagination" hidden></nav>
+            <div id="pageStatus" class="page-status"></div>
           </div>
           <div class="inline-footer">
             <span>svgcase · Scientific assets for <a href="https://www.svguest.online/" target="_blank" rel="noopener">svguest</a></span>
@@ -1651,7 +1701,7 @@ const ACRONYMS = new Set(['dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trn
 const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon', 'text']);
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
 const LEAF_SHAPES = new Set(['path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'text']);
-const BATCH_SIZE = 60;
+const PAGE_SIZES = [24, 36, 48];
 const KIND_LABELS = [
   ['all', 'All'],
   ['base', 'Base'],
@@ -1676,6 +1726,15 @@ function savedDensity() {
   try { return localStorage.scDensity === 'compact' ? 'compact' : 'standard'; } catch (_) { return 'standard'; }
 }
 
+function savedPageSize() {
+  try {
+    const n = Number(localStorage.scPageSize);
+    return PAGE_SIZES.includes(n) ? n : 24;
+  } catch (_) {
+    return 24;
+  }
+}
+
 const state = {
   manifest: [],
   byId: new Map(),
@@ -1694,8 +1753,9 @@ const state = {
   category: 'all',
   query: '',
   density: savedDensity(), // 'standard' | 'compact'
+  pageSize: savedPageSize(),
+  page: 1,
   filtered: [],
-  renderedCount: 0,
   selectedId: null,
   selectedPaletteId: null, // 'gray' or palette.id
   tileCount: 1,            // 1..4 for icons declaring meta.tiling
@@ -1773,6 +1833,7 @@ function positionThumb(seg, animate = true) {
 function syncSegThumbs(animate = false) {
   positionThumb($('editionSeg'), animate);
   positionThumb($('themeSeg'), animate);
+  positionThumb($('pageSizeSeg'), animate);
   positionThumb($('densitySeg'), animate);
   if (!$('tileBar').hidden) positionThumb($('tileSeg'), animate);
 }
@@ -2750,26 +2811,85 @@ function updateGridHeader() {
   $('btnClearFilters').hidden = !hasFilter;
 }
 
-function updateBatchStatus() {
+function totalPages() {
+  return Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
+}
+
+function buildPageNumbers(current, total) {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  const out = [1];
+  let start = Math.max(2, current - 1);
+  let end = Math.min(total - 1, current + 1);
+  if (current <= 3) end = 4;
+  if (current >= total - 2) start = total - 3;
+  if (start > 2) out.push('…');
+  for (let p = start; p <= end; p++) out.push(p);
+  if (end < total - 1) out.push('…');
+  out.push(total);
+  return out;
+}
+
+function renderPager() {
   const total = state.filtered.length;
-  const shown = state.renderedCount;
-  const statusEl = $('batchStatus');
-  const moreBtn = $('btnLoadMore');
+  const pages = totalPages();
+  const nav = $('pagerNav');
+  const statusEl = $('pageStatus');
+  nav.replaceChildren();
 
   if (!total) {
+    nav.hidden = true;
     statusEl.textContent = '';
-    moreBtn.hidden = true;
     return;
   }
-  if (shown < total) {
-    statusEl.textContent = `Showing ${shown} of ${total} elements`;
-    moreBtn.hidden = false;
-  } else {
+
+  const start = (state.page - 1) * state.pageSize + 1;
+  const end = Math.min(total, state.page * state.pageSize);
+  if (pages <= 1) {
+    nav.hidden = true;
     statusEl.textContent = total === state.manifest.length
       ? `All ${total} elements`
-      : `${total} matching elements`;
-    moreBtn.hidden = true;
+      : `${total} matching element${total === 1 ? '' : 's'}`;
+    return;
   }
+
+  nav.hidden = false;
+  statusEl.textContent = `Showing ${start}–${end} of ${total} · Page ${state.page} / ${pages}`;
+
+  const prevBtn = document.createElement('button');
+  prevBtn.type = 'button';
+  prevBtn.className = 'page-btn nav';
+  prevBtn.textContent = '‹ Prev';
+  prevBtn.disabled = state.page <= 1;
+  prevBtn.title = 'Previous page ([)';
+  prevBtn.onclick = () => goToPage(state.page - 1);
+  nav.appendChild(prevBtn);
+
+  for (const item of buildPageNumbers(state.page, pages)) {
+    if (item === '…') {
+      const gap = document.createElement('span');
+      gap.className = 'page-gap';
+      gap.textContent = '…';
+      nav.appendChild(gap);
+    } else {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'page-btn' + (item === state.page ? ' on' : '');
+      btn.textContent = String(item);
+      btn.setAttribute('aria-label', `Page ${item}`);
+      if (item === state.page) btn.setAttribute('aria-current', 'page');
+      btn.onclick = () => goToPage(item);
+      nav.appendChild(btn);
+    }
+  }
+
+  const nextBtn = document.createElement('button');
+  nextBtn.type = 'button';
+  nextBtn.className = 'page-btn nav';
+  nextBtn.textContent = 'Next ›';
+  nextBtn.disabled = state.page >= pages;
+  nextBtn.title = 'Next page (])';
+  nextBtn.onclick = () => goToPage(state.page + 1);
+  nav.appendChild(nextBtn);
 }
 
 function createCardEl(item) {
@@ -2809,47 +2929,14 @@ function createCardEl(item) {
   return btn;
 }
 
-function appendNextBatch() {
-  if (state.renderedCount >= state.filtered.length) return 0;
-  const grid = $('iconGrid');
-  const slice = state.filtered.slice(state.renderedCount, state.renderedCount + BATCH_SIZE);
-  const frag = document.createDocumentFragment();
-  const imgsToObserve = [];
-
-  for (const item of slice) {
-    const btn = createCardEl(item);
-    imgsToObserve.push([btn.querySelector('img'), item.id]);
-    frag.appendChild(btn);
-  }
-  grid.appendChild(frag);
-  state.renderedCount += slice.length;
-  for (const [img, id] of imgsToObserve) observeThumb(img, id, state.edition);
-  updateBatchStatus();
-  return slice.length;
-}
-
-let batchObserver = null;
-function ensureBatchObserver() {
-  if (batchObserver || !('IntersectionObserver' in window)) return;
-  batchObserver = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting && state.renderedCount < state.filtered.length) {
-        appendNextBatch();
-      }
-    }
-  }, { root: $('catalogPane'), rootMargin: '420px 0px' });
-  batchObserver.observe($('loadSentinel'));
-}
-
-function renderGrid(resetScroll = false) {
-  state.filtered = filteredItems();
-  state.renderedCount = 0;
+function renderCurrentPage(resetScroll = false) {
+  const pages = totalPages();
+  state.page = Math.max(1, Math.min(pages, state.page));
 
   const grid = $('iconGrid');
   if (thumbObserver) thumbObserver.disconnect();
   thumbQueue.length = 0;
   grid.replaceChildren();
-  updateGridHeader();
 
   if (resetScroll) {
     $('catalogPane').scrollTop = 0;
@@ -2862,17 +2949,48 @@ function renderGrid(resetScroll = false) {
     empty.innerHTML = '<p>No matching vector elements.</p><button type="button" id="btnResetEmpty">Reset filters</button>';
     grid.appendChild(empty);
     $('btnResetEmpty').onclick = resetFilters;
-    updateBatchStatus();
+    renderPager();
     return;
   }
 
-  appendNextBatch();
-  ensureBatchObserver();
-  // If viewport is tall enough that sentinel is already visible after batch 1, fill next batch immediately
-  const pane = $('catalogPane');
-  if (state.renderedCount < state.filtered.length && pane.scrollHeight <= pane.clientHeight + 240) {
-    appendNextBatch();
+  const start = (state.page - 1) * state.pageSize;
+  const slice = state.filtered.slice(start, start + state.pageSize);
+  const frag = document.createDocumentFragment();
+  const imgsToObserve = [];
+
+  for (const item of slice) {
+    const btn = createCardEl(item);
+    imgsToObserve.push([btn.querySelector('img'), item.id]);
+    frag.appendChild(btn);
   }
+  grid.appendChild(frag);
+  for (const [img, id] of imgsToObserve) observeThumb(img, id, state.edition);
+  renderPager();
+}
+
+function goToPage(p) {
+  const next = Math.max(1, Math.min(totalPages(), Number(p) || 1));
+  if (next === state.page) return;
+  state.page = next;
+  renderCurrentPage(true);
+}
+
+function ensureIconVisiblePage(iconId) {
+  if (!iconId) return;
+  const idx = state.filtered.findIndex(item => item.id === iconId);
+  if (idx < 0) return;
+  const targetPage = Math.floor(idx / state.pageSize) + 1;
+  if (targetPage !== state.page) {
+    state.page = targetPage;
+    renderCurrentPage(true);
+  }
+}
+
+function renderGrid(resetPage = false) {
+  state.filtered = filteredItems();
+  if (resetPage) state.page = 1;
+  updateGridHeader();
+  renderCurrentPage(resetPage);
 }
 
 function updateSelectedCardUI() {
@@ -3246,11 +3364,7 @@ function setEdition(ed) {
 
   const pane = $('catalogPane');
   const prevTop = pane.scrollTop;
-  const targetCount = Math.max(BATCH_SIZE, state.renderedCount);
-  renderGrid(false);
-  while (state.renderedCount < targetCount && state.renderedCount < state.filtered.length) {
-    appendNextBatch();
-  }
+  renderCurrentPage(false);
   pane.scrollTop = prevTop;
   if (state.selectedId) selectIcon(state.selectedId);
 }
@@ -3265,12 +3379,26 @@ function setDensity(dens, animate = true) {
   $('densCompact').setAttribute('aria-pressed', String(next === 'compact'));
   positionThumb($('densitySeg'), animate);
   try { localStorage.scDensity = next; } catch (_) {}
-
-  const pane = $('catalogPane');
-  if (state.renderedCount < state.filtered.length && pane.scrollHeight <= pane.clientHeight + 240) {
-    appendNextBatch();
-  }
   updateBackTop();
+}
+
+function setPageSize(size, animate = true, rerender = true) {
+  const next = PAGE_SIZES.includes(Number(size)) ? Number(size) : 24;
+  const changed = state.pageSize !== next;
+  const prevFirstIdx = (state.page - 1) * state.pageSize;
+  state.pageSize = next;
+  const seg = $('pageSizeSeg');
+  seg.querySelectorAll('button[data-size]').forEach(btn => {
+    const on = Number(btn.dataset.size) === next;
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-pressed', String(on));
+  });
+  positionThumb(seg, animate);
+  try { localStorage.scPageSize = String(next); } catch (_) {}
+  if (rerender && changed) {
+    state.page = Math.floor(prevFirstIdx / next) + 1;
+    renderCurrentPage(true);
+  }
 }
 
 function updateBackTop() {
@@ -3292,31 +3420,32 @@ function resetFilters() {
 }
 
 function stepSelection(delta, byRow = false) {
-  let cards = Array.from($('iconGrid').querySelectorAll('.card'));
-  if (!cards.length) return;
-  let idx = cards.findIndex(c => c.dataset.iconId === state.selectedId);
-  if (idx < 0) idx = 0;
+  if (!state.filtered.length) return;
+  let globalIdx = state.filtered.findIndex(item => item.id === state.selectedId);
+  if (globalIdx < 0) globalIdx = (state.page - 1) * state.pageSize;
 
   let step = delta;
-  if (byRow && cards.length > 1) {
-    const top0 = cards[0].offsetTop;
-    let cols = 1;
-    while (cols < cards.length && Math.abs(cards[cols].offsetTop - top0) < 4) cols++;
-    step = delta * cols;
+  if (byRow) {
+    const cards = Array.from($('iconGrid').querySelectorAll('.card'));
+    if (cards.length > 1) {
+      const top0 = cards[0].offsetTop;
+      let cols = 1;
+      while (cols < cards.length && Math.abs(cards[cols].offsetTop - top0) < 4) cols++;
+      step = delta * cols;
+    }
   }
 
-  let desired = idx + step;
-  while (desired >= cards.length && state.renderedCount < state.filtered.length) {
-    appendNextBatch();
-    cards = Array.from($('iconGrid').querySelectorAll('.card'));
+  const nextGlobal = Math.max(0, Math.min(state.filtered.length - 1, globalIdx + step));
+  if (nextGlobal === globalIdx && state.selectedId) return;
+  const targetItem = state.filtered[nextGlobal];
+  const targetPage = Math.floor(nextGlobal / state.pageSize) + 1;
+  if (targetPage !== state.page) {
+    state.page = targetPage;
+    renderCurrentPage(true);
   }
-
-  const nextIdx = Math.max(0, Math.min(cards.length - 1, desired));
-  if (nextIdx !== idx) {
-    const target = cards[nextIdx];
-    selectIcon(target.dataset.iconId);
-    target.scrollIntoView({ block: 'nearest' });
-  }
+  selectIcon(targetItem.id);
+  const card = $('iconGrid').querySelector(`.card[data-icon-id="${targetItem.id}"]`);
+  if (card) card.scrollIntoView({ block: 'nearest' });
 }
 
 // ---------- keyboard shortcuts (e.code + IME guard, matching ocrp) ----------
@@ -3370,6 +3499,8 @@ addEventListener('keydown', e => {
   if (e.code === 'KeyG') { e.preventDefault(); setEdition(state.edition === 'color' ? 'gray' : 'color'); return; }
   if (e.code === 'KeyC') { e.preventDefault(); copyCurrentSvg(); return; }
   if (e.code === 'KeyD') { e.preventDefault(); downloadCurrentSvg(); return; }
+  if (e.code === 'BracketLeft')  { e.preventDefault(); goToPage(state.page - 1); return; }
+  if (e.code === 'BracketRight') { e.preventDefault(); goToPage(state.page + 1); return; }
 
   if (e.code === 'ArrowRight') { e.preventDefault(); stepSelection(1, false); return; }
   if (e.code === 'ArrowLeft')  { e.preventDefault(); stepSelection(-1, false); return; }
@@ -3390,6 +3521,7 @@ addEventListener('keydown', e => {
 async function init() {
   applyTheme(document.documentElement.dataset.theme === 'dark', false);
   setDensity(state.density, false);
+  setPageSize(state.pageSize, false, false);
   positionThumb($('editionSeg'), false);
   addEventListener('resize', () => {
     syncSegThumbs(false);
@@ -3407,8 +3539,10 @@ async function init() {
   $('modeGray').onclick = () => setEdition('gray');
   $('densStandard').onclick = () => setDensity('standard', true);
   $('densCompact').onclick = () => setDensity('compact', true);
+  $('pageSizeSeg').querySelectorAll('button[data-size]').forEach(btn => {
+    btn.onclick = () => setPageSize(Number(btn.dataset.size), true, true);
+  });
   $('btnClearFilters').onclick = resetFilters;
-  $('btnLoadMore').onclick = () => appendNextBatch();
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
   $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
@@ -3485,12 +3619,16 @@ async function init() {
   const initialId = state.byId.has(hashId)
     ? hashId
     : (state.byId.has('base-pair-gc') ? 'base-pair-gc' : (state.manifest[0] && state.manifest[0].id));
-  if (initialId) await selectIcon(initialId);
+  if (initialId) {
+    ensureIconVisiblePage(initialId);
+    await selectIcon(initialId);
+  }
   await searchIndexPromise;
 
   addEventListener('hashchange', () => {
     const hid = decodeURIComponent(location.hash.slice(1));
     if (hid && hid !== state.selectedId && state.byId.has(hid)) {
+      ensureIconVisiblePage(hid);
       selectIcon(hid);
     }
   });
