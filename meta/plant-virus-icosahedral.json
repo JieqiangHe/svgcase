@@ -1,0 +1,83 @@
+{
+  "id": "plant-virus-icosahedral",
+  "name": "Icosahedral Plant Virus Capsid (Virion & Packaged Genome)",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "virus",
+    "plant virus",
+    "icosahedral virus",
+    "virion",
+    "capsid",
+    "cmv",
+    "cucumber mosaic virus",
+    "geminivirus",
+    "viral rna",
+    "rnai",
+    "viral infection"
+  ],
+  "description": {
+    "biology": "Symmetric faceted **icosahedral virion capsid** (e.g., *Cucumber mosaic virus*, *Brome mosaic virus*, or general spherical virus) with a central triangular cutaway exposing the packaged coiled **viral genome**.",
+    "parts": {
+      "facet-top-left": "Upper-left capsid facet.",
+      "facet-top-right": "Upper-right capsid facet.",
+      "facet-mid-left": "Mid-left capsid facet.",
+      "facet-mid-right": "Mid-right capsid facet.",
+      "facet-low-left": "Lower-left capsid facet.",
+      "facet-low-right": "Lower-right capsid facet.",
+      "facet-bot-left": "Bottom-left rim facet.",
+      "facet-bot-right": "Bottom-right rim facet.",
+      "facet-bot-center": "Bottom central capsid facet.",
+      "capsid-cutaway": "Central triangular cutaway window revealing the packaged viral core.",
+      "viral-genome": "Packaged coiled viral ssRNA (or ssDNA) genome."
+    },
+    "scope": "Spherical icosahedral virion; helical rod virus is `plant-virus-rod-tmv` and tailed phage is `bacteriophage-t4`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-rna-virus",
+      "name": "RNA Virus (Violet Capsid / Coral RNA)",
+      "rationale": "Stepped mineral violet icosahedral facets symmetrically framing a pure white core housing coral-red viral RNA.",
+      "fills": {
+        "facet-top-left": "#ccc5d8",
+        "facet-top-right": "#ccc5d8",
+        "facet-low-left": "#ccc5d8",
+        "facet-low-right": "#ccc5d8",
+        "facet-bot-center": "#ccc5d8",
+        "facet-mid-left": "#9f93b4",
+        "facet-mid-right": "#9f93b4",
+        "facet-bot-left": "#9f93b4",
+        "facet-bot-right": "#9f93b4",
+        "capsid-cutaway": "#ffffff",
+        "viral-genome": "#98473e"
+      }
+    },
+    {
+      "id": "mineral-dna-virus",
+      "name": "DNA Virus (Teal Capsid / Blue DNA)",
+      "rationale": "Teal icosahedral facets enclosing lapis-blue viral DNA.",
+      "fills": {
+        "facet-top-left": "#c2dbd8",
+        "facet-top-right": "#c2dbd8",
+        "facet-low-left": "#c2dbd8",
+        "facet-low-right": "#c2dbd8",
+        "facet-bot-center": "#c2dbd8",
+        "facet-mid-left": "#8db9b3",
+        "facet-mid-right": "#8db9b3",
+        "facet-bot-left": "#8db9b3",
+        "facet-bot-right": "#8db9b3",
+        "capsid-cutaway": "#ffffff",
+        "viral-genome": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-virus-rod-tmv",
+      "bacteriophage-t4",
+      "sirna-duplex"
+    ]
+  }
+}

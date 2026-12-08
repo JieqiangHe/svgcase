@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9f93b4 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#ffffff }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#655681 }
+    .c1.ink { stroke:#403456 }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#2c435d }
+    .c6.ink { stroke:#605757 }
+  </style>
+  <g id="bacteriophage-t4">
+    <g id="tail-fibers">
+      <path id="fiber-l1" class="ink s1" fill="none" d="M108 172 L64 156 L42 214" />
+      <path id="fiber-l2" class="ink s1" fill="none" d="M112 174 L76 176 L62 224" />
+      <path id="fiber-l3" class="ink s1" fill="none" d="M118 176 L96 192 L88 226" />
+      <path id="fiber-r1" class="ink s1" fill="none" d="M148 172 L192 156 L214 214" />
+      <path id="fiber-r2" class="ink s1" fill="none" d="M144 174 L180 176 L194 224" />
+      <path id="fiber-r3" class="ink s1" fill="none" d="M138 176 L160 192 L168 226" />
+    </g>
+    <polygon id="baseplate" class="c1 ink" points="104,166 152,166 146,178 110,178" />
+    <line id="tail-pin-1" class="ink s2" x1="116" y1="178" x2="116" y2="188" />
+    <line id="tail-pin-2" class="ink s2" x1="128" y1="178" x2="128" y2="190" />
+    <line id="tail-pin-3" class="ink s2" x1="140" y1="178" x2="140" y2="188" />
+    <g id="tail-sheath">
+      <rect id="sheath-1" class="c2 ink" x="116" y="114" width="24" height="10" rx="3" />
+      <rect id="sheath-2" class="c3 ink" x="116" y="124" width="24" height="10" rx="3" />
+      <rect id="sheath-3" class="c2 ink" x="116" y="134" width="24" height="10" rx="3" />
+      <rect id="sheath-4" class="c3 ink" x="116" y="144" width="24" height="10" rx="3" />
+      <rect id="sheath-5" class="c2 ink" x="116" y="154" width="24" height="12" rx="3" />
+    </g>
+    <rect id="neck-collar" class="c1 ink" x="112" y="106" width="32" height="8" rx="4" />
+    <polygon id="head-left-top" class="c4 ink" points="128,24 90,46 106,66" />
+    <polygon id="head-right-top" class="c4 ink" points="128,24 166,46 150,66" />
+    <polygon id="head-left-mid" class="c5 ink" points="90,46 90,86 106,66" />
+    <polygon id="head-right-mid" class="c5 ink" points="166,46 166,86 150,66" />
+    <polygon id="head-left-bot" class="c4 ink" points="90,86 128,108 106,66" />
+    <polygon id="head-right-bot" class="c4 ink" points="166,86 128,108 150,66" />
+    <polygon id="head-center-window" class="c6 ink" points="128,24 150,66 128,108 106,66" />
+    <path id="phage-dna" class="ink s1" fill="none" d="M128 42 C140 46 140 56 128 58 C114 60 114 70 128 72 C142 74 140 84 128 86 C120 88 122 94 128 96" />
+  </g>
+</svg>

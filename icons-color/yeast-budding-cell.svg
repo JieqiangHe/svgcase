@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#a0825d }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#e3caba }
+    .c8 { fill:#cdb779 }
+    .s1 { stroke:#6e5638 }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#473723 }
+    .c4.ink { stroke:#365c82 }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#403456 }
+    .c7.ink { stroke:#834d2a }
+    .c8.ink { stroke:#6a561f }
+  </style>
+  <g id="yeast-budding-cell">
+    <path id="yeast-cell-wall" class="c1 ink" d="M138 92 C140 62 162 40 186 42 C210 44 226 64 222 90 C218 114 196 128 172 126 C180 156 168 192 140 208 C104 228 58 214 40 180 C22 146 34 102 68 84 C92 70 120 74 138 92 Z" />
+    <path id="yeast-cytoplasm" class="c2 ink detail" d="M146 98 C148 72 166 52 186 53 C204 54 214 70 211 89 C208 108 190 118 164 116 C170 148 160 182 135 198 C104 216 64 204 49 175 C34 146 44 108 74 92 C96 80 124 84 146 98 Z" />
+    <path id="septin-neck-ring" class="ink s1" fill="none" d="M142 96 C150 106 158 114 166 120" />
+    <path id="bud-scar-1" class="c3 ink detail" d="M40 122 C46 124 48 134 44 142 C38 140 36 130 40 122 Z" />
+    <path id="bud-scar-2" class="c3 ink detail" d="M76 206 C84 204 94 206 98 212 C90 218 80 216 76 206 Z" />
+    <path id="yeast-vacuole" class="c4 ink" d="M62 148 C62 128 82 118 100 124 C114 130 120 148 114 166 C108 182 88 188 74 178 C64 172 62 160 62 148 Z" />
+    <path id="yeast-nucleus" class="c5 ink" d="M126 112 C136 96 156 88 172 92 C182 96 184 108 174 116 C164 124 156 130 148 142 C138 152 122 148 118 134 C116 126 120 118 126 112 Z" />
+    <circle id="yeast-nucleolus" class="c6 ink detail" cx="134" cy="126" r="7" />
+    <g id="yeast-mitochondrion">
+      <rect id="mito-body" class="c7 ink detail" x="114" y="166" width="38" height="18" rx="9" />
+      <path id="mito-cristae" class="ink detail s2" fill="none" d="M121 175 L126 170 L131 180 L136 170 L141 180 L145 175" />
+    </g>
+    <circle id="lipid-droplet" class="c8 ink detail" cx="192" cy="76" r="8" />
+  </g>
+</svg>

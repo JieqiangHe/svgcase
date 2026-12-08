@@ -1,0 +1,70 @@
+{
+  "id": "pathogen-bacterium-t3ss",
+  "name": "Pathogenic Bacterium with Type III Secretion System (T3SS)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "t3ss",
+    "type iii secretion system",
+    "pseudomonas syringae",
+    "xanthomonas",
+    "effector",
+    "hrp pilus",
+    "injectisome",
+    "bacterial pathogen",
+    "plant immunity",
+    "eti",
+    "pti"
+  ],
+  "description": {
+    "biology": "Gram-negative pathogenic bacterium (e.g., *Pseudomonas syringae*, *Xanthomonas*) armed with a polar **Type III Secretion System (T3SS)** injectisome: double envelope-spanning basal rings extend a hollow **Hrp needle** and translocon pore that injects **effector proteins** directly into the host cell.",
+    "parts": {
+      "flagellum": "Polar flagellum (source of flg22 PAMP recognized by host FLS2).",
+      "bacterial-envelope": "Gram-negative outer membrane and peptidoglycan envelope.",
+      "bacterial-cytoplasm": "Bacterial cytoplasm.",
+      "bacterial-chromosome": "Circular chromosomal nucleoid.",
+      "virulence-plasmid": "Virulence / effector-encoding plasmid.",
+      "t3ss-inner-ring": "Inner-membrane T3SS basal body ring.",
+      "t3ss-outer-ring": "Outer-membrane secretin ring.",
+      "t3ss-needle": "Hollow T3SS / Hrp pilus needle conduit.",
+      "t3ss-translocon": "Distal translocon pore tip inserting into the host membrane.",
+      "secreted-effectors": "Three Type III effector proteins delivered into the host cytosol.",
+      "effector-1": "Secreted effector 1.",
+      "effector-2": "Secreted effector 2.",
+      "effector-3": "Secreted effector 3.",
+      "label-t3ss": "T3SS notation."
+    },
+    "scope": "Pathogenic T3SS effector delivery bacterium; T4SS transformation counterpart is `agrobacterium` and commensal/generic rod is `prokaryotic-cell-bacterium`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-t3ss",
+      "name": "Mineral T3SS Pathogen",
+      "rationale": "Rose-terracotta Gram-negative envelope, white cytoplasm, blue nucleoid, deep-red T3SS injectisome syringe, and ochre secreted effectors.",
+      "fills": {
+        "flagellum": "#98473e",
+        "bacterial-envelope": "#e2bfbb",
+        "bacterial-cytoplasm": "#ffffff",
+        "bacterial-chromosome": "#c0cedd",
+        "virulence-plasmid": "#e3caba",
+        "t3ss-inner-ring": "#9da3aa",
+        "t3ss-outer-ring": "#c8867e",
+        "t3ss-needle": "#e2bfbb",
+        "t3ss-translocon": "#c8867e",
+        "effector-1": "#c89c7e",
+        "effector-2": "#e7dab6",
+        "effector-3": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agrobacterium",
+      "prokaryotic-cell-bacterium",
+      "receptor-kinase-lrr",
+      "nlr-resistosome"
+    ]
+  }
+}

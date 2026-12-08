@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2bfbb }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#9da3aa }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#c89c7e }
+    .c8 { fill:#e7dab6 }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#81352c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#3c444d }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#663e23 }
+    .c8.ink { stroke:#8b6f22 }
+  </style>
+  <g id="pathogen-bacterium-t3ss">
+    <path id="flagellum" class="ink s1" fill="none" d="M40 128 C33 114 27 114 22 128 C19 136 18 140 20 144" />
+    <rect id="bacterial-envelope" class="c1 ink" x="38" y="76" width="128" height="104" rx="46" />
+    <rect id="bacterial-cytoplasm" class="c2 ink detail" x="48" y="86" width="108" height="84" rx="38" />
+    <path id="bacterial-chromosome" class="c3 ink" fill-rule="evenodd" d="M68 112 C68 98 84 94 94 102 C106 96 116 106 110 118 C118 130 108 146 94 144 C82 154 66 146 72 132 C62 126 62 118 68 112 Z M80 118 C76 124 82 134 90 132 C98 136 104 128 100 120 C104 114 96 108 90 112 C84 108 80 112 80 118 Z" />
+    <path id="virulence-plasmid" class="c4 ink detail" fill-rule="evenodd" d="M132 104 A12 12 0 1 1 132 128 A12 12 0 1 1 132 104 Z M132 109 A7 7 0 1 0 132 123 A7 7 0 1 0 132 109 Z" />
+    <rect id="t3ss-inner-ring" class="c5 ink" x="150" y="110" width="14" height="36" rx="5" />
+    <rect id="t3ss-outer-ring" class="c6 ink" x="164" y="114" width="12" height="28" rx="4" />
+    <rect id="t3ss-needle" class="c1 ink" x="176" y="122" width="38" height="12" rx="4" />
+    <path id="t3ss-translocon" class="c6 ink" d="M210 116 L220 122 V134 L210 140 Z" />
+    <g id="secreted-effectors">
+      <circle id="effector-1" class="c7 ink" cx="228" cy="108" r="7" />
+      <circle id="effector-2" class="c8 ink" cx="230" cy="128" r="7" />
+      <circle id="effector-3" class="c7 ink" cx="228" cy="148" r="7" />
+    </g>
+    <text id="label-t3ss" class="solid" x="196" y="108" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">T3SS</text>
+  </g>
+</svg>

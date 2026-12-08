@@ -1,0 +1,62 @@
+{
+  "id": "fungal-appressorium-hypha",
+  "name": "Fungal Appressorium & Penetration Peg (Host Invasion)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "appressorium",
+    "penetration peg",
+    "magnaporthe oryzae",
+    "rice blast",
+    "fungal pathogen",
+    "conidium",
+    "spore",
+    "germ tube",
+    "melanin",
+    "turgor pressure",
+    "fungal infection"
+  ],
+  "description": {
+    "biology": "Direct host penetration by a pathogenic fungus (e.g., rice blast *Magnaporthe oryzae*): a three-celled pyriform **conidium** extends a **germ tube** that differentiates into a thick-walled, heavily melanized **appressorium** generating immense glycerol turgor pressure to drive a narrow **penetration peg** through its unmelanized basal pore across the plant **cuticle** and epidermal **cell wall**.",
+    "parts": {
+      "fungal-conidium": "Three-celled pyriform fungal spore (conidium).",
+      "conidium-septa": "Transverse septa partitioning the conidium.",
+      "germ-tube": "Short germ tube emerging from the conidium.",
+      "appressorium-melanin": "Heavily melanized dome-shaped appressorium wall sealing against the cuticle.",
+      "appressorium-lumen": "High-turgor glycerol-rich appressorium interior.",
+      "penetration-peg": "Mechanical penetration peg emerging from the appressorium pore into a primary invasive hypha.",
+      "host-cuticle": "Waxy outer plant cuticle.",
+      "host-cell-wall": "Plant epidermal cell wall.",
+      "host-epidermis-lumen": "Host epidermal cell cytoplasm."
+    },
+    "scope": "Cuticle-piercing fungal appressorium; intracellular biotrophic feeding structure is `oomycete-haustorium`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-appressorium",
+      "name": "Mineral Appressorium",
+      "rationale": "Warm earth conidium and germ tube, dark charcoal-earth melanized appressorium with pale-yellow glycerol lumen, ochre penetration peg piercing a green cuticle and wall.",
+      "fills": {
+        "fungal-conidium": "#d4c2a3",
+        "conidium-septa": "#6e5638",
+        "germ-tube": "#d4c2a3",
+        "appressorium-melanin": "#606b76",
+        "appressorium-lumen": "#f7f2e3",
+        "penetration-peg": "#e3caba",
+        "host-cuticle": "#8bbb9a",
+        "host-cell-wall": "#c1dcc9",
+        "host-epidermis-lumen": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "oomycete-haustorium",
+      "cell-wall-callose-papilla",
+      "rice-plant",
+      "leaf-cross-section"
+    ]
+  }
+}

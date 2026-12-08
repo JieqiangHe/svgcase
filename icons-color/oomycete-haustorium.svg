@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#f7f2e3 }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#9f93b4 }
+    .c8 { fill:#cdb779 }
+    .c9 { fill:#c8867e }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#987a1f }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#2c435d }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#403456 }
+    .c8.ink { stroke:#6a561f }
+    .c9.ink { stroke:#662a23 }
+  </style>
+  <g id="oomycete-haustorium">
+    <path id="host-cell-wall" class="c1 ink" d="M84 32 H198 L224 58 V198 L198 224 H84 L58 198 V58 Z" />
+    <path id="host-cytoplasm" class="c2 ink detail" d="M90 42 H192 L214 64 V192 L192 214 H90 L68 192 V64 Z" />
+    <path id="extrahaustorial-membrane" class="c3 ink detail" d="M68 118 H94 C104 90 128 74 156 76 C182 78 198 100 198 128 C198 156 182 178 156 180 C128 182 104 166 94 138 H68 Z" />
+    <circle id="host-nucleus" class="c4 ink" cx="102" cy="184" r="15" />
+    <circle id="host-nucleolus" class="c5 ink detail" cx="100" cy="182" r="5" />
+    <path id="oomycete-hypha" class="c6 ink" d="M32 38 C32 32 48 32 48 38 V116 C48 120 54 122 64 122 H102 C110 100 132 88 154 90 C174 92 184 108 184 128 C184 148 174 164 154 166 C132 168 110 156 102 134 H64 C54 134 48 136 48 140 V218 C48 224 32 224 32 218 Z" />
+    <circle id="haustorium-nucleus-1" class="c7 ink detail" cx="144" cy="118" r="6" />
+    <circle id="haustorium-nucleus-2" class="c7 ink detail" cx="160" cy="138" r="6" />
+    <rect id="callose-neckband" class="c8 ink" x="78" y="114" width="14" height="28" rx="5" />
+    <g id="exported-effectors">
+      <circle id="rxlr-1" class="c9 ink detail" cx="152" cy="58" r="5" />
+      <circle id="rxlr-2" class="c9 ink detail" cx="204" cy="96" r="5" />
+      <circle id="rxlr-3" class="c9 ink detail" cx="182" cy="192" r="5" />
+    </g>
+  </g>
+</svg>

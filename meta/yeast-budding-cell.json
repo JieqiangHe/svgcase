@@ -1,0 +1,66 @@
+{
+  "id": "yeast-budding-cell",
+  "name": "Budding Yeast Cell (Saccharomyces cerevisiae)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "yeast",
+    "budding yeast",
+    "saccharomyces cerevisiae",
+    "fungi",
+    "y2h",
+    "yeast two-hybrid",
+    "bud scar",
+    "septin",
+    "eukaryotic microbe",
+    "fermentation"
+  ],
+  "description": {
+    "biology": "Canonical eukaryotic **budding yeast (*Saccharomyces cerevisiae*)** model cell used widely in **Y2H** and cell-cycle studies. A thick glucan/chitin **cell wall** with previous **bud scars** encloses the mother cell and emerging daughter bud pinched by a **septin neck ring**, housing a dividing **nucleus**, large **vacuole**, **mitochondrion**, and lipid droplet.",
+    "parts": {
+      "yeast-cell-wall": "Glucan and chitin cell wall spanning mother cell and daughter bud.",
+      "yeast-cytoplasm": "Yeast cytoplasm continuous across the bud neck.",
+      "septin-neck-ring": "Chitin/septin ring constricting the mother–bud neck.",
+      "bud-scar-1": "Upper-left previous chitin bud scar.",
+      "bud-scar-2": "Lower previous chitin bud scar.",
+      "yeast-vacuole": "Large acidic fungal vacuole.",
+      "yeast-nucleus": "Dividing yeast nucleus migrating across the bud neck.",
+      "yeast-nucleolus": "Yeast nucleolus.",
+      "yeast-mitochondrion": "Yeast mitochondrion with folded cristae.",
+      "mito-body": "Mitochondrion outer membrane.",
+      "mito-cristae": "Mitochondrial cristae.",
+      "lipid-droplet": "Neutral lipid storage droplet in the daughter bud."
+    },
+    "scope": "Eukaryotic fungal model cell pairing with `y2h-interaction-complex`, `plant-cell-overview`, `animal-cell-overview`, and `prokaryotic-cell-bacterium`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-yeast",
+      "name": "Mineral Budding Yeast",
+      "rationale": "Warm parchment-ochre yeast cell wall with earth bud scars, crisp white cytoplasm, violet dividing nucleus, pale-blue vacuole, and orange mitochondrion.",
+      "fills": {
+        "yeast-cell-wall": "#e7dab6",
+        "yeast-cytoplasm": "#ffffff",
+        "septin-neck-ring": "#6e5638",
+        "bud-scar-1": "#a0825d",
+        "bud-scar-2": "#a0825d",
+        "yeast-vacuole": "#e7edf3",
+        "yeast-nucleus": "#ccc5d8",
+        "yeast-nucleolus": "#9f93b4",
+        "mito-body": "#e3caba",
+        "mito-cristae": "#98623e",
+        "lipid-droplet": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "y2h-interaction-complex",
+      "animal-cell-overview",
+      "plant-cell-overview",
+      "prokaryotic-cell-bacterium"
+    ]
+  }
+}

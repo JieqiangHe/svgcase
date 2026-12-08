@@ -2407,7 +2407,25 @@ const ZH_TERMS = {
   '核转运': ['nuclear-transport-importin', 'nuclear transport'], '输入蛋白': ['nuclear-transport-importin', 'importin'],
   '绿色荧光蛋白': ['tag-gfp', 'gfp'], '荧光蛋白': ['tag-gfp', 'fluorescent protein'],
   '微RNA': ['mirna-hairpin', 'mirna'], '小干扰RNA': ['sirna-duplex', 'sirna'], 'RNA干扰': ['sirna-duplex', 'rnai'],
-  '双链断裂': ['dna-damage-dsb', 'double-strand break', 'dsb'], 'DNA损伤': ['dna-damage-dsb', 'dna damage']
+  '双链断裂': ['dna-damage-dsb', 'double-strand break', 'dsb'], 'DNA损伤': ['dna-damage-dsb', 'dna damage'],
+
+  '三型分泌系统': ['pathogen-bacterium-t3ss', 't3ss'], '丁香假单胞菌': ['pathogen-bacterium-t3ss', 'pseudomonas syringae'],
+  '效应蛋白': ['pathogen-bacterium-t3ss', 'oomycete-haustorium', 'effector'], '效应子': ['pathogen-bacterium-t3ss', 'oomycete-haustorium', 'effector'],
+  '病原菌': ['pathogen-bacterium-t3ss', 'fungal-appressorium-hypha', 'oomycete-haustorium', 'pathogen'],
+  '附着胞': ['fungal-appressorium-hypha', 'appressorium'], '侵染钉': ['fungal-appressorium-hypha', 'penetration peg'],
+  '稻瘟病菌': ['fungal-appressorium-hypha', 'magnaporthe oryzae'], '稻瘟病': ['fungal-appressorium-hypha', 'rice blast'],
+  '分生孢子': ['fungal-appressorium-hypha', 'conidium'], '真菌': ['fungal-appressorium-hypha', 'yeast-budding-cell', 'mycorrhiza-arbuscule', 'fungi'],
+  '吸器': ['oomycete-haustorium', 'haustorium'], '卵菌': ['oomycete-haustorium', 'oomycete'],
+  '疫霉': ['oomycete-haustorium', 'phytophthora'], '白粉病': ['oomycete-haustorium', 'powdery mildew'], '锈菌': ['oomycete-haustorium', 'rust fungus'],
+  '植物病毒': ['plant-virus-icosahedral', 'plant-virus-rod-tmv', 'plant virus'], '病毒': ['plant-virus-icosahedral', 'plant-virus-rod-tmv', 'bacteriophage-t4', 'virus'],
+  '二十面体病毒': ['plant-virus-icosahedral', 'icosahedral virus'], '衣壳': ['plant-virus-icosahedral', 'capsid'],
+  '烟草花叶病毒': ['plant-virus-rod-tmv', 'tobacco mosaic virus', 'tmv'],
+  '噬菌体': ['bacteriophage-t4', 'bacteriophage', 'phage'], 'T4噬菌体': ['bacteriophage-t4', 't4 phage'],
+  '出芽酵母': ['yeast-budding-cell', 'budding yeast'], '酿酒酵母': ['yeast-budding-cell', 'saccharomyces cerevisiae'], '酵母': ['yeast-budding-cell', 'yeast'],
+  '胼胝质': ['cell-wall-callose-papilla', 'callose'], '胼胝质沉积': ['cell-wall-callose-papilla', 'callose deposition'],
+  '乳突': ['cell-wall-callose-papilla', 'papilla'], '细胞壁加固': ['cell-wall-callose-papilla', 'cell wall reinforcement'],
+  '过敏性坏死': ['cell-death-hypersensitive', 'hypersensitive response'], '超敏反应': ['cell-death-hypersensitive', 'hypersensitive response'],
+  '程序性细胞死亡': ['cell-death-hypersensitive', 'programmed cell death', 'pcd'], '细胞死亡': ['cell-death-hypersensitive', 'cell death']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

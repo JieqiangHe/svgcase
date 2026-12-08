@@ -1,0 +1,67 @@
+{
+  "id": "oomycete-haustorium",
+  "name": "Oomycete / Fungal Haustorium (Biotrophic Feeding Interface)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "haustorium",
+    "oomycete",
+    "phytophthora",
+    "powdery mildew",
+    "rust fungus",
+    "biotroph",
+    "ehm",
+    "extrahaustorial membrane",
+    "rxlr effector",
+    "plant pathology",
+    "neckband"
+  ],
+  "description": {
+    "biology": "Biotrophic **haustorium** (*Phytophthora* / powdery mildew / rust) mirroring symbiotic `mycorrhiza-arbuscule`. An intercellular hypha breaches the host plant cell wall through a **callose neckband** to form a bulbous intracellular feeding body encased by the host **extrahaustorial membrane (EHM)**, delivering **RXLR / biotrophic effectors** into the host cytoplasm.",
+    "parts": {
+      "host-cell-wall": "Host plant cell wall penetrated by the haustorial neck.",
+      "host-cytoplasm": "Host plant cytoplasm.",
+      "extrahaustorial-membrane": "Host-derived extrahaustorial membrane (EHM) enveloping the haustorium.",
+      "host-nucleus": "Host cell nucleus.",
+      "host-nucleolus": "Host nucleolus.",
+      "oomycete-hypha": "Intercellular pathogen hypha and intracellular bulbous haustorium body.",
+      "haustorium-nucleus-1": "Haustorial nucleus 1.",
+      "haustorium-nucleus-2": "Haustorial nucleus 2.",
+      "callose-neckband": "Callose/neckband collar sealing the haustorial neck.",
+      "exported-effectors": "Pathogen effectors translocated across the EHM into host cytoplasm.",
+      "rxlr-1": "Exported effector 1.",
+      "rxlr-2": "Exported effector 2.",
+      "rxlr-3": "Exported effector 3."
+    },
+    "scope": "Pathogenic biotrophic haustorium contrasting directly with mutualistic `mycorrhiza-arbuscule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-haustorium",
+      "name": "Mineral Haustorium",
+      "rationale": "Green host wall and pure white cytoplasm, pale-yellow EHM with ochre callose neckband, violet-red pathogen haustorium, and crimson exported effectors.",
+      "fills": {
+        "host-cell-wall": "#8bbb9a",
+        "host-cytoplasm": "#ffffff",
+        "extrahaustorial-membrane": "#f7f2e3",
+        "host-nucleus": "#c0cedd",
+        "host-nucleolus": "#89a1bd",
+        "oomycete-hypha": "#ccc5d8",
+        "haustorium-nucleus-1": "#9f93b4",
+        "haustorium-nucleus-2": "#9f93b4",
+        "callose-neckband": "#cdb779",
+        "exported-effectors": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mycorrhiza-arbuscule",
+      "fungal-appressorium-hypha",
+      "cell-wall-callose-papilla",
+      "nlr-resistosome"
+    ]
+  }
+}

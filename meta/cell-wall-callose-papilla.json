@@ -1,0 +1,84 @@
+{
+  "id": "cell-wall-callose-papilla",
+  "name": "Cell Wall Callose Papilla (PTI Localized Defense Barrier)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "callose",
+    "callose deposition",
+    "papilla",
+    "pti",
+    "cell wall reinforcement",
+    "pmr4",
+    "gsl5",
+    "beta-1,3-glucan",
+    "plant immunity",
+    "aniline blue",
+    "penetration resistance"
+  ],
+  "description": {
+    "biology": "Pattern-triggered immunity (**PTI**) cell-wall reinforcement: beneath an attempted pathogen breach, polarized **secretory vesicles** deliver callose synthase (`PMR4/GSL5`) and antimicrobial cargo to deposit a dense dome-shaped **β-1,3-glucan callose papilla** between the **plasma membrane** and **cell wall**.",
+    "parts": {
+      "halted-pathogen-tip": "Attempted pathogen penetration peg arrested at the reinforced cell wall.",
+      "plant-cuticle": "Outer waxy leaf cuticle.",
+      "plant-cell-wall": "Host plant cell wall.",
+      "plasma-membrane": "Host plasma membrane invaginating beneath the growing papilla.",
+      "callose-papilla-outer": "Outer β-1,3-glucan callose papilla dome.",
+      "callose-papilla-core": "Inner callose-and-phenolic reinforcement core directly under the attack site.",
+      "host-cytoplasm": "Host cytoplasm.",
+      "delivery-arrows": "Polarized focal secretion paths toward the penetration site.",
+      "deliver-left": "Left secretion trajectory.",
+      "deliver-center": "Central secretion trajectory.",
+      "deliver-right": "Right secretion trajectory.",
+      "defense-vesicles": "Polarized secretory vesicles carrying defense cargo and callose synthase.",
+      "vesicle-1": "Left secretory vesicle.",
+      "vesicle-2": "Central secretory vesicle.",
+      "vesicle-3": "Right secretory vesicle."
+    },
+    "scope": "Localized PTI cell-wall defense barrier pairing with `fungal-appressorium-hypha`, `oomycete-haustorium`, and `receptor-kinase-lrr`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-callose",
+      "name": "Mineral Callose Papilla",
+      "rationale": "Botanical green cuticle and wall, golden-ochre callose papilla dome, warm yellow plasma membrane, crisp white cytoplasm, and teal polarized defense vesicles.",
+      "fills": {
+        "halted-pathogen-tip": "#9f93b4",
+        "plant-cuticle": "#8bbb9a",
+        "plant-cell-wall": "#c1dcc9",
+        "plasma-membrane": "#f7f2e3",
+        "callose-papilla-outer": "#cdb779",
+        "callose-papilla-core": "#e3caba",
+        "host-cytoplasm": "#ffffff",
+        "delivery-arrows": "#4d8981",
+        "defense-vesicles": "#c2dbd8"
+      }
+    },
+    {
+      "id": "aniline-blue",
+      "name": "Aniline Blue Fluorescence",
+      "rationale": "Lapis-blue fluorescent callose papilla echoing UV aniline-blue microscopy staining.",
+      "fills": {
+        "halted-pathogen-tip": "#606b76",
+        "plant-cuticle": "#9da3aa",
+        "plant-cell-wall": "#cbcfd2",
+        "plasma-membrane": "#ebedef",
+        "callose-papilla-outer": "#89a1bd",
+        "callose-papilla-core": "#c0cedd",
+        "host-cytoplasm": "#ffffff",
+        "delivery-arrows": "#4d8981",
+        "defense-vesicles": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "fungal-appressorium-hypha",
+      "oomycete-haustorium",
+      "receptor-kinase-lrr",
+      "cell-death-hypersensitive"
+    ]
+  }
+}

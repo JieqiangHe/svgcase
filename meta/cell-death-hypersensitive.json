@@ -1,0 +1,65 @@
+{
+  "id": "cell-death-hypersensitive",
+  "name": "Hypersensitive Response Cell Death (HR / ETI Programmed Cell Death)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "hypersensitive response",
+    "hr",
+    "pcd",
+    "programmed cell death",
+    "necrosis",
+    "eti",
+    "resistosome",
+    "ros burst",
+    "cell death",
+    "plant immunity",
+    "trypan blue"
+  ],
+  "description": {
+    "biology": "Plant **hypersensitive response (HR)** localized programmed cell death triggered by **ETI / NLR resistosomes** (direct contrast to healthy `plant-cell-overview`). Shows phenolic darkening of the **cell wall**, cytoplasmic shrinkage and vacuolar collapse, **chromatin condensation / nuclear fragmentation**, and intense **ROS bursts** that halt biotrophic pathogen spread.",
+    "parts": {
+      "necrotic-cell-wall": "Phenolic-crosslinked browned necrotic plant cell wall.",
+      "collapsed-lumen": "Empty periplasmic void left by protoplast collapse.",
+      "collapsed-protoplast": "Shrunken, irregular dying protoplast undergoing membrane blebbing.",
+      "ruptured-vacuole": "Collapsed central vacuole remnant.",
+      "phenolic-deposit-1": "Oxidized phenolic necrotic body 1.",
+      "phenolic-deposit-2": "Oxidized phenolic necrotic body 2.",
+      "fragmented-nucleus-1": "Condensed nuclear chromatin fragment 1.",
+      "fragmented-nucleus-2": "Condensed nuclear chromatin fragment 2.",
+      "ros-spark-1": "Upper-left reactive oxygen species (ROS) burst.",
+      "ros-spark-2": "Right reactive oxygen species (ROS) burst."
+    },
+    "scope": "Localized immune HR cell death contrasting with healthy `plant-cell-overview` and osmotic `cell-plasmolysis`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hr-death",
+      "name": "Mineral Hypersensitive Death",
+      "rationale": "Dark earth-brown necrotic wall, pure white retracted void, pale rose-ochre dying protoplast, condensed violet nuclear fragments, and crimson ROS bursts.",
+      "fills": {
+        "necrotic-cell-wall": "#a0825d",
+        "collapsed-lumen": "#ffffff",
+        "collapsed-protoplast": "#f5ece5",
+        "ruptured-vacuole": "#ebedef",
+        "phenolic-deposit-1": "#a0825d",
+        "phenolic-deposit-2": "#a0825d",
+        "fragmented-nucleus-1": "#9f93b4",
+        "fragmented-nucleus-2": "#9f93b4",
+        "ros-spark-1": "#c8867e",
+        "ros-spark-2": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-cell-overview",
+      "cell-plasmolysis",
+      "nlr-resistosome",
+      "mark-ros-burst",
+      "salicylic-acid"
+    ]
+  }
+}

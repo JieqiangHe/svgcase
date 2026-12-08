@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#cdb779 }
+    .c7 { fill:#e3caba }
+    .c8 { fill:#c2dbd8 }
+    .s1 { stroke:#4d8981 }
+    .c1.ink { stroke:#605757 }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#987a1f }
+    .c6.ink { stroke:#6a561f }
+    .c7.ink { stroke:#834d2a }
+    .c8.ink { stroke:#3a746d }
+  </style>
+  <g id="cell-wall-callose-papilla">
+    <rect id="host-cytoplasm" class="c1 ink detail" x="26" y="106" width="204" height="114" rx="8" />
+    <rect id="plant-cell-wall" class="c2 ink" x="26" y="76" width="204" height="30" rx="4" />
+    <rect id="plant-cuticle" class="c3 ink detail" x="26" y="68" width="204" height="8" rx="3" />
+    <path id="halted-pathogen-tip" class="c4 ink" d="M62 32 C66 26 74 26 80 32 C92 44 102 44 114 40 C130 34 148 44 148 58 C148 64 140 68 134 68 L131 74 H125 L122 68 C114 68 108 62 108 54 C96 56 80 52 64 38 C60 35 60 34 62 32 Z" />
+    <path id="plasma-membrane" class="c5 ink" d="M26 106 H76 C84 140 104 164 128 164 C152 164 172 140 180 106 H230 V118 H188 C178 152 154 176 128 176 C102 176 78 152 68 118 H26 Z" />
+    <path id="callose-papilla-outer" class="c6 ink" d="M76 106 H180 C172 140 152 164 128 164 C104 164 84 140 76 106 Z" />
+    <path id="callose-papilla-core" class="c7 ink detail" d="M92 106 H164 C158 130 144 148 128 148 C112 148 98 130 92 106 Z" />
+    <g id="delivery-arrows">
+      <path id="deliver-left" class="ink detail s1" fill="none" d="M78 190 Q86 174 96 164 M90 165 L96 164 L96 170" />
+      <path id="deliver-center" class="ink detail s1" fill="none" d="M128 196 V181 M124 185 L128 181 L132 185" />
+      <path id="deliver-right" class="ink detail s1" fill="none" d="M178 190 Q170 174 160 164 M160 170 L160 164 L166 165" />
+    </g>
+    <g id="defense-vesicles">
+      <circle id="vesicle-1" class="c8 ink" cx="72" cy="198" r="10" />
+      <circle id="vesicle-2" class="c8 ink" cx="128" cy="204" r="10" />
+      <circle id="vesicle-3" class="c8 ink" cx="184" cy="198" r="10" />
+    </g>
+  </g>
+</svg>
