@@ -1,0 +1,120 @@
+{
+  "id": "spatial-expression-map",
+  "name": "Spatial Transcriptomics Tissue Expression Map",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "spatial transcriptomics",
+    "visium",
+    "stereo-seq",
+    "spatial expression",
+    "tissue map",
+    "spatial domain",
+    "hexagonal spots",
+    "spatial omics",
+    "gene expression map"
+  ],
+  "description": {
+    "biology": "**Spatial transcriptomics tissue expression map** (e.g., 10x Visium / Stereo-seq): an interlocking honeycomb lattice of 19 hexagonal barcoded capture spots overlaid across a tissue cross-section, resolving distinct low-, intermediate-, and high-expression spatial domains in situ.",
+    "parts": {
+      "tissue-contour": "Organ or leaf tissue cross-section boundary mapped by spatial transcriptomics.",
+      "spatial-spots": "Hexagonal spatial barcoded capture spots colored by gene-expression domain.",
+      "spot-1": "Baseline outer-tissue spatial spot 1.",
+      "spot-2": "Baseline outer-tissue spatial spot 2.",
+      "spot-3": "Baseline outer-tissue spatial spot 3.",
+      "spot-4": "Baseline outer-tissue spatial spot 4.",
+      "spot-5": "Intermediate-expression spatial spot 5.",
+      "spot-6": "Intermediate-expression spatial spot 6.",
+      "spot-7": "Intermediate-expression spatial spot 7.",
+      "spot-8": "Baseline outer-tissue spatial spot 8.",
+      "spot-9": "Intermediate-expression spatial spot 9.",
+      "spot-10": "High-expression core spatial spot 10.",
+      "spot-11": "High-expression core spatial spot 11.",
+      "spot-12": "Baseline outer-tissue spatial spot 12.",
+      "spot-13": "Baseline outer-tissue spatial spot 13.",
+      "spot-14": "Intermediate-expression spatial spot 14.",
+      "spot-15": "High-expression core spatial spot 15.",
+      "spot-16": "Intermediate-expression spatial spot 16.",
+      "spot-17": "Baseline outer-tissue spatial spot 17.",
+      "spot-18": "Baseline outer-tissue spatial spot 18.",
+      "spot-19": "Baseline outer-tissue spatial spot 19.",
+      "domain-legend": "Three-level spatial expression intensity bar.",
+      "dom-low": "Low spatial expression swatch.",
+      "dom-mid": "Intermediate spatial expression swatch.",
+      "dom-high": "High spatial expression swatch."
+    },
+    "scope": "Zoomed spatial expression data map pairing with the labware glass slide `spatial-capture-slide` and `single-cell-umap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-spatial-warm",
+      "name": "Mineral Spatial Domains (Sage -> Ochre -> Crimson)",
+      "rationale": "Botanical sage outer tissue transitioning into ochre and crimson high-expression spatial core domains.",
+      "fills": {
+        "tissue-contour": "#ffffff",
+        "spot-1": "#e8f3eb",
+        "spot-2": "#e8f3eb",
+        "spot-3": "#e8f3eb",
+        "spot-4": "#e8f3eb",
+        "spot-5": "#e3caba",
+        "spot-6": "#e3caba",
+        "spot-7": "#e3caba",
+        "spot-8": "#e8f3eb",
+        "spot-9": "#e3caba",
+        "spot-10": "#c8867e",
+        "spot-11": "#c8867e",
+        "spot-12": "#e8f3eb",
+        "spot-13": "#e8f3eb",
+        "spot-14": "#e3caba",
+        "spot-15": "#c8867e",
+        "spot-16": "#e3caba",
+        "spot-17": "#e8f3eb",
+        "spot-18": "#e8f3eb",
+        "spot-19": "#e8f3eb",
+        "dom-low": "#e8f3eb",
+        "dom-mid": "#e3caba",
+        "dom-high": "#c8867e"
+      }
+    },
+    {
+      "id": "mineral-spatial-viridis",
+      "name": "Mineral Cool Spatial (Yellow -> Teal -> Violet)",
+      "rationale": "Perceptual yellow-to-teal-to-violet spatial expression gradient echoing Viridis-style spatial maps.",
+      "fills": {
+        "tissue-contour": "#ffffff",
+        "spot-1": "#f7f2e3",
+        "spot-2": "#f7f2e3",
+        "spot-3": "#f7f2e3",
+        "spot-4": "#f7f2e3",
+        "spot-5": "#c2dbd8",
+        "spot-6": "#c2dbd8",
+        "spot-7": "#c2dbd8",
+        "spot-8": "#f7f2e3",
+        "spot-9": "#c2dbd8",
+        "spot-10": "#9f93b4",
+        "spot-11": "#9f93b4",
+        "spot-12": "#f7f2e3",
+        "spot-13": "#f7f2e3",
+        "spot-14": "#c2dbd8",
+        "spot-15": "#9f93b4",
+        "spot-16": "#c2dbd8",
+        "spot-17": "#f7f2e3",
+        "spot-18": "#f7f2e3",
+        "spot-19": "#f7f2e3",
+        "dom-low": "#f7f2e3",
+        "dom-mid": "#c2dbd8",
+        "dom-high": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-capture-slide",
+      "single-cell-umap-cluster",
+      "dotplot-expression-matrix",
+      "pseudotime-trajectory-plot"
+    ]
+  }
+}

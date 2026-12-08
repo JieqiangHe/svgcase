@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#c0cedd }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4b698b }
+    .s3 { stroke:#98473e }
+    .s4 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#365678 }
+  </style>
+  <g id="kmer-genome-spectrum">
+    <path id="kmer-error-area" class="c1 ink detail" d="M38 204 V56 C44 108 52 178 66 184 V204 Z" />
+    <path id="kmer-het-area" class="c2 ink detail" d="M66 204 V184 C78 182 86 118 98 118 C110 118 114 152 122 152 V204 Z" />
+    <path id="kmer-hom-area" class="c3 ink detail" d="M122 204 V152 C134 150 142 56 156 56 C172 56 182 176 220 202 V204 Z" />
+    <path id="guide-1x" class="ink detail s1" fill="none" d="M98 118 L98 123 M98 128 L98 133 M98 138 L98 143 M98 148 L98 153 M98 158 L98 163 M98 168 L98 173 M98 178 L98 183 M98 188 L98 193 M98 198 L98 203" />
+    <path id="guide-2x" class="ink detail s2" fill="none" d="M156 56 L156 61 M156 66 L156 71 M156 76 L156 81 M156 86 L156 91 M156 96 L156 101 M156 106 L156 111 M156 116 L156 121 M156 126 L156 131 M156 136 L156 141 M156 146 L156 151 M156 156 L156 161 M156 166 L156 171 M156 176 L156 181 M156 186 L156 191 M156 196 L156 201" />
+    <path id="model-fit-curve" class="ink s3" fill="none" d="M40 56 C46 112 54 182 66 184 C78 182 86 118 98 118 C110 118 114 152 122 152 C134 150 142 56 156 56 C172 56 182 176 220 202" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s4" fill="none" x1="36" y1="38" x2="36" y2="204" />
+      <line id="x-axis" class="ink s4" fill="none" x1="36" y1="204" x2="224" y2="204" />
+    </g>
+    <text id="label-1x" class="solid" x="98" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">1x</text>
+    <text id="label-2x" class="solid" x="156" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">2x</text>
+    <text id="label-kmer" class="solid" x="198" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">k-mer</text>
+  </g>
+</svg>

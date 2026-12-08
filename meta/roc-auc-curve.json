@@ -1,0 +1,61 @@
+{
+  "id": "roc-auc-curve",
+  "name": "ROC / AUC Classifier Performance Curve",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "roc",
+    "auc",
+    "auroc",
+    "roc curve",
+    "classifier",
+    "machine learning",
+    "deep learning",
+    "genomic prediction",
+    "biomarker",
+    "sensitivity specificity",
+    "benchmark"
+  ],
+  "description": {
+    "biology": "Receiver operating characteristic (**ROC**) benchmark plot inside a unit square (`TPR` vs `FPR`): a dashed diagonal marks random classification, a shaded **AUC** region highlights the primary high-accuracy model curve with its optimal operating threshold point, and a secondary curve shows a baseline comparator.",
+    "parts": {
+      "roc-frame": "White unit-square plot canvas.",
+      "auc-area": "Shaded Area Under the ROC Curve (AUC).",
+      "random-baseline": "Diagonal random-classifier reference line (AUC = 0.5).",
+      "roc-curve-baseline": "Secondary baseline comparator model ROC curve.",
+      "roc-curve-primary": "Primary high-performing model ROC curve.",
+      "optimal-point": "Optimal sensitivity/specificity operating threshold on the primary curve.",
+      "roc-border": "Crisp unit-square plot border.",
+      "label-auc": "AUC notation inside shaded area.",
+      "label-tpr": "True Positive Rate (TPR) vertical axis label.",
+      "label-fpr": "False Positive Rate (FPR) horizontal axis label."
+    },
+    "scope": "Quantitative ML / genomic-prediction evaluation emblem pairing with `gwas-qq-plot`, `pca-scatter-plot`, and `correlation-matrix-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-roc",
+      "name": "Mineral ROC (Lapis Primary / Ochre Baseline / Crimson Threshold)",
+      "rationale": "Pale lapis-blue shaded AUC beneath a deep blue primary ROC curve, warm ochre comparator model, and crimson optimal point.",
+      "fills": {
+        "roc-frame": "#ffffff",
+        "auc-area": "#e7edf3",
+        "random-baseline": "#9da3aa",
+        "roc-curve-baseline": "#98623e",
+        "roc-curve-primary": "#4b698b",
+        "optimal-point": "#c8867e",
+        "roc-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gwas-qq-plot",
+      "pca-scatter-plot",
+      "correlation-matrix-plot",
+      "volcano-plot-emblem"
+    ]
+  }
+}

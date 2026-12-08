@@ -2425,7 +2425,18 @@ const ZH_TERMS = {
   '胼胝质': ['cell-wall-callose-papilla', 'callose'], '胼胝质沉积': ['cell-wall-callose-papilla', 'callose deposition'],
   '乳突': ['cell-wall-callose-papilla', 'papilla'], '细胞壁加固': ['cell-wall-callose-papilla', 'cell wall reinforcement'],
   '过敏性坏死': ['cell-death-hypersensitive', 'hypersensitive response'], '超敏反应': ['cell-death-hypersensitive', 'hypersensitive response'],
-  '程序性细胞死亡': ['cell-death-hypersensitive', 'programmed cell death', 'pcd'], '细胞死亡': ['cell-death-hypersensitive', 'cell death']
+  '程序性细胞死亡': ['cell-death-hypersensitive', 'programmed cell death', 'pcd'], '细胞死亡': ['cell-death-hypersensitive', 'cell death'],
+
+  '拟时序': ['pseudotime-trajectory-plot', 'pseudotime'], '发育轨迹': ['pseudotime-trajectory-plot', 'trajectory'], '细胞轨迹': ['pseudotime-trajectory-plot', 'trajectory'],
+  '表达点图': ['dotplot-expression-matrix', 'dotplot'], '点图': ['dotplot-expression-matrix', 'dotplot'], '标志基因点图': ['dotplot-expression-matrix', 'marker gene'],
+  '空间表达图': ['spatial-expression-map', 'spatial expression'], '空间组学': ['spatial-expression-map', 'spatial-capture-slide', 'spatial transcriptomics'],
+  '交集图': ['upset-intersection-plot', 'upset'], 'UpSet图': ['upset-intersection-plot', 'upset'], '多集合交集': ['upset-intersection-plot', 'set intersection'],
+  '桑基图': ['sankey-alluvial-flow', 'sankey'], '冲击图': ['sankey-alluvial-flow', 'alluvial'], '流向图': ['sankey-alluvial-flow', 'flow diagram'],
+  '泛基因组图': ['pangenome-variation-graph', 'pangenome graph'], '图形泛基因组': ['pangenome-variation-graph', 'variation graph'], '变异图': ['pangenome-variation-graph', 'variation graph'],
+  '基因组调查': ['kmer-genome-spectrum', 'genome survey'], '杂合度': ['kmer-genome-spectrum', 'heterozygosity'], 'k-mer谱': ['kmer-genome-spectrum', 'k-mer'],
+  '一代测序': ['sanger-chromatogram-trace', 'sanger sequencing'], '桑格测序': ['sanger-chromatogram-trace', 'sanger sequencing'], '测序峰图': ['sanger-chromatogram-trace', 'chromatogram'], '峰图': ['sanger-chromatogram-trace', 'chromatogram'],
+  '剂量效应曲线': ['dose-response-curve', 'dose-response'], '量效曲线': ['dose-response-curve', 'dose-response'], '半数有效浓度': ['dose-response-curve', 'ec50'], '半数抑制浓度': ['dose-response-curve', 'ic50'],
+  'ROC曲线': ['roc-auc-curve', 'roc'], '曲线下面积': ['roc-auc-curve', 'auc'], '受试者工作特征曲线': ['roc-auc-curve', 'roc']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

@@ -1,0 +1,86 @@
+{
+  "id": "sankey-alluvial-flow",
+  "name": "Sankey / Alluvial Flow Diagram (Multi-Layer Mapping)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "sankey",
+    "alluvial",
+    "flow diagram",
+    "river plot",
+    "cell state transition",
+    "pathway mapping",
+    "multi-omics integration",
+    "module to trait",
+    "correspondence"
+  ],
+  "description": {
+    "biology": "Three-column **Sankey / alluvial flow diagram** encoding weighted transitions or multi-omics correspondences (e.g., cell-type transfer across conditions, TF -> gene module -> trait, or metabolic flux partitioning) with smooth horizontal-tangent Bezier ribbons proportional to flow magnitude.",
+    "parts": {
+      "flow-ribbons": "Smooth weighted Bezier ribbons connecting source, intermediate, and target categories.",
+      "column-nodes": "Three vertical columns of proportional category blocks.",
+      "flow-l1-m1": "Weighted alluvial flow ribbon (flow-l1-m1).",
+      "flow-l1-m2": "Weighted alluvial flow ribbon (flow-l1-m2).",
+      "flow-l2-m1": "Weighted alluvial flow ribbon (flow-l2-m1).",
+      "flow-l2-m2": "Weighted alluvial flow ribbon (flow-l2-m2).",
+      "flow-l2-m3": "Weighted alluvial flow ribbon (flow-l2-m3).",
+      "flow-l3-m3": "Weighted alluvial flow ribbon (flow-l3-m3).",
+      "flow-m1-r1": "Weighted alluvial flow ribbon (flow-m1-r1).",
+      "flow-m1-r2": "Weighted alluvial flow ribbon (flow-m1-r2).",
+      "flow-m2-r1": "Weighted alluvial flow ribbon (flow-m2-r1).",
+      "flow-m2-r2": "Weighted alluvial flow ribbon (flow-m2-r2).",
+      "flow-m3-r2": "Weighted alluvial flow ribbon (flow-m3-r2).",
+      "flow-m3-r3": "Weighted alluvial flow ribbon (flow-m3-r3).",
+      "node-l1": "Category node block (node-l1).",
+      "node-l2": "Category node block (node-l2).",
+      "node-l3": "Category node block (node-l3).",
+      "node-m1": "Category node block (node-m1).",
+      "node-m2": "Category node block (node-m2).",
+      "node-m3": "Category node block (node-m3).",
+      "node-r1": "Category node block (node-r1).",
+      "node-r2": "Category node block (node-r2).",
+      "node-r3": "Category node block (node-r3)."
+    },
+    "scope": "Weighted multi-stage flow chart complementing `network-hub`, `enrichment-bubble-plot`, and `synteny-blocks`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sankey",
+      "name": "Mineral Alluvial (Lapis / Teal / Violet / Ochre)",
+      "rationale": "Crisp mid-tone vertical node columns linked by pale `-1` tinted Bezier flow ribbons.",
+      "fills": {
+        "flow-l1-m1": "#e7edf3",
+        "flow-l1-m2": "#e7edf3",
+        "flow-l2-m1": "#e8f2f1",
+        "flow-l2-m2": "#e8f2f1",
+        "flow-l2-m3": "#e8f2f1",
+        "flow-l3-m3": "#f5ece5",
+        "flow-m1-r1": "#e7edf3",
+        "flow-m1-r2": "#e7edf3",
+        "flow-m2-r1": "#ece9f1",
+        "flow-m2-r2": "#ece9f1",
+        "flow-m3-r2": "#f5ece5",
+        "flow-m3-r3": "#f5ece5",
+        "node-l1": "#89a1bd",
+        "node-l2": "#8db9b3",
+        "node-l3": "#c89c7e",
+        "node-m1": "#89a1bd",
+        "node-m2": "#9f93b4",
+        "node-m3": "#c89c7e",
+        "node-r1": "#89a1bd",
+        "node-r2": "#9f93b4",
+        "node-r3": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "network-hub",
+      "enrichment-bubble-plot",
+      "synteny-blocks",
+      "single-cell-umap-cluster"
+    ]
+  }
+}

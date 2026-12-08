@@ -1,0 +1,97 @@
+{
+  "id": "pseudotime-trajectory-plot",
+  "name": "Single-Cell Pseudotime Trajectory Plot (Branching Lineage)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pseudotime",
+    "trajectory",
+    "monocle",
+    "slingshot",
+    "rna velocity",
+    "differentiation",
+    "lineage branching",
+    "scrna-seq",
+    "single-cell",
+    "developmental trajectory"
+  ],
+  "description": {
+    "biology": "Single-cell **pseudotime developmental trajectory** (e.g., Monocle / Slingshot): cells progress along a principal **progenitor trunk** from an undifferentiated root state to a **fate bifurcation node**, splitting cleanly into two divergent terminal lineages.",
+    "parts": {
+      "halo-trunk": "Subtle trunk contour backdrop.",
+      "plot-axes": "Reduced-dimension embedding axes.",
+      "y-axis": "Vertical embedding axis.",
+      "x-axis": "Horizontal embedding axis.",
+      "cells-root": "Early progenitor cells near trajectory root.",
+      "cr-1": "Root cell 1.",
+      "cr-2": "Root cell 2.",
+      "cr-3": "Root cell 3.",
+      "cr-4": "Root cell 4.",
+      "cr-5": "Root cell 5.",
+      "cells-mid": "Transition-state cells approaching bifurcation.",
+      "cm-1": "Transition cell 1.",
+      "cm-2": "Transition cell 2.",
+      "cm-3": "Transition cell 3.",
+      "cm-4": "Transition cell 4.",
+      "cells-branch-a": "Differentiating cells along upper terminal lineage A.",
+      "ca-1": "Lineage A cell 1.",
+      "ca-2": "Lineage A cell 2.",
+      "ca-3": "Lineage A cell 3.",
+      "ca-4": "Lineage A cell 4.",
+      "ca-5": "Lineage A cell 5.",
+      "ca-6": "Lineage A cell 6.",
+      "cells-branch-b": "Differentiating cells along lower terminal lineage B.",
+      "cb-1": "Lineage B cell 1.",
+      "cb-2": "Lineage B cell 2.",
+      "cb-3": "Lineage B cell 3.",
+      "cb-4": "Lineage B cell 4.",
+      "cb-5": "Lineage B cell 5.",
+      "trajectory-trunk": "Principal progenitor trajectory trunk.",
+      "trajectory-branch-a": "Upper bifurcated fate trajectory arrow.",
+      "trajectory-branch-b": "Lower bifurcated fate trajectory arrow.",
+      "root-node": "Trajectory root / progenitor start node.",
+      "branch-node": "Cell-fate bifurcation branch point.",
+      "pseudotime-legend": "Four-step pseudotime progression color bar.",
+      "pt-step-1": "Pseudotime step 1 (early).",
+      "pt-step-2": "Pseudotime step 2.",
+      "pt-step-3": "Pseudotime step 3.",
+      "pt-step-4": "Pseudotime step 4 (terminal).",
+      "label-pt": "Pseudotime (PT) label."
+    },
+    "scope": "Branching single-cell trajectory emblem pairing directly with `single-cell-umap-cluster`, `dotplot-expression-matrix`, and `spatial-expression-map`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pseudotime",
+      "name": "Mineral Pseudotime (Blue -> Teal -> Ochre / Violet)",
+      "rationale": "Lapis-blue progenitor root transitioning via teal into diverging ochre and violet terminal branches.",
+      "fills": {
+        "halo-trunk": "#ffffff",
+        "plot-axes": "#606b76",
+        "cells-root": "#89a1bd",
+        "cells-mid": "#c2dbd8",
+        "cells-branch-a": "#e3caba",
+        "cells-branch-b": "#ccc5d8",
+        "trajectory-trunk": "#4b698b",
+        "trajectory-branch-a": "#98623e",
+        "trajectory-branch-b": "#655681",
+        "root-node": "#4b698b",
+        "branch-node": "#e7dab6",
+        "pt-step-1": "#89a1bd",
+        "pt-step-2": "#c2dbd8",
+        "pt-step-3": "#e3caba",
+        "pt-step-4": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-umap-cluster",
+      "dotplot-expression-matrix",
+      "spatial-expression-map",
+      "single-cell-droplet"
+    ]
+  }
+}

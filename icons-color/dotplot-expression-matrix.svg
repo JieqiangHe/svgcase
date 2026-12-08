@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#ebedef }
+    .c8 { fill:#e7dab6 }
+    .c9 { fill:#e3caba }
+    .s1 { stroke:#cbcfd2 }
+    .c1.ink { stroke:#605757 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#4c5c6c }
+    .c8.ink { stroke:#8b6f22 }
+    .c9.ink { stroke:#834d2a }
+  </style>
+  <g id="dotplot-expression-matrix">
+    <rect id="matrix-frame" class="c1 ink" x="48" y="40" width="174" height="150" rx="4" />
+    <g id="grid-lines">
+      <line id="grid-v-1" class="ink detail s1" fill="none" x1="74" y1="40" x2="74" y2="190" />
+      <line id="grid-v-2" class="ink detail s1" fill="none" x1="114" y1="40" x2="114" y2="190" />
+      <line id="grid-v-3" class="ink detail s1" fill="none" x1="154" y1="40" x2="154" y2="190" />
+      <line id="grid-v-4" class="ink detail s1" fill="none" x1="194" y1="40" x2="194" y2="190" />
+      <line id="grid-h-1" class="ink detail s1" fill="none" x1="48" y1="64" x2="222" y2="64" />
+      <line id="grid-h-2" class="ink detail s1" fill="none" x1="48" y1="98" x2="222" y2="98" />
+      <line id="grid-h-3" class="ink detail s1" fill="none" x1="48" y1="132" x2="222" y2="132" />
+      <line id="grid-h-4" class="ink detail s1" fill="none" x1="48" y1="166" x2="222" y2="166" />
+    </g>
+    <g id="cluster-bars">
+      <rect id="cluster-bar-1" class="c2 ink detail" x="30" y="53" width="10" height="22" rx="3" />
+      <rect id="cluster-bar-2" class="c3 ink detail" x="30" y="87" width="10" height="22" rx="3" />
+      <rect id="cluster-bar-3" class="c4 ink detail" x="30" y="121" width="10" height="22" rx="3" />
+      <rect id="cluster-bar-4" class="c5 ink detail" x="30" y="155" width="10" height="22" rx="3" />
+    </g>
+    <g id="expression-dots">
+      <circle id="dot-1" class="c6 ink" cx="74" cy="64" r="13" />
+      <circle id="dot-2" class="c7 ink" cx="114" cy="64" r="5" />
+      <circle id="dot-3" class="c8 ink" cx="154" cy="64" r="7" />
+      <circle id="dot-4" class="c7 ink" cx="194" cy="64" r="4" />
+      <circle id="dot-5" class="c7 ink" cx="74" cy="98" r="6" />
+      <circle id="dot-6" class="c6 ink" cx="114" cy="98" r="13" />
+      <circle id="dot-7" class="c7 ink" cx="154" cy="98" r="5" />
+      <circle id="dot-8" class="c9 ink" cx="194" cy="98" r="8" />
+      <circle id="dot-9" class="c7 ink" cx="74" cy="132" r="5" />
+      <circle id="dot-10" class="c9 ink" cx="114" cy="132" r="8" />
+      <circle id="dot-11" class="c6 ink" cx="154" cy="132" r="13" />
+      <circle id="dot-12" class="c7 ink" cx="194" cy="132" r="6" />
+      <circle id="dot-13" class="c8 ink" cx="74" cy="166" r="7" />
+      <circle id="dot-14" class="c7 ink" cx="114" cy="166" r="4" />
+      <circle id="dot-15" class="c7 ink" cx="154" cy="166" r="6" />
+      <circle id="dot-16" class="c6 ink" cx="194" cy="166" r="13" />
+    </g>
+    <g id="size-legend">
+      <circle id="leg-dot-1" class="c7 ink detail" cx="84" cy="212" r="4" />
+      <circle id="leg-dot-2" class="c8 ink detail" cx="110" cy="212" r="6" />
+      <circle id="leg-dot-3" class="c9 ink detail" cx="140" cy="212" r="8" />
+      <circle id="leg-dot-4" class="c6 ink" cx="174" cy="212" r="10" />
+    </g>
+    <text id="label-pct" class="solid" x="56" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">%</text>
+  </g>
+</svg>

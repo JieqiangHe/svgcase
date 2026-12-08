@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pseudotime-trajectory-plot">
+    <path id="halo-trunk" class="fill" d="M52 178 C72 152 94 134 126 124 C132 132 126 142 114 148 C90 160 72 176 62 186 Z" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink" fill="none" x1="36" y1="38" x2="36" y2="196" />
+      <line id="x-axis" class="ink" fill="none" x1="36" y1="196" x2="222" y2="196" />
+    </g>
+    <g id="cells-root">
+      <circle id="cr-1" class="fill-deep ink detail" cx="56" cy="176" r="5" />
+      <circle id="cr-2" class="fill-deep ink detail" cx="68" cy="166" r="5" />
+      <circle id="cr-3" class="fill-deep ink detail" cx="62" cy="154" r="5" />
+      <circle id="cr-4" class="fill-deep ink detail" cx="80" cy="172" r="5" />
+      <circle id="cr-5" class="fill-deep ink detail" cx="84" cy="152" r="5" />
+    </g>
+    <g id="cells-mid">
+      <circle id="cm-1" class="fill-accent ink detail" cx="98" cy="134" r="5" />
+      <circle id="cm-2" class="fill-accent ink detail" cx="106" cy="148" r="5" />
+      <circle id="cm-3" class="fill-accent ink detail" cx="116" cy="122" r="5" />
+      <circle id="cm-4" class="fill-accent ink detail" cx="128" cy="144" r="5" />
+    </g>
+    <g id="cells-branch-a">
+      <circle id="ca-1" class="fill-accent ink detail" cx="144" cy="100" r="5" />
+      <circle id="ca-2" class="fill-accent ink detail" cx="158" cy="112" r="5" />
+      <circle id="ca-3" class="fill-accent ink detail" cx="164" cy="84" r="5" />
+      <circle id="ca-4" class="fill-accent ink detail" cx="182" cy="94" r="5" />
+      <circle id="ca-5" class="fill-accent ink detail" cx="192" cy="68" r="5" />
+      <circle id="ca-6" class="fill-accent ink detail" cx="206" cy="76" r="5" />
+    </g>
+    <g id="cells-branch-b">
+      <circle id="cb-1" class="fill ink detail" cx="150" cy="148" r="5" />
+      <circle id="cb-2" class="fill ink detail" cx="166" cy="136" r="5" />
+      <circle id="cb-3" class="fill ink detail" cx="174" cy="162" r="5" />
+      <circle id="cb-4" class="fill ink detail" cx="190" cy="148" r="5" />
+      <circle id="cb-5" class="fill ink detail" cx="204" cy="164" r="5" />
+    </g>
+    <path id="trajectory-trunk" class="ink" fill="none" d="M58 172 C78 156 98 142 126 128" />
+    <path id="trajectory-branch-a" class="ink" fill="none" d="M126 128 C148 108 172 86 202 68 M194 66 L202 68 L199 76" />
+    <path id="trajectory-branch-b" class="ink" fill="none" d="M126 128 C154 138 180 148 206 162 M198 164 L206 162 L202 154" />
+    <circle id="root-node" class="fill-deep ink" cx="58" cy="172" r="7" />
+    <circle id="branch-node" class="fill-accent ink" cx="126" cy="128" r="8" />
+    <g id="pseudotime-legend">
+      <rect id="pt-step-1" class="fill-deep ink detail" x="76" y="208" width="24" height="10" rx="2" />
+      <rect id="pt-step-2" class="fill-accent ink detail" x="102" y="208" width="24" height="10" rx="2" />
+      <rect id="pt-step-3" class="fill-accent ink detail" x="128" y="208" width="24" height="10" rx="2" />
+      <rect id="pt-step-4" class="fill ink detail" x="154" y="208" width="24" height="10" rx="2" />
+    </g>
+    <text id="label-pt" class="solid" x="192" y="217" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PT</text>
+  </g>
+</svg>

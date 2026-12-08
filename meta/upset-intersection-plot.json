@@ -1,0 +1,112 @@
+{
+  "id": "upset-intersection-plot",
+  "name": "UpSet Multi-Set Intersection Plot",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "upset plot",
+    "upset",
+    "set intersection",
+    "multi-set overlap",
+    "venn alternative",
+    "deg overlap",
+    "chip-seq overlap",
+    "rna-seq",
+    "comparative genomics"
+  ],
+  "description": {
+    "biology": "**UpSet multi-set intersection plot** visualizing overlaps across multiple gene lists or peak sets: horizontal bars on the lower-left show individual **set sizes**, the connected **dot matrix** specifies each set combination, and vertical bars above encode **intersection cardinality** (with the all-shared core highlighted).",
+    "parts": {
+      "matrix-row-bg-1": "Matrix band for set 1.",
+      "matrix-row-bg-2": "Matrix band for set 2.",
+      "matrix-row-bg-3": "Matrix band for set 3.",
+      "plot-axes": "Intersection and set-size chart axes.",
+      "inter-y-axis": "Intersection count vertical axis.",
+      "inter-x-axis": "Intersection bar baseline.",
+      "set-axis": "Set-size right baseline.",
+      "intersection-bars": "Vertical bars showing element count in each set intersection.",
+      "set-size-bars": "Horizontal bars showing total size of each input set.",
+      "matrix-links": "Vertical connectors linking active sets in each intersection.",
+      "matrix-inactive": "Unselected set dots in the intersection matrix.",
+      "matrix-active": "Selected set membership dots in the intersection matrix.",
+      "inter-bar-1": "Intersection bar 1.",
+      "inter-bar-2": "Intersection bar 2.",
+      "inter-bar-3": "Intersection bar 3.",
+      "inter-bar-4": "Intersection bar 4.",
+      "inter-bar-5": "Intersection bar 5.",
+      "set-bar-1": "Total size bar for set 1.",
+      "set-bar-2": "Total size bar for set 2.",
+      "set-bar-3": "Total size bar for set 3.",
+      "link-1": "Membership connector for intersection 1.",
+      "link-2": "Membership connector for intersection 2.",
+      "link-3": "Membership connector for intersection 3.",
+      "link-4": "Membership connector for intersection 4.",
+      "act-1": "Active membership dot 1.",
+      "act-2": "Active membership dot 2.",
+      "act-3": "Active membership dot 3.",
+      "act-4": "Active membership dot 4.",
+      "act-5": "Active membership dot 5.",
+      "inact-1": "Inactive dot 1.",
+      "inact-2": "Inactive dot 2.",
+      "act-6": "Active membership dot 6.",
+      "act-7": "Active membership dot 7.",
+      "act-8": "Active membership dot 8.",
+      "inact-3": "Inactive dot 3.",
+      "act-9": "Active membership dot 9.",
+      "act-10": "Active membership dot 10.",
+      "inact-4": "Inactive dot 4.",
+      "inact-5": "Inactive dot 5."
+    },
+    "scope": "Scalable multi-set overlap chart complementing `venn-diagram-three`, `volcano-plot-emblem`, and `pangenome-pav-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-upset",
+      "name": "Mineral UpSet (Lapis & Crimson Core)",
+      "rationale": "Deep crimson highlight on the shared multi-set core intersection against lapis-blue bars and teal/blue/violet set sizes.",
+      "fills": {
+        "matrix-row-bg-1": "#ffffff",
+        "matrix-row-bg-2": "#ebedef",
+        "matrix-row-bg-3": "#ffffff",
+        "plot-axes": "#606b76",
+        "inter-bar-1": "#c8867e",
+        "inter-bar-2": "#89a1bd",
+        "inter-bar-3": "#89a1bd",
+        "inter-bar-4": "#89a1bd",
+        "inter-bar-5": "#89a1bd",
+        "set-bar-1": "#c2dbd8",
+        "set-bar-2": "#c0cedd",
+        "set-bar-3": "#ccc5d8",
+        "link-1": "#98473e",
+        "link-2": "#4b698b",
+        "link-3": "#4b698b",
+        "link-4": "#4b698b",
+        "act-1": "#c8867e",
+        "act-2": "#c8867e",
+        "act-3": "#c8867e",
+        "act-4": "#4b698b",
+        "act-5": "#4b698b",
+        "inact-1": "#ebedef",
+        "inact-2": "#ebedef",
+        "act-6": "#4b698b",
+        "act-7": "#4b698b",
+        "act-8": "#4b698b",
+        "inact-3": "#ebedef",
+        "act-9": "#4b698b",
+        "act-10": "#4b698b",
+        "inact-4": "#ebedef",
+        "inact-5": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "venn-diagram-three",
+      "volcano-plot-emblem",
+      "pangenome-pav-matrix",
+      "enrichment-bubble-plot"
+    ]
+  }
+}

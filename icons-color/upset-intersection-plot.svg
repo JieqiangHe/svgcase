@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#c8867e }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#c0cedd }
+    .c7 { fill:#ccc5d8 }
+    .c8 { fill:#4b698b }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#98473e }
+    .s3 { stroke:#4b698b }
+    .c2.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#662a23 }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#365678 }
+    .c7.ink { stroke:#51406e }
+    .c8.ink { stroke:#1c2c3e }
+  </style>
+  <g id="upset-intersection-plot">
+    <rect id="matrix-row-bg-1" class="c1" x="90" y="150" width="132" height="20" rx="4" />
+    <rect id="matrix-row-bg-2" class="c2" x="90" y="174" width="132" height="20" rx="4" />
+    <rect id="matrix-row-bg-3" class="c1" x="90" y="198" width="132" height="20" rx="4" />
+    <g id="plot-axes">
+      <line id="inter-y-axis" class="ink s1" fill="none" x1="88" y1="36" x2="88" y2="136" />
+      <line id="inter-x-axis" class="ink s1" fill="none" x1="88" y1="136" x2="224" y2="136" />
+      <line id="set-axis" class="ink s1" fill="none" x1="82" y1="148" x2="82" y2="220" />
+    </g>
+    <g id="intersection-bars">
+      <rect id="inter-bar-1" class="c3 ink" x="95" y="50" width="18" height="86" rx="3" />
+      <rect id="inter-bar-2" class="c4 ink" x="121" y="70" width="18" height="66" rx="3" />
+      <rect id="inter-bar-3" class="c4 ink" x="147" y="84" width="18" height="52" rx="3" />
+      <rect id="inter-bar-4" class="c4 ink" x="173" y="98" width="18" height="38" rx="3" />
+      <rect id="inter-bar-5" class="c4 ink" x="199" y="112" width="18" height="24" rx="3" />
+    </g>
+    <g id="set-size-bars">
+      <rect id="set-bar-1" class="c5 ink" x="30" y="152" width="52" height="16" rx="3" />
+      <rect id="set-bar-2" class="c6 ink" x="38" y="176" width="44" height="16" rx="3" />
+      <rect id="set-bar-3" class="c7 ink" x="46" y="200" width="36" height="16" rx="3" />
+    </g>
+    <g id="matrix-links">
+      <line id="link-1" class="ink s2" fill="none" x1="104" y1="160" x2="104" y2="208" />
+      <line id="link-2" class="ink s3" fill="none" x1="130" y1="160" x2="130" y2="184" />
+      <line id="link-3" class="ink s3" fill="none" x1="156" y1="184" x2="156" y2="208" />
+      <line id="link-4" class="ink s3" fill="none" x1="182" y1="160" x2="182" y2="208" />
+    </g>
+    <g id="matrix-inactive">
+      <circle id="inact-1" class="c2 ink detail" cx="130" cy="208" r="5" />
+      <circle id="inact-2" class="c2 ink detail" cx="156" cy="160" r="5" />
+      <circle id="inact-3" class="c2 ink detail" cx="182" cy="184" r="5" />
+      <circle id="inact-4" class="c2 ink detail" cx="208" cy="184" r="5" />
+      <circle id="inact-5" class="c2 ink detail" cx="208" cy="208" r="5" />
+    </g>
+    <g id="matrix-active">
+      <circle id="act-1" class="c3 ink" cx="104" cy="160" r="6" />
+      <circle id="act-2" class="c3 ink" cx="104" cy="184" r="6" />
+      <circle id="act-3" class="c3 ink" cx="104" cy="208" r="6" />
+      <circle id="act-4" class="c8 ink" cx="130" cy="160" r="6" />
+      <circle id="act-5" class="c8 ink" cx="130" cy="184" r="6" />
+      <circle id="act-6" class="c8 ink" cx="156" cy="184" r="6" />
+      <circle id="act-7" class="c8 ink" cx="156" cy="208" r="6" />
+      <circle id="act-8" class="c8 ink" cx="182" cy="160" r="6" />
+      <circle id="act-9" class="c8 ink" cx="182" cy="208" r="6" />
+      <circle id="act-10" class="c8 ink" cx="208" cy="160" r="6" />
+    </g>
+  </g>
+</svg>

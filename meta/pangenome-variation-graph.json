@@ -1,0 +1,69 @@
+{
+  "id": "pangenome-variation-graph",
+  "name": "Pangenome Variation Graph (Sequence Graph & SV Bubbles)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pangenome graph",
+    "variation graph",
+    "sequence graph",
+    "gfa",
+    "vg",
+    "minigraph",
+    "haplotype bubble",
+    "structural variant",
+    "sv bubble",
+    "graph genome",
+    "pangenomics"
+  ],
+  "description": {
+    "biology": "Directed **pangenome variation graph** (GFA / Minigraph-Cactus): shared **core sequence segments** (directed chevron blocks along the horizontal backbone) split into a biallelic **SNP / small-InDel bubble** on the left and a large **structural variant (SV) presence–absence bubble** (accessory insertion segments vs direct deletion bypass edge) on the right.",
+    "parts": {
+      "graph-edges": "Directed sequence-graph edges linking oriented segments across variant bubbles.",
+      "edge-l-top-in": "SNP bubble upper entry edge.",
+      "edge-l-top-out": "SNP bubble upper exit edge.",
+      "edge-l-bot-in": "SNP bubble lower entry edge.",
+      "edge-l-bot-out": "SNP bubble lower exit edge.",
+      "edge-r-top-in": "SV bubble insertion entry edge.",
+      "edge-r-top-mid": "Internal SV segment link.",
+      "edge-r-top-out": "SV bubble insertion exit edge.",
+      "edge-r-bypass": "Deletion bypass edge skipping the SV insertion.",
+      "core-segments": "Conserved core genomic sequence segments shared by all haplotypes.",
+      "seg-start": "Upstream core segment.",
+      "seg-mid": "Central core anchor segment.",
+      "seg-end": "Downstream core segment.",
+      "seg-ref-allele": "Upper reference allele segment in the SNP bubble.",
+      "seg-alt-allele": "Lower alternate allele segment in the SNP bubble.",
+      "sv-insertion-nodes": "Dispensable structural-variant insertion segments.",
+      "seg-sv-1": "SV accessory segment 1.",
+      "seg-sv-2": "SV accessory segment 2.",
+      "label-snp": "SNP bubble label.",
+      "label-sv": "SV bubble label."
+    },
+    "scope": "Graph-based sequence representation pairing with `pangenome-pav-matrix`, `sv-deletion`, `sv-inversion`, and `long-read-alignment`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pangenome-graph",
+      "name": "Mineral Pangenome Graph",
+      "rationale": "Lapis-blue core sequence backbone, teal reference vs ochre alternate SNP alleles, violet accessory SV insertion segments, and slate graph edges.",
+      "fills": {
+        "graph-edges": "#606b76",
+        "core-segments": "#89a1bd",
+        "seg-ref-allele": "#c2dbd8",
+        "seg-alt-allele": "#e3caba",
+        "sv-insertion-nodes": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pangenome-pav-matrix",
+      "sv-deletion",
+      "sv-inversion",
+      "long-read-alignment"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#e3caba }
+    .c4 { fill:#ccc5d8 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#834d2a }
+    .c4.ink { stroke:#51406e }
+  </style>
+  <g id="pangenome-variation-graph">
+    <g id="graph-edges">
+      <path id="edge-l-top-in" class="ink s1" fill="none" d="M50 128 C58 128 58 88 68 88" />
+      <path id="edge-l-top-out" class="ink s1" fill="none" d="M96 88 C104 88 104 128 112 128" />
+      <path id="edge-l-bot-in" class="ink s1" fill="none" d="M50 128 C58 128 58 168 68 168" />
+      <path id="edge-l-bot-out" class="ink s1" fill="none" d="M96 168 C104 168 104 128 112 128" />
+      <path id="edge-r-top-in" class="ink s1" fill="none" d="M138 128 C146 128 146 88 156 88" />
+      <path id="edge-r-top-mid" class="ink s1" fill="none" d="M174 88 H180" />
+      <path id="edge-r-top-out" class="ink s1" fill="none" d="M196 88 C206 88 204 128 214 128" />
+      <path id="edge-r-bypass" class="ink s1" fill="none" d="M138 128 C150 128 154 168 176 168 C198 168 202 128 214 128" />
+    </g>
+    <g id="core-segments">
+      <path id="seg-start" class="c1 ink" d="M22 116 H46 L52 128 L46 140 H22 Z" />
+      <path id="seg-mid" class="c1 ink" d="M110 116 H134 L140 128 L134 140 H110 L115 128 Z" />
+      <path id="seg-end" class="c1 ink" d="M210 116 H228 L234 128 L228 140 H210 L215 128 Z" />
+    </g>
+    <path id="seg-ref-allele" class="c2 ink" d="M66 76 H92 L98 88 L92 100 H66 L71 88 Z" />
+    <path id="seg-alt-allele" class="c3 ink" d="M66 156 H92 L98 168 L92 180 H66 L71 168 Z" />
+    <g id="sv-insertion-nodes">
+      <path id="seg-sv-1" class="c4 ink" d="M154 76 H170 L176 88 L170 100 H154 L159 88 Z" />
+      <path id="seg-sv-2" class="c4 ink" d="M178 76 H194 L200 88 L194 100 H178 L183 88 Z" />
+    </g>
+    <text id="label-snp" class="solid" x="82" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SNP</text>
+    <text id="label-sv" class="solid" x="176" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SV</text>
+  </g>
+</svg>

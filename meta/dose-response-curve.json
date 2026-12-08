@@ -1,0 +1,73 @@
+{
+  "id": "dose-response-curve",
+  "name": "Sigmoidal Dose-Response Curve (EC50 / IC50 Hill Plot)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "dose-response",
+    "ec50",
+    "ic50",
+    "hill curve",
+    "sigmoidal curve",
+    "logistic curve",
+    "hormone sensitivity",
+    "bioassay",
+    "enzyme kinetics",
+    "inhibition curve",
+    "pharmacology"
+  ],
+  "description": {
+    "biology": "Sigmoidal four-parameter **Hill dose-response curve** across a log-concentration series, featuring six replicate assay means with error whiskers and dashed midpoint drop-lines pinpointing the half-maximal effective concentration (**EC50**; re-orientable for **IC50** inhibition assays).",
+    "parts": {
+      "ec50-guide-h": "Half-maximal response (50%) horizontal guide.",
+      "ec50-guide-v": "EC50 log-concentration vertical drop-line.",
+      "plot-axes": "Response vs log-concentration axes.",
+      "y-axis": "Response axis.",
+      "x-axis": "Log dose axis.",
+      "hill-curve": "Fitted 4-parameter sigmoidal Hill dose-response curve.",
+      "error-bars": "Replicate standard-error whiskers at each concentration.",
+      "data-points": "Measured assay means across the log-dose series.",
+      "ec50-point": "Inflection midpoint marking EC50 / IC50.",
+      "label-ec50": "EC50 notation.",
+      "err-1": "Error bar for dose point 1.",
+      "err-2": "Error bar for dose point 2.",
+      "err-3": "Error bar for dose point 3.",
+      "err-4": "Error bar for dose point 4.",
+      "err-5": "Error bar for dose point 5.",
+      "err-6": "Error bar for dose point 6.",
+      "pt-1": "Mean response at dose level 1.",
+      "pt-2": "Mean response at dose level 2.",
+      "pt-3": "Mean response at dose level 3.",
+      "pt-4": "Mean response at dose level 4.",
+      "pt-5": "Mean response at dose level 5.",
+      "pt-6": "Mean response at dose level 6."
+    },
+    "scope": "Quantitative sensitivity curve pairing with `abscisic-acid`, `auxin-iaa`, `qpcr-amplification-curve`, and `box-violin-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dose-response",
+      "name": "Mineral Dose-Response (Lapis Curve / Crimson EC50)",
+      "rationale": "Lapis-blue sigmoidal fit and replicate points paired with crimson EC50 inflection marker and drop-lines.",
+      "fills": {
+        "ec50-guide-h": "#98473e",
+        "ec50-guide-v": "#98473e",
+        "plot-axes": "#606b76",
+        "hill-curve": "#4b698b",
+        "error-bars": "#4b698b",
+        "data-points": "#c0cedd",
+        "ec50-point": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "abscisic-acid",
+      "auxin-iaa",
+      "qpcr-amplification-curve",
+      "box-violin-plot"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#c8867e }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#98623e }
+    .s3 { stroke:#4b698b }
+    .s4 { stroke:#606b76 }
+    .c1.ink { stroke:#605757 }
+    .c3.ink { stroke:#662a23 }
+  </style>
+  <g id="roc-auc-curve">
+    <rect id="roc-frame" class="c1 ink" x="52" y="38" width="164" height="164" rx="4" />
+    <path id="auc-area" class="c2" d="M52 202 C56 116 70 66 112 50 C148 38 182 38 216 38 V202 Z" />
+    <path id="random-baseline" class="ink detail s1" fill="none" d="M52 202 L56 198 M60 194 L64 190 M68 186 L72 182 M75 179 L80 174 M83 171 L87 167 M91 163 L95 159 M99 155 L103 151 M106 148 L111 143 M114 140 L118 136 M122 132 L126 128 M130 124 L134 120 M138 116 L142 112 M145 109 L150 104 M153 101 L157 97 M161 93 L165 89 M169 85 L173 81 M176 78 L181 73 M184 70 L188 66 M192 62 L196 58 M200 54 L204 50 M208 46 L212 42 M215 39 L216 38" />
+    <path id="roc-curve-baseline" class="ink detail s2" fill="none" d="M52 202 C72 146 106 98 150 74 C178 58 198 46 216 38" />
+    <path id="roc-curve-primary" class="ink s3" fill="none" d="M52 202 C56 116 70 66 112 50 C148 38 182 38 216 38" />
+    <circle id="optimal-point" class="c3 ink" cx="84" cy="69" r="6" />
+    <rect id="roc-border" class="ink s4" fill="none" x="52" y="38" width="164" height="164" rx="4" />
+    <text id="label-auc" class="solid" x="154" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">AUC</text>
+    <text id="label-tpr" class="solid" x="34" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TPR</text>
+    <text id="label-fpr" class="solid" x="204" y="220" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">FPR</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#c8867e }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#606b76 }
+    .s3 { stroke:#4b698b }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#662a23 }
+  </style>
+  <g id="dose-response-curve">
+    <path id="ec50-guide-h" class="ink detail s1" fill="none" d="M36 124 L41 124 M46 124 L51 124 M56 124 L61 124 M66 124 L71 124 M76 124 L81 124 M86 124 L91 124 M96 124 L101 124 M106 124 L111 124 M116 124 L121 124 M126 124 L128 124" />
+    <path id="ec50-guide-v" class="ink detail s1" fill="none" d="M128 124 L128 129 M128 134 L128 139 M128 144 L128 149 M128 154 L128 159 M128 164 L128 169 M128 174 L128 179 M128 184 L128 189 M128 194 L128 199" />
+    <g id="plot-axes">
+      <line id="y-axis" class="ink s2" fill="none" x1="36" y1="38" x2="36" y2="204" />
+      <line id="x-axis" class="ink s2" fill="none" x1="36" y1="204" x2="222" y2="204" />
+    </g>
+    <path id="hill-curve" class="ink s3" fill="none" d="M44 186 C76 186 94 184 112 152 C122 134 134 114 144 96 C162 64 180 62 216 62" />
+    <g id="error-bars">
+      <path id="err-1" class="ink detail s3" fill="none" d="M56 177 V193 M52 177 H60 M52 193 H60" />
+      <path id="err-2" class="ink detail s3" fill="none" d="M82 170 V190 M78 170 H86 M78 190 H86" />
+      <path id="err-3" class="ink detail s3" fill="none" d="M108 142 V170 M104 142 H112 M104 170 H112" />
+      <path id="err-4" class="ink detail s3" fill="none" d="M148 78 V106 M144 78 H152 M144 106 H152" />
+      <path id="err-5" class="ink detail s3" fill="none" d="M174 58 V78 M170 58 H178 M170 78 H178" />
+      <path id="err-6" class="ink detail s3" fill="none" d="M202 55 V71 M198 55 H206 M198 71 H206" />
+    </g>
+    <g id="data-points">
+      <circle id="pt-1" class="c1 ink" cx="56" cy="185" r="5" />
+      <circle id="pt-2" class="c1 ink" cx="82" cy="180" r="5" />
+      <circle id="pt-3" class="c1 ink" cx="108" cy="156" r="5" />
+      <circle id="pt-4" class="c1 ink" cx="148" cy="92" r="5" />
+      <circle id="pt-5" class="c1 ink" cx="174" cy="68" r="5" />
+      <circle id="pt-6" class="c1 ink" cx="202" cy="63" r="5" />
+    </g>
+    <circle id="ec50-point" class="c2 ink" cx="128" cy="124" r="6" />
+    <text id="label-ec50" class="solid" x="128" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">EC50</text>
+  </g>
+</svg>

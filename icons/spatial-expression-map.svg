@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="spatial-expression-map">
+    <path id="tissue-contour" class="fill ink" d="M128 32 C176 32 216 62 218 112 C220 162 184 198 128 198 C72 198 36 164 38 114 C40 64 80 32 128 32 Z" />
+    <g id="spatial-spots">
+      <polygon id="spot-1" class="fill ink detail" points="110,73 98,80 86,73 86,59 98,52 110,59" />
+      <polygon id="spot-2" class="fill ink detail" points="140,73 128,80 116,73 116,59 128,52 140,59" />
+      <polygon id="spot-3" class="fill ink detail" points="170,73 158,80 146,73 146,59 158,52 170,59" />
+      <polygon id="spot-4" class="fill ink detail" points="95,99 83,106 71,99 71,85 83,78 95,85" />
+      <polygon id="spot-5" class="fill-accent ink detail" points="125,99 113,106 101,99 101,85 113,78 125,85" />
+      <polygon id="spot-6" class="fill-accent ink detail" points="155,99 143,106 131,99 131,85 143,78 155,85" />
+      <polygon id="spot-7" class="fill-accent ink detail" points="185,99 173,106 161,99 161,85 173,78 185,85" />
+      <polygon id="spot-8" class="fill ink detail" points="80,125 68,132 56,125 56,111 68,104 80,111" />
+      <polygon id="spot-9" class="fill-accent ink detail" points="110,125 98,132 86,125 86,111 98,104 110,111" />
+      <polygon id="spot-10" class="fill-deep ink detail" points="140,125 128,132 116,125 116,111 128,104 140,111" />
+      <polygon id="spot-11" class="fill-deep ink detail" points="170,125 158,132 146,125 146,111 158,104 170,111" />
+      <polygon id="spot-12" class="fill ink detail" points="200,125 188,132 176,125 176,111 188,104 200,111" />
+      <polygon id="spot-13" class="fill ink detail" points="95,151 83,158 71,151 71,137 83,130 95,137" />
+      <polygon id="spot-14" class="fill-accent ink detail" points="125,151 113,158 101,151 101,137 113,130 125,137" />
+      <polygon id="spot-15" class="fill-deep ink detail" points="155,151 143,158 131,151 131,137 143,130 155,137" />
+      <polygon id="spot-16" class="fill-accent ink detail" points="185,151 173,158 161,151 161,137 173,130 185,137" />
+      <polygon id="spot-17" class="fill ink detail" points="110,177 98,184 86,177 86,163 98,156 110,163" />
+      <polygon id="spot-18" class="fill ink detail" points="140,177 128,184 116,177 116,163 128,156 140,163" />
+      <polygon id="spot-19" class="fill ink detail" points="170,177 158,184 146,177 146,163 158,156 170,163" />
+    </g>
+    <g id="domain-legend">
+      <rect id="dom-low" class="fill ink detail" x="72" y="212" width="32" height="12" rx="3" />
+      <rect id="dom-mid" class="fill-accent ink detail" x="112" y="212" width="32" height="12" rx="3" />
+      <rect id="dom-high" class="fill-deep ink detail" x="152" y="212" width="32" height="12" rx="3" />
+    </g>
+  </g>
+</svg>

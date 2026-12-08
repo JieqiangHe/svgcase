@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="sankey-alluvial-flow">
+    <g id="flow-ribbons">
+      <path id="flow-l1-m1" class="fill ink detail" d="M48 40 C83 40 83 40 119 40 V80 C83 80 83 80 48 80 Z" />
+      <path id="flow-l1-m2" class="fill ink detail" d="M48 80 C83 80 83 106 119 106 V130 C83 130 83 104 48 104 Z" />
+      <path id="flow-l2-m1" class="fill-accent ink detail" d="M48 116 C83 116 83 80 119 80 V94 C83 94 83 130 48 130 Z" />
+      <path id="flow-l2-m2" class="fill-accent ink detail" d="M48 130 C83 130 83 130 119 130 V158 C83 158 83 158 48 158 Z" />
+      <path id="flow-l2-m3" class="fill-accent ink detail" d="M48 158 C83 158 83 170 119 170 V178 C83 178 83 166 48 166 Z" />
+      <path id="flow-l3-m3" class="fill ink detail" d="M48 178 C83 178 83 178 119 178 V216 C83 216 83 216 48 216 Z" />
+      <path id="flow-m1-r1" class="fill ink detail" d="M137 40 C172 40 172 40 208 40 V78 C172 78 172 78 137 78 Z" />
+      <path id="flow-m1-r2" class="fill ink detail" d="M137 78 C172 78 172 112 208 112 V128 C172 128 172 94 137 94 Z" />
+      <path id="flow-m2-r1" class="fill-accent ink detail" d="M137 106 C172 106 172 78 208 78 V100 C172 100 172 128 137 128 Z" />
+      <path id="flow-m2-r2" class="fill-accent ink detail" d="M137 128 C172 128 172 128 208 128 V158 C172 158 172 158 137 158 Z" />
+      <path id="flow-m3-r2" class="fill ink detail" d="M137 170 C172 170 172 158 208 158 V162 C172 162 172 174 137 174 Z" />
+      <path id="flow-m3-r3" class="fill ink detail" d="M137 174 C172 174 172 174 208 174 V216 C172 216 172 216 137 216 Z" />
+    </g>
+    <g id="column-nodes">
+      <rect id="node-l1" class="fill-deep ink" x="30" y="40" width="18" height="64" rx="3" />
+      <rect id="node-l2" class="fill-accent ink" x="30" y="116" width="18" height="50" rx="3" />
+      <rect id="node-l3" class="fill-deep ink" x="30" y="178" width="18" height="38" rx="3" />
+      <rect id="node-m1" class="fill-deep ink" x="119" y="40" width="18" height="54" rx="3" />
+      <rect id="node-m2" class="fill-accent ink" x="119" y="106" width="18" height="52" rx="3" />
+      <rect id="node-m3" class="fill-deep ink" x="119" y="170" width="18" height="46" rx="3" />
+      <rect id="node-r1" class="fill-deep ink" x="208" y="40" width="18" height="60" rx="3" />
+      <rect id="node-r2" class="fill-accent ink" x="208" y="112" width="18" height="50" rx="3" />
+      <rect id="node-r3" class="fill-deep ink" x="208" y="174" width="18" height="42" rx="3" />
+    </g>
+  </g>
+</svg>

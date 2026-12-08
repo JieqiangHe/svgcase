@@ -1,0 +1,62 @@
+{
+  "id": "kmer-genome-spectrum",
+  "name": "k-mer Genome Survey Spectrum (GenomeScope Heterozygosity)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "k-mer",
+    "kmer",
+    "genomescope",
+    "genome survey",
+    "heterozygosity",
+    "ploidy",
+    "genome size estimation",
+    "coverage histogram",
+    "genome assembly",
+    "jellyfish"
+  ],
+  "description": {
+    "biology": "**k-mer depth frequency spectrum** (GenomeScope / Jellyfish) used prior to genome assembly to estimate genome size, ploidy, and heterozygosity: a steep left-hand **sequencing-error spike** drops into a valley before the **heterozygous 1x peak** and dominant **homozygous 2x peak**, traced by the model fit.",
+    "parts": {
+      "kmer-error-area": "Low-coverage sequencing-error k-mer peak.",
+      "kmer-het-area": "Heterozygous single-copy (1x) k-mer peak.",
+      "kmer-hom-area": "Homozygous diploid (2x) k-mer peak.",
+      "guide-1x": "1x heterozygous depth vertical marker.",
+      "guide-2x": "2x homozygous depth vertical marker.",
+      "model-fit-curve": "Fitted GenomeScope mixture-model envelope curve.",
+      "plot-axes": "Frequency vs k-mer coverage axes.",
+      "y-axis": "k-mer frequency axis.",
+      "x-axis": "k-mer depth axis.",
+      "label-1x": "1x heterozygous peak label.",
+      "label-2x": "2x homozygous peak label.",
+      "label-kmer": "k-mer notation."
+    },
+    "scope": "Genome survey coverage spectrum pairing with `sequencer-ngs`, `long-read-alignment`, and `pangenome-variation-graph`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-kmer",
+      "name": "Mineral GenomeScope (Neutral Error / Ochre 1x / Lapis 2x)",
+      "rationale": "Muted neutral error spike, warm ochre heterozygous 1x peak, lapis-blue homozygous 2x peak, and crimson model fit line.",
+      "fills": {
+        "kmer-error-area": "#cbcfd2",
+        "kmer-het-area": "#e3caba",
+        "kmer-hom-area": "#c0cedd",
+        "guide-1x": "#98623e",
+        "guide-2x": "#4b698b",
+        "model-fit-curve": "#98473e",
+        "plot-axes": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-ngs",
+      "long-read-alignment",
+      "pangenome-variation-graph",
+      "pangenome-pav-matrix"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#e7edf3 }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#606b76 }
+    .s4 { stroke:#4b698b }
+    .s5 { stroke:#98473e }
+    .c1.ink { stroke:#605757 }
+  </style>
+  <g id="sanger-chromatogram-trace">
+    <rect id="trace-frame" class="c1 ink" x="26" y="40" width="204" height="170" rx="6" />
+    <rect id="snp-highlight-band" class="c2" x="114" y="42" width="28" height="166" />
+    <line id="header-rule" class="ink detail s1" fill="none" x1="26" y1="68" x2="230" y2="68" />
+    <line id="trace-baseline" class="ink detail s1" fill="none" x1="30" y1="196" x2="226" y2="196" />
+    <path id="snp-peak-fill" class="c3" d="M112 196 C120 196 120 78 128 78 C136 78 136 196 144 196 Z" />
+    <path id="trace-a" class="ink s2" fill="none" d="M28 196 C36 196 36 82 44 82 C52 82 52 196 60 196 M140 196 C148 196 148 74 156 74 C164 74 164 196 172 196" />
+    <path id="trace-g" class="ink s3" fill="none" d="M84 196 C92 196 92 72 100 72 C108 72 108 196 116 196 M168 196 C176 196 176 88 184 88 C192 88 192 196 200 196" />
+    <path id="trace-c" class="ink s4" fill="none" d="M112 196 C120 196 120 78 128 78 C136 78 136 196 144 196 M196 196 C204 196 204 84 212 84 C220 84 220 196 228 196" />
+    <path id="trace-t" class="ink s5" fill="none" d="M56 196 C64 196 64 90 72 90 C80 90 80 196 88 196 M114 196 C121 196 121 124 128 124 C135 124 135 196 142 196" />
+    <g id="base-calls">
+      <text id="call-1" class="solid" x="44" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+      <text id="call-2" class="solid" x="72" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">T</text>
+      <text id="call-3" class="solid" x="100" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">G</text>
+      <text id="call-4" class="solid" x="128" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+      <text id="call-5" class="solid" x="156" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+      <text id="call-6" class="solid" x="184" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">G</text>
+      <text id="call-7" class="solid" x="212" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    </g>
+  </g>
+</svg>
