@@ -1,0 +1,62 @@
+{
+  "id": "calmodulin-ca2",
+  "name": "Calmodulin Ca2+ Sensor (CaM·4Ca2+ Dumbbell)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "calmodulin",
+    "cam",
+    "calcium",
+    "ca2+",
+    "ef-hand",
+    "calcium signaling",
+    "calcium sensor",
+    "cdpk",
+    "cbl",
+    "second messenger"
+  ],
+  "description": {
+    "biology": "Universal eukaryotic Ca2+ sensor **calmodulin (CaM·4Ca2+)** in its open dumbbell conformation. Two globular **N-** and **C-terminal lobes**, each presenting two **EF-hand** cradles that coordinate four **Ca2+ ions**, are linked by a flexible central α-helix.",
+    "parts": {
+      "n-lobe": "N-terminal globular domain housing EF-hands 1 and 2.",
+      "c-lobe": "C-terminal globular domain housing EF-hands 3 and 4.",
+      "central-helix": "Central flexible α-helical tether bridging the two lobes.",
+      "helix-turns": "α-helical pitch stripes along the central linker.",
+      "helix-turn-1": "Helix turn 1.",
+      "helix-turn-2": "Helix turn 2.",
+      "helix-turn-3": "Helix turn 3.",
+      "helix-turn-4": "Helix turn 4.",
+      "calcium-ions": "Four coordinated Ca2+ ions bound in the four EF-hand loops.",
+      "ca-1": "EF-hand 1 Ca2+ ion.",
+      "ca-2": "EF-hand 2 Ca2+ ion.",
+      "ca-3": "EF-hand 3 Ca2+ ion.",
+      "ca-4": "EF-hand 4 Ca2+ ion.",
+      "label-ca": "4 Ca2+ stoichiometry notation.",
+      "label-cam": "CaM notation."
+    },
+    "scope": "Holo CaM·4Ca2+ calcium sensor pairing with `gpcr-receptor`, `mapk-kinase-cascade`, and `ion-channel-gated`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cam",
+      "name": "Mineral Calmodulin",
+      "rationale": "Teal N-lobe, lapis-blue C-lobe, deep-teal helical linker, and four warm ochre-orange Ca2+ ions.",
+      "fills": {
+        "n-lobe": "#c2dbd8",
+        "c-lobe": "#c0cedd",
+        "central-helix": "#8db9b3",
+        "helix-turns": "#4d8981",
+        "calcium-ions": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gpcr-receptor",
+      "mapk-kinase-cascade",
+      "ion-channel-gated"
+    ]
+  }
+}

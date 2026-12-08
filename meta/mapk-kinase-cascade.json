@@ -1,0 +1,77 @@
+{
+  "id": "mapk-kinase-cascade",
+  "name": "MAPK Phosphorylation Cascade (MAP3K → MAP2K → MAPK)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "mapk",
+    "map2k",
+    "map3k",
+    "mpk3",
+    "mpk6",
+    "mkk4",
+    "mkk5",
+    "kinase cascade",
+    "phosphorylation",
+    "signal transduction",
+    "pti",
+    "stress signaling"
+  ],
+  "description": {
+    "biology": "Conserved three-tiered **MAPK phosphorylation cascade** (`MAP3K → MAP2K → MAPK`, e.g., plant YDA/MEKK1–MKK4/5–MPK3/6). Each tier depicts a bilobed protein kinase relaying sequential activation phosphorylation down to dual TEY-motif phosphorylation (`P`, `P`) on **MAPK**.",
+    "parts": {
+      "map3k-n-lobe": "MAP3K N-terminal kinase lobe.",
+      "map3k-c-lobe": "MAP3K C-terminal kinase lobe.",
+      "map2k-n-lobe": "MAP2K N-terminal kinase lobe.",
+      "map2k-c-lobe": "MAP2K C-terminal kinase lobe.",
+      "mapk-n-lobe": "MAPK N-terminal kinase lobe.",
+      "mapk-c-lobe": "MAPK C-terminal kinase lobe.",
+      "relay-1": "MAP3K → MAP2K phosphorylation relay.",
+      "relay-1-tip": "Upper relay arrowhead.",
+      "relay-2": "MAP2K → MAPK dual-phosphorylation relay.",
+      "relay-2-tip": "Lower relay arrowhead.",
+      "phospho-map2k": "Activating phosphate group on MAP2K.",
+      "phospho-mapk-1": "First TEY phosphate group on MAPK (Thr).",
+      "phospho-mapk-2": "Second TEY phosphate group on MAPK (Tyr).",
+      "label-map3k": "MAP3K label.",
+      "label-map2k": "MAP2K label.",
+      "label-mapk": "MAPK label.",
+      "label-p1": "MAP2K phosphate P.",
+      "label-p2": "MAPK phosphate P1.",
+      "label-p3": "MAPK phosphate P2."
+    },
+    "scope": "Three-tier kinase relay pairing with `receptor-kinase-lrr`, `gpcr-receptor`, and `mark-phospho`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mapk",
+      "name": "Mineral MAPK Cascade",
+      "rationale": "Teal MAP3K → blue MAP2K → violet MAPK stepping cleanly in protein subunit order with ochre-yellow phosphate badges and warm orange relay arrows.",
+      "fills": {
+        "map3k-n-lobe": "#e8f2f1",
+        "map3k-c-lobe": "#c2dbd8",
+        "map2k-n-lobe": "#e7edf3",
+        "map2k-c-lobe": "#c0cedd",
+        "mapk-n-lobe": "#ccc5d8",
+        "mapk-c-lobe": "#9f93b4",
+        "relay-1": "#98623e",
+        "relay-1-tip": "#98623e",
+        "relay-2": "#98623e",
+        "relay-2-tip": "#98623e",
+        "phospho-map2k": "#e7dab6",
+        "phospho-mapk-1": "#e3caba",
+        "phospho-mapk-2": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "gpcr-receptor",
+      "mark-phospho",
+      "calmodulin-ca2"
+    ]
+  }
+}

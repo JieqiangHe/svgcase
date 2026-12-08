@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#e7dab6 }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="tag-luciferase">
+    <g id="biolum-rays">
+      <line id="lum-1" class="ink s1" x1="120" y1="68" x2="108" y2="48" />
+      <line id="lum-2" class="ink s1" x1="134" y1="62" x2="128" y2="40" />
+      <line id="lum-3" class="ink s1" x1="148" y1="62" x2="148" y2="38" />
+      <line id="lum-4" class="ink s1" x1="162" y1="64" x2="168" y2="42" />
+      <line id="lum-5" class="ink s1" x1="174" y1="70" x2="186" y2="52" />
+    </g>
+    <path id="hinge-domain" class="c1 ink" d="M126 176 H166 C168 192 158 204 144 204 C132 204 124 192 126 176 Z" />
+    <path id="n-domain" class="c2 ink" d="M40 140 C38 102 68 78 104 82 C126 84 136 96 130 112 C124 126 126 146 142 158 C148 164 146 184 128 194 C104 206 68 202 50 180 C42 170 40 156 40 140 Z" />
+    <path id="c-domain" class="c3 ink" d="M168 118 C176 96 196 90 210 104 C222 118 222 152 210 174 C198 194 176 198 164 184 C156 172 158 142 168 118 Z" />
+    <path id="luciferin-burst" class="c4 ink" d="M148 92 L156 116 L176 124 L156 132 L148 156 L140 132 L120 124 L140 116 Z" />
+    <text id="label-luc" class="solid" x="84" y="146" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">LUC</text>
+  </g>
+</svg>

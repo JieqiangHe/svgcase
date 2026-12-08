@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#4d8981 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#f7f2e3 }
+    .c7 { fill:#c89c7e }
+    .c8 { fill:#cdb779 }
+    .s1 { stroke:#4d8981 }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#2c435d }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#987a1f }
+    .c7.ink { stroke:#663e23 }
+    .c8.ink { stroke:#6a561f }
+  </style>
+  <g id="nuclear-transport-importin">
+    <path id="nuclear-envelope-left" class="c1 ink" d="M26 102 H80 C88 102 92 108 92 128 C92 148 88 154 80 154 H26 C22 154 22 102 26 102 Z" />
+    <path id="perinuclear-left" class="c2 ink detail" d="M26 112 H76 C80 112 82 118 82 128 C82 138 80 144 76 144 H26 Z" />
+    <path id="nuclear-envelope-right" class="c1 ink" d="M230 102 H176 C168 102 164 108 164 128 C164 148 168 154 176 154 H230 C234 154 234 102 230 102 Z" />
+    <path id="perinuclear-right" class="c2 ink detail" d="M230 112 H180 C176 112 174 118 174 128 C174 138 176 144 180 144 H230 Z" />
+    <rect id="npc-ring-left" class="c3 ink" x="76" y="92" width="18" height="72" rx="7" />
+    <rect id="npc-ring-right" class="c3 ink" x="162" y="92" width="18" height="72" rx="7" />
+    <path id="import-arrow" class="ink s1" fill="none" d="M128 150 V214" />
+    <polygon id="import-arrow-tip" class="c4" points="123,210 128,220 133,210" />
+    <path id="importin-carrier" class="c5 ink" d="M112 72 C136 62 160 80 160 112 C160 144 138 160 116 154 C112 152 112 142 120 142 C136 142 144 128 144 112 C144 96 134 84 118 84 C110 84 108 74 112 72 Z" />
+    <circle id="nls-cargo" class="c6 ink" cx="118" cy="112" r="20" />
+    <rect id="nls-motif" class="c7 ink detail" x="132" y="106" width="14" height="12" rx="4" />
+    <circle id="ran-gtpase" class="c1 ink" cx="184" cy="198" r="20" />
+    <circle id="gtp-badge" class="c8 ink" cx="166" cy="184" r="9" />
+    <text id="label-npc" class="solid" x="48" y="88" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">NPC</text>
+    <text id="label-nls" class="solid" x="118" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">NLS</text>
+    <text id="label-ran" class="solid" x="184" y="202" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ran</text>
+  </g>
+</svg>

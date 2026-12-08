@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#f7f2e3 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#e7edf3 }
+    .c7 { fill:#e3caba }
+    .c8 { fill:#98623e }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#987a1f }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#365c82 }
+    .c7.ink { stroke:#834d2a }
+  </style>
+  <g id="scf-ubiquitin-ligase">
+    <path id="cul1-scaffold" class="c1 ink" d="M58 148 C48 92 76 34 128 34 C180 34 208 92 198 148 L174 144 C182 100 162 58 128 58 C94 58 74 100 82 144 Z" />
+    <ellipse id="skp1-adaptor" class="c2 ink" cx="68" cy="156" rx="22" ry="18" />
+    <path id="fbox-receptor" class="c3 ink" d="M74 166 C86 154 102 162 114 176 C126 188 140 190 136 206 C132 220 106 224 88 214 C72 204 66 180 74 166 Z" />
+    <ellipse id="target-substrate" class="c4 ink" cx="116" cy="158" rx="20" ry="15" />
+    <ellipse id="rbx1-ring" class="c5 ink" cx="188" cy="156" rx="20" ry="16" />
+    <ellipse id="e2-enzyme" class="c6 ink" cx="184" cy="196" rx="24" ry="18" />
+    <circle id="ubiquitin" class="c7 ink" cx="154" cy="156" r="15" />
+    <path id="ub-transfer-arrow" class="ink s1" fill="none" d="M150 138 C144 124 128 122 120 132" />
+    <polygon id="ub-transfer-tip" class="c8" points="116,128 117,138 126,133" />
+    <text id="label-cul1" class="solid" x="128" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CUL1</text>
+    <text id="label-ub" class="solid" x="154" y="160" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ub</text>
+    <text id="label-e2" class="solid" x="184" y="200" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">E2</text>
+  </g>
+</svg>

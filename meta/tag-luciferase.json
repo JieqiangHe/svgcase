@@ -1,0 +1,71 @@
+{
+  "id": "tag-luciferase",
+  "name": "Luciferase Bioluminescent Reporter (FLuc / RLuc)",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "luciferase",
+    "fluc",
+    "rluc",
+    "nanoluc",
+    "bioluminescence",
+    "dual luciferase",
+    "luciferin",
+    "promoter assay",
+    "reporter gene",
+    "lca",
+    "split luciferase"
+  ],
+  "description": {
+    "biology": "Bioluminescent **luciferase** reporter enzyme (`FLuc / RLuc`). A large **N-terminal catalytic domain** and hinged **C-terminal cap domain** frame the active-site cleft where oxidized luciferin emits visible bioluminescent light (`560 nm` yellow-green in Firefly FLuc or `480 nm` blue in Renilla/NanoLuc).",
+    "parts": {
+      "n-domain": "Large N-terminal catalytic domain.",
+      "c-domain": "Smaller hinged C-terminal cap domain.",
+      "hinge-domain": "Flexible inter-domain hinge.",
+      "luciferin-burst": "Excited oxyluciferin bioluminescent burst in the active cleft.",
+      "biolum-rays": "Bioluminescence emission rays.",
+      "lum-1": "Emission ray 1.",
+      "lum-2": "Emission ray 2.",
+      "lum-3": "Emission ray 3.",
+      "lum-4": "Emission ray 4.",
+      "lum-5": "Emission ray 5.",
+      "label-luc": "LUC notation."
+    },
+    "scope": "Bioluminescent transcriptional/split-LUC reporter pairing with `tag-gfp` and `promoter`."
+  },
+  "palettes": [
+    {
+      "id": "firefly-fluc",
+      "name": "Firefly FLuc (560 nm Gold)",
+      "rationale": "Blue/violet hinged domains cradling golden luciferin emission.",
+      "fills": {
+        "biolum-rays": "#98623e",
+        "n-domain": "#c0cedd",
+        "hinge-domain": "#89a1bd",
+        "c-domain": "#9f93b4",
+        "luciferin-burst": "#e7dab6"
+      }
+    },
+    {
+      "id": "renilla-rluc",
+      "name": "Renilla / NanoLuc (480 nm Blue)",
+      "rationale": "Teal/blue domains emitting cool 480 nm cyan-blue bioluminescence.",
+      "fills": {
+        "biolum-rays": "#4b698b",
+        "n-domain": "#c2dbd8",
+        "hinge-domain": "#8db9b3",
+        "c-domain": "#89a1bd",
+        "luciferin-burst": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tag-gfp",
+      "promoter",
+      "atp-molecule"
+    ]
+  }
+}

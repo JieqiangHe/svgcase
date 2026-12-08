@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="calmodulin-ca2">
+    <rect id="central-helix" class="fill-deep ink" x="94" y="118" width="68" height="20" rx="8" />
+    <g id="helix-turns">
+      <line id="helix-turn-1" class="ink detail" x1="106" y1="119" x2="112" y2="137" />
+      <line id="helix-turn-2" class="ink detail" x1="120" y1="119" x2="126" y2="137" />
+      <line id="helix-turn-3" class="ink detail" x1="134" y1="119" x2="140" y2="137" />
+      <line id="helix-turn-4" class="ink detail" x1="148" y1="119" x2="154" y2="137" />
+    </g>
+    <path id="n-lobe" class="fill-accent ink" d="M100 108 C100 84 86 66 66 66 C48 66 42 78 46 88 C52 94 56 100 54 108 C52 116 42 118 42 128 C42 138 52 140 54 148 C56 156 52 162 46 168 C42 178 48 190 66 190 C86 190 100 172 100 148 Z" />
+    <path id="c-lobe" class="fill-accent ink" d="M156 108 C156 84 170 66 190 66 C208 66 214 78 210 88 C204 94 200 100 202 108 C204 116 214 118 214 128 C214 138 204 140 202 148 C200 156 204 162 210 168 C214 178 208 190 190 190 C170 190 156 172 156 148 Z" />
+    <g id="calcium-ions">
+      <circle id="ca-1" class="fill-deep ink" cx="42" cy="102" r="11" />
+      <circle id="ca-2" class="fill-deep ink" cx="42" cy="154" r="11" />
+      <circle id="ca-3" class="fill-deep ink" cx="214" cy="102" r="11" />
+      <circle id="ca-4" class="fill-deep ink" cx="214" cy="154" r="11" />
+    </g>
+    <text id="label-ca" class="solid" x="128" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">4 Ca2+</text>
+    <text id="label-cam" class="solid" x="128" y="168" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">CaM</text>
+  </g>
+</svg>

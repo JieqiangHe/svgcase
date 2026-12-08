@@ -1,0 +1,70 @@
+{
+  "id": "scf-ubiquitin-ligase",
+  "name": "SCF E3 Ubiquitin Ligase Complex (CUL1–SKP1–F-box–RBX1)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "scf",
+    "ubiquitin ligase",
+    "e3 ligase",
+    "cul1",
+    "cullin",
+    "skp1",
+    "ask1",
+    "f-box",
+    "rbx1",
+    "tir1",
+    "coi1",
+    "gid2",
+    "ubiquitination",
+    "auxin receptor",
+    "jasmonate receptor"
+  ],
+  "description": {
+    "biology": "Modular **SCF (SKP1–CUL1–F-box)** Cullin-RING E3 ubiquitin ligase central to plant hormone perception (auxin TIR1, jasmonate COI1, gibberellin GID2). The arched **CUL1** scaffold positions the **SKP1–F-box** substrate receptor across an open catalytic gap from **RBX1–E2~Ub** for polyubiquitination.",
+    "parts": {
+      "cul1-scaffold": "Arched Cullin-1 (CUL1) structural scaffold.",
+      "skp1-adaptor": "SKP1 / ASK1 adaptor linking CUL1 to the F-box protein.",
+      "fbox-receptor": "F-box substrate-recognition subunit (e.g., TIR1, COI1, SLY1).",
+      "target-substrate": "Recruited degron substrate (e.g., Aux/IAA, JAZ, DELLA) targeted for ubiquitination.",
+      "rbx1-ring": "RBX1 RING-finger subunit recruiting the E2 enzyme.",
+      "e2-enzyme": "Ubiquitin-conjugating enzyme (E2).",
+      "ubiquitin": "Activated ubiquitin (Ub) moiety transferred onto the substrate.",
+      "ub-transfer-arrow": "Catalytic ubiquitin transfer trajectory across the gap.",
+      "ub-transfer-tip": "Ubiquitin transfer arrowhead.",
+      "label-cul1": "CUL1 notation.",
+      "label-ub": "Ub notation.",
+      "label-e2": "E2 notation."
+    },
+    "scope": "Modular SCF E3 ligase pairing directly with `ubiquitin-e1-e2-e3`, `proteasome-26s`, and `mark-ubiquitin`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-scf",
+      "name": "Mineral SCF Ligase",
+      "rationale": "Lapis-blue CUL1 arch, teal SKP1, malachite F-box cradling a parchment substrate, violet RBX1, pale-blue E2, and ochre ubiquitin.",
+      "fills": {
+        "cul1-scaffold": "#c0cedd",
+        "skp1-adaptor": "#c2dbd8",
+        "fbox-receptor": "#8bbb9a",
+        "target-substrate": "#f7f2e3",
+        "rbx1-ring": "#9f93b4",
+        "e2-enzyme": "#e7edf3",
+        "ubiquitin": "#e3caba",
+        "ub-transfer-arrow": "#98623e",
+        "ub-transfer-tip": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ubiquitin-e1-e2-e3",
+      "proteasome-26s",
+      "mark-ubiquitin",
+      "auxin-iaa",
+      "jasmonic-acid"
+    ]
+  }
+}

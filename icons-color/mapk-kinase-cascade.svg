@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#98623e }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#c0cedd }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#9f93b4 }
+    .c8 { fill:#e7dab6 }
+    .c9 { fill:#e3caba }
+    .s1 { stroke:#98623e }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#365c82 }
+    .c5.ink { stroke:#365678 }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#403456 }
+    .c8.ink { stroke:#8b6f22 }
+    .c9.ink { stroke:#834d2a }
+  </style>
+  <g id="mapk-kinase-cascade">
+    <path id="relay-1" class="ink s1" fill="none" d="M126 68 C154 74 166 86 164 102" />
+    <polygon id="relay-1-tip" class="c1" points="159,99 164,109 169,99" />
+    <path id="relay-2" class="ink s1" fill="none" d="M158 144 C180 150 190 162 188 176" />
+    <polygon id="relay-2-tip" class="c1" points="183,173 188,183 193,173" />
+    <path id="map3k-n-lobe" class="c2 ink" d="M44 50 C46 34 108 34 112 50 C108 60 48 60 44 50 Z" />
+    <path id="map3k-c-lobe" class="c3 ink" d="M38 58 C38 48 118 48 118 58 C118 78 100 84 78 84 C56 84 38 78 38 58 Z" />
+    <path id="map2k-n-lobe" class="c4 ink" d="M76 122 C78 106 140 106 144 122 C140 132 80 132 76 122 Z" />
+    <path id="map2k-c-lobe" class="c5 ink" d="M70 130 C70 120 150 120 150 130 C150 150 132 156 110 156 C88 156 70 150 70 130 Z" />
+    <path id="mapk-n-lobe" class="c6 ink" d="M104 194 C106 178 168 178 172 194 C168 204 108 204 104 194 Z" />
+    <path id="mapk-c-lobe" class="c7 ink" d="M98 202 C98 192 178 192 178 202 C178 222 160 228 138 228 C116 228 98 222 98 202 Z" />
+    <circle id="phospho-map2k" class="c8 ink" cx="164" cy="126" r="11" />
+    <circle id="phospho-mapk-1" class="c9 ink" cx="192" cy="196" r="11" />
+    <circle id="phospho-mapk-2" class="c9 ink" cx="216" cy="206" r="11" />
+    <text id="label-map3k" class="solid" x="78" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">MAP3K</text>
+    <text id="label-map2k" class="solid" x="110" y="143" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">MAP2K</text>
+    <text id="label-mapk" class="solid" x="138" y="215" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">MAPK</text>
+    <text id="label-p1" class="solid" x="164" y="130" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p2" class="solid" x="192" y="200" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p3" class="solid" x="216" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#c8867e }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#365c82 }
+    .c3.ink { stroke:#662a23 }
+  </style>
+  <g id="dna-damage-dsb">
+    <g id="left-rungs">
+      <line id="left-bp-1" class="ink s1" x1="48" y1="108" x2="48" y2="148" />
+      <line id="left-bp-2" class="ink s1" x1="64" y1="108" x2="64" y2="148" />
+      <line id="left-bp-3" class="ink s1" x1="80" y1="108" x2="80" y2="148" />
+      <line id="left-bp-4" class="ink s1" x1="96" y1="108" x2="96" y2="148" />
+    </g>
+    <g id="right-rungs">
+      <line id="right-bp-1" class="ink s1" x1="160" y1="108" x2="160" y2="148" />
+      <line id="right-bp-2" class="ink s1" x1="176" y1="108" x2="176" y2="148" />
+      <line id="right-bp-3" class="ink s1" x1="192" y1="108" x2="192" y2="148" />
+      <line id="right-bp-4" class="ink s1" x1="208" y1="108" x2="208" y2="148" />
+    </g>
+    <path id="left-strand-top" class="c1 ink" d="M40 96 H112 L104 108 H40 A6 6 0 0 1 40 96 Z" />
+    <path id="left-strand-bot" class="c2 ink" d="M40 148 H104 L112 160 H40 A6 6 0 0 1 40 148 Z" />
+    <path id="right-strand-top" class="c1 ink" d="M150 96 H216 A6 6 0 0 1 216 108 H144 Z" />
+    <path id="right-strand-bot" class="c2 ink" d="M144 148 H216 A6 6 0 0 1 216 160 H150 Z" />
+    <path id="dsb-cleavage-bolt" class="c3 ink" d="M138 36 L112 114 H128 L116 184 L148 102 H132 Z" />
+    <text id="label-left-5p" class="solid" x="26" y="106" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-left-3p" class="solid" x="26" y="158" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-right-3p" class="solid" x="230" y="106" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+    <text id="label-right-5p" class="solid" x="230" y="158" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-dsb" class="solid" x="128" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">DSB</text>
+  </g>
+</svg>

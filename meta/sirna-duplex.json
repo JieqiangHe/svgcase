@@ -1,0 +1,68 @@
+{
+  "id": "sirna-duplex",
+  "name": "siRNA Duplex (21–24 nt dsRNA with 2-nt 3′ Overhangs)",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "sirna",
+    "small interfering rna",
+    "dsrna",
+    "rnai",
+    "rna interference",
+    "gene silencing",
+    "ago",
+    "risc",
+    "dcl",
+    "24nt sirna",
+    "rddm"
+  ],
+  "description": {
+    "biology": "Canonical Dicer/DCL-processed **21–24 nt siRNA duplex** featuring antiparallel guide and passenger RNA strands, symmetrical **2-nt 3′ overhangs**, and dual **5′-monophosphate (`P`)** groups required for AGO/RISC loading.",
+    "parts": {
+      "guide-strand": "Top 5′→3′ antisense guide RNA strand with a 2-nt 3′ overhang.",
+      "passenger-strand": "Bottom 3′←5′ sense passenger RNA strand with a symmetrical 2-nt 3′ overhang.",
+      "base-rungs": "Nine paired Watson–Crick dsRNA base-pair rungs.",
+      "phosphate-top-5p": "5′-monophosphate group on the guide strand.",
+      "phosphate-bot-5p": "5′-monophosphate group on the passenger strand.",
+      "label-p-top": "Upper 5′-P notation.",
+      "label-p-bot": "Lower 5′-P notation.",
+      "label-top-5p": "Guide 5′.",
+      "label-top-3p": "Guide 3′.",
+      "label-bot-3p": "Passenger 3′.",
+      "label-bot-5p": "Passenger 5′.",
+      "bp-1": "dsRNA base pair 1.",
+      "bp-2": "dsRNA base pair 2.",
+      "bp-3": "dsRNA base pair 3.",
+      "bp-4": "dsRNA base pair 4.",
+      "bp-5": "dsRNA base pair 5.",
+      "bp-6": "dsRNA base pair 6.",
+      "bp-7": "dsRNA base pair 7.",
+      "bp-8": "dsRNA base pair 8.",
+      "bp-9": "dsRNA base pair 9."
+    },
+    "scope": "Processed small-interfering RNA duplex pairing with `mirna-hairpin`, `dna-duplex`, and `rna-single-strand`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sirna",
+      "name": "Mineral siRNA",
+      "rationale": "Two-tone coral-red dsRNA strands with crisp red rungs and golden 5′-monophosphate badges.",
+      "fills": {
+        "guide-strand": "#e2bfbb",
+        "passenger-strand": "#c8867e",
+        "base-rungs": "#98473e",
+        "phosphate-top-5p": "#e7dab6",
+        "phosphate-bot-5p": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mirna-hairpin",
+      "rna-single-strand",
+      "dna-duplex"
+    ]
+  }
+}

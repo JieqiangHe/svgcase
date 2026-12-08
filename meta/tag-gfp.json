@@ -1,0 +1,97 @@
+{
+  "id": "tag-gfp",
+  "name": "Fluorescent Protein Tag (GFP / mCherry / YFP β-Barrel)",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "gfp",
+    "egfp",
+    "mcherry",
+    "rfp",
+    "yfp",
+    "venus",
+    "fluorescent protein",
+    "reporter tag",
+    "beta barrel",
+    "chromophore",
+    "confocal",
+    "subcellular localization"
+  ],
+  "description": {
+    "biology": "Canonical **11-stranded β-barrel fluorescent protein reporter** (coherent 2.5D oblique projection `ry/rx = 0.31` matching `chaperonin-barrel-groel`). Flanking antiparallel β-strands frame a cutaway window showcasing the central coaxial α-helix and luminous **chromophore** with fluorescence emission rays.",
+    "parts": {
+      "barrel-wall": "Cylindrical 11-stranded β-barrel outer shell.",
+      "barrel-top-rim": "Upper elliptical rim of the β-barrel.",
+      "barrel-lumen": "Recessed top barrel opening.",
+      "beta-strands": "Flanking antiparallel β-strand arrows.",
+      "strand-1": "Left β-strand arrow.",
+      "strand-2": "Right β-strand arrow.",
+      "barrel-cutaway": "Cutaway window exposing the interior chromophore.",
+      "central-alpha-helix": "Coaxial central α-helix bearing the tripeptide chromophore.",
+      "chromophore-star": "Luminous central fluorophore chromophore.",
+      "emission-rays": "Fluorescence emission rays radiating from the excited chromophore.",
+      "emit-1": "Emission ray 1.",
+      "emit-2": "Emission ray 2.",
+      "emit-3": "Emission ray 3.",
+      "emit-4": "Emission ray 4.",
+      "emit-5": "Emission ray 5."
+    },
+    "scope": "Attachable fluorescent fusion tag with GFP, mCherry/RFP, and YFP palettes; bioluminescent reporter is `tag-luciferase`."
+  },
+  "palettes": [
+    {
+      "id": "gfp-green",
+      "name": "GFP (Green 509 nm)",
+      "rationale": "Malachite β-barrel with bright yellow-green chromophore and green emission rays.",
+      "fills": {
+        "emission-rays": "#4b8b5e",
+        "barrel-wall": "#c1dcc9",
+        "beta-strands": "#8bbb9a",
+        "barrel-cutaway": "#ffffff",
+        "central-alpha-helix": "#4b8b5e",
+        "chromophore-star": "#e7dab6",
+        "barrel-top-rim": "#c1dcc9",
+        "barrel-lumen": "#8bbb9a"
+      }
+    },
+    {
+      "id": "mcherry-red",
+      "name": "mCherry / RFP (Red 610 nm)",
+      "rationale": "Mineral crimson β-barrel with glowing warm coral chromophore.",
+      "fills": {
+        "emission-rays": "#98473e",
+        "barrel-wall": "#e2bfbb",
+        "beta-strands": "#c8867e",
+        "barrel-cutaway": "#ffffff",
+        "central-alpha-helix": "#98473e",
+        "chromophore-star": "#e3caba",
+        "barrel-top-rim": "#e2bfbb",
+        "barrel-lumen": "#c8867e"
+      }
+    },
+    {
+      "id": "yfp-yellow",
+      "name": "YFP / Venus (Yellow 527 nm)",
+      "rationale": "Warm golden-ochre β-barrel with bright pale-yellow chromophore.",
+      "fills": {
+        "emission-rays": "#9a813c",
+        "barrel-wall": "#e7dab6",
+        "beta-strands": "#cdb779",
+        "barrel-cutaway": "#ffffff",
+        "central-alpha-helix": "#9a813c",
+        "chromophore-star": "#f7f2e3",
+        "barrel-top-rim": "#e7dab6",
+        "barrel-lumen": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tag-luciferase",
+      "chaperonin-barrel-groel",
+      "plasmid"
+    ]
+  }
+}

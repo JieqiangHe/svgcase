@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c1dcc9 }
+    .c2 { fill:#8bbb9a }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#e7dab6 }
+    .s1 { stroke:#4b8b5e }
+    .c1.ink { stroke:#38764a }
+    .c2.ink { stroke:#2d5c3c }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="tag-gfp">
+    <g id="emission-rays">
+      <line id="emit-1" class="ink s1" x1="100" y1="50" x2="90" y2="34" />
+      <line id="emit-2" class="ink s1" x1="114" y1="45" x2="110" y2="28" />
+      <line id="emit-3" class="ink s1" x1="128" y1="43" x2="128" y2="26" />
+      <line id="emit-4" class="ink s1" x1="142" y1="45" x2="146" y2="28" />
+      <line id="emit-5" class="ink s1" x1="156" y1="50" x2="166" y2="34" />
+    </g>
+    <path id="barrel-wall" class="c1 ink" d="M76 72 V204 A52 16 0 0 0 180 204 V72 A52 16 0 0 1 76 72 Z" />
+    <g id="beta-strands">
+      <path id="strand-1" class="c2 ink detail" d="M84 96 L90 88 L96 96 V196 H84 Z" />
+      <path id="strand-2" class="c2 ink detail" d="M160 88 H172 V188 L166 196 L160 188 Z" />
+    </g>
+    <path id="barrel-cutaway" class="c3 ink" d="M102 96 C116 101 140 101 154 96 V192 C140 197 116 197 102 192 Z" />
+    <line id="central-alpha-helix" class="ink detail s1" x1="128" y1="100" x2="128" y2="192" />
+    <path id="chromophore-star" class="c4 ink" d="M128 118 L135 138 L152 146 L135 154 L128 174 L121 154 L104 146 L121 138 Z" />
+    <ellipse id="barrel-top-rim" class="c1 ink" cx="128" cy="72" rx="52" ry="16" />
+    <ellipse id="barrel-lumen" class="c2 ink detail" cx="128" cy="72" rx="34" ry="10" />
+  </g>
+</svg>

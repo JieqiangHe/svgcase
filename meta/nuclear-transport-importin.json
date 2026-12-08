@@ -1,0 +1,72 @@
+{
+  "id": "nuclear-transport-importin",
+  "name": "Nuclear Import (Importin–NLS Cargo, NPC & RanGTP)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "nuclear import",
+    "nuclear transport",
+    "importin",
+    "karyopherin",
+    "npc",
+    "nuclear pore complex",
+    "nls",
+    "nuclear localization signal",
+    "rangtp",
+    "ran",
+    "nucleocytoplasmic transport"
+  ],
+  "description": {
+    "biology": "Active **nuclear protein import** across the fused double-membrane **nuclear envelope** (cytoplasm up, nucleoplasm down). A crescent HEAT-repeat **Importin** recognizes the **NLS** motif on a cytosolic cargo and carries it through the **nuclear pore complex (NPC)** toward nuclear **RanGTP**, which triggers release.",
+    "parts": {
+      "nuclear-envelope-left": "Left fused double-membrane nuclear envelope.",
+      "perinuclear-left": "Left perinuclear space.",
+      "nuclear-envelope-right": "Right fused double-membrane nuclear envelope.",
+      "perinuclear-right": "Right perinuclear space.",
+      "npc-ring-left": "Left nuclear pore complex (NPC) scaffold pillar.",
+      "npc-ring-right": "Right nuclear pore complex (NPC) scaffold pillar.",
+      "import-arrow": "Cytoplasm-to-nucleus import trajectory.",
+      "import-arrow-tip": "Import direction arrowhead.",
+      "importin-carrier": "Crescent HEAT-repeat Importin α/β transport receptor.",
+      "nls-cargo": "Cargo protein carrying a nuclear localization signal.",
+      "nls-motif": "Basic nuclear localization signal (NLS) peptide docked in Importin.",
+      "ran-gtpase": "Nuclear Ran GTPase promoting cargo dissociation.",
+      "gtp-badge": "Bound GTP nucleotide on nuclear Ran.",
+      "label-npc": "NPC notation.",
+      "label-nls": "NLS notation.",
+      "label-ran": "Ran notation."
+    },
+    "scope": "Zoomed single-pore nuclear import mechanism pairing with `nucleus` and `phytochrome-photoreceptor`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-importin",
+      "name": "Mineral Nuclear Import",
+      "rationale": "Violet double nuclear envelope and blue NPC scaffold framing a teal Importin carrying warm parchment NLS cargo downward toward violet RanGTP.",
+      "fills": {
+        "nuclear-envelope-left": "#ccc5d8",
+        "perinuclear-left": "#ffffff",
+        "nuclear-envelope-right": "#ccc5d8",
+        "perinuclear-right": "#ffffff",
+        "npc-ring-left": "#89a1bd",
+        "npc-ring-right": "#89a1bd",
+        "import-arrow": "#4d8981",
+        "import-arrow-tip": "#4d8981",
+        "importin-carrier": "#c2dbd8",
+        "nls-cargo": "#f7f2e3",
+        "nls-motif": "#c89c7e",
+        "ran-gtpase": "#ccc5d8",
+        "gtp-badge": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nucleus",
+      "phytochrome-photoreceptor",
+      "cryptochrome-photoreceptor"
+    ]
+  }
+}

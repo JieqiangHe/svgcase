@@ -1,0 +1,80 @@
+{
+  "id": "gpcr-receptor",
+  "name": "G-Protein-Coupled Receptor (7TM GPCR & Gαβγ Heterotrimer)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "gpcr",
+    "7tm",
+    "g protein",
+    "heterotrimeric g protein",
+    "g-alpha",
+    "g-beta",
+    "g-gamma",
+    "transmembrane receptor",
+    "signal transduction",
+    "seven transmembrane",
+    "ligand"
+  ],
+  "description": {
+    "biology": "Active **seven-transmembrane (7TM) GPCR** embedded in a port-locked plasma membrane (`y = 104..152`, extracellular up, cytosol down). An extracellular **agonist ligand** stabilizes outward swing of **TM6**, opening the cytosolic cradle to engage the heterotrimeric **Gαβγ** complex.",
+    "parts": {
+      "pm-left": "Left plasma membrane bilayer.",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma membrane bilayer.",
+      "pm-right-mid": "Right bilayer midline.",
+      "tm-loops": "Extracellular and intracellular loops connecting the seven helices.",
+      "ecl-1": "Extracellular loop 1.",
+      "ecl-2": "Extracellular loop 2.",
+      "ecl-3": "Extracellular loop 3.",
+      "icl-1": "Intracellular loop 1.",
+      "tm-helices-rear": "Three recessed rear transmembrane helices (TM2, TM4, TM7).",
+      "tm-2": "Transmembrane helix 2.",
+      "tm-4": "Transmembrane helix 4.",
+      "tm-7": "Transmembrane helix 7.",
+      "tm-helices-front": "Four foreground transmembrane helices (TM1, TM3, TM5, and outward-swung TM6).",
+      "tm-1": "Transmembrane helix 1.",
+      "tm-3": "Transmembrane helix 3.",
+      "tm-5": "Transmembrane helix 5.",
+      "tm-6": "Outward-swung active transmembrane helix 6.",
+      "agonist-ligand": "Extracellular orthosteric agonist ligand.",
+      "g-alpha": "Gα GTPase subunit engaging the receptor cytosolic cavity.",
+      "g-beta": "Gβ WD40-repeat propeller subunit.",
+      "g-gamma": "Lipid-anchored Gγ subunit tethered to the inner membrane leaflet.",
+      "label-ga": "Gα notation.",
+      "label-gb": "Gβ notation.",
+      "label-gg": "Gγ notation."
+    },
+    "scope": "7TM GPCR receptor pairing horizontally on `y = 104..152` with `receptor-kinase-lrr` and `ion-channel-gated`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gpcr",
+      "name": "Mineral GPCR",
+      "rationale": "Two-tone teal 7TM bundle in a pale-yellow plasma membrane, warm ochre agonist ligand, and violet/blue/red Gαβγ trimer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "tm-loops": "#4d8981",
+        "tm-helices-rear": "#8db9b3",
+        "tm-helices-front": "#c2dbd8",
+        "agonist-ligand": "#c89c7e",
+        "g-alpha": "#ccc5d8",
+        "g-beta": "#c0cedd",
+        "g-gamma": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "receptor-kinase-lrr",
+      "mapk-kinase-cascade",
+      "calmodulin-ca2",
+      "ion-channel-gated"
+    ]
+  }
+}

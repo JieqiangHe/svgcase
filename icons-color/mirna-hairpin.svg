@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3caba }
+    .c2 { fill:#c8867e }
+    .c3 { fill:#e2bfbb }
+    .c4 { fill:#e7dab6 }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#834d2a }
+    .c2.ink { stroke:#662a23 }
+    .c3.ink { stroke:#81352c }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="mirna-hairpin">
+    <g id="stem-rungs">
+      <line id="bp-1" class="ink s1" x1="102" y1="86" x2="154" y2="86" />
+      <line id="bp-2" class="ink s1" x1="102" y1="102" x2="154" y2="102" />
+      <line id="bp-3" class="ink s1" x1="102" y1="118" x2="154" y2="118" />
+      <line id="bp-4" class="ink s1" x1="102" y1="158" x2="154" y2="158" />
+      <line id="bp-5" class="ink s1" x1="102" y1="174" x2="154" y2="174" />
+      <line id="bp-6" class="ink s1" x1="102" y1="190" x2="154" y2="190" />
+    </g>
+    <g id="unpaired-bases">
+      <line id="loop-b1" class="ink detail s1" x1="106" y1="54" x2="112" y2="60" />
+      <line id="loop-b2" class="ink detail s1" x1="120" y1="44" x2="122" y2="52" />
+      <line id="loop-b3" class="ink detail s1" x1="136" y1="44" x2="134" y2="52" />
+      <line id="loop-b4" class="ink detail s1" x1="150" y1="54" x2="144" y2="60" />
+      <line id="overhang-b1" class="ink s1" x1="146" y1="208" x2="154" y2="208" />
+      <line id="overhang-b2" class="ink s1" x1="146" y1="220" x2="154" y2="220" />
+    </g>
+    <path id="apical-loop" class="c1 ink" d="M92 78 A36 46 0 1 1 164 78 H154 A26 36 0 1 0 102 78 Z" />
+    <path id="arm-5p" class="c2 ink" d="M92 78 H102 V124 C95 128 95 148 102 152 V202 H92 V156 C80 148 80 128 92 120 Z" />
+    <path id="arm-3p" class="c3 ink" d="M154 78 H164 V226 A5 5 0 0 1 154 226 Z" />
+    <circle id="phosphate-5p" class="c4 ink" cx="97" cy="214" r="11" />
+    <text id="label-p" class="solid" x="97" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-5p" class="solid" x="72" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="label-3p" class="solid" x="182" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
+  </g>
+</svg>
