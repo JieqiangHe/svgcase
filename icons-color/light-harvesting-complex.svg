@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#98623e }
+    .c3 { fill:#c1dcc9 }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#c89c7e }
+    .c6 { fill:#e3caba }
+    .c7 { fill:#4b8b5e }
+    .c8 { fill:#e7dab6 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#987a1f }
+    .c3.ink { stroke:#38764a }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#663e23 }
+    .c6.ink { stroke:#834d2a }
+    .c7.ink { stroke:#1c3e26 }
+    .c8.ink { stroke:#8b6f22 }
+  </style>
+  <g id="light-harvesting-complex">
+    <rect id="thylakoid-left" class="c1 ink" x="24" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail s1" x1="28" y1="128" x2="64" y2="128" />
+    <rect id="thylakoid-right" class="c1 ink" x="190" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail s1" x1="192" y1="128" x2="228" y2="128" />
+    <path id="photon-wave" class="ink s2" fill="none" d="M84 46 Q94 38 102 48 T118 58 L124 72" />
+    <polygon id="photon-tip" class="c2" points="119,70 126,78 128,68" />
+    <rect id="lhcb-left" class="c3 ink" x="64" y="92" width="44" height="72" rx="18" />
+    <rect id="lhcb-right" class="c3 ink" x="148" y="92" width="44" height="72" rx="18" />
+    <rect id="lhcb-center" class="c4 ink" x="102" y="86" width="52" height="84" rx="20" />
+    <path id="lutein-1" class="c5 ink detail" d="M114 104 L121 100 L142 152 L135 156 Z" />
+    <path id="lutein-2" class="c6 ink detail" d="M135 100 L142 104 L121 156 L114 152 Z" />
+    <circle id="chl-a-1" class="c7 ink detail" cx="84" cy="112" r="7" />
+    <circle id="chl-b-1" class="c8 ink detail" cx="84" cy="144" r="7" />
+    <circle id="chl-a-2" class="c7 ink detail" cx="172" cy="112" r="7" />
+    <circle id="chl-b-2" class="c8 ink detail" cx="172" cy="144" r="7" />
+    <text id="label-hv" class="solid" x="70" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">hν</text>
+    <text id="label-lhcii" class="solid" x="128" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">LHCII</text>
+  </g>
+</svg>

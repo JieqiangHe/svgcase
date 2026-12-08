@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="photosystem-i">
+    <rect id="thylakoid-left" class="fill ink" x="24" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" x1="28" y1="128" x2="64" y2="128" />
+    <rect id="thylakoid-right" class="fill ink" x="190" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" x1="192" y1="128" x2="228" y2="128" />
+    <rect id="plastocyanin" class="fill-accent ink" x="108" y="48" width="40" height="24" rx="12" />
+    <path id="psaa-subunit" class="fill-accent ink" d="M64 106 C64 96 72 90 84 90 H108 C114 90 118 96 128 96 V164 H82 C70 164 64 156 64 146 Z" />
+    <path id="psab-subunit" class="fill-deep ink" d="M192 106 C192 96 184 90 172 90 H148 C142 90 138 96 128 96 V164 H174 C186 164 192 156 192 146 Z" />
+    <rect id="p700-a" class="fill-deep ink detail" x="112" y="106" width="12" height="22" rx="4" />
+    <rect id="p700-b" class="fill-deep ink detail" x="132" y="106" width="12" height="22" rx="4" />
+    <path id="stromal-ridge" class="fill-deep ink" d="M90 162 H166 V180 C166 198 150 208 128 208 C106 208 90 198 90 180 Z" />
+    <circle id="fe4s4-fx" class="fill-accent ink detail" cx="128" cy="166" r="6" />
+    <circle id="fe4s4-fa" class="fill-accent ink detail" cx="122" cy="184" r="6" />
+    <circle id="fe4s4-fb" class="fill-accent ink detail" cx="138" cy="194" r="6" />
+    <rect id="ferredoxin" class="fill-accent ink" x="156" y="192" width="38" height="24" rx="12" />
+    <text id="label-pc" class="solid" x="128" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PC</text>
+    <text id="label-fd" class="solid" x="175" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Fd</text>
+    <text id="label-psi" class="solid" x="68" y="198" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">PSI</text>
+  </g>
+</svg>

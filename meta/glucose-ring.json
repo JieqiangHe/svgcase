@@ -1,0 +1,72 @@
+{
+  "id": "glucose-ring",
+  "name": "Glucose Ring (α-D-Glucopyranose Haworth Projection)",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "glucose",
+    "d-glucose",
+    "glucopyranose",
+    "hexose",
+    "monosaccharide",
+    "sugar",
+    "haworth",
+    "carbohydrate",
+    "glycolysis",
+    "carbon"
+  ],
+  "description": {
+    "biology": "Textbook Haworth projection of **α-D-glucopyranose** with exact D-glucose stereochemistry (C6–CH2OH up, C4–OH down, C3–OH up, C2–OH down, α-anomeric C1–OH down) and a bold foreground C2–C3 edge.",
+    "parts": {
+      "pyranose-cushion": "Six-membered glucopyranose ring plane.",
+      "pyranose-bonds": "Pyranose ring carbon–oxygen skeleton.",
+      "haworth-front-bond": "Bold Haworth foreground C2–C3 bond.",
+      "hydroxyl-stems": "Stereochemical hydroxyl and C6–CH2OH substituent bonds.",
+      "stem-c5": "C5–C6 bond (up).",
+      "stem-c4": "C4–OH bond (down).",
+      "stem-c3": "C3–OH bond (up).",
+      "stem-c2": "C2–OH bond (down).",
+      "stem-c1": "α-C1–OH bond (down).",
+      "label-ring-o": "Ring oxygen O5.",
+      "label-c5-ch2oh": "C6 CH2OH label.",
+      "label-c4-oh": "C4 HO label.",
+      "label-c3-oh": "C3 OH label.",
+      "label-c2-oh": "C2 OH label.",
+      "label-c1-oh": "C1 OH label."
+    },
+    "scope": "Single monosaccharide ring; transport disaccharide is `sucrose-disaccharide` and polymer is `starch-granule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sugar",
+      "name": "Mineral Sugar",
+      "rationale": "Warm parchment pyranose cushion with crisp earth-ink Haworth bonds.",
+      "fills": {
+        "pyranose-cushion": "#f7f2e3",
+        "pyranose-bonds": "#6e5638",
+        "haworth-front-bond": "#6e5638",
+        "hydroxyl-stems": "#6e5638"
+      }
+    },
+    {
+      "id": "carbon-blue",
+      "name": "Carbon Tracer",
+      "rationale": "Pale blue cushion for metabolic flux diagrams.",
+      "fills": {
+        "pyranose-cushion": "#e7edf3",
+        "pyranose-bonds": "#4b698b",
+        "haworth-front-bond": "#4b698b",
+        "hydroxyl-stems": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sucrose-disaccharide",
+      "starch-granule",
+      "atp-molecule"
+    ]
+  }
+}

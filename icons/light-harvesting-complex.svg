@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="light-harvesting-complex">
+    <rect id="thylakoid-left" class="fill ink" x="24" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" x1="28" y1="128" x2="64" y2="128" />
+    <rect id="thylakoid-right" class="fill ink" x="190" y="104" width="42" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" x1="192" y1="128" x2="228" y2="128" />
+    <path id="photon-wave" class="ink" fill="none" d="M84 46 Q94 38 102 48 T118 58 L124 72" />
+    <polygon id="photon-tip" class="solid" points="119,70 126,78 128,68" />
+    <rect id="lhcb-left" class="fill-accent ink" x="64" y="92" width="44" height="72" rx="18" />
+    <rect id="lhcb-right" class="fill-accent ink" x="148" y="92" width="44" height="72" rx="18" />
+    <rect id="lhcb-center" class="fill-deep ink" x="102" y="86" width="52" height="84" rx="20" />
+    <path id="lutein-1" class="fill-accent ink detail" d="M114 104 L121 100 L142 152 L135 156 Z" />
+    <path id="lutein-2" class="fill-accent ink detail" d="M135 100 L142 104 L121 156 L114 152 Z" />
+    <circle id="chl-a-1" class="fill-deep ink detail" cx="84" cy="112" r="7" />
+    <circle id="chl-b-1" class="fill ink detail" cx="84" cy="144" r="7" />
+    <circle id="chl-a-2" class="fill-deep ink detail" cx="172" cy="112" r="7" />
+    <circle id="chl-b-2" class="fill ink detail" cx="172" cy="144" r="7" />
+    <text id="label-hv" class="solid" x="70" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">hν</text>
+    <text id="label-lhcii" class="solid" x="128" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">LHCII</text>
+  </g>
+</svg>

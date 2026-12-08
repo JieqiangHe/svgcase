@@ -1,0 +1,81 @@
+{
+  "id": "cytochrome-b6f",
+  "name": "Cytochrome b6f Complex (Thylakoid Homodimer)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "cyt b6f",
+    "cytochrome b6f",
+    "plastoquinol",
+    "q cycle",
+    "rieske",
+    "cyt f",
+    "electron transport chain",
+    "thylakoid",
+    "photosynthesis",
+    "proton pumping"
+  ],
+  "description": {
+    "biology": "Symmetric dimeric **cytochrome b6f complex** (port-locked `y = 104..152`, lumen up, stroma down). Two transmembrane **Cyt b6 / Subunit IV** monomers carrying stacked **bL / bH hemes** frame a central hydrophobic **PQ** Q-cycle cavity, topped on the luminal side by **Cyt f** and **Rieske [2Fe-2S]** heads that pass electrons to plastocyanin.",
+    "parts": {
+      "thylakoid-left": "Left thylakoid lipid bilayer segment.",
+      "thylakoid-left-mid": "Left bilayer hydrophobic midline.",
+      "thylakoid-right": "Right thylakoid lipid bilayer segment.",
+      "thylakoid-right-mid": "Right bilayer hydrophobic midline.",
+      "cyt-b6-left": "Left transmembrane Cyt b6 / Subunit IV protomer.",
+      "cyt-b6-right": "Right transmembrane Cyt b6 / Subunit IV protomer.",
+      "pq-cavity": "Central hydrophobic plastoquinone/plastoquinol Q-cycle cavity.",
+      "pq-pool": "Plastoquinone / plastoquinol (PQ) redox carrier inside the central cavity.",
+      "heme-bl-left": "Left luminal low-potential heme bL.",
+      "heme-bh-left": "Left stromal high-potential heme bH.",
+      "heme-bl-right": "Right luminal low-potential heme bL.",
+      "heme-bh-right": "Right stromal high-potential heme bH.",
+      "cyt-f-left": "Left luminal cytochrome f heme-binding domain.",
+      "cyt-f-right": "Right luminal cytochrome f heme-binding domain.",
+      "rieske-left": "Left luminal Rieske iron-sulfur protein head.",
+      "rieske-right": "Right luminal Rieske iron-sulfur protein head.",
+      "fe2s2-left": "Left Rieske [2Fe-2S] cluster.",
+      "fe2s2-right": "Right Rieske [2Fe-2S] cluster.",
+      "label-pq": "PQ notation.",
+      "label-b6f": "Cyt b6f complex notation."
+    },
+    "scope": "Dimeric thylakoid electron-transfer complex bridging `photosystem-ii` and `photosystem-i`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-b6f",
+      "name": "Mineral Cyt b6f",
+      "rationale": "Violet Cyt b6 dimer with red bL/bH hemes, blue Cyt f wings, teal Rieske heads with orange [2Fe-2S] clusters, and ochre PQ in a crisp white central cavity.",
+      "fills": {
+        "thylakoid-left": "#f7f2e3",
+        "thylakoid-left-mid": "#9a813c",
+        "thylakoid-right": "#f7f2e3",
+        "thylakoid-right-mid": "#9a813c",
+        "cyt-b6-left": "#9f93b4",
+        "cyt-b6-right": "#9f93b4",
+        "pq-cavity": "#ffffff",
+        "pq-pool": "#e7dab6",
+        "heme-bl-left": "#c8867e",
+        "heme-bh-left": "#c8867e",
+        "heme-bl-right": "#c8867e",
+        "heme-bh-right": "#c8867e",
+        "cyt-f-left": "#c0cedd",
+        "cyt-f-right": "#c0cedd",
+        "rieske-left": "#c2dbd8",
+        "rieske-right": "#c2dbd8",
+        "fe2s2-left": "#c89c7e",
+        "fe2s2-right": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "photosystem-ii",
+      "photosystem-i",
+      "atp-synthase-chloroplast",
+      "chloroplast"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "starch-granule",
+  "name": "Starch Granule (Growth Rings & Amylopectin Cutaway)",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "starch",
+    "starch granule",
+    "amylopectin",
+    "amylose",
+    "hilum",
+    "growth rings",
+    "carbohydrate storage",
+    "iodine stain",
+    "endosperm",
+    "tuber"
+  ],
+  "description": {
+    "biology": "Semi-crystalline **plant starch granule** displaying concentric eccentric growth rings radiating from the initiation **hilum**, with a flush lower-right cutaway exposing branched **amylopectin** double-helical cluster trees.",
+    "parts": {
+      "granule-outer": "Outer concentric starch granule surface.",
+      "growth-ring-1": "Outer alternating semi-crystalline / amorphous growth ring.",
+      "growth-ring-2": "Middle growth ring.",
+      "growth-ring-3": "Inner growth ring surrounding the hilum.",
+      "hilum-core": "Eccentric hilum nucleation center of starch synthesis.",
+      "cutaway-window": "Flush cutaway section exposing internal polymer architecture.",
+      "amylopectin-branches": "Branched α(1→4)/α(1→6) amylopectin cluster trees.",
+      "amylopectin-tree-1": "Upper branched amylopectin cluster.",
+      "amylopectin-tree-2": "Lower branched amylopectin cluster."
+    },
+    "scope": "Isolated starch granule structure; gravity-sensing plastid housing multiple grains is `amyloplast-statolith`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-starch",
+      "name": "Mineral Starch",
+      "rationale": "Warm parchment and earth eccentric rings with pure white cutaway showcasing crisp earth-brown amylopectin clusters.",
+      "fills": {
+        "granule-outer": "#e7dab6",
+        "growth-ring-1": "#f7f2e3",
+        "growth-ring-2": "#d4c2a3",
+        "growth-ring-3": "#ffffff",
+        "hilum-core": "#a0825d",
+        "cutaway-window": "#ffffff",
+        "amylopectin-branches": "#6e5638"
+      }
+    },
+    {
+      "id": "lugol-iodine",
+      "name": "Lugol Iodine Stain",
+      "rationale": "Violet-indigo iodine-stained starch rings for histology and leaf starch assays.",
+      "fills": {
+        "granule-outer": "#9f93b4",
+        "growth-ring-1": "#ece9f1",
+        "growth-ring-2": "#ccc5d8",
+        "growth-ring-3": "#ffffff",
+        "hilum-core": "#655681",
+        "cutaway-window": "#ffffff",
+        "amylopectin-branches": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "amyloplast-statolith",
+      "glucose-ring",
+      "sucrose-disaccharide",
+      "chloroplast"
+    ]
+  }
+}

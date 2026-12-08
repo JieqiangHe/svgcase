@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="starch-granule">
+    <ellipse id="granule-outer" class="fill-accent ink" cx="128" cy="128" rx="98" ry="76" />
+    <ellipse id="growth-ring-1" class="fill ink detail" cx="114" cy="126" rx="76" ry="58" />
+    <ellipse id="growth-ring-2" class="fill-accent ink detail" cx="102" cy="124" rx="52" ry="38" />
+    <ellipse id="growth-ring-3" class="fill ink detail" cx="92" cy="122" rx="28" ry="20" />
+    <ellipse id="hilum-core" class="fill-deep ink detail" cx="84" cy="122" rx="11" ry="8" />
+    <path id="cutaway-window" class="fill ink" d="M128 128 H226 C226 170 182 204 128 204 Z" />
+    <g id="amylopectin-branches">
+      <path id="amylopectin-tree-1" class="ink" fill="none" d="M138 140 L170 144 L204 140 M158 143 L188 135 M170 144 L196 156" />
+      <path id="amylopectin-tree-2" class="ink" fill="none" d="M138 162 L160 176 L184 180 M150 170 L166 192 M160 176 L182 168" />
+    </g>
+  </g>
+</svg>

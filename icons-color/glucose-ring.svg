@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#6e5638 }
+    .s1 { stroke:#6e5638 }
+  </style>
+  <g id="glucose-ring">
+    <polygon id="pyranose-cushion" class="c1" points="52,124 84,82 160,82 204,124 168,164 88,164" />
+    <path id="pyranose-bonds" class="ink s1" fill="none" d="M146 82 L84 82 L52 124 L88 164 L168 164 L204 124 L172 94" />
+    <polygon id="haworth-front-bond" class="c2" points="88,162 168,162 166,169 90,169" />
+    <g id="hydroxyl-stems">
+      <line id="stem-c5" class="ink s1" x1="84" y1="82" x2="84" y2="52" />
+      <line id="stem-c4" class="ink s1" x1="52" y1="124" x2="52" y2="154" />
+      <line id="stem-c3" class="ink s1" x1="88" y1="164" x2="88" y2="134" />
+      <line id="stem-c2" class="ink s1" x1="168" y1="164" x2="168" y2="194" />
+      <line id="stem-c1" class="ink s1" x1="204" y1="124" x2="204" y2="154" />
+    </g>
+    <text id="label-ring-o" class="solid" x="160" y="88" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">O</text>
+    <text id="label-c5-ch2oh" class="solid" x="84" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CH2OH</text>
+    <text id="label-c4-oh" class="solid" x="52" y="170" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HO</text>
+    <text id="label-c3-oh" class="solid" x="88" y="126" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">OH</text>
+    <text id="label-c2-oh" class="solid" x="168" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">OH</text>
+    <text id="label-c1-oh" class="solid" x="204" y="170" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">OH</text>
+  </g>
+</svg>

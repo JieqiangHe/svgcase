@@ -1,0 +1,83 @@
+{
+  "id": "phytochrome-photoreceptor",
+  "name": "Phytochrome Photoreceptor Homodimer (PhyA / PhyB)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "phytochrome",
+    "phyb",
+    "phya",
+    "pr",
+    "pfr",
+    "red light",
+    "far-red light",
+    "photomorphogenesis",
+    "phytochromobilin",
+    "gaf",
+    "hkrd",
+    "shade avoidance"
+  ],
+  "description": {
+    "biology": "Modular homodimeric plant **phytochrome** red/far-red photoreceptor. Each protomer pairs an N-terminal **PAS–GAF** calyx binding a curved linear tetrapyrrole **phytochromobilin (PΦB)** chromophore, a **PHY** sensory collar, a central **PRD** coiled-coil dimerization stalk, and a C-terminal **HKRD** output domain mediating nuclear signaling in the active Pfr state.",
+    "parts": {
+      "gaf-left": "N-terminal PAS–GAF chromophore-binding domain (protomer A).",
+      "gaf-right": "N-terminal PAS–GAF chromophore-binding domain (protomer B).",
+      "chromophore-left": "Curved phytochromobilin (PΦB) bilin chromophore (protomer A).",
+      "chromophore-right": "Curved phytochromobilin (PΦB) bilin chromophore (protomer B).",
+      "phy-left": "PHY sensory collar (protomer A).",
+      "phy-right": "PHY sensory collar (protomer B).",
+      "prd-stalk-left": "Central PRD dimerization stalk (protomer A).",
+      "prd-stalk-right": "Central PRD dimerization stalk (protomer B).",
+      "hkrd-left": "C-terminal HKRD output domain (protomer A).",
+      "hkrd-right": "C-terminal HKRD output domain (protomer B).",
+      "label-gaf": "GAF domain notation.",
+      "label-phy": "PHY domain notation.",
+      "label-hkrd": "HKRD domain notation."
+    },
+    "scope": "Symmetric Phy homodimer with Pr and Pfr palettes; blue-light counterpart is `cryptochrome-photoreceptor`."
+  },
+  "palettes": [
+    {
+      "id": "pr-state",
+      "name": "Pr (Red-Absorbing)",
+      "rationale": "Teal PAS–GAF–PHY photosensory head with crimson curved PΦB, blue PRD stalk, and violet HKRD.",
+      "fills": {
+        "gaf-left": "#c2dbd8",
+        "gaf-right": "#c2dbd8",
+        "chromophore-left": "#c8867e",
+        "chromophore-right": "#c8867e",
+        "phy-left": "#8db9b3",
+        "phy-right": "#8db9b3",
+        "prd-stalk-left": "#c0cedd",
+        "prd-stalk-right": "#c0cedd",
+        "hkrd-left": "#9f93b4",
+        "hkrd-right": "#9f93b4"
+      }
+    },
+    {
+      "id": "pfr-active",
+      "name": "Pfr (Active Far-Red)",
+      "rationale": "Warm red-shifted photosensory head denoting the active nuclear Pfr conformation.",
+      "fills": {
+        "gaf-left": "#e2bfbb",
+        "gaf-right": "#e2bfbb",
+        "chromophore-left": "#c89c7e",
+        "chromophore-right": "#c89c7e",
+        "phy-left": "#c8867e",
+        "phy-right": "#c8867e",
+        "prd-stalk-left": "#c0cedd",
+        "prd-stalk-right": "#c0cedd",
+        "hkrd-left": "#9f93b4",
+        "hkrd-right": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cryptochrome-photoreceptor",
+      "seedling-dicot-light"
+    ]
+  }
+}

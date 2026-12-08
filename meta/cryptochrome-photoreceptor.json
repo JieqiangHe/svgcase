@@ -1,0 +1,64 @@
+{
+  "id": "cryptochrome-photoreceptor",
+  "name": "Cryptochrome Blue-Light Photoreceptor (CRY1 / CRY2)",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "cryptochrome",
+    "cry1",
+    "cry2",
+    "blue light",
+    "fad",
+    "flavin",
+    "mthf",
+    "phr",
+    "cce",
+    "circadian clock",
+    "photomorphogenesis",
+    "photoreceptor"
+  ],
+  "description": {
+    "biology": "Blue-light **cryptochrome** photoreceptor composed of a bilobed **PHR** (N-terminal α/β Rossmann lobe binding the **MTHF** antenna and C-terminal α-helical lobe cradling the **U-bent FAD** flavin cofactor in an open pocket) linked to a flexible **C-terminal extension (CCE)** phosphorylated upon blue-light activation.",
+    "parts": {
+      "phr-alpha-beta": "N-terminal α/β Rossmann-fold lobe of the PHR.",
+      "phr-alpha-helical": "C-terminal α-helical lobe of the PHR.",
+      "fad-pocket": "Open catalytic cavity binding U-bent FAD.",
+      "mthf-antenna": "Methenyltetrahydrofolate (MTHF) blue-light antenna chromophore.",
+      "fad-flavin": "Isoalloxazine flavin ring of FAD.",
+      "fad-adenine": "Stacked adenine arm of U-bent FAD.",
+      "cce-tail": "Disordered C-terminal extension (CCE) phosphorylated upon illumination.",
+      "cce-phospho-1": "CCE phosphorylation site 1.",
+      "cce-phospho-2": "CCE phosphorylation site 2.",
+      "label-mthf": "MTHF notation.",
+      "label-fad": "FAD notation.",
+      "label-cce": "CCE notation."
+    },
+    "scope": "Blue-light CRY photoreceptor; red/far-red counterpart is `phytochrome-photoreceptor`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cry",
+      "name": "Mineral Cryptochrome",
+      "rationale": "Two-tone lapis blue PHR, teal MTHF antenna, luminous yellow U-bent FAD inside a pure white cleft, and violet phosphorylated CCE tail.",
+      "fills": {
+        "phr-alpha-beta": "#c0cedd",
+        "phr-alpha-helical": "#89a1bd",
+        "fad-pocket": "#ffffff",
+        "mthf-antenna": "#c2dbd8",
+        "fad-flavin": "#e7dab6",
+        "fad-adenine": "#cdb779",
+        "cce-tail": "#ccc5d8",
+        "cce-phospho-1": "#e3caba",
+        "cce-phospho-2": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phytochrome-photoreceptor",
+      "seedling-dicot-light"
+    ]
+  }
+}

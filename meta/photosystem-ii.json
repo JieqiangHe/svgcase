@@ -1,0 +1,76 @@
+{
+  "id": "photosystem-ii",
+  "name": "Photosystem II (PSII–OEC Water-Splitting Complex)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "psii",
+    "photosystem 2",
+    "water splitting",
+    "oec",
+    "oxygen evolving complex",
+    "p680",
+    "d1",
+    "d2",
+    "cp43",
+    "cp47",
+    "plastoquinone",
+    "thylakoid",
+    "photosynthesis"
+  ],
+  "description": {
+    "biology": "Thylakoid transmembrane **Photosystem II** (port-locked `y = 104..152`, lumen up, stroma down). Flanking **CP43 / CP47** core antennae surround the **D1 / D2** reaction center housing the **P680** chlorophyll pair. On the luminal face, the extrinsic **OEC** stabilizes the **Mn4CaO5** cluster that splits water; on the stromal side, electrons reduce mobile **plastoquinone (PQ)**.",
+    "parts": {
+      "thylakoid-left": "Left thylakoid lipid bilayer segment.",
+      "thylakoid-left-mid": "Left bilayer hydrophobic midline.",
+      "thylakoid-right": "Right thylakoid lipid bilayer segment.",
+      "thylakoid-right-mid": "Right bilayer hydrophobic midline.",
+      "cp43-subunit": "CP43 inner chlorophyll antenna subunit.",
+      "cp47-subunit": "CP47 inner chlorophyll antenna subunit.",
+      "d1-subunit": "D1 (PsbA) reaction-center subunit hosting the OEC and QB site.",
+      "d2-subunit": "D2 (PsbD) reaction-center subunit.",
+      "oec-cap": "Extrinsic luminal Oxygen-Evolving Complex (PsbO/P/Q).",
+      "mn4ca-cluster": "Catalytic Mn4CaO5 water-oxidizing cluster.",
+      "p680-a": "P680 primary donor chlorophyll a (D1 side).",
+      "p680-b": "P680 primary donor chlorophyll a (D2 side).",
+      "pq-carrier": "Mobile plastoquinone (PQ) electron acceptor on the stromal side.",
+      "label-oec": "OEC notation.",
+      "label-pq": "PQ notation.",
+      "label-psii": "PSII complex notation."
+    },
+    "scope": "Thylakoid PSII core complex snapping horizontally with `cytochrome-b6f`, `photosystem-i`, `light-harvesting-complex`, and `atp-synthase-chloroplast`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-psii",
+      "name": "Mineral PSII",
+      "rationale": "Green CP43/CP47 antennae, two-tone teal D1/D2 core with deep-green P680, blue OEC cap, crimson Mn4Ca cluster, and ochre PQ in a pale-yellow thylakoid bilayer.",
+      "fills": {
+        "thylakoid-left": "#f7f2e3",
+        "thylakoid-left-mid": "#9a813c",
+        "thylakoid-right": "#f7f2e3",
+        "thylakoid-right-mid": "#9a813c",
+        "cp43-subunit": "#c1dcc9",
+        "cp47-subunit": "#c1dcc9",
+        "d1-subunit": "#c2dbd8",
+        "d2-subunit": "#8db9b3",
+        "oec-cap": "#c0cedd",
+        "mn4ca-cluster": "#c8867e",
+        "p680-a": "#4b8b5e",
+        "p680-b": "#4b8b5e",
+        "pq-carrier": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "light-harvesting-complex",
+      "cytochrome-b6f",
+      "photosystem-i",
+      "atp-synthase-chloroplast",
+      "chloroplast"
+    ]
+  }
+}

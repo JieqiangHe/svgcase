@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cytochrome-b6f">
+    <rect id="thylakoid-left" class="fill ink" x="24" y="104" width="40" height="48" rx="8" />
+    <line id="thylakoid-left-mid" class="ink detail" x1="28" y1="128" x2="62" y2="128" />
+    <rect id="thylakoid-right" class="fill ink" x="192" y="104" width="40" height="48" rx="8" />
+    <line id="thylakoid-right-mid" class="ink detail" x1="194" y1="128" x2="228" y2="128" />
+    <rect id="cyt-f-left" class="fill-accent ink" x="68" y="50" width="28" height="48" rx="14" />
+    <rect id="cyt-f-right" class="fill-accent ink" x="160" y="50" width="28" height="48" rx="14" />
+    <path id="rieske-left" class="fill-accent ink" d="M98 96 V72 C98 60 116 58 122 68 C126 76 122 90 116 96 Z" />
+    <path id="rieske-right" class="fill-accent ink" d="M158 96 V72 C158 60 140 58 134 68 C130 76 134 90 140 96 Z" />
+    <circle id="fe2s2-left" class="fill-deep ink detail" cx="110" cy="72" r="5" />
+    <circle id="fe2s2-right" class="fill-deep ink detail" cx="146" cy="72" r="5" />
+    <rect id="pq-cavity" class="fill ink detail" x="108" y="100" width="40" height="62" rx="10" />
+    <rect id="cyt-b6-left" class="fill-deep ink" x="64" y="92" width="46" height="74" rx="14" />
+    <rect id="cyt-b6-right" class="fill-deep ink" x="146" y="92" width="46" height="74" rx="14" />
+    <rect id="heme-bl-left" class="fill-deep ink detail" x="77" y="108" width="20" height="10" rx="4" />
+    <rect id="heme-bh-left" class="fill-deep ink detail" x="77" y="138" width="20" height="10" rx="4" />
+    <rect id="heme-bl-right" class="fill-deep ink detail" x="159" y="108" width="20" height="10" rx="4" />
+    <rect id="heme-bh-right" class="fill-deep ink detail" x="159" y="138" width="20" height="10" rx="4" />
+    <circle id="pq-pool" class="fill-accent ink" cx="128" cy="132" r="14" />
+    <text id="label-pq" class="solid" x="128" y="136" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PQ</text>
+    <text id="label-b6f" class="solid" x="128" y="192" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Cyt b6f</text>
+  </g>
+</svg>

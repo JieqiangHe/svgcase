@@ -1,0 +1,86 @@
+{
+  "id": "chlorophyll-molecule",
+  "name": "Chlorophyll a Molecule (Chlorin Macrocycle & Phytol Tail)",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "chlorophyll",
+    "chlorophyll a",
+    "chlorophyll b",
+    "chlorin",
+    "porphyrin",
+    "phytol tail",
+    "magnesium",
+    "photosynthetic pigment",
+    "tetrapyrrole"
+  ],
+  "description": {
+    "biology": "Chemical architecture of **chlorophyll a**: a central **Mg2+** ion coordinated by four pyrrole rings (reduced Ring IV + fused isocyclic Ring V) forming a conjugated **chlorin macrocycle**, esterified to a hydrophobic **C20 isoprenoid phytol tail**.",
+    "parts": {
+      "chlorin-pyrroles": "Four pyrrole rings (I–IV) of the chlorin macrocycle; Ring IV is reduced.",
+      "pyrrole-ring-1": "Pyrrole I.",
+      "pyrrole-ring-2": "Pyrrole II.",
+      "pyrrole-ring-3": "Pyrrole III.",
+      "pyrrole-ring-4": "Reduced pyrrole IV.",
+      "isocyclic-ring-v": "Characteristic isocyclic cyclopentanone Ring V.",
+      "ring-v-carbonyl": "Ring V carbonyl substituent.",
+      "methine-bridges": "Conjugated methine bridges linking the four pyrroles.",
+      "mg-coordination": "Four Mg–N coordination bonds.",
+      "mg-bond-1": "Mg–N bond I.",
+      "mg-bond-2": "Mg–N bond II.",
+      "mg-bond-3": "Mg–N bond III.",
+      "mg-bond-4": "Mg–N bond IV.",
+      "mg-center": "Central chelated Mg2+ ion.",
+      "label-mg": "Magnesium notation.",
+      "phytol-tail": "Hydrophobic C20 isoprenoid phytol tail anchoring chlorophyll in thylakoid membranes.",
+      "phytol-backbone": "Phytol isoprenoid backbone.",
+      "phytol-methyl-1": "Isoprenoid methyl branch 1.",
+      "phytol-methyl-2": "Isoprenoid methyl branch 2.",
+      "phytol-methyl-3": "Isoprenoid methyl branch 3.",
+      "phytol-methyl-4": "Isoprenoid methyl branch 4."
+    },
+    "scope": "Chlorophyll pigment chemistry with Chl a and Chl b palettes; antenna complex is `light-harvesting-complex`."
+  },
+  "palettes": [
+    {
+      "id": "chlorophyll-a",
+      "name": "Chlorophyll a (Malachite)",
+      "rationale": "Malachite-green chlorin macrocycle, teal Mg2+ center, and earth-ink phytol tail.",
+      "fills": {
+        "chlorin-pyrroles": "#c1dcc9",
+        "pyrrole-ring-4": "#e8f3eb",
+        "isocyclic-ring-v": "#8bbb9a",
+        "ring-v-carbonyl": "#4b8b5e",
+        "methine-bridges": "#4b8b5e",
+        "mg-coordination": "#4d8981",
+        "mg-center": "#c2dbd8",
+        "phytol-tail": "#6e5638"
+      }
+    },
+    {
+      "id": "chlorophyll-b",
+      "name": "Chlorophyll b (Yellow-Green)",
+      "rationale": "Yellow-green macrocycle palette for contrasting Chl b beside Chl a.",
+      "fills": {
+        "chlorin-pyrroles": "#e7dab6",
+        "pyrrole-ring-4": "#f7f2e3",
+        "isocyclic-ring-v": "#8bbb9a",
+        "ring-v-carbonyl": "#4b8b5e",
+        "methine-bridges": "#9a813c",
+        "mg-coordination": "#4d8981",
+        "mg-center": "#c2dbd8",
+        "phytol-tail": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "light-harvesting-complex",
+      "photosystem-ii",
+      "photosystem-i",
+      "chloroplast"
+    ]
+  }
+}

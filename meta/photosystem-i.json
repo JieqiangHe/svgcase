@@ -1,0 +1,76 @@
+{
+  "id": "photosystem-i",
+  "name": "Photosystem I (PSI–PC–Fd Complex)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "psi",
+    "photosystem 1",
+    "p700",
+    "plastocyanin",
+    "ferredoxin",
+    "psaa",
+    "psab",
+    "psac",
+    "iron-sulfur cluster",
+    "thylakoid",
+    "photosynthesis",
+    "nadph"
+  ],
+  "description": {
+    "biology": "Thylakoid transmembrane **Photosystem I** (port-locked `y = 104..152`, lumen up, stroma down). The **PsaA / PsaB** heterodimer presents a flat luminal docking face for **plastocyanin (PC)** above the **P700** chlorophyll special pair, while a prominent stromal **PsaC/D/E ridge** houses three **[4Fe-4S]** clusters (`FX`, `FA`, `FB`) that reduce soluble **ferredoxin (Fd)**.",
+    "parts": {
+      "thylakoid-left": "Left thylakoid lipid bilayer segment.",
+      "thylakoid-left-mid": "Left bilayer hydrophobic midline.",
+      "thylakoid-right": "Right thylakoid lipid bilayer segment.",
+      "thylakoid-right-mid": "Right bilayer hydrophobic midline.",
+      "plastocyanin": "Luminal copper-binding electron donor plastocyanin (PC).",
+      "psaa-subunit": "Transmembrane PsaA reaction-center subunit.",
+      "psab-subunit": "Transmembrane PsaB reaction-center subunit.",
+      "p700-a": "P700 primary donor chlorophyll a (PsaA side).",
+      "p700-b": "P700 primary donor chlorophyll a (PsaB side).",
+      "stromal-ridge": "Stromal PsaC / PsaD / PsaE ferredoxin-docking ridge.",
+      "fe4s4-fx": "Interpolypeptide [4Fe-4S] cluster FX.",
+      "fe4s4-fa": "Stromal [4Fe-4S] cluster FA.",
+      "fe4s4-fb": "Terminal [4Fe-4S] cluster FB transferring electrons to Fd.",
+      "ferredoxin": "Stromal [2Fe-2S] electron acceptor ferredoxin (Fd).",
+      "label-pc": "PC notation.",
+      "label-fd": "Fd notation.",
+      "label-psi": "PSI complex notation."
+    },
+    "scope": "Thylakoid PSI complex pairing with `photosystem-ii`, `cytochrome-b6f`, and `atp-synthase-chloroplast`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-psi",
+      "name": "Mineral PSI",
+      "rationale": "Two-tone malachite green PsaA/PsaB with deep-green P700, blue luminal PC, violet stromal ridge carrying golden [4Fe-4S] clusters, and rose-red Fd.",
+      "fills": {
+        "thylakoid-left": "#f7f2e3",
+        "thylakoid-left-mid": "#9a813c",
+        "thylakoid-right": "#f7f2e3",
+        "thylakoid-right-mid": "#9a813c",
+        "plastocyanin": "#c0cedd",
+        "psaa-subunit": "#c1dcc9",
+        "psab-subunit": "#8bbb9a",
+        "p700-a": "#4b8b5e",
+        "p700-b": "#4b8b5e",
+        "stromal-ridge": "#9f93b4",
+        "fe4s4-fx": "#e7dab6",
+        "fe4s4-fa": "#e7dab6",
+        "fe4s4-fb": "#e7dab6",
+        "ferredoxin": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "photosystem-ii",
+      "cytochrome-b6f",
+      "atp-synthase-chloroplast",
+      "chloroplast"
+    ]
+  }
+}

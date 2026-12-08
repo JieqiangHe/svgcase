@@ -1,0 +1,76 @@
+{
+  "id": "light-harvesting-complex",
+  "name": "Light-Harvesting Complex II (LHCII Trimer Antenna)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "lhcii",
+    "lhc",
+    "lhcb",
+    "light harvesting",
+    "antenna complex",
+    "chlorophyll",
+    "lutein",
+    "xanthophyll",
+    "npq",
+    "non-photochemical quenching",
+    "thylakoid",
+    "photosynthesis"
+  ],
+  "description": {
+    "biology": "Major thylakoid **LHCII homotrimer** antenna (port-locked `y = 104..152`) composed of three **Lhcb** protomers binding **chlorophyll a** and **chlorophyll b** molecules around a signature central **crossed lutein xanthophyll brace** that harvests incoming photons (`hν`) and photoprotects via NPQ.",
+    "parts": {
+      "thylakoid-left": "Left thylakoid lipid bilayer segment.",
+      "thylakoid-left-mid": "Left bilayer hydrophobic midline.",
+      "thylakoid-right": "Right thylakoid lipid bilayer segment.",
+      "thylakoid-right-mid": "Right bilayer hydrophobic midline.",
+      "photon-wave": "Incoming light photon excitation wave.",
+      "photon-tip": "Photon direction arrowhead.",
+      "lhcb-left": "Left Lhcb protomer.",
+      "lhcb-center": "Central foreground Lhcb protomer.",
+      "lhcb-right": "Right Lhcb protomer.",
+      "lutein-1": "First diagonal lutein xanthophyll rod.",
+      "lutein-2": "Second crossed lutein xanthophyll rod.",
+      "chl-a-1": "Left chlorophyll a binding site.",
+      "chl-b-1": "Left chlorophyll b binding site.",
+      "chl-a-2": "Right chlorophyll a binding site.",
+      "chl-b-2": "Right chlorophyll b binding site.",
+      "label-hv": "Photon energy notation (hν).",
+      "label-lhcii": "LHCII trimer notation."
+    },
+    "scope": "Thylakoid antenna trimer pairing directly beside `photosystem-ii` and `chlorophyll-molecule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-lhcii",
+      "name": "Mineral LHCII",
+      "rationale": "Malachite-green Lhcb trimer with deep-green Chl a, yellow-green Chl b, crossed orange lutein brace, and warm ochre incoming photon.",
+      "fills": {
+        "thylakoid-left": "#f7f2e3",
+        "thylakoid-left-mid": "#9a813c",
+        "thylakoid-right": "#f7f2e3",
+        "thylakoid-right-mid": "#9a813c",
+        "photon-wave": "#98623e",
+        "photon-tip": "#98623e",
+        "lhcb-left": "#c1dcc9",
+        "lhcb-right": "#c1dcc9",
+        "lhcb-center": "#8bbb9a",
+        "lutein-1": "#c89c7e",
+        "lutein-2": "#e3caba",
+        "chl-a-1": "#4b8b5e",
+        "chl-a-2": "#4b8b5e",
+        "chl-b-1": "#e7dab6",
+        "chl-b-2": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "photosystem-ii",
+      "chlorophyll-molecule",
+      "chloroplast"
+    ]
+  }
+}
