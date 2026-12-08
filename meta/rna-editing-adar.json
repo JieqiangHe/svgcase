@@ -1,0 +1,62 @@
+{
+  "id": "rna-editing-adar",
+  "name": "ADAR A-to-I RNA Editing Sequencing (A→G Mismatch Signature)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "rna editing",
+    "a-to-i editing",
+    "adar",
+    "inosine",
+    "a-to-g mismatch",
+    "epitranscriptome editing",
+    "rna base editing",
+    "c-to-u editing"
+  ],
+  "description": {
+    "biology": "**ADAR A-to-I RNA editing sequencing**: **ADAR** deaminates genomically encoded adenosine (**`A`**) into inosine (golden middle block) within double-stranded RNA; because reverse transcriptase pairs inosine with cytosine, sequenced cDNA reads reveal a diagnostic **`A→G`** mismatch relative to gDNA.",
+    "parts": {
+      "edit-gdna-bar": "Reference genomic DNA locus.",
+      "edit-base-a": "Genomically encoded adenosine (`A`) site.",
+      "adar-arrow": "Enzymatic A-to-I deamination step.",
+      "adar-enzyme": "ADAR adenosine deaminase acting on RNA.",
+      "edit-mrna-bar": "Edited mRNA transcript.",
+      "edit-base-i": "Deaminated inosine (I) nucleoside.",
+      "rt-decode-arrow": "Reverse transcription reading inosine as guanosine.",
+      "edit-cdna-bar": "Sequenced cDNA read aligned against reference genome.",
+      "edit-base-g": "Diagnostic `A→G` mismatch called in RNA-seq.",
+      "label-a": "Adenosine (`A`) label.",
+      "label-adar": "ADAR enzyme label.",
+      "label-ag": "A→G mismatch label."
+    },
+    "scope": "RNA editome sequencing signature pairing with `rna-inosine-site`, `mrna`, `strand-specific-rnaseq`, and `direct-rna-sequencing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-rna-edit",
+      "name": "Mineral RNA Editing (Teal A / Violet ADAR / Gold Inosine / Ochre A→G)",
+      "rationale": "Lapis gDNA with teal A, violet ADAR converting crimson mRNA to golden inosine, decoded into deep-lapis cDNA carrying an ochre A→G mismatch.",
+      "fills": {
+        "edit-gdna-bar": "#c0cedd",
+        "edit-base-a": "#8db9b3",
+        "adar-arrow": "#655681",
+        "adar-enzyme": "#ccc5d8",
+        "edit-mrna-bar": "#e2bfbb",
+        "edit-base-i": "#e7dab6",
+        "rt-decode-arrow": "#606b76",
+        "edit-cdna-bar": "#89a1bd",
+        "edit-base-g": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-inosine-site",
+      "mrna",
+      "strand-specific-rnaseq",
+      "direct-rna-sequencing"
+    ]
+  }
+}

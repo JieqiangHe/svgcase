@@ -1,0 +1,74 @@
+{
+  "id": "shape-map-rna-structure",
+  "name": "SHAPE-MaP / DMS-MaPseq RNA Secondary Structure Probing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "shape-map",
+    "dms-mapseq",
+    "icshape",
+    "rna structure probing",
+    "rna structurome",
+    "mutational profiling",
+    "in vivo rna folding",
+    "single-stranded loop"
+  ],
+  "description": {
+    "biology": "**SHAPE-MaP / DMS-MaPseq** RNA secondary-structure sequencing: structure-sensitive reagents (**`DMS`** / SHAPE) covalently adduct only flexible unpaired **loop** nucleotides while base-paired **stems** remain protected; error-prone reverse transcription converts adducts into sequencing mutations (**`SHAPE-MaP`**) mapping single-nucleotide RNA folding in vivo.",
+    "parts": {
+      "rna-stem-rungs": "Watson–Crick base pairs protecting the RNA duplex stem.",
+      "rsr-1": "Stem pair 1.",
+      "rsr-2": "Stem pair 2.",
+      "rsr-3": "Stem pair 3.",
+      "rsr-4": "Stem pair 4.",
+      "rna-unpaired-loop": "Flexible single-stranded apical RNA loop accessible to probing reagents.",
+      "rna-stem-left": "5′ base-paired RNA stem.",
+      "rna-stem-right": "3′ base-paired RNA stem.",
+      "shape-adducts": "Selective chemical DMS/SHAPE adducts on unpaired loop nucleotides.",
+      "add-1": "Adduct 1.",
+      "add-2": "Adduct 2.",
+      "add-3": "Adduct 3.",
+      "map-rt-arrow": "Mutational-profiling reverse transcription arrow.",
+      "map-stem-l": "Low-reactivity 5′ stem cDNA segment.",
+      "map-loop-win": "High-reactivity unpaired loop window.",
+      "map-stem-r": "Low-reactivity 3′ stem cDNA segment.",
+      "map-mut-ticks": "RT-induced mutation signature sites pinpointing unpaired bases.",
+      "mmt-1": "Mutation site 1.",
+      "mmt-2": "Mutation site 2.",
+      "mmt-3": "Mutation site 3.",
+      "label-dms": "DMS/SHAPE reagent label.",
+      "label-stem": "Paired stem label.",
+      "label-map": "SHAPE-MaP label."
+    },
+    "scope": "Transcriptome-wide RNA structure sequencing pairing with `rna-single-strand`, `mrna`, `rip-clip-rna-binding`, and `direct-rna-sequencing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-shapemap",
+      "name": "Mineral SHAPE-MaP (Lapis Paired Stem / Crimson Loop / Gold Adducts)",
+      "rationale": "Lapis protected paired stems, soft-crimson unpaired loop studded with golden DMS/SHAPE adducts decoding into crimson mutational ticks along the MaP readout bar.",
+      "fills": {
+        "rna-stem-rungs": "#606b76",
+        "rna-unpaired-loop": "#e2bfbb",
+        "rna-stem-left": "#89a1bd",
+        "rna-stem-right": "#89a1bd",
+        "shape-adducts": "#e7dab6",
+        "map-rt-arrow": "#606b76",
+        "map-stem-l": "#c0cedd",
+        "map-stem-r": "#c0cedd",
+        "map-loop-win": "#f5e7e6",
+        "map-mut-ticks": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-single-strand",
+      "mrna",
+      "rip-clip-rna-binding",
+      "direct-rna-sequencing"
+    ]
+  }
+}

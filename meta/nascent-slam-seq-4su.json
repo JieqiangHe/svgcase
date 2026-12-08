@@ -1,0 +1,62 @@
+{
+  "id": "nascent-slam-seq-4su",
+  "name": "SLAM-seq 4sU Metabolic RNA Labeling (T→C Turnover Kinetics)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "slam-seq",
+    "4su labeling",
+    "metabolic rna labeling",
+    "t-to-c conversion",
+    "rna turnover",
+    "rna half-life",
+    "time-lapse-seq",
+    "nascent rna kinetics"
+  ],
+  "description": {
+    "biology": "**SLAM-seq** (Thiol(SH)-Linked Alkylation for the Metabolic sequencing of RNA): pulse-labeling with 4-thiouridine (**`4sU`**) marks only newly synthesized transcripts while pre-existing (**`Old`**) mRNAs remain unmodified; thiol alkylation drives **`T→C`** conversions during sequencing to quantify real-time RNA synthesis and decay rates.",
+    "parts": {
+      "old-mrna-bar": "Pre-existing unlabeled RNA transcript (`Old`).",
+      "new-mrna-bar": "Newly synthesized RNA labeled during the 4sU pulse.",
+      "sites-4su": "Incorporated 4-thiouridine (`4sU`) metabolic label sites.",
+      "su-1": "4sU site 1.",
+      "su-2": "4sU site 2.",
+      "su-3": "4sU site 3.",
+      "slam-conv-arrow": "Thiol alkylation and reverse-transcription conversion arrow.",
+      "slam-read-bar": "Sequenced SLAM-seq read distinguishing newly synthesized RNA.",
+      "sites-tc-conv": "Diagnostic `T→C` nucleotide conversion signatures.",
+      "tc-1": "T→C conversion 1.",
+      "tc-2": "T→C conversion 2.",
+      "tc-3": "T→C conversion 3.",
+      "label-old": "Pre-existing RNA (`Old`) label.",
+      "label-4su": "4sU label.",
+      "label-tc": "T→C conversion label."
+    },
+    "scope": "Metabolic RNA kinetics sequencing pairing with `pro-seq-nascent-rna`, `strand-specific-rnaseq`, `rna-velocity-splicing`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-slamseq",
+      "name": "Mineral SLAM-seq (Lapis Old / Crimson New / Gold 4sU / Malachite T→C)",
+      "rationale": "Pale-lapis unlabeled old RNA contrasted against crimson newly synthesized RNA carrying golden 4sU blocks converted into malachite T→C signatures.",
+      "fills": {
+        "old-mrna-bar": "#c0cedd",
+        "new-mrna-bar": "#e2bfbb",
+        "sites-4su": "#e7dab6",
+        "slam-conv-arrow": "#606b76",
+        "slam-read-bar": "#c8867e",
+        "sites-tc-conv": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pro-seq-nascent-rna",
+      "strand-specific-rnaseq",
+      "rna-velocity-splicing",
+      "mrna"
+    ]
+  }
+}

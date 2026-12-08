@@ -1,0 +1,73 @@
+{
+  "id": "snm3c-methyl-hic",
+  "name": "Single-Cell Joint Methylome & 3D Chromatin (snm3C-seq / Methyl-HiC)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "snm3c-seq",
+    "methyl-hic",
+    "single-cell 3d methylome",
+    "joint hic methylation",
+    "single-cell epigenomics",
+    "chimeric methylated read",
+    "3d methylome"
+  ],
+  "description": {
+    "biology": "**snm3C-seq / Methyl-HiC** joint single-nucleus epigenomics: in situ proximity ligation fuses two distant **3D** interacting loci (`Locus A` and `Locus B`) across a ligation junction, and bisulfite/enzymatic conversion reads out both **3D chromatin contacts** and base-resolution **`5mC`** methylation on the exact same chimeric molecule.",
+    "parts": {
+      "snm3c-contact-arc": "3D spatial chromatin contact linking Locus A and Locus B.",
+      "top-5mc-pins": "Native 5mC methylation marks on both interacting loci.",
+      "tm-s1": "5mC stem 1.",
+      "tm-s2": "5mC stem 2.",
+      "tm-s3": "5mC stem 3.",
+      "tm-c1": "5mC mark 1.",
+      "tm-c2": "5mC mark 2.",
+      "tm-c3": "5mC mark 3.",
+      "locus-a-top": "Upstream interacting chromatin Locus A.",
+      "locus-b-top": "Downstream interacting chromatin Locus B.",
+      "snm3c-arrow": "Proximity ligation and methylome sequencing progression arrow.",
+      "chimera-locus-a": "Locus A half of the chimeric snm3C read.",
+      "chimera-junction": "3D proximity ligation junction.",
+      "chimera-locus-b": "Locus B half of the chimeric snm3C read.",
+      "chimera-5mc-ticks": "Simultaneously decoded base-resolution 5mC sites on the chimeric read.",
+      "cm-1": "Decoded 5mC 1.",
+      "cm-2": "Decoded 5mC 2.",
+      "cm-3": "Decoded 5mC 3.",
+      "label-3d": "3D contact label.",
+      "label-5mc": "5mC mark label.",
+      "label-snm3c": "snm3C-seq label."
+    },
+    "scope": "Joint 3D genome + DNA methylation profiling pairing with `hic-proximity-ligation`, `single-cell-multiome`, `em-seq-enzymatic-methylation`, and `dna-5mc-site`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-snm3c",
+      "name": "Mineral snm3C (Lapis Locus A / Teal Locus B / Violet 3D Junction / Gold 5mC)",
+      "rationale": "Lapis Locus A and teal Locus B bridged by a violet 3D contact arc and golden 5mC pins, fusing into a chimeric read preserving both modalities.",
+      "fills": {
+        "snm3c-contact-arc": "#655681",
+        "top-5mc-pins": "#e7dab6",
+        "tm-s1": "#9a813c",
+        "tm-s2": "#9a813c",
+        "tm-s3": "#9a813c",
+        "locus-a-top": "#c0cedd",
+        "chimera-locus-a": "#89a1bd",
+        "locus-b-top": "#c2dbd8",
+        "chimera-locus-b": "#8db9b3",
+        "snm3c-arrow": "#606b76",
+        "chimera-junction": "#9f93b4",
+        "chimera-5mc-ticks": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-proximity-ligation",
+      "single-cell-multiome",
+      "em-seq-enzymatic-methylation",
+      "dna-5mc-site"
+    ]
+  }
+}

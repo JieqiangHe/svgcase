@@ -1,0 +1,78 @@
+{
+  "id": "single-cell-dna-cnv",
+  "name": "Single-Cell DNA Copy-Number Variation Profile (scDNA-seq CNV)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "scdna-seq",
+    "cnv profile",
+    "copy number variation",
+    "aneuploidy",
+    "amplification deletion",
+    "single-cell genome",
+    "clonal cnv",
+    "ploidy profile"
+  ],
+  "description": {
+    "biology": "**Single-cell DNA copy-number variation (`scDNA-seq` CNV) profile**: binned read-depth segments across a chromosome resolve discrete integer copy-number states—normal diploid baseline (**`2n`**, blue), focal amplification **gain (`3n+`)** (crimson), and hemizygous deletion **loss (`1n`)** (teal).",
+    "parts": {
+      "cnv-frame-bg": "Plot background canvas.",
+      "cnv-gain-win": "Copy-number amplification gain spotlight window.",
+      "cnv-loss-win": "Copy-number deletion loss spotlight window.",
+      "cnv-levels": "Integer copy-number reference gridlines (1n, 2n, 3n).",
+      "cnl-3": "3n copy-number level.",
+      "cnl-2": "2n diploid baseline.",
+      "cnl-1": "1n copy-number level.",
+      "cnv-seg-diploid": "Diploid 2n segment plateau.",
+      "cnv-seg-gain": "Amplified 3n+ copy-number gain segment.",
+      "cnv-seg-loss": "Deleted 1n copy-number loss segment.",
+      "cnv-bins-2n": "Diploid genomic bin depth dots.",
+      "b2-1": "2n bin 1.",
+      "b2-2": "2n bin 2.",
+      "b2-3": "2n bin 3.",
+      "cnv-bins-gain": "Amplified genomic bin depth dots.",
+      "bg-1": "Gain bin 1.",
+      "bg-2": "Gain bin 2.",
+      "bg-3": "Gain bin 3.",
+      "cnv-bins-loss": "Deleted genomic bin depth dots.",
+      "bl-1": "Loss bin 1.",
+      "bl-2": "Loss bin 2.",
+      "bl-3": "Loss bin 3.",
+      "cnv-frame-border": "Outer plot border.",
+      "label-cn": "Copy-number (`CN`) axis label.",
+      "label-2n": "Diploid (`2n`) reference label.",
+      "label-chr": "Chromosome (`Chr`) axis label."
+    },
+    "scope": "Single-cell genome CNV profiling pairing with `mda-single-cell-wga`, `single-cell-droplet`, `sv-deletion`, and `haplotype-phased-assembly`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cnv",
+      "name": "Mineral CNV (Lapis 2n / Crimson Gain / Teal Loss)",
+      "rationale": "Clean white plot with pale-crimson gain and pale-teal loss zones, lapis 2n baseline, crimson elevated gain, and teal depressed loss.",
+      "fills": {
+        "cnv-frame-bg": "#ffffff",
+        "cnv-gain-win": "#f5e7e6",
+        "cnv-loss-win": "#e8f2f1",
+        "cnv-levels": "#cbcfd2",
+        "cnv-seg-diploid": "#4b698b",
+        "cnv-bins-2n": "#89a1bd",
+        "cnv-seg-gain": "#98473e",
+        "cnv-bins-gain": "#c8867e",
+        "cnv-seg-loss": "#4d8981",
+        "cnv-bins-loss": "#8db9b3",
+        "cnv-frame-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mda-single-cell-wga",
+      "single-cell-droplet",
+      "sv-deletion",
+      "haplotype-phased-assembly"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#8db9b3 }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#9a813c }
+    .s3 { stroke:#606b76 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#2f5a54 }
+  </style>
+  <g id="snm3c-methyl-hic">
+    <path id="snm3c-contact-arc" class="ink s1" fill="none" d="M68 84 A60 36 0 0 1 188 84" />
+    <g id="top-5mc-pins">
+      <line id="tm-s1" class="ink detail s2" fill="none" x1="52" y1="84" x2="52" y2="68" />
+      <line id="tm-s2" class="ink detail s2" fill="none" x1="84" y1="84" x2="84" y2="68" />
+      <line id="tm-s3" class="ink detail s2" fill="none" x1="204" y1="84" x2="204" y2="68" />
+      <circle id="tm-c1" class="c1 ink detail" cx="52" cy="64" r="5" />
+      <circle id="tm-c2" class="c1 ink detail" cx="84" cy="64" r="5" />
+      <circle id="tm-c3" class="c1 ink detail" cx="204" cy="64" r="5" />
+    </g>
+    <rect id="locus-a-top" class="c2 ink" x="30" y="84" width="76" height="18" rx="4" />
+    <rect id="locus-b-top" class="c3 ink" x="150" y="84" width="76" height="18" rx="4" />
+    <path id="snm3c-arrow" class="ink s3" fill="none" d="M128 110 V142 M123 136 L128 144 L133 136" />
+    <path id="chimera-locus-a" class="c4 ink" d="M33 154 H122 V180 H33 A5 5 0 0 1 28 175 V159 A5 5 0 0 1 33 154 Z" />
+    <rect id="chimera-junction" class="c5 ink" x="122" y="154" width="12" height="26" />
+    <path id="chimera-locus-b" class="c6 ink" d="M134 154 H223 A5 5 0 0 1 228 159 V175 A5 5 0 0 1 223 180 H134 Z" />
+    <g id="chimera-5mc-ticks">
+      <rect id="cm-1" class="c1 ink detail" x="48" y="154" width="8" height="26" />
+      <rect id="cm-2" class="c1 ink detail" x="80" y="154" width="8" height="26" />
+      <rect id="cm-3" class="c1 ink detail" x="200" y="154" width="8" height="26" />
+    </g>
+    <text id="label-3d" class="solid" x="128" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3D</text>
+    <text id="label-5mc" class="solid" x="68" y="120" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5mC</text>
+    <text id="label-snm3c" class="solid" x="128" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">snm3C-seq</text>
+  </g>
+</svg>

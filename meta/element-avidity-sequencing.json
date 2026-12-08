@@ -1,0 +1,71 @@
+{
+  "id": "element-avidity-sequencing",
+  "name": "Element AVITI Avidity Sequencing (Multivalent Avidite Core)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "avidity sequencing",
+    "aviti",
+    "element biosciences",
+    "avidite",
+    "polony",
+    "q40 sequencing",
+    "abc chemistry",
+    "multivalent nucleotide",
+    "short-read sequencing"
+  ],
+  "description": {
+    "biology": "**Element Biosciences Avidity Sequencing (`AVITI`)**: a fluorescent multivalent **Avidite** core extends identical nucleotide ligands on flexible polymer arms to bind multiple clonal **Polony** DNA copies simultaneously with high avidity, separating optical base detection from unlabeled scarless incorporation to achieve **`Q40+`** accuracy.",
+    "parts": {
+      "aviti-substrate": "Low-binding sequencing flow-cell surface.",
+      "avidite-arms": "Multivalent polymer tether arms radiating from the Avidite core.",
+      "arm-left": "Left Avidite arm.",
+      "arm-mid": "Center Avidite arm.",
+      "arm-right": "Right Avidite arm.",
+      "polony-strands": "Clonal rolling-circle polony DNA copies anchored on the surface.",
+      "pol-1": "Polony copy 1.",
+      "pol-2": "Polony copy 2.",
+      "pol-3": "Polony copy 3.",
+      "polony-polymerases": "Engineered DNA polymerases interrogating the next template base.",
+      "ppol-1": "Polymerase 1.",
+      "ppol-2": "Polymerase 2.",
+      "ppol-3": "Polymerase 3.",
+      "avidite-ligands": "Identical base-specific nucleotide ligands bound cooperatively.",
+      "lig-1": "Nucleotide ligand 1.",
+      "lig-2": "Nucleotide ligand 2.",
+      "lig-3": "Nucleotide ligand 3.",
+      "avidite-core-outer": "Multivalent fluorescent Avidite polymer core.",
+      "avidite-core-fluor": "Bright dye-loaded optical core enabling low-reagent Q40+ imaging.",
+      "label-avidite": "Avidite label.",
+      "label-q40": "Q40+ accuracy label.",
+      "label-polony": "Clonal Polony label."
+    },
+    "scope": "Avidity-based short-read sequencing chemistry pairing with `sbs-reversible-terminator`, `bridge-amplification-cluster`, `dnbseq-rolling-circle`, and `illumina-flow-cell`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-avidity",
+      "name": "Mineral Avidity (Violet-Gold Avidite / Malachite Ligands / Teal Pol / Lapis Polony)",
+      "rationale": "Neutral glass substrate, lapis clonal polony pillars, teal polymerases, malachite nucleotide ligands tethered to a violet+gold fluorescent Avidite core.",
+      "fills": {
+        "aviti-substrate": "#ebedef",
+        "avidite-arms": "#655681",
+        "polony-strands": "#89a1bd",
+        "polony-polymerases": "#c2dbd8",
+        "avidite-ligands": "#8bbb9a",
+        "avidite-core-outer": "#9f93b4",
+        "avidite-core-fluor": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sbs-reversible-terminator",
+      "bridge-amplification-cluster",
+      "dnbseq-rolling-circle",
+      "illumina-flow-cell"
+    ]
+  }
+}

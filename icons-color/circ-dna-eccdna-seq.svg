@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#e2bfbb }
+    .c5 { fill:#ebedef }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#81352c }
+    .c5.ink { stroke:#4c5c6c }
+  </style>
+  <g id="circ-dna-eccdna-seq">
+    <rect id="linear-dna-1" class="c1 ink" x="28" y="48" width="96" height="14" rx="4" />
+    <rect id="linear-dna-2" class="c1 ink" x="28" y="72" width="96" height="14" rx="4" />
+    <circle id="eccdna-in-outer" class="c2 ink" cx="186" cy="68" r="24" />
+    <circle id="eccdna-in-inner" class="c3 ink detail" cx="186" cy="68" r="14" />
+    <path id="exov-arrow-top" class="ink s1" fill="none" d="M76 92 V108" />
+    <rect id="exov-enzyme" class="c4 ink" x="46" y="108" width="60" height="24" rx="12" />
+    <path id="exov-arrow-bot" class="ink s1" fill="none" d="M76 132 V162 M71 156 L76 164 L81 156" />
+    <g id="digested-linear-debris">
+      <rect id="dld-1" class="c5 ink detail" x="30" y="172" width="26" height="12" rx="3" />
+      <rect id="dld-2" class="c5 ink detail" x="63" y="172" width="26" height="12" rx="3" />
+      <rect id="dld-3" class="c5 ink detail" x="96" y="172" width="26" height="12" rx="3" />
+    </g>
+    <path id="eccdna-pass-arrow" class="ink s2" fill="none" d="M186 98 V142 M181 136 L186 144 L191 136" />
+    <circle id="eccdna-out-outer" class="c2 ink" cx="186" cy="176" r="24" />
+    <circle id="eccdna-out-inner" class="c3 ink detail" cx="186" cy="176" r="14" />
+    <text id="label-linear" class="solid" x="76" y="38" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Linear</text>
+    <text id="label-exov" class="solid" x="76" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ExoV</text>
+    <text id="label-eccdna" class="solid" x="186" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">eccDNA</text>
+  </g>
+</svg>

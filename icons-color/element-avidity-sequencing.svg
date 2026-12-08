@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#e7dab6 }
+    .s1 { stroke:#655681 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#8b6f22 }
+  </style>
+  <g id="element-avidity-sequencing">
+    <rect id="aviti-substrate" class="c1 ink" x="24" y="176" width="208" height="30" rx="6" />
+    <g id="avidite-arms">
+      <path id="arm-left" class="ink s1" fill="none" d="M108 72 L64 108" />
+      <path id="arm-mid" class="ink s1" fill="none" d="M128 84 V108" />
+      <path id="arm-right" class="ink s1" fill="none" d="M148 72 L192 108" />
+    </g>
+    <g id="polony-strands">
+      <rect id="pol-1" class="c2 ink" x="58" y="132" width="12" height="44" rx="2" />
+      <rect id="pol-2" class="c2 ink" x="122" y="132" width="12" height="44" rx="2" />
+      <rect id="pol-3" class="c2 ink" x="186" y="132" width="12" height="44" rx="2" />
+    </g>
+    <g id="polony-polymerases">
+      <rect id="ppol-1" class="c3 ink" x="54" y="120" width="20" height="14" rx="5" />
+      <rect id="ppol-2" class="c3 ink" x="118" y="120" width="20" height="14" rx="5" />
+      <rect id="ppol-3" class="c3 ink" x="182" y="120" width="20" height="14" rx="5" />
+    </g>
+    <g id="avidite-ligands">
+      <rect id="lig-1" class="c4 ink" x="56" y="104" width="16" height="16" rx="4" />
+      <rect id="lig-2" class="c4 ink" x="120" y="104" width="16" height="16" rx="4" />
+      <rect id="lig-3" class="c4 ink" x="184" y="104" width="16" height="16" rx="4" />
+    </g>
+    <circle id="avidite-core-outer" class="c5 ink" cx="128" cy="64" r="22" />
+    <circle id="avidite-core-fluor" class="c6 ink" cx="128" cy="64" r="12" />
+    <text id="label-avidite" class="solid" x="128" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Avidite</text>
+    <text id="label-q40" class="solid" x="192" y="68" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Q40+</text>
+    <text id="label-polony" class="solid" x="128" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Polony</text>
+  </g>
+</svg>

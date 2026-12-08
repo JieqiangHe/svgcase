@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="single-cell-dna-cnv">
+    <rect id="cnv-frame-bg" class="fill" x="46" y="40" width="176" height="158" rx="6" />
+    <rect id="cnv-gain-win" class="fill-accent" x="104" y="40" width="58" height="158" />
+    <path id="cnv-loss-win" class="fill-accent" d="M162 40 H216 A6 6 0 0 1 222 46 V192 A6 6 0 0 1 216 198 H162 Z" />
+    <g id="cnv-levels">
+      <line id="cnl-3" class="ink detail" fill="none" x1="46" y1="78" x2="222" y2="78" />
+      <line id="cnl-2" class="ink detail" fill="none" x1="46" y1="120" x2="222" y2="120" />
+      <line id="cnl-1" class="ink detail" fill="none" x1="46" y1="162" x2="222" y2="162" />
+    </g>
+    <path id="cnv-seg-diploid" class="ink" fill="none" d="M46 120 H104" />
+    <path id="cnv-seg-gain" class="ink" fill="none" d="M104 120 V78 H162" />
+    <path id="cnv-seg-loss" class="ink" fill="none" d="M162 78 V162 H222" />
+    <g id="cnv-bins-2n">
+      <circle id="b2-1" class="fill-deep ink detail" cx="62" cy="117" r="4" />
+      <circle id="b2-2" class="fill-deep ink detail" cx="76" cy="123" r="4" />
+      <circle id="b2-3" class="fill-deep ink detail" cx="90" cy="119" r="4" />
+    </g>
+    <g id="cnv-bins-gain">
+      <circle id="bg-1" class="fill-deep ink detail" cx="118" cy="75" r="4" />
+      <circle id="bg-2" class="fill-deep ink detail" cx="133" cy="81" r="4" />
+      <circle id="bg-3" class="fill-deep ink detail" cx="148" cy="77" r="4" />
+    </g>
+    <g id="cnv-bins-loss">
+      <circle id="bl-1" class="fill-deep ink detail" cx="176" cy="160" r="4" />
+      <circle id="bl-2" class="fill-deep ink detail" cx="191" cy="165" r="4" />
+      <circle id="bl-3" class="fill-deep ink detail" cx="206" cy="159" r="4" />
+    </g>
+    <rect id="cnv-frame-border" class="ink" fill="none" x="46" y="40" width="176" height="158" rx="6" />
+    <text id="label-cn" class="solid" x="28" y="54" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CN</text>
+    <text id="label-2n" class="solid" x="28" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">2n</text>
+    <text id="label-chr" class="solid" x="206" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Chr</text>
+  </g>
+</svg>

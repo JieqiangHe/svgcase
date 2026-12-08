@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#9f93b4 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#403456 }
+  </style>
+  <g id="mda-single-cell-wga">
+    <rect id="mda-template" class="c1 ink" x="24" y="176" width="208" height="14" rx="4" />
+    <path id="mda-gen1-left" class="c2 ink" d="M122 176 L76 126 H88 L134 176 Z" />
+    <path id="mda-gen1-right" class="c2 ink" d="M134 176 L180 126 H168 L122 176 Z" />
+    <g id="mda-gen2-branches">
+      <path id="mg2-1" class="c3 ink" d="M76 120 L48 64 H58 L86 120 Z" />
+      <path id="mg2-2" class="c3 ink" d="M82 120 L102 64 H112 L92 120 Z" />
+      <path id="mg2-3" class="c3 ink" d="M174 120 L154 64 H144 L164 120 Z" />
+      <path id="mg2-4" class="c3 ink" d="M180 120 L208 64 H198 L170 120 Z" />
+    </g>
+    <g id="mda-hexamer-primers">
+      <rect id="mhp-1" class="c4 ink" x="45" y="54" width="16" height="10" rx="3" />
+      <rect id="mhp-2" class="c4 ink" x="99" y="54" width="16" height="10" rx="3" />
+      <rect id="mhp-3" class="c4 ink" x="141" y="54" width="16" height="10" rx="3" />
+      <rect id="mhp-4" class="c4 ink" x="195" y="54" width="16" height="10" rx="3" />
+    </g>
+    <rect id="phi29-root" class="c5 ink" x="108" y="164" width="40" height="24" rx="12" />
+    <rect id="phi29-left" class="c5 ink" x="66" y="114" width="32" height="20" rx="10" />
+    <rect id="phi29-right" class="c5 ink" x="158" y="114" width="32" height="20" rx="10" />
+    <text id="label-wga" class="solid" x="128" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">WGA</text>
+    <text id="label-phi29" class="solid" x="128" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">phi29 MDA</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="shape-map-rna-structure">
+    <g id="rna-stem-rungs">
+      <line id="rsr-1" class="ink detail" fill="none" x1="110" y1="88" x2="146" y2="88" />
+      <line id="rsr-2" class="ink detail" fill="none" x1="110" y1="100" x2="146" y2="100" />
+      <line id="rsr-3" class="ink detail" fill="none" x1="110" y1="112" x2="146" y2="112" />
+      <line id="rsr-4" class="ink detail" fill="none" x1="110" y1="124" x2="146" y2="124" />
+    </g>
+    <path id="rna-unpaired-loop" class="fill-accent ink" d="M100 78 A28 28 0 0 1 156 78 H146 A18 18 0 0 0 110 78 Z" />
+    <rect id="rna-stem-left" class="fill-deep ink" x="100" y="78" width="10" height="52" rx="2" />
+    <rect id="rna-stem-right" class="fill-deep ink" x="146" y="78" width="10" height="52" rx="2" />
+    <g id="shape-adducts">
+      <circle id="add-1" class="fill-accent ink" cx="103" cy="53" r="6" />
+      <circle id="add-2" class="fill-accent ink" cx="128" cy="43" r="6" />
+      <circle id="add-3" class="fill-accent ink" cx="153" cy="53" r="6" />
+    </g>
+    <path id="map-rt-arrow" class="ink" fill="none" d="M128 134 V154 M123 148 L128 156 L133 148" />
+    <path id="map-stem-l" class="fill-accent ink" d="M36 166 H94 V188 H36 A4 4 0 0 1 32 184 V170 A4 4 0 0 1 36 166 Z" />
+    <rect id="map-loop-win" class="fill-accent ink" x="94" y="166" width="68" height="22" />
+    <path id="map-stem-r" class="fill-accent ink" d="M162 166 H220 A4 4 0 0 1 224 170 V184 A4 4 0 0 1 220 188 H162 Z" />
+    <g id="map-mut-ticks">
+      <rect id="mmt-1" class="fill-deep ink detail" x="106" y="166" width="8" height="22" />
+      <rect id="mmt-2" class="fill-deep ink detail" x="124" y="166" width="8" height="22" />
+      <rect id="mmt-3" class="fill-deep ink detail" x="142" y="166" width="8" height="22" />
+    </g>
+    <text id="label-dms" class="solid" x="184" y="54" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DMS</text>
+    <text id="label-stem" class="solid" x="68" y="108" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Stem</text>
+    <text id="label-map" class="solid" x="128" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SHAPE-MaP</text>
+  </g>
+</svg>

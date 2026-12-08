@@ -1,0 +1,71 @@
+{
+  "id": "cap-cage-seq-tss",
+  "name": "CAGE-seq / 5′-Cap Analysis of Gene Expression (+1 TSS Mapping)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cage-seq",
+    "tss-seq",
+    "5-prime cap capture",
+    "cap-trap",
+    "transcription start site",
+    "core promoter",
+    "fantom",
+    "sharp promoter",
+    "5-prime tag sequencing"
+  ],
+  "description": {
+    "biology": "**CAGE-seq** (Cap Analysis of Gene Expression): biotinylation of intact **`5′ Cap`** (`m7G`) structures selectively traps full-length mRNA 5′ ends and sequences short 5′ tags that pile up into a razor-sharp peak pinpointing the exact **`+1 TSS`** nucleotide.",
+    "parts": {
+      "cap-trap-window": "Cap-Trap biotin-streptavidin 5′-end selection window.",
+      "capped-mrna-bars": "Full-length capped cellular mRNA transcripts.",
+      "cmr-1": "mRNA 1.",
+      "cmr-2": "mRNA 2.",
+      "cmr-3": "mRNA 3.",
+      "cap-m7g-badges": "Intact 5′-m7G cap structures trapped by Cap-Trap chemistry.",
+      "cap-1": "5′ cap 1.",
+      "cap-2": "5′ cap 2.",
+      "cap-3": "5′ cap 3.",
+      "cage-tag-arrow": "5′-tag sequencing mapping arrow to exact genomic TSS.",
+      "cage-tss-pileup": "Sharp single-nucleotide CAGE-seq 5′-tag pileup at +1 TSS.",
+      "ctp-1": "Upstream shoulder tag.",
+      "ctp-2": "Dominant +1 TSS CAGE peak.",
+      "ctp-3": "Downstream shoulder tag.",
+      "cage-tss-bent": "Transcription start site directional arrow.",
+      "cage-promoter": "Upstream core promoter region.",
+      "cage-exon1": "Transcribed first exon beginning at +1 TSS.",
+      "label-cap": "5′ Cap label.",
+      "label-cage": "CAGE-seq label.",
+      "label-plus1": "+1 TSS label."
+    },
+    "scope": "Exact transcription start-site mapping pairing with `rna-m7g-cap`, `smart-seq-template-switch`, `promoter`, and `metaplot-tss-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cageseq",
+      "name": "Mineral CAGE-seq (Gold 5′ Cap / Teal Trap / Crimson mRNA / Malachite TSS Peak)",
+      "rationale": "Pale-teal Cap-Trap window capturing golden 5′ caps on crimson mRNAs, mapping down to a sharp malachite CAGE peak at the lapis Exon 1 +1 TSS.",
+      "fills": {
+        "cap-trap-window": "#e8f2f1",
+        "capped-mrna-bars": "#e2bfbb",
+        "cap-m7g-badges": "#e7dab6",
+        "cage-tag-arrow": "#606b76",
+        "cage-tss-pileup": "#c1dcc9",
+        "ctp-2": "#8bbb9a",
+        "cage-tss-bent": "#4b8b5e",
+        "cage-promoter": "#cbcfd2",
+        "cage-exon1": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-m7g-cap",
+      "smart-seq-template-switch",
+      "promoter",
+      "metaplot-tss-profile"
+    ]
+  }
+}

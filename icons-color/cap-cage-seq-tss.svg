@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f2f1 }
+    .c2 { fill:#e2bfbb }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#c1dcc9 }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#cbcfd2 }
+    .c7 { fill:#89a1bd }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#3b7c76 }
+    .c2.ink { stroke:#81352c }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#38764a }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#4c5862 }
+    .c7.ink { stroke:#2c435d }
+  </style>
+  <g id="cap-cage-seq-tss">
+    <rect id="cap-trap-window" class="c1 ink detail" x="50" y="42" width="42" height="64" rx="5" />
+    <g id="capped-mrna-bars">
+      <rect id="cmr-1" class="c2 ink" x="72" y="50" width="152" height="12" rx="3" />
+      <rect id="cmr-2" class="c2 ink" x="76" y="70" width="148" height="12" rx="3" />
+      <rect id="cmr-3" class="c2 ink" x="72" y="90" width="152" height="12" rx="3" />
+    </g>
+    <g id="cap-m7g-badges">
+      <circle id="cap-1" class="c3 ink" cx="66" cy="56" r="6" />
+      <circle id="cap-2" class="c3 ink" cx="70" cy="76" r="6" />
+      <circle id="cap-3" class="c3 ink" cx="66" cy="96" r="6" />
+    </g>
+    <path id="cage-tag-arrow" class="ink s1" fill="none" d="M73 109 V127 M68 122 L73 129 L78 122" />
+    <g id="cage-tss-pileup">
+      <rect id="ctp-1" class="c4 ink detail" x="58" y="172" width="8" height="16" rx="1" />
+      <rect id="ctp-2" class="c5 ink detail" x="68" y="144" width="10" height="44" rx="1" />
+      <rect id="ctp-3" class="c4 ink detail" x="80" y="164" width="8" height="24" rx="1" />
+    </g>
+    <path id="cage-tss-bent" class="ink s2" fill="none" d="M73 144 V138 H106 M100 134 L107 138 L100 142" />
+    <path id="cage-promoter" class="c6 ink" d="M32 188 H73 V202 H32 A4 4 0 0 1 28 198 V192 A4 4 0 0 1 32 188 Z" />
+    <path id="cage-exon1" class="c7 ink" d="M73 188 H224 A4 4 0 0 1 228 192 V198 A4 4 0 0 1 224 202 H73 Z" />
+    <text id="label-cap" class="solid" x="71" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′ Cap</text>
+    <text id="label-cage" class="solid" x="158" y="166" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CAGE</text>
+    <text id="label-plus1" class="solid" x="73" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">+1 TSS</text>
+  </g>
+</svg>

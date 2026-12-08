@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rna-editing-adar">
+    <rect id="edit-gdna-bar" class="fill-accent ink" x="28" y="42" width="200" height="22" rx="5" />
+    <rect id="edit-base-a" class="fill-deep ink" x="110" y="42" width="36" height="22" />
+    <path id="adar-arrow" class="ink" fill="none" d="M128 66 V94 M123 88 L128 96 L133 88" />
+    <rect id="adar-enzyme" class="fill-accent ink" x="158" y="69" width="58" height="22" rx="11" />
+    <rect id="edit-mrna-bar" class="fill-accent ink" x="28" y="102" width="200" height="22" rx="5" />
+    <rect id="edit-base-i" class="fill-accent ink" x="110" y="102" width="36" height="22" />
+    <path id="rt-decode-arrow" class="ink" fill="none" d="M128 126 V154 M123 148 L128 156 L133 148" />
+    <rect id="edit-cdna-bar" class="fill-deep ink" x="28" y="164" width="200" height="24" rx="5" />
+    <rect id="edit-base-g" class="fill-deep ink" x="110" y="164" width="36" height="24" />
+    <text id="label-a" class="solid" x="128" y="57" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A</text>
+    <text id="label-adar" class="solid" x="187" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ADAR</text>
+    <text id="label-ag" class="solid" x="128" y="180" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A→G</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "id": "mda-single-cell-wga",
+  "name": "Multiple Displacement Amplification (MDA · phi29 Single-Cell WGA)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "mda",
+    "multiple displacement amplification",
+    "wga",
+    "whole-genome amplification",
+    "phi29 wga",
+    "hyperbranched dna",
+    "single-cell wga",
+    "random hexamer",
+    "malbac"
+  ],
+  "description": {
+    "biology": "**Multiple Displacement Amplification (`MDA`)** for single-cell whole-genome amplification (**`WGA`**): random hexamer primers and isothermal strand-displacing **`phi29` DNA polymerase** generate a symmetric **hyperbranched tree** of displaced high-molecular-weight copies from a single genome.",
+    "parts": {
+      "mda-template": "Original femtogram single-cell genomic DNA template.",
+      "mda-gen1-left": "Left first-generation strand-displaced branch.",
+      "mda-gen1-right": "Right first-generation strand-displaced branch.",
+      "mda-gen2-branches": "Second-generation hyperbranched MDA amplification products.",
+      "mg2-1": "Amplified branch 1.",
+      "mg2-2": "Amplified branch 2.",
+      "mg2-3": "Amplified branch 3.",
+      "mg2-4": "Amplified branch 4.",
+      "mda-hexamer-primers": "Random hexamer primers initiating secondary displacement forks.",
+      "mhp-1": "Hexamer primer 1.",
+      "mhp-2": "Hexamer primer 2.",
+      "mhp-3": "Hexamer primer 3.",
+      "mhp-4": "Hexamer primer 4.",
+      "phi29-root": "Primary strand-displacing phi29 DNA polymerase at root fork.",
+      "phi29-left": "Left secondary phi29 polymerase.",
+      "phi29-right": "Right secondary phi29 polymerase.",
+      "label-wga": "Whole-genome amplification (`WGA`) label.",
+      "label-phi29": "phi29 MDA label."
+    },
+    "scope": "Isothermal single-cell genome amplification pairing with `single-cell-dna-cnv`, `dnbseq-rolling-circle`, `pacbio-smrtbell-hifi`, and `single-cell-droplet`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mda",
+      "name": "Mineral MDA (Lapis Template / Teal Branches / Violet phi29 / Ochre Primers)",
+      "rationale": "Deep-lapis template DNA expanding through violet phi29 polymerases into pale-lapis Gen-1 and teal Gen-2 hyperbranches capped by ochre random hexamers.",
+      "fills": {
+        "mda-template": "#89a1bd",
+        "mda-gen1-left": "#c0cedd",
+        "mda-gen1-right": "#c0cedd",
+        "mda-gen2-branches": "#c2dbd8",
+        "mda-hexamer-primers": "#e3caba",
+        "phi29-root": "#9f93b4",
+        "phi29-left": "#9f93b4",
+        "phi29-right": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-dna-cnv",
+      "dnbseq-rolling-circle",
+      "pacbio-smrtbell-hifi",
+      "single-cell-droplet"
+    ]
+  }
+}

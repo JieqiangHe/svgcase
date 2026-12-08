@@ -1,0 +1,70 @@
+{
+  "id": "circ-dna-eccdna-seq",
+  "name": "Circle-seq / eccDNA Extrachromosomal Circular DNA Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "circle-seq",
+    "eccdna",
+    "ecdna",
+    "extrachromosomal circular dna",
+    "exov",
+    "exonuclease v",
+    "mobilome-seq",
+    "ltr circle",
+    "circular dna sequencing"
+  ],
+  "description": {
+    "biology": "**Circle-seq / Mobilome-seq** for extrachromosomal circular DNA (**`eccDNA`** / `ecDNA`): **Exonuclease V (`ExoV`)** selectively digests open-ended **linear** genomic DNA into degraded fragments, leaving closed **circular `eccDNA`** rings intact for rolling-circle amplification and high-throughput sequencing.",
+    "parts": {
+      "linear-dna-1": "Linear genomic DNA fragment 1.",
+      "linear-dna-2": "Linear genomic DNA fragment 2.",
+      "eccdna-in-outer": "Input extrachromosomal circular DNA (`eccDNA`) ring.",
+      "eccdna-in-inner": "Inner contour of input eccDNA.",
+      "exov-arrow-top": "Linear DNA entry into ExoV digestion.",
+      "exov-enzyme": "Exonuclease V (`ExoV`) enzyme specifically degrading linear dsDNA.",
+      "exov-arrow-bot": "Digestion breakdown arrow.",
+      "digested-linear-debris": "Degraded linear genomic DNA debris removed from the library.",
+      "dld-1": "Digested linear debris 1.",
+      "dld-2": "Digested linear debris 2.",
+      "dld-3": "Digested linear debris 3.",
+      "eccdna-pass-arrow": "ExoV-resistant circular eccDNA enrichment path.",
+      "eccdna-out-outer": "Purified enriched circular eccDNA ready for RCA and sequencing.",
+      "eccdna-out-inner": "Inner contour of enriched eccDNA.",
+      "label-linear": "Linear DNA label.",
+      "label-exov": "Exonuclease V (`ExoV`) label.",
+      "label-eccdna": "eccDNA label."
+    },
+    "scope": "Extrachromosomal circular DNA enrichment pairing with `dnbseq-rolling-circle`, `transposon-ltr`, `plasmid`, and `pacbio-smrtbell-hifi`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-eccdna",
+      "name": "Mineral eccDNA (Lapis Linear / Crimson ExoV / Teal Intact Circular eccDNA)",
+      "rationale": "Lapis linear genomic DNA digested by crimson ExoV into neutral debris, while closed teal circular eccDNA passes intact down a malachite enrichment arrow.",
+      "fills": {
+        "linear-dna-1": "#c0cedd",
+        "linear-dna-2": "#c0cedd",
+        "eccdna-in-outer": "#8db9b3",
+        "eccdna-in-inner": "#ffffff",
+        "exov-arrow-top": "#98473e",
+        "exov-enzyme": "#e2bfbb",
+        "exov-arrow-bot": "#98473e",
+        "digested-linear-debris": "#ebedef",
+        "eccdna-pass-arrow": "#4b8b5e",
+        "eccdna-out-outer": "#8db9b3",
+        "eccdna-out-inner": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dnbseq-rolling-circle",
+      "transposon-ltr",
+      "plasmid",
+      "pacbio-smrtbell-hifi"
+    ]
+  }
+}

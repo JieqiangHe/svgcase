@@ -2502,7 +2502,18 @@ const ZH_TERMS = {
   '全长异构体': ['long-read-isoform-fusion', 'full-length isoform'], '长读长剪接': ['long-read-isoform-fusion', 'long-read transcriptomics'], '外显子跳跃异构体': ['long-read-isoform-fusion', 'exon skipping'], 'Iso-Seq异构体': ['long-read-isoform-fusion', 'iso-seq'],
   '游离DNA': ['cell-free-dna-fragmentomics', 'cfdna'], '循环肿瘤DNA': ['cell-free-dna-fragmentomics', 'ctdna'], 'cfDNA片段组学': ['cell-free-dna-fragmentomics', 'fragmentomics'], '液体活检测序': ['cell-free-dna-fragmentomics', 'liquid biopsy'],
   '光学图谱': ['optical-genome-mapping', 'optical genome mapping'], '光学基因组图谱': ['optical-genome-mapping', 'ogm'], '纳米通道DNA': ['optical-genome-mapping', 'nanochannel'], 'Bionano图谱': ['optical-genome-mapping', 'bionano'],
-  '片段筛选': ['dna-library-size-selection', 'size selection'], '文库电泳质控': ['dna-library-size-selection', 'tapestation'], '接头二聚体': ['dna-library-size-selection', 'adapter dimer'], '生物分析仪峰图': ['dna-library-size-selection', 'bioanalyzer']
+  '片段筛选': ['dna-library-size-selection', 'size selection'], '文库电泳质控': ['dna-library-size-selection', 'tapestation'], '接头二聚体': ['dna-library-size-selection', 'adapter dimer'], '生物分析仪峰图': ['dna-library-size-selection', 'bioanalyzer'],
+
+  '亲合力测序': ['element-avidity-sequencing', 'avidity sequencing'], 'AVITI测序': ['element-avidity-sequencing', 'aviti'], '多价亲合体': ['element-avidity-sequencing', 'avidite'], 'Element测序': ['element-avidity-sequencing', 'element biosciences'],
+  'RNA结构探测': ['shape-map-rna-structure', 'rna structure probing'], 'SHAPE测序': ['shape-map-rna-structure', 'shape-map'], 'DMS结构测序': ['shape-map-rna-structure', 'dms-mapseq'], '突变谱测序': ['shape-map-rna-structure', 'mutational profiling'],
+  'RNA编辑': ['rna-editing-adar', 'rna editing'], 'A到I编辑': ['rna-editing-adar', 'a-to-i editing'], 'ADAR编辑': ['rna-editing-adar', 'adar'], 'A转G错配': ['rna-editing-adar', 'a-to-g mismatch'],
+  '单细胞拷贝数': ['single-cell-dna-cnv', 'cnv profile'], '单细胞DNA测序': ['single-cell-dna-cnv', 'scdna-seq'], 'CNV谱图': ['single-cell-dna-cnv', 'copy number variation'], '拷贝数变异谱': ['single-cell-dna-cnv', 'copy number variation'],
+  '多重置换扩增': ['mda-single-cell-wga', 'multiple displacement amplification'], '全基因组扩增': ['mda-single-cell-wga', 'whole-genome amplification'], 'MDA扩增': ['mda-single-cell-wga', 'mda'], '单细胞WGA': ['mda-single-cell-wga', 'single-cell wga'],
+  '单细胞三维甲基化': ['snm3c-methyl-hic', 'snm3c-seq'], 'snm3C测序': ['snm3c-methyl-hic', 'snm3c-seq'], '甲基化Hi-C': ['snm3c-methyl-hic', 'methyl-hic'], '单核三维表观': ['snm3c-methyl-hic', '3d methylome'],
+  '代谢标记测序': ['nascent-slam-seq-4su', 'metabolic rna labeling'], 'SLAM测序': ['nascent-slam-seq-4su', 'slam-seq'], '4sU标记': ['nascent-slam-seq-4su', '4su labeling'], 'T转C转化': ['nascent-slam-seq-4su', 't-to-c conversion'],
+  'CAGE测序': ['cap-cage-seq-tss', 'cage-seq'], '5端帽捕获': ['cap-cage-seq-tss', '5-prime cap capture'], '转录起始位点测序': ['cap-cage-seq-tss', 'tss-seq'], 'TSS测序': ['cap-cage-seq-tss', 'tss-seq'],
+  '空间代谢组': ['spatial-metabolomics-maldi', 'spatial metabolomics'], '质谱成像': ['spatial-metabolomics-maldi', 'mass spectrometry imaging'], 'MALDI成像': ['spatial-metabolomics-maldi', 'maldi-msi'], '空间质谱': ['spatial-metabolomics-maldi', 'msi'],
+  '环状DNA测序': ['circ-dna-eccdna-seq', 'circle-seq'], 'eccDNA测序': ['circ-dna-eccdna-seq', 'eccdna'], '染色体外环状DNA': ['circ-dna-eccdna-seq', 'extrachromosomal circular dna'], '核酸外切酶富集': ['circ-dna-eccdna-seq', 'exov']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

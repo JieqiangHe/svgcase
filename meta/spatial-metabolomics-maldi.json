@@ -1,0 +1,86 @@
+{
+  "id": "spatial-metabolomics-maldi",
+  "name": "MALDI-MSI Spatial Metabolomics & Mass Spectrometry Imaging",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "maldi-msi",
+    "spatial metabolomics",
+    "mass spectrometry imaging",
+    "msi",
+    "desi-msi",
+    "ion image",
+    "m/z map",
+    "spatial lipidomics",
+    "plant spatial chemistry"
+  ],
+  "description": {
+    "biology": "**MALDI-MSI spatial metabolomics** (Mass Spectrometry Imaging): a pulsed UV **laser** rasters pixel by pixel across a matrix-coated tissue slice, desorbing intact metabolite ions into a mass analyzer to reconstruct a two-dimensional **`m/z`** chemical abundance heatmap.",
+    "parts": {
+      "maldi-laser-head": "Pulsed UV MALDI desorption laser emitter.",
+      "maldi-laser-beam": "Focused UV laser raster beam.",
+      "maldi-matrix-coat": "Crystalline MALDI organic matrix coat.",
+      "maldi-tissue-layer": "Cryosectioned biological tissue slice.",
+      "maldi-glass-slide": "Conductive ITO glass slide.",
+      "ion-plume-arrow": "Desorbed metabolite ion trajectory into the mass analyzer.",
+      "ion-1": "Desorbed metabolite ion 1.",
+      "ion-2": "Desorbed metabolite ion 2.",
+      "ion-3": "Desorbed metabolite ion 3.",
+      "msi-map-arrow": "Spatial pixel-to-ion-image reconstruction arrow.",
+      "msi-map-frame": "Spatial m/z ion intensity image frame.",
+      "msi-pixels": "3×3 pixel-resolved spatial metabolite abundance heatmap.",
+      "label-laser": "UV Laser label.",
+      "label-maldi": "MALDI-MSI label.",
+      "label-mz": "m/z map label.",
+      "mpix-1": "Spatial m/z pixel 1.",
+      "mpix-2": "Spatial m/z pixel 2.",
+      "mpix-3": "Spatial m/z pixel 3.",
+      "mpix-4": "Spatial m/z pixel 4.",
+      "mpix-5": "Spatial m/z pixel 5.",
+      "mpix-6": "Spatial m/z pixel 6.",
+      "mpix-7": "Spatial m/z pixel 7.",
+      "mpix-8": "Spatial m/z pixel 8.",
+      "mpix-9": "Spatial m/z pixel 9."
+    },
+    "scope": "Label-free spatial metabolomics imaging pairing with `lcms-chromatogram-peaks`, `msms-fragment-spectrum`, `spatial-expression-map`, and `spatial-protein-codex`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-maldi",
+      "name": "Mineral MALDI-MSI (Gold Laser / Earth Tissue / Violet Ions / Crimson m/z Map)",
+      "rationale": "Slate laser firing a golden UV beam onto matrix-coated earth tissue, launching violet/teal/ochre ions mapped into a tiered gold-to-crimson m/z spatial grid.",
+      "fills": {
+        "maldi-laser-head": "#9da3aa",
+        "maldi-laser-beam": "#9a813c",
+        "maldi-matrix-coat": "#e7dab6",
+        "maldi-tissue-layer": "#d4c2a3",
+        "maldi-glass-slide": "#ebedef",
+        "ion-plume-arrow": "#655681",
+        "ion-1": "#9f93b4",
+        "ion-2": "#8db9b3",
+        "ion-3": "#c89c7e",
+        "msi-map-arrow": "#606b76",
+        "msi-map-frame": "#ffffff",
+        "mpix-1": "#f7f2e3",
+        "mpix-2": "#e3caba",
+        "mpix-3": "#c8867e",
+        "mpix-4": "#f7f2e3",
+        "mpix-5": "#e2bfbb",
+        "mpix-6": "#c8867e",
+        "mpix-7": "#ebedef",
+        "mpix-8": "#f7f2e3",
+        "mpix-9": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "lcms-chromatogram-peaks",
+      "msms-fragment-spectrum",
+      "spatial-expression-map",
+      "spatial-protein-codex"
+    ]
+  }
+}
