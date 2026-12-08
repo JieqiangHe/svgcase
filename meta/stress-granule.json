@@ -1,0 +1,64 @@
+{
+  "id": "stress-granule",
+  "name": "Cytoplasmic Stress Granule (SG / RNP Condensate)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "stress granule",
+    "sg",
+    "rnp condensate",
+    "llps",
+    "phase separation",
+    "g3bp",
+    "pabp",
+    "rbp47",
+    "translational arrest",
+    "40s ribosome",
+    "heat stress granule"
+  ],
+  "description": {
+    "biology": "Membraneless cytoplasmic **stress granule (SG)** formed by liquid–liquid phase separation during heat, salt, or oxidative stress (companion to `p-body`). Its multiphase core–shell matrix sequesters stalled **40S ribosomal subunits** and looping **mRNAs** crosslinked by **G3BP / PABP / RBP47** scaffold hubs.",
+    "parts": {
+      "sg-shell": "Outer dynamic phase-separated stress-granule shell.",
+      "sg-core": "Inner dense-phase RNP core.",
+      "stalled-mrna-1": "Upper sequestered stalled mRNA strand.",
+      "stalled-mrna-2": "Lower sequestered stalled mRNA strand.",
+      "stalled-40s-subunits": "Stalled 40S small ribosomal subunits (distinguishing SGs from P-bodies).",
+      "sub40s-1": "Stalled 40S subunit 1.",
+      "sub40s-2": "Stalled 40S subunit 2.",
+      "sub40s-3": "Stalled 40S subunit 3.",
+      "rbp-scaffolds": "Multivalent RNA-binding scaffold proteins (G3BP / PABP / RBP47).",
+      "rbp-1": "Central RBP hub.",
+      "rbp-2": "Left RBP hub.",
+      "rbp-3": "Right RBP hub.",
+      "rbp-4": "Lower RBP hub.",
+      "label-sg": "Stress Granule (SG) notation."
+    },
+    "scope": "Phase-separated translational-arrest RNP condensate pairing directly with `p-body`, `llps-protein-condensate`, and `cue-heat-stress`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-stress-granule",
+      "name": "Mineral Stress Granule (Warm Ochre Cloud / Teal 40S / Crimson mRNA)",
+      "rationale": "Pale ivory-orange LLPS shell and warm ochre dense core containing crimson stalled mRNAs, teal 40S subunits, and violet RBP scaffolds.",
+      "fills": {
+        "sg-shell": "#f5ece5",
+        "sg-core": "#e3caba",
+        "stalled-mrna-1": "#98473e",
+        "stalled-mrna-2": "#98473e",
+        "stalled-40s-subunits": "#8db9b3",
+        "rbp-scaffolds": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "p-body",
+      "llps-protein-condensate",
+      "ribosome-80s-surface",
+      "mrna"
+    ]
+  }
+}

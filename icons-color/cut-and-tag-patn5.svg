@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#e3caba }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#8db9b3 }
+    .c7 { fill:#c2dbd8 }
+    .c8 { fill:#c8867e }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#98473e }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#834d2a }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#2f5a54 }
+    .c7.ink { stroke:#3a746d }
+    .c8.ink { stroke:#662a23 }
+  </style>
+  <g id="cut-and-tag-patn5">
+    <rect id="linker-dna" class="c1 ink" x="24" y="190" width="208" height="12" rx="6" />
+    <line id="histone-tail" class="ink s1" fill="none" x1="80" y1="144" x2="80" y2="128" />
+    <circle id="dna-wrap-ring" class="c2 ink" cx="80" cy="176" r="32" />
+    <circle id="histone-core" class="c3 ink" cx="80" cy="176" r="20" />
+    <polygon id="ptm-badge" class="c4 ink" points="80,98 94,106 94,122 80,130 66,122 66,106" />
+    <path id="primary-antibody" class="c5 ink" d="M75 40 H85 V68 L100 90 L92 96 L80 78 L68 96 L60 90 L75 68 Z" />
+    <path id="pa-tether" class="ink s2" fill="none" d="M124 54 H180 V94" />
+    <rect id="protein-a-bridge" class="c6 ink" x="85" y="44" width="39" height="20" rx="6" />
+    <rect id="patn5-dimer" class="c7 ink" x="142" y="94" width="76" height="40" rx="16" />
+    <path id="adapter-left" class="ink s3" fill="none" d="M160 134 V178 M156 172 L160 180 L164 172" />
+    <path id="adapter-right" class="ink s3" fill="none" d="M200 134 V178 M196 172 L200 180 L204 172" />
+    <rect id="adapter-tag-l" class="c8 ink detail" x="152" y="138" width="16" height="10" rx="3" />
+    <rect id="adapter-tag-r" class="c8 ink detail" x="192" y="138" width="16" height="10" rx="3" />
+    <text id="label-me" class="solid" x="80" y="118" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Me</text>
+    <text id="label-pa" class="solid" x="104" y="58" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pA</text>
+    <text id="label-tn5" class="solid" x="180" y="118" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Tn5</text>
+  </g>
+</svg>

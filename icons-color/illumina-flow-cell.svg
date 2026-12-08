@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#e7edf3 }
+    .c4 { fill:#9da3aa }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#89a1bd }
+    .c8 { fill:#cdb779 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#365c82 }
+    .c4.ink { stroke:#3c444d }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#2c435d }
+    .c8.ink { stroke:#6a561f }
+  </style>
+  <g id="illumina-flow-cell">
+    <path id="flow-cell-frame" class="c1 ink" d="M40 50 H224 A8 8 0 0 1 232 58 V198 A8 8 0 0 1 224 206 H32 A8 8 0 0 1 24 198 V66 Z" />
+    <rect id="optical-window" class="c2 ink detail" x="58" y="60" width="140" height="136" rx="6" />
+    <g id="microfluidic-lanes">
+      <rect id="lane-1" class="c3 ink detail" x="64" y="65" width="128" height="22" rx="4" />
+      <rect id="lane-2" class="c3 ink detail" x="64" y="97" width="128" height="22" rx="4" />
+      <rect id="lane-3" class="c3 ink detail" x="64" y="129" width="128" height="22" rx="4" />
+      <rect id="lane-4" class="c3 ink detail" x="64" y="161" width="128" height="22" rx="4" />
+    </g>
+    <g id="inlet-ports">
+      <circle id="inlet-1" class="c4 ink detail" cx="42" cy="76" r="6" />
+      <circle id="inlet-2" class="c4 ink detail" cx="42" cy="108" r="6" />
+      <circle id="inlet-3" class="c4 ink detail" cx="42" cy="140" r="6" />
+      <circle id="inlet-4" class="c4 ink detail" cx="42" cy="172" r="6" />
+    </g>
+    <g id="outlet-ports">
+      <circle id="outlet-1" class="c4 ink detail" cx="214" cy="76" r="6" />
+      <circle id="outlet-2" class="c4 ink detail" cx="214" cy="108" r="6" />
+      <circle id="outlet-3" class="c4 ink detail" cx="214" cy="140" r="6" />
+      <circle id="outlet-4" class="c4 ink detail" cx="214" cy="172" r="6" />
+    </g>
+    <g id="patterned-clusters">
+      <circle id="spot-1" class="c5 ink detail" cx="80" cy="76" r="5" />
+      <circle id="spot-2" class="c6 ink detail" cx="104" cy="76" r="5" />
+      <circle id="spot-3" class="c7 ink detail" cx="128" cy="76" r="5" />
+      <circle id="spot-4" class="c8 ink detail" cx="152" cy="76" r="5" />
+      <circle id="spot-5" class="c5 ink detail" cx="176" cy="76" r="5" />
+      <circle id="spot-6" class="c8 ink detail" cx="80" cy="108" r="5" />
+      <circle id="spot-7" class="c5 ink detail" cx="104" cy="108" r="5" />
+      <circle id="spot-8" class="c6 ink detail" cx="128" cy="108" r="5" />
+      <circle id="spot-9" class="c7 ink detail" cx="152" cy="108" r="5" />
+      <circle id="spot-10" class="c8 ink detail" cx="176" cy="108" r="5" />
+      <circle id="spot-11" class="c7 ink detail" cx="80" cy="140" r="5" />
+      <circle id="spot-12" class="c8 ink detail" cx="104" cy="140" r="5" />
+      <circle id="spot-13" class="c5 ink detail" cx="128" cy="140" r="5" />
+      <circle id="spot-14" class="c6 ink detail" cx="152" cy="140" r="5" />
+      <circle id="spot-15" class="c7 ink detail" cx="176" cy="140" r="5" />
+      <circle id="spot-16" class="c6 ink detail" cx="80" cy="172" r="5" />
+      <circle id="spot-17" class="c7 ink detail" cx="104" cy="172" r="5" />
+      <circle id="spot-18" class="c8 ink detail" cx="128" cy="172" r="5" />
+      <circle id="spot-19" class="c5 ink detail" cx="152" cy="172" r="5" />
+      <circle id="spot-20" class="c6 ink detail" cx="176" cy="172" r="5" />
+    </g>
+  </g>
+</svg>

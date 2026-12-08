@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ece9f1 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#e8f2f1 }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#e2bfbb }
+    .c7 { fill:#e7dab6 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#98623e }
+    .s4 { stroke:#9a813c }
+    .c1.ink { stroke:#554177 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#3b7c76 }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#81352c }
+    .c7.ink { stroke:#8b6f22 }
+  </style>
+  <g id="sbs-reversible-terminator">
+    <rect id="sbs-polymerase" class="c1 ink detail" x="96" y="84" width="100" height="106" rx="18" />
+    <line id="template-backbone" class="ink s1" fill="none" x1="28" y1="172" x2="228" y2="172" />
+    <g id="template-bases">
+      <rect id="tb-1" class="c2 ink detail" x="42" y="156" width="16" height="16" rx="3" />
+      <rect id="tb-2" class="c2 ink detail" x="74" y="156" width="16" height="16" rx="3" />
+      <rect id="tb-3" class="c2 ink detail" x="106" y="156" width="16" height="16" rx="3" />
+      <rect id="tb-4" class="c3 ink detail" x="138" y="156" width="16" height="16" rx="3" />
+      <rect id="tb-5" class="c2 ink detail" x="170" y="156" width="16" height="16" rx="3" />
+      <rect id="tb-6" class="c2 ink detail" x="202" y="156" width="16" height="16" rx="3" />
+    </g>
+    <line id="primer-backbone" class="ink s2" fill="none" x1="28" y1="120" x2="124" y2="120" />
+    <g id="primer-bases">
+      <rect id="pb-1" class="c4 ink detail" x="42" y="120" width="16" height="16" rx="3" />
+      <rect id="pb-2" class="c4 ink detail" x="74" y="120" width="16" height="16" rx="3" />
+      <rect id="pb-3" class="c4 ink detail" x="106" y="120" width="16" height="16" rx="3" />
+    </g>
+    <rect id="terminator-dntp" class="c5 ink" x="136" y="114" width="20" height="24" rx="4" />
+    <rect id="blocker-3p" class="c6 ink" x="160" y="118" width="30" height="16" rx="8" />
+    <line id="cleavable-linker" class="ink s3" fill="none" x1="146" y1="114" x2="146" y2="74" />
+    <polygon id="fluorophore-star" class="c7 ink" points="146,36 152,50 166,56 152,62 146,76 140,62 126,56 140,50" />
+    <g id="emission-rays">
+      <line id="ray-1" class="ink detail s4" fill="none" x1="116" y1="46" x2="106" y2="40" />
+      <line id="ray-2" class="ink detail s4" fill="none" x1="176" y1="46" x2="186" y2="40" />
+      <line id="ray-3" class="ink detail s4" fill="none" x1="146" y1="30" x2="146" y2="22" />
+    </g>
+    <text id="label-5p" class="solid" x="34" y="110" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′</text>
+    <text id="label-blk" class="solid" x="175" y="130" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3′B</text>
+    <text id="label-f" class="solid" x="146" y="60" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">F</text>
+  </g>
+</svg>

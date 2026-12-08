@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#e2bfbb }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#e8f2f1 }
+    .c8 { fill:#ffffff }
+    .c9 { fill:#9f93b4 }
+    .c10 { fill:#e7edf3 }
+    .c11 { fill:#c0cedd }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#81352c }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#3b7c76 }
+    .c8.ink { stroke:#605757 }
+    .c9.ink { stroke:#403456 }
+    .c10.ink { stroke:#365c82 }
+    .c11.ink { stroke:#365678 }
+  </style>
+  <g id="dnbseq-rolling-circle">
+    <rect id="patterned-wafer" class="c1 ink" x="32" y="156" width="192" height="64" rx="8" />
+    <g id="array-spots">
+      <circle id="dnb-spot-1" class="c2 ink detail" cx="64" cy="174" r="8" />
+      <circle id="dnb-spot-2" class="c3 ink detail" cx="100" cy="174" r="8" />
+      <circle id="dnb-spot-3" class="c4 ink detail" cx="134" cy="174" r="8" />
+      <circle id="dnb-spot-4" class="c4 ink detail" cx="170" cy="174" r="8" />
+      <circle id="dnb-spot-5" class="c5 ink detail" cx="204" cy="174" r="8" />
+      <circle id="dnb-spot-6" class="c4 ink detail" cx="64" cy="202" r="8" />
+      <circle id="dnb-spot-7" class="c6 ink detail" cx="100" cy="202" r="8" />
+      <circle id="dnb-spot-8" class="c5 ink detail" cx="134" cy="202" r="8" />
+      <circle id="dnb-spot-9" class="c2 ink detail" cx="170" cy="202" r="8" />
+      <circle id="dnb-spot-10" class="c3 ink detail" cx="204" cy="202" r="8" />
+    </g>
+    <circle id="ssdna-circle" class="c7 ink" cx="64" cy="80" r="28" />
+    <circle id="ssdna-inner" class="c8 ink detail" cx="64" cy="80" r="20" />
+    <circle id="rca-polymerase" class="c9 ink" cx="92" cy="80" r="11" />
+    <path id="rca-arrow" class="ink s1" fill="none" d="M108 80 H128 M122 75 L129 80 L122 85" />
+    <circle id="dnb-outer" class="c10 ink" cx="170" cy="80" r="34" />
+    <g id="dnb-rosette">
+      <circle id="dnb-loop-1" class="c11 ink detail" cx="185" cy="80" r="12" />
+      <circle id="dnb-loop-2" class="c11 ink detail" cx="178" cy="93" r="12" />
+      <circle id="dnb-loop-3" class="c11 ink detail" cx="162" cy="93" r="12" />
+      <circle id="dnb-loop-4" class="c11 ink detail" cx="155" cy="80" r="12" />
+      <circle id="dnb-loop-5" class="c11 ink detail" cx="162" cy="67" r="12" />
+      <circle id="dnb-loop-6" class="c11 ink detail" cx="178" cy="67" r="12" />
+    </g>
+    <circle id="dnb-core" class="c4 ink detail" cx="170" cy="80" r="8" />
+    <path id="dock-arrow" class="ink s1" fill="none" d="M170 118 V149 M165 143 L170 151 L175 143" />
+    <text id="label-dnb" class="solid" x="170" y="38" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DNB</text>
+  </g>
+</svg>

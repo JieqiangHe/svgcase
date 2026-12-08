@@ -1,0 +1,89 @@
+{
+  "id": "bridge-amplification-cluster",
+  "name": "Bridge Amplification & Clonal DNA Cluster Generation",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "bridge amplification",
+    "bridge pcr",
+    "cluster generation",
+    "clonal cluster",
+    "illumina",
+    "p5 p7 lawn",
+    "solid-phase amplification",
+    "ngs cluster"
+  ],
+  "description": {
+    "biology": "Illumina **solid-phase bridge amplification**: a single-stranded library template anchored on a surface **P5 adapter** arches onto an adjacent **P7 adapter**, where **DNA polymerase** extends the complementary reverse strand across repeated cycles to generate a dense **clonal DNA cluster** of forward and reverse strands emitting a synchronized optical signal.",
+    "parts": {
+      "flowcell-surface": "Glass flow-cell substrate functionalized with P5/P7 capture oligos.",
+      "bridge-template": "Semicircular template DNA bridge anchored from P5 onto P7.",
+      "bridge-nascent": "Concentric complementary strand extended from the P7 primer.",
+      "bridge-rungs": "Radial hydrogen-bonded base-pair rungs along the nascent duplex.",
+      "br-1": "Base pair 1.",
+      "br-2": "Base pair 2.",
+      "br-3": "Base pair 3.",
+      "br-4": "Base pair 4.",
+      "p5-bridge-collar": "Surface-grafted P5 lawn primer anchoring the template 5′ end.",
+      "p7-bridge-collar": "Surface-grafted P7 lawn primer annealing the template 3′ end and priming extension.",
+      "bridge-polymerase": "DNA polymerase catalyzing bridge synthesis at the replication fork.",
+      "synthesis-arrow": "Concentric arc indicating 5′-to-3′ strand extension direction.",
+      "cluster-arrow": "Progression arrow from bridge amplification to clonal cluster.",
+      "cluster-strands-fwd": "Amplified clonal forward DNA strands anchored on P5.",
+      "cfwd-1": "Clonal forward strand 1.",
+      "cfwd-2": "Clonal forward strand 2.",
+      "cluster-strands-rev": "Amplified clonal reverse DNA strands anchored on P7.",
+      "crev-1": "Clonal reverse strand 1.",
+      "crev-2": "Clonal reverse strand 2.",
+      "cluster-p5-bases": "P5 anchor adapters beneath forward cluster strands.",
+      "cp5-1": "Cluster P5 anchor 1.",
+      "cp5-2": "Cluster P5 anchor 2.",
+      "cluster-p7-bases": "P7 anchor adapters beneath reverse cluster strands.",
+      "cp7-1": "Cluster P7 anchor 1.",
+      "cp7-2": "Cluster P7 anchor 2.",
+      "cluster-signal-star": "Synchronized fluorescent base signal emitted by the clonal cluster.",
+      "cluster-signal-rays": "Optical fluorescence emission rays from the clonal cluster.",
+      "cr-ray-1": "Emission ray 1.",
+      "cr-ray-2": "Emission ray 2.",
+      "cr-ray-3": "Emission ray 3.",
+      "label-p5": "P5 primer label.",
+      "label-p7": "P7 primer label.",
+      "label-cluster": "Clonal cluster label."
+    },
+    "scope": "Solid-phase NGS cluster generation pairing with `illumina-flow-cell`, `sbs-reversible-terminator`, and `library-fragment-indexed`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-bridge-amp",
+      "name": "Mineral Bridge Amp (Teal P5 / Ochre P7 / Lapis & Malachite DNA / Gold Signal)",
+      "rationale": "Neutral glass substrate, teal P5 and ochre P7 adapter collars, lapis forward and malachite reverse DNA ribbons/cluster bars, violet polymerase, and golden synchronized fluorescence signal.",
+      "fills": {
+        "flowcell-surface": "#ebedef",
+        "bridge-template": "#89a1bd",
+        "bridge-nascent": "#c1dcc9",
+        "bridge-rungs": "#606b76",
+        "p5-bridge-collar": "#c2dbd8",
+        "p7-bridge-collar": "#e3caba",
+        "bridge-polymerase": "#9f93b4",
+        "synthesis-arrow": "#4b8b5e",
+        "cluster-arrow": "#606b76",
+        "cluster-strands-fwd": "#89a1bd",
+        "cluster-strands-rev": "#c1dcc9",
+        "cluster-p5-bases": "#c2dbd8",
+        "cluster-p7-bases": "#e3caba",
+        "cluster-signal-star": "#e7dab6",
+        "cluster-signal-rays": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "illumina-flow-cell",
+      "sbs-reversible-terminator",
+      "library-fragment-indexed",
+      "sequencer-ngs"
+    ]
+  }
+}

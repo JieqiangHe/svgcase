@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="centrosome-centriole">
+    <g id="astral-microtubules">
+      <line id="astral-mt-1" class="ink" fill="none" x1="191" y1="148" x2="225" y2="160" />
+      <line id="astral-mt-2" class="ink" fill="none" x1="169" y1="180" x2="191" y2="208" />
+      <line id="astral-mt-3" class="ink" fill="none" x1="133" y1="194" x2="135" y2="230" />
+      <line id="astral-mt-4" class="ink" fill="none" x1="87" y1="180" x2="65" y2="208" />
+      <line id="astral-mt-5" class="ink" fill="none" x1="65" y1="148" x2="31" y2="160" />
+      <line id="astral-mt-6" class="ink" fill="none" x1="65" y1="108" x2="31" y2="96" />
+      <line id="astral-mt-7" class="ink" fill="none" x1="87" y1="76" x2="65" y2="48" />
+      <line id="astral-mt-8" class="ink" fill="none" x1="126" y1="62" x2="124" y2="26" />
+      <line id="astral-mt-9" class="ink" fill="none" x1="167" y1="75" x2="188" y2="45" />
+      <line id="astral-mt-10" class="ink" fill="none" x1="191" y1="108" x2="225" y2="96" />
+    </g>
+    <circle id="pcm-matrix" class="fill ink detail" cx="128" cy="128" r="70" />
+    <g id="mother-centriole">
+      <path id="mother-body" class="fill-accent ink" d="M72 80 V142 A26 8 0 0 0 124 142 V80 Z" />
+      <line id="mother-stave-1" class="ink detail" fill="none" x1="84" y1="86" x2="84" y2="148" />
+      <line id="mother-stave-2" class="ink detail" fill="none" x1="94" y1="88" x2="94" y2="150" />
+      <line id="mother-stave-3" class="ink detail" fill="none" x1="104" y1="88" x2="104" y2="150" />
+      <line id="mother-stave-4" class="ink detail" fill="none" x1="114" y1="86" x2="114" y2="148" />
+      <ellipse id="mother-top-rim" class="fill-deep ink" cx="98" cy="80" rx="26" ry="8" />
+    </g>
+    <circle id="daughter-ring" class="fill-accent ink" cx="158" cy="152" r="30" />
+    <circle id="daughter-hub" class="fill ink detail" cx="158" cy="152" r="10" />
+    <g id="daughter-triplets">
+      <line id="triplet-blade-1" class="ink" fill="none" x1="172" y1="152" x2="182" y2="161" />
+      <line id="triplet-blade-2" class="ink" fill="none" x1="169" y1="161" x2="171" y2="175" />
+      <line id="triplet-blade-3" class="ink" fill="none" x1="160" y1="166" x2="153" y2="178" />
+      <line id="triplet-blade-4" class="ink" fill="none" x1="151" y1="164" x2="138" y2="169" />
+      <line id="triplet-blade-5" class="ink" fill="none" x1="145" y1="157" x2="132" y2="152" />
+      <line id="triplet-blade-6" class="ink" fill="none" x1="145" y1="147" x2="138" y2="135" />
+      <line id="triplet-blade-7" class="ink" fill="none" x1="151" y1="140" x2="153" y2="126" />
+      <line id="triplet-blade-8" class="ink" fill="none" x1="160" y1="138" x2="171" y2="129" />
+      <line id="triplet-blade-9" class="ink" fill="none" x1="169" y1="143" x2="182" y2="143" />
+    </g>
+  </g>
+</svg>

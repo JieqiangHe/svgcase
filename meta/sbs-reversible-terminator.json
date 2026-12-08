@@ -1,0 +1,77 @@
+{
+  "id": "sbs-reversible-terminator",
+  "name": "Sequencing-by-Synthesis (SBS) Reversible Terminator Cycle",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "sbs",
+    "sequencing by synthesis",
+    "reversible terminator",
+    "illumina chemistry",
+    "3-prime blocker",
+    "fluorescent dntp",
+    "cleavable fluorophore",
+    "ngs chemistry"
+  ],
+  "description": {
+    "biology": "**Sequencing-by-synthesis (SBS) reversible-terminator chemistry**: DNA polymerase incorporates a single complementary nucleotide carrying both a base-specific **cleavable fluorophore (`F`)** for optical base imaging and a **3′-O-blocking group (`3′B`)** that temporarily terminates synthesis until chemical deblocking.",
+    "parts": {
+      "sbs-polymerase": "Engineered SBS DNA polymerase active site.",
+      "template-backbone": "Template DNA strand.",
+      "template-bases": "Template nucleotide bases.",
+      "tb-1": "Template base 1.",
+      "tb-2": "Template base 2.",
+      "tb-3": "Template base 3.",
+      "tb-4": "Current interrogated template base.",
+      "tb-5": "Next blocked template base.",
+      "tb-6": "Downstream template base.",
+      "primer-backbone": "Growing nascent sequencing strand (5′ to 3′).",
+      "primer-bases": "Previously incorporated sequencing-strand bases.",
+      "pb-1": "Nascent base 1.",
+      "pb-2": "Nascent base 2.",
+      "pb-3": "Nascent base 3.",
+      "terminator-dntp": "Newly incorporated complementary reversible-terminator nucleotide.",
+      "blocker-3p": "Reversible 3′-O-azidomethyl chain-terminating blocking cap.",
+      "cleavable-linker": "Chemically cleavable fluorophore linker.",
+      "fluorophore-star": "Base-specific fluorescent dye tag imaged during each SBS cycle.",
+      "emission-rays": "Optical fluorescence emission rays.",
+      "ray-1": "Emission ray 1.",
+      "ray-2": "Emission ray 2.",
+      "ray-3": "Emission ray 3.",
+      "label-5p": "5′ polarity label.",
+      "label-blk": "3′-blocker (`3′B`) label.",
+      "label-f": "Fluorophore (`F`) label."
+    },
+    "scope": "Cycle-by-cycle fluorescent terminator chemistry pairing with `illumina-flow-cell`, `bridge-amplification-cluster`, and `dna-polymerase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sbs",
+      "name": "Mineral SBS (Lapis Template / Green Terminator / Crimson Blocker / Gold Dye)",
+      "rationale": "Soft violet polymerase active site, lapis template, teal nascent strand, malachite incoming dNTP, crimson 3′-blocker, and golden fluorophore star.",
+      "fills": {
+        "sbs-polymerase": "#ece9f1",
+        "template-backbone": "#4b698b",
+        "template-bases": "#c0cedd",
+        "tb-4": "#89a1bd",
+        "primer-backbone": "#4d8981",
+        "primer-bases": "#e8f2f1",
+        "terminator-dntp": "#8bbb9a",
+        "blocker-3p": "#e2bfbb",
+        "cleavable-linker": "#98623e",
+        "fluorophore-star": "#e7dab6",
+        "emission-rays": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "illumina-flow-cell",
+      "bridge-amplification-cluster",
+      "dna-polymerase",
+      "paired-end-reads"
+    ]
+  }
+}

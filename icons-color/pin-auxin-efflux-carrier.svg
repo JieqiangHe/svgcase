@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#c1dcc9 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#4b8b5e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#38764a }
+  </style>
+  <g id="pin-auxin-efflux-carrier">
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="48" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="70" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="184" y="104" width="48" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="186" y1="128" x2="228" y2="128" />
+    <path id="hydrophilic-loop" class="ink s2" fill="none" d="M88 156 C86 196 106 206 128 206 C150 206 170 196 168 156" />
+    <g id="pin-monomer-left">
+      <path id="transport-left" class="c2 ink" d="M70 96 C70 90 96 90 98 98 L104 156 C104 162 76 162 74 156 Z" />
+      <rect id="scaffold-left" class="c3 ink" x="102" y="92" width="24" height="68" rx="10" />
+    </g>
+    <g id="pin-monomer-right">
+      <path id="transport-right" class="c2 ink" d="M186 96 C186 90 160 90 158 98 L152 156 C152 162 180 162 182 156 Z" />
+      <rect id="scaffold-right" class="c3 ink" x="130" y="92" width="24" height="68" rx="10" />
+    </g>
+    <circle id="phospho-site" class="c4 ink" cx="128" cy="206" r="14" />
+    <text id="label-p" class="solid" x="128" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <path id="auxin-efflux-arrow" class="ink s3" fill="none" d="M128 164 V66" />
+    <polygon id="auxin-arrow-tip" class="solid" points="124,70 128,60 132,70" />
+    <rect id="iaa-badge" class="c5 ink" x="104" y="34" width="48" height="24" rx="12" />
+    <text id="label-iaa" class="solid" x="128" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">IAA</text>
+  </g>
+</svg>

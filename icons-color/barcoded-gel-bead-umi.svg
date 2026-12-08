@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#ebedef }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#e3caba }
+    .c6 { fill:#c1dcc9 }
+    .c7 { fill:#e7dab6 }
+    .c8 { fill:#e2bfbb }
+    .c9 { fill:#c8867e }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#4c5c6c }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#834d2a }
+    .c6.ink { stroke:#38764a }
+    .c7.ink { stroke:#8b6f22 }
+    .c8.ink { stroke:#81352c }
+    .c9.ink { stroke:#662a23 }
+  </style>
+  <g id="barcoded-gel-bead-umi">
+    <g id="bead-radial-oligos">
+      <line id="ro-1" class="ink detail s1" fill="none" x1="79" y1="129" x2="85" y2="135" />
+      <line id="ro-2" class="ink detail s1" fill="none" x1="58" y1="138" x2="58" y2="146" />
+      <line id="ro-3" class="ink detail s1" fill="none" x1="37" y1="129" x2="31" y2="135" />
+      <line id="ro-4" class="ink detail s1" fill="none" x1="28" y1="108" x2="20" y2="108" />
+      <line id="ro-5" class="ink detail s1" fill="none" x1="37" y1="87" x2="31" y2="81" />
+      <line id="ro-6" class="ink detail s1" fill="none" x1="58" y1="78" x2="58" y2="70" />
+      <line id="ro-7" class="ink detail s1" fill="none" x1="79" y1="87" x2="85" y2="81" />
+    </g>
+    <circle id="gel-bead" class="c1 ink" cx="58" cy="108" r="30" />
+    <circle id="gel-bead-core" class="c2 ink detail" cx="58" cy="108" r="18" />
+    <line id="oligo-tether" class="ink s2" fill="none" x1="88" y1="108" x2="98" y2="108" />
+    <rect id="seg-read1" class="c3 ink" x="98" y="92" width="24" height="32" rx="3" />
+    <rect id="seg-barcode" class="c4 ink" x="122" y="92" width="38" height="32" />
+    <rect id="seg-umi" class="c5 ink" x="160" y="92" width="38" height="32" />
+    <path id="seg-polydt" class="c6 ink" d="M198 92 H228 A4 4 0 0 1 232 96 V120 A4 4 0 0 1 228 124 H198 Z" />
+    <g id="polya-rungs">
+      <line id="pr-1" class="ink detail s2" fill="none" x1="203" y1="124" x2="203" y2="152" />
+      <line id="pr-2" class="ink detail s2" fill="none" x1="209" y1="124" x2="209" y2="152" />
+      <line id="pr-3" class="ink detail s2" fill="none" x1="215" y1="124" x2="215" y2="152" />
+      <line id="pr-4" class="ink detail s2" fill="none" x1="221" y1="124" x2="221" y2="152" />
+      <line id="pr-5" class="ink detail s2" fill="none" x1="227" y1="124" x2="227" y2="152" />
+    </g>
+    <circle id="mrna-cap" class="c7 ink" cx="98" cy="160" r="8" />
+    <rect id="captured-mrna" class="c8 ink" x="106" y="152" width="92" height="16" rx="3" />
+    <path id="mrna-polya" class="c9 ink" d="M198 152 H228 A4 4 0 0 1 232 156 V164 A4 4 0 0 1 228 168 H198 Z" />
+    <text id="label-bc" class="solid" x="141" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">BC</text>
+    <text id="label-umi" class="solid" x="179" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UMI</text>
+    <text id="label-dt" class="solid" x="215" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">dT</text>
+  </g>
+</svg>

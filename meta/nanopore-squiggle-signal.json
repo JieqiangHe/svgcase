@@ -1,0 +1,65 @@
+{
+  "id": "nanopore-squiggle-signal",
+  "name": "Nanopore Ionic Current Squiggle & Methylation Shift",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "nanopore squiggle",
+    "squiggle",
+    "ionic current",
+    "ont signal",
+    "basecalling",
+    "dorado",
+    "direct methylation",
+    "5mc shift",
+    "m6a shift",
+    "picoampere"
+  ],
+  "description": {
+    "biology": "Real-time Oxford Nanopore (**ONT**) stepped **ionic current (`pA`) squiggle trace**: discrete k-mer current plateaus are base-called directly from translocation signal, while a highlighted window shows the characteristic current shift (`ΔpA`) produced by a native modified base (**5mC** / **m6A**).",
+    "parts": {
+      "signal-frame": "Plot canvas background.",
+      "mod-shift-window": "Highlighted translocation window of a modified k-mer.",
+      "current-guides": "Horizontal picoampere current reference levels.",
+      "cg-1": "Upper current guide.",
+      "cg-2": "Mid current guide.",
+      "cg-3": "Lower current guide.",
+      "unmod-ref-level": "Expected canonical unmodified base current level.",
+      "shift-delta-arrow": "Current deflection arrow indicating epigenetic modification.",
+      "squiggle-main": "Canonical stepped ionic current squiggle waveform.",
+      "squiggle-mod-step": "Shifted current plateau caused by native base modification.",
+      "signal-border": "Crisp plot outer frame.",
+      "label-pa": "Picoampere (`pA`) axis label.",
+      "label-5mc": "Modification (`5mC`) label.",
+      "label-time": "Time (`ms`) axis label."
+    },
+    "scope": "Real-time nanopore signal trace pairing directly with `nanopore-protein-pore`, `sequencer-nanopore`, and `dna-5mc-site`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-squiggle",
+      "name": "Mineral Squiggle (Lapis Signal / Crimson 5mC Shift)",
+      "rationale": "Clean white plot with pale-yellow modification spotlight, lapis-blue stepped ionic current waveform, and crimson shifted 5mC step.",
+      "fills": {
+        "signal-frame": "#ffffff",
+        "mod-shift-window": "#f7f2e3",
+        "current-guides": "#cbcfd2",
+        "unmod-ref-level": "#606b76",
+        "shift-delta-arrow": "#98473e",
+        "squiggle-main": "#4b698b",
+        "squiggle-mod-step": "#98473e",
+        "signal-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nanopore-protein-pore",
+      "sequencer-nanopore",
+      "dna-5mc-site",
+      "long-read-alignment"
+    ]
+  }
+}

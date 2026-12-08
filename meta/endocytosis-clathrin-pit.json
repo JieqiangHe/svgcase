@@ -1,0 +1,81 @@
+{
+  "id": "endocytosis-clathrin-pit",
+  "name": "Clathrin-Mediated Endocytosis Pit & Dynamin Scission",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "endocytosis",
+    "clathrin",
+    "cme",
+    "coated pit",
+    "dynamin",
+    "scission",
+    "receptor internalization",
+    "vesicle budding",
+    "membrane trafficking",
+    "pin cycling"
+  ],
+  "description": {
+    "biology": "**Clathrin-mediated endocytosis (CME)** (direct counterpart to `exocytosis-membrane-fusion`): extracellular **cargo ligands** bind transmembrane receptors as the plasma membrane invaginates downward into an Ω-shaped pit encased by a cytosolic **clathrin coat lattice** and constricted at its neck by a **dynamin** GTPase scission collar.",
+    "parts": {
+      "clathrin-coat": "Cytosolic clathrin triskelion coat lattice shaping the invaginating pit.",
+      "clathrin-seg-1": "Clathrin coat segment 1.",
+      "clathrin-seg-2": "Clathrin coat segment 2.",
+      "clathrin-seg-3": "Clathrin coat segment 3.",
+      "clathrin-seg-4": "Clathrin coat segment 4.",
+      "clathrin-seg-5": "Clathrin coat segment 5.",
+      "clathrin-seg-6": "Clathrin coat segment 6.",
+      "omega-membrane": "Invaginating plasma membrane lipid bilayer.",
+      "pit-lumen": "Extracellular lumen enclosed within the forming endocytic pit.",
+      "bilayer-midline": "Hydrophobic bilayer midplane.",
+      "dynamin-collar": "Helical dynamin GTPase collar catalyzing neck scission.",
+      "dynamin-ring-1": "Upper dynamin helix turn.",
+      "dynamin-ring-2": "Lower dynamin helix turn.",
+      "uptake-arrow": "Inward endocytosis trajectory arrow.",
+      "uptake-arrow-tip": "Endocytosis arrowhead.",
+      "cargo-ligands": "Extracellular cargo molecules recruited into the coated pit.",
+      "cargo-ext-1": "External cargo 1.",
+      "cargo-ext-2": "External cargo 2.",
+      "cargo-pit-1": "Captured cargo 1.",
+      "cargo-pit-2": "Captured cargo 2.",
+      "cargo-pit-3": "Captured cargo 3.",
+      "cargo-receptors": "Transmembrane cargo receptor stalks.",
+      "rec-1": "Receptor stalk 1.",
+      "rec-2": "Receptor stalk 2.",
+      "rec-3": "Receptor stalk 3."
+    },
+    "scope": "Inward coated-pit budding and scission pairing with `exocytosis-membrane-fusion`, `vesicle-clathrin-coated`, and `endosome-mvb`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-endocytosis",
+      "name": "Mineral Endocytosis (Ochre Membrane / Violet Clathrin / Crimson Dynamin)",
+      "rationale": "Warm ochre lipid bilayer, violet clathrin coat cage, crimson dynamin neck collar, pure white lumen, and teal captured cargo.",
+      "fills": {
+        "clathrin-coat": "#9f93b4",
+        "omega-membrane": "#e7dab6",
+        "pit-lumen": "#ffffff",
+        "bilayer-midline": "#9a813c",
+        "dynamin-ring-1": "#c8867e",
+        "dynamin-ring-2": "#e2bfbb",
+        "uptake-arrow": "#4d8981",
+        "cargo-ext-1": "#c2dbd8",
+        "cargo-ext-2": "#c2dbd8",
+        "cargo-pit-1": "#8db9b3",
+        "cargo-pit-2": "#8db9b3",
+        "cargo-pit-3": "#8db9b3",
+        "cargo-receptors": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "exocytosis-membrane-fusion",
+      "vesicle-clathrin-coated",
+      "endosome-mvb",
+      "receptor-kinase-lrr"
+    ]
+  }
+}

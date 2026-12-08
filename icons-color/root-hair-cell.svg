@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#e7edf3 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#ece9f1 }
+    .c6 { fill:#c2dbd8 }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#365c82 }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#554177 }
+    .c6.ink { stroke:#3a746d }
+  </style>
+  <g id="root-hair-cell">
+    <path id="cell-wall" class="c1 ink" d="M36 44 H96 C104 44 108 48 108 56 V96 H204 C222 96 234 110 234 128 C234 146 222 160 204 160 H108 V200 C108 208 104 212 96 212 H36 C28 212 24 208 24 200 V56 C24 48 28 44 36 44 Z" />
+    <path id="cytoplasm" class="c2 ink detail" d="M40 54 H92 C96 54 98 56 98 60 V106 H204 C216 106 224 116 224 128 C224 140 216 150 204 150 H98 V196 C98 200 96 202 92 202 H40 C36 202 34 200 34 196 V60 C34 56 36 54 40 54 Z" />
+    <path id="central-vacuole" class="c3 ink" d="M46 66 H84 C88 66 88 70 88 74 V114 H146 C154 114 158 120 158 128 C158 136 154 142 146 142 H88 V182 C88 186 88 190 84 190 H46 C42 190 42 186 42 182 V74 C42 70 42 66 46 66 Z" />
+    <ellipse id="migrating-nucleus" class="c4 ink" cx="176" cy="128" rx="14" ry="11" />
+    <circle id="nucleolus" class="c5 ink detail" cx="178" cy="127" r="4" />
+    <path id="actin-track-top" class="ink detail s1" fill="none" d="M98 110 H198" />
+    <path id="actin-track-bot" class="ink detail s1" fill="none" d="M98 146 H198" />
+    <g id="apical-vesicles">
+      <circle id="ves-1" class="c6 ink detail" cx="204" cy="120" r="5" />
+      <circle id="ves-2" class="c6 ink detail" cx="212" cy="128" r="5" />
+      <circle id="ves-3" class="c6 ink detail" cx="204" cy="136" r="5" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "root-hair-cell",
+  "name": "Polarized Root Hair Cell (Tip-Growing Trichoblast)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "root hair",
+    "root hair cell",
+    "trichoblast",
+    "tip growth",
+    "polarized growth",
+    "nutrient uptake",
+    "epidermal cell",
+    "clear zone",
+    "root epidermis",
+    "rhizosphere"
+  ],
+  "description": {
+    "biology": "Single polarized plant **root hair cell (trichoblast)** undergoing **tip growth**: a basal rectangular epidermal cell extends a long tubular outgrowth driven by a turgor-generating **central vacuole**, with a migrating **nucleus** trailing a fixed distance behind the **apical clear zone** packed with cell-wall **secretory vesicles** delivered along longitudinal **actin** tracks.",
+    "parts": {
+      "cell-wall": "Continuous primary cell wall enclosing the basal epidermis and tubular root hair.",
+      "cytoplasm": "Living cytoplasm including the subapical cytoplasmic sleeve and apical clear zone.",
+      "central-vacuole": "Large turgor-driving central vacuole extending into the hair shaft.",
+      "migrating-nucleus": "Root hair nucleus migrating at a regulated distance behind the growing tip.",
+      "nucleolus": "Nucleolus inside the migrating nucleus.",
+      "actin-track-top": "Upper longitudinal actin cable for tip-directed vesicle streaming.",
+      "actin-track-bot": "Lower longitudinal actin cable.",
+      "apical-vesicles": "Tip-focused secretory vesicles delivering pectin and plasma membrane to the apex.",
+      "ves-1": "Apical secretory vesicle 1.",
+      "ves-2": "Apical secretory vesicle 2.",
+      "ves-3": "Apical secretory vesicle 3."
+    },
+    "scope": "Single polarized tip-growing plant cell pairing with `plant-cell-overview`, `root-tip-longitudinal`, `root-cross-section-dicot`, and `actin-filament`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-root-hair",
+      "name": "Mineral Root Hair Cell (Botanical Green Wall / Blue Vacuole / Violet Nucleus)",
+      "rationale": "Malachite-green plant cell wall, pure white cytoplasm, pale lapis-blue central vacuole, violet migrating nucleus, orange actin cables, and teal apical vesicles.",
+      "fills": {
+        "cell-wall": "#8bbb9a",
+        "cytoplasm": "#ffffff",
+        "central-vacuole": "#e7edf3",
+        "migrating-nucleus": "#9f93b4",
+        "nucleolus": "#ece9f1",
+        "actin-track-top": "#98623e",
+        "actin-track-bot": "#98623e",
+        "apical-vesicles": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-cell-overview",
+      "root-tip-longitudinal",
+      "root-cross-section-dicot",
+      "actin-filament"
+    ]
+  }
+}

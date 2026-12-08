@@ -1,0 +1,76 @@
+{
+  "id": "membrane-contact-site",
+  "name": "Membrane Contact Site (ER–PM Tether & Lipid Transfer)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "membrane contact site",
+    "mcs",
+    "er-pm contact",
+    "synaptotagmin",
+    "syt1",
+    "e-syt",
+    "vap27",
+    "lipid transfer",
+    "non-vesicular transport",
+    "tethering complex",
+    "cortical er"
+  ],
+  "description": {
+    "biology": "Eukaryotic **membrane contact site (MCS)** (e.g., plant ER–PM contact site): an apposed **cortical ER** cistern is held within ~20 nm of the **plasma membrane** without fusion by flanking **tethering proteins** (SYT1 / E-Syt / VAP27), enabling a central **lipid-transfer protein (LTP)** to shuttle phospholipids non-vesicularly across the narrow inter-membrane cleft.",
+    "parts": {
+      "pm-bilayer": "Upper plasma membrane lipid bilayer.",
+      "pm-midline": "Plasma membrane midplane.",
+      "er-membrane": "Apposed cortical endoplasmic reticulum (ER) membrane.",
+      "er-lumen": "ER lumen.",
+      "tether-left": "Left ER–PM tethering protein (transmembrane anchor, stalk, and PM-binding C2 domain).",
+      "tether-l-er": "Left ER membrane anchor.",
+      "tether-l-stalk": "Left tether coiled-coil stalk.",
+      "tether-l-c2": "Left PM-binding C2 domain.",
+      "tether-right": "Right ER–PM tethering protein.",
+      "tether-r-er": "Right ER membrane anchor.",
+      "tether-r-stalk": "Right tether stalk.",
+      "tether-r-c2": "Right PM-binding C2 domain.",
+      "transfer-up": "Upward lipid shuttle arrow.",
+      "transfer-down": "Return shuttle cycle arrow.",
+      "ltp-shuttle": "Hydrophobic lipid-transfer protein (LTP / SMP / ORP) domain.",
+      "lipid-cargo-head": "Transferred phospholipid headgroup.",
+      "lipid-cargo-tails": "Transferred phospholipid acyl chains."
+    },
+    "scope": "Non-vesicular inter-organelle contact bridge pairing with `endoplasmic-reticulum`, `membrane-bilayer`, `exocytosis-membrane-fusion`, and `endocytosis-clathrin-pit`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mcs",
+      "name": "Mineral Contact Site (Ochre PM / Blue ER / Violet Tethers / Teal LTP)",
+      "rationale": "Warm ochre plasma membrane, pale lapis-blue cortical ER with white lumen, violet tethering bridges, teal LTP shuttle, and orange lipid cargo.",
+      "fills": {
+        "pm-bilayer": "#e7dab6",
+        "pm-midline": "#9a813c",
+        "er-membrane": "#c0cedd",
+        "er-lumen": "#ffffff",
+        "tether-l-er": "#9f93b4",
+        "tether-l-stalk": "#655681",
+        "tether-l-c2": "#9f93b4",
+        "tether-r-er": "#9f93b4",
+        "tether-r-stalk": "#655681",
+        "tether-r-c2": "#9f93b4",
+        "transfer-up": "#4d8981",
+        "transfer-down": "#4d8981",
+        "ltp-shuttle": "#c2dbd8",
+        "lipid-cargo-head": "#c89c7e",
+        "lipid-cargo-tails": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "endoplasmic-reticulum",
+      "membrane-bilayer",
+      "exocytosis-membrane-fusion",
+      "endocytosis-clathrin-pit"
+    ]
+  }
+}

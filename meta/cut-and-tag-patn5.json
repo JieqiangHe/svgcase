@@ -1,0 +1,72 @@
+{
+  "id": "cut-and-tag-patn5",
+  "name": "CUT&Tag Targeted Chromatin Tagmentation (pA-Tn5)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cut&tag",
+    "cut and tag",
+    "cut&run",
+    "pa-tn5",
+    "protein a tn5",
+    "chromatin profiling",
+    "epigenomics",
+    "tagmentation",
+    "histone modification",
+    "tf binding"
+  ],
+  "description": {
+    "biology": "**CUT&Tag** in situ chromatin profiling (modern low-input alternative to `chip-histone-ip`): a primary **antibody** binds a targeted histone mark (`Me`) via its Fab arms and recruits a **Protein A–Tn5 (`pA-Tn5`) transposome** on its Fc stem, pre-loaded with sequencing **adapters** that directly tagment the flanking open linker DNA in situ.",
+    "parts": {
+      "linker-dna": "Open linker DNA flanking the targeted nucleosome.",
+      "histone-tail": "N-terminal histone tail carrying the target PTM.",
+      "dna-wrap-ring": "Nucleosomal DNA wrapped around the histone core.",
+      "histone-core": "Histone octamer core.",
+      "ptm-badge": "Targeted histone modification mark (`Me`).",
+      "primary-antibody": "Symmetric primary IgG antibody (Fab arms on mark, Fc stem bound by pA).",
+      "protein-a-bridge": "Protein A (`pA`) domain binding the antibody Fc stem.",
+      "pa-tether": "Orthogonal peptide tether fusing Protein A to dimeric Tn5.",
+      "patn5-dimer": "Dimeric Tn5 transposase enzyme.",
+      "adapter-left": "Left tagmentation insertion trajectory into linker DNA.",
+      "adapter-right": "Right tagmentation insertion trajectory into linker DNA.",
+      "adapter-tag-l": "Loaded Read-1 mosaic-end sequencing adapter.",
+      "adapter-tag-r": "Loaded Read-2 mosaic-end sequencing adapter.",
+      "label-me": "Methyl mark (`Me`) label.",
+      "label-pa": "Protein A (`pA`) label.",
+      "label-tn5": "Tn5 transposase label."
+    },
+    "scope": "Enzyme-tethered epigenomic sequencing mechanism pairing with `chip-histone-ip`, `tn5-transposome`, `nucleosome`, and `chip-peak-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cuttag",
+      "name": "Mineral CUT&Tag (Lapis DNA / Ochre Histone / Violet IgG / Teal pA-Tn5)",
+      "rationale": "Lapis nucleosomal DNA, ochre histone core and mark, violet primary antibody, teal pA-Tn5 dimer, and crimson loaded sequencing adapters.",
+      "fills": {
+        "linker-dna": "#e7edf3",
+        "histone-tail": "#98623e",
+        "dna-wrap-ring": "#c0cedd",
+        "histone-core": "#e3caba",
+        "ptm-badge": "#e7dab6",
+        "primary-antibody": "#9f93b4",
+        "protein-a-bridge": "#8db9b3",
+        "pa-tether": "#4d8981",
+        "patn5-dimer": "#c2dbd8",
+        "adapter-left": "#98473e",
+        "adapter-right": "#98473e",
+        "adapter-tag-l": "#c8867e",
+        "adapter-tag-r": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-histone-ip",
+      "tn5-transposome",
+      "nucleosome",
+      "chip-peak-track"
+    ]
+  }
+}

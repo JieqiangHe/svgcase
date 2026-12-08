@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#e3caba }
+    .c4 { fill:#8bbb9a }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98623e }
+    .s3 { stroke:#4b8b5e }
+    .c1.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#834d2a }
+    .c4.ink { stroke:#2d5c3c }
+  </style>
+  <g id="lipid-droplet-oleosome">
+    <circle id="tag-core" class="c1 ink" cx="128" cy="128" r="82" />
+    <circle id="tag-inner-core" class="c2" cx="128" cy="128" r="66" />
+    <g id="tag-molecules">
+      <path id="tag-1" class="ink detail s1" fill="none" d="M104 102 V118 M104 104 H122 M104 110 H122 M104 116 H122" />
+      <path id="tag-2" class="ink detail s1" fill="none" d="M138 112 V128 M138 114 H156 M138 120 H156 M138 126 H156" />
+      <path id="tag-3" class="ink detail s1" fill="none" d="M116 142 V158 M116 144 H134 M116 150 H134 M116 156 H134" />
+    </g>
+    <g id="monolayer-tails">
+      <path id="tail-1" class="ink detail s2" fill="none" d="M205 125 L196 126 M205 131 L196 130" />
+      <path id="tail-2" class="ink detail s2" fill="none" d="M202 149 L193 147 M200 154 L192 151" />
+      <path id="tail-3" class="ink detail s2" fill="none" d="M175 189 L170 182 M171 192 L166 184" />
+      <path id="tail-4" class="ink detail s2" fill="none" d="M154 200 L151 192 M149 202 L147 193" />
+      <path id="tail-5" class="ink detail s2" fill="none" d="M131 205 L130 196 M125 205 L126 196" />
+      <path id="tail-6" class="ink detail s2" fill="none" d="M107 202 L109 193 M102 200 L105 192" />
+      <path id="tail-7" class="ink detail s2" fill="none" d="M67 175 L74 170 M64 171 L72 166" />
+      <path id="tail-8" class="ink detail s2" fill="none" d="M56 154 L64 151 M54 149 L63 147" />
+      <path id="tail-9" class="ink detail s2" fill="none" d="M51 131 L60 130 M51 125 L60 126" />
+      <path id="tail-10" class="ink detail s2" fill="none" d="M54 107 L63 109 M56 102 L64 105" />
+      <path id="tail-11" class="ink detail s2" fill="none" d="M81 67 L86 74 M85 64 L90 72" />
+      <path id="tail-12" class="ink detail s2" fill="none" d="M102 56 L105 64 M107 54 L109 63" />
+      <path id="tail-13" class="ink detail s2" fill="none" d="M125 51 L126 60 M131 51 L130 60" />
+      <path id="tail-14" class="ink detail s2" fill="none" d="M149 54 L147 63 M154 56 L151 64" />
+      <path id="tail-15" class="ink detail s2" fill="none" d="M189 81 L182 86 M192 85 L184 90" />
+      <path id="tail-16" class="ink detail s2" fill="none" d="M200 102 L192 105 M202 107 L193 109" />
+    </g>
+    <g id="monolayer-heads">
+      <circle id="head-1" class="c3 ink detail" cx="210" cy="128" r="6" />
+      <circle id="head-2" class="c3 ink detail" cx="206" cy="153" r="6" />
+      <circle id="head-3" class="c3 ink detail" cx="176" cy="194" r="6" />
+      <circle id="head-4" class="c3 ink detail" cx="153" cy="206" r="6" />
+      <circle id="head-5" class="c3 ink detail" cx="128" cy="210" r="6" />
+      <circle id="head-6" class="c3 ink detail" cx="103" cy="206" r="6" />
+      <circle id="head-7" class="c3 ink detail" cx="62" cy="176" r="6" />
+      <circle id="head-8" class="c3 ink detail" cx="50" cy="153" r="6" />
+      <circle id="head-9" class="c3 ink detail" cx="46" cy="128" r="6" />
+      <circle id="head-10" class="c3 ink detail" cx="50" cy="103" r="6" />
+      <circle id="head-11" class="c3 ink detail" cx="80" cy="62" r="6" />
+      <circle id="head-12" class="c3 ink detail" cx="103" cy="50" r="6" />
+      <circle id="head-13" class="c3 ink detail" cx="128" cy="46" r="6" />
+      <circle id="head-14" class="c3 ink detail" cx="153" cy="50" r="6" />
+      <circle id="head-15" class="c3 ink detail" cx="194" cy="80" r="6" />
+      <circle id="head-16" class="c3 ink detail" cx="206" cy="103" r="6" />
+    </g>
+    <g id="oleosin-proteins">
+      <path id="oleosin-hairpin-1" class="ink s3" fill="none" d="M203 168 Q168 157 189 187" />
+      <circle id="oleosin-cap-1" class="c4 ink" cx="202" cy="182" r="11" />
+      <path id="oleosin-hairpin-2" class="ink s3" fill="none" d="M88 203 Q99 168 69 189" />
+      <circle id="oleosin-cap-2" class="c4 ink" cx="74" cy="202" r="11" />
+      <path id="oleosin-hairpin-3" class="ink s3" fill="none" d="M53 88 Q88 99 67 69" />
+      <circle id="oleosin-cap-3" class="c4 ink" cx="54" cy="74" r="11" />
+      <path id="oleosin-hairpin-4" class="ink s3" fill="none" d="M168 53 Q157 88 187 67" />
+      <circle id="oleosin-cap-4" class="c4 ink" cx="182" cy="54" r="11" />
+    </g>
+  </g>
+</svg>

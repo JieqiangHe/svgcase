@@ -1,0 +1,70 @@
+{
+  "id": "lysosome-hydrolytic",
+  "name": "Lysosome (Acidic Hydrolytic Organelle)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "lysosome",
+    "hydrolase",
+    "acid hydrolase",
+    "lamp1",
+    "autolysosome",
+    "degradation",
+    "endolysosome",
+    "proteolysis",
+    "organelle"
+  ],
+  "description": {
+    "biology": "Eukaryotic **lysosome**: a single-membrane acidic organelle studded with glycosylated **LAMP** markers and a **V-ATPase** importing **H+**, enclosing **acid hydrolases** (proteases, lipases, nucleases) that digest macromolecular cargo into recyclable monomers.",
+    "parts": {
+      "lysosome-membrane": "Single lysosomal lipid bilayer lined internally by a protective glycocalyx.",
+      "lysosome-lumen": "Acidic hydrolytic lysosomal lumen (pH ~4.5).",
+      "v-atpase-top": "Membrane-embedded V-ATPase proton pump acidifying the lumen.",
+      "proton-influx": "Inward H+ transport into the lysosome.",
+      "lamp-left": "LAMP membrane glycoprotein 1.",
+      "lamp-right": "LAMP membrane glycoprotein 2.",
+      "lamp-bottom": "LAMP membrane glycoprotein 3.",
+      "acid-hydrolases": "Hydrolytic enzymes catalyzing macromolecular breakdown.",
+      "hydrolase-1": "Acid hydrolase 1.",
+      "hydrolase-2": "Acid hydrolase 2.",
+      "hydrolase-3": "Acid hydrolase 3.",
+      "cargo-fragments": "Digested macromolecular cargo fragments.",
+      "frag-1": "Cargo fragment 1.",
+      "frag-2": "Cargo fragment 2.",
+      "frag-3": "Cargo fragment 3.",
+      "frag-4": "Cargo fragment 4.",
+      "label-hplus": "Proton (H+) label."
+    },
+    "scope": "Digestive eukaryotic organelle pairing with `autophagosome-double-membrane`, `endosome-mvb`, `vacuole`, and `v-atpase-vacuolar-pump`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-lysosome",
+      "name": "Mineral Lysosome (Ochre Shell / Crimson Hydrolases / Violet V-ATPase)",
+      "rationale": "Warm ochre membrane with pure white lumen, violet V-ATPase and LAMP markers, crimson/orange acid hydrolases, and pale-blue cargo fragments.",
+      "fills": {
+        "lysosome-membrane": "#e3caba",
+        "lysosome-lumen": "#ffffff",
+        "v-atpase-top": "#9f93b4",
+        "proton-influx": "#98473e",
+        "lamp-left": "#9f93b4",
+        "lamp-right": "#9f93b4",
+        "lamp-bottom": "#9f93b4",
+        "hydrolase-1": "#c8867e",
+        "hydrolase-2": "#c89c7e",
+        "hydrolase-3": "#c8867e",
+        "cargo-fragments": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "autophagosome-double-membrane",
+      "endosome-mvb",
+      "vacuole",
+      "v-atpase-vacuolar-pump"
+    ]
+  }
+}

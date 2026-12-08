@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="dnbseq-rolling-circle">
+    <rect id="patterned-wafer" class="fill-accent ink" x="32" y="156" width="192" height="64" rx="8" />
+    <g id="array-spots">
+      <circle id="dnb-spot-1" class="fill-accent ink detail" cx="64" cy="174" r="8" />
+      <circle id="dnb-spot-2" class="fill-accent ink detail" cx="100" cy="174" r="8" />
+      <circle id="dnb-spot-3" class="fill-deep ink detail" cx="134" cy="174" r="8" />
+      <circle id="dnb-spot-4" class="fill-deep ink detail" cx="170" cy="174" r="8" />
+      <circle id="dnb-spot-5" class="fill-accent ink detail" cx="204" cy="174" r="8" />
+      <circle id="dnb-spot-6" class="fill-deep ink detail" cx="64" cy="202" r="8" />
+      <circle id="dnb-spot-7" class="fill ink detail" cx="100" cy="202" r="8" />
+      <circle id="dnb-spot-8" class="fill-accent ink detail" cx="134" cy="202" r="8" />
+      <circle id="dnb-spot-9" class="fill-accent ink detail" cx="170" cy="202" r="8" />
+      <circle id="dnb-spot-10" class="fill-accent ink detail" cx="204" cy="202" r="8" />
+    </g>
+    <circle id="ssdna-circle" class="fill ink" cx="64" cy="80" r="28" />
+    <circle id="ssdna-inner" class="fill ink detail" cx="64" cy="80" r="20" />
+    <circle id="rca-polymerase" class="fill-deep ink" cx="92" cy="80" r="11" />
+    <path id="rca-arrow" class="ink" fill="none" d="M108 80 H128 M122 75 L129 80 L122 85" />
+    <circle id="dnb-outer" class="fill ink" cx="170" cy="80" r="34" />
+    <g id="dnb-rosette">
+      <circle id="dnb-loop-1" class="fill-accent ink detail" cx="185" cy="80" r="12" />
+      <circle id="dnb-loop-2" class="fill-accent ink detail" cx="178" cy="93" r="12" />
+      <circle id="dnb-loop-3" class="fill-accent ink detail" cx="162" cy="93" r="12" />
+      <circle id="dnb-loop-4" class="fill-accent ink detail" cx="155" cy="80" r="12" />
+      <circle id="dnb-loop-5" class="fill-accent ink detail" cx="162" cy="67" r="12" />
+      <circle id="dnb-loop-6" class="fill-accent ink detail" cx="178" cy="67" r="12" />
+    </g>
+    <circle id="dnb-core" class="fill-deep ink detail" cx="170" cy="80" r="8" />
+    <path id="dock-arrow" class="ink" fill="none" d="M170 118 V149 M165 143 L170 151 L175 143" />
+    <text id="label-dnb" class="solid" x="170" y="38" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DNB</text>
+  </g>
+</svg>

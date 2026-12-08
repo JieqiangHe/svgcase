@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3caba }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#c89c7e }
+    .c6 { fill:#c0cedd }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#834d2a }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#663e23 }
+    .c6.ink { stroke:#365678 }
+  </style>
+  <g id="lysosome-hydrolytic">
+    <circle id="lysosome-membrane" class="c1 ink" cx="128" cy="132" r="82" />
+    <circle id="lysosome-lumen" class="c2 ink detail" cx="128" cy="132" r="68" />
+    <rect id="v-atpase-top" class="c3 ink" x="116" y="40" width="24" height="22" rx="6" />
+    <path id="proton-influx" class="ink s1" fill="none" d="M128 24 V44 M124 40 L128 46 L132 40" />
+    <circle id="lamp-left" class="c3 ink" cx="56" cy="96" r="8" />
+    <circle id="lamp-right" class="c3 ink" cx="200" cy="96" r="8" />
+    <circle id="lamp-bottom" class="c3 ink" cx="128" cy="214" r="8" />
+    <g id="acid-hydrolases">
+      <path id="hydrolase-1" class="c4 ink" d="M104 106 L118 96 A16 16 0 1 0 118 116 Z" />
+      <path id="hydrolase-2" class="c5 ink" d="M158 118 L144 108 A16 16 0 1 1 144 128 Z" />
+      <path id="hydrolase-3" class="c4 ink" d="M114 160 L128 150 A16 16 0 1 0 128 170 Z" />
+    </g>
+    <g id="cargo-fragments">
+      <circle id="frag-1" class="c6 ink detail" cx="128" cy="108" r="5" />
+      <circle id="frag-2" class="c6 ink detail" cx="142" cy="156" r="6" />
+      <circle id="frag-3" class="c6 ink detail" cx="164" cy="166" r="5" />
+      <circle id="frag-4" class="c6 ink detail" cx="168" cy="146" r="4" />
+    </g>
+    <text id="label-hplus" class="solid" x="150" y="36" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+  </g>
+</svg>

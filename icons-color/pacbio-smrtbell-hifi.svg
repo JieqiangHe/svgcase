@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#9da3aa }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#c2dbd8 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#3c444d }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#3a746d }
+  </style>
+  <g id="pacbio-smrtbell-hifi">
+    <rect id="zmw-glass-floor" class="c1 ink" x="28" y="206" width="200" height="16" rx="4" />
+    <rect id="zmw-wall-left" class="c2 ink" x="28" y="132" width="44" height="74" rx="4" />
+    <rect id="zmw-wall-right" class="c2 ink" x="184" y="132" width="44" height="74" rx="4" />
+    <rect id="zmw-cavity" class="c3" x="74" y="132" width="108" height="72" />
+    <polygon id="zmw-light-cone" class="c4" points="112,182 144,182 160,206 96,206" />
+    <rect id="phi29-polymerase" class="c5 ink" x="104" y="150" width="48" height="32" rx="16" />
+    <path id="ccs-pass-arrow" class="ink detail s1" fill="none" d="M84 44 A68 48 0 0 1 172 44 M165 44 L172 44 L169 37" />
+    <path id="smrtbell-loop-left" class="c6 ink" d="M84 82 H76 A24 24 0 0 0 76 130 H84 V118 H76 A12 12 0 0 1 76 94 H84 Z" />
+    <path id="smrtbell-loop-right" class="c6 ink" d="M172 82 H180 A24 24 0 0 1 180 130 H172 V118 H180 A12 12 0 0 0 180 94 H172 Z" />
+    <line id="insert-top-strand" class="ink s2" fill="none" x1="84" y1="88" x2="172" y2="88" />
+    <line id="insert-bot-strand" class="ink s2" fill="none" x1="84" y1="124" x2="172" y2="124" />
+    <g id="insert-rungs">
+      <line id="ir-1" class="ink detail s2" fill="none" x1="96" y1="88" x2="96" y2="124" />
+      <line id="ir-2" class="ink detail s2" fill="none" x1="112" y1="88" x2="112" y2="124" />
+      <line id="ir-3" class="ink detail s2" fill="none" x1="128" y1="88" x2="128" y2="124" />
+      <line id="ir-4" class="ink detail s2" fill="none" x1="144" y1="88" x2="144" y2="124" />
+      <line id="ir-5" class="ink detail s2" fill="none" x1="160" y1="88" x2="160" y2="124" />
+    </g>
+    <line id="template-thread" class="ink s2" fill="none" x1="128" y1="124" x2="128" y2="150" />
+    <polygon id="pulse-fluorophore" class="c4 ink detail" points="128,185 131,191 137,194 131,197 128,203 125,197 119,194 125,191" />
+    <text id="label-hifi" class="solid" x="128" y="68" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HiFi</text>
+    <text id="label-zmw" class="solid" x="50" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ZMW</text>
+  </g>
+</svg>

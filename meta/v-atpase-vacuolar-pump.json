@@ -1,0 +1,82 @@
+{
+  "id": "v-atpase-vacuolar-pump",
+  "name": "Vacuolar H+-ATPase (V-ATPase Rotary Proton Pump)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "v-atpase",
+    "vacuolar atpase",
+    "proton pump",
+    "tonoplast",
+    "acidification",
+    "v0 v1",
+    "rotary atpase",
+    "endosome acidification",
+    "lysosome pump"
+  ],
+  "description": {
+    "biology": "Eukaryotic **vacuolar H+-ATPase (V-ATPase)** matched directly to `atp-synthase-chloroplast` (`y = 64..104` membrane). Hydrolyzes cytosolic **ATP** at the peripheral **V1 (`A3B3`)** catalytic hexamer braced by dual peripheral **EG stator stalks**, rotating the central shaft and transmembrane **V0 proteolipid c-ring** to pump **H+** upward into the acidic vacuole or endolysosome lumen.",
+    "parts": {
+      "tonoplast-left": "Left tonoplast / endomembrane bilayer.",
+      "tonoplast-left-mid": "Left bilayer midplane.",
+      "tonoplast-right": "Right tonoplast / endomembrane bilayer.",
+      "tonoplast-right-mid": "Right bilayer midplane.",
+      "stator-left": "Left peripheral EG stator stalk.",
+      "stator-right": "Right peripheral EG stator stalk.",
+      "v0-c-ring-1": "V0 proteolipid c-ring subunit 1.",
+      "v0-c-ring-2": "V0 proteolipid c-ring subunit 2.",
+      "v0-c-ring-3": "V0 proteolipid c-ring subunit 3.",
+      "v0-a-subunit": "Transmembrane V0 a-subunit proton half-channel.",
+      "v1-rotor-stalk": "Central D/F rotary shaft coupling V1 to V0.",
+      "v1-collar": "Cytosolic C/H regulatory collar connecting peripheral stators.",
+      "v1-subunit-left": "Left V1 catalytic A/B lobe.",
+      "v1-subunit-center": "Central V1 catalytic A/B lobe.",
+      "v1-subunit-right": "Right V1 catalytic A/B lobe.",
+      "proton-pump-arrow": "Upward H+ translocation arrow into acidic lumen.",
+      "proton-arrow-tip": "H+ pumping arrowhead.",
+      "proton-badge": "Luminal H+ badge.",
+      "atp-badge": "Cytosolic ATP hydrolysis badge.",
+      "label-hplus": "H+ label.",
+      "label-v1": "V1 sector label.",
+      "label-atp": "ATP label."
+    },
+    "scope": "V-type rotary proton pump completing the proton-pump triad alongside `proton-pump-atpase` (P-type) and `atp-synthase-chloroplast` (F-type)."
+  },
+  "palettes": [
+    {
+      "id": "mineral-vatpase",
+      "name": "Mineral V-ATPase (Violet V1 / Teal V0 / Red H+)",
+      "rationale": "Pale yellow tonoplast, teal transmembrane V0 rotor, violet cytosolic V1 catalytic hexamer with deep-violet dual stators, and crimson H+ badge.",
+      "fills": {
+        "tonoplast-left": "#f7f2e3",
+        "tonoplast-left-mid": "#9a813c",
+        "tonoplast-right": "#f7f2e3",
+        "tonoplast-right-mid": "#9a813c",
+        "stator-left": "#9f93b4",
+        "stator-right": "#9f93b4",
+        "v0-c-ring-1": "#c2dbd8",
+        "v0-c-ring-2": "#e8f2f1",
+        "v0-c-ring-3": "#c2dbd8",
+        "v0-a-subunit": "#8db9b3",
+        "v1-rotor-stalk": "#89a1bd",
+        "v1-collar": "#c0cedd",
+        "v1-subunit-left": "#ece9f1",
+        "v1-subunit-right": "#ece9f1",
+        "v1-subunit-center": "#ccc5d8",
+        "proton-pump-arrow": "#98473e",
+        "proton-badge": "#e2bfbb",
+        "atp-badge": "#f5ece5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "atp-synthase-chloroplast",
+      "proton-pump-atpase",
+      "vacuole",
+      "atp-molecule"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "smart-seq-template-switch",
+  "name": "SMART-seq / Iso-Seq Template-Switching cDNA Synthesis",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "smart-seq",
+    "smart-seq2",
+    "smart-seq3",
+    "template switching",
+    "tso",
+    "iso-seq",
+    "full-length cdna",
+    "reverse transcription",
+    "ccc overhang",
+    "5-prime scrna-seq"
+  ],
+  "description": {
+    "biology": "Full-length **template-switching cDNA synthesis** (SMART-seq2/3, 10x 5′, and PacBio Iso-Seq): **oligo(dT)** primes first-strand cDNA synthesis by **M-MLV reverse transcriptase**, which adds a non-templated **3′-`CCC` overhang** upon reaching the 5′ cap; a **Template-Switching Oligo (`TSO`)** anneals via `rGrGrG` so RT switches templates to append a universal 5′ sequencing handle.",
+    "parts": {
+      "rt-enzyme": "M-MLV reverse transcriptase with terminal-transferase (`CCC`) activity.",
+      "mrna-strand": "Full-length mRNA template (5′ left to 3′ poly-A right).",
+      "mrna-5p-cap": "5′-m7G cap of intact mRNA.",
+      "tso-adapter": "Template-Switching Oligo (`TSO`) carrying 5′ sequencing handle.",
+      "tso-rggg-line": "3′ riboguanosine (`rGrGrG`) tail of the TSO.",
+      "oligodt-primer": "Anchored oligo(dT) RT primer annealing to mRNA poly(A).",
+      "cdna-strand": "Synthesized full-length first-strand cDNA.",
+      "switch-arrow": "Template-switching extension direction arrow.",
+      "ccc-overhang": "Non-templated 3′-CCC nucleotides pairing with TSO rGrGrG.",
+      "ccc-1": "C:rG pair 1.",
+      "ccc-2": "C:rG pair 2.",
+      "ccc-3": "C:rG pair 3.",
+      "hybrid-rungs": "mRNA:cDNA heteroduplex base pairs.",
+      "hr-1": "Hybrid pair 1.",
+      "hr-2": "Hybrid pair 2.",
+      "hr-3": "Hybrid pair 3.",
+      "hr-4": "Hybrid pair 4.",
+      "hr-5": "Hybrid pair 5.",
+      "hr-6": "Hybrid pair 6.",
+      "label-tso": "TSO label.",
+      "label-ccc": "CCC overhang label.",
+      "label-dt": "Oligo(dT) label."
+    },
+    "scope": "Full-length transcriptomics library chemistry pairing with `reverse-transcriptase`, `barcoded-gel-bead-umi`, and `pacbio-smrtbell-hifi`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-smartseq",
+      "name": "Mineral SMART-seq (Crimson mRNA / Lapis cDNA / Teal TSO / Ochre CCC)",
+      "rationale": "Soft violet RT enzyme, crimson mRNA with golden cap, lapis-blue cDNA, teal TSO adapter, green oligo(dT), and ochre CCC pairing bars.",
+      "fills": {
+        "rt-enzyme": "#ece9f1",
+        "mrna-strand": "#98473e",
+        "mrna-5p-cap": "#cdb779",
+        "tso-adapter": "#c2dbd8",
+        "tso-rggg-line": "#4d8981",
+        "oligodt-primer": "#c1dcc9",
+        "cdna-strand": "#4b698b",
+        "switch-arrow": "#4b698b",
+        "ccc-overhang": "#98623e",
+        "hybrid-rungs": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "reverse-transcriptase",
+      "barcoded-gel-bead-umi",
+      "pacbio-smrtbell-hifi",
+      "mrna"
+    ]
+  }
+}

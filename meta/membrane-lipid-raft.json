@@ -1,0 +1,76 @@
+{
+  "id": "membrane-lipid-raft",
+  "name": "Membrane Lipid Raft / Nanodomain (Sterol & Remorin Scaffold)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "lipid raft",
+    "nanodomain",
+    "microdomain",
+    "remorin",
+    "flotillin",
+    "sterol",
+    "phytosterol",
+    "cholesterol",
+    "sphingolipid",
+    "gpi-anchored",
+    "membrane organization"
+  ],
+  "description": {
+    "biology": "Plasma-membrane **lipid raft / nanodomain** port-locked to the flanking fluid bilayer (`y = 104..152`): saturated sphingolipids and intercalated **sterols** thicken and order the central microdomain, clustering an outer-leaflet **GPI-anchored protein**, a transmembrane signaling receptor, and an inner-leaflet **remorin / flotillin scaffold**.",
+    "parts": {
+      "fluid-bilayer-left": "Left fluid disordered lipid bilayer.",
+      "fluid-mid-left": "Left bilayer midplane.",
+      "fluid-bilayer-right": "Right fluid disordered lipid bilayer.",
+      "fluid-mid-right": "Right bilayer midplane.",
+      "raft-domain": "Thickened, liquid-ordered sphingolipid/sterol nanodomain.",
+      "raft-midline": "Ordered raft midplane.",
+      "sterol-molecules": "Planar sterol (cholesterol / phytosterol) molecules packing between acyl chains.",
+      "sterol-1": "Upper-left sterol.",
+      "sterol-2": "Lower-left sterol.",
+      "sterol-3": "Upper-right sterol.",
+      "sterol-4": "Lower-right sterol.",
+      "gpi-tether": "Glycosylphosphatidylinositol (GPI) lipid anchor.",
+      "gpi-protein": "Outer-leaflet GPI-anchored surface protein.",
+      "raft-receptor-tm": "Transmembrane helix of a raft-partitioned receptor.",
+      "raft-receptor-ecto": "Extracellular ectodomain of the raft receptor.",
+      "remorin-scaffold": "Inner-leaflet nanodomain scaffold (e.g., Remorin / Flotillin).",
+      "remorin-anchor-1": "Lipid-anchor link 1.",
+      "remorin-anchor-2": "Lipid-anchor link 2."
+    },
+    "scope": "Ordered plasma-membrane nanodomain pairing with `membrane-bilayer`, `membrane-gel-chilling`, `ptm-gpi-anchor`, and `receptor-kinase-lrr`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-lipid-raft",
+      "name": "Mineral Lipid Raft (Ochre Ordered Domain / Teal GPI / Violet Receptor)",
+      "rationale": "Pale-yellow fluid flanking membrane thickening into warm ochre ordered raft with deep-orange sterols, teal GPI protein, violet receptor, and lapis remorin scaffold.",
+      "fills": {
+        "fluid-bilayer-left": "#f7f2e3",
+        "fluid-mid-left": "#9a813c",
+        "fluid-bilayer-right": "#f7f2e3",
+        "fluid-mid-right": "#9a813c",
+        "raft-domain": "#e7dab6",
+        "raft-midline": "#9a813c",
+        "sterol-molecules": "#c89c7e",
+        "gpi-tether": "#4d8981",
+        "gpi-protein": "#c2dbd8",
+        "raft-receptor-tm": "#9f93b4",
+        "raft-receptor-ecto": "#ccc5d8",
+        "remorin-scaffold": "#89a1bd",
+        "remorin-anchor-1": "#4b698b",
+        "remorin-anchor-2": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "membrane-bilayer",
+      "membrane-gel-chilling",
+      "ptm-gpi-anchor",
+      "receptor-kinase-lrr"
+    ]
+  }
+}

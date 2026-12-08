@@ -1,0 +1,90 @@
+{
+  "id": "dnbseq-rolling-circle",
+  "name": "DNBSEQ Rolling-Circle DNA Nanoball & Patterned Array",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "dnbseq",
+    "dnb",
+    "dna nanoball",
+    "bgi",
+    "mgi",
+    "rolling circle amplification",
+    "rca",
+    "patterned array",
+    "cpas",
+    "stereo-seq",
+    "short-read sequencing"
+  ],
+  "description": {
+    "biology": "**DNBSEQ rolling-circle amplification**: a circularized ssDNA library template is copied linearly by **RCA polymerase** into a compact, symmetric **DNA Nanoball (DNB)** that docks vertically one-per-well onto an ordered orthogonal **patterned silicon nano-array**.",
+    "parts": {
+      "patterned-wafer": "Patterned silicon nano-array chip (DNBSEQ / Stereo-seq).",
+      "array-spots": "Ordered orthogonal grid of positively charged DNB capture wells.",
+      "ssdna-circle": "Single-stranded circularized DNA library template.",
+      "ssdna-inner": "Inner circular template contour.",
+      "rca-polymerase": "Rolling-circle amplification (RCA) phi29 DNA polymerase.",
+      "rca-arrow": "Horizontal rolling-circle amplification progression arrow.",
+      "dnb-outer": "Compact DNA Nanoball (DNB) outer boundary.",
+      "dnb-rosette": "Six-fold symmetric tandemly repeated DNA Nanoball loops.",
+      "dnb-core": "Central DNB core.",
+      "dock-arrow": "Vertical loading arrow docking the DNB onto its patterned array spot.",
+      "label-dnb": "DNB label.",
+      "dnb-spot-1": "Patterned DNB capture well 1.",
+      "dnb-spot-2": "Patterned DNB capture well 2.",
+      "dnb-spot-3": "Patterned DNB capture well 3.",
+      "dnb-spot-4": "Patterned DNB capture well 4.",
+      "dnb-spot-5": "Patterned DNB capture well 5.",
+      "dnb-spot-6": "Patterned DNB capture well 6.",
+      "dnb-spot-7": "Patterned DNB capture well 7.",
+      "dnb-spot-8": "Patterned DNB capture well 8.",
+      "dnb-spot-9": "Patterned DNB capture well 9.",
+      "dnb-spot-10": "Patterned DNB capture well 10.",
+      "dnb-loop-1": "Symmetric DNB concatemer loop 1.",
+      "dnb-loop-2": "Symmetric DNB concatemer loop 2.",
+      "dnb-loop-3": "Symmetric DNB concatemer loop 3.",
+      "dnb-loop-4": "Symmetric DNB concatemer loop 4.",
+      "dnb-loop-5": "Symmetric DNB concatemer loop 5.",
+      "dnb-loop-6": "Symmetric DNB concatemer loop 6."
+    },
+    "scope": "DNA nanoball generation and patterned array docking pairing with `sequencer-ngs`, `illumina-flow-cell`, and `spatial-expression-map`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dnbseq",
+      "name": "Mineral DNBSEQ (Teal Circle / Violet RCA / Lapis DNB / 4-Color Array)",
+      "rationale": "Teal circular template, violet RCA polymerase, symmetric lapis DNB rosette loading vertically onto a neutral patterned array.",
+      "fills": {
+        "patterned-wafer": "#ebedef",
+        "dnb-spot-1": "#c1dcc9",
+        "dnb-spot-2": "#e2bfbb",
+        "dnb-spot-3": "#89a1bd",
+        "dnb-spot-4": "#89a1bd",
+        "dnb-spot-5": "#c2dbd8",
+        "dnb-spot-6": "#89a1bd",
+        "dnb-spot-7": "#e7dab6",
+        "dnb-spot-8": "#c2dbd8",
+        "dnb-spot-9": "#c1dcc9",
+        "dnb-spot-10": "#e2bfbb",
+        "ssdna-circle": "#e8f2f1",
+        "ssdna-inner": "#ffffff",
+        "rca-polymerase": "#9f93b4",
+        "rca-arrow": "#4b698b",
+        "dnb-outer": "#e7edf3",
+        "dnb-rosette": "#c0cedd",
+        "dnb-core": "#89a1bd",
+        "dock-arrow": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sequencer-ngs",
+      "illumina-flow-cell",
+      "spatial-expression-map",
+      "paired-end-reads"
+    ]
+  }
+}

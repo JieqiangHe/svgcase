@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="illumina-flow-cell">
+    <path id="flow-cell-frame" class="fill-accent ink" d="M40 50 H224 A8 8 0 0 1 232 58 V198 A8 8 0 0 1 224 206 H32 A8 8 0 0 1 24 198 V66 Z" />
+    <rect id="optical-window" class="fill ink detail" x="58" y="60" width="140" height="136" rx="6" />
+    <g id="microfluidic-lanes">
+      <rect id="lane-1" class="fill-accent ink detail" x="64" y="65" width="128" height="22" rx="4" />
+      <rect id="lane-2" class="fill-accent ink detail" x="64" y="97" width="128" height="22" rx="4" />
+      <rect id="lane-3" class="fill-accent ink detail" x="64" y="129" width="128" height="22" rx="4" />
+      <rect id="lane-4" class="fill-accent ink detail" x="64" y="161" width="128" height="22" rx="4" />
+    </g>
+    <g id="inlet-ports">
+      <circle id="inlet-1" class="fill-deep ink detail" cx="42" cy="76" r="6" />
+      <circle id="inlet-2" class="fill-deep ink detail" cx="42" cy="108" r="6" />
+      <circle id="inlet-3" class="fill-deep ink detail" cx="42" cy="140" r="6" />
+      <circle id="inlet-4" class="fill-deep ink detail" cx="42" cy="172" r="6" />
+    </g>
+    <g id="outlet-ports">
+      <circle id="outlet-1" class="fill-deep ink detail" cx="214" cy="76" r="6" />
+      <circle id="outlet-2" class="fill-deep ink detail" cx="214" cy="108" r="6" />
+      <circle id="outlet-3" class="fill-deep ink detail" cx="214" cy="140" r="6" />
+      <circle id="outlet-4" class="fill-deep ink detail" cx="214" cy="172" r="6" />
+    </g>
+    <g id="patterned-clusters">
+      <circle id="spot-1" class="fill-deep ink detail" cx="80" cy="76" r="5" />
+      <circle id="spot-2" class="fill-deep ink detail" cx="104" cy="76" r="5" />
+      <circle id="spot-3" class="fill-accent ink detail" cx="128" cy="76" r="5" />
+      <circle id="spot-4" class="fill ink detail" cx="152" cy="76" r="5" />
+      <circle id="spot-5" class="fill-deep ink detail" cx="176" cy="76" r="5" />
+      <circle id="spot-6" class="fill ink detail" cx="80" cy="108" r="5" />
+      <circle id="spot-7" class="fill-deep ink detail" cx="104" cy="108" r="5" />
+      <circle id="spot-8" class="fill-deep ink detail" cx="128" cy="108" r="5" />
+      <circle id="spot-9" class="fill-accent ink detail" cx="152" cy="108" r="5" />
+      <circle id="spot-10" class="fill ink detail" cx="176" cy="108" r="5" />
+      <circle id="spot-11" class="fill-accent ink detail" cx="80" cy="140" r="5" />
+      <circle id="spot-12" class="fill ink detail" cx="104" cy="140" r="5" />
+      <circle id="spot-13" class="fill-deep ink detail" cx="128" cy="140" r="5" />
+      <circle id="spot-14" class="fill-deep ink detail" cx="152" cy="140" r="5" />
+      <circle id="spot-15" class="fill-accent ink detail" cx="176" cy="140" r="5" />
+      <circle id="spot-16" class="fill-deep ink detail" cx="80" cy="172" r="5" />
+      <circle id="spot-17" class="fill-accent ink detail" cx="104" cy="172" r="5" />
+      <circle id="spot-18" class="fill ink detail" cx="128" cy="172" r="5" />
+      <circle id="spot-19" class="fill-deep ink detail" cx="152" cy="172" r="5" />
+      <circle id="spot-20" class="fill-deep ink detail" cx="176" cy="172" r="5" />
+    </g>
+  </g>
+</svg>

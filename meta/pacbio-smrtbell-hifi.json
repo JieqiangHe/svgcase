@@ -1,0 +1,79 @@
+{
+  "id": "pacbio-smrtbell-hifi",
+  "name": "PacBio SMRTbell HiFi Circular Consensus Sequencing (ZMW)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pacbio",
+    "hifi",
+    "smrtbell",
+    "ccs",
+    "circular consensus",
+    "zmw",
+    "zero-mode waveguide",
+    "long-read sequencing",
+    "smrt sequencing",
+    "t2t genome",
+    "phi29"
+  ],
+  "description": {
+    "biology": "**PacBio SMRTbell HiFi** long-read sequencing: a double-stranded genomic insert capped at both ends by **hairpin SMRTbell adapters** forms a topologically circular dumbbell template. Immobilized **phi29 polymerase** at the bottom of a **Zero-Mode Waveguide (ZMW)** nano-well reads around the circle repeatedly to yield >99.9% accurate Circular Consensus (**HiFi**) long reads.",
+    "parts": {
+      "zmw-glass-floor": "Transparent optical floor of the SMRT Cell.",
+      "zmw-wall-left": "Left metallic Zero-Mode Waveguide (ZMW) cladding wall.",
+      "zmw-wall-right": "Right metallic ZMW cladding wall.",
+      "zmw-cavity": "Sub-wavelength ZMW nano-well cavity.",
+      "zmw-light-cone": "Real-time fluorescent nucleotide pulse detected through the ZMW bottom.",
+      "phi29-polymerase": "Immobilized strand-displacing phi29 DNA polymerase.",
+      "ccs-pass-arrow": "Multi-pass circular consensus sequencing (CCS) arc.",
+      "smrtbell-loop-left": "Left semicircular SMRTbell hairpin adapter loop.",
+      "smrtbell-loop-right": "Right semicircular SMRTbell hairpin adapter loop.",
+      "insert-top-strand": "Upper strand of the dsDNA genomic insert.",
+      "insert-bot-strand": "Lower strand of the dsDNA genomic insert.",
+      "insert-rungs": "Base-pair rungs across the dsDNA insert.",
+      "ir-1": "Base pair 1.",
+      "ir-2": "Base pair 2.",
+      "ir-3": "Base pair 3.",
+      "ir-4": "Base pair 4.",
+      "ir-5": "Base pair 5.",
+      "template-thread": "Template DNA engagement into the immobilized polymerase.",
+      "pulse-fluorophore": "Active phospholinked fluorescent nucleotide pulse.",
+      "label-hifi": "HiFi notation.",
+      "label-zmw": "ZMW label."
+    },
+    "scope": "Circular long-read sequencing mechanism pairing with `long-read-alignment`, `kmer-genome-spectrum`, and `nanopore-protein-pore`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pacbio",
+      "name": "Mineral PacBio HiFi (Lapis Insert / Teal Hairpins / Violet Pol / Slate ZMW)",
+      "rationale": "Metallic slate ZMW walls, violet phi29 polymerase with golden fluorescence pulse, lapis dsDNA insert, and teal SMRTbell hairpin loops.",
+      "fills": {
+        "zmw-glass-floor": "#e7edf3",
+        "zmw-wall-left": "#9da3aa",
+        "zmw-wall-right": "#9da3aa",
+        "zmw-cavity": "#ffffff",
+        "zmw-light-cone": "#e7dab6",
+        "phi29-polymerase": "#9f93b4",
+        "ccs-pass-arrow": "#98473e",
+        "smrtbell-loop-left": "#c2dbd8",
+        "smrtbell-loop-right": "#c2dbd8",
+        "insert-top-strand": "#4b698b",
+        "insert-bot-strand": "#4b698b",
+        "insert-rungs": "#4b698b",
+        "template-thread": "#4b698b",
+        "pulse-fluorophore": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "long-read-alignment",
+      "nanopore-protein-pore",
+      "kmer-genome-spectrum",
+      "pangenome-variation-graph"
+    ]
+  }
+}

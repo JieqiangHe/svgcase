@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ece9f1 }
+    .c2 { fill:#cdb779 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#c1dcc9 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#4b698b }
+    .s4 { stroke:#98623e }
+    .s5 { stroke:#606b76 }
+    .c1.ink { stroke:#554177 }
+    .c2.ink { stroke:#6a561f }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#38764a }
+  </style>
+  <g id="smart-seq-template-switch">
+    <rect id="rt-enzyme" class="c1 ink" x="98" y="80" width="60" height="78" rx="16" />
+    <line id="mrna-strand" class="ink s1" fill="none" x1="116" y1="96" x2="232" y2="96" />
+    <circle id="mrna-5p-cap" class="c2 ink" cx="114" cy="96" r="8" />
+    <rect id="tso-adapter" class="c3 ink" x="22" y="86" width="44" height="20" rx="4" />
+    <line id="tso-rggg-line" class="ink s2" fill="none" x1="66" y1="96" x2="96" y2="96" />
+    <rect id="oligodt-primer" class="c4 ink" x="184" y="132" width="48" height="20" rx="4" />
+    <line id="cdna-strand" class="ink s3" fill="none" x1="184" y1="142" x2="66" y2="142" />
+    <path id="switch-arrow" class="ink s3" fill="none" d="M62 142 H28 M35 137 L27 142 L35 147" />
+    <g id="ccc-overhang">
+      <line id="ccc-1" class="ink s4" fill="none" x1="72" y1="96" x2="72" y2="142" />
+      <line id="ccc-2" class="ink s4" fill="none" x1="82" y1="96" x2="82" y2="142" />
+      <line id="ccc-3" class="ink s4" fill="none" x1="92" y1="96" x2="92" y2="142" />
+    </g>
+    <g id="hybrid-rungs">
+      <line id="hr-1" class="ink detail s5" fill="none" x1="128" y1="96" x2="128" y2="142" />
+      <line id="hr-2" class="ink detail s5" fill="none" x1="144" y1="96" x2="144" y2="142" />
+      <line id="hr-3" class="ink detail s5" fill="none" x1="160" y1="96" x2="160" y2="142" />
+      <line id="hr-4" class="ink detail s5" fill="none" x1="176" y1="96" x2="176" y2="142" />
+      <line id="hr-5" class="ink detail s5" fill="none" x1="192" y1="96" x2="192" y2="132" />
+      <line id="hr-6" class="ink detail s5" fill="none" x1="208" y1="96" x2="208" y2="132" />
+    </g>
+    <text id="label-tso" class="solid" x="44" y="100" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TSO</text>
+    <text id="label-ccc" class="solid" x="82" y="162" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CCC</text>
+    <text id="label-dt" class="solid" x="208" y="146" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">dT</text>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+{
+  "id": "barcoded-gel-bead-umi",
+  "name": "Single-Cell Barcoded Gel Bead & UMI Capture Oligo",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "gel bead",
+    "10x genomics",
+    "cell barcode",
+    "cbc",
+    "umi",
+    "unique molecular identifier",
+    "poly-dt",
+    "scrna-seq barcoding",
+    "drop-seq",
+    "gem bead",
+    "barcoded oligo"
+  ],
+  "description": {
+    "biology": "Droplet **single-cell barcoded hydrogel bead** (10x Genomics / Drop-seq): studded with clonal capture oligonucleotides carrying modular **Read 1**, **Cell Barcode (`BC`)**, **Unique Molecular Identifier (`UMI`)**, and **poly(`dT`)** domains capturing poly(A)+ **mRNA** transcripts.",
+    "parts": {
+      "bead-radial-oligos": "Symmetric surface-grafted capture oligonucleotides around the bead.",
+      "gel-bead": "Dissolvable barcoded hydrogel bead.",
+      "gel-bead-core": "Inner hydrogel bead matrix.",
+      "oligo-tether": "Cleavable linker tethering the capture oligo to the bead.",
+      "seg-read1": "Illumina Read 1 / TruSeq partial primer block.",
+      "seg-barcode": "Cell-specific barcode (`BC`) segment identifying the single cell.",
+      "seg-umi": "Unique Molecular Identifier (`UMI`) counting individual mRNA molecules.",
+      "seg-polydt": "3′ poly(dT) capture tail annealing to mRNA poly(A).",
+      "polya-rungs": "Uniform A:T base-pair hybridization rungs between poly(dT) and poly(A).",
+      "pr-1": "A:T pair 1.",
+      "pr-2": "A:T pair 2.",
+      "pr-3": "A:T pair 3.",
+      "pr-4": "A:T pair 4.",
+      "pr-5": "A:T pair 5.",
+      "mrna-cap": "5′-m7G cap of the captured mRNA.",
+      "captured-mrna": "Captured cellular mRNA transcript body.",
+      "mrna-polya": "3′ poly(A) tail hybridized directly to poly(dT).",
+      "label-bc": "Cell Barcode (`BC`) label.",
+      "label-umi": "UMI label.",
+      "label-dt": "poly(dT) label.",
+      "ro-1": "Radial capture oligo 1.",
+      "ro-2": "Radial capture oligo 2.",
+      "ro-3": "Radial capture oligo 3.",
+      "ro-4": "Radial capture oligo 4.",
+      "ro-5": "Radial capture oligo 5.",
+      "ro-6": "Radial capture oligo 6.",
+      "ro-7": "Radial capture oligo 7."
+    },
+    "scope": "Modular single-cell barcoding anatomy pairing with `single-cell-droplet`, `library-fragment-indexed`, `oligo-dt-bead`, and `single-cell-umap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gel-bead",
+      "name": "Mineral Barcoded Bead (Teal Bead / Lapis BC / Ochre UMI / Green dT / Crimson mRNA)",
+      "rationale": "Teal hydrogel bead extending modular neutral Read 1, lapis-blue Cell Barcode, ochre UMI, and green poly(dT) capturing a crisp crimson mRNA bar.",
+      "fills": {
+        "bead-radial-oligos": "#4d8981",
+        "gel-bead": "#8db9b3",
+        "gel-bead-core": "#c2dbd8",
+        "oligo-tether": "#606b76",
+        "seg-read1": "#ebedef",
+        "seg-barcode": "#89a1bd",
+        "seg-umi": "#e3caba",
+        "seg-polydt": "#c1dcc9",
+        "polya-rungs": "#606b76",
+        "mrna-cap": "#e7dab6",
+        "captured-mrna": "#e2bfbb",
+        "mrna-polya": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-droplet",
+      "library-fragment-indexed",
+      "oligo-dt-bead",
+      "single-cell-umap-cluster"
+    ]
+  }
+}

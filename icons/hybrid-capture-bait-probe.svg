@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="hybrid-capture-bait-probe">
+    <circle id="magnetic-bead" class="fill-deep ink" cx="128" cy="52" r="26" />
+    <circle id="bead-core" class="fill-accent ink detail" cx="128" cy="52" r="16" />
+    <path id="streptavidin-cup" class="fill-deep ink" d="M114 74 H142 V92 H134 V82 H122 V92 H114 Z" />
+    <polygon id="biotin-tag" class="fill-accent ink" points="128,84 138,92 134,106 122,106 118,92" />
+    <line id="bait-stem" class="ink" fill="none" x1="128" y1="106" x2="128" y2="124" />
+    <line id="bait-probe" class="ink" fill="none" x1="70" y1="124" x2="186" y2="124" />
+    <g id="hybrid-rungs">
+      <line id="cr-1" class="ink detail" fill="none" x1="80" y1="124" x2="80" y2="152" />
+      <line id="cr-2" class="ink detail" fill="none" x1="96" y1="124" x2="96" y2="152" />
+      <line id="cr-3" class="ink detail" fill="none" x1="112" y1="124" x2="112" y2="152" />
+      <line id="cr-4" class="ink detail" fill="none" x1="128" y1="124" x2="128" y2="152" />
+      <line id="cr-5" class="ink detail" fill="none" x1="144" y1="124" x2="144" y2="152" />
+      <line id="cr-6" class="ink detail" fill="none" x1="160" y1="124" x2="160" y2="152" />
+      <line id="cr-7" class="ink detail" fill="none" x1="176" y1="124" x2="176" y2="152" />
+    </g>
+    <rect id="target-adapter-l" class="fill-accent ink" x="44" y="152" width="32" height="16" rx="4" />
+    <rect id="target-locus" class="fill-deep ink" x="76" y="152" width="104" height="16" rx="2" />
+    <rect id="target-adapter-r" class="fill-accent ink" x="180" y="152" width="32" height="16" rx="4" />
+    <rect id="offtarget-dna" class="fill ink detail" x="52" y="200" width="104" height="14" rx="4" />
+    <path id="wash-arrow" class="ink detail" fill="none" d="M164 207 H202 M196 202 L204 207 L196 212" />
+    <text id="label-bio" class="solid" x="156" y="102" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Bio</text>
+  </g>
+</svg>

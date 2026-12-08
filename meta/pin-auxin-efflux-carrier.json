@@ -1,0 +1,73 @@
+{
+  "id": "pin-auxin-efflux-carrier",
+  "name": "PIN Auxin Efflux Carrier (Homodimeric Polar Transporter)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "pin",
+    "pin1",
+    "pin3",
+    "pin8",
+    "auxin transporter",
+    "auxin efflux",
+    "polar auxin transport",
+    "iaa efflux",
+    "pat",
+    "elevator transporter",
+    "plant hormone transport"
+  ],
+  "description": {
+    "biology": "Plant **PIN-FORMED (PIN) auxin efflux carrier** port-locked to the plasma membrane (`y = 104..152`). Reflects the cryo-EM homodimeric 10-TM elevator architecture: a central paired **scaffold core** flanked by outer **transport domains** and a cytosolic **hydrophilic regulatory loop** bearing an activating **phosphorylation site (`P`)**, driving polar **IAA** efflux upward into the apoplast.",
+    "parts": {
+      "pm-left": "Left flanking plasma membrane lipid bilayer.",
+      "pm-left-mid": "Left bilayer midplane.",
+      "pm-right": "Right flanking plasma membrane lipid bilayer.",
+      "pm-right-mid": "Right bilayer midplane.",
+      "hydrophilic-loop": "Cytosolic hydrophilic regulatory loop targeted by PID/D6PK kinases.",
+      "pin-monomer-left": "Left PIN protomer (transport + scaffold domains).",
+      "transport-left": "Left elevator auxin-transport domain.",
+      "scaffold-left": "Left central dimerization scaffold domain.",
+      "pin-monomer-right": "Right PIN protomer (transport + scaffold domains).",
+      "transport-right": "Right elevator auxin-transport domain.",
+      "scaffold-right": "Right central dimerization scaffold domain.",
+      "phospho-site": "Activating phosphorylation mark on the cytosolic loop.",
+      "label-p": "Phospho (`P`) label.",
+      "auxin-efflux-arrow": "Polar auxin efflux path across the membrane.",
+      "auxin-arrow-tip": "Efflux arrowhead.",
+      "iaa-badge": "Exported indole-3-acetic acid (IAA) auxin badge.",
+      "label-iaa": "IAA label."
+    },
+    "scope": "Polar auxin efflux membrane transporter pairing with `auxin-iaa`, `proton-pump-atpase`, `endocytosis-clathrin-pit`, and `root-tip-longitudinal`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pin",
+      "name": "Mineral PIN Carrier (Teal Transport / Lapis Scaffold / Green IAA)",
+      "rationale": "Warm pale-yellow bilayer, lapis-blue central dimer scaffold, teal outer elevator transport domains, ochre phospho site, and botanical green IAA badge.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "hydrophilic-loop": "#4d8981",
+        "transport-left": "#c2dbd8",
+        "transport-right": "#c2dbd8",
+        "scaffold-left": "#89a1bd",
+        "scaffold-right": "#89a1bd",
+        "phospho-site": "#e3caba",
+        "auxin-efflux-arrow": "#4b8b5e",
+        "iaa-badge": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "auxin-iaa",
+      "proton-pump-atpase",
+      "endocytosis-clathrin-pit",
+      "root-tip-longitudinal"
+    ]
+  }
+}

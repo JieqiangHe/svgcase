@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#f7f2e3 }
+    .s1 { stroke:#cbcfd2 }
+    .s2 { stroke:#606b76 }
+    .s3 { stroke:#98473e }
+    .s4 { stroke:#4b698b }
+    .c1.ink { stroke:#605757 }
+  </style>
+  <g id="nanopore-squiggle-signal">
+    <rect id="signal-frame" class="c1 ink" x="44" y="42" width="180" height="162" rx="6" />
+    <rect id="mod-shift-window" class="c2" x="134" y="44" width="30" height="158" />
+    <g id="current-guides">
+      <line id="cg-1" class="ink detail s1" fill="none" x1="46" y1="84" x2="222" y2="84" />
+      <line id="cg-2" class="ink detail s1" fill="none" x1="46" y1="124" x2="222" y2="124" />
+      <line id="cg-3" class="ink detail s1" fill="none" x1="46" y1="164" x2="222" y2="164" />
+    </g>
+    <line id="unmod-ref-level" class="ink detail s2" fill="none" x1="136" y1="112" x2="162" y2="112" />
+    <path id="shift-delta-arrow" class="ink detail s3" fill="none" d="M149 116 V154 M145 150 L149 156 L153 150" />
+    <path id="squiggle-main" class="ink s4" fill="none" d="M44 102 H74 V74 H104 V136 H134 M164 162 V88 H194 V128 H224" />
+    <path id="squiggle-mod-step" class="ink s3" fill="none" d="M134 136 V162 H164" />
+    <rect id="signal-border" class="ink s2" fill="none" x="44" y="42" width="180" height="162" rx="6" />
+    <text id="label-pa" class="solid" x="30" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pA</text>
+    <text id="label-5mc" class="solid" x="149" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5mC</text>
+    <text id="label-time" class="solid" x="208" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ms</text>
+  </g>
+</svg>

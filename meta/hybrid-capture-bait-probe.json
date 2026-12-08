@@ -1,0 +1,75 @@
+{
+  "id": "hybrid-capture-bait-probe",
+  "name": "Target-Enrichment Hybrid-Capture Bait Probe (WES / RenSeq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "hybrid capture",
+    "target enrichment",
+    "exome capture",
+    "wes",
+    "bait probe",
+    "biotin streptavidin",
+    "renseq",
+    "targeted sequencing",
+    "pulldown",
+    "probe hybridization"
+  ],
+  "description": {
+    "biology": "Solution-based **hybrid-capture target enrichment** (whole-exome sequencing / plant **RenSeq**): a **biotinylated (`Bio`) capture bait probe** selectively hybridizes to complementary **target genomic library fragments** and is pulled down onto a **streptavidin-coated magnetic bead**, while unbound off-target background fragments are washed away.",
+    "parts": {
+      "magnetic-bead": "Superparamagnetic capture bead.",
+      "bead-core": "Magnetic bead core.",
+      "streptavidin-cup": "Immobilized streptavidin binding pocket.",
+      "biotin-tag": "High-affinity biotin moiety conjugated to the bait probe.",
+      "bait-stem": "Vertical linker connecting biotin to the capture probe.",
+      "bait-probe": "Complementary biotinylated RNA/DNA capture bait probe.",
+      "hybrid-rungs": "Watson–Crick base pairs annealing bait probe to target DNA.",
+      "cr-1": "Base pair 1.",
+      "cr-2": "Base pair 2.",
+      "cr-3": "Base pair 3.",
+      "cr-4": "Base pair 4.",
+      "cr-5": "Base pair 5.",
+      "cr-6": "Base pair 6.",
+      "cr-7": "Base pair 7.",
+      "target-adapter-l": "Left NGS library adapter on target fragment.",
+      "target-locus": "Enriched target exon or gene-family DNA locus.",
+      "target-adapter-r": "Right NGS library adapter on target fragment.",
+      "offtarget-dna": "Unbound off-target genomic DNA fragment.",
+      "wash-arrow": "Wash-away flow arrow removing non-target DNA.",
+      "label-bio": "Biotin (`Bio`) notation."
+    },
+    "scope": "Targeted NGS enrichment mechanism pairing with `magnetic-bead-ip`, `library-fragment-indexed`, `oligo-dt-bead`, and `sequencer-ngs`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hybrid-capture",
+      "name": "Mineral Hybrid Capture (Slate Bead / Violet Streptavidin / Gold Biotin / Lapis Target)",
+      "rationale": "Neutral magnetic bead, violet streptavidin pocket, golden biotin, ochre bait probe capturing a lapis target fragment while muted off-target DNA washes away.",
+      "fills": {
+        "magnetic-bead": "#9da3aa",
+        "bead-core": "#cbcfd2",
+        "streptavidin-cup": "#9f93b4",
+        "biotin-tag": "#e7dab6",
+        "bait-stem": "#98623e",
+        "bait-probe": "#98623e",
+        "hybrid-rungs": "#606b76",
+        "target-adapter-l": "#c2dbd8",
+        "target-locus": "#89a1bd",
+        "target-adapter-r": "#c2dbd8",
+        "offtarget-dna": "#ebedef",
+        "wash-arrow": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "magnetic-bead-ip",
+      "library-fragment-indexed",
+      "oligo-dt-bead",
+      "sequencer-ngs"
+    ]
+  }
+}

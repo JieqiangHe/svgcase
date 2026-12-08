@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#c89c7e }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#89a1bd }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#4b698b }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#663e23 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#2c435d }
+  </style>
+  <g id="membrane-lipid-raft">
+    <rect id="fluid-bilayer-left" class="c1 ink" x="24" y="106" width="52" height="44" rx="8" />
+    <line id="fluid-mid-left" class="ink detail s1" fill="none" x1="28" y1="128" x2="74" y2="128" />
+    <rect id="fluid-bilayer-right" class="c1 ink" x="180" y="106" width="52" height="44" rx="8" />
+    <line id="fluid-mid-right" class="ink detail s1" fill="none" x1="182" y1="128" x2="228" y2="128" />
+    <rect id="raft-domain" class="c2 ink" x="72" y="96" width="112" height="64" rx="10" />
+    <line id="raft-midline" class="ink detail s1" fill="none" x1="76" y1="128" x2="180" y2="128" />
+    <g id="sterol-molecules">
+      <rect id="sterol-1" class="c3 ink detail" x="84" y="102" width="10" height="22" rx="4" />
+      <rect id="sterol-2" class="c3 ink detail" x="108" y="132" width="10" height="22" rx="4" />
+      <rect id="sterol-3" class="c3 ink detail" x="138" y="102" width="10" height="22" rx="4" />
+      <rect id="sterol-4" class="c3 ink detail" x="162" y="132" width="10" height="22" rx="4" />
+    </g>
+    <path id="gpi-tether" class="ink s2" fill="none" d="M104 82 V98 L100 116 M104 98 L108 116" />
+    <ellipse id="gpi-protein" class="c4 ink" cx="104" cy="64" rx="20" ry="18" />
+    <rect id="raft-receptor-tm" class="c5 ink" x="148" y="88" width="14" height="80" rx="6" />
+    <ellipse id="raft-receptor-ecto" class="c6 ink" cx="155" cy="70" rx="16" ry="18" />
+    <path id="remorin-scaffold" class="c7 ink" d="M76 174 C76 164 96 162 128 162 C160 162 180 164 180 174 C180 186 162 190 128 190 C94 190 76 186 76 174 Z" />
+    <line id="remorin-anchor-1" class="ink detail s3" fill="none" x1="94" y1="162" x2="94" y2="148" />
+    <line id="remorin-anchor-2" class="ink detail s3" fill="none" x1="128" y1="162" x2="128" y2="148" />
+  </g>
+</svg>

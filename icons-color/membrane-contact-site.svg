@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#c89c7e }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#655681 }
+    .s3 { stroke:#4d8981 }
+    .s4 { stroke:#98623e }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#663e23 }
+  </style>
+  <g id="membrane-contact-site">
+    <rect id="pm-bilayer" class="c1 ink" x="26" y="46" width="204" height="32" rx="8" />
+    <line id="pm-midline" class="ink detail s1" fill="none" x1="30" y1="62" x2="226" y2="62" />
+    <path id="er-membrane" class="c2 ink" d="M36 184 C36 164 78 158 128 158 C178 158 220 164 220 184 C220 204 178 210 128 210 C78 210 36 204 36 184 Z" />
+    <path id="er-lumen" class="c3 ink detail" d="M52 184 C52 172 86 168 128 168 C170 168 204 172 204 184 C204 196 170 200 128 200 C86 200 52 196 52 184 Z" />
+    <g id="tether-left">
+      <rect id="tether-l-er" class="c4 ink" x="62" y="146" width="16" height="24" rx="5" />
+      <path id="tether-l-stalk" class="ink s2" fill="none" d="M70 146 V96" />
+      <ellipse id="tether-l-c2" class="c4 ink" cx="70" cy="86" rx="14" ry="10" />
+    </g>
+    <g id="tether-right">
+      <rect id="tether-r-er" class="c4 ink" x="178" y="146" width="16" height="24" rx="5" />
+      <path id="tether-r-stalk" class="ink s2" fill="none" d="M186 146 V96" />
+      <ellipse id="tether-r-c2" class="c4 ink" cx="186" cy="86" rx="14" ry="10" />
+    </g>
+    <path id="transfer-up" class="ink detail s3" fill="none" d="M104 142 C96 126 96 108 104 92 M99 96 L104 92 L107 98" />
+    <path id="transfer-down" class="ink detail s3" fill="none" d="M152 92 C160 108 160 126 152 142 M149 136 L152 142 L157 138" />
+    <path id="ltp-shuttle" class="c5 ink" d="M110 102 C110 92 146 92 146 102 V132 C146 142 110 142 110 132 Z" />
+    <circle id="lipid-cargo-head" class="c6 ink" cx="128" cy="110" r="6" />
+    <path id="lipid-cargo-tails" class="ink detail s4" fill="none" d="M125 116 V130 M131 116 V130" />
+  </g>
+</svg>

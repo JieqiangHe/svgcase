@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9f93b4 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#e2bfbb }
+    .c6 { fill:#c2dbd8 }
+    .c7 { fill:#8db9b3 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#4b698b }
+    .c1.ink { stroke:#403456 }
+    .c2.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#81352c }
+    .c6.ink { stroke:#3a746d }
+    .c7.ink { stroke:#2f5a54 }
+  </style>
+  <g id="endocytosis-clathrin-pit">
+    <g id="clathrin-coat">
+      <polygon id="clathrin-seg-1" class="c1 ink" points="70,174 80,200 73,205 62,175" />
+      <polygon id="clathrin-seg-2" class="c1 ink" points="80,200 101,219 97,226 73,205" />
+      <polygon id="clathrin-seg-3" class="c1 ink" points="101,219 128,226 128,234 97,226" />
+      <polygon id="clathrin-seg-4" class="c1 ink" points="128,226 155,219 159,226 128,234" />
+      <polygon id="clathrin-seg-5" class="c1 ink" points="155,219 176,200 183,205 159,226" />
+      <polygon id="clathrin-seg-6" class="c1 ink" points="176,200 186,174 194,175 183,205" />
+    </g>
+    <path id="omega-membrane" class="c2 ink" d="M24 94 H96 C108 94 112 102 106 114 C88 124 78 140 80 162 C82 188 102 206 128 206 C154 206 174 188 176 162 C178 140 168 124 150 114 C144 102 148 94 160 94 H232 C236 94 236 114 232 114 H166 C182 126 192 142 190 164 C188 198 162 220 128 220 C94 220 68 198 66 164 C64 142 74 126 90 114 H24 C20 114 20 94 24 94 Z" />
+    <path id="pit-lumen" class="c3" d="M112 94 H144 C142 106 148 116 156 122 C170 132 176 146 174 162 C172 186 152 204 128 204 C104 204 84 186 82 162 C80 146 86 132 100 122 C108 116 114 106 112 94 Z" />
+    <path id="bilayer-midline" class="ink detail s1" fill="none" d="M26 104 H98 C108 104 110 110 102 118 C84 128 74 144 74 164 C76 192 98 212 128 212 C158 212 180 192 182 164 C182 144 172 128 154 118 C146 110 148 104 158 104 H230" />
+    <g id="dynamin-collar">
+      <rect id="dynamin-ring-1" class="c4 ink" x="96" y="112" width="64" height="9" rx="4" />
+      <rect id="dynamin-ring-2" class="c5 ink" x="98" y="121" width="60" height="9" rx="4" />
+    </g>
+    <path id="uptake-arrow" class="ink s2" fill="none" d="M128 42 V88" />
+    <polygon id="uptake-arrow-tip" class="solid" points="124,84 128,94 132,84" />
+    <g id="cargo-ligands">
+      <circle id="cargo-ext-1" class="c6 ink" cx="102" cy="54" r="8" />
+      <circle id="cargo-ext-2" class="c6 ink" cx="154" cy="54" r="8" />
+      <circle id="cargo-pit-1" class="c7 ink" cx="106" cy="158" r="8" />
+      <circle id="cargo-pit-2" class="c7 ink" cx="128" cy="178" r="8" />
+      <circle id="cargo-pit-3" class="c7 ink" cx="150" cy="158" r="8" />
+    </g>
+    <g id="cargo-receptors">
+      <line id="rec-1" class="ink detail s3" fill="none" x1="88" y1="168" x2="99" y2="162" />
+      <line id="rec-2" class="ink detail s3" fill="none" x1="128" y1="202" x2="128" y2="186" />
+      <line id="rec-3" class="ink detail s3" fill="none" x1="168" y1="168" x2="157" y2="162" />
+    </g>
+  </g>
+</svg>
