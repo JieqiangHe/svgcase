@@ -1,0 +1,83 @@
+{
+  "id": "strand-specific-rnaseq",
+  "name": "Strand-Specific dUTP RNA-seq Library (UDG Digestion)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "strand-specific rna-seq",
+    "directional rna-seq",
+    "dutp method",
+    "udg digestion",
+    "sense antisense",
+    "lncrna sequencing",
+    "first-strand cdna",
+    "truseq stranded"
+  ],
+  "description": {
+    "biology": "**Strand-specific (directional) dUTP RNA-seq** library preparation: during second-strand cDNA synthesis, **dUTP (`dU`)** replaces dTTP; subsequent **Uracil-DNA Glycosylase (`UDG`)** treatment selectively degrades the uracil-containing second strand so only the canonical **first-strand cDNA (`5′→3′`)** is amplified, preserving native sense/antisense transcript polarity.",
+    "parts": {
+      "cdna-duplex-rungs": "Base-pair rungs connecting first- and second-strand cDNA.",
+      "sr-1": "Base pair 1.",
+      "sr-2": "Base pair 2.",
+      "sr-3": "Base pair 3.",
+      "sr-4": "Base pair 4.",
+      "sr-5": "Base pair 5.",
+      "first-p5": "Left P5 adapter on first-strand cDNA.",
+      "first-strand-cdna": "Protected first-strand cDNA (dTTP).",
+      "first-p7": "Right P7 adapter on first-strand cDNA.",
+      "second-p5": "Left adapter on second-strand cDNA.",
+      "second-strand-cdna": "dUTP-marked second-strand cDNA.",
+      "second-p7": "Right adapter on second-strand cDNA.",
+      "dutp-markers": "Incorporated dU sites targeted for enzymatic excision.",
+      "du-1": "dU site 1.",
+      "du-2": "dU site 2.",
+      "du-3": "dU site 3.",
+      "udg-arrow": "Enzymatic digestion transition arrow.",
+      "udg-enzyme": "Uracil-DNA Glycosylase (UDG) enzyme selectively excising uracil bases.",
+      "preserved-p5": "Preserved P5 adapter.",
+      "preserved-strand": "Intact strand-specific first-strand cDNA ready for amplification.",
+      "preserved-p7": "Preserved P7 adapter.",
+      "digested-fragments": "Degraded second-strand cDNA fragments unable to amplify.",
+      "deg-1": "Digested fragment 1.",
+      "deg-2": "Digested fragment 2.",
+      "deg-3": "Digested fragment 3.",
+      "label-du": "dU marker label.",
+      "label-udg": "UDG enzyme label.",
+      "label-dir": "Preserved 5′→3′ strand polarity label."
+    },
+    "scope": "Directional transcriptomics library chemistry pairing with `smart-seq-template-switch`, `sequencing-adapter-y-fork`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-stranded-rna",
+      "name": "Mineral Stranded RNA-seq (Lapis 1st Strand / Crimson dU / Violet UDG)",
+      "rationale": "Lapis protected first-strand cDNA with teal/ochre adapters, pale-amber second strand marked with crimson dU blocks, violet UDG enzyme, and muted degraded debris.",
+      "fills": {
+        "cdna-duplex-rungs": "#606b76",
+        "first-p5": "#c2dbd8",
+        "second-p5": "#c2dbd8",
+        "preserved-p5": "#c2dbd8",
+        "first-p7": "#e3caba",
+        "second-p7": "#e3caba",
+        "preserved-p7": "#e3caba",
+        "first-strand-cdna": "#89a1bd",
+        "preserved-strand": "#89a1bd",
+        "second-strand-cdna": "#f5ece5",
+        "dutp-markers": "#c8867e",
+        "udg-arrow": "#655681",
+        "udg-enzyme": "#ccc5d8",
+        "digested-fragments": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "smart-seq-template-switch",
+      "sequencing-adapter-y-fork",
+      "mrna",
+      "igv-sashimi-plot"
+    ]
+  }
+}

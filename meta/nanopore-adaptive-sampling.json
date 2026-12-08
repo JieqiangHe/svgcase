@@ -1,0 +1,85 @@
+{
+  "id": "nanopore-adaptive-sampling",
+  "name": "Nanopore Adaptive Sampling (Read-Until Voltage Rejection)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "adaptive sampling",
+    "read until",
+    "nanopore enrichment",
+    "voltage reversal",
+    "ont targeted sequencing",
+    "real-time rejection",
+    "nanopore depletion"
+  ],
+  "description": {
+    "biology": "Oxford Nanopore **adaptive sampling (Read Until)**: real-time basecalling inspects the initial hundreds of bases entering each nanopore; matching **target molecules** continue translocating forward under normal voltage (`+V`), whereas **off-target DNA** triggers instant **voltage reversal (`−V`)** to eject the strand and free the pore for another read.",
+    "parts": {
+      "membrane-slabs": "Impermeable synthetic polymer membrane hosting the nanopore array.",
+      "mem-left": "Left membrane segment.",
+      "mem-mid": "Central membrane segment.",
+      "mem-right": "Right membrane segment.",
+      "mode-divider-top": "Upper divider separating Accept vs Eject states.",
+      "mode-divider-bot": "Lower divider separating Accept vs Eject states.",
+      "pore-accept-lumen": "Central channel of the accepting nanopore.",
+      "pore-accept-left": "Left barrel wall of the accepting nanopore.",
+      "pore-accept-right": "Right barrel wall of the accepting nanopore.",
+      "pore-reject-lumen": "Central channel of the rejecting nanopore.",
+      "pore-reject-left": "Left barrel wall of the rejecting nanopore.",
+      "pore-reject-right": "Right barrel wall of the rejecting nanopore.",
+      "target-dna-ribbon": "On-target DNA strand accepted for full-length sequencing.",
+      "target-base-ticks": "Nucleotide steps along the target DNA strand.",
+      "tt-1": "Target tick 1.",
+      "tt-2": "Target tick 2.",
+      "tt-3": "Target tick 3.",
+      "tt-4": "Target tick 4.",
+      "accept-arrow": "Forward translocation arrow under normal +V potential.",
+      "badge-pos-v": "Forward sequencing voltage (+V) badge.",
+      "offtarget-dna-ribbon": "Off-target DNA strand rejected mid-entry.",
+      "offtarget-base-ticks": "Nucleotide steps along the rejected DNA strand.",
+      "ot-1": "Off-target tick 1.",
+      "ot-2": "Off-target tick 2.",
+      "reject-arrow": "Upward ejection arrow driven by reversed −V potential.",
+      "badge-neg-v": "Voltage reversal (−V) ejection badge.",
+      "label-pos-v": "Forward voltage (+V) label.",
+      "label-neg-v": "Reversed voltage (−V) label."
+    },
+    "scope": "Real-time computational nanopore enrichment pairing with `nanopore-protein-pore`, `nanopore-squiggle-signal`, and `sequencer-nanopore`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-adaptive-ont",
+      "name": "Mineral Adaptive ONT (Teal Pores / Lapis +V Target / Crimson −V Eject)",
+      "rationale": "Neutral membrane, teal nanopore barrels, lapis target strand advancing under green +V, and crimson off-target strand ejected upward under −V voltage reversal.",
+      "fills": {
+        "membrane-slabs": "#cbcfd2",
+        "mode-divider-top": "#9da3aa",
+        "mode-divider-bot": "#9da3aa",
+        "pore-accept-lumen": "#ffffff",
+        "pore-reject-lumen": "#ffffff",
+        "pore-accept-left": "#8db9b3",
+        "pore-accept-right": "#8db9b3",
+        "pore-reject-left": "#8db9b3",
+        "pore-reject-right": "#8db9b3",
+        "target-dna-ribbon": "#89a1bd",
+        "target-base-ticks": "#4b698b",
+        "accept-arrow": "#4b8b5e",
+        "badge-pos-v": "#c1dcc9",
+        "offtarget-dna-ribbon": "#e2bfbb",
+        "offtarget-base-ticks": "#98473e",
+        "reject-arrow": "#98473e",
+        "badge-neg-v": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nanopore-protein-pore",
+      "nanopore-squiggle-signal",
+      "sequencer-nanopore",
+      "long-read-alignment"
+    ]
+  }
+}

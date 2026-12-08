@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="duplex-sequencing-consensus">
+    <g id="duplex-bp-rungs">
+      <line id="dbp-1" class="ink detail" fill="none" x1="72" y1="66" x2="72" y2="92" />
+      <line id="dbp-2" class="ink detail" fill="none" x1="100" y1="66" x2="100" y2="92" />
+      <line id="dbp-3" class="ink detail" fill="none" x1="128" y1="66" x2="128" y2="92" />
+      <line id="dbp-4" class="ink detail" fill="none" x1="156" y1="66" x2="156" y2="92" />
+      <line id="dbp-5" class="ink detail" fill="none" x1="184" y1="66" x2="184" y2="92" />
+    </g>
+    <path id="watson-tag-a" class="fill-accent ink" d="M32 44 H54 V66 H32 A4 4 0 0 1 28 62 V48 A4 4 0 0 1 32 44 Z" />
+    <rect id="watson-strand" class="fill-deep ink" x="54" y="44" width="148" height="22" />
+    <path id="watson-tag-b" class="fill-accent ink" d="M202 44 H224 A4 4 0 0 1 228 48 V62 A4 4 0 0 1 224 66 H202 Z" />
+    <path id="crick-tag-a" class="fill-accent ink" d="M32 92 H54 V114 H32 A4 4 0 0 1 28 110 V96 A4 4 0 0 1 32 92 Z" />
+    <rect id="crick-strand" class="fill-accent ink" x="54" y="92" width="148" height="22" />
+    <path id="crick-tag-b" class="fill-accent ink" d="M202 92 H224 A4 4 0 0 1 228 96 V110 A4 4 0 0 1 224 114 H202 Z" />
+    <rect id="true-mut-watson" class="fill-deep ink" x="92" y="44" width="16" height="22" />
+    <rect id="true-mut-crick" class="fill-deep ink" x="92" y="92" width="16" height="22" />
+    <rect id="ss-error-watson" class="fill-deep ink" x="148" y="44" width="16" height="22" />
+    <path id="dcs-arrow" class="ink" fill="none" d="M100 120 V156 M95 150 L100 158 L105 150" />
+    <path id="error-reject-x" class="ink" fill="none" d="M150 132 L162 144 M162 132 L150 144" />
+    <path id="dcs-tag-a" class="fill-accent ink" d="M33 168 H54 V194 H33 A5 5 0 0 1 28 189 V173 A5 5 0 0 1 33 168 Z" />
+    <rect id="dcs-consensus" class="fill-deep ink" x="54" y="168" width="148" height="26" />
+    <path id="dcs-tag-b" class="fill-accent ink" d="M202 168 H223 A5 5 0 0 1 228 173 V189 A5 5 0 0 1 223 194 H202 Z" />
+    <rect id="dcs-true-mut" class="fill-deep ink" x="92" y="168" width="16" height="26" />
+    <text id="label-plus" class="solid" x="41" y="59" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+    <text id="label-minus" class="solid" x="41" y="107" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+    <text id="label-dcs" class="solid" x="156" y="185" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DCS</text>
+  </g>
+</svg>

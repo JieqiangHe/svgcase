@@ -1,0 +1,70 @@
+{
+  "id": "single-cell-multiome",
+  "name": "Single-Cell Multiome (Joint scATAC-seq + scRNA-seq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "single-cell multiome",
+    "multiome",
+    "10x multiome",
+    "scatac scrna",
+    "joint profiling",
+    "share-seq",
+    "snrna-seq",
+    "snatac-seq",
+    "paired multi-omics",
+    "shared cell barcode"
+  ],
+  "description": {
+    "biology": "**Single-cell Multiome** joint profiling (10x Multiome / SHARE-seq): both open **chromatin accessibility (`ATAC`)** fragments and nuclear **gene expression (`RNA`)** transcripts are captured simultaneously from the **exact same single nucleus** and linked via an **identical cell barcode (`BC = BC`)**.",
+    "parts": {
+      "nucleus-envelope": "Isolated single-cell nuclear envelope.",
+      "nucleus-interior": "Nucleoplasm containing both chromatin and nuclear transcripts.",
+      "nuclear-chromatin": "Accessible chromatin DNA within the single nucleus.",
+      "nuclear-mrna": "Nuclear mRNA transcript within the same single nucleus.",
+      "multiome-fork": "Orthogonal dual-modality library preparation branch.",
+      "shared-bc-link": "Vertical identity link pairing the shared cell barcode across modalities.",
+      "shared-bc-badge": "Shared-barcode equivalence medallion.",
+      "shared-bc-equals": "Equals sign confirming identical single-cell origin.",
+      "atac-barcode": "Cell barcode tagging the scATAC-seq library.",
+      "atac-fragment": "Tn5-tagmented open chromatin fragment (`ATAC`).",
+      "rna-barcode": "Identical cell barcode tagging the scRNA-seq library.",
+      "rna-fragment": "Reverse-transcribed nuclear transcript (`RNA`).",
+      "label-bc": "Shared Cell Barcode (`BC`) label.",
+      "label-atac": "ATAC modality label.",
+      "label-rna": "RNA modality label."
+    },
+    "scope": "Joint single-nucleus multi-omics mechanism pairing with `barcoded-gel-bead-umi`, `single-cell-droplet`, `atac-fragment-ladder`, and `single-cell-umap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-multiome",
+      "name": "Mineral Multiome (Violet Nucleus / Ochre Shared BC / Lapis ATAC / Crimson RNA)",
+      "rationale": "Violet single nucleus splitting cleanly into lapis ATAC and crimson RNA libraries linked by identical ochre cell barcodes.",
+      "fills": {
+        "nucleus-envelope": "#ccc5d8",
+        "nucleus-interior": "#ffffff",
+        "nuclear-chromatin": "#89a1bd",
+        "nuclear-mrna": "#c8867e",
+        "multiome-fork": "#606b76",
+        "shared-bc-link": "#98623e",
+        "shared-bc-badge": "#f5ece5",
+        "shared-bc-equals": "#98623e",
+        "atac-barcode": "#e3caba",
+        "rna-barcode": "#e3caba",
+        "atac-fragment": "#89a1bd",
+        "rna-fragment": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "barcoded-gel-bead-umi",
+      "single-cell-droplet",
+      "atac-fragment-ladder",
+      "single-cell-umap-cluster"
+    ]
+  }
+}

@@ -2458,7 +2458,18 @@ const ZH_TERMS = {
   '凝胶珠': ['barcoded-gel-bead-umi', 'single-cell-droplet', 'gel bead'], '细胞条形码': ['barcoded-gel-bead-umi', 'cell barcode'], '分子标签': ['barcoded-gel-bead-umi', 'umi'],
   '模板转换': ['smart-seq-template-switch', 'template switching'], '全长转录组': ['smart-seq-template-switch', 'pacbio-smrtbell-hifi', 'iso-seq'], '全长cDNA': ['smart-seq-template-switch', 'full-length cdna'],
   '靶向标签化': ['cut-and-tag-patn5', 'cut&tag'], '蛋白A转座酶': ['cut-and-tag-patn5', 'pa-tn5'],
-  '杂交捕获': ['hybrid-capture-bait-probe', 'hybrid capture'], '外显子捕获': ['hybrid-capture-bait-probe', 'exome capture'], '诱饵探针': ['hybrid-capture-bait-probe', 'bait probe'], '靶向富集': ['hybrid-capture-bait-probe', 'target enrichment']
+  '杂交捕获': ['hybrid-capture-bait-probe', 'hybrid capture'], '外显子捕获': ['hybrid-capture-bait-probe', 'exome capture'], '诱饵探针': ['hybrid-capture-bait-probe', 'bait probe'], '靶向富集': ['hybrid-capture-bait-probe', 'target enrichment'],
+
+  'Y型接头': ['sequencing-adapter-y-fork', 'y-adapter'], '测序接头': ['sequencing-adapter-y-fork', 'library-fragment-indexed', 'adapter'], '分叉接头': ['sequencing-adapter-y-fork', 'forked adapter'], '加A尾': ['sequencing-adapter-y-fork', 'a-tailing'],
+  'UMI去重': ['umi-error-correction', 'umi deduplication'], '分子去重': ['umi-error-correction', 'umi deduplication'], '共识纠错': ['umi-error-correction', 'consensus read'], 'PCR去重': ['umi-error-correction', 'pcr duplicate removal'],
+  '空间条形码': ['spatial-barcode-array', 'spatial barcode'], '空间捕获点阵': ['spatial-barcode-array', 'spot capture'], '空间点阵': ['spatial-barcode-array', 'spatial-expression-map', 'visium'], '空间转录组捕获': ['spatial-barcode-array', 'spatial transcriptomics'],
+  '自适应采样': ['nanopore-adaptive-sampling', 'adaptive sampling'], '电压翻转': ['nanopore-adaptive-sampling', 'voltage reversal'], '实时靶向富集': ['nanopore-adaptive-sampling', 'read until'],
+  '双链测序': ['duplex-sequencing-consensus', 'duplex sequencing'], '双链一致性': ['duplex-sequencing-consensus', 'duplex consensus'], '双链共识': ['duplex-sequencing-consensus', 'dcs'],
+  '端粒到端粒': ['t2t-genome-assembly', 'telomere to telomere'], 'T2T组装': ['t2t-genome-assembly', 't2t'], '无缺口基因组': ['t2t-genome-assembly', 'gapless genome'], '基因组组装': ['t2t-genome-assembly', 'genome assembly'],
+  '单细胞多组学': ['single-cell-multiome', 'single-cell multiome'], '多组学联合': ['single-cell-multiome', 'multiome'], '核内多组学': ['single-cell-multiome', 'snatac-seq', 'snrna-seq'],
+  '链特异性建库': ['strand-specific-rnaseq', 'strand-specific rna-seq'], '链特异性转录组': ['strand-specific-rnaseq', 'directional rna-seq'], 'dUTP建库': ['strand-specific-rnaseq', 'dutp method'], '方向性RNA测序': ['strand-specific-rnaseq', 'directional rna-seq'],
+  'DAP测序': ['dap-seq-tf-binding', 'dap-seq'], 'DNA亲和纯化测序': ['dap-seq-tf-binding', 'dna affinity purification sequencing'], '顺反组': ['dap-seq-tf-binding', 'cistrome'], '体外转录因子结合': ['dap-seq-tf-binding', 'dap-seq'],
+  '双标签索引': ['multiplex-dual-indexing', 'dual indexing'], '文库混池': ['multiplex-dual-indexing', 'library pooling'], '多重混样': ['multiplex-dual-indexing', 'multiplexing'], '双端标签': ['multiplex-dual-indexing', 'unique dual index']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

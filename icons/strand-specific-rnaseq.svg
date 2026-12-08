@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="strand-specific-rnaseq">
+    <g id="cdna-duplex-rungs">
+      <line id="sr-1" class="ink detail" fill="none" x1="72" y1="64" x2="72" y2="82" />
+      <line id="sr-2" class="ink detail" fill="none" x1="100" y1="64" x2="100" y2="82" />
+      <line id="sr-3" class="ink detail" fill="none" x1="128" y1="64" x2="128" y2="82" />
+      <line id="sr-4" class="ink detail" fill="none" x1="156" y1="64" x2="156" y2="82" />
+      <line id="sr-5" class="ink detail" fill="none" x1="184" y1="64" x2="184" y2="82" />
+    </g>
+    <path id="first-p5" class="fill-accent ink" d="M32 44 H52 V64 H32 A4 4 0 0 1 28 60 V48 A4 4 0 0 1 32 44 Z" />
+    <rect id="first-strand-cdna" class="fill-deep ink" x="52" y="44" width="152" height="20" />
+    <path id="first-p7" class="fill-accent ink" d="M204 44 H224 A4 4 0 0 1 228 48 V60 A4 4 0 0 1 224 64 H204 Z" />
+    <path id="second-p5" class="fill-accent ink" d="M32 82 H52 V102 H32 A4 4 0 0 1 28 98 V86 A4 4 0 0 1 32 82 Z" />
+    <rect id="second-strand-cdna" class="fill ink" x="52" y="82" width="152" height="20" />
+    <path id="second-p7" class="fill-accent ink" d="M204 82 H224 A4 4 0 0 1 228 86 V98 A4 4 0 0 1 224 102 H204 Z" />
+    <g id="dutp-markers">
+      <rect id="du-1" class="fill-deep ink" x="74" y="82" width="24" height="20" />
+      <rect id="du-2" class="fill-deep ink" x="116" y="82" width="24" height="20" />
+      <rect id="du-3" class="fill-deep ink" x="158" y="82" width="24" height="20" />
+    </g>
+    <path id="udg-arrow" class="ink" fill="none" d="M128 110 V146 M123 140 L128 148 L133 140" />
+    <rect id="udg-enzyme" class="fill-accent ink" x="148" y="116" width="48" height="24" rx="12" />
+    <path id="preserved-p5" class="fill-accent ink" d="M32 158 H52 V180 H32 A4 4 0 0 1 28 176 V162 A4 4 0 0 1 32 158 Z" />
+    <rect id="preserved-strand" class="fill-deep ink" x="52" y="158" width="152" height="22" />
+    <path id="preserved-p7" class="fill-accent ink" d="M204 158 H224 A4 4 0 0 1 228 162 V176 A4 4 0 0 1 224 180 H204 Z" />
+    <g id="digested-fragments">
+      <rect id="deg-1" class="fill ink detail" x="54" y="194" width="38" height="12" rx="3" />
+      <rect id="deg-2" class="fill ink detail" x="109" y="194" width="38" height="12" rx="3" />
+      <rect id="deg-3" class="fill ink detail" x="164" y="194" width="38" height="12" rx="3" />
+    </g>
+    <text id="label-du" class="solid" x="128" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">dU</text>
+    <text id="label-udg" class="solid" x="172" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UDG</text>
+    <text id="label-dir" class="solid" x="128" y="173" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">5′→3′</text>
+  </g>
+</svg>

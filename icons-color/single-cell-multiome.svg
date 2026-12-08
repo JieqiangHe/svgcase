@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#f5ece5 }
+    .c6 { fill:#e3caba }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#8d562a }
+    .c6.ink { stroke:#834d2a }
+  </style>
+  <g id="single-cell-multiome">
+    <circle id="nucleus-envelope" class="c1 ink" cx="62" cy="128" r="36" />
+    <circle id="nucleus-interior" class="c2 ink detail" cx="62" cy="128" r="26" />
+    <rect id="nuclear-chromatin" class="c3 ink detail" x="46" y="114" width="32" height="10" rx="4" />
+    <rect id="nuclear-mrna" class="c4 ink detail" x="46" y="132" width="32" height="10" rx="4" />
+    <path id="multiome-fork" class="ink s1" fill="none" d="M98 128 H112 M112 78 V178 M112 78 H126 M120 73 L127 78 L120 83 M112 178 H126 M120 173 L127 178 L120 183" />
+    <line id="shared-bc-link" class="ink s2" fill="none" x1="149" y1="93" x2="149" y2="163" />
+    <circle id="shared-bc-badge" class="c5 ink" cx="149" cy="128" r="11" />
+    <path id="shared-bc-equals" class="ink s2" fill="none" d="M144 125 H154 M144 131 H154" />
+    <path id="atac-barcode" class="c6 ink" d="M137 63 H166 V93 H137 A5 5 0 0 1 132 88 V68 A5 5 0 0 1 137 63 Z" />
+    <path id="atac-fragment" class="c3 ink" d="M166 63 H227 A5 5 0 0 1 232 68 V88 A5 5 0 0 1 227 93 H166 Z" />
+    <path id="rna-barcode" class="c6 ink" d="M137 163 H166 V193 H137 A5 5 0 0 1 132 188 V168 A5 5 0 0 1 137 163 Z" />
+    <path id="rna-fragment" class="c4 ink" d="M166 163 H227 A5 5 0 0 1 232 168 V188 A5 5 0 0 1 227 193 H166 Z" />
+    <text id="label-bc" class="solid" x="149" y="82" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">BC</text>
+    <text id="label-atac" class="solid" x="199" y="82" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ATAC</text>
+    <text id="label-rna" class="solid" x="199" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RNA</text>
+  </g>
+</svg>

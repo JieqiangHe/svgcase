@@ -1,0 +1,76 @@
+{
+  "id": "sequencing-adapter-y-fork",
+  "name": "Forked Y-Adapter Ligation & A-Tailing (NGS Library Prep)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "y-adapter",
+    "forked adapter",
+    "adapter ligation",
+    "a-tailing",
+    "t-overhang",
+    "illumina library prep",
+    "truseq adapter",
+    "p5 p7 adapter",
+    "sticky-end ligation"
+  ],
+  "description": {
+    "biology": "Standard **forked Y-adapter ligation** in Illumina NGS library preparation: an end-repaired, 3′-**A-tailed** dsDNA genomic insert ligates via complementary **A:T overhangs** to asymmetric partial-duplex **Y-adapters** carrying non-complementary **P5** and **P7** forked arms, ensuring every amplified strand acquires distinct P5 and P7 ends.",
+    "parts": {
+      "duplex-rungs": "Watson–Crick base-pair rungs across insert, A:T ligation junctions, and adapter stems.",
+      "dr-1": "Left adapter stem base pair.",
+      "dr-2": "Left T:A overhang base pair.",
+      "dr-3": "Insert base pair 1.",
+      "dr-4": "Insert base pair 2.",
+      "dr-5": "Insert base pair 3.",
+      "dr-6": "Insert base pair 4.",
+      "dr-7": "Insert base pair 5.",
+      "dr-8": "Right A:T overhang base pair.",
+      "dr-9": "Right adapter stem base pair.",
+      "insert-top": "Upper strand of the dsDNA genomic insert.",
+      "insert-bot": "Lower strand of the dsDNA genomic insert.",
+      "overhang-a-right": "3′-A overhang on the upper insert strand.",
+      "overhang-a-left": "3′-A overhang on the lower insert strand.",
+      "overhang-t-left": "3′-T overhang on the left Y-adapter.",
+      "overhang-t-right": "3′-T overhang on the right Y-adapter.",
+      "y-left-p5": "Left Y-adapter P5 forked arm.",
+      "y-left-p7": "Left Y-adapter P7 forked arm.",
+      "y-right-p7": "Right Y-adapter P7 forked arm.",
+      "y-right-p5": "Right Y-adapter P5 forked arm.",
+      "label-p5": "P5 arm label.",
+      "label-p7": "P7 arm label.",
+      "label-at": "A:T overhang label."
+    },
+    "scope": "Forked Y-adapter sticky-end ligation pairing with `library-fragment-indexed`, `bridge-amplification-cluster`, and `multiplex-dual-indexing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-y-adapter",
+      "name": "Mineral Y-Adapter (Lapis Insert / Teal P5 / Ochre P7 / Gold-Green A:T)",
+      "rationale": "Lapis double-stranded genomic insert, golden A-tail overhangs pairing with malachite T-overhangs, and asymmetric teal P5 / ochre P7 forked arms.",
+      "fills": {
+        "duplex-rungs": "#606b76",
+        "insert-top": "#89a1bd",
+        "insert-bot": "#c0cedd",
+        "overhang-a-right": "#e7dab6",
+        "overhang-a-left": "#e7dab6",
+        "overhang-t-left": "#c1dcc9",
+        "overhang-t-right": "#c1dcc9",
+        "y-left-p5": "#c2dbd8",
+        "y-right-p5": "#c2dbd8",
+        "y-left-p7": "#e3caba",
+        "y-right-p7": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "library-fragment-indexed",
+      "bridge-amplification-cluster",
+      "multiplex-dual-indexing",
+      "paired-end-reads"
+    ]
+  }
+}

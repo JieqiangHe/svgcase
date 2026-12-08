@@ -1,0 +1,82 @@
+{
+  "id": "duplex-sequencing-consensus",
+  "name": "Duplex Sequencing Twin-Strand Consensus (DCS)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "duplex sequencing",
+    "dcs",
+    "duplex consensus",
+    "sscs",
+    "watson crick consensus",
+    "ultra-low error sequencing",
+    "somatic mutation",
+    "nanoseq",
+    "ont duplex"
+  ],
+  "description": {
+    "biology": "**Duplex sequencing (DCS)** independently tags and sequences both complementary **Watson (`+`)** and **Crick (`−`)** strands of the same original DNA duplex: a **true mutation** appears at the matched position on both strands and is retained in the **Duplex Consensus Sequence (`DCS`)**, whereas a single-strand DNA damage or PCR **error** present on only one strand is cleanly discarded.",
+    "parts": {
+      "duplex-bp-rungs": "Complementary base-pair positions aligning Watson and Crick strands.",
+      "dbp-1": "Base pair 1.",
+      "dbp-2": "True variant locus.",
+      "dbp-3": "Base pair 3.",
+      "dbp-4": "Single-strand error locus.",
+      "dbp-5": "Base pair 5.",
+      "watson-tag-a": "Watson strand α duplex tag.",
+      "watson-strand": "Top Watson (+) DNA strand.",
+      "watson-tag-b": "Watson strand β duplex tag.",
+      "crick-tag-a": "Crick strand α duplex tag.",
+      "crick-strand": "Bottom Crick (−) DNA strand.",
+      "crick-tag-b": "Crick strand β duplex tag.",
+      "true-mut-watson": "True complementary variant on the Watson strand.",
+      "true-mut-crick": "True complementary variant on the Crick strand.",
+      "ss-error-watson": "Asymmetric single-strand error on Watson only.",
+      "dcs-arrow": "Twin-strand confirmation arrow passing the true variant into DCS.",
+      "error-reject-x": "Rejection cross eliminating the asymmetric single-strand error.",
+      "dcs-tag-a": "Duplex consensus α tag.",
+      "dcs-consensus": "Ultra-accurate Duplex Consensus Sequence (DCS).",
+      "dcs-tag-b": "Duplex consensus β tag.",
+      "dcs-true-mut": "Verified true variant retained in DCS.",
+      "label-plus": "Watson (+) strand label.",
+      "label-minus": "Crick (−) strand label.",
+      "label-dcs": "DCS label."
+    },
+    "scope": "Twin-strand error suppression pairing with `umi-error-correction`, `pacbio-smrtbell-hifi`, and `snp-marker`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-duplex-seq",
+      "name": "Mineral Duplex Seq (Lapis Duplex / Malachite True Variant / Crimson Error)",
+      "rationale": "Teal and ochre duplex tags framing lapis Watson/Crick strands, malachite twin-strand verified mutation passing into DCS, and crimson single-strand artifact eliminated.",
+      "fills": {
+        "duplex-bp-rungs": "#606b76",
+        "watson-tag-a": "#c2dbd8",
+        "crick-tag-a": "#c2dbd8",
+        "dcs-tag-a": "#c2dbd8",
+        "watson-tag-b": "#e3caba",
+        "crick-tag-b": "#e3caba",
+        "dcs-tag-b": "#e3caba",
+        "watson-strand": "#89a1bd",
+        "crick-strand": "#c0cedd",
+        "dcs-consensus": "#89a1bd",
+        "true-mut-watson": "#8bbb9a",
+        "true-mut-crick": "#8bbb9a",
+        "dcs-true-mut": "#8bbb9a",
+        "ss-error-watson": "#c8867e",
+        "dcs-arrow": "#4b8b5e",
+        "error-reject-x": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "umi-error-correction",
+      "pacbio-smrtbell-hifi",
+      "snp-marker",
+      "sequencing-adapter-y-fork"
+    ]
+  }
+}

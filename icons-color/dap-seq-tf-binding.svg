@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9da3aa }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#c0cedd }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#e3caba }
+    .c8 { fill:#c1dcc9 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#3c444d }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#365678 }
+    .c6.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#834d2a }
+    .c8.ink { stroke:#38764a }
+  </style>
+  <g id="dap-seq-tf-binding">
+    <circle id="affinity-bead" class="c1 ink" cx="128" cy="50" r="24" />
+    <circle id="affinity-bead-core" class="c2 ink detail" cx="128" cy="50" r="14" />
+    <rect id="halotag-collar" class="c3 ink" x="114" y="72" width="28" height="16" rx="3" />
+    <path id="tf-dimer" class="c4 ink" d="M98 88 H158 A12 12 0 0 1 170 100 V120 A12 12 0 0 1 158 132 H144 L138 122 H118 L112 132 H98 A12 12 0 0 1 86 120 V100 A12 12 0 0 1 98 88 Z" />
+    <path id="dap-adapter-l" class="c3 ink" d="M38 134 H62 V154 H38 A4 4 0 0 1 34 150 V138 A4 4 0 0 1 38 134 Z" />
+    <rect id="dap-flank-l" class="c5 ink" x="62" y="134" width="40" height="20" />
+    <rect id="dap-motif-core" class="c6 ink" x="102" y="134" width="52" height="20" />
+    <rect id="dap-flank-r" class="c5 ink" x="154" y="134" width="40" height="20" />
+    <path id="dap-adapter-r" class="c7 ink" d="M194 134 H218 A4 4 0 0 1 222 138 V150 A4 4 0 0 1 218 154 H194 Z" />
+    <path id="dap-elute-arrow" class="ink s1" fill="none" d="M128 158 V172 M124 167 L128 173 L132 167" />
+    <path id="dap-peak-profile" class="c8 ink" d="M56 210 H82 C104 210 112 180 128 180 C144 180 152 210 174 210 H200 Z" />
+    <text id="label-tf" class="solid" x="128" y="108" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TF</text>
+    <text id="label-motif" class="solid" x="128" y="148" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Motif</text>
+    <text id="label-dap" class="solid" x="128" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DAP</text>
+  </g>
+</svg>

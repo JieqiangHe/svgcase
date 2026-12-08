@@ -1,0 +1,89 @@
+{
+  "id": "spatial-barcode-array",
+  "name": "Spatial Transcriptomics Barcoded Spot Capture Array",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "spatial transcriptomics",
+    "visium",
+    "stereo-seq",
+    "slide-seq",
+    "spatial barcode",
+    "xy barcode",
+    "spot capture",
+    "in situ mrna capture",
+    "spatial omics"
+  ],
+  "description": {
+    "biology": "Solid-phase **spatial transcriptomics mRNA capture** (10x Visium / Stereo-seq / Slide-seq): a permeabilized **tissue section** releases poly(A)+ mRNA vertically onto an ordered array of **spatially barcoded capture spots (`XY1`, `XY2`, `XY3`)**, tagging every transcript with its exact two-dimensional histological coordinate via **poly(dT)** probes.",
+    "parts": {
+      "spatial-chip-base": "Barcoded glass spatial transcriptomics capture chip (Visium / Stereo-seq).",
+      "spatial-spots": "Spatially indexed capture spots encoding distinct (X, Y) coordinates.",
+      "spot-1": "Spatial spot XY1.",
+      "spot-2": "Spatial spot XY2.",
+      "spot-3": "Spatial spot XY3.",
+      "barcode-pillars-1": "Spot XY1 spatial-barcode capture oligonucleotides.",
+      "bp-1a": "XY1 barcode oligo 1.",
+      "bp-1b": "XY1 barcode oligo 2.",
+      "barcode-pillars-2": "Spot XY2 spatial-barcode capture oligonucleotides.",
+      "bp-2a": "XY2 barcode oligo 1.",
+      "bp-2b": "XY2 barcode oligo 2.",
+      "barcode-pillars-3": "Spot XY3 spatial-barcode capture oligonucleotides.",
+      "bp-3a": "XY3 barcode oligo 1.",
+      "bp-3b": "XY3 barcode oligo 2.",
+      "polydt-tips": "3′ poly(dT) mRNA capture tails topping every spatial barcode oligo.",
+      "dt-1a": "XY1 poly(dT) 1.",
+      "dt-1b": "XY1 poly(dT) 2.",
+      "dt-2a": "XY2 poly(dT) 1.",
+      "dt-2b": "XY2 poly(dT) 2.",
+      "dt-3a": "XY3 poly(dT) 1.",
+      "dt-3b": "XY3 poly(dT) 2.",
+      "tissue-cells": "Permeabilized histological tissue section resting directly above the spatial spots.",
+      "cell-1": "Tissue cell 1.",
+      "cell-2": "Tissue cell 2.",
+      "cell-3": "Tissue cell 3.",
+      "cell-nuclei": "Cell nuclei within the tissue section.",
+      "nuc-1": "Nucleus 1.",
+      "nuc-2": "Nucleus 2.",
+      "nuc-3": "Nucleus 3.",
+      "mrna-capture-arrows": "Vertical in situ mRNA diffusion and hybridization trajectories onto matching spots.",
+      "ca-1": "mRNA capture flow 1.",
+      "ca-2": "mRNA capture flow 2.",
+      "ca-3": "mRNA capture flow 3.",
+      "label-xy1": "Spot XY1 coordinate label.",
+      "label-xy2": "Spot XY2 coordinate label.",
+      "label-xy3": "Spot XY3 coordinate label."
+    },
+    "scope": "Molecular spatial-barcode capture mechanism pairing with `spatial-capture-slide`, `spatial-expression-map`, and `barcoded-gel-bead-umi`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-spatial-array",
+      "name": "Mineral Spatial Array (Teal-Violet-Ochre XY Spots / Malachite dT / Crimson mRNA)",
+      "rationale": "Neutral glass chip with distinct teal, violet, and ochre spatial coordinate spots, green poly(dT) capture tips, pale-green tissue section, and crimson vertical mRNA capture arrows.",
+      "fills": {
+        "spatial-chip-base": "#ebedef",
+        "spot-1": "#c2dbd8",
+        "spot-2": "#ccc5d8",
+        "spot-3": "#e3caba",
+        "barcode-pillars-1": "#8db9b3",
+        "barcode-pillars-2": "#9f93b4",
+        "barcode-pillars-3": "#c89c7e",
+        "polydt-tips": "#c1dcc9",
+        "tissue-cells": "#efe6d6",
+        "cell-nuclei": "#d4c2a3",
+        "mrna-capture-arrows": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-capture-slide",
+      "spatial-expression-map",
+      "barcoded-gel-bead-umi",
+      "dnbseq-rolling-circle"
+    ]
+  }
+}

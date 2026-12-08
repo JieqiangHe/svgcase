@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3caba }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#c8867e }
+    .c4 { fill:#c89c7e }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#c1dcc9 }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#834d2a }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#662a23 }
+    .c4.ink { stroke:#663e23 }
+    .c5.ink { stroke:#2c435d }
+    .c6.ink { stroke:#38764a }
+  </style>
+  <g id="umi-error-correction">
+    <g id="pcr-umi-tags">
+      <path id="pcr-umi-1" class="c1 ink" d="M32 50 H74 V70 H32 A4 4 0 0 1 28 66 V54 A4 4 0 0 1 32 50 Z" />
+      <path id="pcr-umi-2" class="c1 ink" d="M32 78 H74 V98 H32 A4 4 0 0 1 28 94 V82 A4 4 0 0 1 32 78 Z" />
+      <path id="pcr-umi-3" class="c1 ink" d="M32 106 H74 V126 H32 A4 4 0 0 1 28 122 V110 A4 4 0 0 1 32 106 Z" />
+    </g>
+    <g id="pcr-read-bodies">
+      <path id="pcr-read-1" class="c2 ink" d="M74 50 H224 A4 4 0 0 1 228 54 V66 A4 4 0 0 1 224 70 H74 Z" />
+      <path id="pcr-read-2" class="c2 ink" d="M74 78 H224 A4 4 0 0 1 228 82 V94 A4 4 0 0 1 224 98 H74 Z" />
+      <path id="pcr-read-3" class="c2 ink" d="M74 106 H224 A4 4 0 0 1 228 110 V122 A4 4 0 0 1 224 126 H74 Z" />
+    </g>
+    <rect id="pcr-error-site" class="c3 ink" x="148" y="50" width="16" height="20" />
+    <path id="collapse-bracket" class="ink s1" fill="none" d="M46 132 V138 H210 V132" />
+    <path id="collapse-arrow" class="ink s1" fill="none" d="M128 138 V164 M123 158 L128 166 L133 158" />
+    <path id="consensus-umi" class="c4 ink" d="M33 174 H74 V200 H33 A5 5 0 0 1 28 195 V179 A5 5 0 0 1 33 174 Z" />
+    <path id="consensus-read" class="c5 ink" d="M74 174 H223 A5 5 0 0 1 228 179 V195 A5 5 0 0 1 223 200 H74 Z" />
+    <circle id="consensus-badge" class="c6 ink" cx="212" cy="187" r="9" />
+    <path id="consensus-check" class="ink s2" fill="none" d="M208 187 L211 190 L216 184" />
+    <text id="label-error" class="solid" x="156" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Error</text>
+    <text id="label-umi" class="solid" x="51" y="191" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UMI</text>
+    <text id="label-cons" class="solid" x="138" y="191" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">1× Consensus</text>
+  </g>
+</svg>

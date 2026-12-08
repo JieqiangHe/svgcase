@@ -1,0 +1,66 @@
+{
+  "id": "dap-seq-tf-binding",
+  "name": "DAP-seq Affinity-Tagged TF-DNA Binding Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "dap-seq",
+    "dapseq",
+    "dna affinity purification sequencing",
+    "cistrome",
+    "tf binding motif",
+    "halotag tf",
+    "in vitro tf binding",
+    "ampdap-seq"
+  ],
+  "description": {
+    "biology": "**DAP-seq** (DNA Affinity Purification Sequencing): an affinity-tagged (**HaloTag/GST**) **transcription factor (`TF`)** immobilized on a **magnetic bead** selectively pulls down native genomic DNA library fragments carrying its target **binding motif** in vitro; eluted fragments are sequenced to map genome-wide TF binding peaks (**`DAP`**) without needing TF-specific antibodies.",
+    "parts": {
+      "affinity-bead": "Superparamagnetic affinity capture bead.",
+      "affinity-bead-core": "Magnetic bead core.",
+      "halotag-collar": "HaloTag/GST affinity tether immobilizing the transcription factor.",
+      "tf-dimer": "Immobilized transcription factor with DNA-binding cleft.",
+      "dap-adapter-l": "Left NGS sequencing adapter on the genomic library fragment.",
+      "dap-flank-l": "Left flanking genomic DNA.",
+      "dap-motif-core": "Recognized cis-regulatory transcription-factor binding motif.",
+      "dap-flank-r": "Right flanking genomic DNA.",
+      "dap-adapter-r": "Right NGS sequencing adapter on the genomic library fragment.",
+      "dap-elute-arrow": "Elution and sequencing progression arrow.",
+      "dap-peak-profile": "Enriched DAP-seq read coverage peak centered on the binding motif.",
+      "label-tf": "Transcription factor (`TF`) label.",
+      "label-motif": "Motif label.",
+      "label-dap": "DAP-seq peak label."
+    },
+    "scope": "In vitro TF cistrome sequencing pairing with `chip-crosslinked-tf`, `motif-sequence-logo`, `cut-and-tag-patn5`, and `hybrid-capture-bait-probe`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dapseq",
+      "name": "Mineral DAP-seq (Slate Bead / Violet TF / Gold Motif / Malachite Peak)",
+      "rationale": "Neutral magnetic bead, teal HaloTag collar, violet dimeric TF gripping a golden DNA motif inside a lapis library fragment, yielding a symmetric malachite DAP-seq peak.",
+      "fills": {
+        "affinity-bead": "#9da3aa",
+        "affinity-bead-core": "#cbcfd2",
+        "halotag-collar": "#c2dbd8",
+        "tf-dimer": "#9f93b4",
+        "dap-adapter-l": "#c2dbd8",
+        "dap-adapter-r": "#e3caba",
+        "dap-flank-l": "#c0cedd",
+        "dap-flank-r": "#c0cedd",
+        "dap-motif-core": "#e7dab6",
+        "dap-elute-arrow": "#606b76",
+        "dap-peak-profile": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-crosslinked-tf",
+      "motif-sequence-logo",
+      "cut-and-tag-patn5",
+      "hybrid-capture-bait-probe"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="spatial-barcode-array">
+    <rect id="spatial-chip-base" class="fill-accent ink" x="24" y="176" width="208" height="30" rx="6" />
+    <g id="spatial-spots">
+      <rect id="spot-1" class="fill-accent ink" x="38" y="164" width="48" height="12" rx="3" />
+      <rect id="spot-2" class="fill-accent ink" x="104" y="164" width="48" height="12" rx="3" />
+      <rect id="spot-3" class="fill-accent ink" x="170" y="164" width="48" height="12" rx="3" />
+    </g>
+    <g id="barcode-pillars-1">
+      <rect id="bp-1a" class="fill-deep ink" x="49" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-1b" class="fill-deep ink" x="65" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="barcode-pillars-2">
+      <rect id="bp-2a" class="fill-deep ink" x="115" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-2b" class="fill-deep ink" x="131" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="barcode-pillars-3">
+      <rect id="bp-3a" class="fill-deep ink" x="181" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-3b" class="fill-deep ink" x="197" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="polydt-tips">
+      <rect id="dt-1a" class="fill-accent ink" x="49" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-1b" class="fill-accent ink" x="65" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-2a" class="fill-accent ink" x="115" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-2b" class="fill-accent ink" x="131" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-3a" class="fill-accent ink" x="181" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-3b" class="fill-accent ink" x="197" y="112" width="10" height="20" rx="2" />
+    </g>
+    <g id="tissue-cells">
+      <rect id="cell-1" class="fill ink" x="34" y="40" width="56" height="44" rx="10" />
+      <rect id="cell-2" class="fill ink" x="100" y="40" width="56" height="44" rx="10" />
+      <rect id="cell-3" class="fill ink" x="166" y="40" width="56" height="44" rx="10" />
+    </g>
+    <g id="cell-nuclei">
+      <circle id="nuc-1" class="fill-accent ink detail" cx="62" cy="62" r="9" />
+      <circle id="nuc-2" class="fill-accent ink detail" cx="128" cy="62" r="9" />
+      <circle id="nuc-3" class="fill-accent ink detail" cx="194" cy="62" r="9" />
+    </g>
+    <g id="mrna-capture-arrows">
+      <path id="ca-1" class="ink" fill="none" d="M62 88 V106 M58 101 L62 107 L66 101" />
+      <path id="ca-2" class="ink" fill="none" d="M128 88 V106 M124 101 L128 107 L132 101" />
+      <path id="ca-3" class="ink" fill="none" d="M194 88 V106 M190 101 L194 107 L198 101" />
+    </g>
+    <text id="label-xy1" class="solid" x="62" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY1</text>
+    <text id="label-xy2" class="solid" x="128" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY2</text>
+    <text id="label-xy3" class="solid" x="194" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY3</text>
+  </g>
+</svg>

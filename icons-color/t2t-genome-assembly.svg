@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#9f93b4 }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#403456 }
+  </style>
+  <g id="t2t-genome-assembly">
+    <g id="hifi-contigs">
+      <rect id="hifi-left" class="c1 ink" x="28" y="42" width="68" height="16" rx="4" />
+      <rect id="hifi-right" class="c1 ink" x="160" y="42" width="68" height="16" rx="4" />
+    </g>
+    <rect id="ont-ultralong-read" class="c2 ink" x="64" y="72" width="128" height="16" rx="4" />
+    <g id="hic-scaffold-arcs">
+      <path id="hic-arc-outer" class="ink s1" fill="none" d="M54 122 A74 26 0 0 1 202 122" />
+      <path id="hic-arc-inner" class="ink detail s1" fill="none" d="M78 122 A50 16 0 0 1 178 122" />
+    </g>
+    <path id="assembly-arrow" class="ink s2" fill="none" d="M128 128 V154 M123 148 L128 156 L133 148" />
+    <path id="t2t-telomere-left" class="c3 ink" d="M42 164 H46 V198 H42 A14 14 0 0 1 28 184 V178 A14 14 0 0 1 42 164 Z" />
+    <rect id="t2t-arm-left" class="c4 ink" x="46" y="164" width="66" height="34" />
+    <path id="t2t-centromere" class="c5 ink" d="M112 164 L128 170 L144 164 V198 L128 192 L112 198 Z" />
+    <rect id="t2t-arm-right" class="c4 ink" x="144" y="164" width="66" height="34" />
+    <path id="t2t-telomere-right" class="c3 ink" d="M210 164 H214 A14 14 0 0 1 228 178 V184 A14 14 0 0 1 214 198 H210 Z" />
+    <text id="label-hifi" class="solid" x="62" y="54" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HiFi</text>
+    <text id="label-ont" class="solid" x="128" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ONT</text>
+    <text id="label-t2t" class="solid" x="177" y="185" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">T2T</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="nanopore-adaptive-sampling">
+    <g id="membrane-slabs">
+      <rect id="mem-left" class="fill-accent ink" x="24" y="114" width="24" height="28" rx="4" />
+      <rect id="mem-mid" class="fill-accent ink" x="104" y="114" width="48" height="28" rx="4" />
+      <rect id="mem-right" class="fill-accent ink" x="208" y="114" width="24" height="28" rx="4" />
+    </g>
+    <line id="mode-divider-top" class="ink detail" fill="none" x1="128" y1="42" x2="128" y2="104" />
+    <line id="mode-divider-bot" class="ink detail" fill="none" x1="128" y1="152" x2="128" y2="212" />
+    <rect id="pore-accept-lumen" class="fill" x="68" y="106" width="16" height="44" />
+    <path id="pore-accept-left" class="fill-deep ink" d="M52 104 H66 L68 128 L66 152 H52 A4 4 0 0 1 48 148 V108 A4 4 0 0 1 52 104 Z" />
+    <path id="pore-accept-right" class="fill-deep ink" d="M100 104 H86 L84 128 L86 152 H100 A4 4 0 0 0 104 148 V108 A4 4 0 0 0 100 104 Z" />
+    <rect id="pore-reject-lumen" class="fill" x="172" y="106" width="16" height="44" />
+    <path id="pore-reject-left" class="fill-deep ink" d="M156 104 H170 L172 128 L170 152 H156 A4 4 0 0 1 152 148 V108 A4 4 0 0 1 156 104 Z" />
+    <path id="pore-reject-right" class="fill-deep ink" d="M204 104 H190 L188 128 L190 152 H204 A4 4 0 0 0 208 148 V108 A4 4 0 0 0 204 104 Z" />
+    <rect id="target-dna-ribbon" class="fill-deep ink" x="71" y="46" width="10" height="138" rx="4" />
+    <g id="target-base-ticks">
+      <line id="tt-1" class="ink detail" fill="none" x1="72" y1="62" x2="80" y2="62" />
+      <line id="tt-2" class="ink detail" fill="none" x1="72" y1="78" x2="80" y2="78" />
+      <line id="tt-3" class="ink detail" fill="none" x1="72" y1="94" x2="80" y2="94" />
+      <line id="tt-4" class="ink detail" fill="none" x1="72" y1="164" x2="80" y2="164" />
+    </g>
+    <path id="accept-arrow" class="ink" fill="none" d="M76 190 V212 M71 206 L76 213 L81 206" />
+    <rect id="badge-pos-v" class="fill-accent ink" x="26" y="56" width="34" height="22" rx="6" />
+    <rect id="offtarget-dna-ribbon" class="fill-accent ink" x="175" y="76" width="10" height="72" rx="4" />
+    <g id="offtarget-base-ticks">
+      <line id="ot-1" class="ink detail" fill="none" x1="176" y1="92" x2="184" y2="92" />
+      <line id="ot-2" class="ink detail" fill="none" x1="176" y1="128" x2="184" y2="128" />
+    </g>
+    <path id="reject-arrow" class="ink" fill="none" d="M180 70 V44 M175 50 L180 43 L185 50" />
+    <rect id="badge-neg-v" class="fill-accent ink" x="196" y="56" width="34" height="22" rx="6" />
+    <text id="label-pos-v" class="solid" x="43" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">+V</text>
+    <text id="label-neg-v" class="solid" x="213" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">−V</text>
+  </g>
+</svg>

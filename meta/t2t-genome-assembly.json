@@ -1,0 +1,66 @@
+{
+  "id": "t2t-genome-assembly",
+  "name": "T2T Telomere-to-Telomere Gapless Genome Assembly",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "t2t",
+    "telomere to telomere",
+    "gapless genome",
+    "genome assembly",
+    "hifi ont hic",
+    "hybrid assembly",
+    "centromere assembly",
+    "chromosome scaffolding"
+  ],
+  "description": {
+    "biology": "Modern **Telomere-to-Telomere (`T2T`) gapless chromosome assembly**: high-accuracy **PacBio HiFi** contigs form chromosome arms, **ONT ultra-long reads** span complex tandem centromeric repeat gaps, and **Hi-C chromatin contact arcs** anchor scaffolds into a complete, gap-free chromosome capped by both **telomeres**.",
+    "parts": {
+      "hifi-contigs": "High-accuracy PacBio HiFi contigs flanking a centromeric repeat gap.",
+      "hifi-left": "Left arm HiFi contig.",
+      "hifi-right": "Right arm HiFi contig.",
+      "ont-ultralong-read": "Continuous Oxford Nanopore ultra-long read bridging across the repeat gap.",
+      "hic-scaffold-arcs": "Long-range Hi-C chromatin scaffolding links orienting chromosome arms.",
+      "hic-arc-outer": "Outer Hi-C contact arc.",
+      "hic-arc-inner": "Inner Hi-C contact arc.",
+      "assembly-arrow": "Integration arrow merging multi-platform evidence into a gapless chromosome.",
+      "t2t-telomere-left": "Left terminal telomeric repeat cap.",
+      "t2t-arm-left": "Assembled left chromosome arm.",
+      "t2t-centromere": "Fully resolved centromeric tandem-repeat array.",
+      "t2t-arm-right": "Assembled right chromosome arm.",
+      "t2t-telomere-right": "Right terminal telomeric repeat cap.",
+      "label-hifi": "HiFi track label.",
+      "label-ont": "ONT track label.",
+      "label-t2t": "T2T chromosome label."
+    },
+    "scope": "Multi-platform gapless genome assembly schematic pairing with `pacbio-smrtbell-hifi`, `hic-contact-matrix`, `long-read-alignment`, and `chromosome-ideogram`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-t2t",
+      "name": "Mineral T2T Assembly (Lapis HiFi / Teal ONT / Ochre Hi-C / Gold Telomeres)",
+      "rationale": "Pale-lapis HiFi contigs, teal ONT ultra-long bridge, ochre Hi-C scaffolding arcs, and a deep-lapis gapless T2T chromosome with violet centromere and golden telomere caps.",
+      "fills": {
+        "hifi-contigs": "#c0cedd",
+        "ont-ultralong-read": "#8db9b3",
+        "hic-scaffold-arcs": "#98623e",
+        "assembly-arrow": "#606b76",
+        "t2t-telomere-left": "#e7dab6",
+        "t2t-telomere-right": "#e7dab6",
+        "t2t-arm-left": "#89a1bd",
+        "t2t-arm-right": "#89a1bd",
+        "t2t-centromere": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pacbio-smrtbell-hifi",
+      "hic-contact-matrix",
+      "long-read-alignment",
+      "chromosome-ideogram"
+    ]
+  }
+}

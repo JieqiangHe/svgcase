@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#c1dcc9 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#e3caba }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#38764a }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#834d2a }
+  </style>
+  <g id="sequencing-adapter-y-fork">
+    <g id="duplex-rungs">
+      <line id="dr-1" class="ink detail s1" fill="none" x1="64" y1="118" x2="64" y2="138" />
+      <line id="dr-2" class="ink detail s1" fill="none" x1="78" y1="118" x2="78" y2="138" />
+      <line id="dr-3" class="ink detail s1" fill="none" x1="96" y1="118" x2="96" y2="138" />
+      <line id="dr-4" class="ink detail s1" fill="none" x1="112" y1="118" x2="112" y2="138" />
+      <line id="dr-5" class="ink detail s1" fill="none" x1="128" y1="118" x2="128" y2="138" />
+      <line id="dr-6" class="ink detail s1" fill="none" x1="144" y1="118" x2="144" y2="138" />
+      <line id="dr-7" class="ink detail s1" fill="none" x1="160" y1="118" x2="160" y2="138" />
+      <line id="dr-8" class="ink detail s1" fill="none" x1="178" y1="118" x2="178" y2="138" />
+      <line id="dr-9" class="ink detail s1" fill="none" x1="192" y1="118" x2="192" y2="138" />
+    </g>
+    <rect id="insert-top" class="c1 ink" x="84" y="108" width="88" height="10" />
+    <rect id="insert-bot" class="c2 ink" x="84" y="138" width="88" height="10" />
+    <rect id="overhang-a-right" class="c3 ink" x="172" y="108" width="12" height="10" />
+    <rect id="overhang-a-left" class="c3 ink" x="72" y="138" width="12" height="10" />
+    <rect id="overhang-t-left" class="c4 ink" x="72" y="108" width="12" height="10" />
+    <rect id="overhang-t-right" class="c4 ink" x="172" y="138" width="12" height="10" />
+    <path id="y-left-p5" class="c5 ink" d="M72 108 H58 L30 80 L23 87 L54 118 H72 Z" />
+    <path id="y-left-p7" class="c6 ink" d="M72 148 H58 L30 176 L23 169 L54 138 H72 Z" />
+    <path id="y-right-p7" class="c6 ink" d="M184 108 H198 L226 80 L233 87 L202 118 H184 Z" />
+    <path id="y-right-p5" class="c5 ink" d="M184 148 H198 L226 176 L233 169 L202 138 H184 Z" />
+    <text id="label-p5" class="solid" x="40" y="70" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P5</text>
+    <text id="label-p7" class="solid" x="40" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P7</text>
+    <text id="label-at" class="solid" x="178" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A:T</text>
+  </g>
+</svg>

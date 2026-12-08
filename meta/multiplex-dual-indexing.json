@@ -1,0 +1,103 @@
+{
+  "id": "multiplex-dual-indexing",
+  "name": "Multiplexed Dual-Indexed Library Pooling (UDI i5 / i7)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "multiplexing",
+    "demultiplexing",
+    "dual indexing",
+    "udi",
+    "unique dual index",
+    "i5 i7",
+    "library pooling",
+    "index hopping",
+    "sample barcode",
+    "ngs pooling"
+  ],
+  "description": {
+    "biology": "**Unique Dual Indexing (`UDI`, `i5` + `i7`) and library multiplexing**: distinct sample libraries each receive a matched pair of sample-specific **i5** and **i7** index barcodes so dozens to hundreds of samples can be **pooled** into a single sequencing lane and accurately demultiplexed without index-hopping crosstalk.",
+    "parts": {
+      "merge-manifold": "Orthogonal pooling manifold merging distinct indexed libraries into one sequencing lane.",
+      "pool-cartridge": "Pooled NGS sequencing lane housing multiplexed clonal clusters.",
+      "pool-lane-window": "Optical imaging window of the pooled sequencing lane.",
+      "pool-clusters": "Demultiplexable sample-coded clusters inside the pooled lane.",
+      "label-i5": "i5 index label.",
+      "label-i7": "i7 index label.",
+      "label-pool": "Pooled lane label.",
+      "s1-p5": "Sample 1 P5 adapter.",
+      "s1-i5": "Sample 1 unique i5 index barcode.",
+      "s1-ins": "Sample 1 genomic DNA insert.",
+      "s1-i7": "Sample 1 unique i7 index barcode.",
+      "s1-p7": "Sample 1 P7 adapter.",
+      "s2-p5": "Sample 2 P5 adapter.",
+      "s2-i5": "Sample 2 unique i5 index barcode.",
+      "s2-ins": "Sample 2 genomic DNA insert.",
+      "s2-i7": "Sample 2 unique i7 index barcode.",
+      "s2-p7": "Sample 2 P7 adapter.",
+      "s3-p5": "Sample 3 P5 adapter.",
+      "s3-i5": "Sample 3 unique i5 index barcode.",
+      "s3-ins": "Sample 3 genomic DNA insert.",
+      "s3-i7": "Sample 3 unique i7 index barcode.",
+      "s3-p7": "Sample 3 P7 adapter.",
+      "pc-1": "Multiplexed sample cluster 1.",
+      "pc-2": "Multiplexed sample cluster 2.",
+      "pc-3": "Multiplexed sample cluster 3.",
+      "pc-4": "Multiplexed sample cluster 4.",
+      "pc-5": "Multiplexed sample cluster 5.",
+      "pc-6": "Multiplexed sample cluster 6.",
+      "pc-7": "Multiplexed sample cluster 7.",
+      "pc-8": "Multiplexed sample cluster 8.",
+      "pc-9": "Multiplexed sample cluster 9.",
+      "pc-10": "Multiplexed sample cluster 10."
+    },
+    "scope": "Sample barcoding and lane multiplexing workflow pairing with `library-fragment-indexed`, `illumina-flow-cell`, and `sequencing-adapter-y-fork`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-multiplex",
+      "name": "Mineral Dual-Index Pool (Malachite / Violet / Crimson UDI Samples)",
+      "rationale": "Three sample libraries tagged with distinct malachite, violet, and crimson unique dual i5/i7 index pairs pooling into one neutral sequencing lane.",
+      "fills": {
+        "merge-manifold": "#606b76",
+        "pool-cartridge": "#ebedef",
+        "pool-lane-window": "#ffffff",
+        "s1-p5": "#cbcfd2",
+        "s1-i5": "#8bbb9a",
+        "s1-ins": "#c0cedd",
+        "s1-i7": "#8bbb9a",
+        "s1-p7": "#cbcfd2",
+        "s2-p5": "#cbcfd2",
+        "s2-i5": "#9f93b4",
+        "s2-ins": "#c0cedd",
+        "s2-i7": "#9f93b4",
+        "s2-p7": "#cbcfd2",
+        "s3-p5": "#cbcfd2",
+        "s3-i5": "#c8867e",
+        "s3-ins": "#c0cedd",
+        "s3-i7": "#c8867e",
+        "s3-p7": "#cbcfd2",
+        "pc-1": "#8bbb9a",
+        "pc-2": "#9f93b4",
+        "pc-3": "#9f93b4",
+        "pc-4": "#c8867e",
+        "pc-5": "#c8867e",
+        "pc-6": "#8bbb9a",
+        "pc-7": "#8bbb9a",
+        "pc-8": "#9f93b4",
+        "pc-9": "#9f93b4",
+        "pc-10": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "library-fragment-indexed",
+      "illumina-flow-cell",
+      "sequencing-adapter-y-fork",
+      "sequencer-ngs"
+    ]
+  }
+}

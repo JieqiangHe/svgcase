@@ -1,0 +1,68 @@
+{
+  "id": "umi-error-correction",
+  "name": "UMI Molecular Deduplication & Error-Corrected Consensus",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "umi deduplication",
+    "umi error correction",
+    "molecular barcode",
+    "sscs",
+    "pcr duplicate removal",
+    "consensus read",
+    "ctdna sequencing",
+    "unique molecular identifier"
+  ],
+  "description": {
+    "biology": "**UMI molecular deduplication and consensus error correction**: multiple PCR-amplified reads sharing an identical **Unique Molecular Identifier (`UMI`)** are grouped into a single molecule family; sporadic PCR or sequencing **errors** present in a minority of copies are filtered out to yield one high-accuracy **1× consensus** read.",
+    "parts": {
+      "pcr-umi-tags": "Identical UMI barcode blocks tagging PCR copies of the same original molecule.",
+      "pcr-umi-1": "UMI tag on PCR read 1.",
+      "pcr-umi-2": "UMI tag on PCR read 2.",
+      "pcr-umi-3": "UMI tag on PCR read 3.",
+      "pcr-read-bodies": "Aligned PCR duplicate read bodies.",
+      "pcr-read-1": "PCR duplicate read 1.",
+      "pcr-read-2": "PCR duplicate read 2.",
+      "pcr-read-3": "PCR duplicate read 3.",
+      "pcr-error-site": "Minority PCR/sequencing substitution artifact removed during consensus calling.",
+      "collapse-bracket": "Orthogonal family-grouping bracket across identical UMI reads.",
+      "collapse-arrow": "Deduplication arrow collapsing the UMI family into a single consensus molecule.",
+      "consensus-umi": "Collapsed single-molecule UMI identifier.",
+      "consensus-read": "Error-corrected single consensus read.",
+      "consensus-badge": "Verified consensus quality badge.",
+      "consensus-check": "Checkmark denoting artifact removal.",
+      "label-error": "Error site label.",
+      "label-umi": "UMI label.",
+      "label-cons": "Consensus label."
+    },
+    "scope": "UMI family deduplication and error suppression pairing with `barcoded-gel-bead-umi`, `duplex-sequencing-consensus`, and `library-fragment-indexed`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-umi-corr",
+      "name": "Mineral UMI Consensus (Ochre UMI / Lapis Reads / Crimson Error / Malachite Pass)",
+      "rationale": "Ochre UMI tags, pale-lapis PCR duplicate reads with one crimson substitution artifact collapsing into a deep-lapis verified consensus molecule.",
+      "fills": {
+        "pcr-umi-tags": "#e3caba",
+        "pcr-read-bodies": "#c0cedd",
+        "pcr-error-site": "#c8867e",
+        "collapse-bracket": "#606b76",
+        "collapse-arrow": "#606b76",
+        "consensus-umi": "#c89c7e",
+        "consensus-read": "#89a1bd",
+        "consensus-badge": "#c1dcc9",
+        "consensus-check": "#4b8b5e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "barcoded-gel-bead-umi",
+      "duplex-sequencing-consensus",
+      "library-fragment-indexed",
+      "paired-end-reads"
+    ]
+  }
+}

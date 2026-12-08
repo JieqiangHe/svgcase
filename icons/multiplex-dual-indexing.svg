@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="multiplex-dual-indexing">
+    <path id="s1-p5" class="fill-accent ink" d="M28 54 H40 V78 H28 A4 4 0 0 1 24 74 V58 A4 4 0 0 1 28 54 Z" />
+    <rect id="s1-i5" class="fill-deep ink" x="40" y="54" width="22" height="24" />
+    <rect id="s1-ins" class="fill-accent ink" x="62" y="54" width="44" height="24" />
+    <rect id="s1-i7" class="fill-deep ink" x="106" y="54" width="22" height="24" />
+    <path id="s1-p7" class="fill-accent ink" d="M128 54 H140 A4 4 0 0 1 144 58 V74 A4 4 0 0 1 140 78 H128 Z" />
+    <path id="s2-p5" class="fill-accent ink" d="M28 116 H40 V140 H28 A4 4 0 0 1 24 136 V120 A4 4 0 0 1 28 116 Z" />
+    <rect id="s2-i5" class="fill-deep ink" x="40" y="116" width="22" height="24" />
+    <rect id="s2-ins" class="fill-accent ink" x="62" y="116" width="44" height="24" />
+    <rect id="s2-i7" class="fill-deep ink" x="106" y="116" width="22" height="24" />
+    <path id="s2-p7" class="fill-accent ink" d="M128 116 H140 A4 4 0 0 1 144 120 V136 A4 4 0 0 1 140 140 H128 Z" />
+    <path id="s3-p5" class="fill-accent ink" d="M28 178 H40 V202 H28 A4 4 0 0 1 24 198 V182 A4 4 0 0 1 28 178 Z" />
+    <rect id="s3-i5" class="fill-deep ink" x="40" y="178" width="22" height="24" />
+    <rect id="s3-ins" class="fill-accent ink" x="62" y="178" width="44" height="24" />
+    <rect id="s3-i7" class="fill-deep ink" x="106" y="178" width="22" height="24" />
+    <path id="s3-p7" class="fill-accent ink" d="M128 178 H140 A4 4 0 0 1 144 182 V198 A4 4 0 0 1 140 202 H128 Z" />
+    <path id="merge-manifold" class="ink" fill="none" d="M148 66 H162 V190 H148 M148 128 H178 M172 123 L179 128 L172 133" />
+    <rect id="pool-cartridge" class="fill-accent ink" x="184" y="72" width="48" height="112" rx="8" />
+    <rect id="pool-lane-window" class="fill ink detail" x="190" y="80" width="36" height="96" rx="4" />
+    <g id="pool-clusters">
+      <circle id="pc-1" class="fill-deep ink detail" cx="200" cy="94" r="5" />
+      <circle id="pc-2" class="fill-accent ink detail" cx="216" cy="94" r="5" />
+      <circle id="pc-3" class="fill-accent ink detail" cx="200" cy="111" r="5" />
+      <circle id="pc-4" class="fill ink detail" cx="216" cy="111" r="5" />
+      <circle id="pc-5" class="fill ink detail" cx="200" cy="128" r="5" />
+      <circle id="pc-6" class="fill-deep ink detail" cx="216" cy="128" r="5" />
+      <circle id="pc-7" class="fill-deep ink detail" cx="200" cy="145" r="5" />
+      <circle id="pc-8" class="fill-accent ink detail" cx="216" cy="145" r="5" />
+      <circle id="pc-9" class="fill-accent ink detail" cx="200" cy="162" r="5" />
+      <circle id="pc-10" class="fill ink detail" cx="216" cy="162" r="5" />
+    </g>
+    <text id="label-i5" class="solid" x="51" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">i5</text>
+    <text id="label-i7" class="solid" x="117" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">i7</text>
+    <text id="label-pool" class="solid" x="208" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Pool</text>
+  </g>
+</svg>

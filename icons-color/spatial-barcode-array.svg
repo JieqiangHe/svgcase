@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#c89c7e }
+    .c8 { fill:#c1dcc9 }
+    .c9 { fill:#efe6d6 }
+    .c10 { fill:#d4c2a3 }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#403456 }
+    .c7.ink { stroke:#663e23 }
+    .c8.ink { stroke:#38764a }
+    .c9.ink { stroke:#8d692b }
+    .c10.ink { stroke:#72582b }
+  </style>
+  <g id="spatial-barcode-array">
+    <rect id="spatial-chip-base" class="c1 ink" x="24" y="176" width="208" height="30" rx="6" />
+    <g id="spatial-spots">
+      <rect id="spot-1" class="c2 ink" x="38" y="164" width="48" height="12" rx="3" />
+      <rect id="spot-2" class="c3 ink" x="104" y="164" width="48" height="12" rx="3" />
+      <rect id="spot-3" class="c4 ink" x="170" y="164" width="48" height="12" rx="3" />
+    </g>
+    <g id="barcode-pillars-1">
+      <rect id="bp-1a" class="c5 ink" x="49" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-1b" class="c5 ink" x="65" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="barcode-pillars-2">
+      <rect id="bp-2a" class="c6 ink" x="115" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-2b" class="c6 ink" x="131" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="barcode-pillars-3">
+      <rect id="bp-3a" class="c7 ink" x="181" y="132" width="10" height="32" rx="2" />
+      <rect id="bp-3b" class="c7 ink" x="197" y="132" width="10" height="32" rx="2" />
+    </g>
+    <g id="polydt-tips">
+      <rect id="dt-1a" class="c8 ink" x="49" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-1b" class="c8 ink" x="65" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-2a" class="c8 ink" x="115" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-2b" class="c8 ink" x="131" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-3a" class="c8 ink" x="181" y="112" width="10" height="20" rx="2" />
+      <rect id="dt-3b" class="c8 ink" x="197" y="112" width="10" height="20" rx="2" />
+    </g>
+    <g id="tissue-cells">
+      <rect id="cell-1" class="c9 ink" x="34" y="40" width="56" height="44" rx="10" />
+      <rect id="cell-2" class="c9 ink" x="100" y="40" width="56" height="44" rx="10" />
+      <rect id="cell-3" class="c9 ink" x="166" y="40" width="56" height="44" rx="10" />
+    </g>
+    <g id="cell-nuclei">
+      <circle id="nuc-1" class="c10 ink detail" cx="62" cy="62" r="9" />
+      <circle id="nuc-2" class="c10 ink detail" cx="128" cy="62" r="9" />
+      <circle id="nuc-3" class="c10 ink detail" cx="194" cy="62" r="9" />
+    </g>
+    <g id="mrna-capture-arrows">
+      <path id="ca-1" class="ink s1" fill="none" d="M62 88 V106 M58 101 L62 107 L66 101" />
+      <path id="ca-2" class="ink s1" fill="none" d="M128 88 V106 M124 101 L128 107 L132 101" />
+      <path id="ca-3" class="ink s1" fill="none" d="M194 88 V106 M190 101 L194 107 L198 101" />
+    </g>
+    <text id="label-xy1" class="solid" x="62" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY1</text>
+    <text id="label-xy2" class="solid" x="128" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY2</text>
+    <text id="label-xy3" class="solid" x="194" y="195" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">XY3</text>
+  </g>
+</svg>
