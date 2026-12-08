@@ -1,0 +1,69 @@
+{
+  "id": "cut-and-run-mnase",
+  "name": "CUT&RUN Targeted In Situ Chromatin Cleavage (pA-MNase)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cut&run",
+    "cut and run",
+    "pa-mnase",
+    "protein a mnase",
+    "in situ cleavage",
+    "chromatin profiling",
+    "targeted mnase",
+    "epigenomics",
+    "histone mapping"
+  ],
+  "description": {
+    "biology": "**CUT&RUN** (Cleavage Under Targets and Release Using Nuclease, companion to `cut-and-tag-patn5`): an immobilized primary **antibody** binds a targeted histone mark (**`Me`**) and recruits a **Protein A–MNase (`pA-MN`)** fusion; **`Ca²⁺`** activation cleaves both flanking DNA linkers so only the targeted nucleosome complex diffuses out for low-background sequencing.",
+    "parts": {
+      "flank-dna-left": "Left intact genomic flanking DNA remaining inside the nucleus.",
+      "excised-dna-center": "Cleaved and released target nucleosome DNA fragment.",
+      "flank-dna-right": "Right intact genomic flanking DNA remaining inside the nucleus.",
+      "cr-histone-tail": "Histone tail presenting the targeted modification.",
+      "cr-nuc-wrap": "Nucleosomal DNA wrapped around the targeted histone core.",
+      "cr-nuc-core": "Targeted histone octamer core.",
+      "cr-ptm-me": "Targeted histone PTM (`Me`).",
+      "cr-antibody": "Primary IgG antibody binding the target epitope via its Fab arms.",
+      "mnase-tether-arms": "Bilateral cleavage trajectories cutting both sides of the nucleosome.",
+      "pa-mnase-bridge": "Protein A (`pA-MN`) domain tethered to the antibody Fc stem.",
+      "mnase-head-l": "Left Ca²⁺-activated MNase cleavage domain.",
+      "mnase-head-r": "Right Ca²⁺-activated MNase cleavage domain.",
+      "label-mnase": "pA-MNase label.",
+      "label-me": "Methyl mark (`Me`) label.",
+      "label-ca": "Calcium activation (`Ca²⁺`) label."
+    },
+    "scope": "Targeted chromatin cleavage profiling pairing with `cut-and-tag-patn5`, `micro-c-nucleosome-contacts`, `nucleosome`, and `chip-histone-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cutrun",
+      "name": "Mineral CUT&RUN (Lapis DNA / Ochre Core / Violet IgG / Teal pA-MN / Crimson Cut)",
+      "rationale": "Lapis nucleosomal DNA, ochre histone core, golden Me badge, violet antibody, teal pA-MNase bridge with crimson Ca²⁺ bilateral cleavage arms.",
+      "fills": {
+        "flank-dna-left": "#e7edf3",
+        "flank-dna-right": "#e7edf3",
+        "excised-dna-center": "#c1dcc9",
+        "cr-histone-tail": "#98623e",
+        "cr-nuc-wrap": "#c0cedd",
+        "cr-nuc-core": "#e3caba",
+        "cr-ptm-me": "#e7dab6",
+        "cr-antibody": "#9f93b4",
+        "mnase-tether-arms": "#98473e",
+        "pa-mnase-bridge": "#c2dbd8",
+        "mnase-head-l": "#c8867e",
+        "mnase-head-r": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cut-and-tag-patn5",
+      "micro-c-nucleosome-contacts",
+      "nucleosome",
+      "chip-histone-ip"
+    ]
+  }
+}

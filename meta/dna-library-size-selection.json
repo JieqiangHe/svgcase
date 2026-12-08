@@ -1,0 +1,66 @@
+{
+  "id": "dna-library-size-selection",
+  "name": "NGS Library Size Selection & TapeStation Electropherogram",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "size selection",
+    "tapestation",
+    "bioanalyzer",
+    "electropherogram",
+    "library qc",
+    "adapter dimer",
+    "spri beads",
+    "pippin prep",
+    "fragment analyzer",
+    "library peak"
+  ],
+  "description": {
+    "biology": "**NGS library size selection & electropherogram QC** (TapeStation / Bioanalyzer / Fragment Analyzer): a clean target **library peak (`Lib`)** falls squarely inside the shaded **size-selection window** between internal lower and upper size markers, while unwanted **adapter dimers** are cleanly excluded.",
+    "parts": {
+      "elec-frame-bg": "Electropherogram fluorescence-unit (`FU`) plot canvas.",
+      "size-select-window": "Target fragment-size selection window (e.g., SPRI / Pippin Prep).",
+      "cut-low": "Lower fragment-size cutoff.",
+      "cut-high": "Upper fragment-size cutoff.",
+      "marker-lower": "Internal lower size-standard marker spike.",
+      "marker-upper": "Internal upper size-standard marker spike.",
+      "adapter-dimer-peak": "Excluded short adapter-dimer contaminant peak.",
+      "target-library-peak": "Enriched target NGS sequencing library peak (`Lib`).",
+      "elec-baseline": "Electropherogram fluorescence baseline.",
+      "elec-frame-border": "Outer plot border.",
+      "label-fu": "Fluorescence units (`FU`) axis label.",
+      "label-lib": "Target library (`Lib`) label.",
+      "label-bp": "Fragment size (`bp`) label."
+    },
+    "scope": "Wet-lab NGS library fragment QC pairing with `base-quality-phred-plot`, `library-fragment-indexed`, `sequencing-adapter-y-fork`, and `atac-fragment-ladder`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tapestation",
+      "name": "Mineral Electropherogram (Green Window / Lapis Library / Crimson Dimer / Teal Markers)",
+      "rationale": "White electropherogram with pale-green size-selection window framing a lapis library peak, crimson excluded adapter-dimer spike, and teal internal markers.",
+      "fills": {
+        "elec-frame-bg": "#ffffff",
+        "size-select-window": "#e8f3eb",
+        "cut-low": "#4b8b5e",
+        "cut-high": "#4b8b5e",
+        "marker-lower": "#4d8981",
+        "marker-upper": "#4d8981",
+        "adapter-dimer-peak": "#c8867e",
+        "target-library-peak": "#c0cedd",
+        "elec-baseline": "#606b76",
+        "elec-frame-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "base-quality-phred-plot",
+      "library-fragment-indexed",
+      "sequencing-adapter-y-fork",
+      "atac-fragment-ladder"
+    ]
+  }
+}

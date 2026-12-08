@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="starr-seq-enhancer-assay">
+    <path id="enh-activation-arc" class="ink" fill="none" d="M168 58 A60 24 0 0 0 48 58 M55 56 L47 58 L51 50" />
+    <path id="tss-arrow" class="ink" fill="none" d="M64 62 V46 H80 M75 42 L81 46 L75 50" />
+    <path id="starr-minp" class="fill-accent ink" d="M29 62 H66 V90 H29 A5 5 0 0 1 24 85 V67 A5 5 0 0 1 29 62 Z" />
+    <rect id="starr-orf" class="fill-accent ink" x="66" y="62" width="66" height="28" />
+    <rect id="starr-enhancer" class="fill-deep ink" x="132" y="62" width="72" height="28" />
+    <path id="starr-pa" class="fill-accent ink" d="M204 62 H227 A5 5 0 0 1 232 67 V85 A5 5 0 0 1 227 90 H204 Z" />
+    <path id="self-tx-arrow" class="ink" fill="none" d="M128 96 V122 M123 116 L128 124 L133 116" />
+    <g id="starr-rna-bodies">
+      <path id="srna-1" class="fill-accent ink" d="M58 132 H132 V150 H58 A4 4 0 0 1 54 146 V136 A4 4 0 0 1 58 132 Z" />
+      <path id="srna-2" class="fill-accent ink" d="M58 158 H132 V176 H58 A4 4 0 0 1 54 172 V162 A4 4 0 0 1 58 158 Z" />
+      <path id="srna-3" class="fill-accent ink" d="M58 184 H132 V202 H58 A4 4 0 0 1 54 198 V188 A4 4 0 0 1 58 184 Z" />
+    </g>
+    <g id="starr-rna-enhs">
+      <path id="senh-1" class="fill-deep ink" d="M132 132 H200 A4 4 0 0 1 204 136 V146 A4 4 0 0 1 200 150 H132 Z" />
+      <path id="senh-2" class="fill-deep ink" d="M132 158 H200 A4 4 0 0 1 204 162 V172 A4 4 0 0 1 200 176 H132 Z" />
+      <path id="senh-3" class="fill-deep ink" d="M132 184 H200 A4 4 0 0 1 204 188 V198 A4 4 0 0 1 200 202 H132 Z" />
+    </g>
+    <text id="label-minp" class="solid" x="45" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">minP</text>
+    <text id="label-enh" class="solid" x="168" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Enh</text>
+    <text id="label-rna" class="solid" x="93" y="171" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RNA</text>
+  </g>
+</svg>

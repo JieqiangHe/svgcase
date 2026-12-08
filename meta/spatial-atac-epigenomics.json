@@ -1,0 +1,74 @@
+{
+  "id": "spatial-atac-epigenomics",
+  "name": "Spatial-ATAC-seq / DBiT-seq Microfluidic Cross-Barcoding (A×B Grid)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "spatial-atac-seq",
+    "spatial-cut&tag",
+    "dbit-seq",
+    "spatial epigenomics",
+    "microfluidic cross-barcoding",
+    "spatial chromatin",
+    "deterministic barcoding"
+  ],
+  "description": {
+    "biology": "**Spatial-ATAC-seq / Spatial-CUT&Tag / DBiT-seq**: two perpendicular microfluidic channel chips sequentially flow row barcodes (**`A`**) and column barcodes (**`B`**) across a tissue section, ligation-encoding a deterministic 2D **`A×B`** spatial grid directly onto in situ tagmented chromatin.",
+    "parts": {
+      "dbit-tissue-frame": "Tissue section mounted beneath perpendicular microfluidic cross-barcoding chips.",
+      "channels-a": "Horizontal microfluidic channels delivering row barcodes A.",
+      "ch-a-1": "Row channel A1.",
+      "ch-a-2": "Row channel A2.",
+      "ch-a-3": "Row channel A3.",
+      "channels-b": "Vertical microfluidic channels delivering column barcodes B.",
+      "ch-b-1": "Column channel B1.",
+      "ch-b-2": "Column channel B2.",
+      "ch-b-3": "Column channel B3.",
+      "spatial-ab-pixels": "Deterministic 2D (A×B) cross-barcoded spatial epigenomic pixels.",
+      "label-a": "Row barcode channels (`A`).",
+      "label-b": "Column barcode channels (`B`).",
+      "label-ab": "2D combinatorial grid (`A×B`).",
+      "px-1": "Cross-barcoded spatial pixel (1, 1).",
+      "px-2": "Cross-barcoded spatial pixel (1, 2).",
+      "px-3": "Cross-barcoded spatial pixel (1, 3).",
+      "px-4": "Cross-barcoded spatial pixel (2, 1).",
+      "px-5": "Cross-barcoded spatial pixel (2, 2).",
+      "px-6": "Cross-barcoded spatial pixel (2, 3).",
+      "px-7": "Cross-barcoded spatial pixel (3, 1).",
+      "px-8": "Cross-barcoded spatial pixel (3, 2).",
+      "px-9": "Cross-barcoded spatial pixel (3, 3)."
+    },
+    "scope": "Microfluidic deterministic spatial epigenomics pairing with `spatial-barcode-array`, `atac-seq-tn5-chromatin`, `spatial-expression-map`, and `single-cell-multiome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-spatial-atac",
+      "name": "Mineral Spatial-ATAC (Teal A / Ochre B / Violet Active Chromatin Grid)",
+      "rationale": "Warm tissue backing crossed by pale-teal A and pale-ochre B microfluidic channels illuminating violet active spatial chromatin pixels.",
+      "fills": {
+        "dbit-tissue-frame": "#efe6d6",
+        "channels-a": "#e8f2f1",
+        "channels-b": "#f5ece5",
+        "px-1": "#9f93b4",
+        "px-2": "#9f93b4",
+        "px-3": "#e7edf3",
+        "px-4": "#e7edf3",
+        "px-5": "#9f93b4",
+        "px-6": "#9f93b4",
+        "px-7": "#e7edf3",
+        "px-8": "#e7edf3",
+        "px-9": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-barcode-array",
+      "atac-seq-tn5-chromatin",
+      "spatial-expression-map",
+      "single-cell-multiome"
+    ]
+  }
+}

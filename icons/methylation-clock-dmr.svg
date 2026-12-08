@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="methylation-clock-dmr">
+    <rect id="dmr-frame-bg" class="fill" x="48" y="38" width="176" height="160" rx="6" />
+    <rect id="dmr-window" class="fill-accent" x="98" y="40" width="80" height="156" />
+    <line id="track-divider" class="ink detail" fill="none" x1="48" y1="118" x2="224" y2="118" />
+    <line id="wt-baseline" class="ink detail" fill="none" x1="54" y1="110" x2="218" y2="110" />
+    <line id="mut-baseline" class="ink detail" fill="none" x1="54" y1="188" x2="218" y2="188" />
+    <g id="wt-cpg-bars">
+      <rect id="wt-1" class="fill-accent ink detail" x="59" y="72" width="10" height="38" rx="2" />
+      <rect id="wt-2" class="fill-accent ink detail" x="79" y="68" width="10" height="42" rx="2" />
+      <rect id="wt-3" class="fill-deep ink detail" x="103" y="66" width="10" height="44" rx="2" />
+      <rect id="wt-4" class="fill-deep ink detail" x="123" y="64" width="10" height="46" rx="2" />
+      <rect id="wt-5" class="fill-deep ink detail" x="143" y="68" width="10" height="42" rx="2" />
+      <rect id="wt-6" class="fill-deep ink detail" x="163" y="66" width="10" height="44" rx="2" />
+      <rect id="wt-7" class="fill-accent ink detail" x="185" y="70" width="10" height="40" rx="2" />
+      <rect id="wt-8" class="fill-accent ink detail" x="205" y="74" width="10" height="36" rx="2" />
+    </g>
+    <g id="mut-cpg-bars">
+      <rect id="mut-1" class="fill-accent ink detail" x="59" y="150" width="10" height="38" rx="2" />
+      <rect id="mut-2" class="fill-accent ink detail" x="79" y="148" width="10" height="40" rx="2" />
+      <rect id="mut-3" class="fill-deep ink detail" x="103" y="178" width="10" height="10" rx="2" />
+      <rect id="mut-4" class="fill-deep ink detail" x="123" y="180" width="10" height="8" rx="2" />
+      <rect id="mut-5" class="fill-deep ink detail" x="143" y="176" width="10" height="12" rx="2" />
+      <rect id="mut-6" class="fill-deep ink detail" x="163" y="178" width="10" height="10" rx="2" />
+      <rect id="mut-7" class="fill-accent ink detail" x="185" y="150" width="10" height="38" rx="2" />
+      <rect id="mut-8" class="fill-accent ink detail" x="205" y="152" width="10" height="36" rx="2" />
+    </g>
+    <rect id="dmr-border" class="ink" fill="none" x="48" y="38" width="176" height="160" rx="6" />
+    <text id="label-wt" class="solid" x="30" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">WT</text>
+    <text id="label-mut" class="solid" x="30" y="166" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Mut</text>
+    <text id="label-dmr" class="solid" x="138" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DMR</text>
+  </g>
+</svg>

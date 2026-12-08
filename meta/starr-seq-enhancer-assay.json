@@ -1,0 +1,68 @@
+{
+  "id": "starr-seq-enhancer-assay",
+  "name": "STARR-seq Self-Transcribing Active Enhancer Sequencing (MPRA)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "starr-seq",
+    "mpra",
+    "enhancer assay",
+    "self-transcribing enhancer",
+    "cis-regulatory element",
+    "cre activity",
+    "minimal promoter",
+    "functional genomics"
+  ],
+  "description": {
+    "biology": "**STARR-seq** (Self-Transcribing Active Regulatory Region sequencing): candidate **enhancer (`Enh`)** elements are cloned into the 3′ UTR downstream of a **minimal promoter (`minP`)** and ORF; active enhancers loop back to stimulate transcription and **transcribe themselves** into abundant **RNA** copies, directly quantifying cis-regulatory enhancer strength via RNA/DNA sequencing.",
+    "parts": {
+      "enh-activation-arc": "Feedback activation loop from the active 3′-UTR enhancer back to the minimal promoter.",
+      "tss-arrow": "Transcription start site (TSS) initiation arrow.",
+      "starr-minp": "Core minimal promoter (`minP`).",
+      "starr-orf": "Reporter open reading frame (ORF).",
+      "starr-enhancer": "Cloned candidate enhancer fragment (`Enh`) acting as its own transcribed barcode.",
+      "starr-pa": "3′ polyadenylation termination signal.",
+      "self-tx-arrow": "Self-transcription progression arrow.",
+      "starr-rna-bodies": "Abundant transcribed reporter RNA bodies.",
+      "srna-1": "RNA transcript 1.",
+      "srna-2": "RNA transcript 2.",
+      "srna-3": "RNA transcript 3.",
+      "starr-rna-enhs": "Self-transcribed enhancer tags quantified by RNA-seq.",
+      "senh-1": "Self-transcribed Enh 1.",
+      "senh-2": "Self-transcribed Enh 2.",
+      "senh-3": "Self-transcribed Enh 3.",
+      "label-minp": "Minimal promoter (`minP`) label.",
+      "label-enh": "Enhancer (`Enh`) label.",
+      "label-rna": "RNA output label."
+    },
+    "scope": "Massively parallel enhancer activity sequencing pairing with `enhancer`, `promoter`, `atac-seq-tn5-chromatin`, and `dual-luc-reporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-starrseq",
+      "name": "Mineral STARR-seq (Teal minP / Lapis ORF / Gold Enh / Crimson Self-RNA)",
+      "rationale": "Teal minimal promoter, lapis reporter ORF, golden enhancer activating transcription into abundant crimson+gold self-transcribed RNA copies.",
+      "fills": {
+        "enh-activation-arc": "#9a813c",
+        "tss-arrow": "#4d8981",
+        "starr-minp": "#c2dbd8",
+        "starr-orf": "#c0cedd",
+        "starr-enhancer": "#e7dab6",
+        "starr-pa": "#cbcfd2",
+        "self-tx-arrow": "#606b76",
+        "starr-rna-bodies": "#e2bfbb",
+        "starr-rna-enhs": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "enhancer",
+      "promoter",
+      "atac-seq-tn5-chromatin",
+      "dual-luc-reporter"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "pro-seq-nascent-rna",
+  "name": "PRO-seq / GRO-seq Nascent RNA Pol II Run-On Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pro-seq",
+    "gro-seq",
+    "net-seq",
+    "nascent rna sequencing",
+    "precision run-on",
+    "biotin-ntp",
+    "pol ii pausing",
+    "active transcription",
+    "promoter-proximal pausing"
+  ],
+  "description": {
+    "biology": "**PRO-seq** (Precision nuclear Run-On sequencing): actively engaged or paused **RNA Polymerase II (`Pol II`)** incorporates a single **biotinylated ribonucleotide (`Bio`)** that immediately halts elongation at its exact **`3′`** active site; streptavidin magnetic-bead capture maps genome-wide nascent transcription at single-nucleotide resolution.",
+    "parts": {
+      "polii-housing": "Engaged RNA Polymerase II core complex.",
+      "pro-dsdna-left": "Upstream double-stranded gene DNA.",
+      "pro-dsdna-right": "Downstream double-stranded gene DNA.",
+      "pro-template-dna": "Transcribed template DNA strand inside the transcription bubble.",
+      "pro-hybrid-rungs": "RNA:DNA hybrid base pairs inside the Pol II active cleft.",
+      "phr-1": "Hybrid pair 1.",
+      "phr-2": "Hybrid pair 2.",
+      "phr-3": "Hybrid pair 3.",
+      "phr-4": "Hybrid pair 4.",
+      "nascent-rna-bar": "Actively transcribing nascent RNA strand.",
+      "biotin-ntp-cap": "Incorporated 3′ biotin-NTP terminator halting run-on elongation.",
+      "pro-bio-tether": "Biotin–streptavidin affinity pulldown linkage.",
+      "pro-mag-bead": "Streptavidin magnetic capture bead.",
+      "pro-bead-core": "Magnetic bead core.",
+      "label-bio": "Biotin (`Bio`) label.",
+      "label-3p": "3′ active-site end label.",
+      "label-polii": "RNA Pol II label."
+    },
+    "scope": "Base-resolution nascent transcription sequencing pairing with `strand-specific-rnaseq`, `metaplot-tss-profile`, `mrna`, and `pre-mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-proseq",
+      "name": "Mineral PRO-seq (Violet Pol II / Lapis DNA / Crimson Nascent RNA / Gold Bio-NTP)",
+      "rationale": "Soft violet Pol II housing, lapis DNA template, crimson nascent RNA capped by a golden 3′ biotin-NTP tethered straight up to a slate streptavidin bead.",
+      "fills": {
+        "polii-housing": "#ece9f1",
+        "pro-dsdna-left": "#c0cedd",
+        "pro-dsdna-right": "#c0cedd",
+        "pro-template-dna": "#89a1bd",
+        "pro-hybrid-rungs": "#606b76",
+        "nascent-rna-bar": "#c8867e",
+        "biotin-ntp-cap": "#e7dab6",
+        "pro-bio-tether": "#9a813c",
+        "pro-mag-bead": "#9da3aa",
+        "pro-bead-core": "#cbcfd2"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "strand-specific-rnaseq",
+      "metaplot-tss-profile",
+      "mrna",
+      "pre-mrna"
+    ]
+  }
+}

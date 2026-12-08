@@ -1,0 +1,70 @@
+{
+  "id": "tcr-bcr-vdj-repertoire",
+  "name": "Single-Cell V(D)J Immune Repertoire Sequencing (TCR / BCR CDR3)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "vdj sequencing",
+    "tcr-seq",
+    "bcr-seq",
+    "immune repertoire",
+    "clonotype",
+    "cdr3",
+    "5-prime vdj",
+    "10x vdj",
+    "somatic recombination",
+    "airr-seq"
+  ],
+  "description": {
+    "biology": "**Single-cell V(D)J immune repertoire sequencing** (TCR / BCR profiling): germline **`V`**, **`D`**, **`J`**, and **`C`** segments undergo somatic recombination to create a hypervariable **`CDR3`** antigen-recognition junction; 5′-enriched full-length sequencing resolves paired clonotype chains.",
+    "parts": {
+      "germline-dna-line": "Unrearranged germline immunoglobulin or TCR genomic locus.",
+      "germ-v": "Germline Variable (`V`) gene segment.",
+      "germ-d": "Germline Diversity (`D`) gene segment.",
+      "germ-j": "Germline Joining (`J`) gene segment.",
+      "germ-c": "Germline Constant (`C`) region exon.",
+      "vdj-recomb-lines": "Somatic V(D)J recombination assembly lines.",
+      "rearr-v": "Rearranged V segment.",
+      "rearr-cdr3": "Hypervariable CDR3 junction defining clonotype specificity.",
+      "rearr-j": "Rearranged J segment.",
+      "rearr-c": "Constant region C domain.",
+      "vdj-5p-tso": "5′ template-switch handle capturing the variable 5′ end.",
+      "vdj-read-span": "Full-length assembled V(D)J clonotype sequencing read spanning CDR3.",
+      "label-v": "V segment label.",
+      "label-cdr3": "CDR3 junction label.",
+      "label-j": "J segment label."
+    },
+    "scope": "Immune repertoire sequencing pairing with `smart-seq-template-switch`, `barcoded-gel-bead-umi`, `cite-seq-adt-antibody`, and `single-cell-umap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-vdj",
+      "name": "Mineral V(D)J (Lapis V / Ochre D / Gold CDR3 / Teal J / Violet Clonotype Read)",
+      "rationale": "Lapis V, ochre D, teal J, and neutral C segments recombining into a golden CDR3 junction spanned by a violet 5′ full-length repertoire read.",
+      "fills": {
+        "germline-dna-line": "#606b76",
+        "germ-v": "#c0cedd",
+        "rearr-v": "#89a1bd",
+        "germ-d": "#e3caba",
+        "germ-j": "#c2dbd8",
+        "rearr-j": "#8db9b3",
+        "germ-c": "#cbcfd2",
+        "rearr-c": "#cbcfd2",
+        "vdj-recomb-lines": "#606b76",
+        "rearr-cdr3": "#e7dab6",
+        "vdj-5p-tso": "#c2dbd8",
+        "vdj-read-span": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "smart-seq-template-switch",
+      "barcoded-gel-bead-umi",
+      "cite-seq-adt-antibody",
+      "single-cell-umap-cluster"
+    ]
+  }
+}

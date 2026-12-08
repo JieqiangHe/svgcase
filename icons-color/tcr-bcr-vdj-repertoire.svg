@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#8db9b3 }
+    .c8 { fill:#9f93b4 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#4c5862 }
+    .c5.ink { stroke:#2c435d }
+    .c6.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#2f5a54 }
+    .c8.ink { stroke:#403456 }
+  </style>
+  <g id="tcr-bcr-vdj-repertoire">
+    <line id="germline-dna-line" class="ink s1" fill="none" x1="24" y1="58" x2="232" y2="58" />
+    <rect id="germ-v" class="c1 ink" x="28" y="46" width="46" height="24" rx="4" />
+    <rect id="germ-d" class="c2 ink" x="86" y="46" width="28" height="24" rx="4" />
+    <rect id="germ-j" class="c3 ink" x="126" y="46" width="36" height="24" rx="4" />
+    <rect id="germ-c" class="c4 ink" x="176" y="46" width="52" height="24" rx="4" />
+    <path id="vdj-recomb-lines" class="ink s1" fill="none" d="M51 70 V94 H202 V70 M100 70 V94 M144 70 V94 M128 94 V120 M123 114 L128 122 L133 114" />
+    <path id="rearr-v" class="c5 ink" d="M29 130 H80 V158 H29 A5 5 0 0 1 24 153 V135 A5 5 0 0 1 29 130 Z" />
+    <rect id="rearr-cdr3" class="c6 ink" x="80" y="130" width="56" height="28" />
+    <rect id="rearr-j" class="c7 ink" x="136" y="130" width="38" height="28" />
+    <path id="rearr-c" class="c4 ink" d="M174 130 H227 A5 5 0 0 1 232 135 V153 A5 5 0 0 1 227 158 H174 Z" />
+    <path id="vdj-5p-tso" class="c3 ink" d="M44 176 H66 V196 H44 A4 4 0 0 1 40 192 V180 A4 4 0 0 1 44 176 Z" />
+    <path id="vdj-read-span" class="c8 ink" d="M66 176 H208 A4 4 0 0 1 212 180 V192 A4 4 0 0 1 208 196 H66 Z" />
+    <text id="label-v" class="solid" x="51" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">V</text>
+    <text id="label-cdr3" class="solid" x="108" y="148" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CDR3</text>
+    <text id="label-j" class="solid" x="155" y="148" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">J</text>
+  </g>
+</svg>

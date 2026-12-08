@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="dna-library-size-selection">
+    <rect id="elec-frame-bg" class="fill" x="44" y="40" width="178" height="158" rx="6" />
+    <rect id="size-select-window" class="fill-accent" x="114" y="42" width="66" height="154" />
+    <line id="cut-low" class="ink detail" fill="none" x1="114" y1="42" x2="114" y2="196" />
+    <line id="cut-high" class="ink detail" fill="none" x1="180" y1="42" x2="180" y2="196" />
+    <path id="marker-lower" class="ink" fill="none" d="M56 186 L60 112 L64 186" />
+    <path id="marker-upper" class="ink" fill="none" d="M202 186 L206 112 L210 186" />
+    <path id="adapter-dimer-peak" class="fill-deep ink" d="M74 186 C80 186 84 152 88 152 C92 152 96 186 102 186 Z" />
+    <path id="target-library-peak" class="fill-accent ink" d="M116 186 C128 186 134 86 147 86 C160 86 166 186 178 186 Z" />
+    <line id="elec-baseline" class="ink detail" fill="none" x1="48" y1="186" x2="218" y2="186" />
+    <rect id="elec-frame-border" class="ink" fill="none" x="44" y="40" width="178" height="158" rx="6" />
+    <text id="label-fu" class="solid" x="28" y="54" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">FU</text>
+    <text id="label-lib" class="solid" x="147" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Lib</text>
+    <text id="label-bp" class="solid" x="208" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">bp</text>
+  </g>
+</svg>

@@ -2491,7 +2491,18 @@ const ZH_TERMS = {
   '宏基因组分箱': ['metagenomic-binning-mag', 'metagenomic binning'], '宏基因组组装基因组': ['metagenomic-binning-mag', 'metagenome-assembled genome'], 'MAG重建': ['metagenomic-binning-mag', 'mag'], '微生物组分箱': ['metagenomic-binning-mag', 'contig binning'],
   '扩增子测序': ['amplicon-16s-its-primer', 'amplicon sequencing'], '16S扩增子': ['amplicon-16s-its-primer', '16s amplicon'], '高变区测序': ['amplicon-16s-its-primer', 'hypervariable region'], 'ITS扩增子': ['amplicon-16s-its-primer', 'its sequencing'],
   'R环测序': ['rloop-drip-seq-hybrid', 'r-loop sequencing'], 'DRIP测序': ['rloop-drip-seq-hybrid', 'drip-seq'], 'DNA-RNA杂合体测序': ['rloop-drip-seq-hybrid', 'dna-rna hybrid'], 'S9.6抗体': ['rloop-drip-seq-hybrid', 's9.6 antibody'],
-  'CRISPR文库': ['crispr-guide-library-pool', 'crispr library'], '向导RNA文库': ['crispr-guide-library-pool', 'guide library'], '混合敲除文库': ['crispr-guide-library-pool', 'pooled crispr screen'], 'sgRNA文库': ['crispr-guide-library-pool', 'sgrna library']
+  'CRISPR文库': ['crispr-guide-library-pool', 'crispr library'], '向导RNA文库': ['crispr-guide-library-pool', 'guide library'], '混合敲除文库': ['crispr-guide-library-pool', 'pooled crispr screen'], 'sgRNA文库': ['crispr-guide-library-pool', 'sgrna library'],
+
+  'STARR测序': ['starr-seq-enhancer-assay', 'starr-seq'], '增强子活性测序': ['starr-seq-enhancer-assay', 'enhancer assay'], '自转录增强子': ['starr-seq-enhancer-assay', 'self-transcribing enhancer'], 'MPRA测序': ['starr-seq-enhancer-assay', 'mpra'],
+  'CUT&RUN测序': ['cut-and-run-mnase', 'cut&run'], '蛋白A微球菌核酸酶': ['cut-and-run-mnase', 'pa-mnase'], '染色质靶向切割': ['cut-and-run-mnase', 'in situ cleavage'], 'pA-MNase': ['cut-and-run-mnase', 'pa-mnase'],
+  'PRO测序': ['pro-seq-nascent-rna', 'pro-seq'], 'GRO测序': ['pro-seq-nascent-rna', 'gro-seq'], '新生RNA测序': ['pro-seq-nascent-rna', 'nascent rna sequencing'], '聚合酶暂停测序': ['pro-seq-nascent-rna', 'pol ii pausing'],
+  '免疫组库': ['tcr-bcr-vdj-repertoire', 'immune repertoire'], 'VDJ重排测序': ['tcr-bcr-vdj-repertoire', 'vdj sequencing'], 'TCR测序': ['tcr-bcr-vdj-repertoire', 'tcr-seq'], 'BCR测序': ['tcr-bcr-vdj-repertoire', 'bcr-seq'],
+  '空间ATAC': ['spatial-atac-epigenomics', 'spatial-atac-seq'], '空间表观组': ['spatial-atac-epigenomics', 'spatial epigenomics'], '微流控交叉编码': ['spatial-atac-epigenomics', 'microfluidic cross-barcoding'], 'DBiT测序': ['spatial-atac-epigenomics', 'dbit-seq'],
+  '差异甲基化区': ['methylation-clock-dmr', 'dmr'], 'DMR区域': ['methylation-clock-dmr', 'differentially methylated region'], '低甲基化区': ['methylation-clock-dmr', 'hypomethylation'], '高甲基化区': ['methylation-clock-dmr', 'hypermethylation'],
+  '全长异构体': ['long-read-isoform-fusion', 'full-length isoform'], '长读长剪接': ['long-read-isoform-fusion', 'long-read transcriptomics'], '外显子跳跃异构体': ['long-read-isoform-fusion', 'exon skipping'], 'Iso-Seq异构体': ['long-read-isoform-fusion', 'iso-seq'],
+  '游离DNA': ['cell-free-dna-fragmentomics', 'cfdna'], '循环肿瘤DNA': ['cell-free-dna-fragmentomics', 'ctdna'], 'cfDNA片段组学': ['cell-free-dna-fragmentomics', 'fragmentomics'], '液体活检测序': ['cell-free-dna-fragmentomics', 'liquid biopsy'],
+  '光学图谱': ['optical-genome-mapping', 'optical genome mapping'], '光学基因组图谱': ['optical-genome-mapping', 'ogm'], '纳米通道DNA': ['optical-genome-mapping', 'nanochannel'], 'Bionano图谱': ['optical-genome-mapping', 'bionano'],
+  '片段筛选': ['dna-library-size-selection', 'size selection'], '文库电泳质控': ['dna-library-size-selection', 'tapestation'], '接头二聚体': ['dna-library-size-selection', 'adapter dimer'], '生物分析仪峰图': ['dna-library-size-selection', 'bioanalyzer']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

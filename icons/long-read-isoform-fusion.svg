@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="long-read-isoform-fusion">
+    <g id="exon-align-guides">
+      <line id="eag-1" class="ink detail" fill="none" x1="46" y1="68" x2="46" y2="188" />
+      <line id="eag-2" class="ink detail" fill="none" x1="98" y1="68" x2="98" y2="188" />
+      <line id="eag-3" class="ink detail" fill="none" x1="150" y1="68" x2="150" y2="128" />
+      <line id="eag-4" class="ink detail" fill="none" x1="202" y1="68" x2="202" y2="188" />
+    </g>
+    <line id="ref-intron-line" class="ink" fill="none" x1="28" y1="57" x2="224" y2="57" />
+    <rect id="ref-e1" class="fill-accent ink" x="28" y="46" width="36" height="22" rx="4" />
+    <rect id="ref-e2" class="fill-accent ink" x="82" y="46" width="32" height="22" rx="4" />
+    <rect id="ref-e3" class="fill-deep ink" x="134" y="46" width="32" height="22" rx="4" />
+    <rect id="ref-e4" class="fill-accent ink" x="184" y="46" width="36" height="22" rx="4" />
+    <line id="iso1-splice-line" class="ink" fill="none" x1="64" y1="115" x2="184" y2="115" />
+    <rect id="iso1-e1" class="fill-deep ink" x="28" y="104" width="36" height="22" rx="4" />
+    <rect id="iso1-e2" class="fill-deep ink" x="82" y="104" width="32" height="22" rx="4" />
+    <rect id="iso1-e3" class="fill-deep ink" x="134" y="104" width="32" height="22" rx="4" />
+    <rect id="iso1-e4" class="fill-deep ink" x="184" y="104" width="30" height="22" rx="4" />
+    <path id="iso1-pa" class="fill-accent ink" d="M214 104 H226 A4 4 0 0 1 230 108 V122 A4 4 0 0 1 226 126 H214 Z" />
+    <line id="iso2-splice-12" class="ink" fill="none" x1="64" y1="175" x2="82" y2="175" />
+    <path id="iso2-skip-arc" class="ink" fill="none" d="M114 166 A38 22 0 0 1 184 166" />
+    <rect id="iso2-e1" class="fill-deep ink" x="28" y="164" width="36" height="22" rx="4" />
+    <rect id="iso2-e2" class="fill-deep ink" x="82" y="164" width="32" height="22" rx="4" />
+    <rect id="iso2-e4" class="fill-deep ink" x="184" y="164" width="30" height="22" rx="4" />
+    <path id="iso2-pa" class="fill-accent ink" d="M214 164 H226 A4 4 0 0 1 230 168 V182 A4 4 0 0 1 226 186 H214 Z" />
+    <text id="label-gene" class="solid" x="128" y="36" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Gene</text>
+    <text id="label-iso1" class="solid" x="128" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Iso1</text>
+    <text id="label-iso2" class="solid" x="149" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Iso2</text>
+  </g>
+</svg>

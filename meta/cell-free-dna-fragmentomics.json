@@ -1,0 +1,63 @@
+{
+  "id": "cell-free-dna-fragmentomics",
+  "name": "Cell-Free DNA (cfDNA / ctDNA) Fragmentomics & Liquid Biopsy",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cfdna",
+    "ctdna",
+    "fragmentomics",
+    "liquid biopsy",
+    "circulating tumor dna",
+    "167 bp peak",
+    "mononucleosome cfdna",
+    "plasma sequencing",
+    "early cancer detection"
+  ],
+  "description": {
+    "biology": "**Cell-free DNA (`cfDNA` / `ctDNA`) fragmentomics**: plasma-derived normal **cfDNA** displays a dominant mononucleosome-protected fragment length at **`167 bp`**, whereas **circulating tumor DNA (`ctDNA`)** carrying somatic mutations shifts distinctively toward shorter fragment sizes (~145 bp).",
+    "parts": {
+      "cfdna-mol-bar": "Normal mononucleosome-protected plasma cfDNA fragment (~167 bp).",
+      "cfdna-nuc-core": "Central nucleosome-protected core segment.",
+      "ctdna-mol-bar": "Shortened circulating tumor DNA (`ctDNA`) fragment (~145 bp).",
+      "ctdna-mut-site": "Somatic mutation carried on ctDNA.",
+      "frag-plot-frame": "Fragment-size distribution plot background.",
+      "cfdna-peak": "Canonical 167 bp mononucleosomal cfDNA fragment peak.",
+      "ctdna-peak": "Left-shifted shorter ctDNA fragment peak (~145 bp).",
+      "size-shift-arrow": "Characteristic leftward fragment-shortening shift vector.",
+      "frag-plot-border": "Outer plot frame border.",
+      "label-cfdna": "cfDNA label.",
+      "label-ctdna": "ctDNA label.",
+      "label-167": "167 bp peak label."
+    },
+    "scope": "Plasma fragmentomics sequencing pairing with `atac-fragment-ladder`, `duplex-sequencing-consensus`, `umi-error-correction`, and `nucleosome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cfdna",
+      "name": "Mineral cfDNA Fragmentomics (Lapis 167 bp cfDNA / Crimson Shifted ctDNA)",
+      "rationale": "Lapis 167 bp normal cfDNA fragment and distribution peak contrasted with shorter crimson mutant ctDNA and leftward shift arrow.",
+      "fills": {
+        "cfdna-mol-bar": "#c0cedd",
+        "cfdna-nuc-core": "#e7edf3",
+        "cfdna-peak": "#c0cedd",
+        "ctdna-mol-bar": "#e2bfbb",
+        "ctdna-mut-site": "#c8867e",
+        "ctdna-peak": "#c8867e",
+        "frag-plot-frame": "#ffffff",
+        "frag-plot-border": "#606b76",
+        "size-shift-arrow": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "atac-fragment-ladder",
+      "duplex-sequencing-consensus",
+      "umi-error-correction",
+      "nucleosome"
+    ]
+  }
+}

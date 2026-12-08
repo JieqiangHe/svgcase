@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cell-free-dna-fragmentomics">
+    <rect id="cfdna-mol-bar" class="fill-accent ink" x="28" y="48" width="96" height="18" rx="5" />
+    <rect id="cfdna-nuc-core" class="fill ink detail" x="56" y="48" width="40" height="18" />
+    <rect id="ctdna-mol-bar" class="fill-accent ink" x="150" y="48" width="76" height="18" rx="5" />
+    <rect id="ctdna-mut-site" class="fill-deep ink" x="180" y="48" width="16" height="18" />
+    <rect id="frag-plot-frame" class="fill ink" x="36" y="88" width="184" height="112" rx="6" />
+    <path id="cfdna-peak" class="fill-accent ink" d="M116 198 C134 198 144 108 162 108 C180 108 190 198 208 198 Z" />
+    <path id="ctdna-peak" class="fill-deep ink" d="M58 198 C76 198 86 134 104 134 C122 134 132 198 150 198 Z" />
+    <path id="size-shift-arrow" class="ink" fill="none" d="M144 118 H108 M114 113 L106 118 L114 123" />
+    <rect id="frag-plot-border" class="ink" fill="none" x="36" y="88" width="184" height="112" rx="6" />
+    <text id="label-cfdna" class="solid" x="76" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">cfDNA</text>
+    <text id="label-ctdna" class="solid" x="188" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ctDNA</text>
+    <text id="label-167" class="solid" x="162" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">167 bp</text>
+  </g>
+</svg>

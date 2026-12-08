@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#e2bfbb }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#ffffff }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#365c82 }
+    .c3.ink { stroke:#81352c }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#605757 }
+  </style>
+  <g id="cell-free-dna-fragmentomics">
+    <rect id="cfdna-mol-bar" class="c1 ink" x="28" y="48" width="96" height="18" rx="5" />
+    <rect id="cfdna-nuc-core" class="c2 ink detail" x="56" y="48" width="40" height="18" />
+    <rect id="ctdna-mol-bar" class="c3 ink" x="150" y="48" width="76" height="18" rx="5" />
+    <rect id="ctdna-mut-site" class="c4 ink" x="180" y="48" width="16" height="18" />
+    <rect id="frag-plot-frame" class="c5 ink" x="36" y="88" width="184" height="112" rx="6" />
+    <path id="cfdna-peak" class="c1 ink" d="M116 198 C134 198 144 108 162 108 C180 108 190 198 208 198 Z" />
+    <path id="ctdna-peak" class="c4 ink" d="M58 198 C76 198 86 134 104 134 C122 134 132 198 150 198 Z" />
+    <path id="size-shift-arrow" class="ink s1" fill="none" d="M144 118 H108 M114 113 L106 118 L114 123" />
+    <rect id="frag-plot-border" class="ink s2" fill="none" x="36" y="88" width="184" height="112" rx="6" />
+    <text id="label-cfdna" class="solid" x="76" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">cfDNA</text>
+    <text id="label-ctdna" class="solid" x="188" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ctDNA</text>
+    <text id="label-167" class="solid" x="162" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">167 bp</text>
+  </g>
+</svg>

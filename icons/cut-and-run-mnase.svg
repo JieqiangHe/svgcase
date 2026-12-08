@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cut-and-run-mnase">
+    <path id="flank-dna-left" class="fill ink" d="M29 178 H70 V190 H29 A5 5 0 0 1 24 185 V183 A5 5 0 0 1 29 178 Z" />
+    <rect id="excised-dna-center" class="fill-accent ink" x="82" y="178" width="92" height="12" rx="4" />
+    <path id="flank-dna-right" class="fill ink" d="M186 178 H227 A5 5 0 0 1 232 183 V185 A5 5 0 0 1 227 190 H186 Z" />
+    <line id="cr-histone-tail" class="ink" fill="none" x1="128" y1="158" x2="128" y2="144" />
+    <circle id="cr-nuc-wrap" class="fill-accent ink" cx="128" cy="184" r="26" />
+    <circle id="cr-nuc-core" class="fill-deep ink" cx="128" cy="184" r="15" />
+    <polygon id="cr-ptm-me" class="fill-accent ink" points="128,116 140,123 140,137 128,144 116,137 116,123" />
+    <path id="cr-antibody" class="fill-deep ink" d="M123 64 H133 V88 L148 108 L140 114 L128 97 L116 114 L108 108 L123 88 Z" />
+    <path id="mnase-tether-arms" class="ink" fill="none" d="M76 54 H180 M76 54 V168 M71 162 L76 170 L81 162 M180 54 V168 M175 162 L180 170 L185 162" />
+    <rect id="pa-mnase-bridge" class="fill-accent ink" x="96" y="42" width="64" height="24" rx="10" />
+    <rect id="mnase-head-l" class="fill-deep ink" x="66" y="102" width="20" height="26" rx="8" />
+    <rect id="mnase-head-r" class="fill-deep ink" x="170" y="102" width="20" height="26" rx="8" />
+    <text id="label-mnase" class="solid" x="128" y="58" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pA-MN</text>
+    <text id="label-me" class="solid" x="128" y="134" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Me</text>
+    <text id="label-ca" class="solid" x="212" y="118" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ca²⁺</text>
+  </g>
+</svg>

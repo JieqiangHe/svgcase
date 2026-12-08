@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="optical-genome-mapping">
+    <rect id="nano-wall-top" class="fill-accent ink" x="24" y="44" width="208" height="10" rx="3" />
+    <rect id="nano-wall-bot" class="fill-accent ink" x="24" y="84" width="208" height="10" rx="3" />
+    <rect id="nano-uhmw-dna" class="fill-deep ink" x="28" y="62" width="200" height="14" rx="4" />
+    <g id="dle1-fluorescent-labels">
+      <rect id="dle-1" class="fill-accent ink detail" x="41" y="60" width="6" height="18" rx="1" />
+      <rect id="dle-2" class="fill-accent ink detail" x="69" y="60" width="6" height="18" rx="1" />
+      <rect id="dle-3" class="fill-accent ink detail" x="105" y="60" width="6" height="18" rx="1" />
+      <rect id="dle-4" class="fill-accent ink detail" x="145" y="60" width="6" height="18" rx="1" />
+      <rect id="dle-5" class="fill-accent ink detail" x="181" y="60" width="6" height="18" rx="1" />
+      <rect id="dle-6" class="fill-accent ink detail" x="209" y="60" width="6" height="18" rx="1" />
+    </g>
+    <path id="ogm-align-arrow" class="ink" fill="none" d="M128 98 V124 M123 118 L128 126 L133 118" />
+    <g id="ogm-match-lines">
+      <line id="oml-1" class="ink detail" fill="none" x1="46" y1="152" x2="46" y2="184" />
+      <line id="oml-2" class="ink detail" fill="none" x1="80" y1="152" x2="80" y2="184" />
+      <line id="oml-3" class="ink detail" fill="none" x1="128" y1="152" x2="106" y2="184" />
+      <line id="oml-4" class="ink detail" fill="none" x1="128" y1="152" x2="150" y2="184" />
+      <line id="oml-5" class="ink detail" fill="none" x1="176" y1="152" x2="176" y2="184" />
+      <line id="oml-6" class="ink detail" fill="none" x1="210" y1="152" x2="210" y2="184" />
+    </g>
+    <rect id="ogm-ref-map" class="fill-accent ink" x="28" y="134" width="200" height="18" rx="4" />
+    <g id="ogm-ref-ticks">
+      <line id="ort-1" class="ink" fill="none" x1="46" y1="134" x2="46" y2="152" />
+      <line id="ort-2" class="ink" fill="none" x1="80" y1="134" x2="80" y2="152" />
+      <line id="ort-3" class="ink" fill="none" x1="128" y1="134" x2="128" y2="152" />
+      <line id="ort-4" class="ink" fill="none" x1="176" y1="134" x2="176" y2="152" />
+      <line id="ort-5" class="ink" fill="none" x1="210" y1="134" x2="210" y2="152" />
+    </g>
+    <rect id="ogm-sample-map" class="fill-accent ink" x="28" y="184" width="200" height="18" rx="4" />
+    <rect id="ogm-sv-insertion" class="fill-deep ink" x="106" y="184" width="44" height="18" />
+    <g id="ogm-sample-ticks">
+      <line id="ost-1" class="ink" fill="none" x1="46" y1="184" x2="46" y2="202" />
+      <line id="ost-2" class="ink" fill="none" x1="80" y1="184" x2="80" y2="202" />
+      <line id="ost-3" class="ink" fill="none" x1="106" y1="184" x2="106" y2="202" />
+      <line id="ost-4" class="ink" fill="none" x1="150" y1="184" x2="150" y2="202" />
+      <line id="ost-5" class="ink" fill="none" x1="176" y1="184" x2="176" y2="202" />
+      <line id="ost-6" class="ink" fill="none" x1="210" y1="184" x2="210" y2="202" />
+    </g>
+    <text id="label-ogm" class="solid" x="128" y="36" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">OGM</text>
+    <text id="label-ref" class="solid" x="104" y="147" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ref</text>
+    <text id="label-sv" class="solid" x="128" y="197" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SV</text>
+  </g>
+</svg>

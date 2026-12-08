@@ -1,0 +1,85 @@
+{
+  "id": "long-read-isoform-fusion",
+  "name": "Long-Read Full-Length Isoform & Alternative Splicing (Iso-Seq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "iso-seq",
+    "full-length isoform",
+    "alternative splicing",
+    "exon skipping",
+    "long-read transcriptomics",
+    "isoform discovery",
+    "splice variant",
+    "flair",
+    "sqanti"
+  ],
+  "description": {
+    "biology": "**Long-read full-length isoform sequencing** (PacBio Iso-Seq / ONT cDNA): single intact reads spanning 5′ to 3′ poly(A) unambiguously resolve full exon combinations—distinguishing an **exon-inclusion isoform (`Iso1`)** from an **exon-skipping isoform (`Iso2`)** without short-read transcript assembly ambiguity.",
+    "parts": {
+      "exon-align-guides": "Vertical alignment guides matching exons across the gene model and isoforms.",
+      "eag-1": "Exon 1 guide.",
+      "eag-2": "Exon 2 guide.",
+      "eag-3": "Alternative exon 3 guide.",
+      "eag-4": "Exon 4 guide.",
+      "ref-intron-line": "Reference genomic intron backbone.",
+      "ref-e1": "Constitutive exon 1.",
+      "ref-e2": "Constitutive exon 2.",
+      "ref-e3": "Alternative cassette exon 3.",
+      "ref-e4": "Constitutive exon 4.",
+      "iso1-splice-line": "Isoform 1 spliced exon junctions.",
+      "iso1-e1": "Iso1 exon 1.",
+      "iso1-e2": "Iso1 exon 2.",
+      "iso1-e3": "Iso1 included cassette exon 3.",
+      "iso1-e4": "Iso1 exon 4.",
+      "iso1-pa": "Iso1 3′ poly(A) tail.",
+      "iso2-splice-12": "Isoform 2 exon 1–2 splice junction.",
+      "iso2-skip-arc": "Alternative splice junction skipping cassette exon 3.",
+      "iso2-e1": "Iso2 exon 1.",
+      "iso2-e2": "Iso2 exon 2.",
+      "iso2-e4": "Iso2 exon 4.",
+      "iso2-pa": "Iso2 3′ poly(A) tail.",
+      "label-gene": "Reference gene label.",
+      "label-iso1": "Isoform 1 label.",
+      "label-iso2": "Isoform 2 label."
+    },
+    "scope": "Full-length splice-isoform resolution pairing with `igv-sashimi-plot`, `pacbio-smrtbell-hifi`, `smart-seq-template-switch`, and `direct-rna-sequencing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-isoform",
+      "name": "Mineral Isoform (Lapis Constitutive / Ochre Cassette Exon / Teal Skip Arc / Gold polyA)",
+      "rationale": "Lapis constitutive exons and ochre cassette exon resolved into inclusion Iso1 and teal-arched exon-skipping Iso2 capped by golden poly(A) tails.",
+      "fills": {
+        "exon-align-guides": "#cbcfd2",
+        "ref-intron-line": "#606b76",
+        "ref-e1": "#c0cedd",
+        "ref-e2": "#c0cedd",
+        "ref-e4": "#c0cedd",
+        "ref-e3": "#e3caba",
+        "iso1-splice-line": "#4b698b",
+        "iso1-e1": "#89a1bd",
+        "iso1-e2": "#89a1bd",
+        "iso1-e4": "#89a1bd",
+        "iso1-e3": "#c89c7e",
+        "iso2-splice-12": "#4b698b",
+        "iso2-skip-arc": "#4d8981",
+        "iso2-e1": "#89a1bd",
+        "iso2-e2": "#89a1bd",
+        "iso2-e4": "#89a1bd",
+        "iso1-pa": "#e7dab6",
+        "iso2-pa": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "igv-sashimi-plot",
+      "pacbio-smrtbell-hifi",
+      "smart-seq-template-switch",
+      "direct-rna-sequencing"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "methylation-clock-dmr",
+  "name": "Differentially Methylated Region (DMR) Comparison Track",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "dmr",
+    "differentially methylated region",
+    "hypomethylation",
+    "hypermethylation",
+    "wgbs track",
+    "methylome comparison",
+    "epigenetic clock",
+    "cpg methylation track"
+  ],
+  "description": {
+    "biology": "**Differentially Methylated Region (`DMR`)** comparison track (WGBS / EM-seq / ONT 5mC): aligned single-CpG methylation bars compare wild-type (**`WT`**) against mutant or treated (**`Mut`**) samples, spotlighting a focal **DMR** window exhibiting coordinated methylation loss.",
+    "parts": {
+      "dmr-frame-bg": "Genomic methylation track comparison background.",
+      "dmr-window": "Highlighted Differentially Methylated Region (`DMR`) window.",
+      "track-divider": "Track divider separating WT and Mutant methylomes.",
+      "wt-baseline": "WT track baseline.",
+      "mut-baseline": "Mutant track baseline.",
+      "wt-cpg-bars": "Wild-type CpG methylation levels across genomic loci.",
+      "mut-cpg-bars": "Mutant CpG methylation levels showing loss of methylation inside the DMR.",
+      "dmr-border": "Outer track border.",
+      "label-wt": "Wild-type (`WT`) track label.",
+      "label-mut": "Mutant (`Mut`) track label.",
+      "label-dmr": "DMR spotlight label.",
+      "wt-1": "WT CpG site 1.",
+      "wt-2": "WT CpG site 2.",
+      "wt-3": "WT CpG site 3.",
+      "wt-4": "WT CpG site 4.",
+      "wt-5": "WT CpG site 5.",
+      "wt-6": "WT CpG site 6.",
+      "wt-7": "WT CpG site 7.",
+      "wt-8": "WT CpG site 8.",
+      "mut-1": "Mutant CpG site 1.",
+      "mut-2": "Mutant CpG site 2.",
+      "mut-3": "Mutant CpG site 3.",
+      "mut-4": "Mutant CpG site 4.",
+      "mut-5": "Mutant CpG site 5.",
+      "mut-6": "Mutant CpG site 6.",
+      "mut-7": "Mutant CpG site 7.",
+      "mut-8": "Mutant CpG site 8."
+    },
+    "scope": "Comparative methylome track pairing with `methylation-track`, `em-seq-enzymatic-methylation`, `bisulfite-conversion-site`, and `dna-5mc-site`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dmr",
+      "name": "Mineral DMR Track (Lapis WT / Crimson Hypo-DMR / Pale-Gold Window)",
+      "rationale": "White comparison track with pale-yellow DMR spotlight, deep-lapis WT methylation bars, and crimson hypomethylated mutant bars.",
+      "fills": {
+        "dmr-frame-bg": "#ffffff",
+        "dmr-window": "#f7f2e3",
+        "track-divider": "#9da3aa",
+        "wt-baseline": "#606b76",
+        "mut-baseline": "#606b76",
+        "dmr-border": "#606b76",
+        "wt-1": "#c0cedd",
+        "wt-2": "#c0cedd",
+        "wt-3": "#89a1bd",
+        "wt-4": "#89a1bd",
+        "wt-5": "#89a1bd",
+        "wt-6": "#89a1bd",
+        "wt-7": "#c0cedd",
+        "wt-8": "#c0cedd",
+        "mut-1": "#c0cedd",
+        "mut-2": "#c0cedd",
+        "mut-3": "#c8867e",
+        "mut-4": "#c8867e",
+        "mut-5": "#c8867e",
+        "mut-6": "#c8867e",
+        "mut-7": "#c0cedd",
+        "mut-8": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "methylation-track",
+      "em-seq-enzymatic-methylation",
+      "bisulfite-conversion-site",
+      "dna-5mc-site"
+    ]
+  }
+}

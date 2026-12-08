@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#f5ece5 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#e7edf3 }
+    .c1.ink { stroke:#8d692b }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#8d562a }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#365c82 }
+  </style>
+  <g id="spatial-atac-epigenomics">
+    <rect id="dbit-tissue-frame" class="c1 ink" x="62" y="50" width="132" height="132" rx="8" />
+    <g id="channels-a">
+      <rect id="ch-a-1" class="c2 ink detail" x="44" y="62" width="160" height="24" rx="4" />
+      <rect id="ch-a-2" class="c2 ink detail" x="44" y="104" width="160" height="24" rx="4" />
+      <rect id="ch-a-3" class="c2 ink detail" x="44" y="146" width="160" height="24" rx="4" />
+    </g>
+    <g id="channels-b">
+      <rect id="ch-b-1" class="c3 ink detail" x="74" y="40" width="24" height="154" rx="4" />
+      <rect id="ch-b-2" class="c3 ink detail" x="116" y="40" width="24" height="154" rx="4" />
+      <rect id="ch-b-3" class="c3 ink detail" x="158" y="40" width="24" height="154" rx="4" />
+    </g>
+    <g id="spatial-ab-pixels">
+      <rect id="px-1" class="c4 ink" x="74" y="62" width="24" height="24" rx="3" />
+      <rect id="px-2" class="c4 ink" x="116" y="62" width="24" height="24" rx="3" />
+      <rect id="px-3" class="c5 ink" x="158" y="62" width="24" height="24" rx="3" />
+      <rect id="px-4" class="c5 ink" x="74" y="104" width="24" height="24" rx="3" />
+      <rect id="px-5" class="c4 ink" x="116" y="104" width="24" height="24" rx="3" />
+      <rect id="px-6" class="c4 ink" x="158" y="104" width="24" height="24" rx="3" />
+      <rect id="px-7" class="c5 ink" x="74" y="146" width="24" height="24" rx="3" />
+      <rect id="px-8" class="c5 ink" x="116" y="146" width="24" height="24" rx="3" />
+      <rect id="px-9" class="c4 ink" x="158" y="146" width="24" height="24" rx="3" />
+    </g>
+    <text id="label-a" class="solid" x="30" y="120" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="128" y="32" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">B</text>
+    <text id="label-ab" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A×B</text>
+  </g>
+</svg>

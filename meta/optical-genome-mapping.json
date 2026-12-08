@@ -1,0 +1,90 @@
+{
+  "id": "optical-genome-mapping",
+  "name": "Optical Genome Mapping (Bionano Nanochannel SV Scaffolding)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "optical genome mapping",
+    "ogm",
+    "bionano",
+    "saphyr",
+    "nanochannel",
+    "dle-1 labeling",
+    "uhmw dna",
+    "structural variant mapping",
+    "hybrid scaffolding"
+  ],
+  "description": {
+    "biology": "**Optical Genome Mapping (`OGM` / Bionano)**: ultra-high-molecular-weight DNA is linearized inside silicon **nanochannels** and imaged at sequence-specific fluorescent motif labels (`DLE-1`), then aligned against a reference barcode map (**`Ref`**) to scaffold genomes and detect large structural variants (**`SV`**).",
+    "parts": {
+      "nano-wall-top": "Upper silicon nanochannel wall.",
+      "nano-wall-bot": "Lower silicon nanochannel wall.",
+      "nano-uhmw-dna": "Linearized ultra-high-molecular-weight (UHMW) genomic DNA molecule.",
+      "dle1-fluorescent-labels": "Sequence-specific DLE-1 enzymatic fluorescent motif labels.",
+      "ogm-align-arrow": "Optical barcode map alignment arrow.",
+      "ogm-match-lines": "Label-to-label alignment links between reference and sample optical maps.",
+      "oml-1": "Matched flank 1.",
+      "oml-2": "Matched flank 2.",
+      "oml-3": "Left SV breakpoint link.",
+      "oml-4": "Right SV breakpoint link.",
+      "oml-5": "Matched flank 3.",
+      "oml-6": "Matched flank 4.",
+      "ogm-ref-map": "Reference genome optical barcode map.",
+      "ogm-ref-ticks": "Reference motif label positions.",
+      "ogm-sample-map": "Sample de novo optical genome map.",
+      "ogm-sv-insertion": "Detected mega-scale structural variant (`SV`) insertion interval.",
+      "ogm-sample-ticks": "Sample motif label positions.",
+      "label-ogm": "OGM label.",
+      "label-ref": "Reference map label.",
+      "label-sv": "Structural variant (`SV`) label.",
+      "dle-1": "Fluorescent motif label 1.",
+      "ost-1": "Sample map label 1.",
+      "dle-2": "Fluorescent motif label 2.",
+      "ost-2": "Sample map label 2.",
+      "dle-3": "Fluorescent motif label 3.",
+      "ost-3": "Sample map label 3.",
+      "dle-4": "Fluorescent motif label 4.",
+      "ost-4": "Sample map label 4.",
+      "dle-5": "Fluorescent motif label 5.",
+      "ost-5": "Sample map label 5.",
+      "dle-6": "Fluorescent motif label 6.",
+      "ost-6": "Sample map label 6.",
+      "ort-1": "Reference map label 1.",
+      "ort-2": "Reference map label 2.",
+      "ort-3": "Reference map label 3.",
+      "ort-4": "Reference map label 4.",
+      "ort-5": "Reference map label 5."
+    },
+    "scope": "Nanochannel optical mapping pairing with `t2t-genome-assembly`, `haplotype-phased-assembly`, `sv-deletion`, and `sv-inversion`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ogm",
+      "name": "Mineral OGM (Slate Nanochannel / Lapis DNA / Gold Labels / Crimson SV)",
+      "rationale": "Neutral silicon nanochannel walls linearizing lapis DNA stamped with golden motif labels, aligning a lapis reference map to a teal sample map with a crimson SV insertion.",
+      "fills": {
+        "nano-wall-top": "#cbcfd2",
+        "nano-wall-bot": "#cbcfd2",
+        "nano-uhmw-dna": "#89a1bd",
+        "dle1-fluorescent-labels": "#e7dab6",
+        "ogm-align-arrow": "#606b76",
+        "ogm-match-lines": "#606b76",
+        "ogm-ref-map": "#c0cedd",
+        "ogm-ref-ticks": "#4b8b5e",
+        "ogm-sample-map": "#c2dbd8",
+        "ogm-sample-ticks": "#4b8b5e",
+        "ogm-sv-insertion": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "t2t-genome-assembly",
+      "haplotype-phased-assembly",
+      "sv-deletion",
+      "sv-inversion"
+    ]
+  }
+}
