@@ -147,7 +147,7 @@ code {
 }
 
 /* ---------- motion ---------- */
-button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-card, .swatch-chip {
+button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   transition: background-color .15s, color .15s, border-color .15s, box-shadow .16s, opacity .15s;
 }
 ::view-transition-old(root), ::view-transition-new(root) {
@@ -174,9 +174,17 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   justify-content: space-between;
   gap: 10px 16px;
 }
+.brand-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
 .brand {
   display: inline-flex;
   align-items: center;
+  margin-right: 4px;
   text-decoration: none;
   color: var(--fg);
   border-radius: 5px;
@@ -348,171 +356,16 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   border-radius: 4px;
 }
 
-/* ---------- 3-pane fixed-viewport workbench ---------- */
+/* ---------- 2-pane fixed-viewport workbench ---------- */
 .workbench {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: 208px minmax(0, 1fr) 388px;
+  grid-template-columns: minmax(0, 1fr) 388px;
   overflow: hidden;
-  transition: grid-template-columns .2s cubic-bezier(.2, .8, .2, 1);
-}
-.workbench.side-collapsed {
-  grid-template-columns: 42px minmax(0, 1fr) 388px;
 }
 
-/* ---------- left sidebar (categories) ---------- */
-.sidebar {
-  min-height: 0;
-  overflow: hidden;
-  background: var(--side);
-  border-right: 1px solid var(--line);
-  display: flex;
-  flex-direction: column;
-}
-.side-bar {
-  flex: none;
-  height: 42px;
-  padding: 0 8px 0 14px;
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-}
-.workbench.side-collapsed .side-bar {
-  padding: 0;
-  justify-content: center;
-}
-.side-head {
-  min-width: 0;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 5px;
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  color: var(--t3);
-  white-space: nowrap;
-}
-.workbench.side-collapsed .side-head {
-  display: none;
-}
-.side-head em {
-  font-style: normal;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-}
-.side-toggle {
-  position: relative;
-  flex: none;
-  width: 26px;
-  height: 26px;
-  padding: 0;
-  border: 1px solid var(--btnb);
-  border-radius: 6px;
-  background: var(--btn);
-  color: var(--h4);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: var(--sh);
-}
-.side-toggle:hover {
-  border-color: var(--onb);
-  color: var(--fg);
-}
-.side-toggle.collapsed {
-  background: transparent;
-  box-shadow: none;
-}
-.side-toggle.collapsed:hover {
-  background: var(--btnh);
-}
-.side-toggle.has-cat::after {
-  content: "";
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--onb);
-}
-.side-toggle svg {
-  display: block;
-  width: 14px;
-  height: 14px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.55;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.side-toggle-mobile {
-  display: none;
-}
-
-.side-list {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  padding: 8px 10px 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-}
-.workbench.side-collapsed .side-list {
-  display: none;
-}
-.side-item {
-  width: 100%;
-  height: 28px;
-  padding: 0 8px;
-  border: 1px solid transparent;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--h4);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  text-align: left;
-}
-.side-item:hover {
-  background: var(--btnh);
-  color: var(--fg);
-}
-.side-item.on {
-  background: var(--btn);
-  border-color: var(--btnb);
-  color: var(--fg);
-  box-shadow: var(--sh);
-}
-.side-item.dim { opacity: 0.48; }
-.side-item span {
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.side-item em {
-  flex: none;
-  font-style: normal;
-  font-size: 11px;
-  font-weight: 400;
-  color: var(--t3);
-  font-variant-numeric: tabular-nums;
-}
-.side-item.on em { color: var(--onb); }
-
-/* ---------- center catalog pane ---------- */
+/* ---------- catalog pane ---------- */
 .catalog-wrap {
   position: relative;
   min-width: 0;
@@ -525,10 +378,10 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 
 .grid-bar {
   flex: none;
-  height: 42px;
+  height: 36px;
   padding: 0 18px;
   border-bottom: 1px solid var(--line);
-  background: var(--view);
+  background: var(--bar);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -541,7 +394,7 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   gap: 7px;
 }
 .grid-title {
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--fg);
   white-space: nowrap;
@@ -571,52 +424,145 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   color: var(--fg);
 }
 
-/* Single-row horizontal category strip shown on narrow screens (<= 1040px) */
-.compact-cats {
-  display: none;
+/* Topbar Categories dropdown pill + floating popover menu */
+.cat-wrap {
+  position: relative;
   flex: none;
-  padding: 6px 14px;
-  border-bottom: 1px solid var(--line);
-  background: var(--bar);
-  overflow-x: auto;
-  scrollbar-width: none;
-  align-items: center;
-  gap: 4px;
-  white-space: nowrap;
 }
-.compact-cats::-webkit-scrollbar { display: none; }
-.cat-pill {
+.seg-single .cat-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  padding: 0 7px 0 8px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  color: var(--h4);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  max-width: 210px;
+}
+.seg-single .cat-nav-btn:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.seg-single .cat-nav-btn.open,
+.seg-single .cat-nav-btn.has-cat {
+  color: var(--fg);
+}
+.cat-nav-btn span {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cat-nav-count {
   flex: none;
-  padding: 5px 8px;
+  font-style: normal;
+  font: 500 10.5px/1 var(--font-mono);
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.cat-nav-btn.has-cat .cat-nav-count {
+  color: var(--onb);
+}
+.seg-single .cat-nav-btn .cat-nav-ico {
+  width: 12.5px;
+  height: 12.5px;
+  flex: none;
+}
+.seg-single .cat-nav-btn .cat-nav-chev {
+  width: 11px;
+  height: 11px;
+  flex: none;
+  color: var(--t3);
+  transition: transform .16s ease;
+}
+.seg-single .cat-nav-btn.open .cat-nav-chev {
+  transform: rotate(180deg);
+  color: var(--fg);
+}
+
+.cat-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 48;
+  width: 244px;
+  padding: 5px;
+  border-radius: 9px;
+  background: var(--bar);
+  box-shadow: var(--shm);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.cat-menu-head {
+  padding: 4px 8px 6px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--t3);
+}
+.cat-sep {
+  height: 1px;
+  margin: 4px 4px;
+  background: var(--line);
+}
+.cat-opt {
+  width: 100%;
+  height: 29px;
+  padding: 0 8px;
   border: 1px solid transparent;
   border-radius: 6px;
   background: transparent;
   color: var(--h4);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
 }
-.cat-pill:hover {
+.cat-opt:hover {
   background: var(--btnh);
   color: var(--fg);
 }
-.cat-pill.on {
+.cat-opt.on {
   background: var(--btn);
   border-color: var(--btnb);
   color: var(--fg);
   box-shadow: var(--sh);
 }
-.cat-pill em {
+.cat-opt.dim { opacity: 0.48; }
+.cat-opt span {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cat-opt em {
+  flex: none;
   font-style: normal;
-  font-size: 10.5px;
-  font-weight: 400;
+  font: 400 11px/1 var(--font-mono);
   color: var(--t3);
   font-variant-numeric: tabular-nums;
 }
-.cat-pill.on em { color: var(--onb); }
+.cat-opt.on em {
+  color: var(--onb);
+  font-weight: 500;
+}
 
 .catalog-pane {
   flex: 1;
@@ -1366,20 +1312,16 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
   pointer-events: none;
 }
 
-/* Tablet / split-screen: collapse left sidebar into single-row horizontal strip, keep right inspector permanently docked */
+/* Tablet / split-screen: tighten docked right inspector */
 @media (max-width: 1040px) {
-  .workbench, .workbench.side-collapsed { grid-template-columns: minmax(0, 1fr) 340px; }
-  .sidebar { display: none; }
-  .side-toggle-mobile { display: inline-flex; }
-  .compact-cats { display: flex; }
-  .workbench.side-collapsed .compact-cats { display: none; }
+  .workbench { grid-template-columns: minmax(0, 1fr) 340px; }
   .stage-main { width: 182px; height: 182px; }
   .stage-main svg { width: 170px; height: 170px; }
 }
 
 /* Mobile (< 760px): full-width scrollable grid + right slide-over inspector drawer on card tap */
 @media (max-width: 760px) {
-  .workbench, .workbench.side-collapsed { grid-template-columns: minmax(0, 1fr); }
+  .workbench { grid-template-columns: minmax(0, 1fr); }
   .drawer-backdrop.open { display: block; }
   .inspector {
     position: fixed;
@@ -1398,16 +1340,197 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 
 @media (max-width: 640px) {
   .topbar-inner, .grid-bar, .catalog-pane { padding-left: 14px; padding-right: 14px; }
+  .brand-bar { width: 100%; gap: 6px; }
+  .brand { margin-right: 2px; }
   .brand-logo { height: 21px; }
+  .cat-wrap { margin-left: auto; }
+  .cat-menu { left: auto; right: 0; }
+  .cat-menu-head kbd { display: none; }
   .controls { width: 100%; gap: 6px; }
-  .search-wrap { flex: 1 1 100%; }
   .search-input { width: 100%; }
   .seg button { padding: 0 9px; font-size: 11.5px; }
   .seg.seg-icon button { width: 26px; padding: 0; }
-  .seg-single { margin-left: auto; }
   .seg-single .gh-link { width: 26px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); }
   .back-top { right: 14px; bottom: 14px; }
+}
+
+/* ---------- Open Libraries minimalist directory sheet ---------- */
+.seg-single .lib-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 24px;
+  padding: 0 7px 0 8px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  color: var(--h4);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+}
+.seg-single .lib-nav-btn:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.seg-single .lib-nav-btn.on {
+  color: var(--onb);
+}
+.seg-single .lib-nav-btn svg {
+  width: 11.5px;
+  height: 11.5px;
+  fill: none;
+  stroke: var(--onb);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.empty-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.lib-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: #14141366;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+.lib-modal {
+  width: min(760px, 100%);
+  max-height: min(86dvh, 660px);
+  border-radius: 11px;
+  background: var(--bar);
+  box-shadow: var(--shm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.lib-modal-head {
+  flex: none;
+  padding: 13px 16px 11px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lib-modal-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.3;
+}
+.lib-modal-sub {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--h4);
+  line-height: 1.4;
+}
+.lib-modal-close {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--h4);
+}
+.lib-modal-close:hover { color: var(--fg); }
+
+.lib-modal-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding: 12px 16px;
+  background: var(--view);
+}
+.lib-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.lib-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color .14s, box-shadow .14s, background-color .14s;
+}
+.lib-item:hover {
+  box-shadow: inset 0 0 0 1px var(--onb), var(--sh);
+}
+.lib-item-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.lib-item-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.25;
+}
+.lib-item-arrow {
+  color: var(--t3);
+  font-size: 11px;
+  margin-left: 3px;
+}
+.lib-item:hover .lib-item-arrow { color: var(--onb); }
+.lib-item-meta {
+  flex: none;
+  font: 500 10px/1 var(--font-mono);
+  color: var(--t3);
+  white-space: nowrap;
+}
+.lib-item-desc {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.42;
+  color: var(--h4);
+}
+.lib-item-pick {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+.lib-modal-foot {
+  flex: none;
+  padding: 9px 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--t3);
+}
+@media (max-width: 680px) {
+  .lib-backdrop { padding: 12px; }
+  .lib-list { grid-template-columns: 1fr; }
+  .lib-modal-foot kbd { display: none; }
+}
+@media (max-width: 640px) {
+  .search-wrap { flex: 1 1 150px; min-width: 130px; }
+  .seg-single .lib-nav-btn { padding: 0 6.5px; font-size: 11px; gap: 2.5px; }
+  .seg-single .lib-nav-btn svg { width: 10.5px; height: 10.5px; }
 }
 </style>
 </head>
@@ -1416,33 +1539,51 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" id="brandReset" class="brand" aria-label="svgcase catalog home" title="Reset filters">
-        <svg class="brand-logo" viewBox="8 21 890 195" role="img" aria-hidden="true">
-          <g transform="translate(-48.1 -95.48) scale(1.4)">
-            <rect x="44" y="111" width="152" height="100" rx="5" fill="none" stroke="currentColor" stroke-width="6.428571"/>
-            <path d="M98 111V101Q98 95 104 95H136Q142 95 142 101V111" fill="none" stroke="currentColor" stroke-width="6.428571"/>
-            <g fill="currentColor">
-              <path d="M107.58 165.73Q107.58 172.01 105.06 175.49Q102.54 178.97 97.86 178.97Q95.16 178.97 93.19 177.8Q91.22 176.62 90.17 174.42L90.12 174.42Q90.12 175.24 90.02 176.67Q89.91 178.1 89.79 178.5L83.39 178.5Q83.58 176.32 83.58 172.71L83.58 143.72L90.17 143.72L90.17 153.42L90.07 157.55L90.17 157.55Q92.39 152.67 98.28 152.67Q102.78 152.67 105.18 156.08Q107.58 159.49 107.58 165.73ZM100.71 165.73Q100.71 161.41 99.45 159.33Q98.18 157.24 95.53 157.24Q92.86 157.24 91.47 159.48Q90.07 161.72 90.07 165.94Q90.07 169.97 91.44 172.22Q92.82 174.47 95.49 174.47Q100.71 174.47 100.71 165.73ZM111.66 148.57L111.66 143.72L118.25 143.72L118.25 148.57ZM111.66 178.5L111.66 153.14L118.25 153.14L118.25 178.5ZM148.12 165.8Q148.12 171.96 144.7 175.46Q141.28 178.97 135.23 178.97Q129.3 178.97 125.93 175.45Q122.55 171.94 122.55 165.8Q122.55 159.68 125.93 156.18Q129.3 152.67 135.37 152.67Q141.58 152.67 144.85 156.06Q148.12 159.45 148.12 165.8ZM141.23 165.8Q141.23 161.27 139.75 159.23Q138.28 157.2 135.47 157.2Q129.47 157.2 129.47 165.8Q129.47 170.04 130.93 172.25Q132.4 174.47 135.16 174.47Q141.23 174.47 141.23 165.8Z"/>
-              <path d="M155.41 141.50V180.50" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <div class="brand-bar">
+        <a href="#" id="brandReset" class="brand" aria-label="svgcase catalog home" title="Reset filters">
+          <svg class="brand-logo" viewBox="8 21 890 195" role="img" aria-hidden="true">
+            <g transform="translate(-48.1 -95.48) scale(1.4)">
+              <rect x="44" y="111" width="152" height="100" rx="5" fill="none" stroke="currentColor" stroke-width="6.428571"/>
+              <path d="M98 111V101Q98 95 104 95H136Q142 95 142 101V111" fill="none" stroke="currentColor" stroke-width="6.428571"/>
+              <g fill="currentColor">
+                <path d="M107.58 165.73Q107.58 172.01 105.06 175.49Q102.54 178.97 97.86 178.97Q95.16 178.97 93.19 177.8Q91.22 176.62 90.17 174.42L90.12 174.42Q90.12 175.24 90.02 176.67Q89.91 178.1 89.79 178.5L83.39 178.5Q83.58 176.32 83.58 172.71L83.58 143.72L90.17 143.72L90.17 153.42L90.07 157.55L90.17 157.55Q92.39 152.67 98.28 152.67Q102.78 152.67 105.18 156.08Q107.58 159.49 107.58 165.73ZM100.71 165.73Q100.71 161.41 99.45 159.33Q98.18 157.24 95.53 157.24Q92.86 157.24 91.47 159.48Q90.07 161.72 90.07 165.94Q90.07 169.97 91.44 172.22Q92.82 174.47 95.49 174.47Q100.71 174.47 100.71 165.73ZM111.66 148.57L111.66 143.72L118.25 143.72L118.25 148.57ZM111.66 178.5L111.66 153.14L118.25 153.14L118.25 178.5ZM148.12 165.8Q148.12 171.96 144.7 175.46Q141.28 178.97 135.23 178.97Q129.3 178.97 125.93 175.45Q122.55 171.94 122.55 165.8Q122.55 159.68 125.93 156.18Q129.3 152.67 135.37 152.67Q141.58 152.67 144.85 156.06Q148.12 159.45 148.12 165.8ZM141.23 165.8Q141.23 161.27 139.75 159.23Q138.28 157.2 135.47 157.2Q129.47 157.2 129.47 165.8Q129.47 170.04 130.93 172.25Q132.4 174.47 135.16 174.47Q141.23 174.47 141.23 165.8Z"/>
+                <path d="M155.41 141.50V180.50" fill="none" stroke="currentColor" stroke-width="2.4"/>
+              </g>
             </g>
-          </g>
-          <g fill="currentColor">
-            <path d="M367.9 151.9Q367.9 164.4 357.7 171.5Q347.5 178.6 329.4 178.6Q311.7 178.6 302.3 173Q292.8 167.4 289.7 155.5L309.4 152.6Q311 158.7 315.1 161.3Q319.2 163.8 329.4 163.8Q338.8 163.8 343.1 161.4Q347.4 159 347.4 153.9Q347.4 149.8 343.9 147.4Q340.5 144.9 332.2 143.3Q313.3 139.5 306.7 136.3Q300.1 133.1 296.6 128Q293.1 122.8 293.1 115.4Q293.1 103 302.7 96.1Q312.2 89.3 329.6 89.3Q344.9 89.3 354.3 95.2Q363.6 101.2 365.9 112.5L346.1 114.6Q345.2 109.3 341.4 106.7Q337.7 104.1 329.6 104.1Q321.6 104.1 317.6 106.2Q313.7 108.2 313.7 113Q313.7 116.7 316.7 118.9Q319.8 121.1 327 122.5Q337.1 124.6 345 126.8Q352.8 129 357.5 132Q362.3 135 365.1 139.7Q367.9 144.5 367.9 151.9Z"/>
-            <path d="M428.7 177H401.9L371.2 90.9H394.8L409.8 139.1Q411 143 415.5 158.9Q416.3 155.7 418.7 147.5Q421.2 139.3 437 90.9H460.4Z"/>
-            <path d="M504.5 211.5Q488.7 211.5 479.1 205.5Q469.5 199.5 467.3 188.4L489.7 185.7Q490.9 190.9 494.8 193.9Q498.7 196.8 505.1 196.8Q514.4 196.8 518.7 191.1Q523 185.4 523 174.1V169.5L523.1 161H523Q515.6 176.8 495.3 176.8Q480.3 176.8 472 165.5Q463.7 154.3 463.7 133.3Q463.7 112.2 472.2 100.7Q480.8 89.3 497 89.3Q515.8 89.3 523 104.8H523.4Q523.4 102 523.7 97.2Q524.1 92.4 524.5 90.9H545.7Q545.2 99.5 545.2 110.8V174.4Q545.2 192.7 534.8 202.1Q524.3 211.5 504.5 211.5ZM523.1 132.8Q523.1 119.5 518.4 112.1Q513.7 104.6 504.9 104.6Q487 104.6 487 133.3Q487 161.3 504.8 161.3Q513.7 161.3 518.4 153.9Q523.1 146.5 523.1 132.8Z"/>
-            <path transform="translate(556 0)" d="M80 115 59 118Q57 105 43 105Q23 105 23 134Q23 162 43 162Q56 162 60 147L81 150Q75 179 43 179Q22 179 11 167Q1 155 1 134Q1 112 12 101Q23 89 43 89Q73 89 80 115Z"/>
-            <path transform="translate(643 0)" d="M58 177Q56 173 56 165Q46 179 28 179Q15 179 8 172Q1 165 1 153Q1 139 11 132Q21 125 41 124L55 123V119Q55 104 41 104Q27 104 25 115L4 113Q9 89 42 89Q76 89 77 118V155Q77 171 80 177ZM55 137L43 138Q23 139 23 152Q23 164 36 164Q44 164 50 158Q55 151 55 144Z"/>
-            <path transform="translate(441 0)" d="M367.9 151.9Q367.9 164.4 357.7 171.5Q347.5 178.6 329.4 178.6Q311.7 178.6 302.3 173Q292.8 167.4 289.7 155.5L309.4 152.6Q311 158.7 315.1 161.3Q319.2 163.8 329.4 163.8Q338.8 163.8 343.1 161.4Q347.4 159 347.4 153.9Q347.4 149.8 343.9 147.4Q340.5 144.9 332.2 143.3Q313.3 139.5 306.7 136.3Q300.1 133.1 296.6 128Q293.1 122.8 293.1 115.4Q293.1 103 302.7 96.1Q312.2 89.3 329.6 89.3Q344.9 89.3 354.3 95.2Q363.6 101.2 365.9 112.5L346.1 114.6Q345.2 109.3 341.4 106.7Q337.7 104.1 329.6 104.1Q321.6 104.1 317.6 106.2Q313.7 108.2 313.7 113Q313.7 116.7 316.7 118.9Q319.8 121.1 327 122.5Q337.1 124.6 345 126.8Q352.8 129 357.5 132Q362.3 135 365.1 139.7Q367.9 144.5 367.9 151.9Z"/>
-            <path transform="translate(164 0)" d="M694.5 178.6Q675.1 178.6 664.7 167.1Q654.3 155.6 654.3 133.6Q654.3 112.3 664.9 100.8Q675.4 89.3 694.8 89.3Q713.4 89.3 723.2 101.6Q732.9 113.9 732.9 137.6V138.3H677.7Q677.7 150.8 682.4 157.2Q687.1 163.6 695.6 163.6Q707.5 163.6 710.6 153.4L731.7 155.2Q722.5 178.6 694.5 178.6ZM694.5 103.4Q686.7 103.4 682.4 108.9Q678.1 114.4 677.9 124.3H711.3Q710.7 113.8 706.3 108.6Q701.9 103.4 694.5 103.4Z"/>
-          </g>
-        </svg>
-      </a>
+            <g fill="currentColor">
+              <path d="M367.9 151.9Q367.9 164.4 357.7 171.5Q347.5 178.6 329.4 178.6Q311.7 178.6 302.3 173Q292.8 167.4 289.7 155.5L309.4 152.6Q311 158.7 315.1 161.3Q319.2 163.8 329.4 163.8Q338.8 163.8 343.1 161.4Q347.4 159 347.4 153.9Q347.4 149.8 343.9 147.4Q340.5 144.9 332.2 143.3Q313.3 139.5 306.7 136.3Q300.1 133.1 296.6 128Q293.1 122.8 293.1 115.4Q293.1 103 302.7 96.1Q312.2 89.3 329.6 89.3Q344.9 89.3 354.3 95.2Q363.6 101.2 365.9 112.5L346.1 114.6Q345.2 109.3 341.4 106.7Q337.7 104.1 329.6 104.1Q321.6 104.1 317.6 106.2Q313.7 108.2 313.7 113Q313.7 116.7 316.7 118.9Q319.8 121.1 327 122.5Q337.1 124.6 345 126.8Q352.8 129 357.5 132Q362.3 135 365.1 139.7Q367.9 144.5 367.9 151.9Z"/>
+              <path d="M428.7 177H401.9L371.2 90.9H394.8L409.8 139.1Q411 143 415.5 158.9Q416.3 155.7 418.7 147.5Q421.2 139.3 437 90.9H460.4Z"/>
+              <path d="M504.5 211.5Q488.7 211.5 479.1 205.5Q469.5 199.5 467.3 188.4L489.7 185.7Q490.9 190.9 494.8 193.9Q498.7 196.8 505.1 196.8Q514.4 196.8 518.7 191.1Q523 185.4 523 174.1V169.5L523.1 161H523Q515.6 176.8 495.3 176.8Q480.3 176.8 472 165.5Q463.7 154.3 463.7 133.3Q463.7 112.2 472.2 100.7Q480.8 89.3 497 89.3Q515.8 89.3 523 104.8H523.4Q523.4 102 523.7 97.2Q524.1 92.4 524.5 90.9H545.7Q545.2 99.5 545.2 110.8V174.4Q545.2 192.7 534.8 202.1Q524.3 211.5 504.5 211.5ZM523.1 132.8Q523.1 119.5 518.4 112.1Q513.7 104.6 504.9 104.6Q487 104.6 487 133.3Q487 161.3 504.8 161.3Q513.7 161.3 518.4 153.9Q523.1 146.5 523.1 132.8Z"/>
+              <path transform="translate(556 0)" d="M80 115 59 118Q57 105 43 105Q23 105 23 134Q23 162 43 162Q56 162 60 147L81 150Q75 179 43 179Q22 179 11 167Q1 155 1 134Q1 112 12 101Q23 89 43 89Q73 89 80 115Z"/>
+              <path transform="translate(643 0)" d="M58 177Q56 173 56 165Q46 179 28 179Q15 179 8 172Q1 165 1 153Q1 139 11 132Q21 125 41 124L55 123V119Q55 104 41 104Q27 104 25 115L4 113Q9 89 42 89Q76 89 77 118V155Q77 171 80 177ZM55 137L43 138Q23 139 23 152Q23 164 36 164Q44 164 50 158Q55 151 55 144Z"/>
+              <path transform="translate(441 0)" d="M367.9 151.9Q367.9 164.4 357.7 171.5Q347.5 178.6 329.4 178.6Q311.7 178.6 302.3 173Q292.8 167.4 289.7 155.5L309.4 152.6Q311 158.7 315.1 161.3Q319.2 163.8 329.4 163.8Q338.8 163.8 343.1 161.4Q347.4 159 347.4 153.9Q347.4 149.8 343.9 147.4Q340.5 144.9 332.2 143.3Q313.3 139.5 306.7 136.3Q300.1 133.1 296.6 128Q293.1 122.8 293.1 115.4Q293.1 103 302.7 96.1Q312.2 89.3 329.6 89.3Q344.9 89.3 354.3 95.2Q363.6 101.2 365.9 112.5L346.1 114.6Q345.2 109.3 341.4 106.7Q337.7 104.1 329.6 104.1Q321.6 104.1 317.6 106.2Q313.7 108.2 313.7 113Q313.7 116.7 316.7 118.9Q319.8 121.1 327 122.5Q337.1 124.6 345 126.8Q352.8 129 357.5 132Q362.3 135 365.1 139.7Q367.9 144.5 367.9 151.9Z"/>
+              <path transform="translate(164 0)" d="M694.5 178.6Q675.1 178.6 664.7 167.1Q654.3 155.6 654.3 133.6Q654.3 112.3 664.9 100.8Q675.4 89.3 694.8 89.3Q713.4 89.3 723.2 101.6Q732.9 113.9 732.9 137.6V138.3H677.7Q677.7 150.8 682.4 157.2Q687.1 163.6 695.6 163.6Q707.5 163.6 710.6 153.4L731.7 155.2Q722.5 178.6 694.5 178.6ZM694.5 103.4Q686.7 103.4 682.4 108.9Q678.1 114.4 677.9 124.3H711.3Q710.7 113.8 706.3 108.6Q701.9 103.4 694.5 103.4Z"/>
+            </g>
+          </svg>
+        </a>
 
-      <div class="controls">
+        <div class="seg seg-single seg-gh">
+          <a class="gh-link" href="https://github.com/JieqiangHe/svgcase" target="_blank" rel="noopener" title="svgcase on GitHub" aria-label="svgcase on GitHub">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+        </div>
+
+        <div id="catWrap" class="cat-wrap">
+          <div class="seg seg-single">
+            <button id="btnToggleCats" type="button" class="cat-nav-btn" title="Browse by category (B)" aria-haspopup="menu" aria-expanded="false">
+              <svg class="cat-nav-ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.2" width="4.6" height="4.6" rx="1.1"/><rect x="9.2" y="2.2" width="4.6" height="4.6" rx="1.1"/><rect x="2.2" y="9.2" width="4.6" height="4.6" rx="1.1"/><rect x="9.2" y="9.2" width="4.6" height="4.6" rx="1.1"/></svg>
+              <span id="catBtnLabel">Categories</span>
+              <em id="catBtnCount" class="cat-nav-count"></em>
+              <svg class="cat-nav-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.3 8 9.8l3.5-3.5"/></svg>
+            </button>
+          </div>
+          <nav id="catMenu" class="cat-menu" role="menu" aria-label="Categories" hidden></nav>
+        </div>
+
         <div id="editionSeg" class="seg" role="group" aria-label="Edition">
           <span class="seg-thumb" aria-hidden="true"></span>
-          <button id="modeGray" type="button" class="on" aria-pressed="true" title="Canonical 4-value grayscale edition (G)">Grayscale</button>
-          <button id="modeColor" type="button" aria-pressed="false" title="Publication color edition (G)">Color</button>
+          <button id="modeGray" type="button" aria-pressed="false" title="Canonical 4-value grayscale edition (G)">Grayscale</button>
+          <button id="modeColor" type="button" class="on" aria-pressed="true" title="Publication color edition (G)">Color</button>
         </div>
 
         <div id="themeSeg" class="seg seg-icon" role="group" aria-label="Theme">
@@ -1454,47 +1595,35 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.8 9.9A5.2 5.2 0 0 1 6.1 3.2a5.2 5.2 0 1 0 6.7 6.7z"/></svg>
           </button>
         </div>
+      </div>
 
-        <div class="seg seg-single">
-          <a class="gh-link" href="https://github.com/JieqiangHe/svgcase" target="_blank" rel="noopener" title="svgcase on GitHub" aria-label="svgcase on GitHub">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          </a>
-        </div>
-
+      <div class="controls">
         <div class="search-wrap">
           <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="m10.3 10.3 3.2 3.2"/></svg>
           <input id="searchInput" type="text" class="search-input" placeholder="Search icons, parts…" autocomplete="off" spellcheck="false" aria-label="Search icons, parts, and biology">
           <kbd id="searchKbd" class="search-kbd">/</kbd>
           <button id="searchClear" type="button" class="search-clear" title="Clear search (Esc)" aria-label="Clear search" hidden>×</button>
         </div>
+
+        <div class="seg seg-single seg-libs">
+          <button id="btnOpenLibs" type="button" class="lib-nav-btn" title="Recommended open biology vector libraries — external links (L)" aria-haspopup="dialog" aria-expanded="false">
+            <span>Recommended Bio Libraries</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
-  <main id="workbench" class="workbench side-collapsed">
-    <aside id="sidebar" class="sidebar" aria-label="Categories">
-      <div class="side-bar">
-        <div class="side-head"><span>Categories</span><em id="catCount"></em></div>
-        <button id="btnToggleSidebar" type="button" class="side-toggle collapsed" title="Show categories (B)" aria-label="Toggle categories" aria-expanded="false">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.7" width="11.6" height="10.6" rx="1.8"/><path d="M6.2 2.7v10.6"/></svg>
-        </button>
-      </div>
-      <nav id="catList" class="side-list" aria-label="Categories"></nav>
-    </aside>
-
+  <main id="workbench" class="workbench">
     <div id="catalogWrap" class="catalog-wrap">
-      <div class="grid-bar">
+      <div id="gridBar" class="grid-bar" hidden>
         <div class="grid-status">
-          <button id="btnToggleCatsMobile" type="button" class="side-toggle side-toggle-mobile collapsed" title="Show categories (B)" aria-label="Toggle categories" aria-expanded="false">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="2.7" width="11.6" height="10.6" rx="1.8"/><path d="M6.2 2.7v10.6"/></svg>
-          </button>
           <span id="gridTitle" class="grid-title">All elements</span>
           <span id="gridCount" class="grid-count"></span>
           <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
         </div>
       </div>
-
-      <nav id="compactCats" class="compact-cats" aria-label="Categories"></nav>
 
       <div id="catalogPane" class="catalog-pane">
         <section id="iconGrid" class="grid" aria-label="Icon catalog"></section>
@@ -1600,6 +1729,25 @@ button, .card, .side-item, .side-toggle, .cat-pill, .pal-btn, .part-row, .rel-ca
     </aside>
   </main>
 
+  <div id="libModalBackdrop" class="lib-backdrop" hidden>
+    <section id="libModal" class="lib-modal" role="dialog" aria-modal="true" aria-labelledby="libModalTitle">
+      <div class="lib-modal-head">
+        <div>
+          <h2 id="libModalTitle" class="lib-modal-title">Open Vector Libraries We Recommend</h2>
+          <p class="lib-modal-sub">Great independent biology libraries worth bookmarking alongside svgcase — linked directly, never re-hosted.</p>
+        </div>
+        <button id="btnCloseLibs" type="button" class="lib-modal-close" title="Close (Esc)" aria-label="Close">×</button>
+      </div>
+      <div class="lib-modal-body">
+        <div id="libList" class="lib-list"></div>
+      </div>
+      <div class="lib-modal-foot">
+        <span>Direct links to independent sites · please check each license before publishing</span>
+        <span><kbd>Esc</kbd></span>
+      </div>
+    </section>
+  </div>
+
   <div id="toast" class="toast" hidden></div>
 
 <script>
@@ -1659,7 +1807,7 @@ const state = {
   colorCache: new Map(),
   uriCache: new Map(),
   inflightSvg: new Map(),
-  edition: 'gray',         // 'gray' | 'color'
+  edition: 'color',        // 'gray' | 'color'
   category: 'all',
   query: '',
   sidebarCollapsed: true,
@@ -1670,7 +1818,8 @@ const state = {
   tileCount: 1,            // 1..4 for icons declaring meta.tiling
   currentSvg: '',
   pureWhiteWell: false,
-  drawerOpen: false
+  drawerOpen: false,
+  libsOpen: false
 };
 
 // ---------- formatting & clipboard ----------
@@ -2907,44 +3056,44 @@ function renderFilters() {
     }
   }
 
-  // Left sidebar: vertical category list
+  const menu = $('catMenu');
+  menu.replaceChildren();
+
+  const head = document.createElement('div');
+  head.className = 'cat-menu-head';
+  head.innerHTML = '<span>Categories</span><kbd>B</kbd>';
+  menu.appendChild(head);
+
   const slugs = ['all', ...state.categoryOrder];
-  $('catCount').textContent = String(state.categoryOrder.length);
-  const catList = $('catList');
-  catList.replaceChildren();
-
-  for (const slug of slugs) {
+  slugs.forEach((slug, idx) => {
     const n = slug === 'all' ? total : (catCounts.get(slug) || 0);
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'side-item' + (state.category === slug ? ' on' : '') + (n === 0 && slug !== 'all' ? ' dim' : '');
+    btn.role = 'menuitemradio';
+    btn.setAttribute('aria-checked', String(state.category === slug));
+    btn.className = 'cat-opt' + (state.category === slug ? ' on' : '') + (n === 0 && slug !== 'all' ? ' dim' : '');
     btn.innerHTML = `<span>${escHtml(fmtCategory(slug))}</span><em>${n}</em>`;
     btn.onclick = () => {
-      if (state.category === slug) return;
+      const changed = state.category !== slug;
       state.category = slug;
-      renderFilters();
-      renderGrid(true);
+      setSidebarCollapsed(true);
+      if (changed) {
+        renderFilters();
+        renderGrid(true);
+      }
     };
-    catList.appendChild(btn);
-  }
+    menu.appendChild(btn);
+    if (idx === 0) {
+      const sep = document.createElement('div');
+      sep.className = 'cat-sep';
+      sep.setAttribute('role', 'separator');
+      menu.appendChild(sep);
+    }
+  });
 
-  // <= 1040px single-row horizontal category ribbon
-  const ribbon = $('compactCats');
-  ribbon.replaceChildren();
-  for (const slug of slugs) {
-    const n = slug === 'all' ? total : (catCounts.get(slug) || 0);
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'cat-pill' + (state.category === slug ? ' on' : '');
-    btn.innerHTML = `<span>${escHtml(fmtCategory(slug))}</span><em>${n}</em>`;
-    btn.onclick = () => {
-      if (state.category === slug) return;
-      state.category = slug;
-      renderFilters();
-      renderGrid(true);
-    };
-    ribbon.appendChild(btn);
-  }
+  const activeCount = state.category === 'all' ? total : (catCounts.get(state.category) || 0);
+  $('catBtnLabel').textContent = state.category === 'all' ? 'Categories' : fmtCategory(state.category);
+  $('catBtnCount').textContent = String(activeCount);
 }
 
 function updateGridHeader() {
@@ -2960,12 +3109,11 @@ function updateGridHeader() {
     title = fmtCategory(state.category);
   }
 
+  $('gridBar').hidden = !hasFilter;
   $('gridTitle').textContent = title;
   $('gridCount').textContent = hasFilter ? `${matched} / ${total}` : String(total);
   $('btnClearFilters').hidden = !hasFilter;
-  const showDot = state.sidebarCollapsed && state.category !== 'all';
-  $('btnToggleSidebar').classList.toggle('has-cat', showDot);
-  $('btnToggleCatsMobile').classList.toggle('has-cat', showDot);
+  $('btnToggleCats').classList.toggle('has-cat', state.category !== 'all');
 }
 
 function totalPages() {
@@ -3104,9 +3252,10 @@ function renderCurrentPage(resetScroll = false) {
   if (!state.filtered.length) {
     const empty = document.createElement('div');
     empty.className = 'empty-state';
-    empty.innerHTML = '<p>No matching vector elements.</p><button type="button" id="btnResetEmpty">Reset filters</button>';
+    empty.innerHTML = '<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>';
     grid.appendChild(empty);
     $('btnResetEmpty').onclick = resetFilters;
+    $('btnEmptyLibraries').onclick = () => setLibsOpen(true);
     renderPager();
     return;
   }
@@ -3168,7 +3317,7 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   if (!state.byId.has(id)) return;
   state.selectedId = id;
   updateSelectedCardUI();
-  if (location.hash.slice(1) !== id) {
+  if (!state.libsOpen && location.hash.slice(1) !== id) {
     history.replaceState(null, '', '#' + id);
   }
   if (opts.openDrawer && matchMedia('(max-width: 760px)').matches) {
@@ -3572,6 +3721,115 @@ function stepSelection(delta, byRow = false) {
   if (card) card.scrollIntoView({ block: 'nearest' });
 }
 
+// ---------- open biology vector libraries (direct outbound links only) ----------
+const OPEN_LIBRARIES = [
+  {
+    name: 'NIH BioArt Source',
+    url: 'https://bioart.niaid.nih.gov/',
+    meta: 'SVG / AI · Public Domain',
+    pick: 'Gold-standard biomedical art',
+    desc: 'Pathogens, immune cells, organs, and lab gear by NIH illustrators.'
+  },
+  {
+    name: 'Bioicons',
+    url: 'https://bioicons.com/',
+    meta: 'SVG · CC0 / CC BY / MIT',
+    pick: 'Broadest community SVG catalog',
+    desc: 'Cells, chemistry, microbiology, and labware.'
+  },
+  {
+    name: 'Reactome Icon Library',
+    url: 'https://reactome.org/icon-lib',
+    meta: 'SVG · CC BY 4.0',
+    pick: 'Signaling & pathways',
+    desc: 'Standardized receptors, molecules, and organelle glyphs (EMBL-EBI).'
+  },
+  {
+    name: 'SwissBioPics',
+    url: 'https://www.swissbiopics.org/',
+    meta: 'SVG · CC BY 4.0',
+    pick: 'UniProt-linked cell maps',
+    desc: 'Cross-kingdom cell templates tagged with GO organelle IDs.'
+  },
+  {
+    name: 'PhyloPic',
+    url: 'https://www.phylopic.org/',
+    meta: 'SVG / API · CC0 / CC BY',
+    pick: '13,000+ species silhouettes',
+    desc: 'Taxonomic outlines for phylogenetic trees and rphylopic.'
+  },
+  {
+    name: 'Servier Medical Art',
+    url: 'https://smart.servier.com/',
+    meta: 'PPTX / PNG · CC BY 4.0',
+    pick: 'Clinical & human anatomy',
+    desc: 'Cohesive organ sets and medical procedure kits.'
+  },
+  {
+    name: 'SciDraw',
+    url: 'https://scidraw.io/',
+    meta: 'SVG · CC BY 4.0',
+    pick: 'Model animals & neuro',
+    desc: 'Mouse, rat, fly, zebrafish, and behavioral apparatus.'
+  },
+  {
+    name: 'Togo Picture Gallery',
+    url: 'https://togotv.dbcls.jp/pics.html',
+    meta: 'SVG / AI · CC BY 4.0',
+    pick: 'Model species & botany',
+    desc: 'Clean life-science illustrations curated by Japan’s DBCLS.'
+  },
+  {
+    name: 'IAN Symbol Libraries',
+    url: 'https://ian.umces.edu/media-library/symbols/',
+    meta: 'SVG / AI · CC BY-SA 4.0',
+    pick: 'Ecology & agriculture',
+    desc: '3,100+ flora, marine, and habitat symbols (UMCES).'
+  },
+  {
+    name: 'Health Icons',
+    url: 'https://healthicons.org/',
+    meta: 'SVG · CC0',
+    pick: 'Minimalist clinical glyphs',
+    desc: 'Clean diagnostic and public-health pictograms.'
+  }
+];
+
+function renderLibsList() {
+  const host = $('libList');
+  if (host.childElementCount) return;
+  host.innerHTML = OPEN_LIBRARIES.map(lib => `
+    <a class="lib-item" href="${escHtml(lib.url)}" target="_blank" rel="noopener noreferrer">
+      <div class="lib-item-top">
+        <span class="lib-item-name">${escHtml(lib.name)}<span class="lib-item-arrow" aria-hidden="true">↗</span></span>
+        <span class="lib-item-meta">${escHtml(lib.meta)}</span>
+      </div>
+      <p class="lib-item-desc"><span class="lib-item-pick">${escHtml(lib.pick)}</span> — ${escHtml(lib.desc)}</p>
+    </a>
+  `).join('');
+}
+
+function setLibsOpen(open, updateHash = true) {
+  const next = Boolean(open);
+  if (next) {
+    if (!state.sidebarCollapsed) setSidebarCollapsed(true);
+    renderLibsList();
+  }
+  state.libsOpen = next;
+  $('libModalBackdrop').hidden = !next;
+  const navBtn = $('btnOpenLibs');
+  navBtn.classList.toggle('on', next);
+  navBtn.setAttribute('aria-expanded', String(next));
+  if (updateHash) {
+    if (next && location.hash !== '#libraries') {
+      history.replaceState(null, '', '#libraries');
+    } else if (!next && location.hash === '#libraries') {
+      history.replaceState(null, '', state.selectedId ? '#' + state.selectedId : location.pathname + location.search);
+    }
+  }
+  if (next) $('btnCloseLibs').focus();
+}
+
 // ---------- keyboard shortcuts (e.code + IME guard, matching ocrp) ----------
 addEventListener('keydown', e => {
   if (e.isComposing) return;
@@ -3595,11 +3853,31 @@ addEventListener('keydown', e => {
     return;
   }
 
+  if (e.key === 'Escape' && state.libsOpen) {
+    e.preventDefault();
+    setLibsOpen(false);
+    $('btnOpenLibs').focus();
+    return;
+  }
+
+  if (e.key === 'Escape' && !state.sidebarCollapsed) {
+    e.preventDefault();
+    setSidebarCollapsed(true);
+    $('btnToggleCats').focus();
+    return;
+  }
+
   if (e.key === 'Escape' && state.drawerOpen) {
     e.preventDefault();
     setDrawerOpen(false);
     return;
   }
+
+  if (!e.metaKey && !e.ctrlKey && !e.altKey) {
+    if (e.code === 'KeyL') { e.preventDefault(); setLibsOpen(!state.libsOpen); return; }
+    if (e.code === 'KeyT') { e.preventDefault(); toggleTheme(); return; }
+  }
+  if (state.libsOpen) return;
 
   // Cmd/Ctrl+C copies current SVG when no page text is selected
   if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.code === 'KeyC') {
@@ -3619,7 +3897,6 @@ addEventListener('keydown', e => {
     input.select();
     return;
   }
-  if (e.code === 'KeyT') { e.preventDefault(); toggleTheme(); return; }
   if (e.code === 'KeyB') { e.preventDefault(); setSidebarCollapsed(!state.sidebarCollapsed); return; }
   if (e.code === 'KeyG') { e.preventDefault(); setEdition(state.edition === 'color' ? 'gray' : 'color'); return; }
   if (e.code === 'KeyC') { e.preventDefault(); copyCurrentSvg(); return; }
@@ -3644,15 +3921,14 @@ addEventListener('keydown', e => {
 
 function setSidebarCollapsed(collapsed) {
   state.sidebarCollapsed = Boolean(collapsed);
-  $('workbench').classList.toggle('side-collapsed', state.sidebarCollapsed);
-  const showDot = state.sidebarCollapsed && state.category !== 'all';
-  const tip = state.sidebarCollapsed ? 'Show categories (B)' : 'Hide categories (B)';
-  for (const btn of [$('btnToggleSidebar'), $('btnToggleCatsMobile')]) {
-    btn.classList.toggle('collapsed', state.sidebarCollapsed);
-    btn.classList.toggle('has-cat', showDot);
-    btn.setAttribute('aria-expanded', String(!state.sidebarCollapsed));
-    btn.title = tip;
-  }
+  const open = !state.sidebarCollapsed;
+  if (open && state.libsOpen) setLibsOpen(false);
+  $('catMenu').hidden = !open;
+  const btn = $('btnToggleCats');
+  btn.classList.toggle('open', open);
+  btn.classList.toggle('has-cat', state.category !== 'all');
+  btn.setAttribute('aria-expanded', String(open));
+  btn.title = open ? 'Close categories (B)' : 'Browse by category (B)';
 }
 
 // ---------- init ----------
@@ -3679,15 +3955,32 @@ async function init() {
   $('themeDark').onclick = () => setTheme(true);
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
-  $('btnToggleSidebar').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
-  $('btnToggleCatsMobile').onclick = () => setSidebarCollapsed(!state.sidebarCollapsed);
+  $('btnOpenLibs').onclick = () => setLibsOpen(!state.libsOpen);
+  $('btnCloseLibs').onclick = () => setLibsOpen(false);
+  $('libModalBackdrop').onclick = e => {
+    if (e.target === $('libModalBackdrop')) setLibsOpen(false);
+  };
+  $('btnToggleCats').onclick = e => {
+    e.stopPropagation();
+    setSidebarCollapsed(!state.sidebarCollapsed);
+  };
+  document.addEventListener('click', e => {
+    if (!state.sidebarCollapsed && !$('catWrap').contains(e.target)) {
+      setSidebarCollapsed(true);
+    }
+  });
   $('btnClearFilters').onclick = resetFilters;
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
   $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
     btn.onclick = () => setTileCount(Number(btn.dataset.tiles));
   });
-  $('brandReset').onclick = e => { e.preventDefault(); resetFilters(); };
+  $('brandReset').onclick = e => {
+    e.preventDefault();
+    if (state.libsOpen) setLibsOpen(false);
+    if (!state.sidebarCollapsed) setSidebarCollapsed(true);
+    resetFilters();
+  };
   $('btnCloseDrawer').onclick = () => setDrawerOpen(false);
   $('drawerBackdrop').onclick = () => setDrawerOpen(false);
 
@@ -3755,6 +4048,7 @@ async function init() {
     .catch(() => {});
 
   const hashId = decodeURIComponent(location.hash.slice(1));
+  if (hashId === 'libraries') setLibsOpen(true, false);
   const initialId = state.byId.has(hashId)
     ? hashId
     : (state.byId.has('base-pair-gc') ? 'base-pair-gc' : (state.manifest[0] && state.manifest[0].id));
@@ -3766,6 +4060,11 @@ async function init() {
 
   addEventListener('hashchange', () => {
     const hid = decodeURIComponent(location.hash.slice(1));
+    if (hid === 'libraries') {
+      setLibsOpen(true, false);
+      return;
+    }
+    if (state.libsOpen) setLibsOpen(false, false);
     if (hid && hid !== state.selectedId && state.byId.has(hid)) {
       ensureIconVisiblePage(hid);
       selectIcon(hid);
