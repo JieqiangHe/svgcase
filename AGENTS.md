@@ -53,7 +53,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - tileable `soil-*` / abiotic-stress `plant-*` strips.
 
   See `DESIGN.md` §10.
-- **Licensing**: see `LICENSE.md` (svgcase Asset Library License). It covers free non-commercial / academic use and attribution, and bans commercial use, raw-asset redistribution, scraping, and AI training.
+- **Licensing**: see `LICENSE.md`. Dual open license: vector assets & metadata (`icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json`) are licensed under **CC BY 4.0**; code, web catalog, and design skill (`index.html`, `scripts/`, `skills/`) are licensed under **MIT**; brand marks (`logo/`) are reserved for project identification.
 
 ## Scope
 

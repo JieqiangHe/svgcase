@@ -1081,6 +1081,42 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   border-color: var(--ok);
   color: var(--ok);
 }
+.license-row {
+  margin-top: -5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--t3);
+}
+.license-row a {
+  color: var(--h4);
+  font-weight: 500;
+}
+.license-row a:hover {
+  color: var(--fg);
+  text-decoration-color: var(--onb);
+}
+.credit-copy-btn {
+  flex: none;
+  padding: 1px 5px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--h4);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.credit-copy-btn:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.credit-copy-btn.copied {
+  color: var(--ok);
+}
 
 /* Inspector sections */
 .sec {
@@ -1692,6 +1728,11 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
           <span>Download</span>
           <kbd>D</kbd>
         </button>
+      </div>
+
+      <div class="license-row">
+        <span><a href="https://github.com/JieqiangHe/svgcase/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer" title="CC BY 4.0 for vector assets; MIT for code">CC BY 4.0</a> · Free with attribution</span>
+        <button id="btnCopyCredit" type="button" class="credit-copy-btn" title="Copy CC BY 4.0 attribution line">Copy credit</button>
       </div>
 
       <div class="sec">
@@ -3972,6 +4013,15 @@ async function init() {
   $('btnClearFilters').onclick = resetFilters;
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
+  $('btnCopyCredit').onclick = async () => {
+    const ok = await copyText('Icons via svgcase (https://www.svguest.online/, CC BY 4.0)', 'Copied CC BY 4.0 credit');
+    if (ok) {
+      const btn = $('btnCopyCredit');
+      btn.classList.add('copied');
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.classList.remove('copied'); btn.textContent = 'Copy credit'; }, 1200);
+    }
+  };
   $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
     btn.onclick = () => setTileCount(Number(btn.dataset.tiles));
   });

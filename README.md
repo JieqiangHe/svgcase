@@ -8,4 +8,8 @@ All elements follow the **Mineral Plate** style. Its design language and an agen
 
 ## License
 
-These assets are not open source. See [`LICENSE.md`](LICENSE.md). Non-commercial academic use of completed figures is permitted. Attribution is not required when the figure is composed in svguest, and is required when the assets are used in other software. Commercial use, redistributing the raw assets, and using them to train AI models are not allowed.
+`svgcase` uses a dual open license (see [`LICENSE.md`](LICENSE.md)):
+
+- **Vector assets & metadata** (`icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to share, adapt, recolor, and publish (including commercial and CC BY 4.0 Open Access journals) with attribution to `svgcase / svguest (https://www.svguest.online/)`.
+- **Code, web catalog & design skill** (`index.html`, `scripts/`, `skills/`): [MIT License](https://opensource.org/licenses/MIT).
+- **Brand marks** (`logo/`): Copyright © 2026 Jieqiang He, reserved for project identification.
