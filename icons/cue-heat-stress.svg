@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cue-heat-stress">
+    <path id="thermometer-glass" class="fill ink" d="M74 48 C74 39 80 33 88 33 C96 33 102 39 102 48 L102 174 A26 26 0 1 1 74 174 Z" />
+    <path id="liquid-column" class="fill-deep ink detail" d="M81 58 L95 58 L95 177 A18 18 0 1 1 81 177 Z" />
+    <path id="capillary-bore" class="ink detail" fill="none" d="M88 46 L88 58" />
+    <g id="scale-ticks">
+      <path id="tick-42c" class="ink" fill="none" d="M66 58 L74 58 M102 58 L114 58" />
+      <path id="tick-1" class="ink detail" fill="none" d="M102 82 L111 82" />
+      <path id="tick-2" class="ink detail" fill="none" d="M102 106 L109 106" />
+      <path id="tick-3" class="ink detail" fill="none" d="M102 130 L111 130" />
+      <path id="tick-4" class="ink detail" fill="none" d="M102 154 L109 154" />
+    </g>
+    <rect id="temp-badge" class="fill-accent ink" x="124" y="44" width="90" height="38" rx="10" ry="10" />
+    <text id="label-temp" class="solid" x="169" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">42°C</text>
+    <g id="heat-waves">
+      <path id="heat-wave-1" class="ink" fill="none" d="M142 192 Q134 178 142 164 T142 136 T142 114" />
+      <path id="heat-wave-2" class="ink" fill="none" d="M170 200 Q161 184 170 168 T170 136 T170 106" />
+      <path id="heat-wave-3" class="ink" fill="none" d="M198 192 Q190 178 198 164 T198 136 T198 114" />
+    </g>
+    <polygon id="heat-tip-1" class="solid" points="137,118 142,107 147,118" />
+    <polygon id="heat-tip-2" class="solid" points="165,110 170,99 175,110" />
+    <polygon id="heat-tip-3" class="solid" points="193,118 198,107 203,118" />
+  </g>
+</svg>

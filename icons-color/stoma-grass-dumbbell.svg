@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f3eb }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#cdb779 }
+    .c4 { fill:#ffffff }
+    .c5 { fill:#c1dcc9 }
+    .c6 { fill:#8bbb9a }
+    .c7 { fill:#4b8b5e }
+    .c1.ink { stroke:#37804b }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#6a561f }
+    .c4.ink { stroke:#605757 }
+    .c5.ink { stroke:#38764a }
+    .c6.ink { stroke:#2d5c3c }
+    .c7.ink { stroke:#1c3e26 }
+  </style>
+  <g id="stoma-grass-dumbbell">
+    <path id="subsidiary-left" class="c1 ink" d="M104 54 C60 66 32 94 32 128 C32 162 60 190 104 202 V168 C94 156 90 144 90 128 C90 112 94 100 104 88 Z" />
+    <path id="subsidiary-right" class="c1 ink" d="M152 54 C196 66 224 94 224 128 C224 162 196 190 152 202 V168 C162 156 166 144 166 128 C166 112 162 100 152 88 Z" />
+    <ellipse id="subsidiary-nucleus-left" class="c2 ink detail" cx="62" cy="128" rx="10" ry="14" />
+    <circle id="subsidiary-nucleolus-left" class="c3 ink detail" cx="63" cy="128" r="4" />
+    <ellipse id="subsidiary-nucleus-right" class="c2 ink detail" cx="194" cy="128" rx="10" ry="14" />
+    <circle id="subsidiary-nucleolus-right" class="c3 ink detail" cx="193" cy="128" r="4" />
+    <path id="stomatal-pore" class="c4 ink" d="M128 82 C137 94 139 112 139 128 C139 144 137 162 128 174 C119 162 117 144 117 128 C117 112 119 94 128 82 Z" />
+    <path id="guard-cell-left" class="c5 ink" d="M128 38 C98 36 80 54 83 76 C85 88 96 95 105 98 C108 114 108 142 105 158 C96 161 85 168 83 180 C80 202 98 220 128 218 V174 C119 162 117 144 117 128 C117 112 119 94 128 82 Z" />
+    <path id="guard-cell-right" class="c5 ink" d="M128 38 C158 36 176 54 173 76 C171 88 160 95 151 98 C148 114 148 142 151 158 C160 161 171 168 173 180 C176 202 158 220 128 218 V174 C137 162 139 144 139 128 C139 112 137 94 128 82 Z" />
+    <path id="shaft-wall-left" class="c6 ink detail" d="M124 88 C117 98 115 112 115 128 C115 144 117 158 124 168 L116 170 C107 158 105 144 105 128 C105 112 107 98 116 86 Z" />
+    <path id="shaft-wall-right" class="c6 ink detail" d="M132 88 C139 98 141 112 141 128 C141 144 139 158 132 168 L140 170 C149 158 151 144 151 128 C151 112 149 98 140 86 Z" />
+    <g id="polar-chloroplasts">
+      <circle id="chl-1" class="c7 ink" cx="105" cy="64" r="7" />
+      <circle id="chl-2" class="c7 ink" cx="151" cy="64" r="7" />
+      <circle id="chl-3" class="c7 ink" cx="105" cy="192" r="7" />
+      <circle id="chl-4" class="c7 ink" cx="151" cy="192" r="7" />
+    </g>
+  </g>
+</svg>

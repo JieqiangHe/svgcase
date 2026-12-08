@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#a0825d }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#f7f2e3 }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#e3caba }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#473723 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#987a1f }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#834d2a }
+  </style>
+  <g id="mycorrhiza-arbuscule">
+    <path id="cortical-cell-wall" class="c1 ink" d="M84 32 H198 L224 58 V198 L198 224 H84 L58 198 V58 Z" />
+    <path id="cortical-cytoplasm" class="c2 ink detail" d="M90 42 H192 L214 64 V192 L192 214 H90 L68 192 V64 Z" />
+    <path id="periarbuscular-membrane" class="c3 ink detail" d="M68 118 C80 118 90 116 96 106 C108 82 134 64 166 66 C194 68 206 94 206 128 C206 162 194 188 166 190 C134 192 108 174 96 150 C90 140 80 138 68 138 Z" />
+    <circle id="host-nucleus" class="c4 ink" cx="100" cy="70" r="15" />
+    <circle id="host-nucleolus" class="c5 ink detail" cx="98" cy="68" r="5" />
+    <path id="intercellular-hypha" class="c6 ink" d="M32 38 C32 32 48 32 48 38 V112 C48 118 54 121 64 121 H96 C108 121 118 112 128 100 C132 96 138 100 134 106 C126 116 118 123 112 125 H138 C144 125 144 131 138 131 H112 C118 133 126 140 134 150 C138 156 132 160 128 156 C118 144 108 135 96 135 H64 C54 135 48 138 48 144 V218 C48 224 32 224 32 218 Z" />
+    <g id="arbuscule-branches">
+      <path id="arb-upper-1" class="ink s1" fill="none" d="M132 102 C146 88 164 80 184 78 M154 88 C166 86 176 92 184 98" />
+      <path id="arb-upper-2" class="ink s1" fill="none" d="M138 127 C158 118 176 112 194 110 M166 116 C178 118 186 122 194 126" />
+      <path id="arb-lower-1" class="ink s1" fill="none" d="M138 129 C158 138 176 144 194 146 M166 140 C178 138 186 134 194 130" />
+      <path id="arb-lower-2" class="ink s1" fill="none" d="M132 154 C146 168 164 176 184 178 M154 168 C166 170 176 164 184 158" />
+    </g>
+  </g>
+</svg>

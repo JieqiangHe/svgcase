@@ -1,0 +1,58 @@
+{
+  "id": "leaf-trichome-arabidopsis",
+  "name": "Arabidopsis Leaf Trichome (Three-Branched Unicellular Hair)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "trichome",
+    "leaf hair",
+    "arabidopsis trichome",
+    "endoreduplication",
+    "epidermal cell",
+    "gl1",
+    "ttg1",
+    "herbivore defense",
+    "unicellular trichome"
+  ],
+  "description": {
+    "biology": "Single-celled **three-branched stellate leaf trichome** of *Arabidopsis thaliana* sweeping gracefully from domed epidermal **socket cells** and **pavement cells**, housing an enlarged **32C endoreduplicated polyploid nucleus** at the branching junction.",
+    "parts": {
+      "trichome-cell": "Single continuous unicellular three-branched curved stellate trichome.",
+      "trichome-lumen-crease": "Subtle tubular stalk contour lines.",
+      "polyploid-nucleus": "Enlarged 32C endoreduplicated nucleus localized at the branch fork.",
+      "polyploid-nucleolus": "Prominent nucleolus inside the polyploid nucleus.",
+      "epidermis-base": "Leaf epidermis supporting the trichome stalk.",
+      "socket-left": "Left domed epidermal socket cell.",
+      "socket-right": "Right domed epidermal socket cell.",
+      "pavement-left": "Left flanking epidermal pavement cell.",
+      "pavement-right": "Right flanking epidermal pavement cell."
+    },
+    "scope": "Unicellular model leaf trichome pairing with `leaf-cross-section` and `arabidopsis-rosette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-trichome",
+      "name": "Mineral Trichome",
+      "rationale": "Translucent pale-green curved unicellular trichome rising from deeper green domed socket and pavement cells with a violet 32C polyploid nucleus.",
+      "fills": {
+        "trichome-cell": "#e8f3eb",
+        "trichome-lumen-crease": "#4b8b5e",
+        "polyploid-nucleus": "#ccc5d8",
+        "polyploid-nucleolus": "#9f93b4",
+        "socket-left": "#8bbb9a",
+        "socket-right": "#8bbb9a",
+        "pavement-left": "#c1dcc9",
+        "pavement-right": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "leaf-cross-section",
+      "arabidopsis-rosette",
+      "stoma-kidney-open"
+    ]
+  }
+}

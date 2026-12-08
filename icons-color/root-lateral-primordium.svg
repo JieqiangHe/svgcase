@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cdb779 }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#efe6d6 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#e8f3eb }
+    .c7 { fill:#c1dcc9 }
+    .c8 { fill:#c2dbd8 }
+    .c9 { fill:#c8867e }
+    .s1 { stroke:#6e5638 }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#6a561f }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#8d692b }
+    .c5.ink { stroke:#987a1f }
+    .c6.ink { stroke:#37804b }
+    .c7.ink { stroke:#38764a }
+    .c8.ink { stroke:#3a746d }
+    .c9.ink { stroke:#662a23 }
+  </style>
+  <g id="root-lateral-primordium">
+    <rect id="parent-stele" class="c1 ink" x="34" y="34" width="28" height="188" rx="4" />
+    <line id="stele-xylem-1" class="ink detail s1" x1="44" y1="36" x2="44" y2="220" />
+    <line id="stele-xylem-2" class="ink detail s1" x1="52" y1="36" x2="52" y2="220" />
+    <rect id="parent-pericycle" class="c2 ink" x="62" y="34" width="14" height="188" rx="2" />
+    <path id="endodermis-top" class="c3 ink" d="M76 34 H90 V76 C90 83 96 88 106 90 L100 98 C84 94 76 86 76 74 Z" />
+    <path id="endodermis-bot" class="c3 ink" d="M76 222 H90 V180 C90 173 96 168 106 166 L100 158 C84 162 76 170 76 182 Z" />
+    <path id="cortex-top" class="c4 ink" d="M90 34 H108 V74 C108 81 116 86 126 88 L120 96 C102 92 90 84 90 72 Z" />
+    <path id="cortex-bot" class="c4 ink" d="M90 222 H108 V182 C108 175 116 170 126 168 L120 160 C102 164 90 172 90 184 Z" />
+    <path id="epidermis-top" class="c5 ink" d="M108 34 H124 V72 C124 79 132 84 142 86 L136 94 C118 90 108 82 108 70 Z" />
+    <path id="epidermis-bot" class="c5 ink" d="M108 222 H124 V184 C124 177 132 172 142 170 L136 162 C118 166 108 174 108 186 Z" />
+    <g id="parent-cell-walls">
+      <line id="cw-1" class="ink detail s1" x1="76" y1="54" x2="90" y2="54" />
+      <line id="cw-2" class="ink detail s1" x1="76" y1="202" x2="90" y2="202" />
+      <line id="cw-3" class="ink detail s1" x1="90" y1="48" x2="108" y2="48" />
+      <line id="cw-4" class="ink detail s1" x1="90" y1="66" x2="108" y2="66" />
+      <line id="cw-5" class="ink detail s1" x1="90" y1="190" x2="108" y2="190" />
+      <line id="cw-6" class="ink detail s1" x1="90" y1="208" x2="108" y2="208" />
+      <line id="cw-7" class="ink detail s1" x1="108" y1="56" x2="124" y2="56" />
+      <line id="cw-8" class="ink detail s1" x1="108" y1="200" x2="124" y2="200" />
+    </g>
+    <path id="lrp-outer-dome" class="c6 ink" d="M76 88 C132 84 190 92 214 114 C224 122 224 134 214 142 C190 164 132 172 76 168 Z" />
+    <path id="lrp-middle-dome" class="c7 ink detail" d="M76 99 C126 96 174 104 196 118 C204 124 204 132 196 138 C174 152 126 160 76 157 Z" />
+    <path id="lrp-inner-stele" class="c8 ink detail" d="M76 112 C116 110 154 114 176 122 C182 125 182 131 176 134 C154 142 116 146 76 144 Z" />
+    <g id="lrp-cell-lines">
+      <path id="lrp-cl-1" class="ink detail s2" fill="none" d="M114 89 Q124 128 114 167" />
+      <path id="lrp-cl-2" class="ink detail s2" fill="none" d="M148 93 Q160 128 148 163" />
+    </g>
+    <ellipse id="lrp-qc" class="c9 ink" cx="186" cy="128" rx="9" ry="8" />
+  </g>
+</svg>

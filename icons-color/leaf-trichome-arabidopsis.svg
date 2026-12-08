@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c1dcc9 }
+    .c2 { fill:#8bbb9a }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#9f93b4 }
+    .s1 { stroke:#4b8b5e }
+    .c1.ink { stroke:#38764a }
+    .c2.ink { stroke:#2d5c3c }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#403456 }
+  </style>
+  <g id="leaf-trichome-arabidopsis">
+    <g id="epidermis-base">
+      <path id="pavement-left" class="c1 ink" d="M24 190 C24 180 34 176 52 178 C66 179 76 182 80 188 V216 C72 220 34 220 24 214 Z" />
+      <path id="socket-left" class="c2 ink" d="M78 184 C84 176 96 174 110 176 V218 C96 220 82 218 78 214 Z" />
+      <path id="socket-right" class="c2 ink" d="M178 184 C172 176 160 174 146 176 V218 C160 220 174 218 178 214 Z" />
+      <path id="pavement-right" class="c1 ink" d="M232 190 C232 180 222 176 204 178 C190 179 180 182 176 188 V216 C184 220 222 220 232 214 Z" />
+    </g>
+    <path id="trichome-cell" class="c3 ink" d="M100 218 C104 190 110 162 112 136 C92 122 64 106 36 82 C58 76 88 86 114 106 C116 78 122 50 128 30 C134 50 140 78 142 106 C168 86 198 76 220 82 C192 106 164 122 144 136 C146 162 152 190 156 218 C142 222 114 222 100 218 Z" />
+    <path id="trichome-lumen-crease" class="ink detail s1" fill="none" d="M116 204 C118 182 120 160 121 146 M140 204 C138 182 136 160 135 146" />
+    <ellipse id="polyploid-nucleus" class="c4 ink" cx="128" cy="126" rx="14" ry="18" />
+    <circle id="polyploid-nucleolus" class="c5 ink detail" cx="128" cy="124" r="6" />
+  </g>
+</svg>
