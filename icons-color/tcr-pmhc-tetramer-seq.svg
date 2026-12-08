@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d4c2a3 }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#9f93b4 }
+    .c8 { fill:#e7dab6 }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#9a813c }
+    .c1.ink { stroke:#72582b }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#4c5862 }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#403456 }
+    .c8.ink { stroke:#8b6f22 }
+  </style>
+  <g id="tcr-pmhc-tetramer-seq">
+    <rect id="tcell-membrane" class="c1 ink" x="28" y="184" width="200" height="22" rx="6" />
+    <path id="tcr-alpha" class="c2 ink" d="M110 148 A4 4 0 0 1 114 144 H122 V184 H110 Z" />
+    <path id="tcr-beta" class="c3 ink" d="M134 144 H142 A4 4 0 0 1 146 148 V184 H134 Z" />
+    <rect id="tcr-hinge" class="c4 ink detail" x="122" y="160" width="12" height="8" />
+    <g id="tet-spokes">
+      <line id="ts-n" class="ink s1" fill="none" x1="128" y1="58" x2="128" y2="72" />
+      <line id="ts-s" class="ink s1" fill="none" x1="128" y1="100" x2="128" y2="114" />
+      <line id="ts-w" class="ink s1" fill="none" x1="100" y1="86" x2="114" y2="86" />
+      <line id="ts-e" class="ink s1" fill="none" x1="142" y1="86" x2="156" y2="86" />
+    </g>
+    <line id="tet-bc-tether" class="ink s2" fill="none" x1="142" y1="72" x2="164" y2="50" />
+    <g id="pmhc-cups">
+      <rect id="pmhc-n" class="c5 ink" x="114" y="42" width="28" height="16" rx="4" />
+      <rect id="pmhc-s" class="c5 ink" x="114" y="114" width="28" height="16" rx="4" />
+      <rect id="pmhc-w" class="c5 ink" x="84" y="72" width="16" height="28" rx="4" />
+      <rect id="pmhc-e" class="c5 ink" x="156" y="72" width="16" height="28" rx="4" />
+    </g>
+    <g id="pmhc-peptides">
+      <circle id="pep-n" class="c6 ink detail" cx="128" cy="40" r="5" />
+      <circle id="pep-s" class="c6 ink detail" cx="128" cy="134" r="6" />
+      <circle id="pep-w" class="c6 ink detail" cx="82" cy="86" r="5" />
+      <circle id="pep-e" class="c6 ink detail" cx="174" cy="86" r="5" />
+    </g>
+    <rect id="tet-streptavidin" class="c7 ink" x="114" y="72" width="28" height="28" rx="6" />
+    <rect id="tet-dna-barcode" class="c8 ink" x="164" y="40" width="58" height="18" rx="4" />
+    <text id="label-pmhc" class="solid" x="52" y="90" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pMHC</text>
+    <text id="label-agbc" class="solid" x="193" y="53" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ag-BC</text>
+    <text id="label-tcr" class="solid" x="128" y="199" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TCR · T Cell</text>
+  </g>
+</svg>

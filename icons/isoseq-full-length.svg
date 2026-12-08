@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="isoseq-full-length">
+    <line id="iso-gene-rail" class="ink" fill="none" x1="28" y1="62" x2="228" y2="62" />
+    <rect id="gene-e1" class="fill-deep ink" x="28" y="52" width="38" height="20" rx="4" />
+    <rect id="gene-e2" class="fill-accent ink" x="82" y="52" width="38" height="20" rx="4" />
+    <rect id="gene-e3" class="fill-deep ink" x="136" y="52" width="38" height="20" rx="4" />
+    <rect id="gene-e4" class="fill-deep ink" x="190" y="52" width="38" height="20" rx="4" />
+    <path id="iso-seq-arrow" class="ink" fill="none" d="M128 78 V100 M123 94 L128 102 L133 94" />
+    <line id="iso1-j12" class="ink" fill="none" x1="66" y1="130" x2="82" y2="130" />
+    <path id="iso1-skip-e3" class="ink" fill="none" d="M120 130 L155 112 L190 130" />
+    <rect id="iso1-e1" class="fill-deep ink" x="28" y="120" width="38" height="20" rx="4" />
+    <rect id="iso1-e2" class="fill-accent ink" x="82" y="120" width="38" height="20" rx="4" />
+    <rect id="iso1-e4" class="fill-deep ink" x="190" y="120" width="38" height="20" rx="4" />
+    <path id="iso2-skip-e2" class="ink" fill="none" d="M66 182 L101 164 L136 182" />
+    <line id="iso2-j34" class="ink" fill="none" x1="174" y1="182" x2="190" y2="182" />
+    <rect id="iso2-e1" class="fill-deep ink" x="28" y="172" width="38" height="20" rx="4" />
+    <rect id="iso2-e3" class="fill-deep ink" x="136" y="172" width="38" height="20" rx="4" />
+    <rect id="iso2-e4" class="fill-deep ink" x="190" y="172" width="38" height="20" rx="4" />
+    <text id="label-gene" class="solid" x="128" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Iso-Seq · E1–E4</text>
+    <text id="label-iso1" class="solid" x="155" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Iso-1</text>
+    <text id="label-iso2" class="solid" x="101" y="190" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Iso-2</text>
+  </g>
+</svg>

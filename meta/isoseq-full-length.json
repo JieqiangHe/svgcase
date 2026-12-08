@@ -1,0 +1,76 @@
+{
+  "id": "isoseq-full-length",
+  "name": "Iso-Seq Full-Length Transcript Isoform Phasing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "iso-seq",
+    "mas-seq",
+    "full-length cdna sequencing",
+    "alternative isoform phasing",
+    "mutually exclusive exons",
+    "long-read transcriptome",
+    "kinnex",
+    "flnc reads"
+  ],
+  "description": {
+    "biology": "**Iso-Seq / MAS-Seq** full-length isoform sequencing: single uninterrupted long reads span entire transcripts from 5′ to 3′ without assembly ambiguity, directly phasing mutually exclusive exons between full-length **`Iso-1`** (`E1–E2–E4`) and **`Iso-2`** (`E1–E3–E4`).",
+    "parts": {
+      "iso-gene-rail": "Reference genomic intron backbone.",
+      "gene-e1": "Constitutive exon 1.",
+      "gene-e2": "Alternative exon 2.",
+      "gene-e3": "Alternative exon 3.",
+      "gene-e4": "Constitutive exon 4.",
+      "iso-seq-arrow": "Full-length cDNA sequencing progression arrow.",
+      "iso1-j12": "Isoform 1 E1–E2 splice junction.",
+      "iso1-skip-e3": "Isoform 1 exon-skipping junction bypassing E3.",
+      "iso1-e1": "Isoform 1 exon 1.",
+      "iso1-e2": "Isoform 1 exon 2.",
+      "iso1-e4": "Isoform 1 exon 4.",
+      "iso2-skip-e2": "Isoform 2 exon-skipping junction bypassing E2.",
+      "iso2-j34": "Isoform 2 E3–E4 splice junction.",
+      "iso2-e1": "Isoform 2 exon 1.",
+      "iso2-e3": "Isoform 2 exon 3.",
+      "iso2-e4": "Isoform 2 exon 4.",
+      "label-gene": "Iso-Seq E1–E4 reference label.",
+      "label-iso1": "Isoform 1 label.",
+      "label-iso2": "Isoform 2 label."
+    },
+    "scope": "Full-length alternative splicing phasing pairing with `pacbio-smrtbell-hifi`, `long-read-isoform-fusion`, `igv-sashimi-plot`, and `direct-rna-sequencing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-isoseq",
+      "name": "Mineral Iso-Seq (Lapis E1 / Gold E2 / Crimson E3 / Teal E4)",
+      "rationale": "Distinct mineral exon blocks—lapis E1, gold E2, crimson E3, teal E4—resolved into intact full-length Iso-1 and Iso-2 reads with green and violet splice chevrons.",
+      "fills": {
+        "iso-gene-rail": "#606b76",
+        "gene-e1": "#89a1bd",
+        "iso1-e1": "#89a1bd",
+        "iso2-e1": "#89a1bd",
+        "gene-e2": "#e7dab6",
+        "iso1-e2": "#e7dab6",
+        "gene-e3": "#c8867e",
+        "iso2-e3": "#c8867e",
+        "gene-e4": "#8db9b3",
+        "iso1-e4": "#8db9b3",
+        "iso2-e4": "#8db9b3",
+        "iso-seq-arrow": "#606b76",
+        "iso1-j12": "#4b8b5e",
+        "iso1-skip-e3": "#4b8b5e",
+        "iso2-skip-e2": "#655681",
+        "iso2-j34": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pacbio-smrtbell-hifi",
+      "long-read-isoform-fusion",
+      "igv-sashimi-plot",
+      "direct-rna-sequencing"
+    ]
+  }
+}

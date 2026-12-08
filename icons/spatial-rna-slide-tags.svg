@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="spatial-rna-slide-tags">
+    <rect id="st-uv-bar" class="fill-accent ink" x="34" y="56" width="80" height="10" rx="4" />
+    <g id="st-uv-rays">
+      <line id="uvr-1" class="ink" fill="none" x1="50" y1="68" x2="50" y2="80" />
+      <line id="uvr-2" class="ink" fill="none" x1="98" y1="68" x2="98" y2="80" />
+    </g>
+    <circle id="st-nuc-1" class="fill-deep ink" cx="50" cy="106" r="20" />
+    <circle id="st-nuc-2" class="fill-deep ink" cx="98" cy="106" r="20" />
+    <g id="st-tag-arrows">
+      <path id="sta-1" class="ink" fill="none" d="M50 156 V132 M45 137 L50 130 L55 137" />
+      <path id="sta-2" class="ink" fill="none" d="M98 156 V132 M93 137 L98 130 L103 137" />
+    </g>
+    <rect id="st-bead-1" class="fill-accent ink" x="32" y="160" width="36" height="14" rx="4" />
+    <rect id="st-bead-2" class="fill-accent ink" x="80" y="160" width="36" height="14" rx="4" />
+    <rect id="st-slide-base" class="fill-accent ink" x="24" y="174" width="100" height="16" rx="4" />
+    <path id="st-dissoc-arrow" class="ink" fill="none" d="M129 118 H145 M139 113 L146 118 L139 123" />
+    <circle id="st-droplet" class="fill ink" cx="192" cy="118" r="40" />
+    <circle id="st-freed-nuc" class="fill-deep ink" cx="192" cy="108" r="20" />
+    <rect id="st-retained-tag" class="fill-accent ink" x="172" y="134" width="40" height="12" rx="4" />
+    <text id="label-uv" class="solid" x="74" y="46" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UV Tag</text>
+    <text id="label-snrna" class="solid" x="192" y="68" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">snRNA</text>
+    <text id="label-slidetags" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Slide-tags</text>
+  </g>
+</svg>

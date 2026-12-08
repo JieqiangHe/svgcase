@@ -1,0 +1,81 @@
+{
+  "id": "methyl-seq-rrbs-mspi",
+  "name": "RRBS MspI Reduced Representation Bisulfite Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "rrbs",
+    "reduced representation bisulfite sequencing",
+    "mspi",
+    "ccgg",
+    "cpg island enrichment",
+    "dna methylation sequencing",
+    "size-selected bisulfite"
+  ],
+  "description": {
+    "biology": "**RRBS** (Reduced Representation Bisulfite Sequencing): methylation-insensitive **`MspI`** cleaves at **`CCGG`** sites concentrated inside CpG islands (**`CGI`**); size selection enriches short CpG-dense restriction fragments for cost-effective single-base **`5mC`** profiling while excluding CpG-poor genomic deserts.",
+    "parts": {
+      "mspi-wedges": "Methylation-insensitive MspI (`C↓CGG`) restriction cleavage wedges.",
+      "msw-1": "MspI wedge 1.",
+      "msw-2": "MspI wedge 2.",
+      "msw-3": "MspI wedge 3.",
+      "msw-4": "MspI wedge 4.",
+      "mspi-cut-ticks": "CCGG restriction cleavage planes.",
+      "mst-1": "Cut plane 1.",
+      "mst-2": "Cut plane 2.",
+      "mst-3": "Cut plane 3.",
+      "mst-4": "Cut plane 4.",
+      "rrbs-desert-l": "Excluded CpG-poor upstream genomic desert.",
+      "rrbs-cgi-1": "CpG island restriction fragment 1.",
+      "rrbs-cgi-2": "CpG island restriction fragment 2.",
+      "rrbs-cgi-3": "CpG island restriction fragment 3.",
+      "rrbs-desert-r": "Excluded CpG-poor downstream genomic desert.",
+      "rrbs-enrich-arrow": "40–220 bp CpG-rich fragment size-selection enrichment arrow.",
+      "rrbs-lib-1": "Enriched RRBS CpG-rich fragment 1.",
+      "rrbs-lib-2": "Enriched RRBS CpG-rich fragment 2.",
+      "rrbs-lib-3": "Enriched RRBS CpG-rich fragment 3.",
+      "rrbs-5mc-ticks": "Base-resolution 5mC methylation sites profiled inside enriched CGI fragments.",
+      "r5m-1": "5mC site 1.",
+      "r5m-2": "5mC site 2.",
+      "r5m-3": "5mC site 3.",
+      "r5m-4": "5mC site 4.",
+      "r5m-5": "5mC site 5.",
+      "r5m-6": "5mC site 6.",
+      "label-mspi": "MspI · CCGG label.",
+      "label-cgi": "CpG Island (`CGI`) label.",
+      "label-rrbs": "RRBS · 5mC label."
+    },
+    "scope": "Restriction-enriched DNA methylome sequencing pairing with `bisulfite-conversion-site`, `em-seq-enzymatic-methylation`, `methylation-clock-dmr`, and `dna-5mc-site`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-rrbs",
+      "name": "Mineral RRBS (Crimson MspI / Neutral Deserts / Teal CGI / Gold 5mC)",
+      "rationale": "Crimson MspI wedges carving a teal CpG island out of neutral CpG-poor deserts, enriching stacked teal fragments studded with golden 5mC marks.",
+      "fills": {
+        "mspi-wedges": "#c8867e",
+        "mspi-cut-ticks": "#98473e",
+        "rrbs-desert-l": "#cbcfd2",
+        "rrbs-desert-r": "#cbcfd2",
+        "rrbs-cgi-1": "#c2dbd8",
+        "rrbs-cgi-2": "#8db9b3",
+        "rrbs-cgi-3": "#c2dbd8",
+        "rrbs-enrich-arrow": "#4d8981",
+        "rrbs-lib-1": "#c2dbd8",
+        "rrbs-lib-2": "#8db9b3",
+        "rrbs-lib-3": "#c2dbd8",
+        "rrbs-5mc-ticks": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "bisulfite-conversion-site",
+      "em-seq-enzymatic-methylation",
+      "methylation-clock-dmr",
+      "dna-5mc-site"
+    ]
+  }
+}

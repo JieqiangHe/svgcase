@@ -1,0 +1,70 @@
+{
+  "id": "spatial-rna-slide-tags",
+  "name": "Slide-tags Photocleavable Spatial Single-Nucleus Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "slide-tags",
+    "photocleavable spatial tagging",
+    "spatial single-nucleus",
+    "uv spatial barcode",
+    "spatial snrna-seq",
+    "nuclear spatial coordinates"
+  ],
+  "description": {
+    "biology": "**Slide-tags** spatial single-nucleus sequencing: **`UV Tag`** photocleavage releases spatial DNA barcode oligos from a bead array directly into overlying tissue nuclei in situ; nuclei are then dissociated cleanly for standard droplet **`snRNA`**-seq while retaining exact `x,y` tissue coordinates.",
+    "parts": {
+      "st-uv-bar": "UV photocleavage illumination source.",
+      "st-uv-rays": "UV light rays triggering spatial oligo release.",
+      "uvr-1": "UV ray 1.",
+      "uvr-2": "UV ray 2.",
+      "st-nuc-1": "In situ tissue nucleus 1.",
+      "st-nuc-2": "In situ tissue nucleus 2.",
+      "st-tag-arrows": "Diffusing photocleaved spatial DNA barcode tag paths into nuclei.",
+      "sta-1": "Spatial tag diffusion 1.",
+      "sta-2": "Spatial tag diffusion 2.",
+      "st-bead-1": "Spatial coordinate bead zone 1.",
+      "st-bead-2": "Spatial coordinate bead zone 2.",
+      "st-slide-base": "Spatial array glass slide.",
+      "st-dissoc-arrow": "Gentle nuclear dissociation to droplet sequencing arrow.",
+      "st-droplet": "Single-nucleus droplet partitioning chamber.",
+      "st-freed-nuc": "Dissociated intact nucleus retaining its spatial coordinate tag.",
+      "st-retained-tag": "Captured nuclear spatial coordinate DNA barcode (`x,y`).",
+      "label-uv": "UV Tag label.",
+      "label-snrna": "snRNA droplet label.",
+      "label-slidetags": "Slide-tags label."
+    },
+    "scope": "Photocleavable spatial single-nucleus profiling pairing with `single-nucleus-isolation`, `spatial-barcode-array`, `stereo-seq-nanoball-chip`, and `single-cell-multiome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-slidetags",
+      "name": "Mineral Slide-tags (Gold UV / Violet Nuclei / Lapis-Teal Beads / Clean Droplet)",
+      "rationale": "Golden UV bar releasing spatial tags from lapis and teal bead pads into violet nuclei, which dissociate into a lapis-rimmed droplet carrying a golden x,y tag.",
+      "fills": {
+        "st-uv-bar": "#e7dab6",
+        "st-uv-rays": "#9a813c",
+        "st-nuc-1": "#9f93b4",
+        "st-nuc-2": "#9f93b4",
+        "st-tag-arrows": "#9a813c",
+        "st-bead-1": "#c0cedd",
+        "st-bead-2": "#c2dbd8",
+        "st-slide-base": "#ebedef",
+        "st-dissoc-arrow": "#606b76",
+        "st-droplet": "#ffffff",
+        "st-freed-nuc": "#9f93b4",
+        "st-retained-tag": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-nucleus-isolation",
+      "spatial-barcode-array",
+      "stereo-seq-nanoball-chip",
+      "single-cell-multiome"
+    ]
+  }
+}

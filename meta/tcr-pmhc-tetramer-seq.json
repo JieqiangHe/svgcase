@@ -1,0 +1,76 @@
+{
+  "id": "tcr-pmhc-tetramer-seq",
+  "name": "DNA-Barcoded pMHC Tetramer Sequencing (LIBRA-seq / BEAM-T)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pmhc tetramer-seq",
+    "libra-seq",
+    "beam-t",
+    "dextramer-seq",
+    "antigen-specific tcr",
+    "tcr specificity sequencing",
+    "peptide-mhc barcode",
+    "single-cell antigen mapping"
+  ],
+  "description": {
+    "biology": "**DNA-barcoded pMHC tetramer sequencing (`BEAM-T` / `LIBRA-seq`)**: a central streptavidin core displays four identical peptide–MHC (**`pMHC`**) arms alongside a unique DNA antigen barcode (**`Ag-BC`**); avid engagement with a cognate T-cell **`TCR`** links antigen specificity directly to paired α/β TCR clonotypes and single-cell transcriptomes.",
+    "parts": {
+      "tcell-membrane": "T-cell plasma membrane.",
+      "tcr-alpha": "T-cell receptor alpha (`TCR α`) chain.",
+      "tcr-beta": "T-cell receptor beta (`TCR β`) chain.",
+      "tcr-hinge": "Inter-chain TCR disulfide bridge.",
+      "tet-spokes": "Four-arm streptavidin–biotin tetramer linkers.",
+      "ts-n": "North spoke.",
+      "ts-s": "South spoke.",
+      "ts-w": "West spoke.",
+      "ts-e": "East spoke.",
+      "tet-bc-tether": "DNA antigen-barcode conjugation tether.",
+      "pmhc-cups": "Four identical MHC class I/II presentation molecules.",
+      "pmhc-n": "North pMHC.",
+      "pmhc-s": "South TCR-docked pMHC.",
+      "pmhc-w": "West pMHC.",
+      "pmhc-e": "East pMHC.",
+      "pmhc-peptides": "Loaded antigenic epitope peptides.",
+      "pep-n": "North peptide.",
+      "pep-s": "TCR-engaged peptide.",
+      "pep-w": "West peptide.",
+      "pep-e": "East peptide.",
+      "tet-streptavidin": "Central tetravalent streptavidin core.",
+      "tet-dna-barcode": "Oligonucleotide antigen-specificity barcode (`Ag-BC`).",
+      "label-pmhc": "pMHC label.",
+      "label-agbc": "Antigen barcode (`Ag-BC`) label.",
+      "label-tcr": "TCR · T Cell label."
+    },
+    "scope": "Antigen-specificity immune receptor sequencing pairing with `tcr-bcr-vdj-repertoire`, `cite-seq-adt-antibody`, `single-cell-droplet`, and `antibody-igg`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tetramer",
+      "name": "Mineral Tetramer-seq (Violet Strep / Teal pMHC / Ochre Peptide / Gold Ag-BC / Lapis-Teal TCR)",
+      "rationale": "Violet streptavidin displaying four teal pMHC arms with ochre peptides and a golden Ag-BC oligo docking onto a lapis/teal TCR on an earth T-cell membrane.",
+      "fills": {
+        "tcell-membrane": "#d4c2a3",
+        "tcr-alpha": "#89a1bd",
+        "tcr-beta": "#8db9b3",
+        "tcr-hinge": "#cbcfd2",
+        "tet-spokes": "#655681",
+        "tet-bc-tether": "#9a813c",
+        "pmhc-cups": "#c2dbd8",
+        "pmhc-peptides": "#c89c7e",
+        "tet-streptavidin": "#9f93b4",
+        "tet-dna-barcode": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tcr-bcr-vdj-repertoire",
+      "cite-seq-adt-antibody",
+      "single-cell-droplet",
+      "antibody-igg"
+    ]
+  }
+}

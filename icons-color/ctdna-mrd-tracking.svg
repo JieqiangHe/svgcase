@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#e8f3eb }
+    .c3 { fill:#c8867e }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#e7dab6 }
+    .s1 { stroke:#cbcfd2 }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#4b698b }
+    .s4 { stroke:#606b76 }
+    .c3.ink { stroke:#662a23 }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#8b6f22 }
+  </style>
+  <g id="ctdna-mrd-tracking">
+    <rect id="mrd-frame-bg" class="c1" x="52" y="40" width="176" height="152" rx="6" />
+    <path id="mrd-lod-zone" class="c2" d="M52 148 H228 V186 A6 6 0 0 1 222 192 H58 A6 6 0 0 1 52 186 Z" />
+    <line id="mrd-tx-line" class="ink detail s1" fill="none" x1="90" y1="40" x2="90" y2="192" />
+    <line id="mrd-lod-line" class="ink s2" fill="none" x1="52" y1="148" x2="228" y2="148" />
+    <path id="mrd-vaf-trace" class="ink s3" fill="none" d="M72 66 L106 168 L140 172 L174 124 L208 82" />
+    <circle id="mrd-t0" class="c3 ink" cx="72" cy="66" r="6" />
+    <circle id="mrd-t1" class="c4 ink" cx="106" cy="168" r="6" />
+    <circle id="mrd-t2" class="c4 ink" cx="140" cy="172" r="6" />
+    <circle id="mrd-t3" class="c5 ink" cx="174" cy="124" r="6" />
+    <circle id="mrd-t4" class="c3 ink" cx="208" cy="82" r="6" />
+    <rect id="mrd-frame-border" class="ink s4" fill="none" x="52" y="40" width="176" height="152" rx="6" />
+    <text id="label-vaf" class="solid" x="34" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">VAF</text>
+    <text id="label-lod" class="solid" x="34" y="152" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">LOD</text>
+    <text id="label-mrd" class="solid" x="140" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ctDNA · MRD</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mnase-seq-nucleosome">
+    <rect id="mnase-linker-dna" class="fill-accent ink" x="28" y="72" width="200" height="10" rx="3" />
+    <g id="mnase-cleavage-wedges">
+      <path id="mcw-1" class="fill-deep ink" d="M90 46 H102 L96 58 Z" />
+      <path id="mcw-2" class="fill-deep ink" d="M154 46 H166 L160 58 Z" />
+    </g>
+    <g id="mnase-cut-ticks">
+      <line id="mct-1" class="ink" fill="none" x1="96" y1="58" x2="96" y2="72" />
+      <line id="mct-2" class="ink" fill="none" x1="160" y1="58" x2="160" y2="72" />
+    </g>
+    <g id="mnase-nucleosomes">
+      <circle id="mnuc-1" class="fill-deep ink" cx="64" cy="77" r="18" />
+      <circle id="mnuc-2" class="fill-deep ink" cx="128" cy="77" r="18" />
+      <circle id="mnuc-3" class="fill-deep ink" cx="192" cy="77" r="18" />
+    </g>
+    <g id="mnase-wrapped-belts">
+      <rect id="mwb-1" class="fill-deep ink detail" x="46" y="73" width="36" height="8" rx="3" />
+      <rect id="mwb-2" class="fill-deep ink detail" x="110" y="73" width="36" height="8" rx="3" />
+      <rect id="mwb-3" class="fill-deep ink detail" x="174" y="73" width="36" height="8" rx="3" />
+    </g>
+    <path id="mnase-seq-arrow" class="ink" fill="none" d="M128 100 V124 M123 118 L128 126 L133 118" />
+    <rect id="mnase-plot-bg" class="fill" x="28" y="134" width="200" height="64" rx="6" />
+    <g id="mnase-occupancy-peaks">
+      <path id="mpk-1" class="fill-accent ink" d="M42 198 A22 36 0 0 1 86 198 Z" />
+      <path id="mpk-2" class="fill-accent ink" d="M106 198 A22 36 0 0 1 150 198 Z" />
+      <path id="mpk-3" class="fill-accent ink" d="M170 198 A22 36 0 0 1 214 198 Z" />
+    </g>
+    <rect id="mnase-plot-border" class="ink" fill="none" x="28" y="134" width="200" height="64" rx="6" />
+    <text id="label-mnase" class="solid" x="128" y="36" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MNase</text>
+    <text id="label-147bp" class="solid" x="128" y="151" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">147 bp</text>
+    <text id="label-mnaseseq" class="solid" x="128" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MNase-seq</text>
+  </g>
+</svg>

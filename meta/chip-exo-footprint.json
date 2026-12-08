@@ -1,0 +1,71 @@
+{
+  "id": "chip-exo-footprint",
+  "name": "ChIP-exo / ChIP-nexus Base-Resolution TF Footprinting",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "chip-exo",
+    "chip-nexus",
+    "lambda exonuclease",
+    "tf footprinting",
+    "strand-specific border peak",
+    "base-resolution chip",
+    "protein-dna crosslink border"
+  ],
+  "description": {
+    "biology": "**ChIP-exo / ChIP-nexus**: **`λ-Exo`** trims crosslinked immunoprecipitated DNA strictly from 5′→3′ until blocked by the bound **`TF`**, producing razor-sharp strand-separated forward (malachite, up) and reverse (crimson, down) border peaks bracketing the exact binding motif at base-pair resolution.",
+    "parts": {
+      "exo-dna-bar": "Crosslinked genomic DNA fragment.",
+      "exo-tf-motif": "Protected transcription factor binding motif.",
+      "exo-tf-core": "Crosslinked transcription factor (`TF`) blocking exonuclease progression.",
+      "exo-enzyme-l": "Upstream 5′→3′ lambda-exonuclease.",
+      "exo-enzyme-r": "Downstream 5′→3′ lambda-exonuclease.",
+      "exo-trim-l": "Left inward exonuclease digestion arrow.",
+      "exo-trim-r": "Right inward exonuclease digestion arrow.",
+      "exo-seq-arrow": "Strand-specific border sequencing arrow.",
+      "exo-plot-bg": "Strand-separated ChIP-exo signal plot background.",
+      "exo-motif-band": "Protected TF motif footprint zone.",
+      "exo-zero-axis": "Strand-separation zero axis (+ above, − below).",
+      "exo-peak-fwd": "Sharp forward-strand (+) left crosslink border peak.",
+      "exo-peak-rev": "Sharp reverse-strand (−) right crosslink border peak.",
+      "exo-plot-border": "ChIP-exo plot outer frame.",
+      "label-exo": "λ-Exonuclease label.",
+      "label-tf": "TF label.",
+      "label-chipexo": "ChIP-exo label."
+    },
+    "scope": "Single-nucleotide TF chromatin footprinting pairing with `chip-crosslinked-tf`, `footprinting-profile`, `cut-and-run-mnase`, and `dap-seq-tf-binding`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chipexo",
+      "name": "Mineral ChIP-exo (Lapis TF / Violet λ-Exo / Malachite + Peak / Crimson − Peak)",
+      "rationale": "Violet λ-Exo enzymes trimming up to a lapis TF on pale-lapis DNA, generating crisp malachite forward and crimson reverse border peaks flanking the motif.",
+      "fills": {
+        "exo-dna-bar": "#c0cedd",
+        "exo-tf-motif": "#89a1bd",
+        "exo-tf-core": "#89a1bd",
+        "exo-enzyme-l": "#9f93b4",
+        "exo-enzyme-r": "#9f93b4",
+        "exo-trim-l": "#655681",
+        "exo-trim-r": "#655681",
+        "exo-seq-arrow": "#606b76",
+        "exo-plot-bg": "#ffffff",
+        "exo-motif-band": "#e7edf3",
+        "exo-zero-axis": "#606b76",
+        "exo-peak-fwd": "#8bbb9a",
+        "exo-peak-rev": "#c8867e",
+        "exo-plot-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-crosslinked-tf",
+      "footprinting-profile",
+      "cut-and-run-mnase",
+      "dap-seq-tf-binding"
+    ]
+  }
+}

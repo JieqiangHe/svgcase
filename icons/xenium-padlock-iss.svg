@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="xenium-padlock-iss">
+    <rect id="iss-target-mrna" class="fill-accent ink" x="44" y="88" width="168" height="14" rx="4" />
+    <circle id="iss-padlock-outer" class="fill-deep ink" cx="128" cy="66" r="22" />
+    <circle id="iss-padlock-inner" class="fill ink" cx="128" cy="66" r="14" />
+    <rect id="iss-padlock-bc" class="fill-accent ink" x="114" y="40" width="28" height="10" rx="3" />
+    <circle id="iss-ligase-seal" class="fill-deep ink detail" cx="128" cy="88" r="5" />
+    <path id="iss-rca-arrow" class="ink" fill="none" d="M128 108 V130 M123 124 L128 132 L133 124" />
+    <circle id="iss-rcp-outer" class="fill-accent ink" cx="128" cy="172" r="28" />
+    <circle id="iss-rcp-mid" class="fill ink detail" cx="128" cy="172" r="19" />
+    <circle id="iss-rcp-core" class="fill-deep ink detail" cx="128" cy="172" r="10" />
+    <circle id="iss-probe-n" class="fill-deep ink" cx="128" cy="144" r="7" />
+    <circle id="iss-probe-e" class="fill-deep ink" cx="156" cy="172" r="7" />
+    <circle id="iss-probe-s" class="fill-accent ink" cx="128" cy="200" r="7" />
+    <circle id="iss-probe-w" class="fill-deep ink" cx="100" cy="172" r="7" />
+    <text id="label-padlock" class="solid" x="128" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Padlock</text>
+    <text id="label-rca" class="solid" x="154" y="122" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RCA</text>
+    <text id="label-xenium" class="solid" x="128" y="226" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Xenium · ISS</text>
+  </g>
+</svg>

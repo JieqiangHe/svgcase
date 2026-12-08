@@ -1,0 +1,66 @@
+{
+  "id": "ctdna-mrd-tracking",
+  "name": "ctDNA MRD Longitudinal Tracking (Minimal Residual Disease NGS)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ctdna mrd",
+    "minimal residual disease",
+    "liquid biopsy tracking",
+    "vaf longitudinal",
+    "molecular relapse",
+    "tumor-informed sequencing",
+    "clearance monitoring",
+    "limit of detection"
+  ],
+  "description": {
+    "biology": "**ctDNA MRD longitudinal tracking** (Minimal Residual Disease sequencing): ultra-deep duplex/UMI liquid biopsy tracks circulating tumor DNA variant allele frequency (**`VAF`**) across therapy—capturing molecular clearance below the limit of detection (**`LOD`**, malachite zone) and early molecular relapse rebound.",
+    "parts": {
+      "mrd-frame-bg": "Longitudinal VAF chart background.",
+      "mrd-lod-zone": "MRD-negative molecular clearance zone below assay limit of detection (`LOD`).",
+      "mrd-tx-line": "Surgery or therapy intervention timepoint marker.",
+      "mrd-lod-line": "Ultra-deep sequencing Limit of Detection (`LOD`) cutoff.",
+      "mrd-vaf-trace": "Longitudinal ctDNA VAF trajectory across serial blood draws.",
+      "mrd-t0": "Pre-treatment baseline high-VAF sample.",
+      "mrd-t1": "Post-treatment molecular clearance (`MRD−`) sample 1.",
+      "mrd-t2": "Sustained remission (`MRD−`) sample 2.",
+      "mrd-t3": "Early molecular lead-time ctDNA rebound crossing above `LOD`.",
+      "mrd-t4": "Overt molecular relapse high-VAF sample.",
+      "mrd-frame-border": "Chart outer frame.",
+      "label-vaf": "Variant allele frequency (`VAF`) axis label.",
+      "label-lod": "Limit of detection (`LOD`) label.",
+      "label-mrd": "ctDNA · MRD label."
+    },
+    "scope": "Longitudinal clinical liquid biopsy monitoring pairing with `cell-free-dna-fragmentomics`, `duplex-sequencing-consensus`, `ddpcr-droplet-digital`, and `umi-error-correction`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mrd",
+      "name": "Mineral MRD (Malachite Clearance Zone / Crimson High VAF / Gold Molecular Lead)",
+      "rationale": "White longitudinal chart with a pale-malachite MRD-negative zone below LOD, crimson baseline/relapse nodes, malachite clearance nodes, and golden early-rebound alert.",
+      "fills": {
+        "mrd-frame-bg": "#ffffff",
+        "mrd-lod-zone": "#e8f3eb",
+        "mrd-tx-line": "#cbcfd2",
+        "mrd-lod-line": "#4b8b5e",
+        "mrd-vaf-trace": "#4b698b",
+        "mrd-t0": "#c8867e",
+        "mrd-t1": "#8bbb9a",
+        "mrd-t2": "#8bbb9a",
+        "mrd-t3": "#e7dab6",
+        "mrd-t4": "#c8867e",
+        "mrd-frame-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cell-free-dna-fragmentomics",
+      "duplex-sequencing-consensus",
+      "ddpcr-droplet-digital",
+      "umi-error-correction"
+    ]
+  }
+}

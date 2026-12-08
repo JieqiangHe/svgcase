@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#ffffff }
+    .c5 { fill:#e7edf3 }
+    .c6 { fill:#8bbb9a }
+    .c7 { fill:#c8867e }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#403456 }
+    .c6.ink { stroke:#2d5c3c }
+    .c7.ink { stroke:#662a23 }
+  </style>
+  <g id="chip-exo-footprint">
+    <rect id="exo-dna-bar" class="c1 ink" x="26" y="74" width="204" height="14" rx="4" />
+    <rect id="exo-tf-motif" class="c2 ink" x="100" y="74" width="56" height="14" />
+    <rect id="exo-tf-core" class="c2 ink" x="100" y="46" width="56" height="28" rx="12" />
+    <rect id="exo-enzyme-l" class="c3 ink" x="30" y="52" width="40" height="20" rx="10" />
+    <rect id="exo-enzyme-r" class="c3 ink" x="186" y="52" width="40" height="20" rx="10" />
+    <path id="exo-trim-l" class="ink s1" fill="none" d="M74 62 H94 M89 57 L95 62 L89 67" />
+    <path id="exo-trim-r" class="ink s1" fill="none" d="M182 62 H162 M167 57 L161 62 L167 67" />
+    <path id="exo-seq-arrow" class="ink s2" fill="none" d="M128 94 V114 M123 108 L128 116 L133 108" />
+    <rect id="exo-plot-bg" class="c4" x="28" y="122" width="200" height="80" rx="6" />
+    <rect id="exo-motif-band" class="c5" x="100" y="122" width="56" height="80" />
+    <line id="exo-zero-axis" class="ink detail s2" fill="none" x1="28" y1="162" x2="228" y2="162" />
+    <path id="exo-peak-fwd" class="c6 ink" d="M82 162 L97 128 L100 162 Z" />
+    <path id="exo-peak-rev" class="c7 ink" d="M156 162 L159 196 L174 162 Z" />
+    <rect id="exo-plot-border" class="ink s2" fill="none" x="28" y="122" width="200" height="80" rx="6" />
+    <text id="label-exo" class="solid" x="50" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">λ-Exo</text>
+    <text id="label-tf" class="solid" x="128" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TF</text>
+    <text id="label-chipexo" class="solid" x="128" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ChIP-exo</text>
+  </g>
+</svg>

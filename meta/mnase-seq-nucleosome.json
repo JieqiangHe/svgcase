@@ -1,0 +1,74 @@
+{
+  "id": "mnase-seq-nucleosome",
+  "name": "MNase-seq Phased Nucleosome Positioning",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "mnase-seq",
+    "micrococcal nuclease",
+    "nucleosome positioning",
+    "147 bp mononucleosome",
+    "phased nucleosome array",
+    "chromatin occupancy",
+    "nucleosome footprinting"
+  ],
+  "description": {
+    "biology": "**MNase-seq** (Micrococcal Nuclease sequencing): endo-exonuclease **`MNase`** selectively digests exposed linker DNA between histone octamers while sparing nucleosome-wrapped **`147 bp`** cores; paired-end sequencing maps regularly spaced phased nucleosome occupancy peaks across chromatin.",
+    "parts": {
+      "mnase-linker-dna": "Exposed internucleosomal linker DNA sensitive to MNase digestion.",
+      "mnase-cleavage-wedges": "Micrococcal nuclease (`MNase`) cleavage wedges.",
+      "mcw-1": "MNase wedge 1.",
+      "mcw-2": "MNase wedge 2.",
+      "mnase-cut-ticks": "Linker DNA digestion cut planes.",
+      "mct-1": "Cut plane 1.",
+      "mct-2": "Cut plane 2.",
+      "mnase-nucleosomes": "Histone octamer cores protecting 147 bp DNA.",
+      "mnuc-1": "Nucleosome +1.",
+      "mnuc-2": "Nucleosome +2.",
+      "mnuc-3": "Nucleosome +3.",
+      "mnase-wrapped-belts": "Protected 147 bp nucleosomal DNA wraps.",
+      "mwb-1": "Protected wrap 1.",
+      "mwb-2": "Protected wrap 2.",
+      "mwb-3": "Protected wrap 3.",
+      "mnase-seq-arrow": "Mononucleosome sequencing readout arrow.",
+      "mnase-plot-bg": "Occupancy profile background.",
+      "mnase-occupancy-peaks": "Phased mononucleosome occupancy peaks.",
+      "mpk-1": "+1 nucleosome peak.",
+      "mpk-2": "+2 nucleosome peak.",
+      "mpk-3": "+3 nucleosome peak.",
+      "mnase-plot-border": "Occupancy profile frame border.",
+      "label-mnase": "MNase label.",
+      "label-147bp": "147 bp fragment size label.",
+      "label-mnaseseq": "MNase-seq label."
+    },
+    "scope": "Genome-wide nucleosome positioning assay pairing with `nucleosome`, `atac-seq-tn5-chromatin`, `micro-c-nucleosome-contacts`, and `fiber-seq-longread-chromatin`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mnase",
+      "name": "Mineral MNase-seq (Crimson MNase / Teal Nucleosomes / Lapis DNA / Phased Teal Peaks)",
+      "rationale": "Crimson MNase wedges cleaving pale-lapis linkers between teal nucleosomes wrapped in lapis 147 bp DNA, yielding rhythmic teal occupancy peaks.",
+      "fills": {
+        "mnase-linker-dna": "#c0cedd",
+        "mnase-cleavage-wedges": "#c8867e",
+        "mnase-cut-ticks": "#98473e",
+        "mnase-nucleosomes": "#8db9b3",
+        "mnase-wrapped-belts": "#89a1bd",
+        "mnase-seq-arrow": "#606b76",
+        "mnase-plot-bg": "#ffffff",
+        "mnase-occupancy-peaks": "#c2dbd8",
+        "mnase-plot-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nucleosome",
+      "atac-seq-tn5-chromatin",
+      "micro-c-nucleosome-contacts",
+      "fiber-seq-longread-chromatin"
+    ]
+  }
+}

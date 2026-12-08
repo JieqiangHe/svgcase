@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c8867e }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#e7dab6 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4d8981 }
+    .c1.ink { stroke:#662a23 }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#8b6f22 }
+  </style>
+  <g id="methyl-seq-rrbs-mspi">
+    <g id="mspi-wedges">
+      <path id="msw-1" class="c1 ink" d="M71 44 H81 L76 54 Z" />
+      <path id="msw-2" class="c1 ink" d="M103 44 H113 L108 54 Z" />
+      <path id="msw-3" class="c1 ink" d="M143 44 H153 L148 54 Z" />
+      <path id="msw-4" class="c1 ink" d="M175 44 H185 L180 54 Z" />
+    </g>
+    <g id="mspi-cut-ticks">
+      <line id="mst-1" class="ink s1" fill="none" x1="76" y1="54" x2="76" y2="66" />
+      <line id="mst-2" class="ink s1" fill="none" x1="108" y1="54" x2="108" y2="66" />
+      <line id="mst-3" class="ink s1" fill="none" x1="148" y1="54" x2="148" y2="66" />
+      <line id="mst-4" class="ink s1" fill="none" x1="180" y1="54" x2="180" y2="66" />
+    </g>
+    <path id="rrbs-desert-l" class="c2 ink" d="M28 66 H76 V84 H28 A4 4 0 0 1 24 80 V70 A4 4 0 0 1 28 66 Z" />
+    <rect id="rrbs-cgi-1" class="c3 ink" x="76" y="66" width="32" height="18" />
+    <rect id="rrbs-cgi-2" class="c4 ink" x="108" y="66" width="40" height="18" />
+    <rect id="rrbs-cgi-3" class="c3 ink" x="148" y="66" width="32" height="18" />
+    <path id="rrbs-desert-r" class="c2 ink" d="M180 66 H228 A4 4 0 0 1 232 70 V80 A4 4 0 0 1 228 84 H180 Z" />
+    <path id="rrbs-enrich-arrow" class="ink s2" fill="none" d="M128 92 V124 M123 118 L128 126 L133 118" />
+    <rect id="rrbs-lib-1" class="c3 ink" x="76" y="136" width="104" height="16" rx="4" />
+    <rect id="rrbs-lib-2" class="c4 ink" x="86" y="160" width="84" height="16" rx="4" />
+    <rect id="rrbs-lib-3" class="c3 ink" x="96" y="184" width="64" height="16" rx="4" />
+    <g id="rrbs-5mc-ticks">
+      <rect id="r5m-1" class="c5 ink detail" x="92" y="136" width="8" height="16" />
+      <rect id="r5m-2" class="c5 ink detail" x="124" y="136" width="8" height="16" />
+      <rect id="r5m-3" class="c5 ink detail" x="156" y="136" width="8" height="16" />
+      <rect id="r5m-4" class="c5 ink detail" x="108" y="160" width="8" height="16" />
+      <rect id="r5m-5" class="c5 ink detail" x="140" y="160" width="8" height="16" />
+      <rect id="r5m-6" class="c5 ink detail" x="124" y="184" width="8" height="16" />
+    </g>
+    <text id="label-mspi" class="solid" x="128" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MspI · CCGG</text>
+    <text id="label-cgi" class="solid" x="174" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CGI</text>
+    <text id="label-rrbs" class="solid" x="128" y="220" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RRBS · 5mC</text>
+  </g>
+</svg>

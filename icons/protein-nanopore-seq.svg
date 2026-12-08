@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="protein-nanopore-seq">
+    <path id="pseq-mem-l" class="fill-accent ink" d="M29 104 H94 V130 H29 A5 5 0 0 1 24 125 V109 A5 5 0 0 1 29 104 Z" />
+    <path id="pseq-mem-r" class="fill-accent ink" d="M162 104 H227 A5 5 0 0 1 232 109 V125 A5 5 0 0 1 227 130 H162 Z" />
+    <rect id="pseq-pore-l" class="fill-deep ink" x="94" y="90" width="22" height="54" rx="6" />
+    <rect id="pseq-pore-r" class="fill-deep ink" x="140" y="90" width="22" height="54" rx="6" />
+    <line id="pseq-backbone" class="ink" fill="none" x1="128" y1="34" x2="128" y2="174" />
+    <rect id="pseq-motor" class="fill-deep ink" x="104" y="70" width="48" height="20" rx="10" />
+    <g id="pseq-residues">
+      <rect id="aa-1" class="fill-deep ink detail" x="120" y="32" width="16" height="14" rx="5" />
+      <rect id="aa-2" class="fill-deep ink detail" x="120" y="52" width="16" height="14" rx="5" />
+      <rect id="aa-3" class="fill-accent ink detail" x="120" y="98" width="16" height="14" rx="5" />
+      <rect id="aa-4" class="fill-deep ink detail" x="120" y="118" width="16" height="14" rx="5" />
+      <rect id="aa-5" class="fill-deep ink detail" x="120" y="138" width="16" height="14" rx="5" />
+      <rect id="aa-6" class="fill-accent ink detail" x="120" y="158" width="16" height="14" rx="5" />
+    </g>
+    <path id="pseq-current-trace" class="ink" fill="none" d="M36 204 H66 V192 H96 V206 H128 V188 H160 V202 H190 V195 H220" />
+    <text id="label-aa" class="solid" x="96" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">AA</text>
+    <text id="label-motor" class="solid" x="184" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Motor</text>
+    <text id="label-protseq" class="solid" x="128" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Protein-seq</text>
+  </g>
+</svg>

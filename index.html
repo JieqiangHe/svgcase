@@ -2524,7 +2524,18 @@ const ZH_TERMS = {
   '邻近延伸分析': ['pea-proximity-extension', 'proximity extension assay'], 'Olink蛋白组': ['pea-proximity-extension', 'olink'], 'PEA检测': ['pea-proximity-extension', 'pea'], '抗体DNA测序': ['pea-proximity-extension', 'antibody-dna proteomics'],
   'Cas9靶向测序': ['cas9-targeted-sequencing', 'cas9 targeted sequencing'], '无扩增靶向测序': ['cas9-targeted-sequencing', 'amplification-free enrichment'], 'nCATS测序': ['cas9-targeted-sequencing', 'ncats'], 'CRISPR富集测序': ['cas9-targeted-sequencing', 'crispr target capture'],
   'CRISPR谱系追踪': ['crispr-lineage-tracing', 'crispr lineage tracing'], '细胞谱系追踪': ['crispr-lineage-tracing', 'gestalt'], '分子记录器': ['crispr-lineage-tracing', 'molecular recorder'], '克隆疤痕条形码': ['crispr-lineage-tracing', 'heritable scar'],
-  '微滴数字PCR': ['ddpcr-droplet-digital', 'droplet digital pcr'], '数字PCR': ['ddpcr-droplet-digital', 'digital pcr'], 'ddPCR': ['ddpcr-droplet-digital', 'ddpcr'], '绝对定量PCR': ['ddpcr-droplet-digital', 'absolute copy number']
+  '微滴数字PCR': ['ddpcr-droplet-digital', 'droplet digital pcr'], '数字PCR': ['ddpcr-droplet-digital', 'digital pcr'], 'ddPCR': ['ddpcr-droplet-digital', 'ddpcr'], '绝对定量PCR': ['ddpcr-droplet-digital', 'absolute copy number'],
+
+  '核小体定位测序': ['mnase-seq-nucleosome', 'mnase-seq'], 'MNase测序': ['mnase-seq-nucleosome', 'mnase-seq'], '微球菌核酸酶测序': ['mnase-seq-nucleosome', 'micrococcal nuclease'], '核小体占位': ['mnase-seq-nucleosome', 'nucleosome positioning'],
+  'ChIP-exo': ['chip-exo-footprint', 'chip-exo'], '外切酶足迹': ['chip-exo-footprint', 'lambda exonuclease'], '单碱基足迹': ['chip-exo-footprint', 'base-resolution chip'], 'ChIP-nexus': ['chip-exo-footprint', 'chip-nexus'],
+  'RNA互作组': ['rna-interactome-paris', 'rna-rna interactome'], 'PARIS测序': ['rna-interactome-paris', 'paris'], '补骨脂素交联': ['rna-interactome-paris', 'psoralen crosslinking'], 'RNA双链互作': ['rna-interactome-paris', 'rna duplex mapping'],
+  '微小残留病灶': ['ctdna-mrd-tracking', 'minimal residual disease'], 'MRD监测': ['ctdna-mrd-tracking', 'ctdna mrd'], 'ctDNA追踪': ['ctdna-mrd-tracking', 'liquid biopsy tracking'], '分子复发监测': ['ctdna-mrd-tracking', 'molecular relapse'],
+  '抗原特异性TCR': ['tcr-pmhc-tetramer-seq', 'antigen-specific tcr'], 'pMHC四聚体': ['tcr-pmhc-tetramer-seq', 'pmhc tetramer-seq'], '四聚体测序': ['tcr-pmhc-tetramer-seq', 'libra-seq'], 'BEAM-T': ['tcr-pmhc-tetramer-seq', 'beam-t'],
+  '简化基因组甲基化': ['methyl-seq-rrbs-mspi', 'reduced representation bisulfite sequencing'], 'RRBS测序': ['methyl-seq-rrbs-mspi', 'rrbs'], 'MspI酶切': ['methyl-seq-rrbs-mspi', 'mspi'], 'CpG岛富集': ['methyl-seq-rrbs-mspi', 'cpg island enrichment'],
+  '光裂解空间标记': ['spatial-rna-slide-tags', 'photocleavable spatial tagging'], 'Slide-tags': ['spatial-rna-slide-tags', 'slide-tags'], '空间单核标记': ['spatial-rna-slide-tags', 'spatial single-nucleus'], '紫外释放标签': ['spatial-rna-slide-tags', 'uv spatial barcode'],
+  '单分子蛋白测序': ['protein-nanopore-seq', 'single-molecule proteomics'], '纳米孔蛋白测序': ['protein-nanopore-seq', 'nanopore protein sequencing'], '氨基酸测序': ['protein-nanopore-seq', 'amino acid sequencing'], '蛋白质测序': ['protein-nanopore-seq', 'protein-seq'],
+  '全长转录本测序': ['isoseq-full-length', 'full-length cdna sequencing'], 'Iso-Seq': ['isoseq-full-length', 'iso-seq'], '互斥外显子定相': ['isoseq-full-length', 'mutually exclusive exons'], 'MAS-Seq': ['isoseq-full-length', 'mas-seq'],
+  '原位测序': ['xenium-padlock-iss', 'in situ sequencing'], '锁式探针': ['xenium-padlock-iss', 'padlock probe'], 'Xenium空间': ['xenium-padlock-iss', 'xenium'], '滚环原位解码': ['xenium-padlock-iss', 'rolling circle amplicon']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

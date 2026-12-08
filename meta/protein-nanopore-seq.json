@@ -1,0 +1,70 @@
+{
+  "id": "protein-nanopore-seq",
+  "name": "Single-Molecule Nanopore Protein Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "nanopore protein sequencing",
+    "single-molecule proteomics",
+    "protein-seq",
+    "polypeptide translocation",
+    "unfoldase motor",
+    "amino acid sequencing",
+    "next-gen proteomics"
+  ],
+  "description": {
+    "biology": "**Single-molecule nanopore protein sequencing**: an unfoldase **`Motor`** ratchets a linearized polypeptide chain of distinct amino acids (**`AA`**) step-by-step through a membrane-embedded nanopore, producing residue- and PTM-specific ionic current steps (**`Protein-seq`**).",
+    "parts": {
+      "pseq-mem-l": "Left lipid bilayer membrane.",
+      "pseq-mem-r": "Right lipid bilayer membrane.",
+      "pseq-pore-l": "Left biological nanopore channel wall.",
+      "pseq-pore-r": "Right biological nanopore channel wall.",
+      "pseq-backbone": "Linearized single-molecule polypeptide backbone.",
+      "pseq-motor": "Unfoldase / helicase motor enzyme ratcheting individual amino acids through the pore.",
+      "pseq-residues": "Distinct amino-acid residues producing residue-specific ionic current steps.",
+      "pseq-current-trace": "Multi-level single-molecule amino-acid ionic current readout.",
+      "label-aa": "Amino-acid (`AA`) chain label.",
+      "label-motor": "Motor enzyme label.",
+      "label-protseq": "Protein-seq label.",
+      "aa-1": "Amino-acid residue 1.",
+      "aa-2": "Amino-acid residue 2.",
+      "aa-3": "Amino-acid residue 3.",
+      "aa-4": "Amino-acid residue 4.",
+      "aa-5": "Amino-acid residue 5.",
+      "aa-6": "Amino-acid residue 6."
+    },
+    "scope": "Next-generation single-molecule proteomics pairing with `nanopore-protein-pore`, `nanopore-squiggle-signal`, `lcms-chromatogram-peaks`, and `msms-fragment-spectrum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-protseq",
+      "name": "Mineral Protein-seq (Violet Motor / Teal Pore / Earth Bilayer / Multi-Color AA)",
+      "rationale": "Teal nanopore in an earth lipid bilayer topped by a violet motor feeding multi-colored amino-acid residues into a lapis ionic current readout.",
+      "fills": {
+        "pseq-mem-l": "#d4c2a3",
+        "pseq-mem-r": "#d4c2a3",
+        "pseq-pore-l": "#8db9b3",
+        "pseq-pore-r": "#8db9b3",
+        "pseq-backbone": "#606b76",
+        "pseq-motor": "#9f93b4",
+        "pseq-current-trace": "#4b698b",
+        "aa-1": "#89a1bd",
+        "aa-2": "#c8867e",
+        "aa-3": "#e7dab6",
+        "aa-4": "#8bbb9a",
+        "aa-5": "#c89c7e",
+        "aa-6": "#ccc5d8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nanopore-protein-pore",
+      "nanopore-squiggle-signal",
+      "lcms-chromatogram-peaks",
+      "msms-fragment-spectrum"
+    ]
+  }
+}

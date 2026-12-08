@@ -1,0 +1,71 @@
+{
+  "id": "xenium-padlock-iss",
+  "name": "Xenium / STARmap In Situ Sequencing (Padlock Probe & RCA Decoding)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "xenium",
+    "in situ sequencing",
+    "iss",
+    "padlock probe",
+    "starmap",
+    "rolling circle amplicon",
+    "rcp",
+    "subcellular spatial imaging",
+    "targeted spatial transcriptomics"
+  ],
+  "description": {
+    "biology": "**In Situ Sequencing (`Xenium` / `STARmap` / `ISS`)**: gene-specific **`Padlock`** probes hybridize directly onto native mRNA inside intact tissue, circularize via ligation, and undergo local rolling-circle amplification (**`RCA`**) into bright amplicon nanoballs decoded across fluorescent probe cycles.",
+    "parts": {
+      "iss-target-mrna": "Target endogenous cellular mRNA transcript in intact tissue.",
+      "iss-padlock-outer": "Circularized padlock probe outer backbone.",
+      "iss-padlock-inner": "Inner lumen of the circularized padlock probe.",
+      "iss-padlock-bc": "Gene-specific decoding barcode window on the padlock probe.",
+      "iss-ligase-seal": "Target-templated enzymatic ligation junction sealing the padlock circle.",
+      "iss-rca-arrow": "In situ rolling-circle amplification (`RCA`) progression arrow.",
+      "iss-rcp-outer": "Amplified rolling-circle product (`RCP`) DNA nanoball outer coil.",
+      "iss-rcp-mid": "Middle coil of the compact RCP amplicon.",
+      "iss-rcp-core": "Dense central RCP amplicon core.",
+      "iss-probe-n": "Fluorescent decoding probe channel 1 (north).",
+      "iss-probe-e": "Fluorescent decoding probe channel 2 (east).",
+      "iss-probe-s": "Fluorescent decoding probe channel 3 (south).",
+      "iss-probe-w": "Fluorescent decoding probe channel 4 (west).",
+      "label-padlock": "Padlock probe label.",
+      "label-rca": "RCA label.",
+      "label-xenium": "Xenium · ISS label."
+    },
+    "scope": "In situ padlock-RCA spatial imaging sequencing pairing with `merfish-spatial-barcoding`, `dnbseq-rolling-circle`, `spatial-protein-codex`, and `spatial-expression-map`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-xenium",
+      "name": "Mineral Xenium (Violet Padlock / Gold Barcode / Crimson mRNA / 4-Color RCP Decoding)",
+      "rationale": "Violet padlock probe with golden barcode sealed by teal ligase onto crimson mRNA, amplifying into a lapis RCP studded with 4-channel fluorescent decoding beacons.",
+      "fills": {
+        "iss-target-mrna": "#e2bfbb",
+        "iss-padlock-outer": "#9f93b4",
+        "iss-padlock-inner": "#ffffff",
+        "iss-padlock-bc": "#e7dab6",
+        "iss-ligase-seal": "#8db9b3",
+        "iss-rca-arrow": "#606b76",
+        "iss-rcp-outer": "#e7edf3",
+        "iss-rcp-mid": "#ffffff",
+        "iss-rcp-core": "#c0cedd",
+        "iss-probe-n": "#89a1bd",
+        "iss-probe-e": "#8db9b3",
+        "iss-probe-s": "#e7dab6",
+        "iss-probe-w": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "merfish-spatial-barcoding",
+      "dnbseq-rolling-circle",
+      "spatial-protein-codex",
+      "spatial-expression-map"
+    ]
+  }
+}

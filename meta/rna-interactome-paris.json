@@ -1,0 +1,72 @@
+{
+  "id": "rna-interactome-paris",
+  "name": "PARIS / SPLASH / RIC-seq RNA-RNA Interactome Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "paris",
+    "splash",
+    "ric-seq",
+    "rna-rna interactome",
+    "psoralen crosslinking",
+    "gapped chimeric read",
+    "rna duplex mapping",
+    "in vivo rna interactome"
+  ],
+  "description": {
+    "biology": "**PARIS / SPLASH / RIC-seq** RNA–RNA interactome sequencing: **`Psoralen`** (`AMT`) reversibly crosslinks base-paired RNA duplexes in vivo; proximity ligation (**`Lig`**) fuses paired arms into a covalent hairpin that photoreverses and sequences as gapped **`PARIS · Chimera`** duplex reads.",
+    "parts": {
+      "paris-psoralen-rungs": "Reversible psoralen crosslinks locking base-paired RNA stems.",
+      "ppr-1": "Crosslink rung 1.",
+      "ppr-2": "Crosslink rung 2.",
+      "ppr-3": "Crosslink rung 3.",
+      "ppr-4": "Crosslink rung 4.",
+      "paris-amt-beads": "Intercalated psoralen (`AMT`) crosslinker adducts.",
+      "pam-1": "Psoralen adduct 1.",
+      "pam-2": "Psoralen adduct 2.",
+      "pam-3": "Psoralen adduct 3.",
+      "pam-4": "Psoralen adduct 4.",
+      "paris-lig-loop": "Proximity ligation junction joining the two interacting RNAs.",
+      "paris-rna-a": "Interacting RNA arm A.",
+      "paris-rna-b": "Interacting RNA arm B.",
+      "paris-seq-arrow": "Photoreversal and chimeric cDNA sequencing arrow.",
+      "paris-contact-arc": "Mapped RNA–RNA duplex interaction arc.",
+      "paris-gap-bridge": "Gapped chimeric read split alignment bridge.",
+      "paris-chim-a": "RNA arm A half of the gapped chimeric read.",
+      "paris-chim-b": "RNA arm B half of the gapped chimeric read.",
+      "label-psor": "Psoralen crosslink label.",
+      "label-lig": "Proximity ligation label.",
+      "label-paris": "PARIS · Chimera label."
+    },
+    "scope": "Transcriptome-wide RNA–RNA duplex interactome profiling pairing with `shape-map-rna-structure`, `rip-clip-rna-binding`, `mrna`, and `rna-single-strand`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-paris",
+      "name": "Mineral PARIS (Lapis RNA A / Crimson RNA B / Gold Psoralen / Violet Ligation)",
+      "rationale": "Lapis and crimson RNA strands locked by golden psoralen crosslinks and a violet proximity ligation loop resolving into a gapped chimeric duplex read.",
+      "fills": {
+        "paris-psoralen-rungs": "#9a813c",
+        "paris-amt-beads": "#e7dab6",
+        "paris-lig-loop": "#ccc5d8",
+        "paris-rna-a": "#89a1bd",
+        "paris-rna-b": "#c8867e",
+        "paris-seq-arrow": "#606b76",
+        "paris-contact-arc": "#655681",
+        "paris-gap-bridge": "#606b76",
+        "paris-chim-a": "#89a1bd",
+        "paris-chim-b": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "shape-map-rna-structure",
+      "rip-clip-rna-binding",
+      "mrna",
+      "rna-single-strand"
+    ]
+  }
+}
