@@ -1,0 +1,109 @@
+{
+  "id": "stereo-seq-nanoball-chip",
+  "name": "Stereo-seq / Visium HD Subcellular Spatial Capture Chip",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "stereo-seq",
+    "stomics",
+    "visium hd",
+    "subcellular spatial transcriptomics",
+    "nanoball chip",
+    "cid mid",
+    "hd spatial array",
+    "seq-scope",
+    "hdst"
+  ],
+  "description": {
+    "biology": "**Stereo-seq / Visium HD** high-definition subcellular spatial transcriptomics: a nanometer-pitch patterned nanoball array captures mRNA across multiple spots inside a single segmented cell, resolving **nuclear** (violet) vs **cytoplasmic** (teal) compartments via **`CID · MID · dT`** coordinate-indexed oligos.",
+    "parts": {
+      "stereo-chip-wafer": "High-definition patterned silicon spatial capture chip.",
+      "stereo-dnb-grid": "5×5 uniform subcellular nanoball capture spot grid.",
+      "stereo-cell-ring": "Segmented single-cell membrane boundary spanning multiple capture spots.",
+      "stereo-nucleus-ring": "Subcellular nuclear boundary resolving nuclear vs cytoplasmic transcripts.",
+      "stereo-oligo-link": "Zoom connector to the spot capture oligonucleotide structure.",
+      "oligo-cid": "Coordinate ID (`CID`) spatial barcode segment.",
+      "oligo-mid": "Molecular ID (`MID` / UMI) deduplication segment.",
+      "oligo-dt": "3′ `Poly(dT)` mRNA capture probe segment.",
+      "label-stereo": "Stereo-seq HD spatial chip label.",
+      "label-oligo": "CID · MID · dT oligo architecture label.",
+      "dnb-1": "Background uncaptured nanoball spot.",
+      "dnb-2": "Background uncaptured nanoball spot.",
+      "dnb-3": "Background uncaptured nanoball spot.",
+      "dnb-4": "Background uncaptured nanoball spot.",
+      "dnb-5": "Background uncaptured nanoball spot.",
+      "dnb-6": "Background uncaptured nanoball spot.",
+      "dnb-7": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-8": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-9": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-10": "Background uncaptured nanoball spot.",
+      "dnb-11": "Background uncaptured nanoball spot.",
+      "dnb-12": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-13": "Nuclear subcellular nanoball spot.",
+      "dnb-14": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-15": "Background uncaptured nanoball spot.",
+      "dnb-16": "Background uncaptured nanoball spot.",
+      "dnb-17": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-18": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-19": "Cytoplasmic subcellular nanoball spot.",
+      "dnb-20": "Background uncaptured nanoball spot.",
+      "dnb-21": "Background uncaptured nanoball spot.",
+      "dnb-22": "Background uncaptured nanoball spot.",
+      "dnb-23": "Background uncaptured nanoball spot.",
+      "dnb-24": "Background uncaptured nanoball spot.",
+      "dnb-25": "Background uncaptured nanoball spot."
+    },
+    "scope": "Subcellular spatial transcriptomics chip pairing with `spatial-barcode-array`, `dnbseq-rolling-circle`, `merfish-spatial-barcoding`, and `spatial-expression-map`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-stereo",
+      "name": "Mineral Stereo-seq (Violet Nucleus / Teal Cytoplasm / Lapis-Gold-Malachite Oligo)",
+      "rationale": "White silicon wafer bearing neutral background spots, teal cytoplasmic spots, and a violet nuclear spot encircled by concentric rings above the CID-MID-dT bar.",
+      "fills": {
+        "stereo-chip-wafer": "#ffffff",
+        "stereo-cell-ring": "#4d8981",
+        "stereo-nucleus-ring": "#655681",
+        "stereo-oligo-link": "#606b76",
+        "oligo-cid": "#c0cedd",
+        "oligo-mid": "#e7dab6",
+        "oligo-dt": "#c1dcc9",
+        "dnb-1": "#ebedef",
+        "dnb-2": "#ebedef",
+        "dnb-3": "#ebedef",
+        "dnb-4": "#ebedef",
+        "dnb-5": "#ebedef",
+        "dnb-6": "#ebedef",
+        "dnb-7": "#c2dbd8",
+        "dnb-8": "#c2dbd8",
+        "dnb-9": "#c2dbd8",
+        "dnb-10": "#ebedef",
+        "dnb-11": "#ebedef",
+        "dnb-12": "#c2dbd8",
+        "dnb-13": "#9f93b4",
+        "dnb-14": "#c2dbd8",
+        "dnb-15": "#ebedef",
+        "dnb-16": "#ebedef",
+        "dnb-17": "#c2dbd8",
+        "dnb-18": "#c2dbd8",
+        "dnb-19": "#c2dbd8",
+        "dnb-20": "#ebedef",
+        "dnb-21": "#ebedef",
+        "dnb-22": "#ebedef",
+        "dnb-23": "#ebedef",
+        "dnb-24": "#ebedef",
+        "dnb-25": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-barcode-array",
+      "dnbseq-rolling-circle",
+      "merfish-spatial-barcoding",
+      "spatial-expression-map"
+    ]
+  }
+}

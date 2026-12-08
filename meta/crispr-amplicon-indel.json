@@ -1,0 +1,68 @@
+{
+  "id": "crispr-amplicon-indel",
+  "name": "CRISPR Amplicon Deep Sequencing (WT / Del / Ins / HDR Spectrum)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "crispr amplicon sequencing",
+    "crispresso",
+    "indel spectrum",
+    "editing efficiency",
+    "nhej hdr readout",
+    "gene editing genotyping",
+    "targeted deep sequencing",
+    "on-target indel"
+  ],
+  "description": {
+    "biology": "**CRISPR amplicon deep sequencing** (e.g. CRISPResso outcome spectrum): aligned targeted reads across the **`Cas9 Cut`** cleavage plane quantify intact wild-type alleles (`WT`), NHEJ deletions (**`Del`**) and insertions (proud golden block), and precision homology-directed repair (**`HDR`**) outcomes.",
+    "parts": {
+      "cas9-cut-plane": "Predicted Cas9 double-strand break cleavage coordinate.",
+      "cas9-cut-wedge": "Cleavage site pointer wedge.",
+      "read-wt": "Unedited wild-type reference amplicon read.",
+      "read-del-l": "Upstream flank of deletion allele.",
+      "read-del-gap": "Deleted base-pair span across the Cas9 cut site.",
+      "read-del-r": "Downstream flank of deletion allele.",
+      "read-ins-l": "Upstream flank of insertion allele.",
+      "read-ins-r": "Downstream flank of insertion allele.",
+      "read-ins-block": "Inserted base-pair wedge (+bp NHEJ outcome).",
+      "read-hdr-l": "Upstream flank of HDR allele.",
+      "read-hdr-block": "Precision HDR donor sequence substitution block.",
+      "read-hdr-r": "Downstream flank of HDR allele.",
+      "label-cut": "Cas9 cut site label.",
+      "label-del": "Deletion (`Del`) label.",
+      "label-hdr": "HDR edit label."
+    },
+    "scope": "Targeted genome-editing outcome sequencing pairing with `crispr-cas9`, `crispr-guide-library-pool`, `perturb-seq-crispr-screen`, and `amplicon-16s-its-primer`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-crispr-indel",
+      "name": "Mineral CRISPR Indel (Lapis WT / Crimson Del / Gold Ins / Malachite HDR)",
+      "rationale": "Lapis amplicon flanks bisected by a crimson Cas9 cut plane distinguishing pale-crimson deletions, golden insertions, and malachite precision HDR edits.",
+      "fills": {
+        "cas9-cut-plane": "#98473e",
+        "cas9-cut-wedge": "#c8867e",
+        "read-wt": "#c0cedd",
+        "read-del-l": "#c0cedd",
+        "read-del-gap": "#f5e7e6",
+        "read-del-r": "#c0cedd",
+        "read-ins-l": "#c0cedd",
+        "read-ins-r": "#c0cedd",
+        "read-ins-block": "#cdb779",
+        "read-hdr-l": "#c0cedd",
+        "read-hdr-block": "#8bbb9a",
+        "read-hdr-r": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "crispr-cas9",
+      "crispr-guide-library-pool",
+      "perturb-seq-crispr-screen",
+      "amplicon-16s-its-primer"
+    ]
+  }
+}

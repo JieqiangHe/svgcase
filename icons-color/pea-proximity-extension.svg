@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#c89c7e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#663e23 }
+  </style>
+  <g id="pea-proximity-extension">
+    <circle id="pea-antigen" class="c1 ink" cx="128" cy="76" r="22" />
+    <path id="pea-ab-left" class="c2 ink" d="M44 72 H72 L96 48 L102 54 L80 76 L102 98 L96 104 L72 80 H44 Z" />
+    <path id="pea-ab-right" class="c2 ink" d="M212 72 H184 L160 48 L154 54 L176 76 L154 98 L160 104 L184 80 H212 Z" />
+    <g id="pea-overlap-rungs">
+      <line id="por-1" class="ink detail s1" fill="none" x1="112" y1="130" x2="112" y2="136" />
+      <line id="por-2" class="ink detail s1" fill="none" x1="123" y1="130" x2="123" y2="136" />
+      <line id="por-3" class="ink detail s1" fill="none" x1="133" y1="130" x2="133" y2="136" />
+      <line id="por-4" class="ink detail s1" fill="none" x1="144" y1="130" x2="144" y2="136" />
+    </g>
+    <path id="pea-oligo-left" class="c3 ink" d="M52 80 H60 V122 H152 V130 H52 Z" />
+    <path id="pea-oligo-right" class="c4 ink" d="M196 80 H204 V144 H104 V136 H196 Z" />
+    <path id="pea-ext-arrow" class="ink s1" fill="none" d="M128 148 V170 M123 164 L128 172 L133 164" />
+    <path id="pea-dsdna-left" class="c5 ink" d="M48 180 H104 V202 H48 A4 4 0 0 1 44 198 V184 A4 4 0 0 1 48 180 Z" />
+    <rect id="pea-dsdna-mid" class="c6 ink" x="104" y="180" width="48" height="22" />
+    <path id="pea-dsdna-right" class="c7 ink" d="M152 180 H208 A4 4 0 0 1 212 184 V198 A4 4 0 0 1 208 202 H152 Z" />
+    <text id="label-pea" class="solid" x="128" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PEA</text>
+    <text id="label-ag" class="solid" x="128" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ag</text>
+    <text id="label-ngs" class="solid" x="128" y="220" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">dsDNA · NGS</text>
+  </g>
+</svg>

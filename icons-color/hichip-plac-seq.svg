@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#e2bfbb }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#403456 }
+    .c7.ink { stroke:#81352c }
+  </style>
+  <g id="hichip-plac-seq">
+    <circle id="hichip-loop-outer" class="c1 ink" cx="128" cy="164" r="38" />
+    <circle id="hichip-loop-inner" class="c2 ink" cx="128" cy="164" r="26" />
+    <rect id="hichip-ligation-site" class="c3 ink" x="118" y="190" width="20" height="14" rx="3" />
+    <path id="hichip-arm-left" class="c4 ink" d="M30 114 H98 V128 H30 A4 4 0 0 1 26 124 V118 A4 4 0 0 1 30 114 Z" />
+    <path id="hichip-arm-right" class="c5 ink" d="M158 114 H226 A4 4 0 0 1 230 118 V124 A4 4 0 0 1 226 128 H158 Z" />
+    <rect id="hichip-protein-core" class="c6 ink" x="94" y="102" width="68" height="30" rx="15" />
+    <path id="hichip-antibody" class="c7 ink" d="M124 36 H132 V64 L158 90 L152 96 L128 72 L104 96 L98 90 L124 64 Z" />
+    <text id="label-ab" class="solid" x="174" y="58" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ChIP Ab</text>
+    <text id="label-3d" class="solid" x="128" y="168" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">3D</text>
+    <text id="label-hichip" class="solid" x="128" y="224" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HiChIP</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+{
+  "id": "hichip-plac-seq",
+  "name": "HiChIP / PLAC-seq Protein-Centric 3D Chromatin Loop IP",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "hichip",
+    "plac-seq",
+    "chia-pet",
+    "protein-centric 3d genome",
+    "h3k27ac loop",
+    "ctcf loop ip",
+    "enhancer-promoter loop",
+    "chromatin loop immunoprecipitation"
+  ],
+  "description": {
+    "biology": "**HiChIP / PLAC-seq / ChIA-PET** protein-centric 3D genomics: in situ proximity ligation joins spatially apposed **3D** loop anchors, followed by **`ChIP Ab`** immunoprecipitation targeting a specific architectural factor or histone mark (CTCF, Pol II, H3K27ac) to enrich functional loops.",
+    "parts": {
+      "hichip-loop-outer": "Outer contour of the enriched 3D chromatin loop.",
+      "hichip-loop-inner": "Inner lumen of the 3D chromatin loop.",
+      "hichip-ligation-site": "In situ Hi-C proximity ligation junction within the captured loop.",
+      "hichip-arm-left": "Upstream chromatin anchor arm (e.g. enhancer).",
+      "hichip-arm-right": "Downstream chromatin anchor arm (e.g. promoter).",
+      "hichip-protein-core": "Target architectural protein or histone complex mediating the 3D loop.",
+      "hichip-antibody": "Y-shaped ChIP antibody immunoprecipitating protein-anchored 3D loops.",
+      "label-ab": "ChIP antibody label.",
+      "label-3d": "3D chromatin loop label.",
+      "label-hichip": "HiChIP label."
+    },
+    "scope": "Protein-directed 3D chromatin loop capture pairing with `hic-proximity-ligation`, `micro-c-nucleosome-contacts`, `snm3c-methyl-hic`, and `chip-histone-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hichip",
+      "name": "Mineral HiChIP (Crimson Ab / Violet Anchor Protein / Lapis-Teal Chromatin / Gold Junction)",
+      "rationale": "Soft-crimson ChIP antibody enriching a violet architectural protein bridging lapis and teal chromatin arms around a pale-lapis 3D loop with golden ligation junction.",
+      "fills": {
+        "hichip-loop-outer": "#c0cedd",
+        "hichip-loop-inner": "#ffffff",
+        "hichip-ligation-site": "#e7dab6",
+        "hichip-arm-left": "#89a1bd",
+        "hichip-arm-right": "#8db9b3",
+        "hichip-protein-core": "#9f93b4",
+        "hichip-antibody": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-proximity-ligation",
+      "micro-c-nucleosome-contacts",
+      "snm3c-methyl-hic",
+      "chip-histone-ip"
+    ]
+  }
+}

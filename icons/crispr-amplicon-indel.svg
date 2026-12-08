@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="crispr-amplicon-indel">
+    <line id="cas9-cut-plane" class="ink detail" fill="none" x1="128" y1="48" x2="128" y2="206" />
+    <path id="cas9-cut-wedge" class="fill-deep ink" d="M121 38 H135 L128 48 Z" />
+    <rect id="read-wt" class="fill-accent ink" x="28" y="56" width="200" height="22" rx="4" />
+    <path id="read-del-l" class="fill-accent ink" d="M32 94 H108 V116 H32 A4 4 0 0 1 28 112 V98 A4 4 0 0 1 32 94 Z" />
+    <rect id="read-del-gap" class="fill-accent ink detail" x="108" y="94" width="40" height="22" />
+    <path id="read-del-r" class="fill-accent ink" d="M148 94 H224 A4 4 0 0 1 228 98 V112 A4 4 0 0 1 224 116 H148 Z" />
+    <path id="read-ins-l" class="fill-accent ink" d="M32 132 H114 V154 H32 A4 4 0 0 1 28 150 V136 A4 4 0 0 1 32 132 Z" />
+    <path id="read-ins-r" class="fill-accent ink" d="M142 132 H224 A4 4 0 0 1 228 136 V150 A4 4 0 0 1 224 154 H142 Z" />
+    <rect id="read-ins-block" class="fill-deep ink" x="114" y="128" width="28" height="30" rx="4" />
+    <path id="read-hdr-l" class="fill-accent ink" d="M32 174 H100 V196 H32 A4 4 0 0 1 28 192 V178 A4 4 0 0 1 32 174 Z" />
+    <rect id="read-hdr-block" class="fill-deep ink" x="100" y="174" width="56" height="22" />
+    <path id="read-hdr-r" class="fill-accent ink" d="M156 174 H224 A4 4 0 0 1 228 178 V192 A4 4 0 0 1 224 196 H156 Z" />
+    <text id="label-cut" class="solid" x="128" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cas9 Cut</text>
+    <text id="label-del" class="solid" x="128" y="109" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Del</text>
+    <text id="label-hdr" class="solid" x="128" y="189" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HDR</text>
+  </g>
+</svg>

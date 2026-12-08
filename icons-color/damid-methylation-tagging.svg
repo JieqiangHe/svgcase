@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#cbcfd2 }
+    .c6 { fill:#9f93b4 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#655681 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#4c5862 }
+    .c6.ink { stroke:#403456 }
+  </style>
+  <g id="damid-methylation-tagging">
+    <rect id="dam-dna-bar" class="c1 ink" x="26" y="170" width="204" height="18" rx="4" />
+    <rect id="dam-tf-motif" class="c2 ink" x="80" y="170" width="44" height="18" />
+    <g id="dam-gatc-sites">
+      <rect id="gatc-1" class="c3 ink detail" x="38" y="170" width="20" height="18" />
+      <rect id="gatc-2" class="c3 ink detail" x="158" y="170" width="20" height="18" />
+      <rect id="gatc-3" class="c3 ink detail" x="196" y="170" width="20" height="18" />
+    </g>
+    <g id="dam-6ma-pins">
+      <line id="d6s-1" class="ink detail s1" fill="none" x1="48" y1="152" x2="48" y2="170" />
+      <line id="d6s-2" class="ink detail s1" fill="none" x1="168" y1="152" x2="168" y2="170" />
+      <line id="d6s-3" class="ink detail s1" fill="none" x1="206" y1="152" x2="206" y2="170" />
+      <circle id="d6c-1" class="c4 ink" cx="48" cy="146" r="7" />
+      <circle id="d6c-2" class="c4 ink" cx="168" cy="146" r="7" />
+      <circle id="d6c-3" class="c4 ink" cx="206" cy="146" r="7" />
+    </g>
+    <path id="dam-fusion-linker" class="c5 ink" d="M126 142 H142 V88 H156 V96 H134 V150 H126 Z" />
+    <rect id="dam-tf-domain" class="c2 ink" x="74" y="122" width="54" height="48" rx="14" />
+    <rect id="dam-enzyme-domain" class="c6 ink" x="156" y="72" width="56" height="40" rx="14" />
+    <path id="dam-cat-arrow" class="ink s2" fill="none" d="M187 116 V136 M182 131 L187 138 L192 131" />
+    <text id="label-tf" class="solid" x="101" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TF</text>
+    <text id="label-dam" class="solid" x="184" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Dam</text>
+    <text id="label-damid" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">DamID · 6mA</text>
+  </g>
+</svg>

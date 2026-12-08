@@ -1,0 +1,98 @@
+{
+  "id": "ddpcr-droplet-digital",
+  "name": "Droplet Digital PCR (ddPCR · Absolute Partition Quantification)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ddpcr",
+    "droplet digital pcr",
+    "digital pcr",
+    "dpcr",
+    "poisson quantification",
+    "absolute copy number",
+    "rare mutation detection",
+    "library quantification",
+    "transgene copy number"
+  ],
+  "description": {
+    "biology": "**Droplet Digital PCR (`ddPCR`)**: partitions a DNA library or sample into thousands of uniform nanoliter **`Droplets`** for clonal endpoint PCR; optical fluorescence **`Amplitude`** counting above a crisp threshold applies Poisson statistics for standard-curve-free absolute copy-number quantification.",
+    "parts": {
+      "ddpcr-chamber": "Nanoliter water-in-oil droplet partition chamber.",
+      "ddpcr-droplets": "Uniform monodisperse PCR droplets partitioned into target-positive and empty negative wells.",
+      "ddpcr-arrow": "Optical droplet flow-cytometry readout arrow.",
+      "ddpcr-plot-bg": "Endpoint fluorescence amplitude plot background.",
+      "ddpcr-pos-zone": "Positive droplet calling zone above the fluorescence threshold.",
+      "ddpcr-threshold": "Quantitative fluorescence threshold separating positive (+) and negative (−) clusters.",
+      "ddpcr-pos-cluster": "Positive amplification droplet fluorescence cluster.",
+      "ddpcr-neg-cluster": "Negative empty droplet baseline cluster.",
+      "ddpcr-plot-border": "Amplitude scatter plot outer frame.",
+      "label-droplets": "Droplets partition label.",
+      "label-amp": "Amplitude threshold label.",
+      "label-ddpcr": "ddPCR label.",
+      "drp-1": "Empty negative droplet 1.",
+      "drp-2": "Target-positive droplet 2.",
+      "drp-3": "Empty negative droplet 3.",
+      "drp-4": "Target-positive droplet 4.",
+      "drp-5": "Empty negative droplet 5.",
+      "drp-6": "Target-positive droplet 6.",
+      "drp-7": "Empty negative droplet 7.",
+      "drp-8": "Target-positive droplet 8.",
+      "drp-9": "Empty negative droplet 9.",
+      "drp-10": "Empty negative droplet 10.",
+      "drp-11": "Empty negative droplet 11.",
+      "drp-12": "Target-positive droplet 12.",
+      "dpc-1": "Positive droplet fluorescence point 1.",
+      "dpc-2": "Positive droplet fluorescence point 2.",
+      "dpc-3": "Positive droplet fluorescence point 3.",
+      "dpc-4": "Positive droplet fluorescence point 4.",
+      "dpc-5": "Positive droplet fluorescence point 5.",
+      "dnc-1": "Negative baseline droplet point 1.",
+      "dnc-2": "Negative baseline droplet point 2.",
+      "dnc-3": "Negative baseline droplet point 3.",
+      "dnc-4": "Negative baseline droplet point 4.",
+      "dnc-5": "Negative baseline droplet point 5.",
+      "dnc-6": "Negative baseline droplet point 6.",
+      "dnc-7": "Negative baseline droplet point 7."
+    },
+    "scope": "Digital partition nucleic-acid quantification pairing with `qpcr-amplification-curve`, `pcr-thermal-cycle`, `single-cell-droplet`, and `cell-free-dna-fragmentomics`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ddpcr",
+      "name": "Mineral ddPCR (Malachite Positive / Neutral Negative / Crimson Threshold)",
+      "rationale": "White droplet chamber contrasting malachite positive droplets against neutral negative droplets, mapped above and below a crimson amplitude threshold.",
+      "fills": {
+        "ddpcr-chamber": "#ffffff",
+        "ddpcr-arrow": "#606b76",
+        "ddpcr-plot-bg": "#ffffff",
+        "ddpcr-pos-zone": "#e8f3eb",
+        "ddpcr-threshold": "#98473e",
+        "ddpcr-pos-cluster": "#8bbb9a",
+        "ddpcr-neg-cluster": "#cbcfd2",
+        "ddpcr-plot-border": "#606b76",
+        "drp-1": "#ebedef",
+        "drp-2": "#8bbb9a",
+        "drp-3": "#ebedef",
+        "drp-4": "#8bbb9a",
+        "drp-5": "#ebedef",
+        "drp-6": "#8bbb9a",
+        "drp-7": "#ebedef",
+        "drp-8": "#8bbb9a",
+        "drp-9": "#ebedef",
+        "drp-10": "#ebedef",
+        "drp-11": "#ebedef",
+        "drp-12": "#8bbb9a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "qpcr-amplification-curve",
+      "pcr-thermal-cycle",
+      "single-cell-droplet",
+      "cell-free-dna-fragmentomics"
+    ]
+  }
+}

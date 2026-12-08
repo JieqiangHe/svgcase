@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="stereo-seq-nanoball-chip">
+    <rect id="stereo-chip-wafer" class="fill ink" x="55" y="38" width="146" height="146" rx="8" />
+    <g id="stereo-dnb-grid">
+      <rect id="dnb-1" class="fill ink detail" x="65" y="48" width="22" height="22" rx="3" />
+      <rect id="dnb-2" class="fill ink detail" x="91" y="48" width="22" height="22" rx="3" />
+      <rect id="dnb-3" class="fill ink detail" x="117" y="48" width="22" height="22" rx="3" />
+      <rect id="dnb-4" class="fill ink detail" x="143" y="48" width="22" height="22" rx="3" />
+      <rect id="dnb-5" class="fill ink detail" x="169" y="48" width="22" height="22" rx="3" />
+      <rect id="dnb-6" class="fill ink detail" x="65" y="74" width="22" height="22" rx="3" />
+      <rect id="dnb-7" class="fill-accent ink detail" x="91" y="74" width="22" height="22" rx="3" />
+      <rect id="dnb-8" class="fill-accent ink detail" x="117" y="74" width="22" height="22" rx="3" />
+      <rect id="dnb-9" class="fill-accent ink detail" x="143" y="74" width="22" height="22" rx="3" />
+      <rect id="dnb-10" class="fill ink detail" x="169" y="74" width="22" height="22" rx="3" />
+      <rect id="dnb-11" class="fill ink detail" x="65" y="100" width="22" height="22" rx="3" />
+      <rect id="dnb-12" class="fill-accent ink detail" x="91" y="100" width="22" height="22" rx="3" />
+      <rect id="dnb-13" class="fill-deep ink detail" x="117" y="100" width="22" height="22" rx="3" />
+      <rect id="dnb-14" class="fill-accent ink detail" x="143" y="100" width="22" height="22" rx="3" />
+      <rect id="dnb-15" class="fill ink detail" x="169" y="100" width="22" height="22" rx="3" />
+      <rect id="dnb-16" class="fill ink detail" x="65" y="126" width="22" height="22" rx="3" />
+      <rect id="dnb-17" class="fill-accent ink detail" x="91" y="126" width="22" height="22" rx="3" />
+      <rect id="dnb-18" class="fill-accent ink detail" x="117" y="126" width="22" height="22" rx="3" />
+      <rect id="dnb-19" class="fill-accent ink detail" x="143" y="126" width="22" height="22" rx="3" />
+      <rect id="dnb-20" class="fill ink detail" x="169" y="126" width="22" height="22" rx="3" />
+      <rect id="dnb-21" class="fill ink detail" x="65" y="152" width="22" height="22" rx="3" />
+      <rect id="dnb-22" class="fill ink detail" x="91" y="152" width="22" height="22" rx="3" />
+      <rect id="dnb-23" class="fill ink detail" x="117" y="152" width="22" height="22" rx="3" />
+      <rect id="dnb-24" class="fill ink detail" x="143" y="152" width="22" height="22" rx="3" />
+      <rect id="dnb-25" class="fill ink detail" x="169" y="152" width="22" height="22" rx="3" />
+    </g>
+    <circle id="stereo-cell-ring" class="ink" fill="none" cx="128" cy="111" r="57" />
+    <circle id="stereo-nucleus-ring" class="ink" fill="none" cx="128" cy="111" r="20" />
+    <line id="stereo-oligo-link" class="ink" fill="none" x1="128" y1="184" x2="128" y2="196" />
+    <path id="oligo-cid" class="fill-accent ink" d="M59 196 H103 V214 H59 A4 4 0 0 1 55 210 V200 A4 4 0 0 1 59 196 Z" />
+    <rect id="oligo-mid" class="fill-accent ink" x="103" y="196" width="50" height="18" />
+    <path id="oligo-dt" class="fill-deep ink" d="M153 196 H197 A4 4 0 0 1 201 200 V210 A4 4 0 0 1 197 214 H153 Z" />
+    <text id="label-stereo" class="solid" x="128" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Stereo-seq</text>
+    <text id="label-oligo" class="solid" x="128" y="229" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CID · MID · dT</text>
+  </g>
+</svg>

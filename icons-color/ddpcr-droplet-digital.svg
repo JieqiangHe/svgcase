@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#e8f3eb }
+    .c5 { fill:#cbcfd2 }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#605757 }
+    .c2.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#4c5862 }
+  </style>
+  <g id="ddpcr-droplet-digital">
+    <rect id="ddpcr-chamber" class="c1 ink" x="24" y="54" width="78" height="132" rx="8" />
+    <g id="ddpcr-droplets">
+      <circle id="drp-1" class="c2 ink detail" cx="39" cy="75" r="9" />
+      <circle id="drp-2" class="c3 ink detail" cx="63" cy="75" r="9" />
+      <circle id="drp-3" class="c2 ink detail" cx="87" cy="75" r="9" />
+      <circle id="drp-4" class="c3 ink detail" cx="39" cy="105" r="9" />
+      <circle id="drp-5" class="c2 ink detail" cx="63" cy="105" r="9" />
+      <circle id="drp-6" class="c3 ink detail" cx="87" cy="105" r="9" />
+      <circle id="drp-7" class="c2 ink detail" cx="39" cy="135" r="9" />
+      <circle id="drp-8" class="c3 ink detail" cx="63" cy="135" r="9" />
+      <circle id="drp-9" class="c2 ink detail" cx="87" cy="135" r="9" />
+      <circle id="drp-10" class="c2 ink detail" cx="39" cy="165" r="9" />
+      <circle id="drp-11" class="c2 ink detail" cx="63" cy="165" r="9" />
+      <circle id="drp-12" class="c3 ink detail" cx="87" cy="165" r="9" />
+    </g>
+    <path id="ddpcr-arrow" class="ink s1" fill="none" d="M108 120 H126 M120 115 L127 120 L120 125" />
+    <rect id="ddpcr-plot-bg" class="c1" x="132" y="54" width="100" height="132" rx="6" />
+    <path id="ddpcr-pos-zone" class="c4" d="M132 118 V60 A6 6 0 0 1 138 54 H226 A6 6 0 0 1 232 60 V118 Z" />
+    <line id="ddpcr-threshold" class="ink s2" fill="none" x1="132" y1="118" x2="232" y2="118" />
+    <g id="ddpcr-pos-cluster">
+      <circle id="dpc-1" class="c3 ink detail" cx="148" cy="84" r="4" />
+      <circle id="dpc-2" class="c3 ink detail" cx="165" cy="90" r="4" />
+      <circle id="dpc-3" class="c3 ink detail" cx="182" cy="82" r="4" />
+      <circle id="dpc-4" class="c3 ink detail" cx="199" cy="88" r="4" />
+      <circle id="dpc-5" class="c3 ink detail" cx="216" cy="85" r="4" />
+    </g>
+    <g id="ddpcr-neg-cluster">
+      <circle id="dnc-1" class="c5 ink detail" cx="144" cy="158" r="4" />
+      <circle id="dnc-2" class="c5 ink detail" cx="157" cy="162" r="4" />
+      <circle id="dnc-3" class="c5 ink detail" cx="170" cy="156" r="4" />
+      <circle id="dnc-4" class="c5 ink detail" cx="183" cy="160" r="4" />
+      <circle id="dnc-5" class="c5 ink detail" cx="196" cy="157" r="4" />
+      <circle id="dnc-6" class="c5 ink detail" cx="209" cy="162" r="4" />
+      <circle id="dnc-7" class="c5 ink detail" cx="222" cy="158" r="4" />
+    </g>
+    <rect id="ddpcr-plot-border" class="ink s1" fill="none" x="132" y="54" width="100" height="132" rx="6" />
+    <text id="label-droplets" class="solid" x="63" y="42" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Droplets</text>
+    <text id="label-amp" class="solid" x="182" y="42" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Amplitude</text>
+    <text id="label-ddpcr" class="solid" x="128" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ddPCR</text>
+  </g>
+</svg>

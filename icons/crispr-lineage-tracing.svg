@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="crispr-lineage-tracing">
+    <g id="lineage-tree-edges">
+      <path id="lt-root" class="ink" fill="none" d="M128 64 V82 H74 V100 M128 82 H182 V100" />
+      <path id="lt-left" class="ink" fill="none" d="M74 118 V136 H47 V154 M74 136 H101 V154" />
+      <path id="lt-right" class="ink" fill="none" d="M182 118 V136 H155 V154 M182 136 H209 V154" />
+    </g>
+    <g id="bc-f0">
+      <path id="f0-s1" class="fill ink detail" d="M110 46 H121 V64 H110 A3 3 0 0 1 107 61 V49 A3 3 0 0 1 110 46 Z" />
+      <rect id="f0-s2" class="fill ink detail" x="121" y="46" width="14" height="18" />
+      <path id="f0-s3" class="fill ink detail" d="M135 46 H146 A3 3 0 0 1 149 49 V61 A3 3 0 0 1 146 64 H135 Z" />
+    </g>
+    <g id="bc-d1">
+      <path id="d1-s1" class="fill-deep ink detail" d="M56 100 H67 V118 H56 A3 3 0 0 1 53 115 V103 A3 3 0 0 1 56 100 Z" />
+      <rect id="d1-s2" class="fill ink detail" x="67" y="100" width="14" height="18" />
+      <path id="d1-s3" class="fill ink detail" d="M81 100 H92 A3 3 0 0 1 95 103 V115 A3 3 0 0 1 92 118 H81 Z" />
+    </g>
+    <g id="bc-d2">
+      <path id="d2-s1" class="fill-deep ink detail" d="M164 100 H175 V118 H164 A3 3 0 0 1 161 115 V103 A3 3 0 0 1 164 100 Z" />
+      <rect id="d2-s2" class="fill ink detail" x="175" y="100" width="14" height="18" />
+      <path id="d2-s3" class="fill ink detail" d="M189 100 H200 A3 3 0 0 1 203 103 V115 A3 3 0 0 1 200 118 H189 Z" />
+    </g>
+    <g id="bc-l1">
+      <path id="l1-s1" class="fill-deep ink detail" d="M29 154 H40 V172 H29 A3 3 0 0 1 26 169 V157 A3 3 0 0 1 29 154 Z" />
+      <rect id="l1-s2" class="fill-accent ink detail" x="40" y="154" width="14" height="18" />
+      <path id="l1-s3" class="fill ink detail" d="M54 154 H65 A3 3 0 0 1 68 157 V169 A3 3 0 0 1 65 172 H54 Z" />
+    </g>
+    <g id="bc-l2">
+      <path id="l2-s1" class="fill-deep ink detail" d="M83 154 H94 V172 H83 A3 3 0 0 1 80 169 V157 A3 3 0 0 1 83 154 Z" />
+      <rect id="l2-s2" class="fill ink detail" x="94" y="154" width="14" height="18" />
+      <path id="l2-s3" class="fill-deep ink detail" d="M108 154 H119 A3 3 0 0 1 122 157 V169 A3 3 0 0 1 119 172 H108 Z" />
+    </g>
+    <g id="bc-l3">
+      <path id="l3-s1" class="fill-deep ink detail" d="M137 154 H148 V172 H137 A3 3 0 0 1 134 169 V157 A3 3 0 0 1 137 154 Z" />
+      <rect id="l3-s2" class="fill-deep ink detail" x="148" y="154" width="14" height="18" />
+      <path id="l3-s3" class="fill ink detail" d="M162 154 H173 A3 3 0 0 1 176 157 V169 A3 3 0 0 1 173 172 H162 Z" />
+    </g>
+    <g id="bc-l4">
+      <path id="l4-s1" class="fill-deep ink detail" d="M191 154 H202 V172 H191 A3 3 0 0 1 188 169 V157 A3 3 0 0 1 191 154 Z" />
+      <rect id="l4-s2" class="fill ink detail" x="202" y="154" width="14" height="18" />
+      <path id="l4-s3" class="fill-deep ink detail" d="M216 154 H227 A3 3 0 0 1 230 157 V169 A3 3 0 0 1 227 172 H216 Z" />
+    </g>
+    <g id="leaf-cell-dots">
+      <circle id="lc-1" class="fill-accent ink" cx="47" cy="190" r="7" />
+      <circle id="lc-2" class="fill-deep ink" cx="101" cy="190" r="7" />
+      <circle id="lc-3" class="fill-deep ink" cx="155" cy="190" r="7" />
+      <circle id="lc-4" class="fill-deep ink" cx="209" cy="190" r="7" />
+    </g>
+    <text id="label-founder" class="solid" x="128" y="36" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Founder</text>
+    <text id="label-scars" class="solid" x="128" y="113" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Scars</text>
+    <text id="label-lineage" class="solid" x="128" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Lineage</text>
+  </g>
+</svg>

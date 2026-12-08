@@ -1,0 +1,74 @@
+{
+  "id": "cas9-targeted-sequencing",
+  "name": "Cas9-Targeted Amplification-Free Sequencing (nCATS)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ncats",
+    "cas9 targeted sequencing",
+    "cas9 enrichment",
+    "amplification-free enrichment",
+    "nanopore cas9",
+    "no-amp targeted sequencing",
+    "pcr-free long-read",
+    "crispr target capture"
+  ],
+  "description": {
+    "biology": "**Cas9-targeted amplification-free sequencing (`nCATS`)**: genomic DNA ends are dephosphorylated (blocked dark end caps) while twin flanking **`Cas9`-gRNA** complexes cleave fresh phosphorylated ends around the target Region of Interest (**`ROI`**), enabling selective sequencing adapter ligation while preserving native methylation (**`PCR-free`**).",
+    "parts": {
+      "grna-left": "Upstream Cas9 guide RNA.",
+      "grna-right": "Downstream Cas9 guide RNA.",
+      "cas9-left": "Upstream flanking Cas9 ribonucleoprotein.",
+      "cas9-right": "Downstream flanking Cas9 ribonucleoprotein.",
+      "cut-tick-l": "Left targeted Cas9 cleavage plane.",
+      "cut-tick-r": "Right targeted Cas9 cleavage plane.",
+      "ncats-block-l": "Dephosphorylated 5′ blocked gDNA end.",
+      "ncats-flank-l": "Off-target upstream genomic flank.",
+      "ncats-roi-top": "Target genomic Region of Interest (`ROI`).",
+      "ncats-flank-r": "Off-target downstream genomic flank.",
+      "ncats-block-r": "Dephosphorylated 3′ blocked gDNA end.",
+      "ncats-arrow": "Excision and selective adapter ligation progression arrow.",
+      "ncats-adap-l": "Left long-read sequencing adapter.",
+      "ncats-roi-bot": "Enriched native PCR-free `ROI` molecule preserving base modifications.",
+      "ncats-adap-r": "Right long-read sequencing adapter.",
+      "label-cas9": "Cas9 label.",
+      "label-roi": "ROI target label.",
+      "label-ncats": "nCATS · PCR-free label."
+    },
+    "scope": "Amplification-free long-read target enrichment pairing with `nanopore-adaptive-sampling`, `hybrid-capture-bait-probe`, `crispr-cas9`, and `pacbio-smrtbell-hifi`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ncats",
+      "name": "Mineral nCATS (Violet Cas9 / Ochre gRNA / Malachite ROI / Gold Adapters)",
+      "rationale": "Slate-blocked lapis genomic DNA flanked by violet Cas9 + ochre gRNA complexes excising a malachite ROI capped cleanly with golden sequencing adapters.",
+      "fills": {
+        "grna-left": "#e3caba",
+        "grna-right": "#e3caba",
+        "cas9-left": "#9f93b4",
+        "cas9-right": "#9f93b4",
+        "cut-tick-l": "#98473e",
+        "cut-tick-r": "#98473e",
+        "ncats-block-l": "#9da3aa",
+        "ncats-block-r": "#9da3aa",
+        "ncats-flank-l": "#c0cedd",
+        "ncats-flank-r": "#c0cedd",
+        "ncats-roi-top": "#8bbb9a",
+        "ncats-roi-bot": "#8bbb9a",
+        "ncats-arrow": "#4b8b5e",
+        "ncats-adap-l": "#e7dab6",
+        "ncats-adap-r": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nanopore-adaptive-sampling",
+      "hybrid-capture-bait-probe",
+      "crispr-cas9",
+      "pacbio-smrtbell-hifi"
+    ]
+  }
+}

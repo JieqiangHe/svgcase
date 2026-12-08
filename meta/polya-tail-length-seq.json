@@ -1,0 +1,73 @@
+{
+  "id": "polya-tail-length-seq",
+  "name": "Poly(A)-Tail Length Sequencing (TAIL-seq / PAIso-seq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "polya tail sequencing",
+    "tail-seq",
+    "paiso-seq",
+    "pal-seq",
+    "polyadenylation length",
+    "3-prime uridylation",
+    "deadenylation",
+    "mrna tail length",
+    "direct-rna polya"
+  ],
+  "description": {
+    "biology": "**Poly(A)-tail length sequencing (`TAIL-seq` / `PAIso-seq`)**: quantifies nucleotide-resolution 3′ **`Poly(A) Tail`** length heterogeneity across transcripts—from long translationally active tails to deadenylated short tails carrying non-templated 3′ terminal uridylation (**`U`**) decay marks.",
+    "parts": {
+      "polya-ruler": "Poly(A) tail length measurement scale bar.",
+      "label-utr": "3′ UTR body label.",
+      "label-polya": "Poly(A) tail label.",
+      "label-u": "Terminal uridylation (`U`) decay tag label.",
+      "utr-long": "mRNA 3′ UTR body (long tail isoform).",
+      "tail-long": "Modular Poly(A) tail blocks (long isoform).",
+      "pa-long-1": "Poly(A) segment 1 (long tail).",
+      "pa-long-2": "Poly(A) segment 2 (long tail).",
+      "pa-long-3": "Poly(A) segment 3 (long tail).",
+      "pa-long-4": "Poly(A) segment 4 (long tail).",
+      "pa-long-5": "Poly(A) segment 5 (long tail).",
+      "pa-long-6": "Poly(A) segment 6 (long tail).",
+      "utr-med": "mRNA 3′ UTR body (med tail isoform).",
+      "tail-med": "Modular Poly(A) tail blocks (med isoform).",
+      "pa-med-1": "Poly(A) segment 1 (med tail).",
+      "pa-med-2": "Poly(A) segment 2 (med tail).",
+      "pa-med-3": "Poly(A) segment 3 (med tail).",
+      "pa-med-4": "Poly(A) segment 4 (med tail).",
+      "utr-short": "mRNA 3′ UTR body (short tail isoform).",
+      "tail-short": "Modular Poly(A) tail blocks (short isoform).",
+      "pa-short-1": "Poly(A) segment 1 (short tail).",
+      "pa-short-2": "Poly(A) segment 2 (short tail).",
+      "terminal-u-cap": "3′ terminal uridylation (`U`) mark promoting deadenylated mRNA decay."
+    },
+    "scope": "Post-transcriptional mRNA poly(A) tail profiling pairing with `mrna`, `direct-rna-sequencing`, `rna-m7g-cap`, and `nascent-slam-seq-4su`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-polya",
+      "name": "Mineral Poly(A) (Lapis 3′ UTR / Gold Poly(A) Blocks / Crimson U Tag)",
+      "rationale": "Lapis 3′ UTR transcript bodies extending into stepped golden Poly(A) length blocks with a crimson terminal uridylation cap on the shortened isoform.",
+      "fills": {
+        "polya-ruler": "#606b76",
+        "utr-long": "#89a1bd",
+        "tail-long": "#e7dab6",
+        "utr-med": "#89a1bd",
+        "tail-med": "#e7dab6",
+        "utr-short": "#89a1bd",
+        "tail-short": "#e7dab6",
+        "terminal-u-cap": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mrna",
+      "direct-rna-sequencing",
+      "rna-m7g-cap",
+      "nascent-slam-seq-4su"
+    ]
+  }
+}

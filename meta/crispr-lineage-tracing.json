@@ -1,0 +1,108 @@
+{
+  "id": "crispr-lineage-tracing",
+  "name": "CRISPR Single-Cell Lineage Tracing (GESTALT / Molecular Recorder)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "crispr lineage tracing",
+    "gestalt",
+    "scartrace",
+    "linnaeus",
+    "molecular recorder",
+    "clonal barcoding",
+    "heritable scar",
+    "developmental lineage tree",
+    "single-cell phylogeny"
+  ],
+  "description": {
+    "biology": "**CRISPR single-cell lineage tracing (`GESTALT` / `ScarTrace`)**: an unedited **`Founder`** barcode cassette accumulates progressive, heritable Cas9-induced **`Scars`** across successive cell divisions, allowing exact reconstruction of the developmental **`Lineage`** tree directly from single-cell transcriptomes.",
+    "parts": {
+      "lineage-tree-edges": "Orthogonal bifurcating developmental cell-division lineage tree.",
+      "lt-root": "Primary founder-to-daughter division branches.",
+      "lt-left": "Left sub-lineage division branches.",
+      "lt-right": "Right sub-lineage division branches.",
+      "leaf-cell-dots": "Terminal single-cell states profiled alongside heritable scar barcodes.",
+      "lc-1": "Terminal cell 1.",
+      "lc-2": "Terminal cell 2.",
+      "lc-3": "Terminal cell 3.",
+      "lc-4": "Terminal cell 4.",
+      "label-founder": "Founder cell label.",
+      "label-scars": "Cumulative CRISPR scars label.",
+      "label-lineage": "Lineage tree label.",
+      "bc-f0": "3-slot cumulative CRISPR barcode strip (f0).",
+      "f0-s1": "Barcode slot 1 of node f0.",
+      "f0-s2": "Barcode slot 2 of node f0.",
+      "f0-s3": "Barcode slot 3 of node f0.",
+      "bc-d1": "3-slot cumulative CRISPR barcode strip (d1).",
+      "d1-s1": "Barcode slot 1 of node d1.",
+      "d1-s2": "Barcode slot 2 of node d1.",
+      "d1-s3": "Barcode slot 3 of node d1.",
+      "bc-d2": "3-slot cumulative CRISPR barcode strip (d2).",
+      "d2-s1": "Barcode slot 1 of node d2.",
+      "d2-s2": "Barcode slot 2 of node d2.",
+      "d2-s3": "Barcode slot 3 of node d2.",
+      "bc-l1": "3-slot cumulative CRISPR barcode strip (l1).",
+      "l1-s1": "Barcode slot 1 of node l1.",
+      "l1-s2": "Barcode slot 2 of node l1.",
+      "l1-s3": "Barcode slot 3 of node l1.",
+      "bc-l2": "3-slot cumulative CRISPR barcode strip (l2).",
+      "l2-s1": "Barcode slot 1 of node l2.",
+      "l2-s2": "Barcode slot 2 of node l2.",
+      "l2-s3": "Barcode slot 3 of node l2.",
+      "bc-l3": "3-slot cumulative CRISPR barcode strip (l3).",
+      "l3-s1": "Barcode slot 1 of node l3.",
+      "l3-s2": "Barcode slot 2 of node l3.",
+      "l3-s3": "Barcode slot 3 of node l3.",
+      "bc-l4": "3-slot cumulative CRISPR barcode strip (l4).",
+      "l4-s1": "Barcode slot 1 of node l4.",
+      "l4-s2": "Barcode slot 2 of node l4.",
+      "l4-s3": "Barcode slot 3 of node l4."
+    },
+    "scope": "Developmental clonal lineage barcoding pairing with `crispr-amplicon-indel`, `single-cell-droplet`, `single-cell-umap-cluster`, and `pseudotime-trajectory-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-lineage",
+      "name": "Mineral Lineage (Crimson & Teal Clades / Distinct Daughter Scars)",
+      "rationale": "Unedited neutral founder barcode branching into crimson and teal primary clades that accumulate distinct golden, violet, malachite, and ochre secondary scars.",
+      "fills": {
+        "lineage-tree-edges": "#606b76",
+        "lc-1": "#e7dab6",
+        "lc-2": "#9f93b4",
+        "lc-3": "#8bbb9a",
+        "lc-4": "#c89c7e",
+        "f0-s1": "#ebedef",
+        "f0-s2": "#ebedef",
+        "f0-s3": "#ebedef",
+        "d1-s1": "#c8867e",
+        "d1-s2": "#ebedef",
+        "d1-s3": "#ebedef",
+        "d2-s1": "#8db9b3",
+        "d2-s2": "#ebedef",
+        "d2-s3": "#ebedef",
+        "l1-s1": "#c8867e",
+        "l1-s2": "#e7dab6",
+        "l1-s3": "#ebedef",
+        "l2-s1": "#c8867e",
+        "l2-s2": "#ebedef",
+        "l2-s3": "#9f93b4",
+        "l3-s1": "#8db9b3",
+        "l3-s2": "#8bbb9a",
+        "l3-s3": "#ebedef",
+        "l4-s1": "#8db9b3",
+        "l4-s2": "#ebedef",
+        "l4-s3": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "crispr-amplicon-indel",
+      "single-cell-droplet",
+      "single-cell-umap-cluster",
+      "pseudotime-trajectory-plot"
+    ]
+  }
+}

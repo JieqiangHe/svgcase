@@ -1,0 +1,73 @@
+{
+  "id": "damid-methylation-tagging",
+  "name": "DamID / scDamID Antibody-Free 6mA Chromatin Tagging",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "damid",
+    "scdamid",
+    "damid-seq",
+    "6ma tagging",
+    "gatc methylation",
+    "antibody-free chromatin",
+    "lamina associated domains",
+    "lad mapping",
+    "dam fusion"
+  ],
+  "description": {
+    "biology": "**DamID / scDamID** (DNA Adenine Methyltransferase Identification): a DNA-binding protein (**`TF`** or nuclear lamin) genetically fused to bacterial **`Dam`** methyltransferase stamps diagnostic **`6mA`** marks onto nearby **`GATC`** motifs, recording chromatin contact footprints in vivo without antibodies or crosslinking.",
+    "parts": {
+      "dam-dna-bar": "Native chromosomal DNA locus.",
+      "dam-tf-motif": "Target chromatin binding motif occupied by the TF/POI.",
+      "dam-gatc-sites": "Flanking genomic `GATC` recognition motifs.",
+      "gatc-1": "Upstream GATC site.",
+      "gatc-2": "Proximal downstream GATC site.",
+      "gatc-3": "Distal downstream GATC site.",
+      "dam-6ma-pins": "Dam-catalyzed N6-methyladenine (`6mA`) footprint marks.",
+      "d6s-1": "6mA stem 1.",
+      "d6s-2": "6mA stem 2.",
+      "d6s-3": "6mA stem 3.",
+      "d6c-1": "6mA mark 1.",
+      "d6c-2": "6mA mark 2.",
+      "d6c-3": "6mA mark 3.",
+      "dam-fusion-linker": "Flexible peptide fusion linker joining TF and Dam.",
+      "dam-tf-domain": "Target transcription factor or nuclear lamina protein of interest.",
+      "dam-enzyme-domain": "Fused bacterial Dam adenine methyltransferase domain.",
+      "dam-cat-arrow": "Local enzymatic adenine methylation arrow.",
+      "label-tf": "Target TF label.",
+      "label-dam": "Dam enzyme label.",
+      "label-damid": "DamID · 6mA label."
+    },
+    "scope": "Antibody-free in vivo chromatin footprinting pairing with `cut-and-tag-patn5`, `cut-and-run-mnase`, `fiber-seq-longread-chromatin`, and `dap-seq-tf-binding`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-damid",
+      "name": "Mineral DamID (Lapis TF / Violet Dam / Teal GATC / Gold 6mA)",
+      "rationale": "Lapis TF bound to genomic DNA fused via a neutral linker to violet Dam methyltransferase stamping golden 6mA pins onto teal GATC sites.",
+      "fills": {
+        "dam-dna-bar": "#c0cedd",
+        "dam-tf-motif": "#89a1bd",
+        "dam-gatc-sites": "#c2dbd8",
+        "dam-6ma-pins": "#e7dab6",
+        "d6s-1": "#9a813c",
+        "d6s-2": "#9a813c",
+        "d6s-3": "#9a813c",
+        "dam-fusion-linker": "#cbcfd2",
+        "dam-tf-domain": "#89a1bd",
+        "dam-enzyme-domain": "#9f93b4",
+        "dam-cat-arrow": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cut-and-tag-patn5",
+      "cut-and-run-mnase",
+      "fiber-seq-longread-chromatin",
+      "dap-seq-tf-binding"
+    ]
+  }
+}

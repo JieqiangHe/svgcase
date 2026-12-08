@@ -1,0 +1,68 @@
+{
+  "id": "pea-proximity-extension",
+  "name": "Proximity Extension Assay (PEA / Olink Antibody-DNA Proteomics)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "pea",
+    "proximity extension assay",
+    "olink",
+    "antibody-dna proteomics",
+    "ngs proteomics",
+    "dual antibody recognition",
+    "plasma proteomics",
+    "high-plex protein assay"
+  ],
+  "description": {
+    "biology": "**Proximity Extension Assay (`PEA` / Olink)**: a matched pair of antibodies conjugated to complementary DNA oligos binds the same target protein (**`Ag`**); proximity enables 3′ oligo hybridization and DNA polymerase extension into a unique **`dsDNA · NGS`** quantitative barcode.",
+    "parts": {
+      "pea-antigen": "Target protein antigen (`Ag`) requiring dual-epitope recognition.",
+      "pea-ab-left": "Left oligo-conjugated recognition Y-antibody.",
+      "pea-ab-right": "Right oligo-conjugated recognition Y-antibody.",
+      "pea-overlap-rungs": "Complementary 3′ oligo base-pair hybridization rungs.",
+      "por-1": "Hybridization rung 1.",
+      "por-2": "Hybridization rung 2.",
+      "por-3": "Hybridization rung 3.",
+      "por-4": "Hybridization rung 4.",
+      "pea-oligo-left": "Left antibody-tethered ssDNA barcode oligo.",
+      "pea-oligo-right": "Right antibody-tethered ssDNA barcode oligo.",
+      "pea-ext-arrow": "DNA polymerase proximity extension arrow.",
+      "pea-dsdna-left": "Extended left antibody barcode arm.",
+      "pea-dsdna-mid": "Central hybridized extension junction.",
+      "pea-dsdna-right": "Extended right antibody barcode arm.",
+      "label-pea": "PEA label.",
+      "label-ag": "Antigen (`Ag`) label.",
+      "label-ngs": "dsDNA · NGS barcode label."
+    },
+    "scope": "Sequencing-readout high-plex proteomics assay pairing with `cite-seq-adt-antibody`, `spatial-protein-codex`, `antibody-igg`, and `lcms-chromatogram-peaks`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pea",
+      "name": "Mineral PEA (Teal Ag / Lapis Abs / Violet & Ochre Oligos / Gold Junction)",
+      "rationale": "Teal antigen cradled by lapis antibodies extending violet and ochre DNA oligos that hybridize and extend into a tri-colored dsDNA NGS barcode.",
+      "fills": {
+        "pea-antigen": "#8db9b3",
+        "pea-ab-left": "#c0cedd",
+        "pea-ab-right": "#c0cedd",
+        "pea-overlap-rungs": "#606b76",
+        "pea-oligo-left": "#ccc5d8",
+        "pea-oligo-right": "#e3caba",
+        "pea-ext-arrow": "#606b76",
+        "pea-dsdna-left": "#9f93b4",
+        "pea-dsdna-mid": "#e7dab6",
+        "pea-dsdna-right": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cite-seq-adt-antibody",
+      "spatial-protein-codex",
+      "antibody-igg",
+      "lcms-chromatogram-peaks"
+    ]
+  }
+}

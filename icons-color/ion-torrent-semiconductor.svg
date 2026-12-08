@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#e3caba }
+    .c6 { fill:#e7dab6 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#606b76 }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#834d2a }
+    .c6.ink { stroke:#8b6f22 }
+  </style>
+  <g id="ion-torrent-semiconductor">
+    <rect id="ion-well-lumen" class="c1" x="64" y="42" width="128" height="94" />
+    <path id="ion-wall-left" class="c2 ink" d="M42 136 V47 A5 5 0 0 1 47 42 H59 A5 5 0 0 1 64 47 V136 Z" />
+    <path id="ion-wall-right" class="c2 ink" d="M192 136 V47 A5 5 0 0 1 197 42 H209 A5 5 0 0 1 214 47 V136 Z" />
+    <circle id="ion-sphere-bead" class="c3 ink" cx="128" cy="78" r="24" />
+    <rect id="ion-pol-collar" class="c4 ink" x="114" y="72" width="28" height="12" rx="4" />
+    <g id="released-protons">
+      <circle id="hplus-1" class="c5 ink" cx="104" cy="118" r="8" />
+      <circle id="hplus-2" class="c5 ink" cx="152" cy="118" r="8" />
+    </g>
+    <rect id="isfet-gate-layer" class="c6 ink" x="42" y="136" width="172" height="20" rx="3" />
+    <rect id="cmos-readout-bg" class="c1" x="42" y="164" width="172" height="48" rx="6" />
+    <path id="cmos-dv-trace" class="ink s1" fill="none" d="M52 200 H78 V186 H98 V200 H122 V174 H150 V200 H204" />
+    <rect id="cmos-readout-border" class="ink s2" fill="none" x="42" y="164" width="172" height="48" rx="6" />
+    <text id="label-hplus" class="solid" x="128" y="32" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pH · H+</text>
+    <text id="label-isfet" class="solid" x="128" y="150" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ISFET</text>
+    <text id="label-dv" class="solid" x="184" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ΔV</text>
+  </g>
+</svg>

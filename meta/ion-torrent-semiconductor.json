@@ -1,0 +1,66 @@
+{
+  "id": "ion-torrent-semiconductor",
+  "name": "Ion Torrent Semiconductor Sequencing (H+ Release & ISFET Sensor)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "ion torrent",
+    "semiconductor sequencing",
+    "isfet",
+    "ph sequencing",
+    "proton release",
+    "ion sphere particle",
+    "optical-free sequencing",
+    "homopolymer voltage"
+  ],
+  "description": {
+    "biology": "**Ion Torrent semiconductor sequencing**: each nucleotide incorporation on the templated bead releases a hydrogen ion (**`H+`**), shifting microwell **`pH`** across an ion-sensitive field-effect transistor (**`ISFET`**) gate to generate direct proportional voltage pulses (**`ΔV`**) without optical cameras or fluorescent dyes.",
+    "parts": {
+      "ion-well-lumen": "Semiconductor microwell reaction cavity.",
+      "ion-wall-left": "Left microwell silicon partition wall.",
+      "ion-wall-right": "Right microwell silicon partition wall.",
+      "ion-sphere-bead": "Clonal template-coated Ion Sphere Particle.",
+      "ion-pol-collar": "DNA polymerase incorporating native unmodified dNTPs.",
+      "released-protons": "Released hydrogen ions (H+) lowering microwell pH.",
+      "hplus-1": "Released proton 1.",
+      "hplus-2": "Released proton 2.",
+      "isfet-gate-layer": "Ion-sensitive dielectric ISFET sensing plate.",
+      "cmos-readout-bg": "CMOS electrical signal readout background.",
+      "cmos-dv-trace": "Proportional 1× and 2× homopolymer ΔV voltage trace.",
+      "cmos-readout-border": "CMOS readout frame border.",
+      "label-hplus": "pH · H+ proton release label.",
+      "label-isfet": "ISFET sensor label.",
+      "label-dv": "ΔV voltage pulse label."
+    },
+    "scope": "Semiconductor optical-free sequencing platform pairing with `sbs-reversible-terminator`, `element-avidity-sequencing`, `illumina-flow-cell`, and `pacbio-smrtbell-hifi`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-iontorrent",
+      "name": "Mineral Ion Torrent (Lapis Bead / Ochre H+ / Gold ISFET / Teal ΔV)",
+      "rationale": "Neutral microwell housing a lapis Ion Sphere bead and teal polymerase releasing ochre H+ protons onto a golden ISFET gate driving a teal ΔV step trace.",
+      "fills": {
+        "ion-well-lumen": "#ffffff",
+        "ion-wall-left": "#cbcfd2",
+        "ion-wall-right": "#cbcfd2",
+        "ion-sphere-bead": "#89a1bd",
+        "ion-pol-collar": "#c2dbd8",
+        "released-protons": "#e3caba",
+        "isfet-gate-layer": "#e7dab6",
+        "cmos-readout-bg": "#ffffff",
+        "cmos-dv-trace": "#4d8981",
+        "cmos-readout-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sbs-reversible-terminator",
+      "element-avidity-sequencing",
+      "illumina-flow-cell",
+      "pacbio-smrtbell-hifi"
+    ]
+  }
+}

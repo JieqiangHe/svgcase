@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3caba }
+    .c2 { fill:#9f93b4 }
+    .c3 { fill:#9da3aa }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#8bbb9a }
+    .c6 { fill:#e7dab6 }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#834d2a }
+    .c2.ink { stroke:#403456 }
+    .c3.ink { stroke:#3c444d }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#2d5c3c }
+    .c6.ink { stroke:#8b6f22 }
+  </style>
+  <g id="cas9-targeted-sequencing">
+    <rect id="grna-left" class="c1 ink detail" x="64" y="40" width="24" height="8" rx="3" />
+    <rect id="grna-right" class="c1 ink detail" x="168" y="40" width="24" height="8" rx="3" />
+    <rect id="cas9-left" class="c2 ink" x="56" y="48" width="40" height="24" rx="12" />
+    <rect id="cas9-right" class="c2 ink" x="160" y="48" width="40" height="24" rx="12" />
+    <line id="cut-tick-l" class="ink s1" fill="none" x1="76" y1="72" x2="76" y2="82" />
+    <line id="cut-tick-r" class="ink s1" fill="none" x1="180" y1="72" x2="180" y2="82" />
+    <path id="ncats-block-l" class="c3 ink" d="M28 82 H36 V100 H28 A4 4 0 0 1 24 96 V86 A4 4 0 0 1 28 82 Z" />
+    <rect id="ncats-flank-l" class="c4 ink" x="36" y="82" width="40" height="18" />
+    <rect id="ncats-roi-top" class="c5 ink" x="76" y="82" width="104" height="18" />
+    <rect id="ncats-flank-r" class="c4 ink" x="180" y="82" width="40" height="18" />
+    <path id="ncats-block-r" class="c3 ink" d="M220 82 H228 A4 4 0 0 1 232 86 V96 A4 4 0 0 1 228 100 H220 Z" />
+    <path id="ncats-arrow" class="ink s2" fill="none" d="M128 108 V146 M123 140 L128 148 L133 140" />
+    <path id="ncats-adap-l" class="c6 ink" d="M55 158 H76 V182 H55 A5 5 0 0 1 50 177 V163 A5 5 0 0 1 55 158 Z" />
+    <rect id="ncats-roi-bot" class="c5 ink" x="76" y="158" width="104" height="24" />
+    <path id="ncats-adap-r" class="c6 ink" d="M180 158 H201 A5 5 0 0 1 206 163 V177 A5 5 0 0 1 201 182 H180 Z" />
+    <text id="label-cas9" class="solid" x="128" y="64" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cas9</text>
+    <text id="label-roi" class="solid" x="128" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ROI</text>
+    <text id="label-ncats" class="solid" x="128" y="208" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">nCATS · PCR-free</text>
+  </g>
+</svg>

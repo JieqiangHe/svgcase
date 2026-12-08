@@ -2513,7 +2513,18 @@ const ZH_TERMS = {
   '代谢标记测序': ['nascent-slam-seq-4su', 'metabolic rna labeling'], 'SLAM测序': ['nascent-slam-seq-4su', 'slam-seq'], '4sU标记': ['nascent-slam-seq-4su', '4su labeling'], 'T转C转化': ['nascent-slam-seq-4su', 't-to-c conversion'],
   'CAGE测序': ['cap-cage-seq-tss', 'cage-seq'], '5端帽捕获': ['cap-cage-seq-tss', '5-prime cap capture'], '转录起始位点测序': ['cap-cage-seq-tss', 'tss-seq'], 'TSS测序': ['cap-cage-seq-tss', 'tss-seq'],
   '空间代谢组': ['spatial-metabolomics-maldi', 'spatial metabolomics'], '质谱成像': ['spatial-metabolomics-maldi', 'mass spectrometry imaging'], 'MALDI成像': ['spatial-metabolomics-maldi', 'maldi-msi'], '空间质谱': ['spatial-metabolomics-maldi', 'msi'],
-  '环状DNA测序': ['circ-dna-eccdna-seq', 'circle-seq'], 'eccDNA测序': ['circ-dna-eccdna-seq', 'eccdna'], '染色体外环状DNA': ['circ-dna-eccdna-seq', 'extrachromosomal circular dna'], '核酸外切酶富集': ['circ-dna-eccdna-seq', 'exov']
+  '环状DNA测序': ['circ-dna-eccdna-seq', 'circle-seq'], 'eccDNA测序': ['circ-dna-eccdna-seq', 'eccdna'], '染色体外环状DNA': ['circ-dna-eccdna-seq', 'extrachromosomal circular dna'], '核酸外切酶富集': ['circ-dna-eccdna-seq', 'exov'],
+
+  '时空组学': ['stereo-seq-nanoball-chip', 'stereo-seq'], '亚细胞空间转录组': ['stereo-seq-nanoball-chip', 'subcellular spatial transcriptomics'], 'Stereo测序': ['stereo-seq-nanoball-chip', 'stereo-seq'], '纳米球芯片': ['stereo-seq-nanoball-chip', 'nanoball chip'],
+  '半导体测序': ['ion-torrent-semiconductor', 'semiconductor sequencing'], '离子半导体测序': ['ion-torrent-semiconductor', 'ion torrent'], 'IonTorrent': ['ion-torrent-semiconductor', 'ion torrent'], '氢离子测序': ['ion-torrent-semiconductor', 'ph sequencing'],
+  '多聚腺苷酸尾': ['polya-tail-length-seq', 'polya tail sequencing'], 'PolyA尾测序': ['polya-tail-length-seq', 'tail-seq'], '尾长测序': ['polya-tail-length-seq', 'paiso-seq'], '末端尿苷酸化': ['polya-tail-length-seq', '3-prime uridylation'],
+  'HiChIP测序': ['hichip-plac-seq', 'hichip'], 'PLAC测序': ['hichip-plac-seq', 'plac-seq'], '蛋白介导三维环': ['hichip-plac-seq', 'protein-centric 3d genome'], 'ChIA-PET': ['hichip-plac-seq', 'chia-pet'],
+  'DamID测序': ['damid-methylation-tagging', 'damid'], '腺嘌呤甲基化标记': ['damid-methylation-tagging', '6ma tagging'], '无抗体染色质定位': ['damid-methylation-tagging', 'antibody-free chromatin'], '核纤层互作': ['damid-methylation-tagging', 'lamina associated domains'],
+  '基因编辑扩增子': ['crispr-amplicon-indel', 'crispr amplicon sequencing'], 'CRISPR扩增子': ['crispr-amplicon-indel', 'crispresso'], '编辑效率测序': ['crispr-amplicon-indel', 'editing efficiency'], '插入缺失谱': ['crispr-amplicon-indel', 'indel spectrum'],
+  '邻近延伸分析': ['pea-proximity-extension', 'proximity extension assay'], 'Olink蛋白组': ['pea-proximity-extension', 'olink'], 'PEA检测': ['pea-proximity-extension', 'pea'], '抗体DNA测序': ['pea-proximity-extension', 'antibody-dna proteomics'],
+  'Cas9靶向测序': ['cas9-targeted-sequencing', 'cas9 targeted sequencing'], '无扩增靶向测序': ['cas9-targeted-sequencing', 'amplification-free enrichment'], 'nCATS测序': ['cas9-targeted-sequencing', 'ncats'], 'CRISPR富集测序': ['cas9-targeted-sequencing', 'crispr target capture'],
+  'CRISPR谱系追踪': ['crispr-lineage-tracing', 'crispr lineage tracing'], '细胞谱系追踪': ['crispr-lineage-tracing', 'gestalt'], '分子记录器': ['crispr-lineage-tracing', 'molecular recorder'], '克隆疤痕条形码': ['crispr-lineage-tracing', 'heritable scar'],
+  '微滴数字PCR': ['ddpcr-droplet-digital', 'droplet digital pcr'], '数字PCR': ['ddpcr-droplet-digital', 'digital pcr'], 'ddPCR': ['ddpcr-droplet-digital', 'ddpcr'], '绝对定量PCR': ['ddpcr-droplet-digital', 'absolute copy number']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])
