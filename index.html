@@ -2480,7 +2480,18 @@ const ZH_TERMS = {
   '分池条形码': ['split-pool-barcoding', 'split-pool'], '组合分池': ['split-pool-barcoding', 'split-seq'], '组合索引': ['split-pool-barcoding', 'combinatorial indexing'], '免液滴单细胞': ['split-pool-barcoding', 'split-pool'],
   '直接RNA测序': ['direct-rna-sequencing', 'direct rna sequencing'], '原生RNA测序': ['direct-rna-sequencing', 'native rna sequencing'], 'dRNA测序': ['direct-rna-sequencing', 'drna-seq'], 'polyA尾长': ['direct-rna-sequencing', 'polya tail length'],
   'RNA速率': ['rna-velocity-splicing', 'rna velocity'], '剪接动力学': ['rna-velocity-splicing', 'splicing dynamics'], '剪接相图': ['rna-velocity-splicing', 'phase portrait'], '未剪接mRNA': ['rna-velocity-splicing', 'unspliced spliced'],
-  'CLIP测序': ['rip-clip-rna-binding', 'clip-seq'], '紫外交联测序': ['rip-clip-rna-binding', 'uv crosslinking'], 'RNA结合蛋白测序': ['rip-clip-rna-binding', 'rbp binding'], '逆转录截断': ['rip-clip-rna-binding', 'rt truncation']
+  'CLIP测序': ['rip-clip-rna-binding', 'clip-seq'], '紫外交联测序': ['rip-clip-rna-binding', 'uv crosslinking'], 'RNA结合蛋白测序': ['rip-clip-rna-binding', 'rbp binding'], '逆转录截断': ['rip-clip-rna-binding', 'rt truncation'],
+
+  '光学空间转录组': ['merfish-spatial-barcoding', 'merfish'], '原位杂交测序': ['merfish-spatial-barcoding', 'in situ hybridization'], 'MERFISH编码': ['merfish-spatial-barcoding', 'merfish'], '空间多轮成像': ['merfish-spatial-barcoding', 'optical barcoding'],
+  '单倍型分相': ['haplotype-phased-assembly', 'haplotype phasing'], '二倍体分相': ['haplotype-phased-assembly', 'diploid assembly'], '分相组装': ['haplotype-phased-assembly', 'phased assembly'], '单倍型组装': ['haplotype-phased-assembly', 'hap1 hap2'],
+  '碱基质量': ['base-quality-phred-plot', 'base quality'], '测序质量分布': ['base-quality-phred-plot', 'fastqc'], 'Phred质量': ['base-quality-phred-plot', 'phred score'], 'Q30质量': ['base-quality-phred-plot', 'q30'],
+  '微球菌核酸酶互作': ['micro-c-nucleosome-contacts', 'micro-c'], 'Micro-C互作': ['micro-c-nucleosome-contacts', 'micro-c'], '核小体三维互作': ['micro-c-nucleosome-contacts', 'nucleosome contact'], '精细染色质环': ['micro-c-nucleosome-contacts', 'fine-scale loop'],
+  '空间蛋白组': ['spatial-protein-codex', 'spatial proteomics'], '循环免疫荧光': ['spatial-protein-codex', 'multiplex immunofluorescence'], 'CODEX成像': ['spatial-protein-codex', 'codex'], '多重蛋白成像': ['spatial-protein-codex', 'cyclic imaging'],
+  '单细胞核分离': ['single-nucleus-isolation', 'single-nucleus isolation'], '细胞核分选': ['single-nucleus-isolation', 'facs nuclei sorting'], '抽核建库': ['single-nucleus-isolation', 'snrna-seq'], 'FANS分选': ['single-nucleus-isolation', 'fans'],
+  '宏基因组分箱': ['metagenomic-binning-mag', 'metagenomic binning'], '宏基因组组装基因组': ['metagenomic-binning-mag', 'metagenome-assembled genome'], 'MAG重建': ['metagenomic-binning-mag', 'mag'], '微生物组分箱': ['metagenomic-binning-mag', 'contig binning'],
+  '扩增子测序': ['amplicon-16s-its-primer', 'amplicon sequencing'], '16S扩增子': ['amplicon-16s-its-primer', '16s amplicon'], '高变区测序': ['amplicon-16s-its-primer', 'hypervariable region'], 'ITS扩增子': ['amplicon-16s-its-primer', 'its sequencing'],
+  'R环测序': ['rloop-drip-seq-hybrid', 'r-loop sequencing'], 'DRIP测序': ['rloop-drip-seq-hybrid', 'drip-seq'], 'DNA-RNA杂合体测序': ['rloop-drip-seq-hybrid', 'dna-rna hybrid'], 'S9.6抗体': ['rloop-drip-seq-hybrid', 's9.6 antibody'],
+  'CRISPR文库': ['crispr-guide-library-pool', 'crispr library'], '向导RNA文库': ['crispr-guide-library-pool', 'guide library'], '混合敲除文库': ['crispr-guide-library-pool', 'pooled crispr screen'], 'sgRNA文库': ['crispr-guide-library-pool', 'sgrna library']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

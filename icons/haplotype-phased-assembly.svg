@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="haplotype-phased-assembly">
+    <g id="snp-phase-guides">
+      <line id="spg-1" class="ink detail" fill="none" x1="68" y1="42" x2="68" y2="202" />
+      <line id="spg-2" class="ink detail" fill="none" x1="128" y1="42" x2="128" y2="202" />
+      <line id="spg-3" class="ink detail" fill="none" x1="188" y1="42" x2="188" y2="202" />
+    </g>
+    <rect id="read-hap1" class="fill-accent ink" x="28" y="44" width="200" height="18" rx="5" />
+    <rect id="read-hap2" class="fill-accent ink" x="28" y="70" width="200" height="18" rx="5" />
+    <g id="read-snps-hap1">
+      <rect id="rs1-1" class="fill-deep ink" x="60" y="44" width="16" height="18" />
+      <rect id="rs1-2" class="fill-deep ink" x="120" y="44" width="16" height="18" />
+      <rect id="rs1-3" class="fill-deep ink" x="180" y="44" width="16" height="18" />
+    </g>
+    <g id="read-snps-hap2">
+      <rect id="rs2-1" class="fill-deep ink" x="60" y="70" width="16" height="18" />
+      <rect id="rs2-2" class="fill-deep ink" x="120" y="70" width="16" height="18" />
+      <rect id="rs2-3" class="fill-deep ink" x="180" y="70" width="16" height="18" />
+    </g>
+    <path id="phasing-arrow" class="ink" fill="none" d="M128 96 V126 M123 120 L128 128 L133 120" />
+    <rect id="hap1-chromosome" class="fill-accent ink" x="28" y="136" width="200" height="26" rx="12" />
+    <rect id="hap2-chromosome" class="fill-accent ink" x="28" y="176" width="200" height="26" rx="12" />
+    <g id="hap1-alleles">
+      <rect id="h1a-1" class="fill-deep ink" x="60" y="136" width="16" height="26" />
+      <rect id="h1a-2" class="fill-deep ink" x="120" y="136" width="16" height="26" />
+      <rect id="h1a-3" class="fill-deep ink" x="180" y="136" width="16" height="26" />
+    </g>
+    <g id="hap2-alleles">
+      <rect id="h2a-1" class="fill-deep ink" x="60" y="176" width="16" height="26" />
+      <rect id="h2a-2" class="fill-deep ink" x="120" y="176" width="16" height="26" />
+      <rect id="h2a-3" class="fill-deep ink" x="180" y="176" width="16" height="26" />
+    </g>
+    <text id="label-snp" class="solid" x="128" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SNP</text>
+    <text id="label-hap1" class="solid" x="98" y="153" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Hap1</text>
+    <text id="label-hap2" class="solid" x="98" y="193" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Hap2</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rloop-drip-seq-hybrid">
+    <circle id="drip-bead" class="fill-deep ink" cx="128" cy="46" r="22" />
+    <circle id="drip-bead-core" class="fill-accent ink detail" cx="128" cy="46" r="13" />
+    <path id="s96-antibody" class="fill-deep ink" d="M122 68 H134 V96 L154 120 L145 127 L128 107 L111 127 L102 120 L122 96 Z" />
+    <path id="displaced-ssdna-loop" class="ink" fill="none" d="M72 162 A60 32 0 0 0 184 162" />
+    <g id="hybrid-bp-rungs">
+      <line id="hbr-1" class="ink detail" fill="none" x1="88" y1="140" x2="88" y2="158" />
+      <line id="hbr-2" class="ink detail" fill="none" x1="108" y1="140" x2="108" y2="158" />
+      <line id="hbr-3" class="ink detail" fill="none" x1="128" y1="140" x2="128" y2="158" />
+      <line id="hbr-4" class="ink detail" fill="none" x1="148" y1="140" x2="148" y2="158" />
+      <line id="hbr-5" class="ink detail" fill="none" x1="168" y1="140" x2="168" y2="158" />
+    </g>
+    <path id="flank-dsdna-left" class="fill-accent ink" d="M28 146 H72 V166 H28 A4 4 0 0 1 24 162 V150 A4 4 0 0 1 28 146 Z" />
+    <path id="flank-dsdna-right" class="fill-accent ink" d="M184 146 H228 A4 4 0 0 1 232 150 V162 A4 4 0 0 1 228 166 H184 Z" />
+    <rect id="template-dna-bar" class="fill-deep ink" x="72" y="156" width="112" height="10" />
+    <rect id="hybrid-rna-bar" class="fill-deep ink" x="76" y="130" width="104" height="10" rx="3" />
+    <text id="label-s96" class="solid" x="174" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">S9.6</text>
+    <text id="label-rloop" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">R-loop</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#c8867e }
+    .c6 { fill:#cbcfd2 }
+    .c7 { fill:#89a1bd }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#662a23 }
+    .c6.ink { stroke:#4c5862 }
+    .c7.ink { stroke:#2c435d }
+  </style>
+  <g id="crispr-guide-library-pool">
+    <rect id="oligo-chip-frame" class="c1 ink" x="24" y="56" width="50" height="144" rx="6" />
+    <rect id="oligo-chip-well" class="c2 ink detail" x="30" y="64" width="38" height="128" rx="4" />
+    <rect id="oligo-guide-1" class="c3 ink detail" x="35" y="74" width="28" height="12" rx="3" />
+    <rect id="oligo-guide-2" class="c4 ink detail" x="35" y="122" width="28" height="12" rx="3" />
+    <rect id="oligo-guide-3" class="c5 ink detail" x="35" y="170" width="28" height="12" rx="3" />
+    <path id="clone-arrow" class="ink s1" fill="none" d="M80 128 H100 M94 123 L101 128 L94 133" />
+    <circle id="vec-1-outer" class="c6 ink" cx="128" cy="80" r="18" />
+    <circle id="vec-1-inner" class="c2 ink detail" cx="128" cy="80" r="10" />
+    <rect id="vec-1-guide" class="c3 ink detail" x="118" y="59" width="20" height="8" rx="2" />
+    <circle id="vec-2-outer" class="c6 ink" cx="128" cy="128" r="18" />
+    <circle id="vec-2-inner" class="c2 ink detail" cx="128" cy="128" r="10" />
+    <rect id="vec-2-guide" class="c7 ink detail" x="118" y="107" width="20" height="8" rx="2" />
+    <circle id="vec-3-outer" class="c6 ink" cx="128" cy="176" r="18" />
+    <circle id="vec-3-inner" class="c2 ink detail" cx="128" cy="176" r="10" />
+    <rect id="vec-3-guide" class="c5 ink detail" x="118" y="155" width="20" height="8" rx="2" />
+    <path id="screen-arrow" class="ink s1" fill="none" d="M152 128 H172 M166 123 L173 128 L166 133" />
+    <rect id="ngs-readout-frame" class="c2 ink" x="178" y="56" width="54" height="144" rx="6" />
+    <line id="ngs-axis" class="ink detail s1" fill="none" x1="186" y1="68" x2="186" y2="188" />
+    <rect id="bar-enriched" class="c3 ink detail" x="186" y="72" width="38" height="16" rx="2" />
+    <rect id="bar-baseline" class="c4 ink detail" x="186" y="120" width="26" height="16" rx="2" />
+    <rect id="bar-depleted" class="c5 ink detail" x="186" y="168" width="12" height="16" rx="2" />
+    <text id="label-oligo" class="solid" x="49" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Oligo</text>
+    <text id="label-pool" class="solid" x="128" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Pool</text>
+    <text id="label-ngs" class="solid" x="205" y="218" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">NGS</text>
+  </g>
+</svg>

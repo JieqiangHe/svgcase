@@ -1,0 +1,73 @@
+{
+  "id": "micro-c-nucleosome-contacts",
+  "name": "Micro-C / MNase Nucleosome-Resolution 3D Chromatin Contacts",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "micro-c",
+    "microc",
+    "mnase-seq",
+    "nucleosome contact",
+    "3d chromatin",
+    "fine-scale loop",
+    "enhancer-promoter contact",
+    "tetranucleosome",
+    "high-resolution hic"
+  ],
+  "description": {
+    "biology": "**Micro-C** ultra-high-resolution 3D chromatin conformation capture: **MNase** digests chromatin linkers down to single-**nucleosome** resolution before proximity ligation, resolving fine-scale neighboring (`N1–N2`), zig-zag (`N1–N3`, `N2–N4`), and micro-loop (`N1–N4`) contacts.",
+    "parts": {
+      "contact-long-14": "Long-range nucleosome micro-loop contact (N1–N4).",
+      "contact-mid-13": "Mid-range tetranucleosome zig-zag contact (N1–N3).",
+      "contact-mid-24": "Mid-range tetranucleosome zig-zag contact (N2–N4).",
+      "contact-short-12": "Adjacent dinucleosome contact (N1–N2).",
+      "contact-short-34": "Adjacent dinucleosome contact (N3–N4).",
+      "microc-dna-fiber": "Nucleosomal chromatin fiber DNA.",
+      "mnase-cleavage-ticks": "MNase enzymatic cleavage cuts in exposed inter-nucleosomal linkers.",
+      "mc-cut-1": "MNase cut 1.",
+      "mc-cut-2": "MNase cut 2.",
+      "mc-cut-3": "MNase cut 3.",
+      "microc-nucleosome-wraps": "Nucleosomal DNA wraps.",
+      "mnw-1": "Nucleosome 1 DNA.",
+      "mnw-2": "Nucleosome 2 DNA.",
+      "mnw-3": "Nucleosome 3 DNA.",
+      "mnw-4": "Nucleosome 4 DNA.",
+      "microc-nucleosome-cores": "Histone octamer cores.",
+      "mnc-1": "Histone core 1.",
+      "mnc-2": "Histone core 2.",
+      "mnc-3": "Histone core 3.",
+      "mnc-4": "Histone core 4.",
+      "label-microc": "Micro-C label.",
+      "label-mnase": "MNase digestion label."
+    },
+    "scope": "Nucleosome-scale 3D genome architecture pairing with `hic-proximity-ligation`, `hic-contact-matrix`, `nucleosome`, and `chromatin-loop-cohesin`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-microc",
+      "name": "Mineral Micro-C (Lapis-Ochre Nucleosomes / Teal-Violet-Crimson Contact Tiers)",
+      "rationale": "Lapis and ochre mononucleosomes cleaved by crimson MNase ticks, linked upward by tiered teal short-range, violet mid-range, and crimson long-range semicircular contact arcs.",
+      "fills": {
+        "contact-long-14": "#98473e",
+        "contact-mid-13": "#655681",
+        "contact-mid-24": "#655681",
+        "contact-short-12": "#4d8981",
+        "contact-short-34": "#4d8981",
+        "microc-dna-fiber": "#e7edf3",
+        "mnase-cleavage-ticks": "#98473e",
+        "microc-nucleosome-wraps": "#c0cedd",
+        "microc-nucleosome-cores": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "hic-proximity-ligation",
+      "hic-contact-matrix",
+      "nucleosome",
+      "chromatin-loop-cohesin"
+    ]
+  }
+}

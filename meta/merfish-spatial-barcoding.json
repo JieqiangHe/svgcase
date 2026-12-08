@@ -1,0 +1,97 @@
+{
+  "id": "merfish-spatial-barcoding",
+  "name": "MERFISH / Xenium Optical Combinatorial Spatial Barcoding",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "merfish",
+    "seqfish",
+    "xenium",
+    "cosmx",
+    "imaging spatial transcriptomics",
+    "in situ hybridization",
+    "optical barcoding",
+    "binary codeword",
+    "subcellular spatial"
+  ],
+  "description": {
+    "biology": "**Imaging-based spatial transcriptomics** (`MERFISH` / `seqFISH+` / `Xenium`): individual mRNA molecules in situ are assigned unique error-robust **binary optical codewords** decoded across sequential rounds (**`R1`**, **`R2`**, **`R3`**) of fluorescent probe hybridization and imaging.",
+    "parts": {
+      "round-flow-arrows": "Sequential optical fluorescence hybridization and imaging rounds.",
+      "decode-arrow": "Optical codeword decoding arrow mapping multi-round signals to gene identities.",
+      "gene-bar-a": "Decoded mRNA transcript A (codeword 1-0-1).",
+      "gene-bar-b": "Decoded mRNA transcript B (codeword 0-1-1).",
+      "gene-bar-c": "Decoded mRNA transcript C (codeword 1-1-0).",
+      "label-r1": "Imaging Round 1 (`R1`).",
+      "label-r2": "Imaging Round 2 (`R2`).",
+      "label-r3": "Imaging Round 3 (`R3`).",
+      "fov-1": "Microscopy field-of-view in hybridization round 1.",
+      "r1-spot-a": "Round 1 signal for transcript A (ON).",
+      "r1-spot-b": "Round 1 signal for transcript B (OFF).",
+      "r1-spot-c": "Round 1 signal for transcript C (ON).",
+      "fov-2": "Microscopy field-of-view in hybridization round 2.",
+      "r2-spot-a": "Round 2 signal for transcript A (OFF).",
+      "r2-spot-b": "Round 2 signal for transcript B (ON).",
+      "r2-spot-c": "Round 2 signal for transcript C (ON).",
+      "fov-3": "Microscopy field-of-view in hybridization round 3.",
+      "r3-spot-a": "Round 3 signal for transcript A (ON).",
+      "r3-spot-b": "Round 3 signal for transcript B (ON).",
+      "r3-spot-c": "Round 3 signal for transcript C (OFF).",
+      "bit-a-1": "Binary codeword bit 1 for transcript A (1).",
+      "bit-a-2": "Binary codeword bit 2 for transcript A (0).",
+      "bit-a-3": "Binary codeword bit 3 for transcript A (1).",
+      "bit-b-1": "Binary codeword bit 1 for transcript B (0).",
+      "bit-b-2": "Binary codeword bit 2 for transcript B (1).",
+      "bit-b-3": "Binary codeword bit 3 for transcript B (1).",
+      "bit-c-1": "Binary codeword bit 1 for transcript C (1).",
+      "bit-c-2": "Binary codeword bit 2 for transcript C (1).",
+      "bit-c-3": "Binary codeword bit 3 for transcript C (0)."
+    },
+    "scope": "Subcellular optical spatial transcriptomics pairing with `spatial-barcode-array`, `spatial-expression-map`, `spatial-protein-codex`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-merfish",
+      "name": "Mineral MERFISH (Malachite 101 / Violet 011 / Ochre 110 Optical Codes)",
+      "rationale": "White microscopy frames across 3 imaging rounds decoding malachite, violet, and ochre single-molecule optical binary codewords.",
+      "fills": {
+        "round-flow-arrows": "#606b76",
+        "decode-arrow": "#606b76",
+        "gene-bar-a": "#c1dcc9",
+        "gene-bar-b": "#ccc5d8",
+        "gene-bar-c": "#e3caba",
+        "fov-1": "#ffffff",
+        "r1-spot-a": "#8bbb9a",
+        "r1-spot-b": "#ebedef",
+        "r1-spot-c": "#c89c7e",
+        "fov-2": "#ffffff",
+        "r2-spot-a": "#ebedef",
+        "r2-spot-b": "#9f93b4",
+        "r2-spot-c": "#c89c7e",
+        "fov-3": "#ffffff",
+        "r3-spot-a": "#8bbb9a",
+        "r3-spot-b": "#9f93b4",
+        "r3-spot-c": "#ebedef",
+        "bit-a-1": "#8bbb9a",
+        "bit-a-2": "#ffffff",
+        "bit-a-3": "#8bbb9a",
+        "bit-b-1": "#ffffff",
+        "bit-b-2": "#9f93b4",
+        "bit-b-3": "#9f93b4",
+        "bit-c-1": "#c89c7e",
+        "bit-c-2": "#c89c7e",
+        "bit-c-3": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-barcode-array",
+      "spatial-expression-map",
+      "spatial-protein-codex",
+      "mrna"
+    ]
+  }
+}

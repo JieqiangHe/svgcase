@@ -1,0 +1,75 @@
+{
+  "id": "spatial-protein-codex",
+  "name": "CODEX / PhenoCycler Cyclic Multiplex Spatial Proteomics",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "codex",
+    "phenocycler",
+    "cycif",
+    "spatial proteomics",
+    "multiplex immunofluorescence",
+    "cyclic imaging",
+    "barcoded antibody imaging",
+    "highly multiplexed tissue imaging"
+  ],
+  "description": {
+    "biology": "**CODEX / PhenoCycler cyclic spatial proteomics**: a tissue section is stained simultaneously with multiple **DNA-barcoded antibodies**; complementary **fluorescent reporter oligos** are sequentially hybridized, imaged, and stripped across cycles (**`Cy1`**, **`Cy2`**, **`Cy3`**) to map dozens of proteins in situ.",
+    "parts": {
+      "codex-tissue-slab": "Fixed tissue section stained with DNA-barcoded antibodies.",
+      "active-reporter-oligo": "Complementary fluorescent reporter oligo hybridizing in the active imaging cycle.",
+      "codex-fluor-star": "Fluorescent imaging readout signal captured during Cycle 2.",
+      "codex-fluor-rays": "Optical fluorescence emission rays.",
+      "cfr-1": "Emission ray 1.",
+      "cfr-2": "Emission ray 2.",
+      "cfr-3": "Emission ray 3.",
+      "cycle-step-arrows": "Cyclic strip-and-rehybridize progression arrows across markers.",
+      "label-cy1": "Cycle 1 (`Cy1`) label.",
+      "label-cy2": "Cycle 2 (`Cy2`) label.",
+      "label-cy3": "Cycle 3 (`Cy3`) label.",
+      "marker-1": "Tissue surface protein marker 1.",
+      "codex-ab-1": "DNA-barcoded antibody targeting protein 1.",
+      "ab-barcode-1": "Unique oligonucleotide barcode on antibody 1.",
+      "marker-2": "Tissue surface protein marker 2.",
+      "codex-ab-2": "DNA-barcoded antibody targeting protein 2.",
+      "ab-barcode-2": "Unique oligonucleotide barcode on antibody 2.",
+      "marker-3": "Tissue surface protein marker 3.",
+      "codex-ab-3": "DNA-barcoded antibody targeting protein 3.",
+      "ab-barcode-3": "Unique oligonucleotide barcode on antibody 3."
+    },
+    "scope": "Multiplexed spatial proteomics pairing with `cite-seq-adt-antibody`, `merfish-spatial-barcoding`, `spatial-barcode-array`, and `spatial-expression-map`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-codex",
+      "name": "Mineral CODEX (Earth Tissue / Teal-Violet-Ochre Barcoded IgG / Gold Signal)",
+      "rationale": "Warm tissue slab carrying teal, violet, and ochre barcoded antibodies with active violet reporter oligo and golden fluorescence imaging star in Cycle 2.",
+      "fills": {
+        "codex-tissue-slab": "#efe6d6",
+        "active-reporter-oligo": "#ccc5d8",
+        "codex-fluor-star": "#e7dab6",
+        "codex-fluor-rays": "#9a813c",
+        "cycle-step-arrows": "#606b76",
+        "marker-1": "#c2dbd8",
+        "codex-ab-1": "#8db9b3",
+        "ab-barcode-1": "#8db9b3",
+        "marker-2": "#ccc5d8",
+        "codex-ab-2": "#9f93b4",
+        "ab-barcode-2": "#9f93b4",
+        "marker-3": "#e3caba",
+        "codex-ab-3": "#c89c7e",
+        "ab-barcode-3": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cite-seq-adt-antibody",
+      "merfish-spatial-barcoding",
+      "spatial-barcode-array",
+      "spatial-expression-map"
+    ]
+  }
+}

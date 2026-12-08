@@ -1,0 +1,80 @@
+{
+  "id": "haplotype-phased-assembly",
+  "name": "Haplotype-Resolved Diploid Phasing & Assembly (Hap1 / Hap2)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "haplotype phasing",
+    "phased assembly",
+    "diploid assembly",
+    "hap1 hap2",
+    "trio binning",
+    "hifiasm",
+    "heterozygous snp",
+    "maternal paternal phasing",
+    "polyploid phasing"
+  ],
+  "description": {
+    "biology": "**Haplotype-resolved diploid phasing**: long reads spanning multiple heterozygous **SNP** sites in cis partition parental alleles into cleanly separated maternal (**`Hap1`**) and paternal (**`Hap2`**) chromosome assemblies without chimeric haplotype switching.",
+    "parts": {
+      "snp-phase-guides": "Vertical alignment guides tracking matched heterozygous SNP positions.",
+      "spg-1": "Heterozygous SNP column 1.",
+      "spg-2": "Heterozygous SNP column 2.",
+      "spg-3": "Heterozygous SNP column 3.",
+      "read-hap1": "Long read originating from Haplotype 1.",
+      "read-hap2": "Long read originating from Haplotype 2.",
+      "read-snps-hap1": "Linked cis alleles along the Hap1 long read.",
+      "rs1-1": "Hap1 read SNP 1.",
+      "rs1-2": "Hap1 read SNP 2.",
+      "rs1-3": "Hap1 read SNP 3.",
+      "read-snps-hap2": "Linked cis alleles along the Hap2 long read.",
+      "rs2-1": "Hap2 read SNP 1.",
+      "rs2-2": "Hap2 read SNP 2.",
+      "rs2-3": "Hap2 read SNP 3.",
+      "phasing-arrow": "Haplotype partitioning arrow.",
+      "hap1-chromosome": "Resolved Haplotype 1 chromosome assembly.",
+      "hap2-chromosome": "Resolved Haplotype 2 chromosome assembly.",
+      "hap1-alleles": "Phased Hap1 allele blocks.",
+      "h1a-1": "Hap1 allele 1.",
+      "h1a-2": "Hap1 allele 2.",
+      "h1a-3": "Hap1 allele 3.",
+      "hap2-alleles": "Phased Hap2 allele blocks.",
+      "h2a-1": "Hap2 allele 1.",
+      "h2a-2": "Hap2 allele 2.",
+      "h2a-3": "Hap2 allele 3.",
+      "label-snp": "SNP column label.",
+      "label-hap1": "Haplotype 1 label.",
+      "label-hap2": "Haplotype 2 label."
+    },
+    "scope": "Diploid/polyploid haplotype phasing pairing with `t2t-genome-assembly`, `pacbio-smrtbell-hifi`, `snp-marker`, and `long-read-alignment`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-phasing",
+      "name": "Mineral Haplotype Phasing (Teal Hap1 / Ochre Hap2)",
+      "rationale": "Teal Haplotype 1 reads and chromosome cleanly separated from ochre Haplotype 2 across three aligned heterozygous SNP columns.",
+      "fills": {
+        "snp-phase-guides": "#cbcfd2",
+        "read-hap1": "#c2dbd8",
+        "hap1-chromosome": "#c2dbd8",
+        "read-snps-hap1": "#8db9b3",
+        "hap1-alleles": "#8db9b3",
+        "read-hap2": "#e3caba",
+        "hap2-chromosome": "#e3caba",
+        "read-snps-hap2": "#c89c7e",
+        "hap2-alleles": "#c89c7e",
+        "phasing-arrow": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "t2t-genome-assembly",
+      "pacbio-smrtbell-hifi",
+      "snp-marker",
+      "long-read-alignment"
+    ]
+  }
+}

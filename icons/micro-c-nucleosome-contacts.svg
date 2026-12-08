@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="micro-c-nucleosome-contacts">
+    <path id="contact-long-14" class="ink" fill="none" d="M50 160 A78 74 0 0 1 206 160" />
+    <path id="contact-mid-13" class="ink" fill="none" d="M50 160 A52 48 0 0 1 154 160" />
+    <path id="contact-mid-24" class="ink" fill="none" d="M102 160 A52 48 0 0 1 206 160" />
+    <path id="contact-short-12" class="ink" fill="none" d="M50 160 A26 24 0 0 1 102 160" />
+    <path id="contact-short-34" class="ink" fill="none" d="M154 160 A26 24 0 0 1 206 160" />
+    <rect id="microc-dna-fiber" class="fill ink" x="24" y="172" width="208" height="12" rx="5" />
+    <g id="mnase-cleavage-ticks">
+      <path id="mc-cut-1" class="ink" fill="none" d="M76 164 V192" />
+      <path id="mc-cut-2" class="ink" fill="none" d="M128 164 V192" />
+      <path id="mc-cut-3" class="ink" fill="none" d="M180 164 V192" />
+    </g>
+    <g id="microc-nucleosome-wraps">
+      <circle id="mnw-1" class="fill-accent ink" cx="50" cy="178" r="18" />
+      <circle id="mnw-2" class="fill-accent ink" cx="102" cy="178" r="18" />
+      <circle id="mnw-3" class="fill-accent ink" cx="154" cy="178" r="18" />
+      <circle id="mnw-4" class="fill-accent ink" cx="206" cy="178" r="18" />
+    </g>
+    <g id="microc-nucleosome-cores">
+      <circle id="mnc-1" class="fill-deep ink" cx="50" cy="178" r="10" />
+      <circle id="mnc-2" class="fill-deep ink" cx="102" cy="178" r="10" />
+      <circle id="mnc-3" class="fill-deep ink" cx="154" cy="178" r="10" />
+      <circle id="mnc-4" class="fill-deep ink" cx="206" cy="178" r="10" />
+    </g>
+    <text id="label-microc" class="solid" x="128" y="66" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Micro-C</text>
+    <text id="label-mnase" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MNase</text>
+  </g>
+</svg>

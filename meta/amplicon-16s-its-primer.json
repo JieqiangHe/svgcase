@@ -1,0 +1,68 @@
+{
+  "id": "amplicon-16s-its-primer",
+  "name": "16S rRNA / ITS Amplicon Sequencing (Conserved Primers & Hypervariable Region)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "16s rrna",
+    "16s amplicon",
+    "its sequencing",
+    "amplicon sequencing",
+    "v3-v4",
+    "universal primers",
+    "hypervariable region",
+    "asv",
+    "otu",
+    "microbiome barcoding"
+  ],
+  "description": {
+    "biology": "**16S rRNA / ITS amplicon sequencing**: universal forward (**`F`**) and reverse (**`R`**) PCR primers anneal to evolutionarily **conserved flanking regions** and amplify the intervening diagnostic **hypervariable marker region (`V3–V4` / `ITS1–ITS2`)** for bacterial or fungal taxonomic profiling.",
+    "parts": {
+      "primer-anneal-rungs": "Base-pair hybridization rungs anchoring universal primers to conserved rRNA flanks.",
+      "par-1": "Forward annealing pair 1.",
+      "par-2": "Forward annealing pair 2.",
+      "par-3": "Forward annealing pair 3.",
+      "par-4": "Reverse annealing pair 1.",
+      "par-5": "Reverse annealing pair 2.",
+      "par-6": "Reverse annealing pair 3.",
+      "conserved-left": "5′ conserved rRNA gene flanking region.",
+      "hypervariable-region": "Taxonomically informative hypervariable region (`V3–V4` / `ITS`).",
+      "conserved-right": "3′ conserved rRNA gene flanking region.",
+      "primer-forward": "Universal forward amplicon PCR primer (`F`).",
+      "extend-forward": "5′-to-3′ forward amplicon extension arrow.",
+      "primer-reverse": "Universal reverse amplicon PCR primer (`R`).",
+      "extend-reverse": "5′-to-3′ reverse amplicon extension arrow.",
+      "label-f": "Forward primer (`F`) label.",
+      "label-v34": "Hypervariable region (`V3–V4`) label.",
+      "label-r": "Reverse primer (`R`) label."
+    },
+    "scope": "Marker-gene microbiome sequencing pairing with `metagenomic-binning-mag`, `pcr-thermal-cycle`, `multiplex-dual-indexing`, and `paired-end-reads`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-amplicon",
+      "name": "Mineral Amplicon (Lapis Conserved / Ochre V3–V4 / Teal F / Violet R)",
+      "rationale": "Lapis conserved flanks framing an ochre hypervariable V3–V4 region targeted by teal forward and violet reverse universal primers.",
+      "fills": {
+        "primer-anneal-rungs": "#606b76",
+        "conserved-left": "#c0cedd",
+        "conserved-right": "#c0cedd",
+        "hypervariable-region": "#e3caba",
+        "primer-forward": "#8db9b3",
+        "extend-forward": "#4d8981",
+        "primer-reverse": "#9f93b4",
+        "extend-reverse": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "metagenomic-binning-mag",
+      "pcr-thermal-cycle",
+      "multiplex-dual-indexing",
+      "paired-end-reads"
+    ]
+  }
+}

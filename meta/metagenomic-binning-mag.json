@@ -1,0 +1,79 @@
+{
+  "id": "metagenomic-binning-mag",
+  "name": "Shotgun Metagenomic Contig Binning & MAG Reconstruction",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "metagenomics",
+    "metagenomic binning",
+    "mag",
+    "metagenome-assembled genome",
+    "shotgun metagenomics",
+    "rhizosphere microbiome",
+    "microbiome assembly",
+    "contig binning"
+  ],
+  "description": {
+    "biology": "**Shotgun metagenomic binning & MAG reconstruction**: mixed contigs assembled from a complex microbial community (e.g., rhizosphere, soil, or gut microbiome) are clustered by sequence composition and differential coverage into species-resolved circular **Metagenome-Assembled Genomes (`MAG1`, `MAG2`, `MAG3`)**.",
+    "parts": {
+      "contig-pool-frame": "Co-assembled shotgun metagenomic contig pool.",
+      "mixed-contigs": "Interleaved contigs from distinct co-existing microbial species.",
+      "binning-manifold": "Three-way taxonomic binning manifold (coverage + tetranucleotide frequency).",
+      "mag-1-outer": "Reconstructed circular MAG 1 genome.",
+      "mag-1-inner": "MAG 1 inner contour.",
+      "mag-2-outer": "Reconstructed circular MAG 2 genome.",
+      "mag-2-inner": "MAG 2 inner contour.",
+      "mag-3-outer": "Reconstructed circular MAG 3 genome.",
+      "mag-3-inner": "MAG 3 inner contour.",
+      "label-mag1": "MAG1 label.",
+      "label-mag2": "MAG2 label.",
+      "label-mag3": "MAG3 label.",
+      "ctg-1": "Metagenomic contig 1.",
+      "ctg-2": "Metagenomic contig 2.",
+      "ctg-3": "Metagenomic contig 3.",
+      "ctg-4": "Metagenomic contig 4.",
+      "ctg-5": "Metagenomic contig 5.",
+      "ctg-6": "Metagenomic contig 6.",
+      "ctg-7": "Metagenomic contig 7.",
+      "ctg-8": "Metagenomic contig 8.",
+      "ctg-9": "Metagenomic contig 9."
+    },
+    "scope": "Microbiome genome reconstruction pairing with `amplicon-16s-its-primer`, `t2t-genome-assembly`, `pangenome-variation-graph`, and `kmer-genome-spectrum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mag-bin",
+      "name": "Mineral MAG Binning (Teal MAG1 / Ochre MAG2 / Violet MAG3)",
+      "rationale": "White contig pool mixing teal, ochre, and violet contigs sorted cleanly into three distinct circular bacterial MAG genomes.",
+      "fills": {
+        "contig-pool-frame": "#ffffff",
+        "binning-manifold": "#606b76",
+        "mag-1-outer": "#c2dbd8",
+        "mag-1-inner": "#ffffff",
+        "mag-2-outer": "#e3caba",
+        "mag-2-inner": "#ffffff",
+        "mag-3-outer": "#ccc5d8",
+        "mag-3-inner": "#ffffff",
+        "ctg-1": "#8db9b3",
+        "ctg-2": "#c89c7e",
+        "ctg-3": "#9f93b4",
+        "ctg-4": "#9f93b4",
+        "ctg-5": "#8db9b3",
+        "ctg-6": "#c89c7e",
+        "ctg-7": "#c89c7e",
+        "ctg-8": "#9f93b4",
+        "ctg-9": "#8db9b3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "amplicon-16s-its-primer",
+      "t2t-genome-assembly",
+      "pangenome-variation-graph",
+      "kmer-genome-spectrum"
+    ]
+  }
+}

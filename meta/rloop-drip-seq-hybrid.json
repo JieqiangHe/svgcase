@@ -1,0 +1,67 @@
+{
+  "id": "rloop-drip-seq-hybrid",
+  "name": "DRIP-seq / ssDRIP-seq R-Loop Immunoprecipitation (S9.6)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "drip-seq",
+    "ssdrip-seq",
+    "r-loop sequencing",
+    "s9.6 antibody",
+    "dna-rna hybrid",
+    "r-loop ip",
+    "r-chip",
+    "chromatin r-loop",
+    "epigenomics"
+  ],
+  "description": {
+    "biology": "**DRIP-seq / ssDRIP-seq** genome-wide R-loop mapping: the structure-specific **S9.6 monoclonal antibody** immobilized on a **magnetic bead** selectively immunoprecipitates three-stranded **R-loop** structures (a nascent **RNA** annealed to **template DNA** with a displaced **ssDNA loop**) for high-resolution sequencing.",
+    "parts": {
+      "drip-bead": "Protein G magnetic immunoprecipitation bead.",
+      "drip-bead-core": "Magnetic bead core.",
+      "s96-antibody": "Structure-specific S9.6 antibody recognizing DNA:RNA hybrids.",
+      "displaced-ssdna-loop": "Displaced non-template single-stranded DNA loop.",
+      "hybrid-bp-rungs": "Watson–Crick DNA:RNA base pairs inside the R-loop hybrid.",
+      "hbr-1": "DNA:RNA pair 1.",
+      "hbr-2": "DNA:RNA pair 2.",
+      "hbr-3": "DNA:RNA pair 3.",
+      "hbr-4": "DNA:RNA pair 4.",
+      "hbr-5": "DNA:RNA pair 5.",
+      "flank-dsdna-left": "5′ flanking double-stranded genomic DNA.",
+      "flank-dsdna-right": "3′ flanking double-stranded genomic DNA.",
+      "template-dna-bar": "Template DNA strand hybridized to RNA.",
+      "hybrid-rna-bar": "Nascent RNA strand forming the S9.6-captured DNA:RNA hybrid.",
+      "label-s96": "S9.6 antibody label.",
+      "label-rloop": "R-loop label."
+    },
+    "scope": "Genome-wide R-loop capture sequencing pairing with `r-loop`, `dap-seq-tf-binding`, `rip-clip-rna-binding`, and `chip-histone-ip`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-dripseq",
+      "name": "Mineral DRIP-seq (Slate Bead / Violet S9.6 / Crimson RNA / Lapis DNA)",
+      "rationale": "Neutral magnetic bead, violet S9.6 antibody gripping a crimson RNA + lapis template DNA hybrid above a displaced lapis ssDNA loop.",
+      "fills": {
+        "drip-bead": "#9da3aa",
+        "drip-bead-core": "#cbcfd2",
+        "s96-antibody": "#9f93b4",
+        "displaced-ssdna-loop": "#4b698b",
+        "hybrid-bp-rungs": "#606b76",
+        "flank-dsdna-left": "#c0cedd",
+        "flank-dsdna-right": "#c0cedd",
+        "template-dna-bar": "#89a1bd",
+        "hybrid-rna-bar": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "r-loop",
+      "dap-seq-tf-binding",
+      "rip-clip-rna-binding",
+      "chip-histone-ip"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "base-quality-phred-plot",
+  "name": "FastQC Per-Base Phred Quality Score Plot (Q30 / Q20)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "fastqc",
+    "multiqc",
+    "phred score",
+    "q30",
+    "q20",
+    "base quality",
+    "read quality",
+    "sequencing qc",
+    "quality control plot",
+    "fastq qc"
+  ],
+  "description": {
+    "biology": "**FastQC / MultiQC per-base Phred quality score (`Q`) plot**: summarizes base-calling accuracy across sequencing read cycles (`bp`) against standard **`Q30`** (green, 99.9% accuracy), **`Q20–Q30`** (yellow), and **`<Q20`** (red) quality bands, showing characteristic late-cycle quality decay.",
+    "parts": {
+      "qc-zone-high": "High-accuracy Phred quality zone (≥Q30, ≤0.1% base error).",
+      "qc-zone-mid": "Moderate Phred quality zone (Q20–Q30).",
+      "qc-zone-low": "Low-accuracy Phred quality zone (<Q20, trimming recommended).",
+      "q30-threshold": "Q30 quality threshold reference line.",
+      "q20-threshold": "Q20 quality threshold reference line.",
+      "phred-whiskers": "Interdecile Phred quality range whiskers across sequencing cycles.",
+      "phred-boxes": "Per-cycle interquartile Phred quality boxes.",
+      "mean-quality-line": "Mean per-base Phred quality trajectory across read length.",
+      "qc-frame-border": "Plot outer border.",
+      "label-q": "Phred Q-score axis label.",
+      "label-q30": "Q30 threshold tick.",
+      "label-bp": "Read position (`bp`) label.",
+      "pw-1": "Cycle 1 quality whisker.",
+      "pb-1": "Cycle 1 quality IQR box.",
+      "pw-2": "Cycle 2 quality whisker.",
+      "pb-2": "Cycle 2 quality IQR box.",
+      "pw-3": "Cycle 3 quality whisker.",
+      "pb-3": "Cycle 3 quality IQR box.",
+      "pw-4": "Cycle 4 quality whisker.",
+      "pb-4": "Cycle 4 quality IQR box.",
+      "pw-5": "Cycle 5 quality whisker.",
+      "pb-5": "Cycle 5 quality IQR box.",
+      "pw-6": "Cycle 6 quality whisker.",
+      "pb-6": "Cycle 6 quality IQR box."
+    },
+    "scope": "Primary NGS read quality-control chart pairing with `sanger-chromatogram-trace`, `illumina-flow-cell`, `paired-end-reads`, and `kmer-genome-spectrum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-fastqc",
+      "name": "Mineral FastQC (Green Q30 / Yellow Q20 / Red Low / Gold Boxes / Lapis Mean)",
+      "rationale": "Pale-green Q30, pale-yellow Q20, and pale-red low-quality zones with golden IQR quality boxes and a crisp lapis mean trajectory.",
+      "fills": {
+        "qc-zone-high": "#e8f3eb",
+        "qc-zone-mid": "#f7f2e3",
+        "qc-zone-low": "#f5e7e6",
+        "q30-threshold": "#4b8b5e",
+        "q20-threshold": "#98623e",
+        "phred-whiskers": "#606b76",
+        "phred-boxes": "#e7dab6",
+        "mean-quality-line": "#4b698b",
+        "qc-frame-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sanger-chromatogram-trace",
+      "illumina-flow-cell",
+      "paired-end-reads",
+      "kmer-genome-spectrum"
+    ]
+  }
+}

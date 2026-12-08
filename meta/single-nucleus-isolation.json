@@ -1,0 +1,79 @@
+{
+  "id": "single-nucleus-isolation",
+  "name": "Single-Nucleus Isolation & FANS Sorting (snRNA-seq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "single-nucleus isolation",
+    "snrna-seq",
+    "snatac-seq",
+    "fans",
+    "facs nuclei sorting",
+    "plant nuclei isolation",
+    "protoplast-free",
+    "dapi nuclei",
+    "cell strainer"
+  ],
+  "description": {
+    "biology": "**Single-nucleus isolation & FANS sorting** (essential for walled plant tissues and frozen samples in `snRNA-seq` / `snATAC-seq`): mild detergent lysis releases intact nuclei from walled **cells**, a mesh **filter** removes cell-wall debris, and fluorescence-activated sorting (**FANS**) purifies clean single **nuclei** for library prep.",
+    "parts": {
+      "walled-cell-outer": "Plant or tissue cell wall.",
+      "walled-cell-inner": "Intact cytoplasm prior to lysis.",
+      "intact-cell-nucleus": "Target cell nucleus inside intact tissue.",
+      "lysis-arrow": "Tissue homogenization and lysis flow arrow.",
+      "strainer-frame": "Micro-mesh cell strainer housing.",
+      "strainer-pores": "Uniform strainer pores passing clean nuclei while retaining debris.",
+      "sp-1": "Strainer pore 1.",
+      "sp-2": "Strainer pore 2.",
+      "sp-3": "Strainer pore 3.",
+      "sp-4": "Strainer pore 4.",
+      "filtered-debris": "Retained cell-wall and organelle debris fragments.",
+      "deb-1": "Debris fragment 1.",
+      "deb-2": "Debris fragment 2.",
+      "sort-arrow": "Nuclei suspension transfer into the FANS sorter.",
+      "facs-nozzle": "Fluorescence-activated nuclei sorting (FANS) nozzle.",
+      "facs-laser-beam": "DAPI / fluorescence excitation laser beam.",
+      "sorting-nucleus": "Single gated DAPI+ nucleus passing the laser intercept.",
+      "nuclei-tube": "Collection tube receiving purified single nuclei.",
+      "sorted-nuc-1": "Purified sorted nucleus 1.",
+      "sorted-nuc-2": "Purified sorted nucleus 2.",
+      "label-cell": "Cell label.",
+      "label-filter": "Filter label.",
+      "label-nuclei": "Purified nuclei label."
+    },
+    "scope": "Single-nucleus sample preparation pairing with `single-cell-multiome`, `single-cell-droplet`, `barcoded-gel-bead-umi`, and `single-cell-cell-hashing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sn-iso",
+      "name": "Mineral Nuclei Isolation (Green Walled Cell / Violet Nuclei / Gold Laser / Blue Tube)",
+      "rationale": "Malachite walled cell releasing violet nuclei past a neutral mesh strainer (blocking earth debris) through a golden FANS laser into a pale-blue collection tube.",
+      "fills": {
+        "walled-cell-outer": "#c1dcc9",
+        "walled-cell-inner": "#ffffff",
+        "intact-cell-nucleus": "#9f93b4",
+        "sorting-nucleus": "#9f93b4",
+        "sorted-nuc-1": "#9f93b4",
+        "sorted-nuc-2": "#9f93b4",
+        "lysis-arrow": "#606b76",
+        "sort-arrow": "#606b76",
+        "strainer-frame": "#cbcfd2",
+        "strainer-pores": "#ffffff",
+        "filtered-debris": "#d4c2a3",
+        "facs-nozzle": "#cbcfd2",
+        "facs-laser-beam": "#9a813c",
+        "nuclei-tube": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-multiome",
+      "single-cell-droplet",
+      "barcoded-gel-bead-umi",
+      "single-cell-cell-hashing"
+    ]
+  }
+}

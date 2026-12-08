@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="spatial-protein-codex">
+    <rect id="codex-tissue-slab" class="fill-accent ink" x="24" y="176" width="208" height="28" rx="6" />
+    <rect id="marker-1" class="fill-accent ink" x="52" y="162" width="24" height="14" rx="4" />
+    <path id="codex-ab-1" class="fill-deep ink" d="M60 122 H68 V142 L79 157 L73 162 L64 149 L55 162 L49 157 L60 142 Z" />
+    <rect id="ab-barcode-1" class="fill-deep ink" x="60" y="92" width="8" height="30" rx="2" />
+    <rect id="marker-2" class="fill-accent ink" x="116" y="162" width="24" height="14" rx="4" />
+    <path id="codex-ab-2" class="fill-deep ink" d="M124 122 H132 V142 L143 157 L137 162 L128 149 L119 162 L113 157 L124 142 Z" />
+    <rect id="ab-barcode-2" class="fill-deep ink" x="124" y="92" width="8" height="30" rx="2" />
+    <rect id="marker-3" class="fill-accent ink" x="180" y="162" width="24" height="14" rx="4" />
+    <path id="codex-ab-3" class="fill-deep ink" d="M188 122 H196 V142 L207 157 L201 162 L192 149 L183 162 L177 157 L188 142 Z" />
+    <rect id="ab-barcode-3" class="fill-deep ink" x="188" y="92" width="8" height="30" rx="2" />
+    <rect id="active-reporter-oligo" class="fill-accent ink" x="136" y="92" width="8" height="30" rx="2" />
+    <polygon id="codex-fluor-star" class="fill-accent ink" points="132,47 136,58 147,62 136,66 132,77 128,66 117,62 128,58" />
+    <g id="codex-fluor-rays">
+      <line id="cfr-1" class="ink detail" fill="none" x1="112" y1="54" x2="104" y2="48" />
+      <line id="cfr-2" class="ink detail" fill="none" x1="152" y1="54" x2="160" y2="48" />
+      <line id="cfr-3" class="ink detail" fill="none" x1="132" y1="42" x2="132" y2="35" />
+    </g>
+    <path id="cycle-step-arrows" class="ink" fill="none" d="M84 106 H108 M103 101 L110 106 L103 111 M154 106 H178 M173 101 L180 106 L173 111" />
+    <text id="label-cy1" class="solid" x="64" y="194" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cy1</text>
+    <text id="label-cy2" class="solid" x="128" y="194" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cy2</text>
+    <text id="label-cy3" class="solid" x="192" y="194" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cy3</text>
+  </g>
+</svg>

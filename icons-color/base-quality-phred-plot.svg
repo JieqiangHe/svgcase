@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f3eb }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#f5e7e6 }
+    .c4 { fill:#e7dab6 }
+    .s1 { stroke:#4b8b5e }
+    .s2 { stroke:#98623e }
+    .s3 { stroke:#606b76 }
+    .s4 { stroke:#4b698b }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="base-quality-phred-plot">
+    <path id="qc-zone-high" class="c1" d="M52 38 H214 A6 6 0 0 1 220 44 V108 H46 V44 A6 6 0 0 1 52 38 Z" />
+    <rect id="qc-zone-mid" class="c2" x="46" y="108" width="174" height="46" />
+    <path id="qc-zone-low" class="c3" d="M46 154 H220 V192 A6 6 0 0 1 214 198 H52 A6 6 0 0 1 46 192 Z" />
+    <line id="q30-threshold" class="ink detail s1" fill="none" x1="46" y1="108" x2="220" y2="108" />
+    <line id="q20-threshold" class="ink detail s2" fill="none" x1="46" y1="154" x2="220" y2="154" />
+    <g id="phred-whiskers">
+      <line id="pw-1" class="ink detail s3" fill="none" x1="68" y1="50" x2="68" y2="84" />
+      <line id="pw-2" class="ink detail s3" fill="none" x1="94" y1="48" x2="94" y2="82" />
+      <line id="pw-3" class="ink detail s3" fill="none" x1="120" y1="52" x2="120" y2="90" />
+      <line id="pw-4" class="ink detail s3" fill="none" x1="146" y1="58" x2="146" y2="102" />
+      <line id="pw-5" class="ink detail s3" fill="none" x1="172" y1="68" x2="172" y2="122" />
+      <line id="pw-6" class="ink detail s3" fill="none" x1="198" y1="80" x2="198" y2="150" />
+    </g>
+    <g id="phred-boxes">
+      <rect id="pb-1" class="c4 ink detail" x="61" y="56" width="14" height="18" rx="2" />
+      <rect id="pb-2" class="c4 ink detail" x="87" y="54" width="14" height="18" rx="2" />
+      <rect id="pb-3" class="c4 ink detail" x="113" y="58" width="14" height="20" rx="2" />
+      <rect id="pb-4" class="c4 ink detail" x="139" y="66" width="14" height="22" rx="2" />
+      <rect id="pb-5" class="c4 ink detail" x="165" y="78" width="14" height="26" rx="2" />
+      <rect id="pb-6" class="c4 ink detail" x="191" y="94" width="14" height="34" rx="2" />
+    </g>
+    <path id="mean-quality-line" class="ink s4" fill="none" d="M68 64 L94 62 L120 68 L146 76 L172 90 L198 110" />
+    <rect id="qc-frame-border" class="ink s3" fill="none" x="46" y="38" width="174" height="160" rx="6" />
+    <text id="label-q" class="solid" x="30" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Q</text>
+    <text id="label-q30" class="solid" x="28" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">30</text>
+    <text id="label-bp" class="solid" x="206" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">bp</text>
+  </g>
+</svg>

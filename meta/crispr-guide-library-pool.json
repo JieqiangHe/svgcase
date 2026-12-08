@@ -1,0 +1,87 @@
+{
+  "id": "crispr-guide-library-pool",
+  "name": "Pooled CRISPR sgRNA Library Construction & NGS Screen Readout",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "crispr library",
+    "sgrna library",
+    "pooled crispr screen",
+    "guide library",
+    "oligo pool",
+    "mageck",
+    "knockout screen",
+    "dropout screen",
+    "enrichment screen"
+  ],
+  "description": {
+    "biology": "**Pooled CRISPR sgRNA library screening**: chip-synthesized **oligo** guides are cloned into a pooled vector library (**`Pool`**) for genome-wide genetic selection; deep **NGS** quantification of guide-cassette abundance identifies positively **enriched** (green) and negatively **depleted** (crimson) perturbation hits.",
+    "parts": {
+      "oligo-chip-frame": "Microarray oligo synthesis chip cartridge.",
+      "oligo-chip-well": "Oligo synthesis array field.",
+      "oligo-guide-1": "Synthesized sgRNA oligo 1 (resistance hit).",
+      "oligo-guide-2": "Synthesized sgRNA oligo 2 (neutral control).",
+      "oligo-guide-3": "Synthesized sgRNA oligo 3 (essential gene).",
+      "clone-arrow": "Library cloning transfer arrow.",
+      "vec-1-outer": "Pooled vector 1 backbone.",
+      "vec-1-inner": "Vector 1 inner contour.",
+      "vec-1-guide": "Cloned sgRNA 1 cassette.",
+      "vec-2-outer": "Pooled vector 2 backbone.",
+      "vec-2-inner": "Vector 2 inner contour.",
+      "vec-2-guide": "Cloned sgRNA 2 cassette.",
+      "vec-3-outer": "Pooled vector 3 backbone.",
+      "vec-3-inner": "Vector 3 inner contour.",
+      "vec-3-guide": "Cloned sgRNA 3 cassette.",
+      "screen-arrow": "Selection and NGS amplicon readout arrow.",
+      "ngs-readout-frame": "NGS guide-abundance quantification panel.",
+      "ngs-axis": "Abundance bar-chart baseline axis.",
+      "bar-enriched": "Positively enriched sgRNA abundance bar.",
+      "bar-baseline": "Neutral baseline sgRNA abundance bar.",
+      "bar-depleted": "Negatively depleted essential-gene sgRNA bar.",
+      "label-oligo": "Oligo array label.",
+      "label-pool": "Vector pool label.",
+      "label-ngs": "NGS readout label."
+    },
+    "scope": "Genome-scale pooled CRISPR library workflow pairing with `perturb-seq-crispr-screen`, `crispr-cas9`, `plasmid`, and `multiplex-dual-indexing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-crispr-pool",
+      "name": "Mineral CRISPR Pool (Malachite Enriched / Lapis Control / Crimson Depleted)",
+      "rationale": "Neutral oligo chip and circular vector backbones carrying malachite, lapis, and crimson guide cassettes resolved into matching NGS enrichment/dropout bars.",
+      "fills": {
+        "oligo-chip-frame": "#ebedef",
+        "oligo-chip-well": "#ffffff",
+        "oligo-guide-1": "#8bbb9a",
+        "vec-1-guide": "#8bbb9a",
+        "bar-enriched": "#8bbb9a",
+        "oligo-guide-2": "#c0cedd",
+        "vec-2-guide": "#89a1bd",
+        "bar-baseline": "#c0cedd",
+        "oligo-guide-3": "#c8867e",
+        "vec-3-guide": "#c8867e",
+        "bar-depleted": "#c8867e",
+        "vec-1-outer": "#cbcfd2",
+        "vec-1-inner": "#ffffff",
+        "vec-2-outer": "#cbcfd2",
+        "vec-2-inner": "#ffffff",
+        "vec-3-outer": "#cbcfd2",
+        "vec-3-inner": "#ffffff",
+        "clone-arrow": "#606b76",
+        "screen-arrow": "#606b76",
+        "ngs-readout-frame": "#ffffff",
+        "ngs-axis": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "perturb-seq-crispr-screen",
+      "crispr-cas9",
+      "plasmid",
+      "multiplex-dual-indexing"
+    ]
+  }
+}

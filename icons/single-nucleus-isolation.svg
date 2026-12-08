@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="single-nucleus-isolation">
+    <rect id="walled-cell-outer" class="fill-accent ink" x="24" y="88" width="54" height="80" rx="12" />
+    <rect id="walled-cell-inner" class="fill ink detail" x="31" y="95" width="40" height="66" rx="8" />
+    <circle id="intact-cell-nucleus" class="fill-deep ink" cx="51" cy="128" r="14" />
+    <path id="lysis-arrow" class="ink" fill="none" d="M84 128 H106 M100 123 L107 128 L100 133" />
+    <rect id="strainer-frame" class="fill-accent ink" x="114" y="76" width="12" height="104" rx="4" />
+    <g id="strainer-pores">
+      <rect id="sp-1" class="fill ink detail" x="116" y="86" width="8" height="14" rx="2" />
+      <rect id="sp-2" class="fill ink detail" x="116" y="108" width="8" height="14" rx="2" />
+      <rect id="sp-3" class="fill ink detail" x="116" y="130" width="8" height="14" rx="2" />
+      <rect id="sp-4" class="fill ink detail" x="116" y="152" width="8" height="14" rx="2" />
+    </g>
+    <g id="filtered-debris">
+      <rect id="deb-1" class="fill-accent ink detail" x="86" y="154" width="14" height="8" rx="2" />
+      <rect id="deb-2" class="fill-accent ink detail" x="92" y="168" width="14" height="8" rx="2" />
+    </g>
+    <path id="sort-arrow" class="ink" fill="none" d="M132 128 H156 M150 123 L157 128 L150 133" />
+    <polygon id="facs-nozzle" class="fill-accent ink" points="172,56 220,56 208,92 184,92" />
+    <line id="facs-laser-beam" class="ink" fill="none" x1="164" y1="108" x2="228" y2="108" />
+    <circle id="sorting-nucleus" class="fill-deep ink" cx="196" cy="108" r="9" />
+    <path id="nuclei-tube" class="fill ink" d="M174 128 H218 V164 A22 22 0 0 1 174 164 Z" />
+    <circle id="sorted-nuc-1" class="fill-deep ink detail" cx="188" cy="156" r="8" />
+    <circle id="sorted-nuc-2" class="fill-deep ink detail" cx="204" cy="166" r="8" />
+    <text id="label-cell" class="solid" x="51" y="202" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cell</text>
+    <text id="label-filter" class="solid" x="120" y="202" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Filter</text>
+    <text id="label-nuclei" class="solid" x="196" y="202" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Nuclei</text>
+  </g>
+</svg>
