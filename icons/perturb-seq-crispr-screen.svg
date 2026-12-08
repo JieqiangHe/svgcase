@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="perturb-seq-crispr-screen">
+    <circle id="perturbed-cell" class="fill-accent ink" cx="60" cy="128" r="36" />
+    <circle id="perturbed-interior" class="fill ink detail" cx="60" cy="128" r="27" />
+    <rect id="cell-cas9" class="fill-deep ink detail" x="44" y="109" width="32" height="16" rx="8" />
+    <rect id="cell-target-dna" class="fill-accent ink detail" x="42" y="132" width="36" height="8" rx="3" />
+    <path id="cell-cut-mark" class="ink" fill="none" d="M56 127 L64 145" />
+    <path id="perturb-fork" class="ink" fill="none" d="M96 128 H110 M110 76 V180 M110 76 H124 M118 71 L125 76 L118 81 M110 180 H124 M118 175 L125 180 L118 185" />
+    <line id="pseq-bc-link" class="ink" fill="none" x1="147" y1="91" x2="147" y2="165" />
+    <circle id="pseq-bc-badge" class="fill-accent ink" cx="147" cy="128" r="11" />
+    <path id="pseq-bc-equals" class="ink" fill="none" d="M142 125 H152 M142 131 H152" />
+    <path id="sgrna-bc" class="fill-accent ink" d="M135 61 H164 V91 H135 A5 5 0 0 1 130 86 V66 A5 5 0 0 1 135 61 Z" />
+    <path id="sgrna-guide" class="fill-deep ink" d="M164 61 H227 A5 5 0 0 1 232 66 V86 A5 5 0 0 1 227 91 H164 Z" />
+    <path id="de-bc" class="fill-accent ink" d="M135 165 H164 V195 H135 A5 5 0 0 1 130 190 V170 A5 5 0 0 1 135 165 Z" />
+    <path id="de-panel" class="fill ink" d="M164 165 H227 A5 5 0 0 1 232 170 V190 A5 5 0 0 1 227 195 H164 Z" />
+    <line id="de-baseline" class="ink detail" fill="none" x1="170" y1="180" x2="226" y2="180" />
+    <rect id="de-bar-up" class="fill-deep ink detail" x="176" y="169" width="10" height="11" rx="1" />
+    <rect id="de-bar-down" class="fill-deep ink detail" x="193" y="180" width="10" height="11" rx="1" />
+    <rect id="de-bar-up2" class="fill-deep ink detail" x="210" y="172" width="10" height="8" rx="1" />
+    <text id="label-bc" class="solid" x="147" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">BC</text>
+    <text id="label-sgrna" class="solid" x="198" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">sgRNA</text>
+    <text id="label-rna" class="solid" x="198" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">mRNA</text>
+  </g>
+</svg>

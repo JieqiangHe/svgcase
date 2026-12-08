@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#cbcfd2 }
+    .c6 { fill:#e3caba }
+    .c7 { fill:#c8867e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#8d692b }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#4c5862 }
+    .c6.ink { stroke:#834d2a }
+    .c7.ink { stroke:#662a23 }
+  </style>
+  <g id="cite-seq-adt-antibody">
+    <rect id="cell-membrane" class="c1 ink" x="24" y="178" width="208" height="28" rx="6" />
+    <rect id="surface-receptor" class="c2 ink" x="114" y="160" width="28" height="36" rx="4" />
+    <circle id="antigen-epitope" class="c3 ink" cx="128" cy="154" r="12" />
+    <path id="adt-antibody" class="c4 ink" d="M122 86 H134 V116 L152 140 L143 147 L128 127 L113 147 L104 140 L122 116 Z" />
+    <line id="oligo-conjugate-linker" class="ink s1" fill="none" x1="128" y1="86" x2="128" y2="70" />
+    <path id="adt-pcr-handle" class="c5 ink" d="M41 44 H82 V70 H41 A5 5 0 0 1 36 65 V49 A5 5 0 0 1 41 44 Z" />
+    <rect id="adt-barcode" class="c6 ink" x="82" y="44" width="84" height="26" />
+    <path id="adt-polya-tail" class="c7 ink" d="M166 44 H215 A5 5 0 0 1 220 49 V65 A5 5 0 0 1 215 70 H166 Z" />
+    <text id="label-adt" class="solid" x="124" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ADT</text>
+    <text id="label-pa" class="solid" x="193" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">polyA</text>
+    <text id="label-ag" class="solid" x="128" y="182" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ag</text>
+  </g>
+</svg>

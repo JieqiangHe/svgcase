@@ -1,0 +1,68 @@
+{
+  "id": "direct-rna-sequencing",
+  "name": "Nanopore Direct RNA Sequencing (dRNA-seq · m6A & polyA)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "direct rna sequencing",
+    "drna-seq",
+    "drs",
+    "native rna sequencing",
+    "polya tail length",
+    "direct m6a",
+    "epitranscriptome sequencing",
+    "ont rna"
+  ],
+  "description": {
+    "biology": "Oxford Nanopore **Direct RNA Sequencing (`dRNA-seq`)**: a **helicase motor** feeds native, unamplified single-stranded **RNA** directly `3′→5′` (poly-A tail first) through a **protein nanopore** without reverse transcription or PCR, simultaneously capturing native **`m6A`** epitranscriptomic modifications, full-length isoforms, and native **`polyA`** tail length.",
+    "parts": {
+      "drna-mem-left": "Left synthetic polymer membrane slab.",
+      "drna-mem-right": "Right synthetic polymer membrane slab.",
+      "drna-pore-lumen": "Nanopore sensing lumen.",
+      "drna-pore-left": "Left nanopore barrel wall.",
+      "drna-pore-right": "Right nanopore barrel wall.",
+      "native-rna-ribbon": "Native unamplified single-stranded mRNA molecule.",
+      "native-polya-tail": "Native 3′ poly(A) tail leading translocation through the pore.",
+      "helicase-motor": "ATP-driven helicase motor protein ratcheting RNA base by base.",
+      "m6a-stem": "Covalent linkage of the native m6A modification.",
+      "m6a-mod-badge": "Native N6-methyladenosine (`m6A`) RNA modification.",
+      "drna-dir-arrow": "3′-to-5′ direct translocation direction arrow.",
+      "polya-bracket": "poly(A) tail length measurement bracket.",
+      "label-rna": "Native RNA label.",
+      "label-m6a": "m6A modification label.",
+      "label-polya": "poly(A) tail label."
+    },
+    "scope": "Native amplification-free RNA sequencing pairing with `nanopore-squiggle-signal`, `nanopore-adaptive-sampling`, `rna-m6a-site`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-drna",
+      "name": "Mineral Direct RNA (Teal Pore / Violet Motor / Crimson RNA / Gold m6A / Ochre polyA)",
+      "rationale": "Neutral membrane, teal nanopore, violet helicase motor threading crimson native RNA with golden m6A badge and ochre poly(A) tail.",
+      "fills": {
+        "drna-mem-left": "#cbcfd2",
+        "drna-mem-right": "#cbcfd2",
+        "drna-pore-lumen": "#ffffff",
+        "drna-pore-left": "#8db9b3",
+        "drna-pore-right": "#8db9b3",
+        "native-rna-ribbon": "#c8867e",
+        "native-polya-tail": "#e3caba",
+        "helicase-motor": "#9f93b4",
+        "m6a-stem": "#9a813c",
+        "m6a-mod-badge": "#e7dab6",
+        "drna-dir-arrow": "#98473e",
+        "polya-bracket": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nanopore-squiggle-signal",
+      "nanopore-adaptive-sampling",
+      "rna-m6a-site",
+      "mrna"
+    ]
+  }
+}

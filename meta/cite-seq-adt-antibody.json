@@ -1,0 +1,61 @@
+{
+  "id": "cite-seq-adt-antibody",
+  "name": "CITE-seq Antibody-Derived Tag (ADT) Surface Protein Capture",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cite-seq",
+    "citeseq",
+    "adt",
+    "antibody-derived tag",
+    "reap-seq",
+    "total-seq",
+    "surface protein sequencing",
+    "single-cell proteomics",
+    "oligo-conjugated antibody"
+  ],
+  "description": {
+    "biology": "**CITE-seq** (Cellular Indexing of Transcriptomes and Epitopes by Sequencing): an oligonucleotide-conjugated **monoclonal antibody** binds a cell-surface **antigen (`Ag`)**; its covalently tethered **Antibody-Derived Tag (`ADT`)** carries a PCR handle, protein-specific **ADT barcode**, and a 3′ **`polyA` tail** captured alongside cellular mRNA by standard `poly(dT)` single-cell beads.",
+    "parts": {
+      "cell-membrane": "Plasma membrane of the labeled single cell.",
+      "surface-receptor": "Transmembrane cell-surface receptor protein.",
+      "antigen-epitope": "Extracellular target epitope (`Ag`) recognized by the antibody.",
+      "adt-antibody": "Oligo-conjugated monoclonal IgG antibody.",
+      "oligo-conjugate-linker": "Covalent linker conjugating the ADT oligonucleotide to the Fc stem.",
+      "adt-pcr-handle": "5′ PCR sequencing handle on the ADT oligo.",
+      "adt-barcode": "Protein-specific Antibody-Derived Tag (`ADT`) barcode identifying the surface marker.",
+      "adt-polya-tail": "3′ poly(A) capture tail mimicking mRNA for poly(dT) bead capture.",
+      "label-adt": "ADT barcode label.",
+      "label-pa": "poly(A) tail label.",
+      "label-ag": "Antigen (`Ag`) label."
+    },
+    "scope": "Single-cell multimodal surface-protein barcoding pairing with `barcoded-gel-bead-umi`, `single-cell-multiome`, and `single-cell-cell-hashing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-citeseq",
+      "name": "Mineral CITE-seq (Earth Membrane / Teal Receptor / Violet IgG / Ochre ADT / Crimson polyA)",
+      "rationale": "Warm earth plasma membrane, teal receptor with golden epitope, violet antibody, neutral PCR handle, ochre ADT barcode, and crimson poly(A) tail.",
+      "fills": {
+        "cell-membrane": "#efe6d6",
+        "surface-receptor": "#c2dbd8",
+        "antigen-epitope": "#e7dab6",
+        "adt-antibody": "#9f93b4",
+        "oligo-conjugate-linker": "#606b76",
+        "adt-pcr-handle": "#cbcfd2",
+        "adt-barcode": "#e3caba",
+        "adt-polya-tail": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "barcoded-gel-bead-umi",
+      "single-cell-multiome",
+      "single-cell-cell-hashing",
+      "single-cell-droplet"
+    ]
+  }
+}

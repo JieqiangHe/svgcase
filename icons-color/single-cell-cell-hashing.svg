@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#e7edf3 }
+    .c4 { fill:#f5e7e6 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#98623e }
+    .s3 { stroke:#606b76 }
+    .s4 { stroke:#4b8b5e }
+    .s5 { stroke:#98473e }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#365c82 }
+    .c4.ink { stroke:#8c322c }
+  </style>
+  <g id="single-cell-cell-hashing">
+    <g id="hto-tags-a">
+      <line id="hta-1" class="ink s1" fill="none" x1="54" y1="54" x2="54" y2="44" />
+      <line id="hta-2" class="ink s1" fill="none" x1="54" y1="94" x2="54" y2="104" />
+      <line id="hta-3" class="ink s1" fill="none" x1="34" y1="74" x2="24" y2="74" />
+      <line id="hta-4" class="ink s1" fill="none" x1="74" y1="74" x2="84" y2="74" />
+    </g>
+    <circle id="sample-cell-a" class="c1 ink" cx="54" cy="74" r="20" />
+    <g id="hto-tags-b">
+      <line id="htb-1" class="ink s2" fill="none" x1="54" y1="162" x2="54" y2="152" />
+      <line id="htb-2" class="ink s2" fill="none" x1="54" y1="202" x2="54" y2="212" />
+      <line id="htb-3" class="ink s2" fill="none" x1="34" y1="182" x2="24" y2="182" />
+      <line id="htb-4" class="ink s2" fill="none" x1="74" y1="182" x2="84" y2="182" />
+    </g>
+    <circle id="sample-cell-b" class="c2 ink" cx="54" cy="182" r="20" />
+    <path id="hash-manifold" class="ink s3" fill="none" d="M92 74 H110 V182 H92 M110 70 H136 M130 65 L137 70 L130 75 M110 128 H136 M130 123 L137 128 L130 133 M110 186 H136 M130 181 L137 186 L130 191" />
+    <circle id="droplet-singlet-a" class="c3 ink" cx="170" cy="70" r="22" />
+    <circle id="cell-in-a" class="c1 ink detail" cx="170" cy="70" r="10" />
+    <circle id="droplet-doublet" class="c4 ink" cx="170" cy="128" r="22" />
+    <circle id="doublet-cell-a" class="c1 ink detail" cx="161" cy="128" r="8" />
+    <circle id="doublet-cell-b" class="c2 ink detail" cx="179" cy="128" r="8" />
+    <circle id="droplet-singlet-b" class="c3 ink" cx="170" cy="186" r="22" />
+    <circle id="cell-in-b" class="c2 ink detail" cx="170" cy="186" r="10" />
+    <path id="check-singlet-a" class="ink s4" fill="none" d="M204 70 L209 75 L218 64" />
+    <path id="cross-doublet" class="ink s5" fill="none" d="M205 122 L217 134 M217 122 L205 134" />
+    <path id="check-singlet-b" class="ink s4" fill="none" d="M204 186 L209 191 L218 180" />
+    <text id="label-hto" class="solid" x="54" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">HTO</text>
+    <text id="label-a" class="solid" x="54" y="78" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="54" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">B</text>
+  </g>
+</svg>

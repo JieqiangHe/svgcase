@@ -2469,7 +2469,18 @@ const ZH_TERMS = {
   '单细胞多组学': ['single-cell-multiome', 'single-cell multiome'], '多组学联合': ['single-cell-multiome', 'multiome'], '核内多组学': ['single-cell-multiome', 'snatac-seq', 'snrna-seq'],
   '链特异性建库': ['strand-specific-rnaseq', 'strand-specific rna-seq'], '链特异性转录组': ['strand-specific-rnaseq', 'directional rna-seq'], 'dUTP建库': ['strand-specific-rnaseq', 'dutp method'], '方向性RNA测序': ['strand-specific-rnaseq', 'directional rna-seq'],
   'DAP测序': ['dap-seq-tf-binding', 'dap-seq'], 'DNA亲和纯化测序': ['dap-seq-tf-binding', 'dna affinity purification sequencing'], '顺反组': ['dap-seq-tf-binding', 'cistrome'], '体外转录因子结合': ['dap-seq-tf-binding', 'dap-seq'],
-  '双标签索引': ['multiplex-dual-indexing', 'dual indexing'], '文库混池': ['multiplex-dual-indexing', 'library pooling'], '多重混样': ['multiplex-dual-indexing', 'multiplexing'], '双端标签': ['multiplex-dual-indexing', 'unique dual index']
+  '双标签索引': ['multiplex-dual-indexing', 'dual indexing'], '文库混池': ['multiplex-dual-indexing', 'library pooling'], '多重混样': ['multiplex-dual-indexing', 'multiplexing'], '双端标签': ['multiplex-dual-indexing', 'unique dual index'],
+
+  '抗体标签': ['cite-seq-adt-antibody', 'adt'], '表面蛋白测序': ['cite-seq-adt-antibody', 'cite-seq'], 'CITE测序': ['cite-seq-adt-antibody', 'cite-seq'], '蛋白转录组联合': ['cite-seq-adt-antibody', 'cite-seq'],
+  '单细胞CRISPR筛选': ['perturb-seq-crispr-screen', 'perturb-seq'], '基因扰动测序': ['perturb-seq-crispr-screen', 'perturb-seq'], 'Perturb测序': ['perturb-seq-crispr-screen', 'perturb-seq'], 'sgRNA捕获': ['perturb-seq-crispr-screen', 'sgrna capture'],
+  '酶法甲基化': ['em-seq-enzymatic-methylation', 'em-seq'], 'EM测序': ['em-seq-enzymatic-methylation', 'em-seq'], '酶促甲基化转化': ['em-seq-enzymatic-methylation', 'tet2', 'apobec'], '甲基化酶法测序': ['em-seq-enzymatic-methylation', 'enzymatic methyl-seq'],
+  '染色质开放性': ['atac-seq-tn5-chromatin', 'atac-fragment-ladder', 'open chromatin'], 'ATAC转座': ['atac-seq-tn5-chromatin', 'atac-seq'], '开放染色质插标': ['atac-seq-tn5-chromatin', 'tn5 tagmentation'], '核小体游离区测序': ['atac-seq-tn5-chromatin', 'nfr'],
+  '染色质纤维测序': ['fiber-seq-longread-chromatin', 'fiber-seq'], 'Fiber测序': ['fiber-seq-longread-chromatin', 'fiber-seq'], '单分子染色质': ['fiber-seq-longread-chromatin', 'single-molecule chromatin'], '6mA足迹': ['fiber-seq-longread-chromatin', 'nucleosome footprint'],
+  '细胞哈希': ['single-cell-cell-hashing', 'cell hashing'], '样本哈希': ['single-cell-cell-hashing', 'hto'], '双胞剔除': ['single-cell-cell-hashing', 'doublet detection'], '哈希标签': ['single-cell-cell-hashing', 'hashtag oligo'],
+  '分池条形码': ['split-pool-barcoding', 'split-pool'], '组合分池': ['split-pool-barcoding', 'split-seq'], '组合索引': ['split-pool-barcoding', 'combinatorial indexing'], '免液滴单细胞': ['split-pool-barcoding', 'split-pool'],
+  '直接RNA测序': ['direct-rna-sequencing', 'direct rna sequencing'], '原生RNA测序': ['direct-rna-sequencing', 'native rna sequencing'], 'dRNA测序': ['direct-rna-sequencing', 'drna-seq'], 'polyA尾长': ['direct-rna-sequencing', 'polya tail length'],
+  'RNA速率': ['rna-velocity-splicing', 'rna velocity'], '剪接动力学': ['rna-velocity-splicing', 'splicing dynamics'], '剪接相图': ['rna-velocity-splicing', 'phase portrait'], '未剪接mRNA': ['rna-velocity-splicing', 'unspliced spliced'],
+  'CLIP测序': ['rip-clip-rna-binding', 'clip-seq'], '紫外交联测序': ['rip-clip-rna-binding', 'uv crosslinking'], 'RNA结合蛋白测序': ['rip-clip-rna-binding', 'rbp binding'], '逆转录截断': ['rip-clip-rna-binding', 'rt truncation']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

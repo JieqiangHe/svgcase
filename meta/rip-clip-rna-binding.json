@@ -1,0 +1,72 @@
+{
+  "id": "rip-clip-rna-binding",
+  "name": "CLIP-seq / eCLIP RNA-Binding Protein Crosslinking Sequencing",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "clip-seq",
+    "eclip",
+    "iclip",
+    "par-clip",
+    "rip-seq",
+    "rbp binding",
+    "rna-binding protein",
+    "uv crosslinking",
+    "rt truncation",
+    "post-transcriptional regulation"
+  ],
+  "description": {
+    "biology": "**CLIP-seq / eCLIP / iCLIP** RNA-binding protein mapping: **UV** irradiation covalently crosslinks an **RNA-binding protein (`RBP`)** to its native target **RNA** site; after immunoprecipitation, RNase trimming, and linker ligation, reverse transcription terminates sharply at the residual crosslink adduct, pinpointing RBP binding sites at single-nucleotide resolution.",
+    "parts": {
+      "clip-bead": "Immunoprecipitation magnetic capture bead.",
+      "clip-bead-core": "Magnetic bead core.",
+      "clip-antibody-collar": "Anti-RBP antibody anchor tether.",
+      "rbp-protein": "Crosslinked RNA-binding protein (`RBP`).",
+      "clip-linker-5p": "5′ RNA sequencing linker.",
+      "clip-rna-left": "5′ flanking RNase-trimmed RNA.",
+      "clip-binding-site": "Direct RBP recognition site on target RNA.",
+      "clip-rna-right": "3′ flanking RNase-trimmed RNA.",
+      "clip-linker-3p": "3′ RNA sequencing linker priming reverse transcription.",
+      "uv-crosslink-star": "Zero-length covalent UV crosslink junction between RBP and RNA.",
+      "rt-stop-wall": "Single-nucleotide reverse-transcription truncation barrier at the crosslink site.",
+      "rt-truncation-arrow": "3′-to-5′ cDNA synthesis halting at the UV crosslink.",
+      "rt-cdna-bar": "Truncated CLIP cDNA library product mapping the exact crosslink nucleotide.",
+      "label-rbp": "RBP label.",
+      "label-uv": "UV crosslink label.",
+      "label-clip": "CLIP-seq label."
+    },
+    "scope": "In vivo RBP–RNA interaction sequencing pairing with `dap-seq-tf-binding`, `chip-crosslinked-tf`, `merip-m6a-ip`, and `mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-clipseq",
+      "name": "Mineral CLIP-seq (Slate Bead / Ochre RBP / Gold UV / Crimson RNA / Lapis cDNA)",
+      "rationale": "Neutral IP bead, teal antibody tether, ochre RBP UV-crosslinked via a golden star to crimson RNA, driving lapis cDNA truncation cleanly at the crosslink wall.",
+      "fills": {
+        "clip-bead": "#9da3aa",
+        "clip-bead-core": "#cbcfd2",
+        "clip-antibody-collar": "#c2dbd8",
+        "rbp-protein": "#c89c7e",
+        "clip-linker-5p": "#c2dbd8",
+        "clip-linker-3p": "#c0cedd",
+        "clip-rna-left": "#e2bfbb",
+        "clip-binding-site": "#c8867e",
+        "clip-rna-right": "#e2bfbb",
+        "uv-crosslink-star": "#e7dab6",
+        "rt-stop-wall": "#9a813c",
+        "rt-truncation-arrow": "#4b698b",
+        "rt-cdna-bar": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dap-seq-tf-binding",
+      "chip-crosslinked-tf",
+      "merip-m6a-ip",
+      "mrna"
+    ]
+  }
+}

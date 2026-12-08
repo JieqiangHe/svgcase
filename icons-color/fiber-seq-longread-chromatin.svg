@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#e3caba }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#cdb779 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#834d2a }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#605757 }
+    .c6.ink { stroke:#6a561f }
+  </style>
+  <g id="fiber-seq-longread-chromatin">
+    <rect id="fiber-dna-bar" class="c1 ink" x="24" y="78" width="208" height="10" rx="4" />
+    <g id="linker-6ma-stems">
+      <line id="ms-1" class="ink detail s1" fill="none" x1="34" y1="78" x2="34" y2="62" />
+      <line id="ms-2" class="ink detail s1" fill="none" x1="46" y1="78" x2="46" y2="62" />
+      <line id="ms-3" class="ink detail s1" fill="none" x1="114" y1="78" x2="114" y2="62" />
+      <line id="ms-4" class="ink detail s1" fill="none" x1="128" y1="78" x2="128" y2="62" />
+      <line id="ms-5" class="ink detail s1" fill="none" x1="142" y1="78" x2="142" y2="62" />
+      <line id="ms-6" class="ink detail s1" fill="none" x1="210" y1="78" x2="210" y2="62" />
+      <line id="ms-7" class="ink detail s1" fill="none" x1="222" y1="78" x2="222" y2="62" />
+    </g>
+    <g id="linker-6ma-pins">
+      <circle id="mp-1" class="c2 ink detail" cx="34" cy="58" r="4" />
+      <circle id="mp-2" class="c2 ink detail" cx="46" cy="58" r="4" />
+      <circle id="mp-3" class="c2 ink detail" cx="114" cy="58" r="4" />
+      <circle id="mp-4" class="c2 ink detail" cx="128" cy="58" r="4" />
+      <circle id="mp-5" class="c2 ink detail" cx="142" cy="58" r="4" />
+      <circle id="mp-6" class="c2 ink detail" cx="210" cy="58" r="4" />
+      <circle id="mp-7" class="c2 ink detail" cx="222" cy="58" r="4" />
+    </g>
+    <g id="fiber-nucleosomes">
+      <circle id="fn-1-dna" class="c1 ink" cx="80" cy="83" r="22" />
+      <circle id="fn-1-core" class="c3 ink" cx="80" cy="83" r="13" />
+      <circle id="fn-2-dna" class="c1 ink" cx="176" cy="83" r="22" />
+      <circle id="fn-2-core" class="c3 ink" cx="176" cy="83" r="13" />
+    </g>
+    <path id="fiber-read-arrow" class="ink s2" fill="none" d="M128 114 V146 M123 140 L128 148 L133 140" />
+    <rect id="longread-stencil" class="c4 ink" x="24" y="158" width="208" height="28" rx="6" />
+    <g id="footprint-windows">
+      <rect id="fp-1" class="c5 ink detail" x="58" y="160" width="44" height="24" rx="3" />
+      <rect id="fp-2" class="c5 ink detail" x="154" y="160" width="44" height="24" rx="3" />
+    </g>
+    <g id="stencil-6ma-bars">
+      <rect id="sb-1" class="c6 ink detail" x="31" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-2" class="c6 ink detail" x="43" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-3" class="c6 ink detail" x="111" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-4" class="c6 ink detail" x="125" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-5" class="c6 ink detail" x="139" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-6" class="c6 ink detail" x="207" y="162" width="6" height="20" rx="2" />
+      <rect id="sb-7" class="c6 ink detail" x="219" y="162" width="6" height="20" rx="2" />
+    </g>
+    <text id="label-6ma" class="solid" x="128" y="42" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">6mA</text>
+    <text id="label-fiber" class="solid" x="128" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Fiber-seq</text>
+  </g>
+</svg>

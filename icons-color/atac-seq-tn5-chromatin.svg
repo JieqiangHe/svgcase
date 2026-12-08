@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#c89c7e }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#663e23 }
+  </style>
+  <g id="atac-seq-tn5-chromatin">
+    <rect id="chromatin-dna-track" class="c1 ink" x="24" y="166" width="208" height="16" rx="6" />
+    <rect id="atac-open-fragment" class="c2 ink" x="104" y="166" width="48" height="16" />
+    <g id="flanking-nucleosomes">
+      <circle id="nuc-left-dna" class="c3 ink" cx="56" cy="174" r="28" />
+      <circle id="nuc-left-core" class="c4 ink" cx="56" cy="174" r="17" />
+      <circle id="nuc-right-dna" class="c3 ink" cx="200" cy="174" r="28" />
+      <circle id="nuc-right-core" class="c4 ink" cx="200" cy="174" r="17" />
+    </g>
+    <rect id="atac-tn5-dimer" class="c5 ink" x="88" y="46" width="80" height="40" rx="16" />
+    <path id="tn5-cut-left" class="ink s1" fill="none" d="M104 86 V154 M99 148 L104 156 L109 148" />
+    <path id="tn5-cut-right" class="ink s2" fill="none" d="M152 86 V154 M147 148 L152 156 L157 148" />
+    <rect id="tn5-adapter-left" class="c6 ink" x="95" y="94" width="18" height="12" rx="3" />
+    <rect id="tn5-adapter-right" class="c7 ink" x="143" y="94" width="18" height="12" rx="3" />
+    <text id="label-tn5" class="solid" x="128" y="70" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Tn5</text>
+    <text id="label-atac" class="solid" x="128" y="206" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ATAC</text>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+{
+  "id": "em-seq-enzymatic-methylation",
+  "name": "EM-seq Enzymatic Methylation Conversion (TET2 + APOBEC)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "em-seq",
+    "enzymatic methyl-seq",
+    "tet2",
+    "apobec",
+    "methylome sequencing",
+    "5mc conversion",
+    "mild methylation sequencing",
+    "bisulfite alternative",
+    "wgbs"
+  ],
+  "description": {
+    "biology": "**EM-seq** (Enzymatic Methyl-seq, gentle non-destructive alternative to `bisulfite-conversion-site`): **TET2** oxidizes and protects methylated **5mC** (retained as **C**), while **APOBEC** selectively deaminates unprotected unmodified cytosines (**`C→T`**) without harsh chemical DNA fragmentation.",
+    "parts": {
+      "methyl-shield-top": "Native 5-methyl mark on input cytosine.",
+      "native-dna-bar": "Intact native double-stranded DNA input.",
+      "site-5mc-in": "Methylated 5mC input site.",
+      "site-c-in": "Unmodified cytosine input site.",
+      "tet2-arrow-top": "Entry of 5mC into TET2 oxidation step.",
+      "tet2-enzyme": "TET2 dioxygenase protecting 5mC from deamination.",
+      "tet2-arrow-bot": "Protected cytosine readout arrow.",
+      "apobec-arrow-top": "Entry of unmodified C into APOBEC deamination step.",
+      "apobec-enzyme": "APOBEC cytidine deaminase converting unmodified C to U.",
+      "apobec-arrow-bot": "Deaminated C→T conversion arrow.",
+      "converted-dna-bar": "Intact enzyme-converted sequencing library bar.",
+      "site-5mc-out": "Protected methylated site still read as cytosine (C).",
+      "site-t-out": "Unmodified cytosine deaminated and read as thymine (`C→T`).",
+      "methyl-shield-bot": "Oxidized protective mark preserving 5mC identity.",
+      "label-tet2": "TET2 enzyme label.",
+      "label-apobec": "APOBEC enzyme label.",
+      "label-ct": "C→T conversion label."
+    },
+    "scope": "Mild enzymatic methylome conversion pairing with `bisulfite-conversion-site`, `dna-5mc-site`, `dna-5hmc-site`, and `methylation-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-emseq",
+      "name": "Mineral EM-seq (Gold 5mC / Teal TET2 / Violet APOBEC / Crimson C→T)",
+      "rationale": "Lapis intact DNA with golden 5mC shield protected through teal TET2 (malachite C), while bare cytosine converts through violet APOBEC into crimson C→T.",
+      "fills": {
+        "methyl-shield-top": "#e7dab6",
+        "methyl-shield-bot": "#e7dab6",
+        "native-dna-bar": "#c0cedd",
+        "converted-dna-bar": "#89a1bd",
+        "site-5mc-in": "#8bbb9a",
+        "site-5mc-out": "#8bbb9a",
+        "site-c-in": "#ffffff",
+        "site-t-out": "#c8867e",
+        "tet2-arrow-top": "#4d8981",
+        "tet2-enzyme": "#c2dbd8",
+        "tet2-arrow-bot": "#4b8b5e",
+        "apobec-arrow-top": "#655681",
+        "apobec-enzyme": "#ccc5d8",
+        "apobec-arrow-bot": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "bisulfite-conversion-site",
+      "dna-5mc-site",
+      "dna-5hmc-site",
+      "methylation-track"
+    ]
+  }
+}

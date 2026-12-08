@@ -1,0 +1,79 @@
+{
+  "id": "perturb-seq-crispr-screen",
+  "name": "Perturb-seq / CROP-seq Single-Cell CRISPR Screening",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "perturb-seq",
+    "crop-seq",
+    "crisp-seq",
+    "single-cell crispr",
+    "crispr screen",
+    "sgrna capture",
+    "functional genomics",
+    "pooled perturbation",
+    "direct capture perturb-seq"
+  ],
+  "description": {
+    "biology": "**Perturb-seq / CROP-seq** pooled single-cell CRISPR screening: individual cells receiving distinct CRISPR **sgRNA** perturbations are profiled by single-cell RNA-seq, linking each captured **sgRNA identity** directly to its downstream **differential gene expression (`mRNA`)** signature via a shared **cell barcode (`BC = BC`)**.",
+    "parts": {
+      "perturbed-cell": "Single cell carrying a pooled CRISPR genetic perturbation.",
+      "perturbed-interior": "Cytoplasm/nucleus containing active Cas9–sgRNA ribonucleoprotein.",
+      "cell-cas9": "Active Cas9 perturbation complex inside the cell.",
+      "cell-target-dna": "Targeted endogenous genomic locus.",
+      "cell-cut-mark": "Targeted CRISPR cleavage/perturbation site.",
+      "perturb-fork": "Orthogonal dual-capture library readout branch.",
+      "pseq-bc-link": "Shared single-cell barcode link pairing guide identity with transcriptional phenotype.",
+      "pseq-bc-badge": "Shared-barcode equivalence medallion.",
+      "pseq-bc-equals": "Equals sign confirming same-cell pairing.",
+      "sgrna-bc": "Cell barcode tagging the captured sgRNA read.",
+      "sgrna-guide": "Captured sgRNA guide sequence identifying the gene perturbation.",
+      "de-bc": "Identical cell barcode tagging the transcriptome library.",
+      "de-panel": "Single-cell differential expression readout panel.",
+      "de-baseline": "Zero log-fold-change reference baseline.",
+      "de-bar-up": "Upregulated target gene bar.",
+      "de-bar-down": "Downregulated target gene bar.",
+      "de-bar-up2": "Secondary induced response gene bar.",
+      "label-bc": "Cell Barcode (`BC`) label.",
+      "label-sgrna": "sgRNA label.",
+      "label-rna": "Transcriptome (`mRNA`) label."
+    },
+    "scope": "Single-cell CRISPR functional genomics pairing with `single-cell-multiome`, `barcoded-gel-bead-umi`, and `crispr-cas9`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-perturbseq",
+      "name": "Mineral Perturb-seq (Violet Cas9 / Teal sgRNA / Ochre Shared BC / Green-Red DE)",
+      "rationale": "Neutral cell with violet Cas9 editing a lapis locus, branching into teal sgRNA and differential green/crimson mRNA readouts linked by ochre shared barcodes.",
+      "fills": {
+        "perturbed-cell": "#ebedef",
+        "perturbed-interior": "#ffffff",
+        "cell-cas9": "#9f93b4",
+        "cell-target-dna": "#c0cedd",
+        "cell-cut-mark": "#98473e",
+        "perturb-fork": "#606b76",
+        "pseq-bc-link": "#98623e",
+        "pseq-bc-badge": "#f5ece5",
+        "pseq-bc-equals": "#98623e",
+        "sgrna-bc": "#e3caba",
+        "de-bc": "#e3caba",
+        "sgrna-guide": "#8db9b3",
+        "de-panel": "#ffffff",
+        "de-baseline": "#606b76",
+        "de-bar-up": "#8bbb9a",
+        "de-bar-down": "#c8867e",
+        "de-bar-up2": "#8bbb9a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-multiome",
+      "barcoded-gel-bead-umi",
+      "crispr-cas9",
+      "volcano-plot-emblem"
+    ]
+  }
+}

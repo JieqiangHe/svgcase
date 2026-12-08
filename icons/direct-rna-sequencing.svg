@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="direct-rna-sequencing">
+    <rect id="drna-mem-left" class="fill-accent ink" x="24" y="118" width="76" height="28" rx="4" />
+    <rect id="drna-mem-right" class="fill-accent ink" x="156" y="118" width="76" height="28" rx="4" />
+    <rect id="drna-pore-lumen" class="fill" x="120" y="110" width="16" height="44" />
+    <path id="drna-pore-left" class="fill-deep ink" d="M104 108 H118 L120 132 L118 156 H104 A4 4 0 0 1 100 152 V112 A4 4 0 0 1 104 108 Z" />
+    <path id="drna-pore-right" class="fill-deep ink" d="M152 108 H138 L136 132 L138 156 H152 A4 4 0 0 0 156 152 V112 A4 4 0 0 0 152 108 Z" />
+    <rect id="native-rna-ribbon" class="fill-deep ink" x="122" y="38" width="12" height="134" rx="4" />
+    <rect id="native-polya-tail" class="fill-accent ink" x="122" y="172" width="12" height="36" rx="3" />
+    <rect id="helicase-motor" class="fill-deep ink" x="104" y="80" width="48" height="26" rx="13" />
+    <line id="m6a-stem" class="ink" fill="none" x1="134" y1="58" x2="146" y2="58" />
+    <polygon id="m6a-mod-badge" class="fill-accent ink" points="154,48 164,58 154,68 144,58" />
+    <path id="drna-dir-arrow" class="ink" fill="none" d="M84 164 V204 M79 198 L84 206 L89 198" />
+    <path id="polya-bracket" class="ink detail" fill="none" d="M142 172 H148 V208 H142" />
+    <text id="label-rna" class="solid" x="82" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RNA</text>
+    <text id="label-m6a" class="solid" x="184" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">m6A</text>
+    <text id="label-polya" class="solid" x="174" y="194" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">polyA</text>
+  </g>
+</svg>

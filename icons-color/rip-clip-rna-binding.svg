@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9da3aa }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#c89c7e }
+    .c5 { fill:#e2bfbb }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#c0cedd }
+    .c8 { fill:#e7dab6 }
+    .c9 { fill:#89a1bd }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#3c444d }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#663e23 }
+    .c5.ink { stroke:#81352c }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#365678 }
+    .c8.ink { stroke:#8b6f22 }
+    .c9.ink { stroke:#2c435d }
+  </style>
+  <g id="rip-clip-rna-binding">
+    <circle id="clip-bead" class="c1 ink" cx="128" cy="48" r="22" />
+    <circle id="clip-bead-core" class="c2 ink detail" cx="128" cy="48" r="13" />
+    <rect id="clip-antibody-collar" class="c3 ink" x="114" y="68" width="28" height="18" rx="3" />
+    <rect id="rbp-protein" class="c4 ink" x="86" y="86" width="84" height="38" rx="18" />
+    <path id="clip-linker-5p" class="c3 ink" d="M38 146 H62 V166 H38 A4 4 0 0 1 34 162 V150 A4 4 0 0 1 38 146 Z" />
+    <rect id="clip-rna-left" class="c5 ink" x="62" y="146" width="42" height="20" />
+    <rect id="clip-binding-site" class="c6 ink" x="104" y="146" width="48" height="20" />
+    <rect id="clip-rna-right" class="c5 ink" x="152" y="146" width="42" height="20" />
+    <path id="clip-linker-3p" class="c7 ink" d="M194 146 H218 A4 4 0 0 1 222 150 V162 A4 4 0 0 1 218 166 H194 Z" />
+    <polygon id="uv-crosslink-star" class="c8 ink" points="128,124 132,131 139,135 132,139 128,146 124,139 117,135 124,131" />
+    <line id="rt-stop-wall" class="ink s1" fill="none" x1="128" y1="172" x2="128" y2="198" />
+    <rect id="rt-cdna-bar" class="c9 ink" x="150" y="179" width="72" height="12" rx="3" />
+    <path id="rt-truncation-arrow" class="ink s2" fill="none" d="M150 185 H133 M139 180 L132 185 L139 190" />
+    <text id="label-rbp" class="solid" x="128" y="109" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">RBP</text>
+    <text id="label-uv" class="solid" x="156" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">UV</text>
+    <text id="label-clip" class="solid" x="128" y="214" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CLIP</text>
+  </g>
+</svg>

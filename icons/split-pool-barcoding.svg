@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="split-pool-barcoding">
+    <rect id="plate-1" class="fill-accent ink" x="28" y="46" width="48" height="48" rx="6" />
+    <g id="plate-1-wells">
+      <circle id="p1-w1" class="fill-deep ink detail" cx="42" cy="60" r="7" />
+      <circle id="p1-w2" class="fill ink detail" cx="62" cy="60" r="7" />
+      <circle id="p1-w3" class="fill ink detail" cx="42" cy="80" r="7" />
+      <circle id="p1-w4" class="fill ink detail" cx="62" cy="80" r="7" />
+    </g>
+    <rect id="plate-2" class="fill-accent ink" x="104" y="46" width="48" height="48" rx="6" />
+    <g id="plate-2-wells">
+      <circle id="p2-w1" class="fill ink detail" cx="118" cy="60" r="7" />
+      <circle id="p2-w2" class="fill ink detail" cx="138" cy="60" r="7" />
+      <circle id="p2-w3" class="fill ink detail" cx="118" cy="80" r="7" />
+      <circle id="p2-w4" class="fill-deep ink detail" cx="138" cy="80" r="7" />
+    </g>
+    <rect id="plate-3" class="fill-accent ink" x="180" y="46" width="48" height="48" rx="6" />
+    <g id="plate-3-wells">
+      <circle id="p3-w1" class="fill ink detail" cx="194" cy="60" r="7" />
+      <circle id="p3-w2" class="fill-deep ink detail" cx="214" cy="60" r="7" />
+      <circle id="p3-w3" class="fill ink detail" cx="194" cy="80" r="7" />
+      <circle id="p3-w4" class="fill ink detail" cx="214" cy="80" r="7" />
+    </g>
+    <path id="round-arrows" class="ink" fill="none" d="M80 70 H98 M93 65 L100 70 L93 75 M156 70 H174 M169 65 L176 70 L169 75" />
+    <path id="barcode-drops" class="ink detail" fill="none" d="M52 94 V154 M128 94 V124 H100 V154 M204 94 V134 H148 V154" />
+    <path id="comb-r1" class="fill-accent ink" d="M33 158 H76 V190 H33 A5 5 0 0 1 28 185 V163 A5 5 0 0 1 33 158 Z" />
+    <rect id="comb-r2" class="fill-accent ink" x="76" y="158" width="48" height="32" />
+    <rect id="comb-r3" class="fill-accent ink" x="124" y="158" width="48" height="32" />
+    <path id="comb-cdna" class="fill-deep ink" d="M172 158 H223 A5 5 0 0 1 228 163 V185 A5 5 0 0 1 223 190 H172 Z" />
+    <text id="label-r1" class="solid" x="52" y="178" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">R1</text>
+    <text id="label-r2" class="solid" x="100" y="178" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">R2</text>
+    <text id="label-r3" class="solid" x="148" y="178" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">R3</text>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "id": "split-pool-barcoding",
+  "name": "Split-Pool Combinatorial Barcoding (SPLiT-seq / Parse / sci-RNA-seq)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "split-pool",
+    "split-seq",
+    "parse biosciences",
+    "sci-rna-seq",
+    "combinatorial indexing",
+    "combinatorial barcoding",
+    "plate barcoding",
+    "instrument-free scrna-seq"
+  ],
+  "description": {
+    "biology": "**Split-pool combinatorial barcoding** (SPLiT-seq / Parse Evercode / sci-RNA-seq): fixed cells or nuclei act as their own reaction compartments across **3 sequential split-and-pool plate rounds**, appending well-specific barcodes (**`R1`**, **`R2`**, **`R3`**) so every single cell acquires a unique combinatorial barcode without droplet microfluidics.",
+    "parts": {
+      "round-arrows": "Sequential Split-Pool mixing arrows between barcoding rounds.",
+      "barcode-drops": "Orthogonal assembly lines assembling the 3-round combinatorial cell barcode.",
+      "comb-r1": "Round 1 well-specific barcode block (`R1`).",
+      "comb-r2": "Round 2 well-specific barcode block (`R2`).",
+      "comb-r3": "Round 3 well-specific barcode block (`R3`).",
+      "comb-cdna": "Single-cell cDNA transcript tagged by the unique 3-round combinatorial code.",
+      "label-r1": "Round 1 (`R1`) label.",
+      "label-r2": "Round 2 (`R2`) label.",
+      "label-r3": "Round 3 (`R3`) label.",
+      "plate-1": "Round 1 combinatorial barcoding well plate.",
+      "plate-1-wells": "Wells of Round 1 plate.",
+      "p1-w1": "Round 1 well 1.",
+      "p1-w2": "Round 1 well 2.",
+      "p1-w3": "Round 1 well 3.",
+      "p1-w4": "Round 1 well 4.",
+      "plate-2": "Round 2 combinatorial barcoding well plate.",
+      "plate-2-wells": "Wells of Round 2 plate.",
+      "p2-w1": "Round 2 well 1.",
+      "p2-w2": "Round 2 well 2.",
+      "p2-w3": "Round 2 well 3.",
+      "p2-w4": "Round 2 well 4.",
+      "plate-3": "Round 3 combinatorial barcoding well plate.",
+      "plate-3-wells": "Wells of Round 3 plate.",
+      "p3-w1": "Round 3 well 1.",
+      "p3-w2": "Round 3 well 2.",
+      "p3-w3": "Round 3 well 3.",
+      "p3-w4": "Round 3 well 4."
+    },
+    "scope": "Instrument-free combinatorial single-cell barcoding pairing with `barcoded-gel-bead-umi`, `single-cell-droplet`, and `microplate-96well`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-splitpool",
+      "name": "Mineral Split-Pool (Teal R1 / Violet R2 / Ochre R3 / Lapis cDNA)",
+      "rationale": "Three neutral barcoding plates lighting up distinct teal R1, violet R2, and ochre R3 wells to assemble a modular combinatorial barcode on lapis cDNA.",
+      "fills": {
+        "round-arrows": "#606b76",
+        "barcode-drops": "#606b76",
+        "comb-r1": "#c2dbd8",
+        "comb-r2": "#ccc5d8",
+        "comb-r3": "#e3caba",
+        "comb-cdna": "#89a1bd",
+        "plate-1": "#ebedef",
+        "p1-w1": "#8db9b3",
+        "p1-w2": "#ffffff",
+        "p1-w3": "#ffffff",
+        "p1-w4": "#ffffff",
+        "plate-2": "#ebedef",
+        "p2-w1": "#ffffff",
+        "p2-w2": "#ffffff",
+        "p2-w3": "#ffffff",
+        "p2-w4": "#9f93b4",
+        "plate-3": "#ebedef",
+        "p3-w1": "#ffffff",
+        "p3-w2": "#c89c7e",
+        "p3-w3": "#ffffff",
+        "p3-w4": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "barcoded-gel-bead-umi",
+      "single-cell-droplet",
+      "microplate-96well",
+      "single-cell-multiome"
+    ]
+  }
+}

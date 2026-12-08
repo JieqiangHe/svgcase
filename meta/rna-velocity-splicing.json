@@ -1,0 +1,71 @@
+{
+  "id": "rna-velocity-splicing",
+  "name": "Single-Cell RNA Velocity Splicing Phase Portrait (scVelo)",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "rna velocity",
+    "scvelo",
+    "velocyto",
+    "splicing dynamics",
+    "unspliced spliced",
+    "phase portrait",
+    "cell fate trajectory",
+    "single-cell dynamics",
+    "steady state"
+  ],
+  "description": {
+    "biology": "**Single-cell RNA velocity** (`scVelo` / `velocyto`) unspliced (`u`) vs spliced (`s`) **phase portrait**: cells above the diagonal steady-state line lie on the transcriptional **induction** trajectory (positive velocity `v`, green), while cells below the diagonal lie on the **repression** trajectory (negative velocity, crimson), predicting future cell-state transitions.",
+    "parts": {
+      "phase-frame": "White phase-portrait plot background.",
+      "induction-lens": "Upper transcriptional induction phase region (u > γs).",
+      "repression-lens": "Lower transcriptional repression phase region (u < γs).",
+      "steady-state-line": "Diagonal steady-state splicing equilibrium line.",
+      "induction-arc": "Up-regulation induction trajectory curve.",
+      "induction-arrow": "Forward induction velocity vector arrow.",
+      "repression-arc": "Down-regulation repression trajectory curve.",
+      "repression-arrow": "Downward repression velocity vector arrow.",
+      "induction-cells": "Single cells actively inducing transcription.",
+      "ic-1": "Inducing cell 1.",
+      "ic-2": "Inducing cell 2.",
+      "repression-cells": "Single cells undergoing transcriptional repression.",
+      "rc-1": "Repressing cell 1.",
+      "rc-2": "Repressing cell 2.",
+      "phase-border": "Outer plot frame border.",
+      "label-u": "Unspliced mRNA (`u`) axis label.",
+      "label-s": "Spliced mRNA (`s`) axis label.",
+      "label-v": "RNA velocity (`v`) label."
+    },
+    "scope": "Single-cell splicing-dynamics phase portrait pairing with `pseudotime-trajectory-plot`, `single-cell-umap-cluster`, and `pre-mrna`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-velocity",
+      "name": "Mineral RNA Velocity (Malachite Induction / Crimson Repression / Slate Steady-State)",
+      "rationale": "Clean white plot with pale-green induction and pale-crimson repression phase lenses, slate steady-state diagonal, and matching malachite/crimson cells and velocity trajectories.",
+      "fills": {
+        "phase-frame": "#ffffff",
+        "induction-lens": "#e8f3eb",
+        "repression-lens": "#f5e7e6",
+        "steady-state-line": "#606b76",
+        "induction-arc": "#4b8b5e",
+        "induction-arrow": "#4b8b5e",
+        "repression-arc": "#98473e",
+        "repression-arrow": "#98473e",
+        "induction-cells": "#8bbb9a",
+        "repression-cells": "#c8867e",
+        "phase-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pseudotime-trajectory-plot",
+      "single-cell-umap-cluster",
+      "pre-mrna",
+      "igv-sashimi-plot"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "single-cell-cell-hashing",
+  "name": "Single-Cell Cell Hashing & Doublet Detection (HTO / CellPlex)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "cell hashing",
+    "hto",
+    "hashtag oligo",
+    "cellplex",
+    "multiseq",
+    "doublet detection",
+    "doublet removal",
+    "single-cell multiplexing",
+    "demuxlet"
+  ],
+  "description": {
+    "biology": "**Single-cell Cell Hashing (`HTO` / CellPlex / MULTI-seq)**: cells from distinct samples (`A`, `B`) are tagged with sample-specific **Hashtag Oligonucleotides (`HTO`)** and pooled before droplet encapsulation; droplets carrying a single hash are retained as true **singlets**, while droplets carrying two distinct hashes are flagged and removed as **cross-sample doublets**.",
+    "parts": {
+      "hto-tags-a": "Sample A Hashtag Oligonucleotide surface labels.",
+      "hta-1": "HTO-A tag 1.",
+      "hta-2": "HTO-A tag 2.",
+      "hta-3": "HTO-A tag 3.",
+      "hta-4": "HTO-A tag 4.",
+      "sample-cell-a": "Hashed cell from Sample A.",
+      "hto-tags-b": "Sample B Hashtag Oligonucleotide surface labels.",
+      "htb-1": "HTO-B tag 1.",
+      "htb-2": "HTO-B tag 2.",
+      "htb-3": "HTO-B tag 3.",
+      "htb-4": "HTO-B tag 4.",
+      "sample-cell-b": "Hashed cell from Sample B.",
+      "hash-manifold": "Sample pooling and droplet partitioning manifold.",
+      "droplet-singlet-a": "Single-cell droplet containing Sample A singlet.",
+      "cell-in-a": "Encapsulated Sample A cell.",
+      "droplet-doublet": "Highlighted cross-sample doublet droplet containing both Sample A and B.",
+      "doublet-cell-a": "Sample A cell inside doublet droplet.",
+      "doublet-cell-b": "Sample B cell inside doublet droplet.",
+      "droplet-singlet-b": "Single-cell droplet containing Sample B singlet.",
+      "cell-in-b": "Encapsulated Sample B cell.",
+      "check-singlet-a": "Singlet A retention checkmark.",
+      "cross-doublet": "Doublet rejection cross.",
+      "check-singlet-b": "Singlet B retention checkmark.",
+      "label-hto": "Hashtag Oligo (`HTO`) label.",
+      "label-a": "Sample A label.",
+      "label-b": "Sample B label."
+    },
+    "scope": "Single-cell sample multiplexing and doublet QC pairing with `single-cell-droplet`, `cite-seq-adt-antibody`, and `multiplex-dual-indexing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cell-hashing",
+      "name": "Mineral Cell Hashing (Teal HTO-A / Ochre HTO-B / Crimson Doublet)",
+      "rationale": "Teal Sample A and ochre Sample B cells pooling into pale-blue singlet droplets (malachite check) and a pale-red cross-sample doublet droplet (crimson reject).",
+      "fills": {
+        "hto-tags-a": "#4d8981",
+        "sample-cell-a": "#8db9b3",
+        "cell-in-a": "#8db9b3",
+        "doublet-cell-a": "#8db9b3",
+        "hto-tags-b": "#98623e",
+        "sample-cell-b": "#e3caba",
+        "cell-in-b": "#e3caba",
+        "doublet-cell-b": "#e3caba",
+        "hash-manifold": "#606b76",
+        "droplet-singlet-a": "#e7edf3",
+        "droplet-singlet-b": "#e7edf3",
+        "droplet-doublet": "#f5e7e6",
+        "check-singlet-a": "#4b8b5e",
+        "check-singlet-b": "#4b8b5e",
+        "cross-doublet": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-droplet",
+      "cite-seq-adt-antibody",
+      "multiplex-dual-indexing",
+      "barcoded-gel-bead-umi"
+    ]
+  }
+}

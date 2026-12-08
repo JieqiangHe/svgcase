@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rna-velocity-splicing">
+    <rect id="phase-frame" class="fill ink" x="48" y="36" width="168" height="168" rx="6" />
+    <path id="induction-lens" class="fill-accent" d="M64 188 Q82 70 200 52 Z" />
+    <path id="repression-lens" class="fill-accent" d="M64 188 Q182 170 200 52 Z" />
+    <line id="steady-state-line" class="ink detail" fill="none" x1="56" y1="196" x2="208" y2="44" />
+    <path id="induction-arc" class="ink" fill="none" d="M64 188 Q82 70 200 52" />
+    <path id="induction-arrow" class="ink" fill="none" d="M102 92 L111 91 L110 100" />
+    <path id="repression-arc" class="ink" fill="none" d="M200 52 Q182 170 64 188" />
+    <path id="repression-arrow" class="ink" fill="none" d="M162 148 L153 149 L154 140" />
+    <g id="induction-cells">
+      <circle id="ic-1" class="fill-deep ink detail" cx="79" cy="135" r="5" />
+      <circle id="ic-2" class="fill-deep ink detail" cx="147" cy="67" r="5" />
+    </g>
+    <g id="repression-cells">
+      <circle id="rc-1" class="fill-deep ink detail" cx="185" cy="105" r="5" />
+      <circle id="rc-2" class="fill-deep ink detail" cx="117" cy="173" r="5" />
+    </g>
+    <rect id="phase-border" class="ink" fill="none" x="48" y="36" width="168" height="168" rx="6" />
+    <text id="label-u" class="solid" x="34" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">u</text>
+    <text id="label-s" class="solid" x="204" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">s</text>
+    <text id="label-v" class="solid" x="90" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">v</text>
+  </g>
+</svg>

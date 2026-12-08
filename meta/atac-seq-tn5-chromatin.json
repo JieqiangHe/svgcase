@@ -1,0 +1,66 @@
+{
+  "id": "atac-seq-tn5-chromatin",
+  "name": "ATAC-seq Open Chromatin Tn5 Tagmentation",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "atac-seq",
+    "scatac-seq",
+    "open chromatin",
+    "chromatin accessibility",
+    "tn5 tagmentation",
+    "nucleosome-free region",
+    "nfr",
+    "accessible chromatin"
+  ],
+  "description": {
+    "biology": "**ATAC-seq** (Assay for Transposase-Accessible Chromatin using Sequencing): hyperactive dimeric **Tn5 transposase** pre-loaded with sequencing **adapters** selectively cleaves and tags open, nucleosome-free chromatin (**NFR**) between flanking **nucleosomes**, directly generating sequencing-ready open-chromatin fragments.",
+    "parts": {
+      "chromatin-dna-track": "Genomic chromatin fiber containing accessible and occupied regions.",
+      "atac-open-fragment": "Excised open-chromatin ATAC-seq library fragment inside the NFR.",
+      "flanking-nucleosomes": "Adjacent nucleosome particles sterically blocking Tn5 insertion.",
+      "nuc-left-dna": "Left nucleosomal DNA wrap.",
+      "nuc-left-core": "Left histone octamer core.",
+      "nuc-right-dna": "Right nucleosomal DNA wrap.",
+      "nuc-right-core": "Right histone octamer core.",
+      "atac-tn5-dimer": "Hyperactive dimeric Tn5 transposase enzyme.",
+      "tn5-cut-left": "Left tagmentation insertion vector into open DNA.",
+      "tn5-cut-right": "Right tagmentation insertion vector into open DNA.",
+      "tn5-adapter-left": "Loaded Read-1 mosaic-end sequencing adapter.",
+      "tn5-adapter-right": "Loaded Read-2 mosaic-end sequencing adapter.",
+      "label-tn5": "Tn5 transposase label.",
+      "label-atac": "ATAC-seq locus label."
+    },
+    "scope": "In situ chromatin accessibility mechanism pairing with `atac-fragment-ladder`, `single-cell-multiome`, `cut-and-tag-patn5`, and `tn5-transposome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-atacseq",
+      "name": "Mineral ATAC-seq (Lapis Chromatin / Ochre Histones / Teal Tn5 / Malachite Open NFR)",
+      "rationale": "Lapis nucleosomal DNA, ochre histone cores, teal Tn5 transposome loaded with crimson and ochre adapters excising a malachite accessible fragment.",
+      "fills": {
+        "chromatin-dna-track": "#e7edf3",
+        "atac-open-fragment": "#c1dcc9",
+        "nuc-left-dna": "#c0cedd",
+        "nuc-right-dna": "#c0cedd",
+        "nuc-left-core": "#e3caba",
+        "nuc-right-core": "#e3caba",
+        "atac-tn5-dimer": "#c2dbd8",
+        "tn5-cut-left": "#98473e",
+        "tn5-cut-right": "#98623e",
+        "tn5-adapter-left": "#c8867e",
+        "tn5-adapter-right": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "atac-fragment-ladder",
+      "single-cell-multiome",
+      "cut-and-tag-patn5",
+      "tn5-transposome"
+    ]
+  }
+}

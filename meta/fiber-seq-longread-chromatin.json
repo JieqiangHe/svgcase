@@ -1,0 +1,90 @@
+{
+  "id": "fiber-seq-longread-chromatin",
+  "name": "Fiber-seq Single-Molecule Long-Read Chromatin Stencil (6mA)",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "fiber-seq",
+    "fiberseq",
+    "6ma mtase",
+    "single-molecule chromatin",
+    "nucleosome footprint",
+    "long-read epigenomics",
+    "smf",
+    "hifi chromatin",
+    "m6a stencil"
+  ],
+  "description": {
+    "biology": "**Fiber-seq** single-molecule chromatin profiling: a nonspecific **m6A methyltransferase** stamps dense **`6mA`** marks along accessible linker DNA while bound **nucleosomes** shield their wrapped DNA; **HiFi / ONT long-read sequencing** directly reads out the intact single-molecule chromatin accessibility **stencil** and nucleosome footprints.",
+    "parts": {
+      "fiber-dna-bar": "Single native chromatin fiber DNA.",
+      "linker-6ma-stems": "Methyltransferase labeling positions along accessible linker DNA.",
+      "linker-6ma-pins": "Stamped N6-methyladenine (`6mA`) accessibility marks on exposed linkers.",
+      "fiber-nucleosomes": "Nucleosomes sterically protecting wrapped DNA from 6mA stamping.",
+      "fn-1-dna": "Nucleosome 1 DNA wrap.",
+      "fn-1-core": "Nucleosome 1 histone core.",
+      "fn-2-dna": "Nucleosome 2 DNA wrap.",
+      "fn-2-core": "Nucleosome 2 histone core.",
+      "fiber-read-arrow": "Single-molecule long-read sequencing decoding arrow.",
+      "longread-stencil": "Decoded PacBio HiFi / ONT single-molecule chromatin accessibility read.",
+      "footprint-windows": "Unmethylated nucleosome protection footprints revealed directly along the single read.",
+      "fp-1": "Nucleosome footprint 1.",
+      "fp-2": "Nucleosome footprint 2.",
+      "stencil-6ma-bars": "Detected 6mA accessibility signal bars mapping open linker stretches.",
+      "label-6ma": "6mA mark label.",
+      "label-fiber": "Fiber-seq label.",
+      "ms-1": "6mA stem 1.",
+      "mp-1": "6mA mark 1.",
+      "sb-1": "Long-read 6mA signal 1.",
+      "ms-2": "6mA stem 2.",
+      "mp-2": "6mA mark 2.",
+      "sb-2": "Long-read 6mA signal 2.",
+      "ms-3": "6mA stem 3.",
+      "mp-3": "6mA mark 3.",
+      "sb-3": "Long-read 6mA signal 3.",
+      "ms-4": "6mA stem 4.",
+      "mp-4": "6mA mark 4.",
+      "sb-4": "Long-read 6mA signal 4.",
+      "ms-5": "6mA stem 5.",
+      "mp-5": "6mA mark 5.",
+      "sb-5": "Long-read 6mA signal 5.",
+      "ms-6": "6mA stem 6.",
+      "mp-6": "6mA mark 6.",
+      "sb-6": "Long-read 6mA signal 6.",
+      "ms-7": "6mA stem 7.",
+      "mp-7": "6mA mark 7.",
+      "sb-7": "Long-read 6mA signal 7."
+    },
+    "scope": "Long-read single-molecule epigenomics pairing with `pacbio-smrtbell-hifi`, `atac-seq-tn5-chromatin`, `dna-6ma-site`, and `footprinting-profile`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-fiberseq",
+      "name": "Mineral Fiber-seq (Gold 6mA / Lapis-Ochre Nucleosomes / Teal Long Read)",
+      "rationale": "Lapis chromatin fiber with ochre nucleosomes and golden 6mA linker marks decoding into a teal single-molecule long read with white nucleosome footprints.",
+      "fills": {
+        "fiber-dna-bar": "#c0cedd",
+        "linker-6ma-stems": "#9a813c",
+        "linker-6ma-pins": "#e7dab6",
+        "fn-1-dna": "#c0cedd",
+        "fn-2-dna": "#c0cedd",
+        "fn-1-core": "#e3caba",
+        "fn-2-core": "#e3caba",
+        "fiber-read-arrow": "#606b76",
+        "longread-stencil": "#c2dbd8",
+        "footprint-windows": "#ffffff",
+        "stencil-6ma-bars": "#cdb779"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pacbio-smrtbell-hifi",
+      "atac-seq-tn5-chromatin",
+      "dna-6ma-site",
+      "footprinting-profile"
+    ]
+  }
+}

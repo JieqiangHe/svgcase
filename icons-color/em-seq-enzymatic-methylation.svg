@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#8bbb9a }
+    .c4 { fill:#ffffff }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#ccc5d8 }
+    .c7 { fill:#89a1bd }
+    .c8 { fill:#c8867e }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#655681 }
+    .s4 { stroke:#98473e }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#605757 }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#51406e }
+    .c7.ink { stroke:#2c435d }
+    .c8.ink { stroke:#662a23 }
+  </style>
+  <g id="em-seq-enzymatic-methylation">
+    <polygon id="methyl-shield-top" class="c1 ink" points="81,28 93,35 93,47 81,54 69,47 69,35" />
+    <rect id="native-dna-bar" class="c2 ink" x="28" y="56" width="200" height="22" rx="5" />
+    <rect id="site-5mc-in" class="c3 ink" x="63" y="56" width="36" height="22" />
+    <rect id="site-c-in" class="c4 ink" x="157" y="56" width="36" height="22" />
+    <path id="tet2-arrow-top" class="ink s1" fill="none" d="M81 82 V98" />
+    <rect id="tet2-enzyme" class="c5 ink" x="51" y="98" width="60" height="24" rx="12" />
+    <path id="tet2-arrow-bot" class="ink s2" fill="none" d="M81 122 V154 M76 148 L81 156 L86 148" />
+    <path id="apobec-arrow-top" class="ink s3" fill="none" d="M175 82 V98" />
+    <rect id="apobec-enzyme" class="c6 ink" x="139" y="98" width="72" height="24" rx="12" />
+    <path id="apobec-arrow-bot" class="ink s4" fill="none" d="M175 122 V154 M170 148 L175 156 L180 148" />
+    <rect id="converted-dna-bar" class="c7 ink" x="28" y="164" width="200" height="24" rx="5" />
+    <rect id="site-5mc-out" class="c3 ink" x="63" y="164" width="36" height="24" />
+    <rect id="site-t-out" class="c8 ink" x="157" y="164" width="36" height="24" />
+    <polygon id="methyl-shield-bot" class="c1 ink" points="81,190 93,197 93,209 81,216 69,209 69,197" />
+    <text id="label-tet2" class="solid" x="81" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TET2</text>
+    <text id="label-apobec" class="solid" x="175" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">APOBEC</text>
+    <text id="label-ct" class="solid" x="175" y="180" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">C→T</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#e8f3eb }
+    .c3 { fill:#f5e7e6 }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#c8867e }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#98473e }
+    .c1.ink { stroke:#605757 }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#662a23 }
+  </style>
+  <g id="rna-velocity-splicing">
+    <rect id="phase-frame" class="c1 ink" x="48" y="36" width="168" height="168" rx="6" />
+    <path id="induction-lens" class="c2" d="M64 188 Q82 70 200 52 Z" />
+    <path id="repression-lens" class="c3" d="M64 188 Q182 170 200 52 Z" />
+    <line id="steady-state-line" class="ink detail s1" fill="none" x1="56" y1="196" x2="208" y2="44" />
+    <path id="induction-arc" class="ink s2" fill="none" d="M64 188 Q82 70 200 52" />
+    <path id="induction-arrow" class="ink s2" fill="none" d="M102 92 L111 91 L110 100" />
+    <path id="repression-arc" class="ink s3" fill="none" d="M200 52 Q182 170 64 188" />
+    <path id="repression-arrow" class="ink s3" fill="none" d="M162 148 L153 149 L154 140" />
+    <g id="induction-cells">
+      <circle id="ic-1" class="c4 ink detail" cx="79" cy="135" r="5" />
+      <circle id="ic-2" class="c4 ink detail" cx="147" cy="67" r="5" />
+    </g>
+    <g id="repression-cells">
+      <circle id="rc-1" class="c5 ink detail" cx="185" cy="105" r="5" />
+      <circle id="rc-2" class="c5 ink detail" cx="117" cy="173" r="5" />
+    </g>
+    <rect id="phase-border" class="ink s1" fill="none" x="48" y="36" width="168" height="168" rx="6" />
+    <text id="label-u" class="solid" x="34" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">u</text>
+    <text id="label-s" class="solid" x="204" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">s</text>
+    <text id="label-v" class="solid" x="90" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">v</text>
+  </g>
+</svg>
