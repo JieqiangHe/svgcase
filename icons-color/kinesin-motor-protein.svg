@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#c0cedd }
+    .s1 { stroke:#655681 }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#365678 }
+  </style>
+  <g id="kinesin-motor-protein">
+    <g id="microtubule-lattice">
+      <rect id="mt-tube" class="c1 ink" x="22" y="186" width="212" height="40" rx="10" />
+      <rect id="tubulin-1" class="c2 ink detail" x="30" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-2" class="c3 ink detail" x="58" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-3" class="c2 ink detail" x="86" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-4" class="c3 ink detail" x="114" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-5" class="c2 ink detail" x="142" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-6" class="c3 ink detail" x="170" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-7" class="c2 ink detail" x="198" y="186" width="28" height="20" rx="5" />
+      <rect id="tubulin-8" class="c3 ink detail" x="30" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-9" class="c2 ink detail" x="58" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-10" class="c3 ink detail" x="86" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-11" class="c2 ink detail" x="114" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-12" class="c3 ink detail" x="142" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-13" class="c2 ink detail" x="170" y="206" width="28" height="20" rx="5" />
+      <rect id="tubulin-14" class="c3 ink detail" x="198" y="206" width="28" height="20" rx="5" />
+    </g>
+    <text id="label-minus" class="solid" x="30" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">(−)</text>
+    <text id="label-plus" class="solid" x="226" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">(+)</text>
+    <path id="head-trailing" class="c4 ink" d="M68 158 C64 148 76 136 94 136 C108 136 116 144 114 154 C110 164 94 168 80 166 C72 165 70 162 68 158 Z" />
+    <path id="head-leading" class="c4 ink" d="M138 176 C136 164 150 156 168 158 C184 160 192 170 188 180 C184 186 166 186 150 184 C142 183 139 180 138 176 Z" />
+    <path id="neck-linker-trailing" class="ink s1" fill="none" d="M104 139 C112 134 118 133 123 131" />
+    <path id="neck-linker-leading" class="ink s1" fill="none" d="M154 160 C144 148 136 138 130 132" />
+    <path id="stalk-strand-a" class="c4 ink" d="M119 133 C121 120 125 110 131 96 L139 98 C133 112 129 122 127 135 Z" />
+    <path id="stalk-strand-b" class="c5 ink" d="M127 135 C135 124 127 112 136 97 L143 99 C134 114 141 124 133 137 Z" />
+    <circle id="cargo-vesicle" class="c6 ink" cx="144" cy="58" r="32" />
+    <circle id="vesicle-lumen" class="c2 ink detail" cx="144" cy="58" r="23" />
+    <ellipse id="light-chain-left" class="c7 ink" cx="122" cy="90" rx="12" ry="7" />
+    <ellipse id="light-chain-right" class="c7 ink" cx="158" cy="92" rx="12" ry="7" />
+    <ellipse id="tail-domain" class="c4 ink" cx="140" cy="94" rx="10" ry="7" />
+  </g>
+</svg>

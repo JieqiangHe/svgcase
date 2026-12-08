@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#4d8981 }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#ece9f1 }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#e7dab6 }
+    .c8 { fill:#e3caba }
+    .c9 { fill:#89a1bd }
+    .c10 { fill:#c8867e }
+    .c11 { fill:#c1dcc9 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#605757 }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#554177 }
+    .c6.ink { stroke:#403456 }
+    .c7.ink { stroke:#8b6f22 }
+    .c8.ink { stroke:#834d2a }
+    .c9.ink { stroke:#2c435d }
+    .c10.ink { stroke:#662a23 }
+    .c11.ink { stroke:#38764a }
+  </style>
+  <g id="animal-cell-overview">
+    <path id="plasma-membrane" class="c1 ink" d="M128 32 C186 32 224 70 224 128 C224 184 184 224 128 224 C70 224 32 186 32 128 C32 72 72 32 128 32 Z" />
+    <path id="cytoplasm" class="c2 ink detail" d="M128 40 C180 40 216 76 216 128 C216 178 178 216 128 216 C76 216 40 180 40 128 C40 78 78 40 128 40 Z" />
+    <g id="rough-er">
+      <path id="er-arc-1" class="ink s1" fill="none" d="M58 124 C62 146 80 160 104 160" />
+      <path id="er-arc-2" class="ink s1" fill="none" d="M52 132 C58 156 80 170 108 168" />
+    </g>
+    <circle id="ribosome-1" class="c3" cx="62" cy="140" r="3" />
+    <circle id="ribosome-2" class="c3" cx="76" cy="154" r="3" />
+    <circle id="ribosome-3" class="c3" cx="96" cy="160" r="3" />
+    <circle id="ribosome-4" class="c3" cx="66" cy="156" r="3" />
+    <circle id="ribosome-5" class="c3" cx="88" cy="168" r="3" />
+    <circle id="cell-nucleus" class="c4 ink" cx="96" cy="108" r="34" />
+    <circle id="cell-nucleoplasm" class="c5 ink detail" cx="96" cy="108" r="28" />
+    <circle id="cell-nucleolus" class="c6 ink" cx="90" cy="104" r="11" />
+    <g id="cell-golgi">
+      <path id="golgi-1" class="c7 ink detail" d="M168 118 Q182 136 168 154 C164 156 160 152 162 148 Q174 136 162 124 C160 120 164 116 168 118 Z" />
+      <path id="golgi-2" class="c7 ink detail" d="M180 114 Q196 136 180 158 C176 160 172 156 174 152 Q188 136 174 120 C172 116 176 112 180 114 Z" />
+      <path id="golgi-3" class="c7 ink detail" d="M192 120 Q204 136 192 152 C188 154 184 150 186 146 Q196 136 186 126 C184 122 188 118 192 120 Z" />
+    </g>
+    <circle id="golgi-vesicle-1" class="c7 ink detail" cx="202" cy="112" r="5" />
+    <circle id="golgi-vesicle-2" class="c7 ink detail" cx="200" cy="162" r="5" />
+    <g id="cell-mitochondrion-1">
+      <rect id="mito-1-body" class="c8 ink" x="138" y="60" width="46" height="22" rx="11" />
+      <path id="mito-1-cristae" class="ink detail s2" fill="none" d="M146 71 L152 65 L158 77 L164 65 L170 77 L176 71" />
+    </g>
+    <g id="cell-mitochondrion-2">
+      <rect id="mito-2-body" class="c8 ink" x="126" y="180" width="46" height="22" rx="11" />
+      <path id="mito-2-cristae" class="ink detail s2" fill="none" d="M134 191 L140 185 L146 197 L152 185 L158 197 L164 191" />
+    </g>
+    <g id="centrosome">
+      <rect id="centriole-1" class="c9 ink detail" x="142" y="100" width="16" height="7" rx="3" />
+      <rect id="centriole-2" class="c9 ink detail" x="149" y="110" width="7" height="16" rx="3" />
+    </g>
+    <circle id="lysosome" class="c10 ink" cx="84" cy="192" r="11" />
+    <circle id="peroxisome" class="c11 ink detail" cx="60" cy="78" r="9" />
+  </g>
+</svg>

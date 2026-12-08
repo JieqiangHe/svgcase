@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#a0825d }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#d4c2a3 }
+    .c4 { fill:#efe6d6 }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#e7edf3 }
+    .c7 { fill:#ccc5d8 }
+    .c8 { fill:#9f93b4 }
+    .c1.ink { stroke:#473723 }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#72582b }
+    .c4.ink { stroke:#8d692b }
+    .c5.ink { stroke:#605757 }
+    .c6.ink { stroke:#365c82 }
+    .c7.ink { stroke:#51406e }
+    .c8.ink { stroke:#403456 }
+  </style>
+  <g id="plant-cell-wall-layers">
+    <path id="middle-lamella" class="c1 ink" d="M64 32 H192 L224 64 V192 L192 224 H64 L32 192 V64 Z" />
+    <path id="primary-wall" class="c2 ink" d="M71 42 H185 L214 71 V185 L185 214 H71 L42 185 V71 Z" />
+    <path id="secondary-wall-s1" class="c3 ink detail" d="M78 52 H178 L204 78 V178 L178 204 H78 L52 178 V78 Z" />
+    <path id="secondary-wall-s2" class="c4 ink detail" d="M85 62 H171 L194 85 V171 L171 194 H85 L62 171 V85 Z" />
+    <path id="secondary-wall-s3" class="c3 ink detail" d="M96 78 H160 L178 96 V160 L160 178 H96 L78 160 V96 Z" />
+    <path id="protoplast" class="c5 ink" d="M100 84 H156 L172 100 V120 H212 V136 H172 V156 L156 172 H100 L84 156 V136 H44 V120 H84 V100 Z" />
+    <path id="vacuole" class="c6 ink detail" d="M116 96 C140 94 160 106 160 124 C160 142 146 154 128 154 C112 154 102 142 102 126 C102 108 106 98 116 96 Z" />
+    <circle id="nucleus" class="c7 ink detail" cx="104" cy="148" r="13" />
+    <circle id="nucleolus" class="c8 ink detail" cx="101" cy="146" r="5" />
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "id": "endosome-mvb",
+  "name": "Multivesicular Body / Late Endosome (MVB)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "mvb",
+    "multivesicular body",
+    "late endosome",
+    "pvc",
+    "prevacuolar compartment",
+    "ilv",
+    "intraluminal vesicle",
+    "escrt",
+    "exosome",
+    "endocytosis"
+  ],
+  "description": {
+    "biology": "Single-membrane **late endosome / multivesicular body (MVB / PVC)** undergoing **ESCRT-mediated inward budding** at its limiting membrane to generate free **intraluminal vesicles (ILVs)** inside the lumen. MVBs either fuse with the vacuole/lysosome for cargo degradation or fuse with the plasma membrane to release exosomes.",
+    "parts": {
+      "limiting-membrane": "Single limiting membrane of the late endosome / multivesicular body invaginating inward via an ESCRT omega-bud.",
+      "endosome-lumen": "Acidified endosomal lumen containing intraluminal vesicles.",
+      "ilv-vesicles": "Five free intraluminal vesicles (ILVs) destined for vacuolar/lysosomal degradation or exosome secretion.",
+      "ilv-1-outer": "Membrane of intraluminal vesicle 1.",
+      "ilv-1-inner": "Lumen of intraluminal vesicle 1.",
+      "ilv-2-outer": "Membrane of intraluminal vesicle 2.",
+      "ilv-2-inner": "Lumen of intraluminal vesicle 2.",
+      "ilv-3-outer": "Membrane of intraluminal vesicle 3.",
+      "ilv-3-inner": "Lumen of intraluminal vesicle 3.",
+      "ilv-4-outer": "Membrane of intraluminal vesicle 4.",
+      "ilv-4-inner": "Lumen of intraluminal vesicle 4.",
+      "ilv-5-outer": "Membrane of intraluminal vesicle 5.",
+      "ilv-5-inner": "Lumen of intraluminal vesicle 5."
+    },
+    "scope": "Single-membrane MVB with inward budding; contrasts with double-membrane `autophagosome-double-membrane` and outward `exocytosis-membrane-fusion`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-mvb",
+      "name": "Mineral MVB",
+      "rationale": "Warm ochre limiting membrane enclosing crisp violet ILVs against a pure white endosomal lumen.",
+      "fills": {
+        "limiting-membrane": "#e7dab6",
+        "endosome-lumen": "#ffffff",
+        "ilv-1-outer": "#ccc5d8",
+        "ilv-1-inner": "#ffffff",
+        "ilv-2-outer": "#ccc5d8",
+        "ilv-2-inner": "#ffffff",
+        "ilv-3-outer": "#ccc5d8",
+        "ilv-3-inner": "#ffffff",
+        "ilv-4-outer": "#ccc5d8",
+        "ilv-4-inner": "#ffffff",
+        "ilv-5-outer": "#ccc5d8",
+        "ilv-5-inner": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "exocytosis-membrane-fusion",
+      "autophagosome-double-membrane",
+      "vesicle-clathrin-coated",
+      "vacuole"
+    ]
+  }
+}

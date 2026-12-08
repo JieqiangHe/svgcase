@@ -1,0 +1,97 @@
+{
+  "id": "actin-filament",
+  "name": "Actin Filament (F-actin Double Helix)",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "actin",
+    "f-actin",
+    "microfilament",
+    "g-actin",
+    "cytoskeleton",
+    "barbed end",
+    "pointed end",
+    "phalloidin",
+    "cytoplasmic streaming"
+  ],
+  "description": {
+    "biology": "Right-handed double-helical **F-actin microfilament** standing vertically on `x = 128` to pair with `microtubule`. Two intertwined protofilaments of globular **G-actin** monomers staggered by half a subunit extend from the pointed `(−)` end to the fast-growing barbed `(+)` end.",
+    "parts": {
+      "actin-a-1": "G-actin monomer 1 of protofilament strand A.",
+      "actin-a-2": "G-actin monomer 2 of protofilament strand A.",
+      "actin-a-3": "G-actin monomer 3 of protofilament strand A.",
+      "actin-a-4": "G-actin monomer 4 of protofilament strand A.",
+      "actin-a-5": "G-actin monomer 5 of protofilament strand A.",
+      "actin-a-6": "G-actin monomer 6 of protofilament strand A.",
+      "actin-a-7": "G-actin monomer 7 of protofilament strand A.",
+      "actin-a-8": "G-actin monomer 8 of protofilament strand A.",
+      "actin-b-1": "G-actin monomer 1 of protofilament strand B.",
+      "actin-b-2": "G-actin monomer 2 of protofilament strand B.",
+      "actin-b-3": "G-actin monomer 3 of protofilament strand B.",
+      "actin-b-4": "G-actin monomer 4 of protofilament strand B.",
+      "actin-b-5": "G-actin monomer 5 of protofilament strand B.",
+      "actin-b-6": "G-actin monomer 6 of protofilament strand B.",
+      "actin-b-7": "G-actin monomer 7 of protofilament strand B.",
+      "actin-b-8": "G-actin monomer 8 of protofilament strand B.",
+      "label-barbed-end": "Fast-growing barbed (+) polymerization pole.",
+      "label-pointed-end": "Slow-growing pointed (−) depolymerization pole."
+    },
+    "scope": "Standalone vertical F-actin segment pairing with `microtubule` and `kinesin-motor-protein`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-actin",
+      "name": "Mineral Actin",
+      "rationale": "Two-tone teal distinguishing the two intertwined G-actin protofilaments.",
+      "fills": {
+        "actin-a-1": "#c2dbd8",
+        "actin-a-2": "#c2dbd8",
+        "actin-a-3": "#c2dbd8",
+        "actin-a-4": "#c2dbd8",
+        "actin-a-5": "#c2dbd8",
+        "actin-a-6": "#c2dbd8",
+        "actin-a-7": "#c2dbd8",
+        "actin-a-8": "#c2dbd8",
+        "actin-b-1": "#8db9b3",
+        "actin-b-2": "#8db9b3",
+        "actin-b-3": "#8db9b3",
+        "actin-b-4": "#8db9b3",
+        "actin-b-5": "#8db9b3",
+        "actin-b-6": "#8db9b3",
+        "actin-b-7": "#8db9b3",
+        "actin-b-8": "#8db9b3"
+      }
+    },
+    {
+      "id": "phalloidin",
+      "name": "Phalloidin Stain",
+      "rationale": "Mineral red tones evoking rhodamine-phalloidin F-actin fluorescence.",
+      "fills": {
+        "actin-a-1": "#e2bfbb",
+        "actin-a-2": "#e2bfbb",
+        "actin-a-3": "#e2bfbb",
+        "actin-a-4": "#e2bfbb",
+        "actin-a-5": "#e2bfbb",
+        "actin-a-6": "#e2bfbb",
+        "actin-a-7": "#e2bfbb",
+        "actin-a-8": "#e2bfbb",
+        "actin-b-1": "#c8867e",
+        "actin-b-2": "#c8867e",
+        "actin-b-3": "#c8867e",
+        "actin-b-4": "#c8867e",
+        "actin-b-5": "#c8867e",
+        "actin-b-6": "#c8867e",
+        "actin-b-7": "#c8867e",
+        "actin-b-8": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microtubule",
+      "kinesin-motor-protein"
+    ]
+  }
+}

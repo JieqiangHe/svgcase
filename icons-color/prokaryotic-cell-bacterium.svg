@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#c89c7e }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#9da3aa }
+    .c5 { fill:#c0cedd }
+    .c6 { fill:#e2bfbb }
+    .c7 { fill:#655681 }
+    .s1 { stroke:#6e5638 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#663e23 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#3c444d }
+    .c5.ink { stroke:#365678 }
+    .c6.ink { stroke:#81352c }
+  </style>
+  <g id="prokaryotic-cell-bacterium">
+    <g id="pili">
+      <path id="pilus-1" class="ink s1" fill="none" d="M68 74 Q64 62 58 58" />
+      <path id="pilus-2" class="ink s1" fill="none" d="M104 74 Q104 60 102 56" />
+      <path id="pilus-3" class="ink s1" fill="none" d="M140 74 Q144 62 150 58" />
+      <path id="pilus-4" class="ink s1" fill="none" d="M68 182 Q64 194 58 198" />
+      <path id="pilus-5" class="ink s1" fill="none" d="M104 182 Q104 196 106 200" />
+      <path id="pilus-6" class="ink s1" fill="none" d="M140 182 Q144 194 150 198" />
+      <path id="pilus-7" class="ink s1" fill="none" d="M32 102 Q22 98 20 92" />
+      <path id="pilus-8" class="ink s1" fill="none" d="M32 154 Q22 158 20 164" />
+    </g>
+    <path id="flagellum" class="ink s1" fill="none" d="M192 128 C200 110 208 110 214 128 C220 146 228 146 236 128" />
+    <rect id="outer-membrane" class="c1 ink" x="28" y="74" width="156" height="108" rx="50" />
+    <rect id="peptidoglycan" class="c2 ink detail" x="35" y="81" width="142" height="94" rx="44" />
+    <rect id="cytoplasm" class="c3 ink detail" x="41" y="87" width="130" height="82" rx="39" />
+    <rect id="basal-body" class="c4 ink" x="176" y="118" width="18" height="20" rx="5" />
+    <path id="nucleoid-chromosome" class="c5 ink" fill-rule="evenodd" d="M62 110 C62 96 78 90 90 98 C102 90 116 100 110 116 C118 130 108 148 92 146 C80 158 60 148 66 132 C54 126 54 116 62 110 Z M74 116 C70 124 76 136 86 134 C94 138 102 130 98 120 C102 112 94 106 86 110 C80 106 74 110 74 116 Z" />
+    <path id="plasmid" class="c6 ink" fill-rule="evenodd" d="M142 112 A16 16 0 1 1 142 144 A16 16 0 1 1 142 112 Z M142 118 A10 10 0 1 0 142 138 A10 10 0 1 0 142 118 Z" />
+    <circle id="ribosome-1" class="c7" cx="122" cy="102" r="4" />
+    <circle id="ribosome-2" class="c7" cx="152" cy="102" r="4" />
+    <circle id="ribosome-3" class="c7" cx="124" cy="154" r="4" />
+    <circle id="ribosome-4" class="c7" cx="150" cy="154" r="4" />
+  </g>
+</svg>

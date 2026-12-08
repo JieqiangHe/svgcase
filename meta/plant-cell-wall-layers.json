@@ -1,0 +1,76 @@
+{
+  "id": "plant-cell-wall-layers",
+  "name": "Plant Cell Wall Layers (Middle Lamella, Primary & S1–S3 Secondary Wall)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "cell wall",
+    "secondary cell wall",
+    "primary cell wall",
+    "middle lamella",
+    "s1 s2 s3",
+    "lignin",
+    "cellulose",
+    "simple pit",
+    "sclerenchyma",
+    "plant fiber"
+  ],
+  "description": {
+    "biology": "Cross-section of a mature lignified plant cell wall showing all five concentric strata from outside inward: pectin-rich **middle lamella**, **primary wall**, and the three-layered **secondary wall** (**S1**, thick load-bearing **S2**, and thin inner **S3**). Two opposite **simple pit** canals interrupt the secondary wall so the plasma membrane meets the primary pit membrane.",
+    "parts": {
+      "middle-lamella": "Outermost pectin-rich middle lamella cementing adjacent cells.",
+      "primary-wall": "Flexible cellulosic primary wall forming the pit membrane at simple pits.",
+      "secondary-wall-s1": "Outer S1 layer of the lignified secondary cell wall.",
+      "secondary-wall-s2": "Thick central S2 layer providing main mechanical strength.",
+      "secondary-wall-s3": "Thin innermost S3 layer bordering the protoplast.",
+      "protoplast": "Plasma membrane and cytoplasm extending outward into two opposite simple pit canals.",
+      "vacuole": "Central vacuole occupying the cell lumen.",
+      "nucleus": "Cell nucleus pressed toward the periphery.",
+      "nucleolus": "Nucleolus inside the nucleus."
+    },
+    "scope": "Dedicated wall-stratification cross-section matching `plant-cell-overview`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-wall",
+      "name": "Mineral Wall",
+      "rationale": "Earth and parchment strata stepping cleanly across middle lamella, primary wall, and S1–S3 secondary wall around a crisp white protoplast.",
+      "fills": {
+        "middle-lamella": "#a0825d",
+        "primary-wall": "#e7dab6",
+        "secondary-wall-s1": "#d4c2a3",
+        "secondary-wall-s2": "#efe6d6",
+        "secondary-wall-s3": "#d4c2a3",
+        "protoplast": "#ffffff",
+        "vacuole": "#e7edf3",
+        "nucleus": "#ccc5d8",
+        "nucleolus": "#9f93b4"
+      }
+    },
+    {
+      "id": "safranin-fast-green",
+      "name": "Safranin / Fast Green",
+      "rationale": "Histological stain distinguishing lignified red secondary walls from teal cellulosic primary wall and middle lamella.",
+      "fills": {
+        "middle-lamella": "#8db9b3",
+        "primary-wall": "#c2dbd8",
+        "secondary-wall-s1": "#c8867e",
+        "secondary-wall-s2": "#f5e7e6",
+        "secondary-wall-s3": "#e2bfbb",
+        "protoplast": "#ffffff",
+        "vacuole": "#ebedef",
+        "nucleus": "#9f93b4",
+        "nucleolus": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "plant-cell-overview",
+      "plasmodesma",
+      "vascular-bundle-dicot"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "amyloplast-statolith",
+  "name": "Amyloplast Statolith (Gravity-Sensing Plastid)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "amyloplast",
+    "statolith",
+    "gravitropism",
+    "starch",
+    "columella",
+    "endodermis",
+    "gravity sensing",
+    "plastid",
+    "starch-statolith hypothesis"
+  ],
+  "description": {
+    "biology": "Gravity-sensing **amyloplast statolith** sharing the double plastid envelope of `chloroplast`, packed in its lower hemisphere with four dense **starch grains** sedimented toward the physical bottom of root-cap columella or shoot endodermis cells to redirect polar auxin flow.",
+    "parts": {
+      "outer-envelope": "Outer plastid envelope membrane.",
+      "inner-envelope-stroma": "Inner plastid envelope enclosing the colorless leucoplast stroma.",
+      "starch-grains": "Four heavy starch grains sedimented toward the bottom by gravity.",
+      "starch-grain-1": "Lower-left sedimented starch statolith.",
+      "starch-grain-2": "Lower-right sedimented starch statolith.",
+      "starch-grain-3": "Central sedimented starch statolith.",
+      "starch-grain-4": "Right peripheral starch grain.",
+      "growth-rings": "Eccentric semi-crystalline growth striations inside the three major starch grains.",
+      "growth-ring-1": "Growth striation in grain 1.",
+      "growth-ring-2": "Growth striation in grain 2.",
+      "growth-ring-3": "Growth striation in grain 3."
+    },
+    "scope": "Gravity-sensing plastid sibling to `chloroplast` and `chromoplast-carotenoid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-amyloplast",
+      "name": "Mineral Amyloplast",
+      "rationale": "Earth double envelope and crisp white upper stroma highlighting four warm parchment-yellow sedimented starch statoliths.",
+      "fills": {
+        "outer-envelope": "#d4c2a3",
+        "inner-envelope-stroma": "#ffffff",
+        "starch-grains": "#f7f2e3",
+        "growth-rings": "#a0825d"
+      }
+    },
+    {
+      "id": "lugol-iodine",
+      "name": "Lugol Iodine Stain",
+      "rationale": "Violet-stained starch grains echoing classical iodine-potassium iodide (IKI) histology.",
+      "fills": {
+        "outer-envelope": "#cbcfd2",
+        "inner-envelope-stroma": "#ffffff",
+        "starch-grains": "#ccc5d8",
+        "growth-rings": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-tip-longitudinal",
+      "chromoplast-carotenoid",
+      "chloroplast",
+      "auxin-iaa"
+    ]
+  }
+}

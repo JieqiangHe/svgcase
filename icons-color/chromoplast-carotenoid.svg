@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e3caba }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#c8867e }
+    .c4 { fill:#c89c7e }
+    .c5 { fill:#cdb779 }
+    .c6 { fill:#c0cedd }
+    .c1.ink { stroke:#834d2a }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#662a23 }
+    .c4.ink { stroke:#663e23 }
+    .c5.ink { stroke:#6a561f }
+    .c6.ink { stroke:#365678 }
+  </style>
+  <g id="chromoplast-carotenoid">
+    <path id="outer-envelope" class="c1 ink" d="M128 50 C190 50 234 84 234 128 C234 172 190 206 128 206 C66 206 22 172 22 128 C22 84 66 50 128 50 Z" />
+    <path id="inner-envelope-stroma" class="c2 ink detail" d="M128 60 C183 60 223 90 223 128 C223 166 183 196 128 196 C73 196 33 166 33 128 C33 90 73 60 128 60 Z" />
+    <g id="carotenoid-crystals">
+      <path id="crystal-1" class="c3 ink" d="M72 104 L88 90 L166 80 L176 88 L160 100 L82 110 Z" />
+      <path id="crystal-2" class="c3 ink" d="M58 134 L74 122 L174 114 L188 124 L172 136 L72 144 Z" />
+      <path id="crystal-3" class="c4 ink" d="M76 164 L92 152 L158 152 L170 162 L154 172 L88 172 Z" />
+    </g>
+    <g id="plastoglobules">
+      <circle id="plastoglobule-1" class="c5 ink" cx="62" cy="108" r="7" />
+      <circle id="plastoglobule-2" class="c5 ink" cx="196" cy="106" r="8" />
+      <circle id="plastoglobule-3" class="c5 ink" cx="66" cy="156" r="6" />
+      <circle id="plastoglobule-4" class="c5 ink" cx="198" cy="144" r="7" />
+    </g>
+    <g id="cpdna-ring">
+      <circle id="cpdna-outer" class="c6 ink detail" cx="182" cy="166" r="10" />
+      <circle id="cpdna-inner" class="c2 ink detail" cx="182" cy="166" r="5" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+{
+  "id": "kinesin-motor-protein",
+  "name": "Kinesin-1 Motor Walking on a Microtubule",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "kinesin",
+    "motor protein",
+    "molecular motor",
+    "anterograde transport",
+    "hand-over-hand",
+    "cargo transport",
+    "microtubule motor",
+    "vesicle transport"
+  ],
+  "description": {
+    "biology": "Dimeric **kinesin-1** molecular motor walking hand-over-hand toward the microtubule **plus (+) end**. Two globular motor heads step alternately across alternating α/β-tubulin dimers while an intertwined **coiled-coil stalk** and light chains haul a membrane-bound **cargo vesicle**.",
+    "parts": {
+      "microtubule-lattice": "Horizontal microtubule track built from alternating α/β-tubulin protofilament tiles.",
+      "mt-tube": "Microtubule cylinder wall.",
+      "label-minus": "Microtubule minus (−) end.",
+      "label-plus": "Microtubule plus (+) end (anterograde walking direction).",
+      "head-trailing": "Trailing kinesin motor domain swinging forward.",
+      "head-leading": "Leading kinesin motor domain docked on the microtubule.",
+      "neck-linker-trailing": "Trailing neck linker.",
+      "neck-linker-leading": "Docked leading neck linker.",
+      "stalk-strand-a": "First heavy-chain coiled-coil stalk helix.",
+      "stalk-strand-b": "Second intertwined coiled-coil stalk helix.",
+      "cargo-vesicle": "Secretory cargo vesicle membrane.",
+      "vesicle-lumen": "Cargo vesicle interior.",
+      "light-chain-left": "Left kinesin light chain gripping the cargo.",
+      "light-chain-right": "Right kinesin light chain gripping the cargo.",
+      "tail-domain": "Heavy-chain cargo-binding tail.",
+      "tubulin-1": "α-tubulin subunit.",
+      "tubulin-3": "α-tubulin subunit.",
+      "tubulin-5": "α-tubulin subunit.",
+      "tubulin-7": "α-tubulin subunit.",
+      "tubulin-9": "α-tubulin subunit.",
+      "tubulin-11": "α-tubulin subunit.",
+      "tubulin-13": "α-tubulin subunit.",
+      "tubulin-2": "β-tubulin subunit.",
+      "tubulin-4": "β-tubulin subunit.",
+      "tubulin-6": "β-tubulin subunit.",
+      "tubulin-8": "β-tubulin subunit.",
+      "tubulin-10": "β-tubulin subunit.",
+      "tubulin-12": "β-tubulin subunit.",
+      "tubulin-14": "β-tubulin subunit."
+    },
+    "scope": "Single kinesin–cargo transport complex on a horizontal microtubule; standalone tubule is `microtubule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-kinesin",
+      "name": "Mineral Kinesin",
+      "rationale": "Violet motor dimer, blue light chains, and warm yellow cargo walking on a crisp teal/white tubulin lattice matching `microtubule`.",
+      "fills": {
+        "mt-tube": "#8db9b3",
+        "head-trailing": "#9f93b4",
+        "head-leading": "#9f93b4",
+        "neck-linker-trailing": "#655681",
+        "neck-linker-leading": "#655681",
+        "stalk-strand-a": "#9f93b4",
+        "stalk-strand-b": "#ccc5d8",
+        "cargo-vesicle": "#e7dab6",
+        "vesicle-lumen": "#ffffff",
+        "light-chain-left": "#c0cedd",
+        "light-chain-right": "#c0cedd",
+        "tail-domain": "#9f93b4",
+        "tubulin-1": "#ffffff",
+        "tubulin-3": "#ffffff",
+        "tubulin-5": "#ffffff",
+        "tubulin-7": "#ffffff",
+        "tubulin-9": "#ffffff",
+        "tubulin-11": "#ffffff",
+        "tubulin-13": "#ffffff",
+        "tubulin-2": "#c2dbd8",
+        "tubulin-4": "#c2dbd8",
+        "tubulin-6": "#c2dbd8",
+        "tubulin-8": "#c2dbd8",
+        "tubulin-10": "#c2dbd8",
+        "tubulin-12": "#c2dbd8",
+        "tubulin-14": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microtubule",
+      "actin-filament",
+      "golgi-apparatus"
+    ]
+  }
+}

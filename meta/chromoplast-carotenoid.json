@@ -1,0 +1,79 @@
+{
+  "id": "chromoplast-carotenoid",
+  "name": "Chromoplast (Carotenoid-Storing Plastid)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "chromoplast",
+    "carotenoid",
+    "lycopene",
+    "beta-carotene",
+    "plastoglobule",
+    "plastid",
+    "fruit ripening",
+    "pigment",
+    "petal"
+  ],
+  "description": {
+    "biology": "Pigment-accumulating **chromoplast** sharing the double plastid envelope and circular plastome of `chloroplast`, but lacking thylakoid grana. Instead, its stroma houses large crystalline **carotenoid / lycopene needles** and carotenoid-rich lipid **plastoglobules** responsible for ripe-fruit and petal coloration.",
+    "parts": {
+      "outer-envelope": "Outer plastid envelope membrane.",
+      "inner-envelope-stroma": "Inner plastid envelope enclosing the chromoplast stroma.",
+      "carotenoid-crystals": "Three faceted crystalline lycopene / β-carotene pigment needles.",
+      "crystal-1": "Upper carotenoid crystal.",
+      "crystal-2": "Central major carotenoid crystal.",
+      "crystal-3": "Lower carotenoid crystal.",
+      "plastoglobules": "Lipid-rich plastoglobule droplets storing esterified xanthophylls and carotenoids.",
+      "plastoglobule-1": "Upper-left plastoglobule.",
+      "plastoglobule-2": "Upper-right plastoglobule.",
+      "plastoglobule-3": "Lower-left plastoglobule.",
+      "plastoglobule-4": "Lower-right plastoglobule.",
+      "cpdna-ring": "Circular plastid genome (plastome).",
+      "cpdna-outer": "Outer plastome contour.",
+      "cpdna-inner": "Inner plastome ring opening."
+    },
+    "scope": "Carotenoid plastid sibling to `chloroplast` and `amyloplast-statolith`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chromoplast",
+      "name": "Mineral Chromoplast (Lycopene Red)",
+      "rationale": "Warm ochre envelope, pure white stroma, crimson-red carotenoid crystals, golden plastoglobules, and blue plastome ring.",
+      "fills": {
+        "outer-envelope": "#e3caba",
+        "inner-envelope-stroma": "#ffffff",
+        "crystal-1": "#c8867e",
+        "crystal-2": "#c8867e",
+        "crystal-3": "#c89c7e",
+        "plastoglobules": "#cdb779",
+        "cpdna-outer": "#c0cedd",
+        "cpdna-inner": "#ffffff"
+      }
+    },
+    {
+      "id": "xanthophyll-gold",
+      "name": "Xanthophyll Gold (Citrus / Petal)",
+      "rationale": "Golden-ochre carotenoids and warm orange crystals for yellow petals and citrus.",
+      "fills": {
+        "outer-envelope": "#e7dab6",
+        "inner-envelope-stroma": "#ffffff",
+        "crystal-1": "#c89c7e",
+        "crystal-2": "#cdb779",
+        "crystal-3": "#c89c7e",
+        "plastoglobules": "#e7dab6",
+        "cpdna-outer": "#c0cedd",
+        "cpdna-inner": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chloroplast",
+      "amyloplast-statolith",
+      "fruit-tomato-cross-section",
+      "carrot-cross-section"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#ccc5d8 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#51406e }
+  </style>
+  <g id="endosome-mvb">
+    <path id="limiting-membrane" class="c1 ink" d="M142 35 A94 94 0 1 1 114 35 C120 35 123 41 121 50 C114 55 110 62 111 71 C113 80 120 85 128 85 C136 85 143 80 145 71 C146 62 142 55 135 50 C133 41 136 35 142 35 Z" />
+    <path id="endosome-lumen" class="c2 ink detail" d="M150 47 A84 84 0 1 1 106 47 C100 56 99 66 102 76 C106 89 116 95 128 95 C140 95 150 89 154 76 C157 66 156 56 150 47 Z" />
+    <g id="ilv-vesicles">
+      <circle id="ilv-1-outer" class="c3 ink" cx="84" cy="118" r="15" />
+      <circle id="ilv-1-inner" class="c2 ink detail" cx="84" cy="118" r="9" />
+      <circle id="ilv-2-outer" class="c3 ink" cx="172" cy="118" r="15" />
+      <circle id="ilv-2-inner" class="c2 ink detail" cx="172" cy="118" r="9" />
+      <circle id="ilv-3-outer" class="c3 ink" cx="128" cy="140" r="15" />
+      <circle id="ilv-3-inner" class="c2 ink detail" cx="128" cy="140" r="9" />
+      <circle id="ilv-4-outer" class="c3 ink" cx="94" cy="178" r="15" />
+      <circle id="ilv-4-inner" class="c2 ink detail" cx="94" cy="178" r="9" />
+      <circle id="ilv-5-outer" class="c3 ink" cx="162" cy="178" r="15" />
+      <circle id="ilv-5-inner" class="c2 ink detail" cx="162" cy="178" r="9" />
+    </g>
+  </g>
+</svg>

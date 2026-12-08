@@ -1,0 +1,102 @@
+{
+  "id": "mitotic-spindle-metaphase",
+  "name": "Mitotic Spindle at Metaphase",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "mitosis",
+    "metaphase",
+    "spindle",
+    "metaphase plate",
+    "kinetochore",
+    "centrosome",
+    "sister chromatids",
+    "chromosome segregation",
+    "cell cycle"
+  ],
+  "description": {
+    "biology": "Metaphase eukaryotic cell with a bipolar microtubule spindle. Three replicated X-shaped chromosomes align on the equatorial **metaphase plate**, with sister **kinetochores** attached to opposite **centrosomes** via kinetochore fibers.",
+    "parts": {
+      "cell-membrane": "Rounded mitotic cell cortex.",
+      "cytoplasm": "Mitotic cell cytoplasm.",
+      "polar-microtubules": "Interpolar spindle microtubules bridging opposite poles.",
+      "polar-mt-1": "Upper interpolar microtubule arc.",
+      "polar-mt-2": "Lower interpolar microtubule arc.",
+      "kinetochore-fibers": "Kinetochore microtubule bundles bi-orienting sister chromatids.",
+      "asters": "Astral microtubules anchoring both centrosomes to the cortex.",
+      "centrosome-left": "Left mitotic spindle pole / centrosome.",
+      "centrosome-right": "Right mitotic spindle pole / centrosome.",
+      "chromosomes": "Three replicated X-shaped chromosomes congressed at the metaphase plate.",
+      "k-fiber-1": "Kinetochore fiber 1.",
+      "aster-1": "Astral microtubule 1.",
+      "k-fiber-2": "Kinetochore fiber 2.",
+      "aster-2": "Astral microtubule 2.",
+      "k-fiber-3": "Kinetochore fiber 3.",
+      "aster-3": "Astral microtubule 3.",
+      "k-fiber-4": "Kinetochore fiber 4.",
+      "aster-4": "Astral microtubule 4.",
+      "k-fiber-5": "Kinetochore fiber 5.",
+      "aster-5": "Astral microtubule 5.",
+      "k-fiber-6": "Kinetochore fiber 6.",
+      "aster-6": "Astral microtubule 6.",
+      "chromatid-1a": "Left sister chromatid of chromosome 1.",
+      "chromatid-1b": "Right sister chromatid of chromosome 1.",
+      "centromere-1": "Centromere / kinetochore of chromosome 1.",
+      "chromatid-2a": "Left sister chromatid of chromosome 2.",
+      "chromatid-2b": "Right sister chromatid of chromosome 2.",
+      "centromere-2": "Centromere / kinetochore of chromosome 2.",
+      "chromatid-3a": "Left sister chromatid of chromosome 3.",
+      "chromatid-3b": "Right sister chromatid of chromosome 3.",
+      "centromere-3": "Centromere / kinetochore of chromosome 3."
+    },
+    "scope": "Metaphase chromosome alignment; plant cytokinesis is `cell-plate-phragmoplast`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-spindle",
+      "name": "Mineral Spindle",
+      "rationale": "Blue X-chromosomes with golden centromeres, teal spindle fibers, and orange centrosomes against crisp white cytoplasm.",
+      "fills": {
+        "cell-membrane": "#cbcfd2",
+        "cytoplasm": "#ffffff",
+        "polar-microtubules": "#8db9b3",
+        "kinetochore-fibers": "#4d8981",
+        "asters": "#4d8981",
+        "centrosome-left": "#c89c7e",
+        "centrosome-right": "#c89c7e",
+        "chromosomes": "#89a1bd",
+        "centromere-1": "#e7dab6",
+        "centromere-2": "#e7dab6",
+        "centromere-3": "#e7dab6"
+      }
+    },
+    {
+      "id": "immunofluorescence",
+      "name": "Immunofluorescence",
+      "rationale": "Green spindle microtubules and crimson chromosomes echoing classic fluorescence microscopy.",
+      "fills": {
+        "cell-membrane": "#cbcfd2",
+        "cytoplasm": "#ffffff",
+        "polar-microtubules": "#8bbb9a",
+        "kinetochore-fibers": "#4b8b5e",
+        "asters": "#4b8b5e",
+        "centrosome-left": "#c89c7e",
+        "centrosome-right": "#c89c7e",
+        "chromosomes": "#c8867e",
+        "centromere-1": "#e7dab6",
+        "centromere-2": "#e7dab6",
+        "centromere-3": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microtubule",
+      "cell-plate-phragmoplast",
+      "chromosome-ideogram",
+      "chromosomal-crossover"
+    ]
+  }
+}

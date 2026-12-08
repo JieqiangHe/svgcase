@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="amyloplast-statolith">
+    <path id="outer-envelope" class="fill-accent ink" d="M128 50 C190 50 234 84 234 128 C234 172 190 206 128 206 C66 206 22 172 22 128 C22 84 66 50 128 50 Z" />
+    <path id="inner-envelope-stroma" class="fill ink detail" d="M128 60 C183 60 223 90 223 128 C223 166 183 196 128 196 C73 196 33 166 33 128 C33 90 73 60 128 60 Z" />
+    <g id="starch-grains">
+      <ellipse id="starch-grain-1" class="fill-accent ink" cx="88" cy="158" rx="34" ry="24" />
+      <ellipse id="starch-grain-2" class="fill-accent ink" cx="164" cy="158" rx="36" ry="24" />
+      <ellipse id="starch-grain-3" class="fill-accent ink" cx="126" cy="116" rx="32" ry="22" />
+      <ellipse id="starch-grain-4" class="fill-accent ink" cx="190" cy="118" rx="20" ry="16" />
+    </g>
+    <g id="growth-rings">
+      <ellipse id="growth-ring-1" class="ink detail" fill="none" cx="82" cy="154" rx="18" ry="12" />
+      <ellipse id="growth-ring-2" class="ink detail" fill="none" cx="158" cy="154" rx="20" ry="12" />
+      <ellipse id="growth-ring-3" class="ink detail" fill="none" cx="120" cy="113" rx="17" ry="11" />
+    </g>
+  </g>
+</svg>

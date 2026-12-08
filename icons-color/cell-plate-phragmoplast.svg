@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#cdb779 }
+    .s1 { stroke:#4d8981 }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#6a561f }
+  </style>
+  <g id="cell-plate-phragmoplast">
+    <path id="cell-wall" class="c1 ink" d="M64 32 H192 L224 64 V192 L192 224 H64 L32 192 V64 Z" />
+    <path id="plasma-membrane" class="c2 ink" d="M70 42 H186 L214 70 V186 L186 214 H70 L42 186 V70 Z" />
+    <path id="cytoplasm" class="c3 ink detail" d="M73 48 H183 L208 73 V183 L183 208 H73 L48 183 V73 Z" />
+    <g id="phragmoplast-microtubules">
+      <line id="phragmoplast-mt-1" class="ink s1" x1="64" y1="100" x2="64" y2="118" />
+      <line id="phragmoplast-mt-2" class="ink s1" x1="76" y1="98" x2="76" y2="118" />
+      <line id="phragmoplast-mt-3" class="ink s1" x1="88" y1="99" x2="88" y2="117" />
+      <line id="phragmoplast-mt-4" class="ink s1" x1="64" y1="156" x2="64" y2="138" />
+      <line id="phragmoplast-mt-5" class="ink s1" x1="76" y1="158" x2="76" y2="138" />
+      <line id="phragmoplast-mt-6" class="ink s1" x1="88" y1="157" x2="88" y2="139" />
+      <line id="phragmoplast-mt-7" class="ink s1" x1="168" y1="99" x2="168" y2="117" />
+      <line id="phragmoplast-mt-8" class="ink s1" x1="180" y1="98" x2="180" y2="118" />
+      <line id="phragmoplast-mt-9" class="ink s1" x1="192" y1="100" x2="192" y2="118" />
+      <line id="phragmoplast-mt-10" class="ink s1" x1="168" y1="157" x2="168" y2="139" />
+      <line id="phragmoplast-mt-11" class="ink s1" x1="180" y1="158" x2="180" y2="138" />
+      <line id="phragmoplast-mt-12" class="ink s1" x1="192" y1="156" x2="192" y2="138" />
+    </g>
+    <ellipse id="nucleus-upper" class="c4 ink" cx="128" cy="74" rx="34" ry="18" />
+    <circle id="nucleolus-upper" class="c5 ink detail" cx="118" cy="74" r="7" />
+    <ellipse id="nucleus-lower" class="c4 ink" cx="128" cy="182" rx="34" ry="18" />
+    <circle id="nucleolus-lower" class="c5 ink detail" cx="138" cy="182" r="7" />
+    <path id="cell-plate" class="c6 ink" d="M88 128 C102 121 154 121 168 128 C154 135 102 135 88 128 Z" />
+    <g id="golgi-vesicles">
+      <circle id="vesicle-1" class="c2 ink" cx="76" cy="128" r="7" />
+      <circle id="vesicle-2" class="c2 ink" cx="60" cy="128" r="5" />
+      <circle id="vesicle-3" class="c2 ink" cx="180" cy="128" r="7" />
+      <circle id="vesicle-4" class="c2 ink" cx="196" cy="128" r="5" />
+    </g>
+  </g>
+</svg>

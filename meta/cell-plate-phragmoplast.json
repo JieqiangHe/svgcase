@@ -1,0 +1,77 @@
+{
+  "id": "cell-plate-phragmoplast",
+  "name": "Cell Plate & Phragmoplast (Plant Cytokinesis)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "cytokinesis",
+    "cell plate",
+    "phragmoplast",
+    "telophase",
+    "plant cell division",
+    "callose",
+    "golgi vesicles",
+    "centrifugal growth"
+  ],
+  "description": {
+    "biology": "Plant cytokinesis in late telophase. Two daughter nuclei reform at opposite poles while antiparallel **phragmoplast microtubules** flanking both lateral edges deliver **Golgi-derived vesicles** that fuse centrifugally to expand the central callose-rich **cell plate** outward toward the parental wall.",
+    "parts": {
+      "cell-wall": "Parental plant cell wall enclosing the dividing cell.",
+      "plasma-membrane": "Parental plasma membrane lining the cell wall.",
+      "cytoplasm": "Dividing plant cell cytoplasm.",
+      "phragmoplast-microtubules": "Antiparallel phragmoplast microtubule arrays guiding Golgi vesicles to the expanding cell plate margins.",
+      "nucleus-upper": "Reforming upper daughter nucleus (late telophase).",
+      "nucleolus-upper": "Nucleolus inside the upper daughter nucleus.",
+      "nucleus-lower": "Reforming lower daughter nucleus (late telophase).",
+      "nucleolus-lower": "Nucleolus inside the lower daughter nucleus.",
+      "cell-plate": "Fused callose-rich cell plate expanding centrifugally along the division plane.",
+      "golgi-vesicles": "Golgi-derived secretory vesicles fusing at both growing edges of the cell plate.",
+      "phragmoplast-mt-1": "Phragmoplast microtubule 1.",
+      "phragmoplast-mt-2": "Phragmoplast microtubule 2.",
+      "phragmoplast-mt-3": "Phragmoplast microtubule 3.",
+      "phragmoplast-mt-4": "Phragmoplast microtubule 4.",
+      "phragmoplast-mt-5": "Phragmoplast microtubule 5.",
+      "phragmoplast-mt-6": "Phragmoplast microtubule 6.",
+      "phragmoplast-mt-7": "Phragmoplast microtubule 7.",
+      "phragmoplast-mt-8": "Phragmoplast microtubule 8.",
+      "phragmoplast-mt-9": "Phragmoplast microtubule 9.",
+      "phragmoplast-mt-10": "Phragmoplast microtubule 10.",
+      "phragmoplast-mt-11": "Phragmoplast microtubule 11.",
+      "phragmoplast-mt-12": "Phragmoplast microtubule 12.",
+      "vesicle-1": "Fusing Golgi vesicle 1.",
+      "vesicle-2": "Fusing Golgi vesicle 2.",
+      "vesicle-3": "Fusing Golgi vesicle 3.",
+      "vesicle-4": "Fusing Golgi vesicle 4."
+    },
+    "scope": "Plant centrifugal cytokinesis matching `plant-cell-overview`; metaphase spindle is `mitotic-spindle-metaphase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cytokinesis",
+      "name": "Mineral Cytokinesis",
+      "rationale": "Green parental wall, warm yellow plasma membrane, crisp white cytoplasm, violet daughter nuclei, teal phragmoplast microtubules, and ochre cell plate & vesicles.",
+      "fills": {
+        "cell-wall": "#8bbb9a",
+        "plasma-membrane": "#e7dab6",
+        "cytoplasm": "#ffffff",
+        "phragmoplast-microtubules": "#4d8981",
+        "nucleus-upper": "#ccc5d8",
+        "nucleolus-upper": "#9f93b4",
+        "nucleus-lower": "#ccc5d8",
+        "nucleolus-lower": "#9f93b4",
+        "cell-plate": "#cdb779",
+        "golgi-vesicles": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mitotic-spindle-metaphase",
+      "microtubule",
+      "golgi-apparatus",
+      "plant-cell-overview"
+    ]
+  }
+}

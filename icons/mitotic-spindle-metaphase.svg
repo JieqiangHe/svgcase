@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mitotic-spindle-metaphase">
+    <ellipse id="cell-membrane" class="fill-accent ink" cx="128" cy="128" rx="98" ry="84" />
+    <ellipse id="cytoplasm" class="fill ink detail" cx="128" cy="128" rx="90" ry="76" />
+    <g id="polar-microtubules">
+      <path id="polar-mt-1" class="ink detail" fill="none" d="M56 128 Q128 58 200 128" />
+      <path id="polar-mt-2" class="ink detail" fill="none" d="M56 128 Q128 198 200 128" />
+    </g>
+    <g id="kinetochore-fibers">
+      <path id="k-fiber-1" class="ink" fill="none" d="M56 128 Q88 94 122 86" />
+      <path id="k-fiber-2" class="ink" fill="none" d="M200 128 Q168 94 134 86" />
+      <line id="k-fiber-3" class="ink" x1="56" y1="128" x2="122" y2="128" />
+      <line id="k-fiber-4" class="ink" x1="200" y1="128" x2="134" y2="128" />
+      <path id="k-fiber-5" class="ink" fill="none" d="M56 128 Q88 162 122 170" />
+      <path id="k-fiber-6" class="ink" fill="none" d="M200 128 Q168 162 134 170" />
+    </g>
+    <g id="asters">
+      <line id="aster-1" class="ink detail" x1="48" y1="117" x2="40" y2="106" />
+      <line id="aster-2" class="ink detail" x1="44" y1="128" x2="36" y2="128" />
+      <line id="aster-3" class="ink detail" x1="48" y1="139" x2="40" y2="150" />
+      <line id="aster-4" class="ink detail" x1="208" y1="117" x2="216" y2="106" />
+      <line id="aster-5" class="ink detail" x1="212" y1="128" x2="220" y2="128" />
+      <line id="aster-6" class="ink detail" x1="208" y1="139" x2="216" y2="150" />
+    </g>
+    <circle id="centrosome-left" class="fill-deep ink" cx="56" cy="128" r="10" />
+    <circle id="centrosome-right" class="fill-deep ink" cx="200" cy="128" r="10" />
+    <g id="chromosomes">
+      <path id="chromatid-1a" class="fill-deep ink" d="M113 71 C110 68 117 66 122 73 C124 80 124 92 122 99 C117 106 110 104 113 101 C118 92 118 80 113 71 Z" />
+      <path id="chromatid-1b" class="fill-deep ink" d="M143 71 C146 68 139 66 134 73 C132 80 132 92 134 99 C139 106 146 104 143 101 C138 92 138 80 143 71 Z" />
+      <circle id="centromere-1" class="fill-accent ink detail" cx="128" cy="86" r="5" />
+      <path id="chromatid-2a" class="fill-deep ink" d="M113 113 C110 110 117 108 122 115 C124 122 124 134 122 141 C117 148 110 146 113 143 C118 134 118 122 113 113 Z" />
+      <path id="chromatid-2b" class="fill-deep ink" d="M143 113 C146 110 139 108 134 115 C132 122 132 134 134 141 C139 148 146 146 143 143 C138 134 138 122 143 113 Z" />
+      <circle id="centromere-2" class="fill-accent ink detail" cx="128" cy="128" r="5" />
+      <path id="chromatid-3a" class="fill-deep ink" d="M113 155 C110 152 117 150 122 157 C124 164 124 176 122 183 C117 190 110 188 113 185 C118 176 118 164 113 155 Z" />
+      <path id="chromatid-3b" class="fill-deep ink" d="M143 155 C146 152 139 150 134 157 C132 164 132 176 134 183 C139 190 146 188 143 185 C138 176 138 164 143 155 Z" />
+      <circle id="centromere-3" class="fill-accent ink detail" cx="128" cy="170" r="5" />
+    </g>
+  </g>
+</svg>
