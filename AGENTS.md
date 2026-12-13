@@ -32,7 +32,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   python -m http.server 8765 --bind 127.0.0.1
   ```
 
-  The catalog UI is English-only, with a warm paper Light/Dark theme matching `ocrp`. Features:
+  The catalog UI is English-only, with a neutral Light/Dark theme aligned 1:1 with `svguest`. Features:
 
   - tiered part-aware search across id / name / category / alias / `tileable` / `#part` ids & descriptions / biology / scope / palettes (`/` or `F`), with client-side Chinese→English bio term expansion, matched-part card badges, and automatic SVG + parts-list spotlighting;
   - collapsible single-assignment category rail across the 8 canonical categories (collapsed by default; toggle with `B`);

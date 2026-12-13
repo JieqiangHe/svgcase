@@ -6,60 +6,72 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>svgcase — Scientific Vector Asset Library for svguest</title>
 <meta name="description" content="Composable publication-grade scientific SVG elements in grayscale (icons/) and curated journal palettes (icons-color/), with selectable #id parts for svguest.">
-<link id="favIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 24 166 130'%3E%3Cg transform='translate(-37 -65)' fill='none' stroke='%23141413' stroke-width='11'%3E%3Crect x='44' y='111' width='152' height='100' rx='5'/%3E%3Cpath d='M98 111V101Q98 95 104 95H136Q142 95 142 101V111'/%3E%3C/g%3E%3C/svg%3E">
+<link id="favIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 24 166 130'%3E%3Cg transform='translate(-37 -65)' fill='none' stroke='%23262626' stroke-width='11'%3E%3Crect x='44' y='111' width='152' height='100' rx='5'/%3E%3Cpath d='M98 111V101Q98 95 104 95H136Q142 95 142 101V111'/%3E%3C/g%3E%3C/svg%3E">
 <script>{const p=new URLSearchParams(window.__SC_PRE_QUERY||location.search);const em=p.get('embed')==='1';if(em){document.documentElement.classList.add('in-embed');const t=p.get('theme');(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)&&(document.documentElement.dataset.theme='dark');}else{let t;try{t=localStorage.scTheme}catch(_){}(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)&&(document.documentElement.dataset.theme='dark');}}</script>
 <style>
-/* ---------- theme tokens (aligned 1:1 with ocrp warm paper palette; no glass, no gradients) ---------- */
+/* ---------- theme tokens (aligned 1:1 with svguest app.html light/dark palette; no glass, no gradients) ---------- */
 :root {
   color-scheme: light;
-  --fg: #141413;
-  --bar: #f0eee6;
-  --line: #d9d6cd;
-  --btn: #faf9f5;
-  --btnb: #d9d6cd;
-  --btnh: #e8e5dc;
-  --bfg: #141413;
-  --on: #d9775726;
-  --onb: #c96442;
-  --onfg: #141413;
-  --view: #e8e5dc;
-  --side: #f0eee6;
-  --h4: #63615a;
-  --h4b: #14141314;
-  --t3: #8a877d;
-  --ok: #3f8f5f;
-  --er: #bf4d43;
-  --sh: 0 1px 2px #14141314;
-  --shm: 0 0 0 1px #d9d6cd, 0 8px 24px -6px #14141333;
+  --fg: #262626;
+  --bar: #e9e9e9;
+  --line: #0000001a;
+  --btn: #fafafa;
+  --btnb: #00000021;
+  --btnh: #00000012;
+  --btnh-s: #ebebeb;
+  --bfg: #262626;
+  --seg: #e4e4e4;
+  --on: #1a73e81f;
+  --onb: #1a73e8;
+  --onfg: #1f1f1f;
+  --onac: #1453b0;
+  --pri: #1a73e8;
+  --pri-h: #1765cc;
+  --view: #e5e5e5;
+  --side: #f2f2f2;
+  --h4: #595959;
+  --h4b: #00000014;
+  --t3: #6e6e6e;
+  --ok: #2f8f55;
+  --er: #cc4136;
+  --sh: 0 1px 2px #0000001f;
+  --shm: 0 0 0 1px #0000001a, 0 8px 24px -6px #0000004d;
+  --sbt: #8a8a8a;
   --well: #ffffff;
   --well-pure: #ffffff;
-  --well-line: #14141317;
+  --well-line: #00000014;
   --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --fg: #f5f4ef;
-  --bar: #1f1e1d;
-  --line: #3a3935;
-  --btn: #2a2926;
-  --btnb: #3a3935;
-  --btnh: #35332f;
-  --bfg: #f5f4ef;
-  --on: #d9775738;
-  --onb: #e08a6a;
-  --onfg: #f5f4ef;
-  --view: #141413;
-  --side: #1f1e1d;
-  --h4: #a3a196;
-  --h4b: #f5f4ef14;
-  --t3: #8f8d84;
-  --ok: #7fbf8f;
-  --er: #e0705f;
-  --sh: 0 1px 2px #000a;
-  --shm: 0 0 0 1px #3a3935, 0 8px 24px -6px #000c;
-  --well: #e2dfd7;
+  --fg: #e3e3e3;
+  --bar: #1f1f1f;
+  --line: #ffffff1a;
+  --btn: #303030;
+  --btnb: #ffffff1f;
+  --btnh: #ffffff14;
+  --btnh-s: #3d3d3d;
+  --bfg: #e3e3e3;
+  --seg: #1b1b1b;
+  --on: #4c8df633;
+  --onb: #4c8df6;
+  --onfg: #f5f5f5;
+  --onac: #8bb8ff;
+  --pri: #3b7be6;
+  --pri-h: #4c8df6;
+  --view: #212121;
+  --side: #262626;
+  --h4: #a6a6a6;
+  --h4b: #ffffff14;
+  --t3: #8c8c8c;
+  --ok: #4fc27e;
+  --er: #f07a70;
+  --sh: 0 1px 2px #0009;
+  --shm: 0 0 0 1px #ffffff1f, 0 8px 24px -6px #000c;
+  --sbt: #8a8a8a;
+  --well: #dcdcdc;
   --well-pure: #ffffff;
   --well-line: #00000038;
 }
@@ -104,7 +116,7 @@ button {
   color: var(--bfg);
   cursor: pointer;
 }
-button:hover { background: var(--btnh); }
+button:hover { background: var(--btnh-s); }
 button:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-visible {
   outline: 1.5px solid var(--onb);
   outline-offset: 2px;
@@ -129,7 +141,7 @@ code {
   font: 11.5px/1.35 var(--font-mono);
   padding: 1px 4px;
   border-radius: 4px;
-  background: var(--view);
+  background: var(--seg);
   box-shadow: inset 0 0 0 1px var(--h4b);
   color: var(--fg);
 }
@@ -226,7 +238,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   padding: 0 28px 0 27px;
   border-radius: 7px;
   border: 1px solid var(--btnb);
-  background: var(--view);
+  background: var(--btn);
   color: var(--fg);
   font-size: 12px;
   line-height: 1.35;
@@ -241,7 +253,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .search-kbd {
   position: absolute;
   right: 6px;
-  background: var(--btn);
+  background: var(--side);
   pointer-events: none;
 }
 .search-input:focus ~ .search-kbd { display: none; }
@@ -260,7 +272,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 .search-clear:hover { background: var(--btnh); color: var(--fg); }
 
-/* Recessed sliding segmented toggle (identical 30 px box framing as search input) */
+/* Recessed sliding segmented toggle (aligned with svguest --seg track & blue active pill) */
 .seg {
   position: relative;
   display: inline-flex;
@@ -269,7 +281,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   padding: 2px;
   border: 1px solid var(--btnb);
   border-radius: 7px;
-  background: var(--view);
+  background: var(--seg);
   user-select: none;
 }
 .seg-thumb {
@@ -278,8 +290,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   bottom: 2px;
   left: 0;
   border-radius: 5px;
-  background: var(--btn);
-  box-shadow: var(--sh);
+  background: var(--on);
+  box-shadow: inset 0 0 0 1px var(--onb);
   pointer-events: none;
   z-index: 0;
   transition: transform .2s cubic-bezier(.2, .8, .2, 1), width .2s cubic-bezier(.2, .8, .2, 1);
@@ -302,7 +314,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   white-space: nowrap;
 }
 .seg button:hover { background: transparent; color: var(--fg); }
-.seg button.on { background: transparent; color: var(--fg); }
+.seg button.on { background: transparent; color: var(--onac); font-weight: 600; }
 .seg.seg-icon button {
   width: 28px;
   padding: 0;
@@ -317,7 +329,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   stroke-linejoin: round;
 }
 
-/* Single-slot recessed pill for GitHub link (matches .seg track + thumb elevation) */
+/* Single-slot recessed pill for GitHub link (matches .seg track + button elevation) */
 .seg-single .gh-link {
   display: inline-flex;
   align-items: center;
@@ -333,7 +345,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   transition: background-color .15s, color .15s;
 }
 .seg-single .gh-link:hover {
-  background: var(--btnh);
+  background: var(--btnh-s);
   color: var(--fg);
 }
 .seg-single .gh-link svg {
@@ -446,7 +458,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   max-width: 210px;
 }
 .seg-single .cat-nav-btn:hover {
-  background: var(--btnh);
+  background: var(--btnh-s);
   color: var(--fg);
 }
 .seg-single .cat-nav-btn.open,
@@ -467,7 +479,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-variant-numeric: tabular-nums;
 }
 .cat-nav-btn.has-cat .cat-nav-count {
-  color: var(--onb);
+  color: var(--onac);
 }
 .seg-single .cat-nav-btn .cat-nav-ico {
   width: 12.5px;
@@ -494,7 +506,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   width: 244px;
   padding: 5px;
   border-radius: 9px;
-  background: var(--bar);
+  background: var(--side);
   box-shadow: var(--shm);
   display: flex;
   flex-direction: column;
@@ -540,10 +552,9 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   color: var(--fg);
 }
 .cat-opt.on {
-  background: var(--btn);
-  border-color: var(--btnb);
-  color: var(--fg);
-  box-shadow: var(--sh);
+  background: var(--on);
+  border-color: var(--onb);
+  color: var(--onac);
 }
 .cat-opt.dim { opacity: 0.48; }
 .cat-opt span {
@@ -560,8 +571,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-variant-numeric: tabular-nums;
 }
 .cat-opt.on em {
-  color: var(--onb);
-  font-weight: 500;
+  color: var(--onac);
+  font-weight: 600;
 }
 
 .catalog-pane {
@@ -570,6 +581,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
   padding: 14px 18px 48px;
 }
 
@@ -635,7 +647,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   align-items: center;
   gap: 3px;
   font: 600 9.5px/1 var(--font-mono);
-  color: var(--onb);
+  color: var(--onac);
   pointer-events: none;
 }
 .card-tile-tag svg {
@@ -683,7 +695,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .card-match-pill.part {
   background: var(--on);
   box-shadow: inset 0 0 0 1px var(--onb);
-  color: var(--onb);
+  color: var(--onac);
 }
 .card-match-pill.meta {
   background: var(--bar);
@@ -700,7 +712,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   grid-column: 1 / -1;
   padding: 48px 20px;
   border-radius: 10px;
-  background: var(--bar);
+  background: var(--side);
   box-shadow: inset 0 0 0 1px var(--line);
   text-align: center;
   color: var(--h4);
@@ -754,7 +766,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .page-btn.on {
   background: var(--on);
   border-color: var(--onb);
-  color: var(--fg);
+  color: var(--onac);
   font-weight: 600;
 }
 .page-btn:disabled {
@@ -824,6 +836,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
   background: var(--side);
   border-left: 1px solid var(--line);
   padding: 14px 16px 22px;
@@ -858,7 +871,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   line-height: 1;
 }
 .drawer-close:hover {
-  background: var(--btnh);
+  background: var(--btnh-s);
   color: var(--fg);
 }
 .insp-title {
@@ -926,7 +939,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   background: var(--btn);
   box-shadow: inset 0 0 0 1px var(--btnb), var(--sh);
   font: 500 10.5px/1.35 var(--font-mono);
-  color: var(--onb);
+  color: var(--onac);
   pointer-events: none;
   white-space: nowrap;
   overflow: hidden;
@@ -974,7 +987,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #e2dfd7;
+  background: var(--well);
   box-shadow: inset 0 0 0 1px #0005;
 }
 .stage-frame.pure-white .well-dot { background: #ffffff; }
@@ -1067,16 +1080,18 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .act-btn.primary {
   background: var(--on);
   border-color: var(--onb);
-  color: var(--fg);
+  color: var(--onac);
+  font-weight: 600;
 }
 .act-btn.primary:hover {
-  background: var(--onb);
-  color: #faf9f5;
+  background: var(--pri);
+  border-color: var(--pri);
+  color: #ffffff;
 }
 .act-btn.primary:hover kbd {
   background: #00000024;
   box-shadow: inset 0 0 0 1px #ffffff40;
-  color: #faf9f5;
+  color: #ffffff;
 }
 .act-btn.copied {
   border-color: var(--ok);
@@ -1165,8 +1180,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 .pal-btn.on {
   background: var(--on);
   border-color: var(--onb);
-  color: var(--fg);
-  font-weight: 500;
+  color: var(--onac);
+  font-weight: 600;
 }
 .dots {
   flex: none;
@@ -1177,7 +1192,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  box-shadow: inset 0 0 0 1px #14141338;
+  box-shadow: inset 0 0 0 1px #00000033;
 }
 .rationale {
   margin: 0;
@@ -1219,6 +1234,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   max-height: 184px;
   overflow-y: auto;
   scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
 }
 .part-row {
   padding: 5px 8px;
@@ -1246,7 +1262,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   margin-right: 6px;
 }
 .part-row.match .part-id {
-  color: var(--onb);
+  color: var(--onac);
 }
 
 /* Biology & Scope */
@@ -1291,7 +1307,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 .rel-card:hover {
   border-color: var(--onb);
-  background: var(--btnh);
+  background: var(--btnh-s);
 }
 .rel-well {
   width: 32px;
@@ -1329,7 +1345,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   color: var(--t3);
 }
 
-/* Toast pill (ocrp #mUndo style) */
+/* Toast pill (svguest #mUndo style) */
 .toast {
   position: fixed;
   left: 50%;
@@ -1341,7 +1357,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   border-radius: 7px;
   background: var(--btn);
   box-shadow: 0 0 0 1px var(--line), 0 8px 24px -10px #0006;
-  color: var(--onb);
+  color: var(--onac);
   font-size: 12px;
   font-weight: 500;
   display: inline-flex;
@@ -1409,17 +1425,17 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   line-height: 1.35;
 }
 .seg-single .lib-nav-btn:hover {
-  background: var(--btnh);
+  background: var(--btnh-s);
   color: var(--fg);
 }
 .seg-single .lib-nav-btn.on {
-  color: var(--onb);
+  color: var(--onac);
 }
 .seg-single .lib-nav-btn svg {
   width: 11.5px;
   height: 11.5px;
   fill: none;
-  stroke: var(--onb);
+  stroke: var(--onac);
   stroke-width: 1.7;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -1435,7 +1451,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   position: fixed;
   inset: 0;
   z-index: 55;
-  background: #14141366;
+  background: #0000004d;
   display: grid;
   place-items: center;
   padding: 18px;
@@ -1444,7 +1460,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   width: min(760px, 100%);
   max-height: min(86dvh, 660px);
   border-radius: 11px;
-  background: var(--bar);
+  background: var(--side);
   box-shadow: var(--shm);
   display: flex;
   flex-direction: column;
@@ -1491,6 +1507,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   min-height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
   padding: 12px 16px;
   background: var(--view);
 }
@@ -1530,7 +1547,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-size: 11px;
   margin-left: 3px;
 }
-.lib-item:hover .lib-item-arrow { color: var(--onb); }
+.lib-item:hover .lib-item-arrow { color: var(--onac); }
 .lib-item-meta {
   flex: none;
   font: 500 10px/1 var(--font-mono);
@@ -1569,7 +1586,15 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   .seg-single .lib-nav-btn { padding: 0 6.5px; font-size: 11px; gap: 2.5px; }
   .seg-single .lib-nav-btn svg { width: 10.5px; height: 10.5px; }
 }
-/* ---------- embedded mode inside svguest (?embed=1) — preserves exact warm paper design & full feature set ---------- */
+/* ---------- embedded mode inside svguest (?embed=1) — seamless fusion with svguest #mCase panel ---------- */
+html.in-embed {
+  --bar: #f2f2f2;
+  --view: #f2f2f2;
+}
+html.in-embed[data-theme="dark"] {
+  --bar: #262626;
+  --view: #262626;
+}
 html.in-embed .brand,
 html.in-embed .seg-gh,
 html.in-embed #themeSeg {
@@ -1609,7 +1634,7 @@ html.in-embed .seg-insp { display: none; }
 }
 .embed-sel-txt b {
   font: 600 10.5px/1 var(--font-mono);
-  color: var(--onb);
+  color: var(--onac);
 }
 .embed-sel-btn {
   flex: none;
@@ -1623,48 +1648,51 @@ html.in-embed .seg-insp { display: none; }
   font-weight: 500;
   line-height: 18px;
 }
-.embed-sel-btn:hover { background: var(--onb); color: #faf9f5; }
+.embed-sel-btn:hover { background: var(--pri); border-color: var(--pri); color: #ffffff; }
 
 .embed-act-row {
   gap: 6px;
 }
 .embed-act-row .act-btn { flex: 1; min-width: 0; }
 .act-btn.embed-pri {
-  background: #c96442;
-  border-color: var(--onb);
-  color: #faf9f5;
+  background: var(--pri);
+  border-color: var(--pri);
+  color: #ffffff;
   font-weight: 600;
 }
 .act-btn.embed-pri:hover {
-  filter: brightness(1.07);
-  background: #c96442;
-  color: #faf9f5;
+  background: var(--pri-h);
+  border-color: var(--pri-h);
+  color: #ffffff;
 }
 .act-btn.embed-pri.ok,
 .act-btn.embed-rep.ok {
   background: var(--ok);
   border-color: var(--ok);
-  color: #faf9f5;
+  color: #ffffff;
 }
 .act-btn.embed-rep {
   flex: 0 1 auto;
   background: var(--on);
   border-color: var(--onb);
-  color: var(--fg);
-  font-weight: 500;
+  color: var(--onac);
+  font-weight: 600;
 }
 .act-btn.embed-rep:hover {
-  background: var(--onb);
-  color: #faf9f5;
+  background: var(--pri);
+  border-color: var(--pri);
+  color: #ffffff;
 }
 
 html.in-embed .action-row .act-btn.primary {
   background: var(--btn);
   border-color: var(--btnb);
   color: var(--bfg);
+  font-weight: 500;
 }
 html.in-embed .action-row .act-btn.primary:hover {
-  background: var(--btnh);
+  background: var(--btnh-s);
+  border-color: var(--btnb);
   color: var(--fg);
 }
 html.in-embed .action-row .act-btn {
@@ -1694,9 +1722,9 @@ html.in-embed .card:active { cursor: grabbing; }
   height: 20px;
   padding: 0;
   border-radius: 5px;
-  border: 1px solid #d5d1c6;
+  border: 1px solid #00000026;
   background: rgba(255, 255, 255, .94);
-  color: #2b2a27;
+  color: #262626;
   display: grid;
   place-items: center;
   box-shadow: 0 1px 3px rgba(0, 0, 0, .14);
@@ -1714,18 +1742,18 @@ html.in-embed .card:active { cursor: grabbing; }
   transform: none;
 }
 .card-add:hover {
-  background: var(--onb);
-  border-color: var(--onb);
-  color: #faf9f5;
+  background: var(--pri);
+  border-color: var(--pri);
+  color: #ffffff;
 }
 .card-add:active {
   transform: scale(.92);
 }
 .card-add.ok,
 .card-add.ok:hover {
-  background: #2f855a;
-  border-color: #2f855a;
-  color: #faf9f5;
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #ffffff;
 }
 .card-add svg {
   width: 11px;
@@ -1833,7 +1861,7 @@ html.in-embed .workbench {
   }
 }
 
-/* Compact docked sidebar (<= 620px): 2-row warm topbar, 3-column bordered cards, full slide-over inspector drawer */
+/* Compact docked sidebar (<= 620px): 2-row topbar, 3-column bordered cards, full slide-over inspector drawer */
 @media (max-width: 620px) {
   html.in-embed .topbar-inner {
     padding: 6px 8px;
@@ -1880,7 +1908,7 @@ html.in-embed .workbench {
     color: var(--h4);
   }
   html.in-embed .seg-insp .insp-nav-btn:hover {
-    background: var(--btnh);
+    background: var(--btnh-s);
     color: var(--fg);
   }
   html.in-embed .seg-insp .insp-nav-btn svg {
@@ -2124,8 +2152,8 @@ html.in-embed .workbench {
         <div class="stage-side">
           <div id="stage64" class="stage-thumb"></div>
           <span class="stage-cap">64 px</span>
-          <button id="btnWell" type="button" class="well-toggle" title="Toggle preview backdrop between warm paper and pure white">
-            <i class="well-dot" aria-hidden="true"></i><span id="wellLabel">Paper</span>
+          <button id="btnWell" type="button" class="well-toggle" title="Toggle preview backdrop between soft gray and pure white">
+            <i class="well-dot" aria-hidden="true"></i><span id="wellLabel">Soft</span>
           </button>
         </div>
       </div>
@@ -2586,7 +2614,7 @@ function applyTheme(dark, animate = true) {
   else delete root.dataset.theme;
   const fav = $('favIcon');
   if (fav) {
-    fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23f5f4ef' : '%23141413');
+    fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23e3e3e3' : '%23262626');
   }
   const lightBtn = $('themeLight');
   const darkBtn = $('themeDark');
@@ -3793,7 +3821,7 @@ async function init() {
   $('btnWell').onclick = () => {
     state.pureWhiteWell = !state.pureWhiteWell;
     $('stageFrame').classList.toggle('pure-white', state.pureWhiteWell);
-    $('wellLabel').textContent = state.pureWhiteWell ? 'White' : 'Paper';
+    $('wellLabel').textContent = state.pureWhiteWell ? 'White' : 'Soft';
   };
 
   const searchInput = $('searchInput');
