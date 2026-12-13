@@ -1585,7 +1585,177 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   .search-wrap { flex: 1 1 150px; min-width: 130px; }
   .seg-single .lib-nav-btn { padding: 0 6.5px; font-size: 11px; gap: 2.5px; }
   .seg-single .lib-nav-btn svg { width: 10.5px; height: 10.5px; }
+  .seg-single .about-nav-btn { padding: 0 7px; font-size: 11px; }
 }
+
+/* ---------- About dialog (1:1 twin of svguest #mAbout) ---------- */
+.seg-single .about-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  color: var(--h4);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.seg-single .about-nav-btn:hover {
+  background: var(--btnh-s);
+  color: var(--fg);
+}
+.seg-single .about-nav-btn.on {
+  color: var(--onac);
+}
+
+@keyframes abIn {
+  from { opacity: 0; transform: scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+#aboutDialog {
+  --ab-on: #1a73e816;
+  --ab-onfg: #1453b0;
+  padding: 0;
+  border: 0;
+  width: min(292px, calc(100vw - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  border-radius: 11px;
+  overflow: hidden;
+  background: var(--side);
+  color: var(--fg);
+  box-shadow: var(--shm), 0 20px 52px -14px #00000066;
+}
+[data-theme="dark"] #aboutDialog {
+  --ab-on: #4c8df61f;
+  --ab-onfg: #8bb8ff;
+}
+#aboutDialog::backdrop {
+  background: #0000004d;
+  backdrop-filter: blur(1.5px);
+}
+[data-theme="dark"] #aboutDialog::backdrop {
+  background: #00000070;
+}
+#aboutDialog:focus { outline: none; }
+#aboutDialog[open] {
+  animation: abIn .18s cubic-bezier(.2, .8, .2, 1);
+}
+#aboutDialog .ab-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 16px 14px 14px;
+  background: var(--side);
+  font-size: 11px;
+  line-height: 1.45;
+  overflow-y: auto;
+  max-height: calc(100dvh - 24px);
+}
+#aboutDialog .ab-x {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--t3);
+  font-size: 15px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+}
+#aboutDialog .ab-x:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+#aboutDialog .ab-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+#aboutDialog .ab-name {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.2;
+  color: var(--fg);
+}
+#aboutDialog .ab-ver {
+  padding: 2px 5px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--t3);
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  transition: background-color .12s, color .12s;
+}
+#aboutDialog .ab-ver:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+#aboutDialog .ab-ver.hi {
+  background: var(--ab-on);
+  color: var(--ab-onfg);
+}
+#aboutDialog .ab-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin-top: 9px;
+  font-size: 10.5px;
+  color: var(--t3);
+}
+#aboutDialog .ab-links :is(a, button) {
+  padding: 1px 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--h4);
+  font: inherit;
+  font-size: 10.5px;
+  text-decoration: none;
+  transition: color .1s;
+}
+#aboutDialog .ab-links :is(a, button):hover {
+  background: none;
+  color: var(--ab-onfg);
+  text-decoration: underline;
+}
+#aboutDialog .ab-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-top: 11px;
+  font-size: 10px;
+  color: var(--t3);
+  line-height: 1.45;
+}
+#aboutDialog .ab-meta a {
+  color: var(--h4);
+  text-decoration: none;
+}
+#aboutDialog .ab-meta a:hover {
+  color: var(--fg);
+  text-decoration: underline;
+}
+
 /* ---------- embedded mode inside svguest (?embed=1) — seamless fusion with svguest #mCase panel ---------- */
 html.in-embed {
   --bar: #f2f2f2;
@@ -1597,6 +1767,7 @@ html.in-embed[data-theme="dark"] {
 }
 html.in-embed .brand,
 html.in-embed .seg-gh,
+html.in-embed .seg-about,
 html.in-embed #themeSeg {
   display: none;
 }
@@ -2091,6 +2262,10 @@ html.in-embed .workbench {
           </button>
         </div>
 
+        <div class="seg seg-single seg-about">
+          <button id="btnAbout" type="button" class="about-nav-btn" title="About svgcase: version, license and links" aria-haspopup="dialog" aria-expanded="false">About</button>
+        </div>
+
         <div class="seg seg-single seg-insp embed-only">
           <button id="btnInspToggle" type="button" class="insp-nav-btn" title="Element details" aria-label="Element details">
             <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M9.5 2.5v11"/></svg>
@@ -2254,6 +2429,27 @@ html.in-embed .workbench {
       </div>
     </section>
   </div>
+
+  <dialog id="aboutDialog" aria-labelledby="aboutTitle" tabindex="-1">
+    <form class="ab-shell" method="dialog">
+      <button id="aboutClose" class="ab-x" type="button" title="Close (Esc)" aria-label="Close">×</button>
+      <div class="ab-head">
+        <h3 id="aboutTitle" class="ab-name">svgcase</h3>
+        <button id="aboutVer" class="ab-ver" type="button" title="Copy version number"></button>
+      </div>
+      <div class="ab-links">
+        <a href="https://www.svguest.online/" target="_blank" rel="noopener noreferrer">svguest</a><span aria-hidden="true">·</span>
+        <a href="https://github.com/JieqiangHe/svgcase" target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">·</span>
+        <a href="https://github.com/JieqiangHe/svgcase/releases" target="_blank" rel="noopener noreferrer">Releases</a><span aria-hidden="true">·</span>
+        <button id="aboutLibs" type="button" title="Recommended open biology vector libraries">Libraries</button>
+      </div>
+      <div class="ab-meta">
+        <span id="aboutStats">Scientific vector library for svguest</span>
+        <span>© 2026 Jieqiang He · Assets <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · Code <a href="https://github.com/JieqiangHe/svgcase/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">MIT</a></span>
+        <span><a href="https://svgcase.svguest.online/" target="_blank" rel="noopener noreferrer">svgcase.svguest.online</a> · <a href="https://jieqianghe.github.io/svgcase/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span>
+      </div>
+    </form>
+  </dialog>
 
   <div id="toast" class="toast" hidden></div>
 
@@ -3606,9 +3802,78 @@ function setLibsOpen(open, updateHash = true) {
   if (next) $('btnCloseLibs').focus();
 }
 
-// ---------- keyboard shortcuts (e.code + IME guard, matching ocrp) ----------
+// ---------- About dialog (1:1 twin of svguest #mAbout) ----------
+let aboutReady = false;
+let aboutCopyTimer = 0;
+
+function aboutResetCopy() {
+  clearTimeout(aboutCopyTimer);
+  aboutCopyTimer = 0;
+  const b = $('aboutVer');
+  if (!b) return;
+  b.textContent = 'v' + VERSION;
+  b.title = 'Copy version number';
+  b.classList.remove('hi');
+}
+
+async function aboutCopyVer() {
+  const txt = 'svgcase v' + VERSION;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(txt);
+    }
+  } catch (_) {}
+  const b = $('aboutVer');
+  if (!b) return;
+  clearTimeout(aboutCopyTimer);
+  b.textContent = 'Copied ✓';
+  b.classList.add('hi');
+  aboutCopyTimer = setTimeout(aboutResetCopy, 1400);
+}
+
+function aboutInit() {
+  if (aboutReady) return;
+  aboutReady = true;
+  const d = $('aboutDialog');
+  $('aboutVer').onclick = () => aboutCopyVer();
+  $('aboutClose').onclick = () => d.close();
+  $('aboutLibs').onclick = () => {
+    d.close();
+    setLibsOpen(true);
+  };
+  d.addEventListener('click', e => {
+    if (e.target === d) d.close();
+  });
+  d.addEventListener('close', () => {
+    aboutResetCopy();
+    const btn = $('btnAbout');
+    if (btn) {
+      btn.classList.remove('on');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
+
+function openAbout() {
+  aboutInit();
+  if (!state.sidebarCollapsed) setSidebarCollapsed(true);
+  if (state.libsOpen) setLibsOpen(false);
+  aboutResetCopy();
+  const d = $('aboutDialog');
+  const btn = $('btnAbout');
+  if (btn) {
+    btn.classList.add('on');
+    btn.setAttribute('aria-expanded', 'true');
+  }
+  if (!d.open) d.showModal();
+  d.focus();
+}
+
+// ---------- keyboard shortcuts (e.code + IME guard, matching svguest) ----------
 addEventListener('keydown', e => {
   if (e.isComposing) return;
+  const aboutDlg = $('aboutDialog');
+  const aboutOpenNow = Boolean(aboutDlg && aboutDlg.open);
   const input = $('searchInput');
   const inInput = e.target && e.target.closest('input, textarea, select');
 
@@ -3625,6 +3890,14 @@ addEventListener('keydown', e => {
       } else {
         input.blur();
       }
+    }
+    return;
+  }
+
+  if (aboutOpenNow) {
+    if (!e.metaKey && !e.ctrlKey && !e.altKey && !IN_EMBED && e.code === 'KeyT') {
+      e.preventDefault();
+      toggleTheme();
     }
     return;
   }
@@ -3763,6 +4036,7 @@ async function init() {
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
   $('btnOpenLibs').onclick = () => setLibsOpen(!state.libsOpen);
+  $('btnAbout').onclick = () => openAbout();
   $('btnCloseLibs').onclick = () => setLibsOpen(false);
   $('libModalBackdrop').onclick = e => {
     if (e.target === $('libModalBackdrop')) setLibsOpen(false);
@@ -3858,6 +4132,10 @@ async function init() {
     ...CATEGORY_ORDER.filter(c => totalCatCounts.has(c)),
     ...presentCats.filter(c => !CATEGORY_ORDER.includes(c)).sort()
   ];
+  const aboutStatsEl = $('aboutStats');
+  if (aboutStatsEl) {
+    aboutStatsEl.textContent = `${state.manifest.length} scientific SVGs · ${state.categoryOrder.length} categories`;
+  }
   buildSearchDocs();
 
   renderFilters();
