@@ -3627,6 +3627,25 @@ addEventListener('keydown', e => {
   }
   if (state.libsOpen) return;
 
+  // In embed mode, forward canvas Undo / Redo / Delete shortcuts to svguest when not typing in an input
+  if (IN_EMBED) {
+    if ((e.metaKey || e.ctrlKey) && !e.altKey && e.code === 'KeyZ') {
+      e.preventDefault();
+      embedPost({ type: 'shortcut', action: e.shiftKey ? 'redo' : 'undo' });
+      return;
+    }
+    if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.code === 'KeyY') {
+      e.preventDefault();
+      embedPost({ type: 'shortcut', action: 'redo' });
+      return;
+    }
+    if (!e.metaKey && !e.ctrlKey && !e.altKey && (e.key === 'Delete' || e.key === 'Backspace')) {
+      e.preventDefault();
+      embedPost({ type: 'shortcut', action: 'del' });
+      return;
+    }
+  }
+
   // Cmd/Ctrl+C copies current SVG when no page text is selected
   if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.code === 'KeyC') {
     const sel = window.getSelection ? window.getSelection().toString() : '';
