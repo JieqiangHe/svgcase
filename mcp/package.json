@@ -1,0 +1,30 @@
+{
+  "name": "@svgcase/mcp",
+  "version": "1.2.0",
+  "description": "Model Context Protocol (MCP) server for the svgcase scientific vector illustration library (Mineral Plate style).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "svgcase-mcp": "./stdio.mjs"
+  },
+  "exports": {
+    ".": "./core.mjs",
+    "./http": "./http-handler.mjs",
+    "./stdio": "./stdio.mjs",
+    "./hydrate": "./hydrate.mjs",
+    "./validate": "./validate.mjs"
+  },
+  "scripts": {
+    "start": "node ./stdio.mjs",
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JieqiangHe/svgcase.git",
+    "directory": "mcp"
+  },
+  "homepage": "https://svgcase.svguest.online/"
+}

@@ -2493,7 +2493,7 @@ html.in-embed .workbench {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.1.7"></script>
+<script src="catalog-core.js?v=1.2.0"></script>
 <script>
 'use strict';
 
@@ -2639,7 +2639,7 @@ async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
     const palObj = meta.palettes.find(p => p.id === palette);
     if (palObj && palObj.id !== meta.palettes[0].id) {
       const gray = await getGraySvg(item.id);
-      svg = applyPaletteToSvg(gray, palObj);
+      svg = applyPaletteToSvg(gray, palObj.fills);
     }
   }
   const nTiles = Math.max(1, Math.min(4, Number(tiles) || 1));
@@ -2769,6 +2769,16 @@ if (IN_EMBED) {
           embedPost(Object.assign({ type: 'insert', pt: Array.isArray(d.pt) ? d.pt : null }, payload));
         })
         .catch(() => {});
+    } else if (d.type === 'mcp-call') {
+      const reqId = d.reqId;
+      getEmbedMcpServer()
+        .then(srv => srv.handleJsonRpc(d.payload))
+        .then(({ status, body }) => {
+          embedPost({ type: 'mcp-result', reqId, ok: true, status, body });
+        })
+        .catch(err => {
+          embedPost({ type: 'mcp-result', reqId, ok: false, error: err && err.message ? err.message : String(err) });
+        });
     } else if (d.type === 'ack') {
       const zh = embedIsZh();
       if (d.ok && d.action === 'insert') {
@@ -2790,6 +2800,55 @@ if (IN_EMBED) {
       }
     }
   });
+}
+
+let embedMcpServerPromise = null;
+function getEmbedMcpServer() {
+  if (!embedMcpServerPromise) {
+    embedMcpServerPromise = import(`${API_BASE}/mcp/core.mjs?v=${encodeURIComponent(VERSION)}`).then(({ createSvgcaseMcpServer }) => {
+      let mcpIndexCache = null;
+      const docCache = new Map();
+      const loader = {
+        async getManifest() {
+          if (state.manifest && state.manifest.length) return state.manifest;
+          return JSON.parse(await fetchText(`${API_BASE}/manifest.json`));
+        },
+        async getSearchIndex() {
+          if (state.searchIndex) return state.searchIndex;
+          state.searchIndex = JSON.parse(await fetchText(`${API_BASE}/search-index.json`));
+          return state.searchIndex;
+        },
+        async getMcpIndex() {
+          if (mcpIndexCache) return mcpIndexCache;
+          try {
+            mcpIndexCache = JSON.parse(await fetchText(`${API_BASE}/mcp-index.json`));
+          } catch (_) {
+            mcpIndexCache = null;
+          }
+          return mcpIndexCache;
+        },
+        getMeta: id => getMeta(id).catch(() => null),
+        getGraySvg: id => getGraySvg(id).catch(() => null),
+        getColorSvg: id => getEditionSvg(id, 'color').catch(() => null),
+        async getDoc(name) {
+          if (name !== 'PROMPT.md' && name !== 'DESIGN.md') return null;
+          if (docCache.has(name)) return docCache.get(name);
+          try {
+            const txt = await fetchText(`${API_BASE}/skills/svgcase-mineral-plate/${name}`);
+            docCache.set(name, txt);
+            return txt;
+          } catch (_) {
+            return null;
+          }
+        }
+      };
+      return createSvgcaseMcpServer(loader);
+    }).catch(err => {
+      embedMcpServerPromise = null;
+      throw err;
+    });
+  }
+  return embedMcpServerPromise;
 }
 
 
@@ -4128,7 +4187,7 @@ async function init() {
     };
     attachEmbedDrag($('stageFrame'), buildCurrentPayload);
     updateEmbedLabels();
-    embedPost({ type: 'ready', proto: EMBED_PROTO, ver: VERSION });
+    embedPost({ type: 'ready', proto: EMBED_PROTO, ver: VERSION, mcp: true });
   }
 
   const pane = $('catalogPane');

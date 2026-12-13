@@ -1,0 +1,322 @@
+/* svgcase declarative figure hydrator (MIT License)
+ * Deterministically resolves <g data-svgcase-ref="..." data-box="x y w h" .../>
+ * placeholders into collision-free inline-styled svgcase vector groups with
+ * bbox/canvas port-aware fitting, publication optical stroke guard, and CC BY 4.0 credits.
+ */
+import '../catalog-core.js';
+
+const CORE = globalThis.SVGCASE_CORE;
+const HEX6_RE = /^#[0-9a-f]{6}$/i;
+const MAX_HYDRATE_ICONS = 30;
+
+function fmtNum(v) {
+  const rounded = Math.round(v * 1000) / 1000;
+  return Object.is(rounded, -0) ? '0' : String(rounded);
+}
+
+function parseLengthMm(raw) {
+  if (!raw) return null;
+  const m = /^\s*([0-9]+(?:\.[0-9]+)?)\s*(mm|cm|in|pt|pc|px)?\s*$/i.exec(String(raw));
+  if (!m) return null;
+  const val = parseFloat(m[1]);
+  if (!(val > 0)) return null;
+  const unit = (m[2] || '').toLowerCase();
+  if (unit === 'mm') return val;
+  if (unit === 'cm') return val * 10;
+  if (unit === 'in') return val * 25.4;
+  if (unit === 'pt') return val * (25.4 / 72);
+  if (unit === 'pc') return val * (25.4 / 6);
+  return null;
+}
+
+function detectUnitsPerMm(svgRoot) {
+  const vbRaw = CORE.getAttr(svgRoot, 'viewBox');
+  if (!vbRaw) return null;
+  const parts = vbRaw.trim().split(/[\s,]+/).map(Number);
+  if (parts.length !== 4 || !(parts[2] > 0) || !(parts[3] > 0)) return null;
+  const wMm = parseLengthMm(CORE.getAttr(svgRoot, 'width'));
+  if (wMm && wMm > 0) return parts[2] / wMm;
+  const hMm = parseLengthMm(CORE.getAttr(svgRoot, 'height'));
+  if (hMm && hMm > 0) return parts[3] / hMm;
+  return null;
+}
+
+function parseBox(el) {
+  const boxStr = CORE.getAttr(el, 'data-box') || CORE.getAttr(el, 'box');
+  if (boxStr) {
+    const nums = boxStr.trim().split(/[\s,]+/).map(Number);
+    if (nums.length === 4 && nums.every(Number.isFinite) && nums[2] > 0 && nums[3] > 0) {
+      return nums;
+    }
+  }
+  const x = Number(CORE.getAttr(el, 'data-x') ?? CORE.getAttr(el, 'x'));
+  const y = Number(CORE.getAttr(el, 'data-y') ?? CORE.getAttr(el, 'y'));
+  const w = Number(CORE.getAttr(el, 'data-w') ?? CORE.getAttr(el, 'data-width') ?? CORE.getAttr(el, 'width'));
+  const h = Number(CORE.getAttr(el, 'data-h') ?? CORE.getAttr(el, 'data-height') ?? CORE.getAttr(el, 'height'));
+  if ([x, y, w, h].every(Number.isFinite) && w > 0 && h > 0) {
+    return [x, y, w, h];
+  }
+  return null;
+}
+
+function parseOverrides(raw) {
+  if (!raw) return null;
+  let parsed = null;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (_) {
+    try {
+      parsed = JSON.parse(raw.replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
+    } catch (__) {
+      return null;
+    }
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
+  const clean = {};
+  for (const [k, v] of Object.entries(parsed)) {
+    if (typeof k === 'string' && typeof v === 'string' && HEX6_RE.test(v.trim())) {
+      clean[k.trim()] = v.trim().toLowerCase();
+    }
+  }
+  return Object.keys(clean).length ? clean : null;
+}
+
+function makeMissingPlaceholder(refId, box) {
+  const [x, y, w, h] = box || [0, 0, 120, 120];
+  const cx = fmtNum(x + w / 2);
+  const cy = fmtNum(y + h / 2);
+  const fs = fmtNum(Math.max(8, Math.min(18, Math.min(w, h) * 0.14)));
+  const safeId = CORE.escHtml(refId);
+  return CORE.parseSvgTree(
+    `<svg><g data-svgcase-missing="${safeId}">` +
+    `<rect x="${fmtNum(x)}" y="${fmtNum(y)}" width="${fmtNum(w)}" height="${fmtNum(h)}" rx="4" fill="#f5e7e6" stroke="#98473e" stroke-width="1.5" stroke-dasharray="6 4" />` +
+    `<text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="central" font-family="Liberation Sans, Arial, sans-serif" font-size="${fs}" font-weight="700" fill="#98473e">missing: ${safeId}</text>` +
+    `</g></svg>`
+  ).children.find(c => c.type === 'element');
+}
+
+function computeOpticalStrokeScale(scaleAbs, upm) {
+  if (!upm || !(upm > 0) || !(scaleAbs > 0)) return 1;
+  // Base .ink stroke is 2 svgcase units. Physical width in pt = (2 * scale / upm) * (72 / 25.4).
+  const inkPt = (2 * scaleAbs / upm) * (72 / 25.4);
+  const MIN_PT = 0.38;
+  const MAX_PT = 1.15;
+  if (inkPt < MIN_PT) return MIN_PT / inkPt;
+  if (inkPt > MAX_PT) return MAX_PT / inkPt;
+  return 1;
+}
+
+export async function hydrateFigureSvg(svgText, provider, options = {}) {
+  const src = String(svgText || '');
+  const root = CORE.parseSvgTree(src);
+  if (!root || root.tag.toLowerCase() !== 'svg') {
+    throw new Error('Input must be a valid <svg>...</svg> document');
+  }
+
+  const defaultEdition = options.defaultEdition === 'mono' || options.defaultEdition === 'gray' ? 'mono' : 'color';
+  const defaultStrokeMode = options.strokeMode === 'proportional' ? 'proportional' : 'optical';
+  const hasInkscapeNs = Boolean(CORE.getAttr(root, 'xmlns:inkscape'));
+  const upm = detectUnitsPerMm(root);
+
+  // Collect all placeholder nodes with their parent & child index
+  const slots = [];
+  function scan(node) {
+    if (!node.children) return;
+    for (let i = 0; i < node.children.length; i++) {
+      const ch = node.children[i];
+      if (ch.type !== 'element') continue;
+      const tagLow = ch.tag.toLowerCase();
+      const refAttr = CORE.getAttr(ch, 'data-svgcase-ref')
+        || (tagLow === 'svgcase' ? CORE.getAttr(ch, 'id') : null);
+      if (refAttr && refAttr.trim()) {
+        slots.push({ parent: node, index: i, el: ch, refId: refAttr.trim() });
+      } else {
+        scan(ch);
+      }
+    }
+  }
+  scan(root);
+
+  if (slots.length > MAX_HYDRATE_ICONS) {
+    throw new Error(`Too many svgcase placeholders (${slots.length}); maximum is ${MAX_HYDRATE_ICONS} per figure`);
+  }
+
+  const resolved = [];
+  const missing = [];
+  const warnings = [];
+  const uniqueIds = new Set();
+
+  // Resolve each slot in parallel
+  const renderedSlots = await Promise.all(slots.map(async (slot, idx) => {
+    const el = slot.el;
+    let iconId = slot.refId;
+    const rawEd = (CORE.getAttr(el, 'data-edition') || CORE.getAttr(el, 'edition') || defaultEdition).toLowerCase();
+    const edition = rawEd === 'mono' || rawEd === 'gray' ? 'mono' : 'color';
+    const palette = (CORE.getAttr(el, 'data-palette') || CORE.getAttr(el, 'palette') || '').trim();
+    const tiles = Math.max(1, Math.min(4, parseInt(CORE.getAttr(el, 'data-tiles') || CORE.getAttr(el, 'tiles') || '1', 10) || 1));
+    const fit = (CORE.getAttr(el, 'data-fit') || CORE.getAttr(el, 'fit') || 'bbox').toLowerCase();
+    const flip = (CORE.getAttr(el, 'data-flip') || CORE.getAttr(el, 'flip') || '').toLowerCase();
+    const rotate = parseFloat(CORE.getAttr(el, 'data-rotate') || CORE.getAttr(el, 'rotate') || '0') || 0;
+    const strokeMode = (CORE.getAttr(el, 'data-stroke') || defaultStrokeMode).toLowerCase();
+    const overrides = parseOverrides(CORE.getAttr(el, 'data-overrides') || CORE.getAttr(el, 'overrides'));
+    const box = parseBox(el);
+    const holderId = CORE.getAttr(el, 'id') || `sc${idx + 1}`;
+    const existingTransform = CORE.getAttr(el, 'transform') || '';
+    const opacity = CORE.getAttr(el, 'opacity');
+
+    let info = await provider.getIndexEntry(iconId);
+    if (!info && typeof provider.searchFallback === 'function') {
+      const candidate = await provider.searchFallback(iconId);
+      if (candidate && candidate.score >= 650) {
+        warnings.push(`Auto-resolved unknown ref "${iconId}" to "${candidate.id}" (score ${candidate.score})`);
+        iconId = candidate.id;
+        info = await provider.getIndexEntry(iconId);
+      }
+    }
+    if (!info) {
+      missing.push(slot.refId);
+      warnings.push(`svgcase icon "${slot.refId}" not found; rendered dashed placeholder`);
+      return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
+    }
+
+    const effTiles = info.tiling ? tiles : 1;
+    if (tiles > 1 && !info.tiling) {
+      warnings.push(`Icon "${iconId}" is not tileable; ignored data-tiles="${tiles}"`);
+    }
+
+    const isY = info.tiling && info.tiling.axis === 'y';
+    const step = info.tiling ? info.tiling.step : 0;
+    const totalW = info.tiling && effTiles > 1 && !isY ? 256 + (effTiles - 1) * step : 256;
+    const totalH = info.tiling && effTiles > 1 && isY ? 256 + (effTiles - 1) * step : 256;
+
+    const baseBox = info.bbox || [18, 18, 238, 238];
+    const [sx1, sy1, sx2, sy2] = fit === 'canvas'
+      ? [0, 0, totalW, totalH]
+      : [
+          baseBox[0],
+          baseBox[1],
+          isY ? baseBox[2] : baseBox[2] + (effTiles - 1) * step,
+          isY ? baseBox[3] + (effTiles - 1) * step : baseBox[3]
+        ];
+
+    const sw = Math.max(1, sx2 - sx1);
+    const sh = Math.max(1, sy2 - sy1);
+    const scx = (sx1 + sx2) / 2;
+    const scy = (sy1 + sy2) / 2;
+
+    let tfStr = existingTransform;
+    let strokeScale = 1;
+    if (box) {
+      const [tx, ty, tw, th] = box;
+      const tcx = tx + tw / 2;
+      const tcy = ty + th / 2;
+      const fx = flip.includes('x') ? -1 : 1;
+      const fy = flip.includes('y') ? -1 : 1;
+      let sx, sy;
+      if (fit === 'stretch') {
+        sx = tw / sw;
+        sy = th / sh;
+      } else {
+        const u = Math.min(tw / sw, th / sh);
+        sx = u;
+        sy = u;
+      }
+      if (strokeMode === 'optical') {
+        strokeScale = computeOpticalStrokeScale(Math.min(Math.abs(sx), Math.abs(sy)), upm);
+      }
+      const parts = [
+        `translate(${fmtNum(tcx)} ${fmtNum(tcy)})`,
+        ...(rotate ? [`rotate(${fmtNum(rotate)})`] : []),
+        `scale(${fmtNum(sx * fx)} ${fmtNum(sy * fy)})`,
+        `translate(${fmtNum(-scx)} ${fmtNum(-scy)})`
+      ];
+      tfStr = existingTransform ? `${existingTransform} ${parts.join(' ')}` : parts.join(' ');
+    } else if (flip || rotate) {
+      const fx = flip.includes('x') ? -1 : 1;
+      const fy = flip.includes('y') ? -1 : 1;
+      const parts = [
+        `translate(${fmtNum(scx)} ${fmtNum(scy)})`,
+        ...(rotate ? [`rotate(${fmtNum(rotate)})`] : []),
+        ...(flip ? [`scale(${fx} ${fy})`] : []),
+        `translate(${fmtNum(-scx)} ${fmtNum(-scy)})`
+      ];
+      tfStr = existingTransform ? `${existingTransform} ${parts.join(' ')}` : parts.join(' ');
+    }
+
+    const idPrefix = `sc${idx + 1}__`;
+    const rendered = await provider.renderIcon({
+      id: iconId,
+      edition,
+      palette,
+      overrides,
+      tiles: effTiles,
+      css_mode: 'inline',
+      id_prefix: idPrefix,
+      strip_outer_svg: true,
+      stroke_scale: strokeScale
+    });
+
+    const parsedFrag = CORE.parseSvgTree(`<svg>${rendered.svg}</svg>`);
+    const innerG = parsedFrag && CORE.elementChildren(parsedFrag)[0];
+    if (!innerG) {
+      missing.push(slot.refId);
+      return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
+    }
+
+    const wrapperAttrs = [
+      ['id', holderId],
+      ['data-svgcase', iconId]
+    ];
+    if (rendered.palette) wrapperAttrs.push(['data-svgcase-palette', rendered.palette]);
+    if (effTiles > 1) wrapperAttrs.push(['data-svgcase-tiles', String(effTiles)]);
+    if (hasInkscapeNs) wrapperAttrs.push(['inkscape:label', info.name]);
+    if (tfStr) wrapperAttrs.push(['transform', tfStr]);
+    if (opacity) wrapperAttrs.push(['opacity', opacity]);
+
+    // Flatten double <g> cleanly: keep inner children directly inside the positioned data-svgcase group
+    const replacement = {
+      type: 'element',
+      tag: 'g',
+      attrs: wrapperAttrs,
+      children: innerG.children
+    };
+
+    uniqueIds.add(iconId);
+    resolved.push({
+      slotId: holderId,
+      id: iconId,
+      name: info.name,
+      edition,
+      palette: rendered.palette,
+      tiles: effTiles,
+      fit,
+      box,
+      strokeScale: Number(strokeScale.toFixed(3))
+    });
+    return { slot, replacement };
+  }));
+
+  for (const { slot, replacement } of renderedSlots) {
+    if (replacement) {
+      slot.parent.children[slot.index] = replacement;
+    }
+  }
+
+  const usedIds = Array.from(uniqueIds);
+  const credits = usedIds.length
+    ? {
+        count: usedIds.length,
+        ids: usedIds,
+        standard: CORE.CREDIT_STANDARD,
+        compact: `${CORE.CREDIT_COMPACT} [${usedIds.join(', ')}]`
+      }
+    : null;
+
+  return {
+    svg: CORE.serializeSvgNode(root) + '\n',
+    resolved,
+    missing,
+    warnings,
+    credits
+  };
+}

@@ -18,14 +18,17 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   | `meta/{id}.json` | per-icon metadata |
   | `manifest.json` | auto-generated lightweight catalog index |
   | `search-index.json` | auto-generated full-text part + biology search index |
-  | `index.html` | zero-build static catalog (also supports `?embed=1` via `svgcase:v1` postMessage for svguest) |
-  | `catalog-core.js` | shared Mineral Plate color/tiling engine & EN/ZH search core |
+  | `mcp-index.json` | auto-generated MCP discovery index (includes `bbox`, `aspect`, `portFamily`, `summary`) |
+  | `index.html` | zero-build static catalog (also supports `?embed=1` via `svgcase:v1` postMessage + `mcp-call` fallback for svguest) |
+  | `catalog-core.js` | isomorphic Mineral Plate color/tiling/inline-CSS engine & EN/ZH search core |
   | `embed/v1/index.html` | redirect shim forwarding `/embed/v1/` to `index.html?embed=1&proto=1` |
+  | `mcp/` | zero-dependency MCP (`2025-06-18`) server core, figure hydrator, Mineral Plate validator, `stdio` CLI, Streamable HTTP server & tests |
+  | `edge-functions/mcp.js` | EdgeOne Pages Edge Function exposing stateless Streamable HTTP MCP at `/mcp` |
   | `scripts/sync_repo.py` | sync + validation |
   | `skills/svgcase-mineral-plate/` | portable design skill: `SKILL.md`, `DESIGN.md`, `PROMPT.md` |
   | `logo/` | brand marks |
 
-- **Single source of truth**: edit only `icons/*.svg` and `meta/*.json`. Never hand-edit `icons-color/*.svg`, `manifest.json`, or `search-index.json`; `scripts/sync_repo.py --sync` regenerates all three from the grayscale artwork plus `meta/`.
+- **Single source of truth**: edit only `icons/*.svg` and `meta/*.json`. Never hand-edit `icons-color/*.svg`, `manifest.json`, `search-index.json`, or `mcp-index.json`; `scripts/sync_repo.py --sync` regenerates all four from the grayscale artwork plus `meta/`.
 - **Preview the catalog**: `index.html` fetches `manifest.json`, `search-index.json`, `meta/*.json`, and `icons/*.svg`, so `file://` fails in Chromium (CORS). Serve the repo root and open `http://127.0.0.1:8765/index.html`:
 
   ```bash

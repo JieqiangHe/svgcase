@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Repository sync & validation tool: syncs manifest.json, search-index.json, and icons-color/*.svg from icons/*.svg and meta/*.json."""
+"""Repository sync & validation tool: syncs manifest.json, search-index.json, mcp-index.json, and icons-color/*.svg from icons/*.svg and meta/*.json."""
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -198,6 +199,128 @@ def build_search_entry(meta: dict) -> dict:
     }
 
 
+GENOMIC_TRACK_IDS = {
+    "promoter", "enhancer", "exon", "intron", "cds-arrow",
+    "terminator", "utr-5p", "utr-3p", "transposon-ltr",
+}
+
+
+def svg_short_hash(svg_text: str) -> str:
+    return hashlib.sha256(svg_text.encode("utf-8")).hexdigest()[:12]
+
+
+def detect_port_family(meta: dict) -> str | None:
+    icon_id = meta["id"]
+    if "tiling" in meta:
+        if icon_id.startswith("soil-"):
+            return "soil-strip"
+        if icon_id.startswith(("plant-", "graft-plant-")):
+            return "plant-strip"
+        return "tileable"
+    aliases_low = {a.lower() for a in meta.get("aliases", [])}
+    if icon_id in GENOMIC_TRACK_IDS or "genomic track" in aliases_low:
+        return "genomic-track"
+    if "anchorPort" in meta.get("relations", {}):
+        return "anchor-mark"
+    bio_scope = f"{meta['description']['biology']} {meta['description']['scope']}".lower()
+    if icon_id in {"membrane-bilayer", "membrane-lipid-raft"} or "104..152" in bio_scope or "y = 104" in bio_scope:
+        return "lipid-bilayer"
+    return None
+
+
+TRAILING_STOP_WORDS = {
+    "a", "an", "the", "of", "by", "with", "and", "or", "in", "on", "to", "for", "at", "from", "as", "into", "via",
+}
+
+
+def first_sentence_summary(biology: str, max_len: int = 220) -> str:
+    clean = re.sub(r"\s+", " ", clean_search_text(biology)).strip()
+    if not clean:
+        return ""
+    m = re.match(r"^(.+?[.!?])(?:\s|$)", clean)
+    sent = m.group(1) if m else clean
+    if len(sent) <= max_len:
+        return sent
+    # Prefer cutting at a clause boundary (; or :) before falling back to word boundary
+    for sep in ("; ", ": "):
+        idx = sent.rfind(sep, 40, max_len)
+        if idx != -1:
+            return sent[:idx].rstrip(",;:") + "."
+    words = sent[: max_len - 1].rsplit(" ", 1)[0].split(" ")
+    while len(words) > 6 and words[-1].lower().rstrip(",;:") in TRAILING_STOP_WORDS:
+        words.pop()
+    return " ".join(words).rstrip(",;:") + "."
+
+
+def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
+    """Measure exact getBBox() for a list of (icon_id, svg_text) using headless Chromium."""
+    if not svg_pairs:
+        return {}
+    from playwright.sync_api import sync_playwright
+    out: dict[str, dict] = {}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page()
+        page.set_content("<html><body style='margin:0'><div id='host'></div></body></html>")
+        chunk_size = 80
+        for i in range(0, len(svg_pairs), chunk_size):
+            batch = svg_pairs[i : i + chunk_size]
+            res = page.evaluate("""(items) => {
+              const host = document.getElementById('host');
+              const out = {};
+              for (const [id, svg] of items) {
+                host.innerHTML = svg;
+                const el = document.getElementById(id);
+                const r = el.getBBox();
+                out[id] = {
+                  x1: Math.round(r.x * 10) / 10,
+                  y1: Math.round(r.y * 10) / 10,
+                  x2: Math.round((r.x + r.width) * 10) / 10,
+                  y2: Math.round((r.y + r.height) * 10) / 10
+                };
+              }
+              return out;
+            }""", batch)
+            out.update(res)
+        browser.close()
+    return out
+
+
+def bbox_to_int_quad(bb: dict) -> list[int]:
+    x1 = max(0, min(256, math.floor(bb["x1"])))
+    y1 = max(0, min(256, math.floor(bb["y1"])))
+    x2 = max(x1 + 1, min(256, math.ceil(bb["x2"])))
+    y2 = max(y1 + 1, min(256, math.ceil(bb["y2"])))
+    return [x1, y1, x2, y2]
+
+
+def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str) -> dict:
+    """Compact MCP discovery record for one icon (no raw SVG path geometry)."""
+    w = max(1, bbox[2] - bbox[0])
+    h = max(1, bbox[3] - bbox[1])
+    entry = {
+        "id": meta["id"],
+        "name": meta["name"],
+        "kind": meta["kind"],
+        "category": meta["categories"][0],
+        "aliases": meta["aliases"],
+        "bbox": bbox,
+        "aspect": round(w / h, 2),
+        "partCount": len(meta["description"]["parts"]),
+        "palettes": [{"id": p["id"], "name": p["name"]} for p in meta["palettes"]],
+        "summary": first_sentence_summary(meta["description"]["biology"]),
+        "svgHash": svg_hash,
+    }
+    if "tiling" in meta:
+        entry["tiling"] = meta["tiling"]
+    pf = detect_port_family(meta)
+    if pf:
+        entry["portFamily"] = pf
+    if "relations" in meta and meta["relations"]:
+        entry["relations"] = meta["relations"]
+    return entry
+
+
 CORE_VER_RE = re.compile(r"""^const\s+VERSION\s*=\s*['"]([0-9]+\.[0-9]+\.[0-9]+)['"];""", re.MULTILINE)
 INDEX_CORE_SRC_RE = re.compile(r'(<script\s+src="catalog-core\.js)(?:\?v=[^"]*)?("></script>)')
 
@@ -209,13 +332,21 @@ def read_catalog_version() -> str:
     return m.group(1)
 
 
-def sync_all():
+def sync_all(use_browser=True):
     manifest_path = REPO / "manifest.json"
     search_index_path = REPO / "search-index.json"
+    mcp_index_path = REPO / "mcp-index.json"
     existing_order = []
     if manifest_path.exists():
         existing = json.loads(manifest_path.read_text(encoding="utf-8"))
         existing_order = [m["id"] for m in existing]
+
+    cached_bboxes: dict[str, tuple[str, list[int]]] = {}
+    if mcp_index_path.exists():
+        prev_mcp = json.loads(mcp_index_path.read_text(encoding="utf-8"))
+        for item in prev_mcp.get("icons", []):
+            if "id" in item and "svgHash" in item and "bbox" in item:
+                cached_bboxes[item["id"]] = (item["svgHash"], item["bbox"])
 
     meta_files = {p.stem: p for p in sorted((REPO / "meta").glob("*.json"))}
     ordered_ids = [i for i in existing_order if i in meta_files] + [
@@ -224,19 +355,49 @@ def sync_all():
 
     index_entries = []
     search_entries = {}
+    metas_by_id = {}
+    gray_by_id = {}
+    hash_by_id = {}
+    to_measure: list[tuple[str, str]] = []
     color_dir = REPO / "icons-color"
     color_dir.mkdir(exist_ok=True)
 
     for icon_id in ordered_ids:
         data = json.loads(meta_files[icon_id].read_text(encoding="utf-8"))
+        metas_by_id[icon_id] = data
         entry = {k: data[k] for k in INDEX_KEYS}
         if "tiling" in data:
             entry["tiling"] = data["tiling"]
         index_entries.append(entry)
         search_entries[icon_id] = build_search_entry(data)
         gray_txt = (REPO / "icons" / f"{icon_id}.svg").read_text(encoding="utf-8")
+        gray_by_id[icon_id] = gray_txt
+        sh = svg_short_hash(gray_txt)
+        hash_by_id[icon_id] = sh
+        cached = cached_bboxes.get(icon_id)
+        if not cached or cached[0] != sh:
+            to_measure.append((icon_id, gray_txt))
         col_txt = render_color_svg(gray_txt, data["palettes"][0]["fills"])
         (color_dir / f"{icon_id}.svg").write_text(col_txt, encoding="utf-8")
+
+    measured = measure_bboxes(to_measure) if (to_measure and use_browser) else {}
+    ver = read_catalog_version()
+    mcp_icons = []
+    for icon_id in ordered_ids:
+        sh = hash_by_id[icon_id]
+        if icon_id in measured:
+            bbox = bbox_to_int_quad(measured[icon_id])
+        elif icon_id in cached_bboxes and cached_bboxes[icon_id][0] == sh:
+            bbox = cached_bboxes[icon_id][1]
+        else:
+            bbox = [18, 18, 238, 238]
+        mcp_icons.append(build_mcp_entry(metas_by_id[icon_id], bbox, sh))
+
+    mcp_payload = {
+        "version": ver,
+        "count": len(mcp_icons),
+        "icons": mcp_icons,
+    }
 
     manifest_path.write_text(
         json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n",
@@ -246,14 +407,20 @@ def sync_all():
         json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
-    ver = read_catalog_version()
+    mcp_index_path.write_text(
+        json.dumps(mcp_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
     idx_path = REPO / "index.html"
     idx_txt = idx_path.read_text(encoding="utf-8")
     new_idx_txt, n_sub = INDEX_CORE_SRC_RE.subn(rf"\1?v={ver}\2", idx_txt, count=1)
     assert n_sub == 1, "index.html: missing <script src=\"catalog-core.js...\">"
     if new_idx_txt != idx_txt:
         idx_path.write_text(new_idx_txt, encoding="utf-8")
-    print(f"Synced manifest.json, search-index.json, icons-color/*.svg ({len(index_entries)} icons), and index.html?v={ver}")
+    print(
+        f"Synced manifest.json, search-index.json, mcp-index.json ({len(mcp_icons)} icons, "
+        f"{len(measured)} measured), icons-color/*.svg, and index.html?v={ver}"
+    )
 
 
 def validate(check_bbox=True):
@@ -279,6 +446,12 @@ def validate(check_bbox=True):
 
     search_index = json.loads((REPO / "search-index.json").read_text(encoding="utf-8"))
     assert set(search_index.keys()) == all_icon_ids, "search-index.json vs icons/ mismatch"
+
+    mcp_index = json.loads((REPO / "mcp-index.json").read_text(encoding="utf-8"))
+    assert mcp_index.get("version") == ver, f"mcp-index.json version={mcp_index.get('version')!r} != {ver!r}"
+    assert mcp_index.get("count") == len(all_icon_ids), "mcp-index.json count mismatch"
+    mcp_by_id = {m["id"]: m for m in mcp_index.get("icons", [])}
+    assert set(mcp_by_id.keys()) == all_icon_ids, "mcp-index.json vs icons/ mismatch"
 
     ns = "{http://www.w3.org/2000/svg}"
     for p in svg_files:
@@ -354,6 +527,10 @@ def validate(check_bbox=True):
             expected_manifest["tiling"] = t
         assert manifest_by_id[stem] == expected_manifest
         assert search_index[stem] == build_search_entry(meta), f"{stem}: search-index.json out of sync"
+        mcp_entry = mcp_by_id[stem]
+        assert isinstance(mcp_entry.get("bbox"), list) and len(mcp_entry["bbox"]) == 4, f"{stem}: invalid mcp bbox"
+        expected_mcp = build_mcp_entry(meta, mcp_entry["bbox"], svg_short_hash(txt))
+        assert mcp_entry == expected_mcp, f"{stem}: mcp-index.json out of sync"
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
         assert meta["palettes"], f"{stem}: empty palettes list"
@@ -386,21 +563,18 @@ def validate(check_bbox=True):
                     raise AssertionError(f"{stem}: unknown relation key {rk!r}")
 
     if check_bbox:
-        from playwright.sync_api import sync_playwright
-        with sync_playwright() as pw:
-            browser = pw.chromium.launch()
-            page = browser.new_page()
-            for p in svg_files:
-                txt = p.read_text(encoding="utf-8")
-                page.set_content(f"<html><body style='margin:0'>{txt}</body></html>")
-                bb = page.evaluate("""(id) => {
-                  const r = document.getElementById(id).getBBox();
-                  return {x1: Math.round(r.x*10)/10, y1: Math.round(r.y*10)/10,
-                          x2: Math.round((r.x+r.width)*10)/10, y2: Math.round((r.y+r.height)*10)/10};
-                }""", p.stem)
-                assert bb["x1"] >= 18 and bb["y1"] >= 18 and bb["x2"] <= 238 and bb["y2"] <= 238
-            browser.close()
-    print(f"Validated {len(svg_files)} grayscale + {len(col_files)} colored SVGs successfully.")
+        svg_pairs = [(p.stem, p.read_text(encoding="utf-8")) for p in svg_files]
+        measured = measure_bboxes(svg_pairs)
+        for p in svg_files:
+            bb = measured[p.stem]
+            assert bb["x1"] >= 18 and bb["y1"] >= 18 and bb["x2"] <= 238 and bb["y2"] <= 238, (
+                f"{p.stem}: bbox {bb} outside [18, 238]"
+            )
+            expected_quad = bbox_to_int_quad(bb)
+            assert mcp_by_id[p.stem]["bbox"] == expected_quad, (
+                f"{p.stem}: mcp-index.json bbox {mcp_by_id[p.stem]['bbox']} != {expected_quad}"
+            )
+    print(f"Validated {len(svg_files)} grayscale + {len(col_files)} colored SVGs and mcp-index.json successfully.")
 
 
 if __name__ == "__main__":
@@ -409,5 +583,5 @@ if __name__ == "__main__":
     ap.add_argument("--no-browser", action="store_true")
     args = ap.parse_args()
     if args.sync:
-        sync_all()
+        sync_all(use_browser=not args.no_browser)
     validate(check_bbox=not args.no_browser)

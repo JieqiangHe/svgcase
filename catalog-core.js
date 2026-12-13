@@ -1,12 +1,12 @@
-/* svgcase shared catalog engine (MIT License)
- * Single source of truth for Mineral Plate color/tonal-outline engine,
- * seamless tiling composer, categories, and tiered EN/ZH part-aware search.
- * Used by both index.html and embed/v1/index.html.
+/* svgcase shared catalog & MCP core engine (MIT License)
+ * Single source of truth for Mineral Plate tokens, color/tonal-outline engine,
+ * seamless tiling composer, inline-CSS flattener, categories, and tiered EN/ZH search.
+ * Isomorphic: runs in Browser, Node.js, EdgeOne Pages Functions, and Cloudflare Workers.
  */
 (function (global) {
 'use strict';
 
-const VERSION = '1.1.7';
+const VERSION = '1.2.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -44,6 +44,43 @@ const REL_LABELS = {
   docksInto: 'Docks into'
 };
 
+// Normative T1 "Herbarium" Mineral tokens (DESIGN.md §5): [tint (-1), light (-2), mid (-3), deep (-4)]
+const MINERAL_TOKENS = {
+  green:   ['#e8f3eb', '#c1dcc9', '#8bbb9a', '#4b8b5e'],
+  teal:    ['#e8f2f1', '#c2dbd8', '#8db9b3', '#4d8981'],
+  blue:    ['#e7edf3', '#c0cedd', '#89a1bd', '#4b698b'],
+  violet:  ['#ece9f1', '#ccc5d8', '#9f93b4', '#655681'],
+  red:     ['#f5e7e6', '#e2bfbb', '#c8867e', '#98473e'],
+  orange:  ['#f5ece5', '#e3caba', '#c89c7e', '#98623e'],
+  yellow:  ['#f7f2e3', '#e7dab6', '#cdb779', '#9a813c'],
+  earth:   ['#efe6d6', '#d4c2a3', '#a0825d', '#6e5638'],
+  neutral: ['#ebedef', '#cbcfd2', '#9da3aa', '#606b76']
+};
+
+const MINERAL_TOKEN_META = new Map();
+for (const [family, tones] of Object.entries(MINERAL_TOKENS)) {
+  tones.forEach((hex, idx) => {
+    MINERAL_TOKEN_META.set(hex, { family, tone: idx + 1, name: `${family}-${idx + 1}` });
+  });
+}
+
+const MINERAL_TOKEN_SET = new Set([
+  '#ffffff',
+  '#1a1a1a',
+  ...MINERAL_TOKEN_META.keys()
+]);
+
+const ROLE_FAMILIES = [
+  { role: 'DNA, chromatin DNA, exons / gene bodies', family: 'blue' },
+  { role: 'RNA, cleavage sites, stress signals, damage', family: 'red' },
+  { role: 'Protein subunits (assign in order)', family: 'teal -> violet -> blue' },
+  { role: 'Membrane lipids, ATP and small molecules, label badges', family: 'yellow' },
+  { role: 'Covalent marks, histone octamer core', family: 'orange' },
+  { role: 'Chloroplasts, leaves, living plant tissue (young light, mature deep)', family: 'green' },
+  { role: 'Roots, soil, seed coats, woody stems', family: 'earth' },
+  { role: 'Glassware, plastic consumables, instrument housings (liquids: blue-2)', family: 'neutral' }
+];
+
 function escHtml(s) {
   return String(s).replace(/[&<>"']/g, ch => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -75,6 +112,42 @@ function toSvgDataUri(svgText) {
 }
 
 const NEUTRAL_OUTLINE = '#4a4a4a';
+const HEX6_RE = /^#[0-9a-f]{6}$/i;
+
+function hexToHsl(hex) {
+  const h6 = String(hex || '').trim().toLowerCase();
+  const r = parseInt(h6.slice(1, 3), 16) / 255;
+  const g = parseInt(h6.slice(3, 5), 16) / 255;
+  const b = parseInt(h6.slice(5, 7), 16) / 255;
+  const mx = Math.max(r, g, b);
+  const mn = Math.min(r, g, b);
+  const l = (mx + mn) / 2;
+  let h = 0;
+  let s = 0;
+  if (mx !== mn) {
+    const d = mx - mn;
+    s = l <= 0.5 ? d / (mx + mn) : d / (2 - mx - mn);
+    if (mx === r) h = ((g - b) / d + (g < b ? 6 : 0)) / 6;
+    else if (mx === g) h = ((b - r) / d + 2) / 6;
+    else h = ((r - g) / d + 4) / 6;
+  }
+  return { h, s, l };
+}
+
+function hslToHex(h, s, l) {
+  const m2 = l <= 0.5 ? l * (1 + s) : l + s - l * s;
+  const m1 = 2 * l - m2;
+  const v = hue => {
+    if (hue < 0) hue += 1;
+    if (hue > 1) hue -= 1;
+    if (hue < 1 / 6) return m1 + (m2 - m1) * hue * 6;
+    if (hue < 0.5) return m2;
+    if (hue < 2 / 3) return m1 + (m2 - m1) * (2 / 3 - hue) * 6;
+    return m1;
+  };
+  const ch = x => Math.floor(x * 255 + 0.5).toString(16).padStart(2, '0');
+  return '#' + (s === 0 ? ch(l) + ch(l) + ch(l) : ch(v(h + 1 / 3)) + ch(v(h)) + ch(v(h - 1 / 3)));
+}
 
 // Mineral Plate B2 outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36] (mirrors sync_repo.py tonal_outline).
 function tonalOutline(hex) {
@@ -109,62 +182,254 @@ function tonalOutline(hex) {
   return '#' + (s2 === 0 ? ch(l2) + ch(l2) + ch(l2) : ch(v(h + 1 / 3)) + ch(v(h)) + ch(v(h - 1 / 3)));
 }
 
-function applyPaletteToSvg(graySvgText, fillsMap) {
+// A2 mineral remap + snap to nearest T1 Herbarium token (DESIGN.md §5.3).
+const FAMILY_HUE_CENTERS = [
+  ['red', 6],
+  ['orange', 24],
+  ['yellow', 44],
+  ['green', 138],
+  ['teal', 172],
+  ['blue', 212],
+  ['violet', 262]
+];
+
+function remapToMineralToken(hex) {
+  const norm = String(hex || '').trim().toLowerCase();
+  if (!HEX6_RE.test(norm)) {
+    return { input: hex, error: 'Expected 6-digit hex color like #c1dcc9' };
+  }
+  if (MINERAL_TOKEN_META.has(norm)) {
+    const info = MINERAL_TOKEN_META.get(norm);
+    return {
+      input: norm,
+      exactToken: true,
+      token: norm,
+      tokenName: info.name,
+      family: info.family,
+      tone: info.tone,
+      tonalOutline: tonalOutline(norm)
+    };
+  }
+  const { h, s, l } = hexToHsl(norm);
+  if (l > 0.975) {
+    return { input: norm, exactToken: norm === '#ffffff', token: '#ffffff', tokenName: 'white', family: 'white', tone: 0, skipped: true, tonalOutline: NEUTRAL_OUTLINE };
+  }
+  if (l < 0.16) {
+    return { input: norm, exactToken: norm === '#1a1a1a', token: '#1a1a1a', tokenName: 'ink', family: 'ink', tone: 4, skipped: true, tonalOutline: '#1a1a1a' };
+  }
+  const s2 = s < 0.06 ? s : (0.10 + 0.30 * s);
+  const l2 = s < 0.06 ? l : Math.max(0, Math.min(0.95, 0.24 + 0.70 * l));
+  const deg = h * 360;
+  let family = 'neutral';
+  if (s2 >= 0.12) {
+    if (deg >= 18 && deg <= 50 && s < 0.42) {
+      family = 'earth';
+    } else {
+      let bestDist = Infinity;
+      for (const [fam, center] of FAMILY_HUE_CENTERS) {
+        let diff = Math.abs(deg - center);
+        if (diff > 180) diff = 360 - diff;
+        if (diff < bestDist) {
+          bestDist = diff;
+          family = fam;
+        }
+      }
+    }
+  }
+  const tone = l2 > 0.86 ? 1 : (l2 > 0.70 ? 2 : (l2 > 0.48 ? 3 : 4));
+  const token = MINERAL_TOKENS[family][tone - 1];
+  return {
+    input: norm,
+    exactToken: false,
+    remapped: hslToHex(h, s2, l2),
+    token,
+    tokenName: `${family}-${tone}`,
+    family,
+    tone,
+    tonalOutline: tonalOutline(token)
+  };
+}
+
+// ---------- Isomorphic pure-JS mini XML/SVG DOM (zero DOMParser dependency) ----------
+function parseXmlAttrs(attrStr) {
+  const attrs = [];
+  const re = /([a-zA-Z_:][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
+  let m;
+  while ((m = re.exec(attrStr)) !== null) {
+    attrs.push([m[1], m[2] !== undefined ? m[2] : m[3]]);
+  }
+  return attrs;
+}
+
+function getAttr(node, name) {
+  if (!node || !node.attrs) return null;
+  for (let i = 0; i < node.attrs.length; i++) {
+    if (node.attrs[i][0] === name) return node.attrs[i][1];
+  }
+  return null;
+}
+
+function setAttr(node, name, value) {
+  const val = String(value);
+  for (let i = 0; i < node.attrs.length; i++) {
+    if (node.attrs[i][0] === name) {
+      node.attrs[i][1] = val;
+      return;
+    }
+  }
+  node.attrs.push([name, val]);
+}
+
+function removeAttr(node, name) {
+  if (!node || !node.attrs) return;
+  for (let i = node.attrs.length - 1; i >= 0; i--) {
+    if (node.attrs[i][0] === name) node.attrs.splice(i, 1);
+  }
+}
+
+function cloneSvgNode(node) {
+  if (node.type === 'text' || node.type === 'comment') {
+    return { type: node.type, raw: node.raw };
+  }
+  return {
+    type: 'element',
+    tag: node.tag,
+    attrs: node.attrs.map(([k, v]) => [k, v]),
+    children: node.children.map(cloneSvgNode)
+  };
+}
+
+function parseSvgTree(xmlText) {
+  const src = String(xmlText || '');
+  const rootWrap = { type: 'document', children: [] };
+  const stack = [rootWrap];
+  const tokenRe = /<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<\/([a-zA-Z_:][\w:.-]*)\s*>|<([a-zA-Z_:][\w:.-]*)((?:\s+[^<>'"=]+=(?:"[^"]*"|'[^']*'))*)\s*(\/?)>/g;
+  let lastIdx = 0;
+  let m;
+  while ((m = tokenRe.exec(src)) !== null) {
+    if (m.index > lastIdx) {
+      stack[stack.length - 1].children.push({ type: 'text', raw: src.slice(lastIdx, m.index) });
+    }
+    lastIdx = tokenRe.lastIndex;
+    const tok = m[0];
+    if (tok.startsWith('<!--')) {
+      stack[stack.length - 1].children.push({ type: 'comment', raw: tok });
+    } else if (tok.startsWith('<?')) {
+      continue;
+    } else if (m[1]) {
+      if (stack.length > 1) stack.pop();
+    } else if (m[2]) {
+      const node = {
+        type: 'element',
+        tag: m[2],
+        attrs: parseXmlAttrs(m[3] || ''),
+        children: []
+      };
+      stack[stack.length - 1].children.push(node);
+      if (m[4] !== '/') {
+        stack.push(node);
+      }
+    }
+  }
+  if (lastIdx < src.length) {
+    stack[stack.length - 1].children.push({ type: 'text', raw: src.slice(lastIdx) });
+  }
+  const svg = rootWrap.children.find(c => c.type === 'element' && c.tag.toLowerCase() === 'svg')
+    || rootWrap.children.find(c => c.type === 'element');
+  return svg || null;
+}
+
+function serializeSvgNode(node) {
+  if (!node) return '';
+  if (node.type === 'text' || node.type === 'comment') return node.raw;
+  let out = '<' + node.tag;
+  for (let i = 0; i < node.attrs.length; i++) {
+    const [k, v] = node.attrs[i];
+    const safeV = String(v).replace(/"/g, '&quot;');
+    out += ` ${k}="${safeV}"`;
+  }
+  if (!node.children.length) {
+    return out + ' />';
+  }
+  out += '>';
+  for (let i = 0; i < node.children.length; i++) {
+    out += serializeSvgNode(node.children[i]);
+  }
+  return out + `</${node.tag}>`;
+}
+
+function elementChildren(node) {
+  return node && node.children ? node.children.filter(c => c.type === 'element') : [];
+}
+
+function walkElements(node, fn) {
+  if (!node) return;
+  if (node.type === 'element') fn(node);
+  if (node.children) {
+    for (let i = 0; i < node.children.length; i++) {
+      if (node.children[i].type === 'element') walkElements(node.children[i], fn);
+    }
+  }
+}
+
+function applyPaletteToSvg(graySvgText, fillsOrPalette) {
+  const fillsMap = fillsOrPalette && fillsOrPalette.fills && typeof fillsOrPalette.fills === 'object'
+    ? fillsOrPalette.fills
+    : fillsOrPalette;
   if (!fillsMap) return graySvgText;
-  const doc = new DOMParser().parseFromString(graySvgText, 'image/svg+xml');
-  const root = doc.documentElement;
-  const topG = Array.from(root.children).find(el => el.tagName && el.tagName.toLowerCase() === 'g');
-  const rootGid = topG ? (topG.getAttribute('id') || '') : '';
+  const root = parseSvgTree(graySvgText);
+  if (!root) return graySvgText;
+
+  const topG = elementChildren(root).find(el => el.tag.toLowerCase() === 'g');
+  const rootGid = topG ? (getAttr(topG, 'id') || '') : '';
   const elById = new Map();
   const resolvedFill = new Map();
   const resolvedStroke = new Map();
 
   function hasGrayFillDescendant(node) {
-    const stack = [node];
-    while (stack.length) {
-      const d = stack.pop();
-      const t = d.tagName ? d.tagName.toLowerCase() : '';
-      if (FILLABLE.has(t) && d.getAttribute('fill') !== 'none') {
-        const cl = (d.getAttribute('class') || '').split(/\s+/);
-        if (cl.some(c => GRAY_CLS.has(c))) return true;
+    let found = false;
+    walkElements(node, d => {
+      if (found) return;
+      const t = d.tag.toLowerCase();
+      if (FILLABLE.has(t) && getAttr(d, 'fill') !== 'none') {
+        const cl = (getAttr(d, 'class') || '').split(/\s+/);
+        if (cl.some(c => GRAY_CLS.has(c))) found = true;
       }
-      if (d.children) {
-        for (let i = 0; i < d.children.length; i++) stack.push(d.children[i]);
-      }
-    }
-    return false;
+    });
+    return found;
   }
 
   function walk(el, inheritedFillHex, inheritedStrokeHex, explicitSolidOk) {
-    const eid = (el.getAttribute && el.getAttribute('id')) || '';
+    const eid = getAttr(el, 'id') || '';
     if (eid) elById.set(eid, el);
     const direct = Boolean(eid && Object.prototype.hasOwnProperty.call(fillsMap, eid));
-    const tag = el.tagName ? el.tagName.toLowerCase() : '';
-    const clsList = ((el.getAttribute && el.getAttribute('class')) || '').split(/\s+/).filter(Boolean);
+    const tag = el.tag.toLowerCase();
+    const clsList = (getAttr(el, 'class') || '').split(/\s+/).filter(Boolean);
 
     const fillHex = direct ? fillsMap[eid] : inheritedFillHex;
     let strokeHex = inheritedStrokeHex;
     if (direct && eid !== rootGid) {
       if (tag === 'g') {
         strokeHex = hasGrayFillDescendant(el) ? inheritedStrokeHex : fillsMap[eid];
-      } else if ((tag === 'line' || el.getAttribute('fill') === 'none') && clsList.includes('ink')) {
+      } else if ((tag === 'line' || getAttr(el, 'fill') === 'none') && clsList.includes('ink')) {
         strokeHex = fillsMap[eid];
       }
     }
 
     const solidOk = (direct && eid !== rootGid && tag !== 'g') || explicitSolidOk;
     if (eid) {
-      if ((tag === 'line' || el.getAttribute('fill') === 'none') && clsList.includes('ink') && strokeHex) {
+      if ((tag === 'line' || getAttr(el, 'fill') === 'none') && clsList.includes('ink') && strokeHex) {
         resolvedStroke.set(eid, strokeHex);
-      } else if (FILLABLE.has(tag) && el.getAttribute('fill') !== 'none' && fillHex) {
+      } else if (FILLABLE.has(tag) && getAttr(el, 'fill') !== 'none' && fillHex) {
         const hasGray = clsList.some(c => GRAY_CLS.has(c));
         if (hasGray || (clsList.includes('solid') && solidOk)) {
           resolvedFill.set(eid, fillHex);
         }
       }
     }
-    if (el.children) {
-      for (const ch of el.children) walk(ch, fillHex, strokeHex, solidOk);
+    const kids = elementChildren(el);
+    for (let i = 0; i < kids.length; i++) {
+      walk(kids[i], fillHex, strokeHex, solidOk);
     }
   }
   walk(root, null, null, false);
@@ -181,16 +446,16 @@ function applyPaletteToSvg(graySvgText, fillsMap) {
   // Mineral Plate tonal outlines (DESIGN.md §6), mirrored from scripts/sync_repo.py.
   const inkedFill = new Set();
   let grayInkedLeft = false;
-  for (const d of root.querySelectorAll('*')) {
-    const t = d.tagName ? d.tagName.toLowerCase() : '';
-    const cl = (d.getAttribute('class') || '').split(/\s+/).filter(Boolean);
-    if (!FILLABLE.has(t) || d.getAttribute('fill') === 'none' || !cl.includes('ink')) continue;
-    const id = d.getAttribute('id') || '';
+  walkElements(root, d => {
+    const t = d.tag.toLowerCase();
+    const cl = (getAttr(d, 'class') || '').split(/\s+/).filter(Boolean);
+    if (!FILLABLE.has(t) || getAttr(d, 'fill') === 'none' || !cl.includes('ink')) return;
+    const id = getAttr(d, 'id') || '';
     if (resolvedFill.has(id)) inkedFill.add(resolvedFill.get(id));
     else if (cl.some(c => GRAY_CLS.has(c))) grayInkedLeft = true;
-  }
+  });
 
-  const styleEl = root.querySelector('style');
+  const styleEl = elementChildren(root).find(el => el.tag.toLowerCase() === 'style');
   if (styleEl) {
     let extraCss = '';
     for (const [hx, cls] of fillHexToCls.entries()) extraCss += `\n    .${cls} { fill:${hx} }`;
@@ -199,72 +464,175 @@ function applyPaletteToSvg(graySvgText, fillsMap) {
     for (const [hx, cls] of fillHexToCls.entries()) {
       if (inkedFill.has(hx)) extraCss += `\n    .${cls}.ink { stroke:${tonalOutline(hx)} }`;
     }
-    styleEl.textContent = styleEl.textContent.replace(/\s*$/, '') + extraCss + '\n  ';
+    const rawCss = styleEl.children.map(c => c.raw || '').join('');
+    styleEl.children = [{ type: 'text', raw: rawCss.replace(/[ \t]*$/, '') + extraCss + '\n  ' }];
   }
 
   for (const [eid, hx] of resolvedFill.entries()) {
     const target = elById.get(eid);
     if (!target) continue;
     const cName = fillHexToCls.get(hx);
-    const nextCls = (target.getAttribute('class') || '')
+    const nextCls = (getAttr(target, 'class') || '')
       .split(/\s+/)
       .filter(Boolean)
       .map(t => (GRAY_CLS.has(t) || t === 'solid') ? cName : t)
       .join(' ');
-    target.setAttribute('class', nextCls);
+    setAttr(target, 'class', nextCls);
   }
 
   for (const [eid, hx] of resolvedStroke.entries()) {
     const target = elById.get(eid);
     if (!target) continue;
     const sName = strokeHexToCls.get(hx);
-    const curCls = (target.getAttribute('class') || '').trim();
-    target.setAttribute('class', curCls ? `${curCls} ${sName}` : sName);
+    const curCls = (getAttr(target, 'class') || '').trim();
+    setAttr(target, 'class', curCls ? `${curCls} ${sName}` : sName);
   }
 
-  return new XMLSerializer().serializeToString(root) + '\n';
+  return serializeSvgNode(root) + '\n';
 }
 
 function composeTiledSvg(singleSvgText, tiling, count) {
   if (!tiling || count <= 1) return singleSvgText;
-  const doc = new DOMParser().parseFromString(singleSvgText, 'image/svg+xml');
-  const root = doc.documentElement;
-  const origG = Array.from(root.children).find(el => el.tagName && el.tagName.toLowerCase() === 'g');
-  if (!origG) return singleSvgText;
+  const root = parseSvgTree(singleSvgText);
+  if (!root) return singleSvgText;
+  const origIdx = root.children.findIndex(el => el.type === 'element' && el.tag.toLowerCase() === 'g');
+  if (origIdx < 0) return singleSvgText;
+  const origG = root.children[origIdx];
 
   const isY = tiling.axis === 'y';
   const step = tiling.step;
   const totalW = isY ? 256 : 256 + (count - 1) * step;
   const totalH = isY ? 256 + (count - 1) * step : 256;
-  root.setAttribute('viewBox', `0 0 ${totalW} ${totalH}`);
-  root.setAttribute('width', String(totalW));
-  root.setAttribute('height', String(totalH));
+  setAttr(root, 'viewBox', `0 0 ${totalW} ${totalH}`);
+  setAttr(root, 'width', String(totalW));
+  setAttr(root, 'height', String(totalH));
 
-  const svgNs = 'http://www.w3.org/2000/svg';
-  const baseId = origG.getAttribute('id') || 'icon';
-  const wrap = doc.createElementNS(svgNs, 'g');
-  wrap.setAttribute('id', `${baseId}-tiled-${count}x`);
+  const baseId = getAttr(origG, 'id') || 'icon';
+  const wrap = {
+    type: 'element',
+    tag: 'g',
+    attrs: [['id', `${baseId}-tiled-${count}x`]],
+    children: []
+  };
 
   for (let i = 0; i < count; i++) {
-    const clone = origG.cloneNode(true);
+    const clone = cloneSvgNode(origG);
     const suffix = `-t${i + 1}`;
-    const renameIds = el => {
-      const eid = el.getAttribute && el.getAttribute('id');
-      if (eid) el.setAttribute('id', eid + suffix);
-      if (el.children) {
-        for (let k = 0; k < el.children.length; k++) renameIds(el.children[k]);
-      }
-    };
-    renameIds(clone);
+    walkElements(clone, el => {
+      const eid = getAttr(el, 'id');
+      if (eid) setAttr(el, 'id', eid + suffix);
+    });
     if (i > 0) {
       const tx = isY ? 0 : i * step;
       const ty = isY ? i * step : 0;
-      clone.setAttribute('transform', `translate(${tx} ${ty})`);
+      setAttr(clone, 'transform', `translate(${tx} ${ty})`);
     }
-    wrap.appendChild(clone);
+    wrap.children.push({ type: 'text', raw: '\n    ' });
+    wrap.children.push(clone);
   }
-  root.replaceChild(wrap, origG);
-  return new XMLSerializer().serializeToString(root) + '\n';
+  wrap.children.push({ type: 'text', raw: '\n  ' });
+  root.children[origIdx] = wrap;
+  return serializeSvgNode(root) + '\n';
+}
+
+// Parse simple class-based CSS rules from an svgcase <style> block.
+function parseSvgStyleRules(cssText) {
+  const clean = String(cssText || '').replace(/\/\*[\s\S]*?\*\//g, '');
+  const rules = [];
+  const ruleRe = /([^{}]+)\{([^{}]*)\}/g;
+  let m;
+  let order = 0;
+  while ((m = ruleRe.exec(clean)) !== null) {
+    const selList = m[1].split(',').map(s => s.trim()).filter(Boolean);
+    const decls = [];
+    for (const part of m[2].split(';')) {
+      const idx = part.indexOf(':');
+      if (idx < 0) continue;
+      const prop = part.slice(0, idx).trim().toLowerCase();
+      const val = part.slice(idx + 1).trim();
+      if (prop && val) decls.push([prop, val]);
+    }
+    if (!decls.length) continue;
+    for (const sel of selList) {
+      const classes = [];
+      const clsRe = /\.([a-zA-Z0-9_-]+)/g;
+      let cm;
+      while ((cm = clsRe.exec(sel)) !== null) classes.push(cm[1]);
+      if (classes.length) {
+        rules.push({ classes, spec: classes.length, order: order++, decls });
+      }
+    }
+  }
+  return rules;
+}
+
+// Flatten <style> class rules into explicit inline presentation attributes (collision-free composition).
+function flattenSvgClassesToInline(svgText, opts) {
+  const options = opts || {};
+  const root = parseSvgTree(svgText);
+  if (!root) return svgText;
+
+  let cssText = '';
+  for (let i = root.children.length - 1; i >= 0; i--) {
+    const ch = root.children[i];
+    if (ch.type === 'element' && ch.tag.toLowerCase() === 'style') {
+      cssText = ch.children.map(c => c.raw || '').join('') + '\n' + cssText;
+      root.children.splice(i, 1);
+      if (i > 0 && root.children[i - 1].type === 'text' && /^\s+$/.test(root.children[i - 1].raw)) {
+        root.children.splice(i - 1, 1);
+        i--;
+      }
+    }
+  }
+
+  const rules = parseSvgStyleRules(cssText);
+  const idPrefix = options.idPrefix ? String(options.idPrefix) : '';
+  const strokeScale = typeof options.strokeScale === 'number' && isFinite(options.strokeScale) && options.strokeScale > 0
+    ? options.strokeScale
+    : 1;
+
+  walkElements(root, el => {
+    const tag = el.tag.toLowerCase();
+    if (tag === 'svg') return;
+    if (idPrefix) {
+      const eid = getAttr(el, 'id');
+      if (eid) setAttr(el, 'id', idPrefix + eid);
+    }
+    const clsStr = getAttr(el, 'class');
+    if (clsStr) {
+      const clsSet = new Set(clsStr.split(/\s+/).filter(Boolean));
+      const matched = rules
+        .filter(r => r.classes.every(c => clsSet.has(c)))
+        .sort((a, b) => (a.spec - b.spec) || (a.order - b.order));
+      const computed = new Map();
+      for (const r of matched) {
+        for (const [prop, val] of r.decls) computed.set(prop, val);
+      }
+      removeAttr(el, 'class');
+      for (const [prop, val] of computed.entries()) {
+        if (prop === 'stroke-width' && strokeScale !== 1) {
+          const num = parseFloat(val);
+          if (isFinite(num)) {
+            setAttr(el, prop, String(Number((num * strokeScale).toFixed(3))));
+            continue;
+          }
+        }
+        setAttr(el, prop, val);
+      }
+    }
+  });
+
+  const topG = elementChildren(root).find(el => el.tag.toLowerCase() === 'g');
+  if (topG && options.dataAttrs && typeof options.dataAttrs === 'object') {
+    for (const [k, v] of Object.entries(options.dataAttrs)) {
+      if (v !== undefined && v !== null && v !== '') setAttr(topG, k, String(v));
+    }
+  }
+
+  if (options.stripOuterSvg && topG) {
+    return serializeSvgNode(topG);
+  }
+  return serializeSvgNode(root) + '\n';
 }
 
 // ---------- part-aware full-text search, relevance ranking & ZH→EN bio glossary ----------
@@ -1059,7 +1427,7 @@ function stripTileSuffix(eid) {
   return eid ? eid.replace(/-t\d+$/, '') : '';
 }
 
-global.SVGCASE_CORE = {
+const API = {
   VERSION,
   CREDIT_STANDARD,
   CREDIT_COMPACT,
@@ -1071,14 +1439,31 @@ global.SVGCASE_CORE = {
   CATEGORY_ORDER,
   CATEGORY_LABELS,
   REL_LABELS,
+  MINERAL_TOKENS,
+  MINERAL_TOKEN_META,
+  MINERAL_TOKEN_SET,
+  ROLE_FAMILIES,
   escHtml,
   fmtRichText,
   fmtCategory,
   toSvgDataUri,
   stripTileSuffix,
+  hexToHsl,
+  hslToHex,
   tonalOutline,
+  remapToMineralToken,
+  parseSvgTree,
+  serializeSvgNode,
+  cloneSvgNode,
+  getAttr,
+  setAttr,
+  removeAttr,
+  elementChildren,
+  walkElements,
+  parseSvgStyleRules,
   applyPaletteToSvg,
   composeTiledSvg,
+  flattenSvgClassesToInline,
   BIO_LEMMA,
   NEG_SCOPE_RE,
   ZH_STOP,
@@ -1095,4 +1480,9 @@ global.SVGCASE_CORE = {
   scoreVariant,
   filterSearchItems
 };
-})(window);
+
+global.SVGCASE_CORE = API;
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = API;
+}
+})(typeof globalThis !== 'undefined' ? globalThis : (typeof window !== 'undefined' ? window : this));

@@ -1,0 +1,215 @@
+/* svgcase Streamable HTTP MCP handler & remote asset loader (MIT License)
+ * Standard Fetch API (Request -> Response) handler compatible with:
+ *   - Tencent EdgeOne Pages Edge Functions (edge-functions/mcp.js)
+ *   - Cloudflare Workers
+ *   - Node.js 22+ HTTP server (mcp/http-server.mjs)
+ */
+import { createSvgcaseMcpServer } from './core.mjs';
+
+const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
+const MAX_BODY_BYTES = 512 * 1024;
+const DEFAULT_TTL_MS = 10 * 60 * 1000;
+const MAX_ITEM_CACHE = 240;
+
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, MCP-Protocol-Version, Authorization',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version',
+  'Access-Control-Max-Age': '86400'
+};
+
+function makeLru(maxSize) {
+  const map = new Map();
+  return {
+    get(key) {
+      if (!map.has(key)) return undefined;
+      const val = map.get(key);
+      map.delete(key);
+      map.set(key, val);
+      return val;
+    },
+    set(key, val) {
+      if (map.has(key)) map.delete(key);
+      map.set(key, val);
+      if (map.size > maxSize) {
+        const oldest = map.keys().next().value;
+        map.delete(oldest);
+      }
+    }
+  };
+}
+
+export function createHttpAssetLoader(baseUrl, options = {}) {
+  const primary = String(baseUrl || 'https://svgcase.svguest.online').replace(/\/+$/, '');
+  const fallback = options.fallbackBaseUrl
+    ? String(options.fallbackBaseUrl).replace(/\/+$/, '')
+    : 'https://jieqianghe.github.io/svgcase';
+  const fetchFn = options.fetch || globalThis.fetch;
+  const ttlMs = options.ttlMs || DEFAULT_TTL_MS;
+
+  const indexCache = new Map();
+  const itemCache = makeLru(options.maxCacheItems || MAX_ITEM_CACHE);
+
+  async function fetchText(relPath) {
+    const urls = primary === fallback ? [`${primary}/${relPath}`] : [`${primary}/${relPath}`, `${fallback}/${relPath}`];
+    let lastErr = null;
+    for (const url of urls) {
+      try {
+        const resp = await fetchFn(url, { headers: { Accept: '*/*' } });
+        if (resp.ok) return await resp.text();
+        if (resp.status === 404 && url === urls[urls.length - 1]) return null;
+        lastErr = new Error(`HTTP ${resp.status} for ${url}`);
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    if (lastErr) throw lastErr;
+    return null;
+  }
+
+  async function getCachedIndex(relPath) {
+    const hit = indexCache.get(relPath);
+    if (hit && Date.now() - hit.at < ttlMs) return hit.data;
+    const raw = await fetchText(relPath);
+    if (!raw) throw new Error(`Failed to fetch ${relPath}`);
+    const data = JSON.parse(raw);
+    indexCache.set(relPath, { at: Date.now(), data });
+    return data;
+  }
+
+  async function getCachedItem(key, relPath, asJson) {
+    const hit = itemCache.get(key);
+    if (hit !== undefined) return hit;
+    const raw = await fetchText(relPath);
+    if (raw === null) return null;
+    const val = asJson ? JSON.parse(raw) : raw;
+    itemCache.set(key, val);
+    return val;
+  }
+
+  return {
+    getManifest: () => getCachedIndex('manifest.json'),
+    getSearchIndex: () => getCachedIndex('search-index.json'),
+    getMcpIndex: () => getCachedIndex('mcp-index.json').catch(() => null),
+    getMeta: id => (ID_RE.test(id) ? getCachedItem(`m:${id}`, `meta/${id}.json`, true) : Promise.resolve(null)),
+    getGraySvg: id => (ID_RE.test(id) ? getCachedItem(`g:${id}`, `icons/${id}.svg`, false) : Promise.resolve(null)),
+    getColorSvg: id => (ID_RE.test(id) ? getCachedItem(`c:${id}`, `icons-color/${id}.svg`, false) : Promise.resolve(null)),
+    getDoc: name => (name === 'PROMPT.md' || name === 'DESIGN.md'
+      ? getCachedItem(`d:${name}`, `skills/svgcase-mineral-plate/${name}`, false)
+      : Promise.resolve(null))
+  };
+}
+
+function jsonResponse(body, status = 200, extraHeaders = {}) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+      'MCP-Protocol-Version': '2025-06-18',
+      ...CORS_HEADERS,
+      ...extraHeaders
+    }
+  });
+}
+
+function sseResponse(body, status = 200) {
+  const payload = `event: message\ndata: ${JSON.stringify(body)}\n\n`;
+  return new Response(payload, {
+    status,
+    headers: {
+      'Content-Type': 'text/event-stream; charset=utf-8',
+      'Cache-Control': 'no-store',
+      'MCP-Protocol-Version': '2025-06-18',
+      ...CORS_HEADERS
+    }
+  });
+}
+
+export function createStreamableHttpHandler(server) {
+  return async function handleRequest(request) {
+    const method = (request.method || 'GET').toUpperCase();
+
+    if (method === 'OPTIONS') {
+      return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+
+    if (method === 'DELETE') {
+      return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+
+    if (method === 'GET') {
+      try {
+        const card = await server.getServerCard();
+        return jsonResponse(card, 200, { 'Cache-Control': 'public, max-age=300' });
+      } catch (err) {
+        return jsonResponse({ error: err.message || String(err) }, 500);
+      }
+    }
+
+    if (method !== 'POST') {
+      return jsonResponse(
+        { jsonrpc: '2.0', id: null, error: { code: -32600, message: `Method ${method} not allowed` } },
+        405,
+        { Allow: 'GET, POST, DELETE, OPTIONS' }
+      );
+    }
+
+    const contentLength = Number(request.headers.get('content-length') || 0);
+    if (contentLength > MAX_BODY_BYTES) {
+      return jsonResponse(
+        { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
+        413
+      );
+    }
+
+    let rawText;
+    try {
+      rawText = await request.text();
+    } catch (err) {
+      return jsonResponse(
+        { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Failed to read body: ${err.message}` } },
+        400
+      );
+    }
+
+    if (rawText.length > MAX_BODY_BYTES) {
+      return jsonResponse(
+        { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
+        413
+      );
+    }
+
+    let payload;
+    try {
+      payload = JSON.parse(rawText);
+    } catch (err) {
+      return jsonResponse(
+        { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Parse error: ${err.message}` } },
+        400
+      );
+    }
+
+    const { status, body } = await server.handleJsonRpc(payload);
+    if (body === null) {
+      return new Response(null, {
+        status: 202,
+        headers: { 'MCP-Protocol-Version': '2025-06-18', ...CORS_HEADERS }
+      });
+    }
+
+    const accept = (request.headers.get('accept') || '').toLowerCase();
+    const wantsSseOnly = accept.includes('text/event-stream') && !accept.includes('application/json') && !accept.includes('*/*');
+    if (wantsSseOnly) {
+      return sseResponse(body, status);
+    }
+    return jsonResponse(body, status);
+  };
+}
+
+export function createRemoteMcpHandler(baseUrl, options = {}) {
+  const loader = createHttpAssetLoader(baseUrl, options);
+  const server = createSvgcaseMcpServer(loader);
+  return createStreamableHttpHandler(server);
+}

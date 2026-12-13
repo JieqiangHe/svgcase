@@ -1,0 +1,49 @@
+# svgcase MCP Server
+
+Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase](https://svgcase.svguest.online/) scientific vector illustration library (**546+ Mineral Plate elements**, CC BY 4.0). Zero runtime dependencies.
+
+## Transports
+
+1. **Remote Streamable HTTP** (stateless JSON-RPC 2.0, CORS enabled):
+   - Hosted on EdgeOne Pages: `https://svgcase.svguest.online/mcp` (`edge-functions/mcp.js`)
+   - Local dev / self-hosted: `node mcp/http-server.mjs --port 8766`
+2. **Local `stdio`** (100% offline against a local checkout):
+   ```bash
+   node /path/to/svgcase/mcp/stdio.mjs
+   ```
+   Example MCP client config (Claude Desktop, Cursor, Antigravity, Cherry Studio):
+   ```json
+   {
+     "mcpServers": {
+       "svgcase": {
+         "command": "node",
+         "args": ["/path/to/svgcase/mcp/stdio.mjs"]
+       }
+     }
+   }
+   ```
+3. **Browser Embed Fallback** (`svgcase:v1` `mcp-call` over `postMessage` in `index.html?embed=1&proto=1`):
+   - Runs the exact same `mcp/core.mjs` lazily inside the catalog iframe when a static mirror (such as GitHub Pages) has no `/mcp` serverless endpoint.
+
+## Tools
+
+| Tool | Purpose |
+|---|---|
+| `search_icons` | Tiered EN/ZH bio-glossary + `#part` search returning compact metadata (`bbox`, `aspect`, `palettes`, `tiling`, `summary`) without raw SVG paths |
+| `batch_search_icons` | Search up to 15 biological concepts in a single round-trip |
+| `get_icon_details` | Full `parts`, `palettes`, `biology`, `scope`, `relations` / `anchorPort`, `tiling`, and fuzzy `did_you_mean` suggestions |
+| `render_icon_svg` | Render mono/color SVG with palette selection, per-part `#id` hex overrides (auto B2 tonal outlines), `1×–4×` tiling, and collision-free inline CSS |
+| `hydrate_figure_svg` | Assemble `<g data-svgcase-ref="..." data-box="x y w h" .../>` placeholders into a standalone composite SVG with bbox/canvas fitting, optical stroke-width guard, unique IDs, `data-svgcase` provenance, and CC BY 4.0 credits |
+| `list_catalog_overview` | Browse categories, tileable strips, composable port families, or the 9×4 Mineral Plate token table |
+| `validate_mineral_plate_svg` | Validate custom SVGs against Mineral Plate rules, compute B2 tonal outlines, or snap arbitrary hexes to T1 Mineral tokens |
+
+## Resources & Prompts
+
+- **Resources**: `svgcase://guide/mineral-plate-prompt`, `svgcase://guide/mineral-plate-design`, `svgcase://catalog/tokens`, `svgcase://catalog/categories`, and templates `svgcase://icon/{id}/meta`, `mono.svg`, `color.svg`.
+- **Prompts**: `compose_scientific_figure`, `draw_mineral_plate_element`, `recolor_icon_for_journal`.
+
+## Testing
+
+```bash
+node --test mcp/test/mcp.test.mjs
+```

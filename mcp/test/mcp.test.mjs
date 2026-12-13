@@ -1,0 +1,336 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+import '../../catalog-core.js';
+import { createSvgcaseMcpServer } from '../core.mjs';
+import { createNodeMcpServer } from '../http-server.mjs';
+import { createFsLoader } from '../stdio.mjs';
+import { onRequest as edgeOnRequest } from '../../edge-functions/mcp.js';
+
+const CORE = globalThis.SVGCASE_CORE;
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const REPO_DIR = path.resolve(__dirname, '..', '..');
+
+const server = createSvgcaseMcpServer(createFsLoader(REPO_DIR));
+
+test('isomorphic catalog-core matches all 546 icons-color/*.svg byte-for-byte', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
+  assert.ok(manifest.length >= 546);
+  for (const item of manifest) {
+    const gray = fs.readFileSync(path.join(REPO_DIR, 'icons', `${item.id}.svg`), 'utf8');
+    const col = fs.readFileSync(path.join(REPO_DIR, 'icons-color', `${item.id}.svg`), 'utf8');
+    const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', `${item.id}.json`), 'utf8'));
+    const rendered = CORE.applyPaletteToSvg(gray, meta.palettes[0].fills);
+    assert.equal(rendered, col, `Color render mismatch on ${item.id}`);
+    const flat = CORE.flattenSvgClassesToInline(rendered, { idPrefix: 'p_' });
+    assert.ok(!flat.includes('<style'), `Leftover <style> on ${item.id}`);
+    assert.ok(!flat.includes(' class="'), `Leftover class attr on ${item.id}`);
+    assert.ok(flat.includes(`id="p_${item.id}"`), `Missing prefixed root id on ${item.id}`);
+  }
+});
+
+test('Mineral Plate B2 tonal outline and A2 token remap match DESIGN.md', () => {
+  assert.equal(CORE.tonalOutline('#c1dcc9'), '#38764a');
+  assert.equal(CORE.tonalOutline('#e3caba'), '#834d2a');
+  assert.equal(CORE.tonalOutline('#c0cedd'), '#365678');
+  assert.equal(CORE.tonalOutline('#ebedef'), '#4c5c6c');
+
+  const exact = CORE.remapToMineralToken('#c1dcc9');
+  assert.equal(exact.exactToken, true);
+  assert.equal(exact.tokenName, 'green-2');
+
+  const snapped = CORE.remapToMineralToken('#f97316');
+  assert.equal(snapped.exactToken, false);
+  assert.equal(snapped.family, 'orange');
+  assert.ok(CORE.MINERAL_TOKEN_SET.has(snapped.token));
+});
+
+test('MCP initialize, notifications, ping, batch, and errors follow JSON-RPC 2.0', async () => {
+  const init = await server.handleJsonRpc({
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'initialize',
+    params: { protocolVersion: '2025-06-18', clientInfo: { name: 'test', version: '1.0' } }
+  });
+  assert.equal(init.status, 200);
+  assert.equal(init.body.result.protocolVersion, '2025-06-18');
+  assert.equal(init.body.result.serverInfo.name, 'svgcase');
+  assert.ok(init.body.result.instructions.includes('data-svgcase-ref'));
+
+  const notif = await server.handleJsonRpc({ jsonrpc: '2.0', method: 'notifications/initialized' });
+  assert.equal(notif.status, 202);
+  assert.equal(notif.body, null);
+
+  const ping = await server.handleJsonRpc({ jsonrpc: '2.0', id: 2, method: 'ping' });
+  assert.deepEqual(ping.body.result, {});
+
+  const missing = await server.handleJsonRpc({ jsonrpc: '2.0', id: 3, method: 'unknown/method' });
+  assert.equal(missing.body.error.code, -32601);
+
+  const batch = await server.handleJsonRpc([
+    { jsonrpc: '2.0', id: 10, method: 'ping' },
+    { jsonrpc: '2.0', method: 'notifications/initialized' },
+    { jsonrpc: '2.0', id: 11, method: 'tools/list' }
+  ]);
+  assert.equal(batch.status, 200);
+  assert.equal(batch.body.length, 2);
+  assert.equal(batch.body[1].result.tools.length, 7);
+});
+
+test('search_icons and batch_search_icons handle EN, ZH, #part, and tileable filters', async () => {
+  const zh = await server.callTool('search_icons', { query: '叶绿体', limit: 5 });
+  assert.ok(!zh.isError);
+  assert.equal(zh.structuredContent.results[0].id, 'chloroplast');
+  assert.equal(zh.structuredContent.results[0].bbox.length, 4);
+  assert.ok(zh.structuredContent.results[0].aspect > 1);
+
+  const part = await server.callTool('search_icons', { query: '#granum', limit: 5 });
+  assert.ok(part.structuredContent.results.some(r => r.id === 'chloroplast'));
+  assert.ok(part.structuredContent.results[0].matched_parts.length > 0);
+
+  const tile = await server.callTool('search_icons', { tileable_only: true, limit: 25 });
+  assert.equal(tile.structuredContent.total, 13);
+  assert.ok(tile.structuredContent.results.every(r => r.tileable));
+
+  const batch = await server.callTool('batch_search_icons', {
+    queries: ['chloroplast', '盐碱土', '质子泵', 'vacuole'],
+    limit_per_query: 2
+  });
+  assert.equal(batch.structuredContent.count, 4);
+  assert.equal(batch.structuredContent.results_by_query['chloroplast'].hits[0].id, 'chloroplast');
+  assert.ok(batch.structuredContent.results_by_query['盐碱土'].hits.length > 0);
+});
+
+test('get_icon_details returns full parts/palettes and fuzzy did_you_mean for unknown IDs', async () => {
+  const res = await server.callTool('get_icon_details', { ids: ['chloroplast', 'soil-saline', 'chloroplst-typo'] });
+  assert.ok(!res.isError);
+  assert.equal(res.structuredContent.icons.length, 2);
+  assert.ok(res.structuredContent.icons[0].parts['outer-envelope']);
+  assert.equal(res.structuredContent.icons[1].tiling.step, 216);
+  assert.equal(res.structuredContent.not_found.length, 1);
+  assert.equal(res.structuredContent.not_found[0].id, 'chloroplst-typo');
+});
+
+test('render_icon_svg handles mono, overrides, tiling, inline CSS, and strip_outer_svg', async () => {
+  const res = await server.callTool('render_icon_svg', {
+    id: 'soil-saline',
+    edition: 'color',
+    palette: 'coastal-saline-soil',
+    overrides: { 'crust-body': '#f7f2e3' },
+    tiles: 3,
+    css_mode: 'inline',
+    id_prefix: 'figA_',
+    strip_outer_svg: true
+  });
+  assert.ok(!res.isError);
+  const data = res.structuredContent;
+  assert.equal(data.tiles, 3);
+  assert.equal(data.viewBox, '0 0 688 256');
+  assert.ok(data.svg.startsWith('<g '));
+  assert.ok(!data.svg.includes('<style'));
+  assert.ok(data.svg.includes('data-svgcase="soil-saline"'));
+  assert.ok(data.svg.includes('data-svgcase-tiles="3"'));
+  assert.ok(data.svg.includes('id="figA_soil-saline-tiled-3x"'));
+  assert.ok(data.svg.includes('fill="#f7f2e3"'));
+
+  const cp = await server.callTool('render_icon_svg', {
+    id: 'chloroplast',
+    edition: 'color',
+    overrides: { 'outer-envelope': '#c1dcc9' },
+    css_mode: 'inline'
+  });
+  assert.ok(!cp.isError);
+  assert.ok(cp.structuredContent.svg.includes('fill="#c1dcc9"'));
+  assert.ok(cp.structuredContent.svg.includes(`stroke="${CORE.tonalOutline('#c1dcc9')}"`));
+});
+
+test('hydrate_figure_svg assembles multi-icon composite figure with zero ID/CSS collisions and optical stroke guard', async () => {
+  const inputSvg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="120mm" viewBox="0 0 1800 1200">',
+    '  <rect id="bg" x="0" y="0" width="1800" height="1200" fill="#ffffff" />',
+    '  <g id="slot_cp1" data-svgcase-ref="chloroplast" data-box="100 100 320 220" data-overrides=\'{"starch-granule":"#f7f2e3"}\' />',
+    '  <g id="slot_cp2" data-svgcase-ref="chloroplast" data-edition="mono" data-box="500 100 320 220" data-flip="x" />',
+    '  <g id="slot_soil" data-svgcase-ref="soil-saline" data-tiles="3" data-box="100 850 1200 220" />',
+    '  <g id="slot_prom" data-svgcase-ref="promoter" data-fit="canvas" data-box="100 500 200 200" />',
+    '  <g id="slot_exon" data-svgcase-ref="exon" data-fit="canvas" data-box="300 500 200 200" />',
+    '  <g id="slot_tiny" data-svgcase-ref="mark-methyl" data-box="900 150 36 36" />',
+    '  <g id="slot_alias" data-svgcase-ref="DNA" data-box="1050 100 140 280" />',
+    '  <g id="slot_miss" data-svgcase-ref="totally-nonexistent-organelle-xyz" data-box="1300 100 180 180" />',
+    '</svg>'
+  ].join('\n');
+
+  const res = await server.callTool('hydrate_figure_svg', { svg: inputSvg });
+  assert.ok(!res.isError);
+  const out = res.structuredContent;
+  assert.equal(out.resolved.length, 7);
+  assert.deepEqual(out.missing, ['totally-nonexistent-organelle-xyz']);
+  assert.ok(out.warnings.some(w => w.includes('Auto-resolved')));
+  assert.ok(out.credits && out.credits.count === 6);
+  assert.ok(!out.svg.includes('<style'));
+  assert.ok(!out.svg.includes('data-svgcase-ref='));
+  assert.ok(out.svg.includes('data-svgcase="chloroplast"'));
+  assert.ok(out.svg.includes('data-svgcase-missing="totally-nonexistent-organelle-xyz"'));
+
+  // Tiny mark-methyl (36 units = 3.6mm) must trigger optical stroke boost (> 1)
+  const tinySlot = out.resolved.find(r => r.slotId === 'slot_tiny');
+  assert.ok(tinySlot.strokeScale > 1.5, `Expected optical strokeScale > 1.5, got ${tinySlot.strokeScale}`);
+
+  // Verify zero duplicate IDs across entire hydrated composite SVG
+  const ids = [...out.svg.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(ids.length, new Set(ids).size, 'Duplicate IDs detected in hydrated composite SVG');
+});
+
+test('list_catalog_overview, validate_mineral_plate_svg, resources, and prompts work', async () => {
+  for (const section of ['categories', 'tileable', 'port_families', 'mineral_tokens', 'stats']) {
+    const res = await server.callTool('list_catalog_overview', { section });
+    assert.ok(!res.isError);
+    assert.equal(res.structuredContent.section, section);
+  }
+
+  const goodMono = fs.readFileSync(path.join(REPO_DIR, 'icons', 'chloroplast.svg'), 'utf8');
+  const valOk = await server.callTool('validate_mineral_plate_svg', { mode: 'validate', svg: goodMono, edition: 'mono' });
+  assert.equal(valOk.structuredContent.valid, true);
+
+  const badSvg = '<svg viewBox="0 0 256 256"><g id="bad"><linearGradient id="g1"/><path id="p1" transform="scale(2)" d="M10.5 20 L30 40"/></g></svg>';
+  const valBad = await server.callTool('validate_mineral_plate_svg', { mode: 'validate', svg: badSvg });
+  assert.equal(valBad.structuredContent.valid, false);
+  assert.ok(valBad.structuredContent.errors.length >= 3);
+
+  const tonal = await server.callTool('validate_mineral_plate_svg', { mode: 'tonal_outline', colors: ['#c1dcc9', '#c0cedd'] });
+  assert.equal(tonal.structuredContent.results[0].tonalOutline, '#38764a');
+
+  const promptDoc = await server.readResource('svgcase://guide/mineral-plate-prompt');
+  assert.ok(promptDoc.contents[0].text.includes('Mineral Plate'));
+  const iconRes = await server.readResource('svgcase://icon/chloroplast/meta');
+  assert.equal(JSON.parse(iconRes.contents[0].text).id, 'chloroplast');
+
+  const prompt = await server.getPrompt('compose_scientific_figure', { topic: 'salt stress in rice' });
+  assert.ok(prompt.messages[0].content.text.includes('batch_search_icons'));
+});
+
+test('stdio CLI responds over real stdin/stdout JSON-RPC', async () => {
+  const child = spawn(process.execPath, [path.join(REPO_DIR, 'mcp', 'stdio.mjs')], {
+    stdio: ['pipe', 'pipe', 'pipe']
+  });
+  let stderr = '';
+  child.stderr.on('data', chunk => { stderr += chunk.toString(); });
+
+  const responses = [];
+  const done = new Promise((resolve, reject) => {
+    let buf = '';
+    child.stdout.on('data', chunk => {
+      buf += chunk.toString();
+      const lines = buf.split('\n');
+      buf = lines.pop();
+      for (const line of lines) {
+        if (line.trim()) responses.push(JSON.parse(line));
+      }
+      if (responses.length >= 2) resolve();
+    });
+    child.on('error', reject);
+    setTimeout(() => reject(new Error('stdio timeout')), 5000);
+  });
+
+  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18' } }) + '\n');
+  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) + '\n');
+  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'search_icons', arguments: { query: '水稻', limit: 3 } } }) + '\n');
+  child.stdin.end();
+
+  await done;
+  child.kill();
+  assert.equal(stderr, '');
+  assert.equal(responses[0].id, 1);
+  assert.equal(responses[0].result.serverInfo.name, 'svgcase');
+  assert.equal(responses[1].id, 2);
+  assert.ok(responses[1].result.structuredContent.results.some(r => r.id.includes('rice')));
+});
+
+test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON/SSE, and 202 notifications', async () => {
+  const httpSrv = createNodeMcpServer(REPO_DIR);
+  await new Promise(resolve => httpSrv.listen(0, '127.0.0.1', resolve));
+  const { port } = httpSrv.address();
+  const baseUrl = `http://127.0.0.1:${port}/mcp`;
+
+  try {
+    const opt = await fetch(baseUrl, { method: 'OPTIONS' });
+    assert.equal(opt.status, 204);
+    assert.equal(opt.headers.get('access-control-allow-origin'), '*');
+
+    const card = await fetch(baseUrl, { method: 'GET' });
+    assert.equal(card.status, 200);
+    const cardJson = await card.json();
+    assert.equal(cardJson.name, 'svgcase');
+    assert.equal(cardJson.stateless, true);
+
+    const notif = await fetch(baseUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' })
+    });
+    assert.equal(notif.status, 202);
+
+    const callRes = await fetch(baseUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        jsonrpc: '2.0',
+        id: 7,
+        method: 'tools/call',
+        params: { name: 'search_icons', arguments: { query: 'mitochondrion', limit: 2 } }
+      })
+    });
+    assert.equal(callRes.status, 200);
+    const callJson = await callRes.json();
+    assert.equal(callJson.result.structuredContent.results[0].id, 'mitochondrion');
+
+    const sseRes = await fetch(baseUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'text/event-stream' },
+      body: JSON.stringify({ jsonrpc: '2.0', id: 8, method: 'ping' })
+    });
+    assert.equal(sseRes.status, 200);
+    assert.ok(sseRes.headers.get('content-type').includes('text/event-stream'));
+    const sseText = await sseRes.text();
+    assert.ok(sseText.includes('event: message') && sseText.includes('"id":8'));
+
+    const badJson = await fetch(baseUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: '{not-json'
+    });
+    assert.equal(badJson.status, 400);
+  } finally {
+    await new Promise(resolve => httpSrv.close(resolve));
+  }
+
+  // Test EdgeOne Function wrapper with mocked fetch serving repo files
+  const origFetch = globalThis.fetch;
+  globalThis.fetch = async url => {
+    const rel = new URL(url).pathname.replace(/^\/+/, '');
+    const full = path.join(REPO_DIR, rel);
+    if (!fs.existsSync(full)) return new Response('Not Found', { status: 404 });
+    return new Response(fs.readFileSync(full, 'utf8'), { status: 200 });
+  };
+  try {
+    const edgeReq = new Request('https://svgcase.svguest.online/mcp', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        jsonrpc: '2.0',
+        id: 99,
+        method: 'tools/call',
+        params: { name: 'list_catalog_overview', arguments: { section: 'stats' } }
+      })
+    });
+    const edgeRes = await edgeOnRequest({ request: edgeReq, env: {} });
+    assert.equal(edgeRes.status, 200);
+    const edgeBody = await edgeRes.json();
+    assert.equal(edgeBody.result.structuredContent.totalIcons, 546);
+  } finally {
+    globalThis.fetch = origFetch;
+  }
+});

@@ -4,8 +4,8 @@
 
 | Scope | Files / Directories | License | SPDX |
 | :--- | :--- | :--- | :--- |
-| **Scientific vector assets & metadata** | `icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json` | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) | `CC-BY-4.0` |
-| **Code, web catalog & design skill** | `index.html`, `catalog-core.js`, `embed/`, `scripts/`, `skills/` | [MIT License](https://opensource.org/licenses/MIT) | `MIT` |
+| **Scientific vector assets & metadata** | `icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json`, `mcp-index.json` | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) | `CC-BY-4.0` |
+| **Code, web catalog, MCP server & design skill** | `index.html`, `catalog-core.js`, `embed/`, `mcp/`, `edge-functions/`, `scripts/`, `skills/` | [MIT License](https://opensource.org/licenses/MIT) | `MIT` |
 | **Brand marks** | `logo/` | Copyright © 2026 Jieqiang He (All Rights Reserved) | — |
 
 ---
@@ -14,7 +14,7 @@
 
 Copyright © 2026 Jieqiang He.
 
-All vector graphics and per-icon metadata in `icons/`, `icons-color/`, `meta/`, `manifest.json`, and `search-index.json` are licensed under the **Creative Commons Attribution 4.0 International License (`CC-BY-4.0`)**.
+All vector graphics and per-icon metadata in `icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json`, and `mcp-index.json` are licensed under the **Creative Commons Attribution 4.0 International License (`CC-BY-4.0`)**.
 
 - **Deed (summary)**: https://creativecommons.org/licenses/by/4.0/
 - **Full legal code**: https://creativecommons.org/licenses/by/4.0/legalcode
