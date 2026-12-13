@@ -9,59 +9,70 @@
 <link id="favIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 24 166 130'%3E%3Cg transform='translate(-37 -65)' fill='none' stroke='%23141413' stroke-width='11'%3E%3Crect x='44' y='111' width='152' height='100' rx='5'/%3E%3Cpath d='M98 111V101Q98 95 104 95H136Q142 95 142 101V111'/%3E%3C/g%3E%3C/svg%3E">
 <script>{let t;try{t=localStorage.scTheme}catch(_){}(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)&&(document.documentElement.dataset.theme='dark')}</script>
 <style>
-/* ---------- theme tokens (aligned 1:1 with ocrp warm paper palette; no glass, no gradients) ---------- */
+/* ---------- UI theme tokens shared with svguest v1.18.0 ---------- */
 :root {
   color-scheme: light;
-  --fg: #141413;
-  --bar: #f0eee6;
-  --line: #d9d6cd;
-  --btn: #faf9f5;
-  --btnb: #d9d6cd;
-  --btnh: #e8e5dc;
-  --bfg: #141413;
-  --on: #d9775726;
-  --onb: #c96442;
-  --onfg: #141413;
-  --view: #e8e5dc;
-  --side: #f0eee6;
-  --h4: #63615a;
-  --h4b: #14141314;
-  --t3: #8a877d;
-  --ok: #3f8f5f;
-  --er: #bf4d43;
-  --sh: 0 1px 2px #14141314;
-  --shm: 0 0 0 1px #d9d6cd, 0 8px 24px -6px #14141333;
+  --fg: #262626;
+  --bar: #e9e9e9;
+  --line: #0000001a;
+  --btn: #fafafa;
+  --btnb: #00000021;
+  --btnh: #00000012;
+  --bfg: #262626;
+  --seg: #e4e4e4;
+  --on: #1a73e81f;
+  --onb: #1a73e8;
+  --onfg: #1f1f1f;
+  --onac: #1453b0;
+  --view: #d4d4d4;
+  --side: #f2f2f2;
+  --h4: #595959;
+  --h4b: #00000014;
+  --t3: #6e6e6e;
+  --ok: #2f8f55;
+  --er: #cc4136;
+  --sh: 0 1px 2px #0000001f;
+  --shm: 0 0 0 1px #0000001a,0 8px 24px -6px #0000004d;
+  --fsd: #f7f7f7;
+  --sbt: #8a8a8a;
+  --sbh: #666;
+  --swb: #00000047;
   --well: #ffffff;
   --well-pure: #ffffff;
-  --well-line: #14141317;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --well-line: #00000012;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 }
-
 [data-theme="dark"] {
   color-scheme: dark;
-  --fg: #f5f4ef;
-  --bar: #1f1e1d;
-  --line: #3a3935;
-  --btn: #2a2926;
-  --btnb: #3a3935;
-  --btnh: #35332f;
-  --bfg: #f5f4ef;
-  --on: #d9775738;
-  --onb: #e08a6a;
-  --onfg: #f5f4ef;
-  --view: #141413;
-  --side: #1f1e1d;
-  --h4: #a3a196;
-  --h4b: #f5f4ef14;
-  --t3: #8f8d84;
-  --ok: #7fbf8f;
-  --er: #e0705f;
-  --sh: 0 1px 2px #000a;
-  --shm: 0 0 0 1px #3a3935, 0 8px 24px -6px #000c;
-  --well: #e2dfd7;
+  --fg: #e3e3e3;
+  --bar: #1f1f1f;
+  --line: #ffffff1a;
+  --btn: #303030;
+  --btnb: #ffffff1f;
+  --btnh: #ffffff14;
+  --bfg: #e3e3e3;
+  --seg: #1b1b1b;
+  --on: #4c8df633;
+  --onb: #4c8df6;
+  --onfg: #f5f5f5;
+  --onac: #8bb8ff;
+  --view: #383838;
+  --side: #262626;
+  --h4: #a6a6a6;
+  --h4b: #ffffff14;
+  --t3: #8c8c8c;
+  --ok: #4fc27e;
+  --er: #f07a70;
+  --sh: 0 1px 2px #0009;
+  --shm: 0 0 0 1px #ffffff1f,0 8px 24px -6px #000c;
+  --fsd: #2a2a2a;
+  --sbt: #8a8a8a;
+  --sbh: #b0b0b0;
+  --swb: #ffffff4d;
+  --well: #e9e9e9;
   --well-pure: #ffffff;
-  --well-line: #00000038;
+  --well-line: #00000025;
 }
 
 * { box-sizing: border-box; }
@@ -1568,6 +1579,132 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   .seg-single .lib-nav-btn { padding: 0 6.5px; font-size: 11px; gap: 2.5px; }
   .seg-single .lib-nav-btn svg { width: 10.5px; height: 10.5px; }
 }
+
+/* ---------- svguest workbench: neutral surfaces, stable controls, responsive catalog ---------- */
+html,body {font-size:13px;background:var(--side)}
+button:disabled {cursor:default;opacity:.45}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible {outline:2px solid var(--onb);outline-offset:2px}
+.topbar {background:var(--bar)}
+.topbar-inner {display:grid;grid-template-columns:auto minmax(180px,1fr) auto;gap:14px;padding:9px 14px;min-height:52px;align-items:center}
+.brand-bar,.controls {flex-wrap:nowrap;gap:7px}
+.brand-logo {height:24px}
+.brand {margin-right:5px}
+.search-wrap {width:100%;max-width:560px;justify-self:center;height:34px;min-width:0}
+.search-input {width:100%;height:34px;background:var(--btn);font-size:13px;padding-left:30px}
+.search-icon {left:11px;width:15px;height:15px}
+.seg {background:var(--seg);height:32px}
+.seg button,.seg-single .gh-link,.seg-single .cat-nav-btn,.seg-single .lib-nav-btn {height:26px}
+.seg-single {background:transparent;border-color:transparent;padding:0}
+.seg-single .gh-link,.seg-single .cat-nav-btn,.seg-single .lib-nav-btn {box-shadow:none;background:transparent;border:1px solid var(--btnb);height:32px;border-radius:6px}
+.seg-thumb {background:var(--btn)}
+.cat-menu {background:var(--side);border:1px solid var(--btnb);max-width:calc(100vw - 24px);max-height:min(70dvh,420px);overflow:auto;z-index:50}
+.cat-opt.on {background:var(--on);color:var(--onac);box-shadow:none}
+.grid-bar {height:42px;padding:0 16px;background:var(--side)}
+.grid-title {font-size:13px;font-weight:600}
+.grid-count {font-size:12px;font-variant-numeric:tabular-nums}
+.workbench {grid-template-columns:minmax(0,1fr) minmax(320px,370px)}
+.catalog-wrap {background:var(--fsd)}
+.catalog-pane {padding:14px 16px 20px;scrollbar-color:var(--sbt) transparent}
+.grid {grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:10px;align-items:start}
+.card {min-width:0;gap:7px;padding:7px;border-radius:7px;background:var(--btn);box-shadow:none;border:1px solid var(--btnb);height:100%}
+.card:hover {border-color:var(--t3);box-shadow:none}
+.card.on {border-color:var(--onb);box-shadow:0 0 0 1px var(--onb);background:var(--on)}
+.card-well {padding-top:0;aspect-ratio:1;background:var(--well);border-radius:4px}
+.card-well img {inset:9%;width:82%;height:82%}
+.card-name {font-size:12px;font-weight:500;line-height:1.45}
+.card-meta {padding:0 2px 2px}
+.card-match-pill.part {color:var(--onac)}
+.card-well.thumb-error::after,.rel-well.thumb-error::after {content:"Preview unavailable";position:absolute;inset:0;display:grid;place-items:center;color:#555;font-size:10px;padding:5px;text-align:center}
+.rel-well {position:relative}
+.rel-well.thumb-error::after {content:"!"}
+.grid-footer {flex:none;margin:0;padding:8px 12px;border-top:1px solid var(--line);background:var(--bar);gap:0}
+.pager-wrap {flex-direction:row;justify-content:space-between;width:100%;gap:8px;flex-wrap:wrap}
+.page-btn {height:28px;min-width:28px;border-radius:5px}
+.page-btn.on {color:var(--onac)}
+.back-top {bottom:76px;right:20px}
+.inspector {min-width:0;gap:12px;padding:16px;background:var(--side);scrollbar-color:var(--sbt) transparent}
+.inspector>* {flex-shrink:0;min-width:0}
+.insp-head {align-items:flex-start}
+.insp-head>div:first-child {min-width:0}
+.insp-title {font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.insp-sub {overflow-wrap:anywhere;line-height:1.45}
+.stage-frame {padding:10px;gap:10px;border:1px solid var(--btnb);box-shadow:none;background:var(--fsd);border-radius:8px;min-width:0}
+.stage-main {width:min(100%,204px);height:auto;aspect-ratio:1;flex:1 1 204px;min-width:0;max-width:240px}
+.stage-main>svg {width:94%;height:94%;max-width:100%;max-height:100%}
+.stage-side {flex:none}
+.stage-frame.tiled {flex-direction:column}
+.stage-frame.tiled .stage-main {width:100%;max-width:none;height:148px;aspect-ratio:auto;flex:none}
+.stage-frame.tiled .stage-main>svg {width:100%;height:100%}
+.well-dot {background:#e9e9e9}
+.action-row {gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.act-btn {height:36px;min-width:0;padding:0 8px;white-space:nowrap}
+.act-btn.primary {background:var(--on);color:var(--onac);border-color:var(--onb)}
+.act-btn.primary:hover:not(:disabled) {background:var(--on);color:var(--fg);box-shadow:inset 0 0 0 1px var(--onb)}
+.act-btn.primary:hover kbd {background:var(--side);color:var(--h4);box-shadow:inset 0 0 0 1px var(--btnb)}
+.license-row {flex-wrap:wrap;gap:4px}
+.sec {gap:8px;padding-top:11px;border-top:1px solid var(--line)}
+.sec-head {font-size:12px;letter-spacing:0;text-transform:none;flex-wrap:wrap;gap:5px;color:var(--fg)}
+.sec-hint {font-size:10.5px;color:var(--t3)}
+.pal-btn {min-width:0;max-width:100%;border-radius:5px;white-space:normal;text-align:left}
+.pal-btn.on {color:var(--onac)}
+.pal-btn>span:last-child,.swatch-chip>span:last-child {min-width:0;overflow:hidden;text-overflow:ellipsis}
+.swatch-chip {max-width:100%;white-space:nowrap}
+.parts-list {max-height:none;overflow:visible;gap:3px}
+.part-row {padding:7px 8px;border-radius:5px;overflow-wrap:anywhere;line-height:1.5}
+.part-row.match .part-id {color:var(--onac)}
+.bio-copy,.scope-details p {overflow-wrap:anywhere;font-size:12px;line-height:1.65}
+.rel-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.rel-card {min-width:0;border-radius:5px}
+.detail-status {padding:14px;border:1px solid var(--btnb);border-radius:7px;background:var(--btn);color:var(--h4)}
+.detail-status button {margin-left:6px}
+.inspector.detail-loading>:not(.insp-head):not(.detail-status) {display:none!important}
+.lib-backdrop {background:#0006}
+.lib-modal {background:var(--side);max-height:min(85dvh,760px);border:1px solid var(--btnb);border-radius:10px}
+.lib-modal-body {background:var(--fsd);min-height:0}
+.lib-item {min-width:0;overflow-wrap:anywhere}
+.toast {z-index:100;max-width:calc(100vw - 24px);height:auto;min-height:30px;padding:8px 12px;white-space:normal;text-align:center}
+@media(max-width:1080px){
+  .topbar-inner {grid-template-columns:auto minmax(140px,1fr);gap:8px 12px}
+  .controls {grid-column:1/-1;justify-content:flex-end}
+  .workbench {grid-template-columns:minmax(0,1fr) 330px}
+  .grid {grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+}
+@media(max-width:760px){
+  .workbench {grid-template-columns:minmax(0,1fr)}
+  .topbar-inner {grid-template-columns:minmax(0,1fr);padding:8px 12px;gap:8px}
+  .brand-bar {width:100%;gap:6px;justify-content:flex-start}
+  .brand-logo {height:22px}
+  .cat-wrap {margin-left:auto}
+  .cat-menu {left:auto;right:0}
+  .search-wrap {grid-row:2;width:100%;max-width:none}
+  .controls {grid-column:1;grid-row:3;justify-content:space-between;width:100%;gap:5px}
+  .seg button {padding:0 8px}
+  .seg-single .lib-nav-btn {padding:0 7px}
+  .grid-bar {padding:0 12px;height:36px}
+  .catalog-pane {padding:10px 12px 14px}
+  .grid {grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px}
+  .inspector {width:min(100%,400px);padding:14px;visibility:hidden;border-left:0;transition:transform .2s,visibility .2s}
+  .inspector.open {visibility:visible}
+  .drawer-close {width:32px;height:32px;place-items:center}
+  .pager-wrap {justify-content:center;gap:5px}
+  .page-status {font-size:11px}
+  .back-top {bottom:92px;right:12px}
+}
+@media(max-width:390px){
+  .brand-logo {height:19px}
+  .brand {margin:0}
+  .seg-single .cat-nav-btn {max-width:150px}
+  .cat-nav-count {display:none}
+  .controls .seg button {padding:0 6px;font-size:11px}
+  .controls .seg.seg-icon button {width:25px;padding:0}
+  .controls .lib-nav-btn span {font-size:11px}
+  .grid {grid-template-columns:repeat(auto-fill,minmax(90px,1fr))}
+  .act-btn kbd {display:none}
+  .page-btn.nav {padding:0 5px}
+  .page-btn {min-width:24px;padding:0 5px}
+}
+@media(prefers-reduced-motion:reduce){.inspector{transition:none}}
+
 </style>
 </head>
 <body>
@@ -1616,6 +1753,15 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
           <nav id="catMenu" class="cat-menu" role="menu" aria-label="Categories" hidden></nav>
         </div>
 
+      </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="m10.3 10.3 3.2 3.2"/></svg>
+          <input id="searchInput" type="text" class="search-input" placeholder="Search icons, parts…" autocomplete="off" spellcheck="false" aria-label="Search icons, parts, and biology">
+          <kbd id="searchKbd" class="search-kbd">/</kbd>
+          <button id="searchClear" type="button" class="search-clear" title="Clear search (Esc)" aria-label="Clear search" hidden>×</button>
+        </div>
+      <div class="controls">
         <div id="editionSeg" class="seg" role="group" aria-label="Edition">
           <span class="seg-thumb" aria-hidden="true"></span>
           <button id="modeGray" type="button" aria-pressed="false" title="Canonical 4-value grayscale edition (G)">Grayscale</button>
@@ -1631,19 +1777,10 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.8 9.9A5.2 5.2 0 0 1 6.1 3.2a5.2 5.2 0 1 0 6.7 6.7z"/></svg>
           </button>
         </div>
-      </div>
-
-      <div class="controls">
-        <div class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="m10.3 10.3 3.2 3.2"/></svg>
-          <input id="searchInput" type="text" class="search-input" placeholder="Search icons, parts…" autocomplete="off" spellcheck="false" aria-label="Search icons, parts, and biology">
-          <kbd id="searchKbd" class="search-kbd">/</kbd>
-          <button id="searchClear" type="button" class="search-clear" title="Clear search (Esc)" aria-label="Clear search" hidden>×</button>
-        </div>
 
         <div class="seg seg-single seg-libs">
           <button id="btnOpenLibs" type="button" class="lib-nav-btn" title="Recommended open biology vector libraries — external links (L)" aria-haspopup="dialog" aria-expanded="false">
-            <span>Recommended Bio Libraries</span>
+            <span>Bio libraries</span>
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
           </button>
         </div>
@@ -1663,13 +1800,14 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 
       <div id="catalogPane" class="catalog-pane">
         <section id="iconGrid" class="grid" aria-label="Icon catalog"></section>
-        <footer id="gridFooter" class="grid-footer">
-          <div class="pager-wrap">
-            <nav id="pagerNav" class="pager" aria-label="Pagination" hidden></nav>
-            <div id="pageStatus" class="page-status"></div>
-          </div>
-        </footer>
       </div>
+
+      <footer id="gridFooter" class="grid-footer">
+        <div class="pager-wrap">
+          <nav id="pagerNav" class="pager" aria-label="Pagination" hidden></nav>
+          <div id="pageStatus" class="page-status"></div>
+        </div>
+      </footer>
 
       <button id="btnBackTop" type="button" class="back-top" title="Scroll back to top" aria-label="Scroll back to top" hidden>
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 12.5V3.5M4.2 7.2 8 3.5l3.8 3.7"/></svg>
@@ -1679,10 +1817,10 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 
     <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
 
-    <aside id="inspector" class="inspector" aria-live="polite">
+    <aside id="inspector" class="inspector" aria-label="Element details">
       <div class="insp-head">
         <div>
-          <h2 id="inspName" class="insp-title">Loading…</h2>
+          <h2 id="inspName" class="insp-title" aria-live="polite">Loading…</h2>
           <div id="inspSub" class="insp-sub"></div>
         </div>
         <div class="insp-head-right">
@@ -1690,6 +1828,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
         </div>
       </div>
 
+      <div id="detailStatus" class="detail-status" role="status" hidden></div>
       <div id="stageFrame" class="stage-frame">
         <div id="stage256" class="stage-main">
           <span id="hoverTag" class="hover-tag" hidden></span>
@@ -1697,8 +1836,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
         <div class="stage-side">
           <div id="stage64" class="stage-thumb"></div>
           <span class="stage-cap">64 px</span>
-          <button id="btnWell" type="button" class="well-toggle" title="Toggle preview backdrop between warm paper and pure white">
-            <i class="well-dot" aria-hidden="true"></i><span id="wellLabel">Paper</span>
+          <button id="btnWell" type="button" class="well-toggle" title="Toggle preview backdrop between neutral gray and pure white">
+            <i class="well-dot" aria-hidden="true"></i><span id="wellLabel">Gray</span>
           </button>
         </div>
       </div>
@@ -1718,12 +1857,12 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
       </div>
 
       <div class="action-row">
-        <button id="btnCopy" type="button" class="act-btn primary" title="Copy SVG to paste directly into svguest, Illustrator, or Figma (C)">
+        <button id="btnCopy" type="button" disabled class="act-btn primary" title="Copy SVG to paste directly into svguest, Illustrator, or Figma (C)">
           <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5"/><path d="M10.5 5.5V4A1.5 1.5 0 0 0 9 2.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5"/></svg>
           <span id="copyLabel">Copy SVG</span>
           <kbd>C</kbd>
         </button>
-        <button id="btnDownload" type="button" class="act-btn" title="Download standalone SVG file (D)">
+        <button id="btnDownload" type="button" disabled class="act-btn" title="Download standalone SVG file (D)">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>
           <span>Download</span>
           <kbd>D</kbd>
@@ -1789,7 +1928,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
     </section>
   </div>
 
-  <div id="toast" class="toast" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
 
 <script>
 'use strict';
@@ -1946,7 +2085,7 @@ function applyTheme(dark, animate = true) {
   else delete root.dataset.theme;
   const fav = $('favIcon');
   if (fav) {
-    fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23f5f4ef' : '%23141413');
+    fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23e3e3e3' : '%23262626');
   }
   const lightBtn = $('themeLight');
   const darkBtn = $('themeDark');
@@ -1961,16 +2100,10 @@ function applyTheme(dark, animate = true) {
 
 function setTheme(nextDark) {
   const curDark = document.documentElement.dataset.theme === 'dark';
-  if (nextDark === curDark) return;
   try {
-    if (nextDark === SD.matches) localStorage.removeItem('scTheme');
-    else localStorage.scTheme = nextDark ? 'dark' : 'light';
+    localStorage.scTheme = nextDark ? 'dark' : 'light';
   } catch (_) {}
-  if (!document.startViewTransition || document.hidden || RM()) {
-    applyTheme(nextDark, true);
-  } else {
-    document.startViewTransition(() => applyTheme(nextDark, true));
-  }
+  if (nextDark !== curDark) applyTheme(nextDark, false);
 }
 
 function toggleTheme() {
@@ -2051,7 +2184,13 @@ function drainThumbQueue() {
           task.img.classList.add('loaded');
         }
       })
-      .catch(() => {})
+      .catch(() => {
+        if (task.img.isConnected && task.img.dataset.ed === task.edition) {
+          task.img.classList.add('thumb-failed');
+          task.img.parentElement.classList.add('thumb-error');
+          task.img.parentElement.title = 'Preview unavailable — select element to retry';
+        }
+      })
       .finally(() => {
         thumbActive--;
         drainThumbQueue();
@@ -3150,7 +3289,7 @@ function updateGridHeader() {
     title = fmtCategory(state.category);
   }
 
-  $('gridBar').hidden = !hasFilter;
+  $('gridBar').hidden = false;
   $('gridTitle').textContent = title;
   $('gridCount').textContent = hasFilter ? `${matched} / ${total}` : String(total);
   $('btnClearFilters').hidden = !hasFilter;
@@ -3245,6 +3384,7 @@ function createCardEl(item) {
   btn.type = 'button';
   btn.className = 'card' + (state.selectedId === item.id ? ' on' : '');
   btn.dataset.iconId = item.id;
+  btn.setAttribute('aria-pressed', String(state.selectedId === item.id));
   const tileBadge = item.tiling
     ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg></span>`
     : '';
@@ -3343,7 +3483,9 @@ function renderGrid(resetPage = false) {
 
 function updateSelectedCardUI() {
   for (const card of $('iconGrid').querySelectorAll('.card')) {
-    card.classList.toggle('on', card.dataset.iconId === state.selectedId);
+    const selected = card.dataset.iconId === state.selectedId;
+    card.classList.toggle('on', selected);
+    card.setAttribute('aria-pressed', String(selected));
   }
 }
 
@@ -3351,12 +3493,37 @@ function setDrawerOpen(open) {
   state.drawerOpen = Boolean(open);
   $('inspector').classList.toggle('open', state.drawerOpen);
   $('drawerBackdrop').classList.toggle('open', state.drawerOpen);
+  syncDrawerAccessibility();
+  if (state.drawerOpen) $('btnCloseDrawer').focus({preventScroll:true});
+  else if (matchMedia('(max-width: 760px)').matches) {
+    const card = $('iconGrid').querySelector('.card.on');
+    if (card) card.focus({preventScroll:true});
+  }
+}
+function syncDrawerAccessibility() {
+  const mobile = matchMedia('(max-width: 760px)').matches;
+  $('inspector').inert = mobile && !state.drawerOpen;
+  $('inspector').setAttribute('aria-hidden', String(mobile && !state.drawerOpen));
+  $('catalogWrap').inert = mobile && state.drawerOpen;
+  document.querySelector('.topbar').inert = mobile && state.drawerOpen;
 }
 
 let activeReqToken = 0;
 async function selectIcon(id, preferredPalId = null, opts = {}) {
   if (!state.byId.has(id)) return;
+  const changed = state.selectedId !== id;
+  if (changed) state.tileCount = 1;
   state.selectedId = id;
+  state.currentSvg = '';
+  state.selectedPaletteId = null;
+  state.spotlightActive = false;
+  $('btnCopy').disabled = $('btnDownload').disabled = true;
+  $('inspector').setAttribute('aria-busy', 'true');
+  $('inspector').classList.add('detail-loading');
+  $('detailStatus').hidden = false;
+  $('detailStatus').textContent = 'Loading element…';
+  $('inspName').textContent = state.byId.get(id).name;
+  $('inspSub').textContent = id;
   updateSelectedCardUI();
   if (!state.libsOpen && location.hash.slice(1) !== id) {
     history.replaceState(null, '', '#' + id);
@@ -3366,8 +3533,21 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   }
 
   const token = ++activeReqToken;
-  const [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
-  if (token !== activeReqToken) return;
+  let meta, graySvg;
+  try {
+    [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
+    if (token !== activeReqToken) return;
+  } catch (err) {
+    if (token !== activeReqToken) return;
+    $('inspector').removeAttribute('aria-busy');
+    $('detailStatus').textContent = 'Unable to load this element. ';
+    const retry = document.createElement('button');
+    retry.type = 'button'; retry.textContent = 'Retry';
+    retry.onclick = () => selectIcon(id, preferredPalId, opts);
+    $('detailStatus').appendChild(retry);
+    console.error(err);
+    return;
+  }
 
   $('inspector').scrollTop = 0;
   $('inspName').textContent = meta.name;
@@ -3375,7 +3555,7 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   $('bioText').innerHTML = fmtRichText(meta.description.biology);
   $('scopeText').innerHTML = fmtRichText(meta.description.scope);
 
-  const defaultPal = state.edition === 'gray' ? 'gray' : meta.palettes[0].id;
+  const defaultPal = state.edition === 'gray' ? 'gray' : (meta.palettes[0]?.id || 'gray');
   const validPal = preferredPalId && (preferredPalId === 'gray' || meta.palettes.some(p => p.id === preferredPalId));
   state.selectedPaletteId = validPal ? preferredPalId : defaultPal;
   if (!meta.tiling) state.tileCount = 1;
@@ -3384,6 +3564,10 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   renderParts(meta);
   renderRelations(meta);
   applySearchSpotlight(meta.id, true);
+  $('inspector').removeAttribute('aria-busy');
+  $('inspector').classList.remove('detail-loading');
+  $('detailStatus').hidden = true;
+  $('btnCopy').disabled = $('btnDownload').disabled = !state.currentSvg;
 }
 
 function stripTileSuffix(eid) {
@@ -3499,9 +3683,14 @@ function renderStageAndPalettes(meta, graySvg) {
     btn.className = 'pal-btn' + (state.selectedPaletteId === opt.id ? ' on' : '');
     const dots = opt.colors.map(hx => `<span class="dot" style="background:${hx}"></span>`).join('');
     btn.innerHTML = `<span class="dots">${dots}</span><span>${escHtml(opt.name)}</span>`;
+    btn.setAttribute('aria-pressed', String(state.selectedPaletteId === opt.id));
     btn.onclick = () => {
+      if (state.selectedId !== meta.id || !state.currentSvg) return;
       state.selectedPaletteId = opt.id;
       renderStageAndPalettes(meta, graySvg);
+      applySearchSpotlight(meta.id, true);
+      const active = palList.querySelector('.pal-btn.on');
+      if (active) active.focus({preventScroll:true});
     };
     palList.appendChild(btn);
   });
@@ -3588,6 +3777,7 @@ function renderStageAndPalettes(meta, graySvg) {
     svgEl.onmouseleave = () => {
       $('hoverTag').hidden = true;
       document.querySelectorAll('.part-row.on').forEach(r => r.classList.remove('on'));
+      applySearchSpotlight(meta.id, true);
     };
   }
 }
@@ -3603,8 +3793,9 @@ function renderParts(meta) {
     row.className = 'part-row';
     row.dataset.partId = pid;
     row.innerHTML = `<span class="part-id">#${escHtml(pid)}</span><span>${fmtRichText(desc)}</span>`;
-    row.onmouseenter = () => highlightSvgPart(pid);
-    row.onmouseleave = () => highlightSvgPart(null);
+    row.tabIndex = 0;
+    row.onmouseenter = row.onfocus = () => highlightSvgPart(pid);
+    row.onmouseleave = row.onblur = () => { highlightSvgPart(null); applySearchSpotlight(meta.id, true); };
     list.appendChild(row);
   }
 }
@@ -3638,7 +3829,7 @@ function renderRelations(meta) {
           </span>
         `;
         const img = btn.querySelector('img');
-        btn.onclick = () => selectIcon(targetId);
+        btn.onclick = () => { ensureIconVisiblePage(targetId); selectIcon(targetId); };
         grid.appendChild(btn);
         loadThumbInto(img, targetId, state.edition);
         count++;
@@ -3652,20 +3843,22 @@ function renderRelations(meta) {
 function setTileCount(n) {
   const meta = state.selectedId ? state.metaCache.get(state.selectedId) : null;
   const graySvg = state.selectedId ? state.grayCache.get(state.selectedId) : null;
-  if (!meta || !meta.tiling || !graySvg) return;
+  if (!state.currentSvg || !meta || !meta.tiling || !graySvg) return;
   const next = Math.max(1, Math.min(4, Number(n) || 1));
   if (state.tileCount === next) return;
   state.tileCount = next;
   renderStageAndPalettes(meta, graySvg);
   syncTileBarUI(meta, true);
+  applySearchSpotlight(meta.id, true);
 }
 
 async function copyCurrentSvg() {
   if (!state.selectedId || !state.currentSvg) return;
   const meta = state.metaCache.get(state.selectedId);
   const tileSuffix = meta && meta.tiling && state.tileCount > 1 ? `-${state.tileCount}x` : '';
-  const ok = await copyText(state.currentSvg, `Copied ${state.selectedId}${tileSuffix}.svg — paste into svguest`);
-  if (ok) {
+  const copiedId = state.selectedId;
+  const ok = await copyText(state.currentSvg, `Copied ${copiedId}${tileSuffix}.svg — paste into svguest`);
+  if (ok && state.selectedId === copiedId && state.currentSvg) {
     const btn = $('btnCopy');
     const lbl = $('copyLabel');
     btn.classList.add('copied');
@@ -3696,7 +3889,7 @@ function downloadCurrentSvg() {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
   showToast(`Downloaded ${filename}`);
 }
 
@@ -3868,7 +4061,10 @@ function setLibsOpen(open, updateHash = true) {
       history.replaceState(null, '', state.selectedId ? '#' + state.selectedId : location.pathname + location.search);
     }
   }
+  $('workbench').inert = next;
+  document.querySelector('.topbar').inert = next || (state.drawerOpen && matchMedia('(max-width: 760px)').matches);
   if (next) $('btnCloseLibs').focus();
+  else $('btnOpenLibs').focus({preventScroll:true});
 }
 
 // ---------- keyboard shortcuts (e.code + IME guard, matching ocrp) ----------
@@ -3918,12 +4114,20 @@ addEventListener('keydown', e => {
     if (e.code === 'KeyL') { e.preventDefault(); setLibsOpen(!state.libsOpen); return; }
     if (e.code === 'KeyT') { e.preventDefault(); toggleTheme(); return; }
   }
-  if (state.libsOpen) return;
+  if (state.libsOpen) {
+    if (e.key === 'Tab') {
+      const nodes = Array.from($('libModal').querySelectorAll('button, a[href]')).filter(el => !el.disabled && el.getClientRects().length);
+      const first = nodes[0], last = nodes[nodes.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
+    }
+    return;
+  }
 
   // Cmd/Ctrl+C copies current SVG when no page text is selected
   if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.code === 'KeyC') {
     const sel = window.getSelection ? window.getSelection().toString() : '';
-    if (!sel) {
+    if (!sel && state.currentSvg) {
       e.preventDefault();
       copyCurrentSvg();
     }
@@ -3981,9 +4185,11 @@ async function init() {
   } catch (_) {}
   applyTheme(document.documentElement.dataset.theme === 'dark', false);
   setSidebarCollapsed(state.sidebarCollapsed);
+  syncDrawerAccessibility();
   positionThumb($('editionSeg'), false);
   addEventListener('resize', () => {
     syncSegThumbs(false);
+    syncDrawerAccessibility();
     if (state.drawerOpen && !matchMedia('(max-width: 760px)').matches) {
       setDrawerOpen(false);
     }
@@ -4043,7 +4249,7 @@ async function init() {
   $('btnWell').onclick = () => {
     state.pureWhiteWell = !state.pureWhiteWell;
     $('stageFrame').classList.toggle('pure-white', state.pureWhiteWell);
-    $('wellLabel').textContent = state.pureWhiteWell ? 'White' : 'Paper';
+    $('wellLabel').textContent = state.pureWhiteWell ? 'White' : 'Gray';
   };
 
   const searchInput = $('searchInput');
@@ -4097,7 +4303,7 @@ async function init() {
     })
     .catch(() => {});
 
-  const hashId = decodeURIComponent(location.hash.slice(1));
+  const hashId = readHash();
   if (hashId === 'libraries') setLibsOpen(true, false);
   const initialId = state.byId.has(hashId)
     ? hashId
@@ -4109,7 +4315,7 @@ async function init() {
   await searchIndexPromise;
 
   addEventListener('hashchange', () => {
-    const hid = decodeURIComponent(location.hash.slice(1));
+    const hid = readHash();
     if (hid === 'libraries') {
       setLibsOpen(true, false);
       return;
@@ -4122,7 +4328,17 @@ async function init() {
   });
 }
 
-init();
+function readHash() {
+  try { return decodeURIComponent(location.hash.slice(1)); }
+  catch (_) { return ''; }
+}
+init().catch(err => {
+  console.error(err);
+  $('inspName').textContent = 'Catalog unavailable';
+  $('iconGrid').innerHTML = '<div class="empty-state"><p>Unable to load the catalog. Check your connection and try again.</p><button type="button" id="retryCatalog">Retry</button></div>';
+  $('retryCatalog').onclick = () => location.reload();
+  $('btnCopy').disabled = $('btnDownload').disabled = true;
+});
 </script>
 </body>
 </html>
