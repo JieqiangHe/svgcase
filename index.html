@@ -618,6 +618,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   transition: opacity .14s ease;
   user-select: none;
   -webkit-user-drag: none;
+  pointer-events: none;
 }
 .card-well img.loaded { opacity: 1; }
 .card-tile-tag {
@@ -1677,6 +1678,13 @@ html.in-embed .action-row .act-btn.primary:hover kbd {
 }
 
 /* Card hover quick-insert button (embed mode only; top-left so tile badge at top-right stays clear) */
+html.in-embed .card {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: element;
+}
+html.in-embed .card:active { cursor: grabbing; }
 .card-add {
   position: absolute;
   left: 4px;
@@ -1686,21 +1694,37 @@ html.in-embed .action-row .act-btn.primary:hover kbd {
   height: 20px;
   padding: 0;
   border-radius: 5px;
-  border: 1px solid var(--btnb);
-  background: var(--btn);
-  color: var(--fg);
+  border: 1px solid #d5d1c6;
+  background: rgba(255, 255, 255, .94);
+  color: #2b2a27;
   display: grid;
   place-items: center;
-  box-shadow: var(--sh);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .14);
   opacity: 0;
+  pointer-events: none;
+  transform: scale(.92);
+  transition: opacity .12s ease, transform .12s ease, background-color .12s ease, border-color .12s ease, color .12s ease;
   cursor: pointer;
 }
 .card:hover .card-add,
-.card:focus-within .card-add,
-.card.on .card-add { opacity: 1; }
+.card-add:focus-visible,
+.card-add.ok {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
 .card-add:hover {
   background: var(--onb);
   border-color: var(--onb);
+  color: #faf9f5;
+}
+.card-add:active {
+  transform: scale(.92);
+}
+.card-add.ok,
+.card-add.ok:hover {
+  background: #2f855a;
+  border-color: #2f855a;
   color: #faf9f5;
 }
 .card-add svg {
@@ -1710,8 +1734,14 @@ html.in-embed .action-row .act-btn.primary:hover kbd {
   stroke: currentColor;
   stroke-width: 2;
   stroke-linecap: round;
+  stroke-linejoin: round;
 }
-html.in-embed .stage-frame { cursor: grab; }
+html.in-embed .stage-frame {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: element;
+}
 html.in-embed .stage-frame:active { cursor: grabbing; }
 
 html.in-embed .topbar-inner {
@@ -2328,38 +2358,95 @@ function replaceCurrentSvg() {
   embedPost(Object.assign({ type: 'replace' }, payload));
 }
 
-async function quickInsertItem(item) {
-  if (!item) return;
-  try {
-    const ed = state.edition;
-    const [svg, meta] = await Promise.all([
-      getEditionSvg(item.id, ed),
-      ed === 'color' ? getMeta(item.id).catch(() => null) : Promise.resolve(null)
-    ]);
-    const palette = ed === 'gray' ? 'gray' : ((meta && meta.palettes && meta.palettes[0] && meta.palettes[0].id) || '');
-    embedPost({ type: 'insert', id: item.id, name: item.name, palette, tiles: 1, svg });
-  } catch (_) {}
+const ADD_ICON_SVG = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2.2v7.6M2.2 6h7.6"/></svg>';
+const OK_ICON_SVG = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 6.2 4.9 8.7 9.6 3.5"/></svg>';
+
+async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
+  const ed = edition || state.edition;
+  const [svgBase, meta] = await Promise.all([
+    getEditionSvg(item.id, ed),
+    ed === 'color' || paletteOverride ? getMeta(item.id).catch(() => null) : Promise.resolve(null)
+  ]);
+  const palette = paletteOverride !== undefined && paletteOverride !== ''
+    ? paletteOverride
+    : (ed === 'gray' ? 'gray' : ((meta && meta.palettes && meta.palettes[0] && meta.palettes[0].id) || ''));
+  let svg = svgBase;
+  if (palette && palette !== 'gray' && meta && meta.palettes) {
+    const palObj = meta.palettes.find(p => p.id === palette);
+    if (palObj && palObj.id !== meta.palettes[0].id) {
+      const gray = await getGraySvg(item.id);
+      svg = applyPaletteToSvg(gray, palObj);
+    }
+  }
+  const nTiles = Math.max(1, Math.min(4, Number(tiles) || 1));
+  if (nTiles > 1 && item.tiling) {
+    svg = composeTiledSvg(svg, item.tiling, nTiles);
+  }
+  return { id: item.id, name: item.name, edition: ed, palette, tiles: nTiles, svg };
 }
 
-function attachEmbedDrag(el, getPayload) {
+async function quickInsertItem(item, btnEl) {
+  if (!item) return;
+  if (btnEl && btnEl.dataset.busy === '1') return;
+  if (btnEl) btnEl.dataset.busy = '1';
+  try {
+    const payload = await fetchEmbedPayload(item, state.edition);
+    embedPost(Object.assign({ type: 'insert' }, payload));
+    if (btnEl) {
+      btnEl.classList.add('ok');
+      btnEl.innerHTML = OK_ICON_SVG;
+      btnEl.blur();
+      clearTimeout(Number(btnEl.dataset.okT || 0));
+      btnEl.dataset.okT = String(setTimeout(() => {
+        btnEl.classList.remove('ok');
+        btnEl.innerHTML = ADD_ICON_SVG;
+      }, 650));
+    }
+  } catch (_) {} finally {
+    if (btnEl) delete btnEl.dataset.busy;
+  }
+}
+
+let activeEmbedDragToken = 0;
+
+function attachEmbedDrag(el, getPayload, getAsyncPayload) {
   if (!IN_EMBED || !el) return;
   el.draggable = true;
   el.addEventListener('dragstart', e => {
-    const payload = getPayload();
-    if (!payload || !payload.svg) {
+    if (e.target && e.target.closest && e.target.closest('.card-add')) {
       e.preventDefault();
       return;
     }
-    const packet = Object.assign({ ns: EMBED_NS }, payload);
+    const payload = getPayload();
+    if (!payload || !payload.id) {
+      e.preventDefault();
+      return;
+    }
+    const token = ++activeEmbedDragToken;
     try {
-      e.dataTransfer.setData('application/x-svgcase+json', JSON.stringify(packet));
-      e.dataTransfer.setData('image/svg+xml', payload.svg);
-      e.dataTransfer.setData('text/plain', payload.svg);
       e.dataTransfer.effectAllowed = 'copy';
+      e.dataTransfer.setData('text/plain', 'svgcase:v1:' + payload.id);
+      if (payload.svg) {
+        const packet = Object.assign({ ns: EMBED_NS }, payload);
+        e.dataTransfer.setData('application/x-svgcase+json', JSON.stringify(packet));
+        e.dataTransfer.setData('image/svg+xml', payload.svg);
+      }
+      const thumb = el.querySelector && el.querySelector('.card-well img');
+      if (thumb && thumb.complete && thumb.naturalWidth && e.dataTransfer.setDragImage) {
+        e.dataTransfer.setDragImage(thumb, Math.round(thumb.clientWidth / 2) || 28, Math.round(thumb.clientHeight / 2) || 28);
+      }
     } catch (_) {}
     embedPost(Object.assign({ type: 'drag' }, payload));
+    if (!payload.svg && typeof getAsyncPayload === 'function') {
+      getAsyncPayload().then(full => {
+        if (token === activeEmbedDragToken && full && full.svg) {
+          embedPost(Object.assign({ type: 'drag' }, full));
+        }
+      }).catch(() => {});
+    }
   });
   el.addEventListener('dragend', () => {
+    activeEmbedDragToken++;
     embedPost({ type: 'dragend' });
   });
 }
@@ -2410,6 +2497,14 @@ if (IN_EMBED) {
         applyCanvasSelection(d.selection);
         handleHostSelect(d.selection);
       }
+    } else if (d.type === 'drop-fetch') {
+      const item = d.id && state.byId.get(d.id);
+      if (!item) return;
+      fetchEmbedPayload(item, d.edition || state.edition, d.palette, d.tiles)
+        .then(payload => {
+          embedPost(Object.assign({ type: 'insert', pt: Array.isArray(d.pt) ? d.pt : null }, payload));
+        })
+        .catch(() => {});
     } else if (d.type === 'ack') {
       const zh = embedIsZh();
       if (d.ok && d.action === 'insert') {
@@ -2825,7 +2920,7 @@ function createCardEl(item) {
     ? `<span class="card-tile-tag" title="Seamlessly tileable (Δ${escHtml(item.tiling.axis)} = ${item.tiling.step} px)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9M3.5 3.8 1.5 6l2 2.2M8.5 3.8 10.5 6l-2 2.2"/></svg></span>`
     : '';
   const addBadge = IN_EMBED
-    ? `<button type="button" class="card-add" title="${embedIsZh() ? '直接插入画布' : 'Insert onto canvas'}" aria-label="${embedIsZh() ? '直接插入画布' : 'Insert onto canvas'}"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2.2v7.6M2.2 6h7.6"/></svg></button>`
+    ? `<button type="button" class="card-add" draggable="false" title="${embedIsZh() ? '直接插入画布' : 'Insert onto canvas'}" aria-label="${embedIsZh() ? '直接插入画布' : 'Insert onto canvas'}">${ADD_ICON_SVG}</button>`
     : '';
   let matchBadge = '';
   const match = state.query.trim() ? state.matchById.get(item.id) : null;
@@ -2845,7 +2940,7 @@ function createCardEl(item) {
     matchBadge = `<div class="card-match" title="Matched ${label}"><span class="card-match-pill meta">${label}</span></div>`;
   }
   btn.innerHTML = `
-    <div class="card-well">${addBadge}${tileBadge}<img alt="${escHtml(item.name)}" decoding="async"></div>
+    <div class="card-well">${addBadge}${tileBadge}<img alt="${escHtml(item.name)}" decoding="async" draggable="false"></div>
     <div class="card-meta">
       <div class="card-name" title="${escHtml(item.name)} (${escHtml(item.id)})">${escHtml(item.name)}</div>
       ${matchBadge}
@@ -2859,22 +2954,33 @@ function createCardEl(item) {
         selectIcon(item.id, null, { openDrawer: true });
       }
     };
+    btn.onpointerenter = () => {
+      const ed = state.edition;
+      const cache = ed === 'color' ? state.colorCache : state.grayCache;
+      if (!cache.has(item.id)) getEditionSvg(item.id, ed).catch(() => {});
+      if (ed === 'color' && !state.metaCache.has(item.id)) getMeta(item.id).catch(() => {});
+    };
     const addBtn = btn.querySelector('.card-add');
     if (addBtn) {
+      addBtn.onpointerdown = e => e.stopPropagation();
+      addBtn.onmousedown = e => e.stopPropagation();
+      addBtn.ondragstart = e => {
+        e.preventDefault();
+        e.stopPropagation();
+      };
       addBtn.onclick = e => {
         e.stopPropagation();
-        quickInsertItem(item);
+        quickInsertItem(item, addBtn);
       };
     }
     attachEmbedDrag(btn, () => {
       const ed = state.edition;
       const cache = ed === 'color' ? state.colorCache : state.grayCache;
-      const svg = cache.get(item.id);
-      if (!svg) return null;
+      const svg = cache.get(item.id) || '';
       const meta = state.metaCache.get(item.id);
       const palette = ed === 'gray' ? 'gray' : ((meta && meta.palettes && meta.palettes[0] && meta.palettes[0].id) || '');
-      return { id: item.id, name: item.name, palette, tiles: 1, svg };
-    });
+      return { id: item.id, name: item.name, edition: ed, palette, tiles: 1, svg };
+    }, () => fetchEmbedPayload(item, state.edition));
   }
   return btn;
 }
