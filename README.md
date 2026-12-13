@@ -9,7 +9,7 @@ All elements follow the **Mineral Plate** style. Its design language and an agen
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/growth-chart-dark.svg">
-    <img src="assets/growth-chart.svg" alt="svgcase element growth chart" width="860">
+    <img src="assets/growth-chart.svg" alt="svgcase Element History" width="800">
   </picture>
 </p>
 
