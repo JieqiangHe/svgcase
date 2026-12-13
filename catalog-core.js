@@ -1068,16 +1068,40 @@ const ZH_TERMS_LOW = Object.fromEntries(
 );
 const ZH_KEYS = Object.keys(ZH_TERMS_LOW).sort((a, b) => b.length - a.length);
 
+const REV_BIO_LEMMA = {};
+for (const [_lk, _lv] of Object.entries(BIO_LEMMA)) {
+  if (!REV_BIO_LEMMA[_lv]) REV_BIO_LEMMA[_lv] = [];
+  REV_BIO_LEMMA[_lv].push(_lk);
+}
+const RE_NORM_QUOTE = /[′’'`]/g;
+const RE_NORM_DASH = /[–—]/g;
+const RE_TOK_CHUNK = /[a-z0-9'+°-]+/g;
+const RE_TOK_PAREN = /[a-z0-9]+\([a-z0-9]+\)[a-z0-9]*/g;
+const RE_TOK_SIGN = /[+-]$/;
+const RE_FLAT_STRIP = /[-()]/g;
+const STEM_CACHE = new Map();
+const EMPTY_SET = new Set();
+const EMPTY_ARR = [];
+
 function normSearchText(s) {
   return String(s || '')
     .toLowerCase()
-    .replace(/[′’'`]/g, "'")
-    .replace(/[–—]/g, '-')
+    .replace(RE_NORM_QUOTE, "'")
+    .replace(RE_NORM_DASH, '-')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
+function quickNormRaw(s) {
+  let c = String(s || '').toLowerCase();
+  if (c.indexOf('′') >= 0 || c.indexOf('’') >= 0 || c.indexOf('`') >= 0) c = c.replace(RE_NORM_QUOTE, "'");
+  if (c.indexOf('–') >= 0 || c.indexOf('—') >= 0) c = c.replace(RE_NORM_DASH, '-');
+  return c;
+}
+
 function stemSearchToken(tok) {
+  let cached = STEM_CACHE.get(tok);
+  if (cached) return cached;
   const out = [tok];
   if (BIO_LEMMA[tok]) out.push(BIO_LEMMA[tok]);
   if (tok.length >= 5 && tok.endsWith('ies')) out.push(tok.slice(0, -3) + 'y');
@@ -1088,25 +1112,44 @@ function stemSearchToken(tok) {
   if (tok === "3'") out.push('3p');
   if (tok === '5p') out.push("5'");
   if (tok === '3p') out.push("3'");
+  if (STEM_CACHE.size < 40000) STEM_CACHE.set(tok, out);
   return out;
 }
 
+function addStemmedToSet(set, tok) {
+  const list = stemSearchToken(tok);
+  for (let i = 0; i < list.length; i++) set.add(list[i]);
+}
+
 function tokenizeSearchSet(s) {
-  const clean = normSearchText(s);
   const set = new Set();
-  if (!clean) return set;
-  for (const chunk of clean.split(/[^a-z0-9'+°-]+/).filter(Boolean)) {
-    for (const st of stemSearchToken(chunk)) set.add(st);
-    if (chunk.includes('-')) {
-      const sub = chunk.split('-').filter(Boolean);
-      for (const p of sub) for (const st of stemSearchToken(p)) set.add(st);
-      const col = sub.join('');
-      if (col.length >= 3) for (const st of stemSearchToken(col)) set.add(st);
+  if (!s) return set;
+  const clean = quickNormRaw(s);
+  const chunks = clean.match(RE_TOK_CHUNK);
+  if (chunks) {
+    for (let i = 0; i < chunks.length; i++) {
+      const chunk = chunks[i];
+      addStemmedToSet(set, chunk);
+      if (chunk.indexOf('-') >= 0) {
+        const sub = chunk.split('-');
+        let col = '';
+        for (let j = 0; j < sub.length; j++) {
+          const p = sub[j];
+          if (p) {
+            addStemmedToSet(set, p);
+            col += p;
+          }
+        }
+        if (col.length >= 3) addStemmedToSet(set, col);
+      }
+      if (chunk.length >= 2 && RE_TOK_SIGN.test(chunk)) set.add(chunk.slice(0, -1));
     }
-    if (/[+-]$/.test(chunk) && chunk.length >= 2) set.add(chunk.slice(0, -1));
   }
-  for (const m of clean.matchAll(/[a-z0-9]+\([a-z0-9]+\)[a-z0-9]*/g)) {
-    set.add(m[0].replace(/[()]/g, ''));
+  if (clean.indexOf('(') >= 0) {
+    const pm = clean.match(RE_TOK_PAREN);
+    if (pm) {
+      for (let i = 0; i < pm.length; i++) set.add(pm[i].replace(/[()]/g, ''));
+    }
   }
   return set;
 }
@@ -1118,10 +1161,166 @@ function cleanScopeText(s) {
     .join(' ');
 }
 
-function buildSearchDocs(manifest, searchIndex) {
+function hydrateDocPrim(doc) {
+  if (!doc._lazy || doc._primDone) return;
+  const item = doc.item;
+  const idStr = normSearchText(item.id);
+  const nameStr = normSearchText(item.name);
+  const mainNameStr = nameStr.split('(')[0].trim();
+  const aliasStrs = (item.aliases || []).map(normSearchText);
+  const idTokSet = tokenizeSearchSet(idStr);
+  const nameTokSet = tokenizeSearchSet(nameStr);
+  const mainTitleSet = new Set([...idTokSet, ...tokenizeSearchSet(mainNameStr)]);
+  const aliasTokSet = new Set();
+  for (const a of aliasStrs) for (const t of tokenizeSearchSet(a)) aliasTokSet.add(t);
+  const catSet = tokenizeSearchSet(doc._catStr);
+  doc.idStr = idStr;
+  doc.idFlat = idStr.replace(/-/g, '');
+  doc.nameStr = nameStr;
+  doc.aliasSet = new Set(aliasStrs);
+  doc.aliasJoined = aliasStrs.join(' ');
+  doc.idTokSet = idTokSet;
+  doc.idTokList = Array.from(idTokSet);
+  doc.nameTokSet = nameTokSet;
+  doc.nameTokList = Array.from(nameTokSet);
+  doc.mainTitleSet = mainTitleSet;
+  doc.aliasTokSet = aliasTokSet;
+  doc.aliasTokList = Array.from(aliasTokSet);
+  doc.catSet = catSet;
+  doc.catList = Array.from(catSet);
+  doc._primDone = true;
+}
+
+function hydrateDocParts(doc) {
+  if (!doc._lazy || doc._partsDone) return;
+  const entry = doc._entry;
+  const parts = [];
+  if (entry && entry.p) {
+    for (const [pid, desc] of Object.entries(entry.p)) {
+      const idToks = tokenizeSearchSet(pid);
+      const descToks = tokenizeSearchSet(desc);
+      parts.push({
+        id: pid,
+        idLow: pid.toLowerCase(),
+        idFlat: pid.toLowerCase().replace(/-/g, ''),
+        idToks,
+        idTokList: Array.from(idToks),
+        descToks,
+        descTokList: Array.from(descToks)
+      });
+    }
+  }
+  doc.parts = parts;
+  doc._partsDone = true;
+}
+
+function hydrateDocSec(doc) {
+  if (!doc._lazy || doc._secDone) return;
+  const entry = doc._entry;
+  const bioSet = tokenizeSearchSet(entry && entry.b ? entry.b : '');
+  const scopeSet = tokenizeSearchSet(cleanScopeText(entry && entry.s ? entry.s : ''));
+  const palSet = tokenizeSearchSet(entry && entry.l ? entry.l.join(' ') : '');
+  doc.bioSet = bioSet;
+  doc.bioList = Array.from(bioSet);
+  doc.scopeSet = scopeSet;
+  doc.scopeList = Array.from(scopeSet);
+  doc.palSet = palSet;
+  doc.palList = Array.from(palSet);
+  doc._secDone = true;
+}
+
+function ensureRawParts(doc) {
+  if (doc._rawParts !== null) return;
+  const entry = doc._entry;
+  if (!entry || !entry.p) {
+    doc._rawParts = '';
+    return;
+  }
+  let buf = '';
+  for (const [pid, desc] of Object.entries(entry.p)) buf += pid + ' ' + desc + ' ';
+  doc._rawParts = quickNormRaw(buf);
+}
+
+function ensureRawSec(doc) {
+  if (doc._rawSec !== null) return;
+  const entry = doc._entry;
+  if (!entry) {
+    doc._rawSec = '';
+    return;
+  }
+  doc._rawSec = quickNormRaw((entry.b || '') + ' ' + (entry.s || '') + ' ' + (entry.l ? entry.l.join(' ') : ''));
+}
+
+function hasWordPrefix(hay, v) {
+  let idx = hay.indexOf(v);
+  while (idx >= 0) {
+    if (idx === 0) return true;
+    const prev = hay.charCodeAt(idx - 1);
+    const isAlnum = (prev >= 97 && prev <= 122) || (prev >= 48 && prev <= 57);
+    if (!isAlnum) return true;
+    idx = hay.indexOf(v, idx + 1);
+  }
+  return false;
+}
+
+function rawCouldHit(hay, getFlat, v) {
+  if (!hay) return false;
+  if (v.length <= 3) {
+    if (hasWordPrefix(hay, v)) return true;
+  } else if (hay.indexOf(v) >= 0) {
+    return true;
+  }
+  if (v.length >= 3 && v.endsWith('y') && hay.indexOf(v.slice(0, -1) + 'ie') >= 0) return true;
+  if (v === '5p' && hay.indexOf("5'") >= 0) return true;
+  if (v === '3p' && hay.indexOf("3'") >= 0) return true;
+  if (v === "5'" && hay.indexOf('5p') >= 0) return true;
+  if (v === "3'" && hay.indexOf('3p') >= 0) return true;
+  const revs = REV_BIO_LEMMA[v];
+  if (revs) {
+    for (let i = 0; i < revs.length; i++) {
+      if (hay.indexOf(revs[i]) >= 0) return true;
+    }
+  }
+  if (v.length >= 3 && v.indexOf('-') < 0) {
+    if (v.length < 4 || (hay.indexOf(v.slice(0, 2)) >= 0 && hay.indexOf(v.slice(-2)) >= 0)) {
+      const flat = getFlat();
+      if (flat && (v.length <= 3 ? hasWordPrefix(flat, v) : flat.indexOf(v) >= 0)) return true;
+    }
+  }
+  return false;
+}
+
+function buildSearchDocs(manifest, searchIndex, options) {
   const idxMap = searchIndex || {};
+  const lazy = Boolean(options && options.lazy);
   return manifest.map((item, idxPos) => {
     const entry = idxMap[item.id] || null;
+    const catStr = [
+      ...(item.categories || []),
+      ...(item.categories || []).map(fmtCategory),
+      item.tiling ? 'tile tileable seamless repeat' : ''
+    ].join(' ');
+    if (lazy) {
+      const rawPrim = quickNormRaw(
+        item.id + ' ' + item.name + ' ' + (item.aliases ? item.aliases.join(' ') : '') + ' ' + catStr
+      );
+      return {
+        item,
+        idxPos,
+        _lazy: true,
+        _entry: entry,
+        _catStr: catStr,
+        _rawPrim: rawPrim,
+        _rawPrimFlat: null,
+        _rawParts: null,
+        _rawPartsFlat: null,
+        _rawSec: null,
+        _rawSecFlat: null,
+        _primDone: false,
+        _partsDone: false,
+        _secDone: false
+      };
+    }
     const idStr = normSearchText(item.id);
     const nameStr = normSearchText(item.name);
     const mainNameStr = nameStr.split('(')[0].trim();
@@ -1131,11 +1330,6 @@ function buildSearchDocs(manifest, searchIndex) {
     const mainTitleSet = new Set([...idTokSet, ...tokenizeSearchSet(mainNameStr)]);
     const aliasTokSet = new Set();
     for (const a of aliasStrs) for (const t of tokenizeSearchSet(a)) aliasTokSet.add(t);
-    const catStr = [
-      ...(item.categories || []),
-      ...(item.categories || []).map(fmtCategory),
-      item.tiling ? 'tile tileable seamless repeat' : ''
-    ].join(' ');
     const catSet = tokenizeSearchSet(catStr);
 
     const parts = [];
@@ -1239,10 +1433,42 @@ function parseSearchQuery(raw) {
 }
 
 function scoreSingleToken(doc, v, partOnly, singleGroup) {
+  let checkPrim = !partOnly;
+  let checkParts = true;
+  let checkSec = !partOnly;
+  if (doc._lazy) {
+    if (checkPrim && !doc._primDone) {
+      if (rawCouldHit(doc._rawPrim, () => (doc._rawPrimFlat !== null ? doc._rawPrimFlat : (doc._rawPrimFlat = doc._rawPrim.replace(RE_FLAT_STRIP, ''))), v)) {
+        hydrateDocPrim(doc);
+      } else {
+        checkPrim = false;
+      }
+    }
+    if (checkParts && !doc._partsDone) {
+      ensureRawParts(doc);
+      if (rawCouldHit(doc._rawParts, () => (doc._rawPartsFlat !== null ? doc._rawPartsFlat : (doc._rawPartsFlat = doc._rawParts.replace(RE_FLAT_STRIP, ''))), v)) {
+        hydrateDocParts(doc);
+      } else {
+        checkParts = false;
+      }
+    }
+    if (checkSec && !doc._secDone) {
+      ensureRawSec(doc);
+      if (rawCouldHit(doc._rawSec, () => (doc._rawSecFlat !== null ? doc._rawSecFlat : (doc._rawSecFlat = doc._rawSec.replace(RE_FLAT_STRIP, ''))), v)) {
+        hydrateDocSec(doc);
+      } else {
+        checkSec = false;
+      }
+    }
+    if (!checkPrim && !checkParts && !checkSec) {
+      return { best: 0, idScore: 0, mainTitleHit: false, primary: 0, bestPart: 0, bestPartIdHit: 0, secondary: 0, secSource: null, partHits: new Map() };
+    }
+  }
+
   let idScore = 0;
   let mainTitleHit = false;
   let primary = 0;
-  if (!partOnly) {
+  if (checkPrim) {
     if (singleGroup && (doc.idStr === v || doc.nameStr === v)) { idScore = 1000; primary = 1000; mainTitleHit = true; }
     else if (singleGroup && doc.aliasSet.has(v)) { primary = 650; }
     else if (doc.idTokSet.has(v)) { idScore = 480; primary = 480; mainTitleHit = true; }
@@ -1258,7 +1484,8 @@ function scoreSingleToken(doc, v, partOnly, singleGroup) {
   let bestPart = 0;
   let bestPartIdHit = 0;
   const partHits = new Map();
-  for (const p of doc.parts) {
+  const partsList = checkParts ? (doc.parts || EMPTY_ARR) : EMPTY_ARR;
+  for (const p of partsList) {
     let ps = 0;
     if (p.idLow === v) ps = 150;
     else if (p.idToks.has(v)) ps = 130;
@@ -1276,13 +1503,19 @@ function scoreSingleToken(doc, v, partOnly, singleGroup) {
 
   let secondary = 0;
   let secSource = null;
-  if (!partOnly) {
-    if (doc.bioSet.has(v)) { secondary = 26; secSource = 'biology'; }
-    else if (v.length >= 4 && doc.bioList.some(t => t.startsWith(v))) { secondary = 18; secSource = 'biology'; }
-    else if (doc.palSet.has(v)) { secondary = 18; secSource = 'palette'; }
-    else if (v.length >= 4 && doc.palList.some(t => t.startsWith(v))) { secondary = 13; secSource = 'palette'; }
-    else if (doc.scopeSet.has(v)) { secondary = 12; secSource = 'scope'; }
-    else if (v.length >= 4 && doc.scopeList.some(t => t.startsWith(v))) { secondary = 9; secSource = 'scope'; }
+  if (checkSec) {
+    const bioSet = doc.bioSet || EMPTY_SET;
+    const bioList = doc.bioList || EMPTY_ARR;
+    const palSet = doc.palSet || EMPTY_SET;
+    const palList = doc.palList || EMPTY_ARR;
+    const scopeSet = doc.scopeSet || EMPTY_SET;
+    const scopeList = doc.scopeList || EMPTY_ARR;
+    if (bioSet.has(v)) { secondary = 26; secSource = 'biology'; }
+    else if (v.length >= 4 && bioList.some(t => t.startsWith(v))) { secondary = 18; secSource = 'biology'; }
+    else if (palSet.has(v)) { secondary = 18; secSource = 'palette'; }
+    else if (v.length >= 4 && palList.some(t => t.startsWith(v))) { secondary = 13; secSource = 'palette'; }
+    else if (scopeSet.has(v)) { secondary = 12; secSource = 'scope'; }
+    else if (v.length >= 4 && scopeList.some(t => t.startsWith(v))) { secondary = 9; secSource = 'scope'; }
   }
 
   const best = Math.max(primary, bestPart, secondary);
@@ -1393,6 +1626,7 @@ function filterSearchItems(manifest, searchDocs, query, category) {
     if (!ok) continue;
 
     if (groups.length > 1) {
+      if (doc._lazy && !doc._primDone) hydrateDocPrim(doc);
       if (allPrimary) total += 350;
       if (doc.idStr === fullNorm || doc.nameStr === fullNorm || doc.aliasSet.has(fullNorm)) total += 500;
       for (const cnt of partGroupCount.values()) {

@@ -404,40 +404,68 @@ function rpcErr(id, code, message, data) {
 }
 
 export function createSvgcaseMcpServer(loader) {
-  let statePromise = null;
+  let catalogPromise = null;
+  let searchPromise = null;
 
-  async function ensureIndex() {
-    if (!statePromise) {
-      statePromise = (async () => {
-        const [manifest, searchIndex, mcpIndex] = await Promise.all([
-          loader.getManifest(),
-          loader.getSearchIndex(),
-          loader.getMcpIndex()
-        ]);
+  async function ensureCatalogIndex() {
+    if (!catalogPromise) {
+      catalogPromise = (async () => {
+        const mcpIndex = await loader.getMcpIndex();
+        let manifest;
+        if (mcpIndex && Array.isArray(mcpIndex.icons) && mcpIndex.icons.length) {
+          manifest = mcpIndex.icons.map(ic => ({
+            id: ic.id,
+            name: ic.name,
+            kind: ic.kind,
+            categories: [ic.category],
+            aliases: ic.aliases || [],
+            ...(ic.tiling ? { tiling: ic.tiling } : {})
+          }));
+        } else {
+          manifest = (await loader.getManifest()) || [];
+        }
         const mcpById = new Map();
         for (const entry of (mcpIndex && mcpIndex.icons) || []) {
           mcpById.set(entry.id, entry);
         }
         const manifestById = new Map();
-        for (const item of manifest || []) {
+        for (const item of manifest) {
           manifestById.set(item.id, item);
         }
-        const searchDocs = CORE.buildSearchDocs(manifest || [], searchIndex || {});
         return {
           version: (mcpIndex && mcpIndex.version) || CORE.VERSION,
-          manifest: manifest || [],
+          manifest,
           manifestById,
-          searchIndex: searchIndex || {},
-          mcpIndex: mcpIndex || { version: CORE.VERSION, count: (manifest || []).length, icons: [] },
-          mcpById,
-          searchDocs
+          mcpIndex: mcpIndex || { version: CORE.VERSION, count: manifest.length, icons: [] },
+          mcpById
         };
       })().catch(err => {
-        statePromise = null;
+        catalogPromise = null;
         throw err;
       });
     }
-    return statePromise;
+    return catalogPromise;
+  }
+
+  async function ensureIndex() {
+    if (!searchPromise) {
+      searchPromise = (async () => {
+        const [cat, searchIndex] = await Promise.all([
+          ensureCatalogIndex(),
+          loader.getSearchIndex()
+        ]);
+        const searchDocs = CORE.buildSearchDocs(cat.manifest, searchIndex || {}, { lazy: true });
+        return {
+          ...cat,
+          searchIndex: searchIndex || {},
+          searchDocs
+        };
+      })().catch(err => {
+        searchPromise = null;
+        throw err;
+      });
+    }
+    return searchPromise;
   }
 
   function compactSearchHit(idxState, item, matchInfo) {
@@ -466,15 +494,17 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   async function runSearch(args = {}) {
-    const idxState = await ensureIndex();
     const query = typeof args.query === 'string' ? args.query.trim() : '';
+    const idxState = query ? await ensureIndex() : await ensureCatalogIndex();
     const category = args.category && CORE.CATEGORY_ORDER.includes(args.category) ? args.category : 'all';
     const kind = args.kind || null;
     const tileableOnly = Boolean(args.tileable_only);
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    const { items, matchById } = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, query, category);
+    const { items, matchById } = query
+      ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, query, category)
+      : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
     const filtered = items.filter(it => {
       if (kind && it.kind !== kind) return false;
       if (tileableOnly && !it.tiling) return false;
@@ -516,7 +546,7 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   async function runGetDetails(args = {}) {
-    const idxState = await ensureIndex();
+    const idxState = await ensureCatalogIndex();
     const rawIds = Array.isArray(args.ids) ? args.ids : (typeof args.id === 'string' ? [args.id] : []);
     const ids = rawIds.map(s => String(s || '').trim()).filter(Boolean).slice(0, 8);
     if (!ids.length) {
@@ -560,7 +590,7 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   async function runRenderIcon(args = {}) {
-    const idxState = await ensureIndex();
+    const idxState = await ensureCatalogIndex();
     const id = String(args.id || '').trim();
     if (!id || !ID_RE.test(id) || !idxState.manifestById.has(id)) {
       const fuzzy = id ? await runSearch({ query: id.replace(/-/g, ' '), limit: 3 }) : { results: [] };
@@ -678,13 +708,15 @@ export function createSvgcaseMcpServer(loader) {
       css_mode: cssMode,
       viewBox: `0 0 ${totalW} ${totalH}`,
       bbox: effBbox,
+      ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
+      ...(meta.tiling ? { tiling: meta.tiling } : {}),
       svg,
       ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD } : {})
     };
   }
 
   async function runHydrateFigure(args = {}) {
-    const idxState = await ensureIndex();
+    const idxState = await ensureCatalogIndex();
     const svgText = String(args.svg || '');
     if (!svgText.trim()) {
       throw new Error('svg must be a non-empty <svg>...</svg> string');
@@ -711,7 +743,6 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   async function runListOverview(args = {}) {
-    const idxState = await ensureIndex();
     const section = args.section || 'categories';
     if (section === 'mineral_tokens') {
       const tokensWithOutlines = {};
@@ -732,6 +763,7 @@ export function createSvgcaseMcpServer(loader) {
         roleFamilies: CORE.ROLE_FAMILIES
       };
     }
+    const idxState = await ensureCatalogIndex();
     if (section === 'tileable') {
       const items = idxState.mcpIndex.icons
         .filter(ic => ic.tiling)
@@ -976,7 +1008,7 @@ export function createSvgcaseMcpServer(loader) {
       let result;
       switch (method) {
         case 'initialize': {
-          const idxState = await ensureIndex();
+          const idxState = await ensureCatalogIndex();
           const clientVer = params && typeof params.protocolVersion === 'string' ? params.protocolVersion : DEFAULT_PROTOCOL_VERSION;
           const protocolVersion = SUPPORTED_PROTOCOL_VERSIONS.includes(clientVer) ? clientVer : DEFAULT_PROTOCOL_VERSION;
           result = {
@@ -1057,13 +1089,14 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   return {
+    ensureCatalogIndex,
     ensureIndex,
     callTool,
     readResource,
     getPrompt,
     handleJsonRpc,
     getServerCard: async () => {
-      const idxState = await ensureIndex();
+      const idxState = await ensureCatalogIndex();
       return {
         name: 'svgcase',
         title: 'svgcase Scientific Vector Library MCP',

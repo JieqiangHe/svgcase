@@ -127,84 +127,110 @@ function sseResponse(body, status = 200) {
   });
 }
 
+function getReqHeader(request, name) {
+  const h = request && request.headers;
+  if (!h) return '';
+  if (typeof h.get === 'function') return h.get(name) || '';
+  const low = name.toLowerCase();
+  for (const k of Object.keys(h)) {
+    if (k.toLowerCase() === low) return String(h[k] || '');
+  }
+  return '';
+}
+
 export function createStreamableHttpHandler(server) {
   return async function handleRequest(request) {
-    const method = (request.method || 'GET').toUpperCase();
+    try {
+      const method = (request.method || 'GET').toUpperCase();
 
-    if (method === 'OPTIONS') {
-      return new Response(null, { status: 204, headers: CORS_HEADERS });
-    }
-
-    if (method === 'DELETE') {
-      return new Response(null, { status: 204, headers: CORS_HEADERS });
-    }
-
-    if (method === 'GET') {
-      try {
-        const card = await server.getServerCard();
-        return jsonResponse(card, 200, { 'Cache-Control': 'public, max-age=300' });
-      } catch (err) {
-        return jsonResponse({ error: err.message || String(err) }, 500);
+      if (method === 'OPTIONS') {
+        return new Response(null, { status: 204, headers: CORS_HEADERS });
       }
-    }
 
-    if (method !== 'POST') {
-      return jsonResponse(
-        { jsonrpc: '2.0', id: null, error: { code: -32600, message: `Method ${method} not allowed` } },
-        405,
-        { Allow: 'GET, POST, DELETE, OPTIONS' }
-      );
-    }
+      if (method === 'DELETE') {
+        return new Response(null, { status: 204, headers: CORS_HEADERS });
+      }
 
-    const contentLength = Number(request.headers.get('content-length') || 0);
-    if (contentLength > MAX_BODY_BYTES) {
-      return jsonResponse(
-        { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
-        413
-      );
-    }
+      if (method === 'GET') {
+        try {
+          const card = await server.getServerCard();
+          return jsonResponse(card, 200, { 'Cache-Control': 'public, max-age=300' });
+        } catch (err) {
+          return jsonResponse({ error: err.message || String(err) }, 500);
+        }
+      }
 
-    let rawText;
-    try {
-      rawText = await request.text();
+      if (method !== 'POST') {
+        return jsonResponse(
+          { jsonrpc: '2.0', id: null, error: { code: -32600, message: `Method ${method} not allowed` } },
+          405,
+          { Allow: 'GET, POST, DELETE, OPTIONS' }
+        );
+      }
+
+      const contentLength = Number(getReqHeader(request, 'content-length') || 0);
+      if (contentLength > MAX_BODY_BYTES) {
+        return jsonResponse(
+          { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
+          413
+        );
+      }
+
+      let rawText;
+      try {
+        if (typeof request.text === 'function') {
+          rawText = await request.text();
+        } else if (typeof request.body === 'string') {
+          rawText = request.body;
+        } else if (request.body && typeof request.body === 'object') {
+          rawText = JSON.stringify(request.body);
+        } else {
+          rawText = '';
+        }
+      } catch (err) {
+        return jsonResponse(
+          { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Failed to read body: ${err.message}` } },
+          400
+        );
+      }
+
+      if (rawText.length > MAX_BODY_BYTES) {
+        return jsonResponse(
+          { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
+          413
+        );
+      }
+
+      let payload;
+      try {
+        payload = JSON.parse(rawText);
+      } catch (err) {
+        return jsonResponse(
+          { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Parse error: ${err.message}` } },
+          400
+        );
+      }
+
+      const { status, body } = await server.handleJsonRpc(payload);
+      if (body === null) {
+        return new Response(null, {
+          status: 202,
+          headers: { 'MCP-Protocol-Version': '2025-06-18', ...CORS_HEADERS }
+        });
+      }
+
+      const accept = getReqHeader(request, 'accept').toLowerCase();
+      const wantsSseOnly = accept.includes('text/event-stream') && !accept.includes('application/json') && !accept.includes('*/*');
+      if (wantsSseOnly) {
+        return sseResponse(body, status);
+      }
+      return jsonResponse(body, status);
     } catch (err) {
       return jsonResponse(
-        { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Failed to read body: ${err.message}` } },
-        400
+        { jsonrpc: '2.0', id: null, error: { code: -32603, message: err && err.message ? err.message : String(err) } },
+        500
       );
     }
-
-    if (rawText.length > MAX_BODY_BYTES) {
-      return jsonResponse(
-        { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
-        413
-      );
-    }
-
-    let payload;
-    try {
-      payload = JSON.parse(rawText);
-    } catch (err) {
-      return jsonResponse(
-        { jsonrpc: '2.0', id: null, error: { code: -32700, message: `Parse error: ${err.message}` } },
-        400
-      );
-    }
-
-    const { status, body } = await server.handleJsonRpc(payload);
-    if (body === null) {
-      return new Response(null, {
-        status: 202,
-        headers: { 'MCP-Protocol-Version': '2025-06-18', ...CORS_HEADERS }
-      });
-    }
-
-    const accept = (request.headers.get('accept') || '').toLowerCase();
-    const wantsSseOnly = accept.includes('text/event-stream') && !accept.includes('application/json') && !accept.includes('*/*');
-    if (wantsSseOnly) {
-      return sseResponse(body, status);
-    }
-    return jsonResponse(body, status);
   };
 }
 

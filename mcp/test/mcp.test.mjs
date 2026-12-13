@@ -334,3 +334,75 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
     globalThis.fetch = origFetch;
   }
 });
+
+test('lazy search docs match eager buildSearchDocs identically across 35+ EN/ZH/#part queries', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
+  const searchIndex = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
+  const eagerDocs = CORE.buildSearchDocs(manifest, searchIndex);
+  const t0 = performance.now();
+  const lazyDocs = CORE.buildSearchDocs(manifest, searchIndex, { lazy: true });
+  const buildMs = performance.now() - t0;
+  assert.ok(buildMs < 50, `Lazy build should be < 50ms, got ${buildMs.toFixed(1)}ms`);
+
+  const queries = [
+    'chloroplast', '叶绿体', '盐碱土', '拟南芥', '质膜', '液泡', '离子通道', '线粒体',
+    '#granum', '#starch', '#cristae', 'stomata', 'fungi', '5p', "5'", '3p', "3'",
+    'dna double helix', 'CRISPR', 'tileable soil', 'mitochondria', 'nucleosome',
+    'promoter', 'exon', 'Na+', 'atp synthase', 'rubisco', 'rna-hairpin', 'single-cell',
+    'volcano plot', 'heatmap', 'western blot', 'microscope', 'doublehelix', 'h3k27me3',
+    'saline soil', 'transmembrane', 'chloroplast envelope'
+  ];
+
+  for (const q of queries) {
+    const e = CORE.filterSearchItems(manifest, eagerDocs, q, 'all');
+    const l = CORE.filterSearchItems(manifest, lazyDocs, q, 'all');
+    assert.deepEqual(
+      l.items.map(x => x.id),
+      e.items.map(x => x.id),
+      `Item order mismatch on query "${q}"`
+    );
+    for (const item of e.items) {
+      assert.deepEqual(
+        l.matchById.get(item.id),
+        e.matchById.get(item.id),
+        `Match metadata mismatch on query "${q}" item "${item.id}"`
+      );
+    }
+  }
+});
+
+test('EdgeOne tiered loader avoids search-index.json for card/init/tokens/batch-render', async () => {
+  const fetched = [];
+  const loader = {
+    getManifest: async () => { fetched.push('manifest.json'); return JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8')); },
+    getSearchIndex: async () => { fetched.push('search-index.json'); return JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8')); },
+    getMcpIndex: async () => { fetched.push('mcp-index.json'); return JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'mcp-index.json'), 'utf8')); },
+    getMeta: async id => { fetched.push(`meta/${id}.json`); return JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', `${id}.json`), 'utf8')); },
+    getGraySvg: async id => { fetched.push(`icons/${id}.svg`); return fs.readFileSync(path.join(REPO_DIR, 'icons', `${id}.svg`), 'utf8'); },
+    getColorSvg: async id => { fetched.push(`icons-color/${id}.svg`); return fs.readFileSync(path.join(REPO_DIR, 'icons-color', `${id}.svg`), 'utf8'); },
+    getDoc: async () => null
+  };
+  const srv = createSvgcaseMcpServer(loader);
+
+  // mineral_tokens requires zero fetches
+  const tokRes = await srv.callTool('list_catalog_overview', { section: 'mineral_tokens' });
+  assert.equal(fetched.length, 0, 'mineral_tokens must not trigger any fetch');
+  assert.equal(Object.keys(tokRes.structuredContent.tokens).length, 9);
+
+  // getServerCard + initialize + batch render only need mcp-index.json (never manifest.json or search-index.json)
+  const card = await srv.getServerCard();
+  assert.equal(card.iconsCount, 546);
+  const batch = await srv.handleJsonRpc([
+    { jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'render_icon_svg', arguments: { id: 'chloroplast', edition: 'color', css_mode: 'inline', strip_outer_svg: false } } },
+    { jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'render_icon_svg', arguments: { id: 'soil-saline', edition: 'color', tiles: 3, css_mode: 'inline' } } },
+    { jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'render_icon_svg', arguments: { id: 'promoter', edition: 'color', css_mode: 'inline' } } }
+  ]);
+  assert.equal(batch.status, 200);
+  assert.equal(batch.body.length, 3);
+  assert.equal(batch.body[1].result.structuredContent.tiles, 3);
+  assert.equal(batch.body[1].result.structuredContent.portFamily, 'soil-strip');
+  assert.equal(batch.body[2].result.structuredContent.portFamily, 'genomic-track');
+  assert.ok(!fetched.includes('search-index.json'), 'non-search requests must not fetch search-index.json');
+  assert.ok(!fetched.includes('manifest.json'), 'mcp-index.json should satisfy manifest without extra fetch');
+});
+
