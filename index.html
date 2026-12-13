@@ -1888,9 +1888,19 @@ html.in-embed .card {
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;
-  -webkit-user-drag: element;
+  -webkit-user-drag: none;
 }
 html.in-embed .card:active { cursor: grabbing; }
+html.in-embed.pdragging,
+html.in-embed.pdragging * {
+  cursor: grabbing !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+html.in-embed .card.dragging,
+html.in-embed .stage-frame.dragging {
+  opacity: .65;
+}
 .card-add {
   position: absolute;
   left: 4px;
@@ -1946,7 +1956,7 @@ html.in-embed .stage-frame {
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;
-  -webkit-user-drag: element;
+  -webkit-user-drag: none;
 }
 html.in-embed .stage-frame:active { cursor: grabbing; }
 
@@ -2672,46 +2682,139 @@ async function quickInsertItem(item, btnEl) {
 }
 
 let activeEmbedDragToken = 0;
+let suppressEmbedClick = false;
+
+function armEmbedClickSuppress() {
+  suppressEmbedClick = true;
+  setTimeout(() => { suppressEmbedClick = false; }, 0);
+}
+
+if (IN_EMBED) {
+  window.addEventListener('click', e => {
+    if (suppressEmbedClick) {
+      suppressEmbedClick = false;
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }, true);
+}
 
 function attachEmbedDrag(el, getPayload, getAsyncPayload) {
   if (!IN_EMBED || !el) return;
-  el.draggable = true;
-  el.addEventListener('dragstart', e => {
-    if (e.target && e.target.closest && e.target.closest('.card-add')) {
-      e.preventDefault();
-      return;
-    }
-    const payload = getPayload();
-    if (!payload || !payload.id) {
-      e.preventDefault();
-      return;
-    }
-    const token = ++activeEmbedDragToken;
-    try {
-      e.dataTransfer.effectAllowed = 'copy';
-      e.dataTransfer.setData('text/plain', 'svgcase:v1:' + payload.id);
-      if (payload.svg) {
-        const packet = Object.assign({ ns: EMBED_NS }, payload);
-        e.dataTransfer.setData('application/x-svgcase+json', JSON.stringify(packet));
-        e.dataTransfer.setData('image/svg+xml', payload.svg);
+  el.draggable = false;
+  el.addEventListener('dragstart', e => e.preventDefault());
+  el.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'touch' || e.button !== 0) return;
+    const hitCtrl = e.target && e.target.closest && e.target.closest('button, a, input, select');
+    if (hitCtrl && hitCtrl !== el) return;
+    const pid = e.pointerId;
+    const sx = e.clientX;
+    const sy = e.clientY;
+    let active = false;
+    let token = 0;
+    let payload = null;
+    let raf = 0;
+    let lx = sx;
+    let ly = sy;
+    let done = false;
+
+    const cleanup = () => {
+      if (done) return;
+      done = true;
+      if (raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
       }
-      const thumb = el.querySelector && el.querySelector('.card-well img');
-      if (thumb && thumb.complete && thumb.naturalWidth && e.dataTransfer.setDragImage) {
-        e.dataTransfer.setDragImage(thumb, Math.round(thumb.clientWidth / 2) || 28, Math.round(thumb.clientHeight / 2) || 28);
+      window.removeEventListener('pointermove', onMove, true);
+      window.removeEventListener('pointerup', onUp, true);
+      window.removeEventListener('pointercancel', onCancel, true);
+      window.removeEventListener('keydown', onKey, true);
+      window.removeEventListener('blur', onBlur);
+      if (active) {
+        document.documentElement.classList.remove('pdragging');
+        el.classList.remove('dragging');
+        try {
+          if (el.hasPointerCapture && el.hasPointerCapture(pid)) el.releasePointerCapture(pid);
+        } catch (_) {}
       }
-    } catch (_) {}
-    embedPost(Object.assign({ type: 'drag' }, payload));
-    if (!payload.svg && typeof getAsyncPayload === 'function') {
-      getAsyncPayload().then(full => {
-        if (token === activeEmbedDragToken && full && full.svg) {
-          embedPost(Object.assign({ type: 'drag' }, full));
+    };
+
+    const flushMove = () => {
+      raf = 0;
+      if (active && !done) {
+        embedPost({ type: 'pdrag-move', x: lx, y: ly });
+      }
+    };
+
+    const onMove = ev => {
+      if (ev.pointerId !== pid) return;
+      lx = ev.clientX;
+      ly = ev.clientY;
+      if (!active) {
+        if (Math.hypot(lx - sx, ly - sy) < 6) return;
+        const p = getPayload();
+        if (!p || !p.id) {
+          cleanup();
+          return;
         }
-      }).catch(() => {});
-    }
-  });
-  el.addEventListener('dragend', () => {
-    activeEmbedDragToken++;
-    embedPost({ type: 'dragend' });
+        payload = p;
+        active = true;
+        token = ++activeEmbedDragToken;
+        document.documentElement.classList.add('pdragging');
+        el.classList.add('dragging');
+        try { el.setPointerCapture(pid); } catch (_) {}
+        try {
+          const sel = window.getSelection && window.getSelection();
+          if (sel && sel.removeAllRanges) sel.removeAllRanges();
+        } catch (_) {}
+        embedPost(Object.assign({ type: 'pdrag-start', x: lx, y: ly }, payload));
+        if (!payload.svg && typeof getAsyncPayload === 'function') {
+          getAsyncPayload().then(full => {
+            if (token === activeEmbedDragToken && full && full.svg) {
+              payload = full;
+              embedPost(Object.assign({ type: 'pdrag-svg' }, full));
+            }
+          }).catch(() => {});
+        }
+        return;
+      }
+      if (!raf) raf = requestAnimationFrame(flushMove);
+    };
+
+    const onUp = ev => {
+      if (ev.pointerId !== pid) return;
+      const wasActive = active;
+      const curPayload = payload;
+      cleanup();
+      if (wasActive) {
+        armEmbedClickSuppress();
+        activeEmbedDragToken++;
+        embedPost(Object.assign({ type: 'pdrag-drop', x: ev.clientX, y: ev.clientY }, curPayload || {}));
+      }
+    };
+
+    const onCancel = ev => {
+      if (ev && ev.pointerId != null && ev.pointerId !== pid) return;
+      const wasActive = active;
+      cleanup();
+      if (wasActive) {
+        armEmbedClickSuppress();
+        activeEmbedDragToken++;
+        embedPost({ type: 'pdrag-cancel' });
+      }
+    };
+
+    const onKey = ev => {
+      if (ev.key === 'Escape') onCancel();
+    };
+
+    const onBlur = () => onCancel();
+
+    window.addEventListener('pointermove', onMove, true);
+    window.addEventListener('pointerup', onUp, true);
+    window.addEventListener('pointercancel', onCancel, true);
+    window.addEventListener('keydown', onKey, true);
+    window.addEventListener('blur', onBlur);
   });
 }
 
@@ -4185,7 +4288,17 @@ async function init() {
     $('btnEmbedLocate').onclick = () => {
       if (state.canvasSelection) handleHostSelect(state.canvasSelection);
     };
-    attachEmbedDrag($('stageFrame'), buildCurrentPayload);
+    attachEmbedDrag($('stageFrame'), () => {
+      const p = buildCurrentPayload();
+      if (p) return p;
+      const item = state.selectedId && state.byId.get(state.selectedId);
+      if (!item) return null;
+      const palette = state.selectedPaletteId === 'gray' ? 'gray' : (state.selectedPaletteId || '');
+      return { id: item.id, name: item.name, edition: state.edition, palette, tiles: state.tileCount || 1, svg: '' };
+    }, () => {
+      const item = state.selectedId && state.byId.get(state.selectedId);
+      return item ? fetchEmbedPayload(item, state.edition, state.selectedPaletteId, state.tileCount || 1) : Promise.resolve(null);
+    });
     updateEmbedLabels();
     embedPost({ type: 'ready', proto: EMBED_PROTO, ver: VERSION, mcp: true });
   }
