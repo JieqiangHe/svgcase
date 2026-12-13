@@ -2453,7 +2453,7 @@ html.in-embed .workbench {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js"></script>
+<script src="catalog-core.js?v=1.1.6"></script>
 <script>
 'use strict';
 
@@ -2846,10 +2846,15 @@ SD.addEventListener('change', e => {
 });
 
 // ---------- data fetching, throttled thumbnails & DOM palette engine ----------
+function assetUrl(url) {
+  return `${url}${url.includes('?') ? '&' : '?'}v=${encodeURIComponent(VERSION)}`;
+}
+
 async function fetchText(url, retries = 2) {
+  const target = assetUrl(url);
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
-      const r = await fetch(url);
+      const r = await fetch(target);
       if (r.ok) return await r.text();
       if (attempt === retries) throw new Error(`HTTP ${r.status} loading ${url}`);
     } catch (err) {

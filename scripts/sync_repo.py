@@ -198,6 +198,17 @@ def build_search_entry(meta: dict) -> dict:
     }
 
 
+CORE_VER_RE = re.compile(r"""^const\s+VERSION\s*=\s*['"]([0-9]+\.[0-9]+\.[0-9]+)['"];""", re.MULTILINE)
+INDEX_CORE_SRC_RE = re.compile(r'(<script\s+src="catalog-core\.js)(?:\?v=[^"]*)?("></script>)')
+
+
+def read_catalog_version() -> str:
+    core_txt = (REPO / "catalog-core.js").read_text(encoding="utf-8")
+    m = CORE_VER_RE.search(core_txt)
+    assert m, "catalog-core.js: missing const VERSION = 'X.Y.Z';"
+    return m.group(1)
+
+
 def sync_all():
     manifest_path = REPO / "manifest.json"
     search_index_path = REPO / "search-index.json"
@@ -235,10 +246,23 @@ def sync_all():
         json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
-    print(f"Synced manifest.json, search-index.json, and icons-color/*.svg ({len(index_entries)} icons)")
+    ver = read_catalog_version()
+    idx_path = REPO / "index.html"
+    idx_txt = idx_path.read_text(encoding="utf-8")
+    new_idx_txt, n_sub = INDEX_CORE_SRC_RE.subn(rf"\1?v={ver}\2", idx_txt, count=1)
+    assert n_sub == 1, "index.html: missing <script src=\"catalog-core.js...\">"
+    if new_idx_txt != idx_txt:
+        idx_path.write_text(new_idx_txt, encoding="utf-8")
+    print(f"Synced manifest.json, search-index.json, icons-color/*.svg ({len(index_entries)} icons), and index.html?v={ver}")
 
 
 def validate(check_bbox=True):
+    ver = read_catalog_version()
+    idx_txt = (REPO / "index.html").read_text(encoding="utf-8")
+    assert f'<script src="catalog-core.js?v={ver}"></script>' in idx_txt, (
+        f"index.html: script tag must reference catalog-core.js?v={ver} (run scripts/sync_repo.py --sync)"
+    )
+
     svg_files = sorted((REPO / "icons").glob("*.svg"))
     col_files = sorted((REPO / "icons-color").glob("*.svg"))
     meta_files = sorted((REPO / "meta").glob("*.json"))
