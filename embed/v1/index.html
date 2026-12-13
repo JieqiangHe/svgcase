@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>svgcase — Embed</title>
+<script>
+{
+  const p = new URLSearchParams(location.search);
+  p.set('embed', '1');
+  if (!p.has('proto')) p.set('proto', '1');
+  location.replace('../../?' + p.toString() + location.hash);
+}
+</script>
+</head>
+<body></body>
+</html>

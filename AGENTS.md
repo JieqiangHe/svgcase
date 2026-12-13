@@ -18,7 +18,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   | `meta/{id}.json` | per-icon metadata |
   | `manifest.json` | auto-generated lightweight catalog index |
   | `search-index.json` | auto-generated full-text part + biology search index |
-  | `index.html` | zero-build static catalog |
+  | `index.html` | zero-build static catalog (also supports `?embed=1` via `svgcase:v1` postMessage for svguest) |
+  | `catalog-core.js` | shared Mineral Plate color/tiling engine & EN/ZH search core |
+  | `embed/v1/index.html` | redirect shim forwarding `/embed/v1/` to `index.html?embed=1&proto=1` |
   | `scripts/sync_repo.py` | sync + validation |
   | `skills/svgcase-mineral-plate/` | portable design skill: `SKILL.md`, `DESIGN.md`, `PROMPT.md` |
   | `logo/` | brand marks |

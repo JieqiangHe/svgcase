@@ -5,7 +5,7 @@
 | Scope | Files / Directories | License | SPDX |
 | :--- | :--- | :--- | :--- |
 | **Scientific vector assets & metadata** | `icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json` | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) | `CC-BY-4.0` |
-| **Code, web catalog & design skill** | `index.html`, `scripts/`, `skills/` | [MIT License](https://opensource.org/licenses/MIT) | `MIT` |
+| **Code, web catalog & design skill** | `index.html`, `catalog-core.js`, `embed/`, `scripts/`, `skills/` | [MIT License](https://opensource.org/licenses/MIT) | `MIT` |
 | **Brand marks** | `logo/` | Copyright © 2026 Jieqiang He (All Rights Reserved) | — |
 
 ---
