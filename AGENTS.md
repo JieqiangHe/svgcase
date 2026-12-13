@@ -60,7 +60,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - **Minor (`vX.Y.0`, e.g., `v1.0.0` → `v1.1.0`)**: cut a new minor release whenever **60 new icons** (one full catalog page) are added since the previous minor baseline (e.g., `v1.0.0` baseline = 546 icons → `v1.1.0` at 606 icons), **or** when a new catalog / tooling feature ships.
   - **Patch (`vX.Y.Z`, e.g., `v1.0.0` → `v1.0.1`)**: bug fixes, UI/layout refinements, metadata/doc fixes, or redraws/edits of existing icons.
   - **Major (`v(X+1).0.0`)**: breaking changes to the SVG `#id` structure, color engine, `meta/*.json` schema, or Mineral Plate design specification.
-  - **Live deployment (`release` branch)**: GitHub Pages (`https://jieqianghe.github.io/svgcase/`) deploys from the `release` branch. After tagging `vX.Y.Z` on `main` and creating the GitHub Release, always fast-forward `origin/release` to the release tag (`git push origin vX.Y.Z^{commit}:refs/heads/release`) so the live catalog updates.
+  - **Live deployment (`release` branch)**: EdgeOne Pages (`https://svgcase.svguest.online/`) and GitHub Pages (`https://jieqianghe.github.io/svgcase/`) both deploy from the `release` branch. After tagging `vX.Y.Z` on `main` and creating the GitHub Release, always fast-forward `origin/release` to the release tag (`git push origin vX.Y.Z^{commit}:refs/heads/release`) so both live catalogs update.
 
 ## Scope
 
