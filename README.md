@@ -4,14 +4,17 @@
 
 The scientific illustration asset library for [svguest](https://github.com/JieqiangHe/svguest). Each element is a standalone SVG, in a grayscale source (`icons/`) and a publication-colored edition (`icons-color/`), with selectable parts.
 
+**Catalog: https://svgcase.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svgcase/)
+
 All elements follow the **Mineral Plate** style. Its design language and an agent skill for drawing in it live in [`skills/svgcase-mineral-plate/`](skills/svgcase-mineral-plate/). A zero-dependency MCP server (Streamable HTTP + local `stdio`) for `svguest` SVG Chat and external AI hosts lives in [`mcp/`](mcp/).
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/growth-chart-dark.svg">
-    <img src="assets/growth-chart.svg" alt="svgcase Catalog Overview" width="800">
-  </picture>
-</p>
+<h2>
+  <a href="https://github.com/JieqiangHe/svguest"><picture><source media="(prefers-color-scheme: dark)" srcset="logo/svguest-logo-dark.svg"><img src="logo/svguest-logo.svg" alt="svguest" height="26"></picture></a>
+</h2>
+
+The companion single-file SVG editor for scientific figures. Touch up figures from ggplot2, Inkscape or Adobe Illustrator, browse and drag `svgcase` elements directly onto your canvas, recolor individual `#id` parts, or let SVG Chat search and insert elements via MCP. Runs in your browser or as a [TBtools-II](https://github.com/CJ-Chen/TBtools-II) plugin. Nothing is uploaded.
+
+**Live: https://www.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svguest/) · [GitHub](https://github.com/JieqiangHe/svguest)
 
 ## License
 
