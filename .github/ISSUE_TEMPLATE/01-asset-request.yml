@@ -1,0 +1,50 @@
+name: New Element Request (新增素材)
+description: Request a new scientific vector element, variant, or tileable strip for svgcase.
+title: "[Asset Request] "
+labels: ["asset-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may write in **English or 中文**. Please search [svgcase.svguest.online](https://svgcase.svguest.online/) first to confirm the element is not already in the library.
+  - type: input
+    id: name
+    attributes:
+      label: Element name / biological concept
+      placeholder: e.g. Arabidopsis anther / 拟南芥花药
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Not sure
+        - plants-crops
+        - plant-anatomy
+        - cells-membranes
+        - nucleic-acids
+        - proteins
+        - molecules-marks
+        - labware
+        - omics-charts
+  - type: dropdown
+    id: subtype
+    attributes:
+      label: Element kind
+      options:
+        - Standalone element
+        - Variant / state of existing element
+        - Seamless tileable strip
+        - Multi-part stable complex
+  - type: textarea
+    id: details
+    attributes:
+      label: Biological structure, key editable parts & use case
+      description: List the key anatomical or molecular structures that should be independently recolorable (#id parts), or whether it should pair/dock with an existing element.
+      placeholder: Key parts, polarity, stoichiometry, or companion elements
+  - type: input
+    id: reference
+    attributes:
+      label: Reference figure, DOI, or link (optional)
+      placeholder: https://doi.org/10.xxxx/...

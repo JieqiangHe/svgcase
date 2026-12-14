@@ -24,6 +24,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   | `embed/v1/index.html` | redirect shim forwarding `/embed/v1/` to `index.html?embed=1&proto=1` |
   | `mcp/` | zero-dependency MCP (`2025-06-18`) server core, figure hydrator, Mineral Plate validator, `stdio` CLI, Streamable HTTP server & tests |
   | `edge-functions/mcp.js` | EdgeOne Pages Edge Function exposing stateless Streamable HTTP MCP at `/mcp` |
+  | `edge-functions/report.js` | EdgeOne Pages Edge Function relaying in-app user feedback & diagnostic logs at `/report` to GitHub Issues |
+  | `report/` | zero-dependency Fetch API report relay core (`handler.mjs`), unit tests (`report.test.mjs`), and EdgeOne setup notes |
+  | `.github/ISSUE_TEMPLATE/` | structured YAML GitHub Issue forms matching in-app report categories |
   | `scripts/sync_repo.py` | sync + validation |
   | `skills/svgcase-mineral-plate/` | portable design skill: `SKILL.md`, `DESIGN.md`, `PROMPT.md` |
   | `logo/` | brand marks |

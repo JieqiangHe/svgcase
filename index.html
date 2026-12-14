@@ -1144,6 +1144,17 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   color: var(--fg);
   text-decoration-color: var(--onb);
 }
+.license-acts {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+.license-sep {
+  color: var(--t3);
+  opacity: .7;
+  user-select: none;
+}
 .credit-copy-btn {
   flex: none;
   padding: 1px 5px;
@@ -1266,6 +1277,11 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   scrollbar-color: var(--sbt) transparent;
 }
 .part-row {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
   padding: 5px 8px;
   border-radius: 6px;
   background: var(--btn);
@@ -1274,6 +1290,43 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   line-height: 1.42;
   color: var(--h4);
   cursor: default;
+}
+.part-main {
+  min-width: 0;
+  flex: 1;
+}
+.part-flag-btn {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: -1px -3px -1px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--t3);
+  display: inline-grid;
+  place-items: center;
+  opacity: 0;
+  transition: opacity .12s, background-color .12s, color .12s;
+}
+.part-row:hover .part-flag-btn,
+.part-row.on .part-flag-btn,
+.part-flag-btn:focus-visible {
+  opacity: 1;
+}
+.part-flag-btn:hover {
+  background: var(--btnh);
+  color: var(--onac);
+}
+.part-flag-btn svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .part-row:hover, .part-row.on {
   background: var(--on);
@@ -1380,9 +1433,10 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   left: 50%;
   bottom: 20px;
   transform: translateX(-50%);
-  z-index: 60;
-  height: 28px;
-  padding: 0 13px;
+  z-index: 65;
+  min-height: 28px;
+  max-width: calc(100vw - 24px);
+  padding: 4px 13px;
   border-radius: 7px;
   background: var(--btn);
   box-shadow: 0 0 0 1px var(--line), 0 8px 24px -10px #0006;
@@ -1391,7 +1445,33 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-weight: 500;
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   pointer-events: none;
+}
+.toast.has-act {
+  pointer-events: auto;
+  padding-right: 6px;
+}
+.toast.is-err {
+  color: var(--er);
+  box-shadow: 0 0 0 1px var(--er), 0 8px 24px -10px #0008;
+}
+.toast-btn {
+  flex: none;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 4px;
+  border: 1px solid var(--btnb);
+  background: var(--side);
+  color: var(--fg);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+.toast-btn:hover {
+  background: var(--on);
+  border-color: var(--onb);
+  color: var(--onac);
 }
 
 /* Tablet / split-screen: tighten docked right inspector */
@@ -2275,6 +2355,806 @@ html.in-embed .workbench {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Feedback & Diagnostic Report modal (compact desktop-tool level) ---------- */
+.seg-single .report-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--btn);
+  box-shadow: var(--sh);
+  color: var(--h4);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.seg-single .report-nav-btn:hover {
+  background: var(--btnh-s);
+  color: var(--fg);
+}
+.seg-single .report-nav-btn.on {
+  color: var(--onac);
+}
+.seg-single .report-nav-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.empty-actions .empty-pri {
+  background: var(--on);
+  border-color: var(--onb);
+  color: var(--onac);
+  font-weight: 600;
+}
+.empty-actions .empty-pri:hover {
+  background: var(--pri);
+  border-color: var(--pri);
+  color: #ffffff;
+}
+
+.rep-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 58;
+  background: #00000048;
+  backdrop-filter: blur(1.5px);
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+[data-theme="dark"] .rep-backdrop {
+  background: #0000006e;
+}
+@keyframes repIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: none; }
+}
+.rep-modal {
+  --rep-bg: #f6f6f6;
+  --rep-foot: #efefef;
+  --rep-field: #ffffff;
+  --rep-well: #ececec;
+  --rep-border: #d2d2d2;
+  --rep-line: #e2e2e2;
+  --rep-input-b: #d4d4d4;
+  --rep-input-bh: #b3b3b3;
+  --rep-ok-bg: #eef7f1;
+  --rep-ok-b: #9ed0b0;
+  --rep-er-bg: #fdf1f0;
+  --rep-er-b: #e6a9a3;
+  width: min(428px, 100%);
+  max-height: min(88dvh, 600px);
+  border: 1px solid var(--rep-border);
+  border-radius: 12px;
+  background: var(--rep-bg);
+  background-clip: padding-box;
+  box-shadow: 0 18px 46px -14px #00000040, 0 4px 12px -4px #00000018;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: repIn .15s cubic-bezier(.2, .8, .2, 1);
+}
+[data-theme="dark"] .rep-modal {
+  --rep-bg: #262626;
+  --rep-foot: #202020;
+  --rep-field: #1b1b1b;
+  --rep-well: #1e1e1e;
+  --rep-border: #3a3a3a;
+  --rep-line: #323232;
+  --rep-input-b: #383838;
+  --rep-input-bh: #505050;
+  --rep-ok-bg: #213027;
+  --rep-ok-b: #366549;
+  --rep-er-bg: #332221;
+  --rep-er-b: #74413c;
+  box-shadow: 0 22px 54px -14px #000000a6, 0 6px 16px -4px #00000066;
+}
+.rep-top {
+  flex: none;
+  padding: 11px 15px 11px;
+  border-radius: 11px 11px 0 0;
+  border-bottom: 1px solid var(--rep-line);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.rep-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rep-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+.rep-title-ico {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: var(--h4);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.rep-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -.012em;
+  color: var(--fg);
+  line-height: 18px;
+}
+.rep-x {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-right: -4px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--t3);
+  font-size: 16px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+}
+.rep-x:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.rep-tabs {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.14fr 1.14fr .74fr .82fr;
+  padding: 2px;
+  border: 1px solid var(--rep-input-b);
+  border-radius: 8px;
+  background: var(--seg);
+  background-clip: padding-box;
+  user-select: none;
+}
+.rep-tabs .seg-thumb {
+  border: 1px solid var(--onb);
+  border-radius: 5px;
+  box-shadow: none;
+  background-clip: padding-box;
+}
+.rep-tab {
+  position: relative;
+  z-index: 1;
+  height: 25px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--h4);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rep-tab:hover {
+  background: transparent;
+  color: var(--fg);
+}
+.rep-tab.on,
+.rep-tab.on:hover {
+  background: transparent;
+  color: var(--onac);
+  font-weight: 600;
+}
+.rep-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
+  padding: 12px 15px 13px;
+  background: var(--rep-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rep-body > * {
+  flex: none;
+}
+.rep-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.rep-lbl-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rep-lbl {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--h4);
+  line-height: 16px;
+}
+.rep-lbl-opt {
+  font-weight: 400;
+  color: var(--t3);
+}
+.rep-lbl-hint {
+  font-size: 10.5px;
+  color: var(--t3);
+  text-decoration: none;
+  flex: none;
+}
+.rep-lbl-hint:hover {
+  color: var(--onac);
+  text-decoration: underline;
+}
+.rep-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.rep-input,
+.rep-select-btn,
+.rep-textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--rep-input-b);
+  border-radius: 7px;
+  background: var(--rep-field);
+  background-clip: padding-box;
+  color: var(--fg);
+  font: 12.5px/1.45 var(--font-sans);
+  transition: border-color .14s, box-shadow .14s, background-color .14s;
+}
+.rep-input,
+.rep-select-btn {
+  height: 30px;
+  padding: 0 9px;
+}
+.rep-combo {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.rep-combo .rep-input {
+  padding-right: 24px;
+}
+.rep-combo-clear {
+  position: absolute;
+  right: 5px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--t3);
+  font-size: 13px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+}
+.rep-combo-clear:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.rep-select-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+  cursor: pointer;
+}
+.rep-select-btn:hover {
+  background: var(--rep-field);
+  border-color: var(--rep-input-bh);
+}
+.rep-select-btn.open {
+  border-color: var(--onb);
+  box-shadow: 0 0 0 2px var(--on);
+}
+.rep-select-lbl {
+  min-width: 0;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rep-select-lbl.is-placeholder {
+  color: var(--h4);
+}
+.rep-select-lbl.is-mono {
+  font: 500 11.5px/1.2 var(--font-mono);
+  color: var(--fg);
+}
+.rep-select-chev {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  fill: none;
+  stroke: var(--t3);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .16s ease, stroke .14s;
+}
+.rep-select-btn.open .rep-select-chev {
+  transform: rotate(180deg);
+  stroke: var(--onac);
+}
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(-3px); }
+  to { opacity: 1; transform: none; }
+}
+.rep-pop {
+  --rep-pop-line: #ebebeb;
+  position: fixed;
+  z-index: 62;
+  padding: 4px;
+  border: 1px solid #d4d4d4;
+  border-radius: 10px;
+  background: #ffffff;
+  background-clip: padding-box;
+  box-shadow: 0 12px 30px -10px #00000033, 0 3px 8px -3px #00000014;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
+  animation: popIn .12s cubic-bezier(.2, .8, .2, 1);
+}
+[data-theme="dark"] .rep-pop {
+  --rep-pop-line: #363636;
+  border-color: #3f3f3f;
+  background: #2b2b2b;
+  box-shadow: 0 16px 38px -10px #000000b3, 0 4px 12px -4px #00000066;
+}
+.rep-opt {
+  width: 100%;
+  min-height: 26px;
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  background-clip: padding-box;
+  color: var(--fg);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: none;
+}
+.rep-opt:hover,
+.rep-opt.hi {
+  background: var(--btnh);
+}
+.rep-opt.on {
+  background: var(--on);
+  border-color: var(--onb);
+  color: var(--onac);
+}
+.rep-opt.on:hover {
+  background: var(--on);
+}
+.rep-opt-id {
+  font: 500 11.5px/16px var(--font-mono);
+  color: var(--fg);
+  white-space: nowrap;
+  flex: none;
+}
+.rep-opt.on .rep-opt-id {
+  color: var(--onac);
+  font-weight: 600;
+}
+.rep-opt-name {
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--t3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  text-align: right;
+}
+.rep-opt-part {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1px;
+  padding: 5px 8px;
+}
+.rep-opt-part-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.rep-opt-desc {
+  font-size: 10.5px;
+  line-height: 14px;
+  color: var(--t3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rep-opt-chk {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  fill: none;
+  stroke: var(--onac);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rep-pop-note {
+  padding: 6px 8px 4px;
+  margin-top: 2px;
+  border-top: 1px solid var(--rep-pop-line);
+  font-size: 10.5px;
+  color: var(--t3);
+  line-height: 1.3;
+  flex: none;
+}
+.rep-pop-empty {
+  padding: 10px 8px;
+  font-size: 11.5px;
+  color: var(--t3);
+  text-align: center;
+  flex: none;
+}
+.rep-textarea {
+  padding: 8px 9px;
+  min-height: 86px;
+  max-height: 180px;
+  resize: none;
+}
+.rep-input::placeholder,
+.rep-textarea::placeholder {
+  color: var(--t3);
+  opacity: .88;
+}
+.rep-input:hover,
+.rep-textarea:hover {
+  border-color: var(--rep-input-bh);
+}
+.rep-input:focus-visible,
+.rep-select-btn:focus-visible,
+.rep-textarea:focus-visible {
+  outline: none;
+  border-color: var(--onb);
+  box-shadow: 0 0 0 2px var(--on);
+}
+.rep-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  user-select: none;
+}
+.rep-check input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  border: 1px solid var(--rep-input-b);
+  border-radius: 4px;
+  background: var(--rep-field);
+  background-clip: padding-box;
+  cursor: pointer;
+  transition: background-color .12s, border-color .12s, box-shadow .12s;
+}
+.rep-check input:hover {
+  border-color: var(--rep-input-bh);
+}
+.rep-check input:checked {
+  border-color: var(--pri);
+  background-color: var(--pri);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10' fill='none' stroke='%23ffffff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5.3 4.1 7.4 8.1 2.8'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 10px 10px;
+}
+.rep-check input:focus-visible {
+  outline: none;
+  border-color: var(--onb);
+  box-shadow: 0 0 0 2px var(--on);
+}
+.rep-dup {
+  padding: 5px 8px;
+  border: 1px solid var(--rep-line);
+  border-radius: 7px;
+  background: var(--rep-well);
+  background-clip: padding-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--t3);
+}
+.rep-dup-pill {
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 4px;
+  border: 1px solid var(--rep-input-b);
+  background: var(--rep-field);
+  background-clip: padding-box;
+  color: var(--onac);
+  font: 500 10.5px/18px var(--font-mono);
+}
+.rep-dup-pill:hover {
+  background: var(--on);
+  border-color: var(--onb);
+}
+.rep-ctx-tag {
+  font: 500 10px/14px var(--font-mono);
+  color: var(--t3);
+  font-variant-numeric: tabular-nums;
+}
+.rep-log-wrap {
+  border: 1px solid var(--rep-line);
+  border-radius: 7px;
+  background: var(--rep-well);
+  background-clip: padding-box;
+  overflow: hidden;
+}
+.rep-log-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  font-size: 11.5px;
+  line-height: 16px;
+  color: var(--h4);
+}
+.rep-log-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 5px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--t3);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.rep-log-toggle:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
+.rep-log-toggle svg {
+  width: 11px;
+  height: 11px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .16s ease;
+}
+.rep-log-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.rep-link-btn {
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--h4);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 2.5px;
+}
+.rep-link-btn:hover {
+  background: transparent;
+  color: var(--onac);
+  text-decoration-color: var(--onb);
+}
+.rep-log-drawer {
+  border-top: 1px solid var(--rep-line);
+}
+.rep-log-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 9px;
+  font-size: 10.5px;
+  color: var(--t3);
+  border-bottom: 1px solid var(--rep-line);
+}
+.rep-log-pre {
+  margin: 0;
+  padding: 7px 9px 8px;
+  max-height: 132px;
+  overflow: auto;
+  border-radius: 0 0 6px 6px;
+  background: var(--rep-field);
+  color: var(--fg);
+  font: 10.5px/1.45 var(--font-mono);
+  white-space: pre-wrap;
+  word-break: break-word;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
+}
+.rep-mini-btn {
+  height: 21px;
+  padding: 0 7px;
+  border-radius: 5px;
+  border: 1px solid var(--rep-input-b);
+  background: var(--btn);
+  background-clip: padding-box;
+  color: var(--h4);
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+}
+.rep-mini-btn:hover {
+  background: var(--btnh-s);
+  color: var(--fg);
+}
+.rep-status {
+  padding: 8px 10px;
+  border-radius: 7px;
+  background-clip: padding-box;
+  font-size: 11.5px;
+  line-height: 1.42;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.rep-status.ok {
+  background: var(--rep-ok-bg);
+  border: 1px solid var(--rep-ok-b);
+  color: var(--fg);
+}
+.rep-status.err {
+  background: var(--rep-er-bg);
+  border: 1px solid var(--rep-er-b);
+  color: var(--fg);
+}
+.rep-status-msg {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+.rep-status-ico {
+  width: 14px;
+  height: 14px;
+  margin-top: 1px;
+  flex: none;
+  fill: none;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rep-status.ok .rep-status-ico { stroke: var(--ok); }
+.rep-status.err .rep-status-ico { stroke: var(--er); }
+.rep-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding-left: 21px;
+}
+.rep-status a {
+  color: var(--onac);
+  font-weight: 600;
+  text-decoration-color: var(--onb);
+}
+.rep-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.rep-foot {
+  flex: none;
+  padding: 9px 15px;
+  border-radius: 0 0 11px 11px;
+  border-top: 1px solid var(--rep-line);
+  background: var(--rep-foot);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.rep-foot-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--t3);
+  line-height: 1.3;
+  min-width: 0;
+}
+.rep-foot-meta .rep-link-btn {
+  font-size: 11px;
+}
+.rep-submit {
+  flex: none;
+  height: 29px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--pri);
+  box-shadow: 0 1px 2px #00000028;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .005em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.rep-submit:hover:not(:disabled) {
+  background: var(--pri-h);
+}
+.rep-submit:disabled {
+  opacity: .56;
+  cursor: not-allowed;
+}
+
+html.in-embed .seg-report .report-nav-btn {
+  width: 26px;
+  padding: 0;
+  justify-content: center;
+}
+html.in-embed .seg-report .report-nav-btn span {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .seg-single .report-nav-btn { padding: 0 7px; font-size: 11px; gap: 3px; }
+  .rep-backdrop { padding: 10px; }
+}
+@media (max-width: 620px) {
+  html.in-embed .seg-report {
+    order: 2;
+    flex: none;
+  }
+}
+@media (max-width: 420px) {
+  .seg-single .report-nav-btn { padding: 0 6px; font-size: 10.5px; }
+  .rep-top { padding: 10px 12px; }
+  .rep-body { padding: 11px 12px; }
+  .rep-foot { padding: 8px 12px; }
+  .rep-tab { font-size: 11px; }
+  .rep-grid-2 { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
@@ -2336,6 +3216,13 @@ html.in-embed .workbench {
           <button id="btnOpenLibs" type="button" class="lib-nav-btn" title="Recommended open biology vector libraries — external links (L)" aria-haspopup="dialog" aria-expanded="false">
             <span>Recommended Bio Libraries</span>
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+          </button>
+        </div>
+
+        <div class="seg seg-single seg-report">
+          <button id="btnReport" type="button" class="report-nav-btn" title="Send feedback, request an element, or report a log" aria-label="Feedback and report" aria-haspopup="dialog" aria-expanded="false">
+            <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 2.5h9a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H6L3.5 11.5V9.5h-1a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z"/><path d="M7 4.75v2.1M7 8.45v.01"/></svg>
+            <span>Feedback</span>
           </button>
         </div>
 
@@ -2466,7 +3353,11 @@ html.in-embed .workbench {
 
       <div class="license-row">
         <span><a href="https://github.com/JieqiangHe/svgcase/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer" title="CC BY 4.0 for vector assets; MIT for code">CC BY 4.0</a> · Free with attribution</span>
-        <button id="btnCopyCredit" type="button" class="credit-copy-btn" title="Copy CC BY 4.0 attribution line">Copy credit</button>
+        <span class="license-acts">
+          <button id="btnCopyCredit" type="button" class="credit-copy-btn" title="Copy CC BY 4.0 attribution line">Copy credit</button>
+          <span class="license-sep" aria-hidden="true">·</span>
+          <button id="btnReportIcon" type="button" class="credit-copy-btn" title="Report a biology, metadata, visual, or alias issue for this element">Report issue</button>
+        </span>
       </div>
 
       <div class="sec">
@@ -2534,7 +3425,8 @@ html.in-embed .workbench {
         <a href="https://www.svguest.online/" target="_blank" rel="noopener noreferrer">svguest</a><span aria-hidden="true">·</span>
         <a href="https://github.com/JieqiangHe/svgcase" target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">·</span>
         <a href="https://github.com/JieqiangHe/svgcase/releases" target="_blank" rel="noopener noreferrer">Releases</a><span aria-hidden="true">·</span>
-        <button id="aboutLibs" type="button" title="Recommended open biology vector libraries">Libraries</button>
+        <button id="aboutLibs" type="button" title="Recommended open biology vector libraries">Libraries</button><span aria-hidden="true">·</span>
+        <button id="aboutReport" type="button" title="Request an element or report an issue">Feedback</button>
       </div>
       <div class="ab-meta">
         <span id="aboutStats">Scientific vector library for svguest</span>
@@ -2544,9 +3436,104 @@ html.in-embed .workbench {
     </form>
   </dialog>
 
+  <div id="reportBackdrop" class="rep-backdrop" hidden>
+    <section id="reportModal" class="rep-modal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+      <div class="rep-top">
+        <div class="rep-head">
+          <div class="rep-title-wrap">
+            <svg class="rep-title-ico" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 2.5h9a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H6L3.5 11.5V9.5h-1a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z"/><path d="M7 4.75v2.1M7 8.45v.01"/></svg>
+            <h2 id="reportModalTitle" class="rep-title">Feedback</h2>
+          </div>
+          <button id="btnCloseReport" type="button" class="rep-x" title="Close (Esc)" aria-label="Close">×</button>
+        </div>
+
+        <div id="repTabs" class="rep-tabs" role="tablist" aria-label="Feedback type">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button type="button" class="rep-tab on" role="tab" data-rep-type="asset-request" aria-selected="true">New Asset</button>
+          <button type="button" class="rep-tab" role="tab" data-rep-type="asset-error" aria-selected="false">Asset Issue</button>
+          <button type="button" class="rep-tab" role="tab" data-rep-type="bug" aria-selected="false">Bug</button>
+          <button type="button" class="rep-tab" role="tab" data-rep-type="other" aria-selected="false">Other</button>
+        </div>
+      </div>
+
+      <div class="rep-body">
+        <div id="repAssetErrRow" class="rep-grid-2" hidden>
+          <div class="rep-field">
+            <div class="rep-lbl-row">
+              <label for="repIconId" class="rep-lbl">Element</label>
+              <span id="repIconCtx" class="rep-ctx-tag"></span>
+            </div>
+            <div class="rep-combo">
+              <input id="repIconId" type="text" class="rep-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="repIconMenu" placeholder="e.g. chloroplast" autocomplete="off" spellcheck="false">
+              <button id="btnRepIconClear" type="button" class="rep-combo-clear" title="Clear element" aria-label="Clear element" hidden>×</button>
+            </div>
+          </div>
+          <div class="rep-field">
+            <label for="btnRepPart" class="rep-lbl">Part</label>
+            <input id="repPartId" type="hidden" value="">
+            <button id="btnRepPart" type="button" class="rep-select-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="repPartMenu">
+              <span id="repPartLbl" class="rep-select-lbl is-placeholder">Any part</span>
+              <svg class="rep-select-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="rep-field">
+          <div class="rep-lbl-row">
+            <label id="repSummaryLbl" for="repSummary" class="rep-lbl">Element name <span class="rep-lbl-opt">(English or 中文)</span></label>
+            <a id="repOpenReqLink" class="rep-lbl-hint" href="https://github.com/JieqiangHe/svgcase/issues?q=is%3Aissue+is%3Aopen+label%3Aasset-request" target="_blank" rel="noopener noreferrer">Open requests ↗</a>
+          </div>
+          <input id="repSummary" type="text" class="rep-input" maxlength="120" placeholder="e.g. Arabidopsis anther / 拟南芥花药" autocomplete="off">
+          <div id="repDupHint" class="rep-dup" hidden></div>
+        </div>
+
+        <div class="rep-field">
+          <label id="repDetailsLbl" for="repDetails" class="rep-lbl">Details or reference link <span class="rep-lbl-opt">(optional)</span></label>
+          <textarea id="repDetails" class="rep-textarea" maxlength="3500" placeholder="Editable parts, biological state, or reference DOI / URL (English or 中文)"></textarea>
+        </div>
+
+        <input id="repWebsite" type="text" class="rep-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div id="repLogWrap" class="rep-log-wrap" hidden>
+          <div class="rep-log-line">
+            <label class="rep-check">
+              <input id="repIncludeLog" type="checkbox">
+              <span>Include diagnostic log</span>
+              <span id="repLogCount" class="rep-ctx-tag"></span>
+            </label>
+            <button id="btnRepToggleLog" type="button" class="rep-log-toggle" aria-expanded="false">
+              <span id="repToggleLogLbl">View</span>
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+            </button>
+          </div>
+          <div id="repLogDrawer" class="rep-log-drawer" hidden>
+            <div class="rep-log-drawer-head">
+              <span>Environment, state &amp; recent errors</span>
+              <button id="btnRepCopyLog" type="button" class="rep-mini-btn">Copy JSON</button>
+            </div>
+            <pre id="repLogPre" class="rep-log-pre"></pre>
+          </div>
+        </div>
+
+        <div id="repStatus" class="rep-status" hidden aria-live="polite"></div>
+      </div>
+
+      <div class="rep-foot">
+        <div class="rep-foot-meta">
+          <span>Public GitHub issue</span>
+          <span aria-hidden="true">·</span>
+          <button id="btnRepGitHub" type="button" class="rep-link-btn" title="Open pre-filled GitHub issue form (supports screenshots)">Open on GitHub ↗</button>
+        </div>
+        <button id="btnRepSubmit" type="button" class="rep-submit" title="Submit (Ctrl+Enter)">Submit</button>
+      </div>
+    </section>
+    <div id="repIconMenu" class="rep-pop" role="listbox" aria-label="Matching elements" hidden></div>
+    <div id="repPartMenu" class="rep-pop" role="listbox" aria-label="Element parts" hidden></div>
+  </div>
+
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.2.4"></script>
+<script src="catalog-core.js?v=1.3.0"></script>
 <script>
 'use strict';
 
@@ -2595,10 +3582,91 @@ const state = {
   pureWhiteWell: false,
   drawerOpen: false,
   libsOpen: false,
+  reportOpen: false,
   lang: new URLSearchParams(window.__SC_PRE_QUERY || location.search).get('lang') === 'zh' ? 'zh' : 'en',
   canvasSelection: null,
   pendingSelect: null
 };
+
+// ---------- diagnostic ring buffer (in-memory only; never auto-sent without explicit user submit) ----------
+const SC_BOOT_TS = Date.now();
+const SC_MAX_LOG_EVENTS = 40;
+const SC_LOG = [];
+let lastErrToastAt = 0;
+
+function scLog(kind, msg, detail = '') {
+  const sec = ((Date.now() - SC_BOOT_TS) / 1000).toFixed(1);
+  const entry = {
+    t: `+${sec}s`,
+    kind: String(kind || 'info').slice(0, 24),
+    msg: String(msg || '').replace(/\s+/g, ' ').trim().slice(0, 220)
+  };
+  if (detail) {
+    entry.detail = String(detail).replace(/\s+/g, ' ').trim().slice(0, 260);
+  }
+  SC_LOG.push(entry);
+  if (SC_LOG.length > SC_MAX_LOG_EVENTS) SC_LOG.shift();
+}
+
+function buildDiagnosticsSnapshot() {
+  return {
+    env: {
+      version: VERSION,
+      host: location.host || location.protocol,
+      mode: IN_EMBED ? 'embed' : 'standalone',
+      proto: IN_EMBED ? EMBED_PROTO : undefined,
+      theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light',
+      viewport: `${window.innerWidth}x${window.innerHeight}`,
+      dpr: Math.round((window.devicePixelRatio || 1) * 100) / 100,
+      lang: state.lang,
+      online: typeof navigator.onLine === 'boolean' ? navigator.onLine : undefined,
+      ua: (navigator.userAgent || '').slice(0, 200)
+    },
+    state: {
+      category: state.category,
+      query: state.query ? state.query.trim().slice(0, 80) : undefined,
+      filteredCount: state.filtered.length,
+      manifestCount: state.manifest.length,
+      page: state.page,
+      edition: state.edition,
+      selectedId: state.selectedId || undefined,
+      paletteId: state.selectedPaletteId || undefined,
+      tiles: state.tileCount > 1 ? state.tileCount : undefined
+    },
+    events: SC_LOG.slice(-SC_MAX_LOG_EVENTS)
+  };
+}
+
+scLog('boot', `svgcase v${VERSION} (${IN_EMBED ? 'embed' : 'standalone'})`, location.host || 'local');
+
+window.addEventListener('error', e => {
+  const msg = e && e.message ? e.message : 'Runtime script error';
+  const loc = e && e.filename ? `${e.filename.split('/').pop()}:${e.lineno || 0}:${e.colno || 0}` : '';
+  scLog('error', msg, loc);
+  const now = Date.now();
+  if (!state.reportOpen && now - lastErrToastAt > 8000 && typeof showToast === 'function') {
+    lastErrToastAt = now;
+    showToast('An unexpected error occurred', {
+      error: true,
+      report: { type: 'bug', subtype: 'other', summary: msg.slice(0, 100), includeDiagnostics: true }
+    });
+  }
+});
+
+window.addEventListener('unhandledrejection', e => {
+  const reason = e && e.reason;
+  const msg = reason && reason.message ? reason.message : String(reason || 'Unhandled promise rejection');
+  const stack = reason && reason.stack ? String(reason.stack).split('\n').slice(0, 2).join(' | ') : '';
+  scLog('error', msg, stack);
+  const now = Date.now();
+  if (!state.reportOpen && now - lastErrToastAt > 8000 && typeof showToast === 'function') {
+    lastErrToastAt = now;
+    showToast('An operation failed unexpectedly', {
+      error: true,
+      report: { type: 'bug', subtype: 'other', summary: msg.slice(0, 100), includeDiagnostics: true }
+    });
+  }
+});
 
 // ---------- svguest embed bridge (active only under ?embed=1) ----------
 function embedPost(msg) {
@@ -2923,11 +3991,14 @@ if (IN_EMBED) {
           embedPost({ type: 'mcp-result', reqId, ok: true, status, body });
         })
         .catch(err => {
-          embedPost({ type: 'mcp-result', reqId, ok: false, error: err && err.message ? err.message : String(err) });
+          const msg = err && err.message ? err.message : String(err);
+          scLog('mcp-error', msg, d.payload && d.payload.method ? String(d.payload.method) : '');
+          embedPost({ type: 'mcp-result', reqId, ok: false, error: msg });
         });
     } else if (d.type === 'ack') {
       const zh = embedIsZh();
       if (d.ok && d.action === 'insert') {
+        scLog('embed', `insert ${d.id || ''}`);
         const b = $('btnEmbedInsert');
         if (b) {
           b.classList.add('ok');
@@ -2936,6 +4007,7 @@ if (IN_EMBED) {
         }
         showToast(zh ? `已插入 ${d.id}` : `Inserted ${d.id}`);
       } else if (d.ok && d.action === 'replace') {
+        scLog('embed', `replace ${d.id || ''}`);
         const b = $('btnEmbedReplace');
         if (b) {
           b.classList.add('ok');
@@ -3000,12 +4072,32 @@ function getEmbedMcpServer() {
 
 // ---------- toast & clipboard ----------
 let toastTimer = 0;
-function showToast(msg) {
+function showToast(msg, opts = null) {
   const t = $('toast');
-  t.textContent = msg;
+  const isErr = Boolean(opts && opts.error);
+  const repCtx = opts && opts.report ? opts.report : null;
+  t.replaceChildren();
+  t.classList.toggle('is-err', isErr);
+  t.classList.toggle('has-act', Boolean(repCtx));
+  const span = document.createElement('span');
+  span.textContent = msg;
+  t.appendChild(span);
+  if (repCtx) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toast-btn';
+    btn.textContent = 'Report log';
+    btn.onclick = () => {
+      t.hidden = true;
+      clearTimeout(toastTimer);
+      openReport(repCtx);
+    };
+    t.appendChild(btn);
+  }
   t.hidden = false;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { t.hidden = true; }, 1600);
+  const ms = (opts && opts.duration) || (repCtx ? 5500 : 1600);
+  toastTimer = setTimeout(() => { t.hidden = true; }, ms);
 }
 
 async function copyText(str, okMsg) {
@@ -3013,8 +4105,12 @@ async function copyText(str, okMsg) {
     await navigator.clipboard.writeText(str);
     if (okMsg) showToast(okMsg);
     return true;
-  } catch (_) {
-    showToast('Clipboard access blocked by browser');
+  } catch (err) {
+    scLog('clipboard-error', err && err.message ? err.message : 'Clipboard access blocked');
+    showToast('Clipboard access blocked by browser', {
+      error: true,
+      report: { type: 'bug', subtype: 'copy-download', summary: 'Clipboard copy blocked', includeDiagnostics: true }
+    });
     return false;
   }
 }
@@ -3029,10 +4125,13 @@ function positionThumb(seg, animate = true) {
   const actRect = active.getBoundingClientRect();
   if (!actRect.width) return;
   const x = actRect.left - segRect.left - seg.clientLeft;
+  const dpr = window.devicePixelRatio || 1;
+  const sx = Math.round(x * dpr) / dpr;
+  const sw = Math.max(0, Math.round((x + actRect.width) * dpr) / dpr - sx);
   const runAnim = animate && !RM();
   if (!runAnim) thumb.style.transition = 'none';
-  thumb.style.width = `${actRect.width}px`;
-  thumb.style.transform = `translateX(${x}px)`;
+  thumb.style.width = `${sw}px`;
+  thumb.style.transform = `translateX(${sx}px)`;
   if (!runAnim) {
     thumb.offsetWidth;
     thumb.style.transition = '';
@@ -3043,6 +4142,7 @@ function syncSegThumbs(animate = false) {
   positionThumb($('editionSeg'), animate);
   positionThumb($('themeSeg'), animate);
   if (!$('tileBar').hidden) positionThumb($('tileSeg'), animate);
+  if (state.reportOpen) positionThumb($('repTabs'), false);
 }
 
 function savedTheme() {
@@ -3099,13 +4199,22 @@ function assetUrl(url) {
 
 async function fetchText(url, retries = 2) {
   const target = assetUrl(url);
+  const t0 = Date.now();
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
       const r = await fetch(target);
       if (r.ok) return await r.text();
-      if (attempt === retries) throw new Error(`HTTP ${r.status} loading ${url}`);
+      if (attempt === retries) {
+        scLog('fetch-error', `HTTP ${r.status} ${url}`, `${Date.now() - t0}ms`);
+        throw new Error(`HTTP ${r.status} loading ${url}`);
+      }
     } catch (err) {
-      if (attempt === retries) throw err;
+      if (attempt === retries) {
+        if (!String(err && err.message || '').startsWith('HTTP ')) {
+          scLog('fetch-error', `Network error loading ${url}`, `${Date.now() - t0}ms: ${err && err.message ? err.message : err}`);
+        }
+        throw err;
+      }
     }
     await new Promise(res => setTimeout(res, 180 * (attempt + 1)));
   }
@@ -3478,8 +4587,20 @@ function renderCurrentPage(resetScroll = false) {
   if (!state.filtered.length) {
     const empty = document.createElement('div');
     empty.className = 'empty-state';
-    empty.innerHTML = '<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>';
+    const q = state.query.trim();
+    const shortQ = q.length > 26 ? `${q.slice(0, 26)}` : q;
+    const reqLabel = q ? `Request "${escHtml(shortQ)}"` : 'Request an element';
+    empty.innerHTML = `<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnEmptyRequest" class="empty-pri">${reqLabel}</button><button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>`;
     grid.appendChild(empty);
+    $('btnEmptyRequest').onclick = () => {
+      scLog('search-empty', q || '(filtered)');
+      openReport({
+        type: 'asset-request',
+        summary: q,
+        searchQuery: q,
+        category: state.category !== 'all' ? state.category : 'unsure'
+      });
+    };
     $('btnResetEmpty').onclick = resetFilters;
     $('btnEmptyLibraries').onclick = () => setLibsOpen(true);
     renderPager();
@@ -3543,7 +4664,7 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   if (!state.byId.has(id)) return;
   state.selectedId = id;
   updateSelectedCardUI();
-  if (!IN_EMBED && !state.libsOpen && location.hash.slice(1) !== id) {
+  if (!IN_EMBED && !state.libsOpen && !state.reportOpen && location.hash.slice(1) !== id) {
     history.replaceState(null, '', '#' + id);
   }
   if (opts.openDrawer && embedDrawerMedia().matches) {
@@ -3551,8 +4672,28 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   }
 
   const token = ++activeReqToken;
-  const [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
+  let meta, graySvg;
+  try {
+    [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
+  } catch (err) {
+    if (token !== activeReqToken) return;
+    const msg = err && err.message ? err.message : `Failed to load ${id}`;
+    scLog('select-error', msg, id);
+    showToast(`Failed to load ${id}`, {
+      error: true,
+      report: {
+        type: 'bug',
+        subtype: 'other',
+        iconId: id,
+        summary: `Failed to load element ${id}`,
+        details: msg,
+        includeDiagnostics: true
+      }
+    });
+    return;
+  }
   if (token !== activeReqToken) return;
+  scLog('select', meta.id);
 
   $('inspector').scrollTop = 0;
   $('inspName').textContent = meta.name;
@@ -3785,9 +4926,19 @@ function renderParts(meta) {
     const row = document.createElement('div');
     row.className = 'part-row';
     row.dataset.partId = pid;
-    row.innerHTML = `<span class="part-id">#${escHtml(pid)}</span><span>${fmtRichText(desc)}</span>`;
+    row.innerHTML = `<span class="part-main"><span class="part-id">#${escHtml(pid)}</span><span>${fmtRichText(desc)}</span></span><button type="button" class="part-flag-btn" title="Report issue for #${escHtml(pid)}" aria-label="Report issue for #${escHtml(pid)}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5v11M3.5 3h8l-1.6 3L11.5 9h-8"/></svg></button>`;
     row.onmouseenter = () => highlightSvgPart(pid);
     row.onmouseleave = () => highlightSvgPart(null);
+    const flagBtn = row.querySelector('.part-flag-btn');
+    flagBtn.onclick = e => {
+      e.stopPropagation();
+      openReport({
+        type: 'asset-error',
+        subtype: 'metadata-part',
+        iconId: meta.id,
+        partId: pid
+      });
+    };
     list.appendChild(row);
   }
 }
@@ -4037,6 +5188,7 @@ function setLibsOpen(open, updateHash = true) {
   const next = Boolean(open);
   if (next) {
     if (!state.sidebarCollapsed) setSidebarCollapsed(true);
+    if (state.reportOpen) setReportOpen(false);
     renderLibsList();
   }
   state.libsOpen = next;
@@ -4052,6 +5204,819 @@ function setLibsOpen(open, updateHash = true) {
     }
   }
   if (next) $('btnCloseLibs').focus();
+}
+
+// ---------- Feedback & Diagnostic Report modal ----------
+const REPORT_REPO = 'JieqiangHe/svgcase';
+const REPORT_COOLDOWN_MS = 30 * 1000;
+const REPORT_COPY = {
+  'asset-request': {
+    summaryLbl: 'Element name (English or 中文)',
+    summaryPh: 'e.g. Arabidopsis anther / 拟南芥花药',
+    detailsLbl: 'Details or reference link (optional)',
+    detailsPh: 'Editable parts, biological state, or reference DOI / URL (English or 中文)'
+  },
+  'asset-error': {
+    summaryLbl: 'Summary (English or 中文)',
+    summaryPh: 'e.g. Inaccurate label, missing Chinese alias, or SVG glitch',
+    detailsLbl: 'Details',
+    detailsPh: 'What is wrong and how should it be fixed (English or 中文)'
+  },
+  'bug': {
+    summaryLbl: 'Summary (English or 中文)',
+    summaryPh: 'e.g. Drag-and-drop stalls in svguest sidebar',
+    detailsLbl: 'What happened',
+    detailsPh: 'Steps to reproduce and expected behavior (English or 中文)'
+  },
+  'other': {
+    summaryLbl: 'Summary (English or 中文)',
+    summaryPh: 'e.g. Missing search alias, palette idea, or MCP feedback',
+    detailsLbl: 'Details',
+    detailsPh: 'Share search/Chinese terms, journal palettes, licensing questions, or ideas (English or 中文)'
+  }
+};
+
+const reportState = {
+  type: 'asset-request',
+  subtype: '',
+  openedAt: 0,
+  submitting: false,
+  searchQuery: '',
+  ready: false,
+  partReqToken: 0,
+  partOptions: [], // Array<[partId, cleanDesc]>
+  iconMenuOpen: false,
+  iconMenuItems: [],
+  iconMenuIdx: -1,
+  partMenuOpen: false,
+  lastTrigger: null,
+  lastContextKey: ''
+};
+
+function resolveReportEndpoint() {
+  if (window.SVGCASE_REPORT_URL) return String(window.SVGCASE_REPORT_URL);
+  const host = location.hostname;
+  if (host === 'svgcase.svguest.online') return '/report';
+  if (host === 'jieqianghe.github.io') return 'https://svgcase.svguest.online/report';
+  return '/report';
+}
+
+function syncRepIconClearBtn() {
+  const btn = $('btnRepIconClear');
+  if (btn) btn.hidden = !($('repIconId').value || '').trim();
+}
+
+function closeRepIconMenu() {
+  if (!reportState.iconMenuOpen) return;
+  reportState.iconMenuOpen = false;
+  reportState.iconMenuIdx = -1;
+  $('repIconMenu').hidden = true;
+  $('repIconId').setAttribute('aria-expanded', 'false');
+}
+
+function closeRepPartMenu() {
+  if (!reportState.partMenuOpen) return;
+  reportState.partMenuOpen = false;
+  $('repPartMenu').hidden = true;
+  const btn = $('btnRepPart');
+  btn.classList.remove('open');
+  btn.setAttribute('aria-expanded', 'false');
+}
+
+function closeRepMenus() {
+  closeRepIconMenu();
+  closeRepPartMenu();
+}
+
+function placeRepPopover(anchorEl, menuEl, minW = 240, align = 'left') {
+  const r = anchorEl.getBoundingClientRect();
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const w = Math.min(vw - 16, Math.max(r.width, minW));
+  let left = align === 'right' ? (r.right - w) : r.left;
+  if (left + w > vw - 8) left = Math.max(8, vw - 8 - w);
+  if (left < 8) left = 8;
+
+  const below = vh - r.bottom - 12;
+  const above = r.top - 12;
+  menuEl.style.width = `${Math.round(w)}px`;
+  menuEl.style.left = `${Math.round(left)}px`;
+
+  if (below >= 140 || below >= above) {
+    menuEl.style.top = `${Math.round(r.bottom + 5)}px`;
+    menuEl.style.bottom = 'auto';
+    menuEl.style.maxHeight = `${Math.max(100, Math.min(228, Math.floor(below)))}px`;
+  } else {
+    menuEl.style.top = 'auto';
+    menuEl.style.bottom = `${Math.round(vh - r.top + 5)}px`;
+    menuEl.style.maxHeight = `${Math.max(100, Math.min(228, Math.floor(above)))}px`;
+  }
+}
+
+function setRepPartValue(partId) {
+  const val = String(partId || '');
+  $('repPartId').value = val;
+  const lbl = $('repPartLbl');
+  if (val) {
+    lbl.textContent = `#${val}`;
+    lbl.className = 'rep-select-lbl is-mono';
+    $('btnRepPart').title = `#${val}`;
+  } else {
+    lbl.textContent = 'Any part';
+    lbl.className = 'rep-select-lbl is-placeholder';
+    $('btnRepPart').title = 'Choose a specific #part';
+  }
+}
+
+function openRepIconMenu() {
+  closeRepPartMenu();
+  const menu = $('repIconMenu');
+  const inp = $('repIconId');
+  const q = (inp.value || '').trim();
+  const low = q.toLowerCase();
+  let items = [];
+  if (q && state.searchDocs.length) {
+    const res = filterSearchItems(state.manifest, state.searchDocs, q, 'all');
+    items = (res && res.items ? res.items : []).slice(0, 18);
+  } else if (state.manifest.length) {
+    const cur = state.selectedId && state.byId.get(state.selectedId);
+    const seen = new Set();
+    if (cur) {
+      items.push(cur);
+      seen.add(cur.id);
+    }
+    for (const m of state.manifest) {
+      if (items.length >= 16) break;
+      if (!seen.has(m.id)) {
+        items.push(m);
+        seen.add(m.id);
+      }
+    }
+  }
+  reportState.iconMenuItems = items;
+  reportState.iconMenuIdx = items.findIndex(m => m.id === low);
+  menu.replaceChildren();
+
+  if (!items.length) {
+    const empty = document.createElement('div');
+    empty.className = 'rep-pop-empty';
+    empty.textContent = 'No matching element';
+    menu.appendChild(empty);
+  } else {
+    items.forEach((m, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.role = 'option';
+      const isCur = m.id === low;
+      btn.className = 'rep-opt' + (isCur ? ' on' : (idx === reportState.iconMenuIdx ? ' hi' : ''));
+      btn.setAttribute('aria-selected', String(isCur));
+      btn.innerHTML = `<span class="rep-opt-id">${escHtml(m.id)}</span><span class="rep-opt-name">${escHtml(m.name)}</span>`;
+      btn.onmousedown = e => e.preventDefault();
+      btn.onclick = () => {
+        inp.value = m.id;
+        syncRepIconClearBtn();
+        closeRepIconMenu();
+        syncReportIconParts();
+      };
+      menu.appendChild(btn);
+    });
+    if (!q && state.manifest.length > items.length) {
+      const note = document.createElement('div');
+      note.className = 'rep-pop-note';
+      note.textContent = `Type to filter ${state.manifest.length} elements (English or 中文)`;
+      menu.appendChild(note);
+    }
+  }
+
+  menu.hidden = false;
+  reportState.iconMenuOpen = true;
+  inp.setAttribute('aria-expanded', 'true');
+  placeRepPopover(inp, menu, 268);
+}
+
+function stepRepIconMenu(delta) {
+  if (!reportState.iconMenuOpen) openRepIconMenu();
+  const n = reportState.iconMenuItems.length;
+  if (!n) return;
+  const next = reportState.iconMenuIdx < 0
+    ? (delta > 0 ? 0 : n - 1)
+    : (reportState.iconMenuIdx + delta + n) % n;
+  reportState.iconMenuIdx = next;
+  const opts = $('repIconMenu').querySelectorAll('.rep-opt');
+  opts.forEach((el, i) => {
+    el.classList.toggle('hi', i === next && !el.classList.contains('on'));
+    if (i === next) el.scrollIntoView({ block: 'nearest' });
+  });
+}
+
+function openRepPartMenu() {
+  if (reportState.partMenuOpen) {
+    closeRepPartMenu();
+    return;
+  }
+  closeRepIconMenu();
+  const menu = $('repPartMenu');
+  const btn = $('btnRepPart');
+  const curVal = $('repPartId').value || '';
+  const chkSvg = '<svg class="rep-opt-chk" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3 4.8 8.9 9.8 3.3"/></svg>';
+  menu.replaceChildren();
+
+  const anyBtn = document.createElement('button');
+  anyBtn.type = 'button';
+  anyBtn.role = 'option';
+  anyBtn.className = 'rep-opt' + (!curVal ? ' on' : '');
+  anyBtn.setAttribute('aria-selected', String(!curVal));
+  anyBtn.innerHTML = `<span class="rep-opt-id" style="font-family:var(--font-sans)">Any part</span>${!curVal ? chkSvg : ''}`;
+  anyBtn.onclick = () => {
+    setRepPartValue('');
+    closeRepPartMenu();
+    btn.focus();
+  };
+  menu.appendChild(anyBtn);
+
+  if (reportState.partOptions.length) {
+    for (const [pid, cleanDesc] of reportState.partOptions) {
+      const opt = document.createElement('button');
+      opt.type = 'button';
+      opt.role = 'option';
+      const isOn = curVal === pid;
+      opt.className = 'rep-opt rep-opt-part' + (isOn ? ' on' : '');
+      opt.setAttribute('aria-selected', String(isOn));
+      opt.innerHTML = `<span class="rep-opt-part-top"><span class="rep-opt-id">#${escHtml(pid)}</span>${isOn ? chkSvg : ''}</span>${cleanDesc ? `<span class="rep-opt-desc">${escHtml(cleanDesc)}</span>` : ''}`;
+      opt.onclick = () => {
+        setRepPartValue(pid);
+        closeRepPartMenu();
+        btn.focus();
+      };
+      menu.appendChild(opt);
+    }
+  } else {
+    const note = document.createElement('div');
+    note.className = 'rep-pop-note';
+    note.textContent = 'Select a valid element first to pick a #part';
+    menu.appendChild(note);
+  }
+
+  menu.hidden = false;
+  reportState.partMenuOpen = true;
+  btn.classList.add('open');
+  btn.setAttribute('aria-expanded', 'true');
+  placeRepPopover(btn, menu, 256, 'right');
+}
+
+async function syncReportIconParts(preferredPartId = '') {
+  const raw = ($('repIconId').value || '').trim().toLowerCase();
+  const ctxEl = $('repIconCtx');
+  syncRepIconClearBtn();
+  reportState.partOptions = [];
+  setRepPartValue('');
+
+  if (raw && raw === state.selectedId) {
+    const bits = [state.edition];
+    if (state.selectedPaletteId && state.selectedPaletteId !== 'gray') bits.push(state.selectedPaletteId);
+    if (state.tileCount > 1) bits.push(`${state.tileCount}x`);
+    ctxEl.textContent = bits.join(' · ');
+  } else {
+    ctxEl.textContent = '';
+  }
+
+  if (!raw || !state.byId.has(raw)) return;
+  const tok = ++reportState.partReqToken;
+  try {
+    const meta = await getMeta(raw);
+    if (tok !== reportState.partReqToken) return;
+    const parts = meta && meta.description && meta.description.parts ? Object.entries(meta.description.parts) : [];
+    reportState.partOptions = parts.map(([pid, desc]) => [
+      pid,
+      String(desc || '').replace(/[`*]/g, '').trim()
+    ]);
+    if (preferredPartId && parts.some(([pid]) => pid === preferredPartId)) {
+      setRepPartValue(preferredPartId);
+    }
+  } catch (_) {}
+}
+
+function updateAssetDupHint() {
+  const box = $('repDupHint');
+  if (reportState.type !== 'asset-request' || !state.searchDocs.length) {
+    box.hidden = true;
+    return;
+  }
+  const q = ($('repSummary').value || '').trim();
+  if (q.length < 2) {
+    box.hidden = true;
+    return;
+  }
+  const res = filterSearchItems(state.manifest, state.searchDocs, q, 'all');
+  const top = (res && res.items ? res.items : []).slice(0, 4);
+  if (!top.length) {
+    box.hidden = true;
+    return;
+  }
+  box.replaceChildren();
+  const lbl = document.createElement('span');
+  lbl.textContent = 'Already in catalog:';
+  box.appendChild(lbl);
+  for (const item of top) {
+    const pill = document.createElement('button');
+    pill.type = 'button';
+    pill.className = 'rep-dup-pill';
+    pill.textContent = item.id;
+    pill.title = `Inspect ${item.name} (${item.id})`;
+    pill.onclick = () => {
+      setReportOpen(false);
+      if (state.category !== 'all' || state.query) resetFilters();
+      ensureIconVisiblePage(item.id);
+      selectIcon(item.id, null, { openDrawer: true });
+      showToast(`Opened existing element ${item.id}`);
+    };
+    box.appendChild(pill);
+  }
+  box.hidden = false;
+}
+
+function refreshReportLogPreview() {
+  const snap = buildDiagnosticsSnapshot();
+  const n = snap.events.length;
+  $('repLogCount').textContent = `(${n} event${n === 1 ? '' : 's'})`;
+  $('repLogPre').textContent = JSON.stringify(snap, null, 2);
+}
+
+function setReportLogDrawerOpen(open) {
+  const next = Boolean(open);
+  if (next) refreshReportLogPreview();
+  $('repLogDrawer').hidden = !next;
+  const btn = $('btnRepToggleLog');
+  const lbl = $('repToggleLogLbl');
+  if (lbl) lbl.textContent = next ? 'Hide' : 'View';
+  btn.setAttribute('aria-expanded', String(next));
+}
+
+function clearReportStatus() {
+  const box = $('repStatus');
+  box.hidden = true;
+  box.className = 'rep-status';
+  box.replaceChildren();
+}
+
+function showReportStatus(kind, message, extraNode = null) {
+  const box = $('repStatus');
+  box.className = `rep-status ${kind}`;
+  box.replaceChildren();
+  const msgRow = document.createElement('div');
+  msgRow.className = 'rep-status-msg';
+  const icoPath = kind === 'ok'
+    ? '<circle cx="8" cy="8" r="6"/><path d="M5.4 8.2 7.2 10l3.5-3.8"/>'
+    : '<circle cx="8" cy="8" r="6"/><path d="M8 5.1v3.3M8 10.8h.01"/>';
+  msgRow.innerHTML = `<svg class="rep-status-ico" viewBox="0 0 16 16" aria-hidden="true">${icoPath}</svg>`;
+  const p = document.createElement('span');
+  p.textContent = message;
+  msgRow.appendChild(p);
+  box.appendChild(msgRow);
+  if (extraNode) box.appendChild(extraNode);
+  box.hidden = false;
+  box.scrollIntoView({ block: 'nearest' });
+}
+
+function makeFallbackActionRow() {
+  const row = document.createElement('div');
+  row.className = 'rep-status-row';
+  const gh = document.createElement('button');
+  gh.type = 'button';
+  gh.className = 'rep-mini-btn';
+  gh.textContent = 'Open on GitHub ↗';
+  gh.onclick = () => openReportOnGitHub();
+  const cp = document.createElement('button');
+  cp.type = 'button';
+  cp.className = 'rep-mini-btn';
+  cp.textContent = 'Copy';
+  cp.onclick = () => copyReportMarkdown();
+  const dl = document.createElement('button');
+  dl.type = 'button';
+  dl.className = 'rep-mini-btn';
+  dl.textContent = 'Save .md';
+  dl.onclick = () => downloadReportMarkdown();
+  row.append(gh, cp, dl);
+  return row;
+}
+
+function setLabelWithOpt(el, text) {
+  const m = String(text).match(/^(.+?)\s*(\([^)]+\))$/);
+  if (m) {
+    el.innerHTML = `${escHtml(m[1])} <span class="rep-lbl-opt">${escHtml(m[2])}</span>`;
+  } else {
+    el.textContent = text;
+  }
+}
+
+function setReportType(nextType, opts = {}) {
+  closeRepMenus();
+  const valid = Object.prototype.hasOwnProperty.call(REPORT_COPY, nextType) ? nextType : 'asset-request';
+  reportState.type = valid;
+  reportState.subtype = opts.subtype || '';
+
+  $('repTabs').querySelectorAll('button[data-rep-type]').forEach(btn => {
+    const on = btn.dataset.repType === valid;
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-selected', String(on));
+  });
+  if (state.reportOpen) positionThumb($('repTabs'), opts.animate !== false);
+
+  $('repAssetErrRow').hidden = valid !== 'asset-error';
+  $('repOpenReqLink').hidden = valid !== 'asset-request';
+
+  const copy = REPORT_COPY[valid];
+  setLabelWithOpt($('repSummaryLbl'), copy.summaryLbl);
+  $('repSummary').placeholder = copy.summaryPh;
+  setLabelWithOpt($('repDetailsLbl'), copy.detailsLbl);
+  $('repDetails').placeholder = copy.detailsPh;
+
+  const showLogRow = valid === 'bug' || valid === 'asset-error' || opts.includeDiagnostics === true;
+  $('repLogWrap').hidden = !showLogRow;
+  if (typeof opts.includeDiagnostics === 'boolean') {
+    $('repIncludeLog').checked = opts.includeDiagnostics;
+  } else {
+    $('repIncludeLog').checked = valid === 'bug';
+  }
+  setReportLogDrawerOpen(false);
+
+  if (valid === 'asset-error') {
+    if (opts.iconId !== undefined) $('repIconId').value = opts.iconId || '';
+    else if (!$('repIconId').value && state.selectedId) $('repIconId').value = state.selectedId;
+    syncReportIconParts(opts.partId || '');
+  }
+  updateAssetDupHint();
+  clearReportStatus();
+}
+
+function buildReportPayload() {
+  const type = reportState.type;
+  const iconId = type === 'asset-error' ? ($('repIconId').value || '').trim().toLowerCase() : '';
+  const isSelected = Boolean(iconId && iconId === state.selectedId);
+  const includeDiagnostics = !$('repLogWrap').hidden && Boolean($('repIncludeLog').checked);
+  return {
+    type,
+    subtype: reportState.subtype || '',
+    summary: ($('repSummary').value || '').trim(),
+    details: ($('repDetails').value || '').trim(),
+    iconId,
+    partId: type === 'asset-error' ? $('repPartId').value : '',
+    edition: isSelected ? state.edition : '',
+    paletteId: isSelected ? (state.selectedPaletteId || '') : '',
+    tiles: isSelected ? (state.tileCount || 1) : 0,
+    searchQuery: reportState.searchQuery || (state.query ? state.query.trim() : ''),
+    website: $('repWebsite').value || '',
+    openedMs: Math.max(0, Date.now() - reportState.openedAt),
+    includeDiagnostics,
+    diagnostics: includeDiagnostics ? buildDiagnosticsSnapshot() : null
+  };
+}
+
+function validateReportLocally(p) {
+  if (!p.summary || p.summary.length < 2) {
+    $('repSummary').focus();
+    return p.type === 'asset-request'
+      ? 'Please enter the requested element name (at least 2 characters).'
+      : 'Please enter a short summary (at least 2 characters).';
+  }
+  if (p.type !== 'asset-request' && (!p.details || p.details.length < 4)) {
+    $('repDetails').focus();
+    return 'Please add a short description so we can understand or reproduce the issue.';
+  }
+  if (p.iconId && !/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/.test(p.iconId)) {
+    $('repIconId').focus();
+    return 'Element ID must be lowercase kebab-case (for example: chloroplast).';
+  }
+  return '';
+}
+
+function buildReportMarkdown(p) {
+  const prefixMap = {
+    'asset-request': '[Asset Request]',
+    'asset-error': '[Asset Error]',
+    'bug': '[Bug]',
+    'other': '[Feedback]'
+  };
+  const titleCore = p.type === 'asset-error' && p.iconId && !p.summary.toLowerCase().includes(p.iconId)
+    ? `${p.iconId}: ${p.summary}`
+    : (p.summary || 'Untitled report');
+  const title = `${prefixMap[p.type] || '[Feedback]'} ${titleCore}`.slice(0, 145);
+  const labels = ['user-report'];
+  if (p.type === 'asset-request') labels.push('asset-request');
+  else if (p.type === 'asset-error') labels.push('asset-error');
+  else if (p.type === 'bug') labels.push('bug');
+  else labels.push('feedback');
+
+  const rows = [['Report type', p.subtype ? `\`${p.type}\` / \`${p.subtype}\`` : `\`${p.type}\``]];
+  if (p.iconId) rows.push(['Target element', `\`${p.iconId}\``]);
+  if (p.partId) rows.push(['Target `#id` part', `\`#${p.partId}\``]);
+  if (p.searchQuery) rows.push(['Search query', `\`${p.searchQuery}\``]);
+
+  const lines = [
+    '### Summary',
+    '',
+    p.summary || '(fill in summary)',
+    '',
+    '### Metadata',
+    '',
+    '| Field | Value |',
+    '|---|---|',
+    ...rows.map(([k, v]) => `| ${k} | ${String(v).replace(/\|/g, '\\|')} |`)
+  ];
+  if (p.details) lines.push('', '### Details', '', p.details);
+  if (p.includeDiagnostics && p.diagnostics) {
+    const safeJson = JSON.stringify(p.diagnostics, null, 2).replace(/`{3,}/g, '` ` `');
+    lines.push(
+      '',
+      '<details>',
+      `<summary>Diagnostic log (${p.diagnostics.events.length} events)</summary>`,
+      '',
+      '```json',
+      safeJson,
+      '```',
+      '',
+      '</details>'
+    );
+  }
+  return { title, labels, body: lines.join('\n') };
+}
+
+async function openReportOnGitHub() {
+  const payload = buildReportPayload();
+  const { title, labels, body } = buildReportMarkdown(payload);
+  const base = `https://github.com/${REPORT_REPO}/issues/new`;
+  const makeUrl = b => `${base}?title=${encodeURIComponent(title)}&labels=${encodeURIComponent(labels.join(','))}&body=${encodeURIComponent(b)}`;
+  let url = makeUrl(body);
+  if (url.length > 6500) {
+    await copyText(body);
+    const trimmed = body.slice(0, 2200) + '\n\n_Full diagnostic log copied to clipboard — paste it here if needed._';
+    url = makeUrl(trimmed);
+    showToast('Opened GitHub and copied full report to clipboard');
+  }
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+async function copyReportMarkdown() {
+  const payload = buildReportPayload();
+  const { title, body } = buildReportMarkdown(payload);
+  await copyText(`# ${title}\n\n${body}\n`, 'Copied Markdown report');
+}
+
+function downloadReportMarkdown() {
+  const payload = buildReportPayload();
+  const { title, body } = buildReportMarkdown(payload);
+  const d = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  const stamp = `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${pad(d.getHours())}${pad(d.getMinutes())}`;
+  const filename = `svgcase-report-${stamp}.md`;
+  const blob = new Blob([`# ${title}\n\n${body}\n`], { type: 'text/markdown;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  showToast(`Saved ${filename}`);
+}
+
+async function submitReport() {
+  if (reportState.submitting) return;
+  clearReportStatus();
+
+  const payload = buildReportPayload();
+  const errMsg = validateReportLocally(payload);
+  if (errMsg) {
+    showReportStatus('err', errMsg);
+    return;
+  }
+
+  try {
+    const last = Number(localStorage.scReportLastAt || 0);
+    const waitMs = REPORT_COOLDOWN_MS - (Date.now() - last);
+    if (last && waitMs > 0) {
+      const sec = Math.ceil(waitMs / 1000);
+      showReportStatus('err', `Please wait ${sec}s before submitting again.`, makeFallbackActionRow());
+      return;
+    }
+  } catch (_) {}
+
+  reportState.submitting = true;
+  const btn = $('btnRepSubmit');
+  btn.disabled = true;
+  btn.textContent = 'Sending';
+
+  try {
+    const endpoint = resolveReportEndpoint();
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    let data = null;
+    try { data = await res.json(); } catch (_) {}
+
+    if (res.ok && data && data.ok) {
+      try { localStorage.scReportLastAt = String(Date.now()); } catch (_) {}
+      scLog('report-sent', `${payload.type} #${data.issueNumber || ''}`);
+      $('repSummary').value = '';
+      $('repDetails').value = '';
+      $('repDupHint').hidden = true;
+
+      const row = document.createElement('div');
+      row.className = 'rep-status-row';
+      if (data.issueUrl) {
+        const a = document.createElement('a');
+        a.href = data.issueUrl;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = data.issueNumber ? `View Issue #${data.issueNumber} ↗` : 'View Issue ↗';
+        row.appendChild(a);
+      }
+      const again = document.createElement('button');
+      again.type = 'button';
+      again.className = 'rep-mini-btn';
+      again.textContent = 'Submit another';
+      again.onclick = () => {
+        clearReportStatus();
+        reportState.openedAt = Date.now();
+        $('repSummary').focus();
+      };
+      row.appendChild(again);
+      showReportStatus(
+        'ok',
+        data.issueNumber
+          ? `Submitted as GitHub Issue #${data.issueNumber}. Thank you!`
+          : 'Submitted to GitHub Issues. Thank you!',
+        row
+      );
+      return;
+    }
+
+    const msg = (data && data.message)
+      ? data.message
+      : `Relay unavailable (HTTP ${res.status}).`;
+    scLog('report-error', `HTTP ${res.status}`, data && data.code ? data.code : '');
+    showReportStatus('err', msg, makeFallbackActionRow());
+  } catch (err) {
+    scLog('report-error', err && err.message ? err.message : 'Network error');
+    showReportStatus('err', 'Could not reach the relay (offline or blocked).', makeFallbackActionRow());
+  } finally {
+    reportState.submitting = false;
+    btn.disabled = false;
+    btn.textContent = 'Submit';
+  }
+}
+
+function reportInit() {
+  if (reportState.ready) return;
+  reportState.ready = true;
+  $('repTabs').querySelectorAll('button[data-rep-type]').forEach(btn => {
+    btn.onclick = () => setReportType(btn.dataset.repType);
+  });
+  $('btnCloseReport').onclick = () => setReportOpen(false);
+  $('reportBackdrop').onclick = e => {
+    if (e.target === $('reportBackdrop')) setReportOpen(false);
+  };
+  $('repSummary').oninput = () => updateAssetDupHint();
+
+  const iconInp = $('repIconId');
+  iconInp.onfocus = () => openRepIconMenu();
+  iconInp.onclick = () => { if (!reportState.iconMenuOpen) openRepIconMenu(); };
+  iconInp.oninput = () => {
+    syncRepIconClearBtn();
+    openRepIconMenu();
+    const v = (iconInp.value || '').trim().toLowerCase();
+    if (!v || state.byId.has(v)) syncReportIconParts();
+  };
+  iconInp.onblur = () => {
+    setTimeout(() => {
+      if (document.activeElement !== iconInp && !$('repIconMenu').contains(document.activeElement)) {
+        closeRepIconMenu();
+      }
+    }, 80);
+  };
+  iconInp.onkeydown = e => {
+    if (e.isComposing) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      stepRepIconMenu(1);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      stepRepIconMenu(-1);
+    } else if (e.key === 'Enter' && reportState.iconMenuOpen) {
+      const pick = reportState.iconMenuItems[reportState.iconMenuIdx >= 0 ? reportState.iconMenuIdx : 0];
+      if (pick) {
+        e.preventDefault();
+        iconInp.value = pick.id;
+        syncRepIconClearBtn();
+        closeRepIconMenu();
+        syncReportIconParts();
+      }
+    }
+  };
+  $('btnRepIconClear').onmousedown = e => e.preventDefault();
+  $('btnRepIconClear').onclick = () => {
+    iconInp.value = '';
+    syncRepIconClearBtn();
+    syncReportIconParts();
+    iconInp.focus();
+    openRepIconMenu();
+  };
+
+  $('btnRepPart').onclick = e => {
+    e.stopPropagation();
+    openRepPartMenu();
+  };
+
+  document.addEventListener('mousedown', e => {
+    if (!state.reportOpen) return;
+    if (reportState.iconMenuOpen && !$('repIconMenu').contains(e.target) && e.target !== iconInp && e.target !== $('btnRepIconClear')) {
+      closeRepIconMenu();
+    }
+    if (reportState.partMenuOpen && !$('repPartMenu').contains(e.target) && !$('btnRepPart').contains(e.target)) {
+      closeRepPartMenu();
+    }
+  });
+  document.querySelector('#reportModal .rep-body').addEventListener('scroll', () => closeRepMenus(), { passive: true });
+  addEventListener('resize', () => {
+    if (reportState.iconMenuOpen) placeRepPopover(iconInp, $('repIconMenu'), 268, 'left');
+    if (reportState.partMenuOpen) placeRepPopover($('btnRepPart'), $('repPartMenu'), 256, 'right');
+  });
+
+  $('btnRepToggleLog').onclick = () => {
+    setReportLogDrawerOpen($('repLogDrawer').hidden);
+  };
+  $('btnRepCopyLog').onclick = () => {
+    refreshReportLogPreview();
+    copyText($('repLogPre').textContent, 'Copied diagnostic log JSON');
+  };
+  $('btnRepGitHub').onclick = () => openReportOnGitHub();
+  $('btnRepSubmit').onclick = () => submitReport();
+  $('reportModal').addEventListener('keydown', e => {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+      e.preventDefault();
+      submitReport();
+    }
+  });
+}
+
+function setReportOpen(open) {
+  const next = Boolean(open);
+  if (!next) closeRepMenus();
+  state.reportOpen = next;
+  $('reportBackdrop').hidden = !next;
+  if (next) positionThumb($('repTabs'), false);
+  const navBtn = $('btnReport');
+  if (navBtn) {
+    navBtn.classList.toggle('on', next);
+    navBtn.setAttribute('aria-expanded', String(next));
+  }
+  if (!next && reportState.lastTrigger && typeof reportState.lastTrigger.focus === 'function') {
+    const prev = reportState.lastTrigger;
+    reportState.lastTrigger = null;
+    if (prev.isConnected) prev.focus();
+  }
+}
+
+function openReport(opts = {}) {
+  reportInit();
+  if (!state.sidebarCollapsed) setSidebarCollapsed(true);
+  if (state.libsOpen) setLibsOpen(false);
+  const aboutDlg = $('aboutDialog');
+  if (aboutDlg && aboutDlg.open) aboutDlg.close();
+
+  reportState.lastTrigger = document.activeElement;
+  reportState.openedAt = Date.now();
+  reportState.searchQuery = typeof opts.searchQuery === 'string' ? opts.searchQuery : '';
+
+  const defaultType = opts.type || 'asset-request';
+  const ctxKey = `${defaultType}|${opts.iconId || ''}|${opts.partId || ''}|${opts.searchQuery || ''}`;
+  const hasExplicitCtx = Boolean(opts.iconId || opts.partId || opts.searchQuery || typeof opts.summary === 'string' || typeof opts.details === 'string');
+  if (hasExplicitCtx && reportState.lastContextKey !== ctxKey) {
+    $('repSummary').value = '';
+    $('repDetails').value = '';
+  }
+  reportState.lastContextKey = ctxKey;
+
+  if (typeof opts.summary === 'string') $('repSummary').value = opts.summary;
+  if (typeof opts.details === 'string') $('repDetails').value = opts.details;
+  if (opts.iconId !== undefined) $('repIconId').value = opts.iconId || '';
+  else if (defaultType === 'asset-error' && state.selectedId) $('repIconId').value = state.selectedId;
+
+  setReportType(defaultType, {
+    subtype: opts.subtype,
+    iconId: opts.iconId,
+    partId: opts.partId,
+    includeDiagnostics: opts.includeDiagnostics
+  });
+  refreshReportLogPreview();
+  setReportOpen(true);
+  requestAnimationFrame(() => {
+    const target = ($('repSummary').value || '').trim() ? $('repDetails') : $('repSummary');
+    if (target) target.focus();
+  });
 }
 
 // ---------- About dialog (1:1 twin of svguest #mAbout) ----------
@@ -4093,6 +6058,10 @@ function aboutInit() {
     d.close();
     setLibsOpen(true);
   };
+  $('aboutReport').onclick = () => {
+    d.close();
+    openReport({ type: 'asset-request' });
+  };
   d.addEventListener('click', e => {
     if (e.target === d) d.close();
   });
@@ -4110,6 +6079,7 @@ function openAbout() {
   aboutInit();
   if (!state.sidebarCollapsed) setSidebarCollapsed(true);
   if (state.libsOpen) setLibsOpen(false);
+  if (state.reportOpen) setReportOpen(false);
   aboutResetCopy();
   const d = $('aboutDialog');
   const btn = $('btnAbout');
@@ -4129,18 +6099,34 @@ addEventListener('keydown', e => {
   const input = $('searchInput');
   const inInput = e.target && e.target.closest('input, textarea, select');
 
+  if (state.reportOpen) {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      if (reportState.iconMenuOpen || reportState.partMenuOpen) {
+        closeRepMenus();
+      } else {
+        setReportOpen(false);
+      }
+    }
+    return;
+  }
+
   if (inInput) {
     if (e.key === 'Escape') {
       e.preventDefault();
-      if (input.value) {
-        input.value = '';
-        state.query = '';
-        $('searchClear').hidden = true;
-        $('searchKbd').hidden = false;
-        renderGrid(true);
-        if (state.selectedId) applySearchSpotlight(state.selectedId, false);
-      } else {
-        input.blur();
+      if (e.target === input) {
+        if (input.value) {
+          input.value = '';
+          state.query = '';
+          $('searchClear').hidden = true;
+          $('searchKbd').hidden = false;
+          renderGrid(true);
+          if (state.selectedId) applySearchSpotlight(state.selectedId, false);
+        } else {
+          input.blur();
+        }
+      } else if (typeof e.target.blur === 'function') {
+        e.target.blur();
       }
     }
     return;
@@ -4249,6 +6235,7 @@ function setSidebarCollapsed(collapsed) {
   state.sidebarCollapsed = Boolean(collapsed);
   const open = !state.sidebarCollapsed;
   if (open && state.libsOpen) setLibsOpen(false);
+  if (open && state.reportOpen) setReportOpen(false);
   $('catMenu').hidden = !open;
   const btn = $('btnToggleCats');
   btn.classList.toggle('open', open);
@@ -4288,6 +6275,10 @@ async function init() {
   $('modeColor').onclick = () => setEdition('color');
   $('modeGray').onclick = () => setEdition('gray');
   $('btnOpenLibs').onclick = () => setLibsOpen(!state.libsOpen);
+  $('btnReport').onclick = () => {
+    if (state.reportOpen) setReportOpen(false);
+    else openReport({ type: state.query.trim() && !state.filtered.length ? 'asset-request' : 'asset-request', summary: state.query.trim() && !state.filtered.length ? state.query.trim() : '' });
+  };
   $('btnAbout').onclick = () => openAbout();
   $('btnCloseLibs').onclick = () => setLibsOpen(false);
   $('libModalBackdrop').onclick = e => {
@@ -4314,12 +6305,19 @@ async function init() {
       setTimeout(() => { btn.classList.remove('copied'); btn.textContent = 'Copy credit'; }, 1200);
     }
   };
+  $('btnReportIcon').onclick = () => {
+    openReport({
+      type: 'asset-error',
+      iconId: state.selectedId || ''
+    });
+  };
   $('tileSeg').querySelectorAll('button[data-tiles]').forEach(btn => {
     btn.onclick = () => setTileCount(Number(btn.dataset.tiles));
   });
   $('brandReset').onclick = e => {
     e.preventDefault();
     if (state.libsOpen) setLibsOpen(false);
+    if (state.reportOpen) setReportOpen(false);
     if (!state.sidebarCollapsed) setSidebarCollapsed(true);
     resetFilters();
   };
@@ -4381,7 +6379,29 @@ async function init() {
     searchInput.focus();
   };
 
-  state.manifest = JSON.parse(await fetchText(`${API_BASE}/manifest.json`));
+  try {
+    state.manifest = JSON.parse(await fetchText(`${API_BASE}/manifest.json`));
+  } catch (err) {
+    const msg = err && err.message ? err.message : 'Failed to load catalog manifest';
+    scLog('boot-error', msg);
+    $('inspName').textContent = 'Catalog unavailable';
+    const grid = $('iconGrid');
+    grid.replaceChildren();
+    const empty = document.createElement('div');
+    empty.className = 'empty-state';
+    empty.innerHTML = '<p>Could not load the svgcase catalog index.</p><div class="empty-actions"><button type="button" id="btnBootRetry" class="empty-pri">Retry</button><button type="button" id="btnBootReport">Report log</button></div>';
+    grid.appendChild(empty);
+    $('btnBootRetry').onclick = () => location.reload();
+    $('btnBootReport').onclick = () => openReport({
+      type: 'bug',
+      subtype: IN_EMBED ? 'embed-svguest' : 'other',
+      summary: 'Catalog manifest failed to load',
+      details: msg,
+      includeDiagnostics: true
+    });
+    return;
+  }
+
   const totalCatCounts = new Map();
   for (const m of state.manifest) {
     state.byId.set(m.id, m);

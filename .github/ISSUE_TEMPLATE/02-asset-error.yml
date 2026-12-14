@@ -1,0 +1,45 @@
+name: Element / Metadata Error (素材或标注错误)
+description: Report a scientific inaccuracy, #id part label mistake, missing alias, palette issue, or SVG rendering defect.
+title: "[Asset Error] "
+labels: ["asset-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may write in **English or 中文**. Screenshots are welcome here.
+  - type: input
+    id: icon_id
+    attributes:
+      label: Element ID
+      placeholder: e.g. chloroplast
+    validations:
+      required: true
+  - type: input
+    id: part_id
+    attributes:
+      label: Specific #id part (optional)
+      placeholder: e.g. thylakoid-stack-1
+  - type: dropdown
+    id: subtype
+    attributes:
+      label: Issue type
+      options:
+        - Scientific / anatomical accuracy
+        - Part label / description / metadata
+        - Visual / SVG / export / tiling glitch
+        - Palette / single-part recoloring
+        - Missing search alias / Chinese term
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong and what should it be?
+      placeholder: Describe the inaccuracy or rendering problem and the expected correction
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference DOI or link (optional)
+      placeholder: https://doi.org/10.xxxx/...

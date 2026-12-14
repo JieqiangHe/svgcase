@@ -1,0 +1,30 @@
+name: Other Feedback / Suggestion (其他建议)
+description: Suggest Chinese/English search aliases, journal palettes, port-locking extensions, MCP improvements, or custom SVG contributions.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may write in **English or 中文**.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Search alias / Chinese-English term
+        - Journal palette / colorblind scheme
+        - Tiling / port-locking extension
+        - MCP / AI integration
+        - License / CC BY 4.0 attribution
+        - Contribute custom Mineral Plate SVG
+        - General suggestion / other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      placeholder: Share your suggestion, search terms, palette hexes, or question
+    validations:
+      required: true

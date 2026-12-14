@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.2.4';
+const VERSION = '1.3.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 

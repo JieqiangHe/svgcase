@@ -1,0 +1,35 @@
+name: Bug & Diagnostic Log (功能故障与日志)
+description: Report a bug in the web catalog, search, SVG export, svguest embed mode, or MCP server.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may write in **English or 中文**. You can paste a diagnostic log copied from the in-app **Feedback** dialog and attach screenshots if helpful.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Search & filtering
+        - Copy / Download SVG
+        - Embedded inside svguest / TBtools
+        - MCP / AI figure integration
+        - UI layout / theme / mobile
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps to reproduce & expected behavior
+      placeholder: What you did, what happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Diagnostic log JSON (optional)
+      description: Paste the sanitized JSON from Feedback -> Copy JSON if available.
+      render: json
