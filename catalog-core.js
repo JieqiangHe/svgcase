@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.2.1';
+const VERSION = '1.2.2';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -833,7 +833,7 @@ const ZH_TERMS = {
   '表皮': ['epidermis', 'epidermal'], '内皮层': ['endodermis'], '皮层': ['cortex'],
   '中柱鞘': ['pericycle'], '中柱': ['stele'], '凯氏带': ['casparian'],
   '角质层': ['cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
-  '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔': ['stoma'],
+  '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
   '叶片': ['leaf'], '叶子': ['leaf'], '叶': ['leaf'],
   '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['root-lateral-primordium', 'lateral'], '根毛': ['root-hair-cell', 'root-hair', 'root hair'],
@@ -869,7 +869,7 @@ const ZH_TERMS = {
   '芒果': ['mango'], '荔枝': ['lychee'], '菠萝': ['pineapple'], '凤梨': ['pineapple'],
   '咖啡': ['coffee'], '茶树': ['tea'], '茶叶': ['tea'], '茶': ['tea'], '植物': ['plant'],
 
-  '盐碱': ['saline-alkali'], '盐胁迫': ['salt', 'saline'], '碱胁迫': ['alkali', 'alkaline'],
+  '耐盐碱': ['saline-alkali', 'saline'], '耐盐': ['salt', 'saline'], '盐碱': ['saline-alkali'], '盐胁迫': ['salt', 'saline'], '碱胁迫': ['alkali', 'alkaline'],
   '盐害': ['salt', 'saline'], '碱害': ['alkali', 'alkaline'], '干旱': ['drought'],
   '冷害': ['chilling'], '低温': ['chilling'], '冻害': ['freezing'], '胁迫': ['stress'],
   '失绿': ['chlorosis'], '黄化': ['seedling-etiolated-dark', 'chlorosis'], '坏死': ['necrosis'], '萎蔫': ['wilted', 'drought'],

@@ -294,7 +294,24 @@ def bbox_to_int_quad(bb: dict) -> list[int]:
     return [x1, y1, x2, y2]
 
 
-def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str) -> dict:
+TEXT_TAG_RE = re.compile(r"<text\b[^>]*>([^<]+)</text>")
+
+
+def extract_svg_texts(svg_txt: str) -> list[str]:
+    """Return deduplicated visible <text> labels already baked into an icon SVG."""
+    out: list[str] = []
+    seen: set[str] = set()
+    for m in TEXT_TAG_RE.finditer(svg_txt or ""):
+        t = re.sub(r"\s+", " ", m.group(1)).strip()
+        if t and t not in seen:
+            seen.add(t)
+            out.append(t)
+            if len(out) >= 6:
+                break
+    return out
+
+
+def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "") -> dict:
     """Compact MCP discovery record for one icon (no raw SVG path geometry)."""
     w = max(1, bbox[2] - bbox[0])
     h = max(1, bbox[3] - bbox[1])
@@ -316,6 +333,9 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str) -> dict:
     pf = detect_port_family(meta)
     if pf:
         entry["portFamily"] = pf
+    texts = extract_svg_texts(svg_txt)
+    if texts:
+        entry["texts"] = texts
     if "relations" in meta and meta["relations"]:
         entry["relations"] = meta["relations"]
     return entry
@@ -391,7 +411,7 @@ def sync_all(use_browser=True):
             bbox = cached_bboxes[icon_id][1]
         else:
             bbox = [18, 18, 238, 238]
-        mcp_icons.append(build_mcp_entry(metas_by_id[icon_id], bbox, sh))
+        mcp_icons.append(build_mcp_entry(metas_by_id[icon_id], bbox, sh, gray_by_id[icon_id]))
 
     mcp_payload = {
         "version": ver,
@@ -529,7 +549,7 @@ def validate(check_bbox=True):
         assert search_index[stem] == build_search_entry(meta), f"{stem}: search-index.json out of sync"
         mcp_entry = mcp_by_id[stem]
         assert isinstance(mcp_entry.get("bbox"), list) and len(mcp_entry["bbox"]) == 4, f"{stem}: invalid mcp bbox"
-        expected_mcp = build_mcp_entry(meta, mcp_entry["bbox"], svg_short_hash(txt))
+        expected_mcp = build_mcp_entry(meta, mcp_entry["bbox"], svg_short_hash(txt), txt)
         assert mcp_entry == expected_mcp, f"{stem}: mcp-index.json out of sync"
         for part_id in meta["description"]["parts"]:
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"

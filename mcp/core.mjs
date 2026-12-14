@@ -489,6 +489,32 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return searchPromise;
   }
 
+  function dockHintFor(mcp, item) {
+    const pf = mcp && mcp.portFamily;
+    const id = item.id || '';
+    if (pf === 'soil-strip') {
+      return 'soil horizon sits at top ~15-25% of box (tiled width ≈ (256+(tiles-1)*216)/256 * boxHeight); draw soil first and overlap plant root zone directly INTO the soil body so stem/rosette sits flush on the ground surface';
+    }
+    if (pf === 'plant-strip') {
+      return 'includes built-in ground horizon at bottom ~25%; dock flush onto soil-strip or use standalone';
+    }
+    if (pf === 'lipid-bilayer') {
+      return id.includes('membrane')
+        ? 'horizontal lipid bilayer spanning y=41%..59% of 256-canvas (rendered width = (256+(tiles-1)*216)/256 * boxHeight); draw BEFORE transmembrane proteins using matching y/height and data-fit="canvas"'
+        : 'transmembrane protein spanning y=41%..59% of 256-canvas; draw AFTER membrane-bilayer with identical y/height, x inside the bilayer span, and data-fit="canvas"';
+    }
+    if (pf === 'genomic-track') {
+      return 'DNA backbone locked at y=50% of 256-canvas; use data-fit="canvas" with identical y/height and horizontal pitch = 0.8125 * boxWidth';
+    }
+    if (pf === 'anchor-mark') {
+      return 'attachable mark pin; dock stem tip directly onto target site';
+    }
+    if (item.categories && item.categories[0] === 'plants-crops' && /(bolting|rosette|seedling|plant|shoot|crop|root)/.test(id) && !/(seed-|floral-|leaf-|fruit|kernel|ear|pod|berry|cross-section)/.test(id)) {
+      return 'whole plant with stem/rosette base at ~78% down box and roots in bottom ~22%; align stem base flush with soil top horizon so roots extend DOWN INTO soil';
+    }
+    return '';
+  }
+
   function compactSearchHit(idxState, item, matchInfo) {
     const mcp = idxState.mcpById.get(item.id);
     const out = {
@@ -504,6 +530,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     };
     if (item.tiling) out.tiling = item.tiling;
     if (mcp && mcp.portFamily) out.portFamily = mcp.portFamily;
+    if (mcp && Array.isArray(mcp.texts) && mcp.texts.length) out.texts = mcp.texts;
+    const dock = dockHintFor(mcp, item);
+    if (dock) out.dock = dock;
     if (matchInfo) {
       out.score = matchInfo.score;
       out.match_source = matchInfo.badgeSource;
@@ -512,6 +541,29 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     }
     return out;
+  }
+
+  function extractZhBioHits(raw) {
+    const low = String(raw || '').toLowerCase();
+    const hits = [];
+    const seen = new Set();
+    let i = 0;
+    while (i < low.length) {
+      let found = null;
+      for (const k of CORE.ZH_KEYS) {
+        if (low.startsWith(k, i)) { found = k; break; }
+      }
+      if (found) {
+        if (!seen.has(found)) {
+          seen.add(found);
+          hits.push(found);
+        }
+        i += found.length;
+      } else {
+        i += 1;
+      }
+    }
+    return hits;
   }
 
   async function runSearch(args = {}) {
@@ -523,9 +575,41 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    const { items, matchById } = query
+    let { items, matchById } = query
       ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, query, category)
       : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
+
+    if (query && !items.length && /[\u3400-\u9fff]/.test(query)) {
+      const zhHits = extractZhBioHits(query);
+      if (zhHits.length) {
+        const cleaned = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhHits.join(' '), category);
+        if (cleaned.items.length) {
+          items = cleaned.items;
+          matchById = cleaned.matchById;
+        } else if (zhHits.length > 1) {
+          const mergedItems = new Map();
+          const mergedMatch = new Map();
+          for (const zhTerm of zhHits.slice(0, 6)) {
+            const sub = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhTerm, category);
+            for (const it of sub.items.slice(0, 6)) {
+              const mi = sub.matchById.get(it.id);
+              const prev = mergedMatch.get(it.id);
+              if (!prev || (mi && mi.score > prev.score)) {
+                mergedItems.set(it.id, it);
+                if (mi) mergedMatch.set(it.id, mi);
+              }
+            }
+          }
+          items = Array.from(mergedItems.values()).sort((a, b) => {
+            const sa = mergedMatch.get(a.id)?.score || 0;
+            const sb = mergedMatch.get(b.id)?.score || 0;
+            return sb - sa;
+          });
+          matchById = mergedMatch;
+        }
+      }
+    }
+
     const filtered = items.filter(it => {
       if (kind && it.kind !== kind) return false;
       if (tileableOnly && !it.tiling) return false;
@@ -590,6 +674,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         not_found.push({ id, did_you_mean: [] });
         continue;
       }
+      const item = idxState.manifestById.get(id) || { id: meta.id, categories: meta.categories };
+      const dock = dockHintFor(mcp, item);
       icons.push({
         id: meta.id,
         name: meta.name,
@@ -599,6 +685,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         bbox: mcp ? mcp.bbox : [18, 18, 238, 238],
         aspect: mcp ? mcp.aspect : 1,
         ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
+        ...(mcp && Array.isArray(mcp.texts) && mcp.texts.length ? { texts: mcp.texts } : {}),
+        ...(dock ? { dock } : {}),
         ...(meta.tiling ? { tiling: meta.tiling } : {}),
         biology: meta.description.biology,
         scope: meta.description.scope,

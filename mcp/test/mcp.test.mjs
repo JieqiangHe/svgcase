@@ -462,4 +462,35 @@ test('indexTtlMs automatically hot-reloads newly added catalog icons without res
   assert.equal(r2.structuredContent.results[0].id, 'casparian-strip-demo');
 });
 
+test('MCP search & details expose built-in texts, spatial docking hints, and smart CJK clause fallback', async () => {
+  const vac = await server.callTool('search_icons', { query: 'vacuole', limit: 3 });
+  const vacHit = vac.structuredContent.results.find(r => r.id === 'vacuole');
+  assert.ok(vacHit, 'expected vacuole hit');
+  assert.ok(Array.isArray(vacHit.texts) && vacHit.texts.includes('pH 5.5') && vacHit.texts.includes('H+'));
 
+  const soil = await server.callTool('search_icons', { query: 'soil-saline', limit: 3 });
+  const soilHit = soil.structuredContent.results.find(r => r.id === 'soil-saline');
+  assert.ok(soilHit && Array.isArray(soilHit.texts) && soilHit.texts.includes('Na+'));
+  assert.ok(soilHit.dock && soilHit.dock.includes('overlap plant root zone'));
+
+  const det = await server.callTool('get_icon_details', { ids: ['arabidopsis-bolting', 'proton-pump-atpase', 'vacuole'] });
+  const byId = Object.fromEntries(det.structuredContent.icons.map(x => [x.id, x]));
+  assert.ok(byId['arabidopsis-bolting'].dock && byId['arabidopsis-bolting'].dock.includes('roots'));
+  assert.ok(byId['proton-pump-atpase'].dock && byId['proton-pump-atpase'].dock.includes('membrane-bilayer'));
+  assert.ok(Array.isArray(byId['proton-pump-atpase'].texts) && byId['proton-pump-atpase'].texts.includes('ATP'));
+  assert.ok(Array.isArray(byId['vacuole'].texts) && byId['vacuole'].texts.includes('pH 5.5'));
+
+  // Smart CJK clause fallback handles verbs/glue chars and compound multi-entity phrases without false positives
+  const ar = await server.callTool('search_icons', { query: '拟南芥长', limit: 3 });
+  assert.ok(ar.structuredContent.results.some(r => r.id.startsWith('arabidopsis-')));
+
+  const sto = await server.callTool('search_icons', { query: '气孔关闭', limit: 3 });
+  assert.equal(sto.structuredContent.results[0].id, 'stoma-kidney-closed');
+
+  const comp = await server.callTool('search_icons', { query: '水稻干旱胁迫', limit: 6 });
+  assert.ok(comp.structuredContent.results.some(r => r.id === 'rice-plant'));
+  assert.ok(comp.structuredContent.results.some(r => r.id.includes('drought')));
+
+  const none = await server.callTool('search_icons', { query: '恐龙化石', limit: 3 });
+  assert.equal(none.structuredContent.results.length, 0);
+});
