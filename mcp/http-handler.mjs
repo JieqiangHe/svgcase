@@ -236,6 +236,6 @@ export function createStreamableHttpHandler(server) {
 
 export function createRemoteMcpHandler(baseUrl, options = {}) {
   const loader = createHttpAssetLoader(baseUrl, options);
-  const server = createSvgcaseMcpServer(loader);
+  const server = createSvgcaseMcpServer(loader, typeof options.ttlMs === 'number' ? { indexTtlMs: options.ttlMs } : {});
   return createStreamableHttpHandler(server);
 }

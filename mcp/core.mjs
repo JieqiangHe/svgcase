@@ -18,7 +18,7 @@ const HEX6_RE = /^#[0-9a-f]{6}$/i;
 const SERVER_INSTRUCTIONS = [
   'svgcase is a scientific illustration vector library of 546+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts).',
   'Workflow for multi-element scientific figures (pathways, mechanisms, schematics):',
-  '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to find matching elements, their true bbox/aspect, palettes, and tileability.',
+  '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to find matching elements, their true bbox/aspect, palettes, and tileability. Because catalog metadata is English-only, always translate Chinese or other non-English biological concepts into concise standard English scientific terms (e.g. 凯氏带 -> "casparian strip", 盐碱土 -> "saline soil") so newly added icons match immediately without relying on the Chinese alias dictionary.',
   '2. Optionally call get_icon_details when you need part #ids for custom recoloring or port/relation info.',
   '3. In your composed <svg>, place matched icons via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" data-edition="color|mono" data-palette="<palette-id>" data-fit="bbox|canvas" data-tiles="1..4" data-flip="x|y|xy" data-rotate="deg" data-overrides=\'{"part-id":"#hex"}\' /> placeholders instead of copying raw path coordinates.',
   '4. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically).',
@@ -66,13 +66,13 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'search_icons',
     title: 'Search svgcase Icons',
-    description: 'Search 546+ scientific SVG elements using English or Chinese biology terms, icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
+    description: 'Search 546+ scientific SVG elements using standard English biology terms (preferred — translate Chinese/non-English terms into English first so newly added icons always match), icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
     inputSchema: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Search query in English or Chinese (e.g. "chloroplast", "盐胁迫 叶片", "#thylakoid", "CRISPR Cas9"). Omit to browse by filter.'
+          description: 'Concise standard English biology query (translate Chinese/non-English user terms to English first, e.g. "chloroplast", "saline soil", "casparian strip", "#thylakoid", "CRISPR Cas9"; Chinese fallback also supported). Omit to browse by filter.'
         },
         category: {
           type: 'string',
@@ -109,7 +109,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'batch_search_icons',
     title: 'Batch Search svgcase Icons',
-    description: 'Search multiple biological concepts in a single round-trip (up to 15 queries at once). Ideal when planning a multi-element scientific figure or pathway diagram.',
+    description: 'Search multiple biological concepts in a single round-trip (up to 15 queries at once). Always translate Chinese or other non-English concepts into concise standard English scientific terms first so newly added catalog icons match immediately.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -118,7 +118,7 @@ export const TOOL_DEFINITIONS = [
           items: { type: 'string' },
           minItems: 1,
           maxItems: 15,
-          description: 'List of English or Chinese entity/concept queries (e.g. ["chloroplast", "saline soil", "proton pump", "vacuole"]).'
+          description: 'List of concise standard English scientific entity/concept queries (translate non-English terms first, e.g. ["chloroplast", "saline soil", "proton pump", "vacuole"]).'
         },
         limit_per_query: {
           type: 'integer',
@@ -403,12 +403,25 @@ function rpcErr(id, code, message, data) {
   return { jsonrpc: '2.0', id: id ?? null, error: err };
 }
 
-export function createSvgcaseMcpServer(loader) {
+const DEFAULT_INDEX_TTL_MS = 10 * 60 * 1000;
+
+export function createSvgcaseMcpServer(loader, options = {}) {
+  const indexTtlMs = options && typeof options.indexTtlMs === 'number'
+    ? options.indexTtlMs
+    : DEFAULT_INDEX_TTL_MS;
   let catalogPromise = null;
+  let catalogLoadedAt = 0;
   let searchPromise = null;
+  let searchLoadedAt = 0;
 
   async function ensureCatalogIndex() {
+    const now = Date.now();
+    if (catalogPromise && indexTtlMs > 0 && catalogLoadedAt > 0 && (now - catalogLoadedAt) >= indexTtlMs) {
+      catalogPromise = null;
+      searchPromise = null;
+    }
     if (!catalogPromise) {
+      catalogLoadedAt = now;
       catalogPromise = (async () => {
         const mcpIndex = await loader.getMcpIndex();
         let manifest;
@@ -441,6 +454,7 @@ export function createSvgcaseMcpServer(loader) {
         };
       })().catch(err => {
         catalogPromise = null;
+        catalogLoadedAt = 0;
         throw err;
       });
     }
@@ -448,7 +462,13 @@ export function createSvgcaseMcpServer(loader) {
   }
 
   async function ensureIndex() {
+    const now = Date.now();
+    if (searchPromise && indexTtlMs > 0 && searchLoadedAt > 0 && (now - searchLoadedAt) >= indexTtlMs) {
+      catalogPromise = null;
+      searchPromise = null;
+    }
     if (!searchPromise) {
+      searchLoadedAt = now;
       searchPromise = (async () => {
         const [cat, searchIndex] = await Promise.all([
           ensureCatalogIndex(),
@@ -462,6 +482,7 @@ export function createSvgcaseMcpServer(loader) {
         };
       })().catch(err => {
         searchPromise = null;
+        searchLoadedAt = 0;
         throw err;
       });
     }

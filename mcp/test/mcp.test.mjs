@@ -406,3 +406,60 @@ test('EdgeOne tiered loader avoids search-index.json for card/init/tokens/batch-
   assert.ok(!fetched.includes('manifest.json'), 'mcp-index.json should satisfy manifest without extra fetch');
 });
 
+test('indexTtlMs automatically hot-reloads newly added catalog icons without restarting MCP server', async () => {
+  let rev = 1;
+  const baseMcp = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'mcp-index.json'), 'utf8'));
+  const baseSearch = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
+  const loader = {
+    getManifest: async () => null,
+    getMcpIndex: async () => {
+      if (rev === 1) return baseMcp;
+      return {
+        ...baseMcp,
+        count: baseMcp.icons.length + 1,
+        icons: [
+          ...baseMcp.icons,
+          {
+            id: 'casparian-strip-demo',
+            name: 'Casparian Strip Demo',
+            kind: 'base',
+            category: 'plant-anatomy',
+            aliases: ['endodermis barrier'],
+            bbox: [24, 24, 232, 232],
+            aspect: 1,
+            palettes: [{ id: 'mineral-default', name: 'Default' }]
+          }
+        ]
+      };
+    },
+    getSearchIndex: async () => {
+      if (rev === 1) return baseSearch;
+      return {
+        ...baseSearch,
+        'casparian-strip-demo': {
+          p: { 'suberin-band': 'Suberin barrier band' },
+          b: 'Casparian strip endodermal apoplastic barrier',
+          s: 'Single cross-section element',
+          l: ['Default']
+        }
+      };
+    },
+    getMeta: async () => null,
+    getGraySvg: async () => null,
+    getColorSvg: async () => null,
+    getDoc: async () => null
+  };
+
+  const srv = createSvgcaseMcpServer(loader, { indexTtlMs: 25 });
+  const r1 = await srv.callTool('search_icons', { query: 'casparian strip demo', limit: 3 });
+  assert.equal(r1.structuredContent.results.length, 0);
+
+  rev = 2;
+  await new Promise(resolve => setTimeout(resolve, 40));
+
+  const r2 = await srv.callTool('search_icons', { query: 'casparian strip demo', limit: 3 });
+  assert.equal(r2.structuredContent.results.length, 1);
+  assert.equal(r2.structuredContent.results[0].id, 'casparian-strip-demo');
+});
+
+
