@@ -33,7 +33,7 @@ Any clear credit line satisfies CC BY 4.0. Ready-to-use examples for figure lege
 
 ## 2. Code, Web Catalog & Design Skill — MIT License
 
-The web catalog (`index.html`), repository sync/validation scripts (`scripts/`, excluding third-party fonts in `scripts/fonts/` which are licensed under SIL OFL 1.1 — see [`scripts/fonts/HANDLEE-LICENSE.txt`](scripts/fonts/HANDLEE-LICENSE.txt)), and the portable Mineral Plate design skill (`skills/`) are licensed under the **MIT License**:
+The web catalog (`index.html`), repository sync/validation scripts (`scripts/`), and the portable Mineral Plate design skill (`skills/`) are licensed under the **MIT License**:
 
 ```text
 MIT License
