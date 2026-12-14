@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>svgcase — Scientific Vector Asset Library for svguest</title>
 <meta name="description" content="Composable publication-grade scientific SVG elements in grayscale (icons/) and curated journal palettes (icons-color/), with selectable #id parts for svguest.">
-<link id="favIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 24 166 130'%3E%3Cg transform='translate(-37 -65)' fill='none' stroke='%23262626' stroke-width='11'%3E%3Crect x='44' y='111' width='152' height='100' rx='5'/%3E%3Cpath d='M98 111V101Q98 95 104 95H136Q142 95 142 101V111'/%3E%3C/g%3E%3C/svg%3E">
-<script>{const p=new URLSearchParams(window.__SC_PRE_QUERY||location.search);const em=p.get('embed')==='1';if(em){document.documentElement.classList.add('in-embed');const t=p.get('theme');(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)&&(document.documentElement.dataset.theme='dark');}else{let t;try{t=localStorage.scTheme}catch(_){}(t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches)&&(document.documentElement.dataset.theme='dark');}}</script>
+<link id="favIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 24 166 130'%3E%3Cstyle%3E@media(prefers-color-scheme:dark)%7Bg%7Bstroke:%23e3e3e3%7D%7D%3C/style%3E%3Cg transform='translate(-37 -65)' fill='none' stroke='%23262626' stroke-width='11'%3E%3Crect x='44' y='111' width='152' height='100' rx='5'/%3E%3Cpath d='M98 111V101Q98 95 104 95H136Q142 95 142 101V111'/%3E%3C/g%3E%3C/svg%3E">
+<script>{const d=matchMedia('(prefers-color-scheme:dark)').matches,f=document.getElementById('favIcon');if(f&&d)f.href=f.href.replace("stroke='%23262626'","stroke='%23e3e3e3'");const p=new URLSearchParams(window.__SC_PRE_QUERY||location.search);const em=p.get('embed')==='1';if(em){document.documentElement.classList.add('in-embed');const t=p.get('theme');(t?t==='dark':d)&&(document.documentElement.dataset.theme='dark');}else{let t;try{t=localStorage.scTheme}catch(_){}(t?t==='dark':d)&&(document.documentElement.dataset.theme='dark');}}</script>
 <style>
 /* ---------- theme tokens (aligned 1:1 with svguest app.html light/dark palette; no glass, no gradients) ---------- */
 :root {
@@ -1383,11 +1383,19 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
     bottom: 0;
     width: min(100vw, 400px);
     z-index: 45;
-    box-shadow: -8px 0 28px #00000038;
+    box-shadow: none;
+    visibility: hidden;
+    pointer-events: none;
     transform: translateX(100%);
-    transition: transform .22s cubic-bezier(.2, .8, .2, 1);
+    transition: transform .22s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .22s;
   }
-  .inspector.open { transform: translateX(0); }
+  .inspector.open {
+    box-shadow: -8px 0 28px #00000038;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+    transition: transform .22s cubic-bezier(.2, .8, .2, 1), visibility 0s linear 0s;
+  }
   .drawer-close { display: grid; }
 }
 
@@ -2041,6 +2049,8 @@ html.in-embed .workbench {
     width: auto;
     z-index: auto;
     box-shadow: none;
+    visibility: visible;
+    pointer-events: auto;
     transform: none;
     transition: none;
   }
@@ -2189,14 +2199,18 @@ html.in-embed .workbench {
     bottom: 0;
     width: min(calc(100vw - 18px), 344px);
     z-index: 45;
-    box-shadow: -8px 0 28px #00000038;
+    box-shadow: none;
+    visibility: hidden;
     transform: translateX(100%);
     pointer-events: none;
-    transition: transform .22s cubic-bezier(.2, .8, .2, 1);
+    transition: transform .22s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .22s;
   }
   html.in-embed .inspector.open {
+    box-shadow: -8px 0 28px #00000038;
+    visibility: visible;
     transform: translateX(0);
     pointer-events: auto;
+    transition: transform .22s cubic-bezier(.2, .8, .2, 1), visibility 0s linear 0s;
   }
   html.in-embed .drawer-close {
     display: grid;
@@ -2503,7 +2517,7 @@ html.in-embed .workbench {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.2.2"></script>
+<script src="catalog-core.js?v=1.2.3"></script>
 <script>
 'use strict';
 
@@ -3006,14 +3020,18 @@ function savedTheme() {
   try { return localStorage.scTheme; } catch (_) { return null; }
 }
 
+function syncBrowserFavicon(dark) {
+  const fav = $('favIcon');
+  if (!fav) return;
+  const href = fav.getAttribute('href') || '';
+  const next = href.replace(/stroke='%23[0-9a-fA-F]{6}'/, `stroke='${dark ? '%23e3e3e3' : '%23262626'}'`);
+  if (next !== href) fav.href = next;
+}
+
 function applyTheme(dark, animate = true) {
   const root = document.documentElement;
   if (dark) root.dataset.theme = 'dark';
   else delete root.dataset.theme;
-  const fav = $('favIcon');
-  if (fav) {
-    fav.href = fav.getAttribute('href').replace(/%23[0-9a-fA-F]{6}/, dark ? '%23e3e3e3' : '%23262626');
-  }
   const lightBtn = $('themeLight');
   const darkBtn = $('themeDark');
   if (lightBtn && darkBtn) {
@@ -3043,7 +3061,9 @@ function toggleTheme() {
   setTheme(document.documentElement.dataset.theme !== 'dark');
 }
 
+syncBrowserFavicon(SD.matches);
 SD.addEventListener('change', e => {
+  syncBrowserFavicon(e.matches);
   if (!IN_EMBED && !savedTheme()) applyTheme(e.matches, true);
 });
 

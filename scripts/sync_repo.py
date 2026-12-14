@@ -295,6 +295,8 @@ def bbox_to_int_quad(bb: dict) -> list[int]:
 
 
 TEXT_TAG_RE = re.compile(r"<text\b[^>]*>([^<]+)</text>")
+TEXT_ID_RE = re.compile(r'<text\b[^>]*\bid="([^"]+)"[^>]*>([^<]+)</text>')
+MEMBRANE_STUB_RE = re.compile(r'\bid="(?:pm|thylakoid|er-mem|fluid-bilayer)-(?:left|right)"')
 
 
 def extract_svg_texts(svg_txt: str) -> list[str]:
@@ -307,6 +309,19 @@ def extract_svg_texts(svg_txt: str) -> list[str]:
             seen.add(t)
             out.append(t)
             if len(out) >= 6:
+                break
+    return out
+
+
+def extract_svg_text_ids(svg_txt: str) -> dict[str, str]:
+    """Return {textElementId: label} map for built-in SVG <text> nodes (supports deterministic relabeling)."""
+    out: dict[str, str] = {}
+    for m in TEXT_ID_RE.finditer(svg_txt or ""):
+        tid = m.group(1).strip()
+        val = re.sub(r"\s+", " ", m.group(2)).strip()
+        if tid and val and tid not in out:
+            out[tid] = val
+            if len(out) >= 8:
                 break
     return out
 
@@ -336,6 +351,11 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
     texts = extract_svg_texts(svg_txt)
     if texts:
         entry["texts"] = texts
+    text_ids = extract_svg_text_ids(svg_txt)
+    if text_ids:
+        entry["textIds"] = text_ids
+    if MEMBRANE_STUB_RE.search(svg_txt or ""):
+        entry["hasMembraneStubs"] = True
     if "relations" in meta and meta["relations"]:
         entry["relations"] = meta["relations"]
     return entry

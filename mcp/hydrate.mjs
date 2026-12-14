@@ -81,6 +81,57 @@ function parseOverrides(raw) {
   return Object.keys(clean).length ? clean : null;
 }
 
+function parseTextOverrides(raw) {
+  if (!raw) return null;
+  let parsed = null;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (_) {
+    try {
+      parsed = JSON.parse(raw.replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
+    } catch (__) {
+      return null;
+    }
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
+  const clean = {};
+  for (const [k, v] of Object.entries(parsed)) {
+    if (typeof k === 'string' && k.trim() && (typeof v === 'string' || typeof v === 'number')) {
+      clean[k.trim()] = String(v).slice(0, 32);
+    }
+  }
+  return Object.keys(clean).length ? clean : null;
+}
+
+function parseHideParts(raw) {
+  if (!raw) return null;
+  const list = String(raw).split(/[\s,]+/).map(s => s.trim()).filter(Boolean);
+  return list.length ? list : null;
+}
+
+function parseAnchor(el) {
+  const raw = CORE.getAttr(el, 'data-anchor') || CORE.getAttr(el, 'anchor');
+  if (!raw) return null;
+  const nums = raw.trim().split(/[\s,]+/).map(Number);
+  if (nums.length >= 2 && Number.isFinite(nums[0]) && Number.isFinite(nums[1])) {
+    return [nums[0], nums[1]];
+  }
+  return null;
+}
+
+function parseAlign(raw) {
+  const parts = String(raw || '').trim().toLowerCase().split(/[\s,]+/).filter(Boolean);
+  let ax = 0.5;
+  let ay = 0.5;
+  for (const p of parts) {
+    if (p === 'left' || p === 'start') ax = 0;
+    else if (p === 'right' || p === 'end') ax = 1;
+    else if (p === 'top') ay = 0;
+    else if (p === 'bottom') ay = 1;
+  }
+  return [ax, ay];
+}
+
 function makeMissingPlaceholder(refId, box) {
   const [x, y, w, h] = box || [0, 0, 120, 120];
   const cx = fmtNum(x + w / 2);
@@ -159,6 +210,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const rotate = parseFloat(CORE.getAttr(el, 'data-rotate') || CORE.getAttr(el, 'rotate') || '0') || 0;
     const strokeMode = (CORE.getAttr(el, 'data-stroke') || defaultStrokeMode).toLowerCase();
     const overrides = parseOverrides(CORE.getAttr(el, 'data-overrides') || CORE.getAttr(el, 'overrides'));
+    const textOverrides = parseTextOverrides(CORE.getAttr(el, 'data-text') || CORE.getAttr(el, 'text-overrides'));
+    const hideParts = parseHideParts(CORE.getAttr(el, 'data-hide') || CORE.getAttr(el, 'hide'));
+    const stripRaw = (CORE.getAttr(el, 'data-strip-membrane') || CORE.getAttr(el, 'strip-membrane') || '').trim().toLowerCase();
+    const stripMembrane = stripRaw === '1' || stripRaw === 'true' || stripRaw === 'yes';
+    const anchor = parseAnchor(el);
+    const anchorSize = parseFloat(CORE.getAttr(el, 'data-size') || CORE.getAttr(el, 'size') || '0') || 0;
+    const [alignX, alignY] = parseAlign(CORE.getAttr(el, 'data-align') || CORE.getAttr(el, 'align'));
     const box = parseBox(el);
     const holderId = CORE.getAttr(el, 'id') || `sc${idx + 1}`;
     const existingTransform = CORE.getAttr(el, 'transform') || '';
@@ -206,10 +264,34 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
     let tfStr = existingTransform;
     let strokeScale = 1;
-    if (box) {
+    let renderedBox = box ? box.slice() : [sx1, sy1, sw, sh];
+    const ap = info.relations && info.relations.anchorPort;
+
+    if (anchor && ap && typeof ap.x === 'number' && typeof ap.y === 'number') {
+      const targetH = anchorSize > 0 ? anchorSize : (box ? box[3] : 40);
+      const u = targetH / sh;
+      const fx = flip.includes('x') ? -1 : 1;
+      const fy = flip.includes('y') ? -1 : 1;
+      if (strokeMode === 'optical') {
+        strokeScale = computeOpticalStrokeScale(u, upm);
+      }
+      const parts = [
+        `translate(${fmtNum(anchor[0])} ${fmtNum(anchor[1])})`,
+        ...(rotate ? [`rotate(${fmtNum(rotate)})`] : []),
+        `scale(${fmtNum(u * fx)} ${fmtNum(u * fy)})`,
+        `translate(${fmtNum(-ap.x)} ${fmtNum(-ap.y)})`
+      ];
+      tfStr = existingTransform ? `${existingTransform} ${parts.join(' ')}` : parts.join(' ');
+      const rw = sw * u;
+      const rh = sh * u;
+      renderedBox = [
+        Number((anchor[0] + (sx1 - ap.x) * u).toFixed(1)),
+        Number((anchor[1] + (sy1 - ap.y) * u).toFixed(1)),
+        Number(rw.toFixed(1)),
+        Number(rh.toFixed(1))
+      ];
+    } else if (box) {
       const [tx, ty, tw, th] = box;
-      const tcx = tx + tw / 2;
-      const tcy = ty + th / 2;
       const fx = flip.includes('x') ? -1 : 1;
       const fy = flip.includes('y') ? -1 : 1;
       let sx, sy;
@@ -221,6 +303,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
         sx = u;
         sy = u;
       }
+      const rw = sw * Math.abs(sx);
+      const rh = sh * Math.abs(sy);
+      const rx = tx + (tw - rw) * alignX;
+      const ry = ty + (th - rh) * alignY;
+      const tcx = rx + rw / 2;
+      const tcy = ry + rh / 2;
+      renderedBox = [Number(rx.toFixed(1)), Number(ry.toFixed(1)), Number(rw.toFixed(1)), Number(rh.toFixed(1))];
       if (strokeMode === 'optical') {
         strokeScale = computeOpticalStrokeScale(Math.min(Math.abs(sx), Math.abs(sy)), upm);
       }
@@ -249,6 +338,9 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       edition,
       palette,
       overrides,
+      ...(hideParts ? { hide_parts: hideParts } : {}),
+      ...(stripMembrane ? { strip_membrane: true } : {}),
+      ...(textOverrides ? { text_overrides: textOverrides } : {}),
       tiles: effTiles,
       css_mode: 'inline',
       id_prefix: idPrefix,
@@ -291,6 +383,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       tiles: effTiles,
       fit,
       box,
+      renderedBox,
       strokeScale: Number(strokeScale.toFixed(3))
     });
     return { slot, replacement };

@@ -17,25 +17,25 @@ const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
 const SERVER_INSTRUCTIONS = [
   'svgcase is a scientific illustration vector library of 546+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts).',
-  'Workflow for multi-element scientific figures (pathways, mechanisms, schematics):',
-  '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to find matching elements, their true bbox/aspect, palettes, and tileability. Because catalog metadata is English-only, always translate Chinese or other non-English biological concepts into concise standard English scientific terms (e.g. 凯氏带 -> "casparian strip", 盐碱土 -> "saline soil") so newly added icons match immediately without relying on the Chinese alias dictionary.',
-  '2. Optionally call get_icon_details when you need part #ids for custom recoloring or port/relation info.',
-  '3. In your composed <svg>, place matched icons via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" data-edition="color|mono" data-palette="<palette-id>" data-fit="bbox|canvas" data-tiles="1..4" data-flip="x|y|xy" data-rotate="deg" data-overrides=\'{"part-id":"#hex"}\' /> placeholders instead of copying raw path coordinates.',
-  '4. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically).',
-  '5. For custom objects not in svgcase, draw them using Mineral Plate tokens (flat fills, tonal outlines, no gradients/shadows); call list_catalog_overview(section="mineral_tokens") or validate_mineral_plate_svg(mode="tonal_outline") if needed.',
-  '6. Use render_icon_svg only when you need raw SVG markup of a single element.'
+  'Workflow for publication-grade mechanistic/model scientific figures:',
+  '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
+  '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
+  '3. Focal-weighted compactness & creative seam-bridging: keep schematic/contextual zones (overview plants, soil strips, cues, headers, outcomes) ultra-compact and devote primary (yet still tight, zero-void) breathing room to the focal mechanistic interaction. Whenever elements cannot splice cleanly directly (e.g. curved organelle membrane + straight transporter, cross-scale tissue-to-cell transition, protein docking interfaces, or a rigid organelle icon like vacuole whose baked-in pumps collide with custom transporters), actively craft custom Mineral Plate transitional bridges (zoom-callout tangent lines, rotated stripped transporters with local membrane collar, regulatory tails/pockets/complex halos, or a clean custom Mineral Plate compartment contour hosting stripped svgcase transporters) rather than forcing awkward overlapping stamps.',
+  '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-membrane="1", data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
+  '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg only when you need raw SVG markup of a single element.'
 ].join('\n');
 
 const PORT_FAMILIES_SPEC = {
   'genomic-track': {
-    description: 'Linear gene/transcript modules sharing one horizontal backbone axis; use data-fit="canvas" to snap adjacent modules seamlessly.',
+    description: 'Linear gene/transcript modules sharing one horizontal backbone axis; use data-fit="canvas" with identical y/h and horizontal pitch 0.8125*h to snap adjacent modules seamlessly.',
     axisY: 128,
     exonY: [104, 152],
     gridPx: 4
   },
   'lipid-bilayer': {
-    description: 'Phospholipid bilayer and transmembrane proteins/channels aligned to the same vertical membrane span.',
+    description: 'Tileable phospholipid bilayer (membrane-bilayer, step 208 px, 1x-4x) and transmembrane proteins/channels aligned to y=104..152. Snap proteins side-by-side via data-fit="canvas" (pitch 0.8125*h), OR add data-strip-membrane="1" to remove built-in flanking stubs and embed seamlessly onto membrane-bilayer or any custom/curved cell membrane.',
     membraneY: [104, 152],
+    bilayerStep: 208,
     extracellularSide: 'up',
     cytosolicSide: 'down'
   },
@@ -58,9 +58,99 @@ const PORT_FAMILIES_SPEC = {
     baseY: 236
   },
   'anchor-mark': {
-    description: 'Attachable PTM/covalent marks, tags, and handheld tools declaring exact relations.anchorPort coordinates.'
+    description: 'Attachable PTM/covalent marks, tags, and handheld tools declaring exact relations.anchorPort coordinates; use data-anchor="x y" data-size="h" to snap the pin tip directly onto (x, y).'
   }
 };
+
+const MEMBRANE_STUB_IDS = new Set([
+  'pm-left', 'pm-left-mid', 'pm-right', 'pm-right-mid',
+  'thylakoid-left', 'thylakoid-left-mid', 'thylakoid-right', 'thylakoid-right-mid',
+  'er-mem-left', 'er-mem-left-mid', 'er-mem-right', 'er-mem-right-mid',
+  'fluid-bilayer-left', 'fluid-bilayer-right'
+]);
+
+const ARCHETYPE_RULES = [
+  {
+    re: /\b(?:[a-z]{2})?(sos1|nhx\d*|chx\d*|cax\d*|nrt\d*|amt\d*|pht\d*|sultr\d*|hkt\d*|irt\d*|zip\d*|nramp\d*|ysl\d*)\b|\b(antiporter|symporter|cotransporter|exchanger|transporter|efflux|influx|uptake)\b|逆向转运|共转运|转运蛋白|外排|内流/i,
+    id: 'cotransporter-symport-antiport',
+    tip: 'Use with data-strip-membrane="1" and data-text=\'{"label-solute":"<Ion>"}\' (or "" to clear) when embedding onto a membrane; add your specific protein label outside.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(aha\d*)\b|\b(pm\s*h\+?\s*-?atpase|h\+?\s*-?atpase|proton\s*pump)\b|质子泵/i,
+    id: 'proton-pump-atpase',
+    tip: 'Use with data-strip-membrane="1" when embedding onto a custom or tiled membrane.'
+  },
+  {
+    re: /\b(v-?atpase|v-?ppase|vacuolar\s*pump|tonoplast\s*pump)\b|液泡质子泵/i,
+    id: 'v-atpase-vacuolar-pump',
+    tip: 'Place directly on the vacuole tonoplast boundary.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(cngc\d*|glr\d*|akt\d*|kat\d*|skor|gork|slac\d*|slah\d*|osca\d*|mca\d*)\b|\b(channel|ca2\+?\s*channel|k\+?\s*channel|cl-?\s*channel|ion\s*channel)\b|离子通道|钙通道|钾通道/i,
+    id: 'ion-channel-gated',
+    tip: 'Use with data-strip-membrane="1" and data-text=\'{"label-ion":"<Ion>"}\' to customize the transported ion.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(pip\d*|tip\d*|nip\d*)\b|\b(aquaporin|water\s*channel)\b|水通道/i,
+    id: 'aquaporin-channel',
+    tip: 'Use with data-strip-membrane="1" when embedding onto a plasma or vacuolar membrane.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(abc[a-z]\d*|pdr\d*|mdr\d*)\b|\babc\s*transporter\b/i,
+    id: 'abc-transporter',
+    tip: 'Use with data-strip-membrane="1" when embedding onto a membrane.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(pin\d*|aux1|lax\d*)\b|\bauxin\s*(?:efflux|influx|carrier|transporter)\b|生长素转运/i,
+    id: 'pin-auxin-efflux-carrier',
+    tip: 'Use with data-strip-membrane="1" when embedding onto a cell boundary.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(fls2|bak1|bri1|efr|cerk1|feronia)\b|\b(rlk|lrr-?rlk|receptor\s*kinase|receptor)\b|受体激酶/i,
+    id: 'receptor-kinase-lrr',
+    tip: 'Use with data-strip-membrane="1" and add the specific receptor name externally.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(mpk\d+|mkk\d+|snrk\d*|cipk\d*|cdpk\d*|cpk\d+|sos2|ost1|bin2)\b|\b(mapk|mapkk|kinase\s*cascade|kinase)\b|激酶|级联/i,
+    id: 'mapk-kinase-cascade',
+    tip: 'For a multi-step cascade use mapk-kinase-cascade; for a single kinase (e.g. SnRK2/SOS2/CIPK), draw a compact Mineral Plate teal/violet capsule with a mark-phospho pin.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?(myb\d+|nac\d+|wrky\d+|bzip\d+|bhlh\d+|erf\d+|dreb\d+|arf\d+|abf\d+|abi\d+|cbf\d+|hsf\d+|ein3|bzr1|bes1|pif\d+|hy5)\b|\b(tf|transcription\s*factor|mads|ap2)\b|转录因子/i,
+    id: 'transcription-factor',
+    tip: 'Place directly over a promoter/genomic-track in the nucleus and label the specific TF (upright) vs target gene (italic).'
+  },
+  {
+    re: /\b(e3\s*ligase|scf|f-?box|ring\s*e3|ubiquitin\s*ligase|tir1|coi1|gid2|sly1)\b|泛素连接酶/i,
+    id: 'scf-ubiquitin-ligase',
+    tip: 'Pair with mark-ubiquitin and proteasome-26s for targeted protein degradation pathways.'
+  },
+  {
+    re: /\b(ros|h2o2|superoxide|o2-|oxidative\s*stress|reactive\s*oxygen)\b|活性氧|氧化胁迫/i,
+    id: 'mark-ros-burst',
+    tip: 'Place near stress-affected organelles (chloroplast, mitochondrion, or plasma membrane RBOH) with an explicit ROS/H2O2 label.'
+  },
+  {
+    re: /\b(phospho|phosphorylation|phosphate\s*group)\b|磷酸化/i,
+    id: 'mark-phospho',
+    tip: 'Attach directly onto target protein via data-anchor="x y" data-size="24".'
+  },
+  {
+    re: /\b(ubiquitin|ubiquitination|polyubiquitin)\b|泛素化/i,
+    id: 'mark-ubiquitin',
+    tip: 'Attach directly onto target protein via data-anchor="x y" data-size="26".'
+  }
+];
+
+const CUSTOM_ROLE_RULES = [
+  { re: /\b(dna|gene|promoter|exon|intron|chromatin|chromosome|locus|cis-?element|mrna|transcript)\b|基因|启动子|染色质/i, family: 'blue', tone: 1, note: 'DNA/gene/transcript module: blue fill with darker tonal blue outline; italicize gene symbols.' },
+  { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft mineral red fill with tonal red outline.' },
+  { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed Mineral Plate shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
+  { re: /\b(ion|na\+|k\+|ca2\+|fe2\+|fe3\+|h\+|cl-|no3-|nh4\+|mg2\+|zn2\+|atp|adp|camp|cgmp|aba|iaa|auxin|ja|sa|ga|ethylene|br|hormone|metabolite|sugar|sucrose|proline|betaine|chelator|citrate|malate|mugineic|phytosiderophore|lipid|signal)\b|离子|激素|代谢|信号分子|铁|钙|钾|钠/i, family: 'yellow', tone: 1, note: 'Ion/hormone/small molecule: crisp circular badge or small pill in mineral yellow (or orange #e3caba/#834d2a for metal/PTM) with tonal outline and 6-7 pt bold text.' },
+  { re: /\b(leaf|shoot|chloroplast|stomata|guard\s*cell|mesophyll|photosynthesis|plant|seedling|canopy|crop|tree|fruit|apple|rice|arabidopsis|wheat|maize)\b|叶|植株|气孔|保卫细胞|光合|果|树/i, family: 'green', tone: 1, note: 'Living plant tissue/organ: botanical green mineral fill with tonal green outline.' },
+  { re: /\b(root|soil|rhizosphere|xylem|bark|wood|seed|cortex|endodermis|casparian|stele|epidermis)\b|根|土|木质部|皮层|内皮层|凯氏带/i, family: 'earth', tone: 1, note: 'Root/soil/structural barrier: warm earth mineral fill with tonal earth outline.' },
+  { re: /\b(tube|plate|dish|beaker|flask|pipette|microscope|gel|assay|chamber|sensor|device|instrument)\b|实验|器皿|仪器/i, family: 'neutral', tone: 1, note: 'Labware/apparatus: mineral neutral fill with tonal slate outline.' }
+];
 
 export const TOOL_DEFINITIONS = [
   {
@@ -183,6 +273,21 @@ export const TOOL_DEFINITIONS = [
           type: 'object',
           additionalProperties: { type: 'string' },
           description: 'Optional map of SVG part #id -> #rrggbb hex fill/stroke override; tonal outlines are computed automatically.'
+        },
+        hide_parts: {
+          type: 'array',
+          items: { type: 'string' },
+          description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
+        },
+        strip_membrane: {
+          type: 'boolean',
+          default: false,
+          description: 'If true, removes built-in flanking bilayer stub parts (pm-left/right, thylakoid-left/right, er-mem-left/right) so transmembrane icons embed cleanly onto membrane-bilayer or curved membranes.'
+        },
+        text_overrides: {
+          type: 'object',
+          additionalProperties: { type: 'string' },
+          description: 'Optional map of built-in <text> #id -> replacement label string (empty string "" removes the text node).'
         },
         tiles: {
           type: 'integer',
@@ -489,28 +594,120 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return searchPromise;
   }
 
+  function classifyMatchQuality(score) {
+    if (score >= 900) return 'exact';
+    if (score >= 420) return 'strong';
+    if (score >= 160) return 'partial';
+    return 'weak';
+  }
+
+  function inferViewKind(mcp, item) {
+    const id = item.id || '';
+    const txt = `${item.name || ''} ${(mcp && mcp.summary) || ''}`.toLowerCase();
+    if (/top-down|top view|rosette|petri-dish-top|tray-plug|96well/.test(id + ' ' + txt)) return 'top-down';
+    if (/cross-section|transverse section/.test(id + ' ' + txt)) return 'cross-section';
+    if (/longitudinal/.test(id + ' ' + txt)) return 'longitudinal-section';
+    if (mcp && (mcp.portFamily === 'soil-strip' || mcp.portFamily === 'plant-strip')) return 'side-cutaway';
+    if (item.categories && item.categories[0] === 'plants-crops' && /(bolting|seedling|plant|shoot|nicotiana)/.test(id)) return 'side-profile';
+    return '';
+  }
+
+  function computeTiledAspects(mcp, item) {
+    const tiling = item.tiling || (mcp && mcp.tiling);
+    if (!tiling) return null;
+    const bb = (mcp && mcp.bbox) || [20, 20, 236, 236];
+    const bw = Math.max(1, bb[2] - bb[0]);
+    const bh = Math.max(1, bb[3] - bb[1]);
+    const isY = tiling.axis === 'y';
+    const out = {};
+    for (let t = 1; t <= 4; t++) {
+      const tw = isY ? bw : bw + (t - 1) * tiling.step;
+      const th = isY ? bh + (t - 1) * tiling.step : bh;
+      out[String(t)] = Number((tw / th).toFixed(2));
+    }
+    return out;
+  }
+
+  function inferMissingGuidance(query, idxState) {
+    const q = String(query || '').trim();
+    const out = {};
+    for (const rule of ARCHETYPE_RULES) {
+      if (rule.re.test(q) && idxState.manifestById.has(rule.id)) {
+        const entry = idxState.mcpById.get(rule.id);
+        out.archetype = {
+          id: rule.id,
+          name: entry ? entry.name : rule.id,
+          ...(entry && entry.textIds ? { textIds: entry.textIds } : {}),
+          ...(entry && entry.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
+          tip: rule.tip
+        };
+        break;
+      }
+    }
+    let roleRule = null;
+    for (const r of CUSTOM_ROLE_RULES) {
+      if (r.re.test(q)) {
+        roleRule = r;
+        break;
+      }
+    }
+    const family = roleRule ? roleRule.family : 'teal';
+    const fill = CORE.MINERAL_TOKENS[family][roleRule ? roleRule.tone : 1];
+    out.custom_mineral_plate = {
+      action: 'draw_custom_mineral_plate',
+      family,
+      fill,
+      stroke: CORE.tonalOutline(fill),
+      note: roleRule ? roleRule.note : 'Draw clean flat Mineral Plate geometry using this fill and darker tonal outline (no pure black strokes, gradients, or shadows).'
+    };
+    return out;
+  }
+
   function dockHintFor(mcp, item) {
     const pf = mcp && mcp.portFamily;
     const id = item.id || '';
+    const bb = (mcp && mcp.bbox) || [18, 18, 238, 238];
+    const bh = Math.max(1, bb[3] - bb[1]);
+    const view = inferViewKind(mcp, item);
     if (pf === 'soil-strip') {
-      return 'soil horizon sits at top ~15-25% of box (tiled width ≈ (256+(tiles-1)*216)/256 * boxHeight); draw soil first and overlap plant root zone directly INTO the soil body so stem/rosette sits flush on the ground surface';
+      const surfPct = Math.round(Math.max(0.05, Math.min(0.45, (84 - bb[1]) / bh)) * 100);
+      const ta = computeTiledAspects(mcp, item);
+      const aspTxt = ta ? ` (bbox aspect 1x=${ta['1']}, 2x=${ta['2']}, 3x=${ta['3']}, 4x=${ta['4']})` : '';
+      return `soil top horizon sits at ~${surfPct}% down data-box${aspTxt}; draw soil first and overlap vertical plant root zone directly INTO the soil body so stem base sits flush on the ground surface`;
     }
     if (pf === 'plant-strip') {
-      return 'includes built-in ground horizon at bottom ~25%; dock flush onto soil-strip or use standalone';
+      const surfPct = Math.round(Math.max(0.45, Math.min(0.88, (174 - bb[1]) / bh)) * 100);
+      return `includes built-in ground horizon at ~${surfPct}% down data-box (bottom ~${100 - surfPct}% is soil/roots); use standalone or tile 2x-4x`;
     }
     if (pf === 'lipid-bilayer') {
-      return id.includes('membrane')
-        ? 'horizontal lipid bilayer spanning y=41%..59% of 256-canvas (rendered width = (256+(tiles-1)*216)/256 * boxHeight); draw BEFORE transmembrane proteins using matching y/height and data-fit="canvas"'
-        : 'transmembrane protein spanning y=41%..59% of 256-canvas; draw AFTER membrane-bilayer with identical y/height, x inside the bilayer span, and data-fit="canvas"';
+      if (id === 'membrane-bilayer') {
+        const ta = computeTiledAspects(mcp, item);
+        const aspTxt = ta ? ` (bbox aspect 1x=${ta['1']}, 2x=${ta['2']}, 3x=${ta['3']}, 4x=${ta['4']})` : '';
+        return `tileable phospholipid bilayer (step 208, 1x-4x${aspTxt}); spans y=41%..59% of 256-canvas (or 100% height in default data-fit="bbox"); draw BEFORE transmembrane proteins and add data-strip-membrane="1" on overlaid proteins`;
+      }
+      if (mcp && mcp.hasMembraneStubs) {
+        return 'transmembrane protein spanning y=41%..59% of 256-canvas with built-in flanking membrane stubs; snap adjacent proteins side-by-side via data-fit="canvas" (identical y/h, pitch 0.8125*h) OR add data-strip-membrane="1" to embed cleanly onto membrane-bilayer or a curved cell/vacuole membrane';
+      }
+      return 'transmembrane complex spanning y=41%..59% of 256-canvas; align across membrane-bilayer centerline using matching y/height and data-fit="canvas"';
     }
     if (pf === 'genomic-track') {
-      return 'DNA backbone locked at y=50% of 256-canvas; use data-fit="canvas" with identical y/height and horizontal pitch = 0.8125 * boxWidth';
+      return 'DNA backbone locked at y=50% of 256-canvas; use data-fit="canvas" with identical y/height and horizontal pitch = 0.8125 * boxHeight';
     }
     if (pf === 'anchor-mark') {
+      const ap = mcp && mcp.relations && mcp.relations.anchorPort;
+      if (ap && typeof ap.x === 'number' && typeof ap.y === 'number') {
+        return `attachable mark pin (anchor at x=${ap.x}, y=${ap.y}); use data-anchor="x y" data-size="h" to snap pin tip directly onto target coordinate`;
+      }
       return 'attachable mark pin; dock stem tip directly onto target site';
     }
-    if (item.categories && item.categories[0] === 'plants-crops' && /(bolting|rosette|seedling|plant|shoot|crop|root)/.test(id) && !/(seed-|floral-|leaf-|fruit|kernel|ear|pod|berry|cross-section)/.test(id)) {
-      return 'whole plant with stem/rosette base at ~78% down box and roots in bottom ~22%; align stem base flush with soil top horizon so roots extend DOWN INTO soil';
+    if (id === 'vacuole' || id === 'plant-cell-overview' || id === 'chloroplast' || id === 'nucleus-nuclear-pore') {
+      return 'detailed organelle/cell icon ideal for compact schematic context; if mounting multiple custom transmembrane proteins or dense internal pathways across its boundary, draw a clean custom Mineral Plate compartment contour and embed stripped svgcase proteins along it instead of forcing overlapping stamps';
+    }
+    if (view === 'top-down' && item.categories && item.categories[0] === 'plants-crops') {
+      return 'top-down orthographic rosette view (no visible root profile); use for top-down phenotype/canopy panels — do NOT embed into a side-view soil cutaway (use arabidopsis-bolting or plant-* strips for soil-root scenes)';
+    }
+    if (item.categories && item.categories[0] === 'plants-crops' && view === 'side-profile' && !/(seed-|floral-|leaf-|fruit|kernel|ear|pod|berry|cross-section|rosette)/.test(id)) {
+      return 'vertical whole plant with stem base at ~78% down box and roots in bottom ~22%; align stem base flush with soil top horizon so roots extend DOWN INTO soil (for cellular mechanisms, keep macro plant-in-soil compact and bridge to the cell via a dashed zoom callout)';
     }
     return '';
   }
@@ -528,13 +725,43 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       palettes: mcp ? mcp.palettes : [],
       summary: mcp ? mcp.summary : ''
     };
-    if (item.tiling) out.tiling = item.tiling;
+    const view = inferViewKind(mcp, item);
+    if (view) out.view = view;
+    if (item.tiling) {
+      out.tiling = item.tiling;
+      const ta = computeTiledAspects(mcp, item);
+      if (ta) out.tiledAspects = ta;
+    }
     if (mcp && mcp.portFamily) out.portFamily = mcp.portFamily;
+    if (mcp && mcp.hasMembraneStubs) out.hasMembraneStubs = true;
     if (mcp && Array.isArray(mcp.texts) && mcp.texts.length) out.texts = mcp.texts;
+    if (mcp && mcp.textIds && Object.keys(mcp.textIds).length) out.textIds = mcp.textIds;
+    if (mcp && mcp.relations && mcp.relations.anchorPort) {
+      const ap = mcp.relations.anchorPort;
+      const bb = out.bbox;
+      out.anchorPort = ap;
+      out.anchorNorm = [
+        Number(((ap.x - bb[0]) / Math.max(1, bb[2] - bb[0])).toFixed(3)),
+        Number(((ap.y - bb[1]) / Math.max(1, bb[3] - bb[1])).toFixed(3))
+      ];
+    }
+    if (mcp && mcp.relations) {
+      const rel = {};
+      let hasRel = false;
+      for (const rk of ['pairsWith', 'attachesTo', 'acceptsMarks', 'docksInto', 'formsComplexes']) {
+        if (Array.isArray(mcp.relations[rk]) && mcp.relations[rk].length) {
+          rel[rk] = mcp.relations[rk].slice(0, 4);
+          hasRel = true;
+        }
+      }
+      if (rel.pairsWith) out.pairsWith = rel.pairsWith;
+      if (hasRel) out.relations = rel;
+    }
     const dock = dockHintFor(mcp, item);
     if (dock) out.dock = dock;
     if (matchInfo) {
       out.score = matchInfo.score;
+      out.match_quality = classifyMatchQuality(matchInfo.score);
       out.match_source = matchInfo.badgeSource;
       if (matchInfo.matchedParts && matchInfo.matchedParts.length) {
         out.matched_parts = matchInfo.matchedParts.slice(0, 6);
@@ -621,12 +848,18 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ? Array.from(new Set(CORE.parseSearchQuery(query).flatMap(g => g.variants))).slice(0, 12)
       : [];
 
+    const topScore = page.length && typeof page[0].score === 'number' ? page[0].score : 0;
+    const missingGuidance = query && (!page.length || topScore < 180)
+      ? inferMissingGuidance(query, idxState)
+      : null;
+
     return {
       total: filtered.length,
       returned: page.length,
       offset,
       ...(query ? { query, query_expanded: expanded } : {}),
-      results: page
+      results: page,
+      ...(missingGuidance ? { missing_guidance: missingGuidance } : {})
     };
   }
 
@@ -637,17 +870,31 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (!queries.length) {
       throw new Error('queries must be a non-empty array of search strings');
     }
+    const idxState = await ensureIndex();
     const limitPer = Math.max(1, Math.min(8, Number(args.limit_per_query) || 3));
     const category = args.category;
     const out = {};
+    const unmatched = [];
     for (const q of queries) {
       const res = await runSearch({ query: q, category, limit: limitPer, offset: 0 });
-      out[q] = {
+      const topScore = res.results.length && typeof res.results[0].score === 'number' ? res.results[0].score : 0;
+      const quality = res.results.length ? classifyMatchQuality(topScore) : 'none';
+      const entry = {
         total: res.total,
+        match_quality: quality,
         hits: res.results
       };
+      if (!res.results.length || topScore < 180) {
+        unmatched.push(q);
+        entry.missing_guidance = res.missing_guidance || inferMissingGuidance(q, idxState);
+      }
+      out[q] = entry;
     }
-    return { count: queries.length, results_by_query: out };
+    return {
+      count: queries.length,
+      results_by_query: out,
+      ...(unmatched.length ? { unmatched_queries: unmatched } : {})
+    };
   }
 
   async function runGetDetails(args = {}) {
@@ -676,6 +923,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
       const item = idxState.manifestById.get(id) || { id: meta.id, categories: meta.categories };
       const dock = dockHintFor(mcp, item);
+      const view = inferViewKind(mcp, item);
+      const tiledAspects = meta.tiling ? computeTiledAspects(mcp, item) : null;
       icons.push({
         id: meta.id,
         name: meta.name,
@@ -684,10 +933,14 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         aliases: meta.aliases,
         bbox: mcp ? mcp.bbox : [18, 18, 238, 238],
         aspect: mcp ? mcp.aspect : 1,
+        ...(view ? { view } : {}),
         ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
+        ...(mcp && mcp.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
         ...(mcp && Array.isArray(mcp.texts) && mcp.texts.length ? { texts: mcp.texts } : {}),
+        ...(mcp && mcp.textIds && Object.keys(mcp.textIds).length ? { textIds: mcp.textIds } : {}),
         ...(dock ? { dock } : {}),
         ...(meta.tiling ? { tiling: meta.tiling } : {}),
+        ...(tiledAspects ? { tiledAspects } : {}),
         biology: meta.description.biology,
         scope: meta.description.scope,
         parts: meta.description.parts,
@@ -696,6 +949,43 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       });
     }
     return { icons, ...(not_found.length ? { not_found } : {}) };
+  }
+
+  function applyPartAndTextMutations(svgText, hideSet, textOverrides) {
+    if ((!hideSet || !hideSet.size) && (!textOverrides || !Object.keys(textOverrides).length)) {
+      return svgText;
+    }
+    const root = CORE.parseSvgTree(svgText);
+    if (!root) return svgText;
+    function filterNode(node) {
+      if (!node.children) return;
+      for (let i = node.children.length - 1; i >= 0; i--) {
+        const ch = node.children[i];
+        if (ch.type !== 'element') continue;
+        const eid = CORE.getAttr(ch, 'id') || '';
+        const baseId = CORE.stripTileSuffix(eid);
+        if (hideSet && (hideSet.has(eid) || hideSet.has(baseId))) {
+          node.children.splice(i, 1);
+          continue;
+        }
+        if (ch.tag.toLowerCase() === 'text' && textOverrides) {
+          const hasKey = Object.prototype.hasOwnProperty.call(textOverrides, eid)
+            ? eid
+            : (Object.prototype.hasOwnProperty.call(textOverrides, baseId) ? baseId : null);
+          if (hasKey !== null) {
+            const nextTxt = String(textOverrides[hasKey] ?? '').trim();
+            if (!nextTxt) {
+              node.children.splice(i, 1);
+              continue;
+            }
+            ch.children = [{ type: 'text', raw: CORE.escHtml(nextTxt) }];
+          }
+        }
+        filterNode(ch);
+      }
+    }
+    filterNode(root);
+    return CORE.serializeSvgNode(root) + '\n';
   }
 
   async function runRenderIcon(args = {}) {
@@ -716,6 +1006,19 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const strokeScale = typeof args.stroke_scale === 'number' && isFinite(args.stroke_scale) && args.stroke_scale > 0
       ? args.stroke_scale
       : 1;
+    const hideSet = new Set();
+    if (args.strip_membrane) {
+      for (const mid of MEMBRANE_STUB_IDS) hideSet.add(mid);
+    }
+    if (Array.isArray(args.hide_parts)) {
+      for (const pid of args.hide_parts) {
+        const clean = String(pid || '').trim();
+        if (clean) hideSet.add(clean);
+      }
+    }
+    const textOverrides = args.text_overrides && typeof args.text_overrides === 'object' && !Array.isArray(args.text_overrides)
+      ? args.text_overrides
+      : null;
 
     const [graySvg, meta] = await Promise.all([
       loader.getGraySvg(id),
@@ -772,6 +1075,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       svg = CORE.composeTiledSvg(svg, meta.tiling, tiles);
     }
 
+    if (hideSet.size || textOverrides) {
+      svg = applyPartAndTextMutations(svg, hideSet, textOverrides);
+    }
+
     const isY = meta.tiling && meta.tiling.axis === 'y';
     const totalW = meta.tiling && tiles > 1 && !isY ? 256 + (tiles - 1) * meta.tiling.step : 256;
     const totalH = meta.tiling && tiles > 1 && isY ? 256 + (tiles - 1) * meta.tiling.step : 256;
@@ -819,6 +1126,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       bbox: effBbox,
       ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
       ...(meta.tiling ? { tiling: meta.tiling } : {}),
+      ...(mcp && mcp.relations && mcp.relations.anchorPort ? { anchorPort: mcp.relations.anchorPort } : {}),
       svg,
       ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD } : {})
     };

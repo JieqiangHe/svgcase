@@ -93,8 +93,9 @@ test('search_icons and batch_search_icons handle EN, ZH, #part, and tileable fil
   assert.ok(part.structuredContent.results[0].matched_parts.length > 0);
 
   const tile = await server.callTool('search_icons', { tileable_only: true, limit: 25 });
-  assert.equal(tile.structuredContent.total, 13);
+  assert.equal(tile.structuredContent.total, 14);
   assert.ok(tile.structuredContent.results.every(r => r.tileable));
+  assert.ok(tile.structuredContent.results.some(r => r.id === 'membrane-bilayer'));
 
   const batch = await server.callTool('batch_search_icons', {
     queries: ['chloroplast', '盐碱土', '质子泵', 'vacuole'],
@@ -471,12 +472,17 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
   const soil = await server.callTool('search_icons', { query: 'soil-saline', limit: 3 });
   const soilHit = soil.structuredContent.results.find(r => r.id === 'soil-saline');
   assert.ok(soilHit && Array.isArray(soilHit.texts) && soilHit.texts.includes('Na+'));
-  assert.ok(soilHit.dock && soilHit.dock.includes('overlap plant root zone'));
+  assert.ok(soilHit.dock && soilHit.dock.includes('overlap vertical plant root zone'));
+  assert.ok(soilHit.tiledAspects && soilHit.tiledAspects['3'] > 4);
 
-  const det = await server.callTool('get_icon_details', { ids: ['arabidopsis-bolting', 'proton-pump-atpase', 'vacuole'] });
+  const det = await server.callTool('get_icon_details', { ids: ['arabidopsis-bolting', 'arabidopsis-rosette', 'proton-pump-atpase', 'vacuole'] });
   const byId = Object.fromEntries(det.structuredContent.icons.map(x => [x.id, x]));
   assert.ok(byId['arabidopsis-bolting'].dock && byId['arabidopsis-bolting'].dock.includes('roots'));
-  assert.ok(byId['proton-pump-atpase'].dock && byId['proton-pump-atpase'].dock.includes('membrane-bilayer'));
+  assert.equal(byId['arabidopsis-rosette'].view, 'top-down');
+  assert.ok(byId['arabidopsis-rosette'].dock && byId['arabidopsis-rosette'].dock.includes('do NOT embed'));
+  assert.ok(byId['proton-pump-atpase'].dock && byId['proton-pump-atpase'].dock.includes('data-strip-membrane="1"'));
+  assert.equal(byId['proton-pump-atpase'].hasMembraneStubs, true);
+  assert.ok(byId['proton-pump-atpase'].textIds && byId['proton-pump-atpase'].textIds['label-atp'] === 'ATP');
   assert.ok(Array.isArray(byId['proton-pump-atpase'].texts) && byId['proton-pump-atpase'].texts.includes('ATP'));
   assert.ok(Array.isArray(byId['vacuole'].texts) && byId['vacuole'].texts.includes('pH 5.5'));
 
@@ -493,4 +499,45 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
 
   const none = await server.callTool('search_icons', { query: '恐龙化石', limit: 3 });
   assert.equal(none.structuredContent.results.length, 0);
+  assert.ok(none.structuredContent.missing_guidance && none.structuredContent.missing_guidance.custom_mineral_plate);
+});
+
+test('batch_search_icons missing_guidance and hydrate_figure_svg strip-membrane, text overrides, and anchor snapping', async () => {
+  const batch = await server.callTool('batch_search_icons', {
+    queries: ['chloroplast', 'SOS1 antiporter', 'NHX1', 'MdNAC1', 'Fe2+ ion'],
+    limit_per_query: 2
+  });
+  assert.ok(!batch.isError);
+  const res = batch.structuredContent;
+  assert.equal(res.results_by_query['chloroplast'].match_quality, 'exact');
+  assert.equal(res.results_by_query['SOS1 antiporter'].hits[0].id, 'cotransporter-symport-antiport');
+  assert.ok(Array.isArray(res.unmatched_queries) && res.unmatched_queries.includes('NHX1') && res.unmatched_queries.includes('MdNAC1'));
+  const nhxGuide = res.results_by_query['NHX1'].missing_guidance;
+  assert.ok(nhxGuide && nhxGuide.archetype && nhxGuide.archetype.id === 'cotransporter-symport-antiport');
+  const nacGuide = res.results_by_query['MdNAC1'].missing_guidance;
+  assert.ok(nacGuide && nacGuide.archetype && nacGuide.archetype.id === 'transcription-factor');
+  const feGuide = res.results_by_query['Fe2+ ion'].missing_guidance;
+  assert.ok(feGuide && feGuide.custom_mineral_plate.family === 'yellow');
+
+  const compSvg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="90mm" viewBox="0 0 1400 900">',
+    '  <g id="mem" data-svgcase-ref="membrane-bilayer" data-tiles="3" data-box="100 320 900 100" />',
+    '  <g id="pump" data-svgcase-ref="proton-pump-atpase" data-strip-membrane="1" data-box="300 220 180 200" />',
+    '  <g id="chan" data-svgcase-ref="ion-channel-gated" data-strip-membrane="1" data-text=\'{"label-ion":"Ca2+"}\' data-box="600 220 180 200" data-align="left bottom" />',
+    '  <g id="p_mark" data-svgcase-ref="mark-phospho" data-anchor="390 420" data-size="40" />',
+    '</svg>'
+  ].join('\n');
+
+  const hy = await server.callTool('hydrate_figure_svg', { svg: compSvg });
+  assert.ok(!hy.isError);
+  const out = hy.structuredContent;
+  assert.equal(out.resolved.length, 4);
+  assert.equal(out.missing.length, 0);
+  assert.equal(out.resolved[0].tiles, 3);
+  assert.ok(Array.isArray(out.resolved[0].renderedBox) && out.resolved[0].renderedBox.length === 4);
+  assert.ok(!out.svg.includes('pm-left'), 'strip-membrane should remove pm-left');
+  assert.ok(!out.svg.includes('pm-right'), 'strip-membrane should remove pm-right');
+  assert.ok(out.svg.includes('>Ca2+</text>'), 'data-text should relabel built-in ion text to Ca2+');
+  assert.ok(!out.svg.includes('>K+</text>'), 'old K+ label should be replaced');
+  assert.ok(out.svg.includes('translate(390 420)'), 'data-anchor should translate pin tip to (390, 420)');
 });
