@@ -6,6 +6,7 @@
  *   3. Browser/iframe fallback transport (svguest static fallback)
  */
 import '../catalog-core.js';
+import { stubIds, leafBoxes } from './geometry.mjs';
 import { hydrateFigureSvg } from './hydrate.mjs';
 import { analyzeColors, validateMineralPlateSvg } from './validate.mjs';
 
@@ -62,12 +63,30 @@ const PORT_FAMILIES_SPEC = {
   }
 };
 
-const MEMBRANE_STUB_IDS = new Set([
-  'pm-left', 'pm-left-mid', 'pm-right', 'pm-right-mid',
-  'thylakoid-left', 'thylakoid-left-mid', 'thylakoid-right', 'thylakoid-right-mid',
-  'er-mem-left', 'er-mem-left-mid', 'er-mem-right', 'er-mem-right-mid',
-  'fluid-bilayer-left', 'fluid-bilayer-right'
-]);
+const MEMBRANE_STUB_IDS = new Set(stubIds);
+
+// Canonical icons have no transforms. Match the measured leaves in source
+// order, propagating hidden ancestor groups even when leaves have no ID.
+function visibleBounds(svg, id, hidden) {
+  const boxes = leafBoxes[id];
+  if (!boxes) return null;
+  let i = 0;
+  const b = [Infinity, Infinity, -Infinity, -Infinity];
+  function visit(node, removed) {
+    if (node.type !== 'element') return;
+    removed = removed || hidden.has(CORE.getAttr(node, 'id'));
+    if (/^(rect|circle|ellipse|path|polygon|polyline|line|text)$/.test(node.tag)) {
+      const box = boxes[i++];
+      if (box && !removed) {
+        for (let j = 0; j < 4; j++) b[j] = j < 2 ? Math.min(b[j], box[j]) : Math.max(b[j], box[j]);
+      }
+    }
+    for (const child of node.children || []) visit(child, removed);
+  }
+  visit(CORE.parseSvgTree(svg), false);
+  if (i !== boxes.length) return null;
+  return Number.isFinite(b[0]) ? b : [0, 0, 0, 0];
+}
 
 const ARCHETYPE_RULES = [
   {
@@ -279,6 +298,7 @@ export const TOOL_DEFINITIONS = [
           items: { type: 'string' },
           description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
         },
+        harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
         strip_membrane: {
           type: 'boolean',
           default: false,
@@ -333,6 +353,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           description: 'Composite <svg>...</svg> containing one or more <g data-svgcase-ref="..." data-box="x y w h" .../> placeholders.'
         },
+        harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
         default_edition: {
           type: 'string',
           enum: ['color', 'mono'],
@@ -637,6 +658,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         out.archetype = {
           id: rule.id,
           name: entry ? entry.name : rule.id,
+          ...(entry ? { aspect: entry.aspect, strippedAspect: entry.strippedAspect, portFamily: entry.portFamily, palettes: entry.palettes } : {}),
           ...(entry && entry.textIds ? { textIds: entry.textIds } : {}),
           ...(entry && entry.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
           tip: rule.tip
@@ -679,14 +701,16 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const surfPct = Math.round(Math.max(0.45, Math.min(0.88, (174 - bb[1]) / bh)) * 100);
       return `includes built-in ground horizon at ~${surfPct}% down data-box (bottom ~${100 - surfPct}% is soil/roots); use standalone or tile 2x-4x`;
     }
+    if (mcp?.strippedBbox && Number.isFinite(mcp.membraneY)) {
+      const [, y, , bottom] = mcp.strippedBbox;
+      const pct = Math.round(100 * (mcp.membraneY - y) / (bottom - y));
+      return `Place over a membrane with data-strip-membrane="1" and fit the protein body (stripped aspect ${mcp.strippedAspect}). Align the band at ${pct}% of body height from the top before flipping.`;
+    }
     if (pf === 'lipid-bilayer') {
       if (id === 'membrane-bilayer') {
         const ta = computeTiledAspects(mcp, item);
         const aspTxt = ta ? ` (bbox aspect 1x=${ta['1']}, 2x=${ta['2']}, 3x=${ta['3']}, 4x=${ta['4']})` : '';
         return `tileable phospholipid bilayer (step 208, 1x-4x${aspTxt}); spans y=41%..59% of 256-canvas (or 100% height in default data-fit="bbox"); draw BEFORE transmembrane proteins and add data-strip-membrane="1" on overlaid proteins`;
-      }
-      if (mcp && mcp.hasMembraneStubs) {
-        return 'transmembrane protein spanning y=41%..59% of 256-canvas with built-in flanking membrane stubs; snap adjacent proteins side-by-side via data-fit="canvas" (identical y/h, pitch 0.8125*h) OR add data-strip-membrane="1" to embed cleanly onto membrane-bilayer or a curved cell/vacuole membrane';
       }
       return 'transmembrane complex spanning y=41%..59% of 256-canvas; align across membrane-bilayer centerline using matching y/height and data-fit="canvas"';
     }
@@ -733,7 +757,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (ta) out.tiledAspects = ta;
     }
     if (mcp && mcp.portFamily) out.portFamily = mcp.portFamily;
-    if (mcp && mcp.hasMembraneStubs) out.hasMembraneStubs = true;
+    if (mcp?.hasMembraneStubs) {
+      out.hasMembraneStubs = true;
+      out.strippedBbox = mcp.strippedBbox;
+      out.strippedAspect = mcp.strippedAspect;
+      out.membraneY = mcp.membraneY;
+    }
     if (mcp && Array.isArray(mcp.texts) && mcp.texts.length) out.texts = mcp.texts;
     if (mcp && mcp.textIds && Object.keys(mcp.textIds).length) out.textIds = mcp.textIds;
     if (mcp && mcp.relations && mcp.relations.anchorPort) {
@@ -807,25 +836,36 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
 
     if (query && !items.length && /[\u3400-\u9fff]/.test(query)) {
-      const zhHits = extractZhBioHits(query);
+      const glossary = extractZhBioHits(query);
+      const english = query.match(/[a-z0-9][a-z0-9+_-]*/gi) || [];
+      const extra = english.filter(term => !glossary.some(hit => hit.toLowerCase().includes(term.toLowerCase())));
+      const zhHits = [...new Set([...extra, ...glossary])];
       if (zhHits.length) {
-        const cleaned = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhHits.join(' '), category);
+        // Whitespace alone cannot fix a failed AND. Drop unmatched prose,
+        // but never discard a gene symbol to obtain an exact match.
+        const cleaned = zhHits.length === CORE.parseSearchQuery(query).length ? { items: [] }
+          : CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhHits.join(' '), category);
         if (cleaned.items.length) {
           items = cleaned.items;
           matchById = cleaned.matchById;
         } else if (zhHits.length > 1) {
+          const coverage = new Map();
           const mergedItems = new Map();
           const mergedMatch = new Map();
           for (const zhTerm of zhHits.slice(0, 6)) {
             const sub = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhTerm, category);
             for (const it of sub.items.slice(0, 6)) {
               const mi = sub.matchById.get(it.id);
+              coverage.set(it.id, (coverage.get(it.id) || 0) + 1);
               const prev = mergedMatch.get(it.id);
               if (!prev || (mi && mi.score > prev.score)) {
                 mergedItems.set(it.id, it);
                 if (mi) mergedMatch.set(it.id, mi);
               }
             }
+          }
+          for (const [id, mi] of mergedMatch) {
+            mi.score = Math.round(Math.min(499, mi.score) * coverage.get(id) / zhHits.length);
           }
           items = Array.from(mergedItems.values()).sort((a, b) => {
             const sa = mergedMatch.get(a.id)?.score || 0;
@@ -873,7 +913,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const idxState = await ensureIndex();
     const limitPer = Math.max(1, Math.min(8, Number(args.limit_per_query) || 3));
     const category = args.category;
-    const out = {};
+    const out = Object.create(null);
     const unmatched = [];
     for (const q of queries) {
       const res = await runSearch({ query: q, category, limit: limitPer, offset: 0 });
@@ -893,6 +933,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return {
       count: queries.length,
       results_by_query: out,
+      missing_guidance: unmatched.map(query => ({ query, ...out[query].missing_guidance })),
       ...(unmatched.length ? { unmatched_queries: unmatched } : {})
     };
   }
@@ -935,7 +976,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         aspect: mcp ? mcp.aspect : 1,
         ...(view ? { view } : {}),
         ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
-        ...(mcp && mcp.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
+        ...(mcp?.hasMembraneStubs ? { hasMembraneStubs: true, strippedBbox: mcp.strippedBbox, strippedAspect: mcp.strippedAspect, membraneY: mcp.membraneY } : {}),
         ...(mcp && Array.isArray(mcp.texts) && mcp.texts.length ? { texts: mcp.texts } : {}),
         ...(mcp && mcp.textIds && Object.keys(mcp.textIds).length ? { textIds: mcp.textIds } : {}),
         ...(dock ? { dock } : {}),
@@ -1029,11 +1070,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
 
     const mcp = idxState.mcpById.get(id);
-    const reqTiles = Math.max(1, Math.min(4, Number(args.tiles) || 1));
+    const reqTiles = Math.max(1, Math.min(4, Math.floor(Number(args.tiles)) || 1));
     const tiles = meta.tiling ? reqTiles : 1;
 
     let svg = graySvg;
     let usedPalette = 'gray';
+    let warning;
     const overrides = args.overrides && typeof args.overrides === 'object' && !Array.isArray(args.overrides)
       ? args.overrides
       : null;
@@ -1044,7 +1086,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         if (args.palette) {
           basePal = meta.palettes.find(p => p.id === args.palette) || null;
           if (!basePal) {
-            throw new Error(`Unknown palette "${args.palette}" for "${id}". Available: ${meta.palettes.map(p => p.id).join(', ')}`);
+            basePal = meta.palettes[0];
+            warning = `Unknown palette "${args.palette}"; fell back to "${basePal.id}"`;
           }
         } else {
           basePal = meta.palettes[0];
@@ -1053,6 +1096,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
 
       const mergedFills = Object.assign({}, basePal ? basePal.fills : {});
+      if (args.harmonize_tokens) {
+        for (const [part, hex] of Object.entries(mergedFills)) {
+          mergedFills[part] = CORE.remapToMineralToken(hex).token || hex;
+        }
+      }
       if (overrides) {
         for (const [partId, hexVal] of Object.entries(overrides)) {
           const hx = String(hexVal || '').trim().toLowerCase();
@@ -1064,7 +1112,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         if (edition === 'mono') usedPalette = 'custom';
       }
 
-      if (!overrides && edition === 'color' && basePal.id === meta.palettes[0].id && typeof loader.getColorSvg === 'function') {
+      if (!args.harmonize_tokens && !overrides && edition === 'color' && basePal.id === meta.palettes[0].id && typeof loader.getColorSvg === 'function') {
         svg = (await loader.getColorSvg(id)) || CORE.applyPaletteToSvg(graySvg, mergedFills);
       } else {
         svg = CORE.applyPaletteToSvg(graySvg, mergedFills);
@@ -1105,7 +1153,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     }
 
-    const baseBox = mcp ? mcp.bbox : [18, 18, 238, 238];
+    const baseBox = (args.hide_parts?.length && visibleBounds(graySvg, id, hideSet)) ||
+      (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
     const effBbox = meta.tiling && tiles > 1
       ? [
           baseBox[0],
@@ -1124,6 +1173,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       css_mode: cssMode,
       viewBox: `0 0 ${totalW} ${totalH}`,
       bbox: effBbox,
+      ...(warning ? { warning } : {}),
+      ...(mcp?.strippedBbox ? { strippedBbox: mcp.strippedBbox, strippedAspect: mcp.strippedAspect, membraneY: mcp.membraneY } : {}),
       ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
       ...(meta.tiling ? { tiling: meta.tiling } : {}),
       ...(mcp && mcp.relations && mcp.relations.anchorPort ? { anchorPort: mcp.relations.anchorPort } : {}),
@@ -1142,8 +1193,15 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       throw new Error('svg payload exceeds 512 KB limit');
     }
     const provider = {
-      async getIndexEntry(id) {
-        return idxState.mcpById.get(id) || null;
+      async getIndexEntry(id, hideParts, strip) {
+        const entry = idxState.mcpById.get(id);
+        if (entry && hideParts?.length) {
+          const gray = await loader.getGraySvg(id);
+          const hidden = new Set([...(strip ? MEMBRANE_STUB_IDS : []), ...hideParts]);
+          const bbox = gray && visibleBounds(gray, id, hidden);
+          if (bbox) return { ...entry, bbox, strippedBbox: strip ? bbox : entry.strippedBbox };
+        }
+        return entry || null;
       },
       async searchFallback(q) {
         const res = await runSearch({ query: q.replace(/-/g, ' '), limit: 1 });
@@ -1154,6 +1212,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     };
     return hydrateFigureSvg(svgText, provider, {
+      harmonize_tokens: Boolean(args.harmonize_tokens),
       defaultEdition: args.default_edition || 'color',
       strokeMode: args.stroke_mode || 'optical'
     });

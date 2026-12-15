@@ -37,6 +37,13 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 | `list_catalog_overview` | Browse categories, tileable strips, composable port families, or the 9×4 Mineral Plate token table |
 | `validate_mineral_plate_svg` | Validate custom SVGs against Mineral Plate rules, compute B2 tonal outlines, or snap arbitrary hexes to T1 Mineral tokens |
 
+## Fitting and rendering
+
+- Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` on a shared band. Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.
+- Set `harmonize_tokens: true` on either render tool to map catalog colors to Mineral tokens. Explicit color overrides take priority. An unknown palette returns the first palette and a warning.
+- Batch search returns adaptation guidance both under each unmatched query and in the top-level `missing_guidance` array.
+- EdgeOne bundles the two discovery indexes. Only individual assets and guide documents need origin reads. Run `python scripts/sync_repo.py --sync` to refresh the generated edge index and geometry modules. Set `CHROMIUM_PATH` to use an installed Chromium.
+
 ## Resources & Prompts
 
 - **Resources**: `svgcase://guide/mineral-plate-prompt`, `svgcase://guide/mineral-plate-design`, `svgcase://catalog/tokens`, `svgcase://catalog/categories`, and templates `svgcase://icon/{id}/meta`, `mono.svg`, `color.svg`.

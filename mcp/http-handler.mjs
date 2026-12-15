@@ -55,13 +55,18 @@ export function createHttpAssetLoader(baseUrl, options = {}) {
     const urls = primary === fallback ? [`${primary}/${relPath}`] : [`${primary}/${relPath}`, `${fallback}/${relPath}`];
     let lastErr = null;
     for (const url of urls) {
+      // Older edge runtimes may lack AbortSignal.timeout.
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 3500);
       try {
-        const resp = await fetchFn(url, { headers: { Accept: '*/*' } });
+        const resp = await fetchFn(url, { headers: { Accept: '*/*' }, signal: ctrl.signal });
         if (resp.ok) return await resp.text();
         if (resp.status === 404 && url === urls[urls.length - 1]) return null;
         lastErr = new Error(`HTTP ${resp.status} for ${url}`);
       } catch (err) {
         lastErr = err;
+      } finally {
+        clearTimeout(timer);
       }
     }
     if (lastErr) throw lastErr;
@@ -90,11 +95,11 @@ export function createHttpAssetLoader(baseUrl, options = {}) {
 
   return {
     getManifest: () => getCachedIndex('manifest.json'),
-    getSearchIndex: () => getCachedIndex('search-index.json'),
-    getMcpIndex: () => getCachedIndex('mcp-index.json').catch(() => null),
+    getSearchIndex: () => options.searchIndex || getCachedIndex('search-index.json'),
+    getMcpIndex: () => options.mcpIndex || getCachedIndex('mcp-index.json').catch(() => null),
     getMeta: id => (ID_RE.test(id) ? getCachedItem(`m:${id}`, `meta/${id}.json`, true) : Promise.resolve(null)),
     getGraySvg: id => (ID_RE.test(id) ? getCachedItem(`g:${id}`, `icons/${id}.svg`, false) : Promise.resolve(null)),
-    getColorSvg: id => (ID_RE.test(id) ? getCachedItem(`c:${id}`, `icons-color/${id}.svg`, false) : Promise.resolve(null)),
+    getColorSvg: options.mcpIndex ? undefined : id => (ID_RE.test(id) ? getCachedItem(`c:${id}`, `icons-color/${id}.svg`, false) : Promise.resolve(null)),
     getDoc: name => (name === 'PROMPT.md' || name === 'DESIGN.md'
       ? getCachedItem(`d:${name}`, `skills/svgcase-mineral-plate/${name}`, false)
       : Promise.resolve(null))

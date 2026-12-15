@@ -152,7 +152,7 @@ function computeOpticalStrokeScale(scaleAbs, upm) {
   const inkPt = (2 * scaleAbs / upm) * (72 / 25.4);
   const MIN_PT = 0.38;
   const MAX_PT = 1.15;
-  if (inkPt < MIN_PT) return MIN_PT / inkPt;
+  if (inkPt < MIN_PT) return Math.min(2.2, MIN_PT / inkPt);
   if (inkPt > MAX_PT) return MAX_PT / inkPt;
   return 1;
 }
@@ -195,7 +195,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
   const resolved = [];
   const missing = [];
   const warnings = [];
-  const uniqueIds = new Set();
+
 
   // Resolve each slot in parallel
   const renderedSlots = await Promise.all(slots.map(async (slot, idx) => {
@@ -205,7 +205,6 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const edition = rawEd === 'mono' || rawEd === 'gray' ? 'mono' : 'color';
     const palette = (CORE.getAttr(el, 'data-palette') || CORE.getAttr(el, 'palette') || '').trim();
     const tiles = Math.max(1, Math.min(4, parseInt(CORE.getAttr(el, 'data-tiles') || CORE.getAttr(el, 'tiles') || '1', 10) || 1));
-    const fit = (CORE.getAttr(el, 'data-fit') || CORE.getAttr(el, 'fit') || 'bbox').toLowerCase();
     const flip = (CORE.getAttr(el, 'data-flip') || CORE.getAttr(el, 'flip') || '').toLowerCase();
     const rotate = parseFloat(CORE.getAttr(el, 'data-rotate') || CORE.getAttr(el, 'rotate') || '0') || 0;
     const strokeMode = (CORE.getAttr(el, 'data-stroke') || defaultStrokeMode).toLowerCase();
@@ -222,13 +221,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const existingTransform = CORE.getAttr(el, 'transform') || '';
     const opacity = CORE.getAttr(el, 'opacity');
 
-    let info = await provider.getIndexEntry(iconId);
+    let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane);
     if (!info && typeof provider.searchFallback === 'function') {
       const candidate = await provider.searchFallback(iconId);
       if (candidate && candidate.score >= 650) {
         warnings.push(`Auto-resolved unknown ref "${iconId}" to "${candidate.id}" (score ${candidate.score})`);
         iconId = candidate.id;
-        info = await provider.getIndexEntry(iconId);
+        info = await provider.getIndexEntry(iconId, hideParts, stripMembrane);
       }
     }
     if (!info) {
@@ -247,7 +246,9 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const totalW = info.tiling && effTiles > 1 && !isY ? 256 + (effTiles - 1) * step : 256;
     const totalH = info.tiling && effTiles > 1 && isY ? 256 + (effTiles - 1) * step : 256;
 
-    const baseBox = info.bbox || [18, 18, 238, 238];
+    const fit = (CORE.getAttr(el, 'data-fit') || CORE.getAttr(el, 'fit') ||
+      (info.portFamily === 'genomic-track' ? 'canvas' : 'bbox')).toLowerCase();
+    const baseBox = (stripMembrane && info.strippedBbox) || info.bbox || [18, 18, 238, 238];
     const [sx1, sy1, sx2, sy2] = fit === 'canvas'
       ? [0, 0, totalW, totalH]
       : [
@@ -337,6 +338,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       id: iconId,
       edition,
       palette,
+      harmonize_tokens: Boolean(options.harmonize_tokens),
       overrides,
       ...(hideParts ? { hide_parts: hideParts } : {}),
       ...(stripMembrane ? { strip_membrane: true } : {}),
@@ -348,6 +350,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       stroke_scale: strokeScale
     });
 
+    if (rendered.warning) warnings.push(rendered.warning);
     const parsedFrag = CORE.parseSvgTree(`<svg>${rendered.svg}</svg>`);
     const innerG = parsedFrag && CORE.elementChildren(parsedFrag)[0];
     if (!innerG) {
@@ -373,8 +376,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       children: innerG.children
     };
 
-    uniqueIds.add(iconId);
-    resolved.push({
+    resolved[idx] = {
       slotId: holderId,
       id: iconId,
       name: info.name,
@@ -385,7 +387,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       box,
       renderedBox,
       strokeScale: Number(strokeScale.toFixed(3))
-    });
+    };
     return { slot, replacement };
   }));
 
@@ -395,7 +397,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     }
   }
 
-  const usedIds = Array.from(uniqueIds);
+  const usedIds = [...new Set(resolved.filter(Boolean).map(row => row.id))];
   const credits = usedIds.length
     ? {
         count: usedIds.length,
@@ -407,7 +409,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
   return {
     svg: CORE.serializeSvgNode(root) + '\n',
-    resolved,
+    resolved: resolved.filter(Boolean),
     missing,
     warnings,
     credits

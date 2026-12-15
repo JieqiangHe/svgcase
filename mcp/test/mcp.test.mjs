@@ -9,7 +9,10 @@ import '../../catalog-core.js';
 import { createSvgcaseMcpServer } from '../core.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { createFsLoader } from '../stdio.mjs';
-import { onRequest as edgeOnRequest } from '../../edge-functions/mcp.js';
+// Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
+const entry = new URL('../../edge-functions/mcp.js', import.meta.url);
+const source = fs.readFileSync(entry, 'utf8').replace('../mcp/edge.mjs', new URL('../mcp/edge.mjs', entry).href);
+const { onRequest: edgeOnRequest } = await import('data:text/javascript,' + encodeURIComponent(source));
 
 const CORE = globalThis.SVGCASE_CORE;
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -310,7 +313,10 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
 
   // Test EdgeOne Function wrapper with mocked fetch serving repo files
   const origFetch = globalThis.fetch;
-  globalThis.fetch = async url => {
+  const requests = [];
+  globalThis.fetch = async (url, options) => {
+    requests.push(url);
+    assert.ok(options.signal instanceof AbortSignal);
     const rel = new URL(url).pathname.replace(/^\/+/, '');
     const full = path.join(REPO_DIR, rel);
     if (!fs.existsSync(full)) return new Response('Not Found', { status: 404 });
@@ -331,6 +337,20 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
     assert.equal(edgeRes.status, 200);
     const edgeBody = await edgeRes.json();
     assert.equal(edgeBody.result.structuredContent.totalIcons, 546);
+    const tool = async (name, args) => {
+      const request = new Request(edgeReq.url, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) });
+      const result = await (await edgeOnRequest({ request, env: {} })).json();
+      return result.result.structuredContent;
+    };
+    assert.equal((await tool('search_icons', { query: '#granum' })).results[0].id, 'chloroplast');
+    const batch = await tool('batch_search_icons', { queries: ['NHX1', 'RNA-seq'] });
+    assert.equal(batch.results_by_query['RNA-seq'].hits[0].id, 'strand-specific-rnaseq');
+    assert.equal(batch.missing_guidance[0].archetype.id, batch.results_by_query.NHX1.missing_guidance.archetype.id);
+    assert.deepEqual(requests, []);
+    assert.ok((await tool('render_icon_svg', { id: 'chloroplast' })).svg);
+    assert.equal(requests.length, 2);
+    assert.ok(requests.every(url => /\/(icons|meta)\/chloroplast\./.test(url)));
   } finally {
     globalThis.fetch = origFetch;
   }
@@ -540,4 +560,43 @@ test('batch_search_icons missing_guidance and hydrate_figure_svg strip-membrane,
   assert.ok(out.svg.includes('>Ca2+</text>'), 'data-text should relabel built-in ion text to Ca2+');
   assert.ok(!out.svg.includes('>K+</text>'), 'old K+ label should be replaced');
   assert.ok(out.svg.includes('translate(390 420)'), 'data-anchor should translate pin tip to (390, 420)');
+});
+
+test('primary concepts outrank aliases and partial CJK matches are discounted', async () => {
+  const expected = {
+    'V-ATPase': 'v-atpase-vacuolar-pump', 'ATAC-seq': 'atac-seq-tn5-chromatin',
+    'RNA-seq': 'strand-specific-rnaseq', 'plasma membrane': 'membrane-bilayer',
+    'lipid bilayer': 'membrane-bilayer', 'cell membrane': 'membrane-bilayer',
+    '质膜': 'membrane-bilayer', 'stomatal opening': 'stoma-kidney-open',
+    'stomatal closure': 'stoma-kidney-closed', 'target gene': 'cds-arrow',
+    gene: 'cds-arrow', 'graft junction': 'graft-union-reconnected', 'guard cell': 'stoma-kidney-open'
+  };
+  for (const [query, id] of Object.entries(expected)) {
+    const hit = await server.callTool('search_icons', { query, limit: 1 });
+    assert.equal(hit.structuredContent.results[0]?.id, id, query);
+  }
+  const mixed = await server.callTool('search_icons', { query: '液泡膜NHX1区室化' });
+  assert.ok(mixed.structuredContent.results.every(hit => hit.score < 500));
+  assert.equal(mixed.structuredContent.missing_guidance.archetype.id, 'cotransporter-symport-antiport');
+});
+
+test('stripped bounds, hidden parts, token opt-in and recoverable palette errors', async () => {
+  const id = 'v-atpase-vacuolar-pump';
+  const info = (await server.callTool('get_icon_details', { id })).structuredContent.icons[0];
+  assert.equal(info.membraneY, 84);
+  assert.equal(info.strippedAspect, 0.65);
+  const render = async args => (await server.callTool('render_icon_svg', args)).structuredContent;
+  const clean = await render({ id, strip_membrane: true });
+  assert.deepEqual(clean.bbox, info.strippedBbox);
+  assert.ok(!clean.svg.includes('tonoplast-left'));
+  const hidden = await render({ id, strip_membrane: true, hide_parts: ['stator-left'] });
+  assert.ok(hidden.bbox[0] > clean.bbox[0]);
+  const fallback = await render({ id: 'chloroplast', palette: 'default', harmonize_tokens: true });
+  assert.match(fallback.warning, /fell back/);
+  const mapped = CORE.remapToMineralToken('#93c5fd');
+  assert.ok(fallback.svg.includes(mapped.token));
+  assert.ok(!fallback.svg.includes('#93c5fd'));
+  const svg = '<svg><g data-svgcase-ref="promoter" data-box="0 0 80 80"/><g data-svgcase-ref="cds-arrow" data-box="65 0 80 80"/></svg>';
+  const figure = (await server.callTool('hydrate_figure_svg', { svg })).structuredContent;
+  assert.deepEqual(figure.resolved.map(r => r.fit), ['canvas', 'canvas']);
 });
