@@ -8,7 +8,7 @@
 import '../catalog-core.js';
 import { stubIds, schematicIds, leafBoxes } from './geometry.mjs';
 import { hydrateFigureSvg } from './hydrate.mjs';
-import { analyzeColors, validateMineralPlateSvg } from './validate.mjs';
+import { analyzeColors, validateMineralPlateSvg, validateProvenance } from './validate.mjs';
 
 const CORE = globalThis.SVGCASE_CORE;
 const SUPPORTED_PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
@@ -318,7 +318,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'get_icon_details',
     title: 'Get Icon Metadata, Parts & Palettes',
-    description: 'Inspect detailed metadata for 1 to 8 svgcase icons: full part #id map (for per-part recoloring overrides), all palettes with fills & rationale, biology & scope descriptions, relations/anchorPort, tiling, and bbox. Returns fuzzy suggestions if an ID is not found.',
+    description: 'Inspect detailed metadata for 1 to 8 svgcase icons: full part #id map (for per-part recoloring overrides), all palettes with fills & rationale, biology & scope descriptions, relations/anchorPort, tiling, bbox, and optional provenance (source, license, traced-adapted vs redrawn-from-reference) with third-party attribution. Returns fuzzy suggestions if an ID is not found.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -468,9 +468,14 @@ export const TOOL_DEFINITIONS = [
       properties: {
         mode: {
           type: 'string',
-          enum: ['validate', 'tonal_outline', 'snap_tokens'],
+          enum: ['validate', 'tonal_outline', 'snap_tokens', 'provenance'],
           default: 'validate',
-          description: '"validate" checks an SVG document; "tonal_outline" computes B2 stroke hexes for given fill colors; "snap_tokens" remaps arbitrary hex colors to nearest T1 Mineral tokens.'
+          description: '"validate" checks an SVG document; "tonal_outline" computes B2 stroke hexes for given fill colors; "snap_tokens" remaps arbitrary hex colors to nearest T1 Mineral tokens; "provenance" checks an optional meta.provenance array (traced-adapted sources must be CC0, public domain, or CC BY).'
+        },
+        provenance: {
+          type: 'array',
+          items: { type: 'object' },
+          description: 'meta.provenance records to check (required when mode="provenance"): { title, doi | url, rightsHolder, license, handling: "traced-adapted" | "redrawn-from-reference", figure, version? }.'
         },
         svg: {
           type: 'string',
@@ -1034,7 +1039,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         scope: meta.description.scope,
         parts: meta.description.parts,
         palettes: meta.palettes,
-        ...(meta.relations ? { relations: meta.relations } : {})
+        ...(meta.relations ? { relations: meta.relations } : {}),
+        ...(Array.isArray(meta.provenance) && meta.provenance.length ? { provenance: meta.provenance } : {}),
+        ...(mcp && Array.isArray(mcp.attribution) && mcp.attribution.length ? { attribution: mcp.attribution } : {})
       });
     }
     return { icons, ...(not_found.length ? { not_found } : {}) };
@@ -1367,6 +1374,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         throw new Error(`colors array is required when mode="${mode}"`);
       }
       return analyzeColors(args.colors, mode);
+    }
+    if (mode === 'provenance') {
+      return { mode, ...validateProvenance(args.provenance) };
     }
     if (typeof args.svg !== 'string' || !args.svg.trim()) {
       throw new Error('svg string is required when mode="validate"');

@@ -1,0 +1,64 @@
+{
+  "id": "tfiid-complex",
+  "name": "TFIID General Transcription Factor Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "TFIID",
+    "TBP-associated factors",
+    "TAFs",
+    "general transcription factor",
+    "core promoter recognition",
+    "pre-initiation complex",
+    "transcription initiation",
+    "transcription"
+  ],
+  "description": {
+    "biology": "Horseshoe-shaped **TFIID** built from three lobes (`A`, `B`, `C`) of TBP-associated factors (`TAFs`); `TBP` is carried by lobe A and loaded onto the core promoter while lobes A and B contact downstream promoter elements, making TFIID the first general factor of the Pol II pre-initiation complex.",
+    "parts": {
+      "lobe-a": "Lobe A, which carries TBP and contacts upstream promoter DNA.",
+      "lobe-b": "Lobe B, contacting downstream promoter elements (`Inr`, `DPE`).",
+      "lobe-c": "Lobe C bridging lobes A and B across the top of the horseshoe.",
+      "tbp-subunit": "`TBP` delivered by lobe A to the TATA box.",
+      "label-lobe-c": "Editable lobe `C` notation.",
+      "label-lobe-a": "Editable lobe `A` notation.",
+      "label-lobe-b": "Editable lobe `B` notation."
+    },
+    "scope": "Schematic three-lobe TFIID. TBP bound to DNA alone is `tbp-tata`; Mediator is `mediator`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-violet",
+      "name": "Mineral Teal-Violet TAF Lobes",
+      "rationale": "Lobes follow the protein order (lobe A teal-1, lobe B violet-3, lobe C blue-2) and TBP keeps teal-2 to match `tbp-tata`.",
+      "fills": {
+        "lobe-c": "#c0cedd",
+        "lobe-a": "#e8f2f1",
+        "lobe-b": "#9f93b4",
+        "tbp-subunit": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "components": [
+      "tbp-tata"
+    ],
+    "pairsWith": [
+      "promoter",
+      "mediator",
+      "rna-pol-ii-dome"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Eukaryotic core promoters and the functional basis of transcription initiation",
+      "doi": "10.1038/s41580-018-0028-8",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2 (TFIID and core-promoter recognition)"
+    }
+  ]
+}

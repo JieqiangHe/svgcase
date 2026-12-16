@@ -1,0 +1,75 @@
+{
+  "id": "rna-pol-iii",
+  "name": "RNA Polymerase III",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "Pol III",
+    "RNA polymerase III",
+    "RNAPIII",
+    "tRNA transcription",
+    "5S rRNA",
+    "U6 snRNA",
+    "C82",
+    "C34",
+    "C31",
+    "C53",
+    "C37",
+    "C17",
+    "C25",
+    "transcription"
+  ],
+  "description": {
+    "biology": "Seventeen-subunit **RNA polymerase III** that transcribes tRNAs, 5S rRNA, U6 snRNA and other short RNAs; its catalytic core carries the TFIIF-like `C53/C37` heterodimer near the cleft, the TFIIE-like `C82/C34/C31` heterotrimer used in initiation, and the `C17/C25` stalk.",
+    "parts": {
+      "pol-iii-core": "Conserved catalytic core with the DNA-binding cleft.",
+      "cleft-groove": "1 px groove indicating the active-centre cleft.",
+      "c53-c37-dimer": "`C53/C37` TFIIF-like heterodimer involved in termination and reinitiation.",
+      "c82-subcomplex": "`C82/C34/C31` TFIIE-like heterotrimer for promoter opening.",
+      "c17-c25-stalk": "`C17/C25` stalk.",
+      "label-pol-iii": "Editable `Pol III` notation.",
+      "label-c82": "Editable `C82` notation.",
+      "label-c53": "Editable `C53` notation."
+    },
+    "scope": "Schematic Pol III enzyme without DNA. Pol I is `rna-pol-i`; Pol II views are `rna-pol-ii-dome` and related icons."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ochre-core",
+      "name": "Mineral Ochre Core with Teal-Violet Subcomplexes",
+      "rationale": "Matches `rna-pol-i`: orange-2 core, teal-1 `C53/C37`, violet-3 `C82/C34/C31`, blue-3 stalk.",
+      "fills": {
+        "c17-c25-stalk": "#89a1bd",
+        "pol-iii-core": "#e3caba",
+        "c82-subcomplex": "#9f93b4",
+        "c53-c37-dimer": "#e8f2f1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pol-i",
+      "rna-pol-ii-dome"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Organization and regulation of gene transcription",
+      "doi": "10.1038/s41586-019-1517-4",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2 (Pol I, Pol II and Pol III structures)"
+    },
+    {
+      "title": "Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases",
+      "doi": "10.1038/s41580-022-00476-9",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1 (subunit composition of Pol I, II and III)"
+    }
+  ]
+}

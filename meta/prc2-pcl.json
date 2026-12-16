@@ -1,0 +1,69 @@
+{
+  "id": "prc2-pcl",
+  "name": "PRC2.1 (PCL-Containing Polycomb Repressive Complex 2)",
+  "kind": "variant",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PRC2.1",
+    "PCL",
+    "PHF1",
+    "MTF2",
+    "PHF19",
+    "EPOP",
+    "PALI1",
+    "PRC2 variant",
+    "CpG island targeting",
+    "Polycomb",
+    "epigenetics"
+  ],
+  "description": {
+    "biology": "**PRC2.1** variant of the PRC2 core in which a Polycomb-like protein `PCL1/2/3` (`PHF1`, `MTF2`, `PHF19`) binds `SUZ12` and recognises unmethylated CpG-rich DNA, together with mutually exclusive `EPOP` or `PALI1/2`, targeting `H3K27` methylation to CpG islands.",
+    "parts": {
+      "ezh2-subunit": "`EZH1/2` catalytic SET-domain methyltransferase.",
+      "suz12-subunit": "`SUZ12` scaffold binding the PRC2.1 accessory subunits.",
+      "eed-subunit": "`EED` `H3K27me3` reader.",
+      "rbbp-subunit": "`RBBP4/7` histone-binding subunit.",
+      "pcl-subunit": "`PCL1/2/3` (PHF1 / MTF2 / PHF19) CpG-island-binding accessory subunit.",
+      "epop-subunit": "`EPOP` or `PALI1/2` PRC2.1-specific accessory subunit.",
+      "label-ezh2": "Editable `EZH2` notation.",
+      "label-suz12": "Editable `SUZ12` notation.",
+      "label-pcl": "Editable `PCL` notation."
+    },
+    "scope": "PRC2.1 variant of `prc2-core`; the JARID2 / AEBP2-bound PRC2.2 is `prc2-jarid2`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-violet",
+      "name": "Mineral Core with Green PRC2.1 Accessories",
+      "rationale": "Keeps the `prc2-core` teal / violet / blue core and marks the PRC2.1 accessories in green (`PCL` green-1, `EPOP` green-3).",
+      "fills": {
+        "rbbp-subunit": "#8db9b3",
+        "eed-subunit": "#89a1bd",
+        "ezh2-subunit": "#e8f2f1",
+        "suz12-subunit": "#ccc5d8",
+        "epop-subunit": "#8bbb9a",
+        "pcl-subunit": "#e8f3eb"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "prc2-core",
+      "prc2-jarid2"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "traced-adapted",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 1B (PRC2.1)"
+    }
+  ]
+}

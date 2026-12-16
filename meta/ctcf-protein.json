@@ -1,0 +1,62 @@
+{
+  "id": "ctcf-protein",
+  "name": "CTCF Insulator Protein on DNA",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "CTCF",
+    "CCCTC-binding factor",
+    "insulator protein",
+    "zinc finger protein",
+    "11 zinc fingers",
+    "TAD boundary",
+    "loop anchor",
+    "cohesin",
+    "3D genome",
+    "chromatin architecture"
+  ],
+  "description": {
+    "biology": "**CTCF** binds its asymmetric ~20 bp core motif through a central array of 11 C2H2 zinc fingers that track the major groove, flanked by disordered N- and C-terminal domains; the N terminus contacts cohesin, so convergently oriented CTCF sites anchor loops and TAD boundaries by halting loop extrusion.",
+    "parts": {
+      "zinc-finger-array": "Group of the 11 C2H2 zinc fingers (`zinc-finger-1` to `zinc-finger-11`) bound along the motif.",
+      "n-terminal-domain": "N-terminal domain that contacts cohesin (SA2–SCC1) to arrest loop extrusion.",
+      "c-terminal-domain": "C-terminal domain.",
+      "dna-duplex": "Flat dsDNA duplex carrying the CTCF motif (`y = 118..138` port).",
+      "dna-seam": "1 px strand seam of the duplex.",
+      "label-ctcf": "Editable `CTCF` notation."
+    },
+    "scope": "CTCF bound to a single motif on flat DNA. Loop context with cohesin is `chromatin-loop-cohesin`; TAD contact maps are `hic-contact-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-blue",
+      "name": "Mineral Teal CTCF on Blue DNA",
+      "rationale": "Protein domains in teal (terminal domains teal-1, zinc fingers teal-3) on blue-2 DNA, following the role map with tone parity.",
+      "fills": {
+        "dna-duplex": "#c0cedd",
+        "n-terminal-domain": "#e8f2f1",
+        "c-terminal-domain": "#e8f2f1",
+        "zinc-finger-array": "#8db9b3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chromatin-loop-cohesin",
+      "hic-contact-matrix",
+      "dna-duplex"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Regulation of disease-associated gene expression in the 3D genome",
+      "doi": "10.1038/nrm.2016.138",
+      "rightsHolder": "Springer Nature",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2 (CTCF and cohesin at TAD boundaries)"
+    }
+  ]
+}

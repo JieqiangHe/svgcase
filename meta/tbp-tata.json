@@ -1,0 +1,59 @@
+{
+  "id": "tbp-tata",
+  "name": "TATA-Binding Protein on Bent TATA Box",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "TBP",
+    "TATA-binding protein",
+    "TATA box",
+    "TBP-DNA complex",
+    "core promoter",
+    "TFIID",
+    "transcription initiation",
+    "transcription"
+  ],
+  "description": {
+    "biology": "Saddle-shaped **TATA-binding protein** formed by two pseudo-symmetric repeats that straddle the minor groove of the `TATA` box from above, sharply bending the promoter DNA by ~80° away from the protein; TBP nucleates pre-initiation complex assembly for all three nuclear RNA polymerases.",
+    "parts": {
+      "tbp-n-lobe": "N-terminal pseudo-repeat of the TBP saddle.",
+      "tbp-c-lobe": "C-terminal pseudo-repeat of the TBP saddle.",
+      "tata-dna": "TATA-box duplex bent ~80° beneath the saddle.",
+      "tata-dna-seam": "1 px duplex seam marking the two antiparallel strands.",
+      "label-tbp": "Editable `TBP` notation.",
+      "label-tata": "Editable `TATA` notation."
+    },
+    "scope": "Depicts TBP bound to a bent TATA element only. TFIID context is `tfiid-complex`; the promoter track is `promoter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-blue",
+      "name": "Mineral Teal TBP on Blue DNA",
+      "rationale": "TBP repeats take teal-1 / teal-3 and the DNA blue-2, following the role map (DNA blue, protein teal) with tone parity.",
+      "fills": {
+        "tata-dna": "#c0cedd",
+        "tbp-n-lobe": "#e8f2f1",
+        "tbp-c-lobe": "#8db9b3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "promoter",
+      "tfiid-complex",
+      "rna-pol-ii-dome"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Eukaryotic core promoters and the functional basis of transcription initiation",
+      "doi": "10.1038/s41580-018-0028-8",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2 (TBP binding at the core promoter)"
+    }
+  ]
+}

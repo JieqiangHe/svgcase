@@ -35,7 +35,7 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 | `render_icon_svg` | Render mono/color SVG with palette selection, per-part `#id` hex overrides (auto B2 tonal outlines), `1×–4×` tiling, and collision-free inline CSS |
 | `hydrate_figure_svg` | Assemble `<g data-svgcase-ref="..." data-box="x y w h" .../>` placeholders into a standalone composite SVG with bbox/canvas fitting, optical stroke-width guard, unique IDs, `data-svgcase` provenance, and CC BY 4.0 credits |
 | `list_catalog_overview` | Browse categories, tileable strips, composable port families, or the 9×4 Mineral Plate token table |
-| `validate_mineral_plate_svg` | Validate custom SVGs against Mineral Plate rules, compute B2 tonal outlines, or snap arbitrary hexes to T1 Mineral tokens |
+| `validate_mineral_plate_svg` | Validate custom SVGs against Mineral Plate rules, compute B2 tonal outlines, snap arbitrary hexes to T1 Mineral tokens, or check optional `provenance` records (`mode: "provenance"`) |
 
 ## Fitting and rendering
 
@@ -57,3 +57,7 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 ```bash
 node --test mcp/test/mcp.test.mjs
 ```
+
+## Third-party provenance
+
+Icons derived from published figures carry an optional `provenance` list in `meta/*.json` (title, DOI/URL, rights holder, license, handling, source figure). `get_icon_details` returns it together with ready-made `attribution` lines for `traced-adapted` records, and `hydrate_figure_svg` adds a `credits.thirdParty` array whenever a hydrated figure uses such an icon; include those lines alongside the svgcase CC BY 4.0 credit.

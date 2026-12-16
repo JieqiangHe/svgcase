@@ -35,6 +35,45 @@ export function analyzeColors(colors, mode = 'snap_tokens') {
   return { mode, count: results.length, results };
 }
 
+// Optional meta.provenance rules (keep in sync with scripts/sync_repo.py validate_provenance).
+export const PROVENANCE_HANDLING = ['traced-adapted', 'redrawn-from-reference'];
+export const TRACEABLE_LICENSES = ['CC0-1.0', 'public-domain', 'CC-BY-4.0', 'CC-BY-3.0', 'CC-BY-2.5', 'CC-BY-2.0'];
+const PROVENANCE_REQUIRED = ['title', 'rightsHolder', 'license', 'handling', 'figure'];
+const PROVENANCE_OPTIONAL = ['doi', 'url', 'version'];
+const DOI_RE = /^10\.\d{4,9}\/\S+$/;
+
+export function validateProvenance(provenance) {
+  const errors = [];
+  if (!Array.isArray(provenance) || !provenance.length) {
+    return { valid: false, errors: ['provenance must be a non-empty array of source records'] };
+  }
+  const seen = new Set();
+  provenance.forEach((rec, i) => {
+    const at = 'provenance[' + i + ']';
+    if (!rec || typeof rec !== 'object' || Array.isArray(rec)) {
+      errors.push(at + ' must be an object');
+      return;
+    }
+    const keys = Object.keys(rec);
+    for (const k of PROVENANCE_REQUIRED) if (!keys.includes(k)) errors.push(at + ' missing "' + k + '"');
+    for (const k of keys) {
+      if (!PROVENANCE_REQUIRED.includes(k) && !PROVENANCE_OPTIONAL.includes(k)) errors.push(at + ' has unknown key "' + k + '"');
+      if (typeof rec[k] !== 'string' || !rec[k] || rec[k].trim() !== rec[k]) errors.push(at + '.' + k + ' must be a trimmed non-empty string');
+    }
+    if (!rec.doi && !rec.url) errors.push(at + ' needs a doi or url');
+    if (rec.doi && !DOI_RE.test(rec.doi)) errors.push(at + '.doi is not a valid DOI');
+    if (rec.url && !String(rec.url).startsWith('https://')) errors.push(at + '.url must use https://');
+    if (rec.handling && !PROVENANCE_HANDLING.includes(rec.handling)) errors.push(at + '.handling must be one of ' + PROVENANCE_HANDLING.join(' | '));
+    if (rec.handling === 'traced-adapted' && !TRACEABLE_LICENSES.includes(rec.license)) {
+      errors.push(at + ': traced-adapted sources must be CC0, public domain, or CC BY (got ' + JSON.stringify(rec.license) + ')');
+    }
+    const key = (rec.doi || rec.url) + '#' + rec.figure;
+    if (seen.has(key)) errors.push(at + ' duplicates another record');
+    seen.add(key);
+  });
+  return { valid: errors.length === 0, errors };
+}
+
 export function validateMineralPlateSvg(svgText, edition = 'auto') {
   const errors = [];
   const warnings = [];

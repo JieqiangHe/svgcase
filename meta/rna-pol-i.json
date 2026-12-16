@@ -1,0 +1,71 @@
+{
+  "id": "rna-pol-i",
+  "name": "RNA Polymerase I",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "Pol I",
+    "RNA polymerase I",
+    "RNAPI",
+    "rRNA transcription",
+    "nucleolus",
+    "A49",
+    "A34.5",
+    "A43",
+    "A14",
+    "45S pre-rRNA",
+    "transcription"
+  ],
+  "description": {
+    "biology": "Fourteen-subunit **RNA polymerase I** that transcribes the 35S/45S pre-rRNA in the nucleolus; besides the conserved catalytic core and DNA cleft it carries a built-in TFIIF/TFIIE-like `A49/A34.5` heterodimer and the `A43/A14` stalk that binds the initiation factor Rrn3.",
+    "parts": {
+      "pol-i-core": "Conserved catalytic core with the DNA-binding cleft.",
+      "cleft-groove": "1 px groove indicating the active-centre cleft.",
+      "a49-subunit": "`A49` subunit of the TFIIF/TFIIE-like heterodimer.",
+      "a34-subunit": "`A34.5` partner subunit of the heterodimer.",
+      "a43-stalk": "`A43/A14` stalk that recruits Rrn3.",
+      "label-pol-i": "Editable `Pol I` notation.",
+      "label-a49": "Editable `A49` notation."
+    },
+    "scope": "Schematic Pol I enzyme without DNA. Pol II views are `rna-pol-ii-dome`, `rna-pol-ii-cleft`, `rna-pol-ii-elongating`; Pol III is `rna-pol-iii`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ochre-core",
+      "name": "Mineral Ochre Core with Teal-Violet Subcomplexes",
+      "rationale": "Polymerase core in orange-2 to echo apricot Pol II review conventions; the A49/A34.5 heterodimer takes teal-1 / violet-3 and the stalk blue-3.",
+      "fills": {
+        "a43-stalk": "#89a1bd",
+        "pol-i-core": "#e3caba",
+        "a34-subunit": "#9f93b4",
+        "a49-subunit": "#e8f2f1"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rna-pol-iii",
+      "rna-pol-ii-dome"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Organization and regulation of gene transcription",
+      "doi": "10.1038/s41586-019-1517-4",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2 (Pol I, Pol II and Pol III structures)"
+    },
+    {
+      "title": "Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases",
+      "doi": "10.1038/s41580-022-00476-9",
+      "rightsHolder": "Springer Nature",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1 (subunit composition of Pol I, II and III)"
+    }
+  ]
+}

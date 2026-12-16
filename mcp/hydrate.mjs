@@ -193,6 +193,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
   }
 
   const resolved = [];
+  const thirdParty = new Map();
   const missing = [];
   const warnings = [];
 
@@ -228,6 +229,9 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const opacity = CORE.getAttr(el, 'opacity');
 
     let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
+    const noteAttribution = entry => {
+      if (entry && Array.isArray(entry.attribution) && entry.attribution.length) thirdParty.set(entry.id, entry.attribution);
+    };
     if (!info && typeof provider.searchFallback === 'function') {
       const candidate = await provider.searchFallback(iconId);
       if (candidate && candidate.score >= 650) {
@@ -241,6 +245,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       warnings.push(`svgcase icon "${slot.refId}" not found; rendered dashed placeholder`);
       return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
     }
+    noteAttribution(info);
 
     const effTiles = info.tiling ? tiles : 1;
     if (tiles > 1 && !info.tiling) {
@@ -409,7 +414,10 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
         count: usedIds.length,
         ids: usedIds,
         standard: CORE.CREDIT_STANDARD,
-        compact: `${CORE.CREDIT_COMPACT} [${usedIds.join(', ')}]`
+        compact: `${CORE.CREDIT_COMPACT} [${usedIds.join(', ')}]`,
+        ...(thirdParty.size
+          ? { thirdParty: usedIds.filter(id => thirdParty.has(id)).map(id => ({ id, attribution: thirdParty.get(id) })) }
+          : {})
       }
     : null;
 

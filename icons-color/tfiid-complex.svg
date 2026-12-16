@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+  </style>
+  <g id="tfiid-complex">
+    <ellipse id="lobe-c" class="c1 ink" cx="128" cy="74" rx="58" ry="32" />
+    <ellipse id="lobe-a" class="c2 ink" cx="74" cy="144" rx="42" ry="56" />
+    <ellipse id="lobe-b" class="c3 ink" cx="182" cy="144" rx="42" ry="56" />
+    <path id="tbp-subunit" class="c4 ink" d="M94 202 C94 184 104 176 116 176 C128 176 138 184 138 202 C130 194 102 194 94 202 Z" />
+    <text id="label-lobe-c" class="solid" x="128" y="79" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+    <text id="label-lobe-a" class="solid" x="68" y="149" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-lobe-b" class="solid" x="182" y="149" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+  </g>
+</svg>

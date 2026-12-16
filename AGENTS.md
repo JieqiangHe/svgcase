@@ -65,7 +65,8 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 - **Versioning & Releases** (`vMAJOR.MINOR.PATCH` annotated tags + GitHub Releases on `main`, published to the `release` branch):
   - **Minor (`vX.Y.0`, e.g., `v1.0.0` → `v1.1.0`)**: cut a new minor release whenever **60 new icons** (one full catalog page) are added since the previous minor baseline (e.g., `v1.0.0` baseline = 546 icons → `v1.1.0` at 606 icons), **or** when a new catalog / tooling feature ships.
   - **Patch (`vX.Y.Z`, e.g., `v1.0.0` → `v1.0.1`)**: bug fixes, UI/layout refinements, metadata/doc fixes, or redraws/edits of existing icons.
-  - **Major (`v(X+1).0.0`)**: breaking changes to the SVG `#id` structure, color engine, `meta/*.json` schema, or Mineral Plate design specification.
+  - **Major (`v(X+1).0.0`)**: breaking changes to the SVG `#id` structure, color engine, `meta/*.json` schema (a new **required** field, or a removed / renamed / retyped field), or Mineral Plate design specification.
+  - **Schema additions**: adding an **optional** `meta/*.json` field that existing icons may omit (they stay valid without edits) is a **minor** feature release, not a major one.
   - **Live deployment (`release` branch)**: EdgeOne Pages (`https://svgcase.svguest.online/`) and GitHub Pages (`https://jieqianghe.github.io/svgcase/`) both deploy from the `release` branch. After tagging `vX.Y.Z` on `main` and creating the GitHub Release, always fast-forward `origin/release` to the release tag (`git push origin vX.Y.Z^{commit}:refs/heads/release`) so both live catalogs update.
 
 ## Scope
@@ -83,8 +84,8 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
 ## File Layout, Naming & Metadata
 
-- **`meta/{id}.json`** schema: `{ "id", "name", "kind", "categories", "aliases", "description": { "biology", "parts", "scope" }, "palettes", "relations", "tiling" }`.
-  - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 8 canonical slugs. `relations` and `tiling` are optional.
+- **`meta/{id}.json`** schema: `{ "id", "name", "kind", "categories", "aliases", "description": { "biology", "parts", "scope" }, "palettes", "relations", "tiling", "provenance" }`.
+  - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 8 canonical slugs. `relations`, `tiling`, and `provenance` are optional.
   - Write `description` and palette `rationale` in concise plain English Markdown. Use only `` `code` ``, `**bold**`, and plain Unicode (`Na+`, `pH 9+`, `4°C`, `5′`). Never use LaTeX (`$...$`, `\text{}`): `index.html` cannot render it, and Python strings corrupt it.
   - `biology`: structural topology, stoichiometry, polarity, and hallmarks.
   - `parts`: SVG `#id` → biological role.
@@ -92,6 +93,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - `palettes`: `[{ "id", "name", "rationale", "fills": { "<svg-id>": "#rrggbb" } }]`. New or edited palettes must use **Mineral tokens** with tone parity (`DESIGN.md` §5). `palettes[0]` drives `icons-color/`.
   - `relations`: list-valued keys `pairsWith`, `formsComplexes`, `components`, `matchedViews`, `attachesTo`, `acceptsMarks`, `docksInto`. Optional `anchorPort` is an object `{ "id": "<svg-id>", "x": <int>, "y": <int> }`, never a plain string.
   - `tiling`: `{ "axis": "x" | "y", "step": 216, "span": [20, 236] }`.
+  - `provenance` (optional; required in practice for any externally derived icon): a non-empty list of `{ "title", "doi"?, "url"?, "rightsHolder", "license", "handling", "figure", "version"? }` records. At least one of `doi` / `url` (https) is required; `license` is an SPDX-style id (`CC-BY-4.0`, `CC0-1.0`, `public-domain`, `All-rights-reserved`, `Unknown`, ...); `handling` is `"traced-adapted"` (only allowed for CC0 / public-domain / CC BY licenses) or `"redrawn-from-reference"`; `figure` names the source panel. Traced/adapted records are surfaced as attribution lines in `mcp-index.json`, `get_icon_details`, and `hydrate_figure_svg` credits.
 - **`manifest.json`**: `{ "id", "name", "kind", "categories", "aliases", "tiling"? }`, synchronized from `meta/`.
 - **`search-index.json`**: compact `{ "<id>": { "p": { "<part-id>": "<desc>" }, "b": "<biology>", "s": "<scope>", "l": ["<palette-name>"] } }`, synchronized from `meta/` for part-aware catalog search.
 - **Ids**: every `id` (file stem and root `<g id>`) is globally unique and matches `^[a-z][a-z0-9]*(-[a-z0-9]+)*$`, using 1–4 tokens with no numeric prefix.

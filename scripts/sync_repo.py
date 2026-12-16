@@ -41,6 +41,13 @@ RELATION_LIST_KEYS = {
     "pairsWith", "formsComplexes", "components", "matchedViews",
     "attachesTo", "acceptsMarks", "docksInto",
 }
+# Optional meta.provenance (see AGENTS.md "Originality & tracing"). Keep in sync with mcp/validate.mjs.
+OPTIONAL_META_KEYS = {"relations", "tiling", "provenance"}
+PROVENANCE_REQUIRED = {"title", "rightsHolder", "license", "handling", "figure"}
+PROVENANCE_OPTIONAL = {"doi", "url", "version"}
+PROVENANCE_HANDLING = {"traced-adapted", "redrawn-from-reference"}
+TRACEABLE_LICENSES = {"CC0-1.0", "public-domain", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-2.5", "CC-BY-2.0"}
+DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$")
 
 
 NEUTRAL_OUTLINE = "#4a4a4a"
@@ -531,6 +538,44 @@ def extract_svg_text_ids(svg_txt: str) -> dict[str, str]:
     return out
 
 
+def validate_provenance(stem: str, prov) -> None:
+    """Validate optional meta.provenance: a non-empty list of source records."""
+    assert isinstance(prov, list) and prov, f"{stem}: provenance must be a non-empty list"
+    seen = set()
+    for rec in prov:
+        assert isinstance(rec, dict), f"{stem}: provenance entries must be objects"
+        keys = set(rec.keys())
+        assert PROVENANCE_REQUIRED <= keys, f"{stem}: provenance missing {sorted(PROVENANCE_REQUIRED - keys)}"
+        assert keys <= PROVENANCE_REQUIRED | PROVENANCE_OPTIONAL, f"{stem}: unknown provenance keys {sorted(keys - PROVENANCE_REQUIRED - PROVENANCE_OPTIONAL)}"
+        for k, v in rec.items():
+            assert isinstance(v, str) and v.strip() == v and v, f"{stem}: provenance.{k} must be a trimmed non-empty string"
+        assert "doi" in rec or "url" in rec, f"{stem}: provenance needs a doi or url"
+        if "doi" in rec:
+            assert DOI_RE.match(rec["doi"]), f"{stem}: invalid provenance doi {rec['doi']!r}"
+        if "url" in rec:
+            assert rec["url"].startswith("https://"), f"{stem}: provenance url must use https://"
+        assert rec["handling"] in PROVENANCE_HANDLING, f"{stem}: invalid provenance handling {rec['handling']!r}"
+        if rec["handling"] == "traced-adapted":
+            assert rec["license"] in TRACEABLE_LICENSES, (
+                f"{stem}: traced-adapted sources must be CC0, public domain, or CC BY (got {rec['license']!r})"
+            )
+        key = (rec.get("doi") or rec.get("url"), rec["figure"])
+        assert key not in seen, f"{stem}: duplicate provenance record {key}"
+        seen.add(key)
+
+
+def provenance_attributions(meta: dict) -> list[str]:
+    """Third-party credit lines for traced/adapted sources (surfaced in mcp-index.json)."""
+    out = []
+    for rec in meta.get("provenance", []):
+        if rec["handling"] != "traced-adapted":
+            continue
+        link = f"https://doi.org/{rec['doi']}" if "doi" in rec else rec["url"]
+        version = f", {rec['version']}" if "version" in rec else ""
+        out.append(f"Adapted from {rec['figure']} of \"{rec['title']}\" ({rec['rightsHolder']}{version}), {link}, {rec['license']}.")
+    return out
+
+
 def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "", stripped=None, membrane_y=None) -> dict:
     """Compact MCP discovery record for one icon (no raw SVG path geometry)."""
     w = max(1, bbox[2] - bbox[0])
@@ -574,6 +619,9 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
         entry["strippedAspect"] = round((stripped[2] - stripped[0]) / (stripped[3] - stripped[1]), 2)
     if "relations" in meta and meta["relations"]:
         entry["relations"] = meta["relations"]
+    attributions = provenance_attributions(meta)
+    if attributions:
+        entry["attribution"] = attributions
     return entry
 
 
@@ -771,7 +819,7 @@ def validate(check_bbox=True):
         meta_raw = (REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8")
         assert not CJK_RE.search(meta_raw), f"{stem}: non-English CJK characters in meta"
         meta = json.loads(meta_raw)
-        assert set(meta.keys()) - {"relations", "tiling"} == {
+        assert set(meta.keys()) - OPTIONAL_META_KEYS == {
             "id", "name", "kind", "categories", "aliases", "description", "palettes",
         }, f"{stem}: unexpected meta keys"
         assert meta["id"] == stem, f"{stem}: meta.id={meta['id']!r} mismatch"
@@ -815,6 +863,8 @@ def validate(check_bbox=True):
             if idx == 0:
                 col_txt = (REPO / "icons-color" / f"{stem}.svg").read_text(encoding="utf-8")
                 assert col_txt == rendered, f"{stem}: icons-color out of sync"
+        if "provenance" in meta:
+            validate_provenance(stem, meta["provenance"])
         if "relations" in meta:
             for rk, rv in meta["relations"].items():
                 if rk == "anchorPort":

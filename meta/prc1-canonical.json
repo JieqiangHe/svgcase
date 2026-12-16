@@ -1,0 +1,87 @@
+{
+  "id": "prc1-canonical",
+  "name": "Canonical Polycomb Repressive Complex 1 (cPRC1)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "cPRC1",
+    "PRC1",
+    "canonical PRC1",
+    "Polycomb",
+    "PCGF2",
+    "PCGF4",
+    "BMI1",
+    "MEL18",
+    "RING1B",
+    "RNF2",
+    "CBX",
+    "PHC",
+    "H3K27me3 reader",
+    "epigenetics",
+    "gene silencing"
+  ],
+  "description": {
+    "biology": "Canonical **PRC1** assembled on a `RING1A/B`–`PCGF2/4` catalytic heterodimer whose RING domains form the E3 ligase core for `H2AK119ub1`, while the chromodomain protein `CBX2/4/6/7/8` reads `H3K27me3` and the polyhomeotic `PHC1/2/3` and `SCMH1/SCML2` subunits drive SAM-domain polymerisation and chromatin compaction into Polycomb bodies.",
+    "parts": {
+      "ring1-subunit": "`RING1A/B` E3 ubiquitin ligase subunit (RING domain; catalytic core with PCGF).",
+      "pcgf-subunit": "`PCGF2` (MEL18) or `PCGF4` (BMI1) RING-finger partner defining the canonical complex.",
+      "cbx-subunit": "`CBX2/4/6/7/8` chromodomain protein that binds `H3K27me3`, linking cPRC1 to PRC2 activity.",
+      "phc-subunit": "`PHC1/2/3` polyhomeotic subunit whose SAM domain polymerises to compact chromatin.",
+      "scm-subunit": "`SCMH1` / `SCML2` substoichiometric SAM-domain auxiliary subunit.",
+      "label-cbx": "Editable `CBX` notation.",
+      "label-ring1": "Editable `RING1` notation.",
+      "label-pcgf": "Editable `PCGF` notation."
+    },
+    "scope": "Depicts the five-subunit canonical PRC1 module (RING1, PCGF2/4, CBX, PHC, SCM). Variant PRC1 is `prc1-variant`; nucleosome substrates and marks are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-violet",
+      "name": "Mineral Teal RING1 & Violet PCGF",
+      "rationale": "Protein subunits follow the teal → violet → blue order with tone parity: `RING1` teal-1, `PCGF` violet-3, `CBX` blue-2, `PHC` teal-3, `SCM` violet-1.",
+      "fills": {
+        "phc-subunit": "#8db9b3",
+        "scm-subunit": "#ece9f1",
+        "cbx-subunit": "#c0cedd",
+        "ring1-subunit": "#e8f2f1",
+        "pcgf-subunit": "#9f93b4"
+      }
+    },
+    {
+      "id": "review-blue-red",
+      "name": "Review Blue RING1 & Red Reader Module",
+      "rationale": "Mirrors common review colouring with a blue catalytic `RING1`, violet `PCGF`, and red-family `CBX` / `PHC` / `SCM` chromatin-reader and polymerisation subunits, snapped to Mineral tokens.",
+      "fills": {
+        "phc-subunit": "#c8867e",
+        "scm-subunit": "#f5e7e6",
+        "cbx-subunit": "#e2bfbb",
+        "ring1-subunit": "#e7edf3",
+        "pcgf-subunit": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "prc1-variant",
+      "prc2-core",
+      "nucleosome"
+    ],
+    "acceptsMarks": [
+      "mark-trimethyl"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "traced-adapted",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 1A (canonical PRC1)"
+    }
+  ]
+}

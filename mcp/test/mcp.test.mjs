@@ -19,8 +19,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_DIR = path.resolve(__dirname, '..', '..');
 
 const server = createSvgcaseMcpServer(createFsLoader(REPO_DIR));
+const ICON_COUNT = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8')).length;
 
-test('isomorphic catalog-core matches all 546 icons-color/*.svg byte-for-byte', () => {
+test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   assert.ok(manifest.length >= 546);
   for (const item of manifest) {
@@ -336,7 +337,7 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
     const edgeRes = await edgeOnRequest({ request: edgeReq, env: {} });
     assert.equal(edgeRes.status, 200);
     const edgeBody = await edgeRes.json();
-    assert.equal(edgeBody.result.structuredContent.totalIcons, 546);
+    assert.equal(edgeBody.result.structuredContent.totalIcons, ICON_COUNT);
     const tool = async (name, args) => {
       const request = new Request(edgeReq.url, { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) });
@@ -412,7 +413,7 @@ test('EdgeOne tiered loader avoids search-index.json for card/init/tokens/batch-
 
   // getServerCard + initialize + batch render only need mcp-index.json (never manifest.json or search-index.json)
   const card = await srv.getServerCard();
-  assert.equal(card.iconsCount, 546);
+  assert.equal(card.iconsCount, ICON_COUNT);
   const batch = await srv.handleJsonRpc([
     { jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'render_icon_svg', arguments: { id: 'chloroplast', edition: 'color', css_mode: 'inline', strip_outer_svg: false } } },
     { jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'render_icon_svg', arguments: { id: 'soil-saline', edition: 'color', tiles: 3, css_mode: 'inline' } } },
@@ -697,4 +698,45 @@ test('vacuolar proton pump cannot bind the plasma membrane ATPase', async () => 
     assert.ok(!rows[q].hits.some(hit => hit.id === 'proton-pump-atpase'));
   }
   assert.equal(rows['proton pump'].hits[0].id, 'proton-pump-atpase');
+});
+
+test('optional provenance metadata: validation, get_icon_details, and hydrate thirdParty credits', async () => {
+  const good = [{
+    title: 'Example CC BY review', doi: '10.1038/s41580-021-00398-y', rightsHolder: 'A. Author',
+    license: 'CC-BY-4.0', handling: 'traced-adapted', figure: 'Figure 1A'
+  }];
+  const ok = (await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: good })).structuredContent;
+  assert.equal(ok.mode, 'provenance');
+  assert.equal(ok.valid, true, JSON.stringify(ok.errors));
+  const bad = [
+    { ...good[0], license: 'CC-BY-NC-4.0' },
+    { title: 'No link', rightsHolder: 'X', license: 'Unknown', handling: 'copied', figure: 'Fig 2' },
+    { ...good[0], extra: 'nope' }
+  ];
+  const ko = (await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: bad })).structuredContent;
+  assert.equal(ko.valid, false);
+  assert.ok(ko.errors.length >= 4, JSON.stringify(ko.errors));
+  const redraw = [{ ...good[0], license: 'All-rights-reserved', handling: 'redrawn-from-reference' }];
+  assert.equal((await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: redraw })).structuredContent.valid, true);
+
+  // Every meta file that declares provenance must pass the MCP validator too (mirrors scripts/sync_repo.py).
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
+  let traced = null;
+  for (const { id } of manifest) {
+    const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', id + '.json'), 'utf8'));
+    if (!meta.provenance) continue;
+    const v = (await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: meta.provenance })).structuredContent;
+    assert.equal(v.valid, true, id + ': ' + JSON.stringify(v.errors));
+    if (!traced && meta.provenance.some(p => p.handling === 'traced-adapted')) traced = id;
+  }
+  if (!traced) return;
+  const det = (await server.callTool('get_icon_details', { id: traced })).structuredContent.icons[0];
+  assert.ok(Array.isArray(det.provenance) && det.provenance.length > 0);
+  assert.ok(Array.isArray(det.attribution) && det.attribution[0].startsWith('Adapted from '));
+  const plain = (await server.callTool('get_icon_details', { id: 'chloroplast' })).structuredContent.icons[0];
+  assert.equal(plain.provenance, undefined);
+  const fig = (await server.callTool('hydrate_figure_svg', { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><g id="a" data-svgcase-ref="' + traced + '" data-box="0 0 256 256" /><g id="b" data-svgcase-ref="chloroplast" data-box="300 0 256 256" /></svg>' })).structuredContent;
+  assert.equal(fig.credits.count, 2);
+  assert.deepEqual(fig.credits.thirdParty.map(r => r.id), [traced]);
+  assert.ok(fig.credits.thirdParty[0].attribution[0].includes('CC-BY-4.0'));
 });

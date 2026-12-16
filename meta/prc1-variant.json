@@ -1,0 +1,85 @@
+{
+  "id": "prc1-variant",
+  "name": "Variant Polycomb Repressive Complex 1 (vPRC1, PCGF1)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "vPRC1",
+    "variant PRC1",
+    "ncPRC1",
+    "PRC1.1",
+    "PCGF1",
+    "KDM2B",
+    "BCOR",
+    "RYBP",
+    "RING1B",
+    "H2AK119ub1 writer",
+    "CpG island targeting",
+    "Polycomb",
+    "epigenetics"
+  ],
+  "description": {
+    "biology": "Variant **PRC1.1** in which `RING1A/B` pairs with `PCGF1` and the `RYBP` / `YAF2` subunit, which stimulates E3 ligase activity and binds `H2AK119ub1`, while `KDM2B` uses its ZF-CxxC domain to recognise non-methylated CpG islands and `BCOR` scaffolds the targeting module; vPRC1 complexes deposit most genomic `H2AK119ub1`.",
+    "parts": {
+      "ring1-subunit": "`RING1A/B` E3 ubiquitin ligase subunit.",
+      "pcgf1-subunit": "`PCGF1` RING-finger partner defining the PRC1.1 variant.",
+      "rybp-subunit": "`RYBP` / `YAF2` subunit that replaces CBX and boosts `H2AK119ub1` catalysis.",
+      "kdm2b-subunit": "`KDM2B` ZF-CxxC protein targeting non-methylated CpG islands.",
+      "bcor-subunit": "`BCOR` / `BCORL1` scaffold of the PCGF1 targeting module.",
+      "label-rybp": "Editable `RYBP` notation.",
+      "label-ring1": "Editable `RING1` notation.",
+      "label-pcgf1": "Editable `PCGF1` notation."
+    },
+    "scope": "Depicts the PCGF1-containing variant PRC1 (PRC1.1). Canonical PRC1 is `prc1-canonical`; other PCGF3/5/6 variants are not drawn separately."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-violet",
+      "name": "Mineral Teal RING1, Violet PCGF1 & Ochre Targeting Module",
+      "rationale": "Shares the `prc1-canonical` teal `RING1` / violet `PCGF` pairing; `RYBP` takes blue-3 and the CpG-targeting `KDM2B` / `BCOR` module takes orange tints with tone parity.",
+      "fills": {
+        "bcor-subunit": "#f5ece5",
+        "kdm2b-subunit": "#e3caba",
+        "rybp-subunit": "#89a1bd",
+        "ring1-subunit": "#e8f2f1",
+        "pcgf1-subunit": "#9f93b4"
+      }
+    },
+    {
+      "id": "review-blue-green",
+      "name": "Review Blue RING1 & Green RYBP",
+      "rationale": "Review-style colouring with blue `RING1`, violet `PCGF1`, green `RYBP`, and ochre `KDM2B` / `BCOR`, snapped to Mineral tokens.",
+      "fills": {
+        "bcor-subunit": "#f5ece5",
+        "kdm2b-subunit": "#e3caba",
+        "rybp-subunit": "#8bbb9a",
+        "ring1-subunit": "#e7edf3",
+        "pcgf1-subunit": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "prc1-canonical",
+      "prc2-jarid2",
+      "nucleosome"
+    ],
+    "acceptsMarks": [
+      "mark-ubiquitin"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "traced-adapted",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 1A (variant PRC1, PCGF1)"
+    }
+  ]
+}
