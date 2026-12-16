@@ -73,7 +73,11 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 - **Categories**: assign every icon to **exactly 1** primary category from the 8 canonical orthogonal slugs (put cross-cutting pathway/topic terms such as `epigenetics`, `transcription`, `abiotic stress`, `genome editing`, or `bioinformatics` in `aliases`):
 
   `plants-crops`, `plant-anatomy`, `cells-membranes`, `nucleic-acids`, `proteins`, `molecules-marks`, `labware`, `omics-charts`.
-- **Originality**: never copy or trace Bioicons, published figures, or incompatible third-party assets.
+- **Originality & tracing**: tracing or adapting published figures and third-party assets is allowed only when the source license permits it and it creates no copyright infringement or legal dispute. Every resulting asset is distributed under `LICENSE.md` (CC BY 4.0), so the source must be compatible with that license.
+  - **Trace or adapt allowed**: sources under CC0, public domain, or CC BY (4.0, or an earlier version granting equivalent rights), including CC BY preprints or author manuscripts of paywalled articles. Redraw the element in the Mineral Plate style (canvas, tones, parts, integer geometry), and record attribution: source title, DOI or URL, rights holder, and license.
+  - **Reference only**: NC or ND licenses (e.g., CC BY-NC, CC BY-ND, CC BY-NC-ND), all-rights-reserved or subscription content, and sources with unknown licenses. Use them only to learn the generic scientific concept, then redraw it independently in svgcase's own style. Do not make close copies of a source's distinctive composition, shapes, or artwork, and do not auto-trace its pixels.
+  - **Never**: copy Bioicons or incompatible third-party icon sets as-is.
+  - **Provenance**: record the source, its license, and the handling (traced/adapted or redrawn from reference) for every asset derived from external material, so attribution and license compatibility can be checked later.
 - **One object per SVG**: an object, component, attachable mark, stable complex, or repeatable tile. Never a pathway scene.
 - **Language**: metadata, catalog UI, and docs are in English. The only exception is the short Chinese summary at the end of `DESIGN.md`.
 
