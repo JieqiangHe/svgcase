@@ -88,7 +88,23 @@ function visibleBounds(svg, id, hidden) {
   return Number.isFinite(b[0]) ? b : [0, 0, 0, 0];
 }
 
+const CONTEXT_ICONS = new Set(['vacuole', 'nucleus', 'plant-cell-overview', 'animal-cell-overview']);
+const CONTEXT_DOCK = 'Compact overview organelle only. Do NOT stamp transmembrane proteins onto its rim — draw a large smooth architectural compartment membrane band when hosting active transporters or intranuclear gene loci.';
+const SOIL_DOCK = 'Overlap plant box downward INTO soil box so plant_y + 0.78 * plant_h == soil_y + 0.28 * soil_h (roots must sit inside the soil cross-section, never floating on the top surface).';
+const DNA_READER = /\b(?:[a-z]{2})?(?:suvh\d*|sra)(?:\b|[-_])|(?:5mc|dna.*methyl|methyl.*dna|甲基化|甲基胞嘧啶).*(?:reader|reading|识别|阅读)|reader.*(?:5mc|dna methyl)/i;
+const COCHAPERONE = /\b(?:[a-z]{2})?(?:dnaj|hsp[- ]?(?:40|70|90))[a-z0-9]*\b|co[- ]?chaperone|共伴侣/i;
+const REDOX_ENZYME = /\b(?:[a-z]{2})?(?:r?fnr|pod|cat|sod|apx)\d*\b|ferredoxin.*reductase|oxidoreductase|peroxidase|catalase|superoxide dismutase|antioxidant enzyme|抗氧化酶|氧化还原酶|过氧化.*酶/i;
+const READER_NOTE = 'Draw a tight reader lobe on 5mC pins. Use mark-methyl or dna-5mc-site only for the DNA modification.';
+const CHAPERONE_NOTE = 'Draw a compact co-chaperone lobe touching the main complex, with its name inside. Avoid barrel chaperonins.';
+const REDOX_NOTE = 'Use a single rounded enzyme capsule (rx=22) with an internal label. Show coupled cofactors on a curved catalytic arc (NADPH → NADP⁺ only when supported).';
+const EXCLUDE_CATEGORIES = {
+  type: 'array', items: { type: 'string', enum: CORE.CATEGORY_ORDER },
+  description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts and labware for a mechanism.'
+};
 const ARCHETYPE_RULES = [
+  { re: DNA_READER, id: 'dna-5mc-site', tip: READER_NOTE },
+  { re: COCHAPERONE, customOnly: true },
+  { re: REDOX_ENZYME, customOnly: true },
   {
     re: /\b(?:ros|h2o2|superoxide)\b|活性氧|过氧化氢|超氧阴离子/i,
     id: 'mark-ros-burst',
@@ -100,12 +116,12 @@ const ARCHETYPE_RULES = [
     tip: 'Anchor a methyl mark to the target. Label removal separately for demethylation.'
   },
   {
-    re: /\b(?:chaperone|chaperonin)\b|分子伴侣|伴侣蛋白/i,
+    re: /\b(?:groel|groes|chaperonin|hsp60|cct|tric)\b|折叠桶/i,
     id: 'chaperonin-barrel-groel',
     tip: 'Adapt only for barrel chaperonins. Use the exact protein name as the label.'
   },
   {
-    re: /\b(?:[a-z]{2})?suvh\d+|methyltransferase|甲基转移酶/i,
+    re: /\bmethyltransferase|甲基转移酶/i,
     id: 'dna-methyltransferase',
     tip: 'Use only as an enzyme silhouette. Do not infer substrate or activity from the icon.'
   },
@@ -188,10 +204,17 @@ const ARCHETYPE_RULES = [
     re: /\b(ubiquitin|ubiquitination|polyubiquitin)\b|泛素化/i,
     id: 'mark-ubiquitin',
     tip: 'Attach directly onto target protein via data-anchor="x y" data-size="26".'
-  }
+  },
+  { re: /\bvacuole\b|液泡腔/i, id: 'vacuole', tip: CONTEXT_DOCK },
+  { re: /\bnucleus\b|细胞核/i, id: 'nucleus', tip: CONTEXT_DOCK },
+  { re: /\bplant[- ]cell\b|植物细胞/i, id: 'plant-cell-overview', tip: CONTEXT_DOCK },
+  { re: /\banimal[- ]cell\b|动物细胞/i, id: 'animal-cell-overview', tip: CONTEXT_DOCK }
 ];
 
 const CUSTOM_ROLE_RULES = [
+  { re: DNA_READER, family: 'teal', tone: 1, note: READER_NOTE },
+  { re: COCHAPERONE, family: 'violet', tone: 1, note: CHAPERONE_NOTE },
+  { re: REDOX_ENZYME, family: 'teal', tone: 1, note: REDOX_NOTE },
   { re: /\b(dna|gene|promoter|exon|intron|chromatin|chromosome|locus|cis-?element|mrna|transcript)\b|基因|启动子|染色质/i, family: 'blue', tone: 1, note: 'DNA/gene/transcript module: blue fill with darker tonal blue outline; italicize gene symbols.' },
   { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft mineral red fill with tonal red outline.' },
   { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed Mineral Plate shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
@@ -213,6 +236,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           description: 'Concise standard English biology query (translate Chinese/non-English user terms to English first, e.g. "chloroplast", "saline soil", "casparian strip", "#thylakoid", "CRISPR Cas9"; Chinese fallback also supported). Omit to browse by filter.'
         },
+        exclude_categories: EXCLUDE_CATEGORIES,
         category: {
           type: 'string',
           enum: CORE.CATEGORY_ORDER,
@@ -266,6 +290,7 @@ export const TOOL_DEFINITIONS = [
           default: 3,
           description: 'Max candidates returned per query (default 3, max 8).'
         },
+        exclude_categories: EXCLUDE_CATEGORIES,
         category: {
           type: 'string',
           enum: CORE.CATEGORY_ORDER,
@@ -682,15 +707,20 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return out;
   }
 
-  function inferMissingGuidance(query, idxState) {
+  function inferMissingGuidance(query, idxState, excluded = []) {
     const q = String(query || '').trim();
     const out = {};
     for (const rule of ARCHETYPE_RULES) {
-      if (rule.re.test(q) && idxState.manifestById.has(rule.id)) {
+      if (!rule.re.test(q)) continue;
+      if (rule.customOnly) break;
+      const item = idxState.manifestById.get(rule.id);
+      if (item && !excluded.includes(item.categories[0])) {
         const entry = idxState.mcpById.get(rule.id);
         out.archetype = {
           id: rule.id,
           name: entry ? entry.name : rule.id,
+          category: item.categories[0],
+          ...(CONTEXT_ICONS.has(rule.id) ? { usageRole: 'context-organelle', dock: CONTEXT_DOCK } : {}),
           ...(entry ? { aspect: entry.aspect, strippedAspect: entry.strippedAspect, portFamily: entry.portFamily, palettes: entry.palettes } : {}),
           ...(entry && entry.textIds ? { textIds: entry.textIds } : {}),
           ...(entry && entry.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
@@ -723,11 +753,13 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const id = item.id || '';
     const bb = (mcp && mcp.bbox) || [18, 18, 238, 238];
     const bh = Math.max(1, bb[3] - bb[1]);
-    if (pf === 'soil-strip') {
+    if (CONTEXT_ICONS.has(id)) return CONTEXT_DOCK;
+    if (/^(arabidopsis-bolting|(?:rice|wheat|maize|tomato|soybean|rapeseed)-plant)$/.test(id)) return SOIL_DOCK;
+    if (pf === 'soil-strip' || id.startsWith('soil-')) {
       const surfPct = Math.round(Math.max(0.05, Math.min(0.45, (84 - bb[1]) / bh)) * 100);
       const ta = computeTiledAspects(mcp, item);
       const aspTxt = ta ? ` (bbox aspect 1x=${ta['1']}, 2x=${ta['2']}, 3x=${ta['3']}, 4x=${ta['4']})` : '';
-      return `soil top horizon sits at ~${surfPct}% down data-box${aspTxt}; draw soil first and overlap vertical plant root zone directly INTO the soil body so stem base sits flush on the ground surface`;
+      return `soil top horizon sits at ~${surfPct}% down data-box${aspTxt}; draw soil first and overlap vertical plant root zone. ${SOIL_DOCK}`;
     }
     if (pf === 'plant-strip') {
       const surfPct = Math.round(Math.max(0.45, Math.min(0.88, (174 - bb[1]) / bh)) * 100);
@@ -756,7 +788,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
       return 'attachable mark pin; dock stem tip directly onto target site';
     }
-    if (id === 'vacuole' || id === 'plant-cell-overview' || id === 'chloroplast' || id === 'nucleus-nuclear-pore') {
+    if (id === 'chloroplast' || id === 'nucleus-nuclear-pore') {
       return 'detailed organelle/cell icon ideal for compact schematic context; if mounting multiple custom transmembrane proteins or dense internal pathways across its boundary, draw a clean custom Mineral Plate compartment contour and embed stripped svgcase proteins along it instead of forcing overlapping stamps';
     }
     if (view === 'top-down' && item.categories && item.categories[0] === 'plants-crops') {
@@ -820,6 +852,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
     const dock = dockHintFor(mcp, item, view);
     if (dock) out.dock = dock;
+    if (CONTEXT_ICONS.has(item.id)) out.usageRole = 'context-organelle';
     if (matchInfo) {
       out.score = matchInfo.score;
       out.match_quality = classifyMatchQuality(matchInfo.score);
@@ -835,12 +868,14 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const query = typeof args.query === 'string' ? args.query.trim() : '';
     const idxState = query ? await ensureIndex() : await ensureCatalogIndex();
     const category = args.category && CORE.CATEGORY_ORDER.includes(args.category) ? args.category : 'all';
+    const excluded = Array.isArray(args.exclude_categories)
+      ? CORE.CATEGORY_ORDER.filter(cat => args.exclude_categories.includes(cat)) : [];
     const kind = args.kind || null;
     const tileableOnly = Boolean(args.tileable_only);
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    const key = JSON.stringify([idxState.version, query, category, kind, tileableOnly, limit, offset]);
+    const key = JSON.stringify([idxState.version, query, category, excluded, kind, tileableOnly, limit, offset]);
     if (recent.has(key)) {
       const hit = recent.get(key);
       recent.delete(key);
@@ -856,10 +891,22 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (glossary.length) terms = [...new Set([...english, ...glossary])].join(' ');
     }
     const { items, matchById } = query
-      ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, terms, category, mixed)
+      ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, terms, category, mixed, excluded)
       : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
 
+    const reader = DNA_READER.test(query);
+    const dnaMark = !/\b(?:rna|mrna|m6a|yth)\b/i.test(query) &&
+      (reader || /5mc|dna.*methyl|甲基化|^methylation$/i.test(query));
+    const customProtein = COCHAPERONE.test(query) || (REDOX_ENZYME.test(query) && !/\b(?:soybean|pea|bean|seed) pod\b/i.test(query));
+    // A named protein is not interchangeable with a related pathway or its host.
+    const proteinOnly = customProtein && !/\b(?:assay|protocol|workflow|kit|pathway|cycle|reaction|complex)\b/i.test(query);
+    const exactId = query.toLowerCase().replace(/\s+/g, '-');
     const filtered = items.filter(it => {
+      if (proteinOnly && it.id !== exactId && it.name.toLowerCase() !== query.toLowerCase()) return false;
+      if (excluded.includes(it.categories[0])) return false;
+      if (dnaMark && it.id.startsWith('rna-')) return false;
+      if (reader && !/^(dna-5mc-site|mark-methyl)$/.test(it.id)) return false;
+      if (customProtein && /^(?:chaperonin-barrel-groel|coip-protein-complex|protein-heterodimer-complex|y2h-interaction-complex|bifc-split-yfp)$/.test(it.id)) return false;
       if (kind && it.kind !== kind) return false;
       if (tileableOnly && !it.tiling) return false;
       return true;
@@ -871,8 +918,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       : [];
 
     const topScore = page.length && typeof page[0].score === 'number' ? page[0].score : 0;
-    const missingGuidance = query && (!page.length || topScore < 180)
-      ? inferMissingGuidance(query, idxState)
+    const missingGuidance = query && (!page.length || topScore < 180 || customProtein || reader)
+      ? inferMissingGuidance(query, idxState, excluded)
       : null;
 
     const result = {
@@ -895,13 +942,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (!queries.length) {
       throw new Error('queries must be a non-empty array of search strings');
     }
-    const idxState = await ensureIndex();
     const limitPer = Math.max(1, Math.min(8, Number(args.limit_per_query) || 3));
     const category = args.category;
     const out = Object.create(null);
     const unmatched = [];
     for (const q of queries) {
-      const res = await runSearch({ query: q, category, limit: limitPer, offset: 0 });
+      const res = await runSearch({ query: q, category, exclude_categories: args.exclude_categories, limit: limitPer, offset: 0 });
       const topScore = res.results.length && typeof res.results[0].score === 'number' ? res.results[0].score : 0;
       const quality = res.results.length ? classifyMatchQuality(topScore) : 'none';
       const entry = {
@@ -909,9 +955,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         match_quality: quality,
         hits: res.results
       };
-      if (!res.results.length || topScore < 180) {
+      if (res.missing_guidance) {
         unmatched.push(q);
-        entry.missing_guidance = res.missing_guidance || inferMissingGuidance(q, idxState);
+        entry.missing_guidance = res.missing_guidance;
       }
       out[q] = entry;
     }
@@ -956,6 +1002,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         name: meta.name,
         kind: meta.kind,
         category: meta.categories[0],
+        ...(CONTEXT_ICONS.has(meta.id) ? { usageRole: 'context-organelle' } : {}),
         aliases: meta.aliases,
         bbox: mcp ? mcp.bbox : [18, 18, 238, 238],
         aspect: mcp ? mcp.aspect : 1,
@@ -1152,6 +1199,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return {
       id,
       name: meta.name,
+      category: meta.categories[0],
       edition,
       palette: usedPalette,
       tiles,

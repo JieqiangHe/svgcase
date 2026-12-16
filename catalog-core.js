@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.4.1';
+const VERSION = '1.4.2';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -1587,14 +1587,14 @@ function scoreVariant(doc, variant, partOnly, singleGroup, context) {
   };
 }
 
-function filterSearchItems(manifest, searchDocs, query, category, mixed = false) {
+function filterSearchItems(manifest, searchDocs, query, category, mixed = false, excluded = []) {
   const matchById = new Map();
   const q = String(query || '').trim();
   const groups = q ? parseSearchQuery(q) : [];
 
   if (!groups.length) {
     return {
-      items: manifest.filter(item => category === 'all' || item.categories.includes(category)),
+      items: manifest.filter(item => !excluded.includes(item.categories[0]) && (category === 'all' || item.categories.includes(category))),
       matchById
     };
   }
@@ -1624,6 +1624,7 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false)
     if (count < minHits) continue;
     const doc = searchDocs[i];
     const item = doc.item;
+    if (excluded.includes(item.categories[0])) continue;
     if (category !== 'all' && !item.categories.includes(category)) continue;
 
     let total = 0;

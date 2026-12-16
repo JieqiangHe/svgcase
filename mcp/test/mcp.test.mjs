@@ -600,3 +600,46 @@ test('stripped bounds, hidden parts, token opt-in and recoverable palette errors
   const figure = (await server.callTool('hydrate_figure_svg', { svg })).structuredContent;
   assert.deepEqual(figure.resolved.map(r => r.fit), ['canvas', 'canvas']);
 });
+
+test('mechanism exclusions apply before pagination and do not leak across cached searches', async () => {
+  const exclude_categories = ['omics-charts', 'labware'];
+  const queries = ['methylation', 'promoter', 'TSS', 'DNA methylation reader', 'DNA 5mC reader', 'binding'];
+  const single = async args => (await server.callTool('search_icons', args)).structuredContent;
+  const open = await single({ query: 'methylation', limit: 3 });
+  assert.ok(open.results.some(h => h.category === 'omics-charts'));
+  const result = (await server.callTool('batch_search_icons', { queries, exclude_categories })).structuredContent;
+  const rows = result.results_by_query;
+  assert.equal(result.count, queries.length);
+  for (const q of queries) {
+    for (const hit of rows[q].hits) assert.ok(!exclude_categories.includes(hit.category), hit.id);
+    assert.ok(!JSON.stringify(rows[q]).includes('rna-m6a-reader'));
+  }
+  assert.equal(rows.methylation.hits.length, 3);
+  assert.ok(rows.methylation.hits.some(h => h.id === 'mark-methyl'));
+  assert.equal(rows.TSS.hits[0].id, 'promoter');
+  assert.equal(rows['DNA methylation reader'].missing_guidance.archetype.id, 'dna-5mc-site');
+  assert.deepEqual((await single({ query: 'methylation', limit: 3 })).results, open.results);
+  const page = await single({ query: 'methylation', limit: 1, offset: 1, exclude_categories });
+  assert.equal(page.results[0].id, rows.methylation.hits[1].id);
+  assert.equal((await single({ category: 'labware', exclude_categories })).total, 0);
+  assert.equal((await single({ query: 'rna-m6a-reader' })).results[0].id, 'rna-m6a-reader');
+});
+
+test('protein guidance and organelle and root docking respect actual roles', async () => {
+  const queries = ['MdSUVH1', 'MdDNAJ1', 'HSP40', 'HSP70', 'FNR', 'CAT', 'SOD', 'APX', 'POD', 'vacuole', 'arabidopsis-bolting', 'soil-saline'];
+  const { results_by_query: rows } = (await server.callTool('batch_search_icons', { queries })).structuredContent;
+  assert.equal(rows.MdSUVH1.missing_guidance.archetype.id, 'dna-5mc-site');
+  for (const q of queries.slice(1, 9)) {
+    const guide = rows[q].missing_guidance;
+    assert.ok(!guide.archetype);
+    assert.match(guide.custom_mineral_plate.note, q.startsWith('HSP') || q === 'MdDNAJ1' ? /co-chaperone/ : /rx=22/);
+  }
+  assert.equal(rows.vacuole.hits[0].usageRole, 'context-organelle');
+  for (const q of queries.slice(-2)) assert.match(rows[q].hits[0].dock, /0\.78 .*0\.28/);
+  const details = (await server.callTool('get_icon_details', { ids: ['vacuole', 'nucleus', 'plant-cell-overview', 'animal-cell-overview'] })).structuredContent;
+  assert.equal(details.icons.length, 4);
+  for (const icon of details.icons) {
+    assert.equal(icon.usageRole, 'context-organelle');
+    assert.match(icon.dock, /Compact overview organelle/);
+  }
+});
