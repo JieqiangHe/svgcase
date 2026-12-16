@@ -208,7 +208,7 @@ GENOMIC_TRACK_IDS = {
 
 def svg_short_hash(svg_text: str) -> str:
     if MEMBRANE_STUB_RE.search(svg_text):
-        svg_text += "band-v1|" + "|".join(MEMBRANE_STUB_IDS)
+        svg_text += "band-v2|" + "|".join(MEMBRANE_STUB_IDS + SCHEMATIC_FLUX_PARTS)
     return hashlib.sha256(svg_text.encode("utf-8")).hexdigest()[:12]
 
 
@@ -270,7 +270,7 @@ def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
         chunk_size = 80
         for i in range(0, len(svg_pairs), chunk_size):
             batch = svg_pairs[i : i + chunk_size]
-            res = page.evaluate("""([items, stubs]) => {
+            res = page.evaluate("""([items, stubs, overlays]) => {
               const host = document.getElementById('host');
               const out = {};
               for (const [id, svg] of items) {
@@ -295,11 +295,14 @@ def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
                   const band = stub.getBBox();
                   out[id].membraneY = band.y + band.height / 2;
                   remove.forEach(n => n.remove());
+                  for (const node of el.querySelectorAll('[id]')) {
+                    if (overlays.includes(node.id)) node.remove();
+                  }
                   out[id].stripped = bounds(el.getBBox());
                 }
               }
               return out;
-            }""", [batch, MEMBRANE_STUB_IDS])
+            }""", [batch, MEMBRANE_STUB_IDS, SCHEMATIC_FLUX_PARTS])
             out.update(res)
         browser.close()
     return out
@@ -318,11 +321,43 @@ TEXT_ID_RE = re.compile(r'<text\b[^>]*\bid="([^"]+)"[^>]*>([^<]+)</text>')
 MEMBRANE_STUB_IDS = """
 pm-left pm-left-mid pm-right pm-right-mid
 thylakoid-left thylakoid-left-mid thylakoid-right thylakoid-right-mid
-er-mem-left er-mem-left-mid er-mem-right er-mem-right-mid fluid-bilayer-left fluid-bilayer-right
+er-mem-left er-mem-left-mid er-mem-right er-mem-right-mid fluid-bilayer-left fluid-bilayer-right fluid-mid-left fluid-mid-right
 tonoplast-left tonoplast-left-mid tonoplast-right tonoplast-right-mid er-mem-mid er-mem-mid-line
 bilayer-core-left bilayer-core-right lipid-heads-left lipid-heads-right
 membrane-slabs mem-left mem-mid mem-right pseq-mem-l pseq-mem-r
 """.split()
+# Keep structural subunits and bound cofactors. Remove diagram annotations
+# only for icons with detachable membrane stubs, never by global label ID.
+SCHEMATIC_FLUX_PARTS = """
+proton-badge atp-badge adp-badge driving-ion counter-solute solute-ion channel-ions pore-ions
+phospho-aspartate phospho-badge phospho-site upr-phospho-left upr-phospho-right
+influx-arrow influx-arrow-tip efflux-arrow efflux-arrow-tip proton-pump-arrow proton-arrow-tip
+transport-arrow transport-arrow-tip flux-arrow flux-arrow-tip proton-drive-arrow proton-drive-tip
+atp-product-badge atp-cassette cargo-substrate export-arrow export-arrow-tip
+water-flow-arrow water-arrow-top water-arrow-bot water-molecules ion-conduct-arrow ion-arrow-tip
+conducted-ions auxin-efflux-arrow auxin-arrow-tip iaa-badge photon-wave photon-tip pq-pool pq-carrier
+accept-arrow reject-arrow badge-pos-v badge-neg-v mode-divider-top mode-divider-bot
+current-squiggle pseq-current-trace
+label-aa label-atp label-b6f label-bip label-cf0 label-cf1 label-fd label-ga label-gb label-gg
+label-h2o label-hplus label-hv label-iaa label-ion label-kinase label-lhcii label-lrr
+label-motor label-neg-v label-oec label-p label-p1 label-p2 label-pc label-pos-v label-pq
+label-protseq label-psi label-psii label-sec61 label-solute label-srp label-v0 label-v1
+""".split()
+
+# For thylakoids the stromal side corresponds to the cytosolic face.
+# Symmetric carriers and artificial nanopores have no fixed cytosolic face.
+CYTOSOL_SIDE = {
+    "proton-pump-atpase": "down", "v-atpase-vacuolar-pump": "down",
+    "cotransporter-symport-antiport": "both", "ion-channel-gated": "down",
+    "abc-transporter": "down", "aquaporin-channel": "down",
+    "pin-auxin-efflux-carrier": "down", "receptor-kinase-lrr": "down",
+    "gpcr-receptor": "down", "membrane-lipid-raft": "down",
+    "er-unfolded-protein-upr": "down", "srp-translocon-targeting": "up",
+    "atp-synthase-chloroplast": "down", "photosystem-i": "down",
+    "photosystem-ii": "down", "cytochrome-b6f": "down",
+    "light-harvesting-complex": "both", "nanopore-protein-pore": "both",
+    "nanopore-adaptive-sampling": "both", "protein-nanopore-seq": "both",
+}
 MEMBRANE_STUB_RE = re.compile(r'\bid="(?:' + '|'.join(MEMBRANE_STUB_IDS) + ')"')
 GEOMETRY = REPO / "mcp" / "geometry.mjs"
 EDGE_INDEX = REPO / "mcp" / "edge-index.mjs"
@@ -529,6 +564,13 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
         entry["hasMembraneStubs"] = True
         entry["strippedBbox"] = stripped
         entry["membraneY"] = membrane_y
+        side = CYTOSOL_SIDE[meta["id"]]
+        entry["nativeCytosolSide"] = side
+        entry["nativeLumenOrExteriorSide"] = {"up": "down", "down": "up", "both": "both"}[side]
+        pct = round(100 * (membrane_y - stripped[1]) / (stripped[3] - stripped[1]), 2)
+        assert 0 < pct < 100, meta["id"]
+        entry["bandPct"] = pct
+        entry["bandPctFlipY"] = round(100 - pct, 2)
         entry["strippedAspect"] = round((stripped[2] - stripped[0]) / (stripped[3] - stripped[1]), 2)
     if "relations" in meta and meta["relations"]:
         entry["relations"] = meta["relations"]
@@ -635,7 +677,7 @@ def sync_all(use_browser=True):
         json.dumps(mcp_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
-    GEOMETRY.write_text(generated_module(stubIds=MEMBRANE_STUB_IDS, leafBoxes={k: leaves[k] for k in ordered_ids}), encoding="utf-8")
+    GEOMETRY.write_text(generated_module(stubIds=MEMBRANE_STUB_IDS, schematicIds=SCHEMATIC_FLUX_PARTS, leafBoxes={k: leaves[k] for k in ordered_ids}), encoding="utf-8")
     edge, catalog = edge_modules(mcp_payload, search_entries)
     EDGE_INDEX.write_text(edge, encoding="utf-8")
     EDGE_CATALOG.write_text(catalog, encoding="utf-8")
@@ -797,7 +839,7 @@ def validate(check_bbox=True):
         svg_pairs = [(p.stem, p.read_text(encoding="utf-8")) for p in svg_files]
         measured = measure_bboxes(svg_pairs)
         leaves = {m["id"]: measured[m["id"]]["leaves"] for m in mcp_index["icons"]}
-        assert GEOMETRY.read_text(encoding="utf-8") == generated_module(stubIds=MEMBRANE_STUB_IDS, leafBoxes=leaves), "stale geometry"
+        assert GEOMETRY.read_text(encoding="utf-8") == generated_module(stubIds=MEMBRANE_STUB_IDS, schematicIds=SCHEMATIC_FLUX_PARTS, leafBoxes=leaves), "stale geometry"
         for p in svg_files:
             bb = measured[p.stem]
             assert bb["x1"] >= 18 and bb["y1"] >= 18 and bb["x2"] <= 238 and bb["y2"] <= 238, (

@@ -3,16 +3,13 @@
  * svgcase catalog, with bundled indexes and an origin fallback for individual assets.
  */
 import { createRemoteMcpHandler } from './http-handler.mjs';
+import { prepareBundledIndex } from './core.mjs';
 import { mcpIndex, searchIndex } from './edge-index.mjs';
 
 // Static catalog data belongs to the isolate, not a particular origin or
 // request. Origin-specific handlers can share the immutable search documents.
 const handlersByBase = new Map();
-const manifest = mcpIndex.icons.map(icon => ({
-  id: icon.id, name: icon.name, aliases: icon.aliases, kind: icon.kind,
-  categories: [icon.category], ...(icon.tiling ? { tiling: icon.tiling } : {})
-}));
-searchIndex._postings.docs = globalThis.SVGCASE_CORE.buildSearchDocs(manifest, searchIndex, { lazy: true });
+prepareBundledIndex(mcpIndex, searchIndex);
 
 function getHandler(baseUrl, fallbackUrl) {
   const key = `${baseUrl}|${fallbackUrl}`;

@@ -39,7 +39,9 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 
 ## Fitting and rendering
 
-- Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` on a shared band. Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.
+- Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` to remove stubs, arrows and schematic badges. To retain annotations, add `data-keep-flux="1"` (or `keep_flux: true` on `render_icon_svg`).
+- `nativeCytosolSide` describes the untransformed drawing. `bandPct` and `bandPctFlipY` locate the membrane within the cleaned body before and after a vertical flip. In svguest, set `data-membrane-y="620" data-cytosol="up"` to place a V-ATPase above the vacuolar lumen. Use `data-membrane-x` for lateral membranes.
+- Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.
 - Set `harmonize_tokens: true` on either render tool to map catalog colors to Mineral tokens. Explicit color overrides take priority. An unknown palette returns the first palette and a warning.
 - Batch search returns adaptation guidance both under each unmatched query and in the top-level `missing_guidance` array.
 - EdgeOne searches without origin reads. The generated `edge-index.mjs` holds description postings. Its companion `edge-catalog.mjs` holds discovery metadata, vocabulary, primary postings and part IDs. Count both files when measuring deployment size. The worker expands vocabulary blocks on demand and caches up to 256 search results per server. Individual assets and guide documents still need origin reads.

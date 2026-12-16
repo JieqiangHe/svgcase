@@ -6,7 +6,7 @@
  *   3. Browser/iframe fallback transport (svguest static fallback)
  */
 import '../catalog-core.js';
-import { stubIds, leafBoxes } from './geometry.mjs';
+import { stubIds, schematicIds, leafBoxes } from './geometry.mjs';
 import { hydrateFigureSvg } from './hydrate.mjs';
 import { analyzeColors, validateMineralPlateSvg } from './validate.mjs';
 
@@ -20,9 +20,9 @@ const SERVER_INSTRUCTIONS = [
   'svgcase is a scientific illustration vector library of 546+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
-  '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
+  '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Focal-weighted compactness & creative seam-bridging: keep schematic/contextual zones (overview plants, soil strips, cues, headers, outcomes) ultra-compact and devote primary (yet still tight, zero-void) breathing room to the focal mechanistic interaction. Whenever elements cannot splice cleanly directly (e.g. curved organelle membrane + straight transporter, cross-scale tissue-to-cell transition, protein docking interfaces, or a rigid organelle icon like vacuole whose baked-in pumps collide with custom transporters), actively craft custom Mineral Plate transitional bridges (zoom-callout tangent lines, rotated stripped transporters with local membrane collar, regulatory tails/pockets/complex halos, or a clean custom Mineral Plate compartment contour hosting stripped svgcase transporters) rather than forcing awkward overlapping stamps.',
-  '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-membrane="1", data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
+  '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
   '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg only when you need raw SVG markup of a single element.'
 ].join('\n');
 
@@ -63,7 +63,15 @@ const PORT_FAMILIES_SPEC = {
   }
 };
 
-const MEMBRANE_STUB_IDS = new Set(stubIds);
+const cleanParts = [...stubIds, ...schematicIds];
+
+function membraneGeometry(item) {
+  if (!item?.hasMembraneStubs) return {};
+  const { strippedBbox, strippedAspect, membraneY, bandPct, bandPctFlipY,
+    nativeCytosolSide, nativeLumenOrExteriorSide } = item;
+  return { hasMembraneStubs: true, strippedBbox, strippedAspect, membraneY, bandPct,
+    bandPctFlipY, nativeCytosolSide, nativeLumenOrExteriorSide };
+}
 
 // Canonical icons have no transforms. Match the measured leaves in source
 // order, propagating hidden ancestor groups even when leaves have no ID.
@@ -101,7 +109,11 @@ const EXCLUDE_CATEGORIES = {
   type: 'array', items: { type: 'string', enum: CORE.CATEGORY_ORDER },
   description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts and labware for a mechanism.'
 };
+const VACUOLAR_PUMP = /\bv[- ]?atpase\b|\b(?:vacuol(?:e|ar)|tonoplast)[ -]+(?:(?:proton|h[+⁺]?)[ -]+)?(?:pump|atpase)\b|液泡膜?(?:质子泵|H[+⁺]?-?ATPase)/i;
+const CBL_CIPK = /\b(?:[a-z]{2})?(?:sos[23]|cbl\d*|cipk\d*)\b/i;
 const ARCHETYPE_RULES = [
+  { re: VACUOLAR_PUMP, id: 'v-atpase-vacuolar-pump', tip: 'Place V0 on the tonoplast and face V1 toward cytosol.' },
+  { re: CBL_CIPK, customOnly: true },
   { re: DNA_READER, id: 'dna-5mc-site', tip: READER_NOTE },
   { re: COCHAPERONE, customOnly: true },
   { re: REDOX_ENZYME, customOnly: true },
@@ -138,7 +150,7 @@ const ARCHETYPE_RULES = [
   {
     re: /\b(?:[a-z]{2})?(sos1|nhx\d*|chx\d*|cax\d*|nrt\d*|amt\d*|pht\d*|sultr\d*|hkt\d*|irt\d*|zip\d*|nramp\d*|ysl\d*)\b|\b(antiporter|symporter|cotransporter|exchanger|transporter|efflux|influx|uptake)\b|逆向转运|共转运|转运蛋白|外排|内流/i,
     id: 'cotransporter-symport-antiport',
-    tip: 'Use with data-strip-membrane="1" and data-text=\'{"label-solute":"<Ion>"}\' (or "" to clear) when embedding onto a membrane; add your specific protein label outside.'
+    tip: 'Use data-strip-membrane="1". Draw ion arrows and labels separately, or set data-keep-flux="1" to retain the built-in annotation.'
   },
   {
     re: /\b(?:[a-z]{2})?(aha\d*)\b|\b(pm\s*h\+?\s*-?atpase|h\+?\s*-?atpase|proton\s*pump)\b|质子泵/i,
@@ -153,7 +165,7 @@ const ARCHETYPE_RULES = [
   {
     re: /\b(?:[a-z]{2})?(cngc\d*|glr\d*|akt\d*|kat\d*|skor|gork|slac\d*|slah\d*|osca\d*|mca\d*)\b|\b(channel|ca2\+?\s*channel|k\+?\s*channel|cl-?\s*channel|ion\s*channel)\b|离子通道|钙通道|钾通道/i,
     id: 'ion-channel-gated',
-    tip: 'Use with data-strip-membrane="1" and data-text=\'{"label-ion":"<Ion>"}\' to customize the transported ion.'
+    tip: 'Use data-strip-membrane="1". Draw ion arrows and labels separately, or set data-keep-flux="1" to retain the built-in annotation.'
   },
   {
     re: /\b(?:[a-z]{2})?(pip\d*|tip\d*|nip\d*)\b|\b(aquaporin|water\s*channel)\b|水通道/i,
@@ -212,6 +224,7 @@ const ARCHETYPE_RULES = [
 ];
 
 const CUSTOM_ROLE_RULES = [
+  { re: CBL_CIPK, family: 'blue', tone: 1, note: 'Use interlocking amber CBL/SOS3 calcium sensor and blue CIPK/SOS2 kinase lobes when paired. Dock near the cytosolic SOS1 tail if present.' },
   { re: DNA_READER, family: 'teal', tone: 1, note: READER_NOTE },
   { re: COCHAPERONE, family: 'violet', tone: 1, note: CHAPERONE_NOTE },
   { re: REDOX_ENZYME, family: 'teal', tone: 1, note: REDOX_NOTE },
@@ -354,10 +367,11 @@ export const TOOL_DEFINITIONS = [
           description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
         },
         harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
+        keep_flux: { type: 'boolean', description: 'Retain built-in schematic flux arrows and labels when stripping the membrane.' },
         strip_membrane: {
           type: 'boolean',
           default: false,
-          description: 'If true, removes built-in flanking bilayer stub parts (pm-left/right, thylakoid-left/right, er-mem-left/right) so transmembrane icons embed cleanly onto membrane-bilayer or curved membranes.'
+          description: 'Remove membrane stubs, schematic flux arrows and badges for clean structural placement.'
         },
         text_overrides: {
           type: 'object',
@@ -584,6 +598,31 @@ function rpcErr(id, code, message, data) {
   return { jsonrpc: '2.0', id: id ?? null, error: err };
 }
 
+// The immutable generated catalog can share lookup maps and postings across
+// origins. Dynamic loaders still rebuild their own state on TTL expiry.
+const prepared = new WeakMap();
+
+function catalogState(index, fallback) {
+  const manifest = index?.icons?.length ? index.icons.map(ic => ({
+    id: ic.id, name: ic.name, kind: ic.kind, categories: [ic.category],
+    aliases: ic.aliases || [], ...(ic.tiling ? { tiling: ic.tiling } : {})
+  })) : fallback;
+  return {
+    version: index?.version || CORE.VERSION,
+    manifest,
+    manifestById: new Map(manifest.map(item => [item.id, item])),
+    mcpIndex: index || { version: CORE.VERSION, count: manifest.length, icons: [] },
+    mcpById: new Map((index?.icons || []).map(item => [item.id, item]))
+  };
+}
+
+export function prepareBundledIndex(index, search) {
+  if (prepared.has(index)) return;
+  const state = catalogState(index, []);
+  search._postings.docs = CORE.buildSearchDocs(state.manifest, search, { lazy: true });
+  prepared.set(index, state);
+}
+
 const DEFAULT_INDEX_TTL_MS = 10 * 60 * 1000;
 
 export function createSvgcaseMcpServer(loader, options = {}) {
@@ -607,34 +646,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       catalogLoadedAt = now;
       catalogPromise = (async () => {
         const mcpIndex = await loader.getMcpIndex();
-        let manifest;
-        if (mcpIndex && Array.isArray(mcpIndex.icons) && mcpIndex.icons.length) {
-          manifest = mcpIndex.icons.map(ic => ({
-            id: ic.id,
-            name: ic.name,
-            kind: ic.kind,
-            categories: [ic.category],
-            aliases: ic.aliases || [],
-            ...(ic.tiling ? { tiling: ic.tiling } : {})
-          }));
-        } else {
-          manifest = (await loader.getManifest()) || [];
-        }
-        const mcpById = new Map();
-        for (const entry of (mcpIndex && mcpIndex.icons) || []) {
-          mcpById.set(entry.id, entry);
-        }
-        const manifestById = new Map();
-        for (const item of manifest) {
-          manifestById.set(item.id, item);
-        }
-        return {
-          version: (mcpIndex && mcpIndex.version) || CORE.VERSION,
-          manifest,
-          manifestById,
-          mcpIndex: mcpIndex || { version: CORE.VERSION, count: manifest.length, icons: [] },
-          mcpById
-        };
+        const bundled = prepared.get(mcpIndex);
+        if (bundled) return bundled;
+        const fallback = mcpIndex?.icons?.length ? [] : await loader.getManifest();
+        return catalogState(mcpIndex, fallback || []);
       })().catch(err => {
         catalogPromise = null;
         catalogLoadedAt = 0;
@@ -723,7 +738,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
           ...(CONTEXT_ICONS.has(rule.id) ? { usageRole: 'context-organelle', dock: CONTEXT_DOCK } : {}),
           ...(entry ? { aspect: entry.aspect, strippedAspect: entry.strippedAspect, portFamily: entry.portFamily, palettes: entry.palettes } : {}),
           ...(entry && entry.textIds ? { textIds: entry.textIds } : {}),
-          ...(entry && entry.hasMembraneStubs ? { hasMembraneStubs: true } : {}),
+          ...membraneGeometry(entry),
+          ...(entry?.hasMembraneStubs ? { dock: dockHintFor(entry, item) } : {}),
           tip: rule.tip
         };
         break;
@@ -759,16 +775,17 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const surfPct = Math.round(Math.max(0.05, Math.min(0.45, (84 - bb[1]) / bh)) * 100);
       const ta = computeTiledAspects(mcp, item);
       const aspTxt = ta ? ` (bbox aspect 1x=${ta['1']}, 2x=${ta['2']}, 3x=${ta['3']}, 4x=${ta['4']})` : '';
-      return `soil top horizon sits at ~${surfPct}% down data-box${aspTxt}; draw soil first and overlap vertical plant root zone. ${SOIL_DOCK}`;
+      const soil = /^soil-(saline|saline-alkali|alkaline)$/.test(id)
+        ? ' In svguest mechanisms use data-tiles="2" data-strip-badges="1" for fine peds and crystals without oversized ion badges.' : '';
+      return `soil top horizon sits at ~${surfPct}% down data-box${aspTxt}; draw soil first and overlap vertical plant root zone. ${SOIL_DOCK}${soil}`;
     }
     if (pf === 'plant-strip') {
       const surfPct = Math.round(Math.max(0.45, Math.min(0.88, (174 - bb[1]) / bh)) * 100);
       return `includes built-in ground horizon at ~${surfPct}% down data-box (bottom ~${100 - surfPct}% is soil/roots); use standalone or tile 2x-4x`;
     }
     if (mcp?.strippedBbox && Number.isFinite(mcp.membraneY)) {
-      const [, y, , bottom] = mcp.strippedBbox;
-      const pct = Math.round(100 * (mcp.membraneY - y) / (bottom - y));
-      return `Place over a membrane with data-strip-membrane="1" and fit the protein body (stripped aspect ${mcp.strippedAspect}). Align the band at ${pct}% of body height from the top before flipping.`;
+      const { bandPct, bandPctFlipY, nativeCytosolSide } = mcp;
+      return `data-strip-membrane="1" removes stubs, flux arrows and badges. In svguest use data-membrane-y="<center_y>" (vertical band: data-membrane-x="<center_x>") and data-cytosol="down|up|left|right" to orient and snap. Native cytosol ${nativeCytosolSide}, bandPct=${bandPct}% from top, data-flip="y" bandPctFlipY=${bandPctFlipY}%.`;
     }
     if (pf === 'lipid-bilayer') {
       if (id === 'membrane-bilayer') {
@@ -821,12 +838,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (ta) out.tiledAspects = ta;
     }
     if (mcp && mcp.portFamily) out.portFamily = mcp.portFamily;
-    if (mcp?.hasMembraneStubs) {
-      out.hasMembraneStubs = true;
-      out.strippedBbox = mcp.strippedBbox;
-      out.strippedAspect = mcp.strippedAspect;
-      out.membraneY = mcp.membraneY;
-    }
+    if (mcp?.hasMembraneStubs) Object.assign(out, membraneGeometry(mcp));
     if (mcp && Array.isArray(mcp.texts) && mcp.texts.length) out.texts = mcp.texts;
     if (mcp && mcp.textIds && Object.keys(mcp.textIds).length) out.textIds = mcp.textIds;
     if (mcp && mcp.relations && mcp.relations.anchorPort) {
@@ -890,6 +902,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         .filter(term => !glossary.some(hit => hit.includes(term.toLowerCase())));
       if (glossary.length) terms = [...new Set([...english, ...glossary])].join(' ');
     }
+    const vacuolarPump = !query.includes('#') && VACUOLAR_PUMP.test(query);
+    if (vacuolarPump) terms = 'v-atpase';
     const { items, matchById } = query
       ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, terms, category, mixed, excluded)
       : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
@@ -897,11 +911,13 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const reader = DNA_READER.test(query);
     const dnaMark = !/\b(?:rna|mrna|m6a|yth)\b/i.test(query) &&
       (reader || /5mc|dna.*methyl|甲基化|^methylation$/i.test(query));
-    const customProtein = COCHAPERONE.test(query) || (REDOX_ENZYME.test(query) && !/\b(?:soybean|pea|bean|seed) pod\b/i.test(query));
+    const customProtein = CBL_CIPK.test(query) || COCHAPERONE.test(query) || (REDOX_ENZYME.test(query) && !/\b(?:soybean|pea|bean|seed) pod\b/i.test(query));
     // A named protein is not interchangeable with a related pathway or its host.
     const proteinOnly = customProtein && !/\b(?:assay|protocol|workflow|kit|pathway|cycle|reaction|complex)\b/i.test(query);
     const exactId = query.toLowerCase().replace(/\s+/g, '-');
     const filtered = items.filter(it => {
+      if (vacuolarPump && it.id !== 'v-atpase-vacuolar-pump') return false;
+      if (it.id === 'calmodulin-ca2' && CBL_CIPK.test(query)) return false;
       if (proteinOnly && it.id !== exactId && it.name.toLowerCase() !== query.toLowerCase()) return false;
       if (excluded.includes(it.categories[0])) return false;
       if (dnaMark && it.id.startsWith('rna-')) return false;
@@ -1008,7 +1024,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         aspect: mcp ? mcp.aspect : 1,
         ...(view ? { view } : {}),
         ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
-        ...(mcp?.hasMembraneStubs ? { hasMembraneStubs: true, strippedBbox: mcp.strippedBbox, strippedAspect: mcp.strippedAspect, membraneY: mcp.membraneY } : {}),
+        ...membraneGeometry(mcp),
         ...(mcp && Array.isArray(mcp.texts) && mcp.texts.length ? { texts: mcp.texts } : {}),
         ...(mcp && mcp.textIds && Object.keys(mcp.textIds).length ? { textIds: mcp.textIds } : {}),
         ...(dock ? { dock } : {}),
@@ -1080,8 +1096,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ? args.stroke_scale
       : 1;
     const hideSet = new Set();
-    if (args.strip_membrane) {
-      for (const mid of MEMBRANE_STUB_IDS) hideSet.add(mid);
+    if (args.strip_membrane && idxState.mcpById.get(id)?.hasMembraneStubs) {
+      for (const mid of args.keep_flux ? stubIds : cleanParts) hideSet.add(mid);
     }
     if (Array.isArray(args.hide_parts)) {
       for (const pid of args.hide_parts) {
@@ -1185,7 +1201,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     }
 
-    const baseBox = (args.hide_parts?.length && visibleBounds(graySvg, id, hideSet)) ||
+    const baseBox = ((args.hide_parts?.length || (args.keep_flux && args.strip_membrane)) && visibleBounds(graySvg, id, hideSet)) ||
       (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
     const effBbox = meta.tiling && tiles > 1
       ? [
@@ -1207,7 +1223,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       viewBox: `0 0 ${totalW} ${totalH}`,
       bbox: effBbox,
       ...(warning ? { warning } : {}),
-      ...(mcp?.strippedBbox ? { strippedBbox: mcp.strippedBbox, strippedAspect: mcp.strippedAspect, membraneY: mcp.membraneY } : {}),
+      ...membraneGeometry(mcp),
       ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),
       ...(meta.tiling ? { tiling: meta.tiling } : {}),
       ...(mcp && mcp.relations && mcp.relations.anchorPort ? { anchorPort: mcp.relations.anchorPort } : {}),
@@ -1226,11 +1242,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       throw new Error('svg payload exceeds 512 KB limit');
     }
     const provider = {
-      async getIndexEntry(id, hideParts, strip) {
+      async getIndexEntry(id, hideParts, strip, keepFlux) {
         const entry = idxState.mcpById.get(id);
-        if (entry && hideParts?.length) {
+        if (entry && (hideParts?.length || (strip && keepFlux))) {
           const gray = await loader.getGraySvg(id);
-          const hidden = new Set([...(strip ? MEMBRANE_STUB_IDS : []), ...hideParts]);
+          const hidden = new Set([...(strip && entry.hasMembraneStubs ? (keepFlux ? stubIds : cleanParts) : []), ...(hideParts || [])]);
           const bbox = gray && visibleBounds(gray, id, hidden);
           if (bbox) return { ...entry, bbox, strippedBbox: strip ? bbox : entry.strippedBbox };
         }

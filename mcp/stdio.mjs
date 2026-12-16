@@ -9,7 +9,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
-import { createSvgcaseMcpServer } from './core.mjs';
+import { createSvgcaseMcpServer, prepareBundledIndex } from './core.mjs';
+import { mcpIndex, searchIndex } from './edge-index.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
@@ -24,6 +25,10 @@ function resolveRepoDir(argv) {
 }
 
 export function createFsLoader(repoDir) {
+  // Only the adjacent checkout is covered by the generated postings.
+  // Explicit alternate repositories keep their own JSON catalog and search.
+  const bundled = path.resolve(repoDir) === path.resolve(__dirname, '..');
+  if (bundled) prepareBundledIndex(mcpIndex, searchIndex);
   const metaCache = new Map();
   const grayCache = new Map();
   const colorCache = new Map();
@@ -43,9 +48,11 @@ export function createFsLoader(repoDir) {
       return JSON.parse(await fs.readFile(path.join(repoDir, 'manifest.json'), 'utf8'));
     },
     async getSearchIndex() {
+      if (bundled) return searchIndex;
       return JSON.parse(await fs.readFile(path.join(repoDir, 'search-index.json'), 'utf8'));
     },
     async getMcpIndex() {
+      if (bundled) return mcpIndex;
       const raw = await readTextSafe(path.join(repoDir, 'mcp-index.json'));
       return raw ? JSON.parse(raw) : null;
     },

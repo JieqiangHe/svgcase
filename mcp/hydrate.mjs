@@ -210,7 +210,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const strokeMode = (CORE.getAttr(el, 'data-stroke') || defaultStrokeMode).toLowerCase();
     const overrides = parseOverrides(CORE.getAttr(el, 'data-overrides') || CORE.getAttr(el, 'overrides'));
     const textOverrides = parseTextOverrides(CORE.getAttr(el, 'data-text') || CORE.getAttr(el, 'text-overrides'));
-    const hideParts = parseHideParts(CORE.getAttr(el, 'data-hide') || CORE.getAttr(el, 'hide'));
+    let hideParts = parseHideParts(CORE.getAttr(el, 'data-hide') || CORE.getAttr(el, 'hide'));
+    const keepFlux = CORE.getAttr(el, 'data-keep-flux') === '1';
+    const badges = CORE.getAttr(el, 'data-strip-badges');
+    if (/^soil-(saline|saline-alkali|alkaline)$/.test(iconId) &&
+        (badges === '1' || (badges !== '0' && (slots.length > 1 || tiles > 1)))) {
+      hideParts = [...(hideParts || []), 'pore-ions', 'alkaline-ions', 'saline-alkali-ions'];
+    }
     const stripRaw = (CORE.getAttr(el, 'data-strip-membrane') || CORE.getAttr(el, 'strip-membrane') || '').trim().toLowerCase();
     const stripMembrane = stripRaw === '1' || stripRaw === 'true' || stripRaw === 'yes';
     const anchor = parseAnchor(el);
@@ -221,13 +227,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const existingTransform = CORE.getAttr(el, 'transform') || '';
     const opacity = CORE.getAttr(el, 'opacity');
 
-    let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane);
+    let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
     if (!info && typeof provider.searchFallback === 'function') {
       const candidate = await provider.searchFallback(iconId);
       if (candidate && candidate.score >= 650) {
         warnings.push(`Auto-resolved unknown ref "${iconId}" to "${candidate.id}" (score ${candidate.score})`);
         iconId = candidate.id;
-        info = await provider.getIndexEntry(iconId, hideParts, stripMembrane);
+        info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
       }
     }
     if (!info) {
@@ -341,7 +347,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       harmonize_tokens: Boolean(options.harmonize_tokens),
       overrides,
       ...(hideParts ? { hide_parts: hideParts } : {}),
-      ...(stripMembrane ? { strip_membrane: true } : {}),
+      ...(stripMembrane ? { strip_membrane: true, keep_flux: keepFlux } : {}),
       ...(textOverrides ? { text_overrides: textOverrides } : {}),
       tiles: effTiles,
       css_mode: 'inline',

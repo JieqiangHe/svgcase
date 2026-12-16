@@ -543,7 +543,7 @@ test('batch_search_icons missing_guidance and hydrate_figure_svg strip-membrane,
     '<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="90mm" viewBox="0 0 1400 900">',
     '  <g id="mem" data-svgcase-ref="membrane-bilayer" data-tiles="3" data-box="100 320 900 100" />',
     '  <g id="pump" data-svgcase-ref="proton-pump-atpase" data-strip-membrane="1" data-box="300 220 180 200" />',
-    '  <g id="chan" data-svgcase-ref="ion-channel-gated" data-strip-membrane="1" data-text=\'{"label-ion":"Ca2+"}\' data-box="600 220 180 200" data-align="left bottom" />',
+    '  <g id="chan" data-svgcase-ref="ion-channel-gated" data-strip-membrane="1" data-keep-flux="1" data-text=\'{"label-ion":"Ca2+"}\' data-box="600 220 180 200" data-align="left bottom" />',
     '  <g id="p_mark" data-svgcase-ref="mark-phospho" data-anchor="390 420" data-size="40" />',
     '</svg>'
   ].join('\n');
@@ -584,7 +584,7 @@ test('stripped bounds, hidden parts, token opt-in and recoverable palette errors
   const id = 'v-atpase-vacuolar-pump';
   const info = (await server.callTool('get_icon_details', { id })).structuredContent.icons[0];
   assert.equal(info.membraneY, 84);
-  assert.equal(info.strippedAspect, 0.65);
+  assert.equal(info.strippedAspect, 0.92);
   const render = async args => (await server.callTool('render_icon_svg', args)).structuredContent;
   const clean = await render({ id, strip_membrane: true });
   assert.deepEqual(clean.bbox, info.strippedBbox);
@@ -642,4 +642,59 @@ test('protein guidance and organelle and root docking respect actual roles', asy
     assert.equal(icon.usageRole, 'context-organelle');
     assert.match(icon.dock, /Compact overview organelle/);
   }
+});
+
+test('clean membrane geometry and topology are consistent across search, detail and render', async () => {
+  const { stubIds, schematicIds } = await import('../geometry.mjs');
+  const index = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'mcp-index.json'))).icons;
+  const symmetric = new Set(['cotransporter-symport-antiport', 'light-harvesting-complex',
+    'nanopore-protein-pore', 'nanopore-adaptive-sampling', 'protein-nanopore-seq']);
+  let count = 0;
+  for (const icon of index) {
+    const { id } = icon;
+    const src = fs.readFileSync(path.join(REPO_DIR, 'icons', id + '.svg'), 'utf8');
+    if (!stubIds.some(part => src.includes('id="' + part + '"'))) continue;
+    count++;
+    const info = (await server.callTool('get_icon_details', { id })).structuredContent.icons[0];
+    const clean = (await server.callTool('render_icon_svg', { id, strip_membrane: true })).structuredContent;
+    assert.equal(info.nativeCytosolSide, symmetric.has(id) ? 'both' : id === 'srp-translocon-targeting' ? 'up' : 'down', id);
+    assert.equal(clean.nativeCytosolSide, info.nativeCytosolSide);
+    assert.equal(clean.membraneY, info.membraneY);
+    assert.equal(clean.bandPctFlipY, info.bandPctFlipY);
+    assert.ok(Math.abs(info.bandPct + info.bandPctFlipY - 100) < 1e-6);
+    assert.deepEqual(clean.bbox, info.strippedBbox);
+    const [, y, , bottom] = clean.bbox;
+    assert.ok(Math.abs(info.bandPct - 100 * (info.membraneY - y) / (bottom - y)) < 0.006);
+    for (const part of [...stubIds, ...schematicIds]) assert.ok(!clean.svg.includes('id="' + part + '"'), id + '/' + part);
+    assert.doesNotMatch(clean.svg, /<text\b|id="[^"]*(?:arrow|badge)/);
+    assert.match(info.dock, /data-membrane-y=.*data-cytosol=.*bandPct=.*bandPctFlipY=/);
+  }
+  assert.equal(count, 20);
+  const rows = (await server.callTool('batch_search_icons', { queries: ['V-ATPase', 'proton-pump-atpase', 'cotransporter-symport-antiport'] })).structuredContent.results_by_query;
+  const v = rows['V-ATPase'].hits[0];
+  assert.deepEqual(v.strippedBbox, [60, 58, 196, 206]);
+  assert.equal(v.bandPctFlipY, 82.43);
+  assert.equal(rows['proton-pump-atpase'].hits[0].membraneY, 128);
+  assert.deepEqual(rows['cotransporter-symport-antiport'].hits[0].strippedBbox, [66, 78, 190, 178]);
+});
+
+test('CBL and CIPK queries prefer custom protein geometry while explicit CaM is available', async () => {
+  const queries = ['SOS3 calcium sensor','SOS2','CBL1','CBL4','CBL9','CBL10','CIPK24','SOS3–SOS2 complex','CBL4 CIPK24', 'CaM','calmodulin'];
+  const { results_by_query: rows } = (await server.callTool('batch_search_icons', { queries })).structuredContent;
+  for (const q of queries.slice(0, -2)) {
+    assert.ok(!rows[q].hits.some(h => h.id === 'calmodulin-ca2'));
+    assert.match(rows[q].missing_guidance.custom_mineral_plate.note, /interlocking/);
+    assert.ok(!rows[q].missing_guidance.archetype);
+  }
+  for (const q of queries.slice(-2)) assert.equal(rows[q].hits[0].id, 'calmodulin-ca2');
+});
+
+test('vacuolar proton pump cannot bind the plasma membrane ATPase', async () => {
+  const queries = ['vacuole proton pump', 'tonoplast H⁺-ATPase', '液泡质子泵', 'proton pump'];
+  const { results_by_query: rows } = (await server.callTool('batch_search_icons', { queries })).structuredContent;
+  for (const q of queries.slice(0, 3)) {
+    assert.equal(rows[q].hits[0].id, 'v-atpase-vacuolar-pump');
+    assert.ok(!rows[q].hits.some(hit => hit.id === 'proton-pump-atpase'));
+  }
+  assert.equal(rows['proton pump'].hits[0].id, 'proton-pump-atpase');
 });

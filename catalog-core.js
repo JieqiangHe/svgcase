@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.4.2';
+const VERSION = '1.4.3';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -1254,7 +1254,9 @@ function buildSearchDocs(manifest, searchIndex, options = {}) {
       const nameStr = quickNormRaw(item.name);
       const primary = idFlat + ' ' + nameStr + ' ' + quickNormRaw(item.aliases.join(' '));
       flatHay.push(primary + ' ' + edge.rows[idxPos].replace(/-/g, ''));
-      return { item, idxPos, idStr: item.id, nameStr, _ids: edge.parts[idxPos], _primaryText: primary };
+      const _flatIds = edge.parts[idxPos].map(id => id.replace(/-/g, ''));
+      const _aliasPhrases = item.aliases.map(alias => normSearchText(alias).replace(/-/g, ' '));
+      return { item, idxPos, idStr: item.id, nameStr, _ids: edge.parts[idxPos], _primaryText: primary, _flatIds, _aliasPhrases };
     }
     const cat = item.categories || [];
     const doc = { item, idxPos, _lazy: true,
@@ -1350,9 +1352,9 @@ function wordCandidates(docs, v, partOnly, context) {
           if (!h.primary && docs[i]._primaryText.includes(v)) h.primary = 150;
           if (!flatHay[i].includes(v, docs[i]._primaryText.length)) continue;
           if (!h.parts) h.parts = new Map();
-          const ids = edge.parts[i];
+          const ids = docs[i]._flatIds;
           for (let j = 0; j < ids.length; j++) {
-            if (!h.parts.has(j + 3) && ids[j].replace(/-/g, '').includes(v)) h.parts.set(j + 3, 75);
+            if (!h.parts.has(j + 3) && ids[j].includes(v)) h.parts.set(j + 3, 75);
           }
         }
       }
@@ -1697,7 +1699,8 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
       const idPhrase = doc.idStr.replace(/-/g, ' ');
       if (idPhrase === phrase || doc.nameStr === fullNorm) total += 850;
       else if (idPhrase.startsWith(phrase + ' ')) total += 650;
-      else if (Array.from(doc.aliasSet || item.aliases.map(normSearchText)).some(a => a.replace(/-/g, ' ') === phrase)) total += 500;
+      else if (doc._aliasPhrases ? doc._aliasPhrases.includes(phrase)
+        : Array.from(doc.aliasSet || item.aliases.map(normSearchText)).some(a => a.replace(/-/g, ' ') === phrase)) total += 500;
       total += mainHits * 100;
       if (partGroupCount) for (const cnt of partGroupCount.values()) {
         if (cnt === groups.length) { total += 120; break; }
