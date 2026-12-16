@@ -1,0 +1,59 @@
+{
+  "id": "capped-rna-m6am",
+  "name": "Capped RNA Fragment with Cap-Adjacent m6Am",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "m6Am",
+    "N6,2'-O-dimethyladenosine",
+    "5' cap",
+    "m7G cap",
+    "RNA fragment",
+    "epitranscriptome",
+    "m6Am-seq"
+  ],
+  "description": {
+    "biology": "A 5'-capped RNA fragment (grey cap bead, blue RNA) carrying `m6Am` (red bead) at the cap-adjacent first nucleotide.",
+    "parts": {
+      "rna-strand": "RNA strand of the fragment.",
+      "cap-bead": "5′ cap (m7G) bead.",
+      "m6am-bead": "Cap-adjacent `m6Am` modification bead."
+    },
+    "scope": "Faithful restoration of the m6Am-only fragment symbol."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Sun et al. 2021 (Nature Communications))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "cap-bead": "#989898",
+        "m6am-bead": "#e6211a",
+        "rna-strand": "#0c6caf"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "capped-rna-m6am-m6a",
+      "capped-rna-m6a",
+      "capped-rna-fragment"
+    ],
+    "pairsWith": [
+      "rna-m7g-cap"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "m6Am-seq reveals the dynamic m6Am methylation in the human transcriptome",
+      "doi": "10.1038/s41467-021-25105-5",
+      "rightsHolder": "Hanxiao Sun et al. (The Author(s) 2021)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Communications 12, 4778 (2021)",
+      "figure": "Figure 1a (RNA fragment with m6Am)"
+    }
+  ]
+}

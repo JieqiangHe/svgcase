@@ -1,0 +1,54 @@
+{
+  "id": "capped-rna-fragment",
+  "name": "Capped RNA Fragment (Unmodified)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "5' cap",
+    "m7G cap",
+    "capped RNA",
+    "RNA fragment",
+    "unmodified RNA"
+  ],
+  "description": {
+    "biology": "A 5'-capped RNA fragment (grey cap bead, blue RNA) without m6Am or m6A.",
+    "parts": {
+      "cap-bead": "5′ cap (m7G) bead.",
+      "rna-strand": "RNA strand of the fragment."
+    },
+    "scope": "Faithful restoration of the unmodified capped fragment symbol; the 5' cap caption is not restored."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Sun et al. 2021 (Nature Communications))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "cap-bead": "#989898",
+        "rna-strand": "#0c6caf"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "capped-rna-m6am",
+      "capped-rna-m6a"
+    ],
+    "pairsWith": [
+      "rna-m7g-cap"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "m6Am-seq reveals the dynamic m6Am methylation in the human transcriptome",
+      "doi": "10.1038/s41467-021-25105-5",
+      "rightsHolder": "Hanxiao Sun et al. (The Author(s) 2021)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Communications 12, 4778 (2021)",
+      "figure": "Figure 1a (5'-capped RNA fragment)"
+    }
+  ]
+}

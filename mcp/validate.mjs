@@ -36,7 +36,8 @@ export function analyzeColors(colors, mode = 'snap_tokens') {
 }
 
 // Optional meta.provenance rules (keep in sync with scripts/sync_repo.py validate_provenance).
-export const PROVENANCE_HANDLING = ['traced-adapted', 'redrawn-from-reference'];
+export const PROVENANCE_HANDLING = ['faithful-restoration', 'traced-adapted', 'redrawn-from-reference'];
+export const LICENSED_HANDLING = ['faithful-restoration', 'traced-adapted'];
 export const TRACEABLE_LICENSES = ['CC0-1.0', 'public-domain', 'CC-BY-4.0', 'CC-BY-3.0', 'CC-BY-2.5', 'CC-BY-2.0'];
 const PROVENANCE_REQUIRED = ['title', 'rightsHolder', 'license', 'handling', 'figure'];
 const PROVENANCE_OPTIONAL = ['doi', 'url', 'version'];
@@ -64,8 +65,8 @@ export function validateProvenance(provenance) {
     if (rec.doi && !DOI_RE.test(rec.doi)) errors.push(at + '.doi is not a valid DOI');
     if (rec.url && !String(rec.url).startsWith('https://')) errors.push(at + '.url must use https://');
     if (rec.handling && !PROVENANCE_HANDLING.includes(rec.handling)) errors.push(at + '.handling must be one of ' + PROVENANCE_HANDLING.join(' | '));
-    if (rec.handling === 'traced-adapted' && !TRACEABLE_LICENSES.includes(rec.license)) {
-      errors.push(at + ': traced-adapted sources must be CC0, public domain, or CC BY (got ' + JSON.stringify(rec.license) + ')');
+    if (LICENSED_HANDLING.includes(rec.handling) && !TRACEABLE_LICENSES.includes(rec.license)) {
+      errors.push(at + ': ' + rec.handling + ' sources must be CC0, public domain, or CC BY (got ' + JSON.stringify(rec.license) + ')');
     }
     const key = (rec.doi || rec.url) + '#' + rec.figure;
     if (seen.has(key)) errors.push(at + ' duplicates another record');

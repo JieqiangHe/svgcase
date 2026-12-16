@@ -1,0 +1,54 @@
+{
+  "id": "capped-rna-m6a",
+  "name": "Capped RNA Fragment with Internal m6A",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "m6A",
+    "N6-methyladenosine",
+    "5' cap",
+    "RNA fragment",
+    "epitranscriptome",
+    "MeRIP"
+  ],
+  "description": {
+    "biology": "A 5'-capped RNA fragment carrying an internal `m6A` (blue bead) but no cap-adjacent m6Am.",
+    "parts": {
+      "rna-strand": "RNA strand of the fragment.",
+      "cap-bead": "5′ cap (m7G) bead.",
+      "m6a-bead": "Internal `m6A` modification bead."
+    },
+    "scope": "Faithful restoration of the internal-m6A fragment symbol."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Sun et al. 2021 (Nature Communications))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "cap-bead": "#989898",
+        "rna-strand": "#0c6caf",
+        "m6a-bead": "#15499d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "capped-rna-m6am",
+      "capped-rna-fragment"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "m6Am-seq reveals the dynamic m6Am methylation in the human transcriptome",
+      "doi": "10.1038/s41467-021-25105-5",
+      "rightsHolder": "Hanxiao Sun et al. (The Author(s) 2021)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Communications 12, 4778 (2021)",
+      "figure": "Figure 1a (RNA fragment with m6A)"
+    }
+  ]
+}

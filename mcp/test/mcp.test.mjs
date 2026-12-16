@@ -716,6 +716,10 @@ test('optional provenance metadata: validation, get_icon_details, and hydrate th
   const ko = (await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: bad })).structuredContent;
   assert.equal(ko.valid, false);
   assert.ok(ko.errors.length >= 4, JSON.stringify(ko.errors));
+  const restored = [{ ...good[0], handling: 'faithful-restoration' }];
+  assert.equal((await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: restored })).structuredContent.valid, true);
+  const restoredNc = [{ ...good[0], handling: 'faithful-restoration', license: 'CC-BY-NC-4.0' }];
+  assert.equal((await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: restoredNc })).structuredContent.valid, false);
   const redraw = [{ ...good[0], license: 'All-rights-reserved', handling: 'redrawn-from-reference' }];
   assert.equal((await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: redraw })).structuredContent.valid, true);
 
@@ -727,12 +731,12 @@ test('optional provenance metadata: validation, get_icon_details, and hydrate th
     if (!meta.provenance) continue;
     const v = (await server.callTool('validate_mineral_plate_svg', { mode: 'provenance', provenance: meta.provenance })).structuredContent;
     assert.equal(v.valid, true, id + ': ' + JSON.stringify(v.errors));
-    if (!traced && meta.provenance.some(p => p.handling === 'traced-adapted')) traced = id;
+    if (!traced && meta.provenance.some(p => p.handling === 'traced-adapted' || p.handling === 'faithful-restoration')) traced = id;
   }
   if (!traced) return;
   const det = (await server.callTool('get_icon_details', { id: traced })).structuredContent.icons[0];
   assert.ok(Array.isArray(det.provenance) && det.provenance.length > 0);
-  assert.ok(Array.isArray(det.attribution) && det.attribution[0].startsWith('Adapted from '));
+  assert.ok(Array.isArray(det.attribution) && /^(Adapted|Restored) from /.test(det.attribution[0]));
   const plain = (await server.callTool('get_icon_details', { id: 'chloroplast' })).structuredContent.icons[0];
   assert.equal(plain.provenance, undefined);
   const fig = (await server.callTool('hydrate_figure_svg', { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><g id="a" data-svgcase-ref="' + traced + '" data-box="0 0 256 256" /><g id="b" data-svgcase-ref="chloroplast" data-box="300 0 256 256" /></svg>' })).structuredContent;

@@ -13,38 +13,40 @@
     "PHF19",
     "EPOP",
     "PALI1",
-    "PRC2 variant",
-    "CpG island targeting",
-    "Polycomb",
-    "epigenetics"
+    "Polycomb"
   ],
   "description": {
-    "biology": "**PRC2.1** variant of the PRC2 core in which a Polycomb-like protein `PCL1/2/3` (`PHF1`, `MTF2`, `PHF19`) binds `SUZ12` and recognises unmethylated CpG-rich DNA, together with mutually exclusive `EPOP` or `PALI1/2`, targeting `H3K27` methylation to CpG islands.",
+    "biology": "**PRC2.1**: the PRC2 core bound by a Polycomb-like `PCL1/2/3` protein and `EPOP` or `PALI1/2`, which target H3K27 methylation to CpG islands.",
     "parts": {
-      "ezh2-subunit": "`EZH1/2` catalytic SET-domain methyltransferase.",
-      "suz12-subunit": "`SUZ12` scaffold binding the PRC2.1 accessory subunits.",
-      "eed-subunit": "`EED` `H3K27me3` reader.",
-      "rbbp-subunit": "`RBBP4/7` histone-binding subunit.",
-      "pcl-subunit": "`PCL1/2/3` (PHF1 / MTF2 / PHF19) CpG-island-binding accessory subunit.",
-      "epop-subunit": "`EPOP` or `PALI1/2` PRC2.1-specific accessory subunit.",
-      "label-ezh2": "Editable `EZH2` notation.",
-      "label-suz12": "Editable `SUZ12` notation.",
-      "label-pcl": "Editable `PCL` notation."
+      "epop-pali1-2-subunit": "`EPOP` or `PALI1/2` PRC2.1-specific accessory subunit.",
+      "pcl1-2-3-subunit": "Polycomb-like `PCL1/2/3` (PHF1 / MTF2 / PHF19) CpG-binding accessory subunit.",
+      "rbbp-4-7-subunit": "`RBBP4/7` WD40 histone-binding subunit.",
+      "eed-subunit": "`EED` WD40 reader of `H3K27me3` that allosterically activates EZH2.",
+      "ezh1-2-subunit": "`EZH1/2` SET-domain methyltransferase that deposits `H3K27me1/2/3`.",
+      "suz12-subunit": "`SUZ12` scaffold that organises the core and accessory subunits.",
+      "label-ezh1-2": "Editable source label `EZH1/2`.",
+      "label-eed": "Editable source label `EED`.",
+      "label-suz12": "Editable source label `SUZ12`.",
+      "label-rbbp": "Editable source label `RBBP`.",
+      "label-pcl1-2-3": "Editable source label `PCL1/2/3`.",
+      "label-4-7": "Editable source label `4/7`.",
+      "label-pali1-2": "Editable source label `PALI1/2`.",
+      "label-epop": "Editable source label `EPOP/`."
     },
-    "scope": "PRC2.1 variant of `prc2-core`; the JARID2 / AEBP2-bound PRC2.2 is `prc2-jarid2`."
+    "scope": "Faithful restoration of the PRC2.1 element."
   },
   "palettes": [
     {
-      "id": "mineral-teal-violet",
-      "name": "Mineral Core with Green PRC2.1 Accessories",
-      "rationale": "Keeps the `prc2-core` teal / violet / blue core and marks the PRC2.1 accessories in green (`PCL` green-1, `EPOP` green-3).",
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
       "fills": {
-        "rbbp-subunit": "#8db9b3",
-        "eed-subunit": "#89a1bd",
-        "ezh2-subunit": "#e8f2f1",
-        "suz12-subunit": "#ccc5d8",
-        "epop-subunit": "#8bbb9a",
-        "pcl-subunit": "#e8f3eb"
+        "epop-pali1-2-subunit": "#39b54a",
+        "pcl1-2-3-subunit": "#39b54a",
+        "rbbp-4-7-subunit": "#808080",
+        "eed-subunit": "#e66463",
+        "ezh1-2-subunit": "#ff6600",
+        "suz12-subunit": "#ff9700"
       }
     }
   ],
@@ -52,6 +54,9 @@
     "matchedViews": [
       "prc2-core",
       "prc2-jarid2"
+    ],
+    "pairsWith": [
+      "prc2-cpg-island"
     ]
   },
   "provenance": [
@@ -61,7 +66,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
       "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
       "license": "CC-BY-4.0",
-      "handling": "traced-adapted",
+      "handling": "faithful-restoration",
       "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
       "figure": "Figure 1B (PRC2.1)"
     }

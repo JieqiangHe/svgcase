@@ -18,6 +18,8 @@ description: Draw or edit scientific vector illustrations (molecules, chromatin,
   - do/don't list and checklist.
 - [`PROMPT.md`](PROMPT.md) — a condensed system-prompt version for chat-based SVG generation (svguest SVG Chat).
 
+> **Scope exception: faithful restorations.** Icons whose `meta/*.json` provenance has `handling: "faithful-restoration"` (elements restored from CC0 / public-domain / CC BY papers; see `AGENTS.md` → Originality, restoration & tracing) keep the source element's shapes, composition, proportions, and colours. For them only the structural rules apply (256 canvas, safe area, integer coordinates, verbatim style block, unique `#id`s, mono tones by luminance, metadata). The aesthetic rules in this document (Mineral tokens and tone parity, outline weights, label tiers, detail density, projection choice) do not override faithfulness. Never restyle a faithful restoration into Mineral Plate; draw a separate Mineral Plate icon instead.
+
 ## Quick rules
 
 1. **Canvas**: `viewBox="0 0 256 256"`.

@@ -1,0 +1,53 @@
+{
+  "id": "prc1-disc",
+  "name": "PRC1 Complex Disc Symbol",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PRC1",
+    "Polycomb repressive complex 1",
+    "complex symbol",
+    "disc"
+  ],
+  "description": {
+    "biology": "Simplified blue disc symbol for **PRC1** with dashed axes, used in pathway schematics.",
+    "parts": {
+      "complex-label-plate": "Plate holding the complex name.",
+      "label-prc1": "Editable source label `PRC1`.",
+      "axis-horizontal": "Dashed horizontal axis.",
+      "axis-vertical": "Dashed vertical axis.",
+      "disc-body": "Complex disc body."
+    },
+    "scope": "Faithful restoration of the PRC1 disc symbol."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "disc-body": "#00aeef",
+        "complex-label-plate": "#00aeef"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "prc2-disc"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 3 (PRC1 symbol)"
+    }
+  ]
+}

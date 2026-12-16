@@ -1,0 +1,67 @@
+{
+  "id": "x-inactivation-xist",
+  "name": "X Chromosome Pair with Xist-Coated Inactive X",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "X chromosome inactivation",
+    "XCI",
+    "Xist",
+    "inactive X",
+    "Xi",
+    "Xa",
+    "lncRNA",
+    "dosage compensation",
+    "Polycomb"
+  ],
+  "description": {
+    "biology": "A pair of X chromosomes in which one (the inactive X) is coated along its length by the `Xist` lncRNA, with the Xist locus marked on each chromosome.",
+    "parts": {
+      "xi-q-arm": "Xist-coated long arm of the inactive X (Xi).",
+      "xa-centromere": "Centromere of the active X.",
+      "xa-q-arm": "Long arm of the active X (Xa).",
+      "xist-locus-xa": "`Xist` locus band on the active X (silent allele).",
+      "xi-p-arm": "Xist-coated short arm of the inactive X.",
+      "xi-centromere": "Centromere of the inactive X.",
+      "xa-p-arm": "Short arm of the active X.",
+      "xist-locus-xi": "`Xist` locus band on the inactive X (expressed allele)."
+    },
+    "scope": "Faithful restoration of the X-inactivation chromosome pair; the Xist caption and arrow were not restored."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "xi-q-arm": "#f68e92",
+        "xi-q-arm-line": "#918f90",
+        "xi-p-arm": "#f68e92",
+        "xi-p-arm-line": "#918f90",
+        "xi-centromere": "#f68e92",
+        "xi-centromere-line": "#918f90",
+        "xist-locus-xi": "#00a651",
+        "xist-locus-xa": "#be1e2d"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "prc1-hnrnpk-lncrna"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 2B (X chromosome inactivation)"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "prc1-ring1-pcgf",
+  "name": "PRC1 RING1-PCGF Catalytic Heterodimer",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PRC1 core",
+    "RING1A",
+    "RING1B",
+    "PCGF",
+    "RAWUL",
+    "CBX",
+    "RYBP",
+    "H2AK119ub1",
+    "E3 ubiquitin ligase",
+    "Polycomb"
+  ],
+  "description": {
+    "biology": "Core of all PRC1 complexes: the `RING1A/B`–`PCGF` heterodimer whose RING domains form the E3 ligase for `H2AK119ub1`, with the mutually exclusive `CBX` / `RYBP` position and the dashed PCGF-specific auxiliary factors.",
+    "parts": {
+      "auxiliary-factor-2": "Dashed PCGF-specific auxiliary factor (grey cloud).",
+      "cbx-half": "`CBX` half of the mutually exclusive CBX / RYBP position.",
+      "ring1a-b-subunit": "`RING1A/B` E3 ubiquitin ligase, the catalytic core for `H2AK119ub1`.",
+      "label-cbx": "Editable source label `CBX /`.",
+      "label-rybp": "Editable source label `RYBP`.",
+      "label-ring1a-b": "Editable source label `RING1A/B`.",
+      "label-pcgf": "Editable source label `PCGF`.",
+      "auxiliary-factor": "Dashed PCGF-specific auxiliary factor (grey cloud).",
+      "auxiliary-factor-3": "Dashed PCGF-specific auxiliary factor (grey cloud).",
+      "auxiliary-factor-4": "Dashed PCGF-specific auxiliary factor (grey cloud).",
+      "auxiliary-factor-5": "Dashed PCGF-specific auxiliary factor (grey cloud).",
+      "cbx-rybp-outline": "Dashed outline of the CBX / RYBP position.",
+      "rybp-half": "`RYBP` half of the mutually exclusive CBX / RYBP position.",
+      "pcgf-subunit": "`PCGF` RING-finger partner of RING1A/B that defines the PRC1 subtype."
+    },
+    "scope": "Faithful restoration of the PRC1 core heterodimer element; rotated domain annotations (RING, RAWUL) and the auxiliary-factor caption were not restored."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "auxiliary-factor": "#bcbec0",
+        "auxiliary-factor-2": "#bcbec0",
+        "auxiliary-factor-3": "#bcbec0",
+        "pcgf-subunit": "#7f3f98",
+        "rybp-half": "#abdbc2",
+        "cbx-half": "#f8a5c9",
+        "ring1a-b-subunit": "#00aeef",
+        "auxiliary-factor-4": "#bcbec0",
+        "auxiliary-factor-5": "#bcbec0"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "prc1-canonical",
+      "prc1-variant"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 1A (PRC1 core heterodimer)"
+    }
+  ]
+}

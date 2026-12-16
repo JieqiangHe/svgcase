@@ -1,0 +1,70 @@
+{
+  "id": "prc1-hnrnpk-lncrna",
+  "name": "PCGF3/5-PRC1 Recruited by hnRNPK on a lncRNA",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PCGF3/5-vPRC1",
+    "hnRNPK",
+    "lncRNA",
+    "Xist",
+    "RNA-mediated targeting",
+    "Polycomb"
+  ],
+  "description": {
+    "biology": "`PCGF3/5` variant PRC1 tethered through the RNA-binding protein `hnRNPK` to a long non-coding RNA (stem-loops and tail), as in Xist-mediated Polycomb recruitment.",
+    "parts": {
+      "hnrnpk-subunit": "`hnRNPK` RNA-binding protein linking PCGF3/5-PRC1 to lncRNAs such as Xist.",
+      "complex-label-plate": "Plate holding the complex name.",
+      "label-pcgf3-5-vprc1": "Editable source label `PCGF3/5-vPRC1`.",
+      "label-hnrnpk": "Editable source label `hnRNPK`.",
+      "lncrna-strand": "Long non-coding RNA with stem-loops and a tail.",
+      "pcgf3-5-subunit": "`PCGF3/5` RING-finger partner of RING1A/B.",
+      "auxiliary-subunit-3": "PCGF3/5-PRC1 auxiliary subunit (AUTS2 / FBRS / CK2 module).",
+      "ring1a-b-subunit": "`RING1A/B` E3 ubiquitin ligase.",
+      "rybp-yaf2-subunit": "`RYBP` / `YAF2` subunit.",
+      "auxiliary-subunit-2": "PCGF3/5-PRC1 auxiliary subunit (AUTS2 / FBRS / CK2 module).",
+      "auxiliary-subunit": "PCGF3/5-PRC1 auxiliary subunit (AUTS2 / FBRS / CK2 module)."
+    },
+    "scope": "Faithful restoration of the lncRNA-targeting element without the nucleosome array and background wedge."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "auxiliary-subunit": "#fbb040",
+        "auxiliary-subunit-2": "#fbb040",
+        "auxiliary-subunit-3": "#fbb040",
+        "rybp-yaf2-subunit": "#2da566",
+        "pcgf3-5-subunit": "#7f3f98",
+        "ring1a-b-subunit": "#00aeef",
+        "hnrnpk-subunit": "#c2b59b",
+        "complex-label-plate": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "prc1-pcgf35-variant"
+    ],
+    "pairsWith": [
+      "x-inactivation-xist"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 2B (targeting by long non-coding RNAs)"
+    }
+  ]
+}

@@ -9571,50 +9571,45 @@
   },
   {
     "id": "prc1-canonical",
-    "name": "Canonical Polycomb Repressive Complex 1 (cPRC1)",
+    "name": "Canonical Polycomb Repressive Complex 1 (PCGF2/4 cPRC1)",
     "kind": "complex",
     "categories": [
       "proteins"
     ],
     "aliases": [
       "cPRC1",
-      "PRC1",
       "canonical PRC1",
-      "Polycomb",
       "PCGF2",
       "PCGF4",
-      "BMI1",
-      "MEL18",
-      "RING1B",
-      "RNF2",
       "CBX",
       "PHC",
-      "H3K27me3 reader",
-      "epigenetics",
-      "gene silencing"
+      "SCMH1",
+      "RING1B",
+      "Polycomb",
+      "H2AK119ub1",
+      "H3K27me3 reader"
     ]
   },
   {
     "id": "prc1-variant",
-    "name": "Variant Polycomb Repressive Complex 1 (vPRC1, PCGF1)",
+    "name": "Variant Polycomb Repressive Complex 1 (PCGF1 vPRC1, PRC1.1)",
     "kind": "complex",
     "categories": [
       "proteins"
     ],
     "aliases": [
       "vPRC1",
-      "variant PRC1",
-      "ncPRC1",
       "PRC1.1",
       "PCGF1",
       "KDM2B",
       "BCOR",
+      "USP7",
+      "SKP1",
       "RYBP",
+      "YAF2",
       "RING1B",
-      "H2AK119ub1 writer",
-      "CpG island targeting",
-      "Polycomb",
-      "epigenetics"
+      "CpG island",
+      "Polycomb"
     ]
   },
   {
@@ -9626,18 +9621,14 @@
     ],
     "aliases": [
       "PRC2",
-      "PRC2 core",
       "EZH2",
       "EZH1",
       "SUZ12",
       "EED",
       "RBBP4",
       "RBBP7",
-      "H3K27 methyltransferase",
       "H3K27me3 writer",
-      "Polycomb",
-      "epigenetics",
-      "gene silencing"
+      "Polycomb"
     ]
   },
   {
@@ -9651,10 +9642,8 @@
       "PRC2.2",
       "JARID2",
       "AEBP2",
-      "PRC2 variant",
       "H2AK119ub1 reader",
-      "Polycomb",
-      "epigenetics"
+      "Polycomb"
     ]
   },
   {
@@ -9672,10 +9661,7 @@
       "PHF19",
       "EPOP",
       "PALI1",
-      "PRC2 variant",
-      "CpG island targeting",
-      "Polycomb",
-      "epigenetics"
+      "Polycomb"
     ]
   },
   {
@@ -9757,6 +9743,406 @@
       "pre-initiation complex",
       "transcription initiation",
       "transcription"
+    ]
+  },
+  {
+    "id": "capped-rna-fragment",
+    "name": "Capped RNA Fragment (Unmodified)",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "5' cap",
+      "m7G cap",
+      "capped RNA",
+      "RNA fragment",
+      "unmodified RNA"
+    ]
+  },
+  {
+    "id": "capped-rna-m6a",
+    "name": "Capped RNA Fragment with Internal m6A",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "m6A",
+      "N6-methyladenosine",
+      "5' cap",
+      "RNA fragment",
+      "epitranscriptome",
+      "MeRIP"
+    ]
+  },
+  {
+    "id": "capped-rna-m6am",
+    "name": "Capped RNA Fragment with Cap-Adjacent m6Am",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "m6Am",
+      "N6,2'-O-dimethyladenosine",
+      "5' cap",
+      "m7G cap",
+      "RNA fragment",
+      "epitranscriptome",
+      "m6Am-seq"
+    ]
+  },
+  {
+    "id": "capped-rna-m6am-m6a",
+    "name": "Capped RNA Fragment with m6Am and Internal m6A",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "m6Am",
+      "m6A",
+      "5' cap",
+      "RNA fragment",
+      "epitranscriptome",
+      "m6Am-seq"
+    ]
+  },
+  {
+    "id": "imprinted-autosome-pair",
+    "name": "Autosome Pair with Imprinted lncRNA Locus",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "genomic imprinting",
+      "imprinted locus",
+      "Airn",
+      "Kcnq1ot1",
+      "lncRNA",
+      "autosome",
+      "allele-specific silencing",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "mark-h2ak119ub1",
+    "name": "H2AK119ub1 Histone Mark (Blue Lollipop)",
+    "kind": "base",
+    "categories": [
+      "molecules-marks"
+    ],
+    "aliases": [
+      "H2AK119ub1",
+      "histone H2A lysine 119 monoubiquitylation",
+      "ubiquitin",
+      "Polycomb mark",
+      "PRC1 product"
+    ]
+  },
+  {
+    "id": "mark-h3k27me3",
+    "name": "H3K27me3 Histone Mark (Red Trefoil)",
+    "kind": "base",
+    "categories": [
+      "molecules-marks"
+    ],
+    "aliases": [
+      "H3K27me3",
+      "histone H3 lysine 27 trimethylation",
+      "trimethyl",
+      "Polycomb mark",
+      "repressive mark"
+    ]
+  },
+  {
+    "id": "mark-h3k36me3",
+    "name": "H3K36me3 Histone Mark (Yellow Trefoil)",
+    "kind": "base",
+    "categories": [
+      "molecules-marks"
+    ],
+    "aliases": [
+      "H3K36me3",
+      "histone H3 lysine 36 trimethylation",
+      "gene body mark",
+      "transcription elongation mark",
+      "trimethyl"
+    ]
+  },
+  {
+    "id": "mark-h3k4me3",
+    "name": "H3K4me3 Histone Mark (Green Trefoil)",
+    "kind": "base",
+    "categories": [
+      "molecules-marks"
+    ],
+    "aliases": [
+      "H3K4me3",
+      "histone H3 lysine 4 trimethylation",
+      "active promoter mark",
+      "trimethyl"
+    ]
+  },
+  {
+    "id": "nucleosome-side-tails",
+    "name": "Nucleosome Side View with Histone Tails (Shaded)",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "nucleosome",
+      "histone octamer",
+      "histone tails",
+      "DNA wrapping",
+      "chromatin",
+      "side view"
+    ]
+  },
+  {
+    "id": "plant-heterograft",
+    "name": "Heterografted Plant (Scion Shoot on Rootstock)",
+    "kind": "complex",
+    "categories": [
+      "plant-anatomy"
+    ],
+    "aliases": [
+      "heterograft",
+      "graft junction",
+      "scion",
+      "rootstock",
+      "shoot-to-root mobile mRNA",
+      "grafting"
+    ]
+  },
+  {
+    "id": "plant-shoot-root",
+    "name": "Flat Plant Silhouette with Shoot and Roots (Grafting Genotype)",
+    "kind": "complex",
+    "categories": [
+      "plant-anatomy"
+    ],
+    "aliases": [
+      "whole plant",
+      "shoot",
+      "root system",
+      "seedling",
+      "genotype",
+      "grafting donor",
+      "Arabidopsis"
+    ]
+  },
+  {
+    "id": "polycomb-chromatin-domain",
+    "name": "Polycomb Chromatin Domain (H3K27me3 and H2AK119ub1 Array)",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "Polycomb chromatin domain",
+      "H3K27me3",
+      "H2AK119ub1",
+      "nucleosome array",
+      "repressed chromatin",
+      "facultative heterochromatin"
+    ]
+  },
+  {
+    "id": "prc1-cpg-island",
+    "name": "PCGF1-PRC1 Bound at a CpG Island Promoter",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "PCGF1-vPRC1",
+      "KDM2B",
+      "CpG island",
+      "non-methylated CpG",
+      "promoter",
+      "nucleosome",
+      "Polycomb targeting"
+    ]
+  },
+  {
+    "id": "prc1-disc",
+    "name": "PRC1 Complex Disc Symbol",
+    "kind": "base",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "PRC1",
+      "Polycomb repressive complex 1",
+      "complex symbol",
+      "disc"
+    ]
+  },
+  {
+    "id": "prc1-hnrnpk-lncrna",
+    "name": "PCGF3/5-PRC1 Recruited by hnRNPK on a lncRNA",
+    "kind": "complex",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "PCGF3/5-vPRC1",
+      "hnRNPK",
+      "lncRNA",
+      "Xist",
+      "RNA-mediated targeting",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "prc1-pcgf24-variant",
+    "name": "Variant Polycomb Repressive Complex 1 (PCGF2/4 vPRC1)",
+    "kind": "complex",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "vPRC1",
+      "PCGF2",
+      "PCGF4",
+      "MEL18",
+      "BMI1",
+      "RYBP",
+      "YAF2",
+      "RING1B",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "prc1-pcgf35-variant",
+    "name": "Variant Polycomb Repressive Complex 1 (PCGF3/5 vPRC1, PRC1.3/1.5)",
+    "kind": "complex",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "vPRC1",
+      "PRC1.3",
+      "PRC1.5",
+      "PCGF3",
+      "PCGF5",
+      "FBRS",
+      "AUTS2",
+      "CK2",
+      "RYBP",
+      "RING1B",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "prc1-pcgf6-variant",
+    "name": "Variant Polycomb Repressive Complex 1 (PCGF6 vPRC1, PRC1.6)",
+    "kind": "complex",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "vPRC1",
+      "PRC1.6",
+      "PCGF6",
+      "E2F6",
+      "DP1",
+      "MGA",
+      "MAX",
+      "L3MBTL2",
+      "HDAC1",
+      "HDAC2",
+      "RYBP",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "prc1-ring1-pcgf",
+    "name": "PRC1 RING1-PCGF Catalytic Heterodimer",
+    "kind": "complex",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "PRC1 core",
+      "RING1A",
+      "RING1B",
+      "PCGF",
+      "RAWUL",
+      "CBX",
+      "RYBP",
+      "H2AK119ub1",
+      "E3 ubiquitin ligase",
+      "Polycomb"
+    ]
+  },
+  {
+    "id": "prc2-cpg-island",
+    "name": "PRC2.1 Bound at a CpG Island Promoter",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "PRC2.1",
+      "PCL1/2/3",
+      "CpG island",
+      "non-methylated CpG",
+      "promoter",
+      "nucleosome",
+      "Polycomb targeting"
+    ]
+  },
+  {
+    "id": "prc2-disc",
+    "name": "PRC2 Complex Disc Symbol",
+    "kind": "base",
+    "categories": [
+      "proteins"
+    ],
+    "aliases": [
+      "PRC2",
+      "Polycomb repressive complex 2",
+      "complex symbol",
+      "disc"
+    ]
+  },
+  {
+    "id": "rna-fragment-polya",
+    "name": "Uncapped RNA Fragment with Poly(A) Tail",
+    "kind": "base",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "poly(A) tail",
+      "AAAA",
+      "3' end fragment",
+      "RNA fragment",
+      "uncapped RNA"
+    ]
+  },
+  {
+    "id": "x-inactivation-xist",
+    "name": "X Chromosome Pair with Xist-Coated Inactive X",
+    "kind": "complex",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "X chromosome inactivation",
+      "XCI",
+      "Xist",
+      "inactive X",
+      "Xi",
+      "Xa",
+      "lncRNA",
+      "dosage compensation",
+      "Polycomb"
     ]
   }
 ]

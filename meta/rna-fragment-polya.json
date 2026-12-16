@@ -1,0 +1,50 @@
+{
+  "id": "rna-fragment-polya",
+  "name": "Uncapped RNA Fragment with Poly(A) Tail",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "poly(A) tail",
+    "AAAA",
+    "3' end fragment",
+    "RNA fragment",
+    "uncapped RNA"
+  ],
+  "description": {
+    "biology": "An uncapped 3'-end RNA fragment (blue) ending in a poly(A) tail written as `AAAA`.",
+    "parts": {
+      "label-aaaa": "Editable source label `AAAA`.",
+      "label-aaaa-2": "Editable source label `AAAA`.",
+      "rna-strand": "RNA strand of the fragment."
+    },
+    "scope": "Faithful restoration of the poly(A) fragment symbol including its AAAA label."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Sun et al. 2021 (Nature Communications))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "rna-strand": "#0c6caf"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "capped-rna-fragment"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "m6Am-seq reveals the dynamic m6Am methylation in the human transcriptome",
+      "doi": "10.1038/s41467-021-25105-5",
+      "rightsHolder": "Hanxiao Sun et al. (The Author(s) 2021)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Communications 12, 4778 (2021)",
+      "figure": "Figure 1a (poly(A) RNA fragment)"
+    }
+  ]
+}

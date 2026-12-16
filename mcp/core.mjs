@@ -318,7 +318,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'get_icon_details',
     title: 'Get Icon Metadata, Parts & Palettes',
-    description: 'Inspect detailed metadata for 1 to 8 svgcase icons: full part #id map (for per-part recoloring overrides), all palettes with fills & rationale, biology & scope descriptions, relations/anchorPort, tiling, bbox, and optional provenance (source, license, traced-adapted vs redrawn-from-reference) with third-party attribution. Returns fuzzy suggestions if an ID is not found.',
+    description: 'Inspect detailed metadata for 1 to 8 svgcase icons: full part #id map (for per-part recoloring overrides), all palettes with fills & rationale, biology & scope descriptions, relations/anchorPort, tiling, bbox, and optional provenance (source, license, faithful-restoration, traced-adapted, or redrawn-from-reference) with third-party attribution. Returns fuzzy suggestions if an ID is not found.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -475,7 +475,7 @@ export const TOOL_DEFINITIONS = [
         provenance: {
           type: 'array',
           items: { type: 'object' },
-          description: 'meta.provenance records to check (required when mode="provenance"): { title, doi | url, rightsHolder, license, handling: "traced-adapted" | "redrawn-from-reference", figure, version? }.'
+          description: 'meta.provenance records to check (required when mode="provenance"): { title, doi | url, rightsHolder, license, handling: "faithful-restoration" | "traced-adapted" | "redrawn-from-reference", figure, version? }.'
         },
         svg: {
           type: 'string',

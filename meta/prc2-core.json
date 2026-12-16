@@ -7,53 +7,40 @@
   ],
   "aliases": [
     "PRC2",
-    "PRC2 core",
     "EZH2",
     "EZH1",
     "SUZ12",
     "EED",
     "RBBP4",
     "RBBP7",
-    "H3K27 methyltransferase",
     "H3K27me3 writer",
-    "Polycomb",
-    "epigenetics",
-    "gene silencing"
+    "Polycomb"
   ],
   "description": {
-    "biology": "Four-subunit **PRC2** core: the SET-domain methyltransferase `EZH1/2` mono-, di- and trimethylates `H3K27`, `EED` binds the product `H3K27me3` through its WD40 aromatic cage to allosterically stimulate `EZH2`, `SUZ12` (VEFS domain) is the scaffold that binds `EZH2` and recruits accessory subunits, and the histone chaperone `RBBP4/7` docks on `SUZ12`.",
+    "biology": "Four-subunit **PRC2** core: the `EZH1/2` SET-domain methyltransferase, the `EED` H3K27me3 reader, the `SUZ12` scaffold and the `RBBP4/7` histone chaperone.",
     "parts": {
-      "ezh2-subunit": "`EZH1/2` catalytic SET-domain lysine methyltransferase.",
-      "suz12-subunit": "`SUZ12` scaffold (VEFS box) that organises the core and accessory subunits.",
+      "rbbp-4-7-subunit": "`RBBP4/7` WD40 histone-binding subunit.",
       "eed-subunit": "`EED` WD40 reader of `H3K27me3` that allosterically activates EZH2.",
-      "rbbp-subunit": "`RBBP4/7` WD40 histone-binding subunit.",
-      "label-ezh2": "Editable `EZH2` notation.",
-      "label-suz12": "Editable `SUZ12` notation.",
-      "label-eed": "Editable `EED` notation."
+      "ezh1-2-subunit": "`EZH1/2` SET-domain methyltransferase that deposits `H3K27me1/2/3`.",
+      "suz12-subunit": "`SUZ12` scaffold that organises the core and accessory subunits.",
+      "label-ezh1-2": "Editable source label `EZH1/2`.",
+      "label-eed": "Editable source label `EED`.",
+      "label-suz12": "Editable source label `SUZ12`.",
+      "label-rbbp": "Editable source label `RBBP`.",
+      "label-4-7": "Editable source label `4/7`."
     },
-    "scope": "Depicts the PRC2 core shared by PRC2.1 and PRC2.2. Accessory-bound variants are `prc2-pcl` (PRC2.1) and `prc2-jarid2` (PRC2.2)."
+    "scope": "Faithful restoration of the PRC2 core element; the SET / VEFS domain annotations, the catalysis bracket and the targeting-factor cloud were not restored."
   },
   "palettes": [
     {
-      "id": "mineral-teal-violet",
-      "name": "Mineral Teal EZH2 & Violet SUZ12",
-      "rationale": "Protein order teal → violet → blue with tone parity: `EZH2` teal-1, `SUZ12` violet-2, `EED` blue-3, `RBBP4/7` teal-3.",
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
       "fills": {
-        "rbbp-subunit": "#8db9b3",
-        "eed-subunit": "#89a1bd",
-        "ezh2-subunit": "#e8f2f1",
-        "suz12-subunit": "#ccc5d8"
-      }
-    },
-    {
-      "id": "review-ochre-red",
-      "name": "Review Ochre Methyltransferase Module",
-      "rationale": "Review-style warm colouring of the catalytic module (`EZH2` and `SUZ12` orange family, `EED` red-3) with a neutral `RBBP4/7`, snapped to Mineral tokens.",
-      "fills": {
-        "rbbp-subunit": "#9da3aa",
-        "eed-subunit": "#c8867e",
-        "ezh2-subunit": "#f5ece5",
-        "suz12-subunit": "#e3caba"
+        "rbbp-4-7-subunit": "#808080",
+        "eed-subunit": "#e66463",
+        "ezh1-2-subunit": "#ff6600",
+        "suz12-subunit": "#ff9700"
       }
     }
   ],
@@ -67,7 +54,7 @@
       "nucleosome"
     ],
     "acceptsMarks": [
-      "mark-trimethyl"
+      "mark-h3k27me3"
     ]
   },
   "provenance": [
@@ -77,7 +64,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
       "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
       "license": "CC-BY-4.0",
-      "handling": "traced-adapted",
+      "handling": "faithful-restoration",
       "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
       "figure": "Figure 1B (PRC2 core)"
     }

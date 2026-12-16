@@ -1,0 +1,74 @@
+{
+  "id": "prc1-pcgf35-variant",
+  "name": "Variant Polycomb Repressive Complex 1 (PCGF3/5 vPRC1, PRC1.3/1.5)",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "vPRC1",
+    "PRC1.3",
+    "PRC1.5",
+    "PCGF3",
+    "PCGF5",
+    "FBRS",
+    "AUTS2",
+    "CK2",
+    "RYBP",
+    "RING1B",
+    "Polycomb"
+  ],
+  "description": {
+    "biology": "Variant **PRC1.3/1.5**: `RING1A/B`–`PCGF3/5` with `RYBP` / `YAF2` and the `FBRS`, `AUTS2` and `CK2` auxiliary subunits; PCGF3/5 complexes contribute to Xist-mediated silencing.",
+    "parts": {
+      "fbrs-subunit": "`FBRS` / `FBRSL1` auxiliary subunit of PRC1.3/1.5.",
+      "auts-subunit": "`AUTS2` auxiliary subunit of PRC1.3/1.5.",
+      "ck2-subunit": "Casein kinase 2 (`CK2`) auxiliary subunit.",
+      "rybp-yaf2-subunit": "`RYBP` / `YAF2` subunit that stimulates variant PRC1 E3 ligase activity.",
+      "pcgf3-5-subunit": "`PCGF3/5` RING-finger partner of RING1A/B.",
+      "ring1a-b-subunit": "`RING1A/B` E3 ubiquitin ligase, the catalytic core for `H2AK119ub1`.",
+      "label-rybp": "Editable source label `RYBP/`.",
+      "label-yaf2": "Editable source label `YAF2`.",
+      "label-ring1a-b": "Editable source label `RING1A/B`.",
+      "label-ck2": "Editable source label `CK2`.",
+      "label-pcgf": "Editable source label `PCGF`.",
+      "label-3-5": "Editable source label `3/5`.",
+      "label-auts": "Editable source label `AUTS`.",
+      "label-fbrs": "Editable source label `FBRS`."
+    },
+    "scope": "Faithful restoration of the PCGF3/5 variant PRC1 element."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Blackledge & Klose 2021 author manuscript)",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "fbrs-subunit": "#fbb040",
+        "auts-subunit": "#fbb040",
+        "ck2-subunit": "#fbb040",
+        "rybp-yaf2-subunit": "#2da566",
+        "pcgf3-5-subunit": "#7f3f98",
+        "ring1a-b-subunit": "#00aeef"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "prc1-variant",
+      "prc1-hnrnpk-lncrna"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "The molecular principles of gene regulation by Polycomb repressive complexes",
+      "doi": "10.1038/s41580-021-00398-y",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612013/",
+      "rightsHolder": "Neil P. Blackledge and Robert J. Klose",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Author accepted manuscript (Europe PMC / PMC7612013)",
+      "figure": "Figure 1A (variant PRC1, PCGF3/5)"
+    }
+  ]
+}

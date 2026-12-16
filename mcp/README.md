@@ -60,4 +60,4 @@ node --test mcp/test/mcp.test.mjs
 
 ## Third-party provenance
 
-Icons derived from published figures carry an optional `provenance` list in `meta/*.json` (title, DOI/URL, rights holder, license, handling, source figure). `get_icon_details` returns it together with ready-made `attribution` lines for `traced-adapted` records, and `hydrate_figure_svg` adds a `credits.thirdParty` array whenever a hydrated figure uses such an icon; include those lines alongside the svgcase CC BY 4.0 credit.
+Icons derived from published figures carry an optional `provenance` list in `meta/*.json` (title, DOI/URL, rights holder, license, handling, source figure). `get_icon_details` returns it together with ready-made `attribution` lines for `faithful-restoration` ("Restored from …") and `traced-adapted` ("Adapted from …") records, and `hydrate_figure_svg` adds a `credits.thirdParty` array whenever a hydrated figure uses such an icon; include those lines alongside the svgcase CC BY 4.0 credit.

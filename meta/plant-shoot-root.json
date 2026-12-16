@@ -1,0 +1,79 @@
+{
+  "id": "plant-shoot-root",
+  "name": "Flat Plant Silhouette with Shoot and Roots (Grafting Genotype)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "whole plant",
+    "shoot",
+    "root system",
+    "seedling",
+    "genotype",
+    "grafting donor",
+    "Arabidopsis"
+  ],
+  "description": {
+    "biology": "Flat two-part plant silhouette: a leafy shoot with alternate leaves and a branched root system, used to mark a plant genotype in grafting experiments.",
+    "parts": {
+      "leaf-highlight-5": "Pale leaf highlight.",
+      "leaf-highlight-6": "Pale leaf highlight.",
+      "leaf-highlight-4": "Pale leaf highlight.",
+      "root-system": "Branched root system.",
+      "leaf-highlight": "Pale leaf highlight.",
+      "leaf-highlight-2": "Pale leaf highlight.",
+      "shoot": "Leafy shoot with alternate leaves.",
+      "leaf-highlight-3": "Pale leaf highlight."
+    },
+    "scope": "Faithful restoration of the genotype plant; palette 1 is genotype 2 (yellow), palette 2 is genotype 1 (pink). Grafted composition is `plant-heterograft`."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Paajanen et al. 2025 (Nature Plants))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "shoot": "#f0e441",
+        "leaf-highlight": "#e5e5e5",
+        "leaf-highlight-2": "#e5e5e5",
+        "leaf-highlight-3": "#e5e5e5",
+        "leaf-highlight-4": "#e5e5e5",
+        "leaf-highlight-5": "#e5e5e5",
+        "leaf-highlight-6": "#e5e5e5",
+        "root-system": "#f0e441"
+      }
+    },
+    {
+      "id": "source-genotype-1",
+      "name": "Source Genotype 1 Pink (Paajanen et al. 2025)",
+      "rationale": "Colours of the genotype 1 plant in the same source figure.",
+      "fills": {
+        "shoot": "#cc79a7",
+        "leaf-highlight": "#e5e5e5",
+        "leaf-highlight-2": "#e5e5e5",
+        "leaf-highlight-3": "#e5e5e5",
+        "leaf-highlight-4": "#e5e5e5",
+        "leaf-highlight-5": "#e5e5e5",
+        "leaf-highlight-6": "#e5e5e5",
+        "root-system": "#cc79a7"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "plant-heterograft"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Re-analysis of mobile mRNA datasets raises questions about the extent of long-distance mRNA communication",
+      "doi": "10.1038/s41477-025-01979-x",
+      "rightsHolder": "Pirita Paajanen et al. (The Author(s) 2025)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Plants 11, 977-984 (2025)",
+      "figure": "Figure 1 (genotype 2 plant; genotype 1 plant colours)"
+    }
+  ]
+}

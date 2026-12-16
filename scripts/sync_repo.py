@@ -45,7 +45,8 @@ RELATION_LIST_KEYS = {
 OPTIONAL_META_KEYS = {"relations", "tiling", "provenance"}
 PROVENANCE_REQUIRED = {"title", "rightsHolder", "license", "handling", "figure"}
 PROVENANCE_OPTIONAL = {"doi", "url", "version"}
-PROVENANCE_HANDLING = {"traced-adapted", "redrawn-from-reference"}
+PROVENANCE_HANDLING = {"faithful-restoration", "traced-adapted", "redrawn-from-reference"}
+LICENSED_HANDLING = {"faithful-restoration", "traced-adapted"}
 TRACEABLE_LICENSES = {"CC0-1.0", "public-domain", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-2.5", "CC-BY-2.0"}
 DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$")
 
@@ -555,9 +556,9 @@ def validate_provenance(stem: str, prov) -> None:
         if "url" in rec:
             assert rec["url"].startswith("https://"), f"{stem}: provenance url must use https://"
         assert rec["handling"] in PROVENANCE_HANDLING, f"{stem}: invalid provenance handling {rec['handling']!r}"
-        if rec["handling"] == "traced-adapted":
+        if rec["handling"] in LICENSED_HANDLING:
             assert rec["license"] in TRACEABLE_LICENSES, (
-                f"{stem}: traced-adapted sources must be CC0, public domain, or CC BY (got {rec['license']!r})"
+                f"{stem}: {rec['handling']} sources must be CC0, public domain, or CC BY (got {rec['license']!r})"
             )
         key = (rec.get("doi") or rec.get("url"), rec["figure"])
         assert key not in seen, f"{stem}: duplicate provenance record {key}"
@@ -565,14 +566,15 @@ def validate_provenance(stem: str, prov) -> None:
 
 
 def provenance_attributions(meta: dict) -> list[str]:
-    """Third-party credit lines for traced/adapted sources (surfaced in mcp-index.json)."""
+    """Third-party credit lines for restored or traced/adapted sources (surfaced in mcp-index.json)."""
     out = []
     for rec in meta.get("provenance", []):
-        if rec["handling"] != "traced-adapted":
+        if rec["handling"] not in LICENSED_HANDLING:
             continue
         link = f"https://doi.org/{rec['doi']}" if "doi" in rec else rec["url"]
         version = f", {rec['version']}" if "version" in rec else ""
-        out.append(f"Adapted from {rec['figure']} of \"{rec['title']}\" ({rec['rightsHolder']}{version}), {link}, {rec['license']}.")
+        verb = "Restored from" if rec["handling"] == "faithful-restoration" else "Adapted from"
+        out.append(f"{verb} {rec['figure']} of \"{rec['title']}\" ({rec['rightsHolder']}{version}), {link}, {rec['license']}.")
     return out
 
 

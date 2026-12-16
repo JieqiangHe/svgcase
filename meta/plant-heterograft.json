@@ -1,0 +1,69 @@
+{
+  "id": "plant-heterograft",
+  "name": "Heterografted Plant (Scion Shoot on Rootstock)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "heterograft",
+    "graft junction",
+    "scion",
+    "rootstock",
+    "shoot-to-root mobile mRNA",
+    "grafting"
+  ],
+  "description": {
+    "biology": "A heterograft: the shoot (scion) of genotype 2 (yellow) joined at a marked graft junction to the root system (rootstock) of genotype 1 (pink).",
+    "parts": {
+      "graft-junction-tick": "Graft junction marker tick.",
+      "leaf-highlight-5": "Pale leaf highlight.",
+      "leaf-highlight-6": "Pale leaf highlight.",
+      "graft-junction-tick-2": "Graft junction marker tick.",
+      "rootstock-roots": "Root system of the rootstock (genotype 1).",
+      "leaf-highlight-4": "Pale leaf highlight.",
+      "leaf-highlight": "Pale leaf highlight.",
+      "leaf-highlight-3": "Pale leaf highlight.",
+      "leaf-highlight-2": "Pale leaf highlight.",
+      "graft-junction-bar": "Graft junction marker bar.",
+      "scion-shoot": "Shoot of the scion (genotype 2)."
+    },
+    "scope": "Faithful restoration of the grafted plant; the grey root box and captions are not restored. The Mineral Plate graft series is `graft-plant-scion-stock`."
+  },
+  "palettes": [
+    {
+      "id": "source-faithful",
+      "name": "Source-Faithful Colours (Paajanen et al. 2025 (Nature Plants))",
+      "rationale": "Exact fill and stroke colours read from the CC BY 4.0 vector figure; near-black outlines stay ink-black as separate unfilled outline paths.",
+      "fills": {
+        "rootstock-roots": "#cc79a7",
+        "scion-shoot": "#f0e441",
+        "leaf-highlight": "#e5e5e5",
+        "leaf-highlight-2": "#e5e5e5",
+        "leaf-highlight-3": "#e5e5e5",
+        "leaf-highlight-4": "#e5e5e5",
+        "leaf-highlight-5": "#e5e5e5",
+        "leaf-highlight-6": "#e5e5e5"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "plant-shoot-root"
+    ],
+    "pairsWith": [
+      "graft-plant-scion-stock"
+    ]
+  },
+  "provenance": [
+    {
+      "title": "Re-analysis of mobile mRNA datasets raises questions about the extent of long-distance mRNA communication",
+      "doi": "10.1038/s41477-025-01979-x",
+      "rightsHolder": "Pirita Paajanen et al. (The Author(s) 2025)",
+      "license": "CC-BY-4.0",
+      "handling": "faithful-restoration",
+      "version": "Version of record, Nature Plants 11, 977-984 (2025)",
+      "figure": "Figure 1 (shoot of genotype 2 grafted on root of genotype 1)"
+    }
+  ]
+}
