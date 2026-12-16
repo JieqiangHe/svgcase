@@ -816,7 +816,18 @@ def validate(check_bbox=True):
 
         attrs = re.findall(r'\b(?:d|points|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height)="([^"]+)"', txt)
         nums = [float(n) for a in attrs for n in re.findall(r"-?\d+(?:\.\d+)?", a)]
-        assert all(n == int(n) for n in nums), f"{stem}: non-integer coordinate"
+        _mp = REPO / "meta" / f"{stem}.json"
+        _faithful = _mp.exists() and any(
+            isinstance(r, dict) and r.get("handling") == "faithful-restoration"
+            for r in (json.loads(_mp.read_text(encoding="utf-8")).get("provenance") or [])
+        )
+        if _faithful:
+            # Faithful restorations may use up to 2 decimal places so short source curves
+            # (histone tails, stroke outlines, blend-band edges) do not turn into stair-steps.
+            dec = [n for a in attrs for n in re.findall(r"-?\d+\.\d+", a) if len(n.split(".")[1]) > 2]
+            assert not dec, f"{stem}: faithful-restoration coordinates may have at most 2 decimal places ({dec[:3]})"
+        else:
+            assert all(n == int(n) for n in nums), f"{stem}: non-integer coordinate"
 
         meta_raw = (REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8")
         assert not CJK_RE.search(meta_raw), f"{stem}: non-English CJK characters in meta"

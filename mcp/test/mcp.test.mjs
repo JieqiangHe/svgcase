@@ -200,7 +200,7 @@ test('list_catalog_overview, validate_mineral_plate_svg, resources, and prompts 
   const valOk = await server.callTool('validate_mineral_plate_svg', { mode: 'validate', svg: goodMono, edition: 'mono' });
   assert.equal(valOk.structuredContent.valid, true);
 
-  const badSvg = '<svg viewBox="0 0 256 256"><g id="bad"><linearGradient id="g1"/><path id="p1" transform="scale(2)" d="M10.5 20 L30 40"/></g></svg>';
+  const badSvg = '<svg viewBox="0 0 256 256"><g id="bad"><linearGradient id="g1"/><path id="p1" transform="scale(2)" d="M10.555 20 L30 40"/></g></svg>';
   const valBad = await server.callTool('validate_mineral_plate_svg', { mode: 'validate', svg: badSvg });
   assert.equal(valBad.structuredContent.valid, false);
   assert.ok(valBad.structuredContent.errors.length >= 3);

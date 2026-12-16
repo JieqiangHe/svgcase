@@ -51,4 +51,4 @@ SCIENCE
   sausage roots, 5-pointed snowflakes, brick-wall soils, barcode transmembrane bundles, stick-figure tRNAs.
 ```
 
-Exception: icons restored faithfully from CC0 / public-domain / CC BY papers (provenance handling "faithful-restoration") keep the source shapes and colours; only the structural rules apply to them. Do not restyle them.
+Exception: icons restored faithfully from CC0 / public-domain / CC BY papers (provenance handling "faithful-restoration") keep the source shapes and colours; only the structural rules apply to them (coordinates may use up to 2 decimal places). Do not restyle them.
