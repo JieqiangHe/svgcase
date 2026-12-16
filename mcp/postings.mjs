@@ -1,7 +1,8 @@
 // Rows and postings use the same field order as edge_modules in sync_repo.py.
 // Read only the matching word ranges on Edge. Full expansion is available for
 // callers of buildSearchDocs without lazy mode, including parity checks.
-export function unpackSearch(icons, lexicon, rows, keys, text, alphabet, width) {
+export function unpackSearch(icons, lexicon, rows, keys, text, alphabet) {
+  const radix = alphabet.length >>> 1;
   const prefixes = lexicon[0].split(' ');
   const suffixes = lexicon[1].split('\n');
   const names = keys.split('\n');
@@ -24,10 +25,17 @@ export function unpackSearch(icons, lexicon, rows, keys, text, alphabet, width) 
     for (let j = 0; j < ids.length + 3; j++) owners.push(i);
     return ids;
   });
+  // Each cell lists one word's fields as delta gaps n - prev (prev starts at 0),
+  // base-46 varints: continuation chars (digit + 46) first, then a terminal char.
   function each(list, callback, primary = false) {
-    for (let j = 0; j < list.length;) {
-      let n = digits[list.charCodeAt(j++)];
-      for (let k = 1; k < width; k++) n += digits[list.charCodeAt(j++)] * alphabet.length ** k;
+    for (let j = 0, prev = 0; j < list.length;) {
+      let d = digits[list.charCodeAt(j++)], gap = 0, m = 1;
+      while (d >= radix) {
+        gap += (d - radix) * m;
+        m *= radix;
+        d = digits[list.charCodeAt(j++)];
+      }
+      const n = (prev += gap + d * m);
       const i = owners[n];
       const f = n - starts[i];
       callback(i, f, primary && !f ? Number(list[j++]) : -1);

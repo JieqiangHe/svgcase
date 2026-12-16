@@ -455,27 +455,53 @@ def edge_modules(mcp, entries):
             for word in text.split():
                 postings.setdefault(word, []).append(field)
             field += 1
-    # Two printable ASCII digits cover the current 7,988 fields. Compute
-    # the radix at build time so a larger catalog can grow to three digits.
+    # Delta + base-46 ASCII varint (46 terminal + 46 continuation chars). Each
+    # word's fields are stored as gaps n - prev (prev starts at 0), so equal
+    # consecutive fields (a word repeated within one field) stay representable
+    # and the encoding grows linearly instead of jumping at the 92^2 = 8,464
+    # fixed-width cliff.
     alphabet = "".join(chr(i) for i in range(33, 127) if i not in (34, 92))
-    width = math.ceil(math.log(max(field, 2), len(alphabet)))
-    codes = ["".join(alphabet[n // (len(alphabet) ** j) % len(alphabet)] for j in range(width))
-             for n in range(field)]
+    radix = len(alphabet) // 2
+    rank_digits = {str(rank) for rank in range(radix)}
+
+    def encode_gap(n: int) -> str:
+        assert 0 <= n, f"Edge postings gap {n} is negative (fields out of order)"
+        out = []
+        while n >= radix:
+            out.append(alphabet[radix + (n % radix)])
+            n //= radix
+        out.append(alphabet[n])
+        return "".join(out)
+
     words = sorted(postings.keys() | names.keys())
     # Prefix-compressed vocabulary. A cold query opens just the relevant
     # three-letter blocks, instead of splitting 30,000 mostly unused words.
     blocks = {}
     for word in words:
         blocks.setdefault(word[:3], []).append(word[3:])
-    def block_cells(prefix, suffixes, mapping):
-        def cell(word):
-            if mapping is postings:
-                return "".join(codes[n] for n in postings.get(word, []))
-            return "".join(codes[n] + (str(rank) if rank is not None else "")
-                           for n, rank in names.get(word, []))
-        return " ".join(cell(prefix + t) for t in suffixes)
-    packed = "\n".join(block_cells(k, suffixes, postings) for k, suffixes in blocks.items())
-    keys_payload = "\n".join(block_cells(k, suffixes, names) for k, suffixes in blocks.items())
+    def block_cells(prefix, suffixes, is_names=False):
+        cells = []
+        for t in suffixes:
+            word = prefix + t
+            prev = 0
+            buf = []
+            if not is_names:
+                for n in postings.get(word, []):
+                    buf.append(encode_gap(n - prev))
+                    prev = n
+            else:
+                for n, rank in names.get(word, []):
+                    # A rank follows the terminal char; it must be one digit that
+                    # is itself a terminal char, or the decoder cannot tell them apart.
+                    assert rank is None or (str(rank) in rank_digits
+                                            and alphabet.index(str(rank)) < radix), f"bad rank {rank!r}"
+                    buf.append(encode_gap(n - prev) + (str(rank) if rank is not None else ""))
+                    prev = n
+            cells.append("".join(buf))
+        return " ".join(cells)
+
+    packed = "\n".join(block_cells(k, suffixes, False) for k, suffixes in blocks.items())
+    keys_payload = "\n".join(block_cells(k, suffixes, True) for k, suffixes in blocks.items())
     prefixes = " ".join(blocks)
     suffixes = "\n".join(" ".join(row) for row in blocks.values())
     # JSON.parse avoids compiling thousands of object literals on cold isolates.
@@ -498,8 +524,13 @@ def edge_modules(mcp, entries):
     catalog += "export const words = " + literal([prefixes, suffixes]) + ";\n"
     index = header + "import { mcpIndex, words, parts, names } from './edge-catalog.mjs';\n"
     index += "import { unpackSearch } from './postings.mjs';\nexport { mcpIndex };\n"
-    index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {literal(packed)}, {literal(alphabet)}, {width});\n"
-    assert len(index.encode()) <= 320000, "Edge postings exceed the 320 KB budget"
+    index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {literal(packed)}, {literal(alphabet)});\n"
+    index_bytes = len(index.encode())
+    assert index_bytes <= 320000, f"Edge postings ({index_bytes} B) exceed the 320 KB budget"
+    # Generated Edge data modules must leave room inside EdgeOne's 5 MB function package.
+    geom_bytes = GEOMETRY.stat().st_size if GEOMETRY.exists() else 0
+    edge_data_bytes = index_bytes + len(catalog.encode()) + geom_bytes
+    assert edge_data_bytes <= 4200000, f"Edge data modules ({edge_data_bytes} B) exceed the 4.2 MB budget"
     return index, catalog
 
 
