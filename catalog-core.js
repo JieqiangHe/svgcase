@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.4.0';
+const VERSION = '1.4.1';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -663,7 +663,7 @@ const ZH_TERMS = {
   '植物细胞': ['cells-membranes', 'plant-protoplast'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
   '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section'],
   '非生物胁迫': ['abiotic stress', 'drought', 'salt', 'alkali', 'chilling', 'freezing', 'heat'],
-  '表观遗传': ['epigenetics'], '表观': ['epigenetics'],
+  '表观遗传': ['epigenetics', 'methyl', '5mc'], '表观': ['epigenetics'],
   '核酸': ['nucleic-acids'], '染色质': ['chromatin'], '基因编辑': ['genome editing', 'crispr'],
   '基因组轨道': ['genomic track'], '小分子': ['molecules-marks'], '实验器材': ['labware'],
   '耗材': ['labware'], '仪器': ['labware'], '组学': ['omics-charts'], '图表': ['omics-charts'],
@@ -676,7 +676,7 @@ const ZH_TERMS = {
   '叶绿体': ['chloroplast'], '线粒体': ['mitochondrion'], '细胞核': ['nucleus'],
   '核仁': ['nucleolus'], '核孔': ['nuclear-transport-importin', 'nuclear pore'], '核膜': ['nuclear envelope'],
   '内质网': ['endoplasmic-reticulum', 'endoplasmic reticulum', 'er'],
-  '高尔基体': ['golgi'], '液泡': ['vacuole'], '液泡膜': ['tonoplast'],
+  '高尔基体': ['golgi'], '液泡': ['vacuole'], '液泡膜': ['tonoplast', 'vacuole'], '区室化': ['compartmentalization'], '钠离子': ['na+', 'sodium'],
   '胞间连丝': ['plasmodesma'], '质壁分离': ['plasmolysis'], '质膜': ['membrane-bilayer', 'plasma membrane'],
   '细胞膜': ['membrane-bilayer', 'membrane', 'plasma membrane'], '细胞壁': ['plant-cell-wall-layers', 'cell wall'], '脂双层': ['membrane-bilayer', 'bilayer'],
   '微管': ['microtubule'], '微管蛋白': ['tubulin'], '细胞': ['cell'],
@@ -691,8 +691,8 @@ const ZH_TERMS = {
   '碱基对': ['base-pair'], '碱基': ['base'], '腺嘌呤': ['adenine'], '胞嘧啶': ['cytosine'],
   '鸟嘌呤': ['guanine'], '胸腺嘧啶': ['thymine'], '尿嘧啶': ['uracil'],
   '嘌呤': ['purine'], '嘧啶': ['pyrimidine'], '假尿苷': ['pseudouridine'], '肌苷': ['inosine'],
-  '甲基转移酶': ['methyltransferase'], '甲基化': ['methylation', 'methyl', '5mc', 'm6a'],
-  '去甲基化': ['eraser', 'demethylase'], '甲基': ['methyl', 'me'],
+  '甲基转移酶': ['methyltransferase'], '甲基化': ['mark-methyl', 'methylation', 'methyl', '5mc', 'm6a'],
+  '去甲基化': ['eraser', 'demethylase', 'methyl', '5mc'], '甲基': ['methyl', 'me'],
   '乙酰化': ['acetylation', 'acetyl', 'ac'], '磷酸化': ['phosphorylation', 'phospho'],
   '泛素化': ['ubiquitin', 'polyub'], '泛素': ['ubiquitin', 'polyub'],
   '糖基化': ['glycan', 'glcnac'], '棕榈酰化': ['palmitoylation'], '异戊二烯化': ['prenylation'],
@@ -711,8 +711,11 @@ const ZH_TERMS = {
   '单碱基编辑': ['base-editor'], '先导编辑': ['prime-editor'], '引导编辑': ['prime-editor'],
   '切割': ['cleavage', 'cut'], '切口': ['nick', 'cleavage'], '酶': ['enzyme', 'synthase', 'polymerase', 'transferase'],
   '合酶': ['synthase'], '蛋白': ['protein'], '亚基': ['subunit'], '结构域': ['domain'],
-  '活性氧': ['ros'], '双端测序': ['paired-end-reads'],
-  '长读长': ['long-read-alignment', 'long-read'], '转座子': ['transposon-ltr', 'transposon'],
+  '活性氧': ['mark-ros-burst', 'ros'], '过氧化氢': ['h2o2', 'mark-ros-burst', 'ros'],
+  '超氧阴离子': ['superoxide', 'mark-ros-burst', 'ros'], '抗氧化酶': ['antioxidant', 'enzyme', 'ros'],
+  '抗氧化': ['antioxidant', 'ros'], '铁氧还蛋白': ['ferredoxin', 'redox', 'nadph'],
+  '氧化还原': ['redox', 'nadph', 'enzyme'], '双端测序': ['paired-end-reads'],
+  '长读长': ['long-read-alignment', 'long-read'], '转座子': ['transposon-ltr', 'transposon', 'dna'],
   '逆转座子': ['transposon-ltr', 'retrotransposon'], '共线性': ['synteny-blocks', 'synteny'],
   '染色体': ['chromosome-ideogram', 'chromosome'], '核型': ['chromosome-ideogram', 'karyotype'],
   '着丝粒': ['centromere'], '端粒': ['telomere'], '结构变异': ['structural-variant', 'sv'],
@@ -815,8 +818,8 @@ const ZH_TERMS = {
   '亲和层析': ['affinity-chromatography-column', 'chromatography'], '层析柱': ['affinity-chromatography-column', 'column'],
   '酶联免疫': ['elisa-sandwich-assay', 'elisa'], '夹心法': ['elisa-sandwich-assay', 'sandwich-elisa'],
   '多聚核糖体': ['polysome-translation', 'polysome'], '翻译起始': ['translation-initiation-complex', 'eif4f'],
-  '氨酰合成酶': ['aminoacyl-trna-synthetase', 'aars'], '伴侣蛋白': ['chaperonin-barrel-groel', 'er-unfolded-protein-upr', 'chaperonin'],
-  '分子伴侣': ['chaperonin-barrel-groel', 'chaperone'], '折叠桶': ['chaperonin-barrel-groel', 'groel'],
+  '氨酰合成酶': ['aminoacyl-trna-synthetase', 'aars'], '伴侣蛋白': ['chaperonin-barrel-groel', 'chaperone', 'chaperonin', 'protein'],
+  '分子伴侣': ['chaperonin-barrel-groel', 'chaperone', 'protein'], '折叠桶': ['chaperonin-barrel-groel', 'groel'],
   '信号肽': ['srp-translocon-targeting', 'protein-domain-architecture', 'signal-peptide'], '易位子': ['srp-translocon-targeting', 'sec61'],
   '泛素连接酶': ['scf-ubiquitin-ligase', 'ubiquitin-e1-e2-e3', 'e3-ligase'], '泛素化级联': ['ubiquitin-e1-e2-e3'],
   '内质网应激': ['er-unfolded-protein-upr', 'er-stress'], '未折叠蛋白': ['er-unfolded-protein-upr', 'upr'],
@@ -1071,11 +1074,32 @@ const ZH_TERMS_LOW = Object.fromEntries(
 );
 const ZH_KEYS = Object.keys(ZH_TERMS_LOW).sort((a, b) => b.length - a.length);
 
-const REV_BIO_LEMMA = {};
-for (const [_lk, _lv] of Object.entries(BIO_LEMMA)) {
-  if (!REV_BIO_LEMMA[_lv]) REV_BIO_LEMMA[_lv] = [];
-  REV_BIO_LEMMA[_lv].push(_lk);
+const ZH_BY_FIRST = new Map();
+for (const key of ZH_KEYS) {
+  if (!ZH_BY_FIRST.has(key[0])) ZH_BY_FIRST.set(key[0], []);
+  ZH_BY_FIRST.get(key[0]).push(key);
 }
+
+function zhAt(low, i) {
+  const keys = ZH_BY_FIRST.get(low[i]);
+  if (keys) for (const key of keys) if (low.startsWith(key, i)) return key;
+}
+
+function extractZhBioHits(raw) {
+  const low = String(raw || '').toLowerCase(), hits = new Set();
+  for (let i = 0; i < low.length;) {
+    const key = zhAt(low, i);
+    if (key) hits.add(key);
+    i += key ? key.length : 1;
+  }
+  return [...hits];
+}
+
+const RELATED = new Map([
+  ['h2o2', 'mark-ros-burst'], ['superoxide', 'mark-ros-burst'], ['ros', 'mark-ros-burst'],
+  ['antioxidant', 'ros'], ['demethylation', 'methyl'], ['chaperone', 'chaperonin-barrel-groel'],
+  ['ferredoxin', 'nadph'], ['redox', 'nadph']
+]);
 const RE_NORM_QUOTE = /[′’'`]/g;
 const RE_NORM_DASH = /[–—]/g;
 const RE_TOK_CHUNK = /[a-z0-9'+°-]+/g;
@@ -1194,192 +1218,190 @@ function hydrateDocPrim(doc) {
   doc._primDone = true;
 }
 
-function lazyParts(doc, token) {
-  if (doc._entry?.rawParts && !doc._parts) {
-    doc._parts = doc._entry.rawParts.split('\n').map(raw => {
-      const i = raw.indexOf(' ');
-      return { id: raw.slice(0, i), desc: raw.slice(i + 1), raw };
-    });
-  }
-  const hits = [];
-  if (!doc._parts) doc._parts = Object.entries(doc._entry?.p || {}).map(([id, desc]) =>
-    ({ id, desc, raw: quickNormRaw(id + ' ' + desc) }));
-  for (const p of doc._parts) {
-    if (!rawCouldHit(p.raw, () => p.flat ??= p.raw.replace(RE_FLAT_STRIP, ''), token)) continue;
-    if (!p.data) {
-      const idToks = tokenizeSearchSet(p.id);
-      const descToks = tokenizeSearchSet(p.desc);
-      p.data = { id: p.id, idLow: p.id.toLowerCase(), idFlat: p.id.toLowerCase().replace(/-/g, ''),
-        idToks, idTokList: Array.from(idToks), descToks, descTokList: Array.from(descToks) };
+function makePart(id, descToks) {
+  const idToks = tokenizeSearchSet(id);
+  return { id, idLow: id.toLowerCase(), idFlat: id.toLowerCase().replace(/-/g, ''),
+    idToks, idTokList: Array.from(idToks), descToks, descTokList: Array.from(descToks) };
+}
+
+function hydrateSearchDoc(doc) {
+  if (doc.parts) return;
+  hydrateDocPrim(doc);
+  const entry = doc._entry || {};
+  const packed = entry.e === 1;
+  const tokens = t => packed ? new Set(t ? t.split(' ') : []) : tokenizeSearchSet(t);
+  doc.parts = (packed ? entry.p || [] : Object.entries(entry.p || {})).map(([id, desc]) => makePart(id, tokens(desc)));
+  doc.bioSet = tokens(entry.b);
+  doc.scopeSet = tokens(packed ? entry.s : cleanScopeText(entry.s));
+  doc.palSet = tokens(packed ? entry.l : (entry.l || []).join(' '));
+  doc.bioList = Array.from(doc.bioSet);
+  doc.scopeList = Array.from(doc.scopeSet);
+  doc.palList = Array.from(doc.palSet);
+}
+
+function addPosting(map, key, i) {
+  const list = map.get(key);
+  if (!list) map.set(key, [i]);
+  else if (list[list.length - 1] !== i) list.push(i);
+}
+
+function buildSearchDocs(manifest, searchIndex, options = {}) {
+  const edge = options.lazy && searchIndex?._postings;
+  const exactMap = new Map(), partOnlyMap = new Map(), prefixMap = new Map(), flatHay = [];
+  const docs = manifest.map((item, idxPos) => {
+    if (edge) {
+      const idFlat = item.id.replace(/-/g, '');
+      const nameStr = quickNormRaw(item.name);
+      const primary = idFlat + ' ' + nameStr + ' ' + quickNormRaw(item.aliases.join(' '));
+      flatHay.push(primary + ' ' + edge.rows[idxPos].replace(/-/g, ''));
+      return { item, idxPos, idStr: item.id, nameStr, _ids: edge.parts[idxPos], _primaryText: primary };
     }
-    hits.push(p.data);
-  }
-  return hits;
-}
-
-function hydrateDocSec(doc) {
-  if (!doc._lazy || doc._secDone) return;
-  const entry = doc._entry;
-  const bioSet = tokenizeSearchSet(entry && entry.b ? entry.b : '');
-  const scopeSet = tokenizeSearchSet(cleanScopeText(entry && entry.s ? entry.s : ''));
-  const palSet = tokenizeSearchSet(entry && entry.l ? entry.l.join(' ') : '');
-  doc.bioSet = bioSet;
-  doc.bioList = Array.from(bioSet);
-  doc.scopeSet = scopeSet;
-  doc.scopeList = Array.from(scopeSet);
-  doc.palSet = palSet;
-  doc.palList = Array.from(palSet);
-  doc._secDone = true;
-}
-
-function ensureRawParts(doc) {
-  if (doc._rawParts !== null) return;
-  const entry = doc._entry;
-  if (!entry || !entry.p) {
-    doc._rawParts = '';
-    return;
-  }
-  let buf = '';
-  for (const [pid, desc] of Object.entries(entry.p)) buf += pid + ' ' + desc + ' ';
-  doc._rawParts = quickNormRaw(buf);
-}
-
-function ensureRawSec(doc) {
-  if (doc._rawSec !== null) return;
-  const entry = doc._entry;
-  if (!entry) {
-    doc._rawSec = '';
-    return;
-  }
-  doc._rawSec = quickNormRaw((entry.b || '') + ' ' + (entry.s || '') + ' ' + (entry.l ? entry.l.join(' ') : ''));
-}
-
-function hasWordPrefix(hay, v) {
-  let idx = hay.indexOf(v);
-  while (idx >= 0) {
-    if (idx === 0) return true;
-    const prev = hay.charCodeAt(idx - 1);
-    const isAlnum = (prev >= 97 && prev <= 122) || (prev >= 48 && prev <= 57);
-    if (!isAlnum) return true;
-    idx = hay.indexOf(v, idx + 1);
-  }
-  return false;
-}
-
-function rawCouldHit(hay, getFlat, v) {
-  if (!hay) return false;
-  if (v.length <= 3) {
-    if (hasWordPrefix(hay, v)) return true;
-  } else if (hay.indexOf(v) >= 0) {
-    return true;
-  }
-  if (v.length >= 3 && v.endsWith('y') && hay.indexOf(v.slice(0, -1) + 'ie') >= 0) return true;
-  if (v === '5p' && hay.indexOf("5'") >= 0) return true;
-  if (v === '3p' && hay.indexOf("3'") >= 0) return true;
-  if (v === "5'" && hay.indexOf('5p') >= 0) return true;
-  if (v === "3'" && hay.indexOf('3p') >= 0) return true;
-  const revs = Object.hasOwn(REV_BIO_LEMMA, v) && REV_BIO_LEMMA[v];
-  if (revs) {
-    for (let i = 0; i < revs.length; i++) {
-      if (hay.indexOf(revs[i]) >= 0) return true;
+    const cat = item.categories || [];
+    const doc = { item, idxPos, _lazy: true,
+      _catStr: [...cat, ...cat.map(fmtCategory), item.tiling ? 'tile tileable seamless repeat' : ''].join(' ') };
+    doc._entry = searchIndex?.[item.id];
+    if (!options.lazy) hydrateSearchDoc(doc);
+    return doc;
+  });
+  let built = false;
+  function build() {
+    if (built || edge) return;
+    built = true;
+    for (const doc of docs) {
+      hydrateSearchDoc(doc);
+      const i = doc.idxPos;
+      function add(tokens, part = false) {
+        for (const t of tokens) {
+          addPosting(exactMap, t, i);
+          if (part) addPosting(partOnlyMap, t, i);
+          if (t.length >= 2) addPosting(prefixMap, t.slice(0, 2), i);
+          if (t.length >= 3) addPosting(prefixMap, t.slice(0, 3), i);
+        }
+      }
+      for (const set of [doc.idTokSet, doc.nameTokSet, doc.aliasTokSet, doc.aliasSet,
+        doc.catSet, doc.bioSet, doc.palSet, doc.scopeSet, [doc.nameStr]]) add(set);
+      for (const p of doc.parts) {
+        add(p.idToks, true);
+        add(p.descToks, true);
+      }
+      flatHay.push([doc.idFlat, doc.nameStr, doc.aliasJoined, ...doc.parts.map(p => p.idFlat)].join(' '));
     }
   }
-  if (v.length >= 3 && v.indexOf('-') < 0) {
-    if (v.length < 4 || (hay.indexOf(v.slice(0, 2)) >= 0 && hay.indexOf(v.slice(-2)) >= 0)) {
-      const flat = getFlat();
-      if (flat && (v.length <= 3 ? hasWordPrefix(flat, v) : flat.indexOf(v) >= 0)) return true;
-    }
+  if (!options.lazy) build();
+  const inv = { exactMap, partOnlyMap, prefixMap, flatHay, build, edge };
+  if (edge) {
+    // A batch often repeats a word across different phrases. Cache its
+    // field hits independently of the query, category and page size.
+    inv.wordHits = new Map();
+    inv.flatText = flatHay.join('\n');
+    inv.ends = [];
+    let pos = 0;
+    for (const line of flatHay) inv.ends.push(pos += line.length + 1);
   }
-  return false;
+  Object.defineProperty(docs, '_inv', { value: inv });
+  return docs;
 }
 
-function buildSearchDocs(manifest, searchIndex, options) {
-  const idxMap = searchIndex || {};
-  const lazy = Boolean(options && options.lazy);
-  return manifest.map((item, idxPos) => {
-    const entry = idxMap[item.id] || null;
-    const catStr = [
-      ...(item.categories || []),
-      ...(item.categories || []).map(fmtCategory),
-      item.tiling ? 'tile tileable seamless repeat' : ''
-    ].join(' ');
-    if (lazy) {
-      const rawPrim = quickNormRaw(
-        item.id + ' ' + item.name + ' ' + (item.aliases ? item.aliases.join(' ') : '') + ' ' + catStr
-      );
-      return {
-        item,
-        idxPos,
-        _lazy: true,
-        _entry: entry,
-        _catStr: catStr,
-        _rawPrim: rawPrim,
-        _rawPrimFlat: null,
-        _rawParts: entry?.rawParts ?? null,
-        _rawPartsFlat: null,
-        _rawSec: entry?.rawParts != null ? [entry.b, entry.s, ...entry.l].join(' ') : null,
-        _rawSecFlat: null,
-        _primDone: false,
-        _secDone: false
+// Candidate rows retain which fields matched, so an Edge query need never
+// materialize the descriptions of 6,350 unrelated parts.
+function wordCandidates(docs, v, partOnly, context) {
+  const { exactMap, partOnlyMap, prefixMap, flatHay, edge } = docs._inv;
+  const indices = new Set();
+  if (edge) {
+    const cache = docs._inv.wordHits;
+    let hits = context.get(v) ?? cache.get(v);
+    if (!hits) {
+      hits = new Map();
+      const hit = i => {
+        let h = hits.get(i);
+        if (!h) hits.set(i, h = { parts: null, sec: 0, primary: 0 });
+        return h;
       };
-    }
-    const idStr = normSearchText(item.id);
-    const nameStr = normSearchText(item.name);
-    const mainNameStr = nameStr.split('(')[0].trim();
-    const aliasStrs = (item.aliases || []).map(normSearchText);
-    const idTokSet = tokenizeSearchSet(idStr);
-    const nameTokSet = tokenizeSearchSet(nameStr);
-    const mainTitleSet = new Set([...idTokSet, ...tokenizeSearchSet(mainNameStr)]);
-    const aliasTokSet = new Set();
-    for (const a of aliasStrs) for (const t of tokenizeSearchSet(a)) aliasTokSet.add(t);
-    const catSet = tokenizeSearchSet(catStr);
-
-    const parts = [];
-    if (entry && entry.p) {
-      for (const [pid, desc] of Object.entries(entry.p)) {
-        const idToks = tokenizeSearchSet(pid);
-        const descToks = tokenizeSearchSet(desc);
-        parts.push({
-          id: pid,
-          idLow: pid.toLowerCase(),
-          idFlat: pid.toLowerCase().replace(/-/g, ''),
-          idToks,
-          idTokList: Array.from(idToks),
-          descToks,
-          descTokList: Array.from(descToks)
-        });
+      edge.lookup(v, (i, f, name, exact, rank) => {
+        const h = hit(i);
+        if (name && !f) {
+          const score = exact ? [480, 420, 420, 300, 190][rank]
+            : [270, 240, 240, 210, 190][rank];
+          if (!exact && rank > 2 && v.length < 3) return;
+          if (score > h.primary) {
+            h.primary = score;
+            h.main = rank <= 1 || (!exact && rank === 2);
+          }
+        }
+        else if (f >= 3) {
+          const pid = edge.parts[i][f - 3];
+          const score = name ? (pid === v ? 150 : exact ? 130 : v.length >= 4 ? 95 : 70) : exact ? 85 : 42;
+          if (!h.parts) h.parts = new Map();
+          h.parts.set(f, Math.max(h.parts.get(f) || 0, score));
+        } else {
+          const sc = exact ? [26, 12, 18][f] : [18, 9, 13][f];
+          if (sc > h.sec || (sc === h.sec && !f)) {
+            h.sec = sc;
+            h.source = ['biology', 'scope', 'palette'][f];
+          }
+        }
+      });
+      if (v.length >= 4) {
+        const { flatText, ends } = docs._inv;
+        let i = 0;
+        for (let pos = flatText.indexOf(v); pos >= 0; pos = flatText.indexOf(v, ends[i])) {
+          while (ends[i] <= pos) i++;
+          const h = hit(i);
+          if (!h.primary && docs[i]._primaryText.includes(v)) h.primary = 150;
+          if (!flatHay[i].includes(v, docs[i]._primaryText.length)) continue;
+          if (!h.parts) h.parts = new Map();
+          const ids = edge.parts[i];
+          for (let j = 0; j < ids.length; j++) {
+            if (!h.parts.has(j + 3) && ids[j].replace(/-/g, '').includes(v)) h.parts.set(j + 3, 75);
+          }
+        }
+      }
+      if (hits.size && v.length <= 48) {
+        if (cache.size === 64) cache.delete(cache.keys().next().value);
+        cache.set(v, hits);
       }
     }
-    const bioSet = tokenizeSearchSet(entry && entry.b ? entry.b : '');
-    const scopeSet = tokenizeSearchSet(cleanScopeText(entry && entry.s ? entry.s : ''));
-    const palSet = tokenizeSearchSet(entry && entry.l ? entry.l.join(' ') : '');
+    // Scoring needs every word in this query even if the cache evicts it.
+    context.set(v, hits);
+    for (const [i, h] of hits) if (!partOnly || h.parts?.size) indices.add(i);
+  } else {
+    for (const i of (partOnly ? partOnlyMap : exactMap).get(v) || EMPTY_ARR) indices.add(i);
+    if (v.length >= 2) {
+      for (const i of prefixMap.get(v.slice(0, 3)) || EMPTY_ARR) {
+        if (indices.has(i)) continue;
+        const doc = docs[i];
+        const starts = t => t.startsWith(v);
+        if ((!partOnly && (doc.idTokList.some(starts) || doc.nameTokList.some(starts)
+          || (v.length >= 3 && (doc.aliasTokList.some(starts) || doc.catList.some(starts)))
+          || (v.length >= 4 && (doc.bioList.some(starts) || doc.palList.some(starts) || doc.scopeList.some(starts)))))
+          || doc.parts.some(p => p.idTokList.some(starts) || (v.length >= 4 && p.descTokList.some(starts)))) indices.add(i);
+      }
+    }
+    if (v.length >= 4) {
+      for (let i = 0; i < flatHay.length; i++) {
+        if (flatHay[i].includes(v) && (!partOnly || docs[i].parts.some(p => p.idFlat.includes(v)))) indices.add(i);
+      }
+    }
+  }
+  return indices;
+}
 
-    return {
-      item,
-      idxPos,
-      idStr,
-      idFlat: idStr.replace(/-/g, ''),
-      nameStr,
-      aliasSet: new Set(aliasStrs),
-      aliasJoined: aliasStrs.join(' '),
-      idTokSet,
-      idTokList: Array.from(idTokSet),
-      nameTokSet,
-      nameTokList: Array.from(nameTokSet),
-      mainTitleSet,
-      aliasTokSet,
-      aliasTokList: Array.from(aliasTokSet),
-      catSet,
-      catList: Array.from(catSet),
-      parts,
-      bioSet,
-      bioList: Array.from(bioSet),
-      scopeSet,
-      scopeList: Array.from(scopeSet),
-      palSet,
-      palList: Array.from(palSet)
-    };
-  });
+function groupCandidates(docs, group, context) {
+  if (group.variants.length === 1 && !group.variants[0].includes(' ')) {
+    return wordCandidates(docs, group.variants[0], group.partOnly, context);
+  }
+  const result = new Set();
+  for (const variant of group.variants) {
+    let common;
+    for (const v of variant.split(/\s+/)) {
+      const items = wordCandidates(docs, v, group.partOnly, context);
+      if (!common) common = items;
+      else for (const i of common) if (!items.has(i)) common.delete(i);
+      if (!common.size) break;
+    }
+    for (const i of common) result.add(i);
+  }
+  return result;
 }
 
 function pushAsciiRun(run, groups) {
@@ -1387,6 +1409,7 @@ function pushAsciiRun(run, groups) {
   const body = normSearchText(partOnly ? run.slice(1) : run);
   if (!body) return;
   const vars = new Set(stemSearchToken(body));
+  if (!partOnly && RELATED.has(body)) vars.add(RELATED.get(body));
   if (body.includes('-')) {
     const col = body.replace(/-/g, '');
     if (col.length >= 3) vars.add(col);
@@ -1407,10 +1430,7 @@ function parseSearchQuery(raw) {
     let i = 0;
     let literalBuf = '';
     while (i < low.length) {
-      let hit = null;
-      for (const k of ZH_KEYS) {
-        if (low.startsWith(k, i)) { hit = k; break; }
-      }
+      const hit = zhAt(low, i);
       if (hit) {
         if (literalBuf) { groups.push({ variants: [literalBuf], partOnly: false }); literalBuf = ''; }
         groups.push({ variants: ZH_TERMS_LOW[hit], partOnly: false });
@@ -1434,38 +1454,26 @@ function parseSearchQuery(raw) {
   return groups;
 }
 
-function scoreSingleToken(doc, v, partOnly, singleGroup) {
-  let checkPrim = !partOnly;
-  let checkParts = true;
-  let parts = doc.parts;
+function scoreSingleToken(doc, v, partOnly, singleGroup, context) {
+  const h = context?.get(v)?.get(doc.idxPos);
+  const checkPrim = !partOnly && (!context || h?.primary);
+  if (checkPrim && !context) hydrateDocPrim(doc);
+  const parts = doc.parts;
   let checkSec = !partOnly;
-  if (doc._lazy) {
-    if (checkPrim && !doc._primDone) {
-      if (rawCouldHit(doc._rawPrim, () => (doc._rawPrimFlat !== null ? doc._rawPrimFlat : (doc._rawPrimFlat = doc._rawPrim.replace(RE_FLAT_STRIP, ''))), v)) {
-        hydrateDocPrim(doc);
-      } else {
-        checkPrim = false;
-      }
-    }
-    if (checkParts) {
-      ensureRawParts(doc);
-      if (rawCouldHit(doc._rawParts, () => (doc._rawPartsFlat !== null ? doc._rawPartsFlat : (doc._rawPartsFlat = doc._rawParts.replace(RE_FLAT_STRIP, ''))), v)) {
-        parts = lazyParts(doc, v);
-      } else {
-        checkParts = false;
-      }
-    }
-    if (!checkPrim && !checkParts && !checkSec) {
-      return { best: 0, idScore: 0, mainTitleHit: false, primary: 0, bestPart: 0, bestPartIdHit: 0, secondary: 0, secSource: null, partHits: new Map() };
-    }
-  }
-
   let idScore = 0;
   let mainTitleHit = false;
   let primary = 0;
   if (checkPrim) {
     if (singleGroup && (doc.idStr === v || doc.nameStr === v)) { idScore = 1000; primary = 1000; mainTitleHit = true; }
     else if (singleGroup && doc.idStr.startsWith(v + '-')) { idScore = primary = 870; mainTitleHit = true; }
+    else if (context) {
+      primary = h.primary;
+      mainTitleHit = h.main || false;
+      if (singleGroup && primary === 480) primary = 800;
+      else if (singleGroup && mainTitleHit && primary === 420) primary = 720;
+      else if (singleGroup && doc.item.aliases.some(a => quickNormRaw(a) === v)) primary = 650;
+      if (primary === 800 || primary === 480 || primary === 270) idScore = primary;
+    }
     else if (singleGroup && doc.idTokSet.has(v)) { idScore = primary = 800; mainTitleHit = true; }
     else if (singleGroup && doc.mainTitleSet.has(v)) { primary = 720; mainTitleHit = true; }
     else if (singleGroup && doc.aliasSet.has(v)) { primary = 650; }
@@ -1482,7 +1490,15 @@ function scoreSingleToken(doc, v, partOnly, singleGroup) {
   let bestPart = 0;
   let bestPartIdHit = 0;
   const partHits = new Map();
-  const partsList = checkParts ? (parts || EMPTY_ARR) : EMPTY_ARR;
+  if (h?.parts?.size) {
+    for (const f of [...h.parts.keys()].sort((a, b) => a - b)) {
+      const sc = h.parts.get(f);
+      partHits.set(doc._ids[f - 3], sc);
+      bestPart = Math.max(sc, bestPart);
+      if (sc >= 95) bestPartIdHit = Math.max(sc, bestPartIdHit);
+    }
+  }
+  const partsList = parts || EMPTY_ARR;
   for (const p of partsList) {
     let ps = 0;
     if (p.idLow === v) ps = 150;
@@ -1502,15 +1518,10 @@ function scoreSingleToken(doc, v, partOnly, singleGroup) {
   let secondary = 0;
   let secSource = null;
   if (primary || bestPart) checkSec = false;
-  if (doc._lazy) {
-    if (checkSec && !doc._secDone) {
-      ensureRawSec(doc);
-      if (rawCouldHit(doc._rawSec, () => (doc._rawSecFlat !== null ? doc._rawSecFlat : (doc._rawSecFlat = doc._rawSec.replace(RE_FLAT_STRIP, ''))), v)) {
-        hydrateDocSec(doc);
-      } else {
-        checkSec = false;
-      }
-    }
+  if (checkSec && context) {
+    secondary = h?.sec || 0;
+    secSource = h?.source || null;
+    checkSec = false;
   }
   if (checkSec) {
     const bioSet = doc.bioSet || EMPTY_SET;
@@ -1531,8 +1542,8 @@ function scoreSingleToken(doc, v, partOnly, singleGroup) {
   return { best, idScore, mainTitleHit, primary, bestPart, bestPartIdHit, secondary, secSource, partHits };
 }
 
-function scoreVariant(doc, variant, partOnly, singleGroup) {
-  if (!variant.includes(' ')) return scoreSingleToken(doc, variant, partOnly, singleGroup);
+function scoreVariant(doc, variant, partOnly, singleGroup, context) {
+  if (!variant.includes(' ')) return scoreSingleToken(doc, variant, partOnly, singleGroup, context);
   const words = variant.split(/\s+/).filter(Boolean);
   let totalBest = 0;
   let minId = Infinity;
@@ -1542,7 +1553,7 @@ function scoreVariant(doc, variant, partOnly, singleGroup) {
   let secSource = null;
   let combinedPartHits = null;
   for (const w of words) {
-    const r = scoreSingleToken(doc, w, partOnly, false);
+    const r = scoreSingleToken(doc, w, partOnly, false, context);
     if (r.best === 0) {
       return { best: 0, idScore: 0, mainTitleHit: false, primary: 0, bestPart: 0, bestPartIdHit: 0, secondary: 0, secSource: null, partHits: new Map() };
     }
@@ -1576,7 +1587,7 @@ function scoreVariant(doc, variant, partOnly, singleGroup) {
   };
 }
 
-function filterSearchItems(manifest, searchDocs, query, category, soft = false) {
+function filterSearchItems(manifest, searchDocs, query, category, mixed = false) {
   const matchById = new Map();
   const q = String(query || '').trim();
   const groups = q ? parseSearchQuery(q) : [];
@@ -1591,11 +1602,27 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
   const fullNorm = normSearchText(q);
   const singleGroup = groups.length === 1;
   const phrase = fullNorm.replace(/[- ]+/g, ' ');
-  const scored = [];
-  const allowSoft = !singleGroup && !groups.some(g => g.partOnly) && !/[\u3400-\u9fff]/.test(q);
+  const strictScored = [], softScored = [];
+  const allowSoft = !singleGroup && !groups.some(g => g.partOnly) && (mixed || !/[\u3400-\u9fff]/.test(q));
   const qualifier = /(?:^|-)(incompatible|chilling|freezing|necrosis|gun|crispr|amplicon|upset)(?:-|$)/;
-
-  for (const doc of searchDocs) {
+  const inv = searchDocs._inv;
+  inv.build();
+  const context = inv.edge ? new Map() : null;
+  const candCount = new Map();
+  let unknown = 0;
+  for (const g of groups) {
+    const candidates = groupCandidates(searchDocs, g, context);
+    if (!candidates.size) {
+      if (!allowSoft) return { items: [], matchById };
+      unknown++;
+    }
+    for (const i of candidates) candCount.set(i, (candCount.get(i) || 0) + 1);
+  }
+  const tolerance = Math.min(2, groups.length - 2);
+  const minHits = mixed ? 1 : allowSoft ? groups.length - (unknown === 2 && tolerance === 2 ? 2 : 1) : groups.length;
+  for (const [i, count] of candCount) {
+    if (count < minHits) continue;
+    const doc = searchDocs[i];
     const item = doc.item;
     if (category !== 'all' && !item.categories.includes(category)) continue;
 
@@ -1603,9 +1630,7 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
     let allPrimary = true;
     let partFocusedGroup = false;
     let secSource = null;
-    const focusedPartScores = new Map();
-    const allPartScores = new Map();
-    const partGroupCount = new Map();
+    let focusedPartScores, allPartScores, partGroupCount;
     let idScore = 0;
     let mainHits = 0;
     let matched = 0;
@@ -1614,12 +1639,12 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
     for (const g of groups) {
       let bestG = null;
       for (const v of g.variants) {
-        const r = scoreVariant(doc, v, g.partOnly, singleGroup);
+        const r = scoreVariant(doc, v, g.partOnly, singleGroup, context);
         if (r.best > 0 && (!bestG || r.best > bestG.best)) bestG = r;
       }
       if (!bestG) {
         ok = false;
-        if (!soft) break;
+        if (!allowSoft) break;
         continue;
       }
       matched++;
@@ -1637,6 +1662,16 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
       }
       if (isPartFocused) partFocusedGroup = true;
 
+      if (!bestG.partHits.size) continue;
+      if (singleGroup) {
+        allPartScores = bestG.partHits;
+        continue;
+      }
+      if (!allPartScores) {
+        focusedPartScores = new Map();
+        allPartScores = new Map();
+        partGroupCount = new Map();
+      }
       for (const [pid, sc] of bestG.partHits) {
         allPartScores.set(pid, (allPartScores.get(pid) || 0) + sc);
         partGroupCount.set(pid, (partGroupCount.get(pid) || 0) + 1);
@@ -1645,11 +1680,15 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
         }
       }
     }
-    if (!ok && (!soft || matched < groups.length - 1 || !mainHits ||
-        (!idScore && mainHits < matched))) continue;
-
     if (!ok) {
-      total = Math.min(399, Math.round(total * 0.55 * matched / groups.length));
+      if (!allowSoft || matched < minHits) continue;
+      if (!mixed) {
+        if (unknown && groups.length >= 3) {
+          if (unknown > tolerance || matched < 2 || (!mainHits && idScore < 270)) continue;
+        } else if (!mainHits || (!idScore && mainHits < matched)) continue;
+      }
+      total = mixed ? Math.round(Math.min(499, total + mainHits * 100) * matched / groups.length)
+        : Math.min(399, Math.round(total * 0.55 * matched / groups.length));
       allPrimary = false;
     } else if (groups.length > 1) {
       if (doc._lazy && !doc._primDone) hydrateDocPrim(doc);
@@ -1657,9 +1696,9 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
       const idPhrase = doc.idStr.replace(/-/g, ' ');
       if (idPhrase === phrase || doc.nameStr === fullNorm) total += 850;
       else if (idPhrase.startsWith(phrase + ' ')) total += 650;
-      else if (Array.from(doc.aliasSet).some(a => a.replace(/-/g, ' ') === phrase)) total += 500;
+      else if (Array.from(doc.aliasSet || item.aliases.map(normSearchText)).some(a => a.replace(/-/g, ' ') === phrase)) total += 500;
       total += mainHits * 100;
-      for (const cnt of partGroupCount.values()) {
+      if (partGroupCount) for (const cnt of partGroupCount.values()) {
         if (cnt === groups.length) { total += 120; break; }
       }
     }
@@ -1672,8 +1711,9 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
         !phrase.includes(state[1]) && total < 2000 && !/[\u3400-\u9fff]/.test(q)) {
       total = Math.round(total * 0.65);
     }
-    const srcPartMap = focusedPartScores.size ? focusedPartScores : allPartScores;
-    let rankedParts = Array.from(srcPartMap.entries()).sort((a, b) => b[1] - a[1]);
+    if (!ok && !mixed && unknown && groups.length >= 3) total = Math.max(160, total);
+    const srcPartMap = focusedPartScores?.size ? focusedPartScores : allPartScores;
+    let rankedParts = srcPartMap ? Array.from(srcPartMap.entries()).sort((a, b) => b[1] - a[1]) : EMPTY_ARR;
     if (rankedParts.length > 1 && rankedParts[0][1] >= 120) {
       const cutoff = Math.max(95, rankedParts[0][1] - 35);
       rankedParts = rankedParts.filter(([, sc]) => sc >= cutoff);
@@ -1688,13 +1728,14 @@ function filterSearchItems(manifest, searchDocs, query, category, soft = false) 
       badgeSource,
       matchedParts
     });
-    scored.push({ item, score: total, idScore, mainHits, idxPos: doc.idxPos });
+    (ok ? strictScored : softScored).push({ item, score: total, idScore, mainHits, idLength: item.id.split('-').length, idxPos: doc.idxPos });
   }
 
-  if (!soft && !scored.length && allowSoft) return filterSearchItems(manifest, searchDocs, query, category, true);
+  const scored = strictScored.length ? strictScored : softScored;
+  if (strictScored.length) for (const row of softScored) matchById.delete(row.item.id);
   scored.sort((a, b) => b.score - a.score || b.idScore - a.idScore || b.mainHits - a.mainHits ||
     Number(b.item.kind === 'base') - Number(a.item.kind === 'base') ||
-    a.item.id.split('-').length - b.item.id.split('-').length || a.idxPos - b.idxPos);
+    a.idLength - b.idLength || a.idxPos - b.idxPos);
   return { items: scored.map(s => s.item), matchById };
 }
 
@@ -1745,6 +1786,7 @@ const API = {
   ZH_TERMS,
   ZH_TERMS_LOW,
   ZH_KEYS,
+  extractZhBioHits,
   normSearchText,
   stemSearchToken,
   tokenizeSearchSet,

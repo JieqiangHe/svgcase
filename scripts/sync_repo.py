@@ -328,19 +328,136 @@ GEOMETRY = REPO / "mcp" / "geometry.mjs"
 EDGE_INDEX = REPO / "mcp" / "edge-index.mjs"
 
 
-def edge_search(entries):
-    # Pack the part text for fast substring rejection before splitting and
-    # tokenizing a candidate. Part IDs are canonical lowercase slugs.
-    table = str.maketrans("′’`–—", "'''--")
+EDGE_CATALOG = REPO / "mcp" / "edge-catalog.mjs"
 
-    def norm(text):
-        return text.lower().translate(table)
 
-    return {key: {
-        "rawParts": "\n".join(pid + " " + norm(desc).replace("\n", " ") for pid, desc in item.get("p", {}).items()),
-        "b": norm(item.get("b", "")), "s": norm(item.get("s", "")),
-        "l": [norm(name) for name in item.get("l", [])]
-    } for key, item in entries.items()}
+def edge_search(entries, primary=None):
+    # Read the two changeable rules from the shared engine rather than duplicating them.
+    src = (REPO / "catalog-core.js").read_text(encoding="utf-8")
+    block = re.search(r"const BIO_LEMMA = \{(.*?)\};", src, re.S)[1]
+    lemma = dict(re.findall(r"(\w+):\s*'([^']+)'", block))
+    negative = re.compile(re.search(r"const NEG_SCOPE_RE = /(.*)/i;", src)[1], re.I | re.ASCII)
+    table = str.maketrans("′’`–—", "'" * 3 + "--")
+
+    def tokens(text):
+        text = text.lower().translate(table)
+        result = {}
+
+        def add(t):
+            result[t] = None
+            if t in lemma:
+                result[lemma[t]] = None
+            if len(t) >= 5 and t.endswith("ies"):
+                result[t[:-3] + "y"] = None
+            elif len(t) >= 4 and t.endswith("s") and not t.endswith(("ss", "us", "is")):
+                result[t[:-1]] = None
+            if t in ("5'", "3'", "5p", "3p"):
+                result[t[0] + ("p" if t.endswith("'") else "'")] = None
+
+        for token in re.findall(r"[a-z0-9'+°-]+", text):
+            add(token)
+            if "-" in token:
+                for part in token.split("-"):
+                    if part:
+                        add(part)
+                flat = token.replace("-", "")
+                if len(flat) >= 3:
+                    add(flat)
+            if len(token) >= 2 and token.endswith(("+", "-")):
+                result[token[:-1]] = None
+        for term in re.findall(r"[a-z0-9]+\([a-z0-9]+\)[a-z0-9]*", text):
+            result[term.replace("(", "").replace(")", "")] = None
+        return " ".join(result)
+
+    packed = {}
+    for key, entry in entries.items():
+        scope = " ".join(part for part in re.split(r"(?<=[.;])\s+", entry.get("s", "")) if not negative.search(part))
+        fields = dict(p=[[pid, tokens(desc)] for pid, desc in entry.get("p", {}).items()],
+                      b=tokens(entry.get("b", "")), s=tokens(scope), l=tokens(" ".join(entry.get("l", []))))
+        packed[key] = {"e": 1, **{k: v for k, v in fields.items() if v}}
+    if primary is not None:
+        labels = dict(re.findall(r"'([a-z-]+)': '([^']+)'", re.search(r"const CATEGORY_LABELS = \{(.*?)\};", src, re.S)[1]))
+        for icon in primary:
+            cat = icon["category"]
+            # Best possible title field for a word, in scoring order.
+            fields = [icon["id"], icon["name"].split("(")[0], icon["name"],
+                      " ".join(icon["aliases"]), cat + " " + labels[cat]]
+            if icon.get("tiling"):
+                fields[-1] += " tile tileable seamless repeat"
+            ranks = {}
+            for rank, text in enumerate(fields):
+                for word in tokens(text).split():
+                    ranks.setdefault(word, rank)
+            packed[icon["id"]]["keys"] = ranks
+            packed[icon["id"]]["ids"] = [tokens(pid).split() for pid, _ in packed[icon["id"]].get("p", [])]
+    return packed
+
+
+def edge_modules(mcp, entries):
+    # Store each word once. Its postings identify fields in catalog order:
+    # biology, scope, palettes, then the descriptions of the named parts.
+    postings = {}
+    names = {}
+    rows = []
+    field = 0
+    for entry in edge_search(entries, mcp["icons"]).values():
+        parts = entry.get("p", [])
+        for word, rank in entry["keys"].items():
+            names.setdefault(word, []).append((field, rank))
+        for pos, words in enumerate(entry["ids"]):
+            for word in words:
+                names.setdefault(word, []).append((field + 3 + pos, None))
+        rows.append(" ".join(pid for pid, _ in parts))
+        for text in [entry.get(k, "") for k in "bsl"] + [t for _, t in parts]:
+            for word in text.split():
+                postings.setdefault(word, []).append(field)
+            field += 1
+    # Two printable ASCII digits cover the current 7,988 fields. Compute
+    # the radix at build time so a larger catalog can grow to three digits.
+    alphabet = "".join(chr(i) for i in range(33, 127) if i not in (34, 92))
+    width = math.ceil(math.log(max(field, 2), len(alphabet)))
+    codes = ["".join(alphabet[n // (len(alphabet) ** j) % len(alphabet)] for j in range(width))
+             for n in range(field)]
+    words = sorted(postings.keys() | names.keys())
+    # Prefix-compressed vocabulary. A cold query opens just the relevant
+    # three-letter blocks, instead of splitting 30,000 mostly unused words.
+    blocks = {}
+    for word in words:
+        blocks.setdefault(word[:3], []).append(word[3:])
+    def block_cells(prefix, suffixes, mapping):
+        def cell(word):
+            if mapping is postings:
+                return "".join(codes[n] for n in postings.get(word, []))
+            return "".join(codes[n] + (str(rank) if rank is not None else "")
+                           for n, rank in names.get(word, []))
+        return " ".join(cell(prefix + t) for t in suffixes)
+    packed = "\n".join(block_cells(k, suffixes, postings) for k, suffixes in blocks.items())
+    keys_payload = "\n".join(block_cells(k, suffixes, names) for k, suffixes in blocks.items())
+    prefixes = " ".join(blocks)
+    suffixes = "\n".join(" ".join(row) for row in blocks.values())
+    # JSON.parse avoids compiling thousands of object literals on cold isolates.
+    header = "// Generated by scripts/sync_repo.py --sync. Do not edit.\n"
+    def literal(obj):
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+    keys = list(dict.fromkeys(key for item in mcp["icons"] for key in item))
+    values = [[item.get(k) for k in keys] for item in mcp["icons"]]
+    catalog = header + "const keys = " + literal(keys) + ";\n"
+    catalog += "const rows = JSON.parse(" + literal(literal(values)) + ");\n"
+    catalog += """const icons = rows.map(row => {
+  const icon = {};
+  for (let i = 0; i < row.length; i++) if (row[i] !== null) icon[keys[i]] = row[i];
+  return icon;
+});
+"""
+    catalog += "export const mcpIndex = { version: " + literal(mcp["version"]) + ", count: icons.length, icons };\n"
+    catalog += "export const parts = " + literal(rows) + ";\n"
+    catalog += "export const names = " + literal(keys_payload) + ";\n"
+    catalog += "export const words = " + literal([prefixes, suffixes]) + ";\n"
+    index = header + "import { mcpIndex, words, parts, names } from './edge-catalog.mjs';\n"
+    index += "import { unpackSearch } from './postings.mjs';\nexport { mcpIndex };\n"
+    index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {literal(packed)}, {literal(alphabet)}, {width});\n"
+    assert len(index.encode()) <= 320000, "Edge postings exceed the 320 KB budget"
+    return index, catalog
 
 
 def generated_module(**data):
@@ -519,7 +636,9 @@ def sync_all(use_browser=True):
         encoding="utf-8",
     )
     GEOMETRY.write_text(generated_module(stubIds=MEMBRANE_STUB_IDS, leafBoxes={k: leaves[k] for k in ordered_ids}), encoding="utf-8")
-    EDGE_INDEX.write_text(generated_module(mcpIndex=mcp_payload, searchIndex=edge_search(search_entries)), encoding="utf-8")
+    edge, catalog = edge_modules(mcp_payload, search_entries)
+    EDGE_INDEX.write_text(edge, encoding="utf-8")
+    EDGE_CATALOG.write_text(catalog, encoding="utf-8")
     idx_path = REPO / "index.html"
     idx_txt = idx_path.read_text(encoding="utf-8")
     new_idx_txt, n_sub = INDEX_CORE_SRC_RE.subn(rf"\1?v={ver}\2", idx_txt, count=1)
@@ -671,7 +790,9 @@ def validate(check_bbox=True):
                 else:
                     raise AssertionError(f"{stem}: unknown relation key {rk!r}")
 
-    assert EDGE_INDEX.read_text(encoding="utf-8") == generated_module(mcpIndex=mcp_index, searchIndex=edge_search(search_index))
+    edge, catalog = edge_modules(mcp_index, search_index)
+    assert EDGE_INDEX.read_text(encoding="utf-8") == edge, "stale Edge postings"
+    assert EDGE_CATALOG.read_text(encoding="utf-8") == catalog, "stale Edge dictionary or metadata"
     if check_bbox:
         svg_pairs = [(p.stem, p.read_text(encoding="utf-8")) for p in svg_files]
         measured = measure_bboxes(svg_pairs)

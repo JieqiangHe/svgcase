@@ -90,6 +90,36 @@ function visibleBounds(svg, id, hidden) {
 
 const ARCHETYPE_RULES = [
   {
+    re: /\b(?:ros|h2o2|superoxide)\b|活性氧|过氧化氢|超氧阴离子/i,
+    id: 'mark-ros-burst',
+    tip: 'Use as a ROS indicator and label the specific oxidant separately.'
+  },
+  {
+    re: /\b(?:5mc|methyl|methylation|demethylation)\b|甲基化/i,
+    id: 'mark-methyl',
+    tip: 'Anchor a methyl mark to the target. Label removal separately for demethylation.'
+  },
+  {
+    re: /\b(?:chaperone|chaperonin)\b|分子伴侣|伴侣蛋白/i,
+    id: 'chaperonin-barrel-groel',
+    tip: 'Adapt only for barrel chaperonins. Use the exact protein name as the label.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?suvh\d+|methyltransferase|甲基转移酶/i,
+    id: 'dna-methyltransferase',
+    tip: 'Use only as an enzyme silhouette. Do not infer substrate or activity from the icon.'
+  },
+  {
+    re: /\b(?:mite|transposon)\b|转座子/i,
+    id: 'transposon-ltr',
+    tip: 'For a MITE use a custom DNA interval instead of implying LTRs.'
+  },
+  {
+    re: /\b(?:[a-z]{2})?r?fnr\d*\b|ferredoxin|oxidoreductase|antioxidant enzyme|抗氧化酶|铁氧还蛋白/i,
+    id: 'protein-domain-architecture',
+    tip: 'Use an abstract protein shape and the requested label. Do not infer domain counts.'
+  },
+  {
     re: /\b(?:[a-z]{2})?(sos1|nhx\d*|chx\d*|cax\d*|nrt\d*|amt\d*|pht\d*|sultr\d*|hkt\d*|irt\d*|zip\d*|nramp\d*|ysl\d*)\b|\b(antiporter|symporter|cotransporter|exchanger|transporter|efflux|influx|uptake)\b|逆向转运|共转运|转运蛋白|外排|内流/i,
     id: 'cotransporter-symport-antiport',
     tip: 'Use with data-strip-membrane="1" and data-text=\'{"label-solute":"<Ion>"}\' (or "" to clear) when embedding onto a membrane; add your specific protein label outside.'
@@ -535,6 +565,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   const indexTtlMs = options && typeof options.indexTtlMs === 'number'
     ? options.indexTtlMs
     : DEFAULT_INDEX_TTL_MS;
+  const recent = new Map();
   let catalogPromise = null;
   let catalogLoadedAt = 0;
   let searchPromise = null;
@@ -547,6 +578,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       searchPromise = null;
     }
     if (!catalogPromise) {
+      recent.clear();
       catalogLoadedAt = now;
       catalogPromise = (async () => {
         const mcpIndex = await loader.getMcpIndex();
@@ -600,7 +632,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
           ensureCatalogIndex(),
           loader.getSearchIndex()
         ]);
-        const searchDocs = CORE.buildSearchDocs(cat.manifest, searchIndex || {}, { lazy: true });
+        const searchDocs = searchIndex?._postings?.docs ?? loader.getSearchDocs?.(searchIndex) ??
+          CORE.buildSearchDocs(cat.manifest, searchIndex || {}, { lazy: true });
         return {
           ...cat,
           searchIndex: searchIndex || {},
@@ -685,12 +718,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return out;
   }
 
-  function dockHintFor(mcp, item) {
+  function dockHintFor(mcp, item, view) {
     const pf = mcp && mcp.portFamily;
     const id = item.id || '';
     const bb = (mcp && mcp.bbox) || [18, 18, 238, 238];
     const bh = Math.max(1, bb[3] - bb[1]);
-    const view = inferViewKind(mcp, item);
     if (pf === 'soil-strip') {
       const surfPct = Math.round(Math.max(0.05, Math.min(0.45, (84 - bb[1]) / bh)) * 100);
       const ta = computeTiledAspects(mcp, item);
@@ -786,7 +818,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (rel.pairsWith) out.pairsWith = rel.pairsWith;
       if (hasRel) out.relations = rel;
     }
-    const dock = dockHintFor(mcp, item);
+    const dock = dockHintFor(mcp, item, view);
     if (dock) out.dock = dock;
     if (matchInfo) {
       out.score = matchInfo.score;
@@ -799,29 +831,6 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     return out;
   }
 
-  function extractZhBioHits(raw) {
-    const low = String(raw || '').toLowerCase();
-    const hits = [];
-    const seen = new Set();
-    let i = 0;
-    while (i < low.length) {
-      let found = null;
-      for (const k of CORE.ZH_KEYS) {
-        if (low.startsWith(k, i)) { found = k; break; }
-      }
-      if (found) {
-        if (!seen.has(found)) {
-          seen.add(found);
-          hits.push(found);
-        }
-        i += found.length;
-      } else {
-        i += 1;
-      }
-    }
-    return hits;
-  }
-
   async function runSearch(args = {}) {
     const query = typeof args.query === 'string' ? args.query.trim() : '';
     const idxState = query ? await ensureIndex() : await ensureCatalogIndex();
@@ -831,51 +840,24 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    let { items, matchById } = query
-      ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, query, category)
-      : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
-
-    if (query && !items.length && /[\u3400-\u9fff]/.test(query)) {
-      const glossary = extractZhBioHits(query);
-      const english = query.match(/[a-z0-9][a-z0-9+_-]*/gi) || [];
-      const extra = english.filter(term => !glossary.some(hit => hit.toLowerCase().includes(term.toLowerCase())));
-      const zhHits = [...new Set([...extra, ...glossary])];
-      if (zhHits.length) {
-        // Whitespace alone cannot fix a failed AND. Drop unmatched prose,
-        // but never discard a gene symbol to obtain an exact match.
-        const cleaned = zhHits.length === CORE.parseSearchQuery(query).length ? { items: [] }
-          : CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhHits.join(' '), category);
-        if (cleaned.items.length) {
-          items = cleaned.items;
-          matchById = cleaned.matchById;
-        } else if (zhHits.length > 1) {
-          const coverage = new Map();
-          const mergedItems = new Map();
-          const mergedMatch = new Map();
-          for (const zhTerm of zhHits.slice(0, 6)) {
-            const sub = CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, zhTerm, category);
-            for (const it of sub.items.slice(0, 6)) {
-              const mi = sub.matchById.get(it.id);
-              coverage.set(it.id, (coverage.get(it.id) || 0) + 1);
-              const prev = mergedMatch.get(it.id);
-              if (!prev || (mi && mi.score > prev.score)) {
-                mergedItems.set(it.id, it);
-                if (mi) mergedMatch.set(it.id, mi);
-              }
-            }
-          }
-          for (const [id, mi] of mergedMatch) {
-            mi.score = Math.round(Math.min(499, mi.score) * coverage.get(id) / zhHits.length);
-          }
-          items = Array.from(mergedItems.values()).sort((a, b) => {
-            const sa = mergedMatch.get(a.id)?.score || 0;
-            const sb = mergedMatch.get(b.id)?.score || 0;
-            return sb - sa;
-          });
-          matchById = mergedMatch;
-        }
-      }
+    const key = JSON.stringify([idxState.version, query, category, kind, tileableOnly, limit, offset]);
+    if (recent.has(key)) {
+      const hit = recent.get(key);
+      recent.delete(key);
+      recent.set(key, hit);
+      return hit;
     }
+    const mixed = /[\u3400-\u9fff]/.test(query);
+    let terms = query;
+    if (mixed) {
+      const glossary = CORE.extractZhBioHits(query);
+      const english = (query.match(/[a-z0-9][a-z0-9+_-]*/gi) || [])
+        .filter(term => !glossary.some(hit => hit.includes(term.toLowerCase())));
+      if (glossary.length) terms = [...new Set([...english, ...glossary])].join(' ');
+    }
+    const { items, matchById } = query
+      ? CORE.filterSearchItems(idxState.manifest, idxState.searchDocs, terms, category, mixed)
+      : { items: idxState.manifest.filter(it => category === 'all' || it.categories.includes(category)), matchById: new Map() };
 
     const filtered = items.filter(it => {
       if (kind && it.kind !== kind) return false;
@@ -893,7 +875,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ? inferMissingGuidance(query, idxState)
       : null;
 
-    return {
+    const result = {
       total: filtered.length,
       returned: page.length,
       offset,
@@ -901,11 +883,14 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       results: page,
       ...(missingGuidance ? { missing_guidance: missingGuidance } : {})
     };
+    recent.set(key, result);
+    if (recent.size > 256) recent.delete(recent.keys().next().value);
+    return result;
   }
 
   async function runBatchSearch(args = {}) {
     const queries = Array.isArray(args.queries)
-      ? args.queries.map(q => String(q || '').trim()).filter(Boolean).slice(0, 15)
+      ? Array.from(new Set(args.queries.map(q => String(q || '').trim()).filter(Boolean))).slice(0, 15)
       : [];
     if (!queries.length) {
       throw new Error('queries must be a non-empty array of search strings');
@@ -963,8 +948,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         continue;
       }
       const item = idxState.manifestById.get(id) || { id: meta.id, categories: meta.categories };
-      const dock = dockHintFor(mcp, item);
       const view = inferViewKind(mcp, item);
+      const dock = dockHintFor(mcp, item, view);
       const tiledAspects = meta.tiling ? computeTiledAspects(mcp, item) : null;
       icons.push({
         id: meta.id,

@@ -42,7 +42,8 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 - Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` on a shared band. Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.
 - Set `harmonize_tokens: true` on either render tool to map catalog colors to Mineral tokens. Explicit color overrides take priority. An unknown palette returns the first palette and a warning.
 - Batch search returns adaptation guidance both under each unmatched query and in the top-level `missing_guidance` array.
-- EdgeOne bundles the two discovery indexes. Only individual assets and guide documents need origin reads. Run `python scripts/sync_repo.py --sync` to refresh the generated edge index and geometry modules. Set `CHROMIUM_PATH` to use an installed Chromium.
+- EdgeOne searches without origin reads. The generated `edge-index.mjs` holds description postings. Its companion `edge-catalog.mjs` holds discovery metadata, vocabulary, primary postings and part IDs. Count both files when measuring deployment size. The worker expands vocabulary blocks on demand and caches up to 256 search results per server. Individual assets and guide documents still need origin reads.
+- Run `python scripts/sync_repo.py --sync` to refresh both modules and geometry. Set `CHROMIUM_PATH` to use an installed Chromium. The HTTP handler reports elapsed time via `Server-Timing: mcp;dur=…`. This excludes module loading and is distinct from CPU time.
 
 ## Resources & Prompts
 

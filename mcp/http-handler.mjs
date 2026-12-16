@@ -15,7 +15,7 @@ const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, MCP-Protocol-Version, Authorization',
-  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version, Server-Timing',
   'Access-Control-Max-Age': '86400'
 };
 
@@ -144,7 +144,7 @@ function getReqHeader(request, name) {
 }
 
 export function createStreamableHttpHandler(server) {
-  return async function handleRequest(request) {
+  async function respond(request) {
     try {
       const method = (request.method || 'GET').toUpperCase();
 
@@ -236,6 +236,13 @@ export function createStreamableHttpHandler(server) {
         500
       );
     }
+  }
+  return async function handleRequest(request) {
+    const clock = () => globalThis.performance?.now?.() ?? Date.now();
+    const start = clock();
+    const response = await respond(request);
+    response.headers.set('Server-Timing', 'mcp;dur=' + Math.max(0, clock() - start).toFixed(2));
+    return response;
   };
 }
 

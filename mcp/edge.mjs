@@ -5,7 +5,14 @@
 import { createRemoteMcpHandler } from './http-handler.mjs';
 import { mcpIndex, searchIndex } from './edge-index.mjs';
 
+// Static catalog data belongs to the isolate, not a particular origin or
+// request. Origin-specific handlers can share the immutable search documents.
 const handlersByBase = new Map();
+const manifest = mcpIndex.icons.map(icon => ({
+  id: icon.id, name: icon.name, aliases: icon.aliases, kind: icon.kind,
+  categories: [icon.category], ...(icon.tiling ? { tiling: icon.tiling } : {})
+}));
+searchIndex._postings.docs = globalThis.SVGCASE_CORE.buildSearchDocs(manifest, searchIndex, { lazy: true });
 
 function getHandler(baseUrl, fallbackUrl) {
   const key = `${baseUrl}|${fallbackUrl}`;
@@ -16,6 +23,7 @@ function getHandler(baseUrl, fallbackUrl) {
 }
 
 export async function onRequest(context) {
+  const start = Date.now();
   try {
     const reqUrl = new URL(context.request.url);
     const envBase = context.env && context.env.SVGCASE_ASSET_BASE;
@@ -30,7 +38,9 @@ export async function onRequest(context) {
         status: 500,
         headers: {
           'Content-Type': 'application/json; charset=utf-8',
-          'Access-Control-Allow-Origin': '*'
+          'Access-Control-Allow-Origin': '*',
+          'Access-Control-Expose-Headers': 'Server-Timing',
+          'Server-Timing': 'mcp;dur=' + Math.max(0, Date.now() - start)
         }
       }
     );

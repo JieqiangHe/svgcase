@@ -3533,7 +3533,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.4.0"></script>
+<script src="catalog-core.js?v=1.4.1"></script>
 <script>
 'use strict';
 
@@ -4030,6 +4030,9 @@ function getEmbedMcpServer() {
         async getManifest() {
           if (state.manifest && state.manifest.length) return state.manifest;
           return JSON.parse(await fetchText(`${API_BASE}/manifest.json`));
+        },
+        getSearchDocs(index) {
+          if (index === state.searchIndex && state.searchDocs.length === state.manifest.length) return state.searchDocs;
         },
         async getSearchIndex() {
           if (state.searchIndex) return state.searchIndex;
@@ -6454,6 +6457,7 @@ async function init() {
     }
   }
   await searchIndexPromise;
+  if (IN_EMBED && !embedMcpServerPromise) getEmbedMcpServer().catch(() => {});
 
   if (!IN_EMBED) {
     addEventListener('hashchange', () => {
