@@ -82,3 +82,45 @@ export function unpackSearch(icons, lexicon, rows, keys, text, alphabet) {
   Object.defineProperty(index, '_postings', { value: { lookup, parts, rows } });
   return index;
 }
+
+// Geometry shares the postings alphabet, but each icon is an independent stream.
+export function unpackLeafBoxes(raw, alphabet) {
+  // A signed delta and its run flag may exceed Number precision even when
+  // both endpoints are safe integers. Convert only the final coordinates.
+  const radix = BigInt(alphabet.length / 2);
+  const byChar = new Map(Array.from(alphabet, (c, i) => [c, BigInt(i)]));
+  const unzig = u => (u >> 1n) ^ -(u & 1n);
+
+  function decode(text) {
+    let pos = 0;
+    function read() {
+      let value = 0n, scale = 1n;
+      while (pos < text.length) {
+        const digit = byChar.get(text[pos++]);
+        value += (digit % radix) * scale;
+        if (digit < radix) return value;
+        scale *= radix;
+      }
+      throw new Error('Truncated leaf varint');
+    }
+    const boxes = [];
+    let x1 = 0n, y1 = 0n, x2 = 0n, y2 = 0n;
+    while (pos < text.length) {
+      const head = read();
+      x1 += unzig(head >> 1n);
+      y1 += unzig(read());
+      x2 += unzig(read());
+      y2 += unzig(read());
+      const run = head & 1n ? Number(read()) + 2 : 1;
+      for (let i = 0; i < run; i++) boxes.push([Number(x1), Number(y1), Number(x2), Number(y2)]);
+    }
+    return boxes;
+  }
+
+  const cache = Object.create(null);
+  const leaves = Object.create(null);
+  for (const id of Object.keys(raw)) {
+    Object.defineProperty(leaves, id, { enumerable: true, get: () => cache[id] ??= decode(raw[id]) });
+  }
+  return leaves;
+}

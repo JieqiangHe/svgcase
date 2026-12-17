@@ -4332,7 +4332,7 @@ function observeThumb(img, id, edition) {
 
 // ---------- search wrappers (engine in catalog-core.js) ----------
 function buildSearchDocs() {
-  state.searchDocs = coreBuildSearchDocs(state.manifest, state.searchIndex);
+  state.searchDocs = coreBuildSearchDocs(state.manifest, state.searchIndex, { lazy: true });
 }
 
 function filteredItems() {

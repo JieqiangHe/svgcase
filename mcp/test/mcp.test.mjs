@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import '../../catalog-core.js';
 import { createSvgcaseMcpServer } from '../core.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
+import { unpackLeafBoxes } from '../postings.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
 const entry = new URL('../../edge-functions/mcp.js', import.meta.url);
@@ -357,17 +358,38 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
   }
 });
 
-test('lazy search docs match eager buildSearchDocs identically across 35+ EN/ZH/#part queries', () => {
+test('leaf geometry decodes only on access and preserves repeated and zero-size boxes', () => {
+  const alphabet = Array.from({ length: 94 }, (_, i) => String.fromCharCode(i + 33))
+    .filter(c => c !== '"' && c !== '\\').join('');
+  // Fixed pack_leaf_boxes vectors with runs of 3, 2, 1 and 50, including negative deltas.
+  const reads = [];
+  const leaves = unpackLeafBoxes({
+    get lines() { reads.push('lines'); return ')!%V-#+V-Z-!!]8x.!x.'; },
+    get band() { reads.push('band'); return '#!V-!R#'; },
+    get wide() { reads.push('wide'); return 'fw`bgsdWSI!Z{oX[yqki5!!wops}gx_Vq#!dw`bgsdWSI!'; }
+  }, alphabet);
+  assert.equal(Object.getPrototypeOf(leaves), null);
+  assert.deepEqual(Object.keys(leaves), ['lines', 'band', 'wide']);
+  assert.deepEqual(reads, []);
+  const lines = leaves.lines;
+  assert.deepEqual(lines, [
+    [-2, 0, -2, 256], [-2, 0, -2, 256], [-2, 0, -2, 256],
+    [0, 256, 256, 256], [0, 256, 256, 256], [256, -40, 256, -40]
+  ]);
+  assert.notEqual(lines[0], lines[1]);
+  assert.equal(leaves.lines, lines);
+  assert.deepEqual(reads, ['lines']);
+  assert.deepEqual(leaves.band, Array(50).fill([0, 0, 256, 0]));
+  const max = Number.MAX_SAFE_INTEGER;
+  assert.deepEqual(leaves.wide, [[max, 0, max, 0], [max, 0, max, 0], [-max, 0, -max, 0]]);
+  assert.deepEqual(reads, ['lines', 'band', 'wide']);
+});
+
+test('lazy catalog search matches eager results and scores before and after index load', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   const searchIndex = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
-  const eagerDocs = CORE.buildSearchDocs(manifest, searchIndex);
-  const t0 = performance.now();
-  const lazyDocs = CORE.buildSearchDocs(manifest, searchIndex, { lazy: true });
-  const buildMs = performance.now() - t0;
-  assert.ok(buildMs < 50, `Lazy build should be < 50ms, got ${buildMs.toFixed(1)}ms`);
-
   const queries = [
-    'chloroplast', '叶绿体', '盐碱土', '拟南芥', '质膜', '液泡', '离子通道', '线粒体',
+    '', 'chloroplast', '叶绿体', '盐碱土', '拟南芥', '质膜', '液泡', '离子通道', '线粒体',
     '#granum', '#starch', '#cristae', 'stomata', 'fungi', '5p', "5'", '3p', "3'",
     'dna double helix', 'CRISPR', 'tileable soil', 'mitochondria', 'nucleosome',
     'promoter', 'exon', 'Na+', 'atp synthase', 'rubisco', 'rna-hairpin', 'single-cell',
@@ -375,20 +397,18 @@ test('lazy search docs match eager buildSearchDocs identically across 35+ EN/ZH/
     'saline soil', 'transmembrane', 'chloroplast envelope'
   ];
 
-  for (const q of queries) {
-    const e = CORE.filterSearchItems(manifest, eagerDocs, q, 'all');
-    const l = CORE.filterSearchItems(manifest, lazyDocs, q, 'all');
-    assert.deepEqual(
-      l.items.map(x => x.id),
-      e.items.map(x => x.id),
-      `Item order mismatch on query "${q}"`
-    );
-    for (const item of e.items) {
-      assert.deepEqual(
-        l.matchById.get(item.id),
-        e.matchById.get(item.id),
-        `Match metadata mismatch on query "${q}" item "${item.id}"`
-      );
+  for (const index of [null, searchIndex]) {
+    const eagerDocs = CORE.buildSearchDocs(manifest, index);
+    const t0 = performance.now();
+    const lazyDocs = CORE.buildSearchDocs(manifest, index, { lazy: true });
+    const buildMs = performance.now() - t0;
+    assert.ok(buildMs < 50, `Lazy build should be < 50ms, got ${buildMs.toFixed(1)}ms`);
+    for (const q of queries) {
+      const eager = CORE.filterSearchItems(manifest, eagerDocs, q, 'all');
+      const lazy = CORE.filterSearchItems(manifest, lazyDocs, q, 'all');
+      const context = `query "${q}" ${index ? 'with' : 'without'} search index`;
+      assert.deepEqual(lazy.items, eager.items, `Item order mismatch for ${context}`);
+      assert.deepEqual(lazy.matchById, eager.matchById, `Scores or match metadata mismatch for ${context}`);
     }
   }
 });
