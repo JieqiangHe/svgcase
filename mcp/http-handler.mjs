@@ -85,11 +85,11 @@ export function createHttpAssetLoader(baseUrl, options = {}) {
 
   async function getCachedItem(key, relPath, asJson) {
     const hit = itemCache.get(key);
-    if (hit !== undefined) return hit;
+    if (hit && Date.now() - hit.at < ttlMs) return hit.data;
     const raw = await fetchText(relPath);
     if (raw === null) return null;
     const val = asJson ? JSON.parse(raw) : raw;
-    itemCache.set(key, val);
+    itemCache.set(key, { at: Date.now(), data: val });
     return val;
   }
 

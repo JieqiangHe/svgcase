@@ -6,7 +6,9 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 import '../../catalog-core.js';
-import { createSvgcaseMcpServer } from '../core.mjs';
+import { createSvgcaseMcpServer, prepareBundledIndex } from '../core.mjs';
+import { createHttpAssetLoader } from '../http-handler.mjs';
+import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
 import { createFsLoader } from '../stdio.mjs';
@@ -446,6 +448,122 @@ test('EdgeOne tiered loader avoids search-index.json for card/init/tokens/batch-
   assert.equal(batch.body[2].result.structuredContent.portFamily, 'genomic-track');
   assert.ok(!fetched.includes('search-index.json'), 'non-search requests must not fetch search-index.json');
   assert.ok(!fetched.includes('manifest.json'), 'mcp-index.json should satisfy manifest without extra fetch');
+});
+
+test('bundled search docs are built on first search and shared only for the matching index', async () => {
+  const index = { icons: [{ id: 'demo', name: 'Demo', category: 'proteins', aliases: [] }] };
+  let reads = 0;
+  const search = { get demo() { reads++; return { b: 'example' }; } };
+  prepareBundledIndex(index, search);
+  const loader = { getMcpIndex: () => index, getSearchIndex: () => search };
+  const a = createSvgcaseMcpServer(loader);
+  const b = createSvgcaseMcpServer(loader);
+  await a.getServerCard();
+  await a.callTool('search_icons', { query: '' });
+  assert.equal(reads, 0);
+  const [first, second] = await Promise.all([a.ensureIndex(), b.ensureIndex()]);
+  assert.equal(reads, 1);
+  assert.equal(first.searchDocs, second.searchDocs);
+  const other = createSvgcaseMcpServer({ ...loader, getSearchIndex: () => ({}) });
+  assert.notEqual((await other.ensureIndex()).searchDocs, first.searchDocs);
+});
+
+test('details overlap distinct reads, coalesce duplicate IDs, preserve order and retry failures', async () => {
+  const fsLoader = createFsLoader(REPO_DIR);
+  const calls = [];
+  let active = 0, peak = 0;
+  const srv = createSvgcaseMcpServer({
+    ...fsLoader,
+    async getMeta(id) {
+      calls.push(id);
+      peak = Math.max(peak, ++active);
+      await new Promise(resolve => setImmediate(resolve));
+      active--;
+      if (id === 'promoter' && calls.length === 1) throw new Error('temporarily unavailable');
+      return fsLoader.getMeta(id);
+    }
+  });
+  const first = await srv.callTool('get_icon_details', { ids: ['promoter', 'promoter'] });
+  assert.equal(first.isError, true);
+  const ids = ['promoter', 'chloroplast', 'promoter'];
+  const result = await srv.callTool('get_icon_details', { ids });
+  assert.deepEqual(result.structuredContent.icons.map(item => item.id), ids);
+  assert.deepEqual(calls, ['promoter', 'promoter', 'chloroplast']);
+  assert.equal(peak, 2);
+});
+
+test('mono renders and catalog summaries work with only manifest and gray assets', async () => {
+  const fsLoader = createFsLoader(REPO_DIR);
+  const srv = createSvgcaseMcpServer({
+    getMcpIndex: () => null, getManifest: fsLoader.getManifest, getGraySvg: fsLoader.getGraySvg
+  });
+  const overview = async section => (await srv.callTool('list_catalog_overview', { section })).structuredContent;
+  const stats = await overview('stats');
+  assert.equal(Object.values(stats.byKind).reduce((sum, n) => sum + n, 0), ICON_COUNT);
+  assert.equal((await overview('categories')).categories.reduce((sum, cat) => sum + cat.count, 0), ICON_COUNT);
+  assert.ok(stats.tileableCount > 0);
+  assert.equal((await overview('tileable')).count, stats.tileableCount);
+  const args = { id: 'soil-saline', edition: 'mono', tiles: 2, overrides: { 'crust-body': '#f7f2e3' } };
+  const { structuredContent: mono } = await srv.callTool('render_icon_svg', args);
+  assert.equal(mono.tiles, 2);
+  assert.equal(mono.svg, (await server.callTool('render_icon_svg', args)).structuredContent.svg);
+});
+
+test('repeated figure slots reuse only identical artwork and keep independent IDs and labels', async () => {
+  const svg = `<svg viewBox="0 0 500 100">
+    <g data-svgcase-ref="ion-channel-gated" data-box="0 0 100 100"/>
+    <g data-svgcase-ref="ion-channel-gated" data-box="100 0 100 100" data-flip="x"/>
+    <g data-svgcase-ref="ion-channel-gated" data-box="200 0 100 100" data-text='{"label-ion":"Ca2+"}'/>
+    <g data-svgcase-ref="ion-channel-gated" data-box="300 0 100 100" data-hide="label-ion"/>
+    <g data-svgcase-ref="ion-channel-gated" data-box="400 0 100 100" data-edition="mono"/>
+  </svg>`;
+  const index = await server.ensureCatalogIndex();
+  let renders = 0;
+  const provider = {
+    getIndexEntry: id => index.mcpById.get(id),
+    renderIcon: async args => {
+      renders++;
+      return (await server.callTool('render_icon_svg', args)).structuredContent;
+    }
+  };
+  const expected = await hydrateFigureSvg(svg, provider);
+  assert.equal(renders, 5);
+  renders = 0;
+  const actual = await hydrateFigureSvg(svg, provider, { reuseTemplates: true });
+  assert.equal(renders, 4);
+  assert.deepEqual(actual, expected);
+  assert.match(actual.svg, /id="sc1__label-ion"/);
+  assert.match(actual.svg, /id="sc2__label-ion"/);
+  assert.doesNotMatch(actual.svg, /id="sc4__label-ion"/);
+  assert.equal(actual.svg.split('>Ca2+</text>').length - 1, 1);
+});
+
+test('concurrent remote renders share reads and refresh assets after TTL', async t => {
+  let now = 1000;
+  t.mock.method(Date, 'now', () => now);
+  const reads = [];
+  const loader = createHttpAssetLoader('https://assets.test', {
+    mcpIndex: await createFsLoader(REPO_DIR).getMcpIndex(), ttlMs: 100,
+    fetch: async url => {
+      const rel = new URL(url).pathname.slice(1);
+      reads.push(rel);
+      return new Response(fs.readFileSync(path.join(REPO_DIR, rel)));
+    }
+  });
+  const srv = createSvgcaseMcpServer(loader);
+  const render = async () => {
+    const result = await srv.callTool('render_icon_svg', { id: 'chloroplast' });
+    assert.ok(result.structuredContent.svg);
+  };
+  await Promise.all([render(), render(), render()]);
+  const paths = ['icons/chloroplast.svg', 'meta/chloroplast.json'];
+  assert.deepEqual(reads, paths);
+  now += 99;
+  await render();
+  assert.deepEqual(reads, paths);
+  now++;
+  await render();
+  assert.deepEqual(reads, paths.concat(paths));
 });
 
 test('indexTtlMs automatically hot-reloads newly added catalog icons without restarting MCP server', async () => {
