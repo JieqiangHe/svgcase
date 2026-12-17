@@ -59,7 +59,7 @@ function parseBox(el) {
   return null;
 }
 
-function parseOverrides(raw) {
+function parseOverrideObject(raw) {
   if (!raw) return null;
   let parsed = null;
   try {
@@ -72,9 +72,13 @@ function parseOverrides(raw) {
     }
   }
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
+  return parsed;
+}
+
+function parseOverrides(raw) {
   const clean = {};
-  for (const [k, v] of Object.entries(parsed)) {
-    if (typeof k === 'string' && typeof v === 'string' && HEX6_RE.test(v.trim())) {
+  for (const [k, v] of Object.entries(parseOverrideObject(raw) || {})) {
+    if (k.trim() && typeof v === 'string' && HEX6_RE.test(v.trim())) {
       clean[k.trim()] = v.trim().toLowerCase();
     }
   }
@@ -82,21 +86,9 @@ function parseOverrides(raw) {
 }
 
 function parseTextOverrides(raw) {
-  if (!raw) return null;
-  let parsed = null;
-  try {
-    parsed = JSON.parse(raw);
-  } catch (_) {
-    try {
-      parsed = JSON.parse(raw.replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
-    } catch (__) {
-      return null;
-    }
-  }
-  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
   const clean = {};
-  for (const [k, v] of Object.entries(parsed)) {
-    if (typeof k === 'string' && k.trim() && (typeof v === 'string' || typeof v === 'number')) {
+  for (const [k, v] of Object.entries(parseOverrideObject(raw) || {})) {
+    if (k.trim() && (typeof v === 'string' || typeof v === 'number')) {
       clean[k.trim()] = String(v).slice(0, 32);
     }
   }
@@ -197,6 +189,22 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
   const missing = [];
   const warnings = [];
 
+  // Only the built-in renderer guarantees self-contained, inline artwork.
+  // External providers retain their original per-slot prefix contract.
+  const seen = new Set();
+  const repeated = new Set();
+  if (options.reuseTemplates) {
+    for (const { refId } of slots) {
+      if (seen.has(refId)) repeated.add(refId);
+      seen.add(refId);
+    }
+  }
+  const templates = new Map();
+  async function renderGroup(params, prefix) {
+    const { svg, palette, warning } = await provider.renderIcon({ ...params, id_prefix: prefix });
+    const root = CORE.parseSvgTree(`<svg>${svg}</svg>`);
+    return { group: CORE.elementChildren(root)[0], palette, warning };
+  }
 
   // Resolve each slot in parallel
   const renderedSlots = await Promise.all(slots.map(async (slot, idx) => {
@@ -345,7 +353,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     }
 
     const idPrefix = `sc${idx + 1}__`;
-    const rendered = await provider.renderIcon({
+    const params = {
       id: iconId,
       edition,
       palette,
@@ -356,17 +364,33 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       ...(textOverrides ? { text_overrides: textOverrides } : {}),
       tiles: effTiles,
       css_mode: 'inline',
-      id_prefix: idPrefix,
       strip_outer_svg: true,
       stroke_scale: strokeScale
-    });
+    };
 
+    let rendered;
+    if (repeated.has(slot.refId)) {
+      // Cache the pending render as well as the parsed tree. Placement is
+      // independent, but palette, stroke scale, hidden parts and labels are not.
+      const key = JSON.stringify(params);
+      if (!templates.has(key)) templates.set(key, renderGroup(params, ''));
+      rendered = await templates.get(key);
+    } else {
+      rendered = await renderGroup(params, idPrefix);
+    }
     if (rendered.warning) warnings.push(rendered.warning);
-    const parsedFrag = CORE.parseSvgTree(`<svg>${rendered.svg}</svg>`);
-    const innerG = parsedFrag && CORE.elementChildren(parsedFrag)[0];
+    let innerG = rendered.group;
     if (!innerG) {
       missing.push(slot.refId);
       return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
+    }
+
+    if (repeated.has(slot.refId)) {
+      innerG = CORE.cloneSvgNode(innerG);
+      CORE.walkElements(innerG, el => {
+        const id = CORE.getAttr(el, 'id');
+        if (id) CORE.setAttr(el, 'id', idPrefix + id);
+      });
     }
 
     const wrapperAttrs = [
@@ -408,7 +432,8 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     }
   }
 
-  const usedIds = [...new Set(resolved.filter(Boolean).map(row => row.id))];
+  const placed = resolved.filter(Boolean);
+  const usedIds = [...new Set(placed.map(row => row.id))];
   const credits = usedIds.length
     ? {
         count: usedIds.length,
@@ -423,7 +448,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
   return {
     svg: CORE.serializeSvgNode(root) + '\n',
-    resolved: resolved.filter(Boolean),
+    resolved: placed,
     missing,
     warnings,
     credits

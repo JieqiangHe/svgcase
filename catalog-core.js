@@ -1105,7 +1105,6 @@ const RE_NORM_DASH = /[–—]/g;
 const RE_TOK_CHUNK = /[a-z0-9'+°-]+/g;
 const RE_TOK_PAREN = /[a-z0-9]+\([a-z0-9]+\)[a-z0-9]*/g;
 const RE_TOK_SIGN = /[+-]$/;
-const RE_FLAT_STRIP = /[-()]/g;
 const STEM_CACHE = new Map();
 const EMPTY_SET = new Set();
 const EMPTY_ARR = [];

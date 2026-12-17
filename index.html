@@ -52,7 +52,6 @@
   --seg: #e4e4e4;
   --on: #1a73e81f;
   --onb: #1a73e8;
-  --onfg: #1f1f1f;
   --onac: #1453b0;
   --pri: #1a73e8;
   --pri-h: #1765cc;
@@ -86,7 +85,6 @@
   --seg: #1b1b1b;
   --on: #4c8df633;
   --onb: #4c8df6;
-  --onfg: #f5f5f5;
   --onac: #8bb8ff;
   --pri: #3b7be6;
   --pri-h: #4c8df6;
@@ -3540,10 +3538,9 @@ html.in-embed .seg-report .report-nav-btn span {
 // ---------- endpoints (static repo root or hosted API e.g. case.svguest.online) ----------
 const API_BASE = (window.SVGCASE_BASE || '.').replace(/\/+$/, '');
 const {
-  VERSION, ACRONYMS, FILLABLE, GRAY_CLS, LEAF_SHAPES, NEUTRAL_OUTLINE,
-  CATEGORY_ORDER, CATEGORY_LABELS, REL_LABELS,
+  VERSION, LEAF_SHAPES, CATEGORY_ORDER, REL_LABELS,
   escHtml, fmtRichText, fmtCategory, toSvgDataUri, stripTileSuffix,
-  tonalOutline, applyPaletteToSvg, composeTiledSvg,
+  applyPaletteToSvg, composeTiledSvg,
   buildSearchDocs: coreBuildSearchDocs, filterSearchItems
 } = window.SVGCASE_CORE;
 const PAGE_SIZE = 60;

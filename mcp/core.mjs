@@ -623,9 +623,8 @@ function catalogState(index, fallback) {
 
 export function prepareBundledIndex(index, search) {
   if (prepared.has(index)) return;
-  const state = catalogState(index, []);
-  search._postings.docs = CORE.buildSearchDocs(state.manifest, search, { lazy: true });
-  prepared.set(index, state);
+  // Card, overview, details and rendering need no search documents.
+  prepared.set(index, { state: catalogState(index, []), search, docs: null });
 }
 
 const DEFAULT_INDEX_TTL_MS = 10 * 60 * 1000;
@@ -640,6 +639,18 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   let searchPromise = null;
   let searchLoadedAt = 0;
 
+  // Coalesce concurrent reads across tools, resources and figure slots.
+  // Completed values belong to the loader and follow its own cache policy.
+  const pending = new Map();
+  function loadAsset(method, id) {
+    const key = method + ':' + id;
+    if (!pending.has(key)) {
+      const read = Promise.resolve().then(() => loader[method](id));
+      pending.set(key, read.finally(() => pending.delete(key)));
+    }
+    return pending.get(key);
+  }
+
   async function ensureCatalogIndex() {
     const now = Date.now();
     if (catalogPromise && indexTtlMs > 0 && catalogLoadedAt > 0 && (now - catalogLoadedAt) >= indexTtlMs) {
@@ -652,7 +663,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       catalogPromise = (async () => {
         const mcpIndex = await loader.getMcpIndex();
         const bundled = prepared.get(mcpIndex);
-        if (bundled) return bundled;
+        if (bundled) return bundled.state;
         const fallback = mcpIndex?.icons?.length ? [] : await loader.getManifest();
         return catalogState(mcpIndex, fallback || []);
       })().catch(err => {
@@ -677,8 +688,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
           ensureCatalogIndex(),
           loader.getSearchIndex()
         ]);
-        const searchDocs = searchIndex?._postings?.docs ?? loader.getSearchDocs?.(searchIndex) ??
-          CORE.buildSearchDocs(cat.manifest, searchIndex || {}, { lazy: true });
+        const bundled = prepared.get(cat.mcpIndex);
+        const searchDocs = bundled && bundled.search === searchIndex
+          ? (bundled.docs ??= CORE.buildSearchDocs(cat.manifest, searchIndex, { lazy: true }))
+          : loader.getSearchDocs?.(searchIndex) ?? CORE.buildSearchDocs(cat.manifest, searchIndex, { lazy: true });
         return {
           ...cat,
           searchIndex: searchIndex || {},
@@ -997,10 +1010,15 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (!ids.length) {
       throw new Error('ids must be a non-empty array of icon IDs');
     }
+    // At most eight reads. Keep input order and duplicate IDs in the result.
+    const metadata = await Promise.all(ids.map(id =>
+      idxState.manifestById.has(id) ? loadAsset('getMeta', id) : null
+    ));
     const icons = [];
     const not_found = [];
-    for (const id of ids) {
-      if (!idxState.manifestById.has(id)) {
+    for (const [i, id] of ids.entries()) {
+      const item = idxState.manifestById.get(id);
+      if (!item) {
         const fuzzy = await runSearch({ query: id.replace(/-/g, ' '), limit: 3 });
         not_found.push({
           id,
@@ -1008,13 +1026,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         });
         continue;
       }
-      const meta = await loader.getMeta(id);
+      const meta = metadata[i];
       const mcp = idxState.mcpById.get(id);
       if (!meta) {
         not_found.push({ id, did_you_mean: [] });
         continue;
       }
-      const item = idxState.manifestById.get(id) || { id: meta.id, categories: meta.categories };
       const view = inferViewKind(mcp, item);
       const dock = dockHintFor(mcp, item, view);
       const tiledAspects = meta.tiling ? computeTiledAspects(mcp, item) : null;
@@ -1087,7 +1104,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   async function runRenderIcon(args = {}) {
     const idxState = await ensureCatalogIndex();
     const id = String(args.id || '').trim();
-    if (!id || !ID_RE.test(id) || !idxState.manifestById.has(id)) {
+    const item = idxState.manifestById.get(id);
+    if (!ID_RE.test(id) || !item) {
       const fuzzy = id ? await runSearch({ query: id.replace(/-/g, ' '), limit: 3 }) : { results: [] };
       const err = new Error(`Icon "${id}" not found`);
       err.didYouMean = fuzzy.results.map(r => r.id);
@@ -1117,8 +1135,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       : null;
 
     const [graySvg, meta] = await Promise.all([
-      loader.getGraySvg(id),
-      loader.getMeta(id)
+      loadAsset('getGraySvg', id),
+      // Mono overrides use explicit fills. Only color needs palette metadata.
+      edition === 'mono' ? item : loadAsset('getMeta', id)
     ]);
     if (!graySvg || !meta) {
       throw new Error(`Failed to load assets for icon "${id}"`);
@@ -1168,7 +1187,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
 
       if (!args.harmonize_tokens && !overrides && edition === 'color' && basePal.id === meta.palettes[0].id && typeof loader.getColorSvg === 'function') {
-        svg = (await loader.getColorSvg(id)) || CORE.applyPaletteToSvg(graySvg, mergedFills);
+        svg = (await loadAsset('getColorSvg', id)) || CORE.applyPaletteToSvg(graySvg, mergedFills);
       } else {
         svg = CORE.applyPaletteToSvg(graySvg, mergedFills);
       }
@@ -1252,7 +1271,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       async getIndexEntry(id, hideParts, strip, keepFlux) {
         const entry = idxState.mcpById.get(id);
         if (entry && (hideParts?.length || (strip && keepFlux))) {
-          const gray = await loader.getGraySvg(id);
+          const gray = await loadAsset('getGraySvg', id);
           const hidden = new Set([...(strip && entry.hasMembraneStubs ? (keepFlux ? stubIds : cleanParts) : []), ...(hideParts || [])]);
           const bbox = gray && visibleBounds(gray, id, hidden);
           if (bbox) return { ...entry, bbox, strippedBbox: strip ? bbox : entry.strippedBbox };
@@ -1268,6 +1287,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     };
     return hydrateFigureSvg(svgText, provider, {
+      reuseTemplates: true,
       harmonize_tokens: Boolean(args.harmonize_tokens),
       defaultEdition: args.default_edition || 'color',
       strokeMode: args.stroke_mode || 'optical'
@@ -1297,16 +1317,17 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
     const idxState = await ensureCatalogIndex();
     if (section === 'tileable') {
-      const items = idxState.mcpIndex.icons
-        .filter(ic => ic.tiling)
-        .map(ic => ({
-          id: ic.id,
-          name: ic.name,
-          category: ic.category,
-          portFamily: ic.portFamily || 'tileable',
-          tiling: ic.tiling,
-          bbox: ic.bbox
-        }));
+      const items = idxState.manifest.filter(item => item.tiling).map(item => {
+        const ic = idxState.mcpById.get(item.id);
+        return {
+          id: item.id,
+          name: item.name,
+          category: item.categories[0],
+          portFamily: ic?.portFamily || 'tileable',
+          tiling: item.tiling,
+          ...(ic ? { bbox: ic.bbox } : {})
+        };
+      });
       return { section, count: items.length, tileable: items };
     }
     if (section === 'port_families') {
@@ -1332,10 +1353,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const byKind = {};
       let tileableCount = 0;
       let anchorCount = 0;
-      for (const ic of idxState.mcpIndex.icons) {
-        byKind[ic.kind] = (byKind[ic.kind] || 0) + 1;
-        if (ic.tiling) tileableCount++;
-        if (ic.relations && ic.relations.anchorPort) anchorCount++;
+      for (const item of idxState.manifest) {
+        byKind[item.kind] = (byKind[item.kind] || 0) + 1;
+        if (item.tiling) tileableCount++;
+        if (idxState.mcpById.get(item.id)?.relations?.anchorPort) anchorCount++;
       }
       return {
         section,
@@ -1350,15 +1371,16 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       };
     }
     // default: categories
-    const cats = CORE.CATEGORY_ORDER.map(slug => {
-      const list = idxState.mcpIndex.icons.filter(ic => ic.category === slug);
-      return {
-        slug,
-        label: CORE.CATEGORY_LABELS[slug],
-        count: list.length,
-        examples: list.slice(0, 6).map(ic => ic.id)
-      };
-    });
+    const cats = CORE.CATEGORY_ORDER.map(slug => ({
+      slug, label: CORE.CATEGORY_LABELS[slug], count: 0, examples: []
+    }));
+    const bySlug = new Map(cats.map(cat => [cat.slug, cat]));
+    for (const item of idxState.manifest) {
+      const cat = bySlug.get(item.categories[0]);
+      if (!cat) continue;
+      cat.count++;
+      if (cat.examples.length < 6) cat.examples.push(item.id);
+    }
     return {
       section: 'categories',
       version: idxState.version,
@@ -1414,12 +1436,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   async function readResource(uri) {
     const u = String(uri || '').trim();
     if (u === 'svgcase://guide/mineral-plate-prompt') {
-      const text = await loader.getDoc('PROMPT.md');
+      const text = await loadAsset('getDoc', 'PROMPT.md');
       if (!text) throw Object.assign(new Error(`Resource unavailable: ${u}`), { code: -32002 });
       return { contents: [{ uri: u, mimeType: 'text/markdown', text }] };
     }
     if (u === 'svgcase://guide/mineral-plate-design') {
-      const text = await loader.getDoc('DESIGN.md');
+      const text = await loadAsset('getDoc', 'DESIGN.md');
       if (!text) throw Object.assign(new Error(`Resource unavailable: ${u}`), { code: -32002 });
       return { contents: [{ uri: u, mimeType: 'text/markdown', text }] };
     }
@@ -1435,17 +1457,17 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (iconMatch) {
       const [, id, kind] = iconMatch;
       if (kind === 'meta') {
-        const meta = await loader.getMeta(id);
+        const meta = await loadAsset('getMeta', id);
         if (!meta) throw Object.assign(new Error(`Icon not found: ${id}`), { code: -32002 });
         return { contents: [{ uri: u, mimeType: 'application/json', text: JSON.stringify(meta, null, 2) }] };
       }
       if (kind === 'mono.svg') {
-        const svg = await loader.getGraySvg(id);
+        const svg = await loadAsset('getGraySvg', id);
         if (!svg) throw Object.assign(new Error(`Icon not found: ${id}`), { code: -32002 });
         return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: svg }] };
       }
       if (kind === 'color.svg') {
-        const svg = typeof loader.getColorSvg === 'function' ? await loader.getColorSvg(id) : null;
+        const svg = typeof loader.getColorSvg === 'function' ? await loadAsset('getColorSvg', id) : null;
         if (!svg) {
           const rendered = await runRenderIcon({ id, edition: 'color', css_mode: 'classes' });
           return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: rendered.svg }] };
@@ -1484,7 +1506,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (name === 'draw_mineral_plate_element') {
       const entity = args.entity || 'biological element';
       const edition = args.edition === 'color' ? 'color' : 'mono';
-      const promptDoc = (await loader.getDoc('PROMPT.md')) || '';
+      const promptDoc = (await loadAsset('getDoc', 'PROMPT.md')) || '';
       return {
         description: `Draw a standalone 256x256 Mineral Plate element for "${entity}".`,
         messages: [
