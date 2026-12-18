@@ -1,0 +1,65 @@
+{
+  "id": "rna-degraded-debris",
+  "name": "RNA decay fragments",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "RNA decay fragments",
+    "mRNA degradation debris",
+    "cleaved transcript",
+    "exonuclease/RISC cleavage products",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Cleaved RNA strands disperse among free nucleotides.",
+    "parts": {
+      "rna-shard-1": "Rna shard 1.",
+      "rna-shard-2": "Rna shard 2.",
+      "rna-shard-3": "Rna shard 3.",
+      "rna-shard-4": "Rna shard 4.",
+      "nt-bead-1": "Nt bead 1.",
+      "nt-bead-2": "Nt bead 2.",
+      "nt-bead-3": "Nt bead 3.",
+      "nt-bead-4": "Nt bead 4."
+    },
+    "scope": "Use for RNA decay fragments diagrams. Pairs with an RNA nuclease."
+  },
+  "palettes": [
+    {
+      "id": "red-neutral",
+      "name": "Red / Neutral",
+      "rationale": "Red identifies the rna shard 1.",
+      "fills": {
+        "rna-shard-1": "#e2bfbb",
+        "rna-shard-2": "#c8867e",
+        "rna-shard-3": "#e2bfbb",
+        "rna-shard-4": "#c8867e",
+        "nt-bead-1": "#9da3aa",
+        "nt-bead-2": "#9da3aa",
+        "nt-bead-3": "#9da3aa",
+        "nt-bead-4": "#9da3aa"
+      }
+    },
+    {
+      "id": "orange-neutral",
+      "name": "Orange / Neutral",
+      "rationale": "Orange identifies the rna shard 1. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "rna-shard-1": "#e3caba",
+        "rna-shard-2": "#c89c7e",
+        "rna-shard-3": "#e3caba",
+        "rna-shard-4": "#c89c7e",
+        "nt-bead-1": "#9da3aa",
+        "nt-bead-2": "#9da3aa",
+        "nt-bead-3": "#9da3aa",
+        "nt-bead-4": "#9da3aa"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

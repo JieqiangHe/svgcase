@@ -1,0 +1,56 @@
+{
+  "id": "ligand-hex-bead",
+  "name": "Hexagonal ligand",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "small molecule ligand",
+    "metabolite token",
+    "hormone ligand",
+    "cofactor bead",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A hexagonal bead with an inset ring stands for a small noncovalent ligand.",
+    "parts": {
+      "ligand-hexagon": "Ligand hexagon.",
+      "core-ring-inset": "Core ring inset."
+    },
+    "scope": "Use for small molecule ligand diagrams. Pairs with a gated receptor cavity."
+  },
+  "palettes": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "rationale": "Yellow identifies the ligand hexagon.",
+      "fills": {
+        "ligand-hexagon": "#e7dab6",
+        "core-ring-inset": "#f7f2e3"
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "rationale": "Green identifies the ligand hexagon. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "ligand-hexagon": "#c1dcc9",
+        "core-ring-inset": "#e8f3eb"
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "rationale": "Orange identifies the ligand hexagon. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "ligand-hexagon": "#e3caba",
+        "core-ring-inset": "#f5ece5"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

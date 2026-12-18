@@ -1,0 +1,51 @@
+{
+  "id": "tss-repressed",
+  "name": "Repressed transcription start",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "repressed TSS",
+    "silenced transcription start site",
+    "blocked promoter",
+    "basal/off TSS",
+    "genomic track",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A blunt cap blocks initiation at the promoter bend.",
+    "parts": {
+      "dna-backbone": "Dna backbone.",
+      "tss-muted-elbow": "Tss muted elbow.",
+      "repression-t-bar": "Repression t bar."
+    },
+    "scope": "Use for repressed TSS diagrams. Pairs with a repressor."
+  },
+  "palettes": [
+    {
+      "id": "blue-neutral-red",
+      "name": "Blue / Neutral / Red",
+      "rationale": "Blue identifies the dna backbone.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "tss-muted-elbow": "#cbcfd2",
+        "repression-t-bar": "#c8867e"
+      }
+    },
+    {
+      "id": "blue-neutral-orange",
+      "name": "Blue / Neutral / Orange",
+      "rationale": "Blue identifies the dna backbone. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "tss-muted-elbow": "#cbcfd2",
+        "repression-t-bar": "#c89c7e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

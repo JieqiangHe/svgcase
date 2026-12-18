@@ -1,0 +1,55 @@
+{
+  "id": "transcription-repressor",
+  "name": "Transcriptional repressor",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "transcriptional repressor",
+    "corepressor",
+    "JAZ",
+    "DELLA",
+    "AUX/IAA",
+    "TOPLESS",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A flat cap recruits corepressors above a DNA clamp and occludes nearby sites.",
+    "parts": {
+      "steric-shield": "Steric shield.",
+      "dna-footprint-clamp": "Dna footprint clamp.",
+      "repressor-cap": "Repressor cap.",
+      "ear-corepressor-hook": "Ear corepressor hook."
+    },
+    "scope": "Use for transcriptional repressor diagrams. Pairs with a repressed start site."
+  },
+  "palettes": [
+    {
+      "id": "neutral-violet",
+      "name": "Neutral / Violet",
+      "rationale": "Neutral identifies the steric shield.",
+      "fills": {
+        "steric-shield": "#9da3aa",
+        "dna-footprint-clamp": "#ccc5d8",
+        "repressor-cap": "#cbcfd2",
+        "ear-corepressor-hook": "#9f93b4"
+      }
+    },
+    {
+      "id": "neutral-blue",
+      "name": "Neutral / Blue",
+      "rationale": "Neutral identifies the steric shield. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "steric-shield": "#9da3aa",
+        "dna-footprint-clamp": "#c0cedd",
+        "repressor-cap": "#cbcfd2",
+        "ear-corepressor-hook": "#89a1bd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

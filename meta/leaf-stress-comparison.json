@@ -1,0 +1,55 @@
+{
+  "id": "leaf-stress-comparison",
+  "name": "Leaf stress comparison",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "stress phenotype leaf pair",
+    "tolerance vs sensitivity readout",
+    "wilting/chlorosis/freezing leaf damage",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A turgid blade contrasts with a drooping chlorotic blade with marginal necrosis.",
+    "parts": {
+      "healthy-blade": "Healthy blade.",
+      "healthy-midrib": "Healthy midrib.",
+      "necrotic-rim": "Necrotic rim.",
+      "stressed-blade": "Stressed blade.",
+      "stressed-midrib": "Stressed midrib."
+    },
+    "scope": "Use for stress phenotype leaf pair diagrams. Pairs with a stress cue."
+  },
+  "palettes": [
+    {
+      "id": "green-earth-yellow",
+      "name": "Green / Earth / Yellow",
+      "rationale": "Green identifies the healthy blade.",
+      "fills": {
+        "healthy-blade": "#8bbb9a",
+        "healthy-midrib": "#e8f3eb",
+        "necrotic-rim": "#a0825d",
+        "stressed-blade": "#e7dab6",
+        "stressed-midrib": "#a0825d"
+      }
+    },
+    {
+      "id": "teal-earth-blue",
+      "name": "Teal / Earth / Blue",
+      "rationale": "Teal identifies the healthy blade. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "healthy-blade": "#8db9b3",
+        "healthy-midrib": "#e8f2f1",
+        "necrotic-rim": "#a0825d",
+        "stressed-blade": "#c0cedd",
+        "stressed-midrib": "#a0825d"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

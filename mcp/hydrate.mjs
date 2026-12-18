@@ -286,6 +286,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
         (badges === '1' || (badges !== '0' && (slots.length > 1 || tiles > 1)))) {
       hideParts = [...(hideParts || []), 'pore-ions', 'alkaline-ions', 'saline-alkali-ions'];
     }
+    const stripSchematic = CORE.getAttr(el, 'data-strip-schematic') === '1';
     const stripRaw = (CORE.getAttr(el, 'data-strip-membrane') || CORE.getAttr(el, 'strip-membrane') || '').trim().toLowerCase();
     const stripMembrane = stripRaw === '1' || stripRaw === 'true' || stripRaw === 'yes';
     const anchor = parseAnchor(el);
@@ -301,7 +302,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const existingTransform = CORE.getAttr(el, 'transform') || '';
     const opacity = CORE.getAttr(el, 'opacity');
 
-    let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
+    let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux, stripSchematic);
     const noteAttribution = entry => {
       if (entry && Array.isArray(entry.attribution) && entry.attribution.length) thirdParty.set(entry.id, [...new Set(entry.attribution)]);
     };
@@ -310,7 +311,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       if (candidate && candidate.score >= 650) {
         warnings.push(`Auto-resolved unknown ref "${iconId}" to "${candidate.id}" (score ${candidate.score})`);
         iconId = candidate.id;
-        info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
+        info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux, stripSchematic);
       }
     }
     if (!info) {
@@ -425,7 +426,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       harmonize_tokens: Boolean(options.harmonize_tokens),
       overrides,
       ...(hideParts ? { hide_parts: hideParts } : {}),
-      ...(stripMembrane ? { strip_membrane: true, keep_flux: keepFlux } : {}),
+      strip_membrane: stripMembrane, strip_schematic: stripSchematic, keep_flux: keepFlux,
       ...(textOverrides ? { text_overrides: textOverrides } : {}),
       tiles: effTiles,
       css_mode: 'inline',

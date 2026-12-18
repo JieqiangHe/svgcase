@@ -1,0 +1,68 @@
+{
+  "id": "mark-glycan-branch",
+  "name": "Branched glycan pin",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "glycosylation pin",
+    "N-glycan badge",
+    "O-glycan mark",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two proximal GlcNAc residues lead into a branched mannose core.",
+    "parts": {
+      "stem-bond": "Stem bond.",
+      "anchor-site": "Anchor site.",
+      "core-glcnac-1": "Core glcnac 1.",
+      "core-glcnac-2": "Core glcnac 2.",
+      "mannose-fork": "Mannose fork.",
+      "branch-sugar-left": "Branch sugar left.",
+      "branch-sugar-right": "Branch sugar right."
+    },
+    "scope": "Use for glycosylation pin diagrams. Pairs with a glycoprotein."
+  },
+  "palettes": [
+    {
+      "id": "yellow-blue-green",
+      "name": "Yellow / Blue / Green",
+      "rationale": "Yellow identifies the stem bond.",
+      "fills": {
+        "stem-bond": "#cdb779",
+        "anchor-site": "#9a813c",
+        "core-glcnac-1": "#89a1bd",
+        "core-glcnac-2": "#c0cedd",
+        "mannose-fork": "#8bbb9a",
+        "branch-sugar-left": "#c1dcc9",
+        "branch-sugar-right": "#c1dcc9"
+      }
+    },
+    {
+      "id": "blue-teal",
+      "name": "Blue / Teal",
+      "rationale": "Blue identifies the stem bond. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "stem-bond": "#89a1bd",
+        "anchor-site": "#4b698b",
+        "core-glcnac-1": "#89a1bd",
+        "core-glcnac-2": "#c0cedd",
+        "mannose-fork": "#8db9b3",
+        "branch-sugar-left": "#c2dbd8",
+        "branch-sugar-right": "#c2dbd8"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  },
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 212
+    }
+  }
+}

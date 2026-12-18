@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#4d8981 }
+    .c6 { fill:#655681 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#2f5a54 }
+  </style>
+  <g id="carrier-antiporter">
+    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
+    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
+    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
+    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
+    <path id="tm-domain-left" class="c3 ink" d="M56 85 Q78 38 118 86 L109 167 Q77 214 56 171 Q38 128 56 85 Z" />
+    <path id="tm-domain-right" class="c3 ink" d="M200 85 Q178 38 138 86 L147 167 Q179 214 200 171 Q218 128 200 85 Z" />
+    <path id="alternating-gate-core" class="c4 ink" d="M98 90 Q128 57 158 90 L143 128 L158 166 Q128 199 98 166 L113 128 Z" />
+    <path id="exchange-arrow-up" class="c5" d="M74 200 L86 200 L86 88 L98 88 L80 52 L62 88 L74 88 Z" />
+    <path id="exchange-arrow-down" class="c6" d="M182 56 L170 56 L170 168 L158 168 L176 204 L194 168 L182 168 Z" />
+  </g>
+</svg>

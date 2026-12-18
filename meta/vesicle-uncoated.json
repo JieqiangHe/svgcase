@@ -1,0 +1,60 @@
+{
+  "id": "vesicle-uncoated",
+  "name": "Uncoated transport vesicle",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "secretory vesicle",
+    "transport vesicle",
+    "endocytic vesicle",
+    "COPII/COPI uncoated vesicle",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A single bilayer surrounds an empty lumen with one peripheral docking bud.",
+    "parts": {
+      "outer-leaflet-ring": "Outer leaflet ring.",
+      "bilayer-annulus": "Bilayer annulus.",
+      "empty-vesicle-lumen": "Empty vesicle lumen.",
+      "snare-dock-bud": "Snare dock bud."
+    },
+    "scope": "Use for secretory vesicle diagrams. Pairs with secretory cargo."
+  },
+  "palettes": [
+    {
+      "id": "yellow-teal",
+      "name": "Yellow / Teal",
+      "rationale": "Yellow identifies the outer leaflet ring.",
+      "fills": {
+        "outer-leaflet-ring": "#cdb779",
+        "bilayer-annulus": "#e7dab6",
+        "empty-vesicle-lumen": "#ffffff",
+        "snare-dock-bud": "#8db9b3"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the outer leaflet ring. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "outer-leaflet-ring": "#89a1bd",
+        "bilayer-annulus": "#c0cedd",
+        "empty-vesicle-lumen": "#ffffff",
+        "snare-dock-bud": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "container-archetype",
+    "lumenBox": [
+      72,
+      72,
+      184,
+      184
+    ],
+    "labelZone": "outside"
+  }
+}

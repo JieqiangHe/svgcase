@@ -1,0 +1,56 @@
+{
+  "id": "homotetramer-rosette",
+  "name": "Homotetramer rosette",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "homotetramer",
+    "tetrameric enzyme",
+    "catalase rosette",
+    "oligomer",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Four rotated subunits frame an axial channel.",
+    "parts": {
+      "central-tetramer-core": "Central tetramer core.",
+      "subunit-n": "Subunit n.",
+      "subunit-e": "Subunit e.",
+      "subunit-s": "Subunit s.",
+      "subunit-w": "Subunit w."
+    },
+    "scope": "Use for homotetramer diagrams. Pairs with a central substrate."
+  },
+  "palettes": [
+    {
+      "id": "blue-teal",
+      "name": "Blue / Teal",
+      "rationale": "Blue identifies the central tetramer core.",
+      "fills": {
+        "central-tetramer-core": "#e7edf3",
+        "subunit-n": "#c2dbd8",
+        "subunit-e": "#8db9b3",
+        "subunit-s": "#c2dbd8",
+        "subunit-w": "#8db9b3"
+      }
+    },
+    {
+      "id": "blue-violet",
+      "name": "Blue / Violet",
+      "rationale": "Blue identifies the central tetramer core. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "central-tetramer-core": "#e7edf3",
+        "subunit-n": "#ccc5d8",
+        "subunit-e": "#9f93b4",
+        "subunit-s": "#ccc5d8",
+        "subunit-w": "#9f93b4"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

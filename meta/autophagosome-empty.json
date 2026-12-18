@@ -1,0 +1,68 @@
+{
+  "id": "autophagosome-empty",
+  "name": "Empty autophagosome",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "empty autophagosome",
+    "double-membrane autophagic vesicle",
+    "cargo container",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two closed membranes enclose an unobstructed space for sequestered cargo.",
+    "parts": {
+      "outer-membrane": "Outer membrane.",
+      "intermembrane-space": "Intermembrane space.",
+      "inner-membrane": "Inner membrane.",
+      "empty-lumen": "Empty lumen.",
+      "lc3-atg8-stud-1": "Lc3 atg8 stud 1.",
+      "lc3-atg8-stud-2": "Lc3 atg8 stud 2.",
+      "lc3-atg8-stud-3": "Lc3 atg8 stud 3."
+    },
+    "scope": "Use for empty autophagosome diagrams. Pairs with a cargo aggregate."
+  },
+  "palettes": [
+    {
+      "id": "teal-orange",
+      "name": "Teal / Orange",
+      "rationale": "Teal identifies the outer membrane.",
+      "fills": {
+        "outer-membrane": "#8db9b3",
+        "intermembrane-space": "#e8f2f1",
+        "inner-membrane": "#c2dbd8",
+        "empty-lumen": "#ffffff",
+        "lc3-atg8-stud-1": "#c89c7e",
+        "lc3-atg8-stud-2": "#c89c7e",
+        "lc3-atg8-stud-3": "#c89c7e"
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green / Red",
+      "rationale": "Green identifies the outer membrane. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "outer-membrane": "#8bbb9a",
+        "intermembrane-space": "#e8f3eb",
+        "inner-membrane": "#c1dcc9",
+        "empty-lumen": "#ffffff",
+        "lc3-atg8-stud-1": "#c8867e",
+        "lc3-atg8-stud-2": "#c8867e",
+        "lc3-atg8-stud-3": "#c8867e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "container-archetype",
+    "lumenBox": [
+      70,
+      70,
+      186,
+      186
+    ],
+    "labelZone": "outside"
+  }
+}

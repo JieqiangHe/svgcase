@@ -1,0 +1,79 @@
+{
+  "id": "receptor-kinase-generic",
+  "name": "Single-pass receptor kinase",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "receptor kinase",
+    "RLK",
+    "RTK",
+    "CrRLK1L",
+    "FERONIA",
+    "WAK",
+    "LecRK",
+    "cell-surface receptor",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A bilobate extracellular sensor signals through one helix to a cytosolic kinase.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "tm-helix": "Tm helix.",
+      "globular-ectodomain": "Globular ectodomain.",
+      "juxtamembrane-neck": "Juxtamembrane neck.",
+      "kinase-nlobe": "Kinase nlobe.",
+      "kinase-clobe": "Kinase clobe."
+    },
+    "scope": "Use for receptor kinase diagrams. Pairs with a membrane and soluble ligand."
+  },
+  "palettes": [
+    {
+      "id": "yellow-teal-violet",
+      "name": "Yellow / Teal / Violet",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "tm-helix": "#8db9b3",
+        "globular-ectodomain": "#c2dbd8",
+        "juxtamembrane-neck": "#9f93b4",
+        "kinase-nlobe": "#ece9f1",
+        "kinase-clobe": "#ccc5d8"
+      }
+    },
+    {
+      "id": "blue-green-violet",
+      "name": "Blue / Green / Violet",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "tm-helix": "#8bbb9a",
+        "globular-ectodomain": "#c1dcc9",
+        "juxtamembrane-neck": "#9f93b4",
+        "kinase-nlobe": "#ece9f1",
+        "kinase-clobe": "#ccc5d8"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

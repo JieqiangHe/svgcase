@@ -1,0 +1,63 @@
+{
+  "id": "phagophore-cup",
+  "name": "Open phagophore",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "phagophore",
+    "isolation membrane",
+    "expanding autophagic cup",
+    "selective autophagy capture",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "An isolation membrane curves around a right-facing capture space with ATG8 at both lips.",
+    "parts": {
+      "outer-isolation-leaflet": "Outer isolation leaflet.",
+      "intermembrane-cleft": "Intermembrane cleft.",
+      "inner-isolation-leaflet": "Inner isolation leaflet.",
+      "atg8-lip-stud-1": "Atg8 lip stud 1.",
+      "atg8-lip-stud-2": "Atg8 lip stud 2."
+    },
+    "scope": "Use for phagophore diagrams. Pairs with cargo entering from the right."
+  },
+  "palettes": [
+    {
+      "id": "teal-blue",
+      "name": "Teal / Blue",
+      "rationale": "Teal identifies the outer isolation leaflet.",
+      "fills": {
+        "outer-isolation-leaflet": "#8db9b3",
+        "intermembrane-cleft": "#e7edf3",
+        "inner-isolation-leaflet": "#c2dbd8",
+        "atg8-lip-stud-1": "#89a1bd",
+        "atg8-lip-stud-2": "#89a1bd"
+      }
+    },
+    {
+      "id": "green-blue",
+      "name": "Green / Blue",
+      "rationale": "Green identifies the outer isolation leaflet. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "outer-isolation-leaflet": "#8bbb9a",
+        "intermembrane-cleft": "#e7edf3",
+        "inner-isolation-leaflet": "#c1dcc9",
+        "atg8-lip-stud-1": "#89a1bd",
+        "atg8-lip-stud-2": "#89a1bd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "container-archetype",
+    "lumenBox": [
+      82,
+      76,
+      186,
+      180
+    ],
+    "labelZone": "outside"
+  }
+}

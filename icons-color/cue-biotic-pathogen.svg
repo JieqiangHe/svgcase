@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e2bfbb }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#a0825d }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#d4c2a3 }
+    .c1.ink { stroke:#81352c }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#473723 }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#72582b }
+  </style>
+  <g id="cue-biotic-pathogen">
+    <circle id="elicitor-halo" class="c1 ink" cx="128" cy="128" r="96" />
+    <circle id="halo-interior" class="c2 ink" cx="128" cy="128" r="78" />
+    <path id="infection-peg" class="c3 ink" d="M134 141 Q190 131 184 214 L168 214 Q172 161 128 162 Z" />
+    <path id="spore-body" class="c4 ink" d="M66 96 C100 11 216 120 150 162 C120 181 45 149 66 96 Z" />
+    <path id="spore-septum" class="c5 ink" d="M84 143 Q122 131 125 79 L140 87 Q136 131 98 154 Z" />
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+{
+  "id": "chromatin-enhancer-loop",
+  "name": "Enhancer–promoter loop",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "enhancer-promoter loop",
+    "chromatin looping",
+    "3D cis-regulatory contact",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A DNA loop brings distant regulatory pads into contact at its neck.",
+    "parts": {
+      "loop-dna-arch": "Loop dna arch.",
+      "loop-neck-collar": "Loop neck collar.",
+      "distal-enhancer-pad": "Distal enhancer pad.",
+      "proximal-promoter-pad": "Proximal promoter pad."
+    },
+    "scope": "Use for enhancer-promoter loop diagrams. Pairs with a bridging factor."
+  },
+  "palettes": [
+    {
+      "id": "blue-violet",
+      "name": "Blue / Violet",
+      "rationale": "Blue identifies the loop dna arch.",
+      "fills": {
+        "loop-dna-arch": "#c0cedd",
+        "loop-neck-collar": "#ece9f1",
+        "distal-enhancer-pad": "#9f93b4",
+        "proximal-promoter-pad": "#89a1bd"
+      }
+    },
+    {
+      "id": "violet-blue",
+      "name": "Violet / Blue",
+      "rationale": "Violet identifies the loop dna arch. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "loop-dna-arch": "#ccc5d8",
+        "loop-neck-collar": "#e7edf3",
+        "distal-enhancer-pad": "#89a1bd",
+        "proximal-promoter-pad": "#9f93b4"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

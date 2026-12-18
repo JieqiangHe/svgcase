@@ -1,0 +1,57 @@
+{
+  "id": "reader-pocket-domain",
+  "name": "Recognition pocket reader",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PTM reader",
+    "methyl reader",
+    "phospho-binding domain",
+    "calcium sensor",
+    "SUVH",
+    "YTH",
+    "CBL",
+    "14-3-3 pocket",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A semicircular aromatic cage on the underside reads a ligand or covalent mark.",
+    "parts": {
+      "reader-body": "Reader body.",
+      "aromatic-cage-lining": "Aromatic cage lining.",
+      "partner-dock-crest": "Partner dock crest.",
+      "flanking-loop": "Flanking loop."
+    },
+    "scope": "Use for PTM reader diagrams. Pairs with a methyl pin."
+  },
+  "palettes": [
+    {
+      "id": "teal-green",
+      "name": "Teal / Green",
+      "rationale": "Teal identifies the reader body.",
+      "fills": {
+        "reader-body": "#c2dbd8",
+        "aromatic-cage-lining": "#8bbb9a",
+        "partner-dock-crest": "#e8f2f1",
+        "flanking-loop": "#8db9b3"
+      }
+    },
+    {
+      "id": "green-teal",
+      "name": "Green / Teal",
+      "rationale": "Green identifies the reader body. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "reader-body": "#c1dcc9",
+        "aromatic-cage-lining": "#8db9b3",
+        "partner-dock-crest": "#e8f3eb",
+        "flanking-loop": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

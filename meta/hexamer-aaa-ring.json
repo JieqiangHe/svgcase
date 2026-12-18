@@ -1,0 +1,65 @@
+{
+  "id": "hexamer-aaa-ring",
+  "name": "AAA+ hexamer ring",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "AAA+ ATPase hexamer",
+    "CDC48",
+    "p97",
+    "HSP100",
+    "ClpB",
+    "FtsH",
+    "helicase ring",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Six ATPase subunits surround a narrow polypeptide translocation pore.",
+    "parts": {
+      "central-translocation-pore": "Central translocation pore.",
+      "protomer-1": "Protomer 1.",
+      "protomer-2": "Protomer 2.",
+      "protomer-3": "Protomer 3.",
+      "protomer-4": "Protomer 4.",
+      "protomer-5": "Protomer 5.",
+      "protomer-6": "Protomer 6."
+    },
+    "scope": "Use for AAA+ ATPase hexamer diagrams. Pairs with a central substrate."
+  },
+  "palettes": [
+    {
+      "id": "blue-teal",
+      "name": "Blue / Teal",
+      "rationale": "Blue identifies the central translocation pore.",
+      "fills": {
+        "central-translocation-pore": "#e7edf3",
+        "protomer-1": "#c2dbd8",
+        "protomer-2": "#8db9b3",
+        "protomer-3": "#c2dbd8",
+        "protomer-4": "#8db9b3",
+        "protomer-5": "#c2dbd8",
+        "protomer-6": "#8db9b3"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the central translocation pore. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "central-translocation-pore": "#e7edf3",
+        "protomer-1": "#c1dcc9",
+        "protomer-2": "#8bbb9a",
+        "protomer-3": "#c1dcc9",
+        "protomer-4": "#8bbb9a",
+        "protomer-5": "#c1dcc9",
+        "protomer-6": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c1dcc9 }
+    .c2 { fill:#4b8b5e }
+    .c3 { fill:#cdb779 }
+    .c1.ink { stroke:#38764a }
+    .c3.ink { stroke:#6a561f }
+  </style>
+  <g id="mark-active-pulse">
+    <path id="core-spark" class="c1 ink" d="M84 172 L76 100 L112 128 L156 148 Z" />
+    <circle id="anchor-site" class="c2" cx="84" cy="172" r="9" />
+    <path id="pulse-ray-1" class="c3 ink" d="M84 84 L68 32 L100 32 Z" />
+    <path id="pulse-ray-2" class="c3 ink" d="M120 116 L172 60 L196 84 Z" />
+    <path id="pulse-ray-3" class="c3 ink" d="M172 156 L224 140 L224 172 Z" />
+  </g>
+</svg>

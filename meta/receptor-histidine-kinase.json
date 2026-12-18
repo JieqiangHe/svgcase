@@ -1,0 +1,81 @@
+{
+  "id": "receptor-histidine-kinase",
+  "name": "Histidine kinase sensor dimer",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "histidine kinase receptor",
+    "two-component sensor",
+    "AHK",
+    "ETR1",
+    "cytokinin receptor",
+    "ethylene receptor",
+    "osmosensor",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two membrane bundles connect a dimeric sensor to paired catalytic domains across a phosphotransfer stalk.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "tm-bundle-left": "Tm bundle left.",
+      "tm-bundle-right": "Tm bundle right.",
+      "chase-sensor-dimer": "Chase sensor dimer.",
+      "dhp-dimer-stalk": "Dhp dimer stalk.",
+      "ca-catalytic-left": "Ca catalytic left.",
+      "ca-catalytic-right": "Ca catalytic right."
+    },
+    "scope": "Use for histidine kinase receptor diagrams. Pairs with a response regulator."
+  },
+  "palettes": [
+    {
+      "id": "yellow-blue-teal",
+      "name": "Yellow / Blue / Teal",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "tm-bundle-left": "#89a1bd",
+        "tm-bundle-right": "#89a1bd",
+        "chase-sensor-dimer": "#c2dbd8",
+        "dhp-dimer-stalk": "#8db9b3",
+        "ca-catalytic-left": "#c0cedd",
+        "ca-catalytic-right": "#c0cedd"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "tm-bundle-left": "#89a1bd",
+        "tm-bundle-right": "#89a1bd",
+        "chase-sensor-dimer": "#c1dcc9",
+        "dhp-dimer-stalk": "#8bbb9a",
+        "ca-catalytic-left": "#c0cedd",
+        "ca-catalytic-right": "#c0cedd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

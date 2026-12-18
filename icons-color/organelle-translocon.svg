@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#e8f2f1 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#3b7c76 }
+  </style>
+  <g id="organelle-translocon">
+    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
+    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
+    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
+    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
+    <path id="outer-pore-barrel" class="c3 ink" d="M65 74 Q85 48 111 80 L120 156 L76 156 Z M191 74 Q171 48 145 80 L136 156 L180 156 Z" />
+    <path id="inner-channel-core" class="c4 ink" d="M72 190 L118 176 L110 220 L76 220 Z M184 190 L138 176 L146 220 L180 220 Z" />
+    <path id="intermembrane-chaperone-ring" class="c5 ink" d="M74 145 Q128 162 182 145 C222 145 222 195 182 195 Q128 178 74 195 C34 195 34 145 74 145 Z" />
+  </g>
+</svg>

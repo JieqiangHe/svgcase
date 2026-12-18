@@ -44,7 +44,7 @@ RELATION_LIST_KEYS = {
     "attachesTo", "acceptsMarks", "docksInto",
 }
 # Optional meta.provenance (see AGENTS.md "Originality & tracing"). Keep in sync with mcp/validate.mjs.
-OPTIONAL_META_KEYS = {"relations", "tiling", "provenance"}
+OPTIONAL_META_KEYS = {"relations", "tiling", "provenance", "assembly"}
 PROVENANCE_REQUIRED = {"title", "rightsHolder", "license", "handling", "figure"}
 PROVENANCE_OPTIONAL = {"doi", "url", "version"}
 PROVENANCE_HANDLING = {"faithful-restoration", "traced-adapted", "redrawn-from-reference"}
@@ -268,8 +268,8 @@ def first_sentence_summary(biology: str, max_len: int = 220) -> str:
     return " ".join(words).rstrip(",;:") + "."
 
 
-def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
-    """Measure exact getBBox() for a list of (icon_id, svg_text) using headless Chromium."""
+def measure_bboxes(svg_pairs: list[tuple[str, str, dict]]) -> dict[str, dict]:
+    """Measure exact getBBox() for a list of (icon_id, svg_text, assembly) using headless Chromium."""
     if not svg_pairs:
         return {}
     from playwright.sync_api import sync_playwright
@@ -284,7 +284,7 @@ def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
             res = page.evaluate("""([items, stubs, overlays]) => {
               const host = document.getElementById('host');
               const out = {};
-              for (const [id, svg] of items) {
+              for (const [id, svg, asm] of items) {
                 host.innerHTML = svg;
                 const el = document.getElementById(id);
                 const bounds = r => ({
@@ -300,14 +300,14 @@ def measure_bboxes(svg_pairs: list[tuple[str, str]]) -> dict[str, dict]:
                   const b = bounds(node.getBBox());
                   return [Math.floor(b.x1), Math.floor(b.y1), Math.ceil(b.x2), Math.ceil(b.y2)];
                 });
-                const remove = Array.from(el.querySelectorAll('[id]')).filter(n => stubs.includes(n.id));
+                const remove = Array.from(el.querySelectorAll('[id]')).filter(n => stubs.includes(n.id) || asm.membraneStubs?.includes(n.id));
                 if (remove.length) {
                   const stub = remove.find(n => /-(left|l)$/.test(n.id)) || remove[0];
                   const band = stub.getBBox();
                   out[id].membraneY = band.y + band.height / 2;
                   remove.forEach(n => n.remove());
                   for (const node of el.querySelectorAll('[id]')) {
-                    if (overlays.includes(node.id)) node.remove();
+                    if (overlays.includes(node.id) || asm.schematicParts?.includes(node.id)) node.remove();
                   }
                   out[id].stripped = bounds(el.getBBox());
                 }
@@ -664,6 +664,23 @@ def extract_svg_text_ids(svg_txt: str) -> dict[str, str]:
     return out
 
 
+def validate_assembly(stem, asm, seen_ids):
+    assert isinstance(asm, dict) and asm.get("role") in (
+        "structural-archetype", "soluble-archetype", "container-archetype"), f"{stem}: invalid assembly role"
+    assert asm.keys() <= {"role", "cytosolSide", "membraneStubs", "schematicParts", "lumenBox", "labelZone"}, stem
+    for key, choices in (("cytosolSide", ("down", "up", "both")), ("labelZone", ("inside", "outside", "none"))):
+        if key in asm:
+            assert asm[key] in choices, f"{stem}: invalid {key}"
+    for key in ("membraneStubs", "schematicParts"):
+        if key in asm:
+            ids = asm[key]
+            assert isinstance(ids, list) and ids and all(isinstance(i, str) and i in seen_ids for i in ids) and len(set(ids)) == len(ids), f"{stem}: invalid {key}"
+    if "lumenBox" in asm:
+        b = asm["lumenBox"]
+        assert (isinstance(b, list) and len(b) == 4 and all(type(x) is int for x in b)
+                and 18 <= b[0] < b[2] <= 238 and 18 <= b[1] < b[3] <= 238), f"{stem}: invalid lumenBox"
+
+
 def validate_provenance(stem: str, prov) -> None:
     """Validate optional meta.provenance: a non-empty list of source records."""
     assert isinstance(prov, list) and prov, f"{stem}: provenance must be a non-empty list"
@@ -731,12 +748,18 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
     text_ids = extract_svg_text_ids(svg_txt)
     if text_ids:
         entry["textIds"] = text_ids
-    if MEMBRANE_STUB_RE.search(svg_txt or ""):
+    asm = meta.get("assembly", {})
+    if asm:
+        entry["assembly"] = asm
+        entry["usageRole"] = ("context-organelle" if meta["id"] in {
+            "vacuole", "nucleus", "plant-cell-overview", "animal-cell-overview"} else asm["role"])
+    if asm.get("membraneStubs") or MEMBRANE_STUB_RE.search(svg_txt or ""):
+        entry["portFamily"] = "lipid-bilayer"
         assert stripped, f"{meta['id']}: run --sync with Chromium for stripped bounds"
         entry["hasMembraneStubs"] = True
         entry["strippedBbox"] = stripped
         entry["membraneY"] = membrane_y
-        side = CYTOSOL_SIDE[meta["id"]]
+        side = asm.get("cytosolSide") or CYTOSOL_SIDE[meta["id"]]
         entry["nativeCytosolSide"] = side
         entry["nativeLumenOrExteriorSide"] = {"up": "down", "down": "up", "both": "both"}[side]
         pct = round(100 * (membrane_y - stripped[1]) / (stripped[3] - stripped[1]), 2)
@@ -763,7 +786,7 @@ def read_catalog_version() -> str:
     return m.group(1)
 
 
-def geometry_cache_issue(item, svg_hash, svg, group, boxes):
+def geometry_cache_issue(item, svg_hash, svg, group, boxes, asm):
     """Return the first reason this icon needs fresh measurements, if any."""
     def valid_quad(q):
         return (isinstance(q, list) and len(q) == 4 and all(type(v) is int for v in q)
@@ -773,7 +796,9 @@ def geometry_cache_issue(item, svg_hash, svg, group, boxes):
         return "stale svgHash"
     if not valid_quad(item.get("bbox")):
         return "invalid bbox or outside [18, 238]"
-    if MEMBRANE_STUB_RE.search(svg):
+    if asm != item.get("assembly", {}):
+        return "stale assembly"
+    if asm.get("membraneStubs") or MEMBRANE_STUB_RE.search(svg):
         y = item.get("membraneY")
         stripped = item.get("strippedBbox")
         if not valid_quad(stripped) or type(y) not in (int, float) or not stripped[1] < y < stripped[3]:
@@ -813,7 +838,7 @@ def sync_all(use_browser=True):
     metas_by_id = {}
     gray_by_id = {}
     hash_by_id = {}
-    to_measure: list[tuple[str, str]] = []
+    to_measure: list[tuple[str, str, dict]] = []
     color_dir = REPO / "icons-color"
     color_dir.mkdir(exist_ok=True)
 
@@ -832,11 +857,11 @@ def sync_all(use_browser=True):
         root = ET.fromstring(gray_txt)
         group = root.find(f"{SVG_NS}g[@id='{icon_id}']")
         assert group is not None, f"{icon_id}: missing icon group"
-        issue = geometry_cache_issue(cached_mcp.get(icon_id, {}), sh, gray_txt, group, leaves.get(icon_id))
+        issue = geometry_cache_issue(cached_mcp.get(icon_id, {}), sh, gray_txt, group, leaves.get(icon_id), data.get("assembly", {}))
         if issue:
             if not use_browser:
                 raise ValueError(f"{icon_id}: {issue}, rerun --sync with Chromium")
-            to_measure.append((icon_id, gray_txt))
+            to_measure.append((icon_id, gray_txt, data.get("assembly", {})))
         col_txt = render_color_svg(gray_txt, data["palettes"][0]["fills"], root)
         (color_dir / f"{icon_id}.svg").write_text(col_txt, encoding="utf-8")
 
@@ -990,6 +1015,8 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
         assert set(meta.keys()) - OPTIONAL_META_KEYS == {
             "id", "name", "kind", "categories", "aliases", "description", "palettes",
         }, f"{stem}: unexpected meta keys"
+        if "assembly" in meta:
+            validate_assembly(stem, meta["assembly"], seen_ids)
         assert meta["id"] == stem, f"{stem}: meta.id={meta['id']!r} mismatch"
         assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
         assert (
@@ -1015,9 +1042,9 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
         assert search_index[stem] == build_search_entry(meta), f"{stem}: search-index.json out of sync"
         mcp_entry = mcp_by_id[stem]
         sh = svg_short_hash(txt)
-        issue = geometry_cache_issue(mcp_entry, sh, txt, top_gs[0], leaves.get(stem))
+        issue = geometry_cache_issue(mcp_entry, sh, txt, top_gs[0], leaves.get(stem), meta.get("assembly", {}))
         if check_bbox and (full_bbox or not rules_match or (issue and stem not in measured)):
-            to_measure.append((stem, txt))
+            to_measure.append((stem, txt, meta.get("assembly", {})))
         if issue:
             cache_errors.append(f"{stem}: {issue}")
         else:

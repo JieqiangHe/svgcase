@@ -1,0 +1,53 @@
+{
+  "id": "scaffold-adapter-bridge",
+  "name": "Bivalent scaffold adapter",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "scaffold protein",
+    "adapter protein",
+    "14-3-3 dimer cradle",
+    "NINJA",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two opposing concave sockets bridge independent partners.",
+    "parts": {
+      "scaffold-spine": "Scaffold spine.",
+      "dock-socket-west": "Dock socket west.",
+      "dock-socket-east": "Dock socket east.",
+      "regulatory-ridge": "Regulatory ridge."
+    },
+    "scope": "Use for scaffold protein diagrams. Pairs with a pair of signaling proteins."
+  },
+  "palettes": [
+    {
+      "id": "neutral-violet",
+      "name": "Neutral / Violet",
+      "rationale": "Neutral identifies the scaffold spine.",
+      "fills": {
+        "scaffold-spine": "#cbcfd2",
+        "dock-socket-west": "#9f93b4",
+        "dock-socket-east": "#9f93b4",
+        "regulatory-ridge": "#ece9f1"
+      }
+    },
+    {
+      "id": "neutral-blue",
+      "name": "Neutral / Blue",
+      "rationale": "Neutral identifies the scaffold spine. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "scaffold-spine": "#cbcfd2",
+        "dock-socket-west": "#89a1bd",
+        "dock-socket-east": "#89a1bd",
+        "regulatory-ridge": "#e7edf3"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

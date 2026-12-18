@@ -1,0 +1,60 @@
+{
+  "id": "mark-lipid-anchor",
+  "name": "Lipid anchor pin",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "myristoylation",
+    "palmitoylation",
+    "prenylation anchor",
+    "lipid membrane tether",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A protein attachment site above a polar head directs two zigzag tails into the membrane.",
+    "parts": {
+      "acyl-zigzag-1": "Acyl zigzag 1.",
+      "acyl-zigzag-2": "Acyl zigzag 2.",
+      "thioester-head": "Thioester head.",
+      "anchor-site": "Anchor site."
+    },
+    "scope": "Use for myristoylation diagrams. Pairs with a membrane-associated protein."
+  },
+  "palettes": [
+    {
+      "id": "yellow-orange",
+      "name": "Yellow / Orange",
+      "rationale": "Yellow identifies the acyl zigzag 1.",
+      "fills": {
+        "acyl-zigzag-1": "#e7dab6",
+        "acyl-zigzag-2": "#cdb779",
+        "thioester-head": "#e3caba",
+        "anchor-site": "#98623e"
+      }
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the acyl zigzag 1. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "acyl-zigzag-1": "#c0cedd",
+        "acyl-zigzag-2": "#89a1bd",
+        "thioester-head": "#e2bfbb",
+        "anchor-site": "#98473e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  },
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 52
+    }
+  }
+}

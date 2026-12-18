@@ -1,0 +1,60 @@
+{
+  "id": "mark-persulfide",
+  "name": "Persulfidation pin",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "persulfidation pin",
+    "S-sulfhydration",
+    "SSH mark",
+    "H2S signaling PTM",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "The tether locates a modified cysteine carrying an additional sulfur atom.",
+    "parts": {
+      "tether-stalk": "Tether stalk.",
+      "anchor-site": "Anchor site.",
+      "persulfide-head": "Persulfide head.",
+      "symbol-ssh": "Symbol ssh."
+    },
+    "scope": "Use for persulfidation pin diagrams. Pairs with a cysteine-bearing protein."
+  },
+  "palettes": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "rationale": "Yellow identifies the tether stalk.",
+      "fills": {
+        "tether-stalk": "#cdb779",
+        "anchor-site": "#9a813c",
+        "persulfide-head": "#e7dab6",
+        "symbol-ssh": "#9a813c"
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "rationale": "Blue identifies the tether stalk. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "tether-stalk": "#89a1bd",
+        "anchor-site": "#4b698b",
+        "persulfide-head": "#c0cedd",
+        "symbol-ssh": "#4b698b"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  },
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 204
+    }
+  }
+}

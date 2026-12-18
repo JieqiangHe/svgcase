@@ -39,6 +39,7 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 
 ## Fitting and rendering
 
+- Working Model hits include `usageRole` and `assembly`. Use `strip_schematic: true` or `data-strip-schematic="1"` to hide declared labels, example cargo and other overlays while retaining membrane segments. `strip_membrane` removes both layers. Set `keep_flux` or `data-keep-flux="1"` to preserve the overlays. Container `lumenBox` coordinates are in the original 256-unit canvas.
 - Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` to remove stubs, arrows and schematic badges. To retain annotations, add `data-keep-flux="1"` (or `keep_flux: true` on `render_icon_svg`).
 - `nativeCytosolSide` describes the untransformed drawing. `bandPct` and `bandPctFlipY` locate the membrane within the cleaned body before and after a vertical flip. In svguest, set `data-membrane-y="620" data-cytosol="up"` to place a V-ATPase above the vacuolar lumen. Use `data-membrane-x` for lateral membranes.
 - Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.

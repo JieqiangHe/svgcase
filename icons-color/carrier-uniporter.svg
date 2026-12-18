@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#8db9b3 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2f5a54 }
+  </style>
+  <g id="carrier-uniporter">
+    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
+    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
+    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
+    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
+    <path id="rocker-bundle-left" class="c3 ink" d="M65 68 C94 37 108 107 128 126 L138 173 Q112 209 85 180 Q43 135 65 68 Z" />
+    <path id="rocker-bundle-right" class="c4 ink" d="M191 68 C162 37 148 107 128 126 L118 173 Q144 209 171 180 Q213 135 191 68 Z" />
+    <path id="central-binding-vestibule" class="c2 ink" d="M98 94 Q128 120 158 94 L141 146 Q128 174 115 146 Z" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "id": "ion-cation-bead",
+  "name": "Cation bead",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "cation",
+    "Ca2+",
+    "Na+",
+    "K+",
+    "H+",
+    "Fe2+",
+    "Mg2+",
+    "Zn2+",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A positive charge is centered inside a circular ionic rim.",
+    "parts": {
+      "cation-body": "Cation body.",
+      "inner-rim": "Inner rim.",
+      "plus-glyph": "Plus glyph."
+    },
+    "scope": "Use for cation diagrams. Pairs with a channel or pump."
+  },
+  "palettes": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "rationale": "Yellow identifies the cation body.",
+      "fills": {
+        "cation-body": "#e7dab6",
+        "inner-rim": "#f7f2e3",
+        "plus-glyph": "#9a813c"
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "rationale": "Blue identifies the cation body. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "cation-body": "#c0cedd",
+        "inner-rim": "#e7edf3",
+        "plus-glyph": "#4b698b"
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "rationale": "Orange identifies the cation body. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "cation-body": "#e3caba",
+        "inner-rim": "#f5ece5",
+        "plus-glyph": "#98623e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

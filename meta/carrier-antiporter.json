@@ -1,0 +1,82 @@
+{
+  "id": "carrier-antiporter",
+  "name": "Antiporter exchanger",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "antiporter",
+    "counter-transporter",
+    "exchanger",
+    "NHX",
+    "SOS1",
+    "CAX",
+    "CHX",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Paired transport domains move substrates in opposite directions.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "tm-domain-left": "Tm domain left.",
+      "tm-domain-right": "Tm domain right.",
+      "alternating-gate-core": "Alternating gate core.",
+      "exchange-arrow-up": "Exchange arrow up.",
+      "exchange-arrow-down": "Exchange arrow down."
+    },
+    "scope": "Use for antiporter diagrams. Pairs with independent solute labels."
+  },
+  "palettes": [
+    {
+      "id": "yellow-blue-teal-violet",
+      "name": "Yellow / Blue / Teal / Violet",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "tm-domain-left": "#c0cedd",
+        "tm-domain-right": "#c0cedd",
+        "alternating-gate-core": "#8db9b3",
+        "exchange-arrow-up": "#4d8981",
+        "exchange-arrow-down": "#655681"
+      }
+    },
+    {
+      "id": "blue-green-violet",
+      "name": "Blue / Green / Violet",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "tm-domain-left": "#c0cedd",
+        "tm-domain-right": "#c0cedd",
+        "alternating-gate-core": "#8bbb9a",
+        "exchange-arrow-up": "#4b8b5e",
+        "exchange-arrow-down": "#655681"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "schematicParts": [
+      "exchange-arrow-up",
+      "exchange-arrow-down"
+    ],
+    "cytosolSide": "both",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

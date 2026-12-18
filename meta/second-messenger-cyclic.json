@@ -1,0 +1,52 @@
+{
+  "id": "second-messenger-cyclic",
+  "name": "Cyclic second messenger",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "second messenger",
+    "cAMP",
+    "cGMP",
+    "cADPR",
+    "IP3",
+    "PA",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A phosphate bridge closes a second ring on a pentose scaffold.",
+    "parts": {
+      "cyclic-bridge-loop": "Cyclic bridge loop.",
+      "ribose-ring-die": "Ribose ring die.",
+      "phosphate-node": "Phosphate node."
+    },
+    "scope": "Use for second messenger diagrams. Pairs with a downstream reader domain."
+  },
+  "palettes": [
+    {
+      "id": "orange-yellow",
+      "name": "Orange / Yellow",
+      "rationale": "Orange identifies the cyclic bridge loop.",
+      "fills": {
+        "cyclic-bridge-loop": "#c89c7e",
+        "ribose-ring-die": "#e7dab6",
+        "phosphate-node": "#e3caba"
+      }
+    },
+    {
+      "id": "red-blue",
+      "name": "Red / Blue",
+      "rationale": "Red identifies the cyclic bridge loop. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "cyclic-bridge-loop": "#c8867e",
+        "ribose-ring-die": "#c0cedd",
+        "phosphate-node": "#e2bfbb"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

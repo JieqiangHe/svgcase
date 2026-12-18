@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.6.2';
+const VERSION = '1.7.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -659,6 +659,57 @@ const NEG_SCOPE_RE = /\b(pairs?\s+(?:directly\s+)?with|reserved\s+for|provided\s
 const ZH_STOP = new Set(['的', '和', '与', '及', '中', '里', '内', '上', '下', '图', '图标', '元素', '示意', '模型', '结构']);
 
 const ZH_TERMS = {
+  '模式图': ['working model'],
+  '机制图': ['working model'],
+  '通用原型': ['working model'],
+  '积木': ['working model'],
+  '双叶激酶': ['kinase-bilobed'],
+  '磷酸酶': ['phosphatase-pocket'],
+  '阅读器': ['reader-pocket-domain'],
+  '支架蛋白': ['scaffold-adapter-bridge'],
+  '四聚体': ['homotetramer-rosette'],
+  '六聚体': ['hexamer-aaa-ring'],
+  '单链泛素连接酶': ['e3-ligase-monomer'],
+  '激素受体': ['hormone-receptor-pocket'],
+  '转录激活': ['transcription-activator'],
+  '转录抑制': ['transcription-repressor'],
+  '无序区': ['disordered-idr-tail'],
+  '降解碎片': ['degraded-peptide-debris'],
+  '降解碎屑': ['degraded-peptide-debris'],
+  '单向转运': ['carrier-uniporter'],
+  '机械敏感通道': ['channel-mechanosensitive'],
+  '组氨酸激酶': ['receptor-histidine-kinase'],
+  '核孔复合体': ['nuclear-pore-complex'],
+  '转位子': ['organelle-translocon'],
+  '隔离膜': ['phagophore-cup'],
+  '吞噬泡': ['phagophore-cup'],
+  '空腔自噬体': ['autophagosome-empty'],
+  '囊泡融合': ['vacuole-vesicle-fusion'],
+  '顺式元件': ['cis-motif-box'],
+  '短末端反向重复': ['transposon-mite-tir'],
+  '茎环': ['rna-stem-loop'],
+  '阳离子': ['ion-cation-bead'],
+  '阴离子': ['ion-anion-diamond'],
+  '第二信使': ['second-messenger-cyclic'],
+  '过硫化': ['mark-persulfide'],
+  '脂锚定': ['mark-lipid-anchor'],
+  '阻断': ['mark-blocked-cross'],
+  '生物胁迫': ['cue-biotic-pathogen'],
+  '虫咬': ['cue-wounding-herbivory'],
+  '机械损伤': ['cue-wounding-herbivory'],
+  '淹水': ['cue-hypoxia-flooding'],
+  '涝害': ['cue-hypoxia-flooding'],
+  '低氧': ['cue-hypoxia-flooding'],
+  '重金属': ['cue-heavy-metal'],
+  '紫外线': ['cue-uv-radiation'],
+  '昼夜节律': ['cue-circadian-clock'],
+  '光周期': ['cue-circadian-clock'],
+  '蜡质': ['cuticle-wax-barrier'],
+  '筛管': ['phloem-sieve-companion'],
+  '伴胞': ['phloem-sieve-companion'],
+  '木本': ['tree-sapling-whole'],
+  '果树': ['tree-sapling-whole'],
+  '树苗': ['tree-sapling-whole'],
   '作物': ['plants-crops'], '果蔬': ['plants-crops'], '植物解剖': ['plant-anatomy'],
   '植物细胞': ['cells-membranes', 'plant-protoplast'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
   '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section'],
@@ -696,7 +747,7 @@ const ZH_TERMS = {
   '乙酰化': ['acetylation', 'acetyl', 'ac'], '磷酸化': ['phosphorylation', 'phospho'],
   '泛素化': ['ubiquitin', 'polyub'], '泛素': ['ubiquitin', 'polyub'],
   '糖基化': ['glycan', 'glcnac'], '棕榈酰化': ['palmitoylation'], '异戊二烯化': ['prenylation'],
-  '亚硝基化': ['nitrosylation'], '二硫键': ['disulfide'], '巴豆酰化': ['crotonyl'],
+  '亚硝基化': ['mark-nitrosyl', 'nitrosylation'], '二硫键': ['disulfide'], '巴豆酰化': ['crotonyl'],
   '乳酸化': ['lactyl'], '琥珀酰化': ['succinyl'], '瓜氨酸化': ['citrulline'],
   '修饰': ['modification', 'mark', 'ptm'], '标记': ['mark'],
   '读码器': ['reader'], '写码器': ['writer'], '擦除器': ['eraser'],
@@ -756,7 +807,7 @@ const ZH_TERMS = {
   '足迹': ['footprinting-profile', 'ribosome-footprint-rpfs', 'footprint'],
   '三维基因组': ['hic-contact-matrix', 'chromatin-loop-cohesin', 'chromatin-ab-compartments', '3d-genome'],
   '接触矩阵': ['hic-contact-matrix', 'contact-map'], '拓扑相关结构域': ['hic-contact-matrix', 'tad'],
-  '染色质环': ['chromatin-loop-cohesin', 'chromatin-loop'], '黏连蛋白': ['chromatin-loop-cohesin', 'cohesin'],
+  '染色质环': ['chromatin-enhancer-loop', 'chromatin-loop-cohesin', 'chromatin-loop'], '黏连蛋白': ['chromatin-loop-cohesin', 'cohesin'],
   '区室': ['chromatin-ab-compartments', 'compartment'], '邻近连接': ['hic-proximity-ligation', 'proximity-ligation'],
   '生物素': ['hic-proximity-ligation', 'biotin'],
   '重亚硫酸盐': ['bisulfite-conversion-site', 'bisulfite', 'wgbs'], '亚硫酸氢盐': ['bisulfite-conversion-site', 'bisulfite', 'wgbs'],
@@ -795,8 +846,8 @@ const ZH_TERMS = {
   '热循环': ['pcr-thermal-cycle', 'thermal-cycler'],
   '水通道蛋白': ['aquaporin-channel', 'aquaporin'], '水通道': ['aquaporin-channel', 'aquaporin'],
   '离子通道': ['ion-channel-gated', 'ion-channel'], '转运蛋白': ['abc-transporter', 'cotransporter-symport-antiport', 'proton-pump-atpase'],
-  '质子泵': ['proton-pump-atpase', 'proton-pump'], '同向转运': ['cotransporter-symport-antiport', 'symporter'],
-  '反向转运': ['cotransporter-symport-antiport', 'antiporter'], '转运体': ['cotransporter-symport-antiport', 'abc-transporter'],
+  '质子泵': ['proton-pump-atpase', 'proton-pump'], '同向转运': ['carrier-symporter', 'cotransporter-symport-antiport', 'symporter'],
+  '反向转运': ['carrier-antiporter', 'cotransporter-symport-antiport', 'antiporter'], '转运体': ['cotransporter-symport-antiport', 'abc-transporter'],
   '网格蛋白': ['vesicle-clathrin-coated', 'clathrin'], '胞吐': ['exocytosis-membrane-fusion', 'exocytosis'],
   '胞吞': ['vesicle-clathrin-coated', 'exocytosis-membrane-fusion', 'endocytosis'], '膜融合': ['exocytosis-membrane-fusion', 'membrane-fusion'],
   '自噬体': ['autophagosome-double-membrane', 'autophagosome'], '自噬': ['autophagosome-double-membrane', 'autophagy'],
@@ -825,7 +876,7 @@ const ZH_TERMS = {
   '内质网应激': ['er-unfolded-protein-upr', 'er-stress'], '未折叠蛋白': ['er-unfolded-protein-upr', 'upr'],
   '相分离': ['llps-protein-condensate', 'p-body', 'llps'], '液液相分离': ['llps-protein-condensate', 'llps'], '凝聚体': ['llps-protein-condensate', 'p-body', 'condensate'],
   '蛋白结构域': ['protein-domain-architecture', 'domain'], '异源二聚体': ['protein-heterodimer-complex', 'heterodimer'],
-  '同源二聚体': ['protein-heterodimer-complex', 'homodimer'], '二聚体': ['protein-heterodimer-complex', 'heterodimer'],
+  '同源二聚体': ['homodimer-symmetric', 'protein-heterodimer-complex', 'homodimer'], '二聚体': ['protein-heterodimer-complex', 'heterodimer'],
 
   '植物激素': ['hormone', 'auxin', 'abscisic', 'gibberellin', 'cytokinin', 'ethylene', 'jasmonic', 'salicylic', 'brassinolide', 'strigol'],
   '激素': ['hormone', 'auxin', 'abscisic', 'gibberellin', 'cytokinin', 'ethylene', 'jasmonic', 'salicylic', 'brassinolide', 'strigol'],
@@ -838,14 +889,14 @@ const ZH_TERMS = {
   '木质部': ['xylem'], '韧皮部': ['phloem'], '形成层': ['cambium'],
   '表皮': ['epidermis', 'epidermal'], '内皮层': ['endodermis'], '皮层': ['cortex'],
   '中柱鞘': ['pericycle'], '中柱': ['stele'], '凯氏带': ['casparian'],
-  '角质层': ['cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
+  '角质层': ['cuticle-wax-barrier', 'cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
   '叶片': ['leaf'], '叶子': ['leaf'], '叶': ['leaf'],
   '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['root-lateral-primordium', 'lateral'], '根毛': ['root-hair-cell', 'root-hair', 'root hair'],
   '根冠': ['root-cap', 'root cap'], '根尖': ['root-tip', 'root tip'], '根瘤': ['nodule'],
   '根系': ['root'], '根': ['root'], '分生组织': ['meristem'], '茎尖': ['shoot-apex', 'shoot apex'],
-  '茎': ['stem'], '幼苗': ['seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
+  '茎': ['stem'], '幼苗': ['tree-sapling-whole', 'seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
   '花序': ['floral', 'flower'], '花程式': ['floral-diagram'], '花图式': ['floral-diagram'],
   '花药': ['anther'], '花丝': ['filament'], '雄蕊': ['stamen'], '雌蕊': ['pistil'],
   '柱头': ['stigma'], '花柱': ['style'], '子房': ['ovary'], '胚珠': ['ovule'],
@@ -1605,7 +1656,7 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
   const phrase = fullNorm.replace(/[- ]+/g, ' ');
   const strictScored = [], softScored = [];
   const allowSoft = !singleGroup && !groups.some(g => g.partOnly) && (mixed || !/[\u3400-\u9fff]/.test(q));
-  const qualifier = /(?:^|-)(incompatible|chilling|freezing|necrosis|gun|crispr|amplicon|upset)(?:-|$)/;
+  const qualifier = /(?:^|-)(incompatible|chilling|freezing|necrosis|gun|crispr|amplicon|upset|active|repressed)(?:-|$)/;
   const inv = searchDocs._inv;
   inv.build();
   const context = inv.edge ? new Map() : null;

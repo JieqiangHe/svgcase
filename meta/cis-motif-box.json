@@ -1,0 +1,58 @@
+{
+  "id": "cis-motif-box",
+  "name": "Cis-regulatory motif",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "cis-regulatory element",
+    "response element",
+    "ABRE",
+    "DRE",
+    "CRT",
+    "G-box",
+    "W-box",
+    "binding motif",
+    "genomic track",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A raised sequence block exposes a major groove along the DNA axis.",
+    "parts": {
+      "dna-backbone-left": "Dna backbone left.",
+      "dna-backbone-right": "Dna backbone right.",
+      "motif-plate": "Motif plate.",
+      "binding-groove-top": "Binding groove top."
+    },
+    "scope": "Use for cis-regulatory element diagrams. Pairs with a transcription factor."
+  },
+  "palettes": [
+    {
+      "id": "blue-violet",
+      "name": "Blue / Violet",
+      "rationale": "Blue identifies the dna backbone left.",
+      "fills": {
+        "dna-backbone-left": "#89a1bd",
+        "dna-backbone-right": "#89a1bd",
+        "motif-plate": "#c0cedd",
+        "binding-groove-top": "#9f93b4"
+      }
+    },
+    {
+      "id": "violet-blue",
+      "name": "Violet / Blue",
+      "rationale": "Violet identifies the dna backbone left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dna-backbone-left": "#9f93b4",
+        "dna-backbone-right": "#9f93b4",
+        "motif-plate": "#ccc5d8",
+        "binding-groove-top": "#89a1bd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

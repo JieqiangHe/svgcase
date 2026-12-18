@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="homotetramer-rosette">
+    <circle id="central-tetramer-core" class="fill ink" cx="128" cy="128" r="56" />
+    <path id="subunit-n" class="fill-accent ink" d="M67 62 C85 21 168 25 180 57 C193 88 149 77 133 95 C116 114 55 93 67 62 Z" />
+    <path id="subunit-e" class="fill-deep ink" d="M194 67 C235 85 231 168 199 180 C168 193 179 149 161 133 C142 116 163 55 194 67 Z" />
+    <path id="subunit-s" class="fill-accent ink" d="M189 194 C171 235 88 231 76 199 C63 168 107 179 123 161 C140 142 201 163 189 194 Z" />
+    <path id="subunit-w" class="fill-deep ink" d="M62 189 C21 171 25 88 57 76 C88 63 77 107 95 123 C114 140 93 201 62 189 Z" />
+  </g>
+</svg>

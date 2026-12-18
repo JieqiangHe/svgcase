@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cue-circadian-clock">
+    <circle id="outer-bezel" class="fill-accent ink" cx="128" cy="128" r="96" />
+    <path id="day-hemisphere" class="fill-accent ink" d="M128 46 C19 46 19 210 128 210 Z" />
+    <path id="night-hemisphere" class="fill-deep ink" d="M128 46 C237 46 237 210 128 210 Z" />
+    <path id="crescent-inlay" class="fill ink" d="M167 76 C128 89 145 145 190 120 C164 120 154 95 167 76 Z" />
+    <path id="phase-hand" class="solid" d="M117 133 L73 81 L133 117 Q152 141 117 133 Z" />
+  </g>
+</svg>

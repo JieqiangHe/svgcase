@@ -1,0 +1,53 @@
+{
+  "id": "homodimer-symmetric",
+  "name": "Symmetric homodimer",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "homodimer",
+    "symmetric dimer",
+    "bZIP dimer",
+    "bHLH dimer",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two equivalent protomers associate along a central coiled coil.",
+    "parts": {
+      "dimer-interface-seam": "Dimer interface seam.",
+      "protomer-left": "Protomer left.",
+      "protomer-right": "Protomer right.",
+      "coiled-coil-zipper": "Coiled coil zipper."
+    },
+    "scope": "Use for homodimer diagrams. Pairs with paired binding sites."
+  },
+  "palettes": [
+    {
+      "id": "violet-teal",
+      "name": "Violet / Teal",
+      "rationale": "Violet identifies the dimer interface seam.",
+      "fills": {
+        "dimer-interface-seam": "#ece9f1",
+        "protomer-left": "#c2dbd8",
+        "protomer-right": "#8db9b3",
+        "coiled-coil-zipper": "#9f93b4"
+      }
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "rationale": "Violet identifies the dimer interface seam. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dimer-interface-seam": "#ece9f1",
+        "protomer-left": "#ccc5d8",
+        "protomer-right": "#9f93b4",
+        "coiled-coil-zipper": "#9f93b4"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

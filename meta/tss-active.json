@@ -1,0 +1,59 @@
+{
+  "id": "tss-active",
+  "name": "Induced transcription start",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "active TSS",
+    "induced transcription start site",
+    "activated promoter transcription",
+    "genomic track",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A bent initiation arrow and three nascent transcripts indicate active transcription.",
+    "parts": {
+      "dna-backbone": "Dna backbone.",
+      "tss-riser-elbow": "Tss riser elbow.",
+      "tss-arrowhead": "Tss arrowhead.",
+      "nascent-rna-1": "Nascent rna 1.",
+      "nascent-rna-2": "Nascent rna 2.",
+      "nascent-rna-3": "Nascent rna 3."
+    },
+    "scope": "Use for active TSS diagrams. Pairs with an activator."
+  },
+  "palettes": [
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the dna backbone.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "tss-riser-elbow": "#c0cedd",
+        "tss-arrowhead": "#4b698b",
+        "nascent-rna-1": "#e2bfbb",
+        "nascent-rna-2": "#c8867e",
+        "nascent-rna-3": "#e2bfbb"
+      }
+    },
+    {
+      "id": "blue-orange",
+      "name": "Blue / Orange",
+      "rationale": "Blue identifies the dna backbone. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "tss-riser-elbow": "#c0cedd",
+        "tss-arrowhead": "#4b698b",
+        "nascent-rna-1": "#e3caba",
+        "nascent-rna-2": "#c89c7e",
+        "nascent-rna-3": "#e3caba"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

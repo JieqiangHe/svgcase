@@ -1,0 +1,55 @@
+{
+  "id": "arc-atp-hydrolysis",
+  "name": "ATP hydrolysis arc",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "ATP hydrolysis arc",
+    "energy coupling arc",
+    "phosphorylation cofactor arc",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "The donor splits into a diphosphate product and free phosphate along a curved transfer path.",
+    "parts": {
+      "catalytic-arc-shaft": "Catalytic arc shaft.",
+      "arc-arrowhead": "Arc arrowhead.",
+      "triphosphate-donor-node": "Triphosphate donor node.",
+      "diphosphate-product-node": "Diphosphate product node.",
+      "pi-leaving-bead": "Pi leaving bead."
+    },
+    "scope": "Use for ATP hydrolysis arc diagrams. Pairs with a catalytic pocket."
+  },
+  "palettes": [
+    {
+      "id": "orange-yellow",
+      "name": "Orange / Yellow",
+      "rationale": "Orange identifies the catalytic arc shaft.",
+      "fills": {
+        "catalytic-arc-shaft": "#c89c7e",
+        "arc-arrowhead": "#98623e",
+        "triphosphate-donor-node": "#cdb779",
+        "diphosphate-product-node": "#e7dab6",
+        "pi-leaving-bead": "#e3caba"
+      }
+    },
+    {
+      "id": "red-blue",
+      "name": "Red / Blue",
+      "rationale": "Red identifies the catalytic arc shaft. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "catalytic-arc-shaft": "#c8867e",
+        "arc-arrowhead": "#98473e",
+        "triphosphate-donor-node": "#89a1bd",
+        "diphosphate-product-node": "#c0cedd",
+        "pi-leaving-bead": "#e2bfbb"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

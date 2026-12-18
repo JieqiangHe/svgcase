@@ -669,14 +669,13 @@ test('batch_search_icons missing_guidance and hydrate_figure_svg strip-membrane,
   assert.ok(!batch.isError);
   const res = batch.structuredContent;
   assert.equal(res.results_by_query['chloroplast'].match_quality, 'exact');
-  assert.equal(res.results_by_query['SOS1 antiporter'].hits[0].id, 'cotransporter-symport-antiport');
+  assert.equal(res.results_by_query['SOS1 antiporter'].hits[0].id, 'carrier-antiporter');
   assert.ok(Array.isArray(res.unmatched_queries) && res.unmatched_queries.includes('NHX1') && res.unmatched_queries.includes('MdNAC1'));
   const nhxGuide = res.results_by_query['NHX1'].missing_guidance;
   assert.ok(nhxGuide && nhxGuide.archetype && nhxGuide.archetype.id === 'cotransporter-symport-antiport');
   const nacGuide = res.results_by_query['MdNAC1'].missing_guidance;
   assert.ok(nacGuide && nacGuide.archetype && nacGuide.archetype.id === 'transcription-factor');
-  const feGuide = res.results_by_query['Fe2+ ion'].missing_guidance;
-  assert.ok(feGuide && feGuide.custom_mineral_plate.family === 'yellow');
+  assert.equal(res.results_by_query['Fe2+ ion'].hits[0].id, 'ion-cation-bead');
 
   const compSvg = [
     '<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="90mm" viewBox="0 0 1400 900">',
@@ -786,7 +785,7 @@ test('protein guidance and organelle and root docking respect actual roles', asy
 test('clean membrane geometry and topology are consistent across search, detail and render', async () => {
   const { stubIds, schematicIds } = await import('../geometry.mjs');
   const index = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'mcp-index.json'))).icons;
-  const symmetric = new Set(['cotransporter-symport-antiport', 'light-harvesting-complex',
+  const symmetric = new Set(['carrier-uniporter', 'carrier-antiporter', 'carrier-symporter', 'organelle-translocon', 'cotransporter-symport-antiport', 'light-harvesting-complex',
     'nanopore-protein-pore', 'nanopore-adaptive-sampling', 'protein-nanopore-seq']);
   let count = 0;
   for (const icon of index) {
@@ -808,7 +807,7 @@ test('clean membrane geometry and topology are consistent across search, detail 
     assert.doesNotMatch(clean.svg, /<text\b|id="[^"]*(?:arrow|badge)/);
     assert.match(info.dock, /data-membrane-y=.*data-cytosol=.*bandPct=.*bandPctFlipY=/);
   }
-  assert.equal(count, 20);
+  assert.equal(count, 27);
   const rows = (await server.callTool('batch_search_icons', { queries: ['V-ATPase', 'proton-pump-atpase', 'cotransporter-symport-antiport'] })).structuredContent.results_by_query;
   const v = rows['V-ATPase'].hits[0];
   assert.deepEqual(v.strippedBbox, [60, 58, 196, 206]);
@@ -969,4 +968,40 @@ test('SC-03: unknown, mixed, valid internal, same-value and malformed overrides'
   const bad = await server.callTool('render_icon_svg', { id, overrides: { missing: 'invalid' } });
   assert.ok(bad.isError);
   assert.match(bad.content[0].text, /Invalid hex override/);
+});
+
+test('assembly metadata and clean placement are consistent across MCP tools', async () => {
+  const call = async (tool, args) => (await server.callTool(tool, args)).structuredContent;
+  for (const id of ['proteasome-26s', 'receptor-kinase-lrr', 'autophagosome-double-membrane']) {
+    const info = (await call('get_icon_details', { id })).icons[0];
+    const clean = await call('render_icon_svg', { id, strip_schematic: true });
+    const kept = await call('render_icon_svg', { id, strip_schematic: true, keep_flux: true });
+    const figure = await call('hydrate_figure_svg', {
+      svg: '<svg><g data-svgcase-ref="' + id + '" data-strip-schematic="1" data-box="0 0 128 128"/></svg>'
+    });
+    assert.equal(figure.resolved.length, 1);
+    assert.deepEqual(clean.assembly, info.assembly);
+    for (const part of info.assembly.schematicParts) {
+      assert.ok(kept.svg.includes('id="' + part + '"'), part);
+      assert.ok(!clean.svg.includes('id="' + part + '"'), part);
+      assert.ok(!figure.svg.includes(part), part);
+    }
+    if (id === 'receptor-kinase-lrr') assert.match(clean.svg, /id="pm-left"/);
+    else assert.equal(info.membraneY, undefined);
+    if (id === 'proteasome-26s') assert.ok(clean.bbox[1] > kept.bbox[1]);
+    if (id.startsWith('autophagosome')) assert.deepEqual(info.assembly.lumenBox, [74, 74, 182, 182]);
+  }
+});
+
+test('Chinese archetype queries carry usage roles in single and batch results', async () => {
+  const cases = [['双叶激酶', 'kinase-bilobed', 'soluble'], ['同向转运', 'carrier-symporter', 'structural'],
+    ['空腔自噬体', 'autophagosome-empty', 'container']];
+  const rows = (await server.callTool('batch_search_icons', { queries: cases.map(c => c[0]) })).structuredContent.results_by_query;
+  for (const [query, id, role] of cases) {
+    const hit = (await server.callTool('search_icons', { query })).structuredContent.results[0];
+    assert.equal(hit.id, id);
+    assert.equal(hit.usageRole, role + '-archetype');
+    assert.equal(hit.assembly.role, hit.usageRole);
+    assert.deepEqual(rows[query].hits[0].assembly, hit.assembly);
+  }
 });

@@ -1,0 +1,63 @@
+{
+  "id": "transposon-mite-tir",
+  "name": "MITE insertion",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "MITE",
+    "terminal inverted repeat",
+    "TIR transposon",
+    "DNA transposon insertion",
+    "genomic track",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Inward terminal inverted repeats flank a short spacer inside a target site duplication.",
+    "parts": {
+      "dna-backbone-left": "Dna backbone left.",
+      "dna-backbone-right": "Dna backbone right.",
+      "tsd-flank-left": "Tsd flank left.",
+      "tsd-flank-right": "Tsd flank right.",
+      "internal-spacer": "Internal spacer.",
+      "tir-triangle-left": "Tir triangle left.",
+      "tir-triangle-right": "Tir triangle right."
+    },
+    "scope": "Use for MITE diagrams. Pairs with a cis-regulatory motif."
+  },
+  "palettes": [
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the dna backbone left.",
+      "fills": {
+        "dna-backbone-left": "#89a1bd",
+        "dna-backbone-right": "#89a1bd",
+        "tsd-flank-left": "#c0cedd",
+        "tsd-flank-right": "#c0cedd",
+        "internal-spacer": "#e7edf3",
+        "tir-triangle-left": "#c8867e",
+        "tir-triangle-right": "#c8867e"
+      }
+    },
+    {
+      "id": "blue-orange",
+      "name": "Blue / Orange",
+      "rationale": "Blue identifies the dna backbone left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dna-backbone-left": "#89a1bd",
+        "dna-backbone-right": "#89a1bd",
+        "tsd-flank-left": "#c0cedd",
+        "tsd-flank-right": "#c0cedd",
+        "internal-spacer": "#e7edf3",
+        "tir-triangle-left": "#c89c7e",
+        "tir-triangle-right": "#c89c7e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

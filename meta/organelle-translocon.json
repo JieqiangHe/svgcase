@@ -1,0 +1,69 @@
+{
+  "id": "organelle-translocon",
+  "name": "Organelle protein translocon",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "protein translocon",
+    "TOC-TIC",
+    "TOM-TIM",
+    "Sec61 import channel",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A chaperone collar aligns the outer import pore with the inner membrane channel.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "outer-pore-barrel": "Outer pore barrel.",
+      "inner-channel-core": "Inner channel core.",
+      "intermembrane-chaperone-ring": "Intermembrane chaperone ring."
+    },
+    "scope": "Use for protein translocon diagrams. Pairs with an incoming peptide."
+  },
+  "palettes": [
+    {
+      "id": "yellow-violet-teal",
+      "name": "Yellow / Violet / Teal",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "outer-pore-barrel": "#ccc5d8",
+        "inner-channel-core": "#8db9b3",
+        "intermembrane-chaperone-ring": "#e8f2f1"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "outer-pore-barrel": "#c0cedd",
+        "inner-channel-core": "#8bbb9a",
+        "intermembrane-chaperone-ring": "#e8f3eb"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "both",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

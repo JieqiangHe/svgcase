@@ -1,0 +1,54 @@
+{
+  "id": "arc-redox-cofactor",
+  "name": "Redox cofactor arc",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "redox cofactor arc",
+    "NADPH/NADP+ arc",
+    "NADH",
+    "GSH/GSSG",
+    "ferredoxin electron transfer",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "The filled donor and pale acceptor distinguish the two ends of electron transfer.",
+    "parts": {
+      "redox-arc-shaft": "Redox arc shaft.",
+      "arc-arrowhead": "Arc arrowhead.",
+      "reduced-donor-bead": "Reduced donor bead.",
+      "oxidized-acceptor-bead": "Oxidized acceptor bead."
+    },
+    "scope": "Use for redox cofactor arc diagrams. Pairs with an oxidoreductase."
+  },
+  "palettes": [
+    {
+      "id": "teal-yellow",
+      "name": "Teal / Yellow",
+      "rationale": "Teal identifies the redox arc shaft.",
+      "fills": {
+        "redox-arc-shaft": "#c2dbd8",
+        "arc-arrowhead": "#4d8981",
+        "reduced-donor-bead": "#cdb779",
+        "oxidized-acceptor-bead": "#f7f2e3"
+      }
+    },
+    {
+      "id": "green-blue",
+      "name": "Green / Blue",
+      "rationale": "Green identifies the redox arc shaft. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "redox-arc-shaft": "#c1dcc9",
+        "arc-arrowhead": "#4b8b5e",
+        "reduced-donor-bead": "#89a1bd",
+        "oxidized-acceptor-bead": "#e7edf3"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

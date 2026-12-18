@@ -1,0 +1,59 @@
+{
+  "id": "e3-ligase-monomer",
+  "name": "Monomeric E3 ligase",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "RING E3 ligase",
+    "U-box E3",
+    "HECT E3",
+    "PUB",
+    "COP1",
+    "MIEL1",
+    "SINAT",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "An angled linker juxtaposes the substrate arm and a zinc-stabilized E2 docking domain.",
+    "parts": {
+      "central-linker": "Central linker.",
+      "substrate-binding-arm": "Substrate binding arm.",
+      "ring-e2-dock": "Ring e2 dock.",
+      "zinc-knuckle-1": "Zinc knuckle 1.",
+      "zinc-knuckle-2": "Zinc knuckle 2."
+    },
+    "scope": "Use for RING E3 ligase diagrams. Pairs with a ubiquitin donor."
+  },
+  "palettes": [
+    {
+      "id": "violet-teal",
+      "name": "Violet / Teal",
+      "rationale": "Violet identifies the central linker.",
+      "fills": {
+        "central-linker": "#9f93b4",
+        "substrate-binding-arm": "#ccc5d8",
+        "ring-e2-dock": "#c2dbd8",
+        "zinc-knuckle-1": "#8db9b3",
+        "zinc-knuckle-2": "#8db9b3"
+      }
+    },
+    {
+      "id": "violet-green",
+      "name": "Violet / Green",
+      "rationale": "Violet identifies the central linker. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "central-linker": "#9f93b4",
+        "substrate-binding-arm": "#ccc5d8",
+        "ring-e2-dock": "#c1dcc9",
+        "zinc-knuckle-1": "#8bbb9a",
+        "zinc-knuckle-2": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

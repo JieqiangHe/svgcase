@@ -1,0 +1,56 @@
+{
+  "id": "cue-hypoxia-flooding",
+  "name": "Flooding and hypoxia",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "hypoxia cue",
+    "waterlogging stress",
+    "flooding submergence",
+    "low-oxygen stress",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A water table overtops a submerged zone with sparse gas bubbles.",
+    "parts": {
+      "submerged-zone": "Submerged zone.",
+      "waterline-wave": "Waterline wave.",
+      "depleted-bubble-1": "Depleted bubble 1.",
+      "depleted-bubble-2": "Depleted bubble 2.",
+      "depleted-bubble-3": "Depleted bubble 3."
+    },
+    "scope": "Use for hypoxia cue diagrams. Pairs with a waterlogged plant."
+  },
+  "palettes": [
+    {
+      "id": "blue-neutral",
+      "name": "Blue / Neutral",
+      "rationale": "Blue identifies the submerged zone.",
+      "fills": {
+        "submerged-zone": "#c0cedd",
+        "waterline-wave": "#89a1bd",
+        "depleted-bubble-1": "#ebedef",
+        "depleted-bubble-2": "#cbcfd2",
+        "depleted-bubble-3": "#ebedef"
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "rationale": "Blue identifies the submerged zone. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "submerged-zone": "#c0cedd",
+        "waterline-wave": "#89a1bd",
+        "depleted-bubble-1": "#e7edf3",
+        "depleted-bubble-2": "#c0cedd",
+        "depleted-bubble-3": "#e7edf3"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

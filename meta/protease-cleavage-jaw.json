@@ -1,0 +1,54 @@
+{
+  "id": "protease-cleavage-jaw",
+  "name": "Protease cleavage jaw",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protease",
+    "peptidase",
+    "caspase",
+    "metacaspase",
+    "cleavage enzyme",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A hinge brings a catalytic notch down against a peptide-binding jaw.",
+    "parts": {
+      "upper-catalytic-jaw": "Upper catalytic jaw.",
+      "lower-binding-jaw": "Lower binding jaw.",
+      "active-triad-notch": "Active triad notch.",
+      "hinge-domain": "Hinge domain."
+    },
+    "scope": "Use for protease diagrams. Pairs with cleaved peptide fragments."
+  },
+  "palettes": [
+    {
+      "id": "orange-red",
+      "name": "Orange / Red",
+      "rationale": "Orange identifies the upper catalytic jaw.",
+      "fills": {
+        "upper-catalytic-jaw": "#e3caba",
+        "lower-binding-jaw": "#f5ece5",
+        "active-triad-notch": "#c8867e",
+        "hinge-domain": "#c89c7e"
+      }
+    },
+    {
+      "id": "red-orange",
+      "name": "Red / Orange",
+      "rationale": "Red identifies the upper catalytic jaw. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "upper-catalytic-jaw": "#e2bfbb",
+        "lower-binding-jaw": "#f5e7e6",
+        "active-triad-notch": "#c89c7e",
+        "hinge-domain": "#c8867e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

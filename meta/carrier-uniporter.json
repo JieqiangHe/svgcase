@@ -1,0 +1,71 @@
+{
+  "id": "carrier-uniporter",
+  "name": "Facilitated uniporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "uniporter",
+    "facilitated transporter",
+    "SWEET",
+    "GLUT",
+    "sugar transporter",
+    "nutrient carrier",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Two rocking bundles frame one outward-facing substrate cavity.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "rocker-bundle-left": "Rocker bundle left.",
+      "rocker-bundle-right": "Rocker bundle right.",
+      "central-binding-vestibule": "Central binding vestibule."
+    },
+    "scope": "Use for uniporter diagrams. Pairs with a sugar or nutrient bead."
+  },
+  "palettes": [
+    {
+      "id": "yellow-teal",
+      "name": "Yellow / Teal",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "rocker-bundle-left": "#c2dbd8",
+        "rocker-bundle-right": "#8db9b3",
+        "central-binding-vestibule": "#f7f2e3"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "rocker-bundle-left": "#c1dcc9",
+        "rocker-bundle-right": "#8bbb9a",
+        "central-binding-vestibule": "#e7edf3"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "both",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

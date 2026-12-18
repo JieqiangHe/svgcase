@@ -1,0 +1,57 @@
+{
+  "id": "rna-stem-loop",
+  "name": "RNA stem-loop",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "RNA stem-loop",
+    "3p-UTR structural motif",
+    "TLS mobility zip-code",
+    "riboswitch hairpin",
+    "IRES stem-loop",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A base-paired stem presents an apical recognition loop between single-stranded flanks.",
+    "parts": {
+      "flank-5p": "Flank 5p.",
+      "flank-3p": "Flank 3p.",
+      "base-rungs": "Base rungs.",
+      "paired-stem-rails": "Paired stem rails.",
+      "apical-recognition-loop": "Apical recognition loop."
+    },
+    "scope": "Use for RNA stem-loop diagrams. Pairs with an RNA-binding protein."
+  },
+  "palettes": [
+    {
+      "id": "red-orange",
+      "name": "Red / Orange",
+      "rationale": "Red identifies the flank 5p.",
+      "fills": {
+        "flank-5p": "#e2bfbb",
+        "flank-3p": "#e2bfbb",
+        "base-rungs": "#c89c7e",
+        "paired-stem-rails": "#c8867e",
+        "apical-recognition-loop": "#e2bfbb"
+      }
+    },
+    {
+      "id": "orange-red",
+      "name": "Orange / Red",
+      "rationale": "Orange identifies the flank 5p. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "flank-5p": "#e3caba",
+        "flank-3p": "#e3caba",
+        "base-rungs": "#c8867e",
+        "paired-stem-rails": "#c89c7e",
+        "apical-recognition-loop": "#e3caba"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

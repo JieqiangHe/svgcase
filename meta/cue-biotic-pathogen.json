@@ -1,0 +1,56 @@
+{
+  "id": "cue-biotic-pathogen",
+  "name": "Biotic stress cue",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "biotic stress cue",
+    "pathogen attack",
+    "PAMP/MAMP elicitor",
+    "microbial infection signal",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A germinating spore extends an infection peg across a halo of elicitors.",
+    "parts": {
+      "elicitor-halo": "Elicitor halo.",
+      "halo-interior": "Halo interior.",
+      "infection-peg": "Infection peg.",
+      "spore-body": "Spore body.",
+      "spore-septum": "Spore septum."
+    },
+    "scope": "Use for biotic stress cue diagrams. Pairs with a surface receptor."
+  },
+  "palettes": [
+    {
+      "id": "red-earth",
+      "name": "Red / Earth",
+      "rationale": "Red identifies the elicitor halo.",
+      "fills": {
+        "elicitor-halo": "#e2bfbb",
+        "halo-interior": "#ffffff",
+        "infection-peg": "#a0825d",
+        "spore-body": "#c8867e",
+        "spore-septum": "#d4c2a3"
+      }
+    },
+    {
+      "id": "orange-earth",
+      "name": "Orange / Earth",
+      "rationale": "Orange identifies the elicitor halo. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "elicitor-halo": "#e3caba",
+        "halo-interior": "#ffffff",
+        "infection-peg": "#a0825d",
+        "spore-body": "#c89c7e",
+        "spore-septum": "#d4c2a3"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

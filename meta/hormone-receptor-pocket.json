@@ -1,0 +1,54 @@
+{
+  "id": "hormone-receptor-pocket",
+  "name": "Gated hormone receptor",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "intracellular hormone receptor",
+    "PYR1",
+    "PYL",
+    "RCAR",
+    "GID1",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A mobile latch seals the deep ligand cavity and presents a co-receptor docking face.",
+    "parts": {
+      "receptor-barrel": "Receptor barrel.",
+      "ligand-cavity": "Ligand cavity.",
+      "gate-latch-lid": "Gate latch lid.",
+      "co-receptor-interface": "Co receptor interface."
+    },
+    "scope": "Use for intracellular hormone receptor diagrams. Pairs with a hexagonal hormone bead."
+  },
+  "palettes": [
+    {
+      "id": "green-teal",
+      "name": "Green / Teal",
+      "rationale": "Green identifies the receptor barrel.",
+      "fills": {
+        "receptor-barrel": "#c1dcc9",
+        "ligand-cavity": "#8db9b3",
+        "gate-latch-lid": "#e8f3eb",
+        "co-receptor-interface": "#c2dbd8"
+      }
+    },
+    {
+      "id": "teal-green",
+      "name": "Teal / Green",
+      "rationale": "Teal identifies the receptor barrel. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "receptor-barrel": "#c2dbd8",
+        "ligand-cavity": "#8bbb9a",
+        "gate-latch-lid": "#e8f2f1",
+        "co-receptor-interface": "#c1dcc9"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

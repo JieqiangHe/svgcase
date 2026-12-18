@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cdb779 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#8db9b3 }
+    .c1.ink { stroke:#6a561f }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#605757 }
+    .c4.ink { stroke:#2f5a54 }
+  </style>
+  <g id="vesicle-uncoated">
+    <circle id="outer-leaflet-ring" class="c1 ink" cx="128" cy="128" r="96" />
+    <circle id="bilayer-annulus" class="c2 ink detail" cx="128" cy="128" r="88" />
+    <circle id="empty-vesicle-lumen" class="c3 ink detail" cx="128" cy="128" r="81" />
+    <path id="snare-dock-bud" class="c4 ink" d="M184 65 Q171 48 193 43 Q215 38 215 60 Q215 82 194 75 Z" />
+  </g>
+</svg>

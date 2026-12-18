@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mark-glycan-branch">
+    <path id="stem-bond" class="fill-deep ink" d="M124 84 L132 84 L132 212 L124 212 Z" />
+    <circle id="anchor-site" class="solid" cx="128" cy="212" r="7" />
+    <path id="core-glcnac-1" class="fill-deep ink" d="M108 152 L148 152 L148 192 L108 192 Z" />
+    <path id="core-glcnac-2" class="fill-accent ink" d="M108 104 L148 104 L148 144 L108 144 Z" />
+    <path id="mannose-fork" class="fill-deep ink" d="M108 92 L60 56 L72 44 L116 72 Q128 80 140 72 L184 44 L196 56 L148 92 Q128 104 108 92 Z" />
+    <circle id="branch-sugar-left" class="fill-accent ink" cx="64" cy="52" r="22" />
+    <circle id="branch-sugar-right" class="fill-accent ink" cx="192" cy="52" r="22" />
+  </g>
+</svg>

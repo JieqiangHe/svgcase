@@ -1,0 +1,55 @@
+{
+  "id": "kinase-bilobed",
+  "name": "Bilobed protein kinase",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protein kinase",
+    "SnRK2",
+    "MAPK",
+    "CIPK",
+    "CDPK",
+    "AMPK",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A small beta-rich N lobe faces a helical C lobe across the ATP hinge.",
+    "parts": {
+      "atp-hinge-pocket": "Atp hinge pocket.",
+      "c-lobe": "C lobe.",
+      "n-lobe": "N lobe.",
+      "activation-loop": "Activation loop."
+    },
+    "scope": "Use for protein kinase diagrams. Pairs with an ATP hydrolysis arc."
+  },
+  "palettes": [
+    {
+      "id": "violet-teal",
+      "name": "Violet / Teal",
+      "rationale": "Violet identifies the atp hinge pocket.",
+      "fills": {
+        "atp-hinge-pocket": "#9f93b4",
+        "c-lobe": "#c2dbd8",
+        "n-lobe": "#e8f2f1",
+        "activation-loop": "#ccc5d8"
+      }
+    },
+    {
+      "id": "violet-green",
+      "name": "Violet / Green",
+      "rationale": "Violet identifies the atp hinge pocket. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "atp-hinge-pocket": "#9f93b4",
+        "c-lobe": "#c1dcc9",
+        "n-lobe": "#e8f3eb",
+        "activation-loop": "#ccc5d8"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

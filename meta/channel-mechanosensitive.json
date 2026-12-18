@@ -1,0 +1,74 @@
+{
+  "id": "channel-mechanosensitive",
+  "name": "Mechanosensitive channel",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "mechanosensitive channel",
+    "stretch-activated channel",
+    "OSCA",
+    "MCA",
+    "MSL",
+    "Piezo",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Curved peripheral blades couple membrane tension to an axial pore above a cytosolic latch.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "curved-blade-left": "Curved blade left.",
+      "curved-blade-right": "Curved blade right.",
+      "central-conductance-pore": "Central conductance pore.",
+      "cytosolic-latch-beam": "Cytosolic latch beam."
+    },
+    "scope": "Use for mechanosensitive channel diagrams. Pairs with an ion flux arrow."
+  },
+  "palettes": [
+    {
+      "id": "yellow-blue-teal",
+      "name": "Yellow / Blue / Teal",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "curved-blade-left": "#c0cedd",
+        "curved-blade-right": "#c0cedd",
+        "central-conductance-pore": "#e8f2f1",
+        "cytosolic-latch-beam": "#8db9b3"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "curved-blade-left": "#c0cedd",
+        "curved-blade-right": "#c0cedd",
+        "central-conductance-pore": "#e8f3eb",
+        "cytosolic-latch-beam": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

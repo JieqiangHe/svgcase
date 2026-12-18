@@ -1,0 +1,65 @@
+{
+  "id": "degraded-peptide-debris",
+  "name": "Peptide degradation debris",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protein degradation fragments",
+    "proteolysis debris",
+    "cleaved peptides",
+    "degraded substrate",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Short peptide curls disperse among released amino acids.",
+    "parts": {
+      "peptide-shard-1": "Peptide shard 1.",
+      "peptide-shard-2": "Peptide shard 2.",
+      "peptide-shard-3": "Peptide shard 3.",
+      "peptide-shard-4": "Peptide shard 4.",
+      "residue-bead-1": "Residue bead 1.",
+      "residue-bead-2": "Residue bead 2.",
+      "residue-bead-3": "Residue bead 3.",
+      "residue-bead-4": "Residue bead 4."
+    },
+    "scope": "Use for protein degradation fragments diagrams. Pairs with a protease or proteasome."
+  },
+  "palettes": [
+    {
+      "id": "neutral-orange",
+      "name": "Neutral / Orange",
+      "rationale": "Neutral identifies the peptide shard 1.",
+      "fills": {
+        "peptide-shard-1": "#cbcfd2",
+        "peptide-shard-2": "#9da3aa",
+        "peptide-shard-3": "#cbcfd2",
+        "peptide-shard-4": "#9da3aa",
+        "residue-bead-1": "#c89c7e",
+        "residue-bead-2": "#c89c7e",
+        "residue-bead-3": "#c89c7e",
+        "residue-bead-4": "#c89c7e"
+      }
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the peptide shard 1. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "peptide-shard-1": "#c0cedd",
+        "peptide-shard-2": "#89a1bd",
+        "peptide-shard-3": "#c0cedd",
+        "peptide-shard-4": "#89a1bd",
+        "residue-bead-1": "#c8867e",
+        "residue-bead-2": "#c8867e",
+        "residue-bead-3": "#c8867e",
+        "residue-bead-4": "#c8867e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

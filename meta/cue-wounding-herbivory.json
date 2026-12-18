@@ -1,0 +1,53 @@
+{
+  "id": "cue-wounding-herbivory",
+  "name": "Wounding and herbivory",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "mechanical wounding cue",
+    "insect herbivory stress",
+    "leaf bite damage",
+    "DAMP trigger",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Torn leaf tissue exposes a serrated wound edge beneath damage signals.",
+    "parts": {
+      "leaf-sector": "Leaf sector.",
+      "serrated-wound-margin": "Serrated wound margin.",
+      "midrib": "Midrib.",
+      "damage-shock-ticks": "Damage shock ticks."
+    },
+    "scope": "Use for mechanical wounding cue diagrams. Pairs with a jasmonate response."
+  },
+  "palettes": [
+    {
+      "id": "green-red",
+      "name": "Green / Red",
+      "rationale": "Green identifies the leaf sector.",
+      "fills": {
+        "leaf-sector": "#c1dcc9",
+        "serrated-wound-margin": "#c8867e",
+        "midrib": "#8bbb9a",
+        "damage-shock-ticks": "#98473e"
+      }
+    },
+    {
+      "id": "teal-orange",
+      "name": "Teal / Orange",
+      "rationale": "Teal identifies the leaf sector. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "leaf-sector": "#c2dbd8",
+        "serrated-wound-margin": "#c89c7e",
+        "midrib": "#8db9b3",
+        "damage-shock-ticks": "#98623e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}

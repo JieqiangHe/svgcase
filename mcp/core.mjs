@@ -22,7 +22,7 @@ const SERVER_INSTRUCTIONS = [
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
   '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Focal-weighted compactness & creative seam-bridging: keep schematic/contextual zones (overview plants, soil strips, cues, headers, outcomes) ultra-compact and devote primary (yet still tight, zero-void) breathing room to the focal mechanistic interaction. Whenever elements cannot splice cleanly directly (e.g. curved organelle membrane + straight transporter, cross-scale tissue-to-cell transition, protein docking interfaces, or a rigid organelle icon like vacuole whose baked-in pumps collide with custom transporters), actively craft custom Mineral Plate transitional bridges (zoom-callout tangent lines, rotated stripped transporters with local membrane collar, regulatory tails/pockets/complex halos, or a clean custom Mineral Plate compartment contour hosting stripped svgcase transporters) rather than forcing awkward overlapping stamps.',
-  '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
+  '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-schematic="1", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
   '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg only when you need raw SVG markup of a single element.'
 ].join('\n');
 
@@ -63,7 +63,20 @@ const PORT_FAMILIES_SPEC = {
   }
 };
 
-const cleanParts = [...stubIds, ...schematicIds];
+function assemblyHidden(entry, strip, schematic, keepFlux) {
+  const asm = entry?.assembly;
+  const membrane = strip && entry?.hasMembraneStubs;
+  const hidden = new Set(membrane ? [...stubIds, ...(asm?.membraneStubs || [])] : []);
+  if (!keepFlux && (strip || schematic)) {
+    for (const id of asm?.schematicParts || []) hidden.add(id);
+    if (membrane) for (const id of schematicIds) hidden.add(id);
+  }
+  return hidden;
+}
+
+function assemblyInfo(entry) {
+  return entry?.assembly ? { assembly: entry.assembly, usageRole: entry.usageRole } : {};
+}
 
 function membraneGeometry(item) {
   if (!item?.hasMembraneStubs) return {};
@@ -367,6 +380,7 @@ export const TOOL_DEFINITIONS = [
           description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
         },
         harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
+        strip_schematic: { type: 'boolean', description: 'Hide showcase cargo, labels and badges while retaining membrane stubs.' },
         keep_flux: { type: 'boolean', description: 'Retain built-in schematic flux arrows and labels when stripping the membrane.' },
         strip_membrane: {
           type: 'boolean',
@@ -882,6 +896,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
     const dock = dockHintFor(mcp, item, view);
     if (dock) out.dock = dock;
+    Object.assign(out, assemblyInfo(mcp));
     if (CONTEXT_ICONS.has(item.id)) out.usageRole = 'context-organelle';
     if (matchInfo) {
       out.score = matchInfo.score;
@@ -1040,6 +1055,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         name: meta.name,
         kind: meta.kind,
         category: meta.categories[0],
+        ...assemblyInfo(mcp),
         ...(CONTEXT_ICONS.has(meta.id) ? { usageRole: 'context-organelle' } : {}),
         aliases: meta.aliases,
         bbox: mcp ? mcp.bbox : [18, 18, 238, 238],
@@ -1120,10 +1136,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const strokeScale = typeof args.stroke_scale === 'number' && isFinite(args.stroke_scale) && args.stroke_scale > 0
       ? args.stroke_scale
       : 1;
-    const hideSet = new Set();
-    if (args.strip_membrane && idxState.mcpById.get(id)?.hasMembraneStubs) {
-      for (const mid of args.keep_flux ? stubIds : cleanParts) hideSet.add(mid);
-    }
+    const hideSet = assemblyHidden(idxState.mcpById.get(id), args.strip_membrane, args.strip_schematic, args.keep_flux);
     if (Array.isArray(args.hide_parts)) {
       for (const pid of args.hide_parts) {
         const clean = String(pid || '').trim();
@@ -1243,7 +1256,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       }
     }
 
-    const baseBox = ((args.hide_parts?.length || (args.keep_flux && args.strip_membrane)) && visibleBounds(graySvg, id, hideSet)) ||
+    const baseBox = ((args.hide_parts?.length || args.strip_schematic || (args.keep_flux && args.strip_membrane)) && visibleBounds(graySvg, id, hideSet)) ||
       (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
     const effBbox = meta.tiling && tiles > 1
       ? [
@@ -1264,6 +1277,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       css_mode: cssMode,
       viewBox: `0 0 ${totalW} ${totalH}`,
       bbox: effBbox,
+      ...assemblyInfo(mcp),
       ...(overrides ? { unknown_parts: unknownParts, matched_parts: matchedParts } : {}),
       ...(warning ? { warning } : {}),
       ...membraneGeometry(mcp),
@@ -1285,11 +1299,12 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       throw new Error('svg payload exceeds 512 KB limit');
     }
     const provider = {
-      async getIndexEntry(id, hideParts, strip, keepFlux) {
+      async getIndexEntry(id, hideParts, strip, keepFlux, schematic) {
         const entry = idxState.mcpById.get(id);
-        if (entry && (hideParts?.length || (strip && keepFlux))) {
+        if (entry && (hideParts?.length || schematic || (strip && keepFlux))) {
           const gray = await loadAsset('getGraySvg', id);
-          const hidden = new Set([...(strip && entry.hasMembraneStubs ? (keepFlux ? stubIds : cleanParts) : []), ...(hideParts || [])]);
+          const hidden = assemblyHidden(entry, strip, schematic, keepFlux);
+          for (const part of hideParts || []) hidden.add(part);
           const bbox = gray && visibleBounds(gray, id, hidden);
           if (bbox) return { ...entry, bbox, strippedBbox: strip ? bbox : entry.strippedBbox };
         }

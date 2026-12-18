@@ -1,0 +1,62 @@
+{
+  "id": "rna-binding-rrm",
+  "name": "Tandem RNA recognition motifs",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "RNA-binding protein",
+    "RBP",
+    "RRM domain",
+    "KH domain",
+    "PTB",
+    "hnRNP",
+    "Pumilio",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Three linked RNA recognition modules provide a continuous binding bed.",
+    "parts": {
+      "interdomain-linker-1": "Interdomain linker 1.",
+      "interdomain-linker-2": "Interdomain linker 2.",
+      "rrm-module-1": "Rrm module 1.",
+      "rrm-module-2": "Rrm module 2.",
+      "rrm-module-3": "Rrm module 3.",
+      "rna-groove-bed": "Rna groove bed."
+    },
+    "scope": "Use for RNA-binding protein diagrams. Pairs with an RNA strand."
+  },
+  "palettes": [
+    {
+      "id": "violet-blue",
+      "name": "Violet / Blue",
+      "rationale": "Violet identifies the interdomain linker 1.",
+      "fills": {
+        "interdomain-linker-1": "#9f93b4",
+        "interdomain-linker-2": "#9f93b4",
+        "rrm-module-1": "#c0cedd",
+        "rrm-module-2": "#e7edf3",
+        "rrm-module-3": "#c0cedd",
+        "rna-groove-bed": "#ccc5d8"
+      }
+    },
+    {
+      "id": "blue-violet",
+      "name": "Blue / Violet",
+      "rationale": "Blue identifies the interdomain linker 1. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "interdomain-linker-1": "#89a1bd",
+        "interdomain-linker-2": "#89a1bd",
+        "rrm-module-1": "#ccc5d8",
+        "rrm-module-2": "#ece9f1",
+        "rrm-module-3": "#ccc5d8",
+        "rna-groove-bed": "#c0cedd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

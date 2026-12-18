@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#e7edf3 }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#365c82 }
+  </style>
+  <g id="phosphatase-pocket">
+    <path id="catalytic-core" class="c1 ink" d="M33 114 Q33 46 77 88 C110 121 146 121 179 88 Q223 46 223 114 C223 241 33 241 33 114 Z" />
+    <path id="metal-binuclear-cradle" class="c2 ink" d="M92 111 C92 88 116 104 128 104 C140 104 164 88 164 111 C164 150 92 150 92 111 Z" />
+    <circle id="metal-1" class="c3 ink" cx="113" cy="116" r="8" />
+    <circle id="metal-2" class="c3 ink" cx="143" cy="116" r="8" />
+    <path id="substrate-rim-left" class="c3 ink" d="M34 99 C20 58 77 27 91 63 C104 98 49 140 34 99 Z" />
+    <path id="substrate-rim-right" class="c3 ink" d="M222 99 C236 58 179 27 165 63 C152 98 207 140 222 99 Z" />
+  </g>
+</svg>

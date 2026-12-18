@@ -1,0 +1,68 @@
+{
+  "id": "dna-cpg-methylated",
+  "name": "Methylated DNA island",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "methylated DNA island",
+    "CpG/CHG/CHH hypermethylation track",
+    "5mC cluster",
+    "genomic track",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Four symmetric methylation pins mark a dense modified locus.",
+    "parts": {
+      "dna-backbone": "Dna backbone.",
+      "methyl-stalk-1": "Methyl stalk 1.",
+      "methyl-head-1": "Methyl head 1.",
+      "methyl-stalk-2": "Methyl stalk 2.",
+      "methyl-head-2": "Methyl head 2.",
+      "methyl-stalk-3": "Methyl stalk 3.",
+      "methyl-head-3": "Methyl head 3.",
+      "methyl-stalk-4": "Methyl stalk 4.",
+      "methyl-head-4": "Methyl head 4."
+    },
+    "scope": "Use for methylated DNA island diagrams. Pairs with a methyl reader."
+  },
+  "palettes": [
+    {
+      "id": "blue-orange",
+      "name": "Blue / Orange",
+      "rationale": "Blue identifies the dna backbone.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "methyl-stalk-1": "#c89c7e",
+        "methyl-head-1": "#e3caba",
+        "methyl-stalk-2": "#c89c7e",
+        "methyl-head-2": "#e3caba",
+        "methyl-stalk-3": "#c89c7e",
+        "methyl-head-3": "#e3caba",
+        "methyl-stalk-4": "#c89c7e",
+        "methyl-head-4": "#e3caba"
+      }
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the dna backbone. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "dna-backbone": "#89a1bd",
+        "methyl-stalk-1": "#c8867e",
+        "methyl-head-1": "#e2bfbb",
+        "methyl-stalk-2": "#c8867e",
+        "methyl-head-2": "#e2bfbb",
+        "methyl-stalk-3": "#c8867e",
+        "methyl-head-3": "#e2bfbb",
+        "methyl-stalk-4": "#c8867e",
+        "methyl-head-4": "#e2bfbb"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

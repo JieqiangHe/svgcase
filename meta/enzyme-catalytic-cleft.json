@@ -1,0 +1,54 @@
+{
+  "id": "enzyme-catalytic-cleft",
+  "name": "Enzyme with catalytic cleft",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "general enzyme",
+    "synthase",
+    "transferase",
+    "hydrolase",
+    "oxidoreductase",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "A mobile lid closes over the substrate groove on a globular catalytic domain.",
+    "parts": {
+      "core-domain": "Core domain.",
+      "active-site-cleft": "Active site cleft.",
+      "catalytic-lid": "Catalytic lid.",
+      "allosteric-groove": "Allosteric groove."
+    },
+    "scope": "Use for general enzyme diagrams. Pairs with a small substrate or inhibitor."
+  },
+  "palettes": [
+    {
+      "id": "teal-blue",
+      "name": "Teal / Blue",
+      "rationale": "Teal identifies the core domain.",
+      "fills": {
+        "core-domain": "#c2dbd8",
+        "active-site-cleft": "#89a1bd",
+        "catalytic-lid": "#e8f2f1",
+        "allosteric-groove": "#8db9b3"
+      }
+    },
+    {
+      "id": "green-blue",
+      "name": "Green / Blue",
+      "rationale": "Green identifies the core domain. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "core-domain": "#c1dcc9",
+        "active-site-cleft": "#89a1bd",
+        "catalytic-lid": "#e8f3eb",
+        "allosteric-groove": "#8bbb9a"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

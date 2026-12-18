@@ -1,0 +1,60 @@
+{
+  "id": "vacuole-vesicle-fusion",
+  "name": "Autophagosome fusion with vacuole",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "autophagosome-vacuole fusion",
+    "lysosomal fusion",
+    "autophagic body delivery",
+    "exocytic/tonoplast fusion",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "The outer membrane joins the tonoplast at an open neck while the inner body enters the lumen.",
+    "parts": {
+      "vacuolar-lumen": "Vacuolar lumen.",
+      "fusion-neck": "Fusion neck.",
+      "autophagic-body": "Autophagic body.",
+      "body-lumen": "Body lumen."
+    },
+    "scope": "Use for autophagosome-vacuole fusion diagrams. Pairs with vacuolar cargo."
+  },
+  "palettes": [
+    {
+      "id": "blue-teal",
+      "name": "Blue / Teal",
+      "rationale": "Blue identifies the vacuolar lumen.",
+      "fills": {
+        "vacuolar-lumen": "#e7edf3",
+        "fusion-neck": "#c2dbd8",
+        "autophagic-body": "#8db9b3",
+        "body-lumen": "#ffffff"
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "rationale": "Blue identifies the vacuolar lumen. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "vacuolar-lumen": "#e7edf3",
+        "fusion-neck": "#c1dcc9",
+        "autophagic-body": "#8bbb9a",
+        "body-lumen": "#ffffff"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "container-archetype",
+    "lumenBox": [
+      64,
+      118,
+      192,
+      216
+    ],
+    "labelZone": "outside"
+  }
+}

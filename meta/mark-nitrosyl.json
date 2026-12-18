@@ -1,0 +1,59 @@
+{
+  "id": "mark-nitrosyl",
+  "name": "S-nitrosylation pin",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "S-nitrosylation pin",
+    "SNO mark",
+    "nitric oxide PTM",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "The tether locates a modified cysteine carrying a nitroso group.",
+    "parts": {
+      "tether-stalk": "Tether stalk.",
+      "anchor-site": "Anchor site.",
+      "nitrosyl-head": "Nitrosyl head.",
+      "symbol-sno": "Symbol sno."
+    },
+    "scope": "Use for S-nitrosylation pin diagrams. Pairs with a cysteine-bearing protein."
+  },
+  "palettes": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "rationale": "Orange identifies the tether stalk.",
+      "fills": {
+        "tether-stalk": "#c89c7e",
+        "anchor-site": "#98623e",
+        "nitrosyl-head": "#e3caba",
+        "symbol-sno": "#98623e"
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "rationale": "Red identifies the tether stalk. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "tether-stalk": "#c8867e",
+        "anchor-site": "#98473e",
+        "nitrosyl-head": "#e2bfbb",
+        "symbol-sno": "#98473e"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  },
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 128,
+      "y": 204
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "disordered-idr-tail",
+  "name": "Disordered regulatory tail",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "IDR",
+    "intrinsically disordered region",
+    "flexible regulatory tail",
+    "LCD",
+    "AIM motif tail",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Three short interaction motifs remain exposed on a flexible chain.",
+    "parts": {
+      "idr-ribbon": "Idr ribbon.",
+      "anchor-collar": "Anchor collar.",
+      "motif-site-1": "Motif site 1.",
+      "motif-site-2": "Motif site 2.",
+      "motif-site-3": "Motif site 3."
+    },
+    "scope": "Use for IDR diagrams. Pairs with a folded anchor domain."
+  },
+  "palettes": [
+    {
+      "id": "violet-orange",
+      "name": "Violet / Orange",
+      "rationale": "Violet identifies the idr ribbon.",
+      "fills": {
+        "idr-ribbon": "#ccc5d8",
+        "anchor-collar": "#9f93b4",
+        "motif-site-1": "#e3caba",
+        "motif-site-2": "#c89c7e",
+        "motif-site-3": "#e3caba"
+      }
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue / Red",
+      "rationale": "Blue identifies the idr ribbon. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "idr-ribbon": "#c0cedd",
+        "anchor-collar": "#89a1bd",
+        "motif-site-1": "#e2bfbb",
+        "motif-site-2": "#c8867e",
+        "motif-site-3": "#e2bfbb"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "soluble-archetype"
+  }
+}

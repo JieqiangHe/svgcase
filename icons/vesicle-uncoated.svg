@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="vesicle-uncoated">
+    <circle id="outer-leaflet-ring" class="fill-deep ink" cx="128" cy="128" r="96" />
+    <circle id="bilayer-annulus" class="fill-accent ink detail" cx="128" cy="128" r="88" />
+    <circle id="empty-vesicle-lumen" class="fill ink detail" cx="128" cy="128" r="81" />
+    <path id="snare-dock-bud" class="fill-deep ink" d="M184 65 Q171 48 193 43 Q215 38 215 60 Q215 82 194 75 Z" />
+  </g>
+</svg>

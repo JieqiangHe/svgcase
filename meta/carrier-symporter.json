@@ -1,0 +1,82 @@
+{
+  "id": "carrier-symporter",
+  "name": "Coupled symporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "symporter",
+    "co-transporter",
+    "NRT1",
+    "SUT",
+    "SUC",
+    "PHT",
+    "H+-coupled symporter",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Paired transport domains move substrates in the same direction.",
+    "parts": {
+      "pm-left": "Pm left.",
+      "pm-left-mid": "Pm left mid.",
+      "pm-right": "Pm right.",
+      "pm-right-mid": "Pm right mid.",
+      "tm-domain-left": "Tm domain left.",
+      "tm-domain-right": "Tm domain right.",
+      "coupled-pocket-core": "Coupled pocket core.",
+      "cotransport-arrow-1": "Cotransport arrow 1.",
+      "cotransport-arrow-2": "Cotransport arrow 2."
+    },
+    "scope": "Use for symporter diagrams. Pairs with independent solute labels."
+  },
+  "palettes": [
+    {
+      "id": "yellow-blue-teal-violet",
+      "name": "Yellow / Blue / Teal / Violet",
+      "rationale": "Yellow identifies the pm left.",
+      "fills": {
+        "pm-left": "#e7dab6",
+        "pm-left-mid": "#f7f2e3",
+        "pm-right": "#e7dab6",
+        "pm-right-mid": "#f7f2e3",
+        "tm-domain-left": "#c0cedd",
+        "tm-domain-right": "#c0cedd",
+        "coupled-pocket-core": "#8db9b3",
+        "cotransport-arrow-1": "#4d8981",
+        "cotransport-arrow-2": "#655681"
+      }
+    },
+    {
+      "id": "blue-green-violet",
+      "name": "Blue / Green / Violet",
+      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "pm-left": "#c0cedd",
+        "pm-left-mid": "#e7edf3",
+        "pm-right": "#c0cedd",
+        "pm-right-mid": "#e7edf3",
+        "tm-domain-left": "#c0cedd",
+        "tm-domain-right": "#c0cedd",
+        "coupled-pocket-core": "#8bbb9a",
+        "cotransport-arrow-1": "#4b8b5e",
+        "cotransport-arrow-2": "#655681"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype",
+    "schematicParts": [
+      "cotransport-arrow-1",
+      "cotransport-arrow-2"
+    ],
+    "cytosolSide": "both",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ]
+  }
+}

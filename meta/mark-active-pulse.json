@@ -1,0 +1,62 @@
+{
+  "id": "mark-active-pulse",
+  "name": "Activation pulse",
+  "kind": "base",
+  "categories": [
+    "molecules-marks"
+  ],
+  "aliases": [
+    "active state mark",
+    "conformational activation badge",
+    "activated enzyme cue",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Three diverging rays mark a local switch into an active conformation.",
+    "parts": {
+      "core-spark": "Core spark.",
+      "anchor-site": "Anchor site.",
+      "pulse-ray-1": "Pulse ray 1.",
+      "pulse-ray-2": "Pulse ray 2.",
+      "pulse-ray-3": "Pulse ray 3."
+    },
+    "scope": "Use for active state mark diagrams. Pairs with an activated enzyme."
+  },
+  "palettes": [
+    {
+      "id": "green-yellow",
+      "name": "Green / Yellow",
+      "rationale": "Green identifies the core spark.",
+      "fills": {
+        "core-spark": "#c1dcc9",
+        "anchor-site": "#4b8b5e",
+        "pulse-ray-1": "#cdb779",
+        "pulse-ray-2": "#cdb779",
+        "pulse-ray-3": "#cdb779"
+      }
+    },
+    {
+      "id": "teal-blue",
+      "name": "Teal / Blue",
+      "rationale": "Teal identifies the core spark. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "core-spark": "#c2dbd8",
+        "anchor-site": "#4d8981",
+        "pulse-ray-1": "#89a1bd",
+        "pulse-ray-2": "#89a1bd",
+        "pulse-ray-3": "#89a1bd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  },
+  "relations": {
+    "anchorPort": {
+      "id": "anchor-site",
+      "x": 84,
+      "y": 172
+    }
+  }
+}

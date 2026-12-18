@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c89c7e }
+    .c3 { fill:#e3caba }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#663e23 }
+    .c3.ink { stroke:#834d2a }
+  </style>
+  <g id="dna-cpg-methylated">
+    <path id="dna-backbone" class="c1 ink" d="M20 124 L236 124 L236 132 L20 132 Z" />
+    <path id="methyl-stalk-1" class="c2 ink" d="M52 64 L60 64 L60 124 L52 124 Z" />
+    <circle id="methyl-head-1" class="c3 ink" cx="56" cy="64" r="16" />
+    <path id="methyl-stalk-2" class="c2 ink" d="M100 64 L108 64 L108 124 L100 124 Z" />
+    <circle id="methyl-head-2" class="c3 ink" cx="104" cy="64" r="16" />
+    <path id="methyl-stalk-3" class="c2 ink" d="M148 64 L156 64 L156 124 L148 124 Z" />
+    <circle id="methyl-head-3" class="c3 ink" cx="152" cy="64" r="16" />
+    <path id="methyl-stalk-4" class="c2 ink" d="M196 64 L204 64 L204 124 L196 124 Z" />
+    <circle id="methyl-head-4" class="c3 ink" cx="200" cy="64" r="16" />
+  </g>
+</svg>

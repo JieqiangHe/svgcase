@@ -1,0 +1,52 @@
+{
+  "id": "cue-uv-radiation",
+  "name": "Ultraviolet radiation",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "UV-B radiation cue",
+    "high-light photoinhibition",
+    "ultraviolet stress",
+    "working model",
+    "model archetype"
+  ],
+  "description": {
+    "biology": "Three short-wave rays strike a curved exposed surface.",
+    "parts": {
+      "uv-wave-1": "Uv wave 1.",
+      "uv-wave-2": "Uv wave 2.",
+      "uv-wave-3": "Uv wave 3.",
+      "impact-arc": "Impact arc."
+    },
+    "scope": "Use for UV-B radiation cue diagrams. Pairs with a light stress response."
+  },
+  "palettes": [
+    {
+      "id": "violet-yellow",
+      "name": "Violet / Yellow",
+      "rationale": "Violet identifies the uv wave 1.",
+      "fills": {
+        "uv-wave-1": "#9f93b4",
+        "uv-wave-2": "#ccc5d8",
+        "uv-wave-3": "#9f93b4",
+        "impact-arc": "#cdb779"
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "rationale": "Blue identifies the uv wave 1. Use for adjacent copies in comparative figures.",
+      "fills": {
+        "uv-wave-1": "#89a1bd",
+        "uv-wave-2": "#c0cedd",
+        "uv-wave-3": "#89a1bd",
+        "impact-arc": "#89a1bd"
+      }
+    }
+  ],
+  "assembly": {
+    "role": "structural-archetype"
+  }
+}
