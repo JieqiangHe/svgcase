@@ -8,23 +8,27 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c2dbd8 }
-    .c2 { fill:#e8f2f1 }
+    .c1 { fill:#e8f2f1 }
+    .c2 { fill:#c2dbd8 }
     .c3 { fill:#8db9b3 }
-    .c4 { fill:#ccc5d8 }
+    .c4 { fill:#ece9f1 }
+    .c5 { fill:#655681 }
     .s1 { stroke:#4d8981 }
-    .c1.ink { stroke:#3a746d }
-    .c2.ink { stroke:#3b7c76 }
+    .c1.ink { stroke:#3b7c76 }
+    .c2.ink { stroke:#3a746d }
     .c3.ink { stroke:#2f5a54 }
-    .c4.ink { stroke:#51406e }
+    .c4.ink { stroke:#554177 }
   </style>
   <g id="protease-cleavage-jaw">
-    <path id="protease-hinge" class="c1 ink" d="M32 128 C32 75 72 41 134 41 C184 41 224 64 224 92 Q224 103 210 103 L112 103 C94 103 83 113 83 128 C83 143 94 153 112 153 L210 153 Q224 153 224 164 C224 192 184 215 134 215 C72 215 32 181 32 128 Z" />
-    <path id="upper-jaw" class="c2 ink detail" d="M134 41 C184 41 224 64 224 92 Q224 103 210 103 L112 103 Q123 90 116 70 Q110 49 134 41 Z" />
-    <path id="lower-jaw" class="c3 ink detail" d="M134 215 C184 215 224 192 224 164 Q224 153 210 153 L112 153 Q123 166 116 186 Q110 207 134 215 Z" />
-    <path id="catalytic-tooth-1" class="c3 ink" d="M120 103 L133 119 L146 103 Z" />
-    <path id="catalytic-tooth-2" class="c4 ink" d="M151 153 L164 137 L177 153 Z" />
-    <path id="catalytic-tooth-3" class="c3 ink" d="M182 103 L195 119 L208 103 Z" />
-    <path id="hinge-seam" class="ink detail s1" fill="none" d="M85 79 C44 97 44 159 85 177" />
+    <path id="hinge-core" class="c1 ink" d="M91 49 C55 61 32 90 32 131 C32 170 57 199 93 209 C79 183 86 156 117 140 V116 C91 105 77 84 91 49 Z" />
+    <path id="upper-lobe" class="c2 ink" d="M91 49 C109 43 120 41 141 41 C187 41 224 67 224 94 C224 110 204 104 186 110 C168 116 155 120 137 120 Q127 120 117 116 C91 105 77 84 91 49 Z" />
+    <path id="lower-lobe" class="c3 ink" d="M93 209 C111 214 126 215 145 215 C187 215 215 195 215 171 C215 159 206 151 187 151 C169 151 160 136 138 136 Q127 136 117 140 C86 156 79 183 93 209 Z" />
+    <path id="s1-pocket" class="c4 ink detail" d="M117 116 C108 104 86 112 86 128 C86 145 107 152 117 140 Q122 128 117 116 Z" />
+    <circle id="triad-ser" class="c5" cx="109" cy="119" r="3" />
+    <circle id="triad-his" class="c5" cx="98" cy="127" r="3" />
+    <circle id="triad-asp" class="c5" cx="107" cy="137" r="3" />
+    <path id="hinge-seam" class="ink detail s1" fill="none" d="M70 89 C46 114 47 153 69 174" />
+    <path id="upper-fold" class="ink detail s1" fill="none" d="M115 82 C144 105 165 73 198 87" />
+    <path id="lower-fold" class="ink detail s1" fill="none" d="M111 177 C136 161 155 187 185 175" />
   </g>
 </svg>

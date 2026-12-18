@@ -15,15 +15,18 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A hinge brings a catalytic notch down against a peptide-binding jaw.",
+    "biology": "The hinge joins two lobes around a narrowing substrate cleft. The S1 pocket selects the side chain adjacent to the scissile bond, near the Ser–His–Asp triad.",
     "parts": {
-      "protease-hinge": "Hinge controlling the peptide channel.",
-      "upper-jaw": "Peptide-binding surface.",
-      "lower-jaw": "Peptide-binding surface.",
-      "catalytic-tooth-1": "Catalytic side chain projecting into the cleavage throat.",
-      "catalytic-tooth-2": "Catalytic side chain projecting into the cleavage throat.",
-      "catalytic-tooth-3": "Catalytic side chain projecting into the cleavage throat.",
-      "hinge-seam": "Pivot of the opposing jaws."
+      "hinge-core": "Hinge connecting the two lobes across the back of the cleft.",
+      "upper-lobe": "N-terminal catalytic lobe overhanging the substrate.",
+      "lower-lobe": "C-terminal substrate-binding lobe below the scissile bond.",
+      "s1-pocket": "S1 pocket at the narrow end of the substrate cleft.",
+      "triad-ser": "Nucleophilic serine.",
+      "triad-his": "Histidine proton relay.",
+      "triad-asp": "Aspartate stabilizing the catalytic histidine.",
+      "hinge-seam": "Fold of the hinge spine.",
+      "upper-fold": "Catalytic fold above the scissile bond.",
+      "lower-fold": "Peptide recognition surface of the lower lobe."
     },
     "scope": "Use for protease diagrams. Pairs with cleaved peptide fragments."
   },
@@ -31,15 +34,18 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Dark teeth separate the catalytic residues from the hinged scaffold.",
+      "rationale": "Teal tones separate the catalytic and substrate-binding lobes. Three dark markers locate the catalytic triad beside the S1 pocket.",
       "fills": {
-        "protease-hinge": "#c2dbd8",
-        "upper-jaw": "#e8f2f1",
-        "lower-jaw": "#8db9b3",
-        "catalytic-tooth-1": "#8db9b3",
-        "catalytic-tooth-2": "#ccc5d8",
-        "catalytic-tooth-3": "#8db9b3",
-        "hinge-seam": "#4d8981"
+        "hinge-core": "#e8f2f1",
+        "upper-lobe": "#c2dbd8",
+        "lower-lobe": "#8db9b3",
+        "s1-pocket": "#ece9f1",
+        "triad-ser": "#655681",
+        "triad-his": "#655681",
+        "triad-asp": "#655681",
+        "hinge-seam": "#4d8981",
+        "upper-fold": "#4d8981",
+        "lower-fold": "#4d8981"
       }
     },
     {
@@ -47,13 +53,16 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "protease-hinge": "#c0cedd",
-        "upper-jaw": "#e7edf3",
-        "lower-jaw": "#89a1bd",
-        "catalytic-tooth-1": "#89a1bd",
-        "catalytic-tooth-2": "#c2dbd8",
-        "catalytic-tooth-3": "#89a1bd",
-        "hinge-seam": "#4b698b"
+        "hinge-core": "#e7edf3",
+        "upper-lobe": "#c0cedd",
+        "lower-lobe": "#89a1bd",
+        "s1-pocket": "#e8f2f1",
+        "triad-ser": "#4d8981",
+        "triad-his": "#4d8981",
+        "triad-asp": "#4d8981",
+        "hinge-seam": "#4b698b",
+        "upper-fold": "#4b698b",
+        "lower-fold": "#4b698b"
       }
     }
   ],

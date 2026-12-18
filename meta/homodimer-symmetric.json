@@ -14,12 +14,12 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Two equivalent protomers associate along a central coiled coil.",
+    "biology": "Two globular N-terminal domains meet along the dimer interface and continue into a coiled-coil leucine zipper.",
     "parts": {
       "protomer-left": "Effector head and coiled-coil stem on the left.",
+      "fold-seam-left": "Fold of the left N-terminal effector domain.",
       "protomer-right": "Effector head and coiled-coil stem on the right.",
-      "effector-pocket-left": "Ligand-facing recess on the left.",
-      "effector-pocket-right": "Ligand-facing recess on the right.",
+      "fold-seam-right": "Fold of the right N-terminal effector domain.",
       "zipper-clasp-1": "Interdigitating hydrophobic contact of the leucine zipper.",
       "zipper-clasp-2": "Interdigitating hydrophobic contact of the leucine zipper.",
       "zipper-clasp-3": "Interdigitating hydrophobic contact of the leucine zipper."
@@ -33,11 +33,11 @@
       "rationale": "Alternating teal tones keep the equivalent protomers distinct.",
       "fills": {
         "protomer-left": "#c2dbd8",
+        "fold-seam-left": "#4d8981",
         "protomer-right": "#8db9b3",
-        "effector-pocket-left": "#e8f2f1",
-        "effector-pocket-right": "#e8f2f1",
+        "fold-seam-right": "#4d8981",
         "zipper-clasp-1": "#ccc5d8",
-        "zipper-clasp-2": "#ccc5d8",
+        "zipper-clasp-2": "#9f93b4",
         "zipper-clasp-3": "#ccc5d8"
       }
     },
@@ -47,11 +47,11 @@
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
         "protomer-left": "#c0cedd",
+        "fold-seam-left": "#4b698b",
         "protomer-right": "#89a1bd",
-        "effector-pocket-left": "#e7edf3",
-        "effector-pocket-right": "#e7edf3",
+        "fold-seam-right": "#4b698b",
         "zipper-clasp-1": "#c2dbd8",
-        "zipper-clasp-2": "#c2dbd8",
+        "zipper-clasp-2": "#8db9b3",
         "zipper-clasp-3": "#c2dbd8"
       }
     }

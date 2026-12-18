@@ -10,20 +10,21 @@
 
     .c1 { fill:#c2dbd8 }
     .c2 { fill:#8db9b3 }
-    .c3 { fill:#e8f2f1 }
-    .c4 { fill:#ccc5d8 }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#9f93b4 }
+    .s1 { stroke:#4d8981 }
     .c1.ink { stroke:#3a746d }
     .c2.ink { stroke:#2f5a54 }
-    .c3.ink { stroke:#3b7c76 }
-    .c4.ink { stroke:#51406e }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#403456 }
   </style>
   <g id="homodimer-symmetric">
-    <path id="protomer-left" class="c1 ink" d="M80 32 C48 32 33 54 33 80 C33 108 60 119 84 119 C104 119 106 136 106 159 L106 204 Q106 224 118 224 Q128 224 128 208 L128 111 C128 65 118 32 80 32 Z" />
-    <path id="protomer-right" class="c2 ink" d="M176 32 C208 32 223 54 223 80 C223 108 196 119 172 119 C152 119 150 136 150 159 L150 204 Q150 224 138 224 Q128 224 128 208 L128 111 C128 65 138 32 176 32 Z" />
-    <path id="effector-pocket-left" class="c3 ink detail" d="M52 81 C52 49 98 44 104 83 C86 72 69 95 52 81 Z" />
-    <path id="effector-pocket-right" class="c3 ink detail" d="M204 81 C204 49 158 44 152 83 C170 72 187 95 204 81 Z" />
-    <path id="zipper-clasp-1" class="c4 ink detail" d="M108 120 Q119 130 145 135 L148 146 Q119 141 108 131 Z" />
-    <path id="zipper-clasp-2" class="c4 ink detail" d="M108 152 Q119 162 145 167 L148 178 Q119 173 108 163 Z" />
-    <path id="zipper-clasp-3" class="c4 ink detail" d="M108 184 Q119 194 145 199 L148 210 Q119 205 108 195 Z" />
+    <path id="protomer-left" class="c1 ink" d="M128 44 C117 44 111 32 90 32 C57 32 33 52 33 80 C33 102 49 116 72 120 C89 123 96 130 96 138 L96 203 C96 214 102 220 112 220 Q128 220 128 203 Z" />
+    <path id="fold-seam-left" class="ink detail s1" fill="none" d="M55 87 C62 64 91 86 108 60" />
+    <path id="protomer-right" class="c2 ink" d="M128 44 C139 44 145 32 166 32 C199 32 223 52 223 80 C223 102 207 116 184 120 C167 123 160 130 160 138 L160 203 C160 214 154 220 144 220 Q128 220 128 203 Z" />
+    <path id="fold-seam-right" class="ink detail s1" fill="none" d="M201 87 C194 64 165 86 148 60" />
+    <path id="zipper-clasp-1" class="c3 ink detail" d="M96 138 C109 150 145 141 160 154 V163 C145 151 111 160 96 148 Z" />
+    <path id="zipper-clasp-2" class="c4 ink detail" d="M96 158 C109 170 145 161 160 174 V183 C145 171 111 180 96 168 Z" />
+    <path id="zipper-clasp-3" class="c3 ink detail" d="M96 178 C109 190 145 181 160 194 V203 C145 191 111 200 96 188 Z" />
   </g>
 </svg>

@@ -16,12 +16,11 @@
   "description": {
     "biology": "A protein attachment site above a polar head directs two zigzag tails into the membrane.",
     "parts": {
-      "tether-stalk": "Cysteine linkage.",
+      "tether-stalk": "Link from the modified residue to the lipid.",
       "anchor-site": "Protein attachment site.",
-      "leaflet-horizon": "Surface of the membrane leaflet.",
-      "acyl-chain-1": "Membrane-inserting hydrocarbon tail.",
-      "acyl-chain-2": "Membrane-inserting hydrocarbon tail.",
-      "thioester-collar": "Polar thioester attachment region.",
+      "acyl-chain-1": "Zigzag hydrocarbon chain inserted into the lipid bilayer.",
+      "acyl-chain-2": "Zigzag hydrocarbon chain inserted into the lipid bilayer.",
+      "thioester-collar": "Polar bridge between the protein tether and the acyl chains.",
       "acyl-junction-1": "Proximal acyl linkage.",
       "acyl-junction-2": "Proximal acyl linkage."
     },
@@ -35,9 +34,8 @@
       "fills": {
         "tether-stalk": "#98623e",
         "anchor-site": "#98623e",
-        "leaflet-horizon": "#9a813c",
-        "acyl-chain-1": "#9a813c",
-        "acyl-chain-2": "#9a813c",
+        "acyl-chain-1": "#cdb779",
+        "acyl-chain-2": "#cdb779",
         "thioester-collar": "#e3caba",
         "acyl-junction-1": "#f7f2e3",
         "acyl-junction-2": "#f7f2e3"
@@ -50,9 +48,8 @@
       "fills": {
         "tether-stalk": "#98473e",
         "anchor-site": "#98473e",
-        "leaflet-horizon": "#9a813c",
-        "acyl-chain-1": "#9a813c",
-        "acyl-chain-2": "#9a813c",
+        "acyl-chain-1": "#cdb779",
+        "acyl-chain-2": "#cdb779",
         "thioester-collar": "#e2bfbb",
         "acyl-junction-1": "#f7f2e3",
         "acyl-junction-2": "#f7f2e3"
@@ -66,7 +63,7 @@
     "anchorPort": {
       "id": "anchor-site",
       "x": 128,
-      "y": 44
+      "y": 38
     }
   }
 }

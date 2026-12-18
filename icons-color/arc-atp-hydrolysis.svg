@@ -8,41 +8,33 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#8db9b3 }
-    .c2 { fill:#e7edf3 }
-    .c3 { fill:#f7f2e3 }
-    .c4 { fill:#e7dab6 }
-    .c5 { fill:#cdb779 }
-    .s1 { stroke:#4d8981 }
-    .s2 { stroke:#9a813c }
-    .c1.ink { stroke:#2f5a54 }
-    .c2.ink { stroke:#365c82 }
-    .c3.ink { stroke:#987a1f }
-    .c4.ink { stroke:#8b6f22 }
-    .c5.ink { stroke:#6a561f }
+    .c1 { fill:#4d8981 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#cdb779 }
+    .s1 { stroke:#9a813c }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#6a561f }
   </style>
   <g id="arc-atp-hydrolysis">
-    <path id="reaction-saddle" class="ink s1" fill="none" d="M54 138 A74 74 0 0 1 201 126" />
-    <path id="swept-barb" class="c1 ink" d="M191 116 Q201 126 209 115 L202 140 Z" />
-    <path id="cleavage-branch" class="ink s1" fill="none" d="M152 68 Q175 80 161 115 L152 138" />
-    <path id="cleavage-barb" class="c1 ink" d="M147 147 L148 129 L159 134 Z" />
+    <path id="reaction-saddle" class="c1" d="M55 146 V134 A76 76 0 0 1 207 134 V138 H201 V134 A70 70 0 0 0 61 134 V146 A3 3 0 0 1 55 146 Z" />
+    <path id="swept-barb" class="c1" d="M191 127 Q204 138 216 127 L204 154 Z" />
+    <path id="cleavage-branch" class="c1" d="M130 59 C167 61 171 98 145 136 L141 133 C164 95 161 68 130 63 Z" />
+    <path id="cleavage-barb" class="c1" d="M135 121 Q145 135 157 134 L134 151 Z" />
     <g id="triphosphate-chain">
-      <path id="phosphate-bond-3" class="ink s2" fill="none" d="M38 164 V188" />
-      <path id="adenosine-3" class="c2 ink" d="M38 183 L53 194 L47 212 L29 212 L23 194 Z" />
-      <circle id="alpha-phosphate-3" class="c3 ink" cx="38" cy="164" r="11" />
-      <circle id="beta-phosphate-3" class="c4 ink" cx="60" cy="164" r="11" />
-      <circle id="gamma-phosphate-3" class="c5 ink" cx="82" cy="164" r="11" />
+      <circle id="alpha-phosphate-3" class="c2 ink" cx="32" cy="172" r="13" />
+      <circle id="beta-phosphate-3" class="c3 ink" cx="58" cy="172" r="13" />
+      <circle id="gamma-phosphate-3" class="c4 ink" cx="84" cy="172" r="13" />
     </g>
     <g id="diphosphate-pair">
-      <path id="phosphate-bond-2" class="ink s2" fill="none" d="M186 164 V188" />
-      <path id="adenosine-2" class="c2 ink" d="M186 183 L201 194 L195 212 L177 212 L171 194 Z" />
-      <circle id="alpha-phosphate-2" class="c3 ink" cx="186" cy="164" r="11" />
-      <circle id="beta-phosphate-2" class="c4 ink" cx="208" cy="164" r="11" />
+      <circle id="alpha-phosphate-2" class="c2 ink" cx="191" cy="172" r="13" />
+      <circle id="beta-phosphate-2" class="c3 ink" cx="217" cy="172" r="13" />
     </g>
-    <circle id="pi-leaving-bead" class="c5 ink" cx="139" cy="169" r="12" />
-    <line id="phosphoryl-tick-1" class="ink detail s2" fill="none" x1="147" y1="177" x2="152" y2="182" />
-    <line id="phosphoryl-tick-2" class="ink detail s2" fill="none" x1="131" y1="177" x2="126" y2="182" />
-    <line id="phosphoryl-tick-3" class="ink detail s2" fill="none" x1="131" y1="161" x2="126" y2="156" />
-    <line id="phosphoryl-tick-4" class="ink detail s2" fill="none" x1="147" y1="161" x2="152" y2="156" />
+    <circle id="pi-leaving-bead" class="c4 ink" cx="136" cy="174" r="14" />
+    <line id="phosphoryl-tick-1" class="ink detail s1" fill="none" x1="146" y1="184" x2="152" y2="190" />
+    <line id="phosphoryl-tick-2" class="ink detail s1" fill="none" x1="126" y1="184" x2="120" y2="190" />
+    <line id="phosphoryl-tick-3" class="ink detail s1" fill="none" x1="126" y1="164" x2="120" y2="158" />
+    <line id="phosphoryl-tick-4" class="ink detail s1" fill="none" x1="146" y1="164" x2="152" y2="158" />
   </g>
 </svg>
