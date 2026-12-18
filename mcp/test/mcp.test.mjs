@@ -909,3 +909,62 @@ test('SC-01: render, details and hydrate carry the same complete source credits'
   const multi = await fixture.callTool('render_icon_svg', { id, edition: 'mono' });
   assert.deepEqual(multi.structuredContent.attribution, ['source A', 'source B']);
 });
+
+test('SC-02: protect input wrappers, part IDs and references across repeated hydration', async () => {
+  const slot = '<g data-svgcase-ref="chloroplast" data-box="0 0 100 100"/>';
+  const input = '<svg><rect id="sc1__outer-envelope"/><use href="#sc1__outer-envelope"/><g id="sc2"/>' +
+    slot + slot + '<g id="named" data-svgcase-ref="prc1-canonical" data-box="0 0 200 200"/></svg>';
+  const hydrate = async svg => (await server.callTool('hydrate_figure_svg', { svg })).structuredContent;
+  const first = await hydrate(input);
+  assert.deepEqual(first.resolved.map(x => x.slotId), ['sc3', 'sc4', 'named']);
+  assert.ok(first.credits.thirdParty[0].attribution.length);
+  assert.match(first.svg, /<rect id="sc1__outer-envelope" \/><use href="#sc1__outer-envelope"/);
+  assert.match(first.svg, /id="sc3__outer-envelope"[^>]*fill="#/);
+  const second = await hydrate(first.svg.replace('</svg>', slot + '</svg>'));
+  const ids = [...second.svg.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  assert.equal(second.resolved[0].slotId, 'sc6');
+  await assert.rejects(hydrateFigureSvg('<svg><g id="dup"/><rect id="dup"/></svg>', {}), /Duplicate input ID "dup"/);
+});
+
+test('SC-02: local href, paint URLs and style selectors track cloned part IDs', async () => {
+  const slot = '<g data-svgcase-ref="fixture"/>';
+  const provider = {
+    getIndexEntry: () => ({ id: 'fixture', bbox: [0, 0, 20, 20] }),
+    renderIcon: () => ({ svg: '<g id="icon"><defs><linearGradient id="paint"/></defs>' +
+      '<style>#part {fill:url(#paint);stroke:#abc}</style><rect id="part" style="fill:url(#paint)"/>' +
+      '<use href="#part"/><use xlink:href="#icon"/></g>' })
+  };
+  for (const reuseTemplates of [false, true]) {
+    const { svg } = await hydrateFigureSvg('<svg xmlns:xlink="http://www.w3.org/1999/xlink">' + slot + slot + '</svg>', provider, { reuseTemplates });
+    for (const ns of ['sc1', 'sc2']) {
+      assert.ok(svg.includes(`#${ns}__part {fill:url(#${ns}__paint);stroke:#abc}`));
+      assert.ok(svg.includes(`style="fill:url(#${ns}__paint)"`));
+      assert.ok(svg.includes(`href="#${ns}__part"`));
+      assert.ok(svg.includes(`xlink:href="#${ns}"`));
+    }
+  }
+});
+
+test('SC-03: unknown, mixed, valid internal, same-value and malformed overrides', async () => {
+  const id = 'chloroplast';
+  const render = async overrides => (await server.callTool('render_icon_svg', { id, overrides })).structuredContent;
+  const base = await render();
+  const unknown = await render({ 'nonexistent-review-part': '#ff0000' });
+  assert.deepEqual(unknown.unknown_parts, ['nonexistent-review-part']);
+  assert.equal(unknown.svg, base.svg);
+  assert.equal(unknown.credit, base.credit);
+  const mixed = await render({ 'outer-envelope': '#ff0000', missing: '#123456', 'lamella-1': '#ff00ff' });
+  assert.deepEqual(mixed.matched_parts, ['outer-envelope', 'lamella-1']);
+  assert.deepEqual(mixed.unknown_parts, ['missing']);
+  assert.match(mixed.svg, /id="outer-envelope"[^>]*fill="#ff0000"/);
+  assert.match(mixed.svg, /id="lamella-1"[^>]*fill="#ff00ff"/);
+  const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta/chloroplast.json')));
+  const same = await render({ 'outer-envelope': meta.palettes[0].fills['outer-envelope'] });
+  assert.deepEqual(same.unknown_parts, []);
+  assert.deepEqual(same.matched_parts, ['outer-envelope']);
+  assert.equal(same.svg, base.svg);
+  const bad = await server.callTool('render_icon_svg', { id, overrides: { missing: 'invalid' } });
+  assert.ok(bad.isError);
+  assert.match(bad.content[0].text, /Invalid hex override/);
+});

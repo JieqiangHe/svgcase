@@ -359,7 +359,7 @@ export const TOOL_DEFINITIONS = [
         overrides: {
           type: 'object',
           additionalProperties: { type: 'string' },
-          description: 'Optional map of SVG part #id -> #rrggbb hex fill/stroke override; tonal outlines are computed automatically.'
+          description: 'Optional map of SVG part #id -> #rrggbb hex fill/stroke override; tonal outlines are computed automatically. Unknown IDs are skipped and returned in unknown_parts. matched_parts reports existing targets, including no-ops.'
         },
         hide_parts: {
           type: 'array',
@@ -1154,6 +1154,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ? args.overrides
       : null;
 
+    const unknownParts = [];
+    const matchedParts = [];
     if (edition === 'color' || overrides) {
       let basePal = null;
       if (edition === 'color') {
@@ -1176,14 +1178,28 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         }
       }
       if (overrides) {
+        // Use the same tree as the palette engine, including unlabeled internal parts.
+        const targets = new Set();
+        CORE.walkElements(CORE.parseSvgTree(graySvg), el => {
+          const part = CORE.getAttr(el, 'id');
+          if (part) targets.add(part);
+        });
         for (const [partId, hexVal] of Object.entries(overrides)) {
           const hx = String(hexVal || '').trim().toLowerCase();
           if (!HEX6_RE.test(hx)) {
             throw new Error(`Invalid hex override for #${partId}: "${hexVal}" (expected #rrggbb)`);
           }
+          if (!targets.has(partId)) {
+            unknownParts.push(partId);
+            continue;
+          }
+          matchedParts.push(partId);
           mergedFills[partId] = hx;
         }
-        if (edition === 'mono') usedPalette = 'custom';
+        if (unknownParts.length) {
+          warning = [warning, 'Unknown override parts skipped: ' + unknownParts.join(', ')].filter(Boolean).join('. ');
+        }
+        if (edition === 'mono' && matchedParts.length) usedPalette = 'custom';
       }
 
       if (!args.harmonize_tokens && !overrides && edition === 'color' && basePal.id === meta.palettes[0].id && typeof loader.getColorSvg === 'function') {
@@ -1248,6 +1264,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       css_mode: cssMode,
       viewBox: `0 0 ${totalW} ${totalH}`,
       bbox: effBbox,
+      ...(overrides ? { unknown_parts: unknownParts, matched_parts: matchedParts } : {}),
       ...(warning ? { warning } : {}),
       ...membraneGeometry(mcp),
       ...(mcp && mcp.portFamily ? { portFamily: mcp.portFamily } : {}),

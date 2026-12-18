@@ -27,3 +27,7 @@ The companion single-file SVG editor for scientific figures. Touch up figures fr
 ### Figure credits
 
 Keep the existing project `credit` and every line in `render_icon_svg.attribution` when publishing. The array is empty for artwork without a third-party credit. Set `include_attribution: false` to omit both response fields. This does not waive attribution obligations. The catalog embed passes the same lines on insertion. Hydrated figures include `credits.thirdParty` and store the lines as JSON in `data-svgcase-attribution` on each positioned group. Repeated identical lines need only appear once. Retain different source versions.
+
+### Composition and recoloring
+
+Hydration preserves input IDs and reserves unused `scN` namespaces for new groups and parts. Duplicate IDs cause an error identifying the input, asset or output. For `render_icon_svg`, supply `overrides` keyed by actual SVG IDs, including internal parts. The response lists `matched_parts` (existing IDs, including same-color requests) and `unknown_parts` (skipped with a warning). A match indicates target existence. Palette inheritance and hidden parts can affect visibility. Mixed requests still process known IDs. Invalid hex colors reject the call.

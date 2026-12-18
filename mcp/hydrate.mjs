@@ -149,6 +149,51 @@ function computeOpticalStrokeScale(scaleAbs, upm) {
   return 1;
 }
 
+// Reserve whole namespaces before starting parallel renders. Preserve user IDs.
+function collectIds(root, stage) {
+  const ids = new Set();
+  CORE.walkElements(root, el => {
+    const id = CORE.getAttr(el, 'id');
+    if (!id) return;
+    if (ids.has(id)) throw new Error(`Duplicate ${stage} ID "${id}"`);
+    ids.add(id);
+  });
+  return ids;
+}
+
+// The rendered outer group is flattened into the positioned holder. References
+// to that group follow the holder, while only internal part IDs are prefixed.
+function placeIds(group, prefix, holder, alreadyPrefixed) {
+  const names = new Map();
+  for (const id of collectIds(group, 'rendered asset')) {
+    const raw = alreadyPrefixed && id.startsWith(prefix) ? id.slice(prefix.length) : id;
+    const next = id === CORE.getAttr(group, 'id') ? holder : prefix + raw;
+    names.set(id, next);
+    if (raw !== id) names.set(raw, next);
+  }
+  const urls = value => value.replace(/url\(\s*(['"]?)#([^\s'")]+)\1\s*\)/gi,
+    (all, quote, id) => names.has(id) ? `url(#${names.get(id)})` : all);
+  CORE.walkElements(group, el => {
+    for (const attr of el.attrs) {
+      const [key, value] = attr;
+      if (key === 'id') attr[1] = names.get(value);
+      else if (/^(?:xlink:)?href$/.test(key) && value.startsWith('#') && names.has(value.slice(1))) {
+        attr[1] = '#' + names.get(value.slice(1));
+      } else if (/^aria-(labelledby|describedby)$/.test(key)) {
+        attr[1] = value.replace(/\S+/g, id => names.get(id) || id);
+      } else if (value.includes('url(')) attr[1] = urls(value);
+    }
+    if (el.tag === 'style') {
+      for (const child of el.children) {
+        if (child.type !== 'text') continue;
+        // Rewrite selectors separately to leave color literals alone.
+        child.raw = urls(child.raw.replace(/([^{}]+)\{/g, selector =>
+          selector.replace(/#([\w-]+)/g, (all, id) => names.has(id) ? '#' + names.get(id) : all)));
+      }
+    }
+  });
+}
+
 export async function hydrateFigureSvg(svgText, provider, options = {}) {
   const src = String(svgText || '');
   const root = CORE.parseSvgTree(src);
@@ -182,6 +227,17 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
   if (slots.length > MAX_HYDRATE_ICONS) {
     throw new Error(`Too many svgcase placeholders (${slots.length}); maximum is ${MAX_HYDRATE_ICONS} per figure`);
+  }
+
+  const occupied = collectIds(root, 'input');
+  const reserved = new Set();
+  for (const id of occupied) {
+    const ns = /^(sc\d+)(?:__|$)/.exec(id);
+    if (ns) reserved.add(ns[1]);
+  }
+  let seq = 0;
+  for (const slot of slots) {
+    do { slot.namespace = 'sc' + (++seq); } while (reserved.has(slot.namespace));
   }
 
   const resolved = [];
@@ -232,7 +288,12 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const anchorSize = parseFloat(CORE.getAttr(el, 'data-size') || CORE.getAttr(el, 'size') || '0') || 0;
     const [alignX, alignY] = parseAlign(CORE.getAttr(el, 'data-align') || CORE.getAttr(el, 'align'));
     const box = parseBox(el);
-    const holderId = CORE.getAttr(el, 'id') || `sc${idx + 1}`;
+    const holderId = CORE.getAttr(el, 'id') || slot.namespace;
+    const missingGroup = () => {
+      const group = makeMissingPlaceholder(slot.refId, box);
+      CORE.setAttr(group, 'id', holderId);
+      return group;
+    };
     const existingTransform = CORE.getAttr(el, 'transform') || '';
     const opacity = CORE.getAttr(el, 'opacity');
 
@@ -251,7 +312,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     if (!info) {
       missing.push(slot.refId);
       warnings.push(`svgcase icon "${slot.refId}" not found; rendered dashed placeholder`);
-      return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
+      return { slot, replacement: missingGroup() };
     }
     noteAttribution(info);
 
@@ -352,7 +413,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
       tfStr = existingTransform ? `${existingTransform} ${parts.join(' ')}` : parts.join(' ');
     }
 
-    const idPrefix = `sc${idx + 1}__`;
+    const idPrefix = slot.namespace + '__';
     const params = {
       id: iconId,
       edition,
@@ -382,16 +443,13 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     let innerG = rendered.group;
     if (!innerG) {
       missing.push(slot.refId);
-      return { slot, replacement: makeMissingPlaceholder(slot.refId, box) };
+      return { slot, replacement: missingGroup() };
     }
 
     if (repeated.has(slot.refId)) {
       innerG = CORE.cloneSvgNode(innerG);
-      CORE.walkElements(innerG, el => {
-        const id = CORE.getAttr(el, 'id');
-        if (id) CORE.setAttr(el, 'id', idPrefix + id);
-      });
     }
+    placeIds(innerG, idPrefix, holderId, !repeated.has(slot.refId));
 
     const wrapperAttrs = [
       ['id', holderId],
@@ -433,6 +491,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     }
   }
 
+  collectIds(root, 'output');
   const placed = resolved.filter(Boolean);
   const usedIds = [...new Set(placed.map(row => row.id))];
   const credits = usedIds.length
