@@ -1058,7 +1058,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         palettes: meta.palettes,
         ...(meta.relations ? { relations: meta.relations } : {}),
         ...(Array.isArray(meta.provenance) && meta.provenance.length ? { provenance: meta.provenance } : {}),
-        ...(mcp && Array.isArray(mcp.attribution) && mcp.attribution.length ? { attribution: mcp.attribution } : {})
+        ...(mcp && Array.isArray(mcp.attribution) && mcp.attribution.length ? { attribution: [...new Set(mcp.attribution)] } : {})
       });
     }
     return { icons, ...(not_found.length ? { not_found } : {}) };
@@ -1271,7 +1271,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ...(meta.tiling ? { tiling: meta.tiling } : {}),
       ...(mcp && mcp.relations && mcp.relations.anchorPort ? { anchorPort: mcp.relations.anchorPort } : {}),
       svg,
-      ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD, attribution: [...new Set(mcp?.attribution || [])] } : {})
+      ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD, ...(mcp ? { attribution: [...new Set(mcp.attribution || [])] } : {}) } : {})
     };
   }
 

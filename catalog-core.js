@@ -303,7 +303,7 @@ function parseSvgTree(xmlText) {
   const src = String(xmlText || '');
   const rootWrap = { type: 'document', children: [] };
   const stack = [rootWrap];
-  const tokenRe = /<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<\/([a-zA-Z_:][\w:.-]*)\s*>|<([a-zA-Z_:][\w:.-]*)((?:\s+[^<>'"=]+=(?:"[^"]*"|'[^']*'))*)\s*(\/?)>/g;
+  const tokenRe = /<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<\/([a-zA-Z_:][\w:.-]*)\s*>|<([a-zA-Z_:][\w:.-]*)((?:\s+[a-zA-Z_:][\w:.-]*\s*=\s*(?:"[^"]*"|'[^']*'))*)\s*(\/?)>/g;
   let lastIdx = 0;
   let m;
   while ((m = tokenRe.exec(src)) !== null) {

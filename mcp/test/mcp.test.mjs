@@ -915,6 +915,8 @@ test('SC-02: protect input wrappers, part IDs and references across repeated hyd
   const input = '<svg><rect id="sc1__outer-envelope"/><use href="#sc1__outer-envelope"/><g id="sc2"/>' +
     slot + slot + '<g id="named" data-svgcase-ref="prc1-canonical" data-box="0 0 200 200"/></svg>';
   const hydrate = async svg => (await server.callTool('hydrate_figure_svg', { svg })).structuredContent;
+  const encoded = await hydrate('<svg><rect id = "sc&#49;__outer-envelope"/>' + slot + '</svg>');
+  assert.equal(encoded.resolved[0].slotId, 'sc2');
   const first = await hydrate(input);
   assert.deepEqual(first.resolved.map(x => x.slotId), ['sc3', 'sc4', 'named']);
   assert.ok(first.credits.thirdParty[0].attribution.length);

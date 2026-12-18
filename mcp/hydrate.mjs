@@ -153,7 +153,11 @@ function computeOpticalStrokeScale(scaleAbs, upm) {
 function collectIds(root, stage) {
   const ids = new Set();
   CORE.walkElements(root, el => {
-    const id = CORE.getAttr(el, 'id');
+    const raw = CORE.getAttr(el, 'id');
+    // The mini parser keeps entities escaped for serialization. Compare the
+    // decoded numeric characters that an SVG viewer sees in user IDs.
+    const id = stage === 'rendered asset' ? raw : raw?.replace(/&#(x[0-9a-f]+|[0-9]+);/gi,
+      (_, n) => String.fromCodePoint(/^x/i.test(n) ? parseInt(n.slice(1), 16) : Number(n)));
     if (!id) return;
     if (ids.has(id)) throw new Error(`Duplicate ${stage} ID "${id}"`);
     ids.add(id);
@@ -181,7 +185,7 @@ function placeIds(group, prefix, holder, alreadyPrefixed) {
         attr[1] = '#' + names.get(value.slice(1));
       } else if (/^aria-(labelledby|describedby)$/.test(key)) {
         attr[1] = value.replace(/\S+/g, id => names.get(id) || id);
-      } else if (value.includes('url(')) attr[1] = urls(value);
+      } else if (/url\(/i.test(value)) attr[1] = urls(value);
     }
     if (el.tag === 'style') {
       for (const child of el.children) {
