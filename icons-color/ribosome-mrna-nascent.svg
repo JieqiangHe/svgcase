@@ -8,27 +8,48 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c0cedd }
+    .c1 { fill:#ccc5d8 }
     .c2 { fill:#c2dbd8 }
-    .c3 { fill:#8db9b3 }
-    .c4 { fill:#9f93b4 }
-    .c5 { fill:#c8867e }
-    .c6 { fill:#e8f2f1 }
-    .c1.ink { stroke:#365678 }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#c8867e }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#e2bfbb }
+    .s1 { stroke:#655681 }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#51406e }
     .c2.ink { stroke:#3a746d }
-    .c3.ink { stroke:#2f5a54 }
-    .c4.ink { stroke:#403456 }
-    .c5.ink { stroke:#662a23 }
-    .c6.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#662a23 }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#81352c }
   </style>
   <g id="ribosome-mrna-nascent">
-    <path id="small-subunit-40s" class="c1 ink" d="M60 158 L196 158 Q197 208 128 208 Q59 208 60 158 Z" />
-    <path id="large-subunit-60s" class="c2 ink" d="M55 156 C44 104 94 75 134 90 C174 105 192 85 202 156 Z" />
-    <path id="exit-tunnel-notch" class="c3 ink" d="M81 105 L100 87 Q156 131 126 142 Z" />
-    <path id="nascent-polypeptide-chain" class="c4 ink" d="M110 115 C58 100 106 53 48 63 L48 51 C120 35 72 93 117 105 Z" />
-    <path id="mrna-strand" class="c5 ink" d="M32 151 L224 151 L224 163 L32 163 Z" />
-    <path id="site-e" class="c6 ink" d="M90 160 L90 138 Q98 125 106 138 L106 160 Z" />
-    <path id="site-p" class="c6 ink" d="M120 160 L120 138 Q128 125 136 138 L136 160 Z" />
-    <path id="site-a" class="c6 ink" d="M150 160 L150 138 Q158 125 166 138 L166 160 Z" />
+    <path id="small-subunit" class="c1 ink" d="M58 168 H198 C198 194 179 206 155 206 C138 206 135 196 121 200 C107 204 105 210 90 210 Q58 210 58 168 Z" />
+    <path id="head-cleft" class="ink detail s1" fill="none" d="M121 200 Q104 190 108 168" />
+    <path id="large-subunit" class="c2 ink" d="M128 76 C77 76 48 103 48 137 Q48 160 65 160 L128 160 L191 160 Q208 160 208 137 C208 103 179 76 128 76 Z" />
+    <path id="exit-tunnel" class="c3 ink detail" d="M122 76 H134 V121 H122 Z" />
+    <path id="site-e" class="c3 ink detail" d="M73 160 V135 A15 15 0 0 1 103 135 V160 Z" />
+    <path id="site-p" class="c3 ink detail" d="M113 160 V135 A15 15 0 0 1 143 135 V160 Z" />
+    <path id="site-a" class="c3 ink detail" d="M153 160 V135 A15 15 0 0 1 183 135 V160 Z" />
+    <path id="peptidyl-trna" class="c4 ink" d="M119 160 V135 Q119 129 125 129 V117 H132 V137 H127 V160 Z" />
+    <path id="nascent-peptide" class="ink s1" fill="none" d="M128 118 V75 C128 50 102 68 102 48 C102 28 136 27 149 45 Q162 63 178 39" />
+    <circle id="residue-1" class="c5 ink" cx="128" cy="86" r="4" />
+    <circle id="residue-2" class="c5 ink" cx="127" cy="68" r="4" />
+    <circle id="residue-3" class="c5 ink" cx="110" cy="58" r="4" />
+    <circle id="residue-4" class="c5 ink" cx="102" cy="43" r="4" />
+    <circle id="residue-5" class="c5 ink" cx="119" cy="33" r="4" />
+    <circle id="residue-6" class="c5 ink" cx="139" cy="36" r="4" />
+    <circle id="residue-7" class="c5 ink" cx="154" cy="50" r="4" />
+    <circle id="residue-8" class="c5 ink" cx="175" cy="43" r="4" />
+    <rect id="mrna" class="c6 ink" x="24" y="160" width="208" height="8" rx="4" />
+    <line id="codon-1" class="ink detail s2" fill="none" x1="48" y1="160" x2="48" y2="168" />
+    <line id="codon-2" class="ink detail s2" fill="none" x1="68" y1="160" x2="68" y2="168" />
+    <line id="codon-3" class="ink detail s2" fill="none" x1="88" y1="160" x2="88" y2="168" />
+    <line id="codon-4" class="ink detail s2" fill="none" x1="108" y1="160" x2="108" y2="168" />
+    <line id="codon-5" class="ink detail s2" fill="none" x1="128" y1="160" x2="128" y2="168" />
+    <line id="codon-6" class="ink detail s2" fill="none" x1="148" y1="160" x2="148" y2="168" />
+    <line id="codon-7" class="ink detail s2" fill="none" x1="168" y1="160" x2="168" y2="168" />
+    <line id="codon-8" class="ink detail s2" fill="none" x1="188" y1="160" x2="188" y2="168" />
+    <line id="codon-9" class="ink detail s2" fill="none" x1="208" y1="160" x2="208" y2="168" />
   </g>
 </svg>

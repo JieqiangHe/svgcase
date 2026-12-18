@@ -8,29 +8,44 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#f7f2e3 }
-    .c3 { fill:#89a1bd }
-    .c4 { fill:#c2dbd8 }
-    .c5 { fill:#8db9b3 }
-    .c6 { fill:#c0cedd }
-    .c1.ink { stroke:#8b6f22 }
-    .c2.ink { stroke:#987a1f }
-    .c3.ink { stroke:#2c435d }
-    .c4.ink { stroke:#3a746d }
-    .c5.ink { stroke:#2f5a54 }
-    .c6.ink { stroke:#365678 }
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#e8f2f1 }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#ece9f1 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#3b7c76 }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#403456 }
+    .c7.ink { stroke:#554177 }
   </style>
   <g id="receptor-histidine-kinase">
-    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
-    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
-    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
-    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
-    <path id="tm-bundle-left" class="c3 ink" d="M78 72 L110 72 L118 170 L84 170 Z" />
-    <path id="tm-bundle-right" class="c3 ink" d="M178 72 L146 72 L138 170 L172 170 Z" />
-    <path id="chase-sensor-dimer" class="c4 ink" d="M128 54 C101 -7 39 54 68 84 C97 114 116 80 128 80 C140 80 159 114 188 84 C217 54 155 -7 128 54 Z" />
-    <path id="dhp-dimer-stalk" class="c5 ink" d="M82 144 Q128 166 174 144 L141 217 L115 217 Z" />
-    <path id="ca-catalytic-left" class="c6 ink" d="M110 178 C124 199 95 246 66 223 C37 200 89 145 110 178 Z" />
-    <path id="ca-catalytic-right" class="c6 ink" d="M146 178 C132 199 161 246 190 223 C219 200 167 145 146 178 Z" />
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="68" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="92" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="164" y="104" width="68" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="164" y1="128" x2="228" y2="128" />
+    <path id="sensor-left" class="c2 ink" d="M100 34 C77 34 65 51 65 68 C65 88 86 98 107 98 Q126 98 126 85 C126 73 108 74 108 62 C108 54 118 53 118 45 Q118 34 100 34 Z" />
+    <path id="sensor-right" class="c3 ink" d="M156 34 C179 34 191 51 191 68 C191 88 170 98 149 98 Q130 98 130 85 C130 73 148 74 148 62 C148 54 138 53 138 45 Q138 34 156 34 Z" />
+    <path id="sensor-pocket-left" class="c4 ink detail" d="M108 48 C89 51 89 76 111 82 C79 87 73 46 108 48 Z" />
+    <path id="sensor-pocket-right" class="c4 ink detail" d="M148 48 C167 51 167 76 145 82 C177 87 183 46 148 48 Z" />
+    <path id="dhp-stem-left" class="c2 ink" d="M110 150 L128 150 L128 207 Q128 216 119 216 Q110 216 110 207 Z" />
+    <path id="dhp-stem-right" class="c3 ink" d="M146 150 L128 150 L128 207 Q128 216 137 216 Q146 216 146 207 Z" />
+    <rect id="tm-helix-1" class="c2 ink" x="92" y="98" width="16" height="60" rx="7" />
+    <rect id="tm-helix-2" class="c3 ink" x="110" y="98" width="16" height="60" rx="7" />
+    <rect id="tm-helix-3" class="c2 ink" x="130" y="98" width="16" height="60" rx="7" />
+    <rect id="tm-helix-4" class="c3 ink" x="148" y="98" width="16" height="60" rx="7" />
+    <path id="coil-1" class="ink detail s2" fill="none" d="M110 164 L146 176" />
+    <path id="coil-2" class="ink detail s2" fill="none" d="M110 180 L146 192" />
+    <path id="coil-3" class="ink detail s2" fill="none" d="M110 196 L146 208" />
+    <path id="ca-domain-left" class="c5 ink" d="M110 183 C110 171 99 168 86 168 C65 168 49 184 49 202 Q49 220 72 220 C94 220 110 201 110 183 Z" />
+    <path id="ca-domain-right" class="c6 ink" d="M146 183 C146 171 157 168 170 168 C191 168 207 184 207 202 Q207 220 184 220 C162 220 146 201 146 183 Z" />
+    <path id="atp-pocket-left" class="c7 ink detail" d="M65 199 Q68 177 96 181 Q95 194 81 199 Q72 202 65 199 Z" />
+    <path id="atp-pocket-right" class="c7 ink detail" d="M191 199 Q188 177 160 181 Q161 194 175 199 Q184 202 191 199 Z" />
   </g>
 </svg>

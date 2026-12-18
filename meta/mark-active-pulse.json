@@ -13,39 +13,42 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Three diverging rays mark a local switch into an active conformation.",
+    "biology": "Three wave fronts radiate from a local activation event.",
     "parts": {
-      "core-spark": "Core spark.",
-      "anchor-site": "Anchor site.",
-      "pulse-ray-1": "Pulse ray 1.",
-      "pulse-ray-2": "Pulse ray 2.",
-      "pulse-ray-3": "Pulse ray 3."
+      "tether-stalk": "Link to the active conformation.",
+      "anchor-site": "Activated site.",
+      "activation-spark": "Local conformational change.",
+      "wave-inner": "Propagating allosteric wave front.",
+      "wave-mid": "Propagating allosteric wave front.",
+      "wave-outer": "Propagating allosteric wave front."
     },
     "scope": "Use for active state mark diagrams. Pairs with an activated enzyme."
   },
   "palettes": [
     {
-      "id": "green-yellow",
-      "name": "Green / Yellow",
-      "rationale": "Green identifies the core spark.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Ochre locates the active site and teal arcs carry the conformational signal.",
       "fills": {
-        "core-spark": "#c1dcc9",
-        "anchor-site": "#4b8b5e",
-        "pulse-ray-1": "#cdb779",
-        "pulse-ray-2": "#cdb779",
-        "pulse-ray-3": "#cdb779"
+        "tether-stalk": "#98623e",
+        "anchor-site": "#98623e",
+        "activation-spark": "#e3caba",
+        "wave-inner": "#8db9b3",
+        "wave-mid": "#c2dbd8",
+        "wave-outer": "#e8f2f1"
       }
     },
     {
-      "id": "teal-blue",
-      "name": "Teal / Blue",
-      "rationale": "Teal identifies the core spark. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "core-spark": "#c2dbd8",
-        "anchor-site": "#4d8981",
-        "pulse-ray-1": "#89a1bd",
-        "pulse-ray-2": "#89a1bd",
-        "pulse-ray-3": "#89a1bd"
+        "tether-stalk": "#98473e",
+        "anchor-site": "#98473e",
+        "activation-spark": "#e2bfbb",
+        "wave-inner": "#89a1bd",
+        "wave-mid": "#c0cedd",
+        "wave-outer": "#e7edf3"
       }
     }
   ],
@@ -55,8 +58,8 @@
   "relations": {
     "anchorPort": {
       "id": "anchor-site",
-      "x": 84,
-      "y": 172
+      "x": 76,
+      "y": 180
     }
   }
 }

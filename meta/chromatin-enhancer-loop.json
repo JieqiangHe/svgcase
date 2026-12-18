@@ -15,34 +15,57 @@
   "description": {
     "biology": "A DNA loop brings distant regulatory pads into contact at its neck.",
     "parts": {
-      "loop-dna-arch": "Loop dna arch.",
-      "loop-neck-collar": "Loop neck collar.",
-      "distal-enhancer-pad": "Distal enhancer pad.",
-      "proximal-promoter-pad": "Proximal promoter pad."
+      "loop-fiber": "Looped chromatin fiber connecting the regulatory elements.",
+      "enhancer": "Distal enhancer sequence.",
+      "promoter": "Promoter near the loop base.",
+      "tss-elbow": "Transcription start at the promoter.",
+      "tss-tip": "Transcription direction.",
+      "nucleosome-1": "Nucleosome on the loop shoulder.",
+      "histone-spool-1": "Histone core.",
+      "spool-rim-1": "Octamer top face.",
+      "dna-wrap-1": "Front DNA wrap.",
+      "nucleosome-2": "Nucleosome on the loop shoulder.",
+      "histone-spool-2": "Histone core.",
+      "spool-rim-2": "Octamer top face.",
+      "dna-wrap-2": "Front DNA wrap."
     },
     "scope": "Use for enhancer-promoter loop diagrams. Pairs with a bridging factor."
   },
   "palettes": [
     {
-      "id": "blue-violet",
-      "name": "Blue / Violet",
-      "rationale": "Blue identifies the loop dna arch.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Blue DNA winds around ochre nucleosomes between the enhancer and promoter.",
       "fills": {
-        "loop-dna-arch": "#c0cedd",
-        "loop-neck-collar": "#ece9f1",
-        "distal-enhancer-pad": "#9f93b4",
-        "proximal-promoter-pad": "#89a1bd"
+        "loop-fiber": "#c0cedd",
+        "enhancer": "#ccc5d8",
+        "promoter": "#89a1bd",
+        "tss-elbow": "#4b698b",
+        "tss-tip": "#4b698b",
+        "histone-spool-1": "#e3caba",
+        "spool-rim-1": "#98623e",
+        "dna-wrap-1": "#89a1bd",
+        "histone-spool-2": "#e3caba",
+        "spool-rim-2": "#98623e",
+        "dna-wrap-2": "#89a1bd"
       }
     },
     {
-      "id": "violet-blue",
-      "name": "Violet / Blue",
-      "rationale": "Violet identifies the loop dna arch. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "loop-dna-arch": "#ccc5d8",
-        "loop-neck-collar": "#e7edf3",
-        "distal-enhancer-pad": "#89a1bd",
-        "proximal-promoter-pad": "#9f93b4"
+        "loop-fiber": "#ccc5d8",
+        "enhancer": "#c2dbd8",
+        "promoter": "#9f93b4",
+        "tss-elbow": "#655681",
+        "tss-tip": "#655681",
+        "histone-spool-1": "#e2bfbb",
+        "spool-rim-1": "#98473e",
+        "dna-wrap-1": "#9f93b4",
+        "histone-spool-2": "#e2bfbb",
+        "spool-rim-2": "#98473e",
+        "dna-wrap-2": "#9f93b4"
       }
     }
   ],

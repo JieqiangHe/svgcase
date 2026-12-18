@@ -8,22 +8,48 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#89a1bd }
-    .c2 { fill:#c89c7e }
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#89a1bd }
     .c3 { fill:#e3caba }
-    .c1.ink { stroke:#2c435d }
-    .c2.ink { stroke:#663e23 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2c435d }
     .c3.ink { stroke:#834d2a }
   </style>
   <g id="dna-cpg-methylated">
-    <path id="dna-backbone" class="c1 ink" d="M20 124 L236 124 L236 132 L20 132 Z" />
-    <path id="methyl-stalk-1" class="c2 ink" d="M52 64 L60 64 L60 124 L52 124 Z" />
-    <circle id="methyl-head-1" class="c3 ink" cx="56" cy="64" r="16" />
-    <path id="methyl-stalk-2" class="c2 ink" d="M100 64 L108 64 L108 124 L100 124 Z" />
-    <circle id="methyl-head-2" class="c3 ink" cx="104" cy="64" r="16" />
-    <path id="methyl-stalk-3" class="c2 ink" d="M148 64 L156 64 L156 124 L148 124 Z" />
-    <circle id="methyl-head-3" class="c3 ink" cx="152" cy="64" r="16" />
-    <path id="methyl-stalk-4" class="c2 ink" d="M196 64 L204 64 L204 124 L196 124 Z" />
-    <circle id="methyl-head-4" class="c3 ink" cx="200" cy="64" r="16" />
+    <line id="duplex-rung-1" class="ink detail s1" fill="none" x1="29" y1="121" x2="29" y2="135" />
+    <line id="duplex-rung-2" class="ink detail s1" fill="none" x1="40" y1="121" x2="40" y2="135" />
+    <line id="duplex-rung-3" class="ink detail s1" fill="none" x1="51" y1="121" x2="51" y2="135" />
+    <line id="duplex-rung-4" class="ink detail s1" fill="none" x1="62" y1="121" x2="62" y2="135" />
+    <line id="duplex-rung-5" class="ink detail s1" fill="none" x1="73" y1="121" x2="73" y2="135" />
+    <line id="duplex-rung-6" class="ink detail s1" fill="none" x1="84" y1="121" x2="84" y2="135" />
+    <line id="duplex-rung-7" class="ink detail s1" fill="none" x1="95" y1="121" x2="95" y2="135" />
+    <line id="duplex-rung-8" class="ink detail s1" fill="none" x1="106" y1="121" x2="106" y2="135" />
+    <line id="duplex-rung-9" class="ink detail s1" fill="none" x1="117" y1="121" x2="117" y2="135" />
+    <line id="duplex-rung-10" class="ink detail s1" fill="none" x1="128" y1="121" x2="128" y2="135" />
+    <line id="duplex-rung-11" class="ink detail s1" fill="none" x1="139" y1="121" x2="139" y2="135" />
+    <line id="duplex-rung-12" class="ink detail s1" fill="none" x1="150" y1="121" x2="150" y2="135" />
+    <line id="duplex-rung-13" class="ink detail s1" fill="none" x1="161" y1="121" x2="161" y2="135" />
+    <line id="duplex-rung-14" class="ink detail s1" fill="none" x1="172" y1="121" x2="172" y2="135" />
+    <line id="duplex-rung-15" class="ink detail s1" fill="none" x1="183" y1="121" x2="183" y2="135" />
+    <line id="duplex-rung-16" class="ink detail s1" fill="none" x1="194" y1="121" x2="194" y2="135" />
+    <line id="duplex-rung-17" class="ink detail s1" fill="none" x1="205" y1="121" x2="205" y2="135" />
+    <line id="duplex-rung-18" class="ink detail s1" fill="none" x1="216" y1="121" x2="216" y2="135" />
+    <line id="duplex-rung-19" class="ink detail s1" fill="none" x1="227" y1="121" x2="227" y2="135" />
+    <rect id="strand-upper" class="c1 ink" x="20" y="118" width="216" height="6" rx="3" />
+    <rect id="strand-lower" class="c2 ink" x="20" y="132" width="216" height="6" rx="3" />
+    <path id="methyl-stalk-1" class="ink s2" fill="none" d="M62 82 V118" />
+    <circle id="methyl-head-1" class="c3 ink" cx="62" cy="82" r="12" />
+    <path id="methyl-stalk-2" class="ink s2" fill="none" d="M106 82 V118" />
+    <circle id="methyl-head-2" class="c3 ink" cx="106" cy="82" r="12" />
+    <path id="methyl-stalk-3" class="ink s2" fill="none" d="M150 82 V118" />
+    <circle id="methyl-head-3" class="c3 ink" cx="150" cy="82" r="12" />
+    <path id="methyl-stalk-4" class="ink s2" fill="none" d="M194 82 V118" />
+    <circle id="methyl-head-4" class="c3 ink" cx="194" cy="82" r="12" />
+    <path id="methyl-stalk-5" class="ink s2" fill="none" d="M84 174 V138" />
+    <circle id="methyl-head-5" class="c3 ink" cx="84" cy="174" r="12" />
+    <path id="methyl-stalk-6" class="ink s2" fill="none" d="M172 174 V138" />
+    <circle id="methyl-head-6" class="c3 ink" cx="172" cy="174" r="12" />
   </g>
 </svg>

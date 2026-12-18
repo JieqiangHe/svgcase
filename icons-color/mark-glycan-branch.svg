@@ -8,25 +8,26 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#cdb779 }
-    .c2 { fill:#9a813c }
+    .c1 { fill:#98623e }
+    .c2 { fill:#c0cedd }
     .c3 { fill:#89a1bd }
-    .c4 { fill:#c0cedd }
-    .c5 { fill:#8bbb9a }
-    .c6 { fill:#c1dcc9 }
-    .c1.ink { stroke:#6a561f }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#c1dcc9 }
+    .s1 { stroke:#606b76 }
+    .c2.ink { stroke:#365678 }
     .c3.ink { stroke:#2c435d }
-    .c4.ink { stroke:#365678 }
-    .c5.ink { stroke:#2d5c3c }
-    .c6.ink { stroke:#38764a }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#38764a }
   </style>
   <g id="mark-glycan-branch">
-    <path id="stem-bond" class="c1 ink" d="M124 84 L132 84 L132 212 L124 212 Z" />
-    <circle id="anchor-site" class="c2" cx="128" cy="212" r="7" />
-    <path id="core-glcnac-1" class="c3 ink" d="M108 152 L148 152 L148 192 L108 192 Z" />
-    <path id="core-glcnac-2" class="c4 ink" d="M108 104 L148 104 L148 144 L108 144 Z" />
-    <path id="mannose-fork" class="c5 ink" d="M108 92 L60 56 L72 44 L116 72 Q128 80 140 72 L184 44 L196 56 L148 92 Q128 104 108 92 Z" />
-    <circle id="branch-sugar-left" class="c6 ink" cx="64" cy="52" r="22" />
-    <circle id="branch-sugar-right" class="c6 ink" cx="192" cy="52" r="22" />
+    <path id="glycosidic-bonds" class="ink s1" fill="none" d="M128 214 V92 M56 36 L82 62 L128 92 L174 62 L200 36" />
+    <circle id="anchor-site" class="c1" cx="128" cy="214" r="5" />
+    <rect id="core-glcnac-1" class="c2 ink" x="115" y="164" width="26" height="26" rx="4" />
+    <rect id="core-glcnac-2" class="c3 ink" x="115" y="124" width="26" height="26" rx="4" />
+    <circle id="beta-mannose" class="c4 ink" cx="128" cy="92" r="14" />
+    <circle id="alpha-mannose-left" class="c5 ink" cx="82" cy="62" r="13" />
+    <rect id="terminal-glcnac-left" class="c2 ink" x="45" y="25" width="22" height="22" rx="4" />
+    <circle id="alpha-mannose-right" class="c5 ink" cx="174" cy="62" r="13" />
+    <rect id="terminal-glcnac-right" class="c2 ink" x="189" y="25" width="22" height="22" rx="4" />
   </g>
 </svg>

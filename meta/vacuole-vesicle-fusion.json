@@ -16,33 +16,33 @@
   "description": {
     "biology": "The outer membrane joins the tonoplast at an open neck while the inner body enters the lumen.",
     "parts": {
-      "vacuolar-lumen": "Vacuolar lumen.",
-      "fusion-neck": "Fusion neck.",
-      "autophagic-body": "Autophagic body.",
-      "body-lumen": "Body lumen."
+      "vacuolar-lumen": "Open vacuolar cutaway.",
+      "fusion-membrane": "Outer autophagosomal membrane continuous with the tonoplast.",
+      "autophagic-body": "Released inner autophagic body.",
+      "body-lumen": "Intact sequestered lumen."
     },
     "scope": "Use for autophagosome-vacuole fusion diagrams. Pairs with vacuolar cargo."
   },
   "palettes": [
     {
-      "id": "blue-teal",
-      "name": "Blue / Teal",
-      "rationale": "Blue identifies the vacuolar lumen.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "The yellow fusion neck surrounds the intact teal autophagic body.",
       "fills": {
         "vacuolar-lumen": "#e7edf3",
-        "fusion-neck": "#c2dbd8",
-        "autophagic-body": "#8db9b3",
+        "fusion-membrane": "#e7dab6",
+        "autophagic-body": "#c2dbd8",
         "body-lumen": "#ffffff"
       }
     },
     {
-      "id": "blue-green",
-      "name": "Blue / Green",
-      "rationale": "Blue identifies the vacuolar lumen. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "vacuolar-lumen": "#e7edf3",
-        "fusion-neck": "#c1dcc9",
-        "autophagic-body": "#8bbb9a",
+        "vacuolar-lumen": "#ece9f1",
+        "fusion-membrane": "#e7dab6",
+        "autophagic-body": "#c0cedd",
         "body-lumen": "#ffffff"
       }
     }
@@ -51,9 +51,9 @@
     "role": "container-archetype",
     "lumenBox": [
       64,
-      118,
+      126,
       192,
-      216
+      218
     ],
     "labelZone": "outside"
   }

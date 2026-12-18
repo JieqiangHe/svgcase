@@ -9,14 +9,22 @@
     .detail { stroke-width:1 }
   </style>
   <g id="carrier-symporter">
-    <path id="pm-left" class="fill-accent ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
-    <path id="pm-left-mid" class="fill ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
-    <path id="pm-right" class="fill-accent ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
-    <path id="pm-right-mid" class="fill ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
-    <path id="tm-domain-left" class="fill-accent ink" d="M56 85 Q78 38 118 86 L109 167 Q77 214 56 171 Q38 128 56 85 Z" />
-    <path id="tm-domain-right" class="fill-accent ink" d="M200 85 Q178 38 138 86 L147 167 Q179 214 200 171 Q218 128 200 85 Z" />
-    <path id="coupled-pocket-core" class="fill-deep ink" d="M98 90 Q128 128 158 90 L158 149 Q128 204 98 149 Z" />
-    <path id="cotransport-arrow-1" class="solid" d="M74 56 L86 56 L86 168 L98 168 L80 204 L62 168 L74 168 Z" />
-    <path id="cotransport-arrow-2" class="solid" d="M182 56 L170 56 L170 168 L158 168 L176 204 L194 168 L182 168 Z" />
+    <rect id="pm-left" class="fill ink" x="24" y="104" width="44" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="68" y2="128" />
+    <rect id="pm-right" class="fill ink" x="188" y="104" width="44" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="188" y1="128" x2="228" y2="128" />
+    <path id="tm-domain-left" class="fill-accent ink" d="M68 94 Q68 74 86 74 L92 74 Q104 74 101 100 L97 155 Q96 182 86 182 L80 182 Q68 182 68 163 Z" />
+    <path id="tm-domain-right" class="fill-accent ink" d="M188 94 Q188 74 170 74 L164 74 Q152 74 155 100 L159 155 Q160 182 170 182 L176 182 Q188 182 188 163 Z" />
+    <path id="bundle-ridge-left" class="ink detail" fill="none" d="M83 88 Q89 121 82 166" />
+    <path id="bundle-ridge-right" class="ink detail" fill="none" d="M173 88 Q167 121 174 166" />
+    <path id="alternating-gate-core" class="fill-deep ink" d="M128 82 Q116 82 116 95 C116 111 122 116 122 128 C122 140 116 147 116 161 Q116 174 128 174 Q140 174 140 161 C140 147 134 140 134 128 C134 116 140 111 140 95 Q140 82 128 82 Z" />
+    <g id="cotransport-arrow-1">
+      <line id="flux-shaft-1" class="ink" fill="none" x1="108" y1="52" x2="108" y2="196" />
+      <path id="flux-tip-1" class="solid" d="M103 194 L108 207 L113 194 Z" />
+    </g>
+    <g id="cotransport-arrow-2">
+      <line id="flux-shaft-2" class="ink" fill="none" x1="148" y1="52" x2="148" y2="196" />
+      <path id="flux-tip-2" class="solid" d="M143 194 L148 207 L153 194 Z" />
+    </g>
   </g>
 </svg>

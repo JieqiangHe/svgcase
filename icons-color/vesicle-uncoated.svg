@@ -8,19 +8,20 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#cdb779 }
-    .c2 { fill:#e7dab6 }
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#cdb779 }
     .c3 { fill:#ffffff }
-    .c4 { fill:#8db9b3 }
-    .c1.ink { stroke:#6a561f }
-    .c2.ink { stroke:#8b6f22 }
+    .c4 { fill:#c2dbd8 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#6a561f }
     .c3.ink { stroke:#605757 }
-    .c4.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#3a746d }
   </style>
   <g id="vesicle-uncoated">
-    <circle id="outer-leaflet-ring" class="c1 ink" cx="128" cy="128" r="96" />
-    <circle id="bilayer-annulus" class="c2 ink detail" cx="128" cy="128" r="88" />
-    <circle id="empty-vesicle-lumen" class="c3 ink detail" cx="128" cy="128" r="81" />
-    <path id="snare-dock-bud" class="c4 ink" d="M184 65 Q171 48 193 43 Q215 38 215 60 Q215 82 194 75 Z" />
+    <circle id="outer-leaflet" class="c1 ink" cx="128" cy="128" r="86" />
+    <circle id="lipid-core" class="c2 ink detail" cx="128" cy="128" r="78" />
+    <circle id="lumen" class="c3 ink detail" cx="128" cy="128" r="72" />
+    <path id="v-snare-1" class="c4 ink" d="M186 70 L202 56 C210 50 219 61 211 67 L195 81 L193 78 L209 64 C212 62 208 57 205 59 L189 73 Z" />
+    <path id="v-snare-2" class="c4 ink" d="M169 57 L181 40 C187 31 199 39 193 48 L181 65 L177 63 L190 45 C192 42 187 39 185 42 L173 59 Z" />
   </g>
 </svg>

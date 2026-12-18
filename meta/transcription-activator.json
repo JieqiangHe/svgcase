@@ -20,34 +20,43 @@
   "description": {
     "biology": "A flexible neck projects the activation domain away from the DNA-binding foot.",
     "parts": {
-      "flexible-neck": "Flexible neck.",
-      "dna-binding-foot": "Dna binding foot.",
-      "transactivation-crown": "Transactivation crown.",
-      "coactivator-facet": "Coactivator facet."
+      "structured-linker": "Linker between regulatory and DNA-binding domains.",
+      "activation-crown": "Bilobed transactivation surface.",
+      "coactivator-facet": "Pocket for coactivator recruitment.",
+      "crown-seam": "Boundary of activation lobes.",
+      "dna-binding-foot": "Paired major-groove prongs.",
+      "recognition-helix-left": "DNA recognition helix on the left.",
+      "recognition-helix-right": "DNA recognition helix on the right."
     },
     "scope": "Use for transcription activator diagrams. Pairs with a cis motif on a DNA track."
   },
   "palettes": [
     {
-      "id": "blue-violet",
-      "name": "Blue / Violet",
-      "rationale": "Blue identifies the flexible neck.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "A teal activation surface connects to blue DNA recognition helices.",
       "fills": {
-        "flexible-neck": "#89a1bd",
+        "structured-linker": "#ccc5d8",
+        "activation-crown": "#c2dbd8",
+        "coactivator-facet": "#e8f2f1",
+        "crown-seam": "#4d8981",
         "dna-binding-foot": "#c0cedd",
-        "transactivation-crown": "#ccc5d8",
-        "coactivator-facet": "#9f93b4"
+        "recognition-helix-left": "#89a1bd",
+        "recognition-helix-right": "#89a1bd"
       }
     },
     {
-      "id": "violet-blue",
-      "name": "Violet / Blue",
-      "rationale": "Violet identifies the flexible neck. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "flexible-neck": "#9f93b4",
+        "structured-linker": "#c2dbd8",
+        "activation-crown": "#c0cedd",
+        "coactivator-facet": "#e7edf3",
+        "crown-seam": "#4b698b",
         "dna-binding-foot": "#ccc5d8",
-        "transactivation-crown": "#c0cedd",
-        "coactivator-facet": "#89a1bd"
+        "recognition-helix-left": "#9f93b4",
+        "recognition-helix-right": "#9f93b4"
       }
     }
   ],

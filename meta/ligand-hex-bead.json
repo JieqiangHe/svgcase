@@ -16,37 +16,43 @@
   "description": {
     "biology": "A hexagonal bead with an inset ring stands for a small noncovalent ligand.",
     "parts": {
-      "ligand-hexagon": "Ligand hexagon.",
-      "core-ring-inset": "Core ring inset."
+      "polar-bond": "Bond to the polar group.",
+      "ligand-bevel": "Outer hexagonal ligand surface.",
+      "aromatic-ring": "Six-membered aromatic ring.",
+      "resonance-bond-1": "Inset alternating double bond.",
+      "resonance-bond-2": "Inset alternating double bond.",
+      "resonance-bond-3": "Inset alternating double bond.",
+      "polar-group": "Polar recognition group."
     },
     "scope": "Use for small molecule ligand diagrams. Pairs with a gated receptor cavity."
   },
   "palettes": [
     {
-      "id": "yellow",
-      "name": "Yellow",
-      "rationale": "Yellow identifies the ligand hexagon.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Yellow identifies the aromatic scaffold and red indicates the polar substituent.",
       "fills": {
-        "ligand-hexagon": "#e7dab6",
-        "core-ring-inset": "#f7f2e3"
+        "polar-bond": "#9a813c",
+        "ligand-bevel": "#e7dab6",
+        "aromatic-ring": "#f7f2e3",
+        "resonance-bond-1": "#9a813c",
+        "resonance-bond-2": "#9a813c",
+        "resonance-bond-3": "#9a813c",
+        "polar-group": "#e2bfbb"
       }
     },
     {
-      "id": "green",
-      "name": "Green",
-      "rationale": "Green identifies the ligand hexagon. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "ligand-hexagon": "#c1dcc9",
-        "core-ring-inset": "#e8f3eb"
-      }
-    },
-    {
-      "id": "orange",
-      "name": "Orange",
-      "rationale": "Orange identifies the ligand hexagon. Use for adjacent copies in comparative figures.",
-      "fills": {
-        "ligand-hexagon": "#e3caba",
-        "core-ring-inset": "#f5ece5"
+        "polar-bond": "#9a813c",
+        "ligand-bevel": "#e7dab6",
+        "aromatic-ring": "#f7f2e3",
+        "resonance-bond-1": "#9a813c",
+        "resonance-bond-2": "#9a813c",
+        "resonance-bond-3": "#9a813c",
+        "polar-group": "#e3caba"
       }
     }
   ],

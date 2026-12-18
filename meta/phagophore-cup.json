@@ -16,46 +16,52 @@
   "description": {
     "biology": "An isolation membrane curves around a right-facing capture space with ATG8 at both lips.",
     "parts": {
-      "outer-isolation-leaflet": "Outer isolation leaflet.",
-      "intermembrane-cleft": "Intermembrane cleft.",
-      "inner-isolation-leaflet": "Inner isolation leaflet.",
-      "atg8-lip-stud-1": "Atg8 lip stud 1.",
-      "atg8-lip-stud-2": "Atg8 lip stud 2."
+      "isolation-membrane": "Continuous double membrane curling around the cargo space.",
+      "cisternal-lumen": "Space between the returning membranes.",
+      "atg8-1": "Membrane-bound ATG8.",
+      "atg8-2": "Membrane-bound ATG8.",
+      "atg8-3": "Membrane-bound ATG8.",
+      "atg8-4": "Membrane-bound ATG8.",
+      "atg8-5": "Membrane-bound ATG8."
     },
     "scope": "Use for phagophore diagrams. Pairs with cargo entering from the right."
   },
   "palettes": [
     {
-      "id": "teal-blue",
-      "name": "Teal / Blue",
-      "rationale": "Teal identifies the outer isolation leaflet.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Yellow outlines a continuous isolation membrane with teal ATG8 at the growing rims.",
       "fills": {
-        "outer-isolation-leaflet": "#8db9b3",
-        "intermembrane-cleft": "#e7edf3",
-        "inner-isolation-leaflet": "#c2dbd8",
-        "atg8-lip-stud-1": "#89a1bd",
-        "atg8-lip-stud-2": "#89a1bd"
+        "isolation-membrane": "#e7dab6",
+        "cisternal-lumen": "#f7f2e3",
+        "atg8-1": "#8db9b3",
+        "atg8-2": "#8db9b3",
+        "atg8-3": "#8db9b3",
+        "atg8-4": "#8db9b3",
+        "atg8-5": "#8db9b3"
       }
     },
     {
-      "id": "green-blue",
-      "name": "Green / Blue",
-      "rationale": "Green identifies the outer isolation leaflet. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "outer-isolation-leaflet": "#8bbb9a",
-        "intermembrane-cleft": "#e7edf3",
-        "inner-isolation-leaflet": "#c1dcc9",
-        "atg8-lip-stud-1": "#89a1bd",
-        "atg8-lip-stud-2": "#89a1bd"
+        "isolation-membrane": "#e7dab6",
+        "cisternal-lumen": "#f7f2e3",
+        "atg8-1": "#89a1bd",
+        "atg8-2": "#89a1bd",
+        "atg8-3": "#89a1bd",
+        "atg8-4": "#89a1bd",
+        "atg8-5": "#89a1bd"
       }
     }
   ],
   "assembly": {
     "role": "container-archetype",
     "lumenBox": [
-      82,
+      84,
       76,
-      186,
+      188,
       180
     ],
     "labelZone": "outside"

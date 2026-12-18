@@ -16,37 +16,49 @@
   "description": {
     "biology": "Four rotated subunits frame an axial channel.",
     "parts": {
-      "central-tetramer-core": "Central tetramer core.",
-      "subunit-n": "Subunit n.",
-      "subunit-e": "Subunit e.",
-      "subunit-s": "Subunit s.",
-      "subunit-w": "Subunit w."
+      "subunit-n": "Catalytic subunit of the rosette.",
+      "subunit-n-pocket": "Catalytic recess.",
+      "subunit-e": "Catalytic subunit of the rosette.",
+      "subunit-e-pocket": "Catalytic recess.",
+      "subunit-s": "Catalytic subunit of the rosette.",
+      "subunit-s-pocket": "Catalytic recess.",
+      "subunit-w": "Catalytic subunit of the rosette.",
+      "subunit-w-pocket": "Catalytic recess.",
+      "axial-pore": "Central axial channel."
     },
     "scope": "Use for homotetramer diagrams. Pairs with a central substrate."
   },
   "palettes": [
     {
-      "id": "blue-teal",
-      "name": "Blue / Teal",
-      "rationale": "Blue identifies the central tetramer core.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Alternating teal tones separate equivalent subunits around a pale axial opening.",
       "fills": {
-        "central-tetramer-core": "#e7edf3",
         "subunit-n": "#c2dbd8",
+        "subunit-n-pocket": "#e8f2f1",
         "subunit-e": "#8db9b3",
+        "subunit-e-pocket": "#e8f2f1",
         "subunit-s": "#c2dbd8",
-        "subunit-w": "#8db9b3"
+        "subunit-s-pocket": "#e8f2f1",
+        "subunit-w": "#8db9b3",
+        "subunit-w-pocket": "#e8f2f1",
+        "axial-pore": "#ffffff"
       }
     },
     {
-      "id": "blue-violet",
-      "name": "Blue / Violet",
-      "rationale": "Blue identifies the central tetramer core. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "central-tetramer-core": "#e7edf3",
-        "subunit-n": "#ccc5d8",
-        "subunit-e": "#9f93b4",
-        "subunit-s": "#ccc5d8",
-        "subunit-w": "#9f93b4"
+        "subunit-n": "#c0cedd",
+        "subunit-n-pocket": "#e7edf3",
+        "subunit-e": "#89a1bd",
+        "subunit-e-pocket": "#e7edf3",
+        "subunit-s": "#c0cedd",
+        "subunit-s-pocket": "#e7edf3",
+        "subunit-w": "#89a1bd",
+        "subunit-w-pocket": "#e7edf3",
+        "axial-pore": "#ffffff"
       }
     }
   ],

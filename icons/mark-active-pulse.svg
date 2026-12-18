@@ -9,10 +9,11 @@
     .detail { stroke-width:1 }
   </style>
   <g id="mark-active-pulse">
-    <path id="core-spark" class="fill-accent ink" d="M84 172 L76 100 L112 128 L156 148 Z" />
-    <circle id="anchor-site" class="solid" cx="84" cy="172" r="9" />
-    <path id="pulse-ray-1" class="fill-deep ink" d="M84 84 L68 32 L100 32 Z" />
-    <path id="pulse-ray-2" class="fill-deep ink" d="M120 116 L172 60 L196 84 Z" />
-    <path id="pulse-ray-3" class="fill-deep ink" d="M172 156 L224 140 L224 172 Z" />
+    <path id="tether-stalk" class="ink" fill="none" d="M76 180 L116 140" />
+    <circle id="anchor-site" class="solid" cx="76" cy="180" r="5" />
+    <path id="activation-spark" class="fill-accent ink" d="M116 96 C121 126 125 133 156 140 C124 145 121 151 116 180 C110 151 104 145 62 140 C104 134 110 127 116 96 Z" />
+    <path id="wave-inner" class="fill-deep ink" d="M127 88 A68 68 0 0 1 168 129 Q145 111 127 88 Z" />
+    <path id="wave-mid" class="fill-accent ink" d="M135 66 A92 92 0 0 1 190 121 Q164 92 135 66 Z" />
+    <path id="wave-outer" class="fill ink" d="M144 43 A116 116 0 0 1 213 112 Q182 74 144 43 Z" />
   </g>
 </svg>

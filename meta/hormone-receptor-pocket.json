@@ -17,34 +17,43 @@
   "description": {
     "biology": "A mobile latch seals the deep ligand cavity and presents a co-receptor docking face.",
     "parts": {
-      "receptor-barrel": "Receptor barrel.",
-      "ligand-cavity": "Ligand cavity.",
-      "gate-latch-lid": "Gate latch lid.",
-      "co-receptor-interface": "Co receptor interface."
+      "barrel": "Cupped beta-sheet barrel.",
+      "ligand-cavity": "Hormone-binding cavity.",
+      "gate-latch": "Raised gate loop at the ligand entrance.",
+      "docking-facet": "Co-receptor binding face.",
+      "beta-pleat-1": "Parallel beta-sheet ridge.",
+      "beta-pleat-2": "Parallel beta-sheet ridge.",
+      "beta-pleat-3": "Parallel beta-sheet ridge."
     },
     "scope": "Use for intracellular hormone receptor diagrams. Pairs with a hexagonal hormone bead."
   },
   "palettes": [
     {
-      "id": "green-teal",
-      "name": "Green / Teal",
-      "rationale": "Green identifies the receptor barrel.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "A raised violet gate exposes the dark ligand cavity.",
       "fills": {
-        "receptor-barrel": "#c1dcc9",
+        "barrel": "#c2dbd8",
         "ligand-cavity": "#8db9b3",
-        "gate-latch-lid": "#e8f3eb",
-        "co-receptor-interface": "#c2dbd8"
+        "gate-latch": "#ece9f1",
+        "docking-facet": "#4d8981",
+        "beta-pleat-1": "#4d8981",
+        "beta-pleat-2": "#4d8981",
+        "beta-pleat-3": "#4d8981"
       }
     },
     {
-      "id": "teal-green",
-      "name": "Teal / Green",
-      "rationale": "Teal identifies the receptor barrel. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "receptor-barrel": "#c2dbd8",
-        "ligand-cavity": "#8bbb9a",
-        "gate-latch-lid": "#e8f2f1",
-        "co-receptor-interface": "#c1dcc9"
+        "barrel": "#c0cedd",
+        "ligand-cavity": "#89a1bd",
+        "gate-latch": "#e8f2f1",
+        "docking-facet": "#4b698b",
+        "beta-pleat-1": "#4b698b",
+        "beta-pleat-2": "#4b698b",
+        "beta-pleat-3": "#4b698b"
       }
     }
   ],

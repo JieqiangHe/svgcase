@@ -21,34 +21,43 @@
   "description": {
     "biology": "A raised sequence block exposes a major groove along the DNA axis.",
     "parts": {
-      "dna-backbone-left": "Dna backbone left.",
-      "dna-backbone-right": "Dna backbone right.",
-      "motif-plate": "Motif plate.",
-      "binding-groove-top": "Binding groove top."
+      "dna-backbone": "Genomic DNA axis.",
+      "cis-element": "Cis-regulatory recognition sequence.",
+      "sequence-groove": "Accessible major groove.",
+      "base-register-1": "Base-pair position in the motif.",
+      "base-register-2": "Base-pair position in the motif.",
+      "base-register-3": "Base-pair position in the motif.",
+      "base-register-4": "Base-pair position in the motif."
     },
     "scope": "Use for cis-regulatory element diagrams. Pairs with a transcription factor."
   },
   "palettes": [
     {
-      "id": "blue-violet",
-      "name": "Blue / Violet",
-      "rationale": "Blue identifies the dna backbone left.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Blue sets the sequence register against the lighter major groove.",
       "fills": {
-        "dna-backbone-left": "#89a1bd",
-        "dna-backbone-right": "#89a1bd",
-        "motif-plate": "#c0cedd",
-        "binding-groove-top": "#9f93b4"
+        "dna-backbone": "#4b698b",
+        "cis-element": "#c0cedd",
+        "sequence-groove": "#e7edf3",
+        "base-register-1": "#4b698b",
+        "base-register-2": "#4b698b",
+        "base-register-3": "#4b698b",
+        "base-register-4": "#4b698b"
       }
     },
     {
-      "id": "violet-blue",
-      "name": "Violet / Blue",
-      "rationale": "Violet identifies the dna backbone left. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone-left": "#9f93b4",
-        "dna-backbone-right": "#9f93b4",
-        "motif-plate": "#ccc5d8",
-        "binding-groove-top": "#89a1bd"
+        "dna-backbone": "#655681",
+        "cis-element": "#ccc5d8",
+        "sequence-groove": "#ece9f1",
+        "base-register-1": "#655681",
+        "base-register-2": "#655681",
+        "base-register-3": "#655681",
+        "base-register-4": "#655681"
       }
     }
   ],

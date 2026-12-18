@@ -18,34 +18,46 @@
   "description": {
     "biology": "A small beta-rich N lobe faces a helical C lobe across the ATP hinge.",
     "parts": {
-      "atp-hinge-pocket": "Atp hinge pocket.",
-      "c-lobe": "C lobe.",
-      "n-lobe": "N lobe.",
-      "activation-loop": "Activation loop."
+      "kinase-clobe": "Helical C-lobe supporting the substrate.",
+      "kinase-nlobe": "Beta-sheet N-lobe above the ATP cleft.",
+      "atp-hinge": "Hinge lining the nucleotide pocket.",
+      "activation-loop": "Activation segment bordering substrate entry.",
+      "phosphosite": "Phosphorylatable residue.",
+      "p-loop": "Glycine-rich phosphate-binding loop.",
+      "helical-groove-1": "Alpha-helical bundle seam.",
+      "helical-groove-2": "Alpha-helical bundle seam."
     },
     "scope": "Use for protein kinase diagrams. Pairs with an ATP hydrolysis arc."
   },
   "palettes": [
     {
-      "id": "violet-teal",
-      "name": "Violet / Teal",
-      "rationale": "Violet identifies the atp hinge pocket.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Teal lobes frame a recessed ATP pocket beside the violet activation loop.",
       "fills": {
-        "atp-hinge-pocket": "#9f93b4",
-        "c-lobe": "#c2dbd8",
-        "n-lobe": "#e8f2f1",
-        "activation-loop": "#ccc5d8"
+        "kinase-clobe": "#c2dbd8",
+        "kinase-nlobe": "#e8f2f1",
+        "atp-hinge": "#8db9b3",
+        "activation-loop": "#ccc5d8",
+        "phosphosite": "#f5ece5",
+        "p-loop": "#4d8981",
+        "helical-groove-1": "#4d8981",
+        "helical-groove-2": "#4d8981"
       }
     },
     {
-      "id": "violet-green",
-      "name": "Violet / Green",
-      "rationale": "Violet identifies the atp hinge pocket. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "atp-hinge-pocket": "#9f93b4",
-        "c-lobe": "#c1dcc9",
-        "n-lobe": "#e8f3eb",
-        "activation-loop": "#ccc5d8"
+        "kinase-clobe": "#c0cedd",
+        "kinase-nlobe": "#e7edf3",
+        "atp-hinge": "#89a1bd",
+        "activation-loop": "#c2dbd8",
+        "phosphosite": "#f5e7e6",
+        "p-loop": "#4b698b",
+        "helical-groove-1": "#4b698b",
+        "helical-groove-2": "#4b698b"
       }
     }
   ],

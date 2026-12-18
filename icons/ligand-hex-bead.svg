@@ -9,7 +9,12 @@
     .detail { stroke-width:1 }
   </style>
   <g id="ligand-hex-bead">
-    <path id="ligand-hexagon" class="fill-accent ink" d="M32 128 L80 45 L176 45 L224 128 L176 211 L80 211 Z" />
-    <path id="core-ring-inset" class="fill ink detail" d="M72 128 L100 80 L156 80 L184 128 L156 176 L100 176 Z" />
+    <path id="polar-bond" class="ink" fill="none" d="M168 56 L187 32" />
+    <path id="ligand-bevel" class="fill-accent ink" d="M214 136 L168 216 L76 216 L30 136 L76 56 L168 56 Z" />
+    <path id="aromatic-ring" class="fill ink detail" d="M193 136 L158 197 L87 197 L51 136 L86 75 L158 75 Z" />
+    <path id="resonance-bond-1" class="ink detail" fill="none" d="M99 85 L145 85" />
+    <path id="resonance-bond-2" class="ink detail" fill="none" d="M178 142 L155 181" />
+    <path id="resonance-bond-3" class="ink detail" fill="none" d="M89 181 L66 142" />
+    <circle id="polar-group" class="fill-accent ink" cx="187" cy="32" r="13" />
   </g>
 </svg>

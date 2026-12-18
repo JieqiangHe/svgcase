@@ -19,37 +19,43 @@
   "description": {
     "biology": "An angled linker juxtaposes the substrate arm and a zinc-stabilized E2 docking domain.",
     "parts": {
-      "central-linker": "Central linker.",
-      "substrate-binding-arm": "Substrate binding arm.",
-      "ring-e2-dock": "Ring e2 dock.",
-      "zinc-knuckle-1": "Zinc knuckle 1.",
-      "zinc-knuckle-2": "Zinc knuckle 2."
+      "scaffold-spine": "Curved scaffold linking two binding surfaces.",
+      "degron-cradle": "Concavity for a substrate degron.",
+      "spine-seam": "Structural spine of the ligase.",
+      "ring-wing": "E2-binding RING finger.",
+      "cross-brace": "Interleaved zinc-binding ligands.",
+      "zinc-1": "Structural zinc ion of the RING finger.",
+      "zinc-2": "Structural zinc ion of the RING finger."
     },
     "scope": "Use for RING E3 ligase diagrams. Pairs with a ubiquitin donor."
   },
   "palettes": [
     {
-      "id": "violet-teal",
-      "name": "Violet / Teal",
-      "rationale": "Violet identifies the central linker.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "A violet RING domain distinguishes the E2 interface from the substrate cradle.",
       "fills": {
-        "central-linker": "#9f93b4",
-        "substrate-binding-arm": "#ccc5d8",
-        "ring-e2-dock": "#c2dbd8",
-        "zinc-knuckle-1": "#8db9b3",
-        "zinc-knuckle-2": "#8db9b3"
+        "scaffold-spine": "#c2dbd8",
+        "degron-cradle": "#e8f2f1",
+        "spine-seam": "#4d8981",
+        "ring-wing": "#9f93b4",
+        "cross-brace": "#655681",
+        "zinc-1": "#f7f2e3",
+        "zinc-2": "#f7f2e3"
       }
     },
     {
-      "id": "violet-green",
-      "name": "Violet / Green",
-      "rationale": "Violet identifies the central linker. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "central-linker": "#9f93b4",
-        "substrate-binding-arm": "#ccc5d8",
-        "ring-e2-dock": "#c1dcc9",
-        "zinc-knuckle-1": "#8bbb9a",
-        "zinc-knuckle-2": "#8bbb9a"
+        "scaffold-spine": "#c0cedd",
+        "degron-cradle": "#e7edf3",
+        "spine-seam": "#4b698b",
+        "ring-wing": "#8db9b3",
+        "cross-brace": "#4d8981",
+        "zinc-1": "#f7f2e3",
+        "zinc-2": "#f7f2e3"
       }
     }
   ],

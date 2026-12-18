@@ -17,43 +17,52 @@
   "description": {
     "biology": "Inward terminal inverted repeats flank a short spacer inside a target site duplication.",
     "parts": {
-      "dna-backbone-left": "Dna backbone left.",
-      "dna-backbone-right": "Dna backbone right.",
-      "tsd-flank-left": "Tsd flank left.",
-      "tsd-flank-right": "Tsd flank right.",
-      "internal-spacer": "Internal spacer.",
-      "tir-triangle-left": "Tir triangle left.",
-      "tir-triangle-right": "Tir triangle right."
+      "dna-backbone": "Genomic DNA axis.",
+      "mite-cassette": "Nonautonomous DNA transposon.",
+      "target-site-duplication-left": "Duplicated host target sequence on the left.",
+      "target-site-duplication-right": "Duplicated host target sequence on the right.",
+      "tir-left": "Inward-facing terminal inverted repeat on the left.",
+      "tir-right": "Inward-facing terminal inverted repeat on the right.",
+      "at-spacer": "AT-rich internal sequence.",
+      "spacer-pair-1": "Internal base pair.",
+      "spacer-pair-2": "Internal base pair.",
+      "spacer-pair-3": "Internal base pair."
     },
     "scope": "Use for MITE diagrams. Pairs with a cis-regulatory motif."
   },
   "palettes": [
     {
-      "id": "blue-red",
-      "name": "Blue / Red",
-      "rationale": "Blue identifies the dna backbone left.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Blue host DNA flanks violet inverted repeats and an AT-rich spacer.",
       "fills": {
-        "dna-backbone-left": "#89a1bd",
-        "dna-backbone-right": "#89a1bd",
-        "tsd-flank-left": "#c0cedd",
-        "tsd-flank-right": "#c0cedd",
-        "internal-spacer": "#e7edf3",
-        "tir-triangle-left": "#c8867e",
-        "tir-triangle-right": "#c8867e"
+        "dna-backbone": "#4b698b",
+        "mite-cassette": "#e7edf3",
+        "target-site-duplication-left": "#c0cedd",
+        "target-site-duplication-right": "#c0cedd",
+        "tir-left": "#9f93b4",
+        "tir-right": "#9f93b4",
+        "at-spacer": "#e7dab6",
+        "spacer-pair-1": "#9a813c",
+        "spacer-pair-2": "#9a813c",
+        "spacer-pair-3": "#9a813c"
       }
     },
     {
-      "id": "blue-orange",
-      "name": "Blue / Orange",
-      "rationale": "Blue identifies the dna backbone left. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone-left": "#89a1bd",
-        "dna-backbone-right": "#89a1bd",
-        "tsd-flank-left": "#c0cedd",
-        "tsd-flank-right": "#c0cedd",
-        "internal-spacer": "#e7edf3",
-        "tir-triangle-left": "#c89c7e",
-        "tir-triangle-right": "#c89c7e"
+        "dna-backbone": "#655681",
+        "mite-cassette": "#ece9f1",
+        "target-site-duplication-left": "#ccc5d8",
+        "target-site-duplication-right": "#ccc5d8",
+        "tir-left": "#8db9b3",
+        "tir-right": "#8db9b3",
+        "at-spacer": "#e7dab6",
+        "spacer-pair-1": "#9a813c",
+        "spacer-pair-2": "#9a813c",
+        "spacer-pair-3": "#9a813c"
       }
     }
   ],

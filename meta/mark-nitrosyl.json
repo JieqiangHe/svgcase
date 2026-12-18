@@ -15,34 +15,35 @@
   "description": {
     "biology": "The tether locates a modified cysteine carrying a nitroso group.",
     "parts": {
-      "tether-stalk": "Tether stalk.",
-      "anchor-site": "Anchor site.",
-      "nitrosyl-head": "Nitrosyl head.",
-      "symbol-sno": "Symbol sno."
+      "tether-stalk": "Link to the modified cysteine.",
+      "anchor-site": "Cysteine attachment point.",
+      "nitrosyl-head": "Chamfered badge for the S-nitrosothiol.",
+      "nitroso-rim": "Paired inset edges of the nitroso badge.",
+      "symbol-sno": "Condensed nitrosyl notation."
     },
     "scope": "Use for S-nitrosylation pin diagrams. Pairs with a cysteine-bearing protein."
   },
   "palettes": [
     {
-      "id": "orange",
-      "name": "Orange",
-      "rationale": "Orange identifies the tether stalk.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Ochre marks the cysteine modification and a darker point locates its attachment.",
       "fills": {
-        "tether-stalk": "#c89c7e",
+        "tether-stalk": "#98623e",
         "anchor-site": "#98623e",
         "nitrosyl-head": "#e3caba",
-        "symbol-sno": "#98623e"
+        "nitroso-rim": "#98623e"
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "rationale": "Red identifies the tether stalk. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "tether-stalk": "#c8867e",
+        "tether-stalk": "#98473e",
         "anchor-site": "#98473e",
         "nitrosyl-head": "#e2bfbb",
-        "symbol-sno": "#98473e"
+        "nitroso-rim": "#98473e"
       }
     }
   ],

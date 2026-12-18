@@ -18,34 +18,37 @@
   "description": {
     "biology": "A flat cap recruits corepressors above a DNA clamp and occludes nearby sites.",
     "parts": {
-      "steric-shield": "Steric shield.",
-      "dna-footprint-clamp": "Dna footprint clamp.",
-      "repressor-cap": "Repressor cap.",
-      "ear-corepressor-hook": "Ear corepressor hook."
+      "occluding-saddle": "Promoter-occluding clamp.",
+      "saddle-edge": "Inner DNA contact surface.",
+      "ear-hook": "Lateral EAR motif for corepressor binding.",
+      "repressor-cap": "Compact repression domain.",
+      "cap-interface": "Broad corepressor docking face."
     },
     "scope": "Use for transcriptional repressor diagrams. Pairs with a repressed start site."
   },
   "palettes": [
     {
-      "id": "neutral-violet",
-      "name": "Neutral / Violet",
-      "rationale": "Neutral identifies the steric shield.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Violet marks the repressor cap and red marks the corepressor hook.",
       "fills": {
-        "steric-shield": "#9da3aa",
-        "dna-footprint-clamp": "#ccc5d8",
-        "repressor-cap": "#cbcfd2",
-        "ear-corepressor-hook": "#9f93b4"
+        "occluding-saddle": "#89a1bd",
+        "saddle-edge": "#4b698b",
+        "ear-hook": "#e2bfbb",
+        "repressor-cap": "#ccc5d8",
+        "cap-interface": "#ece9f1"
       }
     },
     {
-      "id": "neutral-blue",
-      "name": "Neutral / Blue",
-      "rationale": "Neutral identifies the steric shield. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "steric-shield": "#9da3aa",
-        "dna-footprint-clamp": "#c0cedd",
-        "repressor-cap": "#cbcfd2",
-        "ear-corepressor-hook": "#89a1bd"
+        "occluding-saddle": "#9f93b4",
+        "saddle-edge": "#655681",
+        "ear-hook": "#e3caba",
+        "repressor-cap": "#c2dbd8",
+        "cap-interface": "#e8f2f1"
       }
     }
   ],

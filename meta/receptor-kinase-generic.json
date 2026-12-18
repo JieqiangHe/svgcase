@@ -20,49 +20,58 @@
   "description": {
     "biology": "A bilobate extracellular sensor signals through one helix to a cytosolic kinase.",
     "parts": {
-      "pm-left": "Pm left.",
-      "pm-left-mid": "Pm left mid.",
-      "pm-right": "Pm right.",
-      "pm-right-mid": "Pm right mid.",
-      "tm-helix": "Tm helix.",
-      "globular-ectodomain": "Globular ectodomain.",
-      "juxtamembrane-neck": "Juxtamembrane neck.",
-      "kinase-nlobe": "Kinase nlobe.",
-      "kinase-clobe": "Kinase clobe."
+      "pm-left": "Flanking lipid bilayer.",
+      "pm-left-mid": "Midplane between leaflets.",
+      "pm-right": "Flanking lipid bilayer.",
+      "pm-right-mid": "Midplane between leaflets.",
+      "juxtamembrane-linker": "Cytosolic linker.",
+      "lectin-ectodomain": "Extracellular ligand sensor.",
+      "stalk-domain": "Membrane-proximal domain.",
+      "binding-cleft": "Ligand-binding groove.",
+      "tm-helix": "Single membrane-spanning helix.",
+      "kinase-clobe": "Catalytic C-lobe below the ATP cleft.",
+      "kinase-nlobe": "Nucleotide-binding N-lobe.",
+      "catalytic-loop": "Substrate-facing activation loop."
     },
     "scope": "Use for receptor kinase diagrams. Pairs with a membrane and soluble ligand."
   },
   "palettes": [
     {
-      "id": "yellow-teal-violet",
-      "name": "Yellow / Teal / Violet",
-      "rationale": "Yellow identifies the pm left.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Teal distinguishes the tandem sensor from its violet kinase and the yellow bilayer.",
       "fills": {
-        "pm-left": "#e7dab6",
-        "pm-left-mid": "#f7f2e3",
-        "pm-right": "#e7dab6",
-        "pm-right-mid": "#f7f2e3",
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "juxtamembrane-linker": "#655681",
+        "lectin-ectodomain": "#c2dbd8",
+        "stalk-domain": "#e8f2f1",
+        "binding-cleft": "#4d8981",
         "tm-helix": "#8db9b3",
-        "globular-ectodomain": "#c2dbd8",
-        "juxtamembrane-neck": "#9f93b4",
+        "kinase-clobe": "#ccc5d8",
         "kinase-nlobe": "#ece9f1",
-        "kinase-clobe": "#ccc5d8"
+        "catalytic-loop": "#655681"
       }
     },
     {
-      "id": "blue-green-violet",
-      "name": "Blue / Green / Violet",
-      "rationale": "Blue identifies the pm left. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "pm-left": "#c0cedd",
-        "pm-left-mid": "#e7edf3",
-        "pm-right": "#c0cedd",
-        "pm-right-mid": "#e7edf3",
-        "tm-helix": "#8bbb9a",
-        "globular-ectodomain": "#c1dcc9",
-        "juxtamembrane-neck": "#9f93b4",
-        "kinase-nlobe": "#ece9f1",
-        "kinase-clobe": "#ccc5d8"
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "juxtamembrane-linker": "#4d8981",
+        "lectin-ectodomain": "#c0cedd",
+        "stalk-domain": "#e7edf3",
+        "binding-cleft": "#4b698b",
+        "tm-helix": "#89a1bd",
+        "kinase-clobe": "#c2dbd8",
+        "kinase-nlobe": "#e8f2f1",
+        "catalytic-loop": "#4d8981"
       }
     }
   ],

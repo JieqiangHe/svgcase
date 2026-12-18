@@ -8,24 +8,50 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#f7f2e3 }
-    .c3 { fill:#ccc5d8 }
-    .c4 { fill:#8db9b3 }
-    .c5 { fill:#e8f2f1 }
-    .c1.ink { stroke:#8b6f22 }
-    .c2.ink { stroke:#987a1f }
-    .c3.ink { stroke:#51406e }
-    .c4.ink { stroke:#2f5a54 }
-    .c5.ink { stroke:#3b7c76 }
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#9f93b4 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#655681 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#403456 }
   </style>
   <g id="organelle-translocon">
-    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
-    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
-    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
-    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
-    <path id="outer-pore-barrel" class="c3 ink" d="M65 74 Q85 48 111 80 L120 156 L76 156 Z M191 74 Q171 48 145 80 L136 156 L180 156 Z" />
-    <path id="inner-channel-core" class="c4 ink" d="M72 190 L118 176 L110 220 L76 220 Z M184 190 L138 176 L146 220 L180 220 Z" />
-    <path id="intermembrane-chaperone-ring" class="c5 ink" d="M74 145 Q128 162 182 145 C222 145 222 195 182 195 Q128 178 74 195 C34 195 34 145 74 145 Z" />
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="60" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="84" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="172" y="104" width="60" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="172" y1="128" x2="228" y2="128" />
+    <g id="inner-bilayer">
+      <rect id="inner-left" class="c1 ink" x="24" y="186" width="68" height="28" rx="7" />
+      <line id="inner-left-mid" class="ink detail s1" fill="none" x1="27" y1="200" x2="89" y2="200" />
+      <rect id="inner-right" class="c1 ink" x="164" y="186" width="68" height="28" rx="7" />
+      <line id="inner-right-mid" class="ink detail s1" fill="none" x1="167" y1="200" x2="229" y2="200" />
+    </g>
+    <path id="import-receptor-left" class="c2 ink" d="M84 98 C84 67 96 52 112 52 Q127 52 119 67 Q113 77 118 94 L84 98 Z" />
+    <path id="import-receptor-right" class="c2 ink" d="M172 98 C172 67 160 52 144 52 Q129 52 137 67 Q143 77 138 94 L172 98 Z" />
+    <g id="outer-pore-barrel">
+      <path id="barrel-wall-left" class="c3 ink" d="M84 98 Q84 86 96 86 L110 86 Q122 86 119 105 Q115 130 119 151 Q120 160 108 160 L94 160 Q84 160 84 146 Z" />
+      <path id="barrel-wall-right" class="c3 ink" d="M172 98 Q172 86 160 86 L146 86 Q134 86 137 105 Q141 130 137 151 Q136 160 148 160 L162 160 Q172 160 172 146 Z" />
+      <path id="beta-strand-1-left" class="ink detail s2" fill="none" d="M89 149 L96 98" />
+      <path id="beta-strand-1-right" class="ink detail s2" fill="none" d="M167 149 L160 98" />
+      <path id="beta-strand-2-left" class="ink detail s2" fill="none" d="M98 149 L105 98" />
+      <path id="beta-strand-2-right" class="ink detail s2" fill="none" d="M158 149 L151 98" />
+      <path id="beta-strand-3-left" class="ink detail s2" fill="none" d="M107 149 L114 98" />
+      <path id="beta-strand-3-right" class="ink detail s2" fill="none" d="M149 149 L142 98" />
+    </g>
+    <path id="transit-ring-left" class="c4 ink" d="M91 168 Q91 158 104 158 L120 158 L120 178 L104 178 Q91 178 91 168 Z" />
+    <path id="transit-ring-right" class="c4 ink" d="M165 168 Q165 158 152 158 L136 158 L136 178 L152 178 Q165 178 165 168 Z" />
+    <g id="inner-channel-core">
+      <path id="inner-wall-left" class="c5 ink" d="M92 191 Q92 178 105 178 L120 178 Q115 202 121 215 Q124 222 113 222 L105 222 Q92 222 92 209 Z" />
+      <path id="inner-wall-right" class="c5 ink" d="M164 191 Q164 178 151 178 L136 178 Q141 202 135 215 Q132 222 143 222 L151 222 Q164 222 164 209 Z" />
+      <path id="inner-helix-left" class="ink detail s3" fill="none" d="M104 186 L104 214" />
+      <path id="inner-helix-right" class="ink detail s3" fill="none" d="M152 186 L152 214" />
+    </g>
   </g>
 </svg>

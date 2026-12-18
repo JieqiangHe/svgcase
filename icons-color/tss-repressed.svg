@@ -8,16 +8,21 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#89a1bd }
+    .c1 { fill:#c0cedd }
     .c2 { fill:#cbcfd2 }
-    .c3 { fill:#c8867e }
-    .c1.ink { stroke:#2c435d }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#c8867e }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#365678 }
     .c2.ink { stroke:#4c5862 }
-    .c3.ink { stroke:#662a23 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#662a23 }
   </style>
   <g id="tss-repressed">
-    <path id="dna-backbone" class="c1 ink" d="M20 124 L236 124 L236 132 L20 132 Z" />
-    <path id="tss-muted-elbow" class="c2 ink" d="M72 124 L72 56 L152 56 L152 72 L88 72 L88 124 Z" />
-    <path id="repression-t-bar" class="c3 ink" d="M148 32 L164 32 L164 96 L148 96 Z" />
+    <line id="dna-backbone" class="ink s1" fill="none" x1="20" y1="128" x2="236" y2="128" />
+    <rect id="core-promoter" class="c1 ink" x="52" y="118" width="36" height="20" rx="4" />
+    <path id="muted-arrow" class="c2 ink" d="M85 128 V90 Q85 79 96 79 H122 V72 L138 82 L122 92 V85 H96 Q91 85 91 90 V128 Z" />
+    <rect id="repressor-foot" class="c3 ink" x="116" y="112" width="32" height="24" rx="5" />
+    <path id="repression-barrier" class="c4 ink" d="M148 58 H156 V106 H135 V112 H127 V101 Q127 96 132 96 H148 Z" />
   </g>
 </svg>

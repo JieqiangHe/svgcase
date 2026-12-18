@@ -8,19 +8,26 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#9f93b4 }
-    .c2 { fill:#c2dbd8 }
-    .c3 { fill:#e8f2f1 }
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#8db9b3 }
     .c4 { fill:#ccc5d8 }
-    .c1.ink { stroke:#403456 }
-    .c2.ink { stroke:#3a746d }
-    .c3.ink { stroke:#3b7c76 }
+    .c5 { fill:#f5ece5 }
+    .s1 { stroke:#4d8981 }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#2f5a54 }
     .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#8d562a }
   </style>
   <g id="kinase-bilobed">
-    <path id="atp-hinge-pocket" class="c1 ink" d="M52 68 Q32 131 62 175 L133 145 Q149 127 125 110 L102 77 Z" />
-    <path id="c-lobe" class="c2 ink" d="M38 164 C38 119 98 150 131 133 C191 101 222 156 195 197 C167 238 119 214 93 222 C66 231 38 205 38 164 Z" />
-    <path id="n-lobe" class="c3 ink" d="M40 84 C40 27 87 44 114 34 C142 24 207 61 175 86 C144 110 121 85 99 105 C77 126 40 114 40 84 Z" />
-    <path id="activation-loop" class="c4 ink" d="M122 167 C97 152 136 142 153 136 C188 124 193 89 214 109 C236 130 166 194 122 167 Z" />
+    <path id="kinase-clobe" class="c1 ink" d="M56 92 C56 60 87 36 126 36 C164 36 201 54 201 83 C201 99 191 106 175 106 H125 C103 106 103 132 125 132 H183 Q214 132 214 158 C214 193 175 224 124 224 C76 224 42 193 42 154 C42 130 56 123 56 92 Z" />
+    <path id="kinase-nlobe" class="c2 ink detail" d="M56 92 C56 60 87 36 126 36 C164 36 201 54 201 83 C201 99 191 106 175 106 H125 C98 106 82 91 56 92 Z" />
+    <path id="atp-hinge" class="c3 ink detail" d="M125 106 C103 106 103 132 125 132 H128 Q130 137 135 141 C112 152 88 133 93 113 Q95 105 101 102 Q113 106 125 106 Z" />
+    <path id="activation-loop" class="c4 ink detail" d="M128 132 H183 Q214 132 214 158 Q201 165 185 157 C164 146 140 162 128 132 Z" />
+    <circle id="phosphosite" class="c5 ink detail" cx="184" cy="144" r="6" />
+    <path id="p-loop" class="ink detail s1" fill="none" d="M113 82 C139 68 155 97 179 86" />
+    <path id="helical-groove-1" class="ink detail s1" fill="none" d="M72 165 Q102 193 146 175" />
+    <path id="helical-groove-2" class="ink detail s1" fill="none" d="M72 184 Q102 212 146 194" />
   </g>
 </svg>

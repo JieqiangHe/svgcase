@@ -16,40 +16,43 @@
   "description": {
     "biology": "A shallow substrate bowl places a paired metal center between two rims.",
     "parts": {
-      "catalytic-core": "Catalytic core.",
-      "metal-binuclear-cradle": "Metal binuclear cradle.",
-      "metal-1": "Metal 1.",
-      "metal-2": "Metal 2.",
-      "substrate-rim-left": "Substrate rim left.",
-      "substrate-rim-right": "Substrate rim right."
+      "hydrolase-core": "Binuclear phosphatase fold.",
+      "regulatory-loop-left": "Regulatory shoulder on the left.",
+      "regulatory-loop-right": "Regulatory shoulder on the right.",
+      "metal-bed": "Recessed metal-coordination center.",
+      "catalytic-metal-1": "Divalent catalytic cation.",
+      "catalytic-metal-2": "Divalent catalytic cation.",
+      "basin-seam": "Floor of the substrate basin."
     },
     "scope": "Use for protein phosphatase diagrams. Pairs with a phosphorylated substrate."
   },
   "palettes": [
     {
-      "id": "blue-teal",
-      "name": "Blue / Teal",
-      "rationale": "Blue identifies the catalytic core.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Yellow catalytic metals sit in a dark coordination bed.",
       "fills": {
-        "catalytic-core": "#c0cedd",
-        "metal-binuclear-cradle": "#8db9b3",
-        "metal-1": "#e7edf3",
-        "metal-2": "#e7edf3",
-        "substrate-rim-left": "#e7edf3",
-        "substrate-rim-right": "#e7edf3"
+        "hydrolase-core": "#c2dbd8",
+        "regulatory-loop-left": "#e8f2f1",
+        "regulatory-loop-right": "#e8f2f1",
+        "metal-bed": "#8db9b3",
+        "catalytic-metal-1": "#f7f2e3",
+        "catalytic-metal-2": "#f7f2e3",
+        "basin-seam": "#4d8981"
       }
     },
     {
-      "id": "blue-green",
-      "name": "Blue / Green",
-      "rationale": "Blue identifies the catalytic core. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "catalytic-core": "#c0cedd",
-        "metal-binuclear-cradle": "#8bbb9a",
-        "metal-1": "#e7edf3",
-        "metal-2": "#e7edf3",
-        "substrate-rim-left": "#e7edf3",
-        "substrate-rim-right": "#e7edf3"
+        "hydrolase-core": "#c0cedd",
+        "regulatory-loop-left": "#e7edf3",
+        "regulatory-loop-right": "#e7edf3",
+        "metal-bed": "#89a1bd",
+        "catalytic-metal-1": "#f7f2e3",
+        "catalytic-metal-2": "#f7f2e3",
+        "basin-seam": "#4b698b"
       }
     }
   ],

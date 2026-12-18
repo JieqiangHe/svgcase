@@ -8,19 +8,23 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c0cedd }
-    .c2 { fill:#8db9b3 }
-    .c3 { fill:#e7edf3 }
-    .c1.ink { stroke:#365678 }
-    .c2.ink { stroke:#2f5a54 }
-    .c3.ink { stroke:#365c82 }
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#8db9b3 }
+    .c4 { fill:#f7f2e3 }
+    .s1 { stroke:#4d8981 }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#2f5a54 }
+    .c4.ink { stroke:#987a1f }
   </style>
   <g id="phosphatase-pocket">
-    <path id="catalytic-core" class="c1 ink" d="M33 114 Q33 46 77 88 C110 121 146 121 179 88 Q223 46 223 114 C223 241 33 241 33 114 Z" />
-    <path id="metal-binuclear-cradle" class="c2 ink" d="M92 111 C92 88 116 104 128 104 C140 104 164 88 164 111 C164 150 92 150 92 111 Z" />
-    <circle id="metal-1" class="c3 ink" cx="113" cy="116" r="8" />
-    <circle id="metal-2" class="c3 ink" cx="143" cy="116" r="8" />
-    <path id="substrate-rim-left" class="c3 ink" d="M34 99 C20 58 77 27 91 63 C104 98 49 140 34 99 Z" />
-    <path id="substrate-rim-right" class="c3 ink" d="M222 99 C236 58 179 27 165 63 C152 98 207 140 222 99 Z" />
+    <path id="hydrolase-core" class="c1 ink" d="M128 210 C70 210 32 173 32 112 C32 78 47 46 69 46 C90 46 78 85 97 94 C107 99 117 98 128 98 C139 98 149 99 159 94 C178 85 166 46 187 46 C209 46 224 78 224 112 C224 173 186 210 128 210 Z" />
+    <path id="regulatory-loop-left" class="c2 ink detail" d="M32 112 C32 78 47 46 69 46 C90 46 78 85 97 94 C81 104 64 97 55 118 Q41 146 32 112 Z" />
+    <path id="regulatory-loop-right" class="c2 ink detail" d="M224 112 C224 78 209 46 187 46 C166 46 178 85 159 94 C175 104 192 97 201 118 Q215 146 224 112 Z" />
+    <path id="metal-bed" class="c3 ink detail" d="M128 98 C117 98 107 99 97 94 C71 116 86 139 108 143 C119 145 119 155 128 155 C137 155 137 145 148 143 C170 139 185 116 159 94 C149 99 139 98 128 98 Z" />
+    <circle id="catalytic-metal-1" class="c4 ink" cx="112" cy="118" r="9" />
+    <circle id="catalytic-metal-2" class="c4 ink" cx="144" cy="118" r="9" />
+    <path id="basin-seam" class="ink detail s1" fill="none" d="M64 134 Q67 157 87 168 M192 134 Q189 157 169 168" />
   </g>
 </svg>

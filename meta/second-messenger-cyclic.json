@@ -16,33 +16,61 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A phosphate bridge closes a second ring on a pentose scaffold.",
+    "biology": "The 3′ and 5′ oxygens of ribose share one phosphate in a cyclic purine nucleotide.",
     "parts": {
-      "cyclic-bridge-loop": "Cyclic bridge loop.",
-      "ribose-ring-die": "Ribose ring die.",
-      "phosphate-node": "Phosphate node."
+      "phosphodiester-ring": "Six-membered cycle through C4′, C5′, O5′, phosphorus, O3′ and C3′.",
+      "ribose": "Ribofuranose with C1′ at upper right.",
+      "ribose-edge": "Near edge of the ribose ring.",
+      "hydroxyl": "Free 2′ hydroxyl.",
+      "glycosidic-bond": "N9 linkage to C1′.",
+      "purine-imidazole": "Five-membered imidazole portion of the purine.",
+      "purine-pyrimidine": "Six-membered pyrimidine portion of the purine.",
+      "purine-bonds": "Inset purine unsaturation.",
+      "oxygen-4p": "Ribose O4′.",
+      "oxygen-5p": "Ribose O5′.",
+      "oxygen-3p": "Ribose O3′.",
+      "phosphoryl": "Phosphoryl center bridging the two ester oxygens.",
+      "symbol-p": "Phosphorus."
     },
     "scope": "Use for second messenger diagrams. Pairs with a downstream reader domain."
   },
   "palettes": [
     {
-      "id": "orange-yellow",
-      "name": "Orange / Yellow",
-      "rationale": "Orange identifies the cyclic bridge loop.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Yellow traces the ribose and phosphate cycle while blue identifies the purine.",
       "fills": {
-        "cyclic-bridge-loop": "#c89c7e",
-        "ribose-ring-die": "#e7dab6",
-        "phosphate-node": "#e3caba"
+        "phosphodiester-ring": "#f7f2e3",
+        "ribose": "#e7dab6",
+        "ribose-edge": "#9a813c",
+        "hydroxyl": "#9a813c",
+        "glycosidic-bond": "#4b698b",
+        "purine-imidazole": "#c0cedd",
+        "purine-pyrimidine": "#e7edf3",
+        "purine-bonds": "#4b698b",
+        "oxygen-4p": "#f5e7e6",
+        "oxygen-5p": "#f5e7e6",
+        "oxygen-3p": "#f5e7e6",
+        "phosphoryl": "#cdb779"
       }
     },
     {
-      "id": "red-blue",
-      "name": "Red / Blue",
-      "rationale": "Red identifies the cyclic bridge loop. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "cyclic-bridge-loop": "#c8867e",
-        "ribose-ring-die": "#c0cedd",
-        "phosphate-node": "#e2bfbb"
+        "phosphodiester-ring": "#f7f2e3",
+        "ribose": "#e7dab6",
+        "ribose-edge": "#9a813c",
+        "hydroxyl": "#9a813c",
+        "glycosidic-bond": "#655681",
+        "purine-imidazole": "#ccc5d8",
+        "purine-pyrimidine": "#ece9f1",
+        "purine-bonds": "#655681",
+        "oxygen-4p": "#f5ece5",
+        "oxygen-5p": "#f5ece5",
+        "oxygen-3p": "#f5ece5",
+        "phosphoryl": "#cdb779"
       }
     }
   ],

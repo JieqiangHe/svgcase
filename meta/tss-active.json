@@ -16,40 +16,40 @@
   "description": {
     "biology": "A bent initiation arrow and three nascent transcripts indicate active transcription.",
     "parts": {
-      "dna-backbone": "Dna backbone.",
-      "tss-riser-elbow": "Tss riser elbow.",
-      "tss-arrowhead": "Tss arrowhead.",
-      "nascent-rna-1": "Nascent rna 1.",
-      "nascent-rna-2": "Nascent rna 2.",
-      "nascent-rna-3": "Nascent rna 3."
+      "dna-backbone": "Genomic DNA axis.",
+      "core-promoter": "Proximal promoter sequence.",
+      "tss-arrow": "Initiation at the first transcribed base.",
+      "nascent-rna-1": "Newly synthesized RNA downstream of the start site.",
+      "nascent-rna-2": "Newly synthesized RNA downstream of the start site.",
+      "nascent-rna-3": "Newly synthesized RNA downstream of the start site."
     },
     "scope": "Use for active TSS diagrams. Pairs with an activator."
   },
   "palettes": [
     {
-      "id": "blue-red",
-      "name": "Blue / Red",
-      "rationale": "Blue identifies the dna backbone.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Red nascent transcripts emerge downstream of the blue promoter.",
       "fills": {
-        "dna-backbone": "#89a1bd",
-        "tss-riser-elbow": "#c0cedd",
-        "tss-arrowhead": "#4b698b",
-        "nascent-rna-1": "#e2bfbb",
-        "nascent-rna-2": "#c8867e",
-        "nascent-rna-3": "#e2bfbb"
+        "dna-backbone": "#4b698b",
+        "core-promoter": "#c0cedd",
+        "tss-arrow": "#89a1bd",
+        "nascent-rna-1": "#98473e",
+        "nascent-rna-2": "#98473e",
+        "nascent-rna-3": "#98473e"
       }
     },
     {
-      "id": "blue-orange",
-      "name": "Blue / Orange",
-      "rationale": "Blue identifies the dna backbone. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone": "#89a1bd",
-        "tss-riser-elbow": "#c0cedd",
-        "tss-arrowhead": "#4b698b",
-        "nascent-rna-1": "#e3caba",
-        "nascent-rna-2": "#c89c7e",
-        "nascent-rna-3": "#e3caba"
+        "dna-backbone": "#655681",
+        "core-promoter": "#ccc5d8",
+        "tss-arrow": "#9f93b4",
+        "nascent-rna-1": "#98623e",
+        "nascent-rna-2": "#98623e",
+        "nascent-rna-3": "#98623e"
       }
     }
   ],

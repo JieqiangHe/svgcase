@@ -16,34 +16,37 @@
   "description": {
     "biology": "Two opposing concave sockets bridge independent partners.",
     "parts": {
-      "scaffold-spine": "Scaffold spine.",
-      "dock-socket-west": "Dock socket west.",
-      "dock-socket-east": "Dock socket east.",
-      "regulatory-ridge": "Regulatory ridge."
+      "dimer-spine": "Paired helical scaffold.",
+      "dock-socket-west": "Amphipathic partner-binding groove.",
+      "dock-socket-east": "Amphipathic partner-binding groove.",
+      "keystone": "Central ridge separating the docking sites.",
+      "dimer-interface": "Dimer contact."
     },
     "scope": "Use for scaffold protein diagrams. Pairs with a pair of signaling proteins."
   },
   "palettes": [
     {
-      "id": "neutral-violet",
-      "name": "Neutral / Violet",
-      "rationale": "Neutral identifies the scaffold spine.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Twin violet grooves flank a central teal dimer interface.",
       "fills": {
-        "scaffold-spine": "#cbcfd2",
+        "dimer-spine": "#c2dbd8",
         "dock-socket-west": "#9f93b4",
         "dock-socket-east": "#9f93b4",
-        "regulatory-ridge": "#ece9f1"
+        "keystone": "#e8f2f1",
+        "dimer-interface": "#4d8981"
       }
     },
     {
-      "id": "neutral-blue",
-      "name": "Neutral / Blue",
-      "rationale": "Neutral identifies the scaffold spine. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "scaffold-spine": "#cbcfd2",
-        "dock-socket-west": "#89a1bd",
-        "dock-socket-east": "#89a1bd",
-        "regulatory-ridge": "#e7edf3"
+        "dimer-spine": "#c0cedd",
+        "dock-socket-west": "#8db9b3",
+        "dock-socket-east": "#8db9b3",
+        "keystone": "#e7edf3",
+        "dimer-interface": "#4b698b"
       }
     }
   ],

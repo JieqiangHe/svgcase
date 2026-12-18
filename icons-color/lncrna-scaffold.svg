@@ -8,20 +8,28 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c8867e }
-    .c2 { fill:#e2bfbb }
-    .c3 { fill:#9f93b4 }
-    .c1.ink { stroke:#662a23 }
-    .c2.ink { stroke:#81352c }
-    .c3.ink { stroke:#403456 }
+    .c1 { fill:#e2bfbb }
+    .s1 { stroke:#98473e }
+    .c1.ink { stroke:#81352c }
   </style>
   <g id="lncrna-scaffold">
-    <path id="backbone-ribbon" class="c1 ink" d="M32 182 Q128 215 224 182 L224 199 Q128 232 32 199 Z" />
-    <path id="stem-arm-1" class="c2 ink" d="M54 133 L69 133 L69 201 L54 201 Z" />
-    <path id="docking-loop-1" class="c3 ink" d="M39 116 C39 80 84 80 84 116 C84 153 39 153 39 116 Z M50 116 C50 135 73 135 73 116 C73 98 50 98 50 116 Z" />
-    <path id="stem-arm-2" class="c2 ink" d="M121 85 L135 85 L135 201 L121 201 Z" />
-    <path id="docking-loop-2" class="c3 ink" d="M106 68 C106 32 150 32 150 68 C150 105 106 105 106 68 Z M117 68 C117 87 139 87 139 68 C139 50 117 50 117 68 Z" />
-    <path id="stem-arm-3" class="c2 ink" d="M187 113 L202 113 L202 201 L187 201 Z" />
-    <path id="docking-loop-3" class="c3 ink" d="M172 96 C172 59 217 59 217 96 C217 133 172 133 172 96 Z M183 96 C183 115 206 115 206 96 C206 78 183 78 183 96 Z" />
+    <line id="apical-bp-1" class="ink detail s1" fill="none" x1="121" y1="88" x2="135" y2="88" />
+    <line id="left-bp-1" class="ink detail s1" fill="none" x1="74" y1="122" x2="64" y2="140" />
+    <line id="right-bp-1" class="ink detail s1" fill="none" x1="182" y1="122" x2="192" y2="140" />
+    <line id="apical-bp-2" class="ink detail s1" fill="none" x1="121" y1="100" x2="135" y2="100" />
+    <line id="left-bp-2" class="ink detail s1" fill="none" x1="83" y1="127" x2="73" y2="145" />
+    <line id="right-bp-2" class="ink detail s1" fill="none" x1="173" y1="127" x2="183" y2="145" />
+    <line id="apical-bp-3" class="ink detail s1" fill="none" x1="121" y1="112" x2="135" y2="112" />
+    <line id="left-bp-3" class="ink detail s1" fill="none" x1="92" y1="132" x2="82" y2="150" />
+    <line id="right-bp-3" class="ink detail s1" fill="none" x1="164" y1="132" x2="174" y2="150" />
+    <line id="apical-bp-4" class="ink detail s1" fill="none" x1="121" y1="124" x2="135" y2="124" />
+    <line id="left-bp-4" class="ink detail s1" fill="none" x1="101" y1="137" x2="91" y2="155" />
+    <line id="right-bp-4" class="ink detail s1" fill="none" x1="155" y1="137" x2="165" y2="155" />
+    <line id="basal-bp-1" class="ink detail s1" fill="none" x1="121" y1="182" x2="135" y2="182" />
+    <line id="basal-bp-2" class="ink detail s1" fill="none" x1="121" y1="193" x2="135" y2="193" />
+    <line id="basal-bp-3" class="ink detail s1" fill="none" x1="121" y1="204" x2="135" y2="204" />
+    <path id="scaffold-ribbon" class="c1 ink" d="M66 213 L94 213 Q114 213 114 200 L114 184 Q114 173 102 166 L57 140 C34 140 22 128 22 112 C22 97 33 86 48 86 C63 86 73 97 74 117 L104 134 Q114 140 114 128 L114 82 C114 74 101 71 101 51 C101 36 113 24 128 24 C143 24 155 36 155 51 C155 71 142 74 142 82 L142 128 Q142 140 152 134 L182 117 C183 97 193 86 208 86 C223 86 234 97 234 112 C234 128 222 140 199 140 L154 166 Q142 173 142 184 L142 200 Q142 213 162 213 L190 213 L190 220 L162 220 Q135 220 135 200 L135 184 Q135 169 150 160 L197 133 C217 133 227 125 227 112 C227 101 219 93 208 93 C196 93 189 101 189 121 L155 140 Q135 151 135 128 L135 82 C135 71 148 68 148 51 C148 40 139 31 128 31 C117 31 108 40 108 51 C108 68 121 71 121 82 L121 128 Q121 151 101 140 L67 121 C67 101 60 93 48 93 C37 93 29 101 29 112 C29 125 39 133 59 133 L106 160 Q121 169 121 184 L121 200 Q121 220 94 220 L66 220 Z" />
+    <text id="end-5p" class="solid" x="50" y="221" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">5′</text>
+    <text id="end-3p" class="solid" x="206" y="221" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3′</text>
   </g>
 </svg>

@@ -8,25 +8,38 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#f7f2e3 }
-    .c3 { fill:#c0cedd }
-    .c4 { fill:#e8f2f1 }
-    .c5 { fill:#8db9b3 }
-    .c1.ink { stroke:#8b6f22 }
-    .c2.ink { stroke:#987a1f }
-    .c3.ink { stroke:#365678 }
-    .c4.ink { stroke:#3b7c76 }
-    .c5.ink { stroke:#2f5a54 }
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#ccc5d8 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#9f93b4 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#655681 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#51406e }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#403456 }
   </style>
   <g id="channel-mechanosensitive">
-    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
-    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
-    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
-    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
-    <path id="curved-blade-left" class="c3 ink" d="M109 174 C64 163 76 105 36 80 C3 59 37 37 74 58 C111 79 111 122 123 145 Z" />
-    <path id="curved-blade-right" class="c3 ink" d="M147 174 C192 163 180 105 220 80 C253 59 219 37 182 58 C145 79 145 122 133 145 Z" />
-    <path id="central-conductance-pore" class="c4 ink" d="M90 94 Q128 123 166 94 L146 188 L110 188 Z" />
-    <path id="cytosolic-latch-beam" class="c5 ink" d="M70 155 Q128 172 186 155 Q211 196 147 201 L109 201 Q45 196 70 169 Z" />
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="36" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="60" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="196" y="104" width="36" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="196" y1="128" x2="228" y2="128" />
+    <path id="anchor-beam-left" class="c2 ink" d="M66 145 Q88 164 128 170 L128 189 Q77 176 66 145 Z" />
+    <path id="anchor-beam-right" class="c2 ink" d="M190 145 Q168 164 128 170 L128 189 Q179 176 190 145 Z" />
+    <path id="curved-blade-left" class="c3 ink" d="M60 144 L60 91 Q60 66 68 66 C84 66 71 120 118 104 L118 160 Q85 168 66 155 Q60 151 60 144 Z" />
+    <path id="curved-blade-right" class="c3 ink" d="M196 144 L196 91 Q196 66 188 66 C172 66 185 120 138 104 L138 160 Q171 168 190 155 Q196 151 196 144 Z" />
+    <path id="blade-helix-1-left" class="ink detail s2" fill="none" d="M68 86 Q76 125 72 149" />
+    <path id="blade-helix-1-right" class="ink detail s2" fill="none" d="M188 86 Q180 125 184 149" />
+    <path id="blade-helix-2-left" class="ink detail s2" fill="none" d="M80 106 Q90 129 87 155" />
+    <path id="blade-helix-2-right" class="ink detail s2" fill="none" d="M176 106 Q166 129 169 155" />
+    <path id="blade-helix-3-left" class="ink detail s2" fill="none" d="M94 114 Q99 131 97 151" />
+    <path id="blade-helix-3-right" class="ink detail s2" fill="none" d="M162 114 Q157 131 159 151" />
+    <path id="pore-wall-left" class="c4 ink" d="M100 91 C100 79 109 73 116 73 C124 73 119 101 123 122 Q125 128 123 135 Q120 142 120 158 Q120 167 112 167 Q106 167 106 158 L106 118 C106 106 100 103 100 91 Z" />
+    <path id="pore-wall-right" class="c4 ink" d="M156 91 C156 79 147 73 140 73 C132 73 137 101 133 122 Q131 128 133 135 Q136 142 136 158 Q136 167 144 167 Q150 167 150 158 L150 118 C150 106 156 103 156 91 Z" />
+    <path id="cytosolic-cap" class="c5 ink" d="M128 174 C105 174 98 181 98 189 Q98 208 128 208 Q158 208 158 189 C158 181 151 174 128 174 Z" />
+    <path id="cap-seam" class="ink detail s3" fill="none" d="M111 189 Q128 199 145 189" />
   </g>
 </svg>

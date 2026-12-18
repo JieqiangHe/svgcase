@@ -8,30 +8,34 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#f7f2e3 }
-    .c3 { fill:#8db9b3 }
-    .c4 { fill:#c2dbd8 }
-    .c5 { fill:#9f93b4 }
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#ccc5d8 }
     .c6 { fill:#ece9f1 }
-    .c7 { fill:#ccc5d8 }
-    .c1.ink { stroke:#8b6f22 }
-    .c2.ink { stroke:#987a1f }
-    .c3.ink { stroke:#2f5a54 }
-    .c4.ink { stroke:#3a746d }
-    .c5.ink { stroke:#403456 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#655681 }
+    .s3 { stroke:#4d8981 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#51406e }
     .c6.ink { stroke:#554177 }
-    .c7.ink { stroke:#51406e }
   </style>
   <g id="receptor-kinase-generic">
-    <path id="pm-left" class="c1 ink" d="M20 104 L112 104 L112 152 L20 152 Z" />
-    <path id="pm-left-mid" class="c2 ink detail" d="M20 120 L112 120 L112 136 L20 136 Z" />
-    <path id="pm-right" class="c1 ink" d="M144 104 L236 104 L236 152 L144 152 Z" />
-    <path id="pm-right-mid" class="c2 ink detail" d="M144 120 L236 120 L236 136 L144 136 Z" />
-    <path id="tm-helix" class="c3 ink" d="M108 76 L148 76 L148 166 L108 166 Z" />
-    <path id="globular-ectodomain" class="c4 ink" d="M128 39 C186 -6 228 94 155 94 L101 94 C28 94 70 -6 128 39 Z" />
-    <path id="juxtamembrane-neck" class="c5 ink" d="M105 160 Q128 145 151 160 L144 198 L112 198 Z" />
-    <path id="kinase-nlobe" class="c6 ink" d="M85 179 C85 150 150 158 156 174 C162 190 85 211 85 179 Z" />
-    <path id="kinase-clobe" class="c7 ink" d="M94 210 C94 184 167 181 178 205 C189 229 94 248 94 210 Z" />
+    <rect id="pm-left" class="c1 ink" x="24" y="104" width="91" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="28" y1="128" x2="115" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="141" y="104" width="91" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="141" y1="128" x2="228" y2="128" />
+    <path id="juxtamembrane-linker" class="ink s2" fill="none" d="M128 158 V170" />
+    <path id="lectin-ectodomain" class="c2 ink" d="M128 30 C105 30 92 41 92 54 C92 68 109 64 109 75 C109 87 110 98 128 98 C146 98 147 87 147 75 C147 64 164 68 164 54 C164 41 151 30 128 30 Z" />
+    <path id="stalk-domain" class="c3 ink detail" d="M128 70 Q116 70 109 75 C109 87 110 98 128 98 C146 98 147 87 147 75 Q140 70 128 70 Z" />
+    <path id="binding-cleft" class="ink detail s3" fill="none" d="M109 43 Q128 62 147 43" />
+    <rect id="tm-helix" class="c4 ink" x="115" y="98" width="26" height="60" rx="10" />
+    <path id="kinase-clobe" class="c5 ink" d="M93 186 C93 174 106 168 128 168 C146 168 159 172 159 181 Q159 188 149 188 H126 C116 188 116 198 126 198 H156 Q170 198 170 207 C170 219 149 224 125 224 C101 224 86 218 86 206 C86 198 93 194 93 186 Z" />
+    <path id="kinase-nlobe" class="c6 ink detail" d="M93 186 C93 174 106 168 128 168 C146 168 159 172 159 181 Q159 188 149 188 H126 Q105 195 93 186 Z" />
+    <path id="catalytic-loop" class="ink detail s2" fill="none" d="M110 206 Q126 217 148 208" />
   </g>
 </svg>

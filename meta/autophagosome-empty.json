@@ -15,53 +15,62 @@
   "description": {
     "biology": "Two closed membranes enclose an unobstructed space for sequestered cargo.",
     "parts": {
-      "outer-membrane": "Outer membrane.",
-      "intermembrane-space": "Intermembrane space.",
-      "inner-membrane": "Inner membrane.",
-      "empty-lumen": "Empty lumen.",
-      "lc3-atg8-stud-1": "Lc3 atg8 stud 1.",
-      "lc3-atg8-stud-2": "Lc3 atg8 stud 2.",
-      "lc3-atg8-stud-3": "Lc3 atg8 stud 3."
+      "outer-membrane": "Outer limiting membrane.",
+      "intermembrane-space": "Space between the two membranes.",
+      "inner-membrane": "Inner sequestering membrane.",
+      "lumen": "Empty cargo compartment.",
+      "atg8-1": "Lipidated ATG8 on the outer membrane.",
+      "atg8-2": "Lipidated ATG8 on the outer membrane.",
+      "atg8-3": "Lipidated ATG8 on the outer membrane.",
+      "atg8-4": "Lipidated ATG8 on the outer membrane.",
+      "atg8-5": "Lipidated ATG8 on the outer membrane.",
+      "atg8-6": "Lipidated ATG8 on the outer membrane."
     },
     "scope": "Use for empty autophagosome diagrams. Pairs with a cargo aggregate."
   },
   "palettes": [
     {
-      "id": "teal-orange",
-      "name": "Teal / Orange",
-      "rationale": "Teal identifies the outer membrane.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Yellow marks the two membranes and teal identifies lipidated ATG8.",
       "fills": {
-        "outer-membrane": "#8db9b3",
-        "intermembrane-space": "#e8f2f1",
-        "inner-membrane": "#c2dbd8",
-        "empty-lumen": "#ffffff",
-        "lc3-atg8-stud-1": "#c89c7e",
-        "lc3-atg8-stud-2": "#c89c7e",
-        "lc3-atg8-stud-3": "#c89c7e"
+        "outer-membrane": "#e7dab6",
+        "intermembrane-space": "#f7f2e3",
+        "inner-membrane": "#e7dab6",
+        "lumen": "#ffffff",
+        "atg8-1": "#8db9b3",
+        "atg8-2": "#8db9b3",
+        "atg8-3": "#8db9b3",
+        "atg8-4": "#8db9b3",
+        "atg8-5": "#8db9b3",
+        "atg8-6": "#8db9b3"
       }
     },
     {
-      "id": "green-red",
-      "name": "Green / Red",
-      "rationale": "Green identifies the outer membrane. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "outer-membrane": "#8bbb9a",
-        "intermembrane-space": "#e8f3eb",
-        "inner-membrane": "#c1dcc9",
-        "empty-lumen": "#ffffff",
-        "lc3-atg8-stud-1": "#c8867e",
-        "lc3-atg8-stud-2": "#c8867e",
-        "lc3-atg8-stud-3": "#c8867e"
+        "outer-membrane": "#e7dab6",
+        "intermembrane-space": "#f7f2e3",
+        "inner-membrane": "#e7dab6",
+        "lumen": "#ffffff",
+        "atg8-1": "#89a1bd",
+        "atg8-2": "#89a1bd",
+        "atg8-3": "#89a1bd",
+        "atg8-4": "#89a1bd",
+        "atg8-5": "#89a1bd",
+        "atg8-6": "#89a1bd"
       }
     }
   ],
   "assembly": {
     "role": "container-archetype",
     "lumenBox": [
-      70,
-      70,
-      186,
-      186
+      72,
+      72,
+      184,
+      184
     ],
     "labelZone": "outside"
   }

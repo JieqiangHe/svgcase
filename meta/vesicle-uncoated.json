@@ -14,46 +14,49 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A single bilayer surrounds an empty lumen with one peripheral docking bud.",
+    "biology": "A single bilayer surrounds an empty lumen and carries two vesicle SNAREs.",
     "parts": {
-      "outer-leaflet-ring": "Outer leaflet ring.",
-      "bilayer-annulus": "Bilayer annulus.",
-      "empty-vesicle-lumen": "Empty vesicle lumen.",
-      "snare-dock-bud": "Snare dock bud."
+      "outer-leaflet": "Cytosolic leaflet.",
+      "lipid-core": "Hydrophobic bilayer interior.",
+      "lumen": "Vesicle lumen.",
+      "v-snare-1": "Vesicle SNARE hairpin.",
+      "v-snare-2": "Vesicle SNARE hairpin."
     },
     "scope": "Use for secretory vesicle diagrams. Pairs with secretory cargo."
   },
   "palettes": [
     {
-      "id": "yellow-teal",
-      "name": "Yellow / Teal",
-      "rationale": "Yellow identifies the outer leaflet ring.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Teal vesicle SNAREs project from the yellow bilayer.",
       "fills": {
-        "outer-leaflet-ring": "#cdb779",
-        "bilayer-annulus": "#e7dab6",
-        "empty-vesicle-lumen": "#ffffff",
-        "snare-dock-bud": "#8db9b3"
+        "outer-leaflet": "#e7dab6",
+        "lipid-core": "#cdb779",
+        "lumen": "#ffffff",
+        "v-snare-1": "#c2dbd8",
+        "v-snare-2": "#c2dbd8"
       }
     },
     {
-      "id": "blue-green",
-      "name": "Blue / Green",
-      "rationale": "Blue identifies the outer leaflet ring. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "outer-leaflet-ring": "#89a1bd",
-        "bilayer-annulus": "#c0cedd",
-        "empty-vesicle-lumen": "#ffffff",
-        "snare-dock-bud": "#8bbb9a"
+        "outer-leaflet": "#e7dab6",
+        "lipid-core": "#cdb779",
+        "lumen": "#ffffff",
+        "v-snare-1": "#c0cedd",
+        "v-snare-2": "#c0cedd"
       }
     }
   ],
   "assembly": {
     "role": "container-archetype",
     "lumenBox": [
-      72,
-      72,
-      184,
-      184
+      74,
+      74,
+      182,
+      182
     ],
     "labelZone": "outside"
   }

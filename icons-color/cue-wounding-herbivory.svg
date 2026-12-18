@@ -8,18 +8,30 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c1dcc9 }
-    .c2 { fill:#c8867e }
-    .c3 { fill:#8bbb9a }
-    .c4 { fill:#98473e }
-    .c1.ink { stroke:#38764a }
-    .c2.ink { stroke:#662a23 }
-    .c3.ink { stroke:#2d5c3c }
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#e8f3eb }
+    .s1 { stroke:#4b8b5e }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#37804b }
   </style>
   <g id="cue-wounding-herbivory">
-    <path id="leaf-sector" class="c1 ink" d="M47 198 Q22 87 135 46 L128 86 L169 81 L148 123 L200 131 Q166 233 47 198 Z" />
-    <path id="serrated-wound-margin" class="c2 ink" d="M135 46 L128 86 L169 81 L148 123 L200 131 L189 150 L122 133 L141 101 L109 105 L114 56 Z" />
-    <path id="midrib" class="c3 ink" d="M33 213 L98 126 L109 137 L44 224 Z" />
-    <path id="damage-shock-ticks" class="c4" d="M163 65 L176 32 L188 42 Z M182 89 L214 60 L222 77 Z M186 109 L223 102 L221 118 Z" />
+    <path id="petiole" class="c1 ink" d="M33 215 Q61 194 78 168 L86 178 Q64 196 39 222 Q32 222 33 215 Z" />
+    <path id="lamina" class="c2 ink" d="M70 185 C39 134 86 72 140 60 C158 56 186 57 208 46 Q197 65 196 84 C171 85 158 98 169 121 C141 122 138 154 168 164 C141 195 94 206 70 185 Z" />
+    <path id="midrib" class="c3 ink detail" d="M66 181 Q118 119 205 49 Q134 119 73 187 Z" />
+    <path id="lateral-vein-1" class="ink detail s1" fill="none" d="M84 165 Q74 139 87 116" />
+    <path id="lateral-vein-2" class="ink detail s1" fill="none" d="M101 146 Q99 119 113 91" />
+    <path id="lateral-vein-3" class="ink detail s1" fill="none" d="M122 125 Q122 95 139 73" />
+    <path id="lateral-vein-4" class="ink detail s1" fill="none" d="M146 102 Q142 81 163 65" />
+    <path id="lateral-vein-5" class="ink detail s1" fill="none" d="M86 168 Q109 179 136 171" />
+    <path id="lateral-vein-6" class="ink detail s1" fill="none" d="M103 150 Q123 159 136 152" />
+    <path id="lateral-vein-7" class="ink detail s1" fill="none" d="M124 129 Q134 135 145 132" />
+    <path id="lateral-vein-8" class="ink detail s1" fill="none" d="M145 108 Q151 115 161 115" />
+    <line id="wound-ray-1" class="ink s2" fill="none" x1="188" y1="106" x2="205" y2="91" />
+    <line id="wound-ray-2" class="ink s2" fill="none" x1="195" y1="121" x2="226" y2="118" />
+    <line id="wound-ray-3" class="ink s2" fill="none" x1="192" y1="137" x2="211" y2="147" />
+    <line id="wound-ray-4" class="ink s2" fill="none" x1="179" y1="149" x2="185" y2="171" />
   </g>
 </svg>

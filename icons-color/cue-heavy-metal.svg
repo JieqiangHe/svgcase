@@ -8,22 +8,55 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c8867e }
-    .c2 { fill:#ffffff }
-    .c3 { fill:#cbcfd2 }
-    .c4 { fill:#9da3aa }
-    .c5 { fill:#e3caba }
-    .c1.ink { stroke:#662a23 }
-    .c2.ink { stroke:#605757 }
-    .c3.ink { stroke:#4c5862 }
-    .c4.ink { stroke:#3c444d }
-    .c5.ink { stroke:#834d2a }
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#9f93b4 }
+    .c3 { fill:#ece9f1 }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#9da3aa }
+    .c6 { fill:#ebedef }
+    .c7 { fill:#c0cedd }
+    .c8 { fill:#89a1bd }
+    .c9 { fill:#e7edf3 }
+    .c10 { fill:#c8867e }
+    .s1 { stroke:#6e5638 }
+    .s2 { stroke:#655681 }
+    .s3 { stroke:#606b76 }
+    .s4 { stroke:#4b698b }
+    .s5 { stroke:#98473e }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#403456 }
+    .c3.ink { stroke:#554177 }
+    .c4.ink { stroke:#4c5862 }
+    .c5.ink { stroke:#3c444d }
+    .c6.ink { stroke:#4c5c6c }
+    .c7.ink { stroke:#365678 }
+    .c8.ink { stroke:#2c435d }
+    .c9.ink { stroke:#365c82 }
+    .c10.ink { stroke:#662a23 }
   </style>
   <g id="cue-heavy-metal">
-    <circle id="toxicity-ring" class="c1 ink" cx="128" cy="128" r="96" />
-    <circle id="ring-inset" class="c2 ink" cx="128" cy="128" r="82" />
-    <path id="crystal-facet-main" class="c3 ink" d="M70 132 L116 62 L138 127 L116 192 Z" />
-    <path id="crystal-facet-side" class="c4 ink" d="M116 62 L171 120 L116 192 L138 127 Z" />
-    <path id="crystal-minor" class="c5 ink" d="M147 158 L182 119 L189 157 L157 184 Z" />
+    <path id="ground-line" class="ink s1" fill="none" d="M32 204 H224" />
+    <g id="crystal-main">
+      <path id="main-prism" class="c1 ink" d="M84 184 L85 74 L123 34 L159 77 L160 197 L123 204 Z" />
+      <path id="main-facet" class="c2 ink detail" d="M120 94 L159 77 L160 197 L123 204 Z" />
+      <path id="main-cap" class="c3 ink detail" d="M85 74 L123 34 L159 77 L120 94 Z" />
+      <path id="main-ridge" class="ink detail s2" fill="none" d="M123 34 L120 94" />
+    </g>
+    <g id="crystal-left">
+      <path id="left-prism" class="c4 ink" d="M62 203 L28 127 L47 94 L84 111 L119 188 L92 204 Z" />
+      <path id="left-facet" class="c5 ink detail" d="M63 138 L84 111 L119 188 L92 204 Z" />
+      <path id="left-cap" class="c6 ink detail" d="M28 127 L47 94 L84 111 L63 138 Z" />
+      <path id="left-ridge" class="ink detail s3" fill="none" d="M47 94 L63 138" />
+    </g>
+    <g id="crystal-right">
+      <path id="right-prism" class="c7 ink" d="M129 189 L167 120 L207 105 L223 142 L187 204 L158 204 Z" />
+      <path id="right-facet" class="c8 ink detail" d="M189 151 L223 142 L187 204 L158 204 Z" />
+      <path id="right-cap" class="c9 ink detail" d="M167 120 L207 105 L223 142 L189 151 Z" />
+      <path id="right-ridge" class="ink detail s4" fill="none" d="M207 105 L189 151" />
+    </g>
+    <circle id="metal-ion-1" class="c10 ink" cx="58" cy="53" r="9" />
+    <circle id="metal-ion-2" class="c10 ink" cx="184" cy="42" r="7" />
+    <circle id="metal-ion-3" class="c10 ink" cx="213" cy="75" r="8" />
+    <path id="stress-ticks" class="ink s5" fill="none" d="M38 77 L28 65 M76 38 L80 27 M177 94 L190 72 M166 87 L168 73" />
   </g>
 </svg>

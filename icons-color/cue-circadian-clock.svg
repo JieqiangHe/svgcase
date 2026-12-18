@@ -9,20 +9,49 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#cbcfd2 }
-    .c2 { fill:#e7dab6 }
+    .c2 { fill:#f7f2e3 }
     .c3 { fill:#89a1bd }
-    .c4 { fill:#f7f2e3 }
-    .c5 { fill:#606b76 }
+    .c4 { fill:#cdb779 }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#9da3aa }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#9a813c }
     .c1.ink { stroke:#4c5862 }
-    .c2.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#987a1f }
     .c3.ink { stroke:#2c435d }
-    .c4.ink { stroke:#987a1f }
+    .c4.ink { stroke:#6a561f }
+    .c5.ink { stroke:#605757 }
+    .c6.ink { stroke:#3c444d }
   </style>
   <g id="cue-circadian-clock">
-    <circle id="outer-bezel" class="c1 ink" cx="128" cy="128" r="96" />
-    <path id="day-hemisphere" class="c2 ink" d="M128 46 C19 46 19 210 128 210 Z" />
-    <path id="night-hemisphere" class="c3 ink" d="M128 46 C237 46 237 210 128 210 Z" />
-    <path id="crescent-inlay" class="c4 ink" d="M167 76 C128 89 145 145 190 120 C164 120 154 95 167 76 Z" />
-    <path id="phase-hand" class="c5" d="M117 133 L73 81 L133 117 Q152 141 117 133 Z" />
+    <circle id="bezel" class="c1 ink" cx="128" cy="128" r="92" />
+    <circle id="day" class="c2 ink" cx="128" cy="128" r="80" />
+    <path id="night" class="c3 ink detail" d="M176 64 A80 80 0 0 1 80 192 Q123 157 128 128 Q133 99 184 71 Z" />
+    <line id="hour-tick-1" class="ink detail s1" fill="none" x1="210" y1="128" x2="218" y2="128" />
+    <line id="hour-tick-2" class="ink detail s1" fill="none" x1="199" y1="169" x2="206" y2="173" />
+    <line id="hour-tick-3" class="ink detail s1" fill="none" x1="169" y1="199" x2="173" y2="206" />
+    <line id="hour-tick-4" class="ink detail s1" fill="none" x1="128" y1="210" x2="128" y2="218" />
+    <line id="hour-tick-5" class="ink detail s1" fill="none" x1="87" y1="199" x2="83" y2="206" />
+    <line id="hour-tick-6" class="ink detail s1" fill="none" x1="57" y1="169" x2="50" y2="173" />
+    <line id="hour-tick-7" class="ink detail s1" fill="none" x1="46" y1="128" x2="38" y2="128" />
+    <line id="hour-tick-8" class="ink detail s1" fill="none" x1="57" y1="87" x2="50" y2="83" />
+    <line id="hour-tick-9" class="ink detail s1" fill="none" x1="87" y1="57" x2="83" y2="50" />
+    <line id="hour-tick-10" class="ink detail s1" fill="none" x1="128" y1="46" x2="128" y2="38" />
+    <line id="hour-tick-11" class="ink detail s1" fill="none" x1="169" y1="57" x2="173" y2="50" />
+    <line id="hour-tick-12" class="ink detail s1" fill="none" x1="199" y1="87" x2="206" y2="83" />
+    <circle id="sun" class="c4 ink" cx="88" cy="92" r="12" />
+    <line id="sun-ray-1" class="ink s2" fill="none" x1="104" y1="92" x2="109" y2="92" />
+    <line id="sun-ray-2" class="ink s2" fill="none" x1="99" y1="103" x2="103" y2="107" />
+    <line id="sun-ray-3" class="ink s2" fill="none" x1="88" y1="108" x2="88" y2="113" />
+    <line id="sun-ray-4" class="ink s2" fill="none" x1="77" y1="103" x2="73" y2="107" />
+    <line id="sun-ray-5" class="ink s2" fill="none" x1="72" y1="92" x2="67" y2="92" />
+    <line id="sun-ray-6" class="ink s2" fill="none" x1="77" y1="81" x2="73" y2="77" />
+    <line id="sun-ray-7" class="ink s2" fill="none" x1="88" y1="76" x2="88" y2="71" />
+    <line id="sun-ray-8" class="ink s2" fill="none" x1="99" y1="81" x2="103" y2="77" />
+    <path id="moon" class="c5 ink detail" d="M164 134 A21 21 0 1 0 184 165 A23 23 0 0 1 164 134 Z" />
+    <circle id="star-1" class="c5 ink detail" cx="181" cy="139" r="3" />
+    <circle id="star-2" class="c5 ink detail" cx="132" cy="185" r="3" />
+    <path id="phase-hands" class="ink s1" fill="none" d="M85 118 L128 128 L172 102" />
+    <circle id="phase-hub" class="c6 ink" cx="128" cy="128" r="8" />
   </g>
 </svg>

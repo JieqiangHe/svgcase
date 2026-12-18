@@ -17,37 +17,40 @@
   "description": {
     "biology": "Three short interaction motifs remain exposed on a flexible chain.",
     "parts": {
-      "idr-ribbon": "Idr ribbon.",
-      "anchor-collar": "Anchor collar.",
-      "motif-site-1": "Motif site 1.",
-      "motif-site-2": "Motif site 2.",
-      "motif-site-3": "Motif site 3."
+      "disordered-chain": "Unstructured polypeptide segment.",
+      "folded-anchor": "Folded N-terminal domain.",
+      "fold-seam": "Internal fold of the anchor.",
+      "slim-1": "Short linear interaction motif.",
+      "slim-2": "Short linear interaction motif.",
+      "slim-3": "Short linear interaction motif."
     },
     "scope": "Use for IDR diagrams. Pairs with a folded anchor domain."
   },
   "palettes": [
     {
-      "id": "violet-orange",
-      "name": "Violet / Orange",
-      "rationale": "Violet identifies the idr ribbon.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Violet interaction motifs punctuate a flexible teal chain.",
       "fills": {
-        "idr-ribbon": "#ccc5d8",
-        "anchor-collar": "#9f93b4",
-        "motif-site-1": "#e3caba",
-        "motif-site-2": "#c89c7e",
-        "motif-site-3": "#e3caba"
+        "disordered-chain": "#c2dbd8",
+        "folded-anchor": "#8db9b3",
+        "fold-seam": "#4d8981",
+        "slim-1": "#ccc5d8",
+        "slim-2": "#ccc5d8",
+        "slim-3": "#ccc5d8"
       }
     },
     {
-      "id": "blue-red",
-      "name": "Blue / Red",
-      "rationale": "Blue identifies the idr ribbon. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "idr-ribbon": "#c0cedd",
-        "anchor-collar": "#89a1bd",
-        "motif-site-1": "#e2bfbb",
-        "motif-site-2": "#c8867e",
-        "motif-site-3": "#e2bfbb"
+        "disordered-chain": "#c0cedd",
+        "folded-anchor": "#89a1bd",
+        "fold-seam": "#4b698b",
+        "slim-1": "#c2dbd8",
+        "slim-2": "#c2dbd8",
+        "slim-3": "#c2dbd8"
       }
     }
   ],

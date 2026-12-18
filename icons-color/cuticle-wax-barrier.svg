@@ -8,23 +8,48 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d4c2a3 }
-    .c2 { fill:#e8f3eb }
-    .c3 { fill:#c1dcc9 }
-    .c4 { fill:#cdb779 }
-    .c5 { fill:#e7dab6 }
-    .c1.ink { stroke:#72582b }
-    .c2.ink { stroke:#37804b }
-    .c3.ink { stroke:#38764a }
-    .c4.ink { stroke:#6a561f }
-    .c5.ink { stroke:#8b6f22 }
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#cdb779 }
+    .c6 { fill:#f7f2e3 }
+    .c1.ink { stroke:#2d5c3c }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#6a561f }
+    .c6.ink { stroke:#987a1f }
   </style>
   <g id="cuticle-wax-barrier">
-    <path id="outer-cell-wall" class="c1 ink" d="M32 115 L224 115 L224 201 L32 201 Z" />
-    <path id="epidermal-cell-1" class="c2 ink" d="M39 136 Q39 125 50 125 L77 125 Q88 125 90 136 L98 181 Q99 194 87 194 L50 194 Q39 194 39 183 Z" />
-    <path id="epidermal-cell-2" class="c3 ink" d="M98 137 Q97 125 109 125 L154 125 Q167 125 164 137 L155 183 Q153 194 142 194 L117 194 Q108 194 106 182 Z" />
-    <path id="epidermal-cell-3" class="c2 ink" d="M172 136 Q174 125 186 125 L206 125 Q217 125 217 136 L217 183 Q217 194 206 194 L175 194 Q161 194 163 182 Z" />
-    <path id="cuticle-film" class="c4 ink" d="M32 98 Q128 83 224 98 L224 117 L32 117 Z" />
-    <path id="wax-platelets" class="c5 ink" d="M43 96 L32 72 L54 66 L66 96 Z M91 94 L102 55 L123 62 L112 94 Z M144 94 L134 73 L154 65 L167 94 Z M186 96 L199 59 L220 72 L208 97 Z" />
+    <path id="cellulose-wall" class="c1 ink" d="M24 103 H232 V210 Q206 218 174 211 Q146 216 124 211 Q98 217 75 211 Q49 217 24 210 Z" />
+    <g id="epidermis-1">
+      <path id="cytoplasm-1" class="c2 ink detail" d="M28 143 Q28 132 39 132 L60 130 Q72 130 72 144 L78 196 Q78 208 68 208 L38 209 Q28 209 28 196 Z" />
+      <path id="vacuole-1" class="c3 ink detail" d="M35 153 Q35 140 47 140 L55 140 Q65 140 65 154 L71 188 Q71 200 61 200 L46 200 Q35 200 35 188 Z" />
+    </g>
+    <g id="epidermis-2">
+      <path id="cytoplasm-2" class="c2 ink detail" d="M78 147 Q78 136 89 136 L116 134 Q128 134 128 148 L123 196 Q123 208 113 208 L94 209 Q84 209 84 196 Z" />
+      <path id="vacuole-2" class="c3 ink detail" d="M85 157 Q85 144 97 144 L111 144 Q121 144 121 158 L116 188 Q116 200 106 200 L102 200 Q91 200 91 188 Z" />
+    </g>
+    <g id="epidermis-3">
+      <path id="cytoplasm-3" class="c2 ink detail" d="M134 142 Q134 131 145 131 L162 129 Q174 129 174 143 L171 196 Q171 208 161 208 L139 209 Q129 209 129 196 Z" />
+      <path id="vacuole-3" class="c3 ink detail" d="M141 152 Q141 139 153 139 L157 139 Q167 139 167 153 L164 188 Q164 200 154 200 L147 200 Q136 200 136 188 Z" />
+    </g>
+    <g id="epidermis-4">
+      <path id="cytoplasm-4" class="c2 ink detail" d="M180 145 Q180 134 191 134 L216 132 Q228 132 228 146 L228 196 Q228 208 218 208 L187 209 Q177 209 177 196 Z" />
+      <path id="vacuole-4" class="c3 ink detail" d="M187 155 Q187 142 199 142 L211 142 Q221 142 221 156 L221 188 Q221 200 211 200 L195 200 Q184 200 184 188 Z" />
+    </g>
+    <path id="cuticular-membrane" class="c4 ink" d="M24 90 Q50 84 76 90 T128 90 T180 90 T232 90 V113 Q201 104 188 113 C180 117 183 133 177 133 C171 133 175 117 165 113 Q154 108 142 113 C134 116 137 135 131 135 C124 135 128 117 119 114 Q102 108 87 115 C80 119 81 135 75 135 C68 135 73 117 62 113 Q44 107 24 113 Z" />
+    <path id="wax-platelet-1" class="c5 ink" d="M30 88 L21 67 L28 62 L32 66 L40 88 Z" />
+    <path id="wax-platelet-2" class="c6 ink" d="M47 87 L51 56 L58 51 L62 55 L57 87 Z" />
+    <path id="wax-platelet-3" class="c5 ink" d="M68 89 L68 68 L75 63 L79 67 L78 89 Z" />
+    <path id="wax-platelet-4" class="c6 ink" d="M86 92 L83 59 L90 54 L94 58 L96 92 Z" />
+    <path id="wax-platelet-5" class="c5 ink" d="M102 93 L107 70 L114 65 L118 69 L112 93 Z" />
+    <path id="wax-platelet-6" class="c6 ink" d="M123 90 L128 59 L135 54 L139 58 L133 90 Z" />
+    <path id="wax-platelet-7" class="c5 ink" d="M143 87 L149 69 L156 64 L160 68 L153 87 Z" />
+    <path id="wax-platelet-8" class="c6 ink" d="M160 88 L162 55 L169 50 L173 54 L170 88 Z" />
+    <path id="wax-platelet-9" class="c5 ink" d="M177 90 L183 66 L190 61 L194 65 L187 90 Z" />
+    <path id="wax-platelet-10" class="c6 ink" d="M196 93 L197 73 L204 68 L208 72 L206 93 Z" />
+    <path id="wax-platelet-11" class="c5 ink" d="M211 92 L220 61 L227 56 L231 60 L221 92 Z" />
   </g>
 </svg>

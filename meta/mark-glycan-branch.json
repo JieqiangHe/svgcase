@@ -15,43 +15,49 @@
   "description": {
     "biology": "Two proximal GlcNAc residues lead into a branched mannose core.",
     "parts": {
-      "stem-bond": "Stem bond.",
-      "anchor-site": "Anchor site.",
-      "core-glcnac-1": "Core glcnac 1.",
-      "core-glcnac-2": "Core glcnac 2.",
-      "mannose-fork": "Mannose fork.",
-      "branch-sugar-left": "Branch sugar left.",
-      "branch-sugar-right": "Branch sugar right."
+      "glycosidic-bonds": "Glycosidic linkages of the two antennae and reducing core.",
+      "anchor-site": "Asparagine attachment site.",
+      "core-glcnac-1": "N-acetylglucosamine in the chitobiose core.",
+      "core-glcnac-2": "N-acetylglucosamine in the chitobiose core.",
+      "beta-mannose": "Branching beta-linked mannose.",
+      "alpha-mannose-left": "Alpha-linked mannose of the left arm.",
+      "terminal-glcnac-left": "Terminal GlcNAc of the left antenna.",
+      "alpha-mannose-right": "Alpha-linked mannose of the right arm.",
+      "terminal-glcnac-right": "Terminal GlcNAc of the right antenna."
     },
     "scope": "Use for glycosylation pin diagrams. Pairs with a glycoprotein."
   },
   "palettes": [
     {
-      "id": "yellow-blue-green",
-      "name": "Yellow / Blue / Green",
-      "rationale": "Yellow identifies the stem bond.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Blue squares indicate GlcNAc and green circles distinguish mannose residues.",
       "fills": {
-        "stem-bond": "#cdb779",
-        "anchor-site": "#9a813c",
-        "core-glcnac-1": "#89a1bd",
-        "core-glcnac-2": "#c0cedd",
-        "mannose-fork": "#8bbb9a",
-        "branch-sugar-left": "#c1dcc9",
-        "branch-sugar-right": "#c1dcc9"
+        "glycosidic-bonds": "#606b76",
+        "anchor-site": "#98623e",
+        "core-glcnac-1": "#c0cedd",
+        "core-glcnac-2": "#89a1bd",
+        "beta-mannose": "#8bbb9a",
+        "alpha-mannose-left": "#c1dcc9",
+        "terminal-glcnac-left": "#c0cedd",
+        "alpha-mannose-right": "#c1dcc9",
+        "terminal-glcnac-right": "#c0cedd"
       }
     },
     {
-      "id": "blue-teal",
-      "name": "Blue / Teal",
-      "rationale": "Blue identifies the stem bond. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "stem-bond": "#89a1bd",
-        "anchor-site": "#4b698b",
-        "core-glcnac-1": "#89a1bd",
-        "core-glcnac-2": "#c0cedd",
-        "mannose-fork": "#8db9b3",
-        "branch-sugar-left": "#c2dbd8",
-        "branch-sugar-right": "#c2dbd8"
+        "glycosidic-bonds": "#606b76",
+        "anchor-site": "#98473e",
+        "core-glcnac-1": "#ccc5d8",
+        "core-glcnac-2": "#9f93b4",
+        "beta-mannose": "#8db9b3",
+        "alpha-mannose-left": "#c2dbd8",
+        "terminal-glcnac-left": "#ccc5d8",
+        "alpha-mannose-right": "#c2dbd8",
+        "terminal-glcnac-right": "#ccc5d8"
       }
     }
   ],
@@ -62,7 +68,7 @@
     "anchorPort": {
       "id": "anchor-site",
       "x": 128,
-      "y": 212
+      "y": 214
     }
   }
 }

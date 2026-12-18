@@ -17,34 +17,46 @@
   "description": {
     "biology": "A mobile lid closes over the substrate groove on a globular catalytic domain.",
     "parts": {
-      "core-domain": "Core domain.",
-      "active-site-cleft": "Active site cleft.",
-      "catalytic-lid": "Catalytic lid.",
-      "allosteric-groove": "Allosteric groove."
+      "catalytic-fold": "Rossmann-like core around a diagonal entry cleft.",
+      "hinged-lid": "Mobile domain above the substrate.",
+      "triad-cradle": "Catalytic pocket at the base of the cleft.",
+      "triad-residue-1": "Catalytic side chain.",
+      "triad-residue-2": "Catalytic side chain.",
+      "triad-residue-3": "Catalytic side chain.",
+      "fold-seam": "Boundary of the nucleotide-binding fold.",
+      "allosteric-site": "Effector pocket opposite the active site."
     },
     "scope": "Use for general enzyme diagrams. Pairs with a small substrate or inhibitor."
   },
   "palettes": [
     {
-      "id": "teal-blue",
-      "name": "Teal / Blue",
-      "rationale": "Teal identifies the core domain.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "The pale movable lid faces a deep teal catalytic cradle.",
       "fills": {
-        "core-domain": "#c2dbd8",
-        "active-site-cleft": "#89a1bd",
-        "catalytic-lid": "#e8f2f1",
-        "allosteric-groove": "#8db9b3"
+        "catalytic-fold": "#c2dbd8",
+        "hinged-lid": "#e8f2f1",
+        "triad-cradle": "#8db9b3",
+        "triad-residue-1": "#f7f2e3",
+        "triad-residue-2": "#f7f2e3",
+        "triad-residue-3": "#f7f2e3",
+        "fold-seam": "#4d8981",
+        "allosteric-site": "#4d8981"
       }
     },
     {
-      "id": "green-blue",
-      "name": "Green / Blue",
-      "rationale": "Green identifies the core domain. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "core-domain": "#c1dcc9",
-        "active-site-cleft": "#89a1bd",
-        "catalytic-lid": "#e8f3eb",
-        "allosteric-groove": "#8bbb9a"
+        "catalytic-fold": "#c0cedd",
+        "hinged-lid": "#e7edf3",
+        "triad-cradle": "#89a1bd",
+        "triad-residue-1": "#f7f2e3",
+        "triad-residue-2": "#f7f2e3",
+        "triad-residue-3": "#f7f2e3",
+        "fold-seam": "#4b698b",
+        "allosteric-site": "#4b698b"
       }
     }
   ],

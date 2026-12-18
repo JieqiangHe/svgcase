@@ -16,34 +16,43 @@
   "description": {
     "biology": "Two equivalent protomers associate along a central coiled coil.",
     "parts": {
-      "dimer-interface-seam": "Dimer interface seam.",
-      "protomer-left": "Protomer left.",
-      "protomer-right": "Protomer right.",
-      "coiled-coil-zipper": "Coiled coil zipper."
+      "protomer-left": "Effector head and coiled-coil stem on the left.",
+      "protomer-right": "Effector head and coiled-coil stem on the right.",
+      "effector-pocket-left": "Ligand-facing recess on the left.",
+      "effector-pocket-right": "Ligand-facing recess on the right.",
+      "zipper-clasp-1": "Interdigitating hydrophobic contact of the leucine zipper.",
+      "zipper-clasp-2": "Interdigitating hydrophobic contact of the leucine zipper.",
+      "zipper-clasp-3": "Interdigitating hydrophobic contact of the leucine zipper."
     },
     "scope": "Use for homodimer diagrams. Pairs with paired binding sites."
   },
   "palettes": [
     {
-      "id": "violet-teal",
-      "name": "Violet / Teal",
-      "rationale": "Violet identifies the dimer interface seam.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Alternating teal tones keep the equivalent protomers distinct.",
       "fills": {
-        "dimer-interface-seam": "#ece9f1",
         "protomer-left": "#c2dbd8",
         "protomer-right": "#8db9b3",
-        "coiled-coil-zipper": "#9f93b4"
+        "effector-pocket-left": "#e8f2f1",
+        "effector-pocket-right": "#e8f2f1",
+        "zipper-clasp-1": "#ccc5d8",
+        "zipper-clasp-2": "#ccc5d8",
+        "zipper-clasp-3": "#ccc5d8"
       }
     },
     {
-      "id": "violet",
-      "name": "Violet",
-      "rationale": "Violet identifies the dimer interface seam. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dimer-interface-seam": "#ece9f1",
-        "protomer-left": "#ccc5d8",
-        "protomer-right": "#9f93b4",
-        "coiled-coil-zipper": "#9f93b4"
+        "protomer-left": "#c0cedd",
+        "protomer-right": "#89a1bd",
+        "effector-pocket-left": "#e7edf3",
+        "effector-pocket-right": "#e7edf3",
+        "zipper-clasp-1": "#c2dbd8",
+        "zipper-clasp-2": "#c2dbd8",
+        "zipper-clasp-3": "#c2dbd8"
       }
     }
   ],

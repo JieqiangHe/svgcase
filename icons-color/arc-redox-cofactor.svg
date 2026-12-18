@@ -8,18 +8,26 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c2dbd8 }
-    .c2 { fill:#4d8981 }
-    .c3 { fill:#cdb779 }
-    .c4 { fill:#f7f2e3 }
-    .c1.ink { stroke:#3a746d }
-    .c3.ink { stroke:#6a561f }
-    .c4.ink { stroke:#987a1f }
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#f7f2e3 }
+    .c4 { fill:#9f93b4 }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#9a813c }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#987a1f }
+    .c4.ink { stroke:#403456 }
   </style>
   <g id="arc-redox-cofactor">
-    <path id="redox-arc-shaft" class="c1 ink" d="M53 135 Q102 14 190 93 L179 107 Q105 45 68 142 Z" />
-    <path id="arc-arrowhead" class="c2" d="M154 109 L197 76 L205 128 Z" />
-    <circle id="reduced-donor-bead" class="c3 ink" cx="59" cy="149" r="27" />
-    <circle id="oxidized-acceptor-bead" class="c4 ink" cx="197" cy="168" r="27" />
+    <path id="reaction-saddle" class="ink s1" fill="none" d="M54 138 A74 74 0 0 1 201 126" />
+    <path id="swept-barb" class="c1 ink" d="M191 116 Q201 126 209 115 L202 140 Z" />
+    <path id="reduced-ring" class="c2 ink" d="M54 145 L82 161 L82 193 L54 209 L26 193 L26 161 Z" />
+    <path id="reduced-bonds" class="ink detail s2" fill="none" d="M34 168 V186 M74 168 V186" />
+    <path id="oxidized-ring" class="c3 ink" d="M202 145 L230 161 L230 193 L202 209 L174 193 L174 161 Z" />
+    <path id="oxidized-bonds" class="ink detail s2" fill="none" d="M182 168 V186 M222 168 V186 M189 161 L202 154" />
+    <circle id="electron-1" class="c4 ink" cx="47" cy="162" r="5" />
+    <circle id="electron-2" class="c4 ink" cx="61" cy="162" r="5" />
+    <circle id="electron-shuttle" class="c4 ink" cx="128" cy="64" r="10" />
   </g>
 </svg>

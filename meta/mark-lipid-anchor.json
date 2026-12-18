@@ -16,34 +16,46 @@
   "description": {
     "biology": "A protein attachment site above a polar head directs two zigzag tails into the membrane.",
     "parts": {
-      "acyl-zigzag-1": "Acyl zigzag 1.",
-      "acyl-zigzag-2": "Acyl zigzag 2.",
-      "thioester-head": "Thioester head.",
-      "anchor-site": "Anchor site."
+      "tether-stalk": "Cysteine linkage.",
+      "anchor-site": "Protein attachment site.",
+      "leaflet-horizon": "Surface of the membrane leaflet.",
+      "acyl-chain-1": "Membrane-inserting hydrocarbon tail.",
+      "acyl-chain-2": "Membrane-inserting hydrocarbon tail.",
+      "thioester-collar": "Polar thioester attachment region.",
+      "acyl-junction-1": "Proximal acyl linkage.",
+      "acyl-junction-2": "Proximal acyl linkage."
     },
-    "scope": "Use for myristoylation diagrams. Pairs with a membrane-associated protein."
+    "scope": "Use for protein lipidation at a membrane. The paired tails are schematic and do not specify the number of chains on a single residue."
   },
   "palettes": [
     {
-      "id": "yellow-orange",
-      "name": "Yellow / Orange",
-      "rationale": "Yellow identifies the acyl zigzag 1.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "The ochre attachment collar joins the paired yellow acyl tails.",
       "fills": {
-        "acyl-zigzag-1": "#e7dab6",
-        "acyl-zigzag-2": "#cdb779",
-        "thioester-head": "#e3caba",
-        "anchor-site": "#98623e"
+        "tether-stalk": "#98623e",
+        "anchor-site": "#98623e",
+        "leaflet-horizon": "#9a813c",
+        "acyl-chain-1": "#9a813c",
+        "acyl-chain-2": "#9a813c",
+        "thioester-collar": "#e3caba",
+        "acyl-junction-1": "#f7f2e3",
+        "acyl-junction-2": "#f7f2e3"
       }
     },
     {
-      "id": "blue-red",
-      "name": "Blue / Red",
-      "rationale": "Blue identifies the acyl zigzag 1. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "acyl-zigzag-1": "#c0cedd",
-        "acyl-zigzag-2": "#89a1bd",
-        "thioester-head": "#e2bfbb",
-        "anchor-site": "#98473e"
+        "tether-stalk": "#98473e",
+        "anchor-site": "#98473e",
+        "leaflet-horizon": "#9a813c",
+        "acyl-chain-1": "#9a813c",
+        "acyl-chain-2": "#9a813c",
+        "thioester-collar": "#e2bfbb",
+        "acyl-junction-1": "#f7f2e3",
+        "acyl-junction-2": "#f7f2e3"
       }
     }
   ],
@@ -54,7 +66,7 @@
     "anchorPort": {
       "id": "anchor-site",
       "x": 128,
-      "y": 52
+      "y": 44
     }
   }
 }

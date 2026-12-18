@@ -17,31 +17,37 @@
   "description": {
     "biology": "A blunt cap blocks initiation at the promoter bend.",
     "parts": {
-      "dna-backbone": "Dna backbone.",
-      "tss-muted-elbow": "Tss muted elbow.",
-      "repression-t-bar": "Repression t bar."
+      "dna-backbone": "Genomic DNA axis.",
+      "core-promoter": "Repressed promoter.",
+      "muted-arrow": "Suppressed start of transcription.",
+      "repressor-foot": "Promoter-bound repressor.",
+      "repression-barrier": "Inhibitory bar supported by the repressor."
     },
     "scope": "Use for repressed TSS diagrams. Pairs with a repressor."
   },
   "palettes": [
     {
-      "id": "blue-neutral-red",
-      "name": "Blue / Neutral / Red",
-      "rationale": "Blue identifies the dna backbone.",
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "The red repression barrier blocks a muted initiation arrow.",
       "fills": {
-        "dna-backbone": "#89a1bd",
-        "tss-muted-elbow": "#cbcfd2",
-        "repression-t-bar": "#c8867e"
+        "dna-backbone": "#4b698b",
+        "core-promoter": "#c0cedd",
+        "muted-arrow": "#cbcfd2",
+        "repressor-foot": "#ccc5d8",
+        "repression-barrier": "#c8867e"
       }
     },
     {
-      "id": "blue-neutral-orange",
-      "name": "Blue / Neutral / Orange",
-      "rationale": "Blue identifies the dna backbone. Use for adjacent copies in comparative figures.",
+      "id": "contrast",
+      "name": "Comparison",
+      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone": "#89a1bd",
-        "tss-muted-elbow": "#cbcfd2",
-        "repression-t-bar": "#c89c7e"
+        "dna-backbone": "#655681",
+        "core-promoter": "#ccc5d8",
+        "muted-arrow": "#cbcfd2",
+        "repressor-foot": "#c2dbd8",
+        "repression-barrier": "#c89c7e"
       }
     }
   ],

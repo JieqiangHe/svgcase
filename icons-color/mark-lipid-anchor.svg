@@ -8,18 +8,22 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#cdb779 }
-    .c3 { fill:#e3caba }
-    .c4 { fill:#98623e }
-    .c1.ink { stroke:#8b6f22 }
-    .c2.ink { stroke:#6a561f }
-    .c3.ink { stroke:#834d2a }
+    .c1 { fill:#98623e }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#f7f2e3 }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#9a813c }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#987a1f }
   </style>
   <g id="mark-lipid-anchor">
-    <path id="acyl-zigzag-1" class="c1 ink" d="M92 96 L108 96 L92 124 L108 152 L92 180 L108 208 L92 208 L76 180 L92 152 L76 124 Z" />
-    <path id="acyl-zigzag-2" class="c2 ink" d="M148 96 L164 96 L180 124 L164 152 L180 180 L164 208 L148 208 L164 180 L148 152 L164 124 Z" />
-    <path id="thioester-head" class="c3 ink" d="M128 52 L176 84 Q192 112 152 112 L104 112 Q64 112 80 84 Z" />
-    <circle id="anchor-site" class="c4" cx="128" cy="52" r="8" />
+    <path id="tether-stalk" class="ink s1" fill="none" d="M128 44 V58" />
+    <circle id="anchor-site" class="c1" cx="128" cy="44" r="5" />
+    <path id="leaflet-horizon" class="ink detail s2" fill="none" d="M38 124 H218" />
+    <path id="acyl-chain-1" class="ink s2" fill="none" d="M104 76 L116 96 L104 116 L116 136 L104 156 L116 176 L104 196 L116 216" />
+    <path id="acyl-chain-2" class="ink s2" fill="none" d="M152 76 L164 96 L152 116 L164 136 L152 156 L164 176 L152 196 L164 216" />
+    <path id="thioester-collar" class="c2 ink" d="M104 76 A9 9 0 0 1 104 58 H116 Q120 52 128 52 Q136 52 140 58 H152 A9 9 0 0 1 152 76 Z" />
+    <circle id="acyl-junction-1" class="c3 ink detail" cx="104" cy="67" r="5" />
+    <circle id="acyl-junction-2" class="c3 ink detail" cx="152" cy="67" r="5" />
   </g>
 </svg>

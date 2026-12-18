@@ -9,18 +9,32 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#c0cedd }
-    .c2 { fill:#ece9f1 }
-    .c3 { fill:#9f93b4 }
-    .c4 { fill:#89a1bd }
+    .c2 { fill:#ccc5d8 }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#4b698b }
+    .c5 { fill:#e3caba }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#98623e }
     .c1.ink { stroke:#365678 }
-    .c2.ink { stroke:#554177 }
-    .c3.ink { stroke:#403456 }
-    .c4.ink { stroke:#2c435d }
+    .c2.ink { stroke:#51406e }
+    .c3.ink { stroke:#2c435d }
+    .c5.ink { stroke:#834d2a }
   </style>
   <g id="chromatin-enhancer-loop">
-    <path id="loop-dna-arch" class="c1 ink" d="M32 186 C203 186 21 144 73 73 C98 38 158 38 183 73 C235 144 53 186 224 186 L224 201 C21 201 206 131 171 83 C149 55 107 55 85 83 C50 131 235 201 32 201 Z" />
-    <path id="loop-neck-collar" class="c2 ink" d="M98 152 Q128 167 158 152 L151 184 L105 184 Z" />
-    <path id="distal-enhancer-pad" class="c3 ink" d="M53 177 L110 177 L110 209 L53 209 Z" />
-    <path id="proximal-promoter-pad" class="c4 ink" d="M146 177 L203 177 L203 209 L146 209 Z" />
+    <path id="loop-fiber" class="c1 ink" d="M24 187 H80 C127 187 60 146 60 96 C60 55 89 34 128 34 C167 34 196 55 196 96 C196 146 129 187 176 187 H232 V197 H176 C105 197 186 136 186 96 C186 62 161 44 128 44 C95 44 70 62 70 96 C70 136 151 197 80 197 H24 Z" />
+    <rect id="enhancer" class="c2 ink" x="102" y="29" width="52" height="22" rx="5" />
+    <rect id="promoter" class="c3 ink" x="164" y="180" width="44" height="24" rx="4" />
+    <path id="tss-elbow" class="ink s1" fill="none" d="M188 180 V160 H211" />
+    <path id="tss-tip" class="c4" d="M208 154 L221 160 L208 166 Z" />
+    <g id="nucleosome-1">
+      <path id="histone-spool-1" class="c5 ink" d="M48 85 A17 6 0 0 1 82 85 V105 A17 6 0 0 1 48 105 Z" />
+      <path id="spool-rim-1" class="ink detail s2" fill="none" d="M48 85 A17 6 0 0 0 82 85" />
+      <path id="dna-wrap-1" class="c3 ink detail" d="M46 91 Q65 101 84 96 V102 Q65 107 46 97 Z" />
+    </g>
+    <g id="nucleosome-2">
+      <path id="histone-spool-2" class="c5 ink" d="M174 85 A17 6 0 0 1 208 85 V105 A17 6 0 0 1 174 105 Z" />
+      <path id="spool-rim-2" class="ink detail s2" fill="none" d="M174 85 A17 6 0 0 0 208 85" />
+      <path id="dna-wrap-2" class="c3 ink detail" d="M172 91 Q191 101 210 96 V102 Q191 107 172 97 Z" />
+    </g>
   </g>
 </svg>

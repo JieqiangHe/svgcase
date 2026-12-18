@@ -8,22 +8,19 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#89a1bd }
-    .c2 { fill:#c0cedd }
-    .c3 { fill:#4b698b }
-    .c4 { fill:#e2bfbb }
-    .c5 { fill:#c8867e }
-    .c1.ink { stroke:#2c435d }
-    .c2.ink { stroke:#365678 }
-    .c4.ink { stroke:#81352c }
-    .c5.ink { stroke:#662a23 }
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#89a1bd }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2c435d }
   </style>
   <g id="tss-active">
-    <path id="dna-backbone" class="c1 ink" d="M20 124 L236 124 L236 132 L20 132 Z" />
-    <path id="tss-riser-elbow" class="c2 ink" d="M72 124 L72 56 L172 56 L172 72 L88 72 L88 124 Z" />
-    <path id="tss-arrowhead" class="c3" d="M160 40 L200 64 L160 88 Z" />
-    <path id="nascent-rna-1" class="c4 ink" d="M112 160 C140 128 164 192 192 160 L192 172 C164 204 140 140 112 172 Z" />
-    <path id="nascent-rna-2" class="c5 ink" d="M112 188 C140 156 164 220 192 188 L192 200 C164 232 140 168 112 200 Z" />
-    <path id="nascent-rna-3" class="c4 ink" d="M112 216 C140 184 164 248 192 216 L192 228 C164 260 140 196 112 228 Z" />
+    <line id="dna-backbone" class="ink s1" fill="none" x1="20" y1="128" x2="236" y2="128" />
+    <rect id="core-promoter" class="c1 ink" x="52" y="116" width="36" height="24" rx="4" />
+    <path id="tss-arrow" class="c2 ink" d="M84 128 V76 Q84 64 96 64 H132 V56 L152 68 L132 80 V72 H96 Q92 72 92 76 V128 Z" />
+    <path id="nascent-rna-1" class="ink s2" fill="none" d="M136 43 q8 -10 16 0 t16 0 t16 0 t16 0" />
+    <path id="nascent-rna-2" class="ink s2" fill="none" d="M164 68 q8 -10 16 0 t16 0 t16 0 t16 0" />
+    <path id="nascent-rna-3" class="ink s2" fill="none" d="M146 94 q8 -10 16 0 t16 0 t16 0 t16 0" />
   </g>
 </svg>

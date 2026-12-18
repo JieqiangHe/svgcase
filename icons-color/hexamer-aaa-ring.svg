@@ -8,20 +8,36 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7edf3 }
-    .c2 { fill:#c2dbd8 }
-    .c3 { fill:#8db9b3 }
-    .c1.ink { stroke:#365c82 }
-    .c2.ink { stroke:#3a746d }
-    .c3.ink { stroke:#2f5a54 }
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#e8f2f1 }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#ffffff }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#3b7c76 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#605757 }
   </style>
   <g id="hexamer-aaa-ring">
-    <circle id="central-translocation-pore" class="c1 ink" cx="128" cy="128" r="56" />
-    <path id="protomer-1" class="c2 ink" d="M89 62 C92 28 155 20 160 54 C165 87 137 82 133 97 C129 113 87 97 89 62 Z" />
-    <path id="protomer-2" class="c3 ink" d="M166 61 C197 47 235 97 208 118 C181 140 172 113 157 116 C142 121 134 77 166 61 Z" />
-    <path id="protomer-3" class="c2 ink" d="M204 127 C233 147 208 205 176 193 C144 180 164 159 152 147 C141 137 175 108 204 127 Z" />
-    <path id="protomer-4" class="c3 ink" d="M167 194 C164 228 101 236 96 202 C91 169 119 174 123 159 C127 143 169 159 167 194 Z" />
-    <path id="protomer-5" class="c2 ink" d="M90 195 C59 209 21 159 48 138 C75 116 84 143 99 140 C114 135 122 179 90 195 Z" />
-    <path id="protomer-6" class="c3 ink" d="M52 129 C23 109 48 51 80 63 C112 76 92 97 104 109 C115 119 81 148 52 129 Z" />
+    <path id="protomer-1" class="c1 ink" d="M115 105 C88 88 104 62 80 44 C96 35 109 31 128 31 C147 31 160 35 176 44 C173 74 143 73 141 105 A26 26 0 0 0 115 105 Z" />
+    <path id="protomer-1-pocket" class="c2 ink detail" d="M108 51 Q128 38 153 54 L135 72 Q115 72 108 51 Z" />
+    <path id="pore-loop-1" class="c3 ink detail" d="M111 85 Q128 92 143 83 Q144 99 128 104 Q116 101 111 85 Z" />
+    <path id="protomer-2" class="c4 ink" d="M141 105 C143 73 173 74 176 44 C193 54 203 63 212 79 C222 96 225 109 225 128 C197 140 183 113 154 128 A26 26 0 0 0 141 105 Z" />
+    <path id="protomer-2-pocket" class="c2 ink detail" d="M185 72 Q206 83 205 113 L180 106 Q170 89 185 72 Z" />
+    <path id="pore-loop-2" class="c3 ink detail" d="M157 92 Q159 110 174 118 Q161 127 149 116 Q145 104 157 92 Z" />
+    <path id="protomer-3" class="c1 ink" d="M154 128 C183 113 197 140 225 128 C225 147 222 160 212 176 C203 193 193 202 176 212 C152 194 168 168 141 151 A26 26 0 0 0 154 128 Z" />
+    <path id="protomer-3-pocket" class="c2 ink detail" d="M205 149 Q206 173 180 187 L173 162 Q183 145 205 149 Z" />
+    <path id="pore-loop-3" class="c3 ink detail" d="M174 135 Q159 146 159 163 Q145 156 149 140 Q157 131 174 135 Z" />
+    <path id="protomer-4" class="c4 ink" d="M141 151 C168 168 152 194 176 212 C160 221 147 225 128 225 C109 225 96 221 80 212 C83 182 113 183 115 151 A26 26 0 0 0 141 151 Z" />
+    <path id="protomer-4-pocket" class="c2 ink detail" d="M148 205 Q128 218 103 202 L121 184 Q141 184 148 205 Z" />
+    <path id="pore-loop-4" class="c3 ink detail" d="M145 171 Q128 164 113 173 Q112 157 128 152 Q140 155 145 171 Z" />
+    <path id="protomer-5" class="c1 ink" d="M115 151 C113 183 83 182 80 212 C63 202 53 193 44 177 C34 160 31 147 31 128 C59 116 73 143 102 128 A26 26 0 0 0 115 151 Z" />
+    <path id="protomer-5-pocket" class="c2 ink detail" d="M71 184 Q50 173 51 143 L76 150 Q86 167 71 184 Z" />
+    <path id="pore-loop-5" class="c3 ink detail" d="M99 164 Q97 146 82 138 Q95 129 107 140 Q111 152 99 164 Z" />
+    <path id="protomer-6" class="c4 ink" d="M102 128 C73 143 59 116 31 128 C31 109 34 96 44 79 C53 63 63 54 80 44 C104 62 88 88 115 105 A26 26 0 0 0 102 128 Z" />
+    <path id="protomer-6-pocket" class="c2 ink detail" d="M51 107 Q50 83 76 69 L83 94 Q73 111 51 107 Z" />
+    <path id="pore-loop-6" class="c3 ink detail" d="M82 121 Q97 110 97 93 Q111 100 107 116 Q99 125 82 121 Z" />
+    <circle id="axial-pore" class="c5 ink" cx="128" cy="128" r="26" />
   </g>
 </svg>

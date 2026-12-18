@@ -8,16 +8,20 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#cdb779 }
-    .c2 { fill:#9a813c }
-    .c3 { fill:#e7dab6 }
-    .c1.ink { stroke:#6a561f }
-    .c3.ink { stroke:#8b6f22 }
+    .c1 { fill:#98623e }
+    .c2 { fill:#e7dab6 }
+    .c3 { fill:#c89c7e }
+    .s1 { stroke:#98623e }
+    .c2.ink { stroke:#8b6f22 }
+    .c3.ink { stroke:#663e23 }
   </style>
   <g id="mark-persulfide">
-    <path id="tether-stalk" class="c1 ink" d="M124 144 L132 144 L132 204 L124 204 Z" />
-    <circle id="anchor-site" class="c2" cx="128" cy="204" r="7" />
-    <circle id="persulfide-head" class="c3 ink" cx="128" cy="112" r="52" />
-    <text id="symbol-ssh" class="c2" x="128" y="116" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">SSH</text>
+    <path id="tether-stalk" class="ink s1" fill="none" d="M128 154 V204" />
+    <circle id="anchor-site" class="c1" cx="128" cy="204" r="5" />
+    <path id="persulfide-head" class="c2 ink" d="M100 62 Q114 62 122 68 Q128 72 134 68 Q142 62 156 62 Q166 62 173 69 L190 86 Q196 92 196 102 V114 Q196 124 190 130 L173 147 Q166 154 156 154 H100 Q90 154 83 147 L66 130 Q60 124 60 114 V102 Q60 92 66 86 L83 69 Q90 62 100 62 Z" />
+    <path id="sulfur-link" class="ink s1" fill="none" d="M113 140 H143" />
+    <circle id="sulfur-1" class="c3 ink detail" cx="113" cy="140" r="6" />
+    <circle id="sulfur-2" class="c3 ink detail" cx="143" cy="140" r="6" />
+    <text id="symbol-ssh" class="solid" x="128" y="120" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700">SSH</text>
   </g>
 </svg>
