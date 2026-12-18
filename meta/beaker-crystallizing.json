@@ -1,0 +1,55 @@
+{
+  "id": "beaker-crystallizing",
+  "name": "Crystallizing Dish",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "crystallizing-beaker",
+    "crystallizer-dish",
+    "evaporation-dish",
+    "ice-bath-dish"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of a **borosilicate crystallizing dish** (shallow low-form crystallizer beaker): a rolled top **rim** with a left-projecting pouring spout (`beaker-rim`), a wide squat straight-walled **beaker body** (`beaker-body`), and a shallow wall-to-wall **liquid** layer (`beaker-liquid`) topped by a concave **meniscus** (`meniscus-back`). No graduation scale, matching real crystallizing dishes.",
+    "parts": {
+      "beaker-body": "Clear wide flat-bottomed crystallizing dish vessel with left pouring lip.",
+      "beaker-rim": "Rolled upper glass rim and pouring spout lip.",
+      "meniscus-back": "Rear concave meniscus waterline arc.",
+      "beaker-liquid": "Shallow layer of mother liquor, bath water, or recrystallization solvent."
+    },
+    "scope": "Wide shallow companion to `beaker` and `beaker-tall-form` for crystallization, ice and sand baths, and evaporation schematics."
+  },
+  "palettes": [
+    {
+      "id": "mineral-glass-sky-buffer-beaker-crystallizing",
+      "name": "Mineral Clear Glass & Sky Buffer Palette",
+      "rationale": "Mineral tokens per DESIGN.md 5.1: glassware in neutral tones (`beaker-body` neutral-1, `beaker-rim` neutral-2) and aqueous solution in blue (liquid blue-2 `#c0cedd`, meniscus blue-3 `#89a1bd`), with tone parity to the Mono edition.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-rim": "#cbcfd2",
+        "meniscus-back": "#89a1bd",
+        "beaker-liquid": "#c0cedd"
+      }
+    },
+    {
+      "id": "recrystallization-emerald-beaker-crystallizing",
+      "name": "Recrystallization Emerald Mother Liquor Palette",
+      "rationale": "Botanical green mother liquor in Mineral green tokens (liquid green-2 `#c1dcc9`, meniscus green-3 `#8bbb9a`) for crystallization and evaporation workflows.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-rim": "#cbcfd2",
+        "meniscus-back": "#8bbb9a",
+        "beaker-liquid": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "beaker-tall-form",
+      "flask-erlenmeyer"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beaker-tall-form",
+  "name": "Tall-Form Graduated Beaker",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "berzelius-beaker",
+    "tall-beaker",
+    "high-form-beaker",
+    "dilution-beaker"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of a **Berzelius tall-form borosilicate beaker**: a rolled top **rim** with a left-projecting pouring spout (`beaker-rim`), a narrower straight-walled tall **beaker body** (`beaker-body`), a right-aligned etched **graduation scale** (`graduation-marks`), and wall-to-wall aqueous **liquid** (`beaker-liquid`) topped by a concave **meniscus** (`meniscus-back`). The taller wall carries a denser graduation scale than the low-form `beaker`.",
+    "parts": {
+      "beaker-body": "Clear tall flat-bottomed borosilicate glass beaker vessel with left pouring lip.",
+      "beaker-rim": "Rolled upper glass rim and pouring spout lip.",
+      "meniscus-back": "Rear concave meniscus waterline arc.",
+      "beaker-liquid": "Flush wall-to-wall aqueous reagent, buffer, or titration solution.",
+      "graduation-marks": "Etched vertical graduation spine and six volumetric ticks without numerals."
+    },
+    "scope": "Tall-form companion to the low-form `beaker` for titration, dilution series, and solution-prep schematics; harmonized with `flask-erlenmeyer` and `beaker-crystallizing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-glass-sky-buffer-beaker-tall-form",
+      "name": "Mineral Clear Glass & Sky Buffer Palette",
+      "rationale": "Mineral tokens per DESIGN.md 5.1: glassware in neutral tones (`beaker-body` neutral-1, `beaker-rim` neutral-2, ticks neutral-4) and aqueous solution in blue (liquid blue-2 `#c0cedd`, meniscus blue-3 `#89a1bd`), with tone parity to the Mono edition.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-rim": "#cbcfd2",
+        "meniscus-back": "#89a1bd",
+        "beaker-liquid": "#c0cedd",
+        "graduation-marks": "#606b76"
+      }
+    },
+    {
+      "id": "plant-extract-emerald-beaker-tall-form",
+      "name": "Plant Extract Emerald Solution Palette",
+      "rationale": "Botanical green extract in Mineral green tokens (liquid green-2 `#c1dcc9`, meniscus green-3 `#8bbb9a`) for plant pigment or leaf-homogenate workflows.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-rim": "#cbcfd2",
+        "meniscus-back": "#8bbb9a",
+        "beaker-liquid": "#c1dcc9",
+        "graduation-marks": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "beaker-crystallizing",
+      "flask-erlenmeyer",
+      "reagent-bottle"
+    ]
+  }
+}
