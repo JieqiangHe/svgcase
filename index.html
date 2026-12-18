@@ -3712,6 +3712,20 @@ function updateEmbedLabels() {
   }
 }
 
+// Keep embed inserts and drag/drop in sync with sync_repo.py provenance_attributions.
+function embedAttribution(meta) {
+  if (!meta) return undefined;
+  const lines = new Set();
+  for (const rec of meta.provenance || []) {
+    if (!['faithful-restoration', 'traced-adapted'].includes(rec.handling)) continue;
+    const verb = rec.handling === 'faithful-restoration' ? 'Restored from' : 'Adapted from';
+    const link = rec.doi ? 'https://doi.org/' + rec.doi : rec.url;
+    const version = rec.version ? ', ' + rec.version : '';
+    lines.add(`${verb} ${rec.figure} of "${rec.title}" (${rec.rightsHolder}${version}), ${link}, ${rec.license}.`);
+  }
+  return [...lines];
+}
+
 function buildCurrentPayload() {
   if (!state.selectedId || !state.currentSvg) return null;
   const meta = state.metaCache.get(state.selectedId);
@@ -3723,6 +3737,7 @@ function buildCurrentPayload() {
     name: (meta && meta.name) || (item && item.name) || state.selectedId,
     palette,
     tiles,
+    attribution: embedAttribution(meta),
     svg: state.currentSvg
   };
 }
@@ -3747,7 +3762,7 @@ async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
   const ed = edition || state.edition;
   const [svgBase, meta] = await Promise.all([
     getEditionSvg(item.id, ed),
-    ed === 'color' || paletteOverride ? getMeta(item.id).catch(() => null) : Promise.resolve(null)
+    getMeta(item.id).catch(() => null)
   ]);
   const palette = paletteOverride !== undefined && paletteOverride !== ''
     ? paletteOverride
@@ -3764,7 +3779,7 @@ async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
   if (nTiles > 1 && item.tiling) {
     svg = composeTiledSvg(svg, item.tiling, nTiles);
   }
-  return { id: item.id, name: item.name, edition: ed, palette, tiles: nTiles, svg };
+  return { id: item.id, name: item.name, edition: ed, palette, tiles: nTiles, svg, attribution: embedAttribution(meta) };
 }
 
 async function quickInsertItem(item, btnEl) {

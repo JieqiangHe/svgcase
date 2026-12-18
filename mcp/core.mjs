@@ -403,7 +403,7 @@ export const TOOL_DEFINITIONS = [
         include_attribution: {
           type: 'boolean',
           default: true,
-          description: 'Include CC BY 4.0 attribution metadata in the response.'
+          description: 'Carry credit and every third-party attribution line into the figure caption. Set false to omit both fields.'
         }
       },
       required: ['id'],
@@ -1254,7 +1254,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       ...(meta.tiling ? { tiling: meta.tiling } : {}),
       ...(mcp && mcp.relations && mcp.relations.anchorPort ? { anchorPort: mcp.relations.anchorPort } : {}),
       svg,
-      ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD } : {})
+      ...(includeAttribution ? { credit: CORE.CREDIT_STANDARD, attribution: [...new Set(mcp?.attribution || [])] } : {})
     };
   }
 

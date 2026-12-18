@@ -882,3 +882,30 @@ test('optional provenance metadata: validation, get_icon_details, and hydrate th
   assert.deepEqual(fig.credits.thirdParty.map(r => r.id), [traced]);
   assert.ok(fig.credits.thirdParty[0].attribution[0].includes('CC-BY-4.0'));
 });
+
+test('SC-01: render, details and hydrate carry the same complete source credits', async () => {
+  const id = 'prc1-canonical';
+  const call = async (name, args) => (await server.callTool(name, args)).structuredContent;
+  const details = (await call('get_icon_details', { id })).icons[0];
+  const render = await call('render_icon_svg', { id });
+  const slot = '<g data-svgcase-ref="prc1-canonical" data-box="0 0 100 100"/>';
+  const fig = await call('hydrate_figure_svg', { svg: `<svg>${slot}${slot}</svg>` });
+  assert.equal(render.credit, CORE.CREDIT_STANDARD);
+  assert.deepEqual(render.attribution, details.attribution);
+  assert.deepEqual(fig.credits.thirdParty, [{ id, attribution: details.attribution }]);
+  for (const key of ['rightsHolder', 'figure', 'doi', 'license', 'version']) {
+    assert.ok(render.attribution[0].includes(details.provenance[0][key]), key);
+  }
+  const plain = await call('render_icon_svg', { id: 'chloroplast' });
+  assert.deepEqual(plain.attribution, []);
+  const off = await call('render_icon_svg', { id, include_attribution: false });
+  assert.equal(off.credit, undefined);
+  assert.equal(off.attribution, undefined);
+  assert.equal(off.svg, render.svg);
+  const loader = createFsLoader(REPO_DIR);
+  const index = structuredClone(await loader.getMcpIndex());
+  index.icons.find(icon => icon.id === id).attribution = ['source A', 'source B', 'source A'];
+  const fixture = createSvgcaseMcpServer({ ...loader, getMcpIndex: async () => index });
+  const multi = await fixture.callTool('render_icon_svg', { id, edition: 'mono' });
+  assert.deepEqual(multi.structuredContent.attribution, ['source A', 'source B']);
+});

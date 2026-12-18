@@ -238,7 +238,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
     let info = await provider.getIndexEntry(iconId, hideParts, stripMembrane, keepFlux);
     const noteAttribution = entry => {
-      if (entry && Array.isArray(entry.attribution) && entry.attribution.length) thirdParty.set(entry.id, entry.attribution);
+      if (entry && Array.isArray(entry.attribution) && entry.attribution.length) thirdParty.set(entry.id, [...new Set(entry.attribution)]);
     };
     if (!info && typeof provider.searchFallback === 'function') {
       const candidate = await provider.searchFallback(iconId);
@@ -395,7 +395,8 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
 
     const wrapperAttrs = [
       ['id', holderId],
-      ['data-svgcase', iconId]
+      ['data-svgcase', iconId],
+      ['data-svgcase-attribution', CORE.escHtml(JSON.stringify(thirdParty.get(iconId) || []))]
     ];
     if (rendered.palette) wrapperAttrs.push(['data-svgcase-palette', rendered.palette]);
     if (effTiles > 1) wrapperAttrs.push(['data-svgcase-tiles', String(effTiles)]);

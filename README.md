@@ -23,3 +23,7 @@ The companion single-file SVG editor for scientific figures. Touch up figures fr
 - **Vector assets & metadata** (`icons/`, `icons-color/`, `meta/`, `manifest.json`, `search-index.json`, `mcp-index.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to share, adapt, recolor, and publish (including commercial and CC BY 4.0 Open Access journals) with attribution to `svgcase / svguest (https://www.svguest.online/)`.
 - **Code, web catalog, MCP server & design skill** (`index.html`, `catalog-core.js`, `embed/`, `mcp/`, `edge-functions/`, `scripts/`, `skills/`): [MIT License](https://opensource.org/licenses/MIT).
 - **Brand marks** (`logo/`): Copyright © 2026 Jieqiang He, reserved for project identification.
+
+### Figure credits
+
+Keep the existing project `credit` and every line in `render_icon_svg.attribution` when publishing. The array is empty for artwork without a third-party credit. Set `include_attribution: false` to omit both response fields. This does not waive attribution obligations. The catalog embed passes the same lines on insertion. Hydrated figures include `credits.thirdParty` and store the lines as JSON in `data-svgcase-attribution` on each positioned group. Repeated identical lines need only appear once. Retain different source versions.
