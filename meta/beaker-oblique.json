@@ -1,0 +1,46 @@
+{
+  "id": "beaker-oblique",
+  "name": "Graduated Beaker (Oblique View)",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "griffin-beaker",
+    "open-beaker",
+    "solution-preparation",
+    "glass-beaker"
+  ],
+  "description": {
+    "biology": "A low-form glass beaker viewed from slightly above. The open mouth and exposed liquid surface show where to add a reagent or immerse a sample. The graduations indicate approximate volume only.",
+    "parts": {
+      "beaker-body": "Cylindrical glass wall and flat base.",
+      "beaker-rim": "Rolled rim with a pouring spout on the left.",
+      "beaker-opening": "Open mouth for inserting a pipette or sample.",
+      "solution": "Liquid and its surface. Hide the group to empty the beaker.",
+      "beaker-liquid": "Bulk solution visible through the front wall.",
+      "liquid-surface": "Exposed surface of the solution.",
+      "graduation-marks": "Alternating long and short volume marks on the right wall."
+    },
+    "scope": "Use this view to show additions at the liquid surface. Use `beaker` for a flat side view."
+  },
+  "palettes": [
+    {
+      "id": "aqueous-buffer",
+      "name": "Aqueous Buffer",
+      "rationale": "Neutral glass surrounds a blue buffer. A lighter blue distinguishes the exposed surface from the bulk liquid.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-rim": "#cbcfd2",
+        "beaker-opening": "#ffffff",
+        "beaker-liquid": "#c0cedd",
+        "liquid-surface": "#e7edf3",
+        "graduation-marks": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": ["beaker"],
+    "pairsWith": ["micropipette", "reagent-bottle"]
+  }
+}
