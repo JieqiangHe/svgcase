@@ -12,7 +12,7 @@ All elements follow the **Mineral Plate** style. Its design language and an agen
   <a href="https://github.com/JieqiangHe/svguest"><picture><source media="(prefers-color-scheme: dark)" srcset="logo/svguest-logo-dark.svg"><img src="logo/svguest-logo.svg" alt="svguest" height="26"></picture></a>
 </h2>
 
-The companion single-file SVG editor for scientific figures. Touch up figures from ggplot2, Inkscape or Adobe Illustrator, browse and drag `svgcase` elements directly onto your canvas, recolor individual `#id` parts, or let SVG Chat search and insert elements via MCP. Runs in your browser or as a [TBtools-II](https://github.com/CJ-Chen/TBtools-II) plugin. Nothing is uploaded.
+The companion single-file SVG editor for scientific figures. Touch up figures from ggplot2, Inkscape or Adobe Illustrator, browse and drag `svgcase` elements directly onto your canvas, recolor individual `#id` parts, or let SVG Chat search and insert elements via MCP. Runs in your browser or as a [TBtools-II](https://github.com/CJ-Chen/TBtools-II) plugin. File parsing and manual editing run locally. External resources can trigger network requests. Depending on the mode, SVG Chat may automatically send a selection, a figure summary or SVG along with messages and attachments. A separate vision provider may receive images and the drawing provider may receive their descriptions. Connection relay is enabled by default. After a direct connection fails, www.svguest.online may forward the request body and API key to supported providers and reuse that route. To disable it, uncheck **Allow connection relay** in **Models and keys**.
 
 **Live: https://www.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svguest/) · [GitHub](https://github.com/JieqiangHe/svguest)
 
