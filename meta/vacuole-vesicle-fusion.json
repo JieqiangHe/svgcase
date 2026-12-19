@@ -14,12 +14,12 @@
     "model archetype"
   ],
   "description": {
-    "biology": "The outer membrane joins the tonoplast at an open neck while the inner body enters the lumen.",
+    "biology": "Fusion of an autophagosome outer membrane with the tonoplast forms an omega-shaped neck releasing the inner autophagic body into the vacuolar lumen.",
     "parts": {
-      "vacuolar-lumen": "Open vacuolar cutaway.",
-      "fusion-membrane": "Outer autophagosomal membrane continuous with the tonoplast.",
-      "autophagic-body": "Released inner autophagic body.",
-      "body-lumen": "Intact sequestered lumen."
+      "tonoplast-bilayer": "Continuous tonoplast and fused outer autophagosomal membrane with a rounded lower cutaway edge.",
+      "vacuolar-lumen": "Enclosed vacuolar lumen continuous with the upper omega fusion cavity.",
+      "autophagic-body": "Intact inner autophagic body descending through the fusion neck.",
+      "body-lumen": "Sequestered cargo lumen inside the autophagic body."
     },
     "scope": "Use for autophagosome-vacuole fusion diagrams. Pairs with vacuolar cargo."
   },
@@ -27,10 +27,10 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "The yellow fusion neck surrounds the intact teal autophagic body.",
+      "rationale": "A yellow fused tonoplast encloses a pale blue vacuolar window as a teal autophagic body enters through the omega neck.",
       "fills": {
+        "tonoplast-bilayer": "#e7dab6",
         "vacuolar-lumen": "#e7edf3",
-        "fusion-membrane": "#e7dab6",
         "autophagic-body": "#c2dbd8",
         "body-lumen": "#ffffff"
       }
@@ -40,9 +40,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "vacuolar-lumen": "#ece9f1",
-        "fusion-membrane": "#e7dab6",
-        "autophagic-body": "#c0cedd",
+        "tonoplast-bilayer": "#c2dbd8",
+        "vacuolar-lumen": "#f7f2e3",
+        "autophagic-body": "#ccc5d8",
         "body-lumen": "#ffffff"
       }
     }

@@ -8,26 +8,22 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#8db9b3 }
-    .c2 { fill:#e7dab6 }
-    .c3 { fill:#f7f2e3 }
-    .c4 { fill:#9f93b4 }
-    .s1 { stroke:#4d8981 }
-    .s2 { stroke:#9a813c }
-    .c1.ink { stroke:#2f5a54 }
-    .c2.ink { stroke:#8b6f22 }
-    .c3.ink { stroke:#987a1f }
-    .c4.ink { stroke:#403456 }
+    .c1 { fill:#4d8981 }
+    .c2 { fill:#9f93b4 }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#f7f2e3 }
+    .c2.ink { stroke:#403456 }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#987a1f }
   </style>
   <g id="arc-redox-cofactor">
-    <path id="reaction-saddle" class="ink s1" fill="none" d="M54 138 A74 74 0 0 1 201 126" />
-    <path id="swept-barb" class="c1 ink" d="M191 116 Q201 126 209 115 L202 140 Z" />
-    <path id="reduced-ring" class="c2 ink" d="M54 145 L82 161 L82 193 L54 209 L26 193 L26 161 Z" />
-    <path id="reduced-bonds" class="ink detail s2" fill="none" d="M34 168 V186 M74 168 V186" />
-    <path id="oxidized-ring" class="c3 ink" d="M202 145 L230 161 L230 193 L202 209 L174 193 L174 161 Z" />
-    <path id="oxidized-bonds" class="ink detail s2" fill="none" d="M182 168 V186 M222 168 V186 M189 161 L202 154" />
-    <circle id="electron-1" class="c4 ink" cx="47" cy="162" r="5" />
-    <circle id="electron-2" class="c4 ink" cx="61" cy="162" r="5" />
-    <circle id="electron-shuttle" class="c4 ink" cx="128" cy="64" r="10" />
+    <path id="reaction-saddle" class="c1" d="M51 142 V132 A77 77 0 0 1 205 132 V136 H199 V132 A71 71 0 0 0 57 132 V142 A3 3 0 0 1 51 142 Z" />
+    <path id="swept-barb" class="c1" d="M189 124 Q202 135 215 124 L202 149 Z" />
+    <circle id="electron-shuttle" class="c2 ink" cx="128" cy="58" r="12" />
+    <polygon id="reduced-carrier" class="c3 ink" points="54,152 80,167 80,197 54,212 28,197 28,167" />
+    <circle id="electron-1" class="c2 ink" cx="45" cy="158" r="5" />
+    <circle id="electron-2" class="c2 ink" cx="63" cy="158" r="5" />
+    <polygon id="oxidized-carrier" class="c4 ink" points="202,152 228,167 228,197 202,212 176,197 176,167" />
+    <polygon id="oxidized-core" class="c3 ink detail" points="202,163 218,172 218,192 202,201 186,192 186,172" />
   </g>
 </svg>

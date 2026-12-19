@@ -8,27 +8,19 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e8f2f1 }
-    .c2 { fill:#c2dbd8 }
-    .c3 { fill:#8db9b3 }
-    .c4 { fill:#ece9f1 }
-    .c5 { fill:#655681 }
-    .s1 { stroke:#4d8981 }
-    .c1.ink { stroke:#3b7c76 }
-    .c2.ink { stroke:#3a746d }
-    .c3.ink { stroke:#2f5a54 }
-    .c4.ink { stroke:#554177 }
+    .c1 { fill:#8db9b3 }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#c0cedd }
+    .c1.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#365678 }
   </style>
   <g id="protease-cleavage-jaw">
-    <path id="hinge-core" class="c1 ink" d="M91 49 C55 61 32 90 32 131 C32 170 57 199 93 209 C79 183 86 156 117 140 V116 C91 105 77 84 91 49 Z" />
-    <path id="upper-lobe" class="c2 ink" d="M91 49 C109 43 120 41 141 41 C187 41 224 67 224 94 C224 110 204 104 186 110 C168 116 155 120 137 120 Q127 120 117 116 C91 105 77 84 91 49 Z" />
-    <path id="lower-lobe" class="c3 ink" d="M93 209 C111 214 126 215 145 215 C187 215 215 195 215 171 C215 159 206 151 187 151 C169 151 160 136 138 136 Q127 136 117 140 C86 156 79 183 93 209 Z" />
-    <path id="s1-pocket" class="c4 ink detail" d="M117 116 C108 104 86 112 86 128 C86 145 107 152 117 140 Q122 128 117 116 Z" />
-    <circle id="triad-ser" class="c5" cx="109" cy="119" r="3" />
-    <circle id="triad-his" class="c5" cx="98" cy="127" r="3" />
-    <circle id="triad-asp" class="c5" cx="107" cy="137" r="3" />
-    <path id="hinge-seam" class="ink detail s1" fill="none" d="M70 89 C46 114 47 153 69 174" />
-    <path id="upper-fold" class="ink detail s1" fill="none" d="M115 82 C144 105 165 73 198 87" />
-    <path id="lower-fold" class="ink detail s1" fill="none" d="M111 177 C136 161 155 187 185 175" />
+    <path id="hinge-back" class="c1 ink" d="M36 128 C36 82 64 52 104 52 C112 74 114 96 114 128 C114 160 112 182 104 204 C64 204 36 174 36 128 Z" />
+    <path id="specificity-pocket" class="c2 ink" d="M114 108 A20 20 0 0 0 114 148 C124 142 126 114 114 108 Z" />
+    <path id="upper-catalytic-lobe" class="c3 ink" d="M68 84 C68 56 102 42 146 42 C192 42 222 62 222 86 C222 102 208 110 186 112 L114 118 C84 120 68 106 68 84 Z" />
+    <path id="lower-binding-lobe" class="c4 ink" d="M68 172 C68 150 84 136 114 138 L186 144 C208 146 222 154 222 170 C222 194 192 214 146 214 C102 214 68 200 68 172 Z" />
   </g>
 </svg>

@@ -18,11 +18,11 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A positive charge is centered inside a circular ionic rim.",
+    "biology": "A compact spherical mineral token denotes a generic positively charged cation for transport and signaling diagrams.",
     "parts": {
-      "ion-shell": "Cation envelope.",
-      "orbital-band": "Inner arc of the ionic shell.",
-      "positive-charge": "Positive charge."
+      "cation-sphere": "Outer mineral sphere of the positively charged cation.",
+      "cation-core": "Concentric inner core facet of the cation token.",
+      "plus-glyph": "Centered rounded positive charge symbol."
     },
     "scope": "Use for cation diagrams. Pairs with a channel or pump."
   },
@@ -30,11 +30,11 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Blue separates the positive charge from its surrounding shell.",
+      "rationale": "Concentric blue mineral rings frame a bold mid-blue positive charge glyph.",
       "fills": {
-        "ion-shell": "#c0cedd",
-        "orbital-band": "#e7edf3",
-        "positive-charge": "#89a1bd"
+        "cation-sphere": "#c0cedd",
+        "cation-core": "#e7edf3",
+        "plus-glyph": "#89a1bd"
       }
     },
     {
@@ -42,9 +42,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "ion-shell": "#ccc5d8",
-        "orbital-band": "#ece9f1",
-        "positive-charge": "#9f93b4"
+        "cation-sphere": "#e7dab6",
+        "cation-core": "#f7f2e3",
+        "plus-glyph": "#c89c7e"
       }
     }
   ],

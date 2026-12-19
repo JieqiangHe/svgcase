@@ -19,15 +19,11 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A raised sequence block exposes a major groove along the DNA axis.",
+    "biology": "A compact cis-regulatory DNA motif cassette embeds a conserved core recognition element along a genomic track.",
     "parts": {
-      "dna-backbone": "Genomic DNA axis.",
-      "cis-element": "Cis-regulatory recognition sequence.",
-      "sequence-groove": "Accessible major groove.",
-      "base-register-1": "Base-pair position in the motif.",
-      "base-register-2": "Base-pair position in the motif.",
-      "base-register-3": "Base-pair position in the motif.",
-      "base-register-4": "Base-pair position in the motif."
+      "dna-backbone": "Canonical genomic-track DNA axis.",
+      "motif-body": "Flanking cis-regulatory sequence cassette.",
+      "motif-core": "Core transcription-factor recognition motif."
     },
     "scope": "Use for cis-regulatory element diagrams. Pairs with a transcription factor."
   },
@@ -35,15 +31,11 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Blue sets the sequence register against the lighter major groove.",
+      "rationale": "A blue cis-regulatory cassette frames an inset violet core binding motif on the genomic axis.",
       "fills": {
         "dna-backbone": "#4b698b",
-        "cis-element": "#c0cedd",
-        "sequence-groove": "#e7edf3",
-        "base-register-1": "#4b698b",
-        "base-register-2": "#4b698b",
-        "base-register-3": "#4b698b",
-        "base-register-4": "#4b698b"
+        "motif-body": "#c0cedd",
+        "motif-core": "#ccc5d8"
       }
     },
     {
@@ -51,13 +43,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone": "#655681",
-        "cis-element": "#ccc5d8",
-        "sequence-groove": "#ece9f1",
-        "base-register-1": "#655681",
-        "base-register-2": "#655681",
-        "base-register-3": "#655681",
-        "base-register-4": "#655681"
+        "dna-backbone": "#4d8981",
+        "motif-body": "#c2dbd8",
+        "motif-core": "#e3caba"
       }
     }
   ],

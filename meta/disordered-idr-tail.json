@@ -15,14 +15,13 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Three short interaction motifs remain exposed on a flexible chain.",
+    "biology": "A folded anchor domain extends a flexible disordered polypeptide ribbon displaying three exposed short linear interaction motifs.",
     "parts": {
-      "disordered-chain": "Unstructured polypeptide segment.",
-      "folded-anchor": "Folded N-terminal domain.",
-      "fold-seam": "Internal fold of the anchor.",
-      "slim-1": "Short linear interaction motif.",
-      "slim-2": "Short linear interaction motif.",
-      "slim-3": "Short linear interaction motif."
+      "idr-ribbon": "Flexible intrinsically disordered polypeptide ribbon.",
+      "folded-core": "Compact folded N-terminal anchor domain.",
+      "motif-bead-1": "First exposed short linear interaction motif.",
+      "motif-bead-2": "Second exposed short linear interaction motif.",
+      "motif-bead-3": "Third exposed short linear interaction motif."
     },
     "scope": "Use for IDR diagrams. Pairs with a folded anchor domain."
   },
@@ -30,14 +29,13 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Violet interaction motifs punctuate a flexible teal chain.",
+      "rationale": "A teal folded anchor flows into a violet disordered ribbon punctuated by three ochre SLiM beads.",
       "fills": {
-        "disordered-chain": "#c2dbd8",
-        "folded-anchor": "#8db9b3",
-        "fold-seam": "#4d8981",
-        "slim-1": "#ccc5d8",
-        "slim-2": "#ccc5d8",
-        "slim-3": "#ccc5d8"
+        "idr-ribbon": "#ccc5d8",
+        "folded-core": "#c2dbd8",
+        "motif-bead-1": "#e3caba",
+        "motif-bead-2": "#e3caba",
+        "motif-bead-3": "#e3caba"
       }
     },
     {
@@ -45,12 +43,11 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "disordered-chain": "#c0cedd",
-        "folded-anchor": "#89a1bd",
-        "fold-seam": "#4b698b",
-        "slim-1": "#c2dbd8",
-        "slim-2": "#c2dbd8",
-        "slim-3": "#c2dbd8"
+        "idr-ribbon": "#c0cedd",
+        "folded-core": "#ccc5d8",
+        "motif-bead-1": "#e7dab6",
+        "motif-bead-2": "#e7dab6",
+        "motif-bead-3": "#e7dab6"
       }
     }
   ],

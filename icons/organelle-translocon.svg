@@ -10,34 +10,31 @@
   </style>
   <g id="organelle-translocon">
     <rect id="pm-left" class="fill ink" x="24" y="104" width="60" height="48" rx="8" />
-    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="84" y2="128" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="28" y1="128" x2="82" y2="128" />
     <rect id="pm-right" class="fill ink" x="172" y="104" width="60" height="48" rx="8" />
-    <line id="pm-right-mid" class="ink detail" fill="none" x1="172" y1="128" x2="228" y2="128" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="174" y1="128" x2="228" y2="128" />
     <g id="inner-bilayer">
       <rect id="inner-left" class="fill ink" x="24" y="186" width="68" height="28" rx="7" />
-      <line id="inner-left-mid" class="ink detail" fill="none" x1="27" y1="200" x2="89" y2="200" />
+      <line id="inner-left-mid" class="ink detail" fill="none" x1="28" y1="200" x2="90" y2="200" />
       <rect id="inner-right" class="fill ink" x="164" y="186" width="68" height="28" rx="7" />
-      <line id="inner-right-mid" class="ink detail" fill="none" x1="167" y1="200" x2="229" y2="200" />
+      <line id="inner-right-mid" class="ink detail" fill="none" x1="166" y1="200" x2="228" y2="200" />
     </g>
-    <path id="import-receptor-left" class="fill ink" d="M84 98 C84 67 96 52 112 52 Q127 52 119 67 Q113 77 118 94 L84 98 Z" />
-    <path id="import-receptor-right" class="fill ink" d="M172 98 C172 67 160 52 144 52 Q129 52 137 67 Q143 77 138 94 L172 98 Z" />
+    <path id="import-receptor-left" class="fill-accent ink" d="M84 94 C84 62 96 46 112 46 C120 46 122 58 118 76 L116 94 Z" />
+    <path id="import-receptor-right" class="fill-accent ink" d="M172 94 C172 62 160 46 144 46 C136 46 134 58 138 76 L140 94 Z" />
+    <rect id="outer-lumen" class="fill ink detail" x="116" y="88" width="24" height="70" rx="4" />
     <g id="outer-pore-barrel">
-      <path id="barrel-wall-left" class="fill-accent ink" d="M84 98 Q84 86 96 86 L110 86 Q122 86 119 105 Q115 130 119 151 Q120 160 108 160 L94 160 Q84 160 84 146 Z" />
-      <path id="barrel-wall-right" class="fill-accent ink" d="M172 98 Q172 86 160 86 L146 86 Q134 86 137 105 Q141 130 137 151 Q136 160 148 160 L162 160 Q172 160 172 146 Z" />
-      <path id="beta-strand-1-left" class="ink detail" fill="none" d="M89 149 L96 98" />
-      <path id="beta-strand-1-right" class="ink detail" fill="none" d="M167 149 L160 98" />
-      <path id="beta-strand-2-left" class="ink detail" fill="none" d="M98 149 L105 98" />
-      <path id="beta-strand-2-right" class="ink detail" fill="none" d="M158 149 L151 98" />
-      <path id="beta-strand-3-left" class="ink detail" fill="none" d="M107 149 L114 98" />
-      <path id="beta-strand-3-right" class="ink detail" fill="none" d="M149 149 L142 98" />
+      <rect id="barrel-outer-left" class="fill-deep ink" x="82" y="88" width="18" height="70" rx="8" />
+      <rect id="barrel-inner-left" class="fill-accent ink" x="100" y="86" width="18" height="74" rx="8" />
+      <rect id="barrel-inner-right" class="fill-accent ink" x="138" y="86" width="18" height="74" rx="8" />
+      <rect id="barrel-outer-right" class="fill-deep ink" x="156" y="88" width="18" height="70" rx="8" />
     </g>
-    <path id="transit-ring-left" class="fill-accent ink" d="M91 168 Q91 158 104 158 L120 158 L120 178 L104 178 Q91 178 91 168 Z" />
-    <path id="transit-ring-right" class="fill-accent ink" d="M165 168 Q165 158 152 158 L136 158 L136 178 L152 178 Q165 178 165 168 Z" />
+    <rect id="transit-collar-left" class="fill-accent ink" x="92" y="158" width="26" height="22" rx="8" />
+    <rect id="transit-collar-right" class="fill-accent ink" x="138" y="158" width="26" height="22" rx="8" />
     <g id="inner-channel-core">
-      <path id="inner-wall-left" class="fill-deep ink" d="M92 191 Q92 178 105 178 L120 178 Q115 202 121 215 Q124 222 113 222 L105 222 Q92 222 92 209 Z" />
-      <path id="inner-wall-right" class="fill-deep ink" d="M164 191 Q164 178 151 178 L136 178 Q141 202 135 215 Q132 222 143 222 L151 222 Q164 222 164 209 Z" />
-      <path id="inner-helix-left" class="ink detail" fill="none" d="M104 186 L104 214" />
-      <path id="inner-helix-right" class="ink detail" fill="none" d="M152 186 L152 214" />
+      <rect id="inner-pillar-outer-left" class="fill-deep ink" x="90" y="180" width="16" height="42" rx="7" />
+      <rect id="inner-pillar-inner-left" class="fill-accent ink" x="105" y="178" width="15" height="46" rx="7" />
+      <rect id="inner-pillar-inner-right" class="fill-accent ink" x="136" y="178" width="15" height="46" rx="7" />
+      <rect id="inner-pillar-outer-right" class="fill-deep ink" x="150" y="180" width="16" height="42" rx="7" />
     </g>
   </g>
 </svg>

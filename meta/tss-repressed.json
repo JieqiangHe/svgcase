@@ -15,13 +15,13 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A blunt cap blocks initiation at the promoter bend.",
+    "biology": "A straight blunt inhibition bar and proximal repressor pad block initiation at a muted transcription start arrow.",
     "parts": {
-      "dna-backbone": "Genomic DNA axis.",
-      "core-promoter": "Repressed promoter.",
-      "muted-arrow": "Suppressed start of transcription.",
-      "repressor-foot": "Promoter-bound repressor.",
-      "repression-barrier": "Inhibitory bar supported by the repressor."
+      "dna-backbone": "Canonical genomic-track DNA axis.",
+      "promoter-box": "Proximal core promoter element upstream of the start site.",
+      "tss-arrow": "Muted bent transcription start site arrow blocked from elongation.",
+      "repressor-pad": "Repressor docking pad bound downstream of the start site.",
+      "repression-bar": "Straight blunt vertical inhibition bar blocking transcriptional initiation."
     },
     "scope": "Use for repressed TSS diagrams. Pairs with a repressor."
   },
@@ -29,13 +29,13 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "The red repression barrier blocks a muted initiation arrow.",
+      "rationale": "A muted neutral start arrow stops cleanly against a red blunt inhibition bar above a red repressor pad.",
       "fills": {
         "dna-backbone": "#4b698b",
-        "core-promoter": "#c0cedd",
-        "muted-arrow": "#cbcfd2",
-        "repressor-foot": "#ccc5d8",
-        "repression-barrier": "#c8867e"
+        "promoter-box": "#c0cedd",
+        "tss-arrow": "#cbcfd2",
+        "repressor-pad": "#e2bfbb",
+        "repression-bar": "#c8867e"
       }
     },
     {
@@ -43,11 +43,11 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone": "#655681",
-        "core-promoter": "#ccc5d8",
-        "muted-arrow": "#cbcfd2",
-        "repressor-foot": "#c2dbd8",
-        "repression-barrier": "#c89c7e"
+        "dna-backbone": "#4b698b",
+        "promoter-box": "#c2dbd8",
+        "tss-arrow": "#cbcfd2",
+        "repressor-pad": "#e3caba",
+        "repression-bar": "#c89c7e"
       }
     }
   ],

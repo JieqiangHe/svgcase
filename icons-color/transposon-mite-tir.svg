@@ -8,27 +8,20 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7edf3 }
-    .c2 { fill:#c0cedd }
-    .c3 { fill:#9f93b4 }
-    .c4 { fill:#e7dab6 }
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#c8867e }
     .s1 { stroke:#4b698b }
-    .s2 { stroke:#9a813c }
-    .c1.ink { stroke:#365c82 }
-    .c2.ink { stroke:#365678 }
-    .c3.ink { stroke:#403456 }
-    .c4.ink { stroke:#8b6f22 }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#662a23 }
   </style>
   <g id="transposon-mite-tir">
-    <line id="dna-backbone" class="ink s1" fill="none" x1="20" y1="128" x2="236" y2="128" />
-    <rect id="mite-cassette" class="c1 ink" x="62" y="104" width="132" height="48" rx="4" />
-    <path id="target-site-duplication-left" class="c2 ink" d="M46 112 L62 112 L62 144 L46 144 L46 137 L53 137 L53 119 L46 119 Z" />
-    <path id="target-site-duplication-right" class="c2 ink" d="M210 112 L194 112 L194 144 L210 144 L210 137 L203 137 L203 119 L210 119 Z" />
-    <path id="tir-left" class="c3 ink" d="M68 110 L86 110 L104 128 L86 146 L68 146 L78 128 Z" />
-    <path id="tir-right" class="c3 ink" d="M188 110 L170 110 L152 128 L170 146 L188 146 L178 128 Z" />
-    <rect id="at-spacer" class="c4 ink detail" x="110" y="112" width="36" height="32" rx="4" />
-    <line id="spacer-pair-1" class="ink detail s2" fill="none" x1="119" y1="120" x2="119" y2="136" />
-    <line id="spacer-pair-2" class="ink detail s2" fill="none" x1="128" y1="120" x2="128" y2="136" />
-    <line id="spacer-pair-3" class="ink detail s2" fill="none" x1="137" y1="120" x2="137" y2="136" />
+    <line id="dna-backbone" class="ink s1" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <rect id="tsd-left" class="c1 ink" x="44" y="116" width="14" height="24" rx="3" />
+    <rect id="tsd-right" class="c1 ink" x="198" y="116" width="14" height="24" rx="3" />
+    <rect id="transposon-body" class="c2 ink" x="58" y="104" width="140" height="48" rx="4" />
+    <polygon id="tir-left" class="c3 ink" points="64,110 104,128 64,146" />
+    <polygon id="tir-right" class="c3 ink" points="192,110 152,128 192,146" />
   </g>
 </svg>

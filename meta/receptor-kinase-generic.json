@@ -18,22 +18,19 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A bilobate extracellular sensor signals through one helix to a cytosolic kinase.",
+    "biology": "A single-pass transmembrane receptor couples a two-bulb extracellular sensor to a cytosolic bilobed kinase domain.",
     "parts": {
-      "pm-left": "Flanking lipid bilayer.",
-      "pm-left-mid": "Midplane between leaflets.",
-      "pm-right": "Flanking lipid bilayer.",
-      "pm-right-mid": "Midplane between leaflets.",
-      "juxtamembrane-neck": "Juxtamembrane segment coupling the single helix to the N-lobe.",
-      "lectin-ectodomain": "Extracellular ligand sensor.",
-      "stalk-domain": "Membrane-proximal domain.",
-      "binding-cleft": "Ligand-binding groove.",
-      "tm-helix": "Single membrane-spanning helix.",
-      "kinase-clobe": "Catalytic C-lobe below the ATP cleft.",
-      "kinase-nlobe": "Nucleotide-binding N-lobe.",
-      "atp-hinge": "ATP pocket at the hinge between the kinase lobes.",
-      "activation-loop": "Activation segment projecting below the right-facing cleft.",
-      "catalytic-loop": "Helical fold supporting the catalytic loop."
+      "pm-left": "Left flanking plasma membrane bilayer.",
+      "pm-left-mid": "Left bilayer midplane.",
+      "pm-right": "Right flanking plasma membrane bilayer.",
+      "pm-right-mid": "Right bilayer midplane.",
+      "ectodomain-stalk": "Proximal extracellular stalk collar above the membrane.",
+      "ectodomain-distal": "Distal extracellular ligand-sensing head with a shallow apical dimple.",
+      "juxtamembrane-neck": "Cytosolic juxtamembrane linker connecting the helix to the kinase.",
+      "tm-helix": "Single-pass transmembrane alpha helix.",
+      "atp-pocket": "ATP-binding hinge pocket at the catalytic cleft vertex.",
+      "kinase-nlobe": "Upper N-terminal lobe of the cytosolic kinase domain.",
+      "kinase-clobe": "Broader lower C-terminal lobe of the cytosolic kinase domain."
     },
     "scope": "Use for receptor kinase diagrams. Pairs with a membrane and soluble ligand."
   },
@@ -41,22 +38,19 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Teal distinguishes the tandem sensor from its violet kinase and the yellow bilayer.",
+      "rationale": "A teal ectodomain and transmembrane helix couple to a blue-and-violet bilobed kinase with an ochre ATP hinge.",
       "fills": {
         "pm-left": "#f7f2e3",
         "pm-left-mid": "#9a813c",
         "pm-right": "#f7f2e3",
         "pm-right-mid": "#9a813c",
-        "juxtamembrane-neck": "#ccc5d8",
-        "lectin-ectodomain": "#c2dbd8",
-        "stalk-domain": "#e8f2f1",
-        "binding-cleft": "#4d8981",
+        "ectodomain-stalk": "#c0cedd",
+        "ectodomain-distal": "#c2dbd8",
+        "juxtamembrane-neck": "#cbcfd2",
         "tm-helix": "#8db9b3",
-        "kinase-clobe": "#ccc5d8",
-        "kinase-nlobe": "#ece9f1",
-        "atp-hinge": "#9f93b4",
-        "activation-loop": "#c2dbd8",
-        "catalytic-loop": "#655681"
+        "atp-pocket": "#e3caba",
+        "kinase-nlobe": "#c0cedd",
+        "kinase-clobe": "#ccc5d8"
       }
     },
     {
@@ -68,16 +62,13 @@
         "pm-left-mid": "#9a813c",
         "pm-right": "#f7f2e3",
         "pm-right-mid": "#9a813c",
-        "juxtamembrane-neck": "#c2dbd8",
-        "lectin-ectodomain": "#c0cedd",
-        "stalk-domain": "#e7edf3",
-        "binding-cleft": "#4b698b",
+        "ectodomain-stalk": "#ccc5d8",
+        "ectodomain-distal": "#c0cedd",
+        "juxtamembrane-neck": "#cbcfd2",
         "tm-helix": "#89a1bd",
-        "kinase-clobe": "#c2dbd8",
-        "kinase-nlobe": "#e8f2f1",
-        "atp-hinge": "#8db9b3",
-        "activation-loop": "#c0cedd",
-        "catalytic-loop": "#4d8981"
+        "atp-pocket": "#e7dab6",
+        "kinase-nlobe": "#c2dbd8",
+        "kinase-clobe": "#c0cedd"
       }
     }
   ],

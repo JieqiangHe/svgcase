@@ -9,15 +9,11 @@
     .detail { stroke-width:1 }
   </style>
   <g id="transposon-mite-tir">
-    <line id="dna-backbone" class="ink" fill="none" x1="20" y1="128" x2="236" y2="128" />
-    <rect id="mite-cassette" class="fill ink" x="62" y="104" width="132" height="48" rx="4" />
-    <path id="target-site-duplication-left" class="fill-accent ink" d="M46 112 L62 112 L62 144 L46 144 L46 137 L53 137 L53 119 L46 119 Z" />
-    <path id="target-site-duplication-right" class="fill-accent ink" d="M210 112 L194 112 L194 144 L210 144 L210 137 L203 137 L203 119 L210 119 Z" />
-    <path id="tir-left" class="fill-deep ink" d="M68 110 L86 110 L104 128 L86 146 L68 146 L78 128 Z" />
-    <path id="tir-right" class="fill-deep ink" d="M188 110 L170 110 L152 128 L170 146 L188 146 L178 128 Z" />
-    <rect id="at-spacer" class="fill-accent ink detail" x="110" y="112" width="36" height="32" rx="4" />
-    <line id="spacer-pair-1" class="ink detail" fill="none" x1="119" y1="120" x2="119" y2="136" />
-    <line id="spacer-pair-2" class="ink detail" fill="none" x1="128" y1="120" x2="128" y2="136" />
-    <line id="spacer-pair-3" class="ink detail" fill="none" x1="137" y1="120" x2="137" y2="136" />
+    <line id="dna-backbone" class="ink" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <rect id="tsd-left" class="fill-accent ink" x="44" y="116" width="14" height="24" rx="3" />
+    <rect id="tsd-right" class="fill-accent ink" x="198" y="116" width="14" height="24" rx="3" />
+    <rect id="transposon-body" class="fill ink" x="58" y="104" width="140" height="48" rx="4" />
+    <polygon id="tir-left" class="fill-deep ink" points="64,110 104,128 64,146" />
+    <polygon id="tir-right" class="fill-deep ink" points="192,110 152,128 192,146" />
   </g>
 </svg>

@@ -14,15 +14,13 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Two globular N-terminal domains meet along the dimer interface and continue into a coiled-coil leucine zipper.",
+    "biology": "Two mirror-symmetric protomers taper smoothly from paired globular heads into a coiled-coil dimerization stem.",
     "parts": {
-      "protomer-left": "Effector head and coiled-coil stem on the left.",
-      "fold-seam-left": "Fold of the left N-terminal effector domain.",
-      "protomer-right": "Effector head and coiled-coil stem on the right.",
-      "fold-seam-right": "Fold of the right N-terminal effector domain.",
-      "zipper-clasp-1": "Interdigitating hydrophobic contact of the leucine zipper.",
-      "zipper-clasp-2": "Interdigitating hydrophobic contact of the leucine zipper.",
-      "zipper-clasp-3": "Interdigitating hydrophobic contact of the leucine zipper."
+      "protomer-left": "Left globular head and coiled-coil stem.",
+      "protomer-right": "Right mirror-symmetric globular head and coiled-coil stem.",
+      "coiled-clasp-1": "Upper diagonal coiled-coil dimerization band.",
+      "coiled-clasp-2": "Middle diagonal coiled-coil dimerization band.",
+      "coiled-clasp-3": "Lower diagonal coiled-coil dimerization band."
     },
     "scope": "Use for homodimer diagrams. Pairs with paired binding sites."
   },
@@ -30,15 +28,13 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Alternating teal tones keep the equivalent protomers distinct.",
+      "rationale": "Mirror-symmetric teal and blue protomers pair through three violet coiled-coil clasps.",
       "fills": {
         "protomer-left": "#c2dbd8",
-        "fold-seam-left": "#4d8981",
-        "protomer-right": "#8db9b3",
-        "fold-seam-right": "#4d8981",
-        "zipper-clasp-1": "#ccc5d8",
-        "zipper-clasp-2": "#9f93b4",
-        "zipper-clasp-3": "#ccc5d8"
+        "protomer-right": "#c0cedd",
+        "coiled-clasp-1": "#ccc5d8",
+        "coiled-clasp-2": "#ccc5d8",
+        "coiled-clasp-3": "#ccc5d8"
       }
     },
     {
@@ -46,13 +42,11 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "protomer-left": "#c0cedd",
-        "fold-seam-left": "#4b698b",
-        "protomer-right": "#89a1bd",
-        "fold-seam-right": "#4b698b",
-        "zipper-clasp-1": "#c2dbd8",
-        "zipper-clasp-2": "#8db9b3",
-        "zipper-clasp-3": "#c2dbd8"
+        "protomer-left": "#ccc5d8",
+        "protomer-right": "#c2dbd8",
+        "coiled-clasp-1": "#c0cedd",
+        "coiled-clasp-2": "#c0cedd",
+        "coiled-clasp-3": "#c0cedd"
       }
     }
   ],

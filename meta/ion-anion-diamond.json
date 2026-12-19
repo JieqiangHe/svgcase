@@ -16,12 +16,11 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A negative charge lies on the central facet of a rounded lozenge.",
+    "biology": "A rounded diamond mineral token denotes a generic negatively charged anion for ion transport diagrams.",
     "parts": {
-      "crystal-shell": "Rounded anion lozenge.",
-      "facet-ridges": "Four bevel junctions of the crystal.",
-      "central-facet": "Central plane carrying the charge.",
-      "negative-charge": "Negative charge."
+      "anion-lozenge": "Rounded-corner mineral diamond shell of the anion.",
+      "anion-core": "Concentric inner diamond core facet.",
+      "minus-glyph": "Centered rounded negative charge bar."
     },
     "scope": "Use for anion diagrams. Pairs with a coupled carrier."
   },
@@ -29,12 +28,11 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Violet crystal planes surround the negative charge.",
+      "rationale": "Concentric violet diamond facets frame a crisp mid-violet negative charge bar.",
       "fills": {
-        "crystal-shell": "#ccc5d8",
-        "facet-ridges": "#655681",
-        "central-facet": "#ece9f1",
-        "negative-charge": "#9f93b4"
+        "anion-lozenge": "#ccc5d8",
+        "anion-core": "#ece9f1",
+        "minus-glyph": "#9f93b4"
       }
     },
     {
@@ -42,10 +40,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "crystal-shell": "#c2dbd8",
-        "facet-ridges": "#4d8981",
-        "central-facet": "#e8f2f1",
-        "negative-charge": "#8db9b3"
+        "anion-lozenge": "#c0cedd",
+        "anion-core": "#e7edf3",
+        "minus-glyph": "#89a1bd"
       }
     }
   ],

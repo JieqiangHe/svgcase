@@ -8,18 +8,19 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7edf3 }
-    .c2 { fill:#e7dab6 }
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#e7edf3 }
     .c3 { fill:#c2dbd8 }
     .c4 { fill:#ffffff }
-    .c2.ink { stroke:#8b6f22 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#365c82 }
     .c3.ink { stroke:#3a746d }
     .c4.ink { stroke:#605757 }
   </style>
   <g id="vacuole-vesicle-fusion">
-    <path id="vacuolar-lumen" class="c1" d="M31 226 L31 166 Q31 126 80 126 Q96 126 96 112 H160 Q160 126 176 126 Q225 126 225 166 L225 226 Z" />
-    <path id="fusion-membrane" class="c2 ink" d="M24 226 L24 166 C24 128 46 118 80 118 C106 118 82 100 82 74 A46 46 0 1 1 174 74 C174 100 150 118 176 118 C210 118 232 128 232 166 L232 226 L224 226 L224 166 C224 135 207 126 176 126 C141 126 166 98 166 74 A38 38 0 1 0 90 74 C90 98 115 126 80 126 C49 126 32 135 32 166 L32 226 Z" />
-    <circle id="autophagic-body" class="c3 ink" cx="128" cy="118" r="28" />
-    <circle id="body-lumen" class="c4 ink detail" cx="128" cy="118" r="21" />
+    <path id="tonoplast-bilayer" class="c1 ink" d="M24 206 V164 C24 128 46 118 80 118 C104 118 82 98 82 74 A46 46 0 1 1 174 74 C174 98 152 118 176 118 C210 118 232 128 232 164 V206 C232 216 224 222 214 222 Q128 228 42 222 C32 222 24 216 24 206 Z" />
+    <path id="vacuolar-lumen" class="c2 ink detail" d="M32 202 V164 C32 135 50 126 80 126 C112 126 90 98 90 74 A38 38 0 1 1 166 74 C166 98 144 126 176 126 C206 126 224 135 224 164 V202 C224 210 218 214 210 214 Q128 220 46 214 C38 214 32 210 32 202 Z" />
+    <circle id="autophagic-body" class="c3 ink" cx="128" cy="116" r="27" />
+    <circle id="body-lumen" class="c4 ink detail" cx="128" cy="116" r="20" />
   </g>
 </svg>

@@ -17,23 +17,21 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Paired transport domains move substrates in opposite directions.",
+    "biology": "Two outer transmembrane lobes flank an hourglass alternating-access gate mediating coupled counter-transport across the bilayer.",
     "parts": {
-      "pm-left": "Flanking lipid bilayer.",
-      "pm-left-mid": "Midplane between leaflets.",
-      "pm-right": "Flanking lipid bilayer.",
-      "pm-right-mid": "Midplane between leaflets.",
-      "tm-domain-left": "Coupled carrier bundle on the left.",
-      "tm-domain-right": "Coupled carrier bundle on the right.",
-      "bundle-ridge-left": "Tilt of the transport helices on the left.",
-      "bundle-ridge-right": "Tilt of the transport helices on the right.",
-      "alternating-gate-core": "Hourglass gate between substrate channels.",
-      "exchange-arrow-up": "Outward substrate flux.",
-      "flux-shaft-1": "Transport path.",
-      "flux-tip-1": "Direction of substrate movement.",
-      "exchange-arrow-down": "Inward substrate flux.",
-      "flux-shaft-2": "Transport path.",
-      "flux-tip-2": "Direction of substrate movement."
+      "pm-left": "Left flanking plasma membrane bilayer.",
+      "pm-left-mid": "Left bilayer midplane.",
+      "pm-right": "Right flanking plasma membrane bilayer.",
+      "pm-right-mid": "Right bilayer midplane.",
+      "tm-domain-left": "Left outer transmembrane carrier lobe.",
+      "tm-domain-right": "Right outer transmembrane carrier lobe.",
+      "alternating-gate-core": "Central hourglass alternating-access gating pillar.",
+      "exchange-arrow-up": "Outward solute exchange arrow.",
+      "flux-shaft-1": "Shaft of the outward exchange arrow.",
+      "flux-tip-1": "Head of the outward exchange arrow.",
+      "exchange-arrow-down": "Inward counter-ion exchange arrow.",
+      "flux-shaft-2": "Shaft of the inward exchange arrow.",
+      "flux-tip-2": "Head of the inward exchange arrow."
     },
     "scope": "Use for antiporter diagrams. Pairs with independent solute labels."
   },
@@ -41,7 +39,7 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Teal carrier walls flank a violet gate and two independently removable flux paths.",
+      "rationale": "Teal outer carrier lobes flank a violet central gate separating counter-directional blue and red flux arrows.",
       "fills": {
         "pm-left": "#f7f2e3",
         "pm-left-mid": "#9a813c",
@@ -49,9 +47,7 @@
         "pm-right-mid": "#9a813c",
         "tm-domain-left": "#c2dbd8",
         "tm-domain-right": "#c2dbd8",
-        "bundle-ridge-left": "#4d8981",
-        "bundle-ridge-right": "#4d8981",
-        "alternating-gate-core": "#9f93b4",
+        "alternating-gate-core": "#ccc5d8",
         "flux-shaft-1": "#4b698b",
         "flux-tip-1": "#4b698b",
         "flux-shaft-2": "#98473e",
@@ -69,11 +65,9 @@
         "pm-right-mid": "#9a813c",
         "tm-domain-left": "#c0cedd",
         "tm-domain-right": "#c0cedd",
-        "bundle-ridge-left": "#4b698b",
-        "bundle-ridge-right": "#4b698b",
-        "alternating-gate-core": "#8db9b3",
-        "flux-shaft-1": "#655681",
-        "flux-tip-1": "#655681",
+        "alternating-gate-core": "#c2dbd8",
+        "flux-shaft-1": "#4d8981",
+        "flux-tip-1": "#4d8981",
         "flux-shaft-2": "#98623e",
         "flux-tip-2": "#98623e"
       }

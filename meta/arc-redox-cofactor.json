@@ -15,17 +15,16 @@
     "model archetype"
   ],
   "description": {
-    "biology": "The filled donor and pale acceptor distinguish the two ends of electron transfer.",
+    "biology": "A coupled redox arc transfers an electron pair from a reduced cofactor donor to its oxidized aromatic partner.",
     "parts": {
-      "reaction-saddle": "Direction of cofactor conversion.",
-      "swept-barb": "Tangent arrow at the product end.",
-      "reduced-ring": "Reduced nicotinamide-like ring.",
-      "reduced-bonds": "Ring double bonds.",
-      "oxidized-ring": "Oxidized nicotinamide-like ring.",
-      "oxidized-bonds": "Ring double bonds.",
-      "electron-1": "Electron on the reduced donor.",
-      "electron-2": "Electron on the reduced donor.",
-      "electron-shuttle": "Transferred reducing equivalents."
+      "reaction-saddle": "Closed crescent reaction ribbon connecting reduced donor to oxidized product.",
+      "swept-barb": "Swept directional arrowhead terminating above the oxidized carrier.",
+      "electron-shuttle": "Transferred hydride or electron-pair shuttle at the arc apex.",
+      "reduced-carrier": "Hexagonal reduced redox cofactor carrying two reducing electrons.",
+      "electron-1": "First donated electron bead on the reduced carrier rim.",
+      "electron-2": "Second donated electron bead on the reduced carrier rim.",
+      "oxidized-carrier": "Hexagonal oxidized redox cofactor product.",
+      "oxidized-core": "Inner aromatic ring facet of the oxidized cofactor."
     },
     "scope": "Use for redox cofactor arc diagrams. Pairs with an oxidoreductase."
   },
@@ -33,17 +32,16 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Violet electrons travel between the reduced and oxidized cofactor rings.",
+      "rationale": "A deep teal filled reaction arc shuttles violet reducing equivalents from a yellow reduced carrier to a pale oxidized hexagon.",
       "fills": {
         "reaction-saddle": "#4d8981",
-        "swept-barb": "#8db9b3",
-        "reduced-ring": "#e7dab6",
-        "reduced-bonds": "#9a813c",
-        "oxidized-ring": "#f7f2e3",
-        "oxidized-bonds": "#9a813c",
+        "swept-barb": "#4d8981",
+        "electron-shuttle": "#9f93b4",
+        "reduced-carrier": "#e7dab6",
         "electron-1": "#9f93b4",
         "electron-2": "#9f93b4",
-        "electron-shuttle": "#9f93b4"
+        "oxidized-carrier": "#f7f2e3",
+        "oxidized-core": "#e7dab6"
       }
     },
     {
@@ -52,14 +50,13 @@
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
         "reaction-saddle": "#4b698b",
-        "swept-barb": "#89a1bd",
-        "reduced-ring": "#e7dab6",
-        "reduced-bonds": "#9a813c",
-        "oxidized-ring": "#f7f2e3",
-        "oxidized-bonds": "#9a813c",
-        "electron-1": "#8db9b3",
-        "electron-2": "#8db9b3",
-        "electron-shuttle": "#8db9b3"
+        "swept-barb": "#4b698b",
+        "electron-shuttle": "#c89c7e",
+        "reduced-carrier": "#c2dbd8",
+        "electron-1": "#c89c7e",
+        "electron-2": "#c89c7e",
+        "oxidized-carrier": "#e8f2f1",
+        "oxidized-core": "#c2dbd8"
       }
     }
   ],

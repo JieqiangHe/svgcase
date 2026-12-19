@@ -18,13 +18,11 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A semicircular aromatic cage on the underside reads a ligand or covalent mark.",
+    "biology": "A rounded recognition fold carries a basal semicircular aromatic cage beneath a narrower apical partner-binding domain.",
     "parts": {
-      "reader-fold": "Recognition fold with an open basal socket.",
-      "interaction-crown": "Partner-binding surface.",
-      "cage-collar": "Aromatic cage lining the ligand socket.",
-      "lateral-wing-left": "Stabilizing lateral ridge on the left.",
-      "lateral-wing-right": "Stabilizing lateral ridge on the right."
+      "reader-core": "Rounded reader fold with a basal semicircular recognition notch.",
+      "aromatic-cage": "Uniform aromatic cage collar lining the basal recognition pocket.",
+      "partner-cap": "Apical effector and partner-interaction domain."
     },
     "scope": "Use for PTM reader diagrams. Pairs with a methyl pin."
   },
@@ -32,13 +30,11 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "The dark collar defines the aromatic recognition site under a pale crown.",
+      "rationale": "A teal reader body with a deep teal aromatic collar supports a compact violet partner cap.",
       "fills": {
-        "reader-fold": "#c2dbd8",
-        "interaction-crown": "#e8f2f1",
-        "cage-collar": "#8db9b3",
-        "lateral-wing-left": "#4d8981",
-        "lateral-wing-right": "#4d8981"
+        "reader-core": "#c2dbd8",
+        "aromatic-cage": "#8db9b3",
+        "partner-cap": "#ccc5d8"
       }
     },
     {
@@ -46,11 +42,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "reader-fold": "#c0cedd",
-        "interaction-crown": "#e7edf3",
-        "cage-collar": "#89a1bd",
-        "lateral-wing-left": "#4b698b",
-        "lateral-wing-right": "#4b698b"
+        "reader-core": "#c0cedd",
+        "aromatic-cage": "#89a1bd",
+        "partner-cap": "#c2dbd8"
       }
     }
   ],

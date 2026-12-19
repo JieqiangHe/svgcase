@@ -17,15 +17,13 @@
     "model archetype"
   ],
   "description": {
-    "biology": "An angled linker juxtaposes the substrate arm and a zinc-stabilized E2 docking domain.",
+    "biology": "A C-shaped E3 ligase scaffold positions an upper substrate-recognition dock opposite a zinc-coordinating RING finger.",
     "parts": {
-      "scaffold-spine": "Curved scaffold linking two binding surfaces.",
-      "degron-cradle": "Concavity for a substrate degron.",
-      "spine-seam": "Structural spine of the ligase.",
-      "ring-wing": "E2-binding RING finger.",
-      "cross-brace": "Interleaved zinc-binding ligands.",
-      "zinc-1": "Structural zinc ion of the RING finger.",
-      "zinc-2": "Structural zinc ion of the RING finger."
+      "scaffold-arm": "Curved C-shaped scaffold bridging the substrate dock and RING domain.",
+      "substrate-dock": "Concave upper recognition pad for a target substrate degron.",
+      "ring-domain": "Rounded C-terminal RING finger recruiting ubiquitin-charged E2.",
+      "zn-site-1": "First structural zinc coordination center.",
+      "zn-site-2": "Second structural zinc coordination center."
     },
     "scope": "Use for RING E3 ligase diagrams. Pairs with a ubiquitin donor."
   },
@@ -33,15 +31,13 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "A violet RING domain distinguishes the E2 interface from the substrate cradle.",
+      "rationale": "A teal C-arch scaffold links a blue degron dock to a deep violet RING domain with twin yellow zinc sites.",
       "fills": {
-        "scaffold-spine": "#c2dbd8",
-        "degron-cradle": "#e8f2f1",
-        "spine-seam": "#4d8981",
-        "ring-wing": "#9f93b4",
-        "cross-brace": "#655681",
-        "zinc-1": "#f7f2e3",
-        "zinc-2": "#f7f2e3"
+        "scaffold-arm": "#c2dbd8",
+        "substrate-dock": "#c0cedd",
+        "ring-domain": "#9f93b4",
+        "zn-site-1": "#e7dab6",
+        "zn-site-2": "#e7dab6"
       }
     },
     {
@@ -49,13 +45,11 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "scaffold-spine": "#c0cedd",
-        "degron-cradle": "#e7edf3",
-        "spine-seam": "#4b698b",
-        "ring-wing": "#8db9b3",
-        "cross-brace": "#4d8981",
-        "zinc-1": "#f7f2e3",
-        "zinc-2": "#f7f2e3"
+        "scaffold-arm": "#c0cedd",
+        "substrate-dock": "#c2dbd8",
+        "ring-domain": "#8db9b3",
+        "zn-site-1": "#e3caba",
+        "zn-site-2": "#e3caba"
       }
     }
   ],

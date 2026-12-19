@@ -9,14 +9,13 @@
     .detail { stroke-width:1 }
   </style>
   <g id="arc-redox-cofactor">
-    <path id="reaction-saddle" class="ink" fill="none" d="M54 138 A74 74 0 0 1 201 126" />
-    <path id="swept-barb" class="fill-deep ink" d="M191 116 Q201 126 209 115 L202 140 Z" />
-    <path id="reduced-ring" class="fill-accent ink" d="M54 145 L82 161 L82 193 L54 209 L26 193 L26 161 Z" />
-    <path id="reduced-bonds" class="ink detail" fill="none" d="M34 168 V186 M74 168 V186" />
-    <path id="oxidized-ring" class="fill ink" d="M202 145 L230 161 L230 193 L202 209 L174 193 L174 161 Z" />
-    <path id="oxidized-bonds" class="ink detail" fill="none" d="M182 168 V186 M222 168 V186 M189 161 L202 154" />
-    <circle id="electron-1" class="fill-deep ink" cx="47" cy="162" r="5" />
-    <circle id="electron-2" class="fill-deep ink" cx="61" cy="162" r="5" />
-    <circle id="electron-shuttle" class="fill-deep ink" cx="128" cy="64" r="10" />
+    <path id="reaction-saddle" class="solid" d="M51 142 V132 A77 77 0 0 1 205 132 V136 H199 V132 A71 71 0 0 0 57 132 V142 A3 3 0 0 1 51 142 Z" />
+    <path id="swept-barb" class="solid" d="M189 124 Q202 135 215 124 L202 149 Z" />
+    <circle id="electron-shuttle" class="fill-deep ink" cx="128" cy="58" r="12" />
+    <polygon id="reduced-carrier" class="fill-accent ink" points="54,152 80,167 80,197 54,212 28,197 28,167" />
+    <circle id="electron-1" class="fill-deep ink" cx="45" cy="158" r="5" />
+    <circle id="electron-2" class="fill-deep ink" cx="63" cy="158" r="5" />
+    <polygon id="oxidized-carrier" class="fill ink" points="202,152 228,167 228,197 202,212 176,197 176,167" />
+    <polygon id="oxidized-core" class="fill-accent ink detail" points="202,163 218,172 218,192 202,201 186,192 186,172" />
   </g>
 </svg>

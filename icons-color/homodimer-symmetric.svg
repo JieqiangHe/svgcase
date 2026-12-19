@@ -9,22 +9,17 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#c2dbd8 }
-    .c2 { fill:#8db9b3 }
+    .c2 { fill:#c0cedd }
     .c3 { fill:#ccc5d8 }
-    .c4 { fill:#9f93b4 }
-    .s1 { stroke:#4d8981 }
     .c1.ink { stroke:#3a746d }
-    .c2.ink { stroke:#2f5a54 }
+    .c2.ink { stroke:#365678 }
     .c3.ink { stroke:#51406e }
-    .c4.ink { stroke:#403456 }
   </style>
   <g id="homodimer-symmetric">
-    <path id="protomer-left" class="c1 ink" d="M128 44 C117 44 111 32 90 32 C57 32 33 52 33 80 C33 102 49 116 72 120 C89 123 96 130 96 138 L96 203 C96 214 102 220 112 220 Q128 220 128 203 Z" />
-    <path id="fold-seam-left" class="ink detail s1" fill="none" d="M55 87 C62 64 91 86 108 60" />
-    <path id="protomer-right" class="c2 ink" d="M128 44 C139 44 145 32 166 32 C199 32 223 52 223 80 C223 102 207 116 184 120 C167 123 160 130 160 138 L160 203 C160 214 154 220 144 220 Q128 220 128 203 Z" />
-    <path id="fold-seam-right" class="ink detail s1" fill="none" d="M201 87 C194 64 165 86 148 60" />
-    <path id="zipper-clasp-1" class="c3 ink detail" d="M96 138 C109 150 145 141 160 154 V163 C145 151 111 160 96 148 Z" />
-    <path id="zipper-clasp-2" class="c4 ink detail" d="M96 158 C109 170 145 161 160 174 V183 C145 171 111 180 96 168 Z" />
-    <path id="zipper-clasp-3" class="c3 ink detail" d="M96 178 C109 190 145 181 160 194 V203 C145 191 111 200 96 188 Z" />
+    <path id="protomer-left" class="c1 ink" d="M128 56 C118 42 104 36 86 36 C56 36 38 56 38 82 C38 106 54 120 76 126 C90 130 96 138 96 150 V204 C96 214 104 220 112 220 C122 220 128 214 128 204 Z" />
+    <path id="protomer-right" class="c2 ink" d="M128 56 C138 42 152 36 170 36 C200 36 218 56 218 82 C218 106 202 120 180 126 C166 130 160 138 160 150 V204 C160 214 152 220 144 220 C134 220 128 214 128 204 Z" />
+    <path id="coiled-clasp-1" class="c3 ink" d="M96 138 L160 148 V159 L96 149 Z" />
+    <path id="coiled-clasp-2" class="c3 ink" d="M96 159 L160 169 V180 L96 170 Z" />
+    <path id="coiled-clasp-3" class="c3 ink" d="M96 180 L160 190 V201 L96 191 Z" />
   </g>
 </svg>

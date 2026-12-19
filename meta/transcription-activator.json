@@ -18,15 +18,12 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A flexible neck projects the activation domain away from the DNA-binding foot.",
+    "biology": "A twin-pronged DNA-binding domain links through a short neck to a smooth transactivation domain bearing an upper-right coactivator pocket.",
     "parts": {
-      "structured-linker": "Linker between regulatory and DNA-binding domains.",
-      "activation-crown": "Bilobed transactivation surface.",
-      "coactivator-facet": "Pocket for coactivator recruitment.",
-      "crown-seam": "Boundary of activation lobes.",
-      "dna-binding-foot": "Paired major-groove prongs.",
-      "recognition-helix-left": "DNA recognition helix on the left.",
-      "recognition-helix-right": "DNA recognition helix on the right."
+      "linker-neck": "Flexible peptide linker joining the activation and DNA-binding domains.",
+      "dna-binding-domain": "Symmetric twin-pronged DNA-binding arch straddling a cis-motif.",
+      "transactivation-domain": "Smooth globular transactivation domain.",
+      "coactivator-pocket": "Upper-right docking crescent for Mediator and coactivators."
     },
     "scope": "Use for transcription activator diagrams. Pairs with a cis motif on a DNA track."
   },
@@ -34,15 +31,12 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "A teal activation surface connects to blue DNA recognition helices.",
+      "rationale": "A deep blue DNA-binding arch connects through a neutral neck to a teal activation body and violet coactivator crescent.",
       "fills": {
-        "structured-linker": "#ccc5d8",
-        "activation-crown": "#c2dbd8",
-        "coactivator-facet": "#e8f2f1",
-        "crown-seam": "#4d8981",
-        "dna-binding-foot": "#c0cedd",
-        "recognition-helix-left": "#89a1bd",
-        "recognition-helix-right": "#89a1bd"
+        "linker-neck": "#cbcfd2",
+        "dna-binding-domain": "#89a1bd",
+        "transactivation-domain": "#c2dbd8",
+        "coactivator-pocket": "#ccc5d8"
       }
     },
     {
@@ -50,13 +44,10 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "structured-linker": "#c2dbd8",
-        "activation-crown": "#c0cedd",
-        "coactivator-facet": "#e7edf3",
-        "crown-seam": "#4b698b",
-        "dna-binding-foot": "#ccc5d8",
-        "recognition-helix-left": "#9f93b4",
-        "recognition-helix-right": "#9f93b4"
+        "linker-neck": "#cbcfd2",
+        "dna-binding-domain": "#8db9b3",
+        "transactivation-domain": "#ccc5d8",
+        "coactivator-pocket": "#c0cedd"
       }
     }
   ],

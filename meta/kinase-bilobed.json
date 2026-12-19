@@ -16,16 +16,13 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A small beta-rich N lobe faces a helical C lobe across the ATP hinge.",
+    "biology": "A smaller N-terminal lobe and larger C-terminal lobe connect through a catalytic hinge framing a horizontal ATP and substrate cleft.",
     "parts": {
-      "kinase-clobe": "Helical C-lobe supporting the substrate.",
-      "kinase-nlobe": "Beta-sheet N-lobe above the ATP cleft.",
-      "atp-hinge": "Hinge lining the nucleotide pocket.",
-      "activation-loop": "Activation segment bordering substrate entry.",
-      "phosphosite": "Phosphorylatable residue.",
-      "p-loop": "Glycine-rich phosphate-binding loop.",
-      "helical-groove-1": "Alpha-helical bundle seam.",
-      "helical-groove-2": "Alpha-helical bundle seam."
+      "hinge-pocket": "Catalytic hinge and ATP-binding pocket linking the two lobes along the left spine.",
+      "kinase-nlobe": "Smaller upper N-terminal beta-sheet lobe above the catalytic cleft.",
+      "kinase-clobe": "Larger lower C-terminal alpha-helical lobe supporting substrate binding.",
+      "activation-loop": "Rounded activation segment bordering the substrate entry lip.",
+      "phosphosite": "Regulatory phosphorylation site on the activation loop."
     },
     "scope": "Use for protein kinase diagrams. Pairs with an ATP hydrolysis arc."
   },
@@ -33,16 +30,13 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Teal lobes frame a recessed ATP pocket beside the violet activation loop.",
+      "rationale": "Distinct blue N-lobe and teal C-lobe connect along a smooth ochre hinge framing a violet activation loop.",
       "fills": {
+        "hinge-pocket": "#c89c7e",
+        "kinase-nlobe": "#c0cedd",
         "kinase-clobe": "#c2dbd8",
-        "kinase-nlobe": "#e8f2f1",
-        "atp-hinge": "#8db9b3",
         "activation-loop": "#ccc5d8",
-        "phosphosite": "#f5ece5",
-        "p-loop": "#4d8981",
-        "helical-groove-1": "#4d8981",
-        "helical-groove-2": "#4d8981"
+        "phosphosite": "#e3caba"
       }
     },
     {
@@ -50,14 +44,11 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "kinase-clobe": "#c0cedd",
-        "kinase-nlobe": "#e7edf3",
-        "atp-hinge": "#89a1bd",
-        "activation-loop": "#c2dbd8",
-        "phosphosite": "#f5e7e6",
-        "p-loop": "#4b698b",
-        "helical-groove-1": "#4b698b",
-        "helical-groove-2": "#4b698b"
+        "hinge-pocket": "#cdb779",
+        "kinase-nlobe": "#c2dbd8",
+        "kinase-clobe": "#ccc5d8",
+        "activation-loop": "#c0cedd",
+        "phosphosite": "#e7dab6"
       }
     }
   ],

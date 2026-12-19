@@ -8,19 +8,17 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c2dbd8 }
-    .c2 { fill:#9f93b4 }
-    .c3 { fill:#e8f2f1 }
-    .s1 { stroke:#4d8981 }
-    .c1.ink { stroke:#3a746d }
-    .c2.ink { stroke:#403456 }
-    .c3.ink { stroke:#3b7c76 }
+    .c1 { fill:#ccc5d8 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#8db9b3 }
+    .c1.ink { stroke:#51406e }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#2f5a54 }
   </style>
   <g id="scaffold-adapter-bridge">
-    <path id="dimer-spine" class="c1 ink" d="M128 75 C105 75 121 125 82 125 C51 125 79 50 52 50 C39 50 31 76 31 109 C31 160 54 206 88 206 C105 206 108 184 128 184 C148 184 151 206 168 206 C202 206 225 160 225 109 C225 76 217 50 204 50 C177 50 205 125 174 125 C135 125 151 75 128 75 Z" />
-    <path id="dock-socket-west" class="c2 ink detail" d="M65 85 C66 105 66 125 82 125 C102 125 107 112 111 99 C122 130 106 150 82 150 C60 150 45 122 65 85 Z" />
-    <path id="dock-socket-east" class="c2 ink detail" d="M191 85 C190 105 190 125 174 125 C154 125 149 112 145 99 C134 130 150 150 174 150 C196 150 211 122 191 85 Z" />
-    <path id="keystone" class="c3 ink detail" d="M128 75 Q110 75 118 125 Q122 152 128 161 Q134 152 138 125 Q146 75 128 75 Z" />
-    <path id="dimer-interface" class="ink detail s1" fill="none" d="M128 161 V184" />
+    <path id="adapter-monomer-left" class="c1 ink" d="M128 84 C122 72 110 72 106 86 C102 108 100 132 82 132 C66 132 64 108 62 76 C60 58 50 52 40 56 C32 60 32 78 32 108 C32 166 56 204 92 204 C112 204 122 192 128 182 Z" />
+    <path id="adapter-monomer-right" class="c2 ink" d="M128 84 C134 72 146 72 150 86 C154 108 156 132 174 132 C190 132 192 108 194 76 C196 58 206 52 216 56 C224 60 224 78 224 108 C224 166 200 204 164 204 C144 204 134 192 128 182 Z" />
+    <path id="amphipathic-groove-left" class="c3 ink" d="M62 94 C64 118 68 132 82 132 C96 132 100 118 104 94 C114 116 108 150 82 150 C56 150 50 116 62 94 Z" />
+    <path id="amphipathic-groove-right" class="c3 ink" d="M194 94 C192 118 188 132 174 132 C160 132 156 118 152 94 C142 116 148 150 174 150 C200 150 206 116 194 94 Z" />
   </g>
 </svg>

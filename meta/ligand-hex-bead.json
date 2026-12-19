@@ -14,15 +14,11 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A hexagonal bead with an inset ring stands for a small noncovalent ligand.",
+    "biology": "A compact hexagonal small-molecule ligand displays a flush polar pharmacophore cap for receptor pocket recognition.",
     "parts": {
-      "polar-bond": "Bond to the polar group.",
-      "ligand-bevel": "Outer hexagonal ligand surface.",
-      "aromatic-ring": "Six-membered aromatic ring.",
-      "resonance-bond-1": "Inset alternating double bond.",
-      "resonance-bond-2": "Inset alternating double bond.",
-      "resonance-bond-3": "Inset alternating double bond.",
-      "polar-group": "Polar recognition group."
+      "ligand-outer": "Beveled outer hexagonal small-molecule scaffold.",
+      "ligand-core": "Concentric inner ring plane of the small-molecule ligand.",
+      "pharmacophore-cap": "Flush socketed polar pharmacophore dome integrated onto the upper-right vertex."
     },
     "scope": "Use for small molecule ligand diagrams. Pairs with a gated receptor cavity."
   },
@@ -30,15 +26,11 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Yellow identifies the aromatic scaffold and red indicates the polar substituent.",
+      "rationale": "A double-walled yellow hexagonal ligand token integrates a flush muted-red polar pharmacophore cap.",
       "fills": {
-        "polar-bond": "#9a813c",
-        "ligand-bevel": "#e7dab6",
-        "aromatic-ring": "#f7f2e3",
-        "resonance-bond-1": "#9a813c",
-        "resonance-bond-2": "#9a813c",
-        "resonance-bond-3": "#9a813c",
-        "polar-group": "#e2bfbb"
+        "ligand-outer": "#e7dab6",
+        "ligand-core": "#f7f2e3",
+        "pharmacophore-cap": "#c8867e"
       }
     },
     {
@@ -46,13 +38,9 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "polar-bond": "#9a813c",
-        "ligand-bevel": "#e7dab6",
-        "aromatic-ring": "#f7f2e3",
-        "resonance-bond-1": "#9a813c",
-        "resonance-bond-2": "#9a813c",
-        "resonance-bond-3": "#9a813c",
-        "polar-group": "#e3caba"
+        "ligand-outer": "#c1dcc9",
+        "ligand-core": "#e8f3eb",
+        "pharmacophore-cap": "#c89c7e"
       }
     }
   ],

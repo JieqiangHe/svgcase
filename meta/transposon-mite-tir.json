@@ -15,18 +15,14 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Inward terminal inverted repeats flank a short spacer inside a target site duplication.",
+    "biology": "Inward-facing terminal inverted repeats occupy a compact MITE cassette flanked by target site duplications along the DNA axis.",
     "parts": {
-      "dna-backbone": "Genomic DNA axis.",
-      "mite-cassette": "Nonautonomous DNA transposon.",
-      "target-site-duplication-left": "Duplicated host target sequence on the left.",
-      "target-site-duplication-right": "Duplicated host target sequence on the right.",
-      "tir-left": "Inward-facing terminal inverted repeat on the left.",
-      "tir-right": "Inward-facing terminal inverted repeat on the right.",
-      "at-spacer": "AT-rich internal sequence.",
-      "spacer-pair-1": "Internal base pair.",
-      "spacer-pair-2": "Internal base pair.",
-      "spacer-pair-3": "Internal base pair."
+      "dna-backbone": "Canonical genomic-track DNA axis.",
+      "tsd-left": "Left target site duplication flanking the insertion.",
+      "tsd-right": "Right target site duplication flanking the insertion.",
+      "transposon-body": "Central miniature inverted-repeat transposable element (MITE) cassette.",
+      "tir-left": "Left inward-facing terminal inverted repeat.",
+      "tir-right": "Right inward-facing terminal inverted repeat."
     },
     "scope": "Use for MITE diagrams. Pairs with a cis-regulatory motif."
   },
@@ -34,18 +30,14 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Blue host DNA flanks violet inverted repeats and an AT-rich spacer.",
+      "rationale": "Bold red inward terminal inverted repeats sit inside a warm yellow cassette flanked by neutral target-site duplications.",
       "fills": {
         "dna-backbone": "#4b698b",
-        "mite-cassette": "#e7edf3",
-        "target-site-duplication-left": "#c0cedd",
-        "target-site-duplication-right": "#c0cedd",
-        "tir-left": "#9f93b4",
-        "tir-right": "#9f93b4",
-        "at-spacer": "#e7dab6",
-        "spacer-pair-1": "#9a813c",
-        "spacer-pair-2": "#9a813c",
-        "spacer-pair-3": "#9a813c"
+        "tsd-left": "#cbcfd2",
+        "tsd-right": "#cbcfd2",
+        "transposon-body": "#f7f2e3",
+        "tir-left": "#c8867e",
+        "tir-right": "#c8867e"
       }
     },
     {
@@ -53,16 +45,12 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dna-backbone": "#655681",
-        "mite-cassette": "#ece9f1",
-        "target-site-duplication-left": "#ccc5d8",
-        "target-site-duplication-right": "#ccc5d8",
-        "tir-left": "#8db9b3",
-        "tir-right": "#8db9b3",
-        "at-spacer": "#e7dab6",
-        "spacer-pair-1": "#9a813c",
-        "spacer-pair-2": "#9a813c",
-        "spacer-pair-3": "#9a813c"
+        "dna-backbone": "#4b698b",
+        "tsd-left": "#cbcfd2",
+        "tsd-right": "#cbcfd2",
+        "transposon-body": "#e7edf3",
+        "tir-left": "#9f93b4",
+        "tir-right": "#9f93b4"
       }
     }
   ],

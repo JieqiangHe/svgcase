@@ -14,13 +14,12 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Two opposing concave sockets bridge independent partners.",
+    "biology": "Two symmetric scaffold monomers interlock along the midline to present twin concave amphipathic binding grooves.",
     "parts": {
-      "dimer-spine": "Paired helical scaffold.",
-      "dock-socket-west": "Amphipathic partner-binding groove.",
-      "dock-socket-east": "Amphipathic partner-binding groove.",
-      "keystone": "Central ridge separating the docking sites.",
-      "dimer-interface": "Dimer contact."
+      "adapter-monomer-left": "Left crescent monomer of the dimeric scaffold.",
+      "adapter-monomer-right": "Right crescent monomer of the dimeric scaffold.",
+      "amphipathic-groove-left": "Left concave amphipathic partner-binding groove.",
+      "amphipathic-groove-right": "Right concave amphipathic partner-binding groove."
     },
     "scope": "Use for scaffold protein diagrams. Pairs with a pair of signaling proteins."
   },
@@ -28,13 +27,12 @@
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Twin violet grooves flank a central teal dimer interface.",
+      "rationale": "Paired violet and blue monomers form a symmetric W-cradle lined by deep teal binding grooves.",
       "fills": {
-        "dimer-spine": "#c2dbd8",
-        "dock-socket-west": "#9f93b4",
-        "dock-socket-east": "#9f93b4",
-        "keystone": "#e8f2f1",
-        "dimer-interface": "#4d8981"
+        "adapter-monomer-left": "#ccc5d8",
+        "adapter-monomer-right": "#c0cedd",
+        "amphipathic-groove-left": "#8db9b3",
+        "amphipathic-groove-right": "#8db9b3"
       }
     },
     {
@@ -42,11 +40,10 @@
       "name": "Comparison",
       "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
       "fills": {
-        "dimer-spine": "#c0cedd",
-        "dock-socket-west": "#8db9b3",
-        "dock-socket-east": "#8db9b3",
-        "keystone": "#e7edf3",
-        "dimer-interface": "#4b698b"
+        "adapter-monomer-left": "#c2dbd8",
+        "adapter-monomer-right": "#ccc5d8",
+        "amphipathic-groove-left": "#89a1bd",
+        "amphipathic-groove-right": "#89a1bd"
       }
     }
   ],
