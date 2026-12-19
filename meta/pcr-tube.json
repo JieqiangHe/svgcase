@@ -1,0 +1,64 @@
+{
+  "id": "pcr-tube",
+  "name": "Single 0.2 mL PCR Tube with Flat Optical Cap",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "pcr-amplification-tube",
+    "single-pcr-tube",
+    "optical-cap-pcr-tube",
+    "amplification-tube"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of an individual **0.2 mL thin-wall polypropylene PCR amplification tube** with attached flat optical cap: a rolled seating **collar** (`pcr-tube-collar`), a straight-walled cylindrical **barrel** flowing through a G1 taper into a conical bottom (`pcr-tube-body`) that seats into the thermal-cycler block well, a molded side **hinge strap** (`pcr-tube-hinge`) joining the overhanging snap-down **flat cap** (`pcr-tube-cap`), and the small aqueous **reaction mix** (`pcr-tube-liquid`, typically 10–50 µL of template, primers, dNTPs, polymerase and buffer) settled in the conical bottom beneath a concave **meniscus** (`meniscus-back`). Thin walls maximize heat transfer during denaturation–annealing–extension cycling; the flat optical cap enables qPCR fluorescence reading.",
+    "parts": {
+      "pcr-tube-body": "Thin-wall polypropylene tube with cylindrical barrel and conical bottom well seat.",
+      "pcr-tube-collar": "Rolled upper rim collar sealing against the snapped-down cap.",
+      "meniscus-back": "Rear concave meniscus waterline arc.",
+      "pcr-tube-liquid": "Aqueous PCR reaction mix (10–50 µL) settled in the conical bottom.",
+      "pcr-tube-hinge": "Molded integral polypropylene hinge strap on the cap side.",
+      "pcr-tube-cap": "Overhanging flat optical snap-cap for qPCR fluorescence reading."
+    },
+    "scope": "Closed liquid-filled base icon of the single 0.2 mL PCR tube; the pipetting state is `pcr-tube-open` and the sealed empty state is `pcr-tube-empty`. Single-tube companion to the 8-tube `pcr-tube-strip` (high-throughput runs) and the 1.5 mL `microcentrifuge-tube` (pre/post-amplification handling); harmonized with `qpcr-system` for thermal-cycling schematics."
+  },
+  "palettes": [
+    {
+      "id": "mineral-glass-sky-mastermix-pcr-tube",
+      "name": "Mineral Clear Tube & Sky Master-Mix Palette",
+      "rationale": "Mineral tokens per DESIGN.md 5.1: plastic consumable in neutral tones (`pcr-tube-body` neutral-1, `pcr-tube-collar` and `pcr-tube-hinge` neutral-2, `pcr-tube-cap` neutral-3 matching the Mono fill-deep cap) and aqueous master mix in blue (liquid blue-2 `#c0cedd`, meniscus blue-3 `#89a1bd`), with tone parity to the Mono edition.",
+      "fills": {
+        "pcr-tube-body": "#ebedef",
+        "pcr-tube-collar": "#cbcfd2",
+        "pcr-tube-hinge": "#cbcfd2",
+        "pcr-tube-cap": "#9da3aa",
+        "meniscus-back": "#89a1bd",
+        "pcr-tube-liquid": "#c0cedd"
+      }
+    },
+    {
+      "id": "sybr-green-mastermix-pcr-tube",
+      "name": "SYBR Green qPCR Master-Mix Palette",
+      "rationale": "Intercalating-dye qPCR master mix in Mineral green tokens (liquid green-2 `#c1dcc9`, meniscus green-3 `#8bbb9a`) for fluorescence-assay schematics.",
+      "fills": {
+        "pcr-tube-body": "#ebedef",
+        "pcr-tube-collar": "#cbcfd2",
+        "pcr-tube-hinge": "#cbcfd2",
+        "pcr-tube-cap": "#9da3aa",
+        "meniscus-back": "#8bbb9a",
+        "pcr-tube-liquid": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pcr-tube-open",
+      "pcr-tube-empty",
+      "pcr-tube-strip",
+      "microcentrifuge-tube",
+      "qpcr-system",
+      "pcr-thermal-cycle"
+    ]
+  }
+}
