@@ -462,6 +462,23 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   border-color: var(--onb);
   color: var(--fg);
 }
+.grid-ket-btn {
+  flex: none;
+  height: 22px;
+  padding: 0 7px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--h4);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 22px;
+  white-space: nowrap;
+}
+.grid-ket-btn:hover {
+  background: var(--btnh);
+  color: var(--fg);
+}
 
 /* Topbar Categories dropdown pill + floating popover menu */
 .cat-wrap {
@@ -3267,6 +3284,7 @@ html.in-embed .seg-report .report-nav-btn span {
           <span id="gridCount" class="grid-count"></span>
           <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
         </div>
+        <button id="btnGridDrawMol" type="button" class="grid-ket-btn embed-only" hidden>Draw molecule…</button>
       </div>
 
       <div id="catalogPane" class="catalog-pane">
@@ -3531,7 +3549,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.7.3"></script>
+<script src="catalog-core.js?v=1.7.4"></script>
 <script>
 'use strict';
 
@@ -3581,6 +3599,7 @@ const state = {
   libsOpen: false,
   reportOpen: false,
   lang: new URLSearchParams(window.__SC_PRE_QUERY || location.search).get('lang') === 'zh' ? 'zh' : 'en',
+  hostKetcher: false,
   canvasSelection: null,
   pendingSelect: null
 };
@@ -3709,6 +3728,16 @@ function updateEmbedLabels() {
     const tip = zh ? '元素详情' : 'Element details';
     inspBtn.title = tip;
     inspBtn.setAttribute('aria-label', tip);
+  }
+  const molLabel = zh ? '绘制分子…' : 'Draw molecule…';
+  const gridMolBtn = $('btnGridDrawMol');
+  if (gridMolBtn) {
+    gridMolBtn.textContent = molLabel;
+    gridMolBtn.hidden = !(state.hostKetcher && state.category === 'molecules-marks');
+  }
+  const emptyMolBtn = $('btnEmptyDrawMol');
+  if (emptyMolBtn) {
+    emptyMolBtn.textContent = molLabel;
   }
 }
 
@@ -3968,10 +3997,10 @@ if (IN_EMBED) {
     if (!d || typeof d !== 'object' || d.ns !== EMBED_NS) return;
     if (d.type === 'hello') {
       if (d.theme === 'dark' || d.theme === 'light') applyTheme(d.theme === 'dark', false);
-      if (d.lang === 'zh' || d.lang === 'en') {
-        state.lang = d.lang;
-        updateEmbedLabels();
-      }
+      if (d.lang === 'zh' || d.lang === 'en') state.lang = d.lang;
+      if ('ketcher' in d) state.hostKetcher = Boolean(d.ketcher);
+      updateEmbedLabels();
+      if (!state.filtered.length && state.manifest.length) renderCurrentPage(false);
       if ('selection' in d) applyCanvasSelection(d.selection);
     } else if (d.type === 'theme') {
       if (d.theme === 'dark' || d.theme === 'light') applyTheme(d.theme === 'dark', true);
@@ -4421,6 +4450,10 @@ function updateGridHeader() {
   $('gridCount').textContent = hasFilter ? `${matched} / ${total}` : String(total);
   $('btnClearFilters').hidden = !hasFilter;
   $('btnToggleCats').classList.toggle('has-cat', state.category !== 'all');
+  const gridMolBtn = $('btnGridDrawMol');
+  if (gridMolBtn) {
+    gridMolBtn.hidden = !(IN_EMBED && state.hostKetcher && state.category === 'molecules-marks');
+  }
 }
 
 function totalPages() {
@@ -4605,8 +4638,15 @@ function renderCurrentPage(resetScroll = false) {
     const q = state.query.trim();
     const shortQ = q.length > 26 ? `${q.slice(0, 26)}` : q;
     const reqLabel = q ? `Request "${escHtml(shortQ)}"` : 'Request an element';
-    empty.innerHTML = `<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnEmptyRequest" class="empty-pri">${reqLabel}</button><button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>`;
+    const molBtn = IN_EMBED && state.hostKetcher
+      ? `<button type="button" id="btnEmptyDrawMol">${embedIsZh() ? '绘制分子…' : 'Draw molecule…'}</button>`
+      : '';
+    empty.innerHTML = `<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnEmptyRequest" class="empty-pri">${reqLabel}</button>${molBtn}<button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>`;
     grid.appendChild(empty);
+    const emptyMol = $('btnEmptyDrawMol');
+    if (emptyMol) {
+      emptyMol.onclick = () => embedPost({ type: 'open-ketcher' });
+    }
     $('btnEmptyRequest').onclick = () => {
       scLog('search-empty', q || '(filtered)');
       openReport({
@@ -6346,6 +6386,8 @@ async function init() {
     $('btnEmbedLocate').onclick = () => {
       if (state.canvasSelection) handleHostSelect(state.canvasSelection);
     };
+    const gridMolBtn = $('btnGridDrawMol');
+    if (gridMolBtn) gridMolBtn.onclick = () => embedPost({ type: 'open-ketcher' });
     attachEmbedDrag($('stageFrame'), () => {
       const p = buildCurrentPayload();
       if (p) return p;
