@@ -1,0 +1,111 @@
+{
+  "id": "electrophoresis-tank-vertical-front",
+  "name": "Vertical Slab Gel Electrophoresis Tank, Front Elevation (Running State)",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "running-vertical-gel-tank",
+    "sds-page-running",
+    "protein-gel-separation",
+    "mini-protean-front",
+    "slab-gel-cell-running"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of the **vertical slab gel electrophoresis tank** during a run, seen through the transparent **safety lid** (`tank-lid`) that carries the two **power leads** (`lead-cathode`, `lead-anode`). The clear **tank** (`tank-body`, `tank-rim`) holds the anode **running buffer** (`lower-buffer`) with the **anode wire** (`electrode-anode`) on its floor. The **gel-running module** (`upper-chamber`) filled with cathode **running buffer** (`upper-buffer`) and the **cathode wire** (`electrode-cathode`) carries the clamped **glass-plate cassette** (`gel-cassette`, `cassette-clamps`) whose sample wells open into the upper buffer. In the **resolving gel** (`resolving-gel`) below the **stacking gel** (`stacking-gel`) and the emptied **sample wells** (`sample-wells`), **SDS-protein bands** (`protein-bands`) migrate downward toward the anode (`+`): a four-band marker ladder and three sample lanes.",
+    "parts": {
+      "tank-body": "Clear acrylic lower (anode) buffer tank seen front-on.",
+      "tank-rim": "Tank rim passing in front of the immersed module.",
+      "lower-buffer": "Anode running buffer seen through the front wall.",
+      "upper-chamber": "Gel-running module standing on the tank floor and forming the upper buffer chamber.",
+      "upper-buffer": "Cathode running buffer overlying the sample wells and seen between the plate tops.",
+      "gel-cassette": "Front (outer) glass plate of the gel cassette seen face-on as a frame around the gel; the short plate of the sandwich faces the upper buffer chamber.",
+      "stacking-gel": "Large-pore stacking gel (4-5 percent T) holding the sample wells.",
+      "resolving-gel": "Small-pore resolving gel (10-12 percent T) where proteins are separated.",
+      "sample-wells": "Four comb-formed sample wells emptied into the gel.",
+      "protein-bands": "SDS-protein bands migrating down the lanes: a four-band marker ladder and three sample lanes.",
+      "cassette-clamps": "Pair of spring clamps pressing the cassette against the module gasket.",
+      "electrode-cathode": "Platinum cathode wire behind the loading slots, marked `-`.",
+      "electrode-anode": "Platinum anode wire along the tank floor, marked `+`.",
+      "tank-lid": "Transparent safety lid seated on the rim, drawn as an unfilled silhouette.",
+      "lead-cathode": "Black cathode power lead leaving the lid.",
+      "lead-anode": "Red anode power lead leaving the lid.",
+      "polarity-labels": "Cathode (`-`) and anode (`+`) marks beside the electrode wires."
+    },
+    "scope": "Running state in front elevation, matched with the side section `electrophoresis-tank-vertical`; the lid-free loading state is `electrophoresis-tank-vertical-open`. Pairs with `electrophoresis-tank`, `western-blot-membrane`, and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-teal-protein-running-gel",
+      "name": "Mineral Teal Protein Bands & Blue Running Buffer",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: tank and glass plate neutral-1 / white (Mono fill), rim and clamps neutral-2, module neutral-3 (fill-deep), running buffers and wells blue-2, gel zones blue-1 / blue-3, SDS-protein bands in the first protein-subunit family teal-4 (solid markers), lid silhouette neutral-4, black cathode (neutral-4) and red anode (red-4).",
+      "fills": {
+        "tank-body": "#ebedef",
+        "tank-rim": "#cbcfd2",
+        "lower-buffer": "#c0cedd",
+        "upper-chamber": "#9da3aa",
+        "upper-buffer": "#c0cedd",
+        "gel-cassette": "#ffffff",
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "sample-wells": "#c0cedd",
+        "band-1": "#4d8981",
+        "band-2": "#4d8981",
+        "band-3": "#4d8981",
+        "band-4": "#4d8981",
+        "band-5": "#4d8981",
+        "band-6": "#4d8981",
+        "band-7": "#4d8981",
+        "band-8": "#4d8981",
+        "cassette-clamps": "#cbcfd2",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e",
+        "tank-lid": "#606b76",
+        "lead-cathode": "#606b76",
+        "lead-anode": "#98473e"
+      }
+    },
+    {
+      "id": "violet-protein-running-gel",
+      "name": "Violet Protein Bands Variant",
+      "rationale": "Second protein-subunit family: SDS-protein bands recolored to violet-4 (solid markers) for figures that already use teal for other protein subunits; all other parts keep the Mineral tokens and tone parity of the first palette.",
+      "fills": {
+        "tank-body": "#ebedef",
+        "tank-rim": "#cbcfd2",
+        "lower-buffer": "#c0cedd",
+        "upper-chamber": "#9da3aa",
+        "upper-buffer": "#c0cedd",
+        "gel-cassette": "#ffffff",
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "sample-wells": "#c0cedd",
+        "band-1": "#655681",
+        "band-2": "#655681",
+        "band-3": "#655681",
+        "band-4": "#655681",
+        "band-5": "#655681",
+        "band-6": "#655681",
+        "band-7": "#655681",
+        "band-8": "#655681",
+        "cassette-clamps": "#cbcfd2",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e",
+        "tank-lid": "#606b76",
+        "lead-cathode": "#606b76",
+        "lead-anode": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "electrophoresis-tank-vertical",
+      "electrophoresis-tank-vertical-open",
+      "electrophoresis-tank",
+      "western-blot-membrane"
+    ],
+    "matchedViews": [
+      "electrophoresis-tank-vertical"
+    ]
+  }
+}

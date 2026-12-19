@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#9da3aa }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#ffffff }
+    .c7 { fill:#cbcfd2 }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#3c444d }
+    .c4.ink { stroke:#365c82 }
+    .c5.ink { stroke:#2c435d }
+    .c6.ink { stroke:#605757 }
+    .c7.ink { stroke:#4c5862 }
+  </style>
+  <g id="electrophoresis-tank-vertical-open">
+    <!-- Clear acrylic lower (anode) buffer tank seen front-on, lid removed for sample loading -->
+    <path id="tank-body" class="c1 ink" d="M33 132 H223 V204 C223 211 217 216 210 216 H46 C39 216 33 211 33 204 Z" />
+    <!-- Lower running buffer with meniscus, seen through the front wall -->
+    <path id="lower-buffer" class="c2 ink" d="M39 156 Q128 150 217 156 V204 C217 210 213 210 210 210 H46 C43 210 39 210 39 204 Z" />
+    <!-- Upper (cathode) buffer chamber: gel-running module standing on the tank floor -->
+    <path id="upper-chamber" class="c3 ink" d="M74 44 C74 41 76 40 79 40 H177 C180 40 182 41 182 44 V210 H74 Z" />
+    <!-- Upper running buffer seen between the plate tops, over the loading slots -->
+    <path id="upper-buffer" class="c2 ink" d="M84 52 Q128 47 172 52 V80 H84 Z" />
+    <!-- Polyacrylamide gel seen through the front plate: one continuous body, stacking and resolving zones joined by a 1 px seam -->
+    <rect id="stacking-gel" class="c4 ink detail" x="90" y="88" width="76" height="28" />
+    <rect id="resolving-gel" class="c5 ink detail" x="90" y="116" width="76" height="60" />
+    <!-- Front (outer) glass plate of the cassette seen face-on as a frame around the gel; the short plate of the sandwich faces the upper buffer chamber -->
+    <path id="gel-cassette" class="c6 ink" d="M84 83 C84 81 86 80 88 80 H168 C170 80 172 81 172 83 V184 H84 Z M90 88 V176 H166 V88 Z" />
+    <g id="sample-wells">
+      <rect id="sample-well-1" class="c2 ink detail" x="95" y="88" width="12" height="8" rx="2" />
+      <rect id="sample-well-2" class="c2 ink detail" x="113" y="88" width="12" height="8" rx="2" />
+      <rect id="sample-well-3" class="c2 ink detail" x="131" y="88" width="12" height="8" rx="2" />
+      <rect id="sample-well-4" class="c2 ink detail" x="149" y="88" width="12" height="8" rx="2" />
+    </g>
+    <g id="cassette-clamps">
+      <rect id="clamp-1" class="c7 ink" x="66" y="88" width="8" height="28" rx="3" />
+      <rect id="clamp-2" class="c7 ink" x="182" y="88" width="8" height="28" rx="3" />
+    </g>
+    <!-- Tank rim passing in front of the module -->
+    <path id="tank-rim" class="c7 ink" d="M33 132 V126 C33 123 35 122 38 122 H218 C221 122 223 123 223 126 V132 Z" />
+    <!-- Platinum wires: cathode behind the loading slots, anode along the tank floor -->
+    <path id="electrode-cathode" class="ink s1" fill="none" d="M84 66 H172" />
+    <path id="electrode-anode" class="ink s2" fill="none" d="M39 198 H74 M182 198 H217" />
+    <g id="polarity-labels">
+      <text id="label-cathode" class="solid" x="128" y="77" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+      <text id="label-anode" class="solid" x="56" y="192" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+    </g>
+  </g>
+</svg>

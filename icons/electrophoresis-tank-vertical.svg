@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="electrophoresis-tank-vertical">
+    <!-- Clear acrylic lower (anode) buffer chamber in section: 8 px wall, rounded outer floor -->
+    <path id="tank-wall" class="fill ink" d="M66 76 H74 V216 C74 220 77 222 81 222 H175 C179 222 182 220 182 216 V76 H190 V216 C190 223 184 230 177 230 H79 C72 230 66 223 66 216 Z" />
+    <!-- Lower running buffer under a meniscus, routed around the submerged cassette foot -->
+    <path id="lower-buffer" class="fill-accent ink" d="M74 162 Q96 156 117 162 V200 H139 V162 Q161 156 182 162 V216 C182 220 179 222 175 222 H81 C77 222 74 220 74 216 Z" />
+    <!-- Upper (cathode) buffer chamber: core halves hooked on the tank rim, floor sealed around the cassette -->
+    <g id="upper-chamber">
+      <path id="chamber-left" class="fill-deep ink" d="M74 76 H98 V144 H117 V152 H92 V84 H74 Z" />
+      <path id="chamber-right" class="fill-deep ink" d="M182 76 H158 V144 H139 V152 H164 V84 H182 Z" />
+    </g>
+    <!-- Polyacrylamide gel between the plates: one continuous body, stacking and resolving zones joined by a 1 px seam -->
+    <rect id="stacking-gel" class="fill ink detail" x="123" y="114" width="10" height="16" />
+    <rect id="resolving-gel" class="fill-deep ink detail" x="123" y="130" width="10" height="70" />
+    <!-- Glass plates of the gel cassette, edge-on -->
+    <g id="glass-plates">
+      <rect id="glass-plate-1" class="fill ink" x="117" y="106" width="6" height="94" />
+      <rect id="glass-plate-2" class="fill ink" x="133" y="106" width="6" height="94" />
+    </g>
+    <!-- Upper running buffer filling the trough, the loading slot and the sample well -->
+    <path id="upper-buffer" class="fill-accent ink" d="M98 88 Q128 82 158 88 V144 H139 V106 H133 V114 H123 V106 H117 V144 H98 Z" />
+    <!-- Platinum wires: cathode across the upper chamber, anode along the tank floor; polarity marks sit in the wire gaps -->
+    <path id="electrode-cathode" class="ink" fill="none" d="M98 98 H118 M138 98 H158" />
+    <path id="electrode-anode" class="ink" fill="none" d="M74 212 H118 M138 212 H182" />
+    <!-- Safety lid seated on the tank rim and chamber frame, with both power leads -->
+    <path id="tank-lid" class="fill-accent ink" d="M62 76 V68 C62 65 64 64 67 64 H189 C192 64 194 65 194 68 V76 Z" />
+    <path id="lead-cathode" class="ink" fill="none" d="M110 64 V48 C110 36 104 30 92 24" />
+    <path id="lead-anode" class="ink" fill="none" d="M146 64 V48 C146 36 152 30 164 24" />
+    <g id="polarity-labels">
+      <text id="label-cathode" class="solid" x="128" y="102" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+      <text id="label-anode" class="solid" x="128" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+    </g>
+  </g>
+</svg>

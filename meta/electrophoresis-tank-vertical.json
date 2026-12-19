@@ -1,0 +1,86 @@
+{
+  "id": "electrophoresis-tank-vertical",
+  "name": "Vertical Slab Gel Electrophoresis Tank in Side Section",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "vertical-gel-tank",
+    "sds-page-tank",
+    "protein-electrophoresis-cell",
+    "page-apparatus",
+    "vertical-slab-cell",
+    "mini-protean-cell"
+  ],
+  "description": {
+    "biology": "Pure 2D side cross-section of a **vertical slab gel electrophoresis tank** for SDS-PAGE, native PAGE, or gradient gels, shown in the closed running state. A clear acrylic **lower buffer chamber** (`tank-wall`) holds the anode **running buffer** (`lower-buffer`); the narrower **upper buffer chamber** (`upper-chamber`) hooks onto the tank rim and holds the cathode **running buffer** (`upper-buffer`). A **glass-plate cassette** (`glass-plates`) with a **stacking gel** (`stacking-gel`) over a **resolving gel** (`resolving-gel`) hangs through the sealed slot of the chamber floor, so the sample well opens into the upper buffer while the gel foot dips into the lower buffer. The **cathode wire** (`electrode-cathode`) spans the upper chamber and the **anode wire** (`electrode-anode`) runs along the tank floor. SDS-coated proteins are negatively charged and migrate downward, from the cathode (`-`) reservoir through the gel toward the anode (`+`). A **safety lid** (`tank-lid`) with two **power leads** (`lead-cathode`, `lead-anode`) covers the open chambers.",
+    "parts": {
+      "tank-wall": "Clear acrylic lower (anode) buffer chamber wall in section.",
+      "lower-buffer": "Anode running buffer filling the lower chamber under a meniscus.",
+      "upper-chamber": "Cathode buffer chamber core hooked on the tank rim, with a floor slot sealed around the cassette.",
+      "upper-buffer": "Cathode running buffer filling the upper chamber, the loading slot, and the sample well.",
+      "glass-plates": "Pair of glass plates of the gel cassette, seen edge-on.",
+      "stacking-gel": "Large-pore stacking gel (4-5 percent T) beneath the sample well.",
+      "resolving-gel": "Small-pore resolving gel (10-12 percent T) where proteins are separated.",
+      "electrode-cathode": "Platinum cathode wire spanning the upper chamber, marked `-`.",
+      "electrode-anode": "Platinum anode wire along the tank floor, marked `+`.",
+      "tank-lid": "Safety lid seated on the tank rim and chamber frame.",
+      "lead-cathode": "Black cathode power lead leaving the lid.",
+      "lead-anode": "Red anode power lead leaving the lid.",
+      "polarity-labels": "Cathode (`-`) and anode (`+`) marks set into the electrode wires."
+    },
+    "scope": "Closed running state in orthographic side section. The lid-free loading state in front elevation is `electrophoresis-tank-vertical-open`, the running front elevation is `electrophoresis-tank-vertical-front`, and the horizontal submarine rig is `electrophoresis-tank`; pairs with `western-blot-membrane` and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-clear-acrylic-blue-buffer",
+      "name": "Mineral Clear Acrylic & Blue Running Buffer",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: clear acrylic tank and glass plates in neutral-1 / white (Mono fill), lid neutral-2 (fill-accent), chamber core neutral-3 (fill-deep), running buffers blue-2 (liquids) and gel zones blue-1 / blue-3. Polarity follows standard laboratory coding with a black cathode (neutral-4) and a red anode (red-4).",
+      "fills": {
+        "tank-wall": "#ebedef",
+        "lower-buffer": "#c0cedd",
+        "upper-chamber": "#9da3aa",
+        "glass-plates": "#ffffff",
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "upper-buffer": "#c0cedd",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e",
+        "tank-lid": "#cbcfd2",
+        "lead-cathode": "#606b76",
+        "lead-anode": "#98473e"
+      }
+    },
+    {
+      "id": "teal-running-buffer",
+      "name": "Teal Running Buffer Variant",
+      "rationale": "Same neutral hardware with running buffers and gel zones recolored to the Mineral teal family (teal-1 / teal-2 / teal-3) to harmonize with teal protein subunits in native-PAGE schematics, keeping tone parity.",
+      "fills": {
+        "tank-wall": "#ebedef",
+        "lower-buffer": "#c2dbd8",
+        "upper-chamber": "#9da3aa",
+        "glass-plates": "#ffffff",
+        "stacking-gel": "#e8f2f1",
+        "resolving-gel": "#8db9b3",
+        "upper-buffer": "#c2dbd8",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e",
+        "tank-lid": "#cbcfd2",
+        "lead-cathode": "#606b76",
+        "lead-anode": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "electrophoresis-tank",
+      "electrophoresis-tank-vertical-open",
+      "western-blot-membrane",
+      "micropipette"
+    ],
+    "matchedViews": [
+      "electrophoresis-tank-vertical-front"
+    ]
+  }
+}

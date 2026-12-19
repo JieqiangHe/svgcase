@@ -1,0 +1,84 @@
+{
+  "id": "electrophoresis-tank-vertical-open",
+  "name": "Vertical Slab Gel Electrophoresis Tank, Front Elevation (Loading State)",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "open-vertical-gel-tank",
+    "gel-loading-state",
+    "sds-page-loading",
+    "vertical-gel-cell-open",
+    "slab-gel-module"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of the **vertical slab gel electrophoresis tank** with the lid removed for sample loading. The clear acrylic **tank** (`tank-body`, `tank-rim`) holds the anode **running buffer** (`lower-buffer`). The **gel-running module** (`upper-chamber`) stands on the tank floor, filled with cathode **running buffer** (`upper-buffer`) above the plate tops and carrying the **cathode wire** (`electrode-cathode`). A **glass-plate cassette** (`gel-cassette`) is pressed onto the module by two spring **clamps** (`cassette-clamps`); through the front plate the **stacking gel** (`stacking-gel`) with four empty **sample wells** (`sample-wells`) and the **resolving gel** (`resolving-gel`) are visible. The **anode wire** (`electrode-anode`) runs along the tank floor; samples loaded into the wells will migrate downward toward the anode (`+`).",
+    "parts": {
+      "tank-body": "Clear acrylic lower (anode) buffer tank seen front-on.",
+      "tank-rim": "Tank rim passing in front of the immersed module.",
+      "lower-buffer": "Anode running buffer seen through the front wall.",
+      "upper-chamber": "Gel-running module standing on the tank floor and forming the upper buffer chamber.",
+      "upper-buffer": "Cathode running buffer seen between the plate tops.",
+      "gel-cassette": "Front (outer) glass plate of the gel cassette seen face-on as a frame around the gel; the short plate of the sandwich faces the upper buffer chamber.",
+      "stacking-gel": "Large-pore stacking gel (4-5 percent T) holding the sample wells.",
+      "resolving-gel": "Small-pore resolving gel (10-12 percent T) where proteins are separated.",
+      "sample-wells": "Four empty comb-formed sample wells awaiting loading.",
+      "cassette-clamps": "Pair of spring clamps pressing the cassette against the module gasket.",
+      "electrode-cathode": "Platinum cathode wire behind the loading slots, marked `-`.",
+      "electrode-anode": "Platinum anode wire along the tank floor, marked `+`.",
+      "polarity-labels": "Cathode (`-`) and anode (`+`) marks beside the electrode wires."
+    },
+    "scope": "Lid-free loading state in front elevation of the tank sectioned in `electrophoresis-tank-vertical`; the running state with the lid on is `electrophoresis-tank-vertical-front`. Loading pairs with `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-clear-acrylic-blue-buffer-open",
+      "name": "Mineral Clear Acrylic & Blue Running Buffer",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity, matching `electrophoresis-tank-vertical`: tank and glass plate in neutral-1 / white (Mono fill), rim and clamps neutral-2 (fill-accent), module neutral-3 (fill-deep), running buffers and wells blue-2, gel zones blue-1 / blue-3, black cathode (neutral-4) and red anode (red-4).",
+      "fills": {
+        "tank-body": "#ebedef",
+        "tank-rim": "#cbcfd2",
+        "lower-buffer": "#c0cedd",
+        "upper-chamber": "#9da3aa",
+        "upper-buffer": "#c0cedd",
+        "gel-cassette": "#ffffff",
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "sample-wells": "#c0cedd",
+        "cassette-clamps": "#cbcfd2",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e"
+      }
+    },
+    {
+      "id": "teal-running-buffer-open",
+      "name": "Teal Running Buffer Variant",
+      "rationale": "Same neutral hardware with running buffers, wells, and gel zones recolored to the Mineral teal family (teal-1 / teal-2 / teal-3) to harmonize with teal protein subunits in native-PAGE schematics, keeping tone parity.",
+      "fills": {
+        "tank-body": "#ebedef",
+        "tank-rim": "#cbcfd2",
+        "lower-buffer": "#c2dbd8",
+        "upper-chamber": "#9da3aa",
+        "upper-buffer": "#c2dbd8",
+        "gel-cassette": "#ffffff",
+        "stacking-gel": "#e8f2f1",
+        "resolving-gel": "#8db9b3",
+        "sample-wells": "#c2dbd8",
+        "cassette-clamps": "#cbcfd2",
+        "electrode-cathode": "#606b76",
+        "electrode-anode": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "electrophoresis-tank-vertical",
+      "electrophoresis-tank",
+      "micropipette"
+    ],
+    "matchedViews": [
+      "electrophoresis-tank-vertical"
+    ]
+  }
+}
