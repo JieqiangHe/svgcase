@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pcr-tube-empty">
+    <!-- Thin-wall polypropylene barrel flowing through a G1 taper into the conical thermal-cycler-block seat, empty clear lumen -->
+    <path id="pcr-tube-body" class="fill ink" d="M96 43 H164 V118 C164 138 152 170 143 198 C140 206 135 210 131 210 C127 210 122 206 119 198 C110 170 98 138 96 118 Z" />
+    <!-- Rolled upper rim collar sealing against the snapped-down cap -->
+    <path id="pcr-tube-collar" class="fill-accent ink" d="M92 40 C92 38 94 37 96 37 H164 C166 37 168 38 168 40 C168 42 166 43 164 43 H96 C94 43 92 42 92 40 Z" />
+    <!-- Molded integral polypropylene hinge strap on the cap side -->
+    <path id="pcr-tube-hinge" class="fill-accent ink" d="M162 26 C169 26 173 31 172 38 C171 43 168 46 162 46 L162 40 C165 40 166 38 166 35 C166 32 164 30 162 30 Z" />
+    <!-- Overhanging flat optical snap-cap for qPCR fluorescence reading -->
+    <rect id="pcr-tube-cap" class="fill-deep ink" x="90" y="24" width="80" height="16" rx="5" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "id": "pcr-tube-open",
+  "name": "Single 0.2 mL PCR Tube, Open (Pipetting State)",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "open-pcr-tube",
+    "pcr-tube-pipetting",
+    "pcr-tube-loading"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of the **open state** of the `pcr-tube`: the flat optical **cap** (`pcr-tube-cap`) is flipped back about 150 degrees on its molded side **hinge strap** (`pcr-tube-hinge`), exposing the chamfered **sealing plug** (`cap-sealing-plug`) and the rolled seating **collar** (`pcr-tube-collar`) for pipetting template, primers, or master mix into the thin-wall **barrel and conical bottom** (`pcr-tube-body`). The aqueous **reaction mix** (`pcr-tube-liquid`, typically 10–50 µL) settles in the conical bottom beneath a concave **meniscus** (`meniscus-back`).",
+    "parts": {
+      "pcr-tube-body": "Thin-wall polypropylene tube with cylindrical barrel and conical bottom well seat.",
+      "pcr-tube-collar": "Rolled upper rim collar exposed for pipetting access.",
+      "meniscus-back": "Rear concave meniscus waterline arc.",
+      "pcr-tube-liquid": "Aqueous PCR reaction mix (10–50 µL) settled in the conical bottom.",
+      "pcr-tube-hinge": "Molded polypropylene hinge strap flexed open on the cap side.",
+      "cap-sealing-plug": "Chamfered sealing plug exposed inside the flipped-back cap.",
+      "pcr-tube-cap": "Flat optical cap flipped back about 150 degrees on its hinge."
+    },
+    "scope": "Open-cap pipetting state of `pcr-tube`; pair with the closed liquid-filled base icon and the sealed `pcr-tube-empty` for reaction assembly workflows with the `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-glass-sky-mastermix-pcr-tube-open",
+      "name": "Mineral Clear Tube & Sky Master-Mix Palette",
+      "rationale": "Mineral tokens per DESIGN.md 5.1: plastic consumable in neutral tones (`pcr-tube-body` neutral-1, `pcr-tube-collar` and `pcr-tube-hinge` and `pcr-tube-cap` neutral-2, `cap-sealing-plug` neutral-3 matching the Mono fill-deep plug) and aqueous master mix in blue (liquid blue-2 `#c0cedd`, meniscus blue-3 `#89a1bd`), with tone parity to the Mono edition.",
+      "fills": {
+        "pcr-tube-body": "#ebedef",
+        "pcr-tube-collar": "#cbcfd2",
+        "pcr-tube-hinge": "#cbcfd2",
+        "pcr-tube-cap": "#cbcfd2",
+        "cap-sealing-plug": "#9da3aa",
+        "meniscus-back": "#89a1bd",
+        "pcr-tube-liquid": "#c0cedd"
+      }
+    },
+    {
+      "id": "sybr-green-mastermix-pcr-tube-open",
+      "name": "SYBR Green qPCR Master-Mix Palette",
+      "rationale": "Intercalating-dye qPCR master mix in Mineral green tokens (liquid green-2 `#c1dcc9`, meniscus green-3 `#8bbb9a`) for fluorescence-assay loading schematics.",
+      "fills": {
+        "pcr-tube-body": "#ebedef",
+        "pcr-tube-collar": "#cbcfd2",
+        "pcr-tube-hinge": "#cbcfd2",
+        "pcr-tube-cap": "#cbcfd2",
+        "cap-sealing-plug": "#9da3aa",
+        "meniscus-back": "#8bbb9a",
+        "pcr-tube-liquid": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pcr-tube",
+      "pcr-tube-empty",
+      "micropipette",
+      "pcr-tube-strip"
+    ]
+  }
+}

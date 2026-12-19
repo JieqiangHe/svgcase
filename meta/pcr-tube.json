@@ -21,7 +21,7 @@
       "pcr-tube-hinge": "Molded integral polypropylene hinge strap on the cap side.",
       "pcr-tube-cap": "Overhanging flat optical snap-cap for qPCR fluorescence reading."
     },
-    "scope": "Single-tube companion to the 8-tube `pcr-tube-strip` (high-throughput runs) and the 1.5 mL `microcentrifuge-tube` (pre/post-amplification handling); harmonized with `qpcr-system` for thermal-cycling schematics."
+    "scope": "Closed liquid-filled base icon of the single 0.2 mL PCR tube; the pipetting state is `pcr-tube-open` and the sealed empty state is `pcr-tube-empty`. Single-tube companion to the 8-tube `pcr-tube-strip` (high-throughput runs) and the 1.5 mL `microcentrifuge-tube` (pre/post-amplification handling); harmonized with `qpcr-system` for thermal-cycling schematics."
   },
   "palettes": [
     {
@@ -53,6 +53,8 @@
   ],
   "relations": {
     "pairsWith": [
+      "pcr-tube-open",
+      "pcr-tube-empty",
       "pcr-tube-strip",
       "microcentrifuge-tube",
       "qpcr-system",

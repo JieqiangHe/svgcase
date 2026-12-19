@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#cbcfd2 }
+    .c4 { fill:#9da3aa }
+    .s1 { stroke:#89a1bd }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#4c5862 }
+    .c4.ink { stroke:#3c444d }
+  </style>
+  <g id="pcr-tube-open">
+    <!-- Thin-wall polypropylene barrel flowing through a G1 taper into the conical thermal-cycler-block seat -->
+    <path id="pcr-tube-body" class="c1 ink" d="M96 64 H164 V132 C164 152 152 184 143 212 C140 220 135 224 131 224 C127 224 122 220 119 212 C110 184 98 152 96 132 Z" />
+    <!-- Rear meniscus waterline arc behind the 10-50 uL reaction mix settled in the conical bottom -->
+    <path id="meniscus-back" class="ink detail s1" fill="none" d="M96 132 Q130 126 164 132" />
+    <path id="pcr-tube-liquid" class="c2 ink" d="M96 132 Q130 140 164 132 C164 152 152 184 143 212 C140 220 135 224 131 224 C127 224 122 220 119 212 C110 184 98 152 96 132 Z" />
+    <!-- Rolled upper rim collar with the cap swung open for pipetting -->
+    <path id="pcr-tube-collar" class="c3 ink" d="M92 61 C92 59 94 58 96 58 H164 C166 58 168 59 168 61 C168 63 166 64 164 64 H96 C94 64 92 63 92 61 Z" />
+    <!-- Molded integral polypropylene hinge strap flexed open on the cap side -->
+    <path id="pcr-tube-hinge" class="c3 ink" d="M156 66 C164 66 171 60 172 50 L166 47 C165 56 161 60 156 60 Z" />
+    <!-- Chamfered sealing plug exposed inside the flipped-back cap -->
+    <path id="cap-sealing-plug" class="c4 ink" d="M112 27 L150 44 C152 45 152 47 151 49 L148 53 L110 36 C109 35 109 33 110 31 Z" />
+    <!-- Flat optical cap flipped back ~150 degrees on its side hinge -->
+    <path id="pcr-tube-cap" class="c3 ink" d="M166 44 L116 21 C112 19 108 21 107 25 L106 30 C106 33 108 35 111 36 L159 58 C162 59 165 57 165 54 L166 48 Z" />
+  </g>
+</svg>
