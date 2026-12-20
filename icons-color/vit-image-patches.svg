@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#8bbb9a }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#89a1bd }
+    .c7 { fill:#c89c7e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#2d5c3c }
+    .c5.ink { stroke:#987a1f }
+    .c6.ink { stroke:#2c435d }
+    .c7.ink { stroke:#663e23 }
+  </style>
+  <g id="vit-image-patches">
+    <g id="image-patch-grid">
+      <rect id="patch-1" class="c1 ink" x="28" y="80" width="30" height="30" rx="3" />
+      <rect id="patch-2" class="c2 ink" x="60" y="80" width="30" height="30" rx="3" />
+      <rect id="patch-3" class="c1 ink" x="92" y="80" width="30" height="30" rx="3" />
+      <rect id="patch-4" class="c3 ink" x="28" y="112" width="30" height="30" rx="3" />
+      <rect id="patch-5" class="c4 ink" x="60" y="112" width="30" height="30" rx="3" />
+      <rect id="patch-6" class="c3 ink" x="92" y="112" width="30" height="30" rx="3" />
+      <rect id="patch-7" class="c5 ink" x="28" y="144" width="30" height="30" rx="3" />
+      <rect id="patch-8" class="c2 ink" x="60" y="144" width="30" height="30" rx="3" />
+      <rect id="patch-9" class="c6 ink" x="92" y="144" width="30" height="30" rx="3" />
+    </g>
+    <path id="flatten-arrow" class="ink s1" fill="none" d="M132 128 H158 M152 123 L159 128 L152 133" />
+    <rect id="cls-token" class="c7 ink" x="170" y="34" width="54" height="24" rx="5" />
+    <g id="patch-sequence">
+      <rect id="ptok-1" class="c1 ink" x="170" y="66" width="54" height="20" rx="4" />
+      <rect id="ptok-2" class="c2 ink" x="170" y="94" width="54" height="20" rx="4" />
+      <rect id="ptok-3" class="c1 ink" x="170" y="122" width="54" height="20" rx="4" />
+      <rect id="ptok-4" class="c4 ink" x="170" y="150" width="54" height="20" rx="4" />
+      <rect id="ptok-5" class="c3 ink" x="170" y="178" width="54" height="20" rx="4" />
+      <rect id="ptok-6" class="c6 ink" x="170" y="206" width="54" height="20" rx="4" />
+    </g>
+    <text id="label-cls" class="solid" x="197" y="50" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">CLS</text>
+  </g>
+</svg>

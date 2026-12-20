@@ -1,0 +1,69 @@
+{
+  "id": "gan-generator-discriminator",
+  "name": "Generative Adversarial Network (GAN)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "GAN",
+    "generative adversarial network",
+    "generator",
+    "discriminator",
+    "adversarial loss",
+    "minimax"
+  ],
+  "description": {
+    "biology": "**Generative Adversarial Network (GAN)** pairing an expanding Generator (`G`) mapping random noise `z` to synthetic samples against a contracting Discriminator (`D`) distinguishing synthetic outputs from real data while feeding back adversarial gradients.",
+    "parts": {
+      "gan-flow-arrows": "Forward sample routing and curved adversarial gradient feedback arrow.",
+      "latent-noise-z": "Latent Gaussian/uniform noise input node (z).",
+      "generator-net": "Expanding Generator network synthesizing fake candidates (G).",
+      "real-data-box": "Real training distribution sample block.",
+      "discriminator-net": "Contracting Discriminator classifier scoring real vs synthetic samples (D).",
+      "real-fake-gate": "Binary real/fake adversarial loss readout node.",
+      "disc-to-out": "Connector from Discriminator to classification readout.",
+      "label-z": "Latent noise variable (z).",
+      "label-g": "Generator label (G).",
+      "label-d": "Discriminator label (D)."
+    },
+    "scope": "Adversarial generative modeling module. Pairs with `autoencoder-vae-latent` and `diffusion-denoising-process`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Generator / Violet Discriminator / Red Adv)",
+      "rationale": "Teal generator competes against a deep violet discriminator with crimson adversarial gradient feedback.",
+      "fills": {
+        "gan-flow-arrows": "#98473e",
+        "latent-noise-z": "#f7f2e3",
+        "generator-net": "#c2dbd8",
+        "real-data-box": "#e8f3eb",
+        "discriminator-net": "#9f93b4",
+        "real-fake-gate": "#e2bfbb",
+        "disc-to-out": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Generator / Ochre Discriminator)",
+      "rationale": "Lapis generator paired with ochre discriminator.",
+      "fills": {
+        "gan-flow-arrows": "#98623e",
+        "latent-noise-z": "#ebedef",
+        "generator-net": "#c0cedd",
+        "real-data-box": "#e8f2f1",
+        "discriminator-net": "#c89c7e",
+        "real-fake-gate": "#e7dab6",
+        "disc-to-out": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "autoencoder-vae-latent",
+      "diffusion-denoising-process",
+      "encoder-decoder-hourglass"
+    ]
+  }
+}

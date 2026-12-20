@@ -1,0 +1,81 @@
+{
+  "id": "molecular-graph-network",
+  "name": "Molecular Graph Neural Network (MPNN)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "molecular graph",
+    "MPNN",
+    "Chemprop",
+    "drug discovery AI",
+    "QSAR",
+    "ADMET",
+    "cheminformatics GNN"
+  ],
+  "description": {
+    "biology": "Chemical **Message-Passing Neural Network (MPNN)** representing a small-molecule aromatic scaffold (120° hexagonal ring with inset double bonds and two heteroatom substituents) exchanging directed bond messages before graph-level readout into a molecular fingerprint vector.",
+    "parts": {
+      "covalent-bonds": "120° covalent single and aromatic double bonds serving as graph edges.",
+      "message-arcs": "Directed bond-level message-passing update arcs.",
+      "carbon-atoms": "Ring carbon atom vertices (focal bridgehead atoms accented).",
+      "hetero-atoms": "Substituent heteroatom vertices (N/O/halogen functional groups).",
+      "readout-vector": "Graph-pooling molecular embedding vector below the scaffold."
+    },
+    "scope": "AI drug discovery and cheminformatics module. Pairs with `gnn-message-passing`, `drug-target-interaction-ml`, and `active-learning-wetlab-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Neutral Ring / Teal Focal / Crimson Heteroatoms)",
+      "rationale": "Clean pale carbon nodes and crimson/blue heteroatoms pass ochre messages into a multi-tone readout vector.",
+      "fills": {
+        "covalent-bonds": "#606b76",
+        "message-arcs": "#98623e",
+        "atom-c1": "#ebedef",
+        "atom-c4": "#ebedef",
+        "atom-c5": "#ebedef",
+        "atom-c6": "#ebedef",
+        "atom-c2": "#c2dbd8",
+        "atom-c3": "#c2dbd8",
+        "atom-het-1": "#c8867e",
+        "atom-het-2": "#89a1bd",
+        "ro-arrow": "#606b76",
+        "rv-1": "#89a1bd",
+        "rv-2": "#c2dbd8",
+        "rv-3": "#f7f2e3",
+        "rv-4": "#e2bfbb"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Ring / Ochre Heteroatoms)",
+      "rationale": "Violet molecular graph with ochre substituent atoms.",
+      "fills": {
+        "covalent-bonds": "#606b76",
+        "message-arcs": "#4b698b",
+        "atom-c1": "#ece9f1",
+        "atom-c4": "#ece9f1",
+        "atom-c5": "#ece9f1",
+        "atom-c6": "#ece9f1",
+        "atom-c2": "#ccc5d8",
+        "atom-c3": "#ccc5d8",
+        "atom-het-1": "#c89c7e",
+        "atom-het-2": "#8bbb9a",
+        "ro-arrow": "#606b76",
+        "rv-1": "#9f93b4",
+        "rv-2": "#e3caba",
+        "rv-3": "#e8f3eb",
+        "rv-4": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gnn-message-passing",
+      "drug-target-interaction-ml",
+      "active-learning-wetlab-loop"
+    ]
+  }
+}

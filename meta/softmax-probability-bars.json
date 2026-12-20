@@ -1,0 +1,75 @@
+{
+  "id": "softmax-probability-bars",
+  "name": "Softmax Logit-to-Probability Transform",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "softmax",
+    "logits",
+    "probability distribution",
+    "classification head",
+    "temperature scaling",
+    "categorical output"
+  ],
+  "description": {
+    "biology": "**Softmax normalization** transforming unbounded signed raw logits (left, spanning positive and negative values) into a non-negative normalized categorical probability distribution (`Σ = 1`, right) accentuating the top predicted class.",
+    "parts": {
+      "logit-zero": "Zero baseline for raw signed logits.",
+      "raw-logit-bars": "Four unnormalized input logit scores including a negative value.",
+      "softmax-arrow": "Exponential normalization transformation arrow.",
+      "prob-zero": "Zero baseline for normalized output probabilities.",
+      "prob-bars": "Four normalized probability bars summing to 1, with the argmax class emphasized.",
+      "label-logits": "Input logits notation.",
+      "label-probs": "Unit-sum probability notation (Σ = 1)."
+    },
+    "scope": "Classification and token-sampling output head icon. Pairs with `activation-relu-gelu`, `knowledge-distillation-pair`, and `beam-search-decoding`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Logits / Teal Probs / Ochre Peak)",
+      "rationale": "Muted blue logits transform into teal probabilities with a dominant ochre argmax bar.",
+      "fills": {
+        "logit-zero": "#606b76",
+        "lg-1": "#e7edf3",
+        "lg-2": "#c0cedd",
+        "lg-3": "#f5e7e6",
+        "lg-4": "#e7edf3",
+        "softmax-arrow": "#606b76",
+        "prob-zero": "#606b76",
+        "pb-1": "#e8f2f1",
+        "pb-2": "#c89c7e",
+        "pb-3": "#e8f2f1",
+        "pb-4": "#c2dbd8"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Peak / Green Probs)",
+      "rationale": "Violet dominant probability class over green secondary weights.",
+      "fills": {
+        "logit-zero": "#606b76",
+        "lg-1": "#ebedef",
+        "lg-2": "#ccc5d8",
+        "lg-3": "#f5ece5",
+        "lg-4": "#ebedef",
+        "softmax-arrow": "#606b76",
+        "prob-zero": "#606b76",
+        "pb-1": "#e8f3eb",
+        "pb-2": "#9f93b4",
+        "pb-3": "#e8f3eb",
+        "pb-4": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "activation-relu-gelu",
+      "knowledge-distillation-pair",
+      "beam-search-decoding",
+      "mlp-feedforward-network"
+    ]
+  }
+}

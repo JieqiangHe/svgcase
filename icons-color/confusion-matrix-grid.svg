@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ffffff }
+    .c2 { fill:#e2bfbb }
+    .c3 { fill:#89a1bd }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#605757 }
+    .c2.ink { stroke:#81352c }
+    .c3.ink { stroke:#2c435d }
+  </style>
+  <g id="confusion-matrix-grid">
+    <g id="zero-error-cells">
+      <rect id="cm-r1-c3" class="c1 ink detail" x="162" y="54" width="52" height="52" />
+      <rect id="cm-r2-c1" class="c1 ink detail" x="58" y="106" width="52" height="52" />
+      <rect id="cm-r3-c1" class="c1 ink detail" x="58" y="158" width="52" height="52" />
+    </g>
+    <g id="minor-error-cells">
+      <rect id="cm-r1-c2" class="c2 ink detail" x="110" y="54" width="52" height="52" />
+      <rect id="cm-r2-c3" class="c2 ink detail" x="162" y="106" width="52" height="52" />
+      <rect id="cm-r3-c2" class="c2 ink detail" x="110" y="158" width="52" height="52" />
+    </g>
+    <g id="true-positive-diag">
+      <rect id="cm-r1-c1" class="c3 ink detail" x="58" y="54" width="52" height="52" />
+      <rect id="cm-r2-c2" class="c3 ink detail" x="110" y="106" width="52" height="52" />
+      <rect id="cm-r3-c3" class="c3 ink detail" x="162" y="158" width="52" height="52" />
+    </g>
+    <rect id="cm-border" class="ink s1" fill="none" x="58" y="54" width="156" height="156" rx="4" />
+    <text id="label-pred" class="solid" x="136" y="40" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Pred</text>
+    <text id="label-true" class="solid" x="32" y="136" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">True</text>
+  </g>
+</svg>

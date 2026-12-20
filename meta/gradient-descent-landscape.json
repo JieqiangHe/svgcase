@@ -1,0 +1,70 @@
+{
+  "id": "gradient-descent-landscape",
+  "name": "Loss Landscape & Gradient Descent Trajectory",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "gradient descent",
+    "SGD",
+    "Adam",
+    "loss landscape",
+    "optimization",
+    "contour basin",
+    "backpropagation"
+  ],
+  "description": {
+    "biology": "2D topographic **loss-landscape contour basin** with concentric iso-loss rings and a stepped iterative **gradient-descent optimization trajectory** descending orthogonally from initialization into the global minimum.",
+    "parts": {
+      "landscape-frame": "Outer parameter-space frame.",
+      "contour-outer": "High-loss outer topographic contour ring.",
+      "contour-mid": "Intermediate-loss middle contour ring.",
+      "contour-inner": "Low-loss inner basin surrounding the optimum.",
+      "gd-trajectory": "Stepped iterative gradient-descent path with directional arrowhead.",
+      "gd-steps": "Intermediate parameter update iterate points along descent.",
+      "global-minimum": "Converged local/global minimum marker at the basin floor.",
+      "landscape-border": "Crisp outer square frame."
+    },
+    "scope": "Optimization and backpropagation icon (SGD, AdamW, second-order methods). Pairs with `loss-convergence-curve` and `learning-rate-schedule`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Basin / Ochre Descent)",
+      "rationale": "Three-tone lapis contour rings deepen toward the valley floor while an ochre descent trajectory converges on a crimson minimum.",
+      "fills": {
+        "landscape-frame": "#ffffff",
+        "contour-outer": "#e7edf3",
+        "contour-mid": "#c0cedd",
+        "contour-inner": "#89a1bd",
+        "gd-trajectory": "#98623e",
+        "gd-steps": "#f7f2e3",
+        "global-minimum": "#c8867e",
+        "landscape-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Basin / Violet Descent)",
+      "rationale": "Teal topographic depth rings with a violet optimization trace.",
+      "fills": {
+        "landscape-frame": "#ffffff",
+        "contour-outer": "#e8f2f1",
+        "contour-mid": "#c2dbd8",
+        "contour-inner": "#8db9b3",
+        "gd-trajectory": "#655681",
+        "gd-steps": "#f5ece5",
+        "global-minimum": "#c89c7e",
+        "landscape-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "loss-convergence-curve",
+      "learning-rate-schedule",
+      "decision-boundary-svm"
+    ]
+  }
+}

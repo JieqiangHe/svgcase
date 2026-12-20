@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#c0cedd }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#365678 }
+  </style>
+  <g id="tensor-cube-3d">
+    <path id="top-face" class="c1 ink" d="M54 88 L102 48 H206 L158 88 Z" />
+    <path id="side-face" class="c2 ink" d="M158 88 L206 48 V168 L158 208 Z" />
+    <rect id="front-face" class="c3 ink" x="54" y="88" width="104" height="120" rx="2" />
+    <g id="channel-slices">
+      <path id="slice-1" class="ink detail s1" fill="none" d="M66 78 H170 V198" />
+      <path id="slice-2" class="ink detail s1" fill="none" d="M78 68 H182 V188" />
+      <path id="slice-3" class="ink detail s1" fill="none" d="M90 58 H194 V178" />
+    </g>
+    <g id="spatial-grid">
+      <line id="fg-v1" class="ink detail s1" fill="none" x1="89" y1="88" x2="89" y2="208" />
+      <line id="fg-v2" class="ink detail s1" fill="none" x1="123" y1="88" x2="123" y2="208" />
+      <line id="fg-h1" class="ink detail s1" fill="none" x1="54" y1="128" x2="158" y2="128" />
+      <line id="fg-h2" class="ink detail s1" fill="none" x1="54" y1="168" x2="158" y2="168" />
+    </g>
+    <text id="label-h" class="solid" x="36" y="152" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">H</text>
+    <text id="label-w" class="solid" x="106" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">W</text>
+    <text id="label-c" class="solid" x="204" y="196" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+  </g>
+</svg>

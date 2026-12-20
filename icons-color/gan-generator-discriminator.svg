@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#e2bfbb }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#403456 }
+    .c5.ink { stroke:#81352c }
+  </style>
+  <g id="gan-generator-discriminator">
+    <g id="gan-flow-arrows">
+      <path id="z-to-gen" class="ink s1" fill="none" d="M58 68 V88 M53 82 L58 89 L63 82" />
+      <path id="gen-to-disc" class="ink s1" fill="none" d="M104 114 H146 M140 109 L147 114 L140 119" />
+      <path id="real-to-disc" class="ink s1" fill="none" d="M104 186 C126 186 132 152 146 150 M139 146 L147 150 L140 155" />
+      <path id="adv-feedback" class="ink s1" fill="none" d="M186 100 C186 56 138 54 90 78 M97 80 L88 79 L93 72" />
+    </g>
+    <circle id="latent-noise-z" class="c1 ink" cx="58" cy="50" r="18" />
+    <path id="generator-net" class="c2 ink" d="M30 92 L102 82 V146 L30 136 Z" />
+    <rect id="real-data-box" class="c3 ink" x="30" y="166" width="72" height="40" rx="7" />
+    <path id="discriminator-net" class="c4 ink" d="M150 96 L224 112 V152 L150 168 Z" />
+    <circle id="real-fake-gate" class="c5 ink" cx="212" cy="196" r="14" />
+    <path id="disc-to-out" class="ink detail s2" fill="none" d="M212 156 V180" />
+    <text id="label-z" class="solid" x="58" y="55" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">z</text>
+    <text id="label-g" class="solid" x="66" y="119" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">G</text>
+    <text id="label-d" class="solid" x="184" y="137" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">D</text>
+  </g>
+</svg>

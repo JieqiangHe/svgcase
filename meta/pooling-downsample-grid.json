@@ -1,0 +1,81 @@
+{
+  "id": "pooling-downsample-grid",
+  "name": "2D Max / Average Pooling Downsampling",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "max pooling",
+    "average pooling",
+    "subsampling",
+    "downsampling",
+    "2x2 pool",
+    "CNN pooling"
+  ],
+  "description": {
+    "biology": "Spatial **2×2 pooling operation** partitioning a `4×4` feature grid into four non-overlapping quadrants, selecting each quadrant's peak activation, and condensing the map to a `2×2` downsampled output grid.",
+    "parts": {
+      "quad-tl": "Top-left 2×2 pooling window with highlighted maximum cell.",
+      "quad-tr": "Top-right 2×2 pooling window with highlighted maximum cell.",
+      "quad-bl": "Bottom-left 2×2 pooling window with highlighted maximum cell.",
+      "quad-br": "Bottom-right 2×2 pooling window with highlighted maximum cell.",
+      "input-subgrid": "Quadrant dividers and outer border of the 4×4 input feature map.",
+      "pool-arrow": "Downsampling reduction arrow.",
+      "pooled-output": "2×2 color-matched pooled output feature map.",
+      "label-pool": "Pooling kernel stride notation (2×2)."
+    },
+    "scope": "Spatial downsampling module for CNN diagrams. Pairs with `conv-kernel-filter` and `cnn-feature-pyramid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Four Quadrant Families)",
+      "rationale": "Four distinct Herbarium families (blue, teal, orange, violet) pair each 2×2 window with its matching output cell.",
+      "fills": {
+        "q1-bg": "#e7edf3",
+        "q1-max": "#89a1bd",
+        "po-tl": "#89a1bd",
+        "q2-bg": "#e8f2f1",
+        "q2-max": "#8db9b3",
+        "po-tr": "#8db9b3",
+        "q3-bg": "#f5ece5",
+        "q3-max": "#c89c7e",
+        "po-bl": "#c89c7e",
+        "q4-bg": "#ece9f1",
+        "q4-max": "#9f93b4",
+        "po-br": "#9f93b4",
+        "input-subgrid": "#606b76",
+        "pool-arrow": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green / Yellow / Blue / Red)",
+      "rationale": "Alternate four-quadrant mineral palette.",
+      "fills": {
+        "q1-bg": "#e8f3eb",
+        "q1-max": "#8bbb9a",
+        "po-tl": "#8bbb9a",
+        "q2-bg": "#f7f2e3",
+        "q2-max": "#cdb779",
+        "po-tr": "#cdb779",
+        "q3-bg": "#e7edf3",
+        "q3-max": "#89a1bd",
+        "po-bl": "#89a1bd",
+        "q4-bg": "#f5e7e6",
+        "q4-max": "#c8867e",
+        "po-br": "#c8867e",
+        "input-subgrid": "#606b76",
+        "pool-arrow": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "conv-kernel-filter",
+      "cnn-feature-pyramid",
+      "tensor-cube-3d"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ai-agent-tool-loop",
+  "name": "AI Agent Reasoning & Tool-Use Loop",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "AI agent",
+    "LLM agent",
+    "ReAct",
+    "tool use",
+    "function calling",
+    "autonomous agent",
+    "MCP"
+  ],
+  "description": {
+    "biology": "Autonomous **AI agent orchestration loop** in which a central reasoning core (`Agent`) exchanges context with persistent Memory (`Mem`), invokes external Tools/APIs (`Tool`), and executes action–observation cycles against an environment (`Env`) below.",
+    "parts": {
+      "agent-orbit-links": "Bidirectional read/write, tool-call, and action-observation arrows.",
+      "memory-module": "Episodic and working memory store (Mem).",
+      "tool-module": "External function-calling, code-execution, or MCP tool module (Tool).",
+      "agent-core": "Central LLM reasoning and planning core (Agent).",
+      "env-module": "External environment / task state receiving actions and returning observations (Env).",
+      "label-mem": "Memory module notation (Mem).",
+      "label-tool": "Tool interface notation (Tool).",
+      "label-agent": "Agent core notation (Agent).",
+      "label-env": "Environment notation (Env)."
+    },
+    "scope": "Modern agentic AI system diagram (ReAct, Toolformer, scientific co-scientist). Pairs with `rag-retrieval-pipeline`, `rlhf-reward-loop`, and `active-learning-wetlab-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Agent / Blue Memory / Ochre Tool / Teal Env)",
+      "rationale": "Deep violet central agent links pale blue memory, ochre tool calls, and teal environment feedback.",
+      "fills": {
+        "agent-orbit-links": "#606b76",
+        "memory-module": "#e7edf3",
+        "tool-module": "#e3caba",
+        "agent-core": "#9f93b4",
+        "env-module": "#c2dbd8"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Agent / Green Env / Yellow Tool)",
+      "rationale": "Lapis agent hub coordinating yellow tools and a green experimental environment.",
+      "fills": {
+        "agent-orbit-links": "#606b76",
+        "memory-module": "#ece9f1",
+        "tool-module": "#e7dab6",
+        "agent-core": "#89a1bd",
+        "env-module": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rag-retrieval-pipeline",
+      "rlhf-reward-loop",
+      "active-learning-wetlab-loop",
+      "vector-database-index"
+    ]
+  }
+}

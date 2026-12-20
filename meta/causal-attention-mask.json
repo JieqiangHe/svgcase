@@ -1,0 +1,65 @@
+{
+  "id": "causal-attention-mask",
+  "name": "Causal Autoregressive Attention Mask",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "causal mask",
+    "autoregressive mask",
+    "look-ahead mask",
+    "decoder mask",
+    "GPT mask",
+    "triangular mask"
+  ],
+  "description": {
+    "biology": "Lower-triangular **causal attention mask** permitting each token to attend only to itself and preceding positions while masking future upper-triangular entries to `−∞` prior to softmax.",
+    "parts": {
+      "allowed-lower-cells": "Permitted past-context attention cells below the main diagonal.",
+      "diagonal-self-cells": "Main-diagonal self-attention cells.",
+      "masked-future-cells": "Blocked upper-triangular future token cells.",
+      "mask-cross-marks": "Exclusion crosses marking masked future positions.",
+      "causal-step-boundary": "Staircase causal horizon dividing allowed past from masked future.",
+      "mask-outer-border": "Outer border of the 5×5 mask matrix.",
+      "label-neginf": "Additive logit mask notation (−∞)."
+    },
+    "scope": "Decoder-only LLM and autoregressive modeling icon. Pairs with `attention-matrix-heatmap`, `kv-cache-buffer`, and `beam-search-decoding`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Causal / Muted Masked)",
+      "rationale": "Deep lapis diagonal and light blue allowed cells contrast sharply with pale red-tinted masked future positions.",
+      "fills": {
+        "allowed-lower-cells": "#c0cedd",
+        "diagonal-self-cells": "#89a1bd",
+        "masked-future-cells": "#f5e7e6",
+        "mask-cross-marks": "#98473e",
+        "causal-step-boundary": "#98473e",
+        "mask-outer-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Causal / Neutral Masked)",
+      "rationale": "Teal lower triangle contrasted against muted neutral masked future entries.",
+      "fills": {
+        "allowed-lower-cells": "#c2dbd8",
+        "diagonal-self-cells": "#8db9b3",
+        "masked-future-cells": "#ebedef",
+        "mask-cross-marks": "#606b76",
+        "causal-step-boundary": "#98623e",
+        "mask-outer-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "attention-matrix-heatmap",
+      "kv-cache-buffer",
+      "beam-search-decoding",
+      "transformer-encoder-block"
+    ]
+  }
+}

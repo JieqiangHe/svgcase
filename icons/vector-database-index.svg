@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="vector-database-index">
+    <g id="database-cylinder">
+      <path id="cyl-tier-3" class="fill-deep ink" d="M34 152 V194 A70 22 0 0 0 174 194 V152 A70 22 0 0 1 34 152 Z" />
+      <path id="cyl-tier-2" class="fill-accent ink" d="M34 110 V152 A70 22 0 0 0 174 152 V110 A70 22 0 0 1 34 110 Z" />
+      <path id="cyl-tier-1" class="fill-accent ink" d="M34 68 V110 A70 22 0 0 0 174 110 V68 A70 22 0 0 1 34 68 Z" />
+      <ellipse id="cyl-cap" class="fill ink" cx="104" cy="68" rx="70" ry="22" />
+    </g>
+    <circle id="ann-lens" class="fill ink" cx="182" cy="162" r="44" />
+    <g id="ann-links">
+      <line id="ann-e1" class="ink detail" fill="none" x1="182" y1="162" x2="160" y2="142" />
+      <line id="ann-e2" class="ink detail" fill="none" x1="182" y1="162" x2="206" y2="146" />
+      <line id="ann-e3" class="ink detail" fill="none" x1="182" y1="162" x2="168" y2="186" />
+      <line id="ann-e4" class="ink detail" fill="none" x1="182" y1="162" x2="204" y2="182" />
+    </g>
+    <g id="ann-neighbors">
+      <circle id="an-1" class="fill-accent ink detail" cx="160" cy="142" r="6" />
+      <circle id="an-2" class="fill-accent ink detail" cx="206" cy="146" r="6" />
+      <circle id="an-3" class="fill-accent ink detail" cx="168" cy="186" r="6" />
+      <circle id="an-4" class="fill-accent ink detail" cx="204" cy="182" r="6" />
+    </g>
+    <circle id="ann-query-pt" class="fill-deep ink" cx="182" cy="162" r="8" />
+  </g>
+</svg>

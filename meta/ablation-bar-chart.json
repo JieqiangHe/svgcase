@@ -1,0 +1,70 @@
+{
+  "id": "ablation-bar-chart",
+  "name": "Ablation Study Performance Comparison",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "ablation study",
+    "benchmark comparison",
+    "bar chart",
+    "component removal",
+    "delta drop",
+    "model evaluation"
+  ],
+  "description": {
+    "biology": "**Ablation study benchmark bar chart** comparing a full reference model (`Full`, dashed ceiling) against progressively ablated variants (`−A`, `−B`, baseline) with vertical drop arrows quantifying each module's contribution.",
+    "parts": {
+      "ablation-frame": "White benchmark chart canvas.",
+      "full-ref-line": "Dashed horizontal full-model ceiling reference line.",
+      "bar-full": "Tallest reference bar representing the complete architecture (Full).",
+      "ablated-bars": "Three lower bars showing performance after removing components.",
+      "drop-indicators": "Downward delta arrows measuring performance drops relative to Full.",
+      "ablation-border": "Crisp plot border.",
+      "label-full": "Full model label.",
+      "label-a1": "First ablated variant notation (−A).",
+      "label-a2": "Second ablated variant notation (−B)."
+    },
+    "scope": "Standard quantitative ablation and benchmark comparison icon. Pairs with `feature-attribution-shap`, `scaling-law-plot`, and `box-violin-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Full / Teal Ablated / Crimson Drops)",
+      "rationale": "Deep lapis full model leads pale teal ablated bars with crimson delta-drop indicators.",
+      "fills": {
+        "ablation-frame": "#ffffff",
+        "full-ref-line": "#4b698b",
+        "bar-full": "#89a1bd",
+        "bar-abl-1": "#c2dbd8",
+        "bar-abl-2": "#c2dbd8",
+        "bar-abl-3": "#ebedef",
+        "drop-indicators": "#98473e",
+        "ablation-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Full / Yellow Ablated)",
+      "rationale": "Violet reference model contrasted with warm yellow/neutral ablated variants.",
+      "fills": {
+        "ablation-frame": "#ffffff",
+        "full-ref-line": "#655681",
+        "bar-full": "#9f93b4",
+        "bar-abl-1": "#e7dab6",
+        "bar-abl-2": "#e7dab6",
+        "bar-abl-3": "#ebedef",
+        "drop-indicators": "#98623e",
+        "ablation-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "feature-attribution-shap",
+      "scaling-law-plot",
+      "box-violin-plot"
+    ]
+  }
+}

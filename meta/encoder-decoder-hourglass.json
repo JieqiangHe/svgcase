@@ -1,0 +1,64 @@
+{
+  "id": "encoder-decoder-hourglass",
+  "name": "Encoder–Decoder Bottleneck Architecture",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "encoder-decoder",
+    "autoencoder",
+    "bottleneck",
+    "hourglass",
+    "seq2seq",
+    "latent representation"
+  ],
+  "description": {
+    "biology": "Symmetric **encoder–decoder bottleneck** compressing high-dimensional inputs through two contracting encoder stages into a low-dimensional latent vector `z`, then reconstructing outputs through mirroring decoder stages.",
+    "parts": {
+      "encoder-outer": "Outer high-dimensional encoder stage.",
+      "encoder-inner": "Inner compressed encoder stage approaching the bottleneck.",
+      "latent-bottleneck": "Compact latent code vector z at the representation bottleneck.",
+      "decoder-inner": "Inner expanding decoder stage reading latent z.",
+      "decoder-outer": "Outer reconstruction decoder stage restoring output resolution.",
+      "bottleneck-arrows": "Information flow arrows linking encoder, latent bottleneck, and decoder.",
+      "label-z": "Latent representation variable notation (z)."
+    },
+    "scope": "General-purpose encoder–decoder / autoencoder hourglass module. Pairs with `autoencoder-vae-latent` and `unet-skip-architecture`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Encoder / Violet Latent / Teal Decoder)",
+      "rationale": "Lapis encoder steps down into a deep violet latent bottleneck before expanding through a teal decoder.",
+      "fills": {
+        "encoder-outer": "#e7edf3",
+        "encoder-inner": "#c0cedd",
+        "latent-bottleneck": "#9f93b4",
+        "decoder-inner": "#c2dbd8",
+        "decoder-outer": "#e8f2f1",
+        "bottleneck-arrows": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green Encoder / Ochre Latent / Blue Decoder)",
+      "rationale": "Herbarium green and blue symmetry anchored by an ochre bottleneck.",
+      "fills": {
+        "encoder-outer": "#e8f3eb",
+        "encoder-inner": "#c1dcc9",
+        "latent-bottleneck": "#c89c7e",
+        "decoder-inner": "#c0cedd",
+        "decoder-outer": "#e7edf3",
+        "bottleneck-arrows": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "autoencoder-vae-latent",
+      "unet-skip-architecture",
+      "multimodal-fusion-encoder"
+    ]
+  }
+}

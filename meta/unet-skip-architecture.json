@@ -1,0 +1,68 @@
+{
+  "id": "unet-skip-architecture",
+  "name": "U-Net Multi-Scale Skip Architecture",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "U-Net",
+    "UNet",
+    "skip connections",
+    "image segmentation",
+    "diffusion backbone",
+    "multi-scale encoder decoder"
+  ],
+  "description": {
+    "biology": "Symmetric **U-Net** multi-scale contracting and expanding convolutional backbone with a bottom latent bottleneck and horizontal skip-concatenation bridges linking matched spatial resolutions.",
+    "parts": {
+      "skip-bridges": "Horizontal multi-scale skip connections concatenating encoder feature maps directly into matched decoder levels.",
+      "downsample-arrows": "Spatial downsampling transitions down the contracting path.",
+      "upsample-arrows": "Spatial upsampling transitions up the expanding synthesis path.",
+      "encoder-blocks": "Contracting multi-resolution feature encoder stages.",
+      "unet-bottleneck": "Lowest-resolution, highest-channel semantic bottleneck block.",
+      "decoder-blocks": "Expanding multi-resolution feature decoder stages."
+    },
+    "scope": "Standard U-Net icon for biomedical segmentation and diffusion denoising backbones. Pairs with `diffusion-denoising-process` and `encoder-decoder-hourglass`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Encoder / Teal Decoder / Ochre Skips)",
+      "rationale": "Blue contracting path and teal expanding path linked by ochre skip bridges over a deep violet bottleneck.",
+      "fills": {
+        "skip-bridges": "#98623e",
+        "downsample-arrows": "#98473e",
+        "upsample-arrows": "#4b8b5e",
+        "enc-l1": "#e7edf3",
+        "enc-l2": "#c0cedd",
+        "unet-bottleneck": "#9f93b4",
+        "dec-l2": "#c2dbd8",
+        "dec-l1": "#e8f2f1"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet / Yellow / Blue)",
+      "rationale": "Alternate mineral contrast palette for side-by-side U-Net variants.",
+      "fills": {
+        "skip-bridges": "#4b698b",
+        "downsample-arrows": "#98623e",
+        "upsample-arrows": "#4d8981",
+        "enc-l1": "#ece9f1",
+        "enc-l2": "#ccc5d8",
+        "unet-bottleneck": "#c89c7e",
+        "dec-l2": "#e7dab6",
+        "dec-l1": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "diffusion-denoising-process",
+      "encoder-decoder-hourglass",
+      "cnn-feature-pyramid",
+      "residual-skip-block"
+    ]
+  }
+}

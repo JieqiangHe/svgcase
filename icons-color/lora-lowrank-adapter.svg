@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#c89c7e }
+    .c4 { fill:#e7dab6 }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#9da3aa }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#663e23 }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="lora-lowrank-adapter">
+    <g id="lora-routing">
+      <path id="in-split" class="ink s1" fill="none" d="M128 24 V36 H74 V50 M128 36 H182 V50" />
+      <path id="waist-link" class="ink s1" fill="none" d="M182 104 V120" />
+      <path id="w-to-add" class="ink s1" fill="none" d="M74 176 V206 H110 M104 201 L111 206 L104 211" />
+      <path id="b-to-add" class="ink s1" fill="none" d="M182 176 V206 H146 M152 201 L145 206 L152 211" />
+      <path id="out-final" class="ink s1" fill="none" d="M128 220 V234" />
+    </g>
+    <rect id="frozen-weight-w" class="c1 ink" x="38" y="52" width="72" height="124" rx="8" />
+    <g id="frozen-hatch">
+      <line id="fh-1" class="ink detail s2" fill="none" x1="48" y1="68" x2="100" y2="68" />
+      <line id="fh-2" class="ink detail s2" fill="none" x1="48" y1="160" x2="100" y2="160" />
+    </g>
+    <path id="lora-matrix-a" class="c2 ink" d="M144 52 H220 L196 104 H168 Z" />
+    <path id="lora-matrix-b" class="c3 ink" d="M168 120 H196 L220 176 H144 Z" />
+    <circle id="merge-sum" class="c4 ink" cx="128" cy="206" r="14" />
+    <path id="merge-plus" class="ink s1" fill="none" d="M122 206 H134 M128 200 V212" />
+    <text id="label-w" class="solid" x="74" y="122" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">W</text>
+    <text id="label-a" class="solid" x="182" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="182" y="156" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+  </g>
+</svg>

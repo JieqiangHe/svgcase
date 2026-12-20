@@ -1,0 +1,78 @@
+{
+  "id": "decision-boundary-svm",
+  "name": "Margin Decision Boundary & Support Vectors",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "SVM",
+    "support vector machine",
+    "decision boundary",
+    "hyperplane",
+    "maximum margin",
+    "linear classifier"
+  ],
+  "description": {
+    "biology": "Maximum-margin **decision boundary** (`SVM` / linear separator) dividing circular Class A points from square Class B points with a bold separating hyperplane, shaded margin corridor, dashed margin rails, and encircled support vectors.",
+    "parts": {
+      "svm-frame": "White 2D feature-space canvas.",
+      "margin-band": "Shaded maximum-margin separation corridor.",
+      "margin-upper": "Dashed positive-class support margin boundary.",
+      "margin-lower": "Dashed negative-class support margin boundary.",
+      "hyperplane": "Optimal separating decision hyperplane.",
+      "class-a-points": "Circular feature samples of Class A.",
+      "support-vectors": "Ring-highlighted boundary-defining support vectors.",
+      "class-b-points": "Square feature samples of Class B.",
+      "svm-border": "Outer plot border."
+    },
+    "scope": "Classification geometry and latent separability icon. Pairs with `pca-scatter-plot`, `single-cell-umap-cluster`, and `decision-tree-ensemble`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Class A / Ochre Class B / Yellow Margin)",
+      "rationale": "Blue circles and deep ochre squares separated by a soft pale-yellow margin corridor.",
+      "fills": {
+        "svm-frame": "#ffffff",
+        "margin-band": "#f7f2e3",
+        "margin-upper": "#606b76",
+        "margin-lower": "#606b76",
+        "hyperplane": "#606b76",
+        "class-a-points": "#c0cedd",
+        "sv-a-ring": "#ffffff",
+        "sv-a-dot": "#c0cedd",
+        "sv-b-ring": "#ffffff",
+        "sv-b-dot": "#c89c7e",
+        "class-b-points": "#c89c7e",
+        "svm-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Class A / Violet Class B)",
+      "rationale": "Teal vs violet binary separation across a neutral margin.",
+      "fills": {
+        "svm-frame": "#ffffff",
+        "margin-band": "#ebedef",
+        "margin-upper": "#606b76",
+        "margin-lower": "#606b76",
+        "hyperplane": "#606b76",
+        "class-a-points": "#c2dbd8",
+        "sv-a-ring": "#ffffff",
+        "sv-a-dot": "#c2dbd8",
+        "sv-b-ring": "#ffffff",
+        "sv-b-dot": "#9f93b4",
+        "class-b-points": "#9f93b4",
+        "svm-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "pca-scatter-plot",
+      "single-cell-umap-cluster",
+      "decision-tree-ensemble"
+    ]
+  }
+}

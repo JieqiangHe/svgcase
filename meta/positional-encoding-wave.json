@@ -1,0 +1,71 @@
+{
+  "id": "positional-encoding-wave",
+  "name": "Sinusoidal Positional Encoding",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "positional encoding",
+    "PE",
+    "RoPE",
+    "rotary embedding",
+    "sinusoidal wave",
+    "sequence position"
+  ],
+  "description": {
+    "biology": "Multi-frequency **sinusoidal positional encoding** (`PE`) plotting four geometric wavelength harmonics from high-frequency top tracks to slow bottom harmonics, intersected by a vertical position slice sampling the unique coordinate vector at `pos`.",
+    "parts": {
+      "pe-frame": "White positional encoding spectrum canvas.",
+      "position-slice": "Vertical position-index slice sampling one token's positional encoding vector.",
+      "wave-1": "Highest-frequency positional sinusoid.",
+      "wave-2": "Upper-mid frequency positional sinusoid.",
+      "wave-3": "Lower-mid frequency positional sinusoid.",
+      "wave-4": "Lowest-frequency long-range positional sinusoid.",
+      "sample-points": "Four sampled sinusoidal amplitude values at token position pos.",
+      "pe-border": "Outer frame border.",
+      "label-pe": "Positional encoding notation (PE).",
+      "label-pos": "Sequence position index label (pos)."
+    },
+    "scope": "Positional encoding and rotary phase module for Transformer diagrams. Pairs with `token-embedding-matrix` and `transformer-encoder-block`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Multi-Harmonic Waves / Yellow Slice)",
+      "rationale": "Distinct mineral harmonics (teal, blue, violet, ochre) sampled across a pale yellow position band.",
+      "fills": {
+        "pe-frame": "#ffffff",
+        "position-slice": "#f7f2e3",
+        "wave-1": "#4d8981",
+        "wave-2": "#4b698b",
+        "wave-3": "#655681",
+        "wave-4": "#98623e",
+        "sample-points": "#c89c7e",
+        "pe-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Monochrome Blue Harmonics)",
+      "rationale": "Unified lapis harmonic palette with an ochre position slice.",
+      "fills": {
+        "pe-frame": "#ffffff",
+        "position-slice": "#f5ece5",
+        "wave-1": "#4b698b",
+        "wave-2": "#4b698b",
+        "wave-3": "#4d8981",
+        "wave-4": "#4d8981",
+        "sample-points": "#c8867e",
+        "pe-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "token-embedding-matrix",
+      "transformer-encoder-block",
+      "causal-attention-mask"
+    ]
+  }
+}

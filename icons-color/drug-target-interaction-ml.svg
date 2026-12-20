@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#e3caba }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#9f93b4 }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#606b76 }
+    .s4 { stroke:#655681 }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#834d2a }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#403456 }
+  </style>
+  <g id="drug-target-interaction-ml">
+    <g id="ligand-branch">
+      <rect id="lig-card" class="c1 ink" x="26" y="42" width="64" height="60" rx="8" />
+      <path id="lig-hex" class="c2 ink detail" d="M58 54 L72 62 V78 L58 86 L44 78 V62 Z" />
+      <line id="lig-tail" class="ink detail s1" fill="none" x1="72" y1="62" x2="82" y2="56" />
+    </g>
+    <g id="target-branch">
+      <rect id="tgt-card" class="c3 ink" x="26" y="154" width="64" height="60" rx="8" />
+      <path id="tgt-ribbon" class="ink s2" fill="none" d="M36 184 C42 168 52 168 58 184 C64 200 74 200 80 184" />
+    </g>
+    <g id="dti-arrows">
+      <path id="arr-lig" class="ink s3" fill="none" d="M90 72 C110 72 114 96 126 108 M120 106 L127 109 L125 101" />
+      <path id="arr-tgt" class="ink s3" fill="none" d="M90 184 C110 184 114 160 126 148 M125 155 L127 147 L120 150" />
+      <path id="arr-score" class="ink s3" fill="none" d="M174 128 H192 M186 123 L193 128 L186 133" />
+    </g>
+    <rect id="interaction-head" class="c4 ink" x="124" y="96" width="50" height="64" rx="10" />
+    <g id="interaction-cross">
+      <line id="ix-1" class="ink detail s4" fill="none" x1="136" y1="112" x2="162" y2="144" />
+      <line id="ix-2" class="ink detail s4" fill="none" x1="162" y1="112" x2="136" y2="144" />
+      <circle id="ix-hub" class="c1 ink detail" cx="149" cy="128" r="6" />
+    </g>
+    <rect id="affinity-readout" class="c2 ink" x="196" y="102" width="36" height="52" rx="8" />
+    <text id="label-kd" class="solid" x="214" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Kᵈ</text>
+  </g>
+</svg>

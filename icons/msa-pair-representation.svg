@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="msa-pair-representation">
+    <g id="evoformer-exchange">
+      <path id="msa-to-pair" class="ink" fill="none" d="M48 112 C42 146 52 174 74 178 M68 173 L75 178 L68 183" />
+      <path id="pair-to-msa" class="ink" fill="none" d="M182 178 C206 174 214 146 208 112 M203 118 L208 111 L213 118" />
+    </g>
+    <g id="msa-matrix">
+      <rect id="msa-row-1" class="fill-deep ink" x="40" y="38" width="176" height="16" rx="3" />
+      <rect id="msa-row-2" class="fill-accent ink" x="40" y="56" width="176" height="14" rx="3" />
+      <rect id="msa-row-3" class="fill ink" x="40" y="72" width="176" height="14" rx="3" />
+      <rect id="msa-row-4" class="fill-accent ink" x="40" y="88" width="176" height="14" rx="3" />
+      <rect id="msa-col-conserved" class="fill-deep ink detail" x="112" y="38" width="22" height="64" rx="2" />
+    </g>
+    <g id="pair-matrix">
+      <rect id="pm-r1-c1" class="fill-deep ink detail" x="84" y="134" width="22" height="22" />
+      <rect id="pm-r1-c2" class="fill-accent ink detail" x="106" y="134" width="22" height="22" />
+      <rect id="pm-r1-c3" class="fill ink detail" x="128" y="134" width="22" height="22" />
+      <rect id="pm-r1-c4" class="fill-accent ink detail" x="150" y="134" width="22" height="22" />
+      <rect id="pm-r2-c1" class="fill-accent ink detail" x="84" y="156" width="22" height="22" />
+      <rect id="pm-r2-c2" class="fill-deep ink detail" x="106" y="156" width="22" height="22" />
+      <rect id="pm-r2-c3" class="fill-accent ink detail" x="128" y="156" width="22" height="22" />
+      <rect id="pm-r2-c4" class="fill-deep ink detail" x="150" y="156" width="22" height="22" />
+      <rect id="pm-r3-c1" class="fill ink detail" x="84" y="178" width="22" height="22" />
+      <rect id="pm-r3-c2" class="fill-accent ink detail" x="106" y="178" width="22" height="22" />
+      <rect id="pm-r3-c3" class="fill-deep ink detail" x="128" y="178" width="22" height="22" />
+      <rect id="pm-r3-c4" class="fill-accent ink detail" x="150" y="178" width="22" height="22" />
+      <rect id="pm-r4-c1" class="fill-accent ink detail" x="84" y="200" width="22" height="22" />
+      <rect id="pm-r4-c2" class="fill-deep ink detail" x="106" y="200" width="22" height="22" />
+      <rect id="pm-r4-c3" class="fill-accent ink detail" x="128" y="200" width="22" height="22" />
+      <rect id="pm-r4-c4" class="fill-deep ink detail" x="150" y="200" width="22" height="22" />
+      <rect id="pair-border" class="ink" fill="none" x="84" y="134" width="88" height="88" rx="3" />
+    </g>
+    <text id="label-msa" class="solid" x="128" y="30" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">MSA</text>
+    <text id="label-pair" class="solid" x="128" y="126" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Pair</text>
+  </g>
+</svg>

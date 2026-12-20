@@ -1,0 +1,78 @@
+{
+  "id": "gnn-message-passing",
+  "name": "Graph Neural Network (GNN) Message Passing",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "GNN",
+    "GCN",
+    "GAT",
+    "GraphSAGE",
+    "message passing",
+    "neighborhood aggregation",
+    "node embedding"
+  ],
+  "description": {
+    "biology": "**Graph neural network (GNN)** message-passing step in which five neighbor nodes transmit feature messages along directed edges into a focal target node to compute an updated dense node embedding vector.",
+    "parts": {
+      "context-edges": "Background structural edges connecting neighboring graph vertices.",
+      "message-arrows": "Directed neighborhood aggregation arrows converging onto the target node.",
+      "neighbor-nodes": "Five 1-hop neighbor vertices supplying messages.",
+      "target-node": "Central focal node aggregating incoming neighbor messages.",
+      "update-arrow": "State update arrow mapping aggregated features to the updated node embedding.",
+      "updated-embedding": "Four-slot updated feature representation vector for the target node."
+    },
+    "scope": "Core graph deep learning primitive. Pairs with `molecular-graph-network`, `spatial-graph-tissue-gnn`, and `network-hub`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Neighbors / Ochre Target)",
+      "rationale": "Calm blue and teal neighbors pass ochre messages into a focal violet target node and its updated representation bar.",
+      "fills": {
+        "context-edges": "#9da3aa",
+        "message-arrows": "#98623e",
+        "nbr-1": "#e7edf3",
+        "nbr-2": "#c2dbd8",
+        "nbr-3": "#e7edf3",
+        "nbr-4": "#c2dbd8",
+        "nbr-5": "#c2dbd8",
+        "target-node": "#9f93b4",
+        "update-arrow": "#655681",
+        "emb-c1": "#9f93b4",
+        "emb-c2": "#e3caba",
+        "emb-c3": "#e7edf3",
+        "emb-c4": "#c2dbd8"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green Neighbors / Blue Target)",
+      "rationale": "Botanical green neighborhood feeding into a lapis target node.",
+      "fills": {
+        "context-edges": "#9da3aa",
+        "message-arrows": "#4b698b",
+        "nbr-1": "#e8f3eb",
+        "nbr-2": "#c1dcc9",
+        "nbr-3": "#e8f3eb",
+        "nbr-4": "#c1dcc9",
+        "nbr-5": "#c1dcc9",
+        "target-node": "#89a1bd",
+        "update-arrow": "#4b698b",
+        "emb-c1": "#89a1bd",
+        "emb-c2": "#c1dcc9",
+        "emb-c3": "#f7f2e3",
+        "emb-c4": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "molecular-graph-network",
+      "spatial-graph-tissue-gnn",
+      "network-hub"
+    ]
+  }
+}

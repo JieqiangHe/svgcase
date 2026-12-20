@@ -1,0 +1,71 @@
+{
+  "id": "vector-database-index",
+  "name": "Vector Embedding Database & ANN Search",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "vector database",
+    "FAISS",
+    "HNSW",
+    "ANN index",
+    "embedding store",
+    "similarity search",
+    "knowledge base"
+  ],
+  "description": {
+    "biology": "Three-tier **vector embedding database** paired with an approximate nearest-neighbor (`ANN` / `HNSW`) similarity-search neighborhood connecting a query point to its closest stored vector embeddings.",
+    "parts": {
+      "database-cylinder": "Three-tier 2.5D cylindrical vector index store.",
+      "cyl-cap": "Upper cylindrical cap of the vector store.",
+      "cyl-tier-1": "Upper vector index shard tier.",
+      "cyl-tier-2": "Middle vector index shard tier.",
+      "cyl-tier-3": "Lower deep storage shard tier.",
+      "ann-lens": "Circular ANN embedding-space inspection lens.",
+      "ann-links": "Nearest-neighbor cosine-distance graph edges.",
+      "ann-neighbors": "Four retrieved nearest-neighbor embedding vectors.",
+      "ann-query-pt": "Central query vector point."
+    },
+    "scope": "Standalone vector store icon for RAG, multimodal search, and bio-sequence retrieval architectures. Pairs with `rag-retrieval-pipeline` and `token-embedding-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Store / Ochre Query Point)",
+      "rationale": "Tone-stepped teal database cylinder paired with a crisp white ANN search lens and ochre query vector.",
+      "fills": {
+        "cyl-cap": "#e8f2f1",
+        "cyl-tier-1": "#c2dbd8",
+        "cyl-tier-2": "#c2dbd8",
+        "cyl-tier-3": "#8db9b3",
+        "ann-lens": "#ffffff",
+        "ann-links": "#4b698b",
+        "ann-neighbors": "#c0cedd",
+        "ann-query-pt": "#c89c7e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Lapis Store / Violet Query)",
+      "rationale": "Lapis cylindrical storage with violet query vector and green neighbors.",
+      "fills": {
+        "cyl-cap": "#e7edf3",
+        "cyl-tier-1": "#c0cedd",
+        "cyl-tier-2": "#c0cedd",
+        "cyl-tier-3": "#89a1bd",
+        "ann-lens": "#ffffff",
+        "ann-links": "#655681",
+        "ann-neighbors": "#c1dcc9",
+        "ann-query-pt": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rag-retrieval-pipeline",
+      "token-embedding-matrix",
+      "ai-agent-tool-loop"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#e7edf3 }
+    .c3 { fill:#4b698b }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#f7f2e3 }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4d8981 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#365c82 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#987a1f }
+  </style>
+  <g id="federated-learning-hub">
+    <g id="sync-links">
+      <path id="fl-up-1" class="ink s1" fill="none" d="M56 156 L100 94 M93 96 L101 93 L100 102" />
+      <path id="fl-dn-1" class="ink detail s1" fill="none" d="M90 88 L46 150 M46 142 L45 151 L53 147" />
+      <path id="fl-up-2" class="ink s1" fill="none" d="M134 156 V96 M130 102 L134 95 L138 102" />
+      <path id="fl-dn-2" class="ink detail s1" fill="none" d="M122 96 V156 M118 150 L122 157 L126 150" />
+      <path id="fl-up-3" class="ink s1" fill="none" d="M200 156 L156 94 M156 102 L155 93 L163 96" />
+      <path id="fl-dn-3" class="ink detail s1" fill="none" d="M166 88 L210 150 M203 147 L211 151 L210 142" />
+    </g>
+    <g id="global-server">
+      <rect id="server-box" class="c1 ink" x="88" y="34" width="80" height="54" rx="10" />
+      <circle id="server-hub" class="c2 ink detail" cx="128" cy="61" r="14" />
+      <circle id="server-dot" class="c3" cx="128" cy="61" r="4" />
+    </g>
+    <g id="client-nodes">
+      <rect id="client-1" class="c4 ink" x="26" y="160" width="44" height="58" rx="8" />
+      <rect id="client-data-1" class="c5 ink detail" x="34" y="172" width="28" height="16" rx="3" />
+      <line id="client-bar-1" class="ink detail s2" fill="none" x1="36" y1="202" x2="60" y2="202" />
+      <rect id="client-2" class="c4 ink" x="106" y="160" width="44" height="58" rx="8" />
+      <rect id="client-data-2" class="c5 ink detail" x="114" y="172" width="28" height="16" rx="3" />
+      <line id="client-bar-2" class="ink detail s2" fill="none" x1="116" y1="202" x2="140" y2="202" />
+      <rect id="client-3" class="c4 ink" x="186" y="160" width="44" height="58" rx="8" />
+      <rect id="client-data-3" class="c5 ink detail" x="194" y="172" width="28" height="16" rx="3" />
+      <line id="client-bar-3" class="ink detail s2" fill="none" x1="196" y1="202" x2="220" y2="202" />
+    </g>
+  </g>
+</svg>

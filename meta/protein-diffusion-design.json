@@ -1,0 +1,79 @@
+{
+  "id": "protein-diffusion-design",
+  "name": "De Novo Protein Backbone Diffusion",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "RFdiffusion",
+    "de novo protein design",
+    "SE(3) diffusion",
+    "backbone generation",
+    "generative biology",
+    "Chroma"
+  ],
+  "description": {
+    "biology": "**De novo protein backbone diffusion** (`RFdiffusion` / `SE(3)` frame denoising) iteratively denoising disordered random residue coordinate frames (`t = T`) into a structured folded helical-bundle protein scaffold (`t = 0`).",
+    "parts": {
+      "noise-cloud-box": "Disordered Gaussian prior frame container (t = T).",
+      "noisy-residue-frames": "Six randomly oriented SE(3) rigid residue coordinate triangles.",
+      "denoise-arrow": "Iterative SE(3) reverse diffusion denoising arrow.",
+      "designed-backbone": "Generated de novo antiparallel helical-bundle protein backbone (t = 0).",
+      "label-t-noise": "Initial noise step notation (t = T).",
+      "label-t0": "Denoised folded structure step notation (t = 0)."
+    },
+    "scope": "Generative protein design module. Pairs with `diffusion-denoising-process`, `protein-structure-prediction`, and `active-learning-wetlab-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Neutral Frames / Teal & Lapis Designed Helices)",
+      "rationale": "Muted violet/ochre random SE(3) residue frames coalesce into crisp teal and lapis designed alpha helices.",
+      "fills": {
+        "noise-cloud-box": "#ebedef",
+        "nf-1": "#ccc5d8",
+        "nf-3": "#ccc5d8",
+        "nf-5": "#ccc5d8",
+        "nf-2": "#c89c7e",
+        "nf-4": "#c89c7e",
+        "nf-6": "#c89c7e",
+        "denoise-arrow": "#4b698b",
+        "db-loop-top": "#606b76",
+        "db-loop-bot": "#606b76",
+        "helix-left": "#8db9b3",
+        "helix-right": "#c0cedd",
+        "hl-ribs": "#4d8981",
+        "hr-ribs": "#4b698b"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet & Green Designed Bundle)",
+      "rationale": "Alternate mineral palette for contrasting binder vs scaffold designs.",
+      "fills": {
+        "noise-cloud-box": "#ebedef",
+        "nf-1": "#c0cedd",
+        "nf-3": "#c0cedd",
+        "nf-5": "#c0cedd",
+        "nf-2": "#c8867e",
+        "nf-4": "#c8867e",
+        "nf-6": "#c8867e",
+        "denoise-arrow": "#98623e",
+        "db-loop-top": "#606b76",
+        "db-loop-bot": "#606b76",
+        "helix-left": "#9f93b4",
+        "helix-right": "#c1dcc9",
+        "hl-ribs": "#655681",
+        "hr-ribs": "#4b8b5e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "diffusion-denoising-process",
+      "protein-structure-prediction",
+      "active-learning-wetlab-loop"
+    ]
+  }
+}

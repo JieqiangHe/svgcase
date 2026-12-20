@@ -1,0 +1,78 @@
+{
+  "id": "multi-head-attention",
+  "name": "Multi-Head Self-Attention Module",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "multi-head attention",
+    "MHA",
+    "self-attention",
+    "scaled dot-product attention",
+    "QKV",
+    "Transformer"
+  ],
+  "description": {
+    "biology": "**Multi-head attention** projecting Query (`Q`), Key (`K`), and Value (`V`) streams into parallel scaled dot-product attention heads whose outputs concatenate into a unified linear output projection.",
+    "parts": {
+      "qkv-routing": "Linear projection routing curves distributing Q, K, and V across parallel heads.",
+      "head-to-concat": "Merging arrows converging head outputs into the concatenation-projection bar.",
+      "qkv-inputs": "Query (Q), Key (K), and Value (V) input projection blocks.",
+      "proj-q": "Query projection input block (Q).",
+      "proj-k": "Key projection input block (K).",
+      "proj-v": "Value projection input block (V).",
+      "attention-heads": "Three parallel attention head compute modules.",
+      "head-1": "First attention head module.",
+      "head-2": "Second attention head module.",
+      "head-3": "Third attention head module.",
+      "concat-linear": "Output concatenation and linear projection bar (W_O).",
+      "label-q": "Query label (Q).",
+      "label-k": "Key label (K).",
+      "label-v": "Value label (V)."
+    },
+    "scope": "Detailed attention architecture block. Pairs with `transformer-encoder-block`, `attention-matrix-heatmap`, and `cross-attention-bridge`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Tri-Hue Heads / Violet Concat)",
+      "rationale": "Distinct pale blue/teal/yellow Q/K/V inputs fan into three individually recolorable heads and merge into a deep violet output projection.",
+      "fills": {
+        "qkv-routing": "#9da3aa",
+        "head-to-concat": "#606b76",
+        "proj-q": "#e7edf3",
+        "proj-k": "#e8f2f1",
+        "proj-v": "#f7f2e3",
+        "head-1": "#c0cedd",
+        "head-2": "#ccc5d8",
+        "head-3": "#c2dbd8",
+        "concat-linear": "#9f93b4"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Warm Ochre Heads)",
+      "rationale": "Ochre, earth, and green head accents merging into a lapis output bar.",
+      "fills": {
+        "qkv-routing": "#9da3aa",
+        "head-to-concat": "#606b76",
+        "proj-q": "#f5ece5",
+        "proj-k": "#f7f2e3",
+        "proj-v": "#e8f3eb",
+        "head-1": "#e3caba",
+        "head-2": "#e7dab6",
+        "head-3": "#c1dcc9",
+        "concat-linear": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "attention-matrix-heatmap",
+      "cross-attention-bridge",
+      "causal-attention-mask"
+    ]
+  }
+}

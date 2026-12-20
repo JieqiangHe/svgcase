@@ -1,0 +1,65 @@
+{
+  "id": "rlhf-reward-loop",
+  "name": "RLHF Policy & Reward Optimization Loop",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "RLHF",
+    "PPO",
+    "GRPO",
+    "DPO",
+    "reinforcement learning",
+    "reward model",
+    "policy optimization",
+    "alignment"
+  ],
+  "description": {
+    "biology": "Closed **reinforcement learning from human feedback (RLHF / PPO / GRPO)** alignment cycle in which a Policy model generates candidate rollouts scored by a Reward model `R(y)` that returns gradient updates to optimize the policy.",
+    "parts": {
+      "cycle-arrows": "Directed reinforcement cycle arrows linking policy generation, reward scoring, and gradient update.",
+      "policy-model": "Trainable policy LLM generating actions or text completions.",
+      "reward-model": "Learned preference or verifier reward model outputting scalar score R(y).",
+      "rollout-sample": "Generated candidate completion or trajectory rollout.",
+      "rollout-lines": "Schematic text lines representing sampled response tokens.",
+      "label-policy": "Policy network label.",
+      "label-reward": "Reward score notation (R(y)).",
+      "label-rl": "Policy optimization algorithm badge (PPO)."
+    },
+    "scope": "Post-training alignment and RL optimization cycle. Pairs with `lora-lowrank-adapter`, `ai-agent-tool-loop`, and `active-learning-wetlab-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Policy / Ochre Reward / Neutral Rollout)",
+      "rationale": "Lapis policy model emits crisp white rollouts evaluated by an ochre reward model along a teal reinforcement cycle.",
+      "fills": {
+        "cycle-arrows": "#4d8981",
+        "policy-model": "#c0cedd",
+        "reward-model": "#c89c7e",
+        "rollout-sample": "#f7f2e3",
+        "rollout-lines": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Policy / Green Reward)",
+      "rationale": "Violet policy optimized by a green verifier reward model.",
+      "fills": {
+        "cycle-arrows": "#4b698b",
+        "policy-model": "#ccc5d8",
+        "reward-model": "#8bbb9a",
+        "rollout-sample": "#e7edf3",
+        "rollout-lines": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "lora-lowrank-adapter",
+      "ai-agent-tool-loop",
+      "active-learning-wetlab-loop"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "autoencoder-vae-latent",
+  "name": "Variational Autoencoder (VAE) Latent Space",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "VAE",
+    "variational autoencoder",
+    "reparameterization trick",
+    "latent distribution",
+    "Gaussian prior",
+    "generative model"
+  ],
+  "description": {
+    "biology": "**Variational autoencoder (VAE)** mapping inputs via an encoder to latent mean (`μ`) and variance (`σ`) parameters, drawing a reparameterized sample `z` from a Gaussian bell distribution, and decoding it back to data space.",
+    "parts": {
+      "vae-encoder": "Inference encoder network outputting latent distribution parameters.",
+      "param-nodes": "Latent Gaussian parameter nodes (mean μ and standard deviation σ).",
+      "mu-box": "Latent mean vector parameter node (μ).",
+      "sigma-box": "Latent scale / variance parameter node (σ).",
+      "latent-gaussian": "Probabilistic Gaussian latent density with sampled latent code z.",
+      "bell-fill": "Shaded area under the latent Gaussian distribution.",
+      "bell-curve": "Gaussian probability density curve.",
+      "bell-base": "Latent density baseline axis.",
+      "z-sample": "Stochastic reparameterized latent sample z.",
+      "vae-arrows": "Parameterization and sampling flow arrows.",
+      "vae-decoder": "Generative decoder reconstructing data from latent z.",
+      "label-mu": "Mean parameter symbol (μ).",
+      "label-sigma": "Standard deviation symbol (σ).",
+      "label-z": "Sampled latent vector symbol (z)."
+    },
+    "scope": "Probabilistic latent-variable architecture. Pairs with `encoder-decoder-hourglass`, `diffusion-denoising-process`, and `gan-generator-discriminator`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Encoder / Violet Gaussian / Teal Decoder)",
+      "rationale": "Blue encoder and teal decoder frame a violet Gaussian latent space with an ochre sampled point z.",
+      "fills": {
+        "vae-encoder": "#c0cedd",
+        "mu-box": "#f7f2e3",
+        "sigma-box": "#f7f2e3",
+        "bell-fill": "#ccc5d8",
+        "bell-curve": "#655681",
+        "bell-base": "#606b76",
+        "z-sample": "#c89c7e",
+        "vae-arrows": "#606b76",
+        "vae-decoder": "#c2dbd8"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green / Orange / Blue)",
+      "rationale": "Alternate mineral palette for comparing conditional or beta-VAE branches.",
+      "fills": {
+        "vae-encoder": "#c1dcc9",
+        "mu-box": "#e7edf3",
+        "sigma-box": "#e7edf3",
+        "bell-fill": "#e3caba",
+        "bell-curve": "#98623e",
+        "bell-base": "#606b76",
+        "z-sample": "#c8867e",
+        "vae-arrows": "#606b76",
+        "vae-decoder": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "encoder-decoder-hourglass",
+      "diffusion-denoising-process",
+      "gan-generator-discriminator"
+    ]
+  }
+}

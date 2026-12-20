@@ -41,7 +41,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   The catalog UI is English-only, with a neutral Light/Dark theme aligned 1:1 with `svguest`. Features:
 
   - tiered part-aware search across id / name / category / alias / `tileable` / `#part` ids & descriptions / biology / scope / palettes (`/` or `F`), with client-side Chinese→English bio term expansion, matched-part card badges, and automatic SVG + parts-list spotlighting;
-  - collapsible single-assignment category rail across the 8 canonical categories (collapsed by default; toggle with `B`);
+  - collapsible single-assignment category rail across the 9 canonical categories (collapsed by default; toggle with `B`);
   - compact 60-per-page card grid (`[` / `]` pagination);
   - Grayscale / Color toggle (`G`) and Light / Dark theme toggle (`T`);
   - Copy SVG (`C`) and download `.svg` (`D`);
@@ -71,9 +71,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
 ## Scope
 
-- **Categories**: assign every icon to **exactly 1** primary category from the 8 canonical orthogonal slugs (put cross-cutting pathway/topic terms such as `epigenetics`, `transcription`, `abiotic stress`, `genome editing`, or `bioinformatics` in `aliases`):
+- **Categories**: assign every icon to **exactly 1** primary category from the 9 canonical orthogonal slugs (put cross-cutting pathway/topic terms such as `epigenetics`, `transcription`, `abiotic stress`, `genome editing`, or `bioinformatics` in `aliases`):
 
-  `plants-crops`, `plant-anatomy`, `cells-membranes`, `nucleic-acids`, `proteins`, `molecules-marks`, `labware`, `omics-charts`.
+  `plants-crops`, `plant-anatomy`, `cells-membranes`, `nucleic-acids`, `proteins`, `molecules-marks`, `labware`, `omics-charts`, `ai-ml`.
 - **Originality, restoration & tracing**: svgcase is a library, not a remix project. Do not make derivative re-creations ("二创") of published figures. Use a published element only when its license permits it and doing so creates no copyright infringement or legal dispute. Every resulting asset is distributed under `LICENSE.md` (CC BY 4.0), so the source must be compatible with that license.
   - **Faithful restoration (preferred for CC0 / public-domain / CC BY sources)**: sources under CC0, public domain, or CC BY (4.0, or an earlier version granting equivalent rights), including CC BY preprints or author manuscripts of paywalled articles. Restore individual reusable elements as faithfully as possible: keep the source element's shapes, composition, proportions, and colours. Prefer vector extraction from the CC BY PDF; otherwise make a precise manual vector reconstruction. Split composite panels into single reusable elements (one object per SVG still applies). Normalise only what the library structurally needs: 256 canvas and safe-area fit, integer coordinates (up to 2 decimal places allowed), the verbatim style block, unique part `#id`s, mono derivation (luminance → `solid` / `fill-deep` / `fill-accent` / `fill`), and metadata. Put the source colours in `palettes[0]` (`source-faithful`); keep near-black source outlines as separate unfilled `.ink` outline paths (`{id}-line`) so the colour engine leaves them ink-black. Keep the source's own blend-shading steps in full rather than thinning them (thinning can drop DNA wraps and other shapes interleaved with the shading). Gradients (`linearGradient` / `radialGradient`) remain forbidden, so source gradient shading is represented by its full blend-step stack with smooth decimal boundaries. Strip text labels and legends unless the label sits inside the element and is part of it. **The Mineral Plate style rules (tokens, tone parity, outline weights, label tiers, detail density) do not override faithfulness for these icons**; only the structural rules enforced by `scripts/sync_repo.py` apply. Record full attribution with `handling: "faithful-restoration"`.
   - **Excluded even inside CC BY papers**: elements credited to BioRender ("created with BioRender.com") or other icon services whose terms forbid extraction, and third-party panels marked "adapted/reprinted with permission" from another publisher. Treat them as reference only.
@@ -86,7 +86,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 ## File Layout, Naming & Metadata
 
 - **`meta/{id}.json`** schema: `{ "id", "name", "kind", "categories", "aliases", "description": { "biology", "parts", "scope" }, "palettes", "relations", "tiling", "provenance" }`.
-  - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 8 canonical slugs. `relations`, `tiling`, and `provenance` are optional.
+  - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 9 canonical slugs. `relations`, `tiling`, and `provenance` are optional.
   - Write `description` and palette `rationale` in concise plain English Markdown. Use only `` `code` ``, `**bold**`, and plain Unicode (`Na+`, `pH 9+`, `4°C`, `5′`). Never use LaTeX (`$...$`, `\text{}`): `index.html` cannot render it, and Python strings corrupt it.
   - `biology`: structural topology, stoichiometry, polarity, and hallmarks.
   - `parts`: SVG `#id` → biological role.

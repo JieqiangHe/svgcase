@@ -1,0 +1,70 @@
+{
+  "id": "genomic-foundation-model",
+  "name": "DNA / Genomic Foundation Model",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "Enformer",
+    "Evo",
+    "Evo 2",
+    "Nucleotide Transformer",
+    "DNABERT",
+    "genomic foundation model",
+    "DNA language model",
+    "regulatory genomics"
+  ],
+  "description": {
+    "biology": "Long-context **genomic foundation model** (Enformer / Evo / DNABERT) reading raw DNA nucleotide sequence tokens (`A T C G`) through a dilated/Transformer sequence encoder to predict functional chromatin accessibility and regulatory expression tracks.",
+    "parts": {
+      "genomic-arrows": "Sequence-to-encoder and encoder-to-track prediction arrows.",
+      "dna-base-tokens": "Four nucleotide sequence input blocks (A, T, C, G).",
+      "genomic-encoder": "Long-range dilated convolutional / Transformer genomic sequence backbone.",
+      "receptive-ribs": "Multi-scale receptive field partition ribs inside the encoder.",
+      "predicted-track": "Predicted epigenomic / ChIP-seq / RNA-seq signal track output."
+    },
+    "scope": "AI regulatory genomics and DNA foundation model module. Pairs with `chip-peak-track`, `promoter`, and `protein-language-model`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (ATCG Tokens / Lapis Encoder / Red Track)",
+      "rationale": "Four mineral base tones feed a deep lapis genomic backbone outputting crimson predicted chromatin peaks.",
+      "fills": {
+        "genomic-arrows": "#606b76",
+        "nt-1": "#e8f3eb",
+        "nt-2": "#e2bfbb",
+        "nt-3": "#e7edf3",
+        "nt-4": "#e7dab6",
+        "genomic-encoder": "#89a1bd",
+        "receptive-ribs": "#4b698b",
+        "track-canvas": "#ffffff",
+        "pred-peaks": "#e2bfbb"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Encoder / Teal Track)",
+      "rationale": "Violet DNA language model generating teal epigenomic accessibility peaks.",
+      "fills": {
+        "genomic-arrows": "#606b76",
+        "nt-1": "#e7edf3",
+        "nt-2": "#e3caba",
+        "nt-3": "#e8f2f1",
+        "nt-4": "#c1dcc9",
+        "genomic-encoder": "#9f93b4",
+        "receptive-ribs": "#655681",
+        "track-canvas": "#ffffff",
+        "pred-peaks": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chip-peak-track",
+      "protein-language-model",
+      "single-cell-foundation-model"
+    ]
+  }
+}

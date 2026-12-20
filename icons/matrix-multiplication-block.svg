@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="matrix-multiplication-block">
+    <rect id="matrix-a" class="fill ink" x="22" y="98" width="45" height="60" rx="3" />
+    <rect id="row-highlight" class="fill-accent ink detail" x="22" y="113" width="45" height="15" />
+    <g id="grid-a">
+      <line id="ga-v1" class="ink detail" fill="none" x1="37" y1="98" x2="37" y2="158" />
+      <line id="ga-v2" class="ink detail" fill="none" x1="52" y1="98" x2="52" y2="158" />
+      <line id="ga-h1" class="ink detail" fill="none" x1="22" y1="113" x2="67" y2="113" />
+      <line id="ga-h2" class="ink detail" fill="none" x1="22" y1="128" x2="67" y2="128" />
+      <line id="ga-h3" class="ink detail" fill="none" x1="22" y1="143" x2="67" y2="143" />
+    </g>
+    <path id="op-times" class="ink" fill="none" d="M74 124 L82 132 M82 124 L74 132" />
+    <rect id="matrix-b" class="fill ink" x="90" y="105" width="60" height="45" rx="3" />
+    <rect id="col-highlight" class="fill-accent ink detail" x="120" y="105" width="15" height="45" />
+    <g id="grid-b">
+      <line id="gb-v1" class="ink detail" fill="none" x1="105" y1="105" x2="105" y2="150" />
+      <line id="gb-v2" class="ink detail" fill="none" x1="120" y1="105" x2="120" y2="150" />
+      <line id="gb-v3" class="ink detail" fill="none" x1="135" y1="105" x2="135" y2="150" />
+      <line id="gb-h1" class="ink detail" fill="none" x1="90" y1="120" x2="150" y2="120" />
+      <line id="gb-h2" class="ink detail" fill="none" x1="90" y1="135" x2="150" y2="135" />
+    </g>
+    <path id="op-equals" class="ink" fill="none" d="M157 125 H167 M157 131 H167" />
+    <rect id="matrix-c" class="fill ink" x="174" y="98" width="60" height="60" rx="3" />
+    <rect id="dot-product-cell" class="fill-deep ink" x="204" y="113" width="15" height="15" />
+    <g id="grid-c">
+      <line id="gc-v1" class="ink detail" fill="none" x1="189" y1="98" x2="189" y2="158" />
+      <line id="gc-v2" class="ink detail" fill="none" x1="204" y1="98" x2="204" y2="158" />
+      <line id="gc-v3" class="ink detail" fill="none" x1="219" y1="98" x2="219" y2="158" />
+      <line id="gc-h1" class="ink detail" fill="none" x1="174" y1="113" x2="234" y2="113" />
+      <line id="gc-h2" class="ink detail" fill="none" x1="174" y1="128" x2="234" y2="128" />
+      <line id="gc-h3" class="ink detail" fill="none" x1="174" y1="143" x2="234" y2="143" />
+    </g>
+    <text id="label-a" class="solid" x="44" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="120" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">B</text>
+    <text id="label-c" class="solid" x="204" y="86" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">C</text>
+  </g>
+</svg>

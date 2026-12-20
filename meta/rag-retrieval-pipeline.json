@@ -1,0 +1,74 @@
+{
+  "id": "rag-retrieval-pipeline",
+  "name": "Retrieval-Augmented Generation (RAG)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "RAG",
+    "retrieval augmented generation",
+    "knowledge retrieval",
+    "grounding",
+    "document search",
+    "LLM pipeline"
+  ],
+  "description": {
+    "biology": "**Retrieval-Augmented Generation (RAG)** workflow querying a vector knowledge store to retrieve top-k context documents and combining both the original query (`Q`) and grounded passages into an `LLM` generator.",
+    "parts": {
+      "query-box": "User or agent input query block (Q).",
+      "retrieved-docs": "Top-k retrieved context document chunks.",
+      "vector-store": "Indexed external knowledge vector database cylinder.",
+      "llm-generator": "Conditioned language model generator producing grounded output.",
+      "rag-arrows": "Query, retrieval, and context-injection data flow arrows.",
+      "label-q": "Query symbol (Q).",
+      "label-llm": "Generator model label (LLM)."
+    },
+    "scope": "Knowledge-grounded LLM system architecture. Pairs with `vector-database-index`, `ai-agent-tool-loop`, and `token-embedding-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Query / Teal DB / Violet LLM)",
+      "rationale": "Pale blue query fetches yellow/ochre retrieved docs from a teal vector store into a violet LLM generator.",
+      "fills": {
+        "query-box": "#e7edf3",
+        "doc-back": "#f7f2e3",
+        "doc-front": "#e3caba",
+        "doc-l1": "#98623e",
+        "doc-l2": "#98623e",
+        "doc-l3": "#98623e",
+        "db-body": "#c2dbd8",
+        "db-top": "#e8f2f1",
+        "db-ring": "#4d8981",
+        "llm-generator": "#9f93b4",
+        "rag-arrows": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green DB / Blue LLM)",
+      "rationale": "Green knowledge store feeding into a lapis generator.",
+      "fills": {
+        "query-box": "#f7f2e3",
+        "doc-back": "#f5ece5",
+        "doc-front": "#e7dab6",
+        "doc-l1": "#6e5638",
+        "doc-l2": "#6e5638",
+        "doc-l3": "#6e5638",
+        "db-body": "#c1dcc9",
+        "db-top": "#e8f3eb",
+        "db-ring": "#4b8b5e",
+        "llm-generator": "#89a1bd",
+        "rag-arrows": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "vector-database-index",
+      "ai-agent-tool-loop",
+      "token-embedding-matrix"
+    ]
+  }
+}

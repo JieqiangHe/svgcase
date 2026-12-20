@@ -1,0 +1,72 @@
+{
+  "id": "active-learning-wetlab-loop",
+  "name": "AI–Wet-Lab Active Learning (DBTL) Cycle",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "active learning",
+    "DBTL",
+    "Design-Build-Test-Learn",
+    "Bayesian optimization",
+    "self-driving lab",
+    "closed-loop AI",
+    "wet-lab validation"
+  ],
+  "description": {
+    "biology": "Closed-loop **Design–Build–Test–Learn (DBTL) active learning cycle** coupling AI candidate generation (`Design`) with experimental synthesis (`Build`), quantitative wet-lab assay (`Test`), and surrogate model retraining (`Learn`) to iteratively improve target fitness.",
+    "parts": {
+      "dbtl-cycle-arrows": "Clockwise circular arrows advancing each experimental–computational iteration.",
+      "stage-design": "AI generative design and Bayesian acquisition stage (Design).",
+      "stage-build": "Experimental synthesis, cloning, or sample preparation stage (Build).",
+      "stage-test": "High-throughput wet-lab assay and phenotyping stage (Test).",
+      "stage-learn": "Surrogate model retraining and uncertainty update stage (Learn).",
+      "center-hub": "Central iterative fitness improvement emblem.",
+      "center-curve": "Upward optimization fitness trend inside the hub.",
+      "label-design": "Design stage notation.",
+      "label-build": "Build stage notation.",
+      "label-test": "Test stage notation.",
+      "label-learn": "Learn stage notation."
+    },
+    "scope": "Closed-loop AI-for-Science and autonomous lab workflow icon. Pairs with `protein-diffusion-design`, `molecular-graph-network`, and `rlhf-reward-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Design / Green Build / Teal Test / Lapis Learn)",
+      "rationale": "Distinct computational (violet/blue) and wet-lab (green/teal) stages joined along an ochre optimization cycle.",
+      "fills": {
+        "dbtl-cycle-arrows": "#98623e",
+        "stage-design": "#9f93b4",
+        "stage-build": "#c1dcc9",
+        "stage-test": "#e8f2f1",
+        "stage-learn": "#c0cedd",
+        "center-hub": "#f7f2e3",
+        "center-curve": "#4b8b5e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Design / Ochre Build)",
+      "rationale": "Lapis and ochre closed-loop active learning palette.",
+      "fills": {
+        "dbtl-cycle-arrows": "#4b698b",
+        "stage-design": "#89a1bd",
+        "stage-build": "#e3caba",
+        "stage-test": "#f7f2e3",
+        "stage-learn": "#c2dbd8",
+        "center-hub": "#ebedef",
+        "center-curve": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "protein-diffusion-design",
+      "molecular-graph-network",
+      "rlhf-reward-loop",
+      "ai-agent-tool-loop"
+    ]
+  }
+}

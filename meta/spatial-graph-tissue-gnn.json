@@ -1,0 +1,60 @@
+{
+  "id": "spatial-graph-tissue-gnn",
+  "name": "Spatial Transcriptomics Tissue GNN",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "spatial GNN",
+    "STAGATE",
+    "SpaGCN",
+    "spatial domain",
+    "tissue neighborhood graph",
+    "spatial transcriptomics AI"
+  ],
+  "description": {
+    "biology": "Spatial transcriptomics **tissue graph neural network** (`STAGATE` / `SpaGCN`) linking capture spots inside a histological tissue section via k-nearest-neighbor edges to segment three spatially coherent cellular domains.",
+    "parts": {
+      "tissue-outline": "Histological tissue section contour enclosing spatial capture spots.",
+      "spatial-knn-edges": "Spatial neighborhood graph edges connecting adjacent spots.",
+      "domain-a-spots": "Upper tissue domain spot nodes (Domain A).",
+      "domain-b-spots": "Lower-left tissue domain spot nodes (Domain B).",
+      "domain-c-spots": "Lower-right tissue domain spot nodes (Domain C)."
+    },
+    "scope": "Spatial omics deep learning and tissue domain segmentation module. Pairs with `spatial-expression-map`, `gnn-message-passing`, and `single-cell-foundation-model`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal / Ochre / Violet Spatial Domains)",
+      "rationale": "Quiet ivory tissue plate displays three clearly separated Mineral domains (teal, ochre, pale violet) connected by fine graph edges.",
+      "fills": {
+        "tissue-outline": "#efe6d6",
+        "spatial-knn-edges": "#606b76",
+        "domain-a-spots": "#8db9b3",
+        "domain-b-spots": "#e3caba",
+        "domain-c-spots": "#ece9f1"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue / Green / Red Domains)",
+      "rationale": "Lapis, green, and soft crimson spatial domains on neutral histology background.",
+      "fills": {
+        "tissue-outline": "#ebedef",
+        "spatial-knn-edges": "#606b76",
+        "domain-a-spots": "#89a1bd",
+        "domain-b-spots": "#c1dcc9",
+        "domain-c-spots": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spatial-expression-map",
+      "gnn-message-passing",
+      "single-cell-foundation-model"
+    ]
+  }
+}

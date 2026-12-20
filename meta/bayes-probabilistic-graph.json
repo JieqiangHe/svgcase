@@ -1,0 +1,70 @@
+{
+  "id": "bayes-probabilistic-graph",
+  "name": "Bayesian Probabilistic Graphical Model (Plate)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "Bayesian network",
+    "PGM",
+    "plate notation",
+    "causal DAG",
+    "graphical model",
+    "latent variable",
+    "LDA"
+  ],
+  "description": {
+    "biology": "Directed acyclic **probabilistic graphical model (PGM)** in standard plate notation (`N` replicated samples), distinguishing unshaded global hyperparameters, intermediate latent variable `z`, and shaded observed random variables (`x`, `y`).",
+    "parts": {
+      "plate-box": "Replication plate enclosing N independent sample variables.",
+      "causal-arrows": "Directed conditional dependency arrows encoding joint factorization.",
+      "hyperparam-alpha": "Global prior hyperparameter node outside the plate.",
+      "global-param-phi": "Shared model parameter node influencing all observations.",
+      "latent-var-z": "Unobserved per-sample latent variable node (z).",
+      "observed-var-x": "Shaded primary observed variable node (x).",
+      "observed-var-y": "Shaded auxiliary observed outcome node.",
+      "label-z": "Latent variable notation (z).",
+      "label-x": "Observed variable notation (x).",
+      "label-n": "Plate sample count notation (N)."
+    },
+    "scope": "Bayesian modeling, causal inference, and variational inference plate schematic. Pairs with `autoencoder-vae-latent` and `gnn-message-passing`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Neutral Plate / Violet Latent / Lapis Observed)",
+      "rationale": "Conventional shaded-observed vs light-latent contrast rendered with calm lapis observed nodes and violet latent z.",
+      "fills": {
+        "plate-box": "#ebedef",
+        "causal-arrows": "#606b76",
+        "hyperparam-alpha": "#f7f2e3",
+        "global-param-phi": "#e8f2f1",
+        "latent-var-z": "#ccc5d8",
+        "observed-var-x": "#89a1bd",
+        "observed-var-y": "#89a1bd"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Observed / Teal Latent)",
+      "rationale": "Alternate mineral palette highlighting observed outcomes in warm ochre.",
+      "fills": {
+        "plate-box": "#ebedef",
+        "causal-arrows": "#606b76",
+        "hyperparam-alpha": "#e7edf3",
+        "global-param-phi": "#e8f3eb",
+        "latent-var-z": "#c2dbd8",
+        "observed-var-x": "#c89c7e",
+        "observed-var-y": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "autoencoder-vae-latent",
+      "gnn-message-passing",
+      "calibration-reliability-plot"
+    ]
+  }
+}

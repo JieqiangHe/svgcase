@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="mlp-feedforward-network">
+    <g id="input-hidden-edges">
+      <line id="ih-edge-1" class="ink detail" fill="none" x1="48" y1="68" x2="128" y2="46" />
+      <line id="ih-edge-2" class="ink detail" fill="none" x1="48" y1="68" x2="128" y2="156" />
+      <line id="ih-edge-3" class="ink detail" fill="none" x1="48" y1="68" x2="128" y2="210" />
+      <line id="ih-edge-4" class="ink detail" fill="none" x1="48" y1="128" x2="128" y2="46" />
+      <line id="ih-edge-5" class="ink detail" fill="none" x1="48" y1="128" x2="128" y2="100" />
+      <line id="ih-edge-6" class="ink detail" fill="none" x1="48" y1="128" x2="128" y2="210" />
+      <line id="ih-edge-7" class="ink detail" fill="none" x1="48" y1="188" x2="128" y2="46" />
+      <line id="ih-edge-8" class="ink detail" fill="none" x1="48" y1="188" x2="128" y2="100" />
+      <line id="ih-edge-9" class="ink detail" fill="none" x1="48" y1="188" x2="128" y2="156" />
+      <line id="ih-edge-10" class="ink detail" fill="none" x1="48" y1="188" x2="128" y2="210" />
+    </g>
+    <g id="hidden-output-edges">
+      <line id="ho-edge-1" class="ink detail" fill="none" x1="128" y1="46" x2="208" y2="92" />
+      <line id="ho-edge-2" class="ink detail" fill="none" x1="128" y1="46" x2="208" y2="164" />
+      <line id="ho-edge-3" class="ink detail" fill="none" x1="128" y1="100" x2="208" y2="164" />
+      <line id="ho-edge-4" class="ink detail" fill="none" x1="128" y1="156" x2="208" y2="164" />
+      <line id="ho-edge-5" class="ink detail" fill="none" x1="128" y1="210" x2="208" y2="92" />
+      <line id="ho-edge-6" class="ink detail" fill="none" x1="128" y1="210" x2="208" y2="164" />
+    </g>
+    <g id="active-signal-path">
+      <line id="sig-edge-1" class="ink" fill="none" x1="48" y1="68" x2="128" y2="100" />
+      <line id="sig-edge-2" class="ink" fill="none" x1="48" y1="128" x2="128" y2="156" />
+      <line id="sig-edge-3" class="ink" fill="none" x1="128" y1="100" x2="208" y2="92" />
+      <line id="sig-edge-4" class="ink" fill="none" x1="128" y1="156" x2="208" y2="92" />
+    </g>
+    <g id="input-layer">
+      <circle id="in-node-1" class="fill ink" cx="48" cy="68" r="14" />
+      <circle id="in-node-2" class="fill ink" cx="48" cy="128" r="14" />
+      <circle id="in-node-3" class="fill ink" cx="48" cy="188" r="14" />
+    </g>
+    <g id="hidden-layer">
+      <circle id="hid-node-1" class="fill-accent ink" cx="128" cy="46" r="14" />
+      <circle id="hid-node-2" class="fill-accent ink" cx="128" cy="100" r="14" />
+      <circle id="hid-node-3" class="fill-accent ink" cx="128" cy="156" r="14" />
+      <circle id="hid-node-4" class="fill-accent ink" cx="128" cy="210" r="14" />
+    </g>
+    <g id="output-layer">
+      <circle id="out-node-1" class="fill-deep ink" cx="208" cy="92" r="14" />
+      <circle id="out-node-2" class="fill-deep ink" cx="208" cy="164" r="14" />
+    </g>
+  </g>
+</svg>

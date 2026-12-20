@@ -1,0 +1,65 @@
+{
+  "id": "scaling-law-plot",
+  "name": "Neural Scaling Law Power-Law Plot",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "scaling law",
+    "Chinchilla",
+    "power law",
+    "compute frontier",
+    "Pareto frontier",
+    "LLM scaling"
+  ],
+  "description": {
+    "biology": "Log–log **neural scaling law** plot depicting individual model-size training runs tangent to a straight power-law Pareto envelope of test loss (`L`) decreasing smoothly with training compute.",
+    "parts": {
+      "scale-frame": "White log–log scaling plot canvas.",
+      "log-grid": "Subtle logarithmic decade reference grid lines.",
+      "model-runs": "Four individual parameter-scale training curves touching the Pareto frontier.",
+      "pareto-frontier": "Straight power-law compute-optimal scaling envelope.",
+      "frontier-points": "Compute-optimal model checkpoints along the scaling frontier.",
+      "scale-border": "Crisp outer plot border.",
+      "label-l": "Test loss y-axis symbol (L).",
+      "label-c": "Compute budget x-axis label."
+    },
+    "scope": "Foundation-model compute-efficiency and scaling analysis icon. Pairs with `loss-convergence-curve` and `moe-sparse-router`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Frontier / Blue Runs)",
+      "rationale": "Muted blue training runs kiss a bold violet power-law frontier marked by ochre optimal points.",
+      "fills": {
+        "scale-frame": "#ffffff",
+        "log-grid": "#cbcfd2",
+        "model-runs": "#4b698b",
+        "pareto-frontier": "#655681",
+        "frontier-points": "#c89c7e",
+        "scale-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Frontier / Teal Runs)",
+      "rationale": "Teal model runs tangent to an ochre scaling line.",
+      "fills": {
+        "scale-frame": "#ffffff",
+        "log-grid": "#cbcfd2",
+        "model-runs": "#4d8981",
+        "pareto-frontier": "#98623e",
+        "frontier-points": "#89a1bd",
+        "scale-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "loss-convergence-curve",
+      "moe-sparse-router",
+      "ablation-bar-chart"
+    ]
+  }
+}

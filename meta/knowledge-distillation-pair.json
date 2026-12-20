@@ -1,0 +1,74 @@
+{
+  "id": "knowledge-distillation-pair",
+  "name": "Teacher–Student Knowledge Distillation",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "knowledge distillation",
+    "teacher-student",
+    "model compression",
+    "KL divergence",
+    "soft targets",
+    "distilled model"
+  ],
+  "description": {
+    "biology": "**Teacher–student knowledge distillation** transferring soft probability distributions (via `KL` divergence) and hidden representations from a large multi-block Teacher network into a compact Student model.",
+    "parts": {
+      "teacher-model": "Large high-capacity pretrained Teacher model stack.",
+      "student-model": "Compact lightweight Student model trained to mimic Teacher behavior.",
+      "soft-logits": "Temperature-scaled soft probability bars emitted by the Teacher.",
+      "distill-arrows": "KL-divergence soft-target supervision and intermediate hint transfer arrows.",
+      "label-t": "Teacher model notation.",
+      "label-s": "Student model notation.",
+      "label-kl": "Kullback–Leibler divergence loss symbol (KL)."
+    },
+    "scope": "Model compression and distillation module. Pairs with `softmax-probability-bars`, `lora-lowrank-adapter`, and `dropout-pruned-layer`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Teacher / Teal Student / Ochre Soft Logits)",
+      "rationale": "Large violet teacher transfers soft ochre probability targets to a compact teal student.",
+      "fills": {
+        "teacher-outer": "#ccc5d8",
+        "teacher-core-1": "#ece9f1",
+        "teacher-core-2": "#ece9f1",
+        "teacher-core-3": "#ece9f1",
+        "student-outer": "#8db9b3",
+        "student-core": "#e8f2f1",
+        "soft-bar-1": "#e3caba",
+        "soft-bar-2": "#c89c7e",
+        "soft-bar-3": "#f7f2e3",
+        "soft-base": "#606b76",
+        "distill-arrows": "#98623e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Teacher / Green Student)",
+      "rationale": "Lapis teacher distilling into a compact green student.",
+      "fills": {
+        "teacher-outer": "#c0cedd",
+        "teacher-core-1": "#e7edf3",
+        "teacher-core-2": "#e7edf3",
+        "teacher-core-3": "#e7edf3",
+        "student-outer": "#8bbb9a",
+        "student-core": "#e8f3eb",
+        "soft-bar-1": "#e7dab6",
+        "soft-bar-2": "#c89c7e",
+        "soft-bar-3": "#f7f2e3",
+        "soft-base": "#606b76",
+        "distill-arrows": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "softmax-probability-bars",
+      "dropout-pruned-layer",
+      "lora-lowrank-adapter"
+    ]
+  }
+}

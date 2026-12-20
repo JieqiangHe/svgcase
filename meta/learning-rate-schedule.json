@@ -1,0 +1,68 @@
+{
+  "id": "learning-rate-schedule",
+  "name": "Learning Rate Warmup & Cosine Annealing",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "learning rate",
+    "LR schedule",
+    "warmup",
+    "cosine annealing",
+    "cosine decay",
+    "optimizer schedule"
+  ],
+  "description": {
+    "biology": "Training **learning-rate (`η`) schedule** combining an initial linear warmup ramp up to peak `η_max` followed by a smooth half-cosine annealing decay curve across optimization steps.",
+    "parts": {
+      "lr-frame": "White Cartesian schedule plot canvas.",
+      "warmup-region": "Shaded linear warmup triangle.",
+      "cosine-region": "Shaded cosine annealing decay region.",
+      "peak-divider": "Dashed vertical line marking the end of linear warmup.",
+      "lr-curve": "Piecewise linear-warmup plus cosine-decay learning-rate curve.",
+      "peak-lr-dot": "Peak learning-rate transition marker.",
+      "lr-border": "Crisp plot frame border.",
+      "label-eta": "Learning rate y-axis symbol (η).",
+      "label-step": "Optimization steps x-axis label."
+    },
+    "scope": "Training hyperparameter and optimization diagram. Pairs with `loss-convergence-curve` and `gradient-descent-landscape`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Yellow Warmup / Teal Cosine / Ochre Peak)",
+      "rationale": "Warm yellow warmup zone transitions past an ochre peak dot into a calm teal cosine decay region.",
+      "fills": {
+        "lr-frame": "#ffffff",
+        "warmup-region": "#f7f2e3",
+        "cosine-region": "#c2dbd8",
+        "peak-divider": "#606b76",
+        "lr-curve": "#4d8981",
+        "peak-lr-dot": "#c89c7e",
+        "lr-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Orange Warmup / Blue Cosine)",
+      "rationale": "Pale ochre warmup ramping into a lapis cosine annealing curve.",
+      "fills": {
+        "lr-frame": "#ffffff",
+        "warmup-region": "#f5ece5",
+        "cosine-region": "#c0cedd",
+        "peak-divider": "#606b76",
+        "lr-curve": "#4b698b",
+        "peak-lr-dot": "#9f93b4",
+        "lr-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "loss-convergence-curve",
+      "gradient-descent-landscape",
+      "scaling-law-plot"
+    ]
+  }
+}

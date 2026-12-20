@@ -1,0 +1,87 @@
+{
+  "id": "cnn-feature-pyramid",
+  "name": "CNN Feature Map Pyramid",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "CNN",
+    "convolutional neural network",
+    "feature pyramid",
+    "FPN",
+    "feature map stack",
+    "backbone",
+    "computer vision"
+  ],
+  "description": {
+    "biology": "Four-stage 2.5D **convolutional feature pyramid** depicting progressive spatial downsampling (decreasing height) coupled with channel depth expansion (increasing slab thickness) and a local receptive field projection.",
+    "parts": {
+      "stage-1-slab": "High-resolution input or stem feature map slab with highlighted local receptive field window.",
+      "rf-window": "Sliding convolutional receptive field window on the input feature map.",
+      "rf-projection-rays": "Projection rays mapping the receptive field to an output activation cell.",
+      "stage-2-slab": "First downsampled convolutional feature volume with active response cell.",
+      "rf-target": "Target activation cell aggregated from the receptive field.",
+      "stage-3-slab": "Mid-level deeper convolutional feature volume.",
+      "stage-4-slab": "Compact high-channel semantic bottleneck feature tensor.",
+      "stage-connectors": "Stage-to-stage strided convolution / pooling transition arrows."
+    },
+    "scope": "Multi-stage CNN encoder backbone module. Pairs with `conv-kernel-filter`, `pooling-downsample-grid`, and `tensor-cube-3d`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis to Teal to Violet Depth)",
+      "rationale": "Cool mineral progression from pale input tensor through deeper blue and teal feature stacks into a violet bottleneck, accented by an ochre receptive field.",
+      "fills": {
+        "stage-1-top": "#e7edf3",
+        "stage-1-front": "#e7edf3",
+        "stage-1-side": "#c0cedd",
+        "rf-window": "#c89c7e",
+        "rf-projection-rays": "#98623e",
+        "stage-2-top": "#e7edf3",
+        "stage-2-front": "#c0cedd",
+        "stage-2-side": "#89a1bd",
+        "rf-target": "#c89c7e",
+        "stage-3-top": "#e8f2f1",
+        "stage-3-front": "#c2dbd8",
+        "stage-3-side": "#8db9b3",
+        "stage-4-top": "#ccc5d8",
+        "stage-4-front": "#9f93b4",
+        "stage-4-side": "#9f93b4",
+        "stage-connectors": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Warm Ochre to Earth)",
+      "rationale": "Warm palette for distinguishing a secondary visual stream or auxiliary decoder pyramid.",
+      "fills": {
+        "stage-1-top": "#f7f2e3",
+        "stage-1-front": "#f7f2e3",
+        "stage-1-side": "#e7dab6",
+        "rf-window": "#89a1bd",
+        "rf-projection-rays": "#4b698b",
+        "stage-2-top": "#f5ece5",
+        "stage-2-front": "#e3caba",
+        "stage-2-side": "#c89c7e",
+        "rf-target": "#89a1bd",
+        "stage-3-top": "#efe6d6",
+        "stage-3-front": "#d4c2a3",
+        "stage-3-side": "#a0825d",
+        "stage-4-top": "#e2bfbb",
+        "stage-4-front": "#c8867e",
+        "stage-4-side": "#c8867e",
+        "stage-connectors": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "conv-kernel-filter",
+      "pooling-downsample-grid",
+      "tensor-cube-3d",
+      "unet-skip-architecture"
+    ]
+  }
+}

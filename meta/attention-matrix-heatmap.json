@@ -1,0 +1,66 @@
+{
+  "id": "attention-matrix-heatmap",
+  "name": "Self-Attention Weight Matrix",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "attention map",
+    "attention heatmap",
+    "attention weights",
+    "softmax matrix",
+    "QK^T",
+    "self-attention"
+  ],
+  "description": {
+    "biology": "Square **self-attention weight matrix** (`softmax(QKᵀ/√d)`) plotting pairwise Query-by-Key attention intensities across three tonal weight tiers, highlighting diagonal self-focus and off-diagonal long-range token dependencies.",
+    "parts": {
+      "query-strip": "Vertical Query token index bar (Q).",
+      "key-strip": "Horizontal Key token index bar (K).",
+      "low-weight-cells": "Near-zero background attention cells.",
+      "mid-weight-cells": "Intermediate contextual attention cells.",
+      "high-weight-cells": "Peak attention weight cells along diagonal and long-range focal token pairs.",
+      "matrix-border": "Outer framing border of the 5×5 attention matrix.",
+      "label-q": "Query axis notation (Q).",
+      "label-k": "Key axis notation (K)."
+    },
+    "scope": "Attention interpretability and Transformer mechanics icon. Pairs with `causal-attention-mask`, `multi-head-attention`, and `heatmap-cluster`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Attention Scale)",
+      "rationale": "Three-tier Herbarium violet intensity ramp with lapis Q and teal K margin strips.",
+      "fills": {
+        "query-strip": "#c0cedd",
+        "key-strip": "#c2dbd8",
+        "low-weight-cells": "#ece9f1",
+        "mid-weight-cells": "#ccc5d8",
+        "high-weight-cells": "#9f93b4",
+        "matrix-border": "#655681"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Heat Scale)",
+      "rationale": "Warm ochre-to-crimson intensity scale for comparative head visualization.",
+      "fills": {
+        "query-strip": "#c2dbd8",
+        "key-strip": "#c0cedd",
+        "low-weight-cells": "#f7f2e3",
+        "mid-weight-cells": "#e3caba",
+        "high-weight-cells": "#c8867e",
+        "matrix-border": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "causal-attention-mask",
+      "multi-head-attention",
+      "heatmap-cluster",
+      "confusion-matrix-grid"
+    ]
+  }
+}

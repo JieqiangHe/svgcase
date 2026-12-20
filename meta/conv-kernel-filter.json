@@ -1,0 +1,72 @@
+{
+  "id": "conv-kernel-filter",
+  "name": "2D Convolution Kernel & Receptive Field",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "convolution",
+    "conv2d",
+    "kernel",
+    "filter",
+    "receptive field",
+    "sliding window",
+    "CNN"
+  ],
+  "description": {
+    "biology": "Discrete **2D convolution operator** sliding a `3×3` weighted kernel window over a `4×4` spatial input feature grid and projecting their inner product onto one active cell of the `2×2` output map.",
+    "parts": {
+      "input-grid-frame": "4×4 input feature map grid.",
+      "input-grid-lines": "Spatial cell grid lines across the input map.",
+      "kernel-window": "Active 3×3 convolutional receptive field kernel.",
+      "kernel-grid-lines": "Internal weight subdivisions of the 3×3 kernel.",
+      "projection-rays": "Inner-product projection rays from kernel corners to the output activation cell.",
+      "output-grid-frame": "2×2 output feature map grid.",
+      "output-active-cell": "Computed scalar output activation produced by the current kernel position.",
+      "output-grid-lines": "Cell boundaries of the output feature map.",
+      "label-kernel": "Kernel spatial size notation (3×3).",
+      "label-out": "Output feature map label."
+    },
+    "scope": "Fundamental spatial convolution operator. Pairs with `cnn-feature-pyramid`, `pooling-downsample-grid`, and `matrix-multiplication-block`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Input / Ochre Kernel / Teal Output)",
+      "rationale": "Pale blue input grid, warm ochre 3×3 kernel window, and deep teal computed output activation.",
+      "fills": {
+        "input-grid-frame": "#e7edf3",
+        "input-grid-lines": "#89a1bd",
+        "kernel-window": "#e3caba",
+        "kernel-grid-lines": "#98623e",
+        "projection-rays": "#98623e",
+        "output-grid-frame": "#e8f2f1",
+        "output-active-cell": "#8db9b3",
+        "output-grid-lines": "#4d8981"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Neutral / Violet / Blue)",
+      "rationale": "Neutral canvas with violet kernel filter and lapis output cell.",
+      "fills": {
+        "input-grid-frame": "#ebedef",
+        "input-grid-lines": "#9da3aa",
+        "kernel-window": "#ccc5d8",
+        "kernel-grid-lines": "#655681",
+        "projection-rays": "#655681",
+        "output-grid-frame": "#e7edf3",
+        "output-active-cell": "#89a1bd",
+        "output-grid-lines": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cnn-feature-pyramid",
+      "pooling-downsample-grid",
+      "tensor-cube-3d"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "transformer-encoder-block",
+  "name": "Transformer Encoder Block",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "Transformer",
+    "Transformer block",
+    "encoder layer",
+    "LLM layer",
+    "attention block",
+    "Vaswani"
+  ],
+  "description": {
+    "biology": "Canonical stacked **Transformer block** (`N×`) comprising a Multi-Head Attention (`MHA`) sublayer and a position-wise Feed-Forward Network (`FFN`) sublayer, each wrapped by an Add & Norm bar and a residual bypass arc.",
+    "parts": {
+      "block-container": "Outer repeatable N× Transformer layer plate.",
+      "main-flow": "Bottom-up tensor flow arrows passing through both sublayers.",
+      "residual-arcs": "Twin residual skip-connection bypasses feeding each Add & Norm junction.",
+      "mha-sublayer": "Multi-Head Self-Attention sublayer block.",
+      "norm-sublayer-1": "First residual Add & LayerNorm strip.",
+      "ffn-sublayer": "Position-wise Feed-Forward Network (MLP) sublayer block.",
+      "norm-sublayer-2": "Second residual Add & LayerNorm strip.",
+      "label-mha": "Multi-Head Attention label (MHA).",
+      "label-ffn": "Feed-Forward Network label (FFN).",
+      "label-nx": "Layer stack repetition indicator (N×)."
+    },
+    "scope": "Signature building block for LLM, ViT, and foundation-model diagrams. Pairs with `multi-head-attention`, `positional-encoding-wave`, and `token-embedding-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet MHA / Lapis FFN / Yellow Norm)",
+      "rationale": "Neutral layer plate framing a violet attention block, lapis FFN block, pale yellow Add & Norm strips, and ochre residual arcs.",
+      "fills": {
+        "block-container": "#ebedef",
+        "main-flow": "#606b76",
+        "residual-arcs": "#98623e",
+        "mha-sublayer": "#ccc5d8",
+        "norm-sublayer-1": "#f7f2e3",
+        "ffn-sublayer": "#c0cedd",
+        "norm-sublayer-2": "#f7f2e3"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal MHA / Ochre FFN)",
+      "rationale": "Alternate decoder or cross-modal Transformer layer palette.",
+      "fills": {
+        "block-container": "#ebedef",
+        "main-flow": "#606b76",
+        "residual-arcs": "#4b698b",
+        "mha-sublayer": "#c2dbd8",
+        "norm-sublayer-1": "#e8f3eb",
+        "ffn-sublayer": "#e3caba",
+        "norm-sublayer-2": "#e8f3eb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multi-head-attention",
+      "token-embedding-matrix",
+      "positional-encoding-wave",
+      "layer-norm-module",
+      "lora-lowrank-adapter"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "single-cell-foundation-model",
+  "name": "Single-Cell Foundation Model (scGPT / Geneformer)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "scGPT",
+    "Geneformer",
+    "single-cell foundation model",
+    "scFM",
+    "ranked gene tokens",
+    "cell embedding",
+    "transcriptomics AI"
+  ],
+  "description": {
+    "biology": "**Single-cell foundation model** (`scGPT` / `Geneformer`) tokenizing ranked single-cell gene-expression profiles through a Transformer encoder (`scFM`) into a unified cell-state embedding space separating distinct cell populations.",
+    "parts": {
+      "cell-gene-ranks": "Single cell carrying a ranked gene-expression bar profile.",
+      "sc-flow-arrows": "Tokenization and cell-embedding projection arrows.",
+      "sc-transformer": "Gene-token Transformer foundation encoder stack.",
+      "cell-latent-map": "Output latent cell-state manifold separating cell clusters.",
+      "label-scfm": "Single-cell foundation model notation (scFM)."
+    },
+    "scope": "Single-cell AI and perturbation modeling block. Pairs with `single-cell-umap-cluster`, `single-cell-multiome`, and `genomic-foundation-model`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Green Cell / Violet Encoder / Teal & Ochre Clusters)",
+      "rationale": "Single-cell green profile encodes via a violet Transformer into distinct teal and ochre cell-state clusters.",
+      "fills": {
+        "cell-envelope": "#e8f3eb",
+        "gr-1": "#8bbb9a",
+        "gr-2": "#c2dbd8",
+        "gr-3": "#c0cedd",
+        "sc-flow-arrows": "#606b76",
+        "sct-frame": "#ccc5d8",
+        "sct-tok-1": "#f7f2e3",
+        "sct-tok-2": "#9f93b4",
+        "sct-tok-3": "#ece9f1",
+        "sct-tok-4": "#9f93b4",
+        "umap-box": "#ffffff",
+        "cl-a1": "#8db9b3",
+        "cl-a2": "#8db9b3",
+        "cl-b1": "#e3caba",
+        "cl-b2": "#e3caba"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Encoder / Red & Green Clusters)",
+      "rationale": "Lapis encoder resolving crimson and green transcriptional states.",
+      "fills": {
+        "cell-envelope": "#e8f2f1",
+        "gr-1": "#8db9b3",
+        "gr-2": "#c0cedd",
+        "gr-3": "#ccc5d8",
+        "sc-flow-arrows": "#606b76",
+        "sct-frame": "#c0cedd",
+        "sct-tok-1": "#f5ece5",
+        "sct-tok-2": "#89a1bd",
+        "sct-tok-3": "#e7edf3",
+        "sct-tok-4": "#89a1bd",
+        "umap-box": "#ffffff",
+        "cl-a1": "#c8867e",
+        "cl-a2": "#c8867e",
+        "cl-b1": "#c1dcc9",
+        "cl-b2": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "single-cell-umap-cluster",
+      "single-cell-multiome",
+      "genomic-foundation-model",
+      "spatial-graph-tissue-gnn"
+    ]
+  }
+}

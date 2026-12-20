@@ -1,0 +1,60 @@
+{
+  "id": "confusion-matrix-grid",
+  "name": "Multi-Class Confusion Matrix Heatmap",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "confusion matrix",
+    "error matrix",
+    "classification evaluation",
+    "true positive",
+    "false positive",
+    "accuracy"
+  ],
+  "description": {
+    "biology": "Three-class **confusion matrix** comparing predicted labels (`Pred`, columns) against ground-truth classes (`True`, rows), with a prominent deep-tone True Positive diagonal and muted off-diagonal misclassification cells.",
+    "parts": {
+      "zero-error-cells": "Near-zero off-diagonal classification cells.",
+      "minor-error-cells": "Moderate off-diagonal confusion cells.",
+      "true-positive-diag": "Strong main-diagonal True Positive agreement cells.",
+      "cm-border": "Crisp square confusion matrix frame.",
+      "label-pred": "Predicted class header (Pred).",
+      "label-true": "Ground-truth class axis label (True)."
+    },
+    "scope": "Classification evaluation benchmark icon. Pairs with `roc-auc-curve`, `precision-recall-curve`, and `decision-tree-ensemble`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Diagonal / Pale Red Errors)",
+      "rationale": "Deep lapis true-positive diagonal stands out crisply against white and pale-red off-diagonal confusion entries.",
+      "fills": {
+        "zero-error-cells": "#ffffff",
+        "minor-error-cells": "#e2bfbb",
+        "true-positive-diag": "#89a1bd",
+        "cm-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Sequential Scale)",
+      "rationale": "Single-hue sequential teal scale matching publication confusion-matrix heatmaps.",
+      "fills": {
+        "zero-error-cells": "#e8f2f1",
+        "minor-error-cells": "#c2dbd8",
+        "true-positive-diag": "#8db9b3",
+        "cm-border": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "roc-auc-curve",
+      "precision-recall-curve",
+      "calibration-reliability-plot",
+      "decision-tree-ensemble"
+    ]
+  }
+}

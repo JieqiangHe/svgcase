@@ -1,0 +1,70 @@
+{
+  "id": "feature-attribution-shap",
+  "name": "Feature Attribution / SHAP Importance Plot",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "SHAP",
+    "explainable AI",
+    "XAI",
+    "feature importance",
+    "attribution",
+    "saliency",
+    "interpretability"
+  ],
+  "description": {
+    "biology": "Diverging horizontal **feature attribution (SHAP)** importance chart anchored at zero, ranking positive model-pushing features rightward and negative risk-lowering features leftward by impact magnitude.",
+    "parts": {
+      "shap-frame": "White interpretability chart frame.",
+      "positive-bars": "Right-extending positive feature contribution bars (+).",
+      "negative-bars": "Left-extending negative feature contribution bars (−).",
+      "zero-axis": "Central baseline zero-impact reference axis.",
+      "shap-border": "Crisp outer chart border.",
+      "label-neg": "Negative attribution direction (−).",
+      "label-zero": "Zero attribution baseline (0).",
+      "label-pos": "Positive attribution direction (+)."
+    },
+    "scope": "Explainable AI (XAI) and biomarker feature ranking icon. Pairs with `decision-tree-ensemble`, `ablation-bar-chart`, and `volcano-plot-emblem`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Crimson Positive / Lapis Negative)",
+      "rationale": "Standard SHAP diverging convention softened into Mineral Plate crimson (+ impact) and lapis (− impact).",
+      "fills": {
+        "shap-frame": "#ffffff",
+        "pos-b1": "#c8867e",
+        "pos-b2": "#e2bfbb",
+        "pos-b3": "#e2bfbb",
+        "neg-b1": "#89a1bd",
+        "neg-b2": "#c0cedd",
+        "zero-axis": "#606b76",
+        "shap-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Positive / Teal Negative)",
+      "rationale": "Colorblind-safe ochre vs teal diverging feature attributions.",
+      "fills": {
+        "shap-frame": "#ffffff",
+        "pos-b1": "#c89c7e",
+        "pos-b2": "#e3caba",
+        "pos-b3": "#e3caba",
+        "neg-b1": "#8db9b3",
+        "neg-b2": "#c2dbd8",
+        "zero-axis": "#606b76",
+        "shap-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "decision-tree-ensemble",
+      "ablation-bar-chart",
+      "volcano-plot-emblem"
+    ]
+  }
+}

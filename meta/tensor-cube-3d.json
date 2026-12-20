@@ -1,0 +1,65 @@
+{
+  "id": "tensor-cube-3d",
+  "name": "3D Feature Tensor Block (H × W × C)",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "tensor",
+    "3D tensor",
+    "feature volume",
+    "HWC",
+    "CHW",
+    "activation tensor",
+    "cube"
+  ],
+  "description": {
+    "biology": "Oblique 2.5D **three-dimensional feature tensor** (`H × W × C`) with a gridded spatial front slice and layered channel depth planes along the C axis.",
+    "parts": {
+      "top-face": "Upper oblique face showing channel depth extent.",
+      "side-face": "Right oblique face representing stacked feature channels.",
+      "front-face": "Front spatial feature plane (H × W).",
+      "channel-slices": "Parallel depth seams separating stacked feature channels.",
+      "spatial-grid": "Spatial grid subdivisions across the front feature plane.",
+      "label-h": "Spatial height dimension notation (H).",
+      "label-w": "Spatial width dimension notation (W).",
+      "label-c": "Channel depth dimension notation (C)."
+    },
+    "scope": "Reusable atomic 3D tensor building block for vision, 3D biomedical imaging, and volumetric neural diagrams."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Volume)",
+      "rationale": "Three tone-stepped lapis faces (blue-1 top, blue-2 front, blue-3 side) communicate 3D volume cleanly without lighting gradients.",
+      "fills": {
+        "top-face": "#e7edf3",
+        "front-face": "#c0cedd",
+        "side-face": "#89a1bd",
+        "channel-slices": "#4b698b",
+        "spatial-grid": "#4b698b"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Volume)",
+      "rationale": "Teal three-tone volume for contrasting latent or decoded feature tensors.",
+      "fills": {
+        "top-face": "#e8f2f1",
+        "front-face": "#c2dbd8",
+        "side-face": "#8db9b3",
+        "channel-slices": "#4d8981",
+        "spatial-grid": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cnn-feature-pyramid",
+      "conv-kernel-filter",
+      "pooling-downsample-grid",
+      "matrix-multiplication-block"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#c2dbd8 }
+    .c3 { fill:#c8867e }
+    .c4 { fill:#89a1bd }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#e2bfbb }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#98623e }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#3a746d }
+    .c3.ink { stroke:#662a23 }
+    .c4.ink { stroke:#2c435d }
+    .c5.ink { stroke:#987a1f }
+    .c6.ink { stroke:#81352c }
+  </style>
+  <g id="molecular-graph-network">
+    <g id="covalent-bonds">
+      <line id="b-12" class="ink s1" fill="none" x1="104" y1="58" x2="152" y2="86" />
+      <line id="b-23" class="ink s1" fill="none" x1="152" y1="86" x2="152" y2="142" />
+      <line id="b-34" class="ink s1" fill="none" x1="152" y1="142" x2="104" y2="170" />
+      <line id="b-45" class="ink s1" fill="none" x1="104" y1="170" x2="56" y2="142" />
+      <line id="b-56" class="ink s1" fill="none" x1="56" y1="142" x2="56" y2="86" />
+      <line id="b-61" class="ink s1" fill="none" x1="56" y1="86" x2="104" y2="58" />
+      <line id="b-sub1" class="ink s1" fill="none" x1="152" y1="86" x2="206" y2="56" />
+      <line id="b-sub2" class="ink s1" fill="none" x1="152" y1="142" x2="206" y2="172" />
+      <line id="b-dbl1" class="ink detail s1" fill="none" x1="104" y1="70" x2="142" y2="92" />
+      <line id="b-dbl2" class="ink detail s1" fill="none" x1="142" y1="136" x2="104" y2="158" />
+      <line id="b-dbl3" class="ink detail s1" fill="none" x1="66" y1="136" x2="66" y2="92" />
+    </g>
+    <g id="message-arcs">
+      <path id="mp-arc-1" class="ink s2" fill="none" d="M74 62 C84 40 124 40 134 62 M127 58 L135 63 L135 54" />
+      <path id="mp-arc-2" class="ink s2" fill="none" d="M170 96 C184 106 184 126 170 136 M172 128 L169 137 L178 135" />
+    </g>
+    <g id="carbon-atoms">
+      <circle id="atom-c1" class="c1 ink" cx="104" cy="58" r="12" />
+      <circle id="atom-c2" class="c2 ink" cx="152" cy="86" r="13" />
+      <circle id="atom-c3" class="c2 ink" cx="152" cy="142" r="13" />
+      <circle id="atom-c4" class="c1 ink" cx="104" cy="170" r="12" />
+      <circle id="atom-c5" class="c1 ink" cx="56" cy="142" r="12" />
+      <circle id="atom-c6" class="c1 ink" cx="56" cy="86" r="12" />
+    </g>
+    <g id="hetero-atoms">
+      <circle id="atom-het-1" class="c3 ink" cx="206" cy="56" r="14" />
+      <circle id="atom-het-2" class="c4 ink" cx="206" cy="172" r="14" />
+    </g>
+    <g id="readout-vector">
+      <path id="ro-arrow" class="ink detail s1" fill="none" d="M104 184 V200 M100 195 L104 201 L108 195" />
+      <rect id="rv-1" class="c4 ink detail" x="48" y="204" width="28" height="20" rx="2" />
+      <rect id="rv-2" class="c2 ink detail" x="76" y="204" width="28" height="20" rx="2" />
+      <rect id="rv-3" class="c5 ink detail" x="104" y="204" width="28" height="20" rx="2" />
+      <rect id="rv-4" class="c6 ink detail" x="132" y="204" width="28" height="20" rx="2" />
+    </g>
+  </g>
+</svg>

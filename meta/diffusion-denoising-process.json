@@ -1,0 +1,74 @@
+{
+  "id": "diffusion-denoising-process",
+  "name": "Diffusion Forward & Denoising Process",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "diffusion model",
+    "DDPM",
+    "denoising",
+    "score matching",
+    "flow matching",
+    "latent diffusion",
+    "generative AI"
+  ],
+  "description": {
+    "biology": "Bidirectional **denoising diffusion probabilistic process** transitioning between clean data (`x₀`), partially corrupted latent (`xₜ`), and isotropic Gaussian noise (`xᵀ`) via top forward noising arcs and bold bottom reverse denoising arcs.",
+    "parts": {
+      "forward-noise-arcs": "Forward Markov noise-addition transitions from clean data to Gaussian prior.",
+      "reverse-denoise-arcs": "Learned reverse denoising transitions reconstructing clean signal from noise.",
+      "tile-clean": "Clean data sample frame (x₀).",
+      "clean-motif": "Structured geometric signal inside the clean data frame.",
+      "tile-mid": "Intermediate partially corrupted latent frame (xₜ).",
+      "mid-noise-specks": "Faint signal outline overlaid with injected noise particles.",
+      "tile-noise": "Pure Gaussian noise prior frame (xᵀ).",
+      "pure-noise-dots": "Isotropic random noise samples filling xᵀ.",
+      "label-x0": "Clean data state symbol (x₀).",
+      "label-xt": "Intermediate noisy step symbol (xₜ).",
+      "label-xt-end": "Pure noise prior symbol (xᵀ)."
+    },
+    "scope": "Core generative diffusion schematic. Pairs with `unet-skip-architecture`, `protein-diffusion-design`, and `autoencoder-vae-latent`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Signal / Violet Latent / Neutral Noise)",
+      "rationale": "Clean green-and-yellow signal progressively degrades into violet-gray noise, while bold blue reverse arrows highlight generative denoising.",
+      "fills": {
+        "forward-noise-arcs": "#98473e",
+        "reverse-denoise-arcs": "#4b698b",
+        "tile-clean": "#e7edf3",
+        "motif-hill": "#8bbb9a",
+        "motif-sun": "#e7dab6",
+        "tile-mid": "#ccc5d8",
+        "mid-ghost": "#e7edf3",
+        "tile-noise": "#9da3aa"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Reverse / Teal Signal)",
+      "rationale": "Ochre denoising arcs paired with teal clean target and neutral prior.",
+      "fills": {
+        "forward-noise-arcs": "#606b76",
+        "reverse-denoise-arcs": "#98623e",
+        "tile-clean": "#e8f2f1",
+        "motif-hill": "#89a1bd",
+        "motif-sun": "#e3caba",
+        "tile-mid": "#cbcfd2",
+        "mid-ghost": "#e8f2f1",
+        "tile-noise": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "unet-skip-architecture",
+      "protein-diffusion-design",
+      "autoencoder-vae-latent",
+      "gan-generator-discriminator"
+    ]
+  }
+}

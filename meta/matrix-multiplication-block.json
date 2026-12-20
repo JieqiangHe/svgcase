@@ -1,0 +1,81 @@
+{
+  "id": "matrix-multiplication-block",
+  "name": "Matrix Multiplication (A × B = C)",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "MatMul",
+    "matrix multiplication",
+    "GEMM",
+    "dot product",
+    "linear projection",
+    "tensor contraction"
+  ],
+  "description": {
+    "biology": "Tiled **matrix multiplication** (`A × B = C`) illustrating the inner-product contraction of one highlighted row of `A` (`4×3`) with one highlighted column of `B` (`3×4`) yielding the corresponding scalar entry in output matrix `C` (`4×4`).",
+    "parts": {
+      "matrix-a": "Left operand matrix A (4×3).",
+      "row-highlight": "Highlighted row vector of matrix A.",
+      "grid-a": "Internal entry grid lines for matrix A.",
+      "op-times": "Matrix multiplication operator (×).",
+      "matrix-b": "Right operand matrix B (3×4).",
+      "col-highlight": "Highlighted column vector of matrix B.",
+      "grid-b": "Internal entry grid lines for matrix B.",
+      "op-equals": "Equality sign (=).",
+      "matrix-c": "Output product matrix C (4×4).",
+      "dot-product-cell": "Computed inner-product output entry C_{ij}.",
+      "grid-c": "Internal entry grid lines for matrix C.",
+      "label-a": "Matrix A notation.",
+      "label-b": "Matrix B notation.",
+      "label-c": "Matrix C notation."
+    },
+    "scope": "Core linear-algebraic primitive for attention, MLP, and LoRA schematics. Pairs with `tensor-cube-3d`, `multi-head-attention`, and `lora-lowrank-adapter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Row / Teal Col / Ochre Output Cell)",
+      "rationale": "Blue row of A and teal column of B contract into a focal ochre cell in C.",
+      "fills": {
+        "matrix-a": "#e7edf3",
+        "row-highlight": "#c0cedd",
+        "grid-a": "#4b698b",
+        "op-times": "#606b76",
+        "matrix-b": "#e8f2f1",
+        "col-highlight": "#c2dbd8",
+        "grid-b": "#4d8981",
+        "op-equals": "#606b76",
+        "matrix-c": "#ebedef",
+        "dot-product-cell": "#c89c7e",
+        "grid-c": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Row / Orange Col / Blue Output)",
+      "rationale": "Violet and ochre operands contracting into a lapis output element.",
+      "fills": {
+        "matrix-a": "#ece9f1",
+        "row-highlight": "#ccc5d8",
+        "grid-a": "#655681",
+        "op-times": "#606b76",
+        "matrix-b": "#f5ece5",
+        "col-highlight": "#e3caba",
+        "grid-b": "#98623e",
+        "op-equals": "#606b76",
+        "matrix-c": "#ebedef",
+        "dot-product-cell": "#89a1bd",
+        "grid-c": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tensor-cube-3d",
+      "multi-head-attention",
+      "lora-lowrank-adapter"
+    ]
+  }
+}

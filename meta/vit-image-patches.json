@@ -1,0 +1,85 @@
+{
+  "id": "vit-image-patches",
+  "name": "Vision Transformer (ViT) Patch Tokenization",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "ViT",
+    "Vision Transformer",
+    "image patches",
+    "patch embedding",
+    "CLS token",
+    "patchify",
+    "masked autoencoder"
+  ],
+  "description": {
+    "biology": "**Vision Transformer (ViT) patch tokenization** slicing a 2D image into a `3×3` grid of non-overlapping square patches and linearly projecting them into a 1D token sequence prepended by a learnable `[CLS]` token.",
+    "parts": {
+      "image-patch-grid": "3×3 grid of 2D square image patches.",
+      "flatten-arrow": "Linear patch-projection and flattening arrow.",
+      "cls-token": "Prepended learnable classification token (CLS).",
+      "patch-sequence": "Flattened 1D sequence of linearly projected patch embeddings.",
+      "label-cls": "Classification token badge (CLS)."
+    },
+    "scope": "Vision Transformer front-end module for medical/microscopy imaging and multimodal VLMs. Pairs with `transformer-encoder-block` and `token-embedding-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Green-Teal Image Patches / Ochre CLS)",
+      "rationale": "Soft green, teal, and lapis image patches flatten into matching 1D tokens headed by a warm ochre CLS token.",
+      "fills": {
+        "patch-1": "#e7edf3",
+        "patch-2": "#c1dcc9",
+        "patch-3": "#e7edf3",
+        "patch-4": "#c2dbd8",
+        "patch-5": "#8bbb9a",
+        "patch-6": "#c2dbd8",
+        "patch-7": "#f7f2e3",
+        "patch-8": "#c1dcc9",
+        "patch-9": "#89a1bd",
+        "flatten-arrow": "#606b76",
+        "cls-token": "#c89c7e",
+        "ptok-1": "#e7edf3",
+        "ptok-2": "#c1dcc9",
+        "ptok-3": "#e7edf3",
+        "ptok-4": "#8bbb9a",
+        "ptok-5": "#c2dbd8",
+        "ptok-6": "#89a1bd"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet-Blue Patches / Yellow CLS)",
+      "rationale": "Cool violet-and-blue microscopy patches with a golden CLS token.",
+      "fills": {
+        "patch-1": "#ece9f1",
+        "patch-2": "#c0cedd",
+        "patch-3": "#ece9f1",
+        "patch-4": "#ccc5d8",
+        "patch-5": "#89a1bd",
+        "patch-6": "#ccc5d8",
+        "patch-7": "#e8f2f1",
+        "patch-8": "#c0cedd",
+        "patch-9": "#9f93b4",
+        "flatten-arrow": "#606b76",
+        "cls-token": "#cdb779",
+        "ptok-1": "#ece9f1",
+        "ptok-2": "#c0cedd",
+        "ptok-3": "#ece9f1",
+        "ptok-4": "#89a1bd",
+        "ptok-5": "#ccc5d8",
+        "ptok-6": "#9f93b4"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "token-embedding-matrix",
+      "positional-encoding-wave"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "token-embedding-matrix",
+  "name": "Tokenization & Dense Embedding Matrix",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "token",
+    "tokenizer",
+    "embedding",
+    "word embedding",
+    "token embedding",
+    "lookup table",
+    "LLM input"
+  ],
+  "description": {
+    "biology": "Discrete **input token sequence** (`Tok`) mapped row-by-row via an embedding lookup into continuous `d`-dimensional dense vector rows.",
+    "parts": {
+      "token-chips": "Four discrete input subword or sequence token chips.",
+      "lookup-arrows": "Embedding lookup arrows projecting tokens into vector space.",
+      "embedding-low": "Low-magnitude embedding coordinates.",
+      "embedding-mid": "Intermediate-magnitude embedding coordinates.",
+      "embedding-high": "High-magnitude embedding coordinates.",
+      "embedding-borders": "Outer row borders grouping each token's dense vector.",
+      "label-tok": "Token column notation (Tok).",
+      "label-dim": "Embedding vector dimension notation (d)."
+    },
+    "scope": "Front-end input module for LLM, NLP, and biological sequence foundation models. Pairs with `positional-encoding-wave` and `transformer-encoder-block`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Ochre Tokens / Teal Embedding Vectors)",
+      "rationale": "Pale ochre discrete tokens map into three-tone teal dense vector representations.",
+      "fills": {
+        "token-chips": "#f5ece5",
+        "lookup-arrows": "#606b76",
+        "embedding-low": "#e8f2f1",
+        "embedding-mid": "#c2dbd8",
+        "embedding-high": "#8db9b3",
+        "embedding-borders": "#4d8981"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Yellow Tokens / Lapis Vectors)",
+      "rationale": "Yellow token chips projecting into lapis-blue dense vectors.",
+      "fills": {
+        "token-chips": "#f7f2e3",
+        "lookup-arrows": "#606b76",
+        "embedding-low": "#e7edf3",
+        "embedding-mid": "#c0cedd",
+        "embedding-high": "#89a1bd",
+        "embedding-borders": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "positional-encoding-wave",
+      "transformer-encoder-block",
+      "vit-image-patches",
+      "protein-language-model"
+    ]
+  }
+}

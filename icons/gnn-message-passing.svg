@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="gnn-message-passing">
+    <g id="context-edges">
+      <line id="ctx-e1" class="ink detail" fill="none" x1="56" y1="68" x2="128" y2="40" />
+      <line id="ctx-e2" class="ink detail" fill="none" x1="128" y1="40" x2="200" y2="68" />
+      <line id="ctx-e3" class="ink detail" fill="none" x1="56" y1="68" x2="46" y2="146" />
+      <line id="ctx-e4" class="ink detail" fill="none" x1="200" y1="68" x2="210" y2="146" />
+    </g>
+    <g id="message-arrows">
+      <path id="msg-1" class="ink" fill="none" d="M68 78 L108 108 M100 107 L109 109 L106 100" />
+      <path id="msg-2" class="ink" fill="none" d="M128 56 V98 M123 92 L128 99 L133 92" />
+      <path id="msg-3" class="ink" fill="none" d="M188 78 L148 108 M150 100 L147 109 L156 107" />
+      <path id="msg-4" class="ink" fill="none" d="M62 142 L104 130 M97 127 L105 130 L99 136" />
+      <path id="msg-5" class="ink" fill="none" d="M194 142 L152 130 M157 136 L151 130 L159 127" />
+    </g>
+    <g id="neighbor-nodes">
+      <circle id="nbr-1" class="fill ink" cx="56" cy="68" r="14" />
+      <circle id="nbr-2" class="fill-accent ink" cx="128" cy="40" r="14" />
+      <circle id="nbr-3" class="fill ink" cx="200" cy="68" r="14" />
+      <circle id="nbr-4" class="fill-accent ink" cx="46" cy="146" r="14" />
+      <circle id="nbr-5" class="fill-accent ink" cx="210" cy="146" r="14" />
+    </g>
+    <circle id="target-node" class="fill-deep ink" cx="128" cy="124" r="20" />
+    <path id="update-arrow" class="ink" fill="none" d="M128 148 V186 M123 180 L128 187 L133 180" />
+    <g id="updated-embedding">
+      <rect id="emb-c1" class="fill-deep ink" x="72" y="194" width="28" height="22" rx="2" />
+      <rect id="emb-c2" class="fill-accent ink" x="100" y="194" width="28" height="22" rx="2" />
+      <rect id="emb-c3" class="fill ink" x="128" y="194" width="28" height="22" rx="2" />
+      <rect id="emb-c4" class="fill-accent ink" x="156" y="194" width="28" height="22" rx="2" />
+    </g>
+  </g>
+</svg>

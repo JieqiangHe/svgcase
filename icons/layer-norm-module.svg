@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="layer-norm-module">
+    <rect id="norm-card" class="fill ink" x="26" y="54" width="204" height="148" rx="12" />
+    <g id="raw-distribution">
+      <path id="raw-fill" class="fill-accent" d="M38 164 C46 164 50 112 62 110 C74 108 82 146 106 164 Z" />
+      <path id="raw-curve" class="ink" fill="none" d="M38 164 C46 164 50 112 62 110 C74 108 82 146 106 164" />
+      <line id="raw-axis" class="ink detail" fill="none" x1="36" y1="164" x2="108" y2="164" />
+    </g>
+    <path id="transform-arrow" class="ink" fill="none" d="M114 128 H138 M132 123 L139 128 L132 133" />
+    <g id="normalized-distribution">
+      <path id="norm-fill" class="fill-deep" d="M146 164 C162 164 168 88 182 88 C196 88 202 164 218 164 Z" />
+      <path id="norm-curve" class="ink" fill="none" d="M146 164 C162 164 168 88 182 88 C196 88 202 164 218 164" />
+      <line id="norm-axis" class="ink detail" fill="none" x1="144" y1="164" x2="220" y2="164" />
+      <path id="zero-mean-line" class="ink detail" fill="none" d="M182 78 L182 83 M182 87 L182 92 M182 96 L182 101 M182 105 L182 110 M182 114 L182 119 M182 123 L182 128 M182 132 L182 137 M182 141 L182 146 M182 150 L182 155 M182 159 L182 164" />
+    </g>
+    <text id="label-norm" class="solid" x="128" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">LN</text>
+    <text id="label-gamma" class="solid" x="182" y="186" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">γ, β</text>
+  </g>
+</svg>

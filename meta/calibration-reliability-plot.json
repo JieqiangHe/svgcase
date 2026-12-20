@@ -1,0 +1,62 @@
+{
+  "id": "calibration-reliability-plot",
+  "name": "Model Calibration & Reliability Diagram",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "calibration",
+    "reliability diagram",
+    "ECE",
+    "expected calibration error",
+    "uncertainty quantification",
+    "confidence"
+  ],
+  "description": {
+    "biology": "**Reliability diagram** plotting empirical binned accuracy bars against predicted confidence (`Acc` vs `Conf`) with a dashed perfect-calibration diagonal and shaded Expected Calibration Error (`ECE`) overconfidence gaps.",
+    "parts": {
+      "cal-frame": "White unit-square reliability canvas.",
+      "ece-gap-bars": "Shaded calibration gap blocks between observed accuracy and the ideal diagonal.",
+      "accuracy-bars": "Five binned empirical accuracy bars across confidence intervals.",
+      "perfect-diagonal": "Dashed ideal calibration identity line (Acc = Conf).",
+      "cal-border": "Crisp square plot border.",
+      "label-acc": "Empirical accuracy y-axis label (Acc).",
+      "label-conf": "Predicted confidence x-axis label (Conf)."
+    },
+    "scope": "Uncertainty quantification and calibration benchmark icon. Pairs with `roc-auc-curve`, `precision-recall-curve`, and `confusion-matrix-grid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Accuracy / Crimson ECE Gap)",
+      "rationale": "Solid lapis accuracy columns topped by pale crimson calibration-error gap caps against the identity line.",
+      "fills": {
+        "cal-frame": "#ffffff",
+        "ece-gap-bars": "#e2bfbb",
+        "accuracy-bars": "#89a1bd",
+        "perfect-diagonal": "#606b76",
+        "cal-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Accuracy / Ochre Gap)",
+      "rationale": "Teal empirical bars with warm ochre calibration gaps.",
+      "fills": {
+        "cal-frame": "#ffffff",
+        "ece-gap-bars": "#e3caba",
+        "accuracy-bars": "#8db9b3",
+        "perfect-diagonal": "#606b76",
+        "cal-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "roc-auc-curve",
+      "precision-recall-curve",
+      "confusion-matrix-grid"
+    ]
+  }
+}

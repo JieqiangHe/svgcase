@@ -1,0 +1,70 @@
+{
+  "id": "dropout-pruned-layer",
+  "name": "Dropout & Structured Weight Pruning Layer",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "dropout",
+    "pruning",
+    "sparsity",
+    "regularization",
+    "masked neurons",
+    "lottery ticket"
+  ],
+  "description": {
+    "biology": "Stochastic **dropout / structured pruning layer** silencing selected hidden and input neurons (crossed pale nodes with dashed severed weights) while keeping remaining active sub-network pathways intact.",
+    "parts": {
+      "pruned-edges": "Dashed deactivated synaptic connections attached to dropped neurons.",
+      "active-edges": "Bold retained active weights in the surviving sub-network.",
+      "active-neurons": "Surviving active neurons across input, hidden, and output layers.",
+      "dropped-neurons": "Muted silenced neurons masked out by dropout or pruning.",
+      "dropout-crosses": "Exclusion crosses inside dropped neurons."
+    },
+    "scope": "Regularization and network-compression icon directly matching `mlp-feedforward-network` coordinates. Pairs with `mlp-feedforward-network` and `knowledge-distillation-pair`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Active / Red Crossed Dropped)",
+      "rationale": "Active blue/teal neurons and edges stay vivid while dropped units fade to pale neutral marked with crimson crosses.",
+      "fills": {
+        "pruned-edges": "#9da3aa",
+        "active-edges": "#4b698b",
+        "an-in1": "#c0cedd",
+        "an-in3": "#c0cedd",
+        "an-h2": "#8db9b3",
+        "an-h4": "#8db9b3",
+        "an-o1": "#c0cedd",
+        "an-o2": "#c0cedd",
+        "dropped-neurons": "#ebedef",
+        "dropout-crosses": "#98473e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Active / Ochre Crossed)",
+      "rationale": "Violet active subnetwork contrasted with ochre pruning crosses.",
+      "fills": {
+        "pruned-edges": "#9da3aa",
+        "active-edges": "#655681",
+        "an-in1": "#ccc5d8",
+        "an-in3": "#ccc5d8",
+        "an-h2": "#89a1bd",
+        "an-h4": "#89a1bd",
+        "an-o1": "#ccc5d8",
+        "an-o2": "#ccc5d8",
+        "dropped-neurons": "#ebedef",
+        "dropout-crosses": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mlp-feedforward-network",
+      "knowledge-distillation-pair",
+      "moe-sparse-router"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#8db9b3 }
+    .c5 { fill:#f5ece5 }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#ece9f1 }
+    .c8 { fill:#9f93b4 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#2f5a54 }
+    .c5.ink { stroke:#8d562a }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#554177 }
+    .c8.ink { stroke:#403456 }
+  </style>
+  <g id="pooling-downsample-grid">
+    <g id="quad-tl">
+      <rect id="q1-bg" class="c1 ink detail" x="28" y="76" width="52" height="52" />
+      <rect id="q1-max" class="c2 ink detail" x="54" y="76" width="26" height="26" />
+    </g>
+    <g id="quad-tr">
+      <rect id="q2-bg" class="c3 ink detail" x="80" y="76" width="52" height="52" />
+      <rect id="q2-max" class="c4 ink detail" x="80" y="102" width="26" height="26" />
+    </g>
+    <g id="quad-bl">
+      <rect id="q3-bg" class="c5 ink detail" x="28" y="128" width="52" height="52" />
+      <rect id="q3-max" class="c6 ink detail" x="28" y="154" width="26" height="26" />
+    </g>
+    <g id="quad-br">
+      <rect id="q4-bg" class="c7 ink detail" x="80" y="128" width="52" height="52" />
+      <rect id="q4-max" class="c8 ink detail" x="106" y="154" width="26" height="26" />
+    </g>
+    <g id="input-subgrid">
+      <line id="ps-v1" class="ink detail s1" fill="none" x1="54" y1="76" x2="54" y2="180" />
+      <line id="ps-v2" class="ink s1" fill="none" x1="80" y1="76" x2="80" y2="180" />
+      <line id="ps-v3" class="ink detail s1" fill="none" x1="106" y1="76" x2="106" y2="180" />
+      <line id="ps-h1" class="ink detail s1" fill="none" x1="28" y1="102" x2="132" y2="102" />
+      <line id="ps-h2" class="ink s1" fill="none" x1="28" y1="128" x2="132" y2="128" />
+      <line id="ps-h3" class="ink detail s1" fill="none" x1="28" y1="154" x2="132" y2="154" />
+      <rect id="pool-in-border" class="ink s1" fill="none" x="28" y="76" width="104" height="104" rx="3" />
+    </g>
+    <path id="pool-arrow" class="ink s1" fill="none" d="M140 128 H168 M162 123 L169 128 L162 133" />
+    <g id="pooled-output">
+      <rect id="po-tl" class="c2 ink" x="176" y="102" width="26" height="26" />
+      <rect id="po-tr" class="c4 ink" x="202" y="102" width="26" height="26" />
+      <rect id="po-bl" class="c6 ink" x="176" y="128" width="26" height="26" />
+      <rect id="po-br" class="c8 ink" x="202" y="128" width="26" height="26" />
+    </g>
+    <text id="label-pool" class="solid" x="154" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">2×2</text>
+  </g>
+</svg>

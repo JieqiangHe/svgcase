@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="learning-rate-schedule">
+    <rect id="lr-frame" class="fill ink" x="48" y="38" width="174" height="164" rx="4" />
+    <path id="warmup-region" class="fill" d="M48 202 L94 64 V202 Z" />
+    <path id="cosine-region" class="fill-accent" d="M94 64 C136 64 166 186 218 190 V202 H94 Z" />
+    <path id="peak-divider" class="ink detail" fill="none" d="M94 42 L94 48 M94 53 L94 59 M94 64 L94 70 M94 75 L94 81 M94 86 L94 92 M94 97 L94 103 M94 108 L94 114 M94 119 L94 125 M94 130 L94 136 M94 141 L94 147 M94 152 L94 158 M94 163 L94 169 M94 174 L94 180 M94 185 L94 191 M94 196 L94 200" />
+    <path id="lr-curve" class="ink" fill="none" d="M50 198 L94 64 C136 64 166 186 218 190" />
+    <circle id="peak-lr-dot" class="fill-deep ink" cx="94" cy="64" r="6" />
+    <rect id="lr-border" class="ink" fill="none" x="48" y="38" width="174" height="164" rx="4" />
+    <text id="label-eta" class="solid" x="28" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">η</text>
+    <text id="label-step" class="solid" x="135" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Steps</text>
+  </g>
+</svg>

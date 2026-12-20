@@ -1,0 +1,64 @@
+{
+  "id": "beam-search-decoding",
+  "name": "Autoregressive Beam Search Decoding Tree",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "beam search",
+    "tree search",
+    "autoregressive decoding",
+    "MCTS",
+    "tree of thoughts",
+    "token generation"
+  ],
+  "description": {
+    "biology": "Three-step **beam search decoding tree** (`k = 2`) expanding candidate token hypotheses left-to-right, pruning low-probability dashed branches while advancing active beams to the highest-scoring terminal token.",
+    "parts": {
+      "pruned-edges": "Dashed pruned hypothesis branches discarded below the beam threshold.",
+      "surviving-beam-edges": "Bold retained top-k beam trajectories across decoding steps.",
+      "root-token": "Prompt / start-of-sequence root token node.",
+      "pruned-nodes": "Low-score discarded candidate token nodes.",
+      "beam-nodes": "Active intermediate candidate tokens retained in the beam.",
+      "best-output-token": "Highest cumulative log-probability final output token."
+    },
+    "scope": "Sequence decoding and search-tree reasoning module (beam search, MCTS, Tree of Thoughts). Pairs with `kv-cache-buffer`, `causal-attention-mask`, and `softmax-probability-bars`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Beams / Ochre Best / Neutral Pruned)",
+      "rationale": "Lapis surviving beams stand out against pale neutral pruned branches and culminate in a deep ochre winning hypothesis.",
+      "fills": {
+        "pruned-edges": "#9da3aa",
+        "surviving-beam-edges": "#4b698b",
+        "root-token": "#c2dbd8",
+        "pruned-nodes": "#ebedef",
+        "beam-nodes": "#c0cedd",
+        "best-output-token": "#c89c7e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Beams / Green Best)",
+      "rationale": "Violet active hypotheses terminating in a green selected output.",
+      "fills": {
+        "pruned-edges": "#9da3aa",
+        "surviving-beam-edges": "#655681",
+        "root-token": "#c0cedd",
+        "pruned-nodes": "#ebedef",
+        "beam-nodes": "#ccc5d8",
+        "best-output-token": "#8bbb9a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "kv-cache-buffer",
+      "causal-attention-mask",
+      "softmax-probability-bars",
+      "decision-tree-ensemble"
+    ]
+  }
+}

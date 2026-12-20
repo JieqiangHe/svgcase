@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#e8f2f1 }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#3b7c76 }
+  </style>
+  <g id="encoder-decoder-hourglass">
+    <path id="encoder-outer" class="c1 ink" d="M26 48 L62 68 V188 L26 208 Z" />
+    <path id="encoder-inner" class="c2 ink" d="M62 68 L96 86 V170 L62 188 Z" />
+    <rect id="latent-bottleneck" class="c3 ink" x="112" y="84" width="32" height="88" rx="6" />
+    <path id="decoder-inner" class="c4 ink" d="M160 86 L194 68 V188 L160 170 Z" />
+    <path id="decoder-outer" class="c5 ink" d="M194 68 L230 48 V208 L194 188 Z" />
+    <g id="bottleneck-arrows">
+      <path id="arrow-enc-lat" class="ink s1" fill="none" d="M98 128 H110 M105 123 L111 128 L105 133" />
+      <path id="arrow-lat-dec" class="ink s1" fill="none" d="M146 128 H158 M153 123 L159 128 L153 133" />
+    </g>
+    <text id="label-z" class="solid" x="128" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">z</text>
+  </g>
+</svg>

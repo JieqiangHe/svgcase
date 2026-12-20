@@ -1,0 +1,82 @@
+{
+  "id": "protein-structure-prediction",
+  "name": "Sequence-to-3D Protein Structure Module",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "AlphaFold",
+    "ESMFold",
+    "protein structure prediction",
+    "folding model",
+    "3D structure module",
+    "IPA"
+  ],
+  "description": {
+    "biology": "**Structure prediction module** (AlphaFold / ESMFold) transforming 1D sequence and 2D pair representations into folded 3D protein secondary-structure coordinates comprising an alpha-helix ribbon and antiparallel beta-sheet strands.",
+    "parts": {
+      "sequence-input": "1D residue track and 2D pair representation input stack.",
+      "fold-arrow": "Equivariant 3D coordinate folding transition arrow.",
+      "loop-connectors": "Polypeptide backbone connecting loops.",
+      "alpha-helix-coil": "Three-turn folded alpha-helix ribbon segment.",
+      "beta-sheet-strands": "Antiparallel beta-sheet ribbon arrows.",
+      "label-3d": "Input representation notation (1D/2D)."
+    },
+    "scope": "Protein folding and structural AI workflow block. Pairs with `msa-pair-representation`, `protein-language-model`, and `protein-diffusion-design`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Helix / Lapis Beta Sheet / Violet Input)",
+      "rationale": "Violet 1D/2D inputs fold into a teal alpha helix and lapis antiparallel beta-sheet ribbons.",
+      "fills": {
+        "seq-bar-1": "#ece9f1",
+        "seq-bar-2": "#ccc5d8",
+        "seq-bar-3": "#9f93b4",
+        "seq-grid-v": "#655681",
+        "seq-grid-h": "#655681",
+        "fold-arrow": "#606b76",
+        "loop-connectors": "#606b76",
+        "hx-turn-1": "#c2dbd8",
+        "hx-turn-2": "#8db9b3",
+        "hx-turn-3": "#c2dbd8",
+        "hx-back-1": "#4d8981",
+        "hx-back-2": "#4d8981",
+        "hx-tail": "#4d8981",
+        "beta-1": "#c0cedd",
+        "beta-2": "#e7edf3"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (pLDDT Confidence Palette)",
+      "rationale": "High-confidence lapis helix and yellow/orange flexible beta loop inspired by pLDDT confidence coloring.",
+      "fills": {
+        "seq-bar-1": "#ebedef",
+        "seq-bar-2": "#c0cedd",
+        "seq-bar-3": "#89a1bd",
+        "seq-grid-v": "#4b698b",
+        "seq-grid-h": "#4b698b",
+        "fold-arrow": "#606b76",
+        "loop-connectors": "#98623e",
+        "hx-turn-1": "#c0cedd",
+        "hx-turn-2": "#89a1bd",
+        "hx-turn-3": "#c0cedd",
+        "hx-back-1": "#4b698b",
+        "hx-back-2": "#4b698b",
+        "hx-tail": "#4b698b",
+        "beta-1": "#e7dab6",
+        "beta-2": "#f5ece5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "msa-pair-representation",
+      "protein-language-model",
+      "protein-diffusion-design",
+      "protein-domain-architecture"
+    ]
+  }
+}

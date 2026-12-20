@@ -37,7 +37,7 @@ INDEX_KEYS = ("id", "name", "kind", "categories", "aliases")
 VALID_KINDS = {"base", "complex", "variant"}
 VALID_CATEGORIES = {
     "plants-crops", "plant-anatomy", "cells-membranes", "nucleic-acids",
-    "proteins", "molecules-marks", "labware", "omics-charts",
+    "proteins", "molecules-marks", "labware", "omics-charts", "ai-ml",
 }
 RELATION_LIST_KEYS = {
     "pairsWith", "formsComplexes", "components", "matchedViews",

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="cnn-feature-pyramid">
+    <g id="stage-1-slab">
+      <path id="stage-1-top" class="fill ink" d="M24 66 L36 56 H60 L48 66 Z" />
+      <path id="stage-1-side" class="fill-accent ink" d="M48 66 L60 56 V200 L48 210 Z" />
+      <rect id="stage-1-front" class="fill ink" x="24" y="66" width="24" height="144" rx="2" />
+      <rect id="rf-window" class="fill-deep ink" x="29" y="102" width="14" height="32" rx="1" />
+    </g>
+    <g id="rf-projection-rays">
+      <line id="rf-ray-top" class="ink detail" fill="none" x1="43" y1="102" x2="86" y2="118" />
+      <line id="rf-ray-bot" class="ink detail" fill="none" x1="43" y1="134" x2="86" y2="132" />
+    </g>
+    <g id="stage-2-slab">
+      <path id="stage-2-top" class="fill ink" d="M78 82 L94 69 H122 L106 82 Z" />
+      <path id="stage-2-side" class="fill-deep ink" d="M106 82 L122 69 V181 L106 194 Z" />
+      <rect id="stage-2-front" class="fill-accent ink" x="78" y="82" width="28" height="112" rx="2" />
+      <rect id="rf-target" class="fill-deep ink" x="86" y="118" width="12" height="14" rx="1" />
+    </g>
+    <g id="stage-3-slab">
+      <path id="stage-3-top" class="fill ink" d="M136 98 L154 83 H184 L166 98 Z" />
+      <path id="stage-3-side" class="fill-deep ink" d="M166 98 L184 83 V163 L166 178 Z" />
+      <rect id="stage-3-front" class="fill-accent ink" x="136" y="98" width="30" height="80" rx="2" />
+    </g>
+    <g id="stage-4-slab">
+      <path id="stage-4-top" class="fill-accent ink" d="M194 112 L214 95 H236 L216 112 Z" />
+      <path id="stage-4-side" class="fill-deep ink" d="M216 112 L236 95 V147 L216 164 Z" />
+      <rect id="stage-4-front" class="fill-deep ink" x="194" y="112" width="22" height="52" rx="2" />
+    </g>
+    <g id="stage-connectors">
+      <path id="conn-2-3" class="ink detail" fill="none" d="M124 138 H132 M129 134 L133 138 L129 142" />
+      <path id="conn-3-4" class="ink detail" fill="none" d="M185 138 H191 M188 134 L192 138 L188 142" />
+    </g>
+  </g>
+</svg>

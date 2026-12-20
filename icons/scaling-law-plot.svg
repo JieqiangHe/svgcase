@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="scaling-law-plot">
+    <rect id="scale-frame" class="fill ink" x="48" y="38" width="174" height="164" rx="4" />
+    <g id="log-grid">
+      <line id="lg-v1" class="ink detail" fill="none" x1="106" y1="38" x2="106" y2="202" />
+      <line id="lg-v2" class="ink detail" fill="none" x1="164" y1="38" x2="164" y2="202" />
+      <line id="lg-h1" class="ink detail" fill="none" x1="48" y1="92" x2="222" y2="92" />
+      <line id="lg-h2" class="ink detail" fill="none" x1="48" y1="146" x2="222" y2="146" />
+    </g>
+    <g id="model-runs">
+      <path id="run-1" class="ink detail" fill="none" d="M64 46 C68 72 78 86 96 90" />
+      <path id="run-2" class="ink detail" fill="none" d="M98 68 C104 98 114 114 134 118" />
+      <path id="run-3" class="ink detail" fill="none" d="M134 94 C140 124 150 140 170 144" />
+      <path id="run-4" class="ink detail" fill="none" d="M170 120 C176 150 186 166 208 170" />
+    </g>
+    <line id="pareto-frontier" class="ink" fill="none" x1="58" y1="74" x2="212" y2="180" />
+    <g id="frontier-points">
+      <circle id="fp-1" class="fill-deep ink" cx="76" cy="86" r="5" />
+      <circle id="fp-2" class="fill-deep ink" cx="114" cy="112" r="5" />
+      <circle id="fp-3" class="fill-deep ink" cx="150" cy="137" r="5" />
+      <circle id="fp-4" class="fill-deep ink" cx="188" cy="164" r="5" />
+    </g>
+    <rect id="scale-border" class="ink" fill="none" x="48" y="38" width="174" height="164" rx="4" />
+    <text id="label-l" class="solid" x="28" y="124" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">L</text>
+    <text id="label-c" class="solid" x="135" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Compute</text>
+  </g>
+</svg>

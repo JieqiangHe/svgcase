@@ -1,0 +1,69 @@
+{
+  "id": "loss-convergence-curve",
+  "name": "Training & Validation Loss Curve",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "loss curve",
+    "training curve",
+    "validation loss",
+    "overfitting",
+    "early stopping",
+    "convergence",
+    "learning curve"
+  ],
+  "description": {
+    "biology": "Supervised **training and validation loss trajectory** plotting monotonically decreasing training loss against validation loss that bottoms out at the early-stopping checkpoint before rising into the shaded overfitting regime.",
+    "parts": {
+      "loss-frame": "White Cartesian loss plot background.",
+      "overfit-zone": "Shaded post-minimum overfitting region beyond early stopping.",
+      "early-stop-line": "Dashed vertical early-stopping checkpoint line.",
+      "val-loss-curve": "Validation loss curve with U-shaped generalization minimum.",
+      "train-loss-curve": "Monotonically decaying training loss curve.",
+      "best-checkpoint": "Optimal lowest-validation-loss checkpoint dot.",
+      "loss-border": "Plot frame border.",
+      "label-loss": "Loss y-axis symbol (L).",
+      "label-epoch": "Training epoch x-axis label."
+    },
+    "scope": "Training diagnostics and generalization plot. Pairs with `learning-rate-schedule`, `gradient-descent-landscape`, and `scaling-law-plot`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Train / Ochre Val / Red Overfit)",
+      "rationale": "Lapis training loss and ochre validation curve with a subtle pale-red overfitting band and teal checkpoint marker.",
+      "fills": {
+        "loss-frame": "#ffffff",
+        "overfit-zone": "#f5e7e6",
+        "early-stop-line": "#606b76",
+        "val-loss-curve": "#98623e",
+        "train-loss-curve": "#4b698b",
+        "best-checkpoint": "#8db9b3",
+        "loss-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Train / Violet Val)",
+      "rationale": "Teal training trajectory against violet validation curve.",
+      "fills": {
+        "loss-frame": "#ffffff",
+        "overfit-zone": "#f7f2e3",
+        "early-stop-line": "#606b76",
+        "val-loss-curve": "#655681",
+        "train-loss-curve": "#4d8981",
+        "best-checkpoint": "#c89c7e",
+        "loss-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "learning-rate-schedule",
+      "gradient-descent-landscape",
+      "scaling-law-plot"
+    ]
+  }
+}

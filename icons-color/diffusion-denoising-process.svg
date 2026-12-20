@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#8bbb9a }
+    .c3 { fill:#e7dab6 }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#9da3aa }
+    .s1 { stroke:#98473e }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#2d5c3c }
+    .c3.ink { stroke:#8b6f22 }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#3c444d }
+  </style>
+  <g id="diffusion-denoising-process">
+    <g id="forward-noise-arcs">
+      <path id="fwd-1" class="ink detail s1" fill="none" d="M62 84 C78 58 106 58 120 84 M114 81 L121 85 L121 77" />
+      <path id="fwd-2" class="ink detail s1" fill="none" d="M136 84 C152 58 180 58 194 84 M188 81 L195 85 L195 77" />
+    </g>
+    <g id="reverse-denoise-arcs">
+      <path id="rev-1" class="ink s2" fill="none" d="M194 172 C180 198 152 198 136 172 M142 175 L135 171 L135 179" />
+      <path id="rev-2" class="ink s2" fill="none" d="M120 172 C106 198 78 198 62 172 M68 175 L61 171 L61 179" />
+    </g>
+    <rect id="tile-clean" class="c1 ink" x="26" y="92" width="56" height="72" rx="6" />
+    <g id="clean-motif">
+      <path id="motif-hill" class="c2 ink detail" d="M32 152 L48 124 L62 142 L68 134 L76 152 Z" />
+      <circle id="motif-sun" class="c3 ink detail" cx="64" cy="110" r="7" />
+    </g>
+    <rect id="tile-mid" class="c4 ink" x="100" y="92" width="56" height="72" rx="6" />
+    <g id="mid-noise-specks">
+      <path id="mid-ghost" class="c1 ink detail" d="M108 150 L122 128 L136 144 L148 150 Z" />
+      <circle id="mn-1" class="solid" cx="114" cy="108" r="3" />
+      <circle id="mn-2" class="solid" cx="136" cy="106" r="3" />
+      <circle id="mn-3" class="solid" cx="144" cy="122" r="3" />
+      <circle id="mn-4" class="solid" cx="112" cy="126" r="3" />
+      <circle id="mn-5" class="solid" cx="128" cy="118" r="3" />
+    </g>
+    <rect id="tile-noise" class="c5 ink" x="174" y="92" width="56" height="72" rx="6" />
+    <g id="pure-noise-dots">
+      <circle id="nd-1" class="fill" cx="186" cy="106" r="3" />
+      <circle id="nd-2" class="solid" cx="200" cy="104" r="3" />
+      <circle id="nd-3" class="fill" cx="216" cy="108" r="3" />
+      <circle id="nd-4" class="solid" cx="188" cy="122" r="3" />
+      <circle id="nd-5" class="fill" cx="204" cy="120" r="3" />
+      <circle id="nd-6" class="solid" cx="218" cy="126" r="3" />
+      <circle id="nd-7" class="fill" cx="186" cy="138" r="3" />
+      <circle id="nd-8" class="solid" cx="202" cy="140" r="3" />
+      <circle id="nd-9" class="fill" cx="216" cy="144" r="3" />
+      <circle id="nd-10" class="solid" cx="194" cy="152" r="3" />
+      <circle id="nd-11" class="fill" cx="210" cy="154" r="3" />
+    </g>
+    <text id="label-x0" class="solid" x="54" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">x₀</text>
+    <text id="label-xt" class="solid" x="128" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">xₜ</text>
+    <text id="label-xt-end" class="solid" x="202" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">xᵀ</text>
+  </g>
+</svg>

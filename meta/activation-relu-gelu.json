@@ -1,0 +1,70 @@
+{
+  "id": "activation-relu-gelu",
+  "name": "Activation Functions (ReLU / GELU / Sigmoid)",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "activation function",
+    "ReLU",
+    "GELU",
+    "SiLU",
+    "Swish",
+    "Sigmoid",
+    "nonlinearity"
+  ],
+  "description": {
+    "biology": "Comparative Cartesian plot of canonical neural **nonlinearity activation functions**: piecewise-linear **ReLU** hinged at the origin, smooth **GELU** with its small negative trough, and bounded **Sigmoid** (`σ`).",
+    "parts": {
+      "plot-frame": "White Cartesian plot background.",
+      "axes-lines": "Horizontal input and vertical activation coordinate axes.",
+      "curve-sigmoid": "Bounded S-shaped Sigmoid activation curve (σ).",
+      "curve-gelu": "Smooth Gaussian Error Linear Unit curve (GELU).",
+      "curve-relu": "Piecewise-linear Rectified Linear Unit curve (ReLU).",
+      "origin-hinge": "Origin threshold point (0, 0).",
+      "plot-border": "Crisp square plot frame border.",
+      "label-relu": "ReLU curve notation.",
+      "label-gelu": "GELU curve notation.",
+      "label-sig": "Sigmoid curve symbol (σ)."
+    },
+    "scope": "Nonlinearity badge for MLP, CNN, and Transformer FFN schematics. Pairs with `mlp-feedforward-network` and `softmax-probability-bars`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis ReLU / Ochre GELU / Teal Sigmoid)",
+      "rationale": "Distinct mineral strokes differentiate ReLU (lapis), GELU (ochre), and Sigmoid (teal) on a quiet white plane.",
+      "fills": {
+        "plot-frame": "#ffffff",
+        "axes-lines": "#9da3aa",
+        "curve-sigmoid": "#4d8981",
+        "curve-gelu": "#98623e",
+        "curve-relu": "#4b698b",
+        "origin-hinge": "#89a1bd",
+        "plot-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet / Red / Green)",
+      "rationale": "Alternate triad for contrasting SwiGLU or custom activations.",
+      "fills": {
+        "plot-frame": "#ffffff",
+        "axes-lines": "#9da3aa",
+        "curve-sigmoid": "#4b8b5e",
+        "curve-gelu": "#98473e",
+        "curve-relu": "#655681",
+        "origin-hinge": "#9f93b4",
+        "plot-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mlp-feedforward-network",
+      "softmax-probability-bars",
+      "layer-norm-module"
+    ]
+  }
+}

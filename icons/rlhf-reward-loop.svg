@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="rlhf-reward-loop">
+    <g id="cycle-arrows">
+      <path id="arr-pol-roll" class="ink" fill="none" d="M174 68 C206 78 214 108 204 146 M199 139 L204 148 L210 141" />
+      <path id="arr-roll-rew" class="ink" fill="none" d="M150 186 H106 M112 181 L105 186 L112 191" />
+      <path id="arr-rew-pol" class="ink" fill="none" d="M52 148 C42 108 50 78 82 68 M75 64 L83 68 L78 75" />
+    </g>
+    <rect id="policy-model" class="fill-accent ink" x="86" y="38" width="84" height="52" rx="10" />
+    <rect id="reward-model" class="fill-deep ink" x="28" y="154" width="74" height="56" rx="10" />
+    <rect id="rollout-sample" class="fill ink" x="154" y="154" width="74" height="56" rx="10" />
+    <g id="rollout-lines">
+      <line id="rl-1" class="ink detail" fill="none" x1="168" y1="172" x2="214" y2="172" />
+      <line id="rl-2" class="ink detail" fill="none" x1="168" y1="184" x2="206" y2="184" />
+      <line id="rl-3" class="ink detail" fill="none" x1="168" y1="196" x2="196" y2="196" />
+    </g>
+    <text id="label-policy" class="solid" x="128" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Policy</text>
+    <text id="label-reward" class="solid" x="65" y="187" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">R(y)</text>
+    <text id="label-rl" class="solid" x="128" y="128" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">PPO</text>
+  </g>
+</svg>

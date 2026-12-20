@@ -1,0 +1,74 @@
+{
+  "id": "federated-learning-hub",
+  "name": "Federated Learning Aggregation Hub",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "federated learning",
+    "FedAvg",
+    "distributed training",
+    "privacy-preserving ML",
+    "decentralized clients",
+    "parameter server"
+  ],
+  "description": {
+    "biology": "**Federated learning** star topology where three decentralized local client nodes train on private on-site datasets and upload parameter updates to a central global aggregation server (`FedAvg`) that broadcasts synchronized weights back.",
+    "parts": {
+      "sync-links": "Bidirectional weight-upload (bold) and global-broadcast (fine) synchronization arrows.",
+      "global-server": "Central parameter aggregation server averaging client model weights.",
+      "client-nodes": "Three distributed local client devices with private on-device data shards."
+    },
+    "scope": "Privacy-preserving multi-site clinical and distributed ML architecture. Pairs with `ai-agent-tool-loop` and `network-hub`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Server / Teal Clients / Ochre Sync)",
+      "rationale": "Deep lapis aggregation server exchanges ochre updates with three teal local client nodes.",
+      "fills": {
+        "sync-links": "#98623e",
+        "server-box": "#89a1bd",
+        "server-hub": "#e7edf3",
+        "server-dot": "#4b698b",
+        "client-1": "#c2dbd8",
+        "client-2": "#c2dbd8",
+        "client-3": "#c2dbd8",
+        "client-data-1": "#f7f2e3",
+        "client-data-2": "#f7f2e3",
+        "client-data-3": "#f7f2e3",
+        "client-bar-1": "#4d8981",
+        "client-bar-2": "#4d8981",
+        "client-bar-3": "#4d8981"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Server / Green Clients)",
+      "rationale": "Violet central coordinator linked with green multi-hospital clinical nodes.",
+      "fills": {
+        "sync-links": "#4b698b",
+        "server-box": "#9f93b4",
+        "server-hub": "#ece9f1",
+        "server-dot": "#655681",
+        "client-1": "#c1dcc9",
+        "client-2": "#c1dcc9",
+        "client-3": "#c1dcc9",
+        "client-data-1": "#e7edf3",
+        "client-data-2": "#e7edf3",
+        "client-data-3": "#e7edf3",
+        "client-bar-1": "#4b8b5e",
+        "client-bar-2": "#4b8b5e",
+        "client-bar-3": "#4b8b5e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "network-hub",
+      "ai-agent-tool-loop",
+      "knowledge-distillation-pair"
+    ]
+  }
+}

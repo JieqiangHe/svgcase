@@ -1,0 +1,66 @@
+{
+  "id": "contrastive-learning-clip",
+  "name": "Contrastive Dual-Encoder Alignment (CLIP)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "CLIP",
+    "contrastive learning",
+    "InfoNCE",
+    "SimCLR",
+    "dual encoder",
+    "cosine similarity matrix",
+    "multimodal alignment"
+  ],
+  "description": {
+    "biology": "Dual-encoder **contrastive representation alignment** (`InfoNCE` / `CLIP`) maximizing cosine similarity along matched diagonal positive pairs while pushing unmatched off-diagonal negative pairs apart across encoders `E₁` and `E₂`.",
+    "parts": {
+      "modality-a-encoder": "First modality encoder (E₁) generating row embeddings.",
+      "modality-b-encoder": "Second modality encoder (E₂) generating column embeddings.",
+      "negative-pairs": "Off-diagonal negative sample pairs repelled by contrastive loss.",
+      "positive-diagonal": "Matched diagonal positive pairs pulled together in shared embedding space.",
+      "encoder-links": "Projection connectors linking dual encoders to the similarity matrix.",
+      "sim-matrix-border": "Outer frame of the pairwise cosine similarity matrix.",
+      "label-enc-a": "First encoder symbol (E₁).",
+      "label-enc-b": "Second encoder symbol (E₂)."
+    },
+    "scope": "Contrastive self-supervised and multimodal pretraining diagram. Pairs with `multimodal-fusion-encoder` and `attention-matrix-heatmap`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis E1 / Teal E2 / Ochre Positives)",
+      "rationale": "Blue and teal modality encoders intersect on a warm ochre positive diagonal over pale neutral negative pairs.",
+      "fills": {
+        "modality-a-encoder": "#c0cedd",
+        "modality-b-encoder": "#c2dbd8",
+        "negative-pairs": "#ebedef",
+        "positive-diagonal": "#c89c7e",
+        "encoder-links": "#606b76",
+        "sim-matrix-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet E1 / Green E2 / Blue Positives)",
+      "rationale": "Violet and green encoders aligned along a deep lapis diagonal.",
+      "fills": {
+        "modality-a-encoder": "#ccc5d8",
+        "modality-b-encoder": "#c1dcc9",
+        "negative-pairs": "#e7edf3",
+        "positive-diagonal": "#89a1bd",
+        "encoder-links": "#606b76",
+        "sim-matrix-border": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multimodal-fusion-encoder",
+      "attention-matrix-heatmap",
+      "softmax-probability-bars"
+    ]
+  }
+}

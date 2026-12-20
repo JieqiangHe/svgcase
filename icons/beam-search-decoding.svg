@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="beam-search-decoding">
+    <g id="pruned-edges">
+      <path id="pe-1" class="ink detail" fill="none" d="M46 134 L49 138 M53 142 L56 145 M59 149 L62 153 M66 157 L69 161 M72 164 L75 168 M79 172 L82 176 M85 179 L88 183 M92 187 L95 191" />
+      <path id="pe-2" class="ink detail" fill="none" d="M108 72 L112 70 M117 67 L121 65 M126 63 L130 60 M134 58 L139 55 M143 53 L148 51 M152 48 L156 46" />
+      <path id="pe-3" class="ink detail" fill="none" d="M108 132 L112 135 M115 139 L119 142 M123 145 L127 149 M130 152 L134 155 M138 159 L142 162 M145 165 L149 168 M153 172 L157 175" />
+      <path id="pe-4" class="ink detail" fill="none" d="M170 90 L174 93 M178 96 L182 99 M185 103 L189 106 M193 109 L197 112 M201 115 L205 118 M209 122 L213 125" />
+      <path id="pe-5" class="ink detail" fill="none" d="M170 146 L174 149 M177 153 L181 156 M185 159 L188 163 M192 166 L196 170 M200 173 L203 176 M207 180 L211 183" />
+    </g>
+    <g id="surviving-beam-edges">
+      <path id="be-1" class="ink" fill="none" d="M46 122 L96 76" />
+      <path id="be-2" class="ink" fill="none" d="M48 128 H94" />
+      <path id="be-3" class="ink" fill="none" d="M110 74 L158 88" />
+      <path id="be-4" class="ink" fill="none" d="M110 130 L158 144" />
+      <path id="be-5" class="ink" fill="none" d="M172 86 L212 68" />
+    </g>
+    <circle id="root-token" class="fill-accent ink" cx="38" cy="128" r="12" />
+    <g id="pruned-nodes">
+      <circle id="pn-1" class="fill ink detail" cx="102" cy="196" r="10" />
+      <circle id="pn-2" class="fill ink detail" cx="164" cy="42" r="10" />
+      <circle id="pn-3" class="fill ink detail" cx="164" cy="182" r="10" />
+      <circle id="pn-4" class="fill ink detail" cx="218" cy="130" r="10" />
+      <circle id="pn-5" class="fill ink detail" cx="218" cy="190" r="10" />
+    </g>
+    <g id="beam-nodes">
+      <circle id="bn-1" class="fill-accent ink" cx="102" cy="72" r="12" />
+      <circle id="bn-2" class="fill-accent ink" cx="102" cy="128" r="12" />
+      <circle id="bn-3" class="fill-accent ink" cx="164" cy="90" r="12" />
+      <circle id="bn-4" class="fill-accent ink" cx="164" cy="146" r="12" />
+    </g>
+    <circle id="best-output-token" class="fill-deep ink" cx="218" cy="66" r="14" />
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="contrastive-learning-clip">
+    <rect id="modality-a-encoder" class="fill-accent ink" x="28" y="84" width="38" height="136" rx="7" />
+    <rect id="modality-b-encoder" class="fill-accent ink" x="84" y="28" width="136" height="38" rx="7" />
+    <g id="negative-pairs">
+      <rect id="neg-r1-c2" class="fill ink detail" x="118" y="84" width="34" height="34" />
+      <rect id="neg-r1-c3" class="fill ink detail" x="152" y="84" width="34" height="34" />
+      <rect id="neg-r1-c4" class="fill ink detail" x="186" y="84" width="34" height="34" />
+      <rect id="neg-r2-c1" class="fill ink detail" x="84" y="118" width="34" height="34" />
+      <rect id="neg-r2-c3" class="fill ink detail" x="152" y="118" width="34" height="34" />
+      <rect id="neg-r2-c4" class="fill ink detail" x="186" y="118" width="34" height="34" />
+      <rect id="neg-r3-c1" class="fill ink detail" x="84" y="152" width="34" height="34" />
+      <rect id="neg-r3-c2" class="fill ink detail" x="118" y="152" width="34" height="34" />
+      <rect id="neg-r3-c4" class="fill ink detail" x="186" y="152" width="34" height="34" />
+      <rect id="neg-r4-c1" class="fill ink detail" x="84" y="186" width="34" height="34" />
+      <rect id="neg-r4-c2" class="fill ink detail" x="118" y="186" width="34" height="34" />
+      <rect id="neg-r4-c3" class="fill ink detail" x="152" y="186" width="34" height="34" />
+    </g>
+    <g id="positive-diagonal">
+      <rect id="pos-1" class="fill-deep ink" x="84" y="84" width="34" height="34" rx="2" />
+      <rect id="pos-2" class="fill-deep ink" x="118" y="118" width="34" height="34" rx="2" />
+      <rect id="pos-3" class="fill-deep ink" x="152" y="152" width="34" height="34" rx="2" />
+      <rect id="pos-4" class="fill-deep ink" x="186" y="186" width="34" height="34" rx="2" />
+    </g>
+    <g id="encoder-links">
+      <path id="link-a" class="ink detail" fill="none" d="M66 152 H82" />
+      <path id="link-b" class="ink detail" fill="none" d="M152 66 V82" />
+    </g>
+    <rect id="sim-matrix-border" class="ink" fill="none" x="84" y="84" width="136" height="136" rx="3" />
+    <text id="label-enc-a" class="solid" x="47" y="157" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E₁</text>
+    <text id="label-enc-b" class="solid" x="152" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">E₂</text>
+  </g>
+</svg>

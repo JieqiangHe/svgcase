@@ -1,0 +1,76 @@
+{
+  "id": "layer-norm-module",
+  "name": "Layer / RMS Normalization Module",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "LayerNorm",
+    "RMSNorm",
+    "BatchNorm",
+    "normalization",
+    "standardization",
+    "affine scale shift"
+  ],
+  "description": {
+    "biology": "**Feature normalization module** (`LayerNorm` / `RMSNorm` / `BatchNorm`) re-centering and rescaling a skewed activation distribution into a zero-mean unit-variance profile with learnable affine parameters `γ, β`.",
+    "parts": {
+      "norm-card": "Outer normalization module container plate.",
+      "raw-distribution": "Unnormalized skewed input activation distribution.",
+      "raw-fill": "Shaded raw activation density.",
+      "raw-curve": "Raw activation distribution outline.",
+      "raw-axis": "Input distribution baseline.",
+      "transform-arrow": "Standardization arrow linking raw to normalized density.",
+      "normalized-distribution": "Zero-centered unit-variance normalized output distribution.",
+      "norm-fill": "Shaded normalized Gaussian-like density.",
+      "norm-curve": "Normalized output distribution curve.",
+      "norm-axis": "Output distribution baseline.",
+      "zero-mean-line": "Dashed zero-mean centering reference line.",
+      "label-norm": "Layer normalization badge (LN).",
+      "label-gamma": "Learnable scale and shift parameters (γ, β)."
+    },
+    "scope": "Reusable normalization block for Transformers and deep networks. Pairs with `transformer-encoder-block` and `residual-skip-block`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Red Raw / Lapis Normalized)",
+      "rationale": "Muted red skewed input distribution transforms into a calm centered lapis-blue normalized distribution.",
+      "fills": {
+        "norm-card": "#ffffff",
+        "raw-fill": "#e2bfbb",
+        "raw-curve": "#98473e",
+        "raw-axis": "#606b76",
+        "transform-arrow": "#606b76",
+        "norm-fill": "#89a1bd",
+        "norm-curve": "#4b698b",
+        "norm-axis": "#606b76",
+        "zero-mean-line": "#4b698b"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Ochre Raw / Teal Normalized)",
+      "rationale": "Ochre unnormalized profile mapped to a balanced teal output curve.",
+      "fills": {
+        "norm-card": "#ffffff",
+        "raw-fill": "#e3caba",
+        "raw-curve": "#98623e",
+        "raw-axis": "#606b76",
+        "transform-arrow": "#606b76",
+        "norm-fill": "#8db9b3",
+        "norm-curve": "#4d8981",
+        "norm-axis": "#606b76",
+        "zero-mean-line": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "residual-skip-block",
+      "activation-relu-gelu"
+    ]
+  }
+}

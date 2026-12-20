@@ -1,0 +1,69 @@
+{
+  "id": "precision-recall-curve",
+  "name": "Precision–Recall (PR / AP) Performance Curve",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "PR curve",
+    "AUPRC",
+    "average precision",
+    "precision recall",
+    "imbalanced classifier",
+    "F1 score"
+  ],
+  "description": {
+    "biology": "**Precision–Recall (PR)** evaluation curve inside a unit square (`Pre` vs `Rec`) tailored for class-imbalanced detection benchmarks, showing shaded Average Precision (`AP`), random prevalence baseline, comparator curve, and optimal F1 point.",
+    "parts": {
+      "pr-frame": "White unit-square plot canvas.",
+      "ap-area": "Shaded Average Precision (AUPRC) area under the primary curve.",
+      "prevalence-baseline": "Horizontal dashed positive-class prevalence baseline.",
+      "pr-curve-baseline": "Secondary comparator model PR curve.",
+      "pr-curve-primary": "Primary high-precision high-recall model PR curve.",
+      "f1-optimal-point": "Optimal F1-score operating threshold on the primary curve.",
+      "pr-border": "Crisp unit-square plot border.",
+      "label-ap": "Average Precision notation (AP).",
+      "label-prec": "Precision vertical axis notation (Pre).",
+      "label-rec": "Recall horizontal axis notation (Rec)."
+    },
+    "scope": "Direct companion to `roc-auc-curve` for imbalanced classification, variant calling, and rare-cell detection. Pairs with `roc-auc-curve` and `confusion-matrix-grid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Primary / Ochre Baseline / Crimson F1)",
+      "rationale": "Pale teal AUPRC fill under a deep teal primary curve, ochre baseline comparator, and crimson optimal F1 marker.",
+      "fills": {
+        "pr-frame": "#ffffff",
+        "ap-area": "#e8f2f1",
+        "prevalence-baseline": "#9da3aa",
+        "pr-curve-baseline": "#98623e",
+        "pr-curve-primary": "#4d8981",
+        "f1-optimal-point": "#c8867e",
+        "pr-border": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Primary / Blue Baseline)",
+      "rationale": "Violet AUPRC curve matching multi-panel model comparisons.",
+      "fills": {
+        "pr-frame": "#ffffff",
+        "ap-area": "#ece9f1",
+        "prevalence-baseline": "#9da3aa",
+        "pr-curve-baseline": "#4b698b",
+        "pr-curve-primary": "#655681",
+        "f1-optimal-point": "#c89c7e",
+        "pr-border": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "roc-auc-curve",
+      "confusion-matrix-grid",
+      "calibration-reliability-plot"
+    ]
+  }
+}

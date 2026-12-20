@@ -1,0 +1,69 @@
+{
+  "id": "lora-lowrank-adapter",
+  "name": "LoRA Low-Rank Adaptation Bypass",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "LoRA",
+    "PEFT",
+    "low-rank adaptation",
+    "fine-tuning",
+    "parameter-efficient fine-tuning",
+    "adapter"
+  ],
+  "description": {
+    "biology": "**Low-Rank Adaptation (LoRA)** attaching a trainable bottleneck bypass (`ΔW = BA` with rank `r ≪ d`) in parallel to a frozen pretrained weight matrix `W`, merging both outputs at an elementwise addition node.",
+    "parts": {
+      "lora-routing": "Parallel input split and output summation routing paths.",
+      "frozen-weight-w": "Frozen pretrained full-rank weight matrix W.",
+      "frozen-hatch": "Subtle boundary lines indicating frozen weight parameters.",
+      "lora-matrix-a": "Trainable down-projection matrix A compressing input to low rank r.",
+      "lora-matrix-b": "Trainable up-projection matrix B restoring output dimension.",
+      "merge-sum": "Summation junction combining frozen Wx and low-rank BAx.",
+      "merge-plus": "Addition symbol inside the merge junction.",
+      "label-w": "Frozen pretrained weight symbol (W).",
+      "label-a": "Down-projection matrix label (A).",
+      "label-b": "Up-projection matrix label (B)."
+    },
+    "scope": "Parameter-efficient fine-tuning module for LLMs and vision/protein foundation models. Pairs with `transformer-encoder-block` and `rlhf-reward-loop`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Neutral Frozen W / Ochre Trainable A–B)",
+      "rationale": "Muted neutral frozen matrix W contrasts against warm ochre trainable low-rank matrices A and B meeting at a yellow add junction.",
+      "fills": {
+        "lora-routing": "#606b76",
+        "frozen-weight-w": "#ebedef",
+        "frozen-hatch": "#9da3aa",
+        "lora-matrix-a": "#e3caba",
+        "lora-matrix-b": "#c89c7e",
+        "merge-sum": "#e7dab6",
+        "merge-plus": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Frozen W / Teal Adapter)",
+      "rationale": "Pale blue frozen backbone with teal low-rank adapter matrices.",
+      "fills": {
+        "lora-routing": "#606b76",
+        "frozen-weight-w": "#e7edf3",
+        "frozen-hatch": "#89a1bd",
+        "lora-matrix-a": "#c2dbd8",
+        "lora-matrix-b": "#8db9b3",
+        "merge-sum": "#e3caba",
+        "merge-plus": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "rlhf-reward-loop",
+      "moe-sparse-router"
+    ]
+  }
+}

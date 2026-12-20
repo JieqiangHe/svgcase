@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="conv-kernel-filter">
+    <rect id="input-grid-frame" class="fill ink" x="28" y="72" width="104" height="104" rx="4" />
+    <g id="input-grid-lines">
+      <line id="ig-v1" class="ink detail" fill="none" x1="54" y1="72" x2="54" y2="176" />
+      <line id="ig-v2" class="ink detail" fill="none" x1="80" y1="72" x2="80" y2="176" />
+      <line id="ig-v3" class="ink detail" fill="none" x1="106" y1="72" x2="106" y2="176" />
+      <line id="ig-h1" class="ink detail" fill="none" x1="28" y1="98" x2="132" y2="98" />
+      <line id="ig-h2" class="ink detail" fill="none" x1="28" y1="124" x2="132" y2="124" />
+      <line id="ig-h3" class="ink detail" fill="none" x1="28" y1="150" x2="132" y2="150" />
+    </g>
+    <rect id="kernel-window" class="fill-accent ink" x="28" y="72" width="78" height="78" rx="3" />
+    <g id="kernel-grid-lines">
+      <line id="kg-v1" class="ink detail" fill="none" x1="54" y1="72" x2="54" y2="150" />
+      <line id="kg-v2" class="ink detail" fill="none" x1="80" y1="72" x2="80" y2="150" />
+      <line id="kg-h1" class="ink detail" fill="none" x1="28" y1="98" x2="106" y2="98" />
+      <line id="kg-h2" class="ink detail" fill="none" x1="28" y1="124" x2="106" y2="124" />
+    </g>
+    <g id="projection-rays">
+      <line id="ray-top" class="ink detail" fill="none" x1="106" y1="72" x2="172" y2="96" />
+      <line id="ray-bot" class="ink detail" fill="none" x1="106" y1="150" x2="172" y2="124" />
+    </g>
+    <rect id="output-grid-frame" class="fill ink" x="172" y="96" width="56" height="56" rx="4" />
+    <rect id="output-active-cell" class="fill-deep ink" x="172" y="96" width="28" height="28" rx="2" />
+    <g id="output-grid-lines">
+      <line id="og-v1" class="ink detail" fill="none" x1="200" y1="96" x2="200" y2="152" />
+      <line id="og-h1" class="ink detail" fill="none" x1="172" y1="124" x2="228" y2="124" />
+    </g>
+    <text id="label-kernel" class="solid" x="67" y="198" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">3×3</text>
+    <text id="label-out" class="solid" x="200" y="174" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Out</text>
+  </g>
+</svg>

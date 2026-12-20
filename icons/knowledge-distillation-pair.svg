@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="knowledge-distillation-pair">
+    <g id="teacher-model">
+      <rect id="teacher-outer" class="fill-accent ink" x="28" y="42" width="124" height="68" rx="10" />
+      <rect id="teacher-core-1" class="fill ink detail" x="40" y="54" width="30" height="44" rx="4" />
+      <rect id="teacher-core-2" class="fill ink detail" x="76" y="54" width="30" height="44" rx="4" />
+      <rect id="teacher-core-3" class="fill ink detail" x="112" y="54" width="28" height="44" rx="4" />
+    </g>
+    <g id="student-model">
+      <rect id="student-outer" class="fill-deep ink" x="50" y="160" width="80" height="50" rx="9" />
+      <rect id="student-core" class="fill ink detail" x="64" y="172" width="52" height="26" rx="4" />
+    </g>
+    <g id="soft-logits">
+      <rect id="soft-bar-1" class="fill-accent ink" x="174" y="90" width="14" height="36" rx="2" />
+      <rect id="soft-bar-2" class="fill-deep ink" x="194" y="66" width="14" height="60" rx="2" />
+      <rect id="soft-bar-3" class="fill ink" x="214" y="102" width="14" height="24" rx="2" />
+      <line id="soft-base" class="ink detail" fill="none" x1="168" y1="126" x2="232" y2="126" />
+    </g>
+    <g id="distill-arrows">
+      <path id="t-to-soft" class="ink" fill="none" d="M154 96 H169 M164 92 L170 96 L164 100" />
+      <path id="soft-to-s" class="ink" fill="none" d="M200 132 V186 H136 M142 181 L135 186 L142 191" />
+      <path id="direct-transfer" class="ink detail" fill="none" d="M90 112 L90 117 M90 121 L90 126 M90 130 L90 135 M90 139 L90 144 M90 148 L90 153 M85 149 L90 156 L95 149" />
+    </g>
+    <text id="label-t" class="solid" x="90" y="34" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Teacher</text>
+    <text id="label-s" class="solid" x="90" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Student</text>
+    <text id="label-kl" class="solid" x="180" y="164" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">KL</text>
+  </g>
+</svg>

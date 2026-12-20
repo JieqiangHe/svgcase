@@ -120,7 +120,7 @@ const CHAPERONE_NOTE = 'Draw a compact co-chaperone lobe touching the main compl
 const REDOX_NOTE = 'Use a single rounded enzyme capsule (rx=22) with an internal label. Show coupled cofactors on a curved catalytic arc (NADPH → NADP⁺ only when supported).';
 const EXCLUDE_CATEGORIES = {
   type: 'array', items: { type: 'string', enum: CORE.CATEGORY_ORDER },
-  description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts and labware for a mechanism.'
+  description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts, labware, and ai-ml for a biological mechanism.'
 };
 const VACUOLAR_PUMP = /\bv[- ]?atpase\b|\b(?:vacuol(?:e|ar)|tonoplast)[ -]+(?:(?:proton|h[+⁺]?)[ -]+)?(?:pump|atpase)\b|液泡膜?(?:质子泵|H[+⁺]?-?ATPase)/i;
 const CBL_CIPK = /\b(?:[a-z]{2})?(?:sos[23]|cbl\d*|cipk\d*)\b/i;
@@ -266,7 +266,7 @@ export const TOOL_DEFINITIONS = [
         category: {
           type: 'string',
           enum: CORE.CATEGORY_ORDER,
-          description: 'Filter to one of the 8 canonical categories.'
+          description: 'Filter to one of the 9 canonical categories.'
         },
         kind: {
           type: 'string',
@@ -539,7 +539,7 @@ export const STATIC_RESOURCES = [
     uri: 'svgcase://catalog/categories',
     name: 'catalog-categories',
     title: 'svgcase Categories & Statistics',
-    description: 'JSON summary of the 8 canonical categories, element counts, tileable strips, and port families.',
+    description: 'JSON summary of the 9 canonical categories, element counts, tileable strips, and port families.',
     mimeType: 'application/json'
   }
 ];

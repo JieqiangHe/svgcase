@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="multimodal-fusion-encoder">
+    <g id="modality-vision">
+      <rect id="mod-vis-box" class="fill ink" x="26" y="38" width="58" height="46" rx="7" />
+      <path id="mod-vis-glyph" class="fill-accent ink detail" d="M34 74 L48 56 L58 68 L64 62 L76 74 Z" />
+      <circle id="mod-vis-dot" class="solid" cx="68" cy="50" r="3" />
+    </g>
+    <g id="modality-text">
+      <rect id="mod-txt-box" class="fill ink" x="26" y="105" width="58" height="46" rx="7" />
+      <line id="mod-txt-l1" class="ink detail" fill="none" x1="36" y1="120" x2="74" y2="120" />
+      <line id="mod-txt-l2" class="ink detail" fill="none" x1="36" y1="130" x2="68" y2="130" />
+      <line id="mod-txt-l3" class="ink detail" fill="none" x1="36" y1="140" x2="60" y2="140" />
+    </g>
+    <g id="modality-signal">
+      <rect id="mod-sig-box" class="fill ink" x="26" y="172" width="58" height="46" rx="7" />
+      <path id="mod-sig-wave" class="ink detail" fill="none" d="M34 195 L42 195 L47 183 L53 207 L59 187 L65 201 L70 195 L76 195" />
+    </g>
+    <g id="fusion-arrows">
+      <path id="fa-1" class="ink" fill="none" d="M84 61 C110 61 112 104 132 108 M126 103 L133 108 L125 112" />
+      <path id="fa-2" class="ink" fill="none" d="M84 128 H132 M126 123 L133 128 L126 133" />
+      <path id="fa-3" class="ink" fill="none" d="M84 195 C110 195 112 152 132 148 M125 144 L133 148 L126 153" />
+      <path id="fa-out" class="ink" fill="none" d="M206 128 H230 M224 123 L231 128 L224 133" />
+    </g>
+    <rect id="fusion-core" class="fill-deep ink" x="136" y="76" width="70" height="104" rx="12" />
+    <g id="fused-tokens">
+      <rect id="ft-1" class="fill-accent ink detail" x="148" y="92" width="46" height="18" rx="4" />
+      <rect id="ft-2" class="fill ink detail" x="148" y="119" width="46" height="18" rx="4" />
+      <rect id="ft-3" class="fill-accent ink detail" x="148" y="146" width="46" height="18" rx="4" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "id": "rnn-recurrent-unrolled",
+  "name": "Unrolled Recurrent / State-Space Sequence Cell",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "RNN",
+    "LSTM",
+    "GRU",
+    "state-space model",
+    "SSM",
+    "Mamba",
+    "recurrent neural network",
+    "sequence model"
+  ],
+  "description": {
+    "biology": "Three-step unrolled **recurrent / state-space sequence model** passing sequential hidden states (`h₁ → h₂ → h₃`) horizontally while mapping per-step inputs below to step outputs above.",
+    "parts": {
+      "recurrent-links": "Horizontal hidden-state carry arrows propagating temporal context across steps.",
+      "io-arrows": "Vertical input-to-cell and cell-to-output arrows.",
+      "input-tokens": "Three time-step input nodes.",
+      "recurrent-cells": "Three unrolled recurrent or state-space update cells.",
+      "output-tokens": "Three time-step output prediction nodes.",
+      "label-h1": "Hidden state 1 notation.",
+      "label-h2": "Hidden state 2 notation.",
+      "label-h3": "Hidden state 3 notation."
+    },
+    "scope": "Sequential recurrence block for RNN, LSTM, GRU, and structured state-space (Mamba) diagrams. Pairs with `transformer-encoder-block` and `token-embedding-matrix`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Input / Teal State / Violet Output)",
+      "rationale": "Blue inputs enter teal recurrent cells connected by ochre hidden-state carry arrows to violet outputs.",
+      "fills": {
+        "recurrent-links": "#98623e",
+        "io-arrows": "#606b76",
+        "input-tokens": "#e7edf3",
+        "recurrent-cells": "#c2dbd8",
+        "output-tokens": "#9f93b4"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Green Input / Blue State / Ochre Output)",
+      "rationale": "Alternate mineral contrast for bidirectional or stacked recurrent layers.",
+      "fills": {
+        "recurrent-links": "#98473e",
+        "io-arrows": "#606b76",
+        "input-tokens": "#e8f3eb",
+        "recurrent-cells": "#c0cedd",
+        "output-tokens": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "token-embedding-matrix",
+      "beam-search-decoding"
+    ]
+  }
+}

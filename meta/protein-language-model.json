@@ -1,0 +1,88 @@
+{
+  "id": "protein-language-model",
+  "name": "Protein Language Model (PLM / ESM)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "PLM",
+    "ESM",
+    "ESM-2",
+    "ProtTrans",
+    "protein language model",
+    "masked language modeling",
+    "amino acid embedding"
+  ],
+  "description": {
+    "biology": "Masked **protein language model (PLM / ESM)** encoding an amino-acid sequence with a masked site (`?`) through a bidirectional Transformer backbone to produce per-residue contextual embeddings and predict masked amino-acid identities.",
+    "parts": {
+      "plm-flow": "Bottom-up sequence encoding and contextual embedding arrows.",
+      "residue-tokens": "Five amino-acid sequence tokens including a central masked residue.",
+      "aa-tok-3": "Masked amino-acid token position predicted by masked language modeling.",
+      "plm-encoder": "Bidirectional Transformer protein language model encoder.",
+      "residue-embeddings": "Per-residue dense contextual embedding vectors above the encoder.",
+      "emb-col-3": "Reconstructed embedding vector for the masked residue.",
+      "label-plm": "Protein language model badge (PLM)."
+    },
+    "scope": "Foundation-model module for protein engineering, variant effect prediction, and structure pipelines. Pairs with `msa-pair-representation` and `protein-structure-prediction`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal Residues / Violet PLM / Ochre Mask)",
+      "rationale": "Pale teal amino-acid tokens and violet PLM backbone highlight the masked residue and its reconstructed embedding in ochre.",
+      "fills": {
+        "plm-flow": "#606b76",
+        "aa-tok-1": "#e8f2f1",
+        "aa-tok-2": "#e8f2f1",
+        "aa-tok-3": "#c89c7e",
+        "aa-tok-4": "#e8f2f1",
+        "aa-tok-5": "#e8f2f1",
+        "plm-encoder": "#ccc5d8",
+        "emb-col-1": "#c0cedd",
+        "emb-col-2": "#c0cedd",
+        "emb-col-3": "#c89c7e",
+        "emb-col-4": "#c0cedd",
+        "emb-col-5": "#c0cedd",
+        "emb-div-1": "#4b698b",
+        "emb-div-2": "#4b698b",
+        "emb-div-3": "#98623e",
+        "emb-div-4": "#4b698b",
+        "emb-div-5": "#4b698b"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue PLM / Green Residues / Red Mask)",
+      "rationale": "Green sequence tokens processed by a lapis PLM with crimson masked prediction.",
+      "fills": {
+        "plm-flow": "#606b76",
+        "aa-tok-1": "#e8f3eb",
+        "aa-tok-2": "#e8f3eb",
+        "aa-tok-3": "#c8867e",
+        "aa-tok-4": "#e8f3eb",
+        "aa-tok-5": "#e8f3eb",
+        "plm-encoder": "#c0cedd",
+        "emb-col-1": "#c2dbd8",
+        "emb-col-2": "#c2dbd8",
+        "emb-col-3": "#c8867e",
+        "emb-col-4": "#c2dbd8",
+        "emb-col-5": "#c2dbd8",
+        "emb-div-1": "#4d8981",
+        "emb-div-2": "#4d8981",
+        "emb-div-3": "#98473e",
+        "emb-div-4": "#4d8981",
+        "emb-div-5": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "msa-pair-representation",
+      "protein-structure-prediction",
+      "transformer-encoder-block",
+      "token-embedding-matrix"
+    ]
+  }
+}

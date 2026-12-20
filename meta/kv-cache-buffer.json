@@ -1,0 +1,66 @@
+{
+  "id": "kv-cache-buffer",
+  "name": "Autoregressive KV Cache Buffer",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "KV cache",
+    "key-value cache",
+    "LLM inference",
+    "autoregressive decoding",
+    "PagedAttention",
+    "memory cache"
+  ],
+  "description": {
+    "biology": "Growing **key–value (KV) cache buffer** storing previously computed Key (`K`) and Value (`V`) token tensors across prior decoding steps while appending the current token slot and attending with the incoming Query (`Q`).",
+    "parts": {
+      "query-attend-rays": "Attention lookup rays from current Query Q across cached history and the newly appended slot.",
+      "key-cache-slots": "Four previously cached Key tensor slots.",
+      "key-new-slot": "Newly appended current-step Key vector slot.",
+      "value-cache-slots": "Four previously cached Value tensor slots.",
+      "value-new-slot": "Newly appended current-step Value vector slot.",
+      "current-query": "Incoming decoding-step Query token block (Q).",
+      "label-k": "Key cache row label (K).",
+      "label-v": "Value cache row label (V).",
+      "label-q": "Current query token label (Q)."
+    },
+    "scope": "LLM inference optimization and decoding mechanics icon. Pairs with `causal-attention-mask`, `beam-search-decoding`, and `multi-head-attention`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis K / Teal V / Ochre New Step)",
+      "rationale": "Blue cached keys and teal cached values contrast with deep ochre newly appended slots attended by a pale violet query.",
+      "fills": {
+        "query-attend-rays": "#655681",
+        "key-cache-slots": "#c0cedd",
+        "key-new-slot": "#c89c7e",
+        "value-cache-slots": "#c2dbd8",
+        "value-new-slot": "#c89c7e",
+        "current-query": "#ece9f1"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet K / Green V / Red New)",
+      "rationale": "Alternate mineral palette for comparing multi-query or grouped-query attention caches.",
+      "fills": {
+        "query-attend-rays": "#4b698b",
+        "key-cache-slots": "#ccc5d8",
+        "key-new-slot": "#c8867e",
+        "value-cache-slots": "#c1dcc9",
+        "value-new-slot": "#c8867e",
+        "current-query": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "causal-attention-mask",
+      "beam-search-decoding",
+      "multi-head-attention"
+    ]
+  }
+}

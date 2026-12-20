@@ -1,0 +1,69 @@
+{
+  "id": "cross-attention-bridge",
+  "name": "Cross-Attention Conditioning Bridge",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "cross-attention",
+    "conditioning",
+    "encoder-decoder attention",
+    "multimodal attention",
+    "text conditioning"
+  ],
+  "description": {
+    "biology": "**Cross-attention conditioning bridge** aligning a Query (`Q`) stream from a target/decoder modality with Key (`K`) and Value (`V`) streams from an external context encoder and returning conditioned updates to the target stream.",
+    "parts": {
+      "target-stream": "Left target or decoder feature stream issuing queries.",
+      "context-stream": "Right conditioning or encoder context stream supplying keys and values.",
+      "bridge-arrows": "Query, Key, Value input arrows and conditioned output return path.",
+      "cross-attn-core": "Central cross-attention interaction block.",
+      "core-matrix-dots": "Schematic cross-attention alignment cells inside the core block.",
+      "label-q": "Query stream notation (Q).",
+      "label-k": "Key stream notation (K).",
+      "label-v": "Value stream notation (V)."
+    },
+    "scope": "Conditioning bridge for encoder–decoder Transformers, text-to-image diffusion, and multimodal fusion. Pairs with `multi-head-attention` and `multimodal-fusion-encoder`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Violet Target / Teal Context / Ochre Core)",
+      "rationale": "Violet target stream attends over a teal conditioning stream through a warm ochre cross-attention core.",
+      "fills": {
+        "target-stream": "#ccc5d8",
+        "context-stream": "#c2dbd8",
+        "bridge-arrows": "#606b76",
+        "cross-attn-core": "#c89c7e",
+        "cm-1": "#f7f2e3",
+        "cm-2": "#e3caba",
+        "cm-3": "#e3caba",
+        "cm-4": "#f7f2e3"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Target / Green Context / Violet Core)",
+      "rationale": "Lapis and green streams bridged by a deep violet cross-attention hub.",
+      "fills": {
+        "target-stream": "#c0cedd",
+        "context-stream": "#c1dcc9",
+        "bridge-arrows": "#606b76",
+        "cross-attn-core": "#9f93b4",
+        "cm-1": "#ece9f1",
+        "cm-2": "#c0cedd",
+        "cm-3": "#c0cedd",
+        "cm-4": "#ece9f1"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multi-head-attention",
+      "multimodal-fusion-encoder",
+      "diffusion-denoising-process",
+      "drug-target-interaction-ml"
+    ]
+  }
+}

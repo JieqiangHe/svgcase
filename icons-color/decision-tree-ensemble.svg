@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#89a1bd }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#c89c7e }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#2c435d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#8b6f22 }
+    .c5.ink { stroke:#663e23 }
+  </style>
+  <g id="decision-tree-ensemble">
+    <g id="tree-branches">
+      <path id="br-root-l" class="ink s1" fill="none" d="M112 68 L74 114" />
+      <path id="br-root-r" class="ink s1" fill="none" d="M144 68 L182 114" />
+      <path id="br-l-ll" class="ink s1" fill="none" d="M64 142 L44 186" />
+      <path id="br-l-lr" class="ink s1" fill="none" d="M84 142 L104 186" />
+      <path id="br-r-rl" class="ink s1" fill="none" d="M172 142 L152 186" />
+      <path id="br-r-rr" class="ink s1" fill="none" d="M192 142 L212 186" />
+    </g>
+    <rect id="root-split" class="c1 ink" x="98" y="36" width="60" height="34" rx="8" />
+    <g id="internal-splits">
+      <rect id="split-left" class="c2 ink" x="48" y="112" width="52" height="32" rx="7" />
+      <rect id="split-right" class="c2 ink" x="156" y="112" width="52" height="32" rx="7" />
+    </g>
+    <g id="leaf-class-a">
+      <circle id="leaf-1" class="c3 ink" cx="44" cy="202" r="16" />
+      <circle id="leaf-3" class="c3 ink" cx="152" cy="202" r="16" />
+    </g>
+    <g id="leaf-class-b">
+      <circle id="leaf-2" class="c4 ink" cx="104" cy="202" r="16" />
+      <circle id="leaf-4" class="c5 ink" cx="212" cy="202" r="16" />
+    </g>
+  </g>
+</svg>

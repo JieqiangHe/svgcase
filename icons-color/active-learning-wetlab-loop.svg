@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9f93b4 }
+    .c2 { fill:#c1dcc9 }
+    .c3 { fill:#e8f2f1 }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#f7f2e3 }
+    .s1 { stroke:#98623e }
+    .s2 { stroke:#4b8b5e }
+    .c1.ink { stroke:#403456 }
+    .c2.ink { stroke:#38764a }
+    .c3.ink { stroke:#3b7c76 }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#987a1f }
+  </style>
+  <g id="active-learning-wetlab-loop">
+    <g id="dbtl-cycle-arrows">
+      <path id="arr-d-b" class="ink s1" fill="none" d="M164 56 C192 62 204 78 204 100 M199 94 L204 101 L209 94" />
+      <path id="arr-b-t" class="ink s1" fill="none" d="M204 156 C204 178 192 194 164 200 M170 195 L163 200 L170 205" />
+      <path id="arr-t-l" class="ink s1" fill="none" d="M92 200 C64 194 52 178 52 156 M47 162 L52 155 L57 162" />
+      <path id="arr-l-d" class="ink s1" fill="none" d="M52 100 C52 78 64 62 92 56 M86 51 L93 56 L86 61" />
+    </g>
+    <rect id="stage-design" class="c1 ink" x="94" y="34" width="68" height="44" rx="10" />
+    <rect id="stage-build" class="c2 ink" x="172" y="106" width="60" height="44" rx="10" />
+    <rect id="stage-test" class="c3 ink" x="94" y="178" width="68" height="44" rx="10" />
+    <rect id="stage-learn" class="c4 ink" x="24" y="106" width="60" height="44" rx="10" />
+    <circle id="center-hub" class="c5 ink detail" cx="128" cy="128" r="22" />
+    <path id="center-curve" class="ink s2" fill="none" d="M116 136 L124 128 L130 132 L140 118" />
+    <text id="label-design" class="solid" x="128" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Design</text>
+    <text id="label-build" class="solid" x="202" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Build</text>
+    <text id="label-test" class="solid" x="128" y="205" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Test</text>
+    <text id="label-learn" class="solid" x="54" y="133" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Learn</text>
+  </g>
+</svg>

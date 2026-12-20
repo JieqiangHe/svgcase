@@ -1,0 +1,74 @@
+{
+  "id": "drug-target-interaction-ml",
+  "name": "Drug–Target Binding Affinity Network",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "DTI",
+    "drug-target interaction",
+    "binding affinity",
+    "virtual screening",
+    "AI drug discovery",
+    "Kd prediction"
+  ],
+  "description": {
+    "biology": "Dual-encoder **drug–target interaction (DTI)** prediction network integrating a small-molecule ligand graph branch and a protein target sequence/fold branch through a cross-interaction head to predict scalar binding affinity (`Kᵈ`).",
+    "parts": {
+      "ligand-branch": "Small-molecule chemical structure encoder branch.",
+      "target-branch": "Protein receptor sequence or pocket encoder branch.",
+      "dti-arrows": "Dual-branch fusion and binding-score readout arrows.",
+      "interaction-head": "Bilinear / cross-attention drug–target interaction module.",
+      "interaction-cross": "Cross-feature interaction glyph inside the fusion head.",
+      "affinity-readout": "Predicted binding affinity regression output block.",
+      "label-kd": "Dissociation constant symbol (Kᵈ)."
+    },
+    "scope": "AI virtual screening and drug-target affinity module. Pairs with `molecular-graph-network`, `protein-language-model`, and `cross-attention-bridge`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Yellow Ligand / Teal Target / Violet Interaction / Ochre Kd)",
+      "rationale": "Yellow small-molecule ligand and teal protein target converge in a violet interaction core outputting an ochre affinity score.",
+      "fills": {
+        "lig-card": "#f7f2e3",
+        "lig-hex": "#e3caba",
+        "lig-tail": "#98623e",
+        "tgt-card": "#e8f2f1",
+        "tgt-ribbon": "#4d8981",
+        "dti-arrows": "#606b76",
+        "interaction-head": "#9f93b4",
+        "ix-1": "#655681",
+        "ix-2": "#655681",
+        "ix-hub": "#f7f2e3",
+        "affinity-readout": "#e3caba"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue Target / Green Ligand)",
+      "rationale": "Green ligand and lapis target bridged by an ochre interaction head.",
+      "fills": {
+        "lig-card": "#e8f3eb",
+        "lig-hex": "#c1dcc9",
+        "lig-tail": "#4b8b5e",
+        "tgt-card": "#e7edf3",
+        "tgt-ribbon": "#4b698b",
+        "dti-arrows": "#606b76",
+        "interaction-head": "#c89c7e",
+        "ix-1": "#98623e",
+        "ix-2": "#98623e",
+        "ix-hub": "#ffffff",
+        "affinity-readout": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "molecular-graph-network",
+      "protein-language-model",
+      "cross-attention-bridge"
+    ]
+  }
+}

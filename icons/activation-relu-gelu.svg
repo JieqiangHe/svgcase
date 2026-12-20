@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="activation-relu-gelu">
+    <rect id="plot-frame" class="fill ink" x="36" y="36" width="184" height="184" rx="6" />
+    <g id="axes-lines">
+      <line id="x-axis" class="ink detail" fill="none" x1="44" y1="152" x2="212" y2="152" />
+      <line id="y-axis" class="ink detail" fill="none" x1="128" y1="44" x2="128" y2="212" />
+    </g>
+    <path id="curve-sigmoid" class="ink detail" fill="none" d="M46 188 C82 188 106 176 128 142 C150 108 174 96 210 96" />
+    <path id="curve-gelu" class="ink" fill="none" d="M46 152 C74 152 94 162 110 160 C122 158 134 144 152 122 L206 54" />
+    <path id="curve-relu" class="ink" fill="none" d="M46 152 H128 L208 56" />
+    <circle id="origin-hinge" class="fill-deep ink" cx="128" cy="152" r="5" />
+    <rect id="plot-border" class="ink" fill="none" x="36" y="36" width="184" height="184" rx="6" />
+    <text id="label-relu" class="solid" x="156" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">ReLU</text>
+    <text id="label-gelu" class="solid" x="92" y="180" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">GELU</text>
+    <text id="label-sig" class="solid" x="198" y="114" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">σ</text>
+  </g>
+</svg>

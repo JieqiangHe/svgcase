@@ -1,0 +1,64 @@
+{
+  "id": "decision-tree-ensemble",
+  "name": "Decision Tree / Random Forest Classifier",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "decision tree",
+    "random forest",
+    "XGBoost",
+    "LightGBM",
+    "gradient boosted trees",
+    "CART",
+    "tabular ML"
+  ],
+  "description": {
+    "biology": "Three-level binary **decision tree classifier** (`CART` / `Random Forest` / `XGBoost` base learner) partitioning samples through recursive feature-threshold splits down to color-coded terminal prediction leaves.",
+    "parts": {
+      "tree-branches": "Binary threshold decision edges descending through the tree.",
+      "root-split": "Top root feature-threshold decision node.",
+      "internal-splits": "Second-level internal feature split nodes.",
+      "leaf-class-a": "Terminal leaf nodes predicting class A.",
+      "leaf-class-b": "Terminal leaf nodes predicting classes B and C."
+    },
+    "scope": "Tabular ML and ensemble tree icon (Random Forest, XGBoost, LightGBM). Pairs with `feature-attribution-shap`, `confusion-matrix-grid`, and `decision-boundary-svm`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Splits / Green & Ochre Leaves)",
+      "rationale": "Lapis root and internal split nodes branch cleanly to green, yellow, and ochre class prediction leaves.",
+      "fills": {
+        "tree-branches": "#606b76",
+        "root-split": "#89a1bd",
+        "internal-splits": "#c0cedd",
+        "leaf-class-a": "#e8f3eb",
+        "leaf-2": "#e7dab6",
+        "leaf-4": "#c89c7e"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Splits / Violet & Red Leaves)",
+      "rationale": "Teal decision splits terminating in violet and crimson leaves.",
+      "fills": {
+        "tree-branches": "#606b76",
+        "root-split": "#8db9b3",
+        "internal-splits": "#c2dbd8",
+        "leaf-class-a": "#ece9f1",
+        "leaf-2": "#c0cedd",
+        "leaf-4": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "feature-attribution-shap",
+      "confusion-matrix-grid",
+      "decision-boundary-svm",
+      "beam-search-decoding"
+    ]
+  }
+}

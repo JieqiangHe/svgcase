@@ -1,0 +1,70 @@
+{
+  "id": "residual-skip-block",
+  "name": "Residual Skip-Connection Block (ResNet)",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "ResNet",
+    "residual block",
+    "skip connection",
+    "identity shortcut",
+    "residual learning",
+    "F(x)+x"
+  ],
+  "description": {
+    "biology": "Canonical **residual building block** (`y = F(x) + x`) combining a two-layer nonlinear transform branch with an identity shortcut bypass arc merging into an elementwise addition node.",
+    "parts": {
+      "main-stem-arrows": "Sequential forward data-flow arrows along the residual transform branch.",
+      "skip-bypass": "Identity skip-connection arc routing input x directly to the summation node.",
+      "branch-dot": "Input bifurcation junction splitting main and skip paths.",
+      "weight-layer-1": "First parameterized linear or convolutional transformation layer.",
+      "weight-layer-2": "Second parameterized transformation layer producing F(x).",
+      "add-node": "Elementwise summation junction computing F(x) + x.",
+      "add-plus": "Addition operator cross inside the summation node.",
+      "label-f1": "First transform layer notation.",
+      "label-f2": "Second transform layer notation.",
+      "label-x": "Identity skip tensor notation (x)."
+    },
+    "scope": "Reusable residual block for ResNet, ConvNeXt, and Transformer diagrams. Pairs with `transformer-encoder-block` and `layer-norm-module`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Layers / Ochre Skip / Yellow Add)",
+      "rationale": "Lapis transformation layers paired with a warm ochre identity bypass and yellow summation junction.",
+      "fills": {
+        "main-stem-arrows": "#606b76",
+        "skip-bypass": "#98623e",
+        "branch-dot": "#98623e",
+        "weight-layer-1": "#c0cedd",
+        "weight-layer-2": "#c0cedd",
+        "add-node": "#cdb779",
+        "add-plus": "#606b76"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Layers / Teal Skip)",
+      "rationale": "Violet weight layers with a teal identity shortcut for secondary branches.",
+      "fills": {
+        "main-stem-arrows": "#606b76",
+        "skip-bypass": "#4d8981",
+        "branch-dot": "#4d8981",
+        "weight-layer-1": "#ccc5d8",
+        "weight-layer-2": "#ccc5d8",
+        "add-node": "#c89c7e",
+        "add-plus": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "layer-norm-module",
+      "unet-skip-architecture",
+      "mlp-feedforward-network"
+    ]
+  }
+}

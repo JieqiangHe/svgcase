@@ -1005,3 +1005,33 @@ test('Chinese archetype queries carry usage roles in single and batch results', 
     assert.deepEqual(rows[query].hits[0].assembly, hit.assembly);
   }
 });
+
+test('ai-ml category exposes 60 schematic icons with EN/ZH search and exclusion support', async () => {
+  const overview = (await server.callTool('list_catalog_overview', { section: 'categories' })).structuredContent;
+  assert.equal(overview.categories.length, 9);
+  const aiCat = overview.categories.find(c => c.slug === 'ai-ml');
+  assert.ok(aiCat);
+  assert.equal(aiCat.label, 'AI & Machine Learning');
+  assert.equal(aiCat.count, 60);
+
+  const zhCases = [
+    ['多层感知机', 'mlp-feedforward-network'],
+    ['多头注意力', 'multi-head-attention'],
+    ['混淆矩阵', 'confusion-matrix-grid'],
+    ['蛋白语言模型', 'protein-language-model'],
+    ['主动学习', 'active-learning-wetlab-loop']
+  ];
+  for (const [query, expectedId] of zhCases) {
+    const res = (await server.callTool('search_icons', { query, category: 'ai-ml', limit: 3 })).structuredContent;
+    assert.ok(res.results.length > 0, query);
+    assert.equal(res.results[0].id, expectedId, query);
+    assert.equal(res.results[0].category, 'ai-ml');
+  }
+
+  const excluded = (await server.callTool('search_icons', {
+    query: 'transformer',
+    exclude_categories: ['ai-ml'],
+    limit: 10
+  })).structuredContent;
+  assert.ok(excluded.results.every(r => r.category !== 'ai-ml'));
+});

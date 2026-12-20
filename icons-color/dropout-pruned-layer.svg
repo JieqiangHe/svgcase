@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#ebedef }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#4b698b }
+    .s3 { stroke:#98473e }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#4c5c6c }
+  </style>
+  <g id="dropout-pruned-layer">
+    <g id="pruned-edges">
+      <path id="pe-1" class="ink detail s1" fill="none" d="M48 68 L52 67 M58 65 L61 64 M67 63 L71 62 M77 60 L81 59 M87 57 L90 56 M96 55 L100 54 M106 52 L110 51 M115 49 L119 48 M125 47 L128 46" />
+      <path id="pe-2" class="ink detail s1" fill="none" d="M48 68 L51 71 M55 75 L57 78 M61 83 L64 86 M68 90 L71 93 M75 98 L78 101 M82 105 L84 108 M88 112 L91 115 M95 120 L98 123 M102 127 L105 130 M109 135 L111 138 M115 142 L118 145 M122 149 L125 152" />
+      <path id="pe-3" class="ink detail s1" fill="none" d="M48 128 L51 125 M55 121 L58 118 M62 114 L65 111 M69 107 L72 104 M76 99 L79 97 M83 92 L86 89 M90 85 L93 82 M97 78 L100 75 M104 71 L107 68 M111 64 L114 61 M118 56 L121 54 M125 49 L128 46" />
+      <path id="pe-4" class="ink detail s1" fill="none" d="M48 128 L52 127 M57 125 L61 123 M67 121 L71 120 M76 118 L80 117 M86 115 L90 113 M95 111 L99 110 M105 108 L108 107 M114 105 L118 104 M124 102 L127 100" />
+      <path id="pe-5" class="ink detail s1" fill="none" d="M48 128 L52 129 M57 131 L61 133 M67 135 L71 136 M76 138 L80 139 M86 141 L90 143 M95 145 L99 146 M105 148 L108 149 M114 151 L118 152 M124 154 L127 156" />
+      <path id="pe-6" class="ink detail s1" fill="none" d="M48 128 L51 131 M55 135 L58 138 M62 142 L65 145 M69 149 L72 152 M76 157 L79 159 M83 164 L86 167 M90 171 L93 174 M97 178 L100 181 M104 185 L107 188 M111 192 L114 195 M118 200 L121 202 M125 207 L128 210" />
+      <path id="pe-7" class="ink detail s1" fill="none" d="M48 188 L50 185 M53 179 L55 176 M58 171 L60 167 M63 162 L65 158 M68 153 L70 150 M73 144 L75 141 M77 136 L79 132 M82 127 L84 124 M87 118 L89 115 M92 110 L94 106 M97 101 L99 97 M102 92 L104 89 M107 83 L109 80 M112 75 L114 71 M117 66 L119 63 M122 57 L124 54 M127 49 L128 46" />
+      <path id="pe-8" class="ink detail s1" fill="none" d="M48 188 L52 187 M57 184 L61 183 M67 181 L70 179 M76 177 L80 175 M85 173 L89 172 M94 169 L98 168 M104 166 L107 164 M113 162 L117 161 M122 158 L126 157" />
+      <path id="pe-9" class="ink detail s1" fill="none" d="M128 46 L131 48 M137 51 L140 53 M145 56 L149 58 M154 61 L157 63 M163 66 L166 68 M171 71 L175 73 M180 76 L183 78 M189 81 L192 83 M197 86 L201 88 M206 91 L208 92" />
+      <path id="pe-10" class="ink detail s1" fill="none" d="M128 46 L130 49 M134 54 L136 58 M139 63 L141 66 M145 71 L147 74 M150 79 L153 82 M156 87 L158 91 M162 96 L164 99 M167 104 L170 107 M173 112 L175 116 M179 120 L181 124 M184 129 L186 132 M190 137 L192 140 M195 145 L198 149 M201 154 L203 157 M207 162 L208 164" />
+      <path id="pe-11" class="ink detail s1" fill="none" d="M128 156 L131 154 M136 150 L139 147 M144 144 L147 141 M151 137 L155 135 M159 131 L162 129 M167 125 L170 122 M175 119 L178 116 M183 112 L186 110 M190 106 L194 104 M198 100 L201 97 M206 94 L208 92" />
+      <path id="pe-12" class="ink detail s1" fill="none" d="M128 156 L132 156 M138 157 L142 157 M148 158 L152 158 M158 159 L162 159 M168 160 L172 160 M178 161 L182 161 M188 162 L192 162 M198 163 L202 163" />
+    </g>
+    <g id="active-edges">
+      <line id="ae-1" class="ink s2" fill="none" x1="48" y1="68" x2="128" y2="100" />
+      <line id="ae-2" class="ink s2" fill="none" x1="48" y1="68" x2="128" y2="210" />
+      <line id="ae-3" class="ink s2" fill="none" x1="48" y1="188" x2="128" y2="100" />
+      <line id="ae-4" class="ink s2" fill="none" x1="48" y1="188" x2="128" y2="210" />
+      <line id="ae-5" class="ink s2" fill="none" x1="128" y1="100" x2="208" y2="92" />
+      <line id="ae-6" class="ink s2" fill="none" x1="128" y1="100" x2="208" y2="164" />
+      <line id="ae-7" class="ink s2" fill="none" x1="128" y1="210" x2="208" y2="92" />
+      <line id="ae-8" class="ink s2" fill="none" x1="128" y1="210" x2="208" y2="164" />
+    </g>
+    <g id="active-neurons">
+      <circle id="an-in1" class="c1 ink" cx="48" cy="68" r="14" />
+      <circle id="an-in3" class="c1 ink" cx="48" cy="188" r="14" />
+      <circle id="an-h2" class="c2 ink" cx="128" cy="100" r="14" />
+      <circle id="an-h4" class="c2 ink" cx="128" cy="210" r="14" />
+      <circle id="an-o1" class="c1 ink" cx="208" cy="92" r="14" />
+      <circle id="an-o2" class="c1 ink" cx="208" cy="164" r="14" />
+    </g>
+    <g id="dropped-neurons">
+      <circle id="dn-in2" class="c3 ink detail" cx="48" cy="128" r="14" />
+      <circle id="dn-h1" class="c3 ink detail" cx="128" cy="46" r="14" />
+      <circle id="dn-h3" class="c3 ink detail" cx="128" cy="156" r="14" />
+    </g>
+    <g id="dropout-crosses">
+      <path id="dx-1" class="ink s3" fill="none" d="M42 122 L54 134 M54 122 L42 134" />
+      <path id="dx-2" class="ink s3" fill="none" d="M122 40 L134 52 M134 40 L122 52" />
+      <path id="dx-3" class="ink s3" fill="none" d="M122 150 L134 162 M134 150 L122 162" />
+    </g>
+  </g>
+</svg>

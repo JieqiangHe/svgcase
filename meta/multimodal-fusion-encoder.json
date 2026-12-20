@@ -1,0 +1,79 @@
+{
+  "id": "multimodal-fusion-encoder",
+  "name": "Multimodal Cross-Domain Fusion Encoder",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "multimodal",
+    "VLM",
+    "vision-language",
+    "multi-omics fusion",
+    "cross-modal encoder",
+    "foundation model"
+  ],
+  "description": {
+    "biology": "**Multimodal fusion encoder** projecting three heterogeneous input streams—visual imagery, text tokens, and 1D sequence/time-series signals—into a shared cross-modal fusion core producing unified joint representations.",
+    "parts": {
+      "modality-vision": "Visual / imaging input modality tile.",
+      "modality-text": "Text / linguistic input modality tile.",
+      "modality-signal": "1D time-series, spectral, or biological sequence input tile.",
+      "fusion-arrows": "Modality projection arrows converging into the fusion core and exiting downstream.",
+      "fusion-core": "Unified cross-modal fusion Transformer block.",
+      "fused-tokens": "Three interleaved cross-modal latent token bars inside the fusion core."
+    },
+    "scope": "Vision-language and multi-omics foundation model integration block. Pairs with `contrastive-learning-clip` and `cross-attention-bridge`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Green Vision / Blue Text / Ochre Signal / Violet Core)",
+      "rationale": "Three distinct pale modality cards converge into a deep violet fusion block.",
+      "fills": {
+        "mod-vis-box": "#e8f3eb",
+        "mod-vis-glyph": "#c1dcc9",
+        "mod-vis-dot": "#9a813c",
+        "mod-txt-box": "#e7edf3",
+        "mod-txt-l1": "#4b698b",
+        "mod-txt-l2": "#4b698b",
+        "mod-txt-l3": "#4b698b",
+        "mod-sig-box": "#f5ece5",
+        "mod-sig-wave": "#98623e",
+        "fusion-arrows": "#606b76",
+        "fusion-core": "#9f93b4",
+        "ft-1": "#c1dcc9",
+        "ft-2": "#e7edf3",
+        "ft-3": "#e3caba"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal Core / Earth Accents)",
+      "rationale": "Alternate mineral palette with teal fusion core.",
+      "fills": {
+        "mod-vis-box": "#e7edf3",
+        "mod-vis-glyph": "#c0cedd",
+        "mod-vis-dot": "#98623e",
+        "mod-txt-box": "#ece9f1",
+        "mod-txt-l1": "#655681",
+        "mod-txt-l2": "#655681",
+        "mod-txt-l3": "#655681",
+        "mod-sig-box": "#f7f2e3",
+        "mod-sig-wave": "#6e5638",
+        "fusion-arrows": "#606b76",
+        "fusion-core": "#8db9b3",
+        "ft-1": "#c0cedd",
+        "ft-2": "#ece9f1",
+        "ft-3": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "contrastive-learning-clip",
+      "cross-attention-bridge",
+      "single-cell-multiome"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "mlp-feedforward-network",
+  "name": "Feedforward Multi-Layer Perceptron (MLP)",
+  "kind": "base",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "MLP",
+    "neural network",
+    "feedforward network",
+    "dense layer",
+    "fully connected layer",
+    "FFN",
+    "deep learning"
+  ],
+  "description": {
+    "biology": "Three-layer fully connected **feedforward neural network** (3 input units, 4 hidden units, 2 output units) with bipartite synaptic weight connections and an emphasized forward activation pathway.",
+    "parts": {
+      "input-hidden-edges": "Dense synaptic weight connections between input and hidden layers.",
+      "hidden-output-edges": "Dense synaptic weight connections between hidden and output layers.",
+      "active-signal-path": "Highlighted high-weight forward propagation pathway across layers.",
+      "input-layer": "Three input feature neurons receiving raw covariates.",
+      "hidden-layer": "Four hidden-layer nonlinear transformation neurons.",
+      "output-layer": "Two output prediction neurons."
+    },
+    "scope": "Canonical modular neural network layer for AI architecture schematics. Pairs with `dropout-pruned-layer`, `residual-skip-block`, and `activation-relu-gelu`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Lapis Input / Violet Hidden / Teal Output)",
+      "rationale": "Lapis-blue input nodes flow through violet hidden units to teal outputs with warm ochre highlighted weights.",
+      "fills": {
+        "input-hidden-edges": "#9da3aa",
+        "hidden-output-edges": "#9da3aa",
+        "active-signal-path": "#98623e",
+        "input-layer": "#e7edf3",
+        "hidden-layer": "#ccc5d8",
+        "output-layer": "#8db9b3"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Teal / Ochre / Blue)",
+      "rationale": "Alternate mineral palette distinguishing a secondary head or parallel MLP branch.",
+      "fills": {
+        "input-hidden-edges": "#9da3aa",
+        "hidden-output-edges": "#9da3aa",
+        "active-signal-path": "#98473e",
+        "input-layer": "#e8f2f1",
+        "hidden-layer": "#e3caba",
+        "output-layer": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "dropout-pruned-layer",
+      "residual-skip-block",
+      "activation-relu-gelu",
+      "softmax-probability-bars"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="causal-attention-mask">
+    <g id="allowed-lower-cells">
+      <rect id="allow-r2-c1" class="fill-accent ink detail" x="33" y="71" width="38" height="38" />
+      <rect id="allow-r3-c1" class="fill-accent ink detail" x="33" y="109" width="38" height="38" />
+      <rect id="allow-r3-c2" class="fill-accent ink detail" x="71" y="109" width="38" height="38" />
+      <rect id="allow-r4-c1" class="fill-accent ink detail" x="33" y="147" width="38" height="38" />
+      <rect id="allow-r4-c2" class="fill-accent ink detail" x="71" y="147" width="38" height="38" />
+      <rect id="allow-r4-c3" class="fill-accent ink detail" x="109" y="147" width="38" height="38" />
+      <rect id="allow-r5-c1" class="fill-accent ink detail" x="33" y="185" width="38" height="38" />
+      <rect id="allow-r5-c2" class="fill-accent ink detail" x="71" y="185" width="38" height="38" />
+      <rect id="allow-r5-c3" class="fill-accent ink detail" x="109" y="185" width="38" height="38" />
+      <rect id="allow-r5-c4" class="fill-accent ink detail" x="147" y="185" width="38" height="38" />
+    </g>
+    <g id="diagonal-self-cells">
+      <rect id="diag-1" class="fill-deep ink detail" x="33" y="33" width="38" height="38" />
+      <rect id="diag-2" class="fill-deep ink detail" x="71" y="71" width="38" height="38" />
+      <rect id="diag-3" class="fill-deep ink detail" x="109" y="109" width="38" height="38" />
+      <rect id="diag-4" class="fill-deep ink detail" x="147" y="147" width="38" height="38" />
+      <rect id="diag-5" class="fill-deep ink detail" x="185" y="185" width="38" height="38" />
+    </g>
+    <g id="masked-future-cells">
+      <rect id="mask-r1-c2" class="fill ink detail" x="71" y="33" width="38" height="38" />
+      <rect id="mask-r1-c3" class="fill ink detail" x="109" y="33" width="38" height="38" />
+      <rect id="mask-r1-c4" class="fill ink detail" x="147" y="33" width="38" height="38" />
+      <rect id="mask-r1-c5" class="fill ink detail" x="185" y="33" width="38" height="38" />
+      <rect id="mask-r2-c3" class="fill ink detail" x="109" y="71" width="38" height="38" />
+      <rect id="mask-r2-c4" class="fill ink detail" x="147" y="71" width="38" height="38" />
+      <rect id="mask-r2-c5" class="fill ink detail" x="185" y="71" width="38" height="38" />
+      <rect id="mask-r3-c4" class="fill ink detail" x="147" y="109" width="38" height="38" />
+      <rect id="mask-r3-c5" class="fill ink detail" x="185" y="109" width="38" height="38" />
+      <rect id="mask-r4-c5" class="fill ink detail" x="185" y="147" width="38" height="38" />
+    </g>
+    <g id="mask-cross-marks">
+      <path id="mx-1" class="ink detail" fill="none" d="M83 45 L97 59 M97 45 L83 59" />
+      <path id="mx-2" class="ink detail" fill="none" d="M121 45 L135 59 M135 45 L121 59" />
+      <path id="mx-3" class="ink detail" fill="none" d="M121 83 L135 97 M135 83 L121 97" />
+      <path id="mx-4" class="ink detail" fill="none" d="M159 83 L173 97 M173 83 L159 97" />
+      <path id="mx-5" class="ink detail" fill="none" d="M159 121 L173 135 M173 121 L159 135" />
+      <path id="mx-6" class="ink detail" fill="none" d="M197 121 L211 135 M211 121 L197 135" />
+      <path id="mx-7" class="ink detail" fill="none" d="M197 159 L211 173 M211 159 L197 173" />
+    </g>
+    <path id="causal-step-boundary" class="ink" fill="none" d="M71 33 V71 H109 V109 H147 V147 H185 V185 H223" />
+    <rect id="mask-outer-border" class="ink" fill="none" x="33" y="33" width="190" height="190" rx="4" />
+    <text id="label-neginf" class="solid" x="185" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">−∞</text>
+  </g>
+</svg>

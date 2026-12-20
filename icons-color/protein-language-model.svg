@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f2f1 }
+    .c2 { fill:#c89c7e }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#c0cedd }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#4b698b }
+    .s3 { stroke:#98623e }
+    .c1.ink { stroke:#3b7c76 }
+    .c2.ink { stroke:#663e23 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#365678 }
+  </style>
+  <g id="protein-language-model">
+    <g id="plm-flow">
+      <path id="plm-up-1" class="ink s1" fill="none" d="M128 184 V162 M123 168 L128 161 L133 168" />
+      <path id="plm-up-2" class="ink s1" fill="none" d="M128 104 V84 M123 90 L128 83 L133 90" />
+    </g>
+    <g id="residue-tokens">
+      <rect id="aa-tok-1" class="c1 ink" x="36" y="186" width="32" height="32" rx="6" />
+      <rect id="aa-tok-2" class="c1 ink" x="74" y="186" width="32" height="32" rx="6" />
+      <rect id="aa-tok-3" class="c2 ink" x="112" y="186" width="32" height="32" rx="6" />
+      <rect id="aa-tok-4" class="c1 ink" x="150" y="186" width="32" height="32" rx="6" />
+      <rect id="aa-tok-5" class="c1 ink" x="188" y="186" width="32" height="32" rx="6" />
+    </g>
+    <rect id="plm-encoder" class="c3 ink" x="38" y="106" width="180" height="54" rx="10" />
+    <g id="residue-embeddings">
+      <rect id="emb-col-1" class="c4 ink" x="40" y="34" width="24" height="46" rx="4" />
+      <line id="emb-div-1" class="ink detail s2" fill="none" x1="40" y1="57" x2="64" y2="57" />
+      <rect id="emb-col-2" class="c4 ink" x="78" y="34" width="24" height="46" rx="4" />
+      <line id="emb-div-2" class="ink detail s2" fill="none" x1="78" y1="57" x2="102" y2="57" />
+      <rect id="emb-col-3" class="c2 ink" x="116" y="34" width="24" height="46" rx="4" />
+      <line id="emb-div-3" class="ink detail s3" fill="none" x1="116" y1="57" x2="140" y2="57" />
+      <rect id="emb-col-4" class="c4 ink" x="154" y="34" width="24" height="46" rx="4" />
+      <line id="emb-div-4" class="ink detail s2" fill="none" x1="154" y1="57" x2="178" y2="57" />
+      <rect id="emb-col-5" class="c4 ink" x="192" y="34" width="24" height="46" rx="4" />
+      <line id="emb-div-5" class="ink detail s2" fill="none" x1="192" y1="57" x2="216" y2="57" />
+    </g>
+    <text id="label-aa-1" class="solid" x="52" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">M</text>
+    <text id="label-aa-2" class="solid" x="90" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">K</text>
+    <text id="label-aa-3" class="solid" x="128" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">?</text>
+    <text id="label-aa-4" class="solid" x="166" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">A</text>
+    <text id="label-aa-5" class="solid" x="204" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">L</text>
+    <text id="label-plm" class="solid" x="128" y="138" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">PLM</text>
+  </g>
+</svg>

@@ -6,11 +6,15 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.7.4';
+const VERSION = '1.8.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
-const ACRONYMS = new Set(['dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trna', 'ncrna']);
+const ACRONYMS = new Set([
+  'dna', 'rna', 'atp', 'utr', 'cds', 'pcr', 'mrna', 'trna', 'ncrna',
+  'ai', 'ml', 'mlp', 'cnn', 'rnn', 'gnn', 'vae', 'gan', 'llm', 'rag',
+  'moe', 'kv', 'vit', 'svm', 'msa', 'rlhf', 'shap', 'plm'
+]);
 const FILLABLE = new Set(['path', 'circle', 'ellipse', 'rect', 'polygon', 'text']);
 const GRAY_CLS = new Set(['fill', 'fill-accent', 'fill-deep']);
 const LEAF_SHAPES = new Set(['path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'text']);
@@ -22,7 +26,8 @@ const CATEGORY_ORDER = [
   'proteins',
   'molecules-marks',
   'labware',
-  'omics-charts'
+  'omics-charts',
+  'ai-ml'
 ];
 const CATEGORY_LABELS = {
   'plants-crops': 'Plants & Crops',
@@ -32,7 +37,8 @@ const CATEGORY_LABELS = {
   'proteins': 'Proteins & Complexes',
   'molecules-marks': 'Molecules & Marks',
   'labware': 'Labware & Assays',
-  'omics-charts': 'Omics & Charts'
+  'omics-charts': 'Omics & Charts',
+  'ai-ml': 'AI & Machine Learning'
 };
 const REL_LABELS = {
   pairsWith: 'Pairs with',
@@ -1118,7 +1124,56 @@ const ZH_TERMS = {
   '光裂解空间标记': ['spatial-rna-slide-tags', 'photocleavable spatial tagging'], 'Slide-tags': ['spatial-rna-slide-tags', 'slide-tags'], '空间单核标记': ['spatial-rna-slide-tags', 'spatial single-nucleus'], '紫外释放标签': ['spatial-rna-slide-tags', 'uv spatial barcode'],
   '单分子蛋白测序': ['protein-nanopore-seq', 'single-molecule proteomics'], '纳米孔蛋白测序': ['protein-nanopore-seq', 'nanopore protein sequencing'], '氨基酸测序': ['protein-nanopore-seq', 'amino acid sequencing'], '蛋白质测序': ['protein-nanopore-seq', 'protein-seq'],
   '全长转录本测序': ['isoseq-full-length', 'full-length cdna sequencing'], 'Iso-Seq': ['isoseq-full-length', 'iso-seq'], '互斥外显子定相': ['isoseq-full-length', 'mutually exclusive exons'], 'MAS-Seq': ['isoseq-full-length', 'mas-seq'],
-  '原位测序': ['xenium-padlock-iss', 'in situ sequencing'], '锁式探针': ['xenium-padlock-iss', 'padlock probe'], 'Xenium空间': ['xenium-padlock-iss', 'xenium'], '滚环原位解码': ['xenium-padlock-iss', 'rolling circle amplicon']
+  '原位测序': ['xenium-padlock-iss', 'in situ sequencing'], '锁式探针': ['xenium-padlock-iss', 'padlock probe'], 'Xenium空间': ['xenium-padlock-iss', 'xenium'], '滚环原位解码': ['xenium-padlock-iss', 'rolling circle amplicon'],
+
+  '人工智能': ['ai-ml', 'artificial intelligence', 'deep learning'], '机器学习': ['ai-ml', 'machine learning'], '深度学习': ['ai-ml', 'deep learning', 'neural network'],
+  '神经网络': ['mlp-feedforward-network', 'neural network', 'ai-ml'], '多层感知机': ['mlp-feedforward-network', 'mlp'], '全连接层': ['mlp-feedforward-network', 'feedforward'],
+  '卷积神经网络': ['cnn-feature-pyramid', 'conv-kernel-filter', 'cnn'], '卷积核': ['conv-kernel-filter', 'convolution kernel'], '特征图': ['cnn-feature-pyramid', 'tensor-cube-3d', 'feature map'],
+  '三维张量': ['tensor-cube-3d', '3d tensor'], '张量': ['tensor-cube-3d', 'matrix-multiplication-block', 'tensor'], '残差连接': ['residual-skip-block', 'residual', 'skip connection'], '残差块': ['residual-skip-block', 'resnet'],
+  '编码器解码器': ['encoder-decoder-hourglass', 'encoder-decoder'], '编解码器': ['encoder-decoder-hourglass', 'unet-skip-architecture', 'encoder-decoder'],
+  'U型网络': ['unet-skip-architecture', 'u-net', 'unet'], '跳跃连接': ['unet-skip-architecture', 'residual-skip-block', 'skip connection'],
+  '变分自编码器': ['autoencoder-vae-latent', 'vae', 'variational autoencoder'], '自编码器': ['autoencoder-vae-latent', 'encoder-decoder-hourglass', 'autoencoder'], '潜空间': ['autoencoder-vae-latent', 'latent space'],
+  '图神经网络': ['gnn-message-passing', 'molecular-graph-network', 'spatial-graph-tissue-gnn', 'gnn'], '消息传递': ['gnn-message-passing', 'message passing'],
+  '循环神经网络': ['rnn-recurrent-unrolled', 'rnn', 'lstm'], '状态空间模型': ['rnn-recurrent-unrolled', 'state space', 'mamba'],
+  '注意力机制': ['multi-head-attention', 'attention-matrix-heatmap', 'cross-attention-bridge', 'attention'], '多头注意力': ['multi-head-attention', 'multi-head attention'],
+  '自注意力': ['multi-head-attention', 'attention-matrix-heatmap', 'self-attention'], '交叉注意力': ['cross-attention-bridge', 'cross-attention'],
+  '注意力热图': ['attention-matrix-heatmap', 'attention matrix'], '因果掩码': ['causal-attention-mask', 'causal mask'], '注意力掩码': ['causal-attention-mask', 'attention mask'],
+  '词元': ['token-embedding-matrix', 'token'], '词嵌入': ['token-embedding-matrix', 'embedding'], '位置编码': ['positional-encoding-wave', 'positional encoding'],
+  '混合专家': ['moe-sparse-router', 'mixture of experts', 'moe'], '稀疏路由': ['moe-sparse-router', 'router'],
+  '低秩适配': ['lora-lowrank-adapter', 'lora'], '参数高效微调': ['lora-lowrank-adapter', 'peft', 'lora'], '微调': ['lora-lowrank-adapter', 'rlhf-reward-loop', 'fine-tuning'],
+  '键值缓存': ['kv-cache-buffer', 'kv cache'], '层归一化': ['layer-norm-module', 'layer normalization'], '归一化': ['layer-norm-module', 'normalization'],
+  '束搜索': ['beam-search-decoding', 'beam search'], '自回归解码': ['beam-search-decoding', 'kv-cache-buffer', 'autoregressive'],
+  '扩散模型': ['diffusion-denoising-process', 'protein-diffusion-design', 'diffusion'], '去噪扩散': ['diffusion-denoising-process', 'denoising'],
+  '对比学习': ['contrastive-learning-clip', 'contrastive learning', 'clip'], '知识蒸馏': ['knowledge-distillation-pair', 'knowledge distillation'], '师生模型': ['knowledge-distillation-pair', 'teacher student'],
+  '人类反馈强化学习': ['rlhf-reward-loop', 'rlhf'], '奖励模型': ['rlhf-reward-loop', 'reward model'], '强化学习': ['rlhf-reward-loop', 'reinforcement learning'],
+  '检索增强生成': ['rag-retrieval-pipeline', 'rag', 'retrieval augmented'], '向量数据库': ['vector-database-index', 'rag-retrieval-pipeline', 'vector database'],
+  '智能体': ['ai-agent-tool-loop', 'ai agent', 'tool use'], '工具调用': ['ai-agent-tool-loop', 'tool use'],
+  '多模态融合': ['multimodal-fusion-encoder', 'multimodal'], '多模态': ['multimodal-fusion-encoder', 'contrastive-learning-clip', 'multimodal'],
+  '联邦学习': ['federated-learning-hub', 'federated learning'], '生成对抗网络': ['gan-generator-discriminator', 'gan'],
+  '激活函数': ['activation-relu-gelu', 'relu', 'gelu', 'activation'], '归一化指数': ['softmax-probability-bars', 'softmax'],
+  '池化层': ['pooling-downsample-grid', 'max pooling', 'pooling'], '随机失活': ['dropout-pruned-layer', 'dropout'], '网络剪枝': ['dropout-pruned-layer', 'pruning'],
+  '视觉变换器': ['vit-image-patches', 'vision transformer', 'vit'], '图像分块': ['vit-image-patches', 'image patches'],
+  '矩阵乘法': ['matrix-multiplication-block', 'matrix multiplication', 'matmul'],
+  '决策树': ['decision-tree-ensemble', 'decision tree'], '随机森林': ['decision-tree-ensemble', 'random forest'],
+  '贝叶斯网络': ['bayes-probabilistic-graph', 'bayesian network', 'probabilistic graph'], '概率图模型': ['bayes-probabilistic-graph', 'pgm'],
+  '损失曲线': ['loss-convergence-curve', 'loss curve', 'training loss'], '过拟合': ['loss-convergence-curve', 'overfitting'],
+  '梯度下降': ['gradient-descent-landscape', 'gradient descent'], '损失地形': ['gradient-descent-landscape', 'loss landscape'],
+  '混淆矩阵': ['confusion-matrix-grid', 'confusion matrix'], '精确率召回率': ['precision-recall-curve', 'precision recall'], 'PR曲线': ['precision-recall-curve', 'pr curve'],
+  '决策边界': ['decision-boundary-svm', 'decision boundary'], '支持向量机': ['decision-boundary-svm', 'svm'],
+  '特征归因': ['feature-attribution-shap', 'shap', 'feature importance'], '特征重要性': ['feature-attribution-shap', 'feature importance'],
+  '缩放定律': ['scaling-law-plot', 'scaling law'], '尺度定律': ['scaling-law-plot', 'scaling law'],
+  '模型校准': ['calibration-reliability-plot', 'calibration', 'reliability diagram'],
+  '消融实验': ['ablation-bar-chart', 'ablation study'], '学习率调度': ['learning-rate-schedule', 'learning rate', 'cosine annealing'],
+  '蛋白语言模型': ['protein-language-model', 'protein language model', 'esm'], '蛋白质语言模型': ['protein-language-model', 'plm'],
+  '多序列比对表征': ['msa-pair-representation', 'msa', 'evoformer'], '配对表征': ['msa-pair-representation', 'pair representation'],
+  '分子图神经网络': ['molecular-graph-network', 'molecular graph', 'mpnn'], '分子图': ['molecular-graph-network', 'molecular graph'],
+  '蛋白结构预测': ['protein-structure-prediction', 'protein structure prediction', 'alphafold'], '结构预测': ['protein-structure-prediction', 'structure prediction'],
+  '基因组基础模型': ['genomic-foundation-model', 'genomic foundation model', 'dna language model'], 'DNA语言模型': ['genomic-foundation-model', 'dna language model'],
+  '单细胞基础模型': ['single-cell-foundation-model', 'single-cell foundation model', 'scgpt', 'geneformer'],
+  '药物靶点互作': ['drug-target-interaction-ml', 'drug target interaction', 'dti'], '亲和力预测': ['drug-target-interaction-ml', 'binding affinity'],
+  '空间图神经网络': ['spatial-graph-tissue-gnn', 'spatial gnn', 'tissue graph'],
+  '蛋白从头设计': ['protein-diffusion-design', 'rfdiffusion', 'de novo protein'], '蛋白扩散设计': ['protein-diffusion-design', 'protein diffusion'],
+  '主动学习': ['active-learning-wetlab-loop', 'active learning', 'dbtl'], '干湿闭环': ['active-learning-wetlab-loop', 'wet-lab loop', 'dbtl']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

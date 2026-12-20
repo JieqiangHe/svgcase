@@ -1,0 +1,69 @@
+{
+  "id": "moe-sparse-router",
+  "name": "Mixture-of-Experts (MoE) Sparse Router",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "MoE",
+    "mixture of experts",
+    "sparse router",
+    "top-k gating",
+    "conditional computation",
+    "sparse FFN"
+  ],
+  "description": {
+    "biology": "Top-2 sparse **Mixture-of-Experts (MoE)** dispatch module in which a gating network routes an incoming token vector selectively to two active expert FFN blocks (`E1`, `E3`) while leaving the remaining experts dormant.",
+    "parts": {
+      "input-token": "Incoming token representation vector entering the MoE layer.",
+      "in-to-router": "Input arrow feeding the gating router.",
+      "inactive-routes": "Dashed unactivated dispatch paths to unselected experts.",
+      "active-routes": "Bold top-k routing arrows activating selected experts.",
+      "router-gate": "Learned top-k gating router trapezoid.",
+      "active-experts": "Two selected expert feed-forward modules (E1 and E3).",
+      "inactive-experts": "Two muted dormant expert modules skipped for this token.",
+      "label-router": "Gating router label (Gate).",
+      "label-e1": "Active expert 1 notation (E1).",
+      "label-e3": "Active expert 3 notation (E3)."
+    },
+    "scope": "Sparse scaling module for modern LLM architectures (Mixtral, DeepSeek-MoE, Switch Transformer). Pairs with `transformer-encoder-block` and `lora-lowrank-adapter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Ochre Gate / Teal Active Experts)",
+      "rationale": "Deep ochre router dispatches bold paths to teal active experts while unselected experts stay pale neutral.",
+      "fills": {
+        "input-token": "#e7edf3",
+        "in-to-router": "#606b76",
+        "inactive-routes": "#9da3aa",
+        "active-routes": "#98623e",
+        "router-gate": "#c89c7e",
+        "active-experts": "#c2dbd8",
+        "inactive-experts": "#ebedef"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Violet Gate / Lapis Experts)",
+      "rationale": "Violet router paired with lapis-blue selected experts.",
+      "fills": {
+        "input-token": "#e8f2f1",
+        "in-to-router": "#606b76",
+        "inactive-routes": "#9da3aa",
+        "active-routes": "#655681",
+        "router-gate": "#9f93b4",
+        "active-experts": "#c0cedd",
+        "inactive-experts": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transformer-encoder-block",
+      "lora-lowrank-adapter",
+      "scaling-law-plot"
+    ]
+  }
+}

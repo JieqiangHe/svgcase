@@ -1,0 +1,97 @@
+{
+  "id": "msa-pair-representation",
+  "name": "MSA & Pair Representation (Evoformer)",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "Evoformer",
+    "AlphaFold",
+    "MSA",
+    "multiple sequence alignment",
+    "pair representation",
+    "triangular attention",
+    "coevolution"
+  ],
+  "description": {
+    "biology": "**Evoformer dual-track architecture** (AlphaFold-style) coupling an evolutionary Multiple Sequence Alignment (`MSA`) matrix above with a symmetric residue-by-residue pairwise contact matrix (`Pair`) below via bidirectional outer-product and bias exchange arrows.",
+    "parts": {
+      "evoformer-exchange": "Bidirectional outer-product mean and pair-bias attention arrows linking MSA and Pair tracks.",
+      "msa-matrix": "Stacked homologous sequences with a highlighted conserved coevolution column.",
+      "pair-matrix": "Symmetric L×L pairwise residue-residue distance/contact representation.",
+      "label-msa": "Multiple sequence alignment header (MSA).",
+      "label-pair": "Pair representation header (Pair)."
+    },
+    "scope": "Structural biology deep-learning module (AlphaFold2/3, OpenFold, RoseTTAFold). Pairs with `protein-structure-prediction` and `protein-language-model`."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral (Teal MSA / Violet Pair / Ochre Exchange)",
+      "rationale": "Teal evolutionary MSA rows exchange ochre updates with a symmetric violet residue-pair matrix.",
+      "fills": {
+        "evoformer-exchange": "#98623e",
+        "msa-row-1": "#8db9b3",
+        "msa-row-2": "#c2dbd8",
+        "msa-row-3": "#e8f2f1",
+        "msa-row-4": "#c2dbd8",
+        "msa-col-conserved": "#c89c7e",
+        "pm-r1-c1": "#9f93b4",
+        "pm-r2-c2": "#9f93b4",
+        "pm-r3-c3": "#9f93b4",
+        "pm-r4-c4": "#9f93b4",
+        "pm-r2-c4": "#c89c7e",
+        "pm-r4-c2": "#c89c7e",
+        "pm-r1-c2": "#ccc5d8",
+        "pm-r2-c1": "#ccc5d8",
+        "pm-r1-c4": "#ccc5d8",
+        "pm-r4-c1": "#ccc5d8",
+        "pm-r2-c3": "#ccc5d8",
+        "pm-r3-c2": "#ccc5d8",
+        "pm-r3-c4": "#ccc5d8",
+        "pm-r4-c3": "#ccc5d8",
+        "pm-r1-c3": "#ece9f1",
+        "pm-r3-c1": "#ece9f1",
+        "pair-border": "#655681"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Comparison (Blue MSA / Teal Pair)",
+      "rationale": "Lapis MSA tracks coupled with a teal pairwise contact map.",
+      "fills": {
+        "evoformer-exchange": "#4b698b",
+        "msa-row-1": "#89a1bd",
+        "msa-row-2": "#c0cedd",
+        "msa-row-3": "#e7edf3",
+        "msa-row-4": "#c0cedd",
+        "msa-col-conserved": "#cdb779",
+        "pm-r1-c1": "#8db9b3",
+        "pm-r2-c2": "#8db9b3",
+        "pm-r3-c3": "#8db9b3",
+        "pm-r4-c4": "#8db9b3",
+        "pm-r2-c4": "#c8867e",
+        "pm-r4-c2": "#c8867e",
+        "pm-r1-c2": "#c2dbd8",
+        "pm-r2-c1": "#c2dbd8",
+        "pm-r1-c4": "#c2dbd8",
+        "pm-r4-c1": "#c2dbd8",
+        "pm-r2-c3": "#c2dbd8",
+        "pm-r3-c2": "#c2dbd8",
+        "pm-r3-c4": "#c2dbd8",
+        "pm-r4-c3": "#c2dbd8",
+        "pm-r1-c3": "#e8f2f1",
+        "pm-r3-c1": "#e8f2f1",
+        "pair-border": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "protein-structure-prediction",
+      "protein-language-model",
+      "attention-matrix-heatmap"
+    ]
+  }
+}
