@@ -1,0 +1,64 @@
+{
+  "id": "transfer-sandwich",
+  "name": "Western Blot Transfer Sandwich, Layered Stack",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "blotting-sandwich",
+    "transfer-stack",
+    "western-blot-transfer-sandwich",
+    "blot-transfer-assembly"
+  ],
+  "description": {
+    "biology": "Pure 2D layered stack of the classic **Western blot transfer sandwich** in the assembled state, oriented cathode (`-`) top to anode (`+`) bottom: the outer **cassette plates** (`cathode-plate`, `anode-plate`) clamp a porous **fiber sponge pad** on each side (`sponges`), a buffer-soaked **filter paper** on each side (`filter-papers`), the **SDS-PAGE gel** (`gel`) on the cathode side and the **nitrocellulose / PVDF membrane** (`membrane`) on the anode side. SDS-coated proteins carry a uniform negative charge and migrate from the gel into the membrane toward the anode (`migration-arrow`).",
+    "parts": {
+      "cathode-plate": "Outer cathode (-) plate clamping the sandwich.",
+      "anode-plate": "Outer anode (+) plate clamping the sandwich.",
+      "sponges": "Two fiber sponge pads pressing the stack tight.",
+      "filter-papers": "Two buffer-soaked filter papers in direct contact with gel and membrane.",
+      "gel": "SDS-PAGE gel carrying the separated proteins, on the cathode side.",
+      "membrane": "Nitrocellulose or PVDF blotting membrane on the anode side.",
+      "migration-arrow": "SDS-protein migration arrow from the gel toward the membrane and the anode.",
+      "polarity-labels": "Cathode (-) and anode (+) marks on the outer plates."
+    },
+    "scope": "Assembled layered-stack icon of the electroblotting sandwich for Western blot workflow figures. Pairs with `western-blot-membrane` and `electrophoresis-tank`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-transfer-sandwich-blue",
+      "name": "Mineral Transfer Sandwich & Blue Gel",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: cassette plates in neutral-3 (fill-deep), fiber pads in neutral-2 (fill-accent), filter papers in white (fill), polyacrylamide gel in blue-3, wet blotting membrane in blue-2, and the SDS-protein migration arrow in teal-4 (protein family).",
+      "fills": {
+        "cathode-plate": "#9da3aa",
+        "anode-plate": "#9da3aa",
+        "sponges": "#cbcfd2",
+        "filter-papers": "#ffffff",
+        "gel": "#89a1bd",
+        "membrane": "#c0cedd",
+        "migration-arrow": "#4d8981"
+      }
+    },
+    {
+      "id": "teal-transfer-sandwich",
+      "name": "Teal Gel & Membrane Variant",
+      "rationale": "Gel and membrane recolored to the teal family (teal-3 / teal-2) to harmonize with teal protein subunits; hardware keeps the neutral tokens and tone parity of the first palette.",
+      "fills": {
+        "cathode-plate": "#9da3aa",
+        "anode-plate": "#9da3aa",
+        "sponges": "#cbcfd2",
+        "filter-papers": "#ffffff",
+        "gel": "#8db9b3",
+        "membrane": "#c2dbd8",
+        "migration-arrow": "#4d8981"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "western-blot-membrane",
+      "electrophoresis-tank"
+    ]
+  }
+}
