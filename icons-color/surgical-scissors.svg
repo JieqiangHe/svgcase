@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#9da3aa }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#3c444d }
+  </style>
+  <g id="surgical-scissors">
+    <path id="ring-upper" class="c1 ink" fill-rule="evenodd" d="M90 110 A24 24 0 1 0 42 110 A24 24 0 1 0 90 110 Z M83 110 A17 17 0 1 0 49 110 A17 17 0 1 0 83 110 Z" />
+    <path id="ring-lower" class="c1 ink" fill-rule="evenodd" d="M86 148 A24 24 0 1 0 38 148 A24 24 0 1 0 86 148 Z M78 148 A16 16 0 1 0 46 148 A16 16 0 1 0 78 148 Z" />
+    <path id="shank-upper" class="c2 ink" d="M88 104 L154 124 L154 133 L88 113 Z" />
+    <path id="shank-lower" class="c2 ink" d="M84 144 L154 124 L154 133 L84 153 Z" />
+    <path id="blade-head" class="c1 ink" d="M154 118 C188 116 212 121 230 128 C210 132 184 132 154 131 Z" />
+    <path id="blade-edge" class="ink detail s1" fill="none" d="M156 124 C188 122 210 124 228 128" />
+    <ellipse id="pivot-screw" class="c3 ink" cx="200" cy="128" rx="7" ry="4" />
+  </g>
+</svg>
