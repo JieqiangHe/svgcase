@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c0cedd }
+    .c2 { fill:#ffffff }
+    .c1.ink { stroke:#365678 }
+    .c2.ink { stroke:#605757 }
+  </style>
+  <g id="blotting-paper-rolling">
+    <!-- Buffer-soaked sheet lying flat -->
+    <rect id="sheet" class="c1 ink" x="30" y="67" width="196" height="122" rx="4" />
+    <!-- Trapped air bubbles ahead of the roller, pushed toward the edge -->
+    <g id="bubbles">
+      <circle id="bubble-1" class="c2 ink detail" cx="70" cy="101" r="4" />
+      <circle id="bubble-2" class="c2 ink detail" cx="98" cy="107" r="3" />
+      <circle id="bubble-3" class="c2 ink detail" cx="128" cy="99" r="4" />
+      <circle id="bubble-4" class="c2 ink detail" cx="166" cy="105" r="3" />
+    </g>
+    <!-- Glass roller pushed across the sheet to squeeze out the bubbles -->
+    <rect id="roller" class="c2 ink" x="44" y="123" width="168" height="16" rx="8" />
+  </g>
+</svg>

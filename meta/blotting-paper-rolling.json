@@ -1,0 +1,50 @@
+{
+  "id": "blotting-paper-rolling",
+  "name": "Rolling Air Bubbles out of Blotting Paper",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "bubble-rolling",
+    "roller-on-blotting-paper",
+    "transfer-bubble-removal"
+  ],
+  "description": {
+    "biology": "Pure 2D top view of the **bubble-rolling step** in electroblotting assembly: a glass **roller** (`roller`) is pushed across the buffer-soaked **sheet** (`sheet`) to squeeze trapped **air bubbles** (`bubbles`) out from between the layers toward the edge. Removing air pockets ensures uniform gel-membrane contact and an even electric field across the whole surface during transfer.",
+    "parts": {
+      "sheet": "Buffer-soaked blotting filter paper lying flat.",
+      "bubbles": "Trapped air bubbles ahead of the roller, pushed toward the edge.",
+      "roller": "Glass roller pushed across the sheet to squeeze out the bubbles."
+    },
+    "scope": "Bubble-rolling working step of electroblotting assembly, ensuring uniform gel-membrane contact before transfer. Pairs with `western-blot-membrane` and `electrophoresis-tank`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-bubble-rolling",
+      "name": "Mineral Bubble-Rolling Step",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: the soaked sheet in transfer-buffer blue-2 (fill-accent), the glass roller and trapped air bubbles in white (fill).",
+      "fills": {
+        "sheet": "#c0cedd",
+        "bubbles": "#ffffff",
+        "roller": "#ffffff"
+      }
+    },
+    {
+      "id": "teal-bubble-rolling",
+      "name": "Teal Bubble-Rolling Step",
+      "rationale": "The soaked sheet recolored to teal-2 for figures that already use blue for other liquids; glass roller and air bubbles stay white; tone parity kept.",
+      "fills": {
+        "sheet": "#c2dbd8",
+        "bubbles": "#ffffff",
+        "roller": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "western-blot-membrane",
+      "electrophoresis-tank"
+    ]
+  }
+}
