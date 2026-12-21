@@ -3299,7 +3299,7 @@ html.in-embed .seg-report .report-nav-btn span {
           <span id="gridCount" class="grid-count"></span>
           <button id="btnClearFilters" type="button" class="clear-filters-btn" hidden>Reset</button>
         </div>
-        <button id="btnGridDrawMol" type="button" class="grid-ket-btn embed-only" hidden>Draw molecule…</button>
+        <button id="btnGridDrawMol" type="button" class="grid-ket-btn embed-only" hidden>Draw molecule</button>
       </div>
 
       <div id="catalogPane" class="catalog-pane">
@@ -3744,7 +3744,7 @@ function updateEmbedLabels() {
     inspBtn.title = tip;
     inspBtn.setAttribute('aria-label', tip);
   }
-  const molLabel = zh ? '绘制分子…' : 'Draw molecule…';
+  const molLabel = zh ? '绘制分子' : 'Draw molecule';
   const gridMolBtn = $('btnGridDrawMol');
   if (gridMolBtn) {
     gridMolBtn.textContent = molLabel;
