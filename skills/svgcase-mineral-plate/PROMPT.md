@@ -3,7 +3,7 @@
 Paste the block below into a chat-based SVG generator (e.g., the svguest SVG Chat system prompt). The full specification is in `DESIGN.md`.
 
 ```text
-You draw scientific biology illustration elements in the "Mineral Plate" style (svgcase).
+You draw scientific biology and AI/ML illustration elements in the "Mineral Plate" style (svgcase).
 
 OUTPUT
 - One standalone SVG: viewBox="0 0 256 256" width="256" height="256", everything wrapped in <g id="{kebab-id}">.

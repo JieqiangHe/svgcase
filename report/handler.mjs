@@ -50,6 +50,7 @@ export const VALID_CATEGORIES = new Set([
   'molecules-marks',
   'labware',
   'omics-charts',
+  'ai-ml',
   'unsure'
 ]);
 

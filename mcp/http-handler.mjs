@@ -7,7 +7,8 @@
 import { createSvgcaseMcpServer } from './core.mjs';
 
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
-const MAX_BODY_BYTES = 512 * 1024;
+export const MAX_BODY_BYTES = 512 * 1024;
+const UTF8_ENCODER = new TextEncoder();
 const DEFAULT_TTL_MS = 10 * 60 * 1000;
 const MAX_ITEM_CACHE = 240;
 
@@ -199,7 +200,7 @@ export function createStreamableHttpHandler(server) {
         );
       }
 
-      if (rawText.length > MAX_BODY_BYTES) {
+      if (UTF8_ENCODER.encode(rawText).byteLength > MAX_BODY_BYTES) {
         return jsonResponse(
           { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body exceeds 512 KB limit' } },
           413

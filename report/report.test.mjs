@@ -202,3 +202,15 @@ test('createReportHandler rejects oversized body', async () => {
   assert.equal(res.status, 413);
   assert.equal((await res.json()).code, 'PAYLOAD_TOO_LARGE');
 });
+
+test('validateAndBuildIssue accepts ai-ml category for asset requests', () => {
+  const res = validateAndBuildIssue({
+    type: 'asset-request',
+    summary: 'Speculative decoding draft-target schematic',
+    category: 'ai-ml',
+    searchQuery: 'speculative decoding',
+    openedMs: 3500
+  });
+  assert.equal(res.ok, true);
+  assert.match(res.issue.body, /\| Category \| `ai-ml` \|/);
+});

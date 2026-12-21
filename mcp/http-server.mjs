@@ -7,7 +7,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createSvgcaseMcpServer } from './core.mjs';
-import { createStreamableHttpHandler } from './http-handler.mjs';
+import { createStreamableHttpHandler, MAX_BODY_BYTES } from './http-handler.mjs';
 import { createFsLoader } from './stdio.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -38,7 +38,21 @@ export function createNodeMcpServer(repoDir) {
       }
 
       const chunks = [];
-      for await (const chunk of req) chunks.push(chunk);
+      let totalBytes = 0;
+      for await (const chunk of req) {
+        totalBytes += chunk.length;
+        if (totalBytes > MAX_BODY_BYTES) {
+          res.writeHead(413, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({
+            jsonrpc: '2.0',
+            id: null,
+            error: { code: -32600, message: 'Request body exceeds 512 KB limit' }
+          }));
+          req.destroy();
+          return;
+        }
+        chunks.push(chunk);
+      }
       const bodyBuf = Buffer.concat(chunks);
       const headers = new Headers();
       for (const [k, v] of Object.entries(req.headers)) {

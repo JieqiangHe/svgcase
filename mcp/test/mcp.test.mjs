@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 import '../../catalog-core.js';
 import { createSvgcaseMcpServer, prepareBundledIndex } from '../core.mjs';
-import { createHttpAssetLoader } from '../http-handler.mjs';
+import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-handler.mjs';
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
@@ -1019,7 +1019,11 @@ test('ai-ml category exposes 60 schematic icons with EN/ZH search and exclusion 
     ['多头注意力', 'multi-head-attention'],
     ['混淆矩阵', 'confusion-matrix-grid'],
     ['蛋白语言模型', 'protein-language-model'],
-    ['主动学习', 'active-learning-wetlab-loop']
+    ['主动学习', 'active-learning-wetlab-loop'],
+    ['检索增强', 'rag-retrieval-pipeline'],
+    ['残差', 'residual-skip-block'],
+    ['蛋白折叠', 'protein-structure-prediction'],
+    ['分子对接', 'drug-target-interaction-ml']
   ];
   for (const [query, expectedId] of zhCases) {
     const res = (await server.callTool('search_icons', { query, category: 'ai-ml', limit: 3 })).structuredContent;
@@ -1027,6 +1031,8 @@ test('ai-ml category exposes 60 schematic icons with EN/ZH search and exclusion 
     assert.equal(res.results[0].id, expectedId, query);
     assert.equal(res.results[0].category, 'ai-ml');
   }
+  const llmRes = (await server.callTool('search_icons', { query: '大模型', category: 'ai-ml', limit: 5 })).structuredContent;
+  assert.ok(llmRes.results.some(r => r.id === 'transformer-encoder-block'), '大模型 should surface transformer-encoder-block');
 
   const excluded = (await server.callTool('search_icons', {
     query: 'transformer',
@@ -1034,4 +1040,62 @@ test('ai-ml category exposes 60 schematic icons with EN/ZH search and exclusion 
     limit: 10
   })).structuredContent;
   assert.ok(excluded.results.every(r => r.category !== 'ai-ml'));
+});
+
+test('get_icon_details summarizes huge faithful-restoration palettes while preserving full render', async () => {
+  const det = (await server.callTool('get_icon_details', {
+    ids: ['polycomb-chromatin-domain', 'prc2-cpg-island', 'chloroplast']
+  })).structuredContent;
+  const bytes = Buffer.byteLength(JSON.stringify(det), 'utf8');
+  assert.ok(bytes < 20_000, `Expected compact details payload, got ${bytes} bytes`);
+
+  const poly = det.icons.find(i => i.id === 'polycomb-chromatin-domain');
+  assert.equal(poly.palettes[0].fillsTruncated, true);
+  assert.ok(poly.palettes[0].fillCount > 5000);
+  assert.ok(poly.palettes[0].uniqueColorCount > 10);
+  assert.ok(Array.isArray(poly.palettes[0].sampleColors) && poly.palettes[0].sampleColors.length > 0);
+
+  const prc2 = det.icons.find(i => i.id === 'prc2-cpg-island');
+  assert.equal(prc2.palettes[0].fillsTruncated, true);
+  assert.ok(prc2.palettes[0].fillCount > 4000);
+
+  const chloro = det.icons.find(i => i.id === 'chloroplast');
+  assert.equal(chloro.palettes[0].fillsTruncated, undefined);
+  assert.ok(Object.keys(chloro.palettes[0].fills).length > 3);
+
+  const rendered = (await server.callTool('render_icon_svg', { id: 'polycomb-chromatin-domain', edition: 'color' })).structuredContent;
+  assert.ok(rendered.svg.includes('polycomb-chromatin-domain'));
+});
+
+test('Streamable HTTP handler enforces UTF-8 byte cap on multibyte payloads', async () => {
+  const handler = createStreamableHttpHandler(server);
+  // 200,000 CJK chars = 200,000 UTF-16 code units (< 512 KiB) but 600,000 UTF-8 bytes (> 512 KiB)
+  const multibyteBody = JSON.stringify({
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'tools/call',
+    params: { name: 'search_icons', arguments: { query: '大'.repeat(200_000) } }
+  });
+  assert.ok(multibyteBody.length < 512 * 1024);
+  assert.ok(Buffer.byteLength(multibyteBody, 'utf8') > 512 * 1024);
+  const res = await handler(new Request('http://localhost/mcp', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: multibyteBody
+  }));
+  assert.equal(res.status, 413);
+
+  const nodeSrv = createNodeMcpServer(REPO_DIR);
+  await new Promise(resolve => nodeSrv.listen(0, '127.0.0.1', resolve));
+  try {
+    const { port } = nodeSrv.address();
+    const bigRes = await fetch(`http://127.0.0.1:${port}/mcp`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: 'x'.repeat(540 * 1024)
+    });
+    assert.equal(bigRes.status, 413);
+  } finally {
+    await new Promise(resolve => nodeSrv.close(resolve));
+  }
 });

@@ -17,7 +17,7 @@ const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
 const SERVER_INSTRUCTIONS = [
-  'svgcase is a scientific illustration vector library of 546+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts).',
+  'svgcase is a scientific illustration vector library of 700+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
   '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
@@ -254,13 +254,13 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'search_icons',
     title: 'Search svgcase Icons',
-    description: 'Search 546+ scientific SVG elements using standard English biology terms (preferred — translate Chinese/non-English terms into English first so newly added icons always match), icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
+    description: 'Search 700+ scientific SVG elements (biology, omics, and AI/ML schematics) using standard English terms (preferred — translate Chinese/non-English terms into English first so newly added icons always match), icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
     inputSchema: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Concise standard English biology query (translate Chinese/non-English user terms to English first, e.g. "chloroplast", "saline soil", "casparian strip", "#thylakoid", "CRISPR Cas9"; Chinese fallback also supported). Omit to browse by filter.'
+          description: 'Concise standard English scientific query (translate Chinese/non-English user terms to English first, e.g. "chloroplast", "saline soil", "transformer encoder", "#thylakoid", "CRISPR Cas9"; Chinese fallback also supported). Omit to browse by filter.'
         },
         exclude_categories: EXCLUDE_CATEGORIES,
         category: {
@@ -1050,6 +1050,26 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const view = inferViewKind(mcp, item);
       const dock = dockHintFor(mcp, item, view);
       const tiledAspects = meta.tiling ? computeTiledAspects(mcp, item) : null;
+      const partKeys = new Set(Object.keys((meta.description && meta.description.parts) || {}));
+      const detailPalettes = (meta.palettes || []).map(pal => {
+        const entries = pal && pal.fills && typeof pal.fills === 'object' ? Object.entries(pal.fills) : [];
+        if (entries.length <= 120) return pal;
+        const namedFills = {};
+        for (const [k, v] of entries) {
+          if (partKeys.has(k)) namedFills[k] = v;
+        }
+        const uniqueColors = Array.from(new Set(entries.map(([, v]) => String(v).toLowerCase())));
+        return {
+          id: pal.id,
+          name: pal.name,
+          rationale: pal.rationale,
+          fills: namedFills,
+          fillsTruncated: true,
+          fillCount: entries.length,
+          uniqueColorCount: uniqueColors.length,
+          sampleColors: uniqueColors.slice(0, 16)
+        };
+      });
       icons.push({
         id: meta.id,
         name: meta.name,
@@ -1071,7 +1091,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         biology: meta.description.biology,
         scope: meta.description.scope,
         parts: meta.description.parts,
-        palettes: meta.palettes,
+        palettes: detailPalettes,
         ...(meta.relations ? { relations: meta.relations } : {}),
         ...(Array.isArray(meta.provenance) && meta.provenance.length ? { provenance: meta.provenance } : {}),
         ...(mcp && Array.isArray(mcp.attribution) && mcp.attribution.length ? { attribution: [...new Set(mcp.attribution)] } : {})

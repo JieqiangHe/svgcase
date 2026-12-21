@@ -1,6 +1,6 @@
 ---
 name: svgcase-mineral-plate
-description: Draw or edit scientific vector illustrations (molecules, chromatin, proteins, membranes, cells, organelles, plant anatomy, crops, abiotic stress, labware, genomic tracks) in the svgcase "Mineral Plate" style — 256×256 composable SVG plates with 4-tone grayscale structure, desaturated Mineral color tokens, and tonal outlines. Use when authoring svgcase icons, or when a user asks for publication-style biology figure elements in svguest.
+description: Draw or edit scientific vector illustrations (molecules, chromatin, proteins, membranes, cells, organelles, plant anatomy, crops, abiotic stress, labware, genomic tracks, omics charts, AI/ML schematics) in the svgcase "Mineral Plate" style — 256×256 composable SVG plates with 4-tone grayscale structure, desaturated Mineral color tokens, and tonal outlines. Use when authoring svgcase icons, or when a user asks for publication-style biology or AI/ML figure elements in svguest.
 ---
 
 # svgcase · Mineral Plate

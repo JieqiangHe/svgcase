@@ -9,11 +9,16 @@ import { mcpIndex, searchIndex } from './edge-index.mjs';
 // Static catalog data belongs to the isolate, not a particular origin or
 // request. Origin-specific handlers can share the immutable search documents.
 const handlersByBase = new Map();
+const MAX_CACHED_HANDLERS = 16;
 prepareBundledIndex(mcpIndex, searchIndex);
 
 function getHandler(baseUrl, fallbackUrl) {
   const key = `${baseUrl}|${fallbackUrl}`;
   if (!handlersByBase.has(key)) {
+    if (handlersByBase.size >= MAX_CACHED_HANDLERS) {
+      const oldestKey = handlersByBase.keys().next().value;
+      if (oldestKey !== undefined) handlersByBase.delete(oldestKey);
+    }
     handlersByBase.set(key, createRemoteMcpHandler(baseUrl, { fallbackBaseUrl: fallbackUrl, mcpIndex, searchIndex }));
   }
   return handlersByBase.get(key);

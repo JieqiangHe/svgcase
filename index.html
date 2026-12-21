@@ -1280,6 +1280,12 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   border-color: var(--ok);
   color: var(--ok);
 }
+.swatch-summary {
+  flex-basis: 100%;
+  margin-top: 2px;
+  font: 11px/1.4 var(--font-ui);
+  color: var(--t3);
+}
 
 /* Parts (#id) */
 .parts-list {
@@ -1290,6 +1296,15 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--sbt) transparent;
+}
+.parts-empty {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--btn);
+  box-shadow: inset 0 0 0 1px var(--btnb);
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--t3);
 }
 .part-row {
   position: relative;
@@ -3549,7 +3564,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.8.0"></script>
+<script src="catalog-core.js?v=1.8.1"></script>
 <script>
 'use strict';
 
@@ -3788,21 +3803,33 @@ const ADD_ICON_SVG = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2.
 const OK_ICON_SVG = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 6.2 4.9 8.7 9.6 3.5"/></svg>';
 
 async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
-  const ed = edition || state.edition;
-  const [svgBase, meta] = await Promise.all([
-    getEditionSvg(item.id, ed),
-    getMeta(item.id).catch(() => null)
-  ]);
-  const palette = paletteOverride !== undefined && paletteOverride !== ''
-    ? paletteOverride
-    : (ed === 'gray' ? 'gray' : ((meta && meta.palettes && meta.palettes[0] && meta.palettes[0].id) || ''));
-  let svg = svgBase;
-  if (palette && palette !== 'gray' && meta && meta.palettes) {
-    const palObj = meta.palettes.find(p => p.id === palette);
-    if (palObj && palObj.id !== meta.palettes[0].id) {
-      const gray = await getGraySvg(item.id);
-      svg = applyPaletteToSvg(gray, palObj.fills);
+  const reqEd = edition || state.edition;
+  const hasOverride = paletteOverride !== undefined && paletteOverride !== '';
+  const meta = await getMeta(item.id).catch(() => null);
+  const pals = (meta && Array.isArray(meta.palettes)) ? meta.palettes : [];
+  const defaultPalId = (pals[0] && pals[0].id) || '';
+  const palObj = hasOverride && paletteOverride !== 'gray'
+    ? pals.find(p => p.id === paletteOverride) || null
+    : null;
+  let ed = reqEd;
+  let palette = reqEd === 'gray' ? 'gray' : defaultPalId;
+  if (hasOverride) {
+    if (paletteOverride === 'gray') {
+      ed = 'gray';
+      palette = 'gray';
+    } else if (palObj) {
+      ed = 'color';
+      palette = palObj.id;
     }
+  }
+  let svg;
+  if (ed === 'gray') {
+    svg = await getGraySvg(item.id);
+  } else if (palObj && pals[0] && palObj.id !== pals[0].id) {
+    const gray = await getGraySvg(item.id);
+    svg = applyPaletteToSvg(gray, palObj.fills);
+  } else {
+    svg = await getEditionSvg(item.id, 'color');
   }
   const nTiles = Math.max(1, Math.min(4, Number(tiles) || 1));
   if (nTiles > 1 && item.tiling) {
@@ -3971,9 +3998,9 @@ function attachEmbedDrag(el, getPayload, getAsyncPayload) {
 }
 
 function applyCanvasSelection(sel) {
-  state.canvasSelection = sel && sel.id && state.byId.has(sel.id)
+  state.canvasSelection = sel && sel.id
     ? { id: sel.id, palette: sel.palette || '', tiles: Math.max(1, Math.min(4, Number(sel.tiles) || 1)) }
-    : (sel && sel.id ? { id: sel.id, palette: sel.palette || '', tiles: Math.max(1, Math.min(4, Number(sel.tiles) || 1)) } : null);
+    : null;
   updateEmbedLabels();
 }
 
@@ -4638,8 +4665,9 @@ function renderCurrentPage(resetScroll = false) {
     const q = state.query.trim();
     const shortQ = q.length > 26 ? `${q.slice(0, 26)}` : q;
     const reqLabel = q ? `Request "${escHtml(shortQ)}"` : 'Request an element';
-    const molBtn = IN_EMBED && state.hostKetcher
-      ? `<button type="button" id="btnEmptyDrawMol">${embedIsZh() ? '绘制分子…' : 'Draw molecule…'}</button>`
+    const showMolBtn = IN_EMBED && state.hostKetcher && (state.category === 'all' || state.category === 'molecules-marks');
+    const molBtn = showMolBtn
+      ? `<button type="button" id="btnEmptyDrawMol">${embedIsZh() ? '绘制分子' : 'Draw molecule'}</button>`
       : '';
     empty.innerHTML = `<p>No matching elements in svgcase.</p><div class="empty-actions"><button type="button" id="btnEmptyRequest" class="empty-pri">${reqLabel}</button>${molBtn}<button type="button" id="btnResetEmpty">Reset filters</button><button type="button" id="btnEmptyLibraries">Explore recommended libraries ↗</button></div>`;
     grid.appendChild(empty);
@@ -4762,6 +4790,17 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   if (!meta.tiling) state.tileCount = 1;
   else if (opts.tiles) state.tileCount = Math.max(1, Math.min(4, Number(opts.tiles) || 1));
 
+  const primaryPal = meta.palettes && meta.palettes[0];
+  const isHeavyPrimary = Boolean(primaryPal && primaryPal.fills && Object.keys(primaryPal.fills).length > 120);
+  if (primaryPal && !state.colorCache.has(meta.id)) {
+    if (state.selectedPaletteId === primaryPal.id && isHeavyPrimary) {
+      await getEditionSvg(meta.id, 'color').catch(() => null);
+      if (token !== activeReqToken) return;
+    } else if (isHeavyPrimary) {
+      getEditionSvg(meta.id, 'color').catch(() => {});
+    }
+  }
+
   renderStageAndPalettes(meta, graySvg);
   renderParts(meta);
   renderRelations(meta);
@@ -4857,6 +4896,23 @@ function copyButtonBaseLabel() {
   return n > 1 ? `Copy ${n}× SVG` : 'Copy SVG';
 }
 
+const SWATCH_PART_LIMIT = 120;
+
+function makeSwatchChip(label, hx) {
+  const chip = document.createElement('button');
+  chip.type = 'button';
+  chip.className = 'swatch-chip';
+  chip.title = `Copy ${hx}`;
+  chip.innerHTML = `<span class="dot" style="background:${hx}"></span><span>${escHtml(label)}</span>`;
+  chip.onclick = async () => {
+    if (await copyText(hx, `Copied ${hx}`)) {
+      chip.classList.add('copied');
+      setTimeout(() => chip.classList.remove('copied'), 900);
+    }
+  };
+  return chip;
+}
+
 function renderStageAndPalettes(meta, graySvg) {
   const palList = $('palList');
   palList.replaceChildren();
@@ -4885,7 +4941,16 @@ function renderStageAndPalettes(meta, graySvg) {
   });
 
   const activePal = meta.palettes.find(p => p.id === state.selectedPaletteId) || null;
-  const singleSvg = activePal ? applyPaletteToSvg(graySvg, activePal.fills) : graySvg;
+  let singleSvg = graySvg;
+  if (activePal) {
+    const isPrimary = Boolean(meta.palettes[0] && activePal.id === meta.palettes[0].id);
+    if (isPrimary && state.colorCache.has(meta.id)) {
+      singleSvg = state.colorCache.get(meta.id);
+    } else {
+      singleSvg = applyPaletteToSvg(graySvg, activePal.fills);
+      if (isPrimary) state.colorCache.set(meta.id, singleSvg);
+    }
+  }
   const activeCount = meta.tiling ? Math.max(1, Math.min(4, state.tileCount || 1)) : 1;
   const renderedSvg = activeCount > 1 ? composeTiledSvg(singleSvg, meta.tiling, activeCount) : singleSvg;
   state.currentSvg = renderedSvg;
@@ -4913,20 +4978,36 @@ function renderStageAndPalettes(meta, graySvg) {
     rEl.innerHTML = 'Canonical 4-value grayscale source (<code>#ffffff</code>, <code>#d8d8d8</code>, <code>#8f8f8f</code>, <code>#1a1a1a</code> strokes) encoding structural hierarchy and front-to-back occlusion.';
   } else {
     rEl.innerHTML = fmtRichText(activePal.rationale);
-    for (const [pid, hx] of Object.entries(activePal.fills)) {
-      const chip = document.createElement('button');
-      chip.type = 'button';
-      chip.className = 'swatch-chip';
-      chip.title = `Copy ${hx}`;
-      chip.innerHTML = `<span class="dot" style="background:${hx}"></span><span>#${escHtml(pid)} ${hx}</span>`;
-      chip.onclick = async () => {
-        if (await copyText(hx, `Copied ${hx}`)) {
-          chip.classList.add('copied');
-          setTimeout(() => chip.classList.remove('copied'), 900);
-        }
-      };
-      swWrap.appendChild(chip);
+    const fillEntries = Object.entries(activePal.fills);
+    const frag = document.createDocumentFragment();
+    if (fillEntries.length <= SWATCH_PART_LIMIT) {
+      for (const [pid, hx] of fillEntries) {
+        frag.appendChild(makeSwatchChip(`#${pid} ${hx}`, hx));
+      }
+    } else {
+      const partKeys = new Set(Object.keys((meta.description && meta.description.parts) || {}));
+      const namedFills = fillEntries.filter(([pid]) => partKeys.has(pid)).slice(0, 16);
+      const shownHex = new Set();
+      for (const [pid, hx] of namedFills) {
+        shownHex.add(String(hx).toLowerCase());
+        frag.appendChild(makeSwatchChip(`#${pid} ${hx}`, hx));
+      }
+      const uniqueHex = Array.from(new Set(fillEntries.map(([, hx]) => String(hx).toLowerCase())));
+      const maxHexChips = Math.max(0, 24 - namedFills.length);
+      let addedHex = 0;
+      for (const hx of uniqueHex) {
+        if (addedHex >= maxHexChips) break;
+        if (shownHex.has(hx)) continue;
+        shownHex.add(hx);
+        frag.appendChild(makeSwatchChip(hx, hx));
+        addedHex++;
+      }
+      const summary = document.createElement('span');
+      summary.className = 'swatch-summary';
+      summary.textContent = `${fillEntries.length.toLocaleString()} colored paths · ${uniqueHex.length} unique tones (showing key swatches)`;
+      frag.appendChild(summary);
     }
+    swWrap.appendChild(frag);
   }
 
   // Two-way hover from SVG stage -> parts list (supports both 1x and tiled N× IDs)
@@ -4976,6 +5057,17 @@ function renderParts(meta) {
   list.replaceChildren();
   const entries = Object.entries(meta.description.parts);
   $('partsCount').textContent = `${entries.length} selectable`;
+
+  if (!entries.length) {
+    const note = document.createElement('div');
+    note.className = 'parts-empty';
+    const isRestored = Array.isArray(meta.provenance) && meta.provenance.some(p => p.handling === 'faithful-restoration');
+    note.textContent = isRestored
+      ? 'Faithful source restoration preserving original blend-shaded paths. Hover the preview to inspect individual path IDs.'
+      : 'No named sub-parts documented for this element.';
+    list.appendChild(note);
+    return;
+  }
 
   for (const [pid, desc] of entries) {
     const row = document.createElement('div');
@@ -5294,6 +5386,7 @@ const REPORT_COPY = {
 const reportState = {
   type: 'asset-request',
   subtype: '',
+  category: '',
   openedAt: 0,
   submitting: false,
   searchQuery: '',
@@ -5709,9 +5802,13 @@ function buildReportPayload() {
   const iconId = type === 'asset-error' ? ($('repIconId').value || '').trim().toLowerCase() : '';
   const isSelected = Boolean(iconId && iconId === state.selectedId);
   const includeDiagnostics = !$('repLogWrap').hidden && Boolean($('repIncludeLog').checked);
+  const category = type === 'asset-request'
+    ? (reportState.category || (state.category !== 'all' ? state.category : ''))
+    : '';
   return {
     type,
     subtype: reportState.subtype || '',
+    category,
     summary: ($('repSummary').value || '').trim(),
     details: ($('repDetails').value || '').trim(),
     iconId,
@@ -5763,6 +5860,7 @@ function buildReportMarkdown(p) {
   else labels.push('feedback');
 
   const rows = [['Report type', p.subtype ? `\`${p.type}\` / \`${p.subtype}\`` : `\`${p.type}\``]];
+  if (p.type === 'asset-request' && p.category) rows.push(['Category', `\`${p.category}\``]);
   if (p.iconId) rows.push(['Target element', `\`${p.iconId}\``]);
   if (p.partId) rows.push(['Target `#id` part', `\`#${p.partId}\``]);
   if (p.searchQuery) rows.push(['Search query', `\`${p.searchQuery}\``]);
@@ -6045,9 +6143,12 @@ function openReport(opts = {}) {
   reportState.lastTrigger = document.activeElement;
   reportState.openedAt = Date.now();
   reportState.searchQuery = typeof opts.searchQuery === 'string' ? opts.searchQuery : '';
+  reportState.category = typeof opts.category === 'string'
+    ? opts.category
+    : (state.category !== 'all' ? state.category : '');
 
   const defaultType = opts.type || 'asset-request';
-  const ctxKey = `${defaultType}|${opts.iconId || ''}|${opts.partId || ''}|${opts.searchQuery || ''}`;
+  const ctxKey = `${defaultType}|${opts.iconId || ''}|${opts.partId || ''}|${opts.searchQuery || ''}|${reportState.category || ''}`;
   const hasExplicitCtx = Boolean(opts.iconId || opts.partId || opts.searchQuery || typeof opts.summary === 'string' || typeof opts.details === 'string');
   if (hasExplicitCtx && reportState.lastContextKey !== ctxKey) {
     $('repSummary').value = '';
