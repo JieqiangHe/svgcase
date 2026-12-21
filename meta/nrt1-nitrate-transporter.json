@@ -1,0 +1,117 @@
+{
+  "id": "nrt1-nitrate-transporter",
+  "name": "NRT1.1 / CHL1 Dual-Affinity Nitrate Transceptor",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "NRT1.1",
+    "CHL1",
+    "NPF6.3",
+    "nitrate transporter",
+    "nitrate transceptor",
+    "NO3- symporter",
+    "Thr101",
+    "nitrogen uptake"
+  ],
+  "description": {
+    "biology": "Plasma-membrane dual-affinity nitrate transceptor `NRT1.1` (`CHL1` / `NPF6.3`) 12-TM MFS homodimer docked to the `y = 104..152` lipid bilayer (rhizosphere/apoplast UP, cytosol DOWN). Paired V-shaped N- and C-terminal 6-TM clamshell bundles (`#nrt-m1-n`, `#nrt-m1-c`, `#nrt-m2-n`, `#nrt-m2-c`) mediate `NO3-/2H+` symport (`#no3-symport-arrow`, `#h-symport-arrow`), while `CIPK23`-catalyzed phosphorylation at `Thr101` (`#thr101-phospho`) decouples the dimer to switch between low- and high-affinity nitrate transport.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "nrt-m1-n": "N-terminal 6-TM clamshell lobe of left `NRT1.1` protomer.",
+      "nrt-m1-c": "C-terminal 6-TM dimer-interface lobe of left protomer.",
+      "nrt-m2-n": "C-terminal 6-TM dimer-interface lobe of right protomer.",
+      "nrt-m2-c": "N-terminal 6-TM clamshell lobe of right `NRT1.1` protomer.",
+      "thr101-phospho": "`Thr101` affinity-switch phosphorylation (`P`) badge.",
+      "no3-symport-arrow": "Downward nitrate (`NO3-`) uptake arrow.",
+      "no3-symport-tip": "Nitrate uptake arrowhead.",
+      "no3-badge": "Imported nitrate (`NO3-`) anion pill.",
+      "h-symport-arrow": "Coupled `2H+` proton symport arrow.",
+      "h-symport-tip": "Proton symport arrowhead.",
+      "h2-badge": "Coupled `2H+` proton pill.",
+      "label-no3": "Anion symbol `NO3-`.",
+      "label-2h": "Stoichiometry symbol `2H+`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light `NRT1.1` nitrate transceptor (`y = 104..152`, retains only `NO3-`, `2H+`, and `P`); pairs with `proton-pump-atpase`, `amt-ammonium-transporter`, and `pht1-phosphate-transporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-nitrate-blue",
+      "name": "Mineral NRT1.1 (Steel Blue / Teal / Coral)",
+      "rationale": "Steel-blue MFS homodimer, teal NO3- pill, coral 2H+ pill, and gold bilayer + Thr101 P switch.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "nrt-m1-n": "#c0cedd",
+        "nrt-m1-c": "#89a1bd",
+        "nrt-m2-n": "#89a1bd",
+        "nrt-m2-c": "#c0cedd",
+        "thr101-phospho": "#f7f2e3",
+        "no3-symport-arrow": "#4d8981",
+        "no3-symport-tip": "#4d8981",
+        "no3-badge": "#c2dbd8",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h2-badge": "#f5e7e6"
+      }
+    },
+    {
+      "id": "nutrient-sage-blue",
+      "name": "Root Nutrition Sage & Blue",
+      "rationale": "Sage MFS dimer with steel-blue NO3- pill for root nutrient-uptake panels.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "nrt-m1-n": "#c1dcc9",
+        "nrt-m1-c": "#8bbb9a",
+        "nrt-m2-n": "#8bbb9a",
+        "nrt-m2-c": "#c1dcc9",
+        "thr101-phospho": "#f7f2e3",
+        "no3-symport-arrow": "#4b698b",
+        "no3-symport-tip": "#4b698b",
+        "no3-badge": "#c0cedd",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h2-badge": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proton-pump-atpase",
+      "amt-ammonium-transporter",
+      "pht1-phosphate-transporter"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "thr101-phospho",
+      "no3-symport-arrow",
+      "no3-symport-tip",
+      "no3-badge",
+      "h-symport-arrow",
+      "h-symport-tip",
+      "h2-badge",
+      "label-no3",
+      "label-2h",
+      "label-p"
+    ]
+  }
+}

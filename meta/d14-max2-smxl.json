@@ -1,0 +1,72 @@
+{
+  "id": "d14-max2-smxl",
+  "name": "D14–MAX2/D3–SMXL Strigolactone Receptor Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "D14",
+    "MAX2",
+    "D3",
+    "SMXL",
+    "D53",
+    "strigolactone receptor",
+    "strigolactone signaling",
+    "tillering",
+    "branching"
+  ],
+  "description": {
+    "biology": "Strigolactone (`SL`) perception complex governing shoot branching and tillering. The α/β-hydrolase receptor `D14` (`#d14-hydrolase`) hydrolyzes and covalently traps the strigolactone D-ring (`#sl-dring`) inside its active-site cavity (`#d14-cavity`), closing its helical V-lid (`#d14-lid-cap`) to engage the curved `MAX2/D3` F-box LRR solenoid (`#max2-lrr-arc`, `#max2-fbox-foot`) and recruit the bilobed `SMXL/D53` transcriptional repressor (`#smxl-d1-lobe`, `#smxl-d2-lobe`) for SCF-mediated degradation.",
+    "parts": {
+      "max2-fbox-foot": "`MAX2/D3` F-box domain anchoring into `SCF`.",
+      "max2-lrr-arc": "Curved `MAX2/D3` LRR solenoid horseshoe.",
+      "d14-hydrolase": "Sculpted `D14` α/β-hydrolase receptor body.",
+      "d14-cavity": "Catalytic strigolactone pocket inside `D14`.",
+      "d14-lid-cap": "Closed helical V-lid cap of `D14`.",
+      "sl-dring": "Bound strigolactone (`SL`) / covalent D-ring intermediate.",
+      "smxl-d1-lobe": "Upper D1 ATPase-like lobe of `SMXL/D53`.",
+      "smxl-d2-lobe": "Lower D2 repressor lobe of `SMXL/D53`.",
+      "label-sl": "Ligand symbol `SL`."
+    },
+    "scope": "Clean label-light strigolactone signaling complex (retains only the `SL` ligand symbol); pairs with `strigol` and `scf-ubiquitin-ligase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sl-complex",
+      "name": "Mineral Strigolactone Complex (Blue / Teal / Violet)",
+      "rationale": "Steel-blue MAX2 horseshoe, teal D14 hydrolase cradling golden SL D-ring, and two-tone violet SMXL/D53 repressor.",
+      "fills": {
+        "max2-fbox-foot": "#89a1bd",
+        "max2-lrr-arc": "#c0cedd",
+        "d14-hydrolase": "#c2dbd8",
+        "d14-cavity": "#ffffff",
+        "d14-lid-cap": "#8db9b3",
+        "sl-dring": "#e7dab6",
+        "smxl-d1-lobe": "#ccc5d8",
+        "smxl-d2-lobe": "#9f93b4"
+      }
+    },
+    {
+      "id": "branching-sage-ochre",
+      "name": "Branching Sage & Ochre",
+      "rationale": "Sage D14 with warm ochre SL and slate MAX2 for rice tillering and shoot-architecture diagrams.",
+      "fills": {
+        "max2-fbox-foot": "#9da3aa",
+        "max2-lrr-arc": "#cbcfd2",
+        "d14-hydrolase": "#c1dcc9",
+        "d14-cavity": "#ffffff",
+        "d14-lid-cap": "#8bbb9a",
+        "sl-dring": "#e3caba",
+        "smxl-d1-lobe": "#c0cedd",
+        "smxl-d2-lobe": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "strigol",
+      "scf-ubiquitin-ligase"
+    ]
+  }
+}

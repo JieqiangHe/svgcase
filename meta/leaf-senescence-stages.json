@@ -1,0 +1,96 @@
+{
+  "id": "leaf-senescence-stages",
+  "name": "Leaf Developmental & Senescence Progression Series",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "leaf senescence",
+    "chlorophyll breakdown",
+    "stay-green",
+    "leaf yellowing",
+    "aging",
+    "autophagy"
+  ],
+  "description": {
+    "biology": "Four-stage dicot leaf developmental and senescence series progressing from young expanding green blade (`#leaf-stage-young`), to mature dark-green photosynthetically active blade (`#leaf-stage-mature`), to early senescence showing apical/marginal chlorosis (`#leaf-stage-early-sen`, `#leaf-3-yellow-tip`), to late golden-amber senescent chlorophyll breakdown with necrotic flecks (`#leaf-stage-late-sen`), above a left-to-right developmental timeline arrow (`#senescence-arrow`).",
+    "parts": {
+      "stage-young": "Young expanding bright-green leaf",
+      "stage-mature": "Mature fully expanded dark-green photosynthetic leaf",
+      "stage-early-sen": "Early senescing leaf showing basipetal chlorophyll loss starting at the leaf apex",
+      "stage-late-sen": "Late senescent golden-amber leaf following chlorophyll breakdown",
+      "progression-arrow": "Developmental and senescence timeline progression arrow"
+    },
+    "scope": "Progressive leaf aging & stay-green assay reference; pairs with `chlorophyll-fluorescence-leaf`, `etr1-ctr1-ein2`, and `plant-alkali-chlorosis`."
+  },
+  "palettes": [
+    {
+      "id": "chlorophyll-breakdown",
+      "name": "Chlorophyll Breakdown Progression",
+      "rationale": "Clean luminous botanical transition from bright young green to mature emerald, apical yellowing, and golden-ochre senescence.",
+      "fills": {
+        "petiole-young": "#4b8b5e",
+        "leaf-young": "#c1dcc9",
+        "vein-young": "#4b8b5e",
+        "lat-young-1": "#4b8b5e",
+        "lat-young-2": "#4b8b5e",
+        "petiole-mature": "#4b8b5e",
+        "leaf-mature": "#8bbb9a",
+        "vein-mature": "#4b8b5e",
+        "lat-mature-1": "#4b8b5e",
+        "lat-mature-2": "#4b8b5e",
+        "petiole-early-sen": "#4b8b5e",
+        "leaf-early-sen": "#c1dcc9",
+        "chlorosis-tip": "#e7dab6",
+        "leaf-early-rim": "#9a813c",
+        "vein-early-sen": "#4b8b5e",
+        "lat-early-sen-1": "#4b8b5e",
+        "lat-early-sen-2": "#4b8b5e",
+        "petiole-late-sen": "#a0825d",
+        "leaf-late-sen": "#cdb779",
+        "vein-late-sen": "#6e5638",
+        "lat-late-sen-1": "#6e5638",
+        "lat-late-sen-2": "#6e5638",
+        "prog-shaft": "#606b76"
+      }
+    },
+    {
+      "id": "stay-green-mutant",
+      "name": "Stay-Green Comparison",
+      "rationale": "Delayed chlorophyll degradation retaining verdant leaf tone through late senescence.",
+      "fills": {
+        "petiole-young": "#4b8b5e",
+        "leaf-young": "#c1dcc9",
+        "vein-young": "#4b8b5e",
+        "lat-young-1": "#4b8b5e",
+        "lat-young-2": "#4b8b5e",
+        "petiole-mature": "#4b8b5e",
+        "leaf-mature": "#8bbb9a",
+        "vein-mature": "#4b8b5e",
+        "lat-mature-1": "#4b8b5e",
+        "lat-mature-2": "#4b8b5e",
+        "petiole-early-sen": "#4b8b5e",
+        "leaf-early-sen": "#8bbb9a",
+        "chlorosis-tip": "#c1dcc9",
+        "leaf-early-rim": "#4b8b5e",
+        "vein-early-sen": "#4b8b5e",
+        "lat-early-sen-1": "#4b8b5e",
+        "lat-early-sen-2": "#4b8b5e",
+        "petiole-late-sen": "#4b8b5e",
+        "leaf-late-sen": "#c1dcc9",
+        "vein-late-sen": "#4b8b5e",
+        "lat-late-sen-1": "#4b8b5e",
+        "lat-late-sen-2": "#4b8b5e",
+        "prog-shaft": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "chlorophyll-fluorescence-leaf",
+      "etr1-ctr1-ein2",
+      "plant-alkali-chlorosis"
+    ]
+  }
+}

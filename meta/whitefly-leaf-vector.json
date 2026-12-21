@@ -1,0 +1,70 @@
+{
+  "id": "whitefly-leaf-vector",
+  "name": "Whitefly Begomovirus Vector (Bemisia tabaci)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "whitefly",
+    "Bemisia tabaci",
+    "begomovirus vector",
+    "TYLCV",
+    "hemipteran",
+    "piercing-sucking insect",
+    "tri-trophic"
+  ],
+  "description": {
+    "biology": "Piercing–sucking whitefly (*Bemisia tabaci*, major begomovirus/geminivirus vector) in dorsal–lateral profile showing an amber segmented body (`#whitefly-head`, `#whitefly-thorax`, `#whitefly-abdomen`), dark-red compound eye (`#whitefly-eye`), slender antennae (`#whitefly-antennae`), piercing rostrum/stylet (`#whitefly-rostrum`), and powdery-white roof-folded forewing and hindwing (`#whitefly-wing-front`, `#whitefly-wing-rear`) with characteristic reduced venation (`#wing-veins`).",
+    "parts": {
+      "whitefly-appendages": "Slender antennae, jointed legs, and piercing-sucking rostrum/stylet",
+      "whitefly-hindwing": "Overlapping translucent-white rear wing folded roof-like over the body",
+      "whitefly-body": "Sculpted yellow-cream Bemisia tabaci head, thorax, abdomen, and crimson compound eye",
+      "whitefly-forewing": "Powdery-white forewing with longitudinal median vein and subtle bevel shadow"
+    },
+    "scope": "Viral vector insect for plant–virus–insect tri-trophic interaction panels; pairs with `aphid-phloem-stylet` and `plant-virus-icosahedral`."
+  },
+  "palettes": [
+    {
+      "id": "bemisia-silverleaf",
+      "name": "Silverleaf Whitefly",
+      "rationale": "Signature powdery snow-white wings over a pale lemon-ochre body and crimson compound eye.",
+      "fills": {
+        "whitefly-appendages": "#6e5638",
+        "hindwing-blade": "#ebedef",
+        "hindwing-vein": "#9da3aa",
+        "wf-torso": "#e7dab6",
+        "wf-ventral-sh": "#cdb779",
+        "wf-collar": "#9a813c",
+        "wf-eye": "#98473e",
+        "forewing-blade": "#ffffff",
+        "forewing-shade": "#ebedef",
+        "forewing-vein": "#9da3aa"
+      }
+    },
+    {
+      "id": "warm-ivory-vector",
+      "name": "Warm Cream Morph",
+      "rationale": "Warm ivory-tinted waxy wings for high visibility on white figure backgrounds.",
+      "fills": {
+        "whitefly-appendages": "#6e5638",
+        "hindwing-blade": "#f7f2e3",
+        "hindwing-vein": "#9a813c",
+        "wf-torso": "#cdb779",
+        "wf-ventral-sh": "#c89c7e",
+        "wf-collar": "#98623e",
+        "wf-eye": "#98473e",
+        "forewing-blade": "#ebedef",
+        "forewing-shade": "#f7f2e3",
+        "forewing-vein": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "aphid-phloem-stylet",
+      "plant-virus-icosahedral",
+      "cue-wounding-herbivory"
+    ]
+  }
+}

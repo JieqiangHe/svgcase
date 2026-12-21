@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#4b698b }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#e8f3eb }
+    .c4 { fill:#e3caba }
+    .c5 { fill:#c8867e }
+    .c6 { fill:#9da3aa }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#98473e }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#37804b }
+    .c4.ink { stroke:#834d2a }
+    .c5.ink { stroke:#662a23 }
+    .c6.ink { stroke:#3c444d }
+  </style>
+  <g id="grna-scaffold-cassette">
+    <line id="dna-backbone" class="ink s1" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <path id="pol3-tss-arrow" class="ink s1" fill="none" d="M42 104 V80 H68" />
+    <polygon id="pol3-tss-tip" class="c1" points="64,76 72,80 64,84" />
+    <rect id="u6-promoter" class="c2 ink" x="26" y="104" width="34" height="48" rx="6" />
+    <rect id="trna-spacer" class="c3 ink" x="66" y="108" width="22" height="40" rx="5" />
+    <path id="trna-clover-tick" class="ink detail s2" fill="none" d="M77 116 V140 M72 124 H82" />
+    <rect id="target-spacer-20nt" class="c4 ink" x="94" y="104" width="44" height="48" rx="6" />
+    <rect id="grna-scaffold-box" class="c5 ink" x="144" y="104" width="52" height="48" rx="6" />
+    <path id="grna-hairpin-stem" class="ink s3" fill="none" d="M164 104 V78 C158 72 158 60 170 60 C182 60 182 72 176 78 V104" />
+    <path id="grna-stem-rungs" class="ink detail s3" fill="none" d="M164 96 H176 M164 88 H176 M164 80 H176" />
+    <path id="polyt-terminator" class="c6 ink" d="M204 104 H228 V114 H220 V152 H212 V114 H204 Z" />
+    <text id="label-u6" class="solid" x="43" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">U6</text>
+    <text id="label-20nt" class="solid" x="116" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">20nt</text>
+    <text id="label-grna" class="solid" x="170" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">gRNA</text>
+  </g>
+</svg>

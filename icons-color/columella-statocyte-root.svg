@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#d4c2a3 }
+    .c2 { fill:#e8f3eb }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#655681 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#cdb779 }
+    .c7 { fill:#e7dab6 }
+    .c8 { fill:#8bbb9a }
+    .s1 { stroke:#6e5638 }
+    .c1.ink { stroke:#72582b }
+    .c2.ink { stroke:#37804b }
+    .c3.ink { stroke:#51406e }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#6a561f }
+    .c7.ink { stroke:#8b6f22 }
+    .c8.ink { stroke:#2d5c3c }
+  </style>
+  <g id="columella-statocyte-root">
+    <g id="statocyte-cell">
+      <rect id="cell-wall" class="c1 ink" x="34" y="26" width="150" height="204" rx="22" />
+      <rect id="cell-cytoplasm" class="c2 ink detail" x="45" y="37" width="128" height="182" rx="14" />
+    </g>
+    <g id="statocyte-nucleus">
+      <ellipse id="nucleus-body" class="c3 ink" cx="109" cy="76" rx="30" ry="20" />
+      <circle id="nucleolus-core" class="c4" cx="116" cy="74" r="7" />
+    </g>
+    <g id="cortical-er">
+      <rect id="er-sac-1" class="c5 ink detail" x="56" y="196" width="106" height="9" rx="4" />
+      <rect id="er-sac-2" class="c5 ink detail" x="64" y="185" width="90" height="8" rx="4" />
+    </g>
+    <g id="amyloplast-statoliths">
+      <circle id="statolith-1" class="c6 ink detail" cx="76" cy="174" r="13" />
+      <circle id="statolith-2" class="c7 ink detail" cx="102" cy="175" r="14" />
+      <circle id="statolith-3" class="c6 ink detail" cx="128" cy="174" r="13" />
+      <circle id="statolith-4" class="c7 ink detail" cx="148" cy="172" r="11" />
+      <circle id="statolith-5" class="c7 ink detail" cx="88" cy="154" r="12" />
+      <circle id="statolith-6" class="c6 ink detail" cx="114" cy="153" r="13" />
+      <circle id="statolith-7" class="c7 ink detail" cx="138" cy="156" r="11" />
+    </g>
+    <g id="pin3-carriers">
+      <rect id="pin-carrier-1" class="c8 ink detail" x="72" y="213" width="18" height="10" rx="4" />
+      <rect id="pin-carrier-2" class="c8 ink detail" x="100" y="213" width="18" height="10" rx="4" />
+      <rect id="pin-carrier-3" class="c8 ink detail" x="128" y="213" width="18" height="10" rx="4" />
+    </g>
+    <g id="gravity-vector">
+      <path id="gravity-shaft" class="ink s1" fill="none" d="M210 56 V204" />
+      <polygon id="gravity-head" class="solid" points="204,198 210,210 216,198" />
+      <text id="label-g" class="solid" x="210" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">g</text>
+    </g>
+  </g>
+</svg>

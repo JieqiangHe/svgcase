@@ -1,0 +1,103 @@
+{
+  "id": "uav-phenotyping-drone",
+  "name": "Agricultural UAV Multispectral Phenotyping Drone",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "UAV drone",
+    "phenotyping drone",
+    "multispectral drone",
+    "hyperspectral UAV",
+    "field phenomics",
+    "smart breeding",
+    "remote sensing"
+  ],
+  "description": {
+    "biology": "High-throughput field-phenotyping agricultural UAV quadcopter featuring a chamfered fuselage (`#drone-chassis`), centimeter-precision `RTK-GNSS` antenna dome (`#rtk-dome`), twin rotor booms (`#rotor-arms`, `#propeller-left`, `#propeller-right`), underslung 3-band multispectral/hyperspectral camera gimbal (`#multispectral-camera`: RGB, RedEdge, and NIR lenses), landing skids (`#landing-skids`), and a downward perspective field-of-view scan grid (`#scan-fov-cone`, `#scan-grid-lines`).",
+    "parts": {
+      "scan-swath": "Downward multispectral field-of-view scan frustum over a perspective crop-plot grid",
+      "landing-skids": "Angled carbon-fiber landing skids framing the gimbal payload",
+      "rotor-arms": "Swept boom arms, brushless motor pods, and spinning rotor discs",
+      "uav-fuselage": "Aerodynamic agricultural quadcopter fuselage with precision RTK GNSS antenna dome",
+      "multispectral-gimbal": "Stabilized gimbal payload housing green, red-edge, and NIR multispectral camera lenses"
+    },
+    "scope": "Field phenomics & AI smart-breeding aerial platform; pairs with `phenotyping-imaging-chamber` and `chlorophyll-fluorescence-leaf`."
+  },
+  "palettes": [
+    {
+      "id": "field-phenomics-uav",
+      "name": "Field Phenomics UAV",
+      "rationale": "Crisp technical slate airframe, steel-blue RTK mast, RGB/Red-Edge/NIR lenses, and cool teal swath grid.",
+      "fills": {
+        "swath-beam": "#e8f2f1",
+        "swath-beam-edge-l": "#8db9b3",
+        "swath-beam-edge-r": "#8db9b3",
+        "grid-h1": "#8db9b3",
+        "grid-h2": "#8db9b3",
+        "grid-h3": "#4d8981",
+        "grid-v1": "#8db9b3",
+        "grid-v2": "#8db9b3",
+        "grid-v3": "#8db9b3",
+        "landing-skids": "#606b76",
+        "arm-left": "#9da3aa",
+        "arm-right": "#9da3aa",
+        "motor-left": "#606b76",
+        "motor-right": "#606b76",
+        "rotor-left": "#ebedef",
+        "rotor-right": "#ebedef",
+        "rtk-mast": "#606b76",
+        "rtk-dome": "#89a1bd",
+        "airframe-body": "#cbcfd2",
+        "airframe-top-hl": "#ebedef",
+        "airframe-belly": "#9da3aa",
+        "gimbal-mount": "#606b76",
+        "camera-housing": "#9da3aa",
+        "lens-green": "#8bbb9a",
+        "lens-red": "#c8867e",
+        "lens-nir": "#9f93b4"
+      }
+    },
+    {
+      "id": "ndvi-survey-uav",
+      "name": "NDVI Green-Swath Survey",
+      "rationale": "Emerald NDVI vegetation-index scan grid under a clean white-slate drone chassis.",
+      "fills": {
+        "swath-beam": "#e8f3eb",
+        "swath-beam-edge-l": "#8bbb9a",
+        "swath-beam-edge-r": "#8bbb9a",
+        "grid-h1": "#8bbb9a",
+        "grid-h2": "#8bbb9a",
+        "grid-h3": "#4b8b5e",
+        "grid-v1": "#8bbb9a",
+        "grid-v2": "#8bbb9a",
+        "grid-v3": "#8bbb9a",
+        "landing-skids": "#606b76",
+        "arm-left": "#9da3aa",
+        "arm-right": "#9da3aa",
+        "motor-left": "#606b76",
+        "motor-right": "#606b76",
+        "rotor-left": "#ebedef",
+        "rotor-right": "#ebedef",
+        "rtk-mast": "#606b76",
+        "rtk-dome": "#8db9b3",
+        "airframe-body": "#ebedef",
+        "airframe-top-hl": "#ffffff",
+        "airframe-belly": "#cbcfd2",
+        "gimbal-mount": "#606b76",
+        "camera-housing": "#9da3aa",
+        "lens-green": "#8bbb9a",
+        "lens-red": "#c8867e",
+        "lens-nir": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phenotyping-imaging-chamber",
+      "chlorophyll-fluorescence-leaf",
+      "vit-image-patches"
+    ]
+  }
+}

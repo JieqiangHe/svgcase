@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#c89c7e }
+    .c7 { fill:#f5ece5 }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#403456 }
+    .c6.ink { stroke:#663e23 }
+    .c7.ink { stroke:#8d562a }
+  </style>
+  <g id="pif-transcription-factor">
+    <rect id="gbox-dna-backbone" class="c1 ink" x="24" y="186" width="208" height="24" rx="8" />
+    <rect id="gbox-motif" class="c2 ink" x="78" y="186" width="100" height="24" rx="6" />
+    <path id="dna-bp-ticks" class="ink detail s1" fill="none" d="M40 188 V208 M58 188 V208 M96 188 V208 M112 188 V208 M128 188 V208 M144 188 V208 M160 188 V208 M198 188 V208 M216 188 V208" />
+    <path id="apb-linker-l" class="c3 ink" d="M84 62 C92 70 100 76 112 80 L102 90 C90 84 80 76 74 68 Z" />
+    <path id="apb-linker-r" class="c3 ink" d="M172 62 C164 70 156 76 144 80 L154 90 C166 84 176 76 182 68 Z" />
+    <path id="bhlh-arm-left" class="c4 ink" d="M86 188 C82 154 92 118 112 98 C120 90 130 98 126 112 C120 134 114 158 108 186 C104 192 90 192 86 188 Z" />
+    <path id="bhlh-arm-right" class="c4 ink" d="M170 188 C174 154 164 118 144 98 C136 90 126 98 130 112 C136 134 142 158 148 186 C152 192 166 192 170 188 Z" />
+    <path id="bhlh-dimer-knot" class="c5 ink" d="M98 86 C108 72 148 72 158 86 C164 98 152 112 128 112 C104 112 92 98 98 86 Z" />
+    <path id="apb-pocket-left" class="c6 ink" d="M44 48 C48 30 82 26 98 42 C106 54 96 74 74 74 C52 74 40 62 44 48 Z" />
+    <path id="apb-notch-left" class="c7 ink detail" d="M58 44 C64 36 80 38 84 48 C80 56 64 56 58 44 Z" />
+    <path id="apb-pocket-right" class="c6 ink" d="M212 48 C208 30 174 26 158 42 C150 54 160 74 182 74 C204 74 216 62 212 48 Z" />
+    <path id="apb-notch-right" class="c7 ink detail" d="M198 44 C192 36 176 38 172 48 C176 56 192 56 198 44 Z" />
+    <text id="label-gbox" class="solid" x="128" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">G-box</text>
+  </g>
+</svg>

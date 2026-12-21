@@ -1,0 +1,99 @@
+{
+  "id": "amt-ammonium-transporter",
+  "name": "AMT1 Trimeric Ammonium Transporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "AMT1",
+    "AMT1;1",
+    "AMT1;3",
+    "ammonium transporter",
+    "NH4+ uptake",
+    "nitrogen nutrition",
+    "trimer"
+  ],
+  "description": {
+    "biology": "Trimeric plasma-membrane high-affinity ammonium transporter (`AMT1;1` / `AMT1;3`) docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Three sculpted 11-TM protomers (`#amt-sub-left`, `#amt-sub-center`, `#amt-sub-right`) form an hourglass hydrophobic conduction pore (`#amt-pore-funnel`) recruiting `NH4+` (`#nh4-influx-arrow`), coupled across neighbors by a cytosolic allosteric C-terminal trans-activation collar (`#amt-ctail-collar`).",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "amt-sub-left": "Left protomer of the `AMT1` trimer.",
+      "amt-sub-right": "Right protomer of the `AMT1` trimer.",
+      "amt-sub-center": "Front-center protomer of the `AMT1` trimer.",
+      "amt-pore-funnel": "Hourglass hydrophobic ammonium recruitment and conduction channel.",
+      "amt-ctail-collar": "Cytosolic allosteric C-terminal trans-activation collar.",
+      "nh4-influx-arrow": "Downward `NH4+` influx trajectory.",
+      "nh4-influx-tip": "`NH4+` influx arrowhead.",
+      "nh4-badge": "Imported ammonium (`NH4+`) pill.",
+      "label-nh4": "Ion symbol `NH4+`."
+    },
+    "scope": "Clean label-light trimeric `AMT1` ammonium transporter (`y = 104..152`, retains only `NH4+`); pairs with `nrt1-nitrate-transporter` and `proton-pump-atpase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-amt-teal",
+      "name": "Mineral AMT1 (Teal / Blue / Violet)",
+      "rationale": "Two-tone teal trimeric barrel with steel-blue trans-activation collar, lavender NH4+ pill, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "amt-sub-left": "#8db9b3",
+        "amt-sub-right": "#8db9b3",
+        "amt-sub-center": "#c2dbd8",
+        "amt-pore-funnel": "#ffffff",
+        "amt-ctail-collar": "#89a1bd",
+        "nh4-influx-arrow": "#655681",
+        "nh4-influx-tip": "#655681",
+        "nh4-badge": "#ccc5d8"
+      }
+    },
+    {
+      "id": "nitrogen-sage-blue",
+      "name": "Root Nitrogen Sage & Blue",
+      "rationale": "Sage AMT1 trimer with steel-blue NH4+ pill for root nitrogen-assimilation pathways.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "amt-sub-left": "#8bbb9a",
+        "amt-sub-right": "#8bbb9a",
+        "amt-sub-center": "#c1dcc9",
+        "amt-pore-funnel": "#ffffff",
+        "amt-ctail-collar": "#8db9b3",
+        "nh4-influx-arrow": "#4b698b",
+        "nh4-influx-tip": "#4b698b",
+        "nh4-badge": "#c0cedd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "nrt1-nitrate-transporter",
+      "proton-pump-atpase",
+      "root-hair-cell"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "nh4-influx-arrow",
+      "nh4-influx-tip",
+      "nh4-badge",
+      "label-nh4"
+    ]
+  }
+}

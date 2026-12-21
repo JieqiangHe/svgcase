@@ -1,0 +1,118 @@
+{
+  "id": "rbohd-nadph-oxidase",
+  "name": "RBOHD Plasma-Membrane NADPH Oxidase (ROS Burst)",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "RBOHD",
+    "RBOHF",
+    "NADPH oxidase",
+    "respiratory burst oxidase",
+    "ROS burst",
+    "superoxide",
+    "EF-hand",
+    "BIK1"
+  ],
+  "description": {
+    "biology": "Plant plasma-membrane respiratory burst oxidase homolog D (`RBOHD`) docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). A sculpted 6-TM transmembrane barrel (`#rbohd-tm-core`) coordinates two stacked heme cofactors (`#heme-outer`, `#heme-inner`) that relay electrons from the cytosolic bilobed `FAD/NADPH` dehydrogenase (`#rbohd-fad-lobe`, `#rbohd-nadph-lobe`) to reduce apoplastic `O2` into superoxide (`O2•-`, `#ros-burst-arrow`). Activity is synergistically gated by N-terminal `EF-hand` `Ca2+` binding (`#rbohd-efhand`, `#ef-ca-1`, `#ef-ca-2`) and `BIK1`/`CPK5` phosphorylation (`#rbohd-phospho`).",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "rbohd-tm-core": "6-TM transmembrane catalytic core of `RBOHD`.",
+      "rbohd-tm-helices": "Transmembrane helix subdivisions.",
+      "heme-outer": "Apoplastic heme cofactor in the electron-transfer chain.",
+      "heme-inner": "Cytosolic-side heme cofactor.",
+      "rbohd-efhand": "N-terminal cytosolic `EF-hand` regulatory lobe.",
+      "ef-ca-1": "First `Ca2+`-binding `EF-hand` site.",
+      "ef-ca-2": "Second `Ca2+`-binding `EF-hand` site.",
+      "rbohd-fad-lobe": "Cytosolic `FAD`-binding dehydrogenase lobe.",
+      "rbohd-nadph-lobe": "Cytosolic `NADPH`-binding lobe.",
+      "rbohd-phospho": "Activating `BIK1/CPK5` phosphorylation (`P`) badge.",
+      "ros-burst-arrow": "Apoplastic superoxide (`O2•-`) generation arrow.",
+      "ros-burst-tip": "Superoxide generation arrowhead.",
+      "o2-badge": "Generated apoplastic superoxide (`O2•-`) pill.",
+      "label-o2": "ROS symbol `O2•-`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light `RBOHD` NADPH oxidase (`y = 104..152`, retains only `O2•-` and `P`); pairs with `mark-ros-burst`, `cerk1-chitin-receptor`, and `calmodulin-ca2`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-rbohd-ros",
+      "name": "Mineral RBOHD (Teal / Coral Heme / Violet)",
+      "rationale": "Teal 6-TM barrel with crimson bis-heme electron relay, ochre EF-hand Ca2+ lobe, violet FAD/NADPH dehydrogenase, coral O2•- pill, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "rbohd-tm-core": "#c2dbd8",
+        "rbohd-tm-helices": "#4d8981",
+        "heme-outer": "#c8867e",
+        "heme-inner": "#c8867e",
+        "rbohd-efhand": "#e3caba",
+        "ef-ca-1": "#ffffff",
+        "ef-ca-2": "#ffffff",
+        "rbohd-fad-lobe": "#9f93b4",
+        "rbohd-nadph-lobe": "#ccc5d8",
+        "rbohd-phospho": "#f7f2e3",
+        "ros-burst-arrow": "#98473e",
+        "ros-burst-tip": "#98473e",
+        "o2-badge": "#e2bfbb"
+      }
+    },
+    {
+      "id": "immunity-blue-terracotta",
+      "name": "Immunity Blue & Terracotta",
+      "rationale": "Steel-blue RBOHD barrel with terracotta hemes and sage EF-hand for PTI immune-burst pathways.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "rbohd-tm-core": "#c0cedd",
+        "rbohd-tm-helices": "#4b698b",
+        "heme-outer": "#c8867e",
+        "heme-inner": "#c8867e",
+        "rbohd-efhand": "#c1dcc9",
+        "ef-ca-1": "#ffffff",
+        "ef-ca-2": "#ffffff",
+        "rbohd-fad-lobe": "#9f93b4",
+        "rbohd-nadph-lobe": "#ccc5d8",
+        "rbohd-phospho": "#f7f2e3",
+        "ros-burst-arrow": "#98473e",
+        "ros-burst-tip": "#98473e",
+        "o2-badge": "#e2bfbb"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mark-ros-burst",
+      "cerk1-chitin-receptor",
+      "calmodulin-ca2"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "rbohd-phospho",
+      "ros-burst-arrow",
+      "ros-burst-tip",
+      "o2-badge",
+      "label-o2",
+      "label-p"
+    ]
+  }
+}

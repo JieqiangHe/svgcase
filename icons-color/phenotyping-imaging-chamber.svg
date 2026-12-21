@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#ffffff }
+    .c3 { fill:#ebedef }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#89a1bd }
+    .c7 { fill:#e7edf3 }
+    .c8 { fill:#4b8b5e }
+    .c9 { fill:#8bbb9a }
+    .c10 { fill:#c1dcc9 }
+    .c11 { fill:#c89c7e }
+    .c12 { fill:#e3caba }
+    .c13 { fill:#9da3aa }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#605757 }
+    .c3.ink { stroke:#4c5c6c }
+    .c4.ink { stroke:#8b6f22 }
+    .c6.ink { stroke:#2c435d }
+    .c7.ink { stroke:#365c82 }
+    .c8.ink { stroke:#1c3e26 }
+    .c9.ink { stroke:#2d5c3c }
+    .c10.ink { stroke:#38764a }
+    .c11.ink { stroke:#663e23 }
+    .c12.ink { stroke:#834d2a }
+    .c13.ink { stroke:#3c444d }
+  </style>
+  <g id="phenotyping-imaging-chamber">
+    <g id="chamber-chassis">
+      <rect id="cabinet-outer" class="c1 ink" x="30" y="24" width="196" height="208" rx="14" />
+      <rect id="cabinet-stage" class="c2 ink detail" x="44" y="38" width="168" height="154" rx="8" />
+      <path id="glass-sheen-1" class="c3" d="M56 40 L74 40 L46 98 L46 72 Z" />
+      <path id="glass-sheen-2" class="c3" d="M84 40 L92 40 L46 132 L46 116 Z" />
+    </g>
+    <g id="led-illumination">
+      <rect id="led-panel" class="c4 ink detail" x="78" y="44" width="100" height="10" rx="4" />
+      <path id="light-cone" class="c5" d="M86 54 L170 54 L196 184 L60 184 Z" />
+    </g>
+    <g id="camera-gantry">
+      <rect id="top-camera" class="c6 ink detail" x="114" y="58" width="28" height="18" rx="5" />
+      <circle id="top-lens" class="c7 ink detail" cx="128" cy="67" r="4" />
+      <rect id="side-camera" class="c6 ink detail" x="48" y="106" width="20" height="28" rx="5" />
+      <circle id="side-lens" class="c7 ink detail" cx="60" cy="120" r="4" />
+    </g>
+    <g id="potted-specimen">
+      <path id="spec-leaf-1" class="c8 ink detail" d="M130 143 L126 137 L121 133 L116 130 L111 128 L106 126 L100 126 L96 127 L91 128 L87 130 L84 132 L88 133 L91 134 L94 136 L97 138 L100 140 L103 143 L106 146 L111 148 L116 151 L122 153 Z" />
+      <path id="spec-leaf-2" class="c8 ink detail" d="M134 153 L140 151 L145 148 L150 146 L153 143 L156 140 L159 138 L162 136 L165 134 L168 133 L172 132 L169 130 L165 128 L160 127 L156 126 L150 126 L145 128 L140 130 L135 133 L130 137 L126 143 Z" />
+      <path id="spec-leaf-3" class="c9 ink detail" d="M132 143 L130 134 L127 127 L123 122 L119 117 L114 112 L110 108 L106 105 L102 102 L98 99 L94 96 L95 101 L96 105 L98 110 L99 115 L101 121 L104 126 L107 132 L110 138 L115 144 L122 149 Z" />
+      <path id="spec-leaf-4" class="c9 ink detail" d="M134 149 L141 144 L146 138 L149 132 L152 126 L155 121 L157 115 L158 110 L160 105 L161 101 L162 96 L158 99 L154 102 L150 105 L146 108 L142 112 L137 117 L133 122 L129 127 L126 134 L124 143 Z" />
+      <path id="spec-leaf-5" class="c10 ink detail" d="M134 145 L135 137 L135 130 L134 123 L134 117 L133 111 L132 106 L131 100 L131 95 L130 91 L130 86 L128 90 L125 94 L123 99 L121 105 L119 110 L118 117 L117 124 L118 131 L119 139 L122 147 Z" />
+      <path id="pot-body" class="c11 ink" d="M111 152 L145 152 L140 180 L116 180 Z" />
+      <rect id="pot-rim" class="c12 ink detail" x="108" y="146" width="40" height="7" rx="2" />
+      <rect id="carrier-tray" class="c1 ink detail" x="102" y="180" width="52" height="10" rx="3" />
+      <path id="barcode-1" class="ink detail s1" fill="none" d="M114 183 L114 188" />
+      <path id="barcode-2" class="ink detail s1" fill="none" d="M120 183 L120 188" />
+      <path id="barcode-3" class="ink detail s1" fill="none" d="M126 183 L126 188" />
+      <path id="barcode-4" class="ink detail s1" fill="none" d="M134 183 L134 188" />
+      <path id="barcode-5" class="ink detail s1" fill="none" d="M140 183 L140 188" />
+    </g>
+    <g id="conveyor-base">
+      <rect id="conveyor-belt" class="c13 ink" x="42" y="196" width="172" height="24" rx="12" />
+      <circle id="roller-1" class="c3 ink detail" cx="64" cy="208" r="6" />
+      <circle id="roller-2" class="c3 ink detail" cx="106" cy="208" r="6" />
+      <circle id="roller-3" class="c3 ink detail" cx="150" cy="208" r="6" />
+      <circle id="roller-4" class="c3 ink detail" cx="192" cy="208" r="6" />
+    </g>
+  </g>
+</svg>

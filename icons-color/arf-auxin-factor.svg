@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7edf3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#ccc5d8 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#9f93b4 }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#655681 }
+    .c1.ink { stroke:#365c82 }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#51406e }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#2f5a54 }
+    .c6.ink { stroke:#403456 }
+  </style>
+  <g id="arf-auxin-factor">
+    <rect id="auxre-dna-backbone" class="c1 ink" x="24" y="186" width="208" height="24" rx="8" />
+    <rect id="auxre-site-1" class="c2 ink" x="58" y="186" width="54" height="24" rx="6" />
+    <rect id="auxre-site-2" class="c2 ink" x="144" y="186" width="54" height="24" rx="6" />
+    <path id="auxre-rungs" class="ink detail s1" fill="none" d="M40 188 V208 M74 188 V208 M94 188 V208 M128 188 V208 M162 188 V208 M182 188 V208 M216 188 V208" />
+    <path id="arf-mr-left" class="c3 ink" d="M84 74 C72 88 72 108 88 124 L98 118 C86 106 86 92 96 80 Z" />
+    <path id="arf-mr-right" class="c3 ink" d="M172 74 C184 88 184 108 168 124 L158 118 C170 106 170 92 160 80 Z" />
+    <path id="arf-b3-left" class="c4 ink" d="M62 186 C56 164 62 134 86 128 C108 124 120 140 116 160 C114 172 108 182 102 186 C94 190 70 190 62 186 Z" />
+    <path id="arf-b3-right" class="c4 ink" d="M194 186 C200 164 194 134 170 128 C148 124 136 140 140 160 C142 172 148 182 154 186 C162 190 186 190 194 186 Z" />
+    <path id="arf-dd-bridge" class="c5 ink" d="M88 124 C104 108 152 108 168 124 C174 136 162 146 144 146 C134 146 122 146 112 146 C94 146 82 136 88 124 Z" />
+    <path id="arf-pb1-left" class="c3 ink" d="M64 46 C68 30 112 28 122 42 C126 50 118 54 118 60 C118 66 126 70 122 76 C112 88 68 86 64 70 C60 62 60 54 64 46 Z" />
+    <path id="arf-pb1-right" class="c6 ink" d="M134 42 C144 28 188 30 192 46 C196 54 196 62 192 70 C188 86 144 88 134 76 C130 70 138 66 138 60 C138 54 130 50 134 42 Z" />
+    <path id="pb1-polarity" class="ink detail s2" fill="none" d="M88 58 H100 M94 52 V64 M156 58 H168" />
+    <text id="label-auxre" class="solid" x="128" y="228" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">AuxRE</text>
+  </g>
+</svg>

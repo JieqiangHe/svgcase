@@ -1,0 +1,114 @@
+{
+  "id": "akt1-potassium-channel",
+  "name": "AKT1 Shaker Inward-Rectifying K+ Channel",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "AKT1",
+    "Shaker K+ channel",
+    "potassium channel",
+    "inward rectifier",
+    "GYGD filter",
+    "CIPK23",
+    "K+ uptake"
+  ],
+  "description": {
+    "biology": "Tetrameric Shaker-like inward-rectifying plasma-membrane `K+` channel `AKT1` docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Flanking voltage-sensing S1–S4 paddles (`#akt-vsd-left`, `#akt-vsd-right`) displaying positively charged S4 gating arginines (`#akt-s4-charges`) couple membrane hyperpolarization to opening of the central pore (`#akt-pore-left`, `#akt-pore-right`) and `GYGD` selectivity filter (`#akt-gygd-filter`) conducting `K+` (`#k-influx-arrow`). Cytosolic cyclic-nucleotide-binding (`#akt-cnbd-tier`) and ankyrin-repeat (`#akt-ank-tier`) domains are phosphorylated (`#akt-phospho`) by `CBL1/9–CIPK23`.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "akt-vsd-left": "Left voltage-sensing S1–S4 paddle domain.",
+      "akt-vsd-right": "Right voltage-sensing S1–S4 paddle domain.",
+      "akt-s4-charges": "Positive gating charges (`+`) along S4 voltage sensors.",
+      "akt-pore-left": "Left S5–S6 pore domain.",
+      "akt-pore-right": "Right S5–S6 pore domain.",
+      "akt-gygd-filter": "Narrow central `GYGD` `K+` selectivity filter funnel.",
+      "akt-cnbd-tier": "Cytosolic C-linker and cyclic-nucleotide-binding domain (`CNBD`).",
+      "akt-ank-tier": "Cytosolic ankyrin-repeat regulatory platform docking `CIPK23`.",
+      "akt-phospho": "Activating `CBL1/9–CIPK23` phosphorylation (`P`) badge.",
+      "k-influx-arrow": "Inward-rectifying `K+` influx arrow.",
+      "k-influx-tip": "`K+` influx arrowhead.",
+      "k-badge": "Conducted potassium (`K+`) ion badge.",
+      "label-k": "Ion symbol `K+`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light Shaker `AKT1` `K+` channel (`y = 104..152`, retains only `K+` and `P` symbols); pairs with `proton-pump-atpase`, `ion-channel-gated`, and `stoma-kidney-open`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-akt-channel",
+      "name": "Mineral AKT1 (Violet / Teal / Blue)",
+      "rationale": "Violet voltage-sensing S4 paddles, teal pore domain, steel-blue CNBD/ankyrin platform, sage K+ badge, and gold bilayer + P mark.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "akt-vsd-left": "#9f93b4",
+        "akt-vsd-right": "#9f93b4",
+        "akt-s4-charges": "#ece9f1",
+        "akt-pore-left": "#c2dbd8",
+        "akt-pore-right": "#c2dbd8",
+        "akt-gygd-filter": "#ffffff",
+        "akt-cnbd-tier": "#c0cedd",
+        "akt-ank-tier": "#89a1bd",
+        "akt-phospho": "#f7f2e3",
+        "k-influx-arrow": "#4b8b5e",
+        "k-influx-tip": "#4b8b5e",
+        "k-badge": "#c1dcc9"
+      }
+    },
+    {
+      "id": "guard-cell-blue-teal",
+      "name": "Guard-Cell Blue & Teal",
+      "rationale": "Steel-blue voltage sensors with teal pore and ochre K+ badge for stomatal-opening turgor figures.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "akt-vsd-left": "#89a1bd",
+        "akt-vsd-right": "#89a1bd",
+        "akt-s4-charges": "#e7edf3",
+        "akt-pore-left": "#c2dbd8",
+        "akt-pore-right": "#c2dbd8",
+        "akt-gygd-filter": "#ffffff",
+        "akt-cnbd-tier": "#ccc5d8",
+        "akt-ank-tier": "#9f93b4",
+        "akt-phospho": "#f7f2e3",
+        "k-influx-arrow": "#98623e",
+        "k-influx-tip": "#98623e",
+        "k-badge": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proton-pump-atpase",
+      "ion-channel-gated",
+      "stoma-kidney-open"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "akt-phospho",
+      "k-influx-arrow",
+      "k-influx-tip",
+      "k-badge",
+      "label-k",
+      "label-p"
+    ]
+  }
+}

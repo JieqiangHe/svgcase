@@ -1,0 +1,73 @@
+{
+  "id": "pollen-tetrad-tapetum",
+  "name": "Anther Locule Tapetum & Microspore Tetrad",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "tapetum",
+    "microspore tetrad",
+    "callose wall",
+    "Ubisch bodies",
+    "pollen development",
+    "male sterility",
+    "anther locule"
+  ],
+  "description": {
+    "biology": "Anther locule cross-section at the tetrad stage of microsporogenesis. Outer endothecium (`#anther-endothecium`) and middle layer (`#anther-middle-layer`) surround a ring of ten secretory tapetal nurse cells (`#tapetum-layer`, `#tapetum-nuclei`) secreting sporopollenin-rich Ubisch bodies (`#ubisch-bodies`) into the locule (`#locule-fluid`) around a thick callose envelope (`#callose-envelope`) enclosing a tetrahedral meiotic microspore tetrad (`#microspore-tetrad`).",
+    "parts": {
+      "anther-endothecium": "Outer anther wall epidermis and fibrous endothecium annular cell ring",
+      "tapetum-layer": "Secretory tapetum nurse cell layer supplying sporopollenin and nutrients",
+      "anther-locule": "Fluid-filled anther locule cavity surrounding the developing microspores",
+      "ubisch-bodies": "Sporopollenin-rich Ubisch bodies (orbicules) secreted along the inner tapetal face",
+      "callose-wall": "Protective beta-1,3-glucan callose wall enclosing the post-meiotic tetrad",
+      "microspore-tetrad": "Haploid tetrahedral microspore tetrad with distinct nuclei prior to callase release"
+    },
+    "scope": "Essential anther microsporogenesis plate for male-sterility (`CMS`/`PGMS`) and fertility-restoration papers; pairs with `anther-cross-section` and `pollen-grain-tricellular`."
+  },
+  "palettes": [
+    {
+      "id": "anther-microsporogenesis",
+      "name": "Anther Tapetum & Tetrad",
+      "rationale": "Matches anther-cross-section.svg: warm endothecium, emerald tapetum, pale-blue callose sheath, and golden microspore tetrad.",
+      "fills": {
+        "anther-endothecium": "#f7f2e3",
+        "tapetum-layer": "#c1dcc9",
+        "anther-locule": "#ffffff",
+        "ubisch-bodies": "#c89c7e",
+        "callose-wall": "#e7edf3",
+        "microspore-1": "#e7dab6",
+        "microspore-2": "#e7dab6",
+        "microspore-3": "#e7dab6",
+        "microspore-nuc-1": "#98623e",
+        "microspore-nuc-2": "#98623e",
+        "microspore-nuc-3": "#98623e"
+      }
+    },
+    {
+      "id": "aniline-blue-callose",
+      "name": "Aniline-Blue Callose Assay",
+      "rationale": "Bright cyan-blue callose halo highlighting male-sterility callose dissolution phenotypes.",
+      "fills": {
+        "anther-endothecium": "#efe6d6",
+        "tapetum-layer": "#c2dbd8",
+        "anther-locule": "#ffffff",
+        "ubisch-bodies": "#c8867e",
+        "callose-wall": "#c0cedd",
+        "microspore-1": "#f7f2e3",
+        "microspore-2": "#f7f2e3",
+        "microspore-3": "#f7f2e3",
+        "microspore-nuc-1": "#655681",
+        "microspore-nuc-2": "#655681",
+        "microspore-nuc-3": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "anther-cross-section",
+      "pollen-grain-tricellular"
+    ]
+  }
+}

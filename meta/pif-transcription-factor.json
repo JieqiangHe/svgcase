@@ -1,0 +1,86 @@
+{
+  "id": "pif-transcription-factor",
+  "name": "PIF bHLH Transcription Factor on G-box DNA",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PIF",
+    "PIF3",
+    "PIF4",
+    "phytochrome-interacting factor",
+    "bHLH",
+    "G-box",
+    "CACGTG",
+    "APB motif",
+    "skotomorphogenesis",
+    "shade avoidance"
+  ],
+  "description": {
+    "biology": "Phytochrome-Interacting Factor (`PIF3/PIF4`) bHLH homodimer regulating skotomorphogenesis, thermomorphogenesis, and shade avoidance. Two scissor-like basic helix–loop–helix arms (`#bhlh-arm-left`, `#bhlh-arm-right`) joined by an HLH dimerization collar (`#bhlh-dimer-knot`) grip the `G-box` (`CACGTG`) DNA element (`#gbox-motif`), while N-terminal active-phytochrome-binding (`APB`) domains (`#apb-pocket-left`, `#apb-pocket-right`) expose sculpted docking notches (`#apb-notch-left`, `#apb-notch-right`) for photoactivated `PhyB`.",
+    "parts": {
+      "gbox-dna-backbone": "Flanking promoter DNA duplex.",
+      "gbox-motif": "Palindromic `G-box` (`CACGTG`) cis-element.",
+      "dna-bp-ticks": "Base-pair rungs across the DNA track.",
+      "bhlh-arm-left": "Left basic helix–loop–helix DNA-binding arm.",
+      "bhlh-arm-right": "Right basic helix–loop–helix DNA-binding arm.",
+      "bhlh-dimer-knot": "HLH four-helix-bundle dimerization collar.",
+      "apb-linker-l": "Left flexible linker to the `APB` motif.",
+      "apb-linker-r": "Right flexible linker to the `APB` motif.",
+      "apb-pocket-left": "Left N-terminal `APB` (active PhyB-binding) domain.",
+      "apb-notch-left": "PhyB-docking concave notch on left `APB`.",
+      "apb-pocket-right": "Right N-terminal `APB` (active PhyB-binding) domain.",
+      "apb-notch-right": "PhyB-docking concave notch on right `APB`.",
+      "label-gbox": "DNA motif symbol `G-box`."
+    },
+    "scope": "Clean label-light PIF bHLH dimer on `G-box` DNA (retains only `G-box`); pairs with `phytochrome-photoreceptor`, `gid1-della-complex`, and `promoter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pif-bhlh",
+      "name": "Mineral PIF Hub (Teal / Violet / Ochre)",
+      "rationale": "Teal bHLH DNA-binding scissor, violet HLH collar, warm ochre APB PhyB-docking pockets, and steel-blue G-box duplex.",
+      "fills": {
+        "gbox-dna-backbone": "#e7edf3",
+        "gbox-motif": "#c0cedd",
+        "dna-bp-ticks": "#4b698b",
+        "bhlh-arm-left": "#c2dbd8",
+        "bhlh-arm-right": "#c2dbd8",
+        "bhlh-dimer-knot": "#9f93b4",
+        "apb-linker-l": "#ccc5d8",
+        "apb-linker-r": "#ccc5d8",
+        "apb-pocket-left": "#c89c7e",
+        "apb-notch-left": "#f5ece5",
+        "apb-pocket-right": "#c89c7e",
+        "apb-notch-right": "#f5ece5"
+      }
+    },
+    {
+      "id": "shade-sage-coral",
+      "name": "Shade-Avoidance Sage & Coral",
+      "rationale": "Sage bHLH arms with coral APB pockets and blue collar for red/far-red light signaling figures.",
+      "fills": {
+        "gbox-dna-backbone": "#ebedef",
+        "gbox-motif": "#cbcfd2",
+        "dna-bp-ticks": "#606b76",
+        "bhlh-arm-left": "#c1dcc9",
+        "bhlh-arm-right": "#c1dcc9",
+        "bhlh-dimer-knot": "#89a1bd",
+        "apb-linker-l": "#c2dbd8",
+        "apb-linker-r": "#c2dbd8",
+        "apb-pocket-left": "#c8867e",
+        "apb-notch-left": "#f5e7e6",
+        "apb-pocket-right": "#c8867e",
+        "apb-notch-right": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phytochrome-photoreceptor",
+      "gid1-della-complex",
+      "promoter"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "populus-tree-sapling",
+  "name": "Populus trichocarpa Poplar Woody Model Sapling",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Populus trichocarpa",
+    "poplar",
+    "woody model tree",
+    "forest tree",
+    "deltoid leaf",
+    "secondary growth"
+  ],
+  "description": {
+    "biology": "Woody forest-tree genomic model *Populus trichocarpa* (black cottonwood / poplar) sapling featuring a straight tapering woody trunk (`#poplar-trunk`), forked branches (`#poplar-branches`), a lush crown of nine deltoid-ovate petiolate leaves with pinnate venation (`#poplar-canopy`), and a branched woody taproot-lateral root flare (`#poplar-roots-front`, `#poplar-roots-rear`).",
+    "parts": {
+      "poplar-roots-rear": "Background spreading woody lateral roots",
+      "poplar-roots-front": "Foreground woody taproot and branched lateral roots",
+      "canopy-rear": "Shaded rear deltoid-ovate poplar leaves adding crown depth",
+      "woody-frame": "Slender tapered woody poplar trunk and ascending branches",
+      "canopy-mid": "Luminous mid-canopy deltoid poplar leaves",
+      "canopy-sunlit": "Sunlit young apical crown leaves",
+      "leaf-veins": "Delicate central midribs on foreground poplar leaves"
+    },
+    "scope": "Woody perennial model tree for secondary-growth and lignin-biosynthesis panels; pairs with `woody-stem-cambium` and `tree-sapling-whole`."
+  },
+  "palettes": [
+    {
+      "id": "poplar-summer",
+      "name": "Summer Poplar Canopy",
+      "rationale": "Luminous airy three-tone poplar canopy over a warm woody trunk and root network matching tree-sapling-whole.",
+      "fills": {
+        "poplar-roots-rear": "#d4c2a3",
+        "poplar-roots-front": "#a0825d",
+        "canopy-rear": "#8bbb9a",
+        "woody-frame": "#a0825d",
+        "canopy-mid": "#c1dcc9",
+        "canopy-sunlit": "#e8f3eb",
+        "leaf-veins": "#4b8b5e"
+      }
+    },
+    {
+      "id": "poplar-autumn",
+      "name": "Autumn Golden Poplar",
+      "rationale": "Golden-amber senescing poplar foliage for seasonal dormancy and wood-formation figures.",
+      "fills": {
+        "poplar-roots-rear": "#d4c2a3",
+        "poplar-roots-front": "#a0825d",
+        "canopy-rear": "#c89c7e",
+        "woody-frame": "#a0825d",
+        "canopy-mid": "#e7dab6",
+        "canopy-sunlit": "#f7f2e3",
+        "leaf-veins": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "woody-stem-cambium",
+      "tree-sapling-whole"
+    ]
+  }
+}

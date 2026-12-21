@@ -1,6 +1,6 @@
 # svgcase MCP Server
 
-Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase](https://svgcase.svguest.online/) scientific vector illustration library (**700+ Mineral Plate elements** across biology, omics, and AI/ML schematics, CC BY 4.0). Zero runtime dependencies.
+Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase](https://svgcase.svguest.online/) scientific vector illustration library (**760+ Mineral Plate elements** across biology, omics, and AI/ML schematics, CC BY 4.0). Zero runtime dependencies.
 
 ## Transports
 

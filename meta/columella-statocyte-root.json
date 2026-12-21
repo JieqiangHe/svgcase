@@ -1,0 +1,80 @@
+{
+  "id": "columella-statocyte-root",
+  "name": "Root-Cap Columella Statocyte (Gravity Sensing & PIN3)",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "columella statocyte",
+    "gravitropism",
+    "statolith",
+    "amyloplast",
+    "root cap",
+    "PIN3 polarization",
+    "gravity sensing"
+  ],
+  "description": {
+    "biology": "Root-cap gravity-sensing columella statocyte cell illustrating starch–statolith gravitropism. Dense starch-filled amyloplast statoliths (`#amyloplast-statoliths`) sediment along the gravity vector (`#gravity-arrow`) onto the basal cortical ER cushion, opposite the upper nucleus (`#statocyte-nucleus`), triggering asymmetric polar relocation of `PIN3/PIN7` auxin efflux carriers (`#polarized-pin3`) along the lower plasma membrane.",
+    "parts": {
+      "statocyte-cell": "Root-cap columella cell wall and plasma-membrane-bounded cytoplasm",
+      "statocyte-nucleus": "Apically positioned cell nucleus with nucleolus",
+      "cortical-er": "Basal cortical endoplasmic reticulum cisternae receiving statolith pressure",
+      "amyloplast-statoliths": "Dense starch-filled amyloplast statoliths sedimented along the gravity vector",
+      "pin3-carriers": "Polarized basal PIN3/PIN7 auxin efflux carriers redirecting auxin flow",
+      "gravity-vector": "Downward gravity vector arrow (g)"
+    },
+    "scope": "Clean label-light root-cap gravitropism cell (retains only the `g` vector symbol); pairs with `amyloplast-statolith`, `pin-auxin-efflux-carrier`, and `root-tip-longitudinal`."
+  },
+  "palettes": [
+    {
+      "id": "gravitropism-statocyte",
+      "name": "Gravitropic Statocyte",
+      "rationale": "Warm earth cell wall, bright cytoplasm, violet nucleus, golden starch statoliths, teal ER cisternae, and emerald basal PIN carriers.",
+      "fills": {
+        "cell-wall": "#d4c2a3",
+        "cell-cytoplasm": "#e8f3eb",
+        "nucleus-body": "#ccc5d8",
+        "nucleolus-core": "#655681",
+        "cortical-er": "#c2dbd8",
+        "statolith-1": "#cdb779",
+        "statolith-2": "#e7dab6",
+        "statolith-3": "#cdb779",
+        "statolith-4": "#e7dab6",
+        "statolith-5": "#e7dab6",
+        "statolith-6": "#cdb779",
+        "statolith-7": "#e7dab6",
+        "pin3-carriers": "#8bbb9a",
+        "gravity-shaft": "#6e5638"
+      }
+    },
+    {
+      "id": "lateral-relocation",
+      "name": "Gravistimulated Contrast",
+      "rationale": "High-contrast blue-violet statocyte framing amber statoliths and crimson-highlighted auxin efflux.",
+      "fills": {
+        "cell-wall": "#cbcfd2",
+        "cell-cytoplasm": "#e7edf3",
+        "nucleus-body": "#ccc5d8",
+        "nucleolus-core": "#655681",
+        "cortical-er": "#c0cedd",
+        "statolith-1": "#c89c7e",
+        "statolith-2": "#e7dab6",
+        "statolith-3": "#c89c7e",
+        "statolith-4": "#e7dab6",
+        "statolith-5": "#e7dab6",
+        "statolith-6": "#c89c7e",
+        "statolith-7": "#e7dab6",
+        "pin3-carriers": "#c8867e",
+        "gravity-shaft": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "amyloplast-statolith",
+      "pin-auxin-efflux-carrier",
+      "root-tip-longitudinal"
+    ]
+  }
+}

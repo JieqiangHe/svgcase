@@ -1,0 +1,88 @@
+{
+  "id": "endodermis-casparian-strip",
+  "name": "Root Endodermis & Casparian Strip Radial Barrier",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Casparian strip",
+    "endodermis",
+    "apoplastic barrier",
+    "symplastic transport",
+    "lignin suberin",
+    "root radial transport"
+  ],
+  "description": {
+    "biology": "Root radial solute-transport barrier from cortex (`#cortex-cells`) across the endodermis (`#endodermis-cells`) into the pericycle (`#pericycle-layer`) and stele xylem (`#xylem-stele-wall`). Lignin- and suberin-impregnated Casparian strip bands (`#casparian-strip-bands`) sealing the radial/transverse endodermal cell walls abruptly block apoplastic bypass flow (`#apoplast-blocked-path`, `#apoplast-stop-bar`), forcing ions and water through selective symplastic/transmembrane passage (`#symplast-route`) to reach the xylem.",
+    "parts": {
+      "cortex-cells": "Root cortical parenchyma cells with cell walls framing apoplastic and symplastic routes",
+      "endodermis-cells": "Endodermal cell layer controlling selective radial solute entry into the stele",
+      "casparian-bands": "Lignin-suberin Casparian strip bands waterproofing radial anticlinal walls",
+      "pericycle-cell": "Pericycle layer between endodermis and vascular xylem",
+      "stele-xylem": "Stele xylem vessel receiving selectively filtered water and mineral ions",
+      "apoplastic-route": "Apoplastic extracellular pathway arrested cleanly at the Casparian strip barrier",
+      "symplastic-route": "Selective symplastic/transmembrane pathway passing through the endodermis into the xylem"
+    },
+    "scope": "Radial root endodermal barrier mechanism; pairs with `root-cross-section-dicot`, `xylem-vessel-tracheid`, and `hkt1-na-transporter`."
+  },
+  "palettes": [
+    {
+      "id": "casparian-barrier",
+      "name": "Casparian Strip Barrier",
+      "rationale": "Warm earth cortex, emerald endodermis, crimson Casparian bands blocking the red apoplastic arrow, and blue symplastic entry into xylem.",
+      "fills": {
+        "cortex-wall-1": "#d4c2a3",
+        "cortex-wall-2": "#d4c2a3",
+        "cortex-wall-3": "#d4c2a3",
+        "cortex-cyto-1": "#f7f2e3",
+        "cortex-cyto-2": "#f7f2e3",
+        "cortex-cyto-3": "#f7f2e3",
+        "endo-wall-1": "#8bbb9a",
+        "endo-wall-2": "#8bbb9a",
+        "endo-wall-3": "#8bbb9a",
+        "endo-cyto-1": "#e8f3eb",
+        "endo-cyto-2": "#e8f3eb",
+        "endo-cyto-3": "#e8f3eb",
+        "casparian-bands": "#98473e",
+        "pericycle-cell": "#f7f2e3",
+        "xylem-outer": "#a0825d",
+        "xylem-lumen": "#e7edf3",
+        "apoplastic-route": "#98473e",
+        "symplast-arrow": "#4b698b"
+      }
+    },
+    {
+      "id": "suberin-fluor",
+      "name": "Fluorol-Yellow Suberin",
+      "rationale": "High-contrast ochre suberin-lignin barrier against teal endodermis and steel-blue stele.",
+      "fills": {
+        "cortex-wall-1": "#d4c2a3",
+        "cortex-wall-2": "#d4c2a3",
+        "cortex-wall-3": "#d4c2a3",
+        "cortex-cyto-1": "#ffffff",
+        "cortex-cyto-2": "#ffffff",
+        "cortex-cyto-3": "#ffffff",
+        "endo-wall-1": "#8db9b3",
+        "endo-wall-2": "#8db9b3",
+        "endo-wall-3": "#8db9b3",
+        "endo-cyto-1": "#e8f2f1",
+        "endo-cyto-2": "#e8f2f1",
+        "endo-cyto-3": "#e8f2f1",
+        "casparian-bands": "#98623e",
+        "pericycle-cell": "#f7f2e3",
+        "xylem-outer": "#89a1bd",
+        "xylem-lumen": "#e7edf3",
+        "apoplastic-route": "#98473e",
+        "symplast-arrow": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-cross-section-dicot",
+      "xylem-vessel-tracheid",
+      "hkt1-na-transporter"
+    ]
+  }
+}

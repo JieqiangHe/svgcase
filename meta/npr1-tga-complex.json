@@ -1,0 +1,88 @@
+{
+  "id": "npr1-tga-complex",
+  "name": "NPR1–TGA Salicylic Acid Transcriptional Coactivator Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "NPR1",
+    "TGA",
+    "TGA3",
+    "salicylic acid receptor",
+    "SA receptor",
+    "SAR",
+    "systemic acquired resistance",
+    "as-1 element"
+  ],
+  "description": {
+    "biology": "Salicylic acid (`SA`) transcriptional coactivator complex mediating systemic acquired resistance (`SAR`). A butterfly-shaped `NPR1` homodimer — formed by a central `BTB` core (`#npr1-btb-core`), ribbed ankyrin-repeat wings (`#npr1-ank-left`, `#npr1-ank-right`), and distal SA-binding domains (`#npr1-sbd-left`, `#npr1-sbd-right`) cradling two `SA` ligands (`#sa-ligand-1`, `#sa-ligand-2`) — bridges a scissor-shaped `TGA` bZIP transcription factor dimer (`#tga-left`, `#tga-right`) bound to the `as-1` (`TGACG`) promoter motif (`#as1-element`).",
+    "parts": {
+      "as1-dna-backbone": "Double-stranded promoter DNA flanking the `as-1` motif.",
+      "as1-element": "`as-1` (`TGACG`) salicylic-acid-responsive promoter DNA element.",
+      "dna-rungs": "Base-pair rungs along the promoter duplex.",
+      "tga-left": "Left subunit of the `TGA` bZIP dimer gripping DNA.",
+      "tga-right": "Right subunit of the `TGA` bZIP dimer gripping DNA.",
+      "npr1-btb-core": "Central `NPR1` `BTB/POZ` dimerization core.",
+      "npr1-btb-groove": "Dimer interface groove across the `BTB` core.",
+      "npr1-ank-left": "Left ankyrin-repeat wing of `NPR1`.",
+      "npr1-ank-right": "Right ankyrin-repeat wing of `NPR1`.",
+      "npr1-sbd-left": "Left C-terminal SA-binding domain (`SBD`).",
+      "npr1-sbd-right": "Right C-terminal SA-binding domain (`SBD`).",
+      "sa-ligand-1": "Bound salicylic acid (`SA`) in the left `SBD`.",
+      "sa-ligand-2": "Bound salicylic acid (`SA`) in the right `SBD`.",
+      "label-sa1": "Ligand symbol `SA` (left).",
+      "label-sa2": "Ligand symbol `SA` (right)."
+    },
+    "scope": "Clean label-light SA transcriptional coactivator complex (retains only `SA` symbols); pairs with `salicylic-acid`, `promoter`, and `nlr-resistosome`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sa-immunity",
+      "name": "Mineral SA Immunity (Teal / Coral / Violet)",
+      "rationale": "Teal NPR1 butterfly dimer cradling coral-red SA ligands, violet TGA bZIP scissor, and steel-blue as-1 promoter DNA.",
+      "fills": {
+        "as1-dna-backbone": "#e7edf3",
+        "as1-element": "#c0cedd",
+        "dna-rungs": "#4b698b",
+        "tga-left": "#9f93b4",
+        "tga-right": "#9f93b4",
+        "npr1-btb-core": "#c2dbd8",
+        "npr1-btb-groove": "#8db9b3",
+        "npr1-ank-left": "#c2dbd8",
+        "npr1-ank-right": "#c2dbd8",
+        "npr1-sbd-left": "#e8f2f1",
+        "npr1-sbd-right": "#e8f2f1",
+        "sa-ligand-1": "#c8867e",
+        "sa-ligand-2": "#c8867e"
+      }
+    },
+    {
+      "id": "sar-sage-amber",
+      "name": "SAR Sage & Amber",
+      "rationale": "Sage NPR1 with warm amber SA and blue TGA for plant immunity overview diagrams.",
+      "fills": {
+        "as1-dna-backbone": "#ebedef",
+        "as1-element": "#cbcfd2",
+        "dna-rungs": "#606b76",
+        "tga-left": "#89a1bd",
+        "tga-right": "#89a1bd",
+        "npr1-btb-core": "#c1dcc9",
+        "npr1-btb-groove": "#8bbb9a",
+        "npr1-ank-left": "#c1dcc9",
+        "npr1-ank-right": "#c1dcc9",
+        "npr1-sbd-left": "#e8f3eb",
+        "npr1-sbd-right": "#e8f3eb",
+        "sa-ligand-1": "#c89c7e",
+        "sa-ligand-2": "#c89c7e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "salicylic-acid",
+      "promoter",
+      "nlr-resistosome"
+    ]
+  }
+}

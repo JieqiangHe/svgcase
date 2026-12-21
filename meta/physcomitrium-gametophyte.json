@@ -1,0 +1,85 @@
+{
+  "id": "physcomitrium-gametophyte",
+  "name": "Physcomitrium patens Moss Gametophyte & Sporophyte",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Physcomitrium patens",
+    "Physcomitrella patens",
+    "moss model",
+    "protonema",
+    "gametophore",
+    "sporophyte",
+    "calyptra",
+    "bryophyte"
+  ],
+  "description": {
+    "biology": "Model moss *Physcomitrium patens* (`Physcomitrella`) showing filamentous branching protonema (`#protonema-base`), an upright leafy gametophore (`#gametophore-stem`, `#gametophore-leaves`) with central leaf costae (`#leaf-costae`), and a terminal diploid sporophyte (`#sporophyte-seta`) bearing a globose spore capsule (`#spore-capsule`) capped by a conical calyptra (`#calyptra-hood`).",
+    "parts": {
+      "protonema-base": "Branching green protonema filaments and silky anchoring rhizoids",
+      "sporophyte-seta": "Hair-slender curved sporophyte stalk bearing the spore capsule",
+      "phyllids-rear": "Rear spirally arranged translucent-green moss phyllids",
+      "gametophore-stem": "Slender central leafy gametophore shoot",
+      "phyllids-front": "Delicate foreground ovate-acuminate moss phyllids",
+      "phyllid-costae": "Single central costa midribs along foreground phyllids",
+      "spore-capsule": "Smooth pyriform golden spore urn with pigmented operculum rim and conical calyptra"
+    },
+    "scope": "Flagship moss model for gene-targeting and land-plant evolution figures; pairs with `marchantia-thallus-gemma`."
+  },
+  "palettes": [
+    {
+      "id": "moss-sporophyte",
+      "name": "Fruiting Moss Sporophyte",
+      "rationale": "Airy translucent-green Physcomitrium patens shoot crowned by a warm golden-ochre capsule.",
+      "fills": {
+        "rhizoid-1": "#d4c2a3",
+        "rhizoid-2": "#d4c2a3",
+        "rhizoid-3": "#d4c2a3",
+        "rhizoid-4": "#d4c2a3",
+        "protonema-fil-1": "#8bbb9a",
+        "protonema-fil-2": "#8bbb9a",
+        "protonema-fil-3": "#8bbb9a",
+        "protonema-fil-4": "#8bbb9a",
+        "sporophyte-seta": "#c89c7e",
+        "phyllids-rear": "#8bbb9a",
+        "gametophore-stem": "#4b8b5e",
+        "phyllids-front": "#c1dcc9",
+        "phyllid-costae": "#4b8b5e",
+        "capsule-urn": "#e3caba",
+        "capsule-rim": "#98473e",
+        "capsule-calyptra": "#e7dab6"
+      }
+    },
+    {
+      "id": "young-capsule",
+      "name": "Developing Green Capsule",
+      "rationale": "Immature green photosynthetic spore capsule prior to browning.",
+      "fills": {
+        "rhizoid-1": "#d4c2a3",
+        "rhizoid-2": "#d4c2a3",
+        "rhizoid-3": "#d4c2a3",
+        "rhizoid-4": "#d4c2a3",
+        "protonema-fil-1": "#8bbb9a",
+        "protonema-fil-2": "#8bbb9a",
+        "protonema-fil-3": "#8bbb9a",
+        "protonema-fil-4": "#8bbb9a",
+        "sporophyte-seta": "#8bbb9a",
+        "phyllids-rear": "#8bbb9a",
+        "gametophore-stem": "#4b8b5e",
+        "phyllids-front": "#c1dcc9",
+        "phyllid-costae": "#4b8b5e",
+        "capsule-urn": "#c1dcc9",
+        "capsule-rim": "#9a813c",
+        "capsule-calyptra": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "marchantia-thallus-gemma",
+      "arabidopsis-rosette"
+    ]
+  }
+}

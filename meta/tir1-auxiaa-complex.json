@@ -1,0 +1,82 @@
+{
+  "id": "tir1-auxiaa-complex",
+  "name": "SCF(TIR1/AFB)–Aux/IAA Auxin Receptor Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "TIR1",
+    "AFB",
+    "SCF TIR1",
+    "Aux/IAA",
+    "auxin receptor",
+    "molecular glue",
+    "auxin signaling",
+    "ubiquitination"
+  ],
+  "description": {
+    "biology": "Nuclear auxin co-receptor complex `SCF(TIR1/AFB)` acting as a molecular-glue ubiquitin E3 ligase. The curved `CUL1` cullin scaffold (`#cul1-arch`) bridges the `ASK1/SKP1` adaptor (`#ask1-adaptor`) and `RBX1` RING subunit (`#rbx1-ring`) carrying an `E2~Ub` conjugate (`#e2-ub-lobe`, `#ub-bead`). Indole-3-acetic acid (`#iaa-molecular-glue`) fills the base of the sculpted `TIR1` LRR horseshoe pocket (`#tir1-fbox-lrr`, `#tir1-pocket-lining`), creating a continuous hydrophobic interface that glues the `Aux/IAA` Domain II degron (`#auxiaa-degron`) for K48 polyubiquitination and derepression of `ARF` transcription factors.",
+    "parts": {
+      "cul1-arch": "Curved `CUL1` cullin scaffold arch with helical-repeat facets.",
+      "ask1-adaptor": "`ASK1/SKP1` adaptor linking `CUL1` to the `TIR1` F-box.",
+      "rbx1-ring": "`RBX1` RING-finger subunit recruiting the `E2` conjugating enzyme.",
+      "e2-ub-lobe": "Ubiquitin-conjugating `E2` enzyme lobe.",
+      "ub-bead": "Activated ubiquitin (`Ub`) moiety poised for transfer.",
+      "tir1-fbox-lrr": "Sculpted `TIR1/AFB` LRR horseshoe F-box receptor.",
+      "tir1-pocket-lining": "Inner concave auxin-binding pocket lining inside `TIR1`.",
+      "iaa-molecular-glue": "Auxin (`IAA`) molecular glue wedged between `TIR1` and `Aux/IAA`.",
+      "auxiaa-degron": "Captured `Aux/IAA` Domain II degron bridged into the `TIR1` pocket.",
+      "ub-transfer-arc": "Curved ubiquitin transfer trajectory onto `Aux/IAA`.",
+      "ub-transfer-tip": "Arrowhead of ubiquitin transfer.",
+      "label-iaa": "Ligand symbol `IAA`."
+    },
+    "scope": "Clean label-light nuclear auxin perception E3 complex (retains only the `IAA` ligand symbol for free external protein annotation); pairs with `auxin-iaa`, `arf-auxin-factor`, `scf-ubiquitin-ligase`, and `polyub-k48`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-auxin-glue",
+      "name": "Mineral Auxin Glue (Blue / Teal / Gold)",
+      "rationale": "Blue CUL1–ASK1 scaffold, deep-teal TIR1 horseshoe with mint pocket lining, luminous ochre IAA molecular glue, ivory Aux/IAA degron, and violet RBX1–Ub arm.",
+      "fills": {
+        "cul1-arch": "#c0cedd",
+        "ask1-adaptor": "#c0cedd",
+        "rbx1-ring": "#9f93b4",
+        "e2-ub-lobe": "#ece9f1",
+        "ub-bead": "#e3caba",
+        "tir1-fbox-lrr": "#8db9b3",
+        "tir1-pocket-lining": "#c2dbd8",
+        "iaa-molecular-glue": "#e7dab6",
+        "auxiaa-degron": "#ffffff",
+        "ub-transfer-arc": "#98473e",
+        "ub-transfer-tip": "#98473e"
+      }
+    },
+    {
+      "id": "herbarium-sage-terracotta",
+      "name": "Herbarium Sage & Terracotta",
+      "rationale": "Sage TIR1 pocket with coral-terracotta IAA glue and neutral cullin arch for multi-hormone comparative figures.",
+      "fills": {
+        "cul1-arch": "#cbcfd2",
+        "ask1-adaptor": "#cbcfd2",
+        "rbx1-ring": "#89a1bd",
+        "e2-ub-lobe": "#e7edf3",
+        "ub-bead": "#e7dab6",
+        "tir1-fbox-lrr": "#8bbb9a",
+        "tir1-pocket-lining": "#c1dcc9",
+        "iaa-molecular-glue": "#e2bfbb",
+        "auxiaa-degron": "#ffffff",
+        "ub-transfer-arc": "#98623e",
+        "ub-transfer-tip": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "auxin-iaa",
+      "arf-auxin-factor",
+      "scf-ubiquitin-ligase",
+      "polyub-k48"
+    ]
+  }
+}

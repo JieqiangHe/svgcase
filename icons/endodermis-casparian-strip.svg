@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="endodermis-casparian-strip">
+    <g id="cortex-cells">
+      <rect id="cortex-wall-1" class="fill-accent ink" x="26" y="30" width="62" height="58" rx="10" />
+      <rect id="cortex-cyto-1" class="fill ink detail" x="34" y="38" width="46" height="42" rx="6" />
+      <rect id="cortex-wall-2" class="fill-accent ink" x="26" y="98" width="62" height="58" rx="10" />
+      <rect id="cortex-cyto-2" class="fill ink detail" x="34" y="106" width="46" height="42" rx="6" />
+      <rect id="cortex-wall-3" class="fill-accent ink" x="26" y="166" width="62" height="58" rx="10" />
+      <rect id="cortex-cyto-3" class="fill ink detail" x="34" y="174" width="46" height="42" rx="6" />
+    </g>
+    <g id="endodermis-cells">
+      <rect id="endo-wall-1" class="fill-deep ink" x="96" y="30" width="54" height="58" rx="10" />
+      <rect id="endo-cyto-1" class="fill-accent ink detail" x="103" y="37" width="40" height="44" rx="6" />
+      <rect id="endo-wall-2" class="fill-deep ink" x="96" y="98" width="54" height="58" rx="10" />
+      <rect id="endo-cyto-2" class="fill-accent ink detail" x="103" y="105" width="40" height="44" rx="6" />
+      <rect id="endo-wall-3" class="fill-deep ink" x="96" y="166" width="54" height="58" rx="10" />
+      <rect id="endo-cyto-3" class="fill-accent ink detail" x="103" y="173" width="40" height="44" rx="6" />
+    </g>
+    <g id="casparian-bands">
+      <rect id="casparian-band-1" class="fill-deep ink detail" x="113" y="27" width="20" height="10" rx="4" />
+      <rect id="casparian-band-2" class="fill-deep ink detail" x="113" y="89" width="20" height="10" rx="4" />
+      <rect id="casparian-band-3" class="fill-deep ink detail" x="113" y="157" width="20" height="10" rx="4" />
+      <rect id="casparian-band-4" class="fill-deep ink detail" x="113" y="223" width="20" height="10" rx="4" />
+    </g>
+    <rect id="pericycle-cell" class="fill ink" x="158" y="30" width="24" height="194" rx="8" />
+    <g id="stele-xylem">
+      <rect id="xylem-outer" class="fill-deep ink" x="190" y="30" width="40" height="194" rx="8" />
+      <rect id="xylem-lumen" class="fill ink detail" x="198" y="38" width="24" height="178" rx="4" />
+    </g>
+    <g id="apoplastic-route">
+      <path id="apoplast-arrow" class="ink" fill="none" d="M24 93 H108" />
+      <path id="apoplast-block" class="ink" fill="none" d="M108 86 V100" />
+    </g>
+    <g id="symplastic-route">
+      <path id="symplast-arrow" class="ink" fill="none" d="M24 195 H206" />
+      <polygon id="symplast-head" class="solid" points="200,189 212,195 200,201" />
+    </g>
+  </g>
+</svg>

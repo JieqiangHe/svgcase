@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="uav-phenotyping-drone">
+    <g id="scan-swath">
+      <path id="swath-beam" class="fill" d="M106 140 L150 140 L214 226 L42 226 Z" />
+      <path id="swath-beam-edge-l" class="ink detail" fill="none" d="M106 140 L42 226" />
+      <path id="swath-beam-edge-r" class="ink detail" fill="none" d="M150 140 L214 226" />
+      <path id="grid-h1" class="ink detail" fill="none" d="M84 170 L172 170" />
+      <path id="grid-h2" class="ink detail" fill="none" d="M64 198 L192 198" />
+      <path id="grid-h3" class="ink detail" fill="none" d="M42 226 L214 226" />
+      <path id="grid-v1" class="ink detail" fill="none" d="M114 170 L86 226" />
+      <path id="grid-v2" class="ink detail" fill="none" d="M128 170 L128 226" />
+      <path id="grid-v3" class="ink detail" fill="none" d="M142 170 L170 226" />
+    </g>
+    <g id="landing-skids">
+      <path id="skid-left" class="ink" fill="none" d="M90 112 L78 148 L66 148" />
+      <path id="skid-right" class="ink" fill="none" d="M166 112 L178 148 L190 148" />
+    </g>
+    <g id="rotor-arms">
+      <path id="arm-left" class="fill-deep ink" d="M84 86 L46 78 L46 88 L82 98 Z" />
+      <path id="arm-right" class="fill-deep ink" d="M172 86 L210 78 L210 88 L174 98 Z" />
+      <rect id="motor-left" class="fill-deep ink" x="40" y="68" width="14" height="24" rx="4" />
+      <rect id="motor-right" class="fill-deep ink" x="202" y="68" width="14" height="24" rx="4" />
+      <ellipse id="rotor-left" class="fill ink detail" cx="47" cy="64" rx="26" ry="5" />
+      <ellipse id="rotor-right" class="fill ink detail" cx="209" cy="64" rx="26" ry="5" />
+    </g>
+    <g id="uav-fuselage">
+      <path id="rtk-mast" class="ink" fill="none" d="M128 54 L128 70" />
+      <path id="rtk-dome" class="fill-accent ink" d="M114 54 C114 42 142 42 142 54 Z" />
+      <path id="airframe-body" class="fill-accent ink" d="M74 88 C78 74 98 68 128 68 C158 68 178 74 182 88 L174 112 C164 116 92 116 82 112 Z" />
+      <path id="airframe-top-hl" class="fill" d="M86 80 C96 73 114 71 128 71 C142 71 160 73 170 80 C156 84 100 84 86 80 Z" />
+      <path id="airframe-belly" class="fill-deep" d="M82 104 L174 104 L172 111 C156 114 100 114 84 111 Z" />
+    </g>
+    <g id="multispectral-gimbal">
+      <rect id="gimbal-mount" class="fill-deep ink detail" x="116" y="114" width="24" height="8" rx="3" />
+      <rect id="camera-housing" class="fill-deep ink" x="100" y="122" width="56" height="20" rx="6" />
+      <circle id="lens-green" class="fill-accent ink detail" cx="112" cy="132" r="5" />
+      <circle id="lens-red" class="fill-accent ink detail" cx="128" cy="132" r="5" />
+      <circle id="lens-nir" class="fill-accent ink detail" cx="144" cy="132" r="5" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "id": "uvr8-uvb-photoreceptor",
+  "name": "UVR8 UV-B Photoreceptor Monomerization & COP1 Binding",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "UVR8",
+    "COP1",
+    "UV-B photoreceptor",
+    "beta propeller",
+    "tryptophan pyramid",
+    "WD40",
+    "photomorphogenesis"
+  ],
+  "description": {
+    "biology": "Plant UV-B photoreceptor `UVR8` monomerization and `COP1` recruitment. Excitation of the intrinsic tryptophan pyramid (`#uvr8-trp-a`, `#uvr8-trp-triad-a`) by UV-B photons (`#uvb-photon-wave`) breaks salt bridges across the 7-bladed β-propeller homodimer (`#uvr8-monomer-a`, `#uvr8-monomer-b`), releasing active monomers whose C-terminal C27 tail (`#uvr8-c27-tail`) docks directly into the 7-bladed WD40 β-propeller of `COP1` (`#cop1-wd40`).",
+    "parts": {
+      "uvb-photon-wave": "Incoming UV-B photon excitation bolt.",
+      "uvb-photon-tip": "UV-B photon arrowhead.",
+      "uvr8-monomer-a": "Left sculpted 7-bladed β-propeller `UVR8` monomer.",
+      "uvr8-blades-a": "Seven β-propeller blade seams on left `UVR8`.",
+      "uvr8-trp-a": "Central tryptophan chromophore hub of left `UVR8`.",
+      "uvr8-trp-triad-a": "Tryptophan triad (`Trp285/233/337`) chromophore core.",
+      "uvr8-monomer-b": "Photoactivated right 7-bladed β-propeller `UVR8` monomer.",
+      "uvr8-blades-b": "Seven β-propeller blade seams on right `UVR8`.",
+      "uvr8-trp-b": "Excited tryptophan chromophore hub of active `UVR8`.",
+      "uvr8-trp-triad-b": "Photoexcited tryptophan triad core.",
+      "split-arrow": "Dimer-to-monomer photo-dissociation arrow.",
+      "split-tip": "Dissociation arrowhead.",
+      "uvr8-c27-tail": "C-terminal C27 peptide tail engaging `COP1`.",
+      "cop1-wd40": "7-bladed WD40 β-propeller domain of `COP1` E3 ligase.",
+      "cop1-blades": "WD40 β-propeller blade divisions.",
+      "cop1-core": "Central axial channel of the `COP1` WD40 ring.",
+      "label-uvb": "Photoreception cue `UV-B`."
+    },
+    "scope": "Clean label-light UV-B photoreceptor complex (retains only `UV-B`); pairs with `cue-uv-radiation` and `phytochrome-photoreceptor`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-uvb-violet",
+      "name": "Mineral UV-B (Teal / Violet / Gold)",
+      "rationale": "Teal resting and deeper photoactivated UVR8 7-blade rosettes with gold Trp triads, violet UV-B bolt, and lavender COP1 WD40 ring.",
+      "fills": {
+        "uvb-photon-wave": "#655681",
+        "uvb-photon-tip": "#655681",
+        "uvr8-monomer-a": "#c2dbd8",
+        "uvr8-blades-a": "#4d8981",
+        "uvr8-trp-a": "#f7f2e3",
+        "uvr8-trp-triad-a": "#9a813c",
+        "uvr8-monomer-b": "#8db9b3",
+        "uvr8-blades-b": "#4d8981",
+        "uvr8-trp-b": "#e7dab6",
+        "uvr8-trp-triad-b": "#98623e",
+        "split-arrow": "#4d8981",
+        "split-tip": "#4d8981",
+        "uvr8-c27-tail": "#4d8981",
+        "cop1-wd40": "#ccc5d8",
+        "cop1-blades": "#655681",
+        "cop1-core": "#ffffff"
+      }
+    },
+    {
+      "id": "photomorph-blue-amber",
+      "name": "Photomorphogenesis Blue & Amber",
+      "rationale": "Steel-blue UVR8 rosettes with warm ochre COP1 ring for light-signaling network panels.",
+      "fills": {
+        "uvb-photon-wave": "#655681",
+        "uvb-photon-tip": "#655681",
+        "uvr8-monomer-a": "#c0cedd",
+        "uvr8-blades-a": "#4b698b",
+        "uvr8-trp-a": "#f7f2e3",
+        "uvr8-trp-triad-a": "#98623e",
+        "uvr8-monomer-b": "#89a1bd",
+        "uvr8-blades-b": "#4b698b",
+        "uvr8-trp-b": "#e7dab6",
+        "uvr8-trp-triad-b": "#98473e",
+        "split-arrow": "#4b698b",
+        "split-tip": "#4b698b",
+        "uvr8-c27-tail": "#4b698b",
+        "cop1-wd40": "#e3caba",
+        "cop1-blades": "#98623e",
+        "cop1-core": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-uv-radiation",
+      "phytochrome-photoreceptor"
+    ]
+  }
+}

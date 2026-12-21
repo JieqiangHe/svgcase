@@ -26,14 +26,15 @@ description: Draw or edit scientific vector illustrations (molecules, chromatin,
    - Keep geometry inside `[18, 238]`, with integer coordinates and no `scale()`.
    - Compact shapes fill 85–88 % of the safe area; elongated shapes may fill up to 100 %.
 2. **Projection**: one per plate. Use 2D orthographic profiles; use 2.5D oblique only for helical wrapping or barrel topology.
-3. **Parts**: one closed path per part, each with a unique kebab-case `#id`. No gradients, filters, `<clipPath>` shading, gloss arcs, or dangling strokes.
+3. **Parts & Connections**: one closed path per part, each with a unique kebab-case `#id`. No gradients, filters, `<clipPath>` shading, floating crease/smiley arcs, or meaningless stray strokes/ticks. Connect protein/membrane domains with smoothly flared organic necks and plump rounded lobes (never thin rigid stick wires, stacked flat bricks, or sharp 90° U-brackets).
 4. **Mono edition**: use the verbatim `.ink / .solid / .fill / .fill-accent / .fill-deep / .detail` style block. Tones encode structure, never light.
 5. **Color edition**:
-   - fills come only from the 9 × 4 Mineral tokens, with tone parity to Mono;
+   - fills come only from the 9 × 4 Mineral tokens (`0 errors, 0 warnings`), with tone parity to Mono;
    - outlines are **tonal** (a darker shade of each fill), not black.
-6. **Detail**: D2 standard by default. Use D3 only for anatomical sections and D1 for marks or small molecules. Remove anything unreadable at 64 px.
-7. **Labels**: at most 3, sizes `24 / 14 / 12` only, canonical notation only (`5′`, `Cas9`, `m6A`, `Na+`), never captions.
-8. **Science first**: correct topology, stoichiometry, polarity, handedness, and membrane sidedness. See `DESIGN.md` §11.
+6. **Botanical & Histological Craft**: draw plants and crops with airy, organic BioRender-inspired clarity (100% original Mineral Plate SVG) using smooth `C`/`Q` curves, crisp `1 px` (`.ink.detail`) leaf/floret outlines, rear/front tone depth (never harsh half-leaf split dark triangles), and true rounded annular cellular tiles in circular sections. Plant–biotic and phenotyping icons bridge smoothly between botanical and molecular styles.
+7. **Detail**: D2 standard by default. Use D3 only for anatomical sections and D1 for marks or small molecules. Remove anything unreadable at 64 px.
+8. **Labels**: at most 3, sizes `24 / 14 / 12` only, essential functional symbols only (ligands, ions, `P`, `g`, track codes, scale ticks — omit redundant protein-name labels and captions).
+9. **Science first**: correct topology, stoichiometry, polarity, handedness, and membrane sidedness. See `DESIGN.md` §11.
 
 ## In the svgcase repository
 

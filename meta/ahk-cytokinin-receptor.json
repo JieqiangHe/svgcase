@@ -1,0 +1,125 @@
+{
+  "id": "ahk-cytokinin-receptor",
+  "name": "AHK2/3/4 Cytokinin Histidine-Kinase Receptor",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "AHK2",
+    "AHK3",
+    "AHK4",
+    "CRE1",
+    "WOL",
+    "CHASE domain",
+    "cytokinin receptor",
+    "histidine kinase",
+    "phosphorelay"
+  ],
+  "description": {
+    "biology": "ER/plasma-membrane cytokinin sensor histidine kinase (`AHK2/3/4`) homodimer docked to the `y = 104..152` lipid bilayer (lumen/apoplast UP, cytosol DOWN). A sculpted extracytosolic `CHASE` dimer (`#chase-left`, `#chase-right`) binds trans-zeatin (`#tz-ligand`) inside its central pocket (`#chase-pocket`), activating transmembrane signaling through four helices (`#ahk-tm-1`..`#ahk-tm-4`) to drive cytosolic histidine-kinase autophosphorylation (`#hk-dimer-left`, `#hk-dimer-right`) and intramolecular `His → Asp` phosphorelay (`#phosphorelay-arc`, `#phospho-badge`) onto the receiver domains (`#rd-domain-left`, `#rd-domain-right`).",
+    "parts": {
+      "er-mem-left": "Left ER/PM lipid bilayer (`y = 104..152`).",
+      "er-mem-left-mid": "Left bilayer midline.",
+      "er-mem-right": "Right ER/PM lipid bilayer (`y = 104..152`).",
+      "er-mem-right-mid": "Right bilayer midline.",
+      "ahk-tm-1": "First transmembrane helix of left `AHK` monomer.",
+      "ahk-tm-2": "Second transmembrane helix of left `AHK` monomer.",
+      "ahk-tm-3": "First transmembrane helix of right `AHK` monomer.",
+      "ahk-tm-4": "Second transmembrane helix of right `AHK` monomer.",
+      "chase-left": "Left `CHASE` cytokinin-sensing domain.",
+      "chase-right": "Right `CHASE` cytokinin-sensing domain.",
+      "chase-pocket": "Central cytokinin-binding cleft.",
+      "tz-ligand": "Bound trans-zeatin (`tZ`) cytokinin ligand.",
+      "hk-dimer-left": "Left cytosolic histidine-kinase (`DHp/CA`) lobe.",
+      "hk-dimer-right": "Right cytosolic histidine-kinase (`DHp/CA`) lobe.",
+      "rd-domain-left": "Left cytosolic receiver domain (`Asp`).",
+      "rd-domain-right": "Right cytosolic receiver domain (`Asp`).",
+      "phosphorelay-arc": "Intramolecular `His → Asp` phosphorelay trajectory.",
+      "phosphorelay-tip": "Phosphorelay arrowhead.",
+      "phospho-badge": "Transferred phosphate (`P`) badge.",
+      "label-tz": "Ligand symbol `tZ`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light membrane-docked cytokinin receptor (`y = 104..152`, retains only `tZ` and `P` symbols); pairs with `cytokinin-tz`, `receptor-histidine-kinase`, and `endoplasmic-reticulum`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ck-receptor",
+      "name": "Mineral Cytokinin Receptor (Teal / Blue / Violet)",
+      "rationale": "Teal CHASE/TM sensor cradling sage tZ cytokinin, blue histidine-kinase dimer, violet receiver lobes, and gold bilayer + P relay.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "ahk-tm-1": "#8db9b3",
+        "ahk-tm-2": "#8db9b3",
+        "ahk-tm-3": "#8db9b3",
+        "ahk-tm-4": "#8db9b3",
+        "chase-left": "#c2dbd8",
+        "chase-right": "#c2dbd8",
+        "chase-pocket": "#ffffff",
+        "tz-ligand": "#c1dcc9",
+        "hk-dimer-left": "#c0cedd",
+        "hk-dimer-right": "#c0cedd",
+        "rd-domain-left": "#9f93b4",
+        "rd-domain-right": "#9f93b4",
+        "phosphorelay-arc": "#98623e",
+        "phosphorelay-tip": "#98623e",
+        "phospho-badge": "#f7f2e3"
+      }
+    },
+    {
+      "id": "meristem-sage-teal",
+      "name": "Meristem Sage & Teal",
+      "rationale": "Sage CHASE with coral tZ and teal kinase-receiver relay for SAM/RAM development figures.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "ahk-tm-1": "#8bbb9a",
+        "ahk-tm-2": "#8bbb9a",
+        "ahk-tm-3": "#8bbb9a",
+        "ahk-tm-4": "#8bbb9a",
+        "chase-left": "#c1dcc9",
+        "chase-right": "#c1dcc9",
+        "chase-pocket": "#ffffff",
+        "tz-ligand": "#e2bfbb",
+        "hk-dimer-left": "#c2dbd8",
+        "hk-dimer-right": "#c2dbd8",
+        "rd-domain-left": "#89a1bd",
+        "rd-domain-right": "#89a1bd",
+        "phosphorelay-arc": "#9a813c",
+        "phosphorelay-tip": "#9a813c",
+        "phospho-badge": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cytokinin-tz",
+      "receptor-histidine-kinase",
+      "endoplasmic-reticulum"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "er-mem-left",
+      "er-mem-left-mid",
+      "er-mem-right",
+      "er-mem-right-mid"
+    ],
+    "schematicParts": [
+      "tz-ligand",
+      "phosphorelay-arc",
+      "phosphorelay-tip",
+      "phospho-badge",
+      "label-tz",
+      "label-p"
+    ]
+  }
+}

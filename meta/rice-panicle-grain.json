@@ -1,0 +1,79 @@
+{
+  "id": "rice-panicle-grain",
+  "name": "Rice Panicle & Grain (Oryza sativa)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "rice panicle",
+    "Oryza sativa",
+    "paddy grain",
+    "spikelet",
+    "caryopsis",
+    "grain yield",
+    "rice ear"
+  ],
+  "description": {
+    "biology": "Drooping mature *Oryza sativa* panicle bearing overlapping golden spikelets (`#panicle-spikelets`) along primary and secondary rachis branches (`#panicle-rachis`) emerging from the culm and flag leaf (`#rice-culm`, `#flag-leaf-blade`), paired below with a hulled paddy grain (`#hulled-paddy`) and dehusked brown/white caryopsis showing its basal embryo notch (`#dehusked-caryopsis`, `#embryo-notch`).",
+    "parts": {
+      "culm-sheath": "Upper rice culm and enclosing flag-leaf sheath",
+      "flag-leaf": "Gracefully arching flag leaf supplying assimilates to the panicle",
+      "lower-leaf": "Lower subtending grass blade",
+      "panicle-rachis": "Drooping primary panicle rachis branches",
+      "spikelets-rear": "Background golden rice spikelets giving dense panicle volume",
+      "spikelets-front": "Foreground mature golden rice spikelets",
+      "hulled-grain": "Enlarged rough-rice spikelet with basal glumes, ribbed lemma, and short apiculus awn",
+      "caryopsis-grain": "Dehulled caryopsis grain showing pearlescent endosperm and basal embryo notch"
+    },
+    "scope": "Mature rice panicle and grain-shape yield pair; pairs with `rice-plant` and `caryopsis-longitudinal`."
+  },
+  "palettes": [
+    {
+      "id": "golden-harvest",
+      "name": "Golden Harvest",
+      "rationale": "Luminous golden-amber Oryza sativa panicle and grain pair with fresh emerald flag leaf.",
+      "fills": {
+        "culm-sheath": "#8bbb9a",
+        "flag-leaf-blade": "#c1dcc9",
+        "flag-leaf-midrib": "#4b8b5e",
+        "lower-leaf-blade": "#8bbb9a",
+        "panicle-rachis": "#9a813c",
+        "spikelets-rear": "#cdb779",
+        "spikelets-front": "#e7dab6",
+        "grain-glumes": "#a0825d",
+        "grain-lemma": "#e7dab6",
+        "grain-rib": "#9a813c",
+        "grain-awn": "#9a813c",
+        "caryopsis-body": "#f7f2e3",
+        "caryopsis-embryo": "#cdb779"
+      }
+    },
+    {
+      "id": "milky-green",
+      "name": "Milky Grain-Filling Stage",
+      "rationale": "Chlorophyll-rich developing panicle during milky endosperm filling.",
+      "fills": {
+        "culm-sheath": "#8bbb9a",
+        "flag-leaf-blade": "#c1dcc9",
+        "flag-leaf-midrib": "#4b8b5e",
+        "lower-leaf-blade": "#8bbb9a",
+        "panicle-rachis": "#4b8b5e",
+        "spikelets-rear": "#8bbb9a",
+        "spikelets-front": "#c1dcc9",
+        "grain-glumes": "#4b8b5e",
+        "grain-lemma": "#c1dcc9",
+        "grain-rib": "#4b8b5e",
+        "grain-awn": "#4b8b5e",
+        "caryopsis-body": "#ffffff",
+        "caryopsis-embryo": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rice-plant",
+      "caryopsis-longitudinal"
+    ]
+  }
+}

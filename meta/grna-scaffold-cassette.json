@@ -1,0 +1,85 @@
+{
+  "id": "grna-scaffold-cassette",
+  "name": "Plant Pol III U6/U3 Multiplex gRNA Expression Track",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "gRNA cassette",
+    "sgRNA cassette",
+    "U6 promoter",
+    "U3 promoter",
+    "tRNA-gRNA",
+    "CRISPR expression track",
+    "genomic track",
+    "genome editing"
+  ],
+  "description": {
+    "biology": "Port-locked plant multiplexed CRISPR RNA Pol III guide-RNA expression cassette (`y = 128`, block height `y = 104..152`) combining an `AtU6/OsU3` promoter with bent transcription-start arrow (`#u6-promoter`, `#pol3-tss-arrow`), a `tRNA`/Csy4 autocatalytic processing spacer (`#trna-spacer`), the `20-nt` protospacer target (`#target-spacer-20nt`), the `gRNA` scaffold box (`#grna-scaffold-box`) crowned by its base-paired repeat–tetraloop stem-loop (`#grna-hairpin-stem`, `#grna-stem-rungs`), and a `Poly(T)` Pol III terminator (`#polyt-terminator`).",
+    "parts": {
+      "dna-backbone": "Canonical `y = 128` genomic track axis.",
+      "pol3-tss-arrow": "Pol III transcription start arrow above `U6`.",
+      "pol3-tss-tip": "Transcription start arrowhead.",
+      "u6-promoter": "`AtU6`/`OsU3` Pol III promoter block (`y = 104..152`).",
+      "trna-spacer": "Multiplex `tRNA`/`Csy4` processing spacer.",
+      "trna-clover-tick": "Compact `tRNA` processing symbol.",
+      "target-spacer-20nt": "Custom `20-nt` guide spacer box.",
+      "grna-scaffold-box": "Conserved Cas9/Cas12a `gRNA` scaffold block.",
+      "grna-hairpin-stem": "Secondary-structure `gRNA` repeat–tetraloop stem-loop.",
+      "grna-stem-rungs": "Watson–Crick base-pair rungs inside the `gRNA` stem.",
+      "polyt-terminator": "T-shaped `Poly(T)` Pol III terminator.",
+      "label-u6": "Promoter symbol `U6`.",
+      "label-20nt": "Spacer symbol `20nt`.",
+      "label-grna": "Scaffold symbol `gRNA`."
+    },
+    "scope": "Genomic-track CRISPR gRNA cassette (`y = 128`); snaps directly with `tdna-border-pair`, `promoter`, `cds-arrow`, and `terminator`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-grna-track",
+      "name": "Mineral CRISPR Track (Blue / Ochre / Coral)",
+      "rationale": "Steel-blue U6 promoter, ivory tRNA spacer, warm ochre 20nt target, coral gRNA scaffold + hairpin, and slate Poly(T) terminator.",
+      "fills": {
+        "dna-backbone": "#4b698b",
+        "pol3-tss-arrow": "#4b698b",
+        "pol3-tss-tip": "#4b698b",
+        "u6-promoter": "#c0cedd",
+        "trna-spacer": "#e8f3eb",
+        "trna-clover-tick": "#4b8b5e",
+        "target-spacer-20nt": "#e3caba",
+        "grna-scaffold-box": "#c8867e",
+        "grna-hairpin-stem": "#98473e",
+        "grna-stem-rungs": "#98473e",
+        "polyt-terminator": "#9da3aa"
+      }
+    },
+    {
+      "id": "editing-teal-violet",
+      "name": "Editing Teal & Violet",
+      "rationale": "Teal U6 promoter with golden 20nt spacer and violet gRNA scaffold.",
+      "fills": {
+        "dna-backbone": "#4d8981",
+        "pol3-tss-arrow": "#4d8981",
+        "pol3-tss-tip": "#4d8981",
+        "u6-promoter": "#c2dbd8",
+        "trna-spacer": "#f7f2e3",
+        "trna-clover-tick": "#9a813c",
+        "target-spacer-20nt": "#e7dab6",
+        "grna-scaffold-box": "#9f93b4",
+        "grna-hairpin-stem": "#655681",
+        "grna-stem-rungs": "#655681",
+        "polyt-terminator": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "crispr-cas9",
+      "tdna-border-pair",
+      "tdna-binary-vector",
+      "promoter",
+      "terminator"
+    ]
+  }
+}

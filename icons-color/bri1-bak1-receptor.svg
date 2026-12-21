@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#8db9b3 }
+    .c3 { fill:#9f93b4 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#ccc5d8 }
+    .c6 { fill:#e3caba }
+    .s1 { stroke:#9a813c }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#2f5a54 }
+    .c3.ink { stroke:#403456 }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#51406e }
+    .c6.ink { stroke:#834d2a }
+  </style>
+  <g id="bri1-bak1-receptor">
+    <rect id="pm-left" class="c1 ink" x="22" y="104" width="56" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="26" y1="128" x2="74" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="180" y="104" width="54" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="184" y1="128" x2="230" y2="128" />
+    <path id="bri1-jm" class="c2 ink" d="M84 152 C84 162 80 168 74 174 L110 174 C104 168 100 162 100 152 Z" />
+    <path id="bak1-jm" class="c3 ink" d="M156 152 C156 162 152 168 146 174 L182 174 C176 168 172 162 172 152 Z" />
+    <path id="bri1-tm" class="c2 ink" d="M80 100 C80 92 104 92 104 100 L105 152 C105 160 81 160 80 152 Z" />
+    <path id="bak1-tm" class="c3 ink" d="M152 100 C152 92 176 92 176 100 L175 152 C175 160 151 160 152 152 Z" />
+    <path id="bri1-lrr-solenoid" class="c4 ink" d="M90 98 C60 96 42 74 48 48 C56 24 88 18 116 28 C136 36 144 54 134 68 C126 78 110 72 110 58 C110 46 92 40 80 50 C72 58 76 76 98 80 C104 82 104 96 90 98 Z" />
+    <path id="bri1-island" class="c2 ink" d="M96 74 C106 60 130 60 138 74 C144 86 132 100 114 100 C98 100 90 86 96 74 Z" />
+    <path id="bak1-lrr" class="c5 ink" d="M154 98 C142 80 146 50 166 40 C184 32 202 44 202 64 C202 82 186 96 172 98 C164 100 158 100 154 98 Z" />
+    <ellipse id="bl-ligand" class="c6 ink" cx="140" cy="70" rx="15" ry="11" />
+    <path id="bri1-kinase-n" class="c4 ink" d="M60 176 C66 164 114 164 120 176 C126 184 122 194 112 196 C98 198 82 198 68 196 C58 194 54 184 60 176 Z" />
+    <path id="bri1-kinase-c" class="c2 ink" d="M58 198 C66 190 114 190 122 198 C130 208 124 228 106 230 C92 232 88 232 74 230 C56 228 50 208 58 198 Z" />
+    <path id="bak1-kinase-n" class="c5 ink" d="M138 176 C144 164 186 164 192 176 C198 184 194 194 184 196 C172 198 158 198 146 196 C136 194 132 184 138 176 Z" />
+    <path id="bak1-kinase-c" class="c3 ink" d="M136 198 C144 190 186 190 194 198 C202 208 196 228 180 230 C168 232 162 232 150 230 C134 228 128 208 136 198 Z" />
+    <circle id="phospho-bri1" class="c1 ink" cx="56" cy="212" r="12" />
+    <circle id="phospho-bak1" class="c1 ink" cx="200" cy="212" r="12" />
+    <text id="label-bl" class="solid" x="140" y="74" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">BL</text>
+    <text id="label-p1" class="solid" x="56" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+    <text id="label-p2" class="solid" x="200" y="216" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">P</text>
+  </g>
+</svg>

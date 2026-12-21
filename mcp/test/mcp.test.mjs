@@ -100,9 +100,10 @@ test('search_icons and batch_search_icons handle EN, ZH, #part, and tileable fil
   assert.ok(part.structuredContent.results[0].matched_parts.length > 0);
 
   const tile = await server.callTool('search_icons', { tileable_only: true, limit: 25 });
-  assert.equal(tile.structuredContent.total, 14);
+  assert.equal(tile.structuredContent.total, 15);
   assert.ok(tile.structuredContent.results.every(r => r.tileable));
   assert.ok(tile.structuredContent.results.some(r => r.id === 'membrane-bilayer'));
+  assert.ok(tile.structuredContent.results.some(r => r.id === 'cell-wall-pm-track'));
 
   const batch = await server.callTool('batch_search_icons', {
     queries: ['chloroplast', '盐碱土', '质子泵', 'vacuole'],
@@ -348,9 +349,9 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
       return result.result.structuredContent;
     };
     assert.equal((await tool('search_icons', { query: '#granum' })).results[0].id, 'chloroplast');
-    const batch = await tool('batch_search_icons', { queries: ['NHX1', 'RNA-seq'] });
+    const batch = await tool('batch_search_icons', { queries: ['CAX1', 'RNA-seq'] });
     assert.equal(batch.results_by_query['RNA-seq'].hits[0].id, 'strand-specific-rnaseq');
-    assert.equal(batch.missing_guidance[0].archetype.id, batch.results_by_query.NHX1.missing_guidance.archetype.id);
+    assert.equal(batch.missing_guidance[0].archetype.id, batch.results_by_query.CAX1.missing_guidance.archetype.id);
     assert.deepEqual(requests, []);
     assert.ok((await tool('render_icon_svg', { id: 'chloroplast' })).svg);
     assert.equal(requests.length, 2);
@@ -580,11 +581,11 @@ test('indexTtlMs automatically hot-reloads newly added catalog icons without res
         icons: [
           ...baseMcp.icons,
           {
-            id: 'casparian-strip-demo',
-            name: 'Casparian Strip Demo',
+            id: 'suberin-lamella-demo',
+            name: 'Suberin Lamella Demo',
             kind: 'base',
             category: 'plant-anatomy',
-            aliases: ['endodermis barrier'],
+            aliases: ['periderm barrier demo'],
             bbox: [24, 24, 232, 232],
             aspect: 1,
             palettes: [{ id: 'mineral-default', name: 'Default' }]
@@ -596,9 +597,9 @@ test('indexTtlMs automatically hot-reloads newly added catalog icons without res
       if (rev === 1) return baseSearch;
       return {
         ...baseSearch,
-        'casparian-strip-demo': {
-          p: { 'suberin-band': 'Suberin barrier band' },
-          b: 'Casparian strip endodermal apoplastic barrier',
+        'suberin-lamella-demo': {
+          p: { 'suberin-band': 'Suberin lamella demo band' },
+          b: 'Synthetic hot-reload suberin lamella demo fixture',
           s: 'Single cross-section element',
           l: ['Default']
         }
@@ -611,15 +612,15 @@ test('indexTtlMs automatically hot-reloads newly added catalog icons without res
   };
 
   const srv = createSvgcaseMcpServer(loader, { indexTtlMs: 25 });
-  const r1 = await srv.callTool('search_icons', { query: 'casparian strip demo', limit: 3 });
+  const r1 = await srv.callTool('search_icons', { query: 'suberin lamella demo', limit: 3 });
   assert.equal(r1.structuredContent.results.length, 0);
 
   rev = 2;
   await new Promise(resolve => setTimeout(resolve, 40));
 
-  const r2 = await srv.callTool('search_icons', { query: 'casparian strip demo', limit: 3 });
+  const r2 = await srv.callTool('search_icons', { query: 'suberin lamella demo', limit: 3 });
   assert.equal(r2.structuredContent.results.length, 1);
-  assert.equal(r2.structuredContent.results[0].id, 'casparian-strip-demo');
+  assert.equal(r2.structuredContent.results[0].id, 'suberin-lamella-demo');
 });
 
 test('MCP search & details expose built-in texts, spatial docking hints, and smart CJK clause fallback', async () => {
@@ -663,16 +664,16 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
 
 test('batch_search_icons missing_guidance and hydrate_figure_svg strip-membrane, text overrides, and anchor snapping', async () => {
   const batch = await server.callTool('batch_search_icons', {
-    queries: ['chloroplast', 'SOS1 antiporter', 'NHX1', 'MdNAC1', 'Fe2+ ion'],
+    queries: ['chloroplast', 'SOS1 antiporter', 'CAX1', 'MdNAC1', 'Fe2+ ion'],
     limit_per_query: 2
   });
   assert.ok(!batch.isError);
   const res = batch.structuredContent;
   assert.equal(res.results_by_query['chloroplast'].match_quality, 'exact');
-  assert.equal(res.results_by_query['SOS1 antiporter'].hits[0].id, 'carrier-antiporter');
-  assert.ok(Array.isArray(res.unmatched_queries) && res.unmatched_queries.includes('NHX1') && res.unmatched_queries.includes('MdNAC1'));
-  const nhxGuide = res.results_by_query['NHX1'].missing_guidance;
-  assert.ok(nhxGuide && nhxGuide.archetype && nhxGuide.archetype.id === 'cotransporter-symport-antiport');
+  assert.equal(res.results_by_query['SOS1 antiporter'].hits[0].id, 'sos1-na-antiporter');
+  assert.ok(Array.isArray(res.unmatched_queries) && res.unmatched_queries.includes('CAX1') && res.unmatched_queries.includes('MdNAC1'));
+  const caxGuide = res.results_by_query['CAX1'].missing_guidance;
+  assert.ok(caxGuide && caxGuide.archetype && caxGuide.archetype.id === 'cotransporter-symport-antiport');
   const nacGuide = res.results_by_query['MdNAC1'].missing_guidance;
   assert.ok(nacGuide && nacGuide.archetype && nacGuide.archetype.id === 'transcription-factor');
   assert.equal(res.results_by_query['Fe2+ ion'].hits[0].id, 'ion-cation-bead');
@@ -713,7 +714,7 @@ test('primary concepts outrank aliases and partial CJK matches are discounted', 
     const hit = await server.callTool('search_icons', { query, limit: 1 });
     assert.equal(hit.structuredContent.results[0]?.id, id, query);
   }
-  const mixed = await server.callTool('search_icons', { query: '液泡膜NHX1区室化' });
+  const mixed = await server.callTool('search_icons', { query: '液泡膜CAX1区室化' });
   assert.ok(mixed.structuredContent.results.every(hit => hit.score < 500));
   assert.equal(mixed.structuredContent.missing_guidance.archetype.id, 'cotransporter-symport-antiport');
 });
@@ -807,7 +808,7 @@ test('clean membrane geometry and topology are consistent across search, detail 
     assert.doesNotMatch(clean.svg, /<text\b|id="[^"]*(?:arrow|badge)/);
     assert.match(info.dock, /data-membrane-y=.*data-cytosol=.*bandPct=.*bandPctFlipY=/);
   }
-  assert.equal(count, 27);
+  assert.equal(count, 42);
   const rows = (await server.callTool('batch_search_icons', { queries: ['V-ATPase', 'proton-pump-atpase', 'cotransporter-symport-antiport'] })).structuredContent.results_by_query;
   const v = rows['V-ATPase'].hits[0];
   assert.deepEqual(v.strippedBbox, [60, 58, 196, 206]);

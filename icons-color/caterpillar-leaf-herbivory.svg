@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#8bbb9a }
+    .c2 { fill:#4b8b5e }
+    .c3 { fill:#cdb779 }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#c1dcc9 }
+    .c6 { fill:#6e5638 }
+    .c7 { fill:#c89c7e }
+    .s1 { stroke:#4b8b5e }
+    .s2 { stroke:#9a813c }
+    .c1.ink { stroke:#2d5c3c }
+    .c3.ink { stroke:#6a561f }
+    .c4.ink { stroke:#8b6f22 }
+    .c7.ink { stroke:#663e23 }
+  </style>
+  <g id="caterpillar-leaf-herbivory">
+    <g id="chewed-leaf">
+      <path id="leaf-petiole" class="ink s1" fill="none" d="M64 226 C78 214 90 202 102 188" />
+      <path id="leaf-blade" class="c1 ink" d="M98 192 C126 216 170 218 198 192 C226 164 232 118 228 66 C194 64 162 72 140 88 C136 98 130 104 122 104 C122 114 114 124 104 126 C104 138 96 148 86 152 C88 166 90 180 98 192 Z" />
+      <path id="leaf-shade" class="c2" d="M102 188 C138 158 184 116 226 68 C230 118 222 164 196 190 C168 214 128 212 102 188 Z" />
+      <path id="wound-edge" class="ink s2" fill="none" d="M140 88 C136 98 130 104 122 104 C122 114 114 124 104 126 C104 138 96 148 86 152" />
+      <path id="leaf-midrib" class="ink detail s1" fill="none" d="M100 190 C138 156 180 116 220 74" />
+      <path id="leaf-vein-1" class="ink detail s1" fill="none" d="M132 162 C156 164 178 158 198 148" />
+      <path id="leaf-vein-2" class="ink detail s1" fill="none" d="M158 136 C178 136 196 128 212 118" />
+      <path id="leaf-vein-3" class="ink detail s1" fill="none" d="M174 118 C174 102 178 88 184 78" />
+    </g>
+    <g id="caterpillar-larva">
+      <path id="proleg-1" class="c3 ink detail" d="M62 174 L74 170 L76 178 L64 182 Z" />
+      <path id="proleg-2" class="c3 ink detail" d="M72 154 L85 152 L86 160 L74 162 Z" />
+      <path id="proleg-3" class="c3 ink detail" d="M84 132 L98 132 L98 140 L85 140 Z" />
+      <path id="proleg-4" class="c3 ink detail" d="M98 112 L110 116 L108 122 L96 118 Z" />
+      <path id="larva-body" class="c4 ink" d="M42 184 C34 178 34 164 42 154 C40 142 46 130 56 122 C58 108 66 96 78 90 C84 76 96 68 110 68 C122 66 132 72 134 82 C124 88 116 94 112 104 C104 114 96 124 92 136 C86 148 80 160 72 172 C64 184 52 190 42 184 Z" />
+      <path id="larva-dorsal-stripe" class="c5" d="M46 156 C52 130 68 102 96 80 C106 74 116 72 124 75 C106 84 82 108 62 158 Z" />
+      <path id="seg-notch-1" class="ink detail s2" fill="none" d="M44 154 C52 156 58 160 64 166" />
+      <path id="seg-notch-2" class="ink detail s2" fill="none" d="M56 124 C64 128 72 132 78 138" />
+      <path id="seg-notch-3" class="ink detail s2" fill="none" d="M78 92 C86 96 92 102 98 108" />
+      <path id="seg-notch-4" class="ink detail s2" fill="none" d="M104 72 C108 80 112 86 116 92" />
+      <circle id="spiracle-1" class="c6" cx="55" cy="168" r="3" />
+      <circle id="spiracle-2" class="c6" cx="66" cy="146" r="3" />
+      <circle id="spiracle-3" class="c6" cx="80" cy="122" r="3" />
+      <circle id="spiracle-4" class="c6" cx="96" cy="100" r="3" />
+      <path id="larva-head" class="c7 ink" d="M118 72 C126 66 138 68 142 78 C144 88 136 96 126 96 C118 94 114 82 118 72 Z" />
+      <circle id="larva-ocellus" class="solid" cx="133" cy="79" r="3" />
+    </g>
+  </g>
+</svg>

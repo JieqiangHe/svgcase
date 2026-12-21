@@ -1,0 +1,122 @@
+{
+  "id": "bri1-bak1-receptor",
+  "name": "BRI1–BAK1 Brassinosteroid Receptor Complex",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "BRI1",
+    "BAK1",
+    "SERK3",
+    "brassinolide receptor",
+    "brassinosteroid receptor",
+    "LRR-RLK",
+    "island domain",
+    "trans-phosphorylation"
+  ],
+  "description": {
+    "biology": "Plasma-membrane brassinosteroid receptor heterodimer docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). The twisted 25-LRR superhelical ectodomain of `BRI1` (`#bri1-lrr-solenoid`) contains a sculpted island domain (`#bri1-island`) cradling brassinolide (`#bl-ligand`), forming a direct molecular-glue surface that recruits the `BAK1/SERK3` co-receptor ectodomain (`#bak1-lrr`) and triggers reciprocal trans-phosphorylation (`#phospho-bri1`, `#phospho-bak1`) between their bilobed cytosolic Ser/Thr kinase domains (`#bri1-kinase-n`, `#bri1-kinase-c`, `#bak1-kinase-n`, `#bak1-kinase-c`).",
+    "parts": {
+      "pm-left": "Left plasma-membrane lipid bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer hydrophobic midline.",
+      "pm-right": "Right plasma-membrane lipid bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer hydrophobic midline.",
+      "bri1-jm": "`BRI1` juxtamembrane linker.",
+      "bak1-jm": "`BAK1` juxtamembrane linker.",
+      "bri1-tm": "`BRI1` single-pass transmembrane α-helix.",
+      "bak1-tm": "`BAK1` single-pass transmembrane α-helix.",
+      "bri1-lrr-solenoid": "Superhelical twisted `BRI1` LRR ectodomain.",
+      "bri1-island": "`BRI1` steroid-binding island domain.",
+      "bak1-lrr": "`BAK1/SERK3` co-receptor LRR ectodomain.",
+      "bl-ligand": "Bound brassinolide (`BL`) ligand bridging `BRI1` and `BAK1`.",
+      "bri1-kinase-n": "N-lobe of the cytosolic `BRI1` kinase domain.",
+      "bri1-kinase-c": "C-lobe of the cytosolic `BRI1` kinase domain.",
+      "bak1-kinase-n": "N-lobe of the cytosolic `BAK1` kinase domain.",
+      "bak1-kinase-c": "C-lobe of the cytosolic `BAK1` kinase domain.",
+      "phospho-bri1": "Phosphorylation (`P`) site on `BRI1`.",
+      "phospho-bak1": "Phosphorylation (`P`) site on `BAK1`.",
+      "label-bl": "Ligand symbol `BL`.",
+      "label-p1": "Phosphorylation mark `P` on `BRI1`.",
+      "label-p2": "Phosphorylation mark `P` on `BAK1`."
+    },
+    "scope": "Clean label-light membrane-docked brassinosteroid receptor heterodimer (`y = 104..152`, retains only `BL` and `P` symbols); pairs with `brassinolide`, `receptor-kinase-lrr`, and `cell-wall-pm-track`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-br-receptor",
+      "name": "Mineral BR Receptor (Teal / Violet / Coral)",
+      "rationale": "Teal BRI1 superhelix and bilobed kinase paired with violet BAK1 co-receptor, coral-orange BL steroid, and gold bilayer + P marks.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "bri1-jm": "#8db9b3",
+        "bak1-jm": "#9f93b4",
+        "bri1-tm": "#8db9b3",
+        "bak1-tm": "#9f93b4",
+        "bri1-lrr-solenoid": "#c2dbd8",
+        "bri1-island": "#8db9b3",
+        "bak1-lrr": "#ccc5d8",
+        "bl-ligand": "#e3caba",
+        "bri1-kinase-n": "#c2dbd8",
+        "bri1-kinase-c": "#8db9b3",
+        "bak1-kinase-n": "#ccc5d8",
+        "bak1-kinase-c": "#9f93b4",
+        "phospho-bri1": "#f7f2e3",
+        "phospho-bak1": "#f7f2e3"
+      }
+    },
+    {
+      "id": "growth-sage-blue",
+      "name": "Growth Sage & Steel Blue",
+      "rationale": "Sage BRI1 paired with steel-blue BAK1 and ochre BL for cell-expansion figures.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "bri1-jm": "#8bbb9a",
+        "bak1-jm": "#89a1bd",
+        "bri1-tm": "#8bbb9a",
+        "bak1-tm": "#89a1bd",
+        "bri1-lrr-solenoid": "#c1dcc9",
+        "bri1-island": "#8bbb9a",
+        "bak1-lrr": "#c0cedd",
+        "bl-ligand": "#e7dab6",
+        "bri1-kinase-n": "#c1dcc9",
+        "bri1-kinase-c": "#8bbb9a",
+        "bak1-kinase-n": "#c0cedd",
+        "bak1-kinase-c": "#89a1bd",
+        "phospho-bri1": "#f7f2e3",
+        "phospho-bak1": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "brassinolide",
+      "receptor-kinase-lrr",
+      "cell-wall-pm-track"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "bl-ligand",
+      "phospho-bri1",
+      "phospho-bak1",
+      "label-bl",
+      "label-p1",
+      "label-p2"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "cre-loxp-cassette",
+  "name": "Cre/loxP Site-Specific Excision Cassette (Genomic Track)",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "Cre-loxP",
+    "Cre recombinase",
+    "loxP",
+    "FLP-FRT",
+    "marker excision",
+    "conditional knockout",
+    "genomic track"
+  ],
+  "description": {
+    "biology": "Port-locked site-specific `Cre/loxP` (or `FLP/FRT`) recombination track (`y = 128`, cassette height `y = 104..152`) displaying two tandemly oriented `34-bp` directional `loxP` triangle-in-box recognition sites (`#loxp-site-left`, `#loxp-site-right`) flanking a removable `STOP` / selectable-marker block (`#floxed-stop-block`), bridged overhead by a `Cre` recombinase (`#cre-recombinase`) excision trajectory arc (`#excision-arc`).",
+    "parts": {
+      "dna-backbone": "Canonical `y = 128` genomic track axis.",
+      "loxp-site-left": "Left directional `34-bp` `loxP` recombination site.",
+      "floxed-stop-block": "Floxed selectable marker or transcriptional `STOP` cassette.",
+      "loxp-site-right": "Right tandem directional `loxP` recombination site.",
+      "excision-arc": "Site-specific DNA excision recombination arc.",
+      "excision-tip": "Recombination arc arrowhead.",
+      "cre-recombinase": "`Cre` tyrosine recombinase catalyzing excision.",
+      "label-cre": "Recombinase symbol `Cre`.",
+      "label-stop": "Floxed block symbol `STOP`.",
+      "label-loxp": "Site symbol `loxP`."
+    },
+    "scope": "Genomic-track marker-free excision & lineage-tracing switch (`y = 128`); snaps with `promoter`, `cds-arrow`, `terminator`, and `tdna-border-pair`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-cre-loxp",
+      "name": "Mineral Cre Violet, loxP Gold & STOP Coral",
+      "rationale": "Golden directional loxP sites, pale-coral STOP cassette, and lavender Cre recombinase arc.",
+      "fills": {
+        "dna-backbone": "#606b76",
+        "loxp-box-l": "#e7dab6",
+        "loxp-tri-l": "#c89c7e",
+        "floxed-stop-block": "#f5e7e6",
+        "loxp-box-r": "#e7dab6",
+        "loxp-tri-r": "#c89c7e",
+        "excision-arc": "#655681",
+        "excision-tip": "#655681",
+        "cre-recombinase": "#ccc5d8"
+      }
+    },
+    {
+      "id": "recombine-teal-amber",
+      "name": "Recombination Teal & Amber",
+      "rationale": "Teal Cre recombinase with amber loxP sites for plant lineage-tracing constructs.",
+      "fills": {
+        "dna-backbone": "#606b76",
+        "loxp-box-l": "#e3caba",
+        "loxp-tri-l": "#c89c7e",
+        "floxed-stop-block": "#e7edf3",
+        "loxp-box-r": "#e3caba",
+        "loxp-tri-r": "#c89c7e",
+        "excision-arc": "#4d8981",
+        "excision-tip": "#4d8981",
+        "cre-recombinase": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "promoter",
+      "cds-arrow",
+      "terminator",
+      "tdna-border-pair"
+    ]
+  }
+}

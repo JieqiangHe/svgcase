@@ -1,0 +1,85 @@
+{
+  "id": "chlorophyll-fluorescence-leaf",
+  "name": "PAM Chlorophyll Fluorescence (Fv/Fm) Imaged Leaf",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "chlorophyll fluorescence",
+    "PAM imaging",
+    "Fv/Fm",
+    "PhiPSII",
+    "PSII efficiency",
+    "photoinhibition",
+    "abiotic stress imaging"
+  ],
+  "description": {
+    "biology": "False-colour pulse-amplitude-modulated (`PAM`) chlorophyll fluorescence (`Fv/Fm` / `ΦPSII`) image of a stressed dicot leaf paired with a calibrated `Fv/Fm` (`0.8` → `0.2`) scale bar (`#fvfm-scale-bar`). Concentric false-colour zones map healthy high-`Fv/Fm` PSII quantum efficiency across the outer lamina (`#leaf-zone-high`), moderately reduced margin (`#leaf-zone-mid`), drought/heat-stressed chlorotic halo (`#leaf-zone-stress`), and severely photoinhibited focal lesion (`#leaf-zone-lesion`).",
+    "parts": {
+      "pam-leaf": "Organic dicot leaf rendered as a spatial PAM chlorophyll fluorescence (Fv/Fm) false-colour map showing marginal photoinhibition",
+      "fvfm-scale-bar": "Calibrated five-tier Fv/Fm false-colour scale bar from 0.8 (healthy PSII) to 0.2 (photoinhibited)",
+      "fvfm-labels": "Fv/Fm metric heading and 0.8 / 0.2 scale boundary labels"
+    },
+    "scope": "Spatial photosynthetic-efficiency (`Fv/Fm`) imaging assay; pairs with `photosynthesis-meter`, `photosystem-ii`, and `leaf-senescence-stages`."
+  },
+  "palettes": [
+    {
+      "id": "pam-jet-mineral",
+      "name": "PAM False-Colour Map",
+      "rationale": "Standard PAM chlorophyll fluorescence ramp from deep healthy steel-blue (0.8) through teal and yellow to crimson-stressed lesion (0.2).",
+      "fills": {
+        "pam-petiole": "#4b698b",
+        "zone-high-fvfm": "#4b698b",
+        "zone-mid-blue": "#89a1bd",
+        "zone-transition-teal": "#c2dbd8",
+        "zone-stress-yellow": "#e7dab6",
+        "zone-lesion-red": "#c8867e",
+        "pam-leaf-outline": "#4b698b",
+        "pam-midrib": "#4b698b",
+        "pam-vein-1": "#4b698b",
+        "pam-vein-2": "#4b698b",
+        "pam-vein-3": "#4b698b",
+        "pam-vein-4": "#4b698b",
+        "scale-bin-1": "#4b698b",
+        "scale-bin-2": "#89a1bd",
+        "scale-bin-3": "#c2dbd8",
+        "scale-bin-4": "#e7dab6",
+        "scale-bin-5": "#c8867e",
+        "scale-frame": "#606b76"
+      }
+    },
+    {
+      "id": "viridis-mineral",
+      "name": "Perceptual Violet-Gold Map",
+      "rationale": "Colorblind-safe perceptual fluorescence scale from deep violet through teal-green to bright yellow.",
+      "fills": {
+        "pam-petiole": "#655681",
+        "zone-high-fvfm": "#655681",
+        "zone-mid-blue": "#89a1bd",
+        "zone-transition-teal": "#8db9b3",
+        "zone-stress-yellow": "#c1dcc9",
+        "zone-lesion-red": "#e7dab6",
+        "pam-leaf-outline": "#655681",
+        "pam-midrib": "#655681",
+        "pam-vein-1": "#655681",
+        "pam-vein-2": "#655681",
+        "pam-vein-3": "#655681",
+        "pam-vein-4": "#655681",
+        "scale-bin-1": "#655681",
+        "scale-bin-2": "#89a1bd",
+        "scale-bin-3": "#8db9b3",
+        "scale-bin-4": "#c1dcc9",
+        "scale-bin-5": "#e7dab6",
+        "scale-frame": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "photosynthesis-meter",
+      "photosystem-ii",
+      "leaf-senescence-stages"
+    ]
+  }
+}
