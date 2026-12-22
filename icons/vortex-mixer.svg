@@ -9,17 +9,18 @@
     .detail { stroke-width:1 }
   </style>
   <g id="vortex-mixer">
-    <ellipse id="cup-head" class="fill-deep ink" cx="128" cy="72" rx="60" ry="24" />
-    <circle id="head-bump-1" class="solid" cx="88" cy="52" r="3" />
+    <rect id="head-neck" class="fill-deep ink" x="118" y="76" width="20" height="12" />
+    <rect id="cup-head" class="fill-deep ink" x="72" y="52" width="112" height="24" rx="4" />
+    <circle id="head-bump-1" class="solid" cx="88" cy="49" r="3" />
     <circle id="head-bump-2" class="solid" cx="104" cy="49" r="3" />
-    <circle id="head-bump-3" class="solid" cx="120" cy="47" r="3" />
-    <circle id="head-bump-4" class="solid" cx="136" cy="47" r="3" />
-    <circle id="head-bump-5" class="solid" cx="152" cy="50" r="3" />
-    <circle id="head-bump-6" class="solid" cx="168" cy="53" r="3" />
+    <circle id="head-bump-3" class="solid" cx="120" cy="49" r="3" />
+    <circle id="head-bump-4" class="solid" cx="136" cy="49" r="3" />
+    <circle id="head-bump-5" class="solid" cx="152" cy="49" r="3" />
+    <circle id="head-bump-6" class="solid" cx="168" cy="49" r="3" />
     <path id="vortex-body" class="fill-accent ink" d="M66 88 H190 L218 220 Q220 224 214 224 H42 Q36 224 38 220 Z" />
     <rect id="control-panel" class="fill ink" x="80" y="104" width="96" height="92" rx="4" />
-    <path id="vortex-swirl-1" class="ink detail" fill="none" d="M124 134 A20 20 0 1 0 104 154" />
-    <path id="vortex-swirl-2" class="ink detail" fill="none" d="M104 154 A13 13 0 1 1 119 147" />
+    <circle id="vortex-swirl-1" class="ink detail" fill="none" cx="106" cy="150" r="20" />
+    <circle id="vortex-swirl-2" class="ink detail" fill="none" cx="106" cy="150" r="12" />
     <circle id="dial-face" class="fill ink" cx="154" cy="152" r="24" />
     <g id="dial-ticks">
       <line id="dial-tick-1" class="ink detail" x1="171" y1="152" x2="176" y2="152" />
