@@ -1,0 +1,115 @@
+{
+  "id": "vortex-mixer",
+  "name": "Vortex Mixer",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "vortex-genie",
+    "vortex-oscillator",
+    "test-tube-vortexer",
+    "cell-suspension-mixer"
+  ],
+  "description": {
+    "biology": "Pure 2D front-view schematic of a benchtop **vortex mixer**: a trapezoidal **body** (`vortex-body`) in instrument blue, a rubber **cup head** (`cup-head`) with suction-cup bumps (`head-bump-1..6`) on top for holding tubes, a recessed **control panel** (`control-panel`) carrying the printed vortex swirl (`vortex-swirl-1..2`), a variable **speed dial** (`dial-face`, `dial-tick-1..8`, `dial-knob`, `dial-hub`), and two rubber **feet** (`mixer-foot-left`, `mixer-foot-right`).",
+    "parts": {
+      "vortex-body": "Blue wedge-shaped housing, wide at the bench and narrowing to the drive head.",
+      "cup-head": "Rubber cup platform that oscillates to agitate tubes.",
+      "head-bump-1": "Suction-cup bump holding a tube steady, front-left.",
+      "head-bump-2": "Suction-cup bump, front-left inner.",
+      "head-bump-3": "Suction-cup bump, front-center-left.",
+      "head-bump-4": "Suction-cup bump, front-center-right.",
+      "head-bump-5": "Suction-cup bump, front-right inner.",
+      "head-bump-6": "Suction-cup bump, front-right.",
+      "control-panel": "Recessed front face carrying the swirl graphic and speed control.",
+      "vortex-swirl-1": "Outer arc of the printed vortex swirl graphic.",
+      "vortex-swirl-2": "Inner arc of the printed vortex swirl graphic.",
+      "dial-face": "Rotating speed-selection dial face.",
+      "dial-tick-1": "Speed tick at the dial right.",
+      "dial-tick-2": "Speed tick at the dial lower-right.",
+      "dial-tick-3": "Speed tick at the dial bottom.",
+      "dial-tick-4": "Speed tick at the dial lower-left.",
+      "dial-tick-5": "Speed tick at the dial left.",
+      "dial-tick-6": "Speed tick at the dial upper-left.",
+      "dial-tick-7": "Speed tick at the dial top.",
+      "dial-tick-8": "Speed tick at the dial upper-right.",
+      "dial-knob": "Wedge-shaped pointer knob turned to the selected speed.",
+      "dial-hub": "Central hub of the speed dial.",
+      "mixer-foot-left": "Left rubber foot.",
+      "mixer-foot-right": "Right rubber foot."
+    },
+    "scope": "Complete benchtop vortex mixer unit; tube-holding attachments and the bare sonicator probe are separate icons (`sonicator-probe`)."
+  },
+  "palettes": [
+    {
+      "id": "mineral-blue-vortex-mixer",
+      "name": "Mineral Blue Vortex Mixer Palette",
+      "rationale": "Housing in blue-3 echoing the classic blue vortex mixer, rubber head and feet in neutral-4, control panel in neutral-1, sample-side swirl in blue-4, dial face left white, and a blue-4 wedge knob.",
+      "fills": {
+        "vortex-body": "#89a1bd",
+        "cup-head": "#9da3aa",
+        "head-bump-1": "#606b76",
+        "head-bump-2": "#606b76",
+        "head-bump-3": "#606b76",
+        "head-bump-4": "#606b76",
+        "head-bump-5": "#606b76",
+        "head-bump-6": "#606b76",
+        "control-panel": "#ebedef",
+        "vortex-swirl-1": "#4b698b",
+        "vortex-swirl-2": "#4b698b",
+        "dial-face": "#ffffff",
+        "dial-tick-1": "#606b76",
+        "dial-tick-2": "#606b76",
+        "dial-tick-3": "#606b76",
+        "dial-tick-4": "#606b76",
+        "dial-tick-5": "#606b76",
+        "dial-tick-6": "#606b76",
+        "dial-tick-7": "#606b76",
+        "dial-tick-8": "#606b76",
+        "dial-knob": "#4b698b",
+        "dial-hub": "#ffffff",
+        "mixer-foot-left": "#606b76",
+        "mixer-foot-right": "#606b76"
+      }
+    },
+    {
+      "id": "mineral-neutral-vortex-mixer",
+      "name": "Mineral Neutral Vortex Mixer Palette",
+      "rationale": "All-neutral variant: grey housing (neutral-3), white panel and dial face, deep grey rubber head, feet, ticks and knob (neutral-4).",
+      "fills": {
+        "vortex-body": "#9da3aa",
+        "cup-head": "#606b76",
+        "head-bump-1": "#1a1a1a",
+        "head-bump-2": "#1a1a1a",
+        "head-bump-3": "#1a1a1a",
+        "head-bump-4": "#1a1a1a",
+        "head-bump-5": "#1a1a1a",
+        "head-bump-6": "#1a1a1a",
+        "control-panel": "#ebedef",
+        "vortex-swirl-1": "#606b76",
+        "vortex-swirl-2": "#606b76",
+        "dial-face": "#ffffff",
+        "dial-tick-1": "#606b76",
+        "dial-tick-2": "#606b76",
+        "dial-tick-3": "#606b76",
+        "dial-tick-4": "#606b76",
+        "dial-tick-5": "#606b76",
+        "dial-tick-6": "#606b76",
+        "dial-tick-7": "#606b76",
+        "dial-tick-8": "#606b76",
+        "dial-knob": "#1a1a1a",
+        "dial-hub": "#ffffff",
+        "mixer-foot-left": "#1a1a1a",
+        "mixer-foot-right": "#1a1a1a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "centrifuge-tube-conical",
+      "bead-mill-homogenizer",
+      "beaker"
+    ]
+  }
+}
