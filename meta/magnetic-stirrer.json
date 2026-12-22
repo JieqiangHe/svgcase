@@ -1,0 +1,54 @@
+{
+  "id": "magnetic-stirrer",
+  "name": "Benchtop Magnetic Stirrer",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "magnetic stirrer",
+    "magnetic stirring plate",
+    "benchtop stirrer",
+    "stir bar",
+    "magnetic mixing"
+  ],
+  "description": {
+    "biology": "Front orthographic schematic of a benchtop magnetic stirring instrument, with its flat plate, front controls, and a sample vessel containing a magnetic stirring bar.",
+    "parts": {
+      "support-feet": "Two feet supporting the benchtop instrument.",
+      "housing": "Enclosed motor and control housing.",
+      "stirring-plate": "Flat plate supporting the vessel.",
+      "beaker": "Sample vessel on the stirring plate.",
+      "liquid": "Sample liquid with a schematic depressed surface.",
+      "stir-bar": "Encapsulated magnetic stirring bar in the vessel.",
+      "display": "Front control display.",
+      "display-mark": "Abstract display segments without a fixed setting.",
+      "speed-dial": "Control dial.",
+      "dial-index": "Position indicator on the dial."
+    },
+    "scope": "Instrument and vessel are shown as a single functional assembly. No temperature, speed, manufacturer or dimension is implied."
+  },
+  "palettes": [
+    {
+      "id": "mineral-laboratory",
+      "name": "Mineral Laboratory Palette",
+      "rationale": "Neutral housing, plate and vessel tones establish the instrument; a light Mineral blue distinguishes the liquid.",
+      "fills": {
+        "support-feet": "#9da3aa",
+        "housing": "#cbcfd2",
+        "stirring-plate": "#ebedef",
+        "beaker": "#ebedef",
+        "liquid": "#c0cedd",
+        "stir-bar": "#ffffff",
+        "display": "#9da3aa",
+        "speed-dial": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "reagent-bottle"
+    ]
+  }
+}

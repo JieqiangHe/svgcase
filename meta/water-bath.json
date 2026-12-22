@@ -1,0 +1,64 @@
+{
+  "id": "water-bath",
+  "name": "Thermostatic Laboratory Water Bath",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "water bath",
+    "thermostatic water bath",
+    "laboratory water bath",
+    "heated water bath",
+    "temperature controlled bath"
+  ],
+  "description": {
+    "biology": "Frontal orthographic cutaway of a thermostatic laboratory water bath showing the reservoir, water, a tube rack and the front control panel.",
+    "parts": {
+      "support-feet": "Pair of support feet.",
+      "housing": "Benchtop thermostatic instrument housing.",
+      "tank-lumen": "Rectangular bath reservoir, represented in a frontal cutaway.",
+      "bath-water": "Water in the temperature-controlled reservoir.",
+      "upper-rim": "Upper edge of the reservoir.",
+      "tube-rack": "Rack supporting the sample tubes.",
+      "sample-tube-1": "First sample tube and cap.",
+      "sample-tube-2": "Second sample tube and cap.",
+      "sample-tube-3": "Third sample tube and cap.",
+      "control-display": "Front display with no stated temperature.",
+      "display-mark": "Abstract control display segments.",
+      "temperature-dial": "Temperature control dial.",
+      "dial-index": "Dial position indicator."
+    },
+    "scope": "The cutaway makes the water and immersed sample tubes visible as a functional assembly. It does not specify a setpoint, volume or commercial model."
+  },
+  "palettes": [
+    {
+      "id": "mineral-laboratory",
+      "name": "Mineral Laboratory Palette",
+      "rationale": "Neutral steel and housing tones distinguish structure; water is Mineral blue-light and the capped tubes use contrasting neutral tones.",
+      "fills": {
+        "support-feet": "#9da3aa",
+        "housing": "#cbcfd2",
+        "tank-lumen": "#ffffff",
+        "bath-water": "#c0cedd",
+        "upper-rim": "#9da3aa",
+        "tube-rack": "#cbcfd2",
+        "tube-body-1": "#ebedef",
+        "tube-body-2": "#ebedef",
+        "tube-body-3": "#ebedef",
+        "tube-cap-1": "#9da3aa",
+        "tube-cap-2": "#9da3aa",
+        "tube-cap-3": "#9da3aa",
+        "control-display": "#9da3aa",
+        "temperature-dial": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microcentrifuge-tube",
+      "centrifuge-tube-conical",
+      "thermal-cycler"
+    ]
+  }
+}

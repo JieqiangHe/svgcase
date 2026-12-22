@@ -1,0 +1,60 @@
+{
+  "id": "microtome",
+  "name": "Rotary Paraffin Microtome",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "microtome",
+    "rotary microtome",
+    "paraffin microtome",
+    "histology microtome",
+    "tissue sectioning instrument",
+    "paraffin sectioning"
+  ],
+  "description": {
+    "biology": "Side orthographic schematic of a manual rotary paraffin microtome with its large handwheel, specimen feed and clamp, embedded specimen block, blade carrier and base.",
+    "parts": {
+      "base": "Instrument base.",
+      "housing": "Enclosed rotary drive housing.",
+      "specimen-feed": "Specimen feed mechanism represented schematically.",
+      "specimen-clamp": "Clamp supporting the embedded specimen.",
+      "paraffin-block": "Paraffin-embedded specimen block.",
+      "knife-holder": "Adjustable knife carrier.",
+      "blade": "Sectioning blade, shown schematically in profile.",
+      "stage": "Support stage for the carrier.",
+      "handwheel": "Manual rotary handwheel.",
+      "wheel-hub": "Central hub of the handwheel.",
+      "crank-handle": "Offset handwheel crank handle."
+    },
+    "scope": "This is a generic histological sectioning instrument rather than a dimensioned mechanical design. The wax block is shown for context; no section thickness or operating setting is implied."
+  },
+  "palettes": [
+    {
+      "id": "mineral-laboratory",
+      "name": "Mineral Laboratory Palette",
+      "rationale": "Neutral mechanical surfaces distinguish the casing, drive and carrier while a yellow-light Mineral token indicates the paraffin block.",
+      "fills": {
+        "base": "#9da3aa",
+        "housing": "#cbcfd2",
+        "specimen-feed": "#9da3aa",
+        "specimen-clamp": "#ebedef",
+        "paraffin-block": "#e7dab6",
+        "knife-holder": "#9da3aa",
+        "blade": "#ebedef",
+        "stage": "#ebedef",
+        "handwheel": "#ebedef",
+        "wheel-hub": "#cbcfd2",
+        "crank-handle": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "microscope-slide",
+      "microscope-compound",
+      "forceps-tweezers"
+    ]
+  }
+}

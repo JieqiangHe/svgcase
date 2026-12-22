@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="magnetic-stirrer">
+    <g id="support-feet">
+      <rect id="foot-1" class="fill-deep ink" x="46" y="200" width="23" height="10" rx="2" />
+      <rect id="foot-2" class="fill-deep ink" x="187" y="200" width="23" height="10" rx="2" />
+    </g>
+    <path id="housing" class="fill-accent ink" d="M41 148 H215 Q224 148 224 157 V194 Q224 203 215 203 H41 Q32 203 32 194 V157 Q32 148 41 148 Z" />
+    <path id="stirring-plate" class="fill ink" d="M46 138 H210 Q216 138 216 144 V151 H40 V144 Q40 138 46 138 Z" />
+    <path id="beaker" class="fill ink" d="M80 48 H170 L178 43 L175 56 L170 61 V125 Q170 138 157 138 H99 Q86 138 86 125 V58 Z" />
+    <path id="liquid" class="fill-accent ink detail" d="M91 83 C104 79 117 84 128 89 C139 84 152 79 165 83 V123 Q165 133 155 133 H101 Q91 133 91 123 Z" />
+    <rect id="stir-bar" class="fill ink" x="111" y="124" width="34" height="8" rx="4" />
+    <rect id="display" class="fill-deep ink" x="50" y="164" width="77" height="23" rx="3" />
+    <g id="display-mark">
+      <rect id="display-segment-1" class="solid" x="60" y="173" width="23" height="4" />
+      <rect id="display-segment-2" class="solid" x="89" y="173" width="27" height="4" />
+    </g>
+    <circle id="speed-dial" class="fill ink" cx="176" cy="176" r="15" />
+    <path id="dial-index" class="solid" d="M175 164 H177 V172 H175 Z" />
+  </g>
+</svg>
