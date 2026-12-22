@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="water-bath">
+    <g id="support-feet">
+      <rect id="foot-1" class="fill-deep ink" x="46" y="202" width="23" height="10" rx="2" />
+      <rect id="foot-2" class="fill-deep ink" x="187" y="202" width="23" height="10" rx="2" />
+    </g>
+    <path id="housing" class="fill-accent ink" d="M42 81 H214 Q224 81 224 91 V196 Q224 206 214 206 H42 Q32 206 32 196 V91 Q32 81 42 81 Z" />
+    <path id="tank-lumen" class="fill ink" d="M45 83 H211 V151 Q211 163 199 163 H57 Q45 163 45 151 Z" />
+    <path id="bath-water" class="fill-accent ink detail" d="M50 102 H206 V152 Q206 158 199 158 H57 Q50 158 50 152 Z" />
+    <rect id="upper-rim" class="fill-deep ink" x="38" y="76" width="180" height="8" rx="2" />
+    <rect id="tube-rack" class="fill-accent ink" x="58" y="89" width="140" height="8" rx="2" />
+    <g id="sample-tube-1">
+      <path id="tube-body-1" class="fill ink" d="M69 63 H88 V132 Q88 144 78 144 Q69 144 69 132 Z" />
+      <rect id="tube-cap-1" class="fill-deep ink" x="67" y="55" width="23" height="12" rx="2" />
+    </g>
+    <g id="sample-tube-2">
+      <path id="tube-body-2" class="fill ink" d="M118 63 H138 V132 Q138 144 128 144 Q118 144 118 132 Z" />
+      <rect id="tube-cap-2" class="fill-deep ink" x="116" y="55" width="24" height="12" rx="2" />
+    </g>
+    <g id="sample-tube-3">
+      <path id="tube-body-3" class="fill ink" d="M168 63 H187 V132 Q187 144 177 144 Q168 144 168 132 Z" />
+      <rect id="tube-cap-3" class="fill-deep ink" x="166" y="55" width="23" height="12" rx="2" />
+    </g>
+    <rect id="control-display" class="fill-deep ink" x="49" y="174" width="80" height="21" rx="3" />
+    <g id="display-mark">
+      <rect id="display-segment-1" class="solid" x="60" y="183" width="17" height="4" />
+      <rect id="display-segment-2" class="solid" x="83" y="183" width="34" height="4" />
+    </g>
+    <circle id="temperature-dial" class="fill ink" cx="180" cy="184" r="12" />
+    <path id="dial-index" class="solid" d="M179 175 H181 V181 H179 Z" />
+  </g>
+</svg>

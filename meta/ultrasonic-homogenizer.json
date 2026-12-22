@@ -1,0 +1,70 @@
+{
+  "id": "ultrasonic-homogenizer",
+  "name": "Ultrasonic Cell Homogenizer",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "sonicator",
+    "ultrasonic-disruptor",
+    "cell-disruptor",
+    "probe-sonicator"
+  ],
+  "description": {
+    "biology": "Pure 2D front-view schematic of a benchtop **ultrasonic cell homogenizer**: a flat **stand base** (`stand-base`) with a vertical **pole** (`stand-pole`) carrying a clamp knob (`clamp-knob`) and a tube platform (`tube-platform`), an ultrasonic **transducer** stack (`transducer-cap`, `transducer-body`, `transducer-horn`) with a **probe rod** (`probe-rod`) dipped into the sample liquid of a conical **centrifuge tube** (`centrifuge-tube-wall`, `centrifuge-tube-liquid`), beside the **control unit** (`control-body`, `control-panel`, `control-display`, `control-button-1..3`) linked by a top cable (`cable-top`).",
+    "parts": {
+      "stand-base": "Weighted flat benchtop foot of the lift stand.",
+      "stand-pole": "Vertical stainless pole carrying the transducer clamp.",
+      "clamp-knob": "Clamp block locking the transducer housing to the pole.",
+      "tube-platform": "Small platform on the stand that holds the sample tube upright.",
+      "transducer-cap": "Top fitting where the high-frequency cable enters.",
+      "transducer-body": "Piezoelectric converter stack housing.",
+      "transducer-horn": "Tapered booster cone that amplifies the tip stroke.",
+      "probe-rod": "Titanium microtip dipped into the sample liquid.",
+      "centrifuge-tube-wall": "Clear conical centrifuge tube holding the cell suspension.",
+      "centrifuge-tube-liquid": "Cell suspension bath surrounding the microtip.",
+      "control-body": "Benchtop generator housing.",
+      "control-panel": "Operation face carrying the display and keys.",
+      "control-display": "Amplitude and cycle readout screen.",
+      "control-button-1": "Run / pulse start key.",
+      "control-button-2": "Stop key.",
+      "control-button-3": "Program select key.",
+      "cable-top": "Shielded cable linking the transducer to the generator."
+    },
+    "scope": "Complete probe-type sonicator unit; the bare interchangeable tip is separately available as `sonicator-probe`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-neutral-sonicator",
+      "name": "Mineral Instrument Grey & Sky Sample Palette",
+      "rationale": "Instrument housings in the neutral family (tint to mid), the titanium microtip in neutral-3, the cell suspension in blue-2 per the liquids rule, and a teal-4 panel key accent.",
+      "fills": {
+        "stand-base": "#cbcfd2",
+        "stand-pole": "#ebedef",
+        "clamp-knob": "#9da3aa",
+        "tube-platform": "#cbcfd2",
+        "transducer-cap": "#cbcfd2",
+        "transducer-body": "#ebedef",
+        "transducer-horn": "#cbcfd2",
+        "probe-rod": "#9da3aa",
+        "centrifuge-tube-wall": "#ebedef",
+        "centrifuge-tube-liquid": "#c0cedd",
+        "control-body": "#cbcfd2",
+        "control-panel": "#e8f2f1",
+        "control-display": "#606b76",
+        "control-button-1": "#4d8981",
+        "control-button-2": "#4d8981",
+        "control-button-3": "#4d8981",
+        "cable-top": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sonicator-probe",
+      "centrifuge-tube-conical",
+      "bead-mill-homogenizer"
+    ]
+  }
+}

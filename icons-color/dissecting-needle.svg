@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#9da3aa }
+    .c3 { fill:#cbcfd2 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#3c444d }
+    .c3.ink { stroke:#4c5862 }
+  </style>
+  <g id="dissecting-needle">
+    <path id="needle-shaft" class="c1 ink" d="M108 125 H207 C219 125 229 127 236 128 C229 129 219 131 207 131 H108 Z" />
+    <path id="metal-ferrule" class="c2 ink" d="M94 119 H112 Q120 119 120 124 V132 Q120 137 112 137 H94 Z" />
+    <path id="grip" class="c3 ink" d="M36 113 H91 C99 113 104 119 104 128 C104 137 99 143 91 143 H36 C27 143 20 137 20 128 C20 119 27 113 36 113 Z" />
+    <path id="grip-inset" class="c2 ink detail" d="M37 120 H84 Q89 120 89 125 V131 Q89 136 84 136 H37 Q30 136 30 128 Q30 120 37 120 Z" />
+  </g>
+</svg>

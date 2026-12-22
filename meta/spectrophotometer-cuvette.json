@@ -1,0 +1,44 @@
+{
+  "id": "spectrophotometer-cuvette",
+  "name": "Quartz Spectrophotometer Cuvette",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "quartz cuvette",
+    "optical cuvette",
+    "spectrophotometer cuvette",
+    "UV Vis cuvette",
+    "absorbance cell",
+    "quartz cell"
+  ],
+  "description": {
+    "biology": "Front orthographic sectional schematic of an open rectangular quartz optical cuvette containing a liquid sample. The flat base and parallel optical walls are distinct from a round tube.",
+    "parts": {
+      "sample-liquid": "Liquid inside the optical cell with a schematic horizontal meniscus.",
+      "quartz-body": "Continuous transparent rectangular quartz walls and base, shown in a front profile.",
+      "base-inset": "Solid quartz base boundary."
+    },
+    "scope": "Sample fill is illustrative; no optical path length, concentration, wavelength or volume is implied."
+  },
+  "palettes": [
+    {
+      "id": "mineral-laboratory",
+      "name": "Mineral Laboratory Palette",
+      "rationale": "The transparent cuvette is neutral tint and the sample liquid is Mineral blue-light.",
+      "fills": {
+        "sample-liquid": "#c0cedd",
+        "quartz-body": "#ebedef",
+        "base-inset": "#cbcfd2"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "uv-vis-spectrophotometer",
+      "micropipette",
+      "reagent-bottle"
+    ]
+  }
+}

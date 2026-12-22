@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#606b76 }
+    .c2 { fill:#1a1a1a }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#ebedef }
+    .c5 { fill:#ffffff }
+    .c6 { fill:#4b698b }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#606b76 }
+    .c1.ink { stroke:#262d34 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#4c5c6c }
+    .c5.ink { stroke:#605757 }
+  </style>
+  <g id="vortex-mixer">
+    <rect id="head-neck" class="c1 ink" x="118" y="76" width="20" height="12" />
+    <rect id="cup-head" class="c1 ink" x="72" y="52" width="112" height="24" rx="4" />
+    <circle id="head-bump-1" class="c2" cx="88" cy="49" r="3" />
+    <circle id="head-bump-2" class="c2" cx="104" cy="49" r="3" />
+    <circle id="head-bump-3" class="c2" cx="120" cy="49" r="3" />
+    <circle id="head-bump-4" class="c2" cx="136" cy="49" r="3" />
+    <circle id="head-bump-5" class="c2" cx="152" cy="49" r="3" />
+    <circle id="head-bump-6" class="c2" cx="168" cy="49" r="3" />
+    <path id="vortex-body" class="c3 ink" d="M66 88 H190 L218 220 Q220 224 214 224 H42 Q36 224 38 220 Z" />
+    <rect id="control-panel" class="c4 ink" x="80" y="104" width="96" height="92" rx="4" />
+    <circle id="vortex-swirl-1" class="ink detail s1" fill="none" cx="106" cy="150" r="20" />
+    <circle id="vortex-swirl-2" class="ink detail s1" fill="none" cx="106" cy="150" r="12" />
+    <circle id="dial-face" class="c5 ink" cx="154" cy="152" r="24" />
+    <g id="dial-ticks">
+      <line id="dial-tick-1" class="ink detail s2" x1="171" y1="152" x2="176" y2="152" />
+      <line id="dial-tick-2" class="ink detail s2" x1="166" y1="164" x2="170" y2="168" />
+      <line id="dial-tick-3" class="ink detail s2" x1="154" y1="169" x2="154" y2="174" />
+      <line id="dial-tick-4" class="ink detail s2" x1="142" y1="164" x2="138" y2="168" />
+      <line id="dial-tick-5" class="ink detail s2" x1="137" y1="152" x2="132" y2="152" />
+      <line id="dial-tick-6" class="ink detail s2" x1="142" y1="140" x2="138" y2="136" />
+      <line id="dial-tick-7" class="ink detail s2" x1="154" y1="135" x2="154" y2="130" />
+      <line id="dial-tick-8" class="ink detail s2" x1="166" y1="140" x2="170" y2="136" />
+    </g>
+    <path id="dial-knob" class="c6" d="M154 152 L136 130 L152 126 Z" />
+    <circle id="dial-hub" class="c5 ink" cx="154" cy="152" r="6" />
+    <rect id="mixer-foot-left" class="c1" x="44" y="224" width="28" height="12" rx="4" />
+    <rect id="mixer-foot-right" class="c1" x="184" y="224" width="28" height="12" rx="4" />
+  </g>
+</svg>

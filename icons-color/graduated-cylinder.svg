@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#ebedef }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#98623e }
+    .s1 { stroke:#98623e }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#4c5862 }
+  </style>
+  <g id="graduated-cylinder">
+    <path id="cylinder-tube" class="c1 ink" d="M91 38 V224 Q91 230 99 231 L161 231 Q169 230 169 224 V38 Z" />
+    <path id="cylinder-rim" class="c2 ink" d="M74 19 H169 V32 H91 L74 19 Z" />
+    <path id="base-plate" class="c2 ink" d="M91 224 L78 220 V237 H178 V220 L169 224 Z" />
+    <text id="capacity-label" class="c3" x="130" y="56" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">50 mL</text>
+    <text id="temperature-label" class="c3" x="130" y="71" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">20 °C</text>
+    <g id="graduation-marks">
+      <line id="grad-major-1" class="ink detail s1" x1="91" y1="80" x2="161" y2="80" />
+      <line id="grad-minor-1" class="ink detail s1" x1="91" y1="90" x2="117" y2="90" />
+      <line id="grad-major-2" class="ink detail s1" x1="91" y1="99" x2="161" y2="99" />
+      <line id="grad-minor-2" class="ink detail s1" x1="91" y1="108" x2="117" y2="108" />
+      <line id="grad-major-3" class="ink detail s1" x1="91" y1="118" x2="161" y2="118" />
+      <line id="grad-minor-3" class="ink detail s1" x1="91" y1="128" x2="117" y2="128" />
+      <line id="grad-major-4" class="ink detail s1" x1="91" y1="138" x2="161" y2="138" />
+      <line id="grad-minor-4" class="ink detail s1" x1="91" y1="147" x2="117" y2="147" />
+      <line id="grad-major-5" class="ink detail s1" x1="91" y1="157" x2="161" y2="157" />
+      <line id="grad-minor-5" class="ink detail s1" x1="91" y1="167" x2="117" y2="167" />
+      <line id="grad-major-6" class="ink detail s1" x1="91" y1="177" x2="161" y2="177" />
+      <line id="grad-minor-6" class="ink detail s1" x1="91" y1="186" x2="117" y2="186" />
+      <line id="grad-major-7" class="ink detail s1" x1="91" y1="196" x2="161" y2="196" />
+    </g>
+  </g>
+</svg>

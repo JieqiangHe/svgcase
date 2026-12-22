@@ -1,0 +1,60 @@
+{
+  "id": "graduated-cylinder",
+  "name": "Graduated Measuring Cylinder",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "measuring-cylinder",
+    "mixing-cylinder",
+    "tall-form-cylinder"
+  ],
+  "description": {
+    "biology": "Pure 2D vertical side-profile schematic of a tall **graduated measuring cylinder**: a flat hexagonal-style **base plate** (`base-plate`), a straight cylindrical glass **tube** (`cylinder-tube`) with an integrated left **pour spout** on the top rim band (`cylinder-rim`), printed **capacity and calibration-temperature markings** (`capacity-label`, `temperature-label`), and wall-to-wall **graduation marks** (`graduation-marks`) alternating full-width majors with left-aligned half-width minors.",
+    "parts": {
+      "cylinder-tube": "Clear straight-walled glass cylinder body with rounded shoulders into the foot.",
+      "cylinder-rim": "Top rim band whose left end projects into the pouring spout wedge.",
+      "base-plate": "Wide flat hexagonal-style foot that keeps the tall cylinder stable on the bench.",
+      "capacity-label": "Printed nominal capacity marking on the upper tube wall.",
+      "temperature-label": "Printed calibration-temperature marking above the capacity line.",
+      "graduation-marks": "Etched wall-to-wall graduation spine with six major ticks and five left-aligned minor ticks."
+    },
+    "scope": "Tall-form measured-volume cylinder harmonized with `beaker` and `flask-erlenmeyer`; the low-form beaker covers rough volume prep, this icon covers measured volumes."
+  },
+  "palettes": [
+    {
+      "id": "mineral-amber-glass-cylinder",
+      "name": "Mineral Amber-Mark Glassware Palette",
+      "rationale": "Glassware in the neutral family (tube neutral-1, rim and foot neutral-2); etched markings and printed labels in orange-4, echoing amber-frit graduations on laboratory glass.",
+      "fills": {
+        "cylinder-tube": "#ebedef",
+        "cylinder-rim": "#cbcfd2",
+        "base-plate": "#cbcfd2",
+        "capacity-label": "#98623e",
+        "temperature-label": "#98623e",
+        "graduation-marks": "#98623e"
+      }
+    },
+    {
+      "id": "mineral-slate-glass-cylinder",
+      "name": "Mineral Slate-Mark Glassware Palette",
+      "rationale": "Alternative with deep slate markings (neutral-4) on a neutral-1 tube and neutral-2 rim and foot, matching etched borosilicate cylinders.",
+      "fills": {
+        "cylinder-tube": "#ebedef",
+        "cylinder-rim": "#cbcfd2",
+        "base-plate": "#cbcfd2",
+        "capacity-label": "#606b76",
+        "temperature-label": "#606b76",
+        "graduation-marks": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "flask-erlenmeyer",
+      "centrifuge-tube-conical"
+    ]
+  }
+}

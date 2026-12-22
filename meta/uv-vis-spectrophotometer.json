@@ -1,0 +1,56 @@
+{
+  "id": "uv-vis-spectrophotometer",
+  "name": "UV–Visible Spectrophotometer",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "UV Vis spectrophotometer",
+    "UV-visible spectrophotometer",
+    "absorbance spectrophotometer",
+    "spectrophotometer",
+    "optical absorbance instrument",
+    "UV Vis"
+  ],
+  "description": {
+    "biology": "Top orthographic schematic of a generic UV–visible spectrophotometer with an open single-cuvette sample bay, a control keypad, and a screen displaying an illustrative spectral trace.",
+    "parts": {
+      "housing": "Benchtop instrument enclosure, seen from above.",
+      "sample-bay": "Open sample compartment.",
+      "cuvette-holder": "Recessed support for a single optical cuvette.",
+      "cuvette-top": "Square cuvette viewed from above.",
+      "sample-liquid": "Liquid visible through the cuvette opening.",
+      "display": "Instrument screen.",
+      "display-axis": "Schematic graph axes on the screen.",
+      "spectrum-trace": "Illustrative absorbance spectrum on the screen, not data.",
+      "keypad": "Control keys."
+    },
+    "scope": "The compartment cover and internal optical train are omitted to expose the sample holder. The screen trace is illustrative rather than experimental data; no brand or measurement range is implied."
+  },
+  "palettes": [
+    {
+      "id": "mineral-laboratory",
+      "name": "Mineral Laboratory Palette",
+      "rationale": "Neutral instrument surfaces contrast with the light blue sample and muted blue spectral trace.",
+      "fills": {
+        "housing": "#cbcfd2",
+        "sample-bay": "#9da3aa",
+        "cuvette-holder": "#cbcfd2",
+        "cuvette-top": "#ffffff",
+        "sample-liquid": "#c0cedd",
+        "display": "#ebedef",
+        "spectrum-trace": "#4b698b",
+        "keypad": "#ebedef",
+        "read-key": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "spectrophotometer-cuvette",
+      "plate-reader",
+      "beaker"
+    ]
+  }
+}

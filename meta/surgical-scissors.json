@@ -1,0 +1,56 @@
+{
+  "id": "surgical-scissors",
+  "name": "Surgical Scissors",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "operating-scissors",
+    "surgical-shears",
+    "tissue-scissors",
+    "curved-tip-scissors"
+  ],
+  "description": {
+    "biology": "Pure 2D horizontal side-profile schematic of closed **surgical scissors** with curved, upward-sweeping blades: two overlapping **finger rings** at the left (lower ring on `rear-half`, upper ring on `front-half`), tapered **shanks** joined by a small **retaining collar** (`retaining-collar`), and the two blade halves sweeping up to the tip with the **pivot screw** (`pivot`, `pivot-slot`) at the crossing point.",
+    "parts": {
+      "rear-half": "Rear blade-and-shank half with the lower finger ring, sweeping to the upturned tip.",
+      "front-half": "Front blade-and-shank half with the upper finger ring.",
+      "retaining-collar": "Small collar binding the two shanks ahead of the crossing.",
+      "pivot": "Pivot screw head at the crossing point of the two halves.",
+      "pivot-slot": "Screw-slot marking on the pivot head."
+    },
+    "scope": "Curved-tip operating scissors harmonized with `forceps-tweezers` for dissection and surgery schematics; straight-blade patterns and scalpels are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "mineral-steel-scissors",
+      "name": "Mineral Stainless Steel Palette",
+      "rationale": "Instrument steel in the neutral family: rear half (neutral-2), front half (neutral-1), collar and pivot (neutral-3), slot marker ink-dark.",
+      "fills": {
+        "rear-half": "#cbcfd2",
+        "front-half": "#ebedef",
+        "retaining-collar": "#9da3aa",
+        "pivot": "#9da3aa",
+        "pivot-slot": "#1a1a1a"
+      }
+    },
+    {
+      "id": "mineral-teal-surgical-scissors",
+      "name": "Mineral Teal Surgical Palette",
+      "rationale": "Surgical variant with teal-2 rear half, teal-1 front half, and teal-3 collar and pivot over an ink-dark slot marker.",
+      "fills": {
+        "rear-half": "#c2dbd8",
+        "front-half": "#e8f2f1",
+        "retaining-collar": "#8db9b3",
+        "pivot": "#8db9b3",
+        "pivot-slot": "#1a1a1a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "forceps-tweezers"
+    ]
+  }
+}

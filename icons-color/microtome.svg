@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9da3aa }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#ebedef }
+    .c4 { fill:#e7dab6 }
+    .c1.ink { stroke:#3c444d }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#4c5c6c }
+    .c4.ink { stroke:#8b6f22 }
+  </style>
+  <g id="microtome">
+    <path id="base" class="c1 ink" d="M40 188 H216 Q224 188 224 196 V207 Q224 215 216 215 H40 Q32 215 32 207 V196 Q32 188 40 188 Z" />
+    <path id="housing" class="c2 ink" d="M144 42 H202 Q224 42 224 64 V188 H126 V60 Q126 42 144 42 Z" />
+    <path id="specimen-feed" class="c1 ink" d="M92 91 H135 V114 H92 Q85 114 85 107 V98 Q85 91 92 91 Z" />
+    <rect id="specimen-clamp" class="c3 ink" x="72" y="101" width="26" height="34" rx="3" />
+    <path id="paraffin-block" class="c4 ink" d="M73 132 H100 V153 H73 Q69 153 69 149 V136 Q69 132 73 132 Z" />
+    <path id="knife-holder" class="c1 ink" d="M52 162 H119 L131 188 H43 Z" />
+    <path id="blade" class="c3 ink" d="M53 155 H119 L122 162 H50 Z" />
+    <rect id="stage" class="c3 ink" x="42" y="181" width="91" height="12" rx="2" />
+    <circle id="handwheel" class="c3 ink" cx="177" cy="103" r="35" />
+    <circle id="wheel-hub" class="c2 ink" cx="177" cy="103" r="12" />
+    <circle id="crank-handle" class="c1 ink" cx="196" cy="82" r="8" />
+  </g>
+</svg>
