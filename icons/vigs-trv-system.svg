@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="vigs-trv-system">
+    <g id="trv1-helper-track">
+      <line id="trv1-backbone" class="ink" fill="none" x1="24" y1="68" x2="232" y2="68" />
+      <rect id="trv1-lb" class="fill-deep ink" x="28" y="54" width="14" height="28" rx="3" />
+      <rect id="trv1-rdrp" class="fill-accent ink" x="48" y="52" width="76" height="32" rx="5" />
+      <rect id="trv1-mp" class="fill ink" x="130" y="52" width="36" height="32" rx="5" />
+      <rect id="trv1-16k" class="fill-accent ink" x="172" y="52" width="32" height="32" rx="5" />
+      <rect id="trv1-rb" class="fill-deep ink" x="210" y="54" width="14" height="28" rx="3" />
+    </g>
+    <g id="trv2-target-track">
+      <line id="trv2-backbone" class="ink" fill="none" x1="24" y1="128" x2="232" y2="128" />
+      <rect id="trv2-lb" class="fill-deep ink" x="28" y="104" width="14" height="48" rx="4" />
+      <rect id="trv2-cp" class="fill-accent ink" x="48" y="104" width="46" height="48" rx="6" />
+      <rect id="trv2-goi-insert" class="fill-deep ink" x="100" y="104" width="72" height="48" rx="6" />
+      <rect id="trv2-rz" class="fill ink" x="178" y="108" width="24" height="40" rx="5" />
+      <rect id="trv2-rb" class="fill-deep ink" x="210" y="104" width="14" height="48" rx="4" />
+    </g>
+    <path id="vigs-silencing-arrow" class="ink" fill="none" d="M136 154 V178" />
+    <polygon id="vigs-arrow-tip" class="solid" points="132,174 136,182 140,174" />
+    <g id="vigs-sirna-waves">
+      <path id="sirna-wave-1" class="ink" fill="none" d="M112 192 H156 M118 192 V202 M126 192 V202 M134 192 V202 M142 192 V202 M150 192 V202" />
+      <path id="sirna-wave-2" class="ink" fill="none" d="M116 202 H160" />
+    </g>
+    <text id="label-trv1" class="solid" x="86" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TRV1</text>
+    <text id="label-trv2" class="solid" x="71" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TRV2</text>
+    <text id="label-goi" class="solid" x="136" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">GOI</text>
+  </g>
+</svg>

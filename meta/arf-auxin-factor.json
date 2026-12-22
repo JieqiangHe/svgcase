@@ -1,0 +1,83 @@
+{
+  "id": "arf-auxin-factor",
+  "name": "ARF Auxin Response Factor Dimer on AuxRE DNA",
+  "kind": "base",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "ARF",
+    "auxin response factor",
+    "B3 domain",
+    "AuxRE",
+    "TGTCTC",
+    "PB1 domain",
+    "auxin transcription"
+  ],
+  "description": {
+    "biology": "Auxin Response Factor (`ARF`) homodimer acting as a molecular caliper on inverted-repeat auxin response elements (`AuxRE`, `TGTCTC`). Paired N-terminal `B3` DNA-binding domains (`#arf-b3-left`, `#arf-b3-right`) connected by a dimerization bridge (`#arf-dd-bridge`) grip two spaced `AuxRE` sites (`#auxre-site-1`, `#auxre-site-2`), while flexible middle regions (`#arf-mr-left`, `#arf-mr-right`) tether C-terminal `PB1` domains (`#arf-pb1-left`, `#arf-pb1-right`) displaying complementary `+`/`−` electrostatic oligomerization faces (`#pb1-polarity`).",
+    "parts": {
+      "auxre-dna-backbone": "Flanking promoter DNA duplex.",
+      "auxre-site-1": "Left inverted-repeat `AuxRE` (`TGTCTC`) motif.",
+      "auxre-site-2": "Right inverted-repeat `AuxRE` (`GAGACA`) motif.",
+      "auxre-rungs": "Base-pair rungs along the DNA duplex.",
+      "arf-b3-left": "Left N-terminal `B3` DNA-binding domain.",
+      "arf-b3-right": "Right N-terminal `B3` DNA-binding domain.",
+      "arf-dd-bridge": "Dimerization domain (`DD`) spacing caliper between `B3` lobes.",
+      "arf-mr-left": "Left middle activation/repression region (`MR`) linker.",
+      "arf-mr-right": "Right middle activation/repression region (`MR`) linker.",
+      "arf-pb1-left": "Left `PB1` domain bearing the basic (`+`) face.",
+      "arf-pb1-right": "Right `PB1` domain bearing the acidic (`−`) OPCA face.",
+      "pb1-polarity": "Electrostatic `+` and `−` face symbols on `PB1`.",
+      "label-auxre": "DNA motif symbol `AuxRE`."
+    },
+    "scope": "Clean label-light ARF dimer on `AuxRE` DNA (retains only `AuxRE` and `+`/`−` polarity marks); pairs with `tir1-auxiaa-complex`, `auxin-iaa`, and `promoter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-arf-dimer",
+      "name": "Mineral ARF Dimer (Teal / Violet / Blue)",
+      "rationale": "Teal B3–DD DNA caliper, interlocking lavender/deep-violet PB1 heads, and steel-blue AuxRE duplex.",
+      "fills": {
+        "auxre-dna-backbone": "#e7edf3",
+        "auxre-site-1": "#c0cedd",
+        "auxre-site-2": "#c0cedd",
+        "auxre-rungs": "#4b698b",
+        "arf-b3-left": "#c2dbd8",
+        "arf-b3-right": "#c2dbd8",
+        "arf-dd-bridge": "#8db9b3",
+        "arf-mr-left": "#ccc5d8",
+        "arf-mr-right": "#ccc5d8",
+        "arf-pb1-left": "#ccc5d8",
+        "arf-pb1-right": "#9f93b4",
+        "pb1-polarity": "#655681"
+      }
+    },
+    {
+      "id": "auxin-sage-ochre",
+      "name": "Auxin Sage & Ochre",
+      "rationale": "Sage B3 caliper with ochre/earth PB1 heads for auxin transcriptional regulation figures.",
+      "fills": {
+        "auxre-dna-backbone": "#ebedef",
+        "auxre-site-1": "#cbcfd2",
+        "auxre-site-2": "#cbcfd2",
+        "auxre-rungs": "#606b76",
+        "arf-b3-left": "#c1dcc9",
+        "arf-b3-right": "#c1dcc9",
+        "arf-dd-bridge": "#8bbb9a",
+        "arf-mr-left": "#c0cedd",
+        "arf-mr-right": "#c0cedd",
+        "arf-pb1-left": "#e3caba",
+        "arf-pb1-right": "#c89c7e",
+        "pb1-polarity": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tir1-auxiaa-complex",
+      "auxin-iaa",
+      "promoter"
+    ]
+  }
+}

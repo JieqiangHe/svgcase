@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="pht1-phosphate-transporter">
+    <rect id="pm-left" class="fill ink" x="22" y="104" width="44" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="26" y1="128" x2="62" y2="128" />
+    <rect id="pm-right" class="fill ink" x="190" y="104" width="44" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="194" y1="128" x2="230" y2="128" />
+    <path id="pht-nlobe" class="fill-accent ink" d="M68 92 C78 82 110 86 122 106 L114 162 C102 174 74 170 66 154 C62 134 62 110 68 92 Z" />
+    <path id="pht-clobe" class="fill-deep ink" d="M188 92 C178 82 146 86 134 106 L142 162 C154 174 182 170 190 154 C194 134 194 110 188 92 Z" />
+    <path id="pht-cavity" class="fill ink detail" d="M118 104 C124 98 132 98 138 104 L144 160 C134 166 122 166 112 160 Z" />
+    <path id="pi-symport-arrow" class="ink" fill="none" d="M110 62 V194" />
+    <polygon id="pi-symport-tip" class="solid" points="106,190 110,200 114,190" />
+    <circle id="pi-badge" class="fill-accent ink" cx="104" cy="40" r="15" />
+    <path id="h-symport-arrow" class="ink" fill="none" d="M146 62 V194" />
+    <polygon id="h-symport-tip" class="solid" points="142,190 146,200 150,190" />
+    <circle id="h-badge" class="fill ink" cx="152" cy="40" r="15" />
+    <text id="label-pi" class="solid" x="104" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Pi</text>
+    <text id="label-h" class="solid" x="152" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c1dcc9 }
+    .c2 { fill:#98623e }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#e7dab6 }
+    .s1 { stroke:#6e5638 }
+    .s2 { stroke:#4b8b5e }
+    .s3 { stroke:#4b698b }
+    .s4 { stroke:#9a813c }
+    .c6.ink { stroke:#8b6f22 }
+  </style>
+  <g id="cell-wall-pm-track">
+    <rect id="cell-wall-matrix" class="c1" x="20" y="44" width="216" height="48" />
+    <g id="pectin-crosslinks">
+      <path id="pectin-1" class="ink detail s1" fill="none" d="M38 52 V84" />
+      <path id="pectin-2" class="ink detail s1" fill="none" d="M74 52 V84" />
+      <path id="pectin-3" class="ink detail s1" fill="none" d="M110 52 V84" />
+      <path id="pectin-4" class="ink detail s1" fill="none" d="M146 52 V84" />
+      <path id="pectin-5" class="ink detail s1" fill="none" d="M182 52 V84" />
+      <path id="pectin-6" class="ink detail s1" fill="none" d="M218 52 V84" />
+    </g>
+    <g id="cellulose-fibrils">
+      <path id="fibril-1" class="ink s2" fill="none" d="M20 56 C47 56 47 68 74 68 C101 68 101 56 128 56 C155 56 155 68 182 68 C209 68 209 56 236 56" />
+      <path id="fibril-2" class="ink s2" fill="none" d="M20 74 C47 74 47 62 74 62 C101 62 101 74 128 74 C155 74 155 62 182 62 C209 62 209 74 236 74" />
+      <path id="fibril-3" class="ink detail s2" fill="none" d="M20 82 C47 82 47 86 74 86 C101 86 101 82 128 82 C155 82 155 86 182 86 C209 86 209 82 236 82" />
+    </g>
+    <g id="pectin-ca-nodes">
+      <circle id="ca-bridge-1" class="c2" cx="38" cy="68" r="3" />
+      <circle id="ca-bridge-2" class="c2" cx="74" cy="68" r="3" />
+      <circle id="ca-bridge-3" class="c2" cx="110" cy="68" r="3" />
+      <circle id="ca-bridge-4" class="c2" cx="146" cy="68" r="3" />
+      <circle id="ca-bridge-5" class="c2" cx="182" cy="68" r="3" />
+      <circle id="ca-bridge-6" class="c2" cx="218" cy="68" r="3" />
+    </g>
+    <line id="cell-wall-top" class="ink s2" fill="none" x1="20" y1="44" x2="236" y2="44" />
+    <line id="cell-wall-bot" class="ink s2" fill="none" x1="20" y1="92" x2="236" y2="92" />
+    <rect id="apoplast-cleft" class="c3" x="20" y="92" width="216" height="12" />
+    <rect id="cytosol-band" class="c4" x="20" y="152" width="216" height="60" />
+    <line id="cytosol-base" class="ink detail s3" fill="none" x1="20" y1="212" x2="236" y2="212" />
+    <rect id="bilayer-core" class="c5" x="20" y="112" width="216" height="32" />
+    <g id="acyl-tails">
+      <path id="tail-pair-1" class="ink detail s4" fill="none" d="M27 114 V126 M31 114 Q33 120 31 126 M27 142 V130 M31 142 Q33 136 31 130" />
+      <path id="tail-pair-2" class="ink detail s4" fill="none" d="M45 114 V126 M49 114 Q51 120 49 126 M45 142 V130 M49 142 Q51 136 49 130" />
+      <path id="tail-pair-3" class="ink detail s4" fill="none" d="M63 114 V126 M67 114 Q69 120 67 126 M63 142 V130 M67 142 Q69 136 67 130" />
+      <path id="tail-pair-4" class="ink detail s4" fill="none" d="M81 114 V126 M85 114 Q87 120 85 126 M81 142 V130 M85 142 Q87 136 85 130" />
+      <path id="tail-pair-5" class="ink detail s4" fill="none" d="M99 114 V126 M103 114 Q105 120 103 126 M99 142 V130 M103 142 Q105 136 103 130" />
+      <path id="tail-pair-6" class="ink detail s4" fill="none" d="M117 114 V126 M121 114 Q123 120 121 126 M117 142 V130 M121 142 Q123 136 121 130" />
+      <path id="tail-pair-7" class="ink detail s4" fill="none" d="M135 114 V126 M139 114 Q141 120 139 126 M135 142 V130 M139 142 Q141 136 139 130" />
+      <path id="tail-pair-8" class="ink detail s4" fill="none" d="M153 114 V126 M157 114 Q159 120 157 126 M153 142 V130 M157 142 Q159 136 157 130" />
+      <path id="tail-pair-9" class="ink detail s4" fill="none" d="M171 114 V126 M175 114 Q177 120 175 126 M171 142 V130 M175 142 Q177 136 175 130" />
+      <path id="tail-pair-10" class="ink detail s4" fill="none" d="M189 114 V126 M193 114 Q195 120 193 126 M189 142 V130 M193 142 Q195 136 193 130" />
+      <path id="tail-pair-11" class="ink detail s4" fill="none" d="M207 114 V126 M211 114 Q213 120 211 126 M207 142 V130 M211 142 Q213 136 211 130" />
+      <path id="tail-pair-12" class="ink detail s4" fill="none" d="M225 114 V126 M229 114 Q231 120 229 126 M225 142 V130 M229 142 Q231 136 229 130" />
+    </g>
+    <g id="outer-leaflet-heads">
+      <circle id="head-top-1" class="c6 ink detail" cx="29" cy="109" r="5" />
+      <circle id="head-top-2" class="c6 ink detail" cx="47" cy="109" r="5" />
+      <circle id="head-top-3" class="c6 ink detail" cx="65" cy="109" r="5" />
+      <circle id="head-top-4" class="c6 ink detail" cx="83" cy="109" r="5" />
+      <circle id="head-top-5" class="c6 ink detail" cx="101" cy="109" r="5" />
+      <circle id="head-top-6" class="c6 ink detail" cx="119" cy="109" r="5" />
+      <circle id="head-top-7" class="c6 ink detail" cx="137" cy="109" r="5" />
+      <circle id="head-top-8" class="c6 ink detail" cx="155" cy="109" r="5" />
+      <circle id="head-top-9" class="c6 ink detail" cx="173" cy="109" r="5" />
+      <circle id="head-top-10" class="c6 ink detail" cx="191" cy="109" r="5" />
+      <circle id="head-top-11" class="c6 ink detail" cx="209" cy="109" r="5" />
+      <circle id="head-top-12" class="c6 ink detail" cx="227" cy="109" r="5" />
+    </g>
+    <g id="inner-leaflet-heads">
+      <circle id="head-bot-1" class="c6 ink detail" cx="29" cy="147" r="5" />
+      <circle id="head-bot-2" class="c6 ink detail" cx="47" cy="147" r="5" />
+      <circle id="head-bot-3" class="c6 ink detail" cx="65" cy="147" r="5" />
+      <circle id="head-bot-4" class="c6 ink detail" cx="83" cy="147" r="5" />
+      <circle id="head-bot-5" class="c6 ink detail" cx="101" cy="147" r="5" />
+      <circle id="head-bot-6" class="c6 ink detail" cx="119" cy="147" r="5" />
+      <circle id="head-bot-7" class="c6 ink detail" cx="137" cy="147" r="5" />
+      <circle id="head-bot-8" class="c6 ink detail" cx="155" cy="147" r="5" />
+      <circle id="head-bot-9" class="c6 ink detail" cx="173" cy="147" r="5" />
+      <circle id="head-bot-10" class="c6 ink detail" cx="191" cy="147" r="5" />
+      <circle id="head-bot-11" class="c6 ink detail" cx="209" cy="147" r="5" />
+      <circle id="head-bot-12" class="c6 ink detail" cx="227" cy="147" r="5" />
+    </g>
+  </g>
+</svg>

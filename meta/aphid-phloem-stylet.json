@@ -1,0 +1,107 @@
+{
+  "id": "aphid-phloem-stylet",
+  "name": "Phloem-Feeding Aphid & Intercellular Stylet Penetration",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "aphid",
+    "Myzus persicae",
+    "stylet",
+    "phloem feeding",
+    "sap-sucking insect",
+    "viral vector",
+    "plant virus transmission"
+  ],
+  "description": {
+    "biology": "Piercing–sucking hemipteran aphid (*Myzus persicae* type, `#aphid-insect`) with paired abdominal cornicles (`#aphid-cornicles`) perched on the leaf epidermis (`#leaf-epidermis`), threading a flexible intercellular stylet bundle (`#aphid-stylet`) cleanly between mesophyll cells (`#leaf-mesophyll`) to puncture a deep phloem sieve tube (`#phloem-sieve-tube`) and transmit icosahedral plant virions (`#phloem-virions`).",
+    "parts": {
+      "leaf-epidermis": "Upper leaf epidermal cell layer penetrated by the aphid stylet",
+      "mesophyll-cells": "Rounded-polygonal photosynthetic mesophyll cells framing the intercellular stylet path",
+      "phloem-sieve-tube": "Longitudinal phloem sieve element with perforated sieve plate",
+      "stylet-bundle": "Flexible piercing-sucking aphid stylet navigating apoplastically to puncture the sieve tube",
+      "transmitted-virions": "Phloem-delivered icosahedral plant virus particles entering the translocation stream",
+      "aphid-body": "Sculpted pear-shaped phloem-feeding aphid with paired cornicles, compound eye, and antennae"
+    },
+    "scope": "Phloem-feeding insect vector and intercellular stylet pathway; pairs with `phloem-sieve-companion`, `plant-virus-icosahedral`, and `whitefly-leaf-vector`."
+  },
+  "palettes": [
+    {
+      "id": "peach-aphid-vector",
+      "name": "Green-Amber Aphid Vector",
+      "rationale": "Natural amber-olive aphid feeding across lush green mesophyll into a pale teal phloem sieve tube carrying crimson virions.",
+      "fills": {
+        "leaf-epidermis": "#e8f3eb",
+        "meso-cell-1": "#8bbb9a",
+        "meso-cell-2": "#8bbb9a",
+        "meso-cell-3": "#8bbb9a",
+        "meso-cell-4": "#8bbb9a",
+        "meso-vac-1": "#c1dcc9",
+        "meso-vac-2": "#c1dcc9",
+        "meso-vac-3": "#c1dcc9",
+        "sieve-wall": "#c2dbd8",
+        "sieve-lumen": "#e8f2f1",
+        "sieve-plate-top": "#4d8981",
+        "sieve-plate-mid": "#4d8981",
+        "sieve-plate-bot": "#4d8981",
+        "stylet-bundle": "#6e5638",
+        "transmitted-virions": "#c8867e",
+        "aphid-antenna-1": "#6e5638",
+        "aphid-antenna-2": "#6e5638",
+        "aphid-leg-1": "#6e5638",
+        "aphid-leg-2": "#6e5638",
+        "aphid-leg-3": "#6e5638",
+        "aphid-cornicle-1": "#a0825d",
+        "aphid-cornicle-2": "#a0825d",
+        "aphid-torso": "#e7dab6",
+        "aphid-dorsal-hl": "#f7f2e3",
+        "aphid-ventral-sh": "#cdb779",
+        "aphid-wing": "#ffffff",
+        "aphid-eye": "#98473e"
+      }
+    },
+    {
+      "id": "emerald-aphid",
+      "name": "Green Peach Aphid Morph",
+      "rationale": "Pale green aphid morph contrasting against ochre-toned host vasculature.",
+      "fills": {
+        "leaf-epidermis": "#e8f3eb",
+        "meso-cell-1": "#c1dcc9",
+        "meso-cell-2": "#c1dcc9",
+        "meso-cell-3": "#c1dcc9",
+        "meso-cell-4": "#c1dcc9",
+        "meso-vac-1": "#e8f3eb",
+        "meso-vac-2": "#e8f3eb",
+        "meso-vac-3": "#e8f3eb",
+        "sieve-wall": "#c0cedd",
+        "sieve-lumen": "#e7edf3",
+        "sieve-plate-top": "#4b698b",
+        "sieve-plate-mid": "#4b698b",
+        "sieve-plate-bot": "#4b698b",
+        "stylet-bundle": "#6e5638",
+        "transmitted-virions": "#9f93b4",
+        "aphid-antenna-1": "#4b8b5e",
+        "aphid-antenna-2": "#4b8b5e",
+        "aphid-leg-1": "#4b8b5e",
+        "aphid-leg-2": "#4b8b5e",
+        "aphid-leg-3": "#4b8b5e",
+        "aphid-cornicle-1": "#4b8b5e",
+        "aphid-cornicle-2": "#4b8b5e",
+        "aphid-torso": "#8bbb9a",
+        "aphid-dorsal-hl": "#c1dcc9",
+        "aphid-ventral-sh": "#4b8b5e",
+        "aphid-wing": "#ffffff",
+        "aphid-eye": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phloem-sieve-companion",
+      "plant-virus-icosahedral",
+      "whitefly-leaf-vector",
+      "cue-wounding-herbivory"
+    ]
+  }
+}

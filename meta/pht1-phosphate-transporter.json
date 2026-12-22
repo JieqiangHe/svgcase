@@ -1,0 +1,107 @@
+{
+  "id": "pht1-phosphate-transporter",
+  "name": "PHT1 High-Affinity Phosphate/H+ Symporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "PHT1",
+    "PT1",
+    "phosphate transporter",
+    "Pi uptake",
+    "H2PO4-",
+    "MFS symporter",
+    "phosphorus starvation"
+  ],
+  "description": {
+    "biology": "Root-epidermal and arbuscule-membrane high-affinity `PHT1` 12-TM MFS `Pi/H+` symporter docked to the `y = 104..152` lipid bilayer (rhizosphere UP, cytosol DOWN). Opposing sculpted 6-TM N- and C-terminal bundles (`#pht-nlobe`, `#pht-clobe`) tilt around an inward-facing substrate vestibule (`#pht-cavity`) to couple proton-motive `H+` entry (`#h-symport-arrow`) to orthophosphate (`H2PO4-`, `#pi-symport-arrow`) uptake.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "pht-nlobe": "N-terminal 6-TM MFS bundle of `PHT1`.",
+      "pht-clobe": "C-terminal 6-TM MFS bundle of `PHT1`.",
+      "pht-cavity": "Central inward-open phosphate-binding vestibule.",
+      "pi-symport-arrow": "Downward inorganic phosphate (`Pi`) import arrow.",
+      "pi-symport-tip": "`Pi` import arrowhead.",
+      "pi-badge": "Imported phosphate (`Pi`) badge.",
+      "h-symport-arrow": "Coupled `H+` proton symport arrow.",
+      "h-symport-tip": "`H+` symport arrowhead.",
+      "h-badge": "Coupled `H+` proton badge.",
+      "label-pi": "Substrate symbol `Pi`.",
+      "label-h": "Ion symbol `H+`."
+    },
+    "scope": "Clean label-light `PHT1` phosphate symporter (`y = 104..152`, retains only `Pi` and `H+`); pairs with `proton-pump-atpase`, `mycorrhiza-arbuscule`, and `root-hair-cell`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-pi-sage",
+      "name": "Mineral PHT1 (Sage / Ochre / Coral)",
+      "rationale": "Two-tone sage MFS clamshell with ochre Pi badge, coral H+ badge, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "pht-nlobe": "#c1dcc9",
+        "pht-clobe": "#8bbb9a",
+        "pht-cavity": "#ffffff",
+        "pi-symport-arrow": "#98623e",
+        "pi-symport-tip": "#98623e",
+        "pi-badge": "#e3caba",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    },
+    {
+      "id": "symbiosis-teal-gold",
+      "name": "Arbuscular Teal & Gold",
+      "rationale": "Teal PHT1 clamshell with golden Pi badge for mycorrhizal symbiosis phosphate-transfer figures.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "pht-nlobe": "#c2dbd8",
+        "pht-clobe": "#8db9b3",
+        "pht-cavity": "#ffffff",
+        "pi-symport-arrow": "#9a813c",
+        "pi-symport-tip": "#9a813c",
+        "pi-badge": "#e7dab6",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proton-pump-atpase",
+      "mycorrhiza-arbuscule",
+      "root-hair-cell"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "pi-symport-arrow",
+      "pi-symport-tip",
+      "pi-badge",
+      "h-symport-arrow",
+      "h-symport-tip",
+      "h-badge",
+      "label-pi",
+      "label-h"
+    ]
+  }
+}

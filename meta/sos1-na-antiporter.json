@@ -1,0 +1,123 @@
+{
+  "id": "sos1-na-antiporter",
+  "name": "SOS1 Plasma-Membrane Na+/H+ Antiporter",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "SOS1",
+    "NHX7",
+    "Na+/H+ antiporter",
+    "salt overly sensitive",
+    "sodium efflux",
+    "salt tolerance",
+    "SOS pathway"
+  ],
+  "description": {
+    "biology": "Plasma-membrane `SOS1` (`NHX7`) `Na+/H+` antiporter homodimer docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Two sculpted outer transport domains (`#sos1-tm-left`, `#sos1-tm-right`) flank a central dimerization core (`#sos1-dimer-core`) to couple downhill `H+` influx (`#h-influx-arrow`) to active `Na+` extrusion (`#na-efflux-arrow`). A large cytosolic regulatory tail (`#sos1-cytosol-tail`) and autoinhibitory CNBD cradle (`#sos1-autoinhib-domain`) are activated via phosphorylation (`#sos1-phospho`) by the `SOS2–SOS3` (`CIPK24–CBL4`) complex.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "sos1-tm-left": "Left sculpted elevator transport domain.",
+      "sos1-tm-right": "Right sculpted elevator transport domain.",
+      "sos1-dimer-core": "Central `SOS1` transmembrane dimerization core.",
+      "sos1-dimer-seam": "Central dimer interface seam.",
+      "sos1-cytosol-tail": "Cytosolic regulatory tail loop.",
+      "sos1-autoinhib-domain": "C-terminal autoinhibitory / CNBD regulatory domain.",
+      "sos1-phospho": "Activating `SOS2/CIPK24` phosphorylation (`P`) badge.",
+      "na-efflux-arrow": "Active `Na+` extrusion arrow into the apoplast.",
+      "na-efflux-tip": "`Na+` extrusion arrowhead.",
+      "na-badge": "Exported `Na+` ion badge.",
+      "h-influx-arrow": "Proton-motive `H+` influx arrow into the cytosol.",
+      "h-influx-tip": "`H+` influx arrowhead.",
+      "h-badge": "Imported `H+` proton badge.",
+      "label-na": "Ion symbol `Na+`.",
+      "label-h": "Ion symbol `H+`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light plasma-membrane `SOS1` antiporter (`y = 104..152`, retains only `Na+`, `H+`, and `P` symbols); pairs with `proton-pump-atpase`, `nhx-vacuolar-antiporter`, and `plant-salt-necrosis`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-salt-efflux",
+      "name": "Mineral SOS1 (Teal / Blue / Coral)",
+      "rationale": "Teal transmembrane dimer, steel-blue cytosolic regulatory cradle, ochre Na+ and coral H+ ion badges, and gold bilayer + P mark.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sos1-tm-left": "#c2dbd8",
+        "sos1-tm-right": "#c2dbd8",
+        "sos1-dimer-core": "#8db9b3",
+        "sos1-dimer-seam": "#4d8981",
+        "sos1-cytosol-tail": "#c0cedd",
+        "sos1-autoinhib-domain": "#e7edf3",
+        "sos1-phospho": "#f7f2e3",
+        "na-efflux-arrow": "#98623e",
+        "na-efflux-tip": "#98623e",
+        "na-badge": "#e3caba",
+        "h-influx-arrow": "#98473e",
+        "h-influx-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    },
+    {
+      "id": "saline-sage-violet",
+      "name": "Saline Tolerance Sage & Violet",
+      "rationale": "Sage SOS1 exchanger paired with lavender regulatory tail for halophyte and saline-alkali figures.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sos1-tm-left": "#c1dcc9",
+        "sos1-tm-right": "#c1dcc9",
+        "sos1-dimer-core": "#8bbb9a",
+        "sos1-dimer-seam": "#4b8b5e",
+        "sos1-cytosol-tail": "#ccc5d8",
+        "sos1-autoinhib-domain": "#ece9f1",
+        "sos1-phospho": "#f7f2e3",
+        "na-efflux-arrow": "#9a813c",
+        "na-efflux-tip": "#9a813c",
+        "na-badge": "#e7dab6",
+        "h-influx-arrow": "#98473e",
+        "h-influx-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "proton-pump-atpase",
+      "nhx-vacuolar-antiporter",
+      "hkt1-na-transporter",
+      "plant-salt-necrosis"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "sos1-phospho",
+      "na-efflux-arrow",
+      "na-efflux-tip",
+      "na-badge",
+      "h-influx-arrow",
+      "h-influx-tip",
+      "h-badge",
+      "label-na",
+      "label-h",
+      "label-p"
+    ]
+  }
+}

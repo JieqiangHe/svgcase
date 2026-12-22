@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="osca1-calcium-channel">
+    <rect id="pm-left" class="fill ink" x="22" y="104" width="40" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail" fill="none" x1="26" y1="128" x2="58" y2="128" />
+    <rect id="pm-right" class="fill ink" x="194" y="104" width="40" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail" fill="none" x1="198" y1="128" x2="230" y2="128" />
+    <path id="osca-beam-left" class="fill-deep ink" d="M58 174 C66 160 110 160 116 174 C122 186 116 202 100 204 C88 206 82 206 72 204 C56 202 52 186 58 174 Z" />
+    <path id="osca-beam-right" class="fill-deep ink" d="M140 174 C146 160 190 160 198 174 C204 186 200 202 184 204 C174 206 168 206 156 204 C140 202 134 186 140 174 Z" />
+    <path id="osca-sub-left" class="fill-accent ink" d="M64 94 C76 84 108 86 118 102 L116 160 C106 170 72 170 62 156 C58 136 58 112 64 94 Z" />
+    <path id="osca-sub-right" class="fill-accent ink" d="M192 94 C180 84 148 86 138 102 L140 160 C150 170 184 170 194 156 C198 136 198 112 192 94 Z" />
+    <path id="tension-left" class="ink" fill="none" d="M56 84 H32" />
+    <polygon id="tension-tip-l" class="solid" points="36,80 26,84 36,88" />
+    <path id="tension-right" class="ink" fill="none" d="M200 84 H224" />
+    <polygon id="tension-tip-r" class="solid" points="220,80 230,84 220,88" />
+    <path id="ca-influx-arrow" class="ink" fill="none" d="M128 62 V214" />
+    <polygon id="ca-influx-tip" class="solid" points="124,210 128,220 132,210" />
+    <rect id="ca-badge" class="fill-accent ink" x="102" y="28" width="52" height="26" rx="13" />
+    <text id="label-ca" class="solid" x="128" y="45" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Ca2+</text>
+  </g>
+</svg>

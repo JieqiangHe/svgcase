@@ -1,0 +1,111 @@
+{
+  "id": "osca1-calcium-channel",
+  "name": "OSCA1 Hyperosmolality-Gated Ca2+ Channel",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "OSCA1",
+    "osmosensor",
+    "mechanosensitive calcium channel",
+    "Ca2+ channel",
+    "osmotic stress",
+    "drought sensing"
+  ],
+  "description": {
+    "biology": "Plasma-membrane hyperosmolality-gated mechanosensitive `Ca2+` channel `OSCA1` homodimer docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Paired 11-TM butterfly subunits (`#osca-sub-left`, `#osca-sub-right`) couple to horizontal amphipathic cytosolic beam helices (`#osca-beam-left`, `#osca-beam-right`) that sense lateral osmotic membrane tension (`#tension-left`, `#tension-right`) and open the central pore for rapid `Ca2+` influx (`#ca-influx-arrow`).",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "osca-sub-left": "Left 11-TM subunit of the `OSCA1` homodimer.",
+      "osca-sub-right": "Right 11-TM subunit of the `OSCA1` homodimer.",
+      "osca-beam-left": "Left amphipathic cytosolic tension-sensing beam domain.",
+      "osca-beam-right": "Right amphipathic cytosolic tension-sensing beam domain.",
+      "tension-left": "Leftward lateral membrane-tension vector.",
+      "tension-tip-l": "Left tension arrowhead.",
+      "tension-right": "Rightward lateral membrane-tension vector.",
+      "tension-tip-r": "Right tension arrowhead.",
+      "ca-influx-arrow": "Downward osmotic-gated `Ca2+` influx arrow.",
+      "ca-influx-tip": "`Ca2+` influx arrowhead.",
+      "ca-badge": "Imported calcium (`Ca2+`) ion pill.",
+      "label-ca": "Ion symbol `Ca2+`."
+    },
+    "scope": "Clean label-light `OSCA1` mechanosensitive `Ca2+` channel (`y = 104..152`, retains only `Ca2+`); pairs with `calmodulin-ca2`, `cue-drought`, and `channel-mechanosensitive`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-osca-teal",
+      "name": "Mineral OSCA1 (Teal / Steel Blue / Ochre)",
+      "rationale": "Teal transmembrane dimer, steel-blue amphipathic tension beams, ochre Ca2+ pill, coral tension arrows, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "osca-sub-left": "#c2dbd8",
+        "osca-sub-right": "#c2dbd8",
+        "osca-beam-left": "#89a1bd",
+        "osca-beam-right": "#89a1bd",
+        "tension-left": "#98473e",
+        "tension-tip-l": "#98473e",
+        "tension-right": "#98473e",
+        "tension-tip-r": "#98473e",
+        "ca-influx-arrow": "#98623e",
+        "ca-influx-tip": "#98623e",
+        "ca-badge": "#e3caba"
+      }
+    },
+    {
+      "id": "osmotic-sage-violet",
+      "name": "Osmotic Stress Sage & Violet",
+      "rationale": "Sage transmembrane core with violet beam domains and golden Ca2+ pill.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "osca-sub-left": "#c1dcc9",
+        "osca-sub-right": "#c1dcc9",
+        "osca-beam-left": "#9f93b4",
+        "osca-beam-right": "#9f93b4",
+        "tension-left": "#98473e",
+        "tension-tip-l": "#98473e",
+        "tension-right": "#98473e",
+        "tension-tip-r": "#98473e",
+        "ca-influx-arrow": "#9a813c",
+        "ca-influx-tip": "#9a813c",
+        "ca-badge": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "calmodulin-ca2",
+      "cue-drought",
+      "channel-mechanosensitive"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "tension-left",
+      "tension-tip-l",
+      "tension-right",
+      "tension-tip-r",
+      "ca-influx-arrow",
+      "ca-influx-tip",
+      "ca-badge",
+      "label-ca"
+    ]
+  }
+}

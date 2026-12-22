@@ -1,0 +1,80 @@
+{
+  "id": "setaria-viridis-plant",
+  "name": "Setaria viridis / Foxtail Millet (C4 Grass Model)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Setaria viridis",
+    "Setaria italica",
+    "foxtail millet",
+    "green millet",
+    "C4 grass model",
+    "panicle"
+  ],
+  "description": {
+    "biology": "C4 panicoid grass model *Setaria viridis* / *Setaria italica* (foxtail millet) showing dual-tone fibrous roots (`#setaria-roots-front`, `#setaria-roots-rear`), tillering culms (`#setaria-culm`, `#setaria-tiller-l`, `#setaria-tiller-r`), arching ribbon blades (`#setaria-leaf-1`..`#setaria-flag-leaf`), and its signature nodding cylindrical bristled foxtail panicle (`#foxtail-panicle`, `#panicle-bristles`).",
+    "parts": {
+      "setaria-roots-rear": "Background fibrous adventitious roots of Setaria viridis",
+      "setaria-roots-front": "Foreground delicate fibrous root crown",
+      "blades-rear": "Shaded rear arching grass blades",
+      "culm-tillers": "Slender flowering culm with nodal rings and vegetative tiller",
+      "blades-front": "Long sweeping foreground C4 grass blades",
+      "blade-midribs": "Parallel central midribs along foreground blades",
+      "panicle-bristles": "Radiating involucral panicle bristles characteristic of foxtail millet",
+      "panicle-florets-shade": "Lower shaded panicle spikelet clusters",
+      "panicle-florets-sun": "Sunlit upper nodding cylindrical foxtail panicle clusters"
+    },
+    "scope": "Flagship C4 model grass & foxtail millet crop; pairs with `leaf-cross-section-c4` and `maize-plant`."
+  },
+  "palettes": [
+    {
+      "id": "foxtail-field",
+      "name": "Field Foxtail Green-Gold",
+      "rationale": "Slender bright-green C4 blades paired with a golden-chartreuse bristled foxtail panicle.",
+      "fills": {
+        "setaria-roots-rear": "#d4c2a3",
+        "setaria-roots-front": "#a0825d",
+        "blades-rear": "#8bbb9a",
+        "tiller-secondary": "#8bbb9a",
+        "culm-main": "#c1dcc9",
+        "culm-node-1": "#4b8b5e",
+        "culm-node-2": "#4b8b5e",
+        "culm-node-3": "#4b8b5e",
+        "blades-front": "#c1dcc9",
+        "blade-midribs": "#4b8b5e",
+        "panicle-bristles": "#9a813c",
+        "panicle-florets-shade": "#cdb779",
+        "panicle-florets-sun": "#e7dab6"
+      }
+    },
+    {
+      "id": "green-foxtail",
+      "name": "Green Bristlegrass",
+      "rationale": "Fresh emerald vegetative Setaria viridis panicle prior to golden ripening.",
+      "fills": {
+        "setaria-roots-rear": "#d4c2a3",
+        "setaria-roots-front": "#a0825d",
+        "blades-rear": "#8bbb9a",
+        "tiller-secondary": "#8bbb9a",
+        "culm-main": "#c1dcc9",
+        "culm-node-1": "#4b8b5e",
+        "culm-node-2": "#4b8b5e",
+        "culm-node-3": "#4b8b5e",
+        "blades-front": "#c1dcc9",
+        "blade-midribs": "#4b8b5e",
+        "panicle-bristles": "#4b8b5e",
+        "panicle-florets-shade": "#8bbb9a",
+        "panicle-florets-sun": "#c1dcc9"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "leaf-cross-section-c4",
+      "maize-plant",
+      "sorghum-panicle-plant"
+    ]
+  }
+}

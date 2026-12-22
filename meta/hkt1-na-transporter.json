@@ -1,0 +1,97 @@
+{
+  "id": "hkt1-na-transporter",
+  "name": "HKT1;5 / AtHKT1 Class I Na+-Selective Uniporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "HKT1",
+    "HKT1;5",
+    "AtHKT1",
+    "SKC1",
+    "sodium transporter",
+    "xylem unloading",
+    "Na+ uniporter",
+    "salt tolerance"
+  ],
+  "description": {
+    "biology": "Xylem-parenchyma plasma-membrane Class I `HKT1` (`AtHKT1;1` / `OsHKT1;5` / `SKC1`) `Na+`-selective uniporter docked to the `y = 104..152` lipid bilayer (xylem apoplast UP, parenchyma cytosol DOWN). Four MPM (membrane–pore–membrane) repeats (`#hkt-mpm-left`, `#hkt-mpm-right`) fold re-entrant P-loop selectivity filters (`#hkt-ploop-left`, `#hkt-ploop-right`, bearing the signature Ser-Gly-Gly-Gly filter) into a central hourglass pore that retrieves toxic `Na+` (`#na-retrieve-arrow`) from xylem sap to protect photosynthetic leaves.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "hkt-mpm-left": "Left paired MPM transmembrane half-shell.",
+      "hkt-mpm-right": "Right paired MPM transmembrane half-shell.",
+      "hkt-ploop-left": "Left re-entrant P-loop `Na+` selectivity filter.",
+      "hkt-ploop-right": "Right re-entrant P-loop `Na+` selectivity filter.",
+      "na-retrieve-arrow": "Downward `Na+` retrieval flux from xylem sap into parenchyma.",
+      "na-retrieve-tip": "`Na+` retrieval arrowhead.",
+      "na-ion-badge": "Transported `Na+` ion badge.",
+      "label-na": "Ion symbol `Na+`."
+    },
+    "scope": "Clean label-light Class I `HKT1` uniporter (`y = 104..152`, retains only `Na+`); pairs with `sos1-na-antiporter`, `nhx-vacuolar-antiporter`, and `xylem-vessel-tracheid`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-hkt-blue",
+      "name": "Mineral HKT1 (Steel Blue / Ochre)",
+      "rationale": "Steel-blue MPM hourglass with darker selectivity P-loops, ochre Na+ badge, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "hkt-mpm-left": "#c0cedd",
+        "hkt-mpm-right": "#c0cedd",
+        "hkt-ploop-left": "#89a1bd",
+        "hkt-ploop-right": "#89a1bd",
+        "na-retrieve-arrow": "#98623e",
+        "na-retrieve-tip": "#98623e",
+        "na-ion-badge": "#e3caba"
+      }
+    },
+    {
+      "id": "xylem-teal-gold",
+      "name": "Xylem Unloading Teal & Gold",
+      "rationale": "Teal MPM core with warm golden Na+ badge for rice SKC1/HKT1;5 shoot-exclusion diagrams.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "hkt-mpm-left": "#c2dbd8",
+        "hkt-mpm-right": "#c2dbd8",
+        "hkt-ploop-left": "#8db9b3",
+        "hkt-ploop-right": "#8db9b3",
+        "na-retrieve-arrow": "#9a813c",
+        "na-retrieve-tip": "#9a813c",
+        "na-ion-badge": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sos1-na-antiporter",
+      "nhx-vacuolar-antiporter",
+      "xylem-vessel-tracheid"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "na-retrieve-arrow",
+      "na-retrieve-tip",
+      "na-ion-badge",
+      "label-na"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "pyr1-pp2c-snrk2",
+  "name": "PYR1/PYL–PP2C–SnRK2 Core ABA Signaling Switch",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "PYR1",
+    "PYL",
+    "RCAR",
+    "PP2C",
+    "SnRK2",
+    "OST1",
+    "ABA receptor",
+    "ABA signaling",
+    "gate latch lock",
+    "drought signaling"
+  ],
+  "description": {
+    "biology": "Canonical abscisic acid (`ABA`) core signaling module showing the gate–latch–lock mechanism. Binding of `ABA` (`#aba-ligand`) inside the START-domain cavity (`#pyr1-cavity`) of `PYR1/PYL/RCAR` (`#pyr1-body`) closes the gate and latch loops (`#pyr1-gate-latch`, `#pyr1-latch-loop`), creating a docking interface that sequesters the `PP2C` clade-A phosphatase (`#pp2c-phosphatase`) via its conserved Trp-lock insertion and releases the bilobed `SnRK2` kinase (`#snrk2-nlobe`, `#snrk2-clobe`) for activation-loop autophosphorylation (`#snrk2-phospho`).",
+    "parts": {
+      "pyr1-body": "Sculpted `PYR1/PYL` START-domain receptor body.",
+      "pyr1-cavity": "Internal hydrophobic `ABA` binding pocket.",
+      "pyr1-gate-latch": "Closed upper gate loop clamping over `ABA`.",
+      "pyr1-latch-loop": "Closed lower latch loop stabilizing the `PP2C` interface.",
+      "aba-ligand": "Bound abscisic acid (`ABA`) hormone molecule.",
+      "pp2c-phosphatase": "Active-site-blocked `PP2C` phosphatase inserting its Trp-lock into `PYR1`.",
+      "pp2c-inner-fold": "Catalytic β-sandwich core contour of `PP2C`.",
+      "release-arc": "Derepression trajectory releasing active `SnRK2`.",
+      "release-tip": "Derepression trajectory arrowhead.",
+      "snrk2-nlobe": "N-terminal lobe of active `SnRK2` kinase.",
+      "snrk2-clobe": "C-terminal catalytic lobe of `SnRK2` kinase.",
+      "snrk2-phospho": "Activation-loop phosphorylation (`P`) badge on active `SnRK2`.",
+      "label-aba": "Ligand symbol `ABA`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light ABA core signaling switch (retains only `ABA` and `P` symbols); pairs with `abscisic-acid`, `mark-phospho`, and `cue-drought`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-aba-switch",
+      "name": "Mineral ABA Switch (Teal / Violet / Blue)",
+      "rationale": "Teal PYR1 gate-latch receptor cradling coral-orange ABA, violet sequestered PP2C, and blue bilobed SnRK2 kinase with gold P activation mark.",
+      "fills": {
+        "pyr1-body": "#c2dbd8",
+        "pyr1-cavity": "#ffffff",
+        "pyr1-gate-latch": "#8db9b3",
+        "pyr1-latch-loop": "#8db9b3",
+        "aba-ligand": "#e3caba",
+        "pp2c-phosphatase": "#9f93b4",
+        "pp2c-inner-fold": "#ccc5d8",
+        "release-arc": "#4b698b",
+        "release-tip": "#4b698b",
+        "snrk2-nlobe": "#c0cedd",
+        "snrk2-clobe": "#89a1bd",
+        "snrk2-phospho": "#f7f2e3"
+      }
+    },
+    {
+      "id": "drought-amber-slate",
+      "name": "Drought Amber & Slate",
+      "rationale": "Sage PYR1 with terracotta ABA, slate PP2C, and teal SnRK2 for stomatal-closure and drought figures.",
+      "fills": {
+        "pyr1-body": "#c1dcc9",
+        "pyr1-cavity": "#ffffff",
+        "pyr1-gate-latch": "#8bbb9a",
+        "pyr1-latch-loop": "#8bbb9a",
+        "aba-ligand": "#e2bfbb",
+        "pp2c-phosphatase": "#9da3aa",
+        "pp2c-inner-fold": "#cbcfd2",
+        "release-arc": "#4d8981",
+        "release-tip": "#4d8981",
+        "snrk2-nlobe": "#c2dbd8",
+        "snrk2-clobe": "#8db9b3",
+        "snrk2-phospho": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "abscisic-acid",
+      "mark-phospho",
+      "cue-drought"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "tdna-border-pair",
+  "name": "Agrobacterium T-DNA Left & Right Border Pair (Genomic Track)",
+  "kind": "base",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "T-DNA border",
+    "left border",
+    "right border",
+    "LB",
+    "RB",
+    "VirD2",
+    "genomic track",
+    "Agrobacterium transformation"
+  ],
+  "description": {
+    "biology": "Port-locked *Agrobacterium* T-DNA Left Border (`#left-border`) and Right Border (`#right-border`) 25-bp direct-repeat chevron pair flanking a central `y = 128` (`y = 104..152`) transgenic insertion track (`#dna-backbone`), depicting the `VirD2` endonuclease/pilot protein (`#vird2-protein`) introducing the single-strand cleavage nick (`#vird2-nick-bolt`, `#rb-nick-notch`) at `RB` to initiate T-strand export.",
+    "parts": {
+      "dna-backbone": "Canonical `y = 128` double-stranded T-DNA vector axis.",
+      "insert-span-guide": "Central insertion zone snapping `promoter`, `cds-arrow`, and `terminator`.",
+      "left-border": "25-bp T-DNA Left Border (`LB`) direct-repeat bracket (`y = 104..152`).",
+      "right-border": "25-bp T-DNA Right Border (`RB`) direct-repeat bracket (`y = 104..152`).",
+      "rb-nick-notch": "Cleavage notch on `RB`.",
+      "vird2-nick-bolt": "`VirD2` single-strand nicking vector at `RB`.",
+      "vird2-nick-tip": "Cleavage arrowhead.",
+      "vird2-protein": "Covalent `VirD2` relaxase / nuclear-pilot protein.",
+      "label-lb": "Border symbol `LB`.",
+      "label-rb": "Border symbol `RB`.",
+      "label-vird2": "Endonuclease symbol `VirD2`."
+    },
+    "scope": "Genomic-track T-DNA border bracket pair (`y = 128`, height `48 px`); snaps cleanly around `promoter`, `cds-arrow`, `terminator`, and `grna-scaffold-cassette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-tdna-blue",
+      "name": "Mineral T-DNA Steel Blue & Teal VirD2",
+      "rationale": "Steel-blue LB/RB directional repeats paired with teal VirD2 relaxase and coral nicking flash.",
+      "fills": {
+        "dna-backbone": "#4b698b",
+        "insert-span-guide": "#606b76",
+        "left-border": "#89a1bd",
+        "right-border": "#89a1bd",
+        "rb-nick-notch": "#98473e",
+        "vird2-nick-bolt": "#98473e",
+        "vird2-nick-tip": "#98473e",
+        "vird2-protein": "#c2dbd8"
+      }
+    },
+    {
+      "id": "synbio-slate-gold",
+      "name": "SynBio Slate & Gold",
+      "rationale": "Neutral slate LB/RB borders with golden VirD2 for multi-cassette binary-vector maps.",
+      "fills": {
+        "dna-backbone": "#606b76",
+        "insert-span-guide": "#606b76",
+        "left-border": "#9da3aa",
+        "right-border": "#9da3aa",
+        "rb-nick-notch": "#98473e",
+        "vird2-nick-bolt": "#98473e",
+        "vird2-nick-tip": "#98473e",
+        "vird2-protein": "#e7dab6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "tdna-binary-vector",
+      "agrobacterium",
+      "promoter",
+      "cds-arrow",
+      "terminator",
+      "grna-scaffold-cassette"
+    ]
+  }
+}

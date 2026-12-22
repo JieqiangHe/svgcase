@@ -227,7 +227,7 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 - **Nuclear pores**: outer and inner nuclear membranes fuse at the pores to form open channels.
 - **Plasmodesmata**: the plasma membrane runs continuously through them.
 - **Grana**: drawn as side-profile stacks of rounded thylakoid sacs.
-- **Cell walls and histological rings**: packed rounded-polygonal cells with staggered anticlinal walls. Never dartboard spokes or necklaces of identical circles.
+- **Cell walls and histological rings**: packed rounded-polygonal cells or true rounded-corner annular cellular tiles (`A ... Q ...`) with staggered anticlinal walls and `1 px` (`.ink.detail`) internal cell walls (benchmark: `leaf-cross-section`, `root-cross-section-dicot`, `stem-cross-section-dicot`, `phloem-sieve-companion`). Never dartboard spokes, muddy concentric rings, or necklaces of identical circles.
 - **Organ-scale roots**: stroke-free sculpted brush silhouettes in two depth tones (foreground `earth-3 #a0825d`, rear `earth-2 #d4c2a3`). Draw them with:
   - concave Y-axil flares;
   - exponential taper down to needle tips (intermediate half-width `≥ 0.58 px`);
@@ -235,14 +235,18 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - `1 px` earth-toned root hairs anchored on the primary root spline.
 
   Proportions: dicot collet width matches the stem 1:1, and mature plants have a shoot-to-root ratio of about 80:20.
-- **Whole plants**: each leaf's petiole, blade, and veins share one local Z-layer.
+- **Whole plants & botanical organs**: draw with airy, organic BioRender-inspired botanical clarity harmonized with flagship plates (`rice-plant`, `wheat-plant`, `maize-plant`, `soybean-plant`, `arabidopsis-rosette`, `cotton-boll`, `seedling-dicot-light`, `tree-sapling-whole`, always 100% original Mineral Plate SVG).
+  - Use silky smooth cubic/quadratic (`C` / `Q`) blade and leaf contours (never jagged `L`-polyline facets) and crisp `1 px` (`.ink.detail`) outlines on delicate blades, leaflets, glumes, florets, and petals.
+  - Achieve foliage depth cleanly by layering rear leaves one tone deeper (`green-3`) behind bright foreground leaves (`green-2`); **never** slice individual leaves with harsh dark half-blade split triangles.
+  - Each leaf's petiole, blade, and veins share one local Z-layer.
+  - Plant–biotic interactions, rhizosphere scenes, and phenotyping instruments sit in an intermediate bridge aesthetic between lush organic botanical craft and crisp molecular schematics.
 
 ### 11.2 Crops, fruits & storage organs
 
 - Pair external emblems (`-whole`) with botanical sections (`-longitudinal` / `-cross-section`).
 - Sections show true pericarp layers, placentation, carpels, tunics, or nodes.
-- Keep silhouettes clean: no floating flakes or unexplained scars.
-- Curve surface grids (pineapple, maize cob) along the organ.
+- Keep silhouettes clean: no floating flakes, stray ticks, or unexplained scars.
+- Curve surface grids (pineapple, maize cob) along the organ, with tightly abutting plump kernels/units and no dark background gaps.
 
 ### 11.3 Abiotic stress & pedology
 
@@ -268,6 +272,8 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - ribosome: subunits flank the mRNA channel, with E/P/A sites;
   - enzyme: catalytic cleft;
   - channel / transporter: central pore or V-shaped cavity.
+- **Silky, rounded domain junctions**: connect transmembrane helices, ectodomains, oligomerization lobes, and cytosolic domains via smoothly flared, tapered peptide necks and gently curved ribbons flowing into plump, softly rounded bilobed (peanut/cushion) silhouettes or semicircular cytosolic cradles. Never use thin rigid straight stick wires, rigidly stacked flat horizontal brick slabs, sharp 90° rectangular U-brackets, or floating disconnected cytosolic boxes.
+- **Clean surfaces & minimal functional labels**: omit floating internal crease/smiley arcs and omit redundant protein-name text (`TIR1`, `SOS1`, `HKT1`, `PIN3`, etc.) on receptor/transporter silhouettes; retain only essential functional symbols (ligands/ions, `P`, `UV-B`, `g`, genomic-track codes, and instrument scale ticks).
 - **Stoichiometry and boundaries**: canonical subunit counts, each subunit a closed selectable shape. Generalized schematics need not match species-specific atomic coordinates, but they must carry authentic polarity, signature cavities, and true membrane / lumen topology. Never draw empty geometric shells.
 - **Bilayers** butt against transmembrane domains without gaps.
 - **Metabolites** use `120°` / `108°` skeletal angles and inset double bonds.
@@ -279,9 +285,12 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 | Black `2 px` outlines on colored fills | Tonal outlines derived from each fill |
 | Saturated UI colors (Tailwind `#f97316`, `#1d4ed8`) | Mineral tokens with tone parity |
 | Gloss arcs, crescent shadows, gradients | Flat fills; tone means structure |
+| Floating curved crease/smiley lines or stray ticks | Clean uninterrupted domain silhouettes |
+| Thin rigid stick wires or stacked flat bricks | Smoothly flared organic necks & rounded bilobed domains |
+| Harsh dark half-leaf split triangles & `2 px` leaf outlines | Clean `C`/`Q` leaves with `1 px` outlines & rear/front tone depth |
 | Cristae drawn as detached capsules | One continuous folded inner membrane |
 | D3 detail on small objects (ridges, specks at 32 px) | D2 detail that survives 64 px |
-| Captions and many labels | At most 3 short notation labels in the L2 tiers |
+| Protein-name text captions & many labels | Essential functional symbols only (≤ 3 in L2 tiers) |
 | Compact shapes filling 100 % next to slim ones | Compact 85–88 %, elongated up to 100 % |
 | Veins or rungs overshooting their parent outline | Endpoints anchored on the parent contour |
 | 2.5D elliptical lid on a 2D tube | One projection per plate |
@@ -290,9 +299,11 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 
 - cloud outlines with floating eggs;
 - Pac-Man wedge circles;
-- guitar-pick blobs with eyebrow lines;
+- guitar-pick blobs with eyebrow lines or floating internal smiley/crease arcs;
 - pizza-slice / dartboard wheels;
-- stacked primitives with cross-cutting seams;
+- stacked primitives with cross-cutting seams, flat horizontal brick stacks, or thin rigid stick connectors between protein domains;
+- harsh half-leaf split dark triangles, jagged polygonal leaves, or spiky star-shaped palmate leaves;
+- floating stray lines/ticks (wound bursts, scratchy haustorial hairlines, wavy lines cutting through submerged roots, floating laser sightlines, or loose wavy RNA squiggles);
 - double-outlined sausage or crab-claw roots, rubber-noodle roots with matchstick caps;
 - centipede-leg root hairs;
 - brick-wall soils and castle-battlement crusts;
@@ -307,11 +318,11 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 1. One object; correct topology, polarity, stoichiometry, and sidedness.
 2. One projection mode.
 3. Within `[18, 238]`; canvas fill rule met (or port-locked).
-4. Integer coordinates, G1-smooth curves, no dangling ends, clearance rules met.
-5. Every part is a closed, uniquely named `#id` shape. No gradients, filters, clip shading, or stray strokes.
-6. Mono uses the verbatim style block with tones by semantics. Color uses tokens only, tone parity, and tonal outlines.
-7. Labels: at most 3, sizes 24 / 14 / 12, notation only.
-8. Renders legibly at `64×64` in both editions.
+4. Integer coordinates, G1-smooth curves, silky rounded domain junctions, no dangling ends, no stray decorative lines, clearance rules met.
+5. Every part is a closed, uniquely named `#id` shape. No gradients, filters, clip shading, floating crease arcs, or stray strokes.
+6. Mono uses the verbatim style block with tones by semantics. Color uses canonical tokens only (`0 errors, 0 warnings`), tone parity, and tonal outlines.
+7. Labels: at most 3, sizes 24 / 14 / 12, essential functional notation only.
+8. Renders legibly at `64×64` in both editions and matches flagship peer quality on side-by-side visual audit.
 
 ---
 
@@ -328,5 +339,9 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - 器材中性灰，液体浅蓝。
 - **细节**：默认标准档（D2）。剖面解剖图可以用丰富档（D3），标记和小分子用极简档（D1）。64 px 下看不清的细节一律删掉。
 - **画面占比**：紧凑形状最长边占安全区 85–88%，细长形状可以撑满。基因组轨道、脂双层、拼接横条等靠固定坐标对接的模块不受此限。
-- **文字**：最多 3 个标签，字号只用 24 / 14 / 12，不写说明性图注。
+- **文字**：最多 3 个标签，字号只用 24 / 14 / 12，仅保留关键功能符号（配体、离子、`P`、`g`、载体/刻度缩写），不写冗余蛋白名与说明性图注。
+- **造型与线条卫生**：
+  - 分子与膜蛋白：连接处采用柔和外扩的连接颈与圆润双叶结构域，禁用细直线连接杆、直角 U 形框、生硬平底叠块及多余弯曲折痕线；
+  - 植物与组织切片：对标仓库旗舰素材与 BioRender 清爽植物学质感（100% 原创 Mineral Plate SVG），叶片用流畅贝塞尔曲线与 `1 px` 细描边（禁用半叶黑绿三角阴影），圆形切片用圆角环形细胞砖（禁用飞镖盘辐条）；
+  - 互作与仪器图标：介于植物与分子机制之间，清除所有无意义的零散线条、波浪线与悬空刻度。
 - **投影**：默认纯 2D 剖面。只有螺旋缠绕或桶状结构才用统一的 2.5D 斜视，同一张图不混用。

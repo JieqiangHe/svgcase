@@ -1,0 +1,71 @@
+{
+  "id": "woody-stem-cambium",
+  "name": "Woody Stem Secondary Growth & Vascular Cambium",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "woody stem",
+    "vascular cambium",
+    "secondary xylem",
+    "secondary phloem",
+    "growth rings",
+    "bark periderm",
+    "medullary rays",
+    "wood formation"
+  ],
+  "description": {
+    "biology": "Secondary-growth woody dicot stem cross-section displaying furrowed outer periderm/bark (`#outer-bark-periderm`), conducting secondary phloem (`#secondary-phloem`), the active meristematic vascular cambium ring (`#vascular-cambium`), concentric annual growth rings of secondary xylem (`#xylem-ring-outer`, `#xylem-ring-inner`) dotted with open earlywood vessels (`#secondary-xylem-vessels`), radial medullary parenchyma rays (`#medullary-rays`), and central pith (`#central-pith`).",
+    "parts": {
+      "outer-bark": "Corrugated protective cork and outer bark periderm",
+      "secondary-phloem": "Annular ring of secondary phloem tissue conducting photoassimilates",
+      "vascular-cambium": "Meristematic vascular cambium cylinder driving radial secondary growth",
+      "xylem-ring-outer": "Outer annual secondary xylem growth ring",
+      "xylem-ring-inner": "Inner older annual secondary xylem growth ring",
+      "medullary-rays": "Radial parenchyma rays mediating lateral nutrient storage and transport",
+      "xylem-vessel-pores": "Wide earlywood secondary xylem vessel elements arranged along growth rings",
+      "stem-pith": "Central parenchymatous pith core"
+    },
+    "scope": "Secondary wood-formation cross-section; pairs with `populus-tree-sapling`, `stem-cross-section-dicot`, and `graft-union-reconnected`."
+  },
+  "palettes": [
+    {
+      "id": "secondary-wood",
+      "name": "Woody Stem Secondary Growth",
+      "rationale": "Matches stem-cross-section-dicot: earth bark, blue phloem cells, emerald cambium ring, warm wood growth rings, and terracotta vessel pores.",
+      "fills": {
+        "outer-bark": "#a0825d",
+        "secondary-phloem": "#c0cedd",
+        "vascular-cambium": "#8bbb9a",
+        "xylem-ring-outer": "#efe6d6",
+        "xylem-ring-inner": "#f7f2e3",
+        "medullary-rays": "#a0825d",
+        "xylem-vessel-pores": "#e3caba",
+        "stem-pith": "#ffffff"
+      }
+    },
+    {
+      "id": "poplar-section",
+      "name": "Toluidine-Stained Poplar Wood",
+      "rationale": "Histological blue-teal lignin vs violet cambium/phloem differentiation.",
+      "fills": {
+        "outer-bark": "#6e5638",
+        "secondary-phloem": "#ccc5d8",
+        "vascular-cambium": "#8db9b3",
+        "xylem-ring-outer": "#e7edf3",
+        "xylem-ring-inner": "#ffffff",
+        "medullary-rays": "#4b698b",
+        "xylem-vessel-pores": "#c0cedd",
+        "stem-pith": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "populus-tree-sapling",
+      "stem-cross-section-dicot",
+      "graft-union-reconnected"
+    ]
+  }
+}

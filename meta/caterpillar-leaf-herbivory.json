@@ -1,0 +1,95 @@
+{
+  "id": "caterpillar-leaf-herbivory",
+  "name": "Lepidopteran Caterpillar Chewing Leaf Herbivory",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "caterpillar",
+    "herbivory",
+    "chewing insect",
+    "Spodoptera",
+    "Pieris",
+    "HAMPs",
+    "leaf wounding",
+    "JA defense"
+  ],
+  "description": {
+    "biology": "Chewing lepidopteran larva (*Spodoptera* / *Pieris* type, `#caterpillar-body`) with alternating body segments, spiracles (`#spiracle-1`..`#spiracle-4`), prolegs (`#prolegs`), and biting mandibles (`#mandibles`) actively chewing a scalloped wound margin (`#wound-margin`) into a dicot leaf (`#chewed-leaf`), releasing oral-secretion `HAMPs` and triggering systemic wound/jasmonate burst ripples (`#wound-signal-arcs`).",
+    "parts": {
+      "chewed-leaf": "Veined dicot leaf blade with freshly bitten scalloped herbivory wound margin",
+      "caterpillar-larva": "Continuous soft-bodied lepidopteran larva with dorsal stripe, abdominal prolegs, lateral spiracles, and chewing head capsule"
+    },
+    "scope": "Chewing insect herbivory trigger for jasmonate defense panels; pairs with `cue-wounding-herbivory`, `coi1-jaz-complex`, and `jasmonoyl-isoleucine`."
+  },
+  "palettes": [
+    {
+      "id": "herbivory-larva",
+      "name": "Green-Gold Herbivory",
+      "rationale": "Naturalistic pale-chartreuse caterpillar with amber head capsule biting a lush emerald dicot leaf.",
+      "fills": {
+        "leaf-petiole": "#4b8b5e",
+        "leaf-blade": "#8bbb9a",
+        "leaf-shade": "#4b8b5e",
+        "wound-edge": "#9a813c",
+        "leaf-midrib": "#4b8b5e",
+        "leaf-vein-1": "#4b8b5e",
+        "leaf-vein-2": "#4b8b5e",
+        "leaf-vein-3": "#4b8b5e",
+        "proleg-1": "#cdb779",
+        "proleg-2": "#cdb779",
+        "proleg-3": "#cdb779",
+        "proleg-4": "#cdb779",
+        "larva-body": "#e7dab6",
+        "larva-dorsal-stripe": "#c1dcc9",
+        "seg-notch-1": "#9a813c",
+        "seg-notch-2": "#9a813c",
+        "seg-notch-3": "#9a813c",
+        "seg-notch-4": "#9a813c",
+        "spiracle-1": "#6e5638",
+        "spiracle-2": "#6e5638",
+        "spiracle-3": "#6e5638",
+        "spiracle-4": "#6e5638",
+        "larva-head": "#c89c7e"
+      }
+    },
+    {
+      "id": "spodoptera-ochre",
+      "name": "Ochre Armyworm Morph",
+      "rationale": "Warm ochre-brown Spodoptera larva contrasting strongly against a cool teal-green leaf.",
+      "fills": {
+        "leaf-petiole": "#4b8b5e",
+        "leaf-blade": "#8bbb9a",
+        "leaf-shade": "#4b8b5e",
+        "wound-edge": "#98473e",
+        "leaf-midrib": "#4b8b5e",
+        "leaf-vein-1": "#4b8b5e",
+        "leaf-vein-2": "#4b8b5e",
+        "leaf-vein-3": "#4b8b5e",
+        "proleg-1": "#a0825d",
+        "proleg-2": "#a0825d",
+        "proleg-3": "#a0825d",
+        "proleg-4": "#a0825d",
+        "larva-body": "#e3caba",
+        "larva-dorsal-stripe": "#e7dab6",
+        "seg-notch-1": "#6e5638",
+        "seg-notch-2": "#6e5638",
+        "seg-notch-3": "#6e5638",
+        "seg-notch-4": "#6e5638",
+        "spiracle-1": "#6e5638",
+        "spiracle-2": "#6e5638",
+        "spiracle-3": "#6e5638",
+        "spiracle-4": "#6e5638",
+        "larva-head": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-wounding-herbivory",
+      "coi1-jaz-complex",
+      "jasmonoyl-isoleucine"
+    ]
+  }
+}

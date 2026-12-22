@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e8f3eb }
+    .c2 { fill:#8bbb9a }
+    .c3 { fill:#c1dcc9 }
+    .c4 { fill:#c2dbd8 }
+    .c5 { fill:#e8f2f1 }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#a0825d }
+    .c8 { fill:#e7dab6 }
+    .c9 { fill:#f7f2e3 }
+    .c10 { fill:#cdb779 }
+    .c11 { fill:#ffffff }
+    .c12 { fill:#98473e }
+    .s1 { stroke:#4d8981 }
+    .s2 { stroke:#6e5638 }
+    .c1.ink { stroke:#37804b }
+    .c2.ink { stroke:#2d5c3c }
+    .c4.ink { stroke:#3a746d }
+    .c5.ink { stroke:#3b7c76 }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#473723 }
+    .c8.ink { stroke:#8b6f22 }
+    .c11.ink { stroke:#605757 }
+    .c12.ink { stroke:#441b16 }
+  </style>
+  <g id="aphid-phloem-stylet">
+    <g id="leaf-epidermis">
+      <rect id="epi-cell-1" class="c1 ink detail" x="26" y="114" width="42" height="18" rx="5" />
+      <rect id="epi-cell-2" class="c1 ink detail" x="70" y="114" width="42" height="18" rx="5" />
+      <rect id="epi-cell-3" class="c1 ink detail" x="114" y="114" width="42" height="18" rx="5" />
+      <rect id="epi-cell-4" class="c1 ink detail" x="158" y="114" width="42" height="18" rx="5" />
+      <rect id="epi-cell-5" class="c1 ink detail" x="194" y="114" width="36" height="18" rx="5" />
+    </g>
+    <g id="mesophyll-cells">
+      <path id="meso-cell-1" class="c2 ink detail" d="M28 138 C28 134 34 134 52 134 C68 134 72 138 72 154 C72 168 66 172 48 172 C32 172 28 166 28 138 Z" />
+      <path id="meso-cell-2" class="c2 ink detail" d="M76 138 C76 134 82 134 96 134 C106 134 109 140 107 154 C105 168 98 172 86 172 C76 172 76 166 76 138 Z" />
+      <path id="meso-cell-3" class="c2 ink detail" d="M124 138 C124 134 132 134 148 134 C162 134 166 140 166 154 C166 168 160 172 144 172 C128 172 122 166 124 138 Z" />
+      <path id="meso-cell-4" class="c2 ink detail" d="M172 138 C172 134 180 134 210 134 C226 134 230 140 230 154 C230 168 224 172 204 172 C178 172 172 166 172 138 Z" />
+      <ellipse id="meso-vac-1" class="c3" cx="48" cy="152" rx="12" ry="9" />
+      <ellipse id="meso-vac-2" class="c3" cx="144" cy="152" rx="12" ry="9" />
+      <ellipse id="meso-vac-3" class="c3" cx="202" cy="152" rx="14" ry="9" />
+    </g>
+    <g id="phloem-sieve-tube">
+      <rect id="sieve-wall" class="c4 ink" x="26" y="180" width="204" height="44" rx="10" />
+      <rect id="sieve-lumen" class="c5 ink detail" x="34" y="187" width="188" height="30" rx="6" />
+      <path id="sieve-plate-top" class="ink s1" fill="none" d="M180 187 L180 194" />
+      <path id="sieve-plate-mid" class="ink s1" fill="none" d="M180 200 L180 205" />
+      <path id="sieve-plate-bot" class="ink s1" fill="none" d="M180 211 L180 217" />
+    </g>
+    <path id="stylet-bundle" class="ink s2" fill="none" d="M104 94 C105 112 114 126 115 144 C116 158 111 170 112 198" />
+    <g id="transmitted-virions">
+      <path id="virion-1" class="c6 ink detail" d="M118 200 L118 206 L112 210 L106 206 L106 200 L112 196 Z" />
+      <path id="virion-2" class="c6 ink detail" d="M140 198 L140 206 L134 209 L128 206 L128 198 L134 195 Z" />
+      <path id="virion-3" class="c6 ink detail" d="M162 200 L162 206 L156 210 L150 206 L150 200 L156 196 Z" />
+    </g>
+    <g id="aphid-body">
+      <path id="aphid-antenna-1" class="ink detail s2" fill="none" d="M98 76 C78 62 56 54 34 52" />
+      <path id="aphid-antenna-2" class="ink detail s2" fill="none" d="M101 73 C84 54 66 42 46 36" />
+      <path id="aphid-leg-1" class="ink detail s2" fill="none" d="M116 92 L106 104 L98 114" />
+      <path id="aphid-leg-2" class="ink detail s2" fill="none" d="M138 94 L136 105 L130 114" />
+      <path id="aphid-leg-3" class="ink detail s2" fill="none" d="M162 90 L172 103 L178 114" />
+      <path id="aphid-cornicle-1" class="c7 ink detail" d="M174 62 L189 49 L192 53 L177 67 Z" />
+      <path id="aphid-cornicle-2" class="c7 ink detail" d="M181 70 L196 60 L198 64 L183 75 Z" />
+      <path id="aphid-torso" class="c8 ink" d="M96 86 C94 74 102 68 114 68 C124 66 138 56 158 56 C178 56 192 68 190 80 C194 82 197 84 195 87 C189 90 183 89 178 92 C164 98 136 99 116 94 C104 92 98 91 96 86 Z" />
+      <path id="aphid-dorsal-hl" class="c9" d="M126 67 C140 59 160 58 176 64 C166 68 148 70 126 67 Z" />
+      <path id="aphid-ventral-sh" class="c10" d="M114 91 C134 97 162 97 180 88 C172 86 146 88 114 91 Z" />
+      <path id="aphid-wing" class="c11 ink detail" d="M124 68 C142 46 168 38 186 44 C174 58 156 68 132 72 Z" />
+      <circle id="aphid-eye" class="c12 ink detail" cx="104" cy="77" r="4" />
+    </g>
+  </g>
+</svg>

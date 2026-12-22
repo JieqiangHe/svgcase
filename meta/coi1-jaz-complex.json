@@ -1,0 +1,72 @@
+{
+  "id": "coi1-jaz-complex",
+  "name": "SCF(COI1)–JA-Ile–JAZ Jasmonate Co-Receptor Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "COI1",
+    "JAZ",
+    "JA-Ile",
+    "Jas degron",
+    "jasmonate receptor",
+    "SCF COI1",
+    "jasmonic acid signaling",
+    "molecular glue"
+  ],
+  "description": {
+    "biology": "Jasmonate co-receptor complex `SCF(COI1)–JAZ`. The sculpted 18-LRR solenoid ring of `COI1` (`#coi1-lrr-horseshoe`, `#coi1-inner-rim`), anchored via its F-box (`#coi1-fbox`) to `ASK1` (`#ask1-base`) and stabilized by an inositol pentakisphosphate cofactor (`#insp5-cofactor`), binds bioactive jasmonoyl-isoleucine (`#ja-ile-ligand`) as a molecular glue to capture the α-helical `Jas` degron (`#jaz-jas-degron`) of a `JAZ` transcriptional repressor (`#jaz-repressor`) and release `MYC2` defense transcription.",
+    "parts": {
+      "ask1-base": "`ASK1/SKP1` adaptor docking `COI1` into the `SCF` complex.",
+      "coi1-fbox": "N-terminal `F-box` stalk of `COI1`.",
+      "coi1-lrr-horseshoe": "Sculpted 18-LRR solenoid ring of `COI1`.",
+      "coi1-inner-rim": "Inner concave β-sheet lining of the `COI1` LRR pocket.",
+      "insp5-cofactor": "Structural inositol pentakisphosphate (`InsP5`) cofactor inside `COI1`.",
+      "ja-ile-ligand": "Bioactive jasmonoyl-L-isoleucine (`JA-Ile`) molecular glue.",
+      "jaz-jas-degron": "Docking `Jas` degron α-helix of `JAZ` wedging into the `COI1–JA-Ile` pocket.",
+      "jaz-repressor": "Globular `JAZ` repressor ZIM/TIFY domain.",
+      "label-jaile": "Ligand symbol `JA-Ile`."
+    },
+    "scope": "Clean label-light jasmonate co-receptor complex (retains only the `JA-Ile` ligand symbol); pairs with `jasmonoyl-isoleucine`, `jasmonic-acid`, and `scf-ubiquitin-ligase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ja-defense",
+      "name": "Mineral JA Defense (Teal / Coral / Violet)",
+      "rationale": "Teal COI1 solenoid with coral-terracotta JA-Ile molecular glue, gold InsP5 cofactor, and lavender-ivory JAZ repressor.",
+      "fills": {
+        "ask1-base": "#c0cedd",
+        "coi1-fbox": "#8db9b3",
+        "coi1-lrr-horseshoe": "#c2dbd8",
+        "coi1-inner-rim": "#8db9b3",
+        "insp5-cofactor": "#f7f2e3",
+        "ja-ile-ligand": "#c8867e",
+        "jaz-jas-degron": "#ccc5d8",
+        "jaz-repressor": "#ece9f1"
+      }
+    },
+    {
+      "id": "herbivory-ochre-sage",
+      "name": "Herbivory Ochre & Sage",
+      "rationale": "Sage COI1 with ochre JA-Ile and steel-blue JAZ for wounding and caterpillar herbivory pathways.",
+      "fills": {
+        "ask1-base": "#cbcfd2",
+        "coi1-fbox": "#8bbb9a",
+        "coi1-lrr-horseshoe": "#c1dcc9",
+        "coi1-inner-rim": "#8bbb9a",
+        "insp5-cofactor": "#f7f2e3",
+        "ja-ile-ligand": "#c89c7e",
+        "jaz-jas-degron": "#c0cedd",
+        "jaz-repressor": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "jasmonoyl-isoleucine",
+      "jasmonic-acid",
+      "scf-ubiquitin-ligase"
+    ]
+  }
+}

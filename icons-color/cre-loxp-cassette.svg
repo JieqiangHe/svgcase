@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#e7dab6 }
+    .c2 { fill:#c89c7e }
+    .c3 { fill:#f5e7e6 }
+    .c4 { fill:#655681 }
+    .c5 { fill:#ccc5d8 }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#655681 }
+    .c1.ink { stroke:#8b6f22 }
+    .c2.ink { stroke:#663e23 }
+    .c3.ink { stroke:#8c322c }
+    .c5.ink { stroke:#51406e }
+  </style>
+  <g id="cre-loxp-cassette">
+    <line id="dna-backbone" class="ink s1" fill="none" x1="24" y1="128" x2="232" y2="128" />
+    <g id="loxp-site-left">
+      <rect id="loxp-box-l" class="c1 ink" x="28" y="104" width="38" height="48" rx="6" />
+      <polygon id="loxp-tri-l" class="c2 ink" points="38,114 58,128 38,142" />
+    </g>
+    <rect id="floxed-stop-block" class="c3 ink" x="78" y="104" width="100" height="48" rx="8" />
+    <g id="loxp-site-right">
+      <rect id="loxp-box-r" class="c1 ink" x="190" y="104" width="38" height="48" rx="6" />
+      <polygon id="loxp-tri-r" class="c2 ink" points="200,114 220,128 200,142" />
+    </g>
+    <path id="excision-arc" class="ink s2" fill="none" d="M47 102 C56 54 200 54 209 98" />
+    <polygon id="excision-tip" class="c4" points="204,94 210,103 213,93" />
+    <ellipse id="cre-recombinase" class="c5 ink" cx="128" cy="64" rx="28" ry="16" />
+    <text id="label-cre" class="solid" x="128" y="68" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Cre</text>
+    <text id="label-stop" class="solid" x="128" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">STOP</text>
+    <text id="label-loxp" class="solid" x="47" y="170" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">loxP</text>
+  </g>
+</svg>

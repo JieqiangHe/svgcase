@@ -1,0 +1,106 @@
+{
+  "id": "sut-sucrose-symporter",
+  "name": "SUT1/SUC2 Sucrose/H+ Phloem-Loading Symporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "SUT1",
+    "SUC2",
+    "sucrose transporter",
+    "sucrose/H+ symporter",
+    "phloem loading",
+    "apoplastic loading"
+  ],
+  "description": {
+    "biology": "Companion-cell and sieve-element plasma-membrane `SUT1/SUC2` 12-TM MFS `sucrose/H+` symporter docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Curved N- and C-terminal 6-TM rocker-switch bundles (`#sut-nlobe`, `#sut-clobe`) open an apoplastic sucrose-capture funnel (`#sut-vestibule`) that couples `H+` entry (`#h-symport-arrow`) to active sucrose loading (`#suc-symport-arrow`) against high phloem turgor.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "sut-nlobe": "N-terminal 6-TM MFS bundle of `SUT1/SUC2`.",
+      "sut-clobe": "C-terminal 6-TM MFS bundle of `SUT1/SUC2`.",
+      "sut-vestibule": "Outward-facing sucrose capture vestibule.",
+      "suc-symport-arrow": "Active downward sucrose (`Suc`) phloem-loading arrow.",
+      "suc-symport-tip": "Sucrose loading arrowhead.",
+      "suc-badge": "Hexagonal sucrose (`Suc`) badge.",
+      "h-symport-arrow": "Coupled proton (`H+`) symport arrow.",
+      "h-symport-tip": "Proton symport arrowhead.",
+      "h-badge": "Coupled `H+` proton badge.",
+      "label-suc": "Substrate symbol `Suc`.",
+      "label-h": "Ion symbol `H+`."
+    },
+    "scope": "Clean label-light `SUT1/SUC2` sucrose symporter (`y = 104..152`, retains only `Suc` and `H+`); pairs with `sweet-sugar-transporter`, `phloem-sieve-companion`, and `proton-pump-atpase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sut-blue",
+      "name": "Mineral SUT1 (Steel Blue / Gold / Coral)",
+      "rationale": "Two-tone steel-blue MFS rocker-switch with golden Suc hexagon, coral H+ badge, and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sut-nlobe": "#c0cedd",
+        "sut-clobe": "#89a1bd",
+        "sut-vestibule": "#ffffff",
+        "suc-symport-arrow": "#9a813c",
+        "suc-symport-tip": "#9a813c",
+        "suc-badge": "#e7dab6",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    },
+    {
+      "id": "phloem-violet-gold",
+      "name": "Phloem Loading Violet & Gold",
+      "rationale": "Violet SUT1 contrasting against sage/teal SWEET11 in paired apoplastic loading diagrams.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sut-nlobe": "#ccc5d8",
+        "sut-clobe": "#9f93b4",
+        "sut-vestibule": "#ffffff",
+        "suc-symport-arrow": "#9a813c",
+        "suc-symport-tip": "#9a813c",
+        "suc-badge": "#e7dab6",
+        "h-symport-arrow": "#98473e",
+        "h-symport-tip": "#98473e",
+        "h-badge": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sweet-sugar-transporter",
+      "phloem-sieve-companion",
+      "proton-pump-atpase"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "suc-symport-arrow",
+      "suc-symport-tip",
+      "suc-badge",
+      "h-symport-arrow",
+      "h-symport-tip",
+      "h-badge",
+      "label-suc",
+      "label-h"
+    ]
+  }
+}

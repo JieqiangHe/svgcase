@@ -1,0 +1,114 @@
+{
+  "id": "hydroponic-culture-box",
+  "name": "Hydroponic Nutrient-Solution Culture Box (Hoagland/Yoshida)",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "hydroponic box",
+    "hydroponics",
+    "Hoagland solution",
+    "Yoshida solution",
+    "nutrient culture",
+    "salt stress assay",
+    "root phenotyping"
+  ],
+  "description": {
+    "biology": "Plant physiological hydroponic culture tank (Hoagland / Yoshida nutrient-solution box) comprising an opaque dark reservoir preventing root photo-oxidative stress (`#tank-shell`), aerated nutrient solution (`#nutrient-solution`, `#solution-meniscus`), a multi-hole foam float lid with sponge collars (`#foam-float-lid`, `#plug-collar-1`..`#plug-collar-3`) supporting three uniform seedlings (`#hydroponic-seedlings`) with submerged dual-tone fibrous roots (`#submerged-roots`), and a side silicone aeration line (`#aeration-tube`) feeding a porous air stone (`#air-stone`) releasing dissolved `O2` bubbles (`#o2-bubbles`).",
+    "parts": {
+      "hydroponic-tank": "Opaque hydroponic reservoir tank with cutaway window revealing Hoagland/Yoshida nutrient solution",
+      "hydro-roots-1-rear": "Background submerged roots of left seedling",
+      "hydro-roots-1-front": "Foreground branching submerged roots of left seedling",
+      "hydro-roots-2-rear": "Background submerged roots of center seedling",
+      "hydro-roots-2-front": "Foreground branching submerged roots of center seedling",
+      "hydro-roots-3-rear": "Background submerged roots of right seedling",
+      "hydro-roots-3-front": "Foreground branching submerged roots of right seedling",
+      "aeration-system": "Silicone air tube, porous air stone, and rising dissolved oxygen bubbles",
+      "foam-float-lid": "Light-blocking floating foam lid with sponge collar plugs",
+      "hydro-seedlings": "Uniform experimental seedlings growing above the aerated nutrient bath"
+    },
+    "scope": "Standard plant nutrition, heavy-metal, and salt/drought hydroponic assay apparatus; pairs with `seedling-monocot-shoot`, `rice-plant`, and `growth-chamber`."
+  },
+  "palettes": [
+    {
+      "id": "hoagland-standard",
+      "name": "Hoagland Nutrient Solution",
+      "rationale": "Standard aerated blue-tinted Hoagland bath supporting healthy emerald seedlings.",
+      "fills": {
+        "tank-shell": "#9da3aa",
+        "nutrient-solution": "#e7edf3",
+        "solution-depth": "#c0cedd",
+        "air-tube": "#606b76",
+        "air-stone": "#9da3aa",
+        "o2-bubble-1": "#ffffff",
+        "o2-bubble-2": "#ffffff",
+        "o2-bubble-3": "#ffffff",
+        "o2-bubble-4": "#ffffff",
+        "lid-bar": "#606b76",
+        "lid-top-hl": "#9da3aa",
+        "grommet-1": "#cbcfd2",
+        "grommet-2": "#cbcfd2",
+        "grommet-3": "#cbcfd2",
+        "hydro-roots-1-rear": "#d4c2a3",
+        "hydro-roots-1-front": "#a0825d",
+        "seedling-1-left": "#4b8b5e",
+        "seedling-1-mid": "#8bbb9a",
+        "seedling-1-right": "#8bbb9a",
+        "hydro-roots-2-rear": "#d4c2a3",
+        "hydro-roots-2-front": "#a0825d",
+        "seedling-2-left": "#4b8b5e",
+        "seedling-2-mid": "#8bbb9a",
+        "seedling-2-right": "#8bbb9a",
+        "hydro-roots-3-rear": "#d4c2a3",
+        "hydro-roots-3-front": "#a0825d",
+        "seedling-3-left": "#4b8b5e",
+        "seedling-3-mid": "#8bbb9a",
+        "seedling-3-right": "#8bbb9a"
+      }
+    },
+    {
+      "id": "salt-treatment",
+      "name": "Salt / Stress Assay Bath",
+      "rationale": "Amber-tinted stress treatment solution for NaCl, osmotic, or heavy-metal hydroponic assays.",
+      "fills": {
+        "tank-shell": "#9da3aa",
+        "nutrient-solution": "#f7f2e3",
+        "solution-depth": "#e7dab6",
+        "air-tube": "#606b76",
+        "air-stone": "#9da3aa",
+        "o2-bubble-1": "#ffffff",
+        "o2-bubble-2": "#ffffff",
+        "o2-bubble-3": "#ffffff",
+        "o2-bubble-4": "#ffffff",
+        "lid-bar": "#606b76",
+        "lid-top-hl": "#9da3aa",
+        "grommet-1": "#cbcfd2",
+        "grommet-2": "#cbcfd2",
+        "grommet-3": "#cbcfd2",
+        "hydro-roots-1-rear": "#d4c2a3",
+        "hydro-roots-1-front": "#a0825d",
+        "seedling-1-left": "#4b8b5e",
+        "seedling-1-mid": "#8bbb9a",
+        "seedling-1-right": "#8bbb9a",
+        "hydro-roots-2-rear": "#d4c2a3",
+        "hydro-roots-2-front": "#a0825d",
+        "seedling-2-left": "#4b8b5e",
+        "seedling-2-mid": "#8bbb9a",
+        "seedling-2-right": "#8bbb9a",
+        "hydro-roots-3-rear": "#d4c2a3",
+        "hydro-roots-3-front": "#a0825d",
+        "seedling-3-left": "#4b8b5e",
+        "seedling-3-mid": "#8bbb9a",
+        "seedling-3-right": "#8bbb9a"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "seedling-monocot-shoot",
+      "rice-plant",
+      "growth-chamber"
+    ]
+  }
+}

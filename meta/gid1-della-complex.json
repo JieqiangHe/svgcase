@@ -1,0 +1,71 @@
+{
+  "id": "gid1-della-complex",
+  "name": "GID1–GA–DELLA Gibberellin Receptor Complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "GID1",
+    "DELLA",
+    "GA3",
+    "GAI",
+    "RGA",
+    "SLR1",
+    "GRAS",
+    "gibberellin receptor",
+    "gibberellin signaling",
+    "green revolution"
+  ],
+  "description": {
+    "biology": "Soluble nuclear gibberellin receptor complex. Binding of bioactive gibberellin (`#ga3-ligand`) inside the α/β-hydrolase cavity (`#gid1-pocket-core`) of `GID1` (`#gid1-hydrolase`) triggers closure of its N-terminal helical lid (`#gid1-lid`), exposing a conserved hydrophobic crest that wraps and captures the N-terminal `DELLA/TVHYNP` regulatory domain (`#della-nterm`) of the bilobed `GRAS`-domain `DELLA` repressor (`#della-gras-upper`, `#della-gras-lower`) for `SCF(SLY1/GID2)` recruitment.",
+    "parts": {
+      "gid1-hydrolase": "Sculpted `GID1` α/β-hydrolase receptor body.",
+      "gid1-pocket-core": "Deep hydrophobic `GA3` binding pocket inside `GID1`.",
+      "ga3-ligand": "Bioactive gibberellin (`GA3`) bound inside `GID1`.",
+      "gid1-lid": "Closed N-terminal helical lid locking `GA3` into the pocket.",
+      "della-nterm": "Captured `DELLA/TVHYNP` N-terminal hook embracing the closed lid.",
+      "della-gras-upper": "Upper linker/LHRI lobe of the `DELLA` `GRAS` repressor.",
+      "della-gras-lower": "Lower core VHIID/SAW lobe of the `DELLA` `GRAS` repressor.",
+      "label-ga3": "Ligand symbol `GA3`."
+    },
+    "scope": "Clean label-light GA perception complex (retains only the `GA3` ligand symbol); pairs with `gibberellin-ga3`, `pif-transcription-factor`, and `scf-ubiquitin-ligase`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ga-complex",
+      "name": "Mineral GA Receptor (Sage / Gold / Violet)",
+      "rationale": "Sage GID1 hydrolase with deeper closed lid, golden GA3 inside ivory cavity, and two-tone violet DELLA repressor.",
+      "fills": {
+        "gid1-hydrolase": "#c1dcc9",
+        "gid1-pocket-core": "#ffffff",
+        "ga3-ligand": "#e7dab6",
+        "gid1-lid": "#8bbb9a",
+        "della-nterm": "#ece9f1",
+        "della-gras-upper": "#ccc5d8",
+        "della-gras-lower": "#9f93b4"
+      }
+    },
+    {
+      "id": "growth-teal-ochre",
+      "name": "Growth Teal & Ochre",
+      "rationale": "Teal GID1 with ochre GA3 and blue DELLA for stem-elongation and Green Revolution semi-dwarf pathways.",
+      "fills": {
+        "gid1-hydrolase": "#c2dbd8",
+        "gid1-pocket-core": "#ffffff",
+        "ga3-ligand": "#e3caba",
+        "gid1-lid": "#8db9b3",
+        "della-nterm": "#e7edf3",
+        "della-gras-upper": "#c0cedd",
+        "della-gras-lower": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "gibberellin-ga3",
+      "pif-transcription-factor",
+      "scf-ubiquitin-ligase"
+    ]
+  }
+}

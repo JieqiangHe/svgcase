@@ -1,0 +1,78 @@
+{
+  "id": "aerenchyma-root-cortex",
+  "name": "Lysigenous Root Cortical Aerenchyma Cross-Section",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "aerenchyma",
+    "lysigenous aerenchyma",
+    "hypoxia",
+    "waterlogging",
+    "flooding root",
+    "RONL barrier",
+    "suberized exodermis"
+  ],
+  "description": {
+    "biology": "Waterlogging/hypoxia-induced lysigenous cortical aerenchyma cross-section (*Oryza sativa* / flooded root type). An outer epidermis (`#root-epidermis`) and suberized radial oxygen-loss (`RONL`) barrier exodermis (`#suberized-exodermis`) surround eight wide cortical gas-space lacunae (`#aerenchyma-lacunae`) separated by intact beaded parenchymatous cell spokes (`#radial-cell-spokes`) conducting `O2` down to the root tip, enclosing the endodermis (`#root-endodermis`) and vascular stele (`#stele-xylem`, `#stele-phloem`).",
+    "parts": {
+      "aerenchyma-lacunae": "Six wide lysigenous cortical aerenchyma gas-space lacunae enabling longitudinal O2 diffusion under flooding",
+      "root-epidermis": "Outer root epidermal cell ring",
+      "suberized-exodermis": "Suberized exodermis forming the radial oxygen-loss (ROL) barrier",
+      "parenchyma-spokes": "Intact uniseriate cortical parenchyma cell chains bridging the cortex across air cavities",
+      "root-endodermis": "Endodermal cell ring enclosing the vascular stele",
+      "vascular-stele": "Central root stele containing lignified metaxylem vessels and phloem poles"
+    },
+    "scope": "Flooding/submergence root gas-transport histology; pairs with `cue-hypoxia-flooding`, `rice-plant`, and `root-cross-section-dicot`."
+  },
+  "palettes": [
+    {
+      "id": "flooded-rice-root",
+      "name": "Flooded Rice Aerenchyma",
+      "rationale": "Matches root-cross-section-dicot.svg: warm epidermal cells, suberized ochre ROL barrier, airy pale-blue O2 lacunae, emerald endodermis, and terracotta xylem.",
+      "fills": {
+        "aerenchyma-lacunae": "#e7edf3",
+        "root-epidermis": "#efe6d6",
+        "suberized-exodermis": "#a0825d",
+        "parenchyma-spokes": "#e7dab6",
+        "root-endodermis": "#c1dcc9",
+        "stele-core": "#ffffff",
+        "stele-xylem-1": "#c8867e",
+        "stele-xylem-2": "#c8867e",
+        "stele-xylem-3": "#c8867e",
+        "stele-xylem-4": "#c8867e",
+        "stele-phloem-1": "#c0cedd",
+        "stele-phloem-2": "#c0cedd",
+        "stele-phloem-3": "#c0cedd"
+      }
+    },
+    {
+      "id": "hypoxia-o2-contrast",
+      "name": "Hypoxia O2 Diffusion Contrast",
+      "rationale": "High-contrast cyan oxygen spaces against dark-suberized ROL barrier for waterlogging schematics.",
+      "fills": {
+        "aerenchyma-lacunae": "#e8f2f1",
+        "root-epidermis": "#f7f2e3",
+        "suberized-exodermis": "#6e5638",
+        "parenchyma-spokes": "#d4c2a3",
+        "root-endodermis": "#8bbb9a",
+        "stele-core": "#ffffff",
+        "stele-xylem-1": "#c89c7e",
+        "stele-xylem-2": "#c89c7e",
+        "stele-xylem-3": "#c89c7e",
+        "stele-xylem-4": "#c89c7e",
+        "stele-phloem-1": "#89a1bd",
+        "stele-phloem-2": "#89a1bd",
+        "stele-phloem-3": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "cue-hypoxia-flooding",
+      "rice-plant",
+      "root-cross-section-dicot"
+    ]
+  }
+}

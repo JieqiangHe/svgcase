@@ -1,0 +1,106 @@
+{
+  "id": "nhx-vacuolar-antiporter",
+  "name": "NHX1/NHX2 Tonoplast Na+,K+/H+ Exchanger",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "NHX1",
+    "NHX2",
+    "vacuolar antiporter",
+    "tonoplast Na+/H+ exchanger",
+    "vacuolar sequestration",
+    "vacuolar sodium sequestration"
+  ],
+  "description": {
+    "biology": "Tonoplast `NHX1/NHX2` vacuolar `Na+,K+/H+` antiporter docked to the `y = 104..152` vacuolar membrane in the canonical `v-atpase-vacuolar-pump` orientation (acidic vacuolar lumen UP, cytosol DOWN). Curved outer scaffolding wings (`#nhx-core-left`, `#nhx-core-right`) and a central elevator gate bundle (`#nhx-gate-helix`) harness the tonoplast `H+` efflux gradient (`#h-efflux-arrow`) to sequester toxic `Na+` (`#na-sequester-arrow`) into the vacuole, regulated by a cytosolic calmodulin-binding C-terminal loop.",
+    "parts": {
+      "tonoplast-left": "Left tonoplast lipid bilayer (`y = 104..152`).",
+      "tonoplast-left-mid": "Left tonoplast midline.",
+      "tonoplast-right": "Right tonoplast lipid bilayer (`y = 104..152`).",
+      "tonoplast-right-mid": "Right tonoplast midline.",
+      "nhx-core-left": "Left sculpted transmembrane scaffolding domain.",
+      "nhx-core-right": "Right sculpted transmembrane scaffolding domain.",
+      "nhx-gate-helix": "Central rocking-bundle ion-exchange gate core.",
+      "na-sequester-arrow": "Upward `Na+` sequestration arrow into the vacuole.",
+      "na-sequester-tip": "`Na+` sequestration arrowhead.",
+      "na-lumen-badge": "Sequestered `Na+` ion badge.",
+      "h-efflux-arrow": "Downward vacuolar `H+` efflux driving ion exchange.",
+      "h-efflux-tip": "`H+` efflux arrowhead.",
+      "h-lumen-badge": "Vacuolar `H+` proton badge.",
+      "label-na": "Ion symbol `Na+`.",
+      "label-h": "Ion symbol `H+`."
+    },
+    "scope": "Clean label-light tonoplast `NHX1/2` exchanger (`y = 104..152`, vacuole UP, cytosol DOWN, retains only `Na+` and `H+`); pairs with `v-atpase-vacuolar-pump`, `vacuole`, and `sos1-na-antiporter`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-nhx-violet",
+      "name": "Mineral Tonoplast Violet & Ochre",
+      "rationale": "Violet NHX1 rocking-bundle exchanger with ochre Na+ sequestration and coral H+ efflux on a gold tonoplast.",
+      "fills": {
+        "tonoplast-left": "#f7f2e3",
+        "tonoplast-left-mid": "#9a813c",
+        "tonoplast-right": "#f7f2e3",
+        "tonoplast-right-mid": "#9a813c",
+        "nhx-core-left": "#ccc5d8",
+        "nhx-core-right": "#ccc5d8",
+        "nhx-gate-helix": "#9f93b4",
+        "na-sequester-arrow": "#98623e",
+        "na-sequester-tip": "#98623e",
+        "na-lumen-badge": "#e3caba",
+        "h-efflux-arrow": "#98473e",
+        "h-efflux-tip": "#98473e",
+        "h-lumen-badge": "#f5e7e6"
+      }
+    },
+    {
+      "id": "vacuole-teal-gold",
+      "name": "Vacuolar Teal & Gold",
+      "rationale": "Teal NHX1 harmonizing directly with V-ATPase in multi-transporter tonoplast diagrams.",
+      "fills": {
+        "tonoplast-left": "#f7f2e3",
+        "tonoplast-left-mid": "#9a813c",
+        "tonoplast-right": "#f7f2e3",
+        "tonoplast-right-mid": "#9a813c",
+        "nhx-core-left": "#c2dbd8",
+        "nhx-core-right": "#c2dbd8",
+        "nhx-gate-helix": "#8db9b3",
+        "na-sequester-arrow": "#9a813c",
+        "na-sequester-tip": "#9a813c",
+        "na-lumen-badge": "#e7dab6",
+        "h-efflux-arrow": "#98473e",
+        "h-efflux-tip": "#98473e",
+        "h-lumen-badge": "#f5e7e6"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "v-atpase-vacuolar-pump",
+      "vacuole",
+      "sos1-na-antiporter"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "tonoplast-left",
+      "tonoplast-left-mid",
+      "tonoplast-right",
+      "tonoplast-right-mid"
+    ],
+    "schematicParts": [
+      "na-sequester-arrow",
+      "na-sequester-tip",
+      "na-lumen-badge",
+      "h-efflux-arrow",
+      "h-efflux-tip",
+      "h-lumen-badge",
+      "label-na",
+      "label-h"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "sweet-sugar-transporter",
+  "name": "SWEET (MtN3) Bidirectional Sugar Uniporter",
+  "kind": "base",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "SWEET",
+    "SWEET11",
+    "SWEET12",
+    "MtN3",
+    "sugar transporter",
+    "sucrose efflux",
+    "phloem unloading",
+    "apoplastic loading"
+  ],
+  "description": {
+    "biology": "Seven-transmembrane (`3+1+3` MtN3/saliva fold) `SWEET` (`SWEET11/12`) bidirectional sugar uniporter docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Two sculpted triple-helix bundles (`#sweet-thb-1`, `#sweet-thb-2`) inverted by a central linking TM4 helix (`#sweet-tm4-waist`) facilitate passive concentration-driven bidirectional sucrose/hexose translocation (`#suc-bi-arrow`) during apoplastic phloem loading and seed filling.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "sweet-thb-1": "First 3-TM triple-helix bundle (TM1–3).",
+      "sweet-thb-2": "Second 3-TM triple-helix bundle (TM5–7).",
+      "sweet-tm4-waist": "Inversion-linker TM4 central gate helix.",
+      "suc-bi-arrow": "Bidirectional sucrose/hexose facilitated diffusion shaft.",
+      "suc-tip-up": "Apoplastic efflux arrowhead.",
+      "suc-tip-down": "Cytosolic influx arrowhead.",
+      "suc-hex-badge": "Hexagonal sucrose (`Suc`) substrate badge.",
+      "label-suc": "Substrate symbol `Suc`."
+    },
+    "scope": "Clean label-light `SWEET` sugar uniporter (`y = 104..152`, retains only `Suc`); pairs with `sut-sucrose-symporter`, `sucrose-disaccharide`, and `phloem-sieve-companion`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sweet-teal",
+      "name": "Mineral SWEET (Teal / Gold)",
+      "rationale": "Teal 3+1+3 MtN3 triple-helix bundles with golden hexagonal Suc badge and gold bilayer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sweet-thb-1": "#c2dbd8",
+        "sweet-thb-2": "#c2dbd8",
+        "sweet-tm4-waist": "#8db9b3",
+        "suc-bi-arrow": "#9a813c",
+        "suc-tip-up": "#9a813c",
+        "suc-tip-down": "#9a813c",
+        "suc-hex-badge": "#e7dab6"
+      }
+    },
+    {
+      "id": "phloem-sage-ochre",
+      "name": "Phloem Loading Sage & Ochre",
+      "rationale": "Sage SWEET bundles with warm ochre Suc badge for source-to-sink carbon partitioning figures.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "sweet-thb-1": "#c1dcc9",
+        "sweet-thb-2": "#c1dcc9",
+        "sweet-tm4-waist": "#8bbb9a",
+        "suc-bi-arrow": "#98623e",
+        "suc-tip-up": "#98623e",
+        "suc-tip-down": "#98623e",
+        "suc-hex-badge": "#e3caba"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "sut-sucrose-symporter",
+      "sucrose-disaccharide",
+      "phloem-sieve-companion"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "suc-bi-arrow",
+      "suc-tip-up",
+      "suc-tip-down",
+      "suc-hex-badge",
+      "label-suc"
+    ]
+  }
+}

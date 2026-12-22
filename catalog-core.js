@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.8.1';
+const VERSION = '1.9.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -701,7 +701,7 @@ const ZH_TERMS = {
   '脂锚定': ['mark-lipid-anchor'],
   '阻断': ['mark-blocked-cross'],
   '生物胁迫': ['cue-biotic-pathogen'],
-  '虫咬': ['cue-wounding-herbivory'],
+  '虫咬': ['cue-wounding-herbivory', 'caterpillar-leaf-herbivory'],
   '机械损伤': ['cue-wounding-herbivory'],
   '淹水': ['cue-hypoxia-flooding'],
   '涝害': ['cue-hypoxia-flooding'],
@@ -893,8 +893,8 @@ const ZH_TERMS = {
 
   '维管束': ['vascular-bundle', 'vascular'], '维管': ['vascular'],
   '木质部': ['xylem'], '韧皮部': ['phloem'], '形成层': ['cambium'],
-  '表皮': ['epidermis', 'epidermal'], '内皮层': ['endodermis'], '皮层': ['cortex'],
-  '中柱鞘': ['pericycle'], '中柱': ['stele'], '凯氏带': ['casparian'],
+  '表皮': ['epidermis', 'epidermal'], '内皮层': ['endodermis-casparian-strip', 'endodermis'], '皮层': ['cortex'],
+  '中柱鞘': ['pericycle'], '中柱': ['stele'], '凯氏带': ['endodermis-casparian-strip', 'casparian'],
   '角质层': ['cuticle-wax-barrier', 'cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
@@ -1179,7 +1179,34 @@ const ZH_TERMS = {
   '药物靶点互作': ['drug-target-interaction-ml', 'drug target interaction', 'dti'], '亲和力预测': ['drug-target-interaction-ml', 'binding affinity'], '药物发现': ['drug-target-interaction-ml', 'molecular-graph-network', 'active-learning-wetlab-loop', 'drug'], '虚拟筛选': ['drug-target-interaction-ml', 'molecular-graph-network', 'drug target interaction'],
   '空间图神经网络': ['spatial-graph-tissue-gnn', 'spatial gnn', 'tissue graph'],
   '蛋白从头设计': ['protein-diffusion-design', 'rfdiffusion', 'de novo protein'], '蛋白质设计': ['protein-diffusion-design', 'protein-language-model', 'de novo protein'], '蛋白设计': ['protein-diffusion-design', 'protein-language-model', 'de novo protein'], '蛋白扩散设计': ['protein-diffusion-design', 'protein diffusion'],
-  '主动学习': ['active-learning-wetlab-loop', 'active learning', 'dbtl'], '干湿闭环': ['active-learning-wetlab-loop', 'active learning', 'dbtl']
+  '主动学习': ['active-learning-wetlab-loop', 'active learning', 'dbtl'], '干湿闭环': ['active-learning-wetlab-loop', 'active learning', 'dbtl'],
+
+  '生长素受体': ['tir1-auxiaa-complex', 'auxin receptor', 'tir1'], '分子胶': ['tir1-auxiaa-complex', 'coi1-jaz-complex', 'molecular glue'], '生长素响应因子': ['arf-auxin-factor', 'auxin response factor', 'arf'],
+  '脱落酸受体': ['pyr1-pp2c-snrk2', 'aba receptor', 'pyr1'], '赤霉素受体': ['gid1-della-complex', 'gibberellin receptor', 'gid1'], '茉莉酸受体': ['coi1-jaz-complex', 'jasmonate receptor', 'coi1'],
+  '油菜素内酯受体': ['bri1-bak1-receptor', 'brassinosteroid receptor', 'bri1'], '水杨酸受体': ['npr1-tga-complex', 'salicylic acid receptor', 'npr1'], '乙烯受体': ['etr1-ctr1-ein2', 'ethylene receptor', 'etr1'],
+  '独脚金内酯受体': ['d14-max2-smxl', 'strigolactone receptor', 'd14'], '细胞分裂素受体': ['ahk-cytokinin-receptor', 'cytokinin receptor', 'ahk'], '光敏色素互作因子': ['pif-transcription-factor', 'pif'], '紫外光受体': ['uvr8-uvb-photoreceptor', 'uv-b photoreceptor', 'uvr8'],
+
+  '钠氢逆向转运蛋白': ['sos1-na-antiporter', 'nhx-vacuolar-antiporter', 'na+/h+ antiporter', 'sos1'], '耐盐转运': ['sos1-na-antiporter', 'hkt1-na-transporter', 'nhx-vacuolar-antiporter', 'salt tolerance'], '钠离子转运蛋白': ['hkt1-na-transporter', 'sos1-na-antiporter', 'sodium transporter', 'hkt1'],
+  '液泡钠氢交换': ['nhx-vacuolar-antiporter', 'vacuolar na+/h+ exchanger', 'nhx1'], '硝酸盐转运蛋白': ['nrt1-nitrate-transporter', 'nitrate transporter', 'nrt1.1'], '铵转运蛋白': ['amt-ammonium-transporter', 'ammonium transporter', 'amt1'],
+  '磷酸盐转运蛋白': ['pht1-phosphate-transporter', 'phosphate transporter', 'pht1'], '钾离子通道': ['akt1-potassium-channel', 'potassium channel', 'akt1'], '糖转运蛋白': ['sweet-sugar-transporter', 'sut-sucrose-symporter', 'sugar transporter', 'sweet'],
+  '蔗糖转运蛋白': ['sut-sucrose-symporter', 'sweet-sugar-transporter', 'sucrose transporter', 'sut1'], '渗透压钙通道': ['osca1-calcium-channel', 'osmosensor calcium channel', 'osca1'], '呼吸爆发氧化酶': ['rbohd-nadph-oxidase', 'respiratory burst oxidase', 'rbohd'], '几丁质受体': ['cerk1-chitin-receptor', 'chitin receptor', 'cerk1'],
+
+  '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'], '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
+  '单子叶幼苗': ['seedling-monocot-shoot', 'monocot seedling'], '胚芽鞘': ['seedling-monocot-shoot', 'coleoptile'], '地钱': ['marchantia-thallus-gemma', 'marchantia', 'liverwort'], '胞芽杯': ['marchantia-thallus-gemma', 'gemma cup'],
+  '小立碗藓': ['physcomitrium-gametophyte', 'physcomitrium', 'moss'], '狗尾草': ['setaria-viridis-plant', 'setaria viridis'], '谷子': ['setaria-viridis-plant', 'foxtail millet', 'setaria italica'],
+  '蒺藜苜蓿': ['medicago-truncatula-plant', 'medicago truncatula'], '杨树': ['populus-tree-sapling', 'populus', 'poplar'], '棉株': ['cotton-plant-bolling', 'cotton plant', 'gossypium'], '高粱': ['sorghum-panicle-plant', 'sorghum bicolor', 'sorghum'],
+
+  '花环结构': ['leaf-cross-section-c4', 'kranz anatomy', 'c4 leaf'], '维管束鞘': ['leaf-cross-section-c4', 'bundle sheath'], '木质部导管': ['xylem-vessel-tracheid', 'xylem vessel'], '管胞': ['xylem-vessel-tracheid', 'tracheid'], '具缘纹孔': ['xylem-vessel-tracheid', 'bordered pit'],
+  '维管形成层': ['woody-stem-cambium', 'vascular cambium'], '次生木质部': ['woody-stem-cambium', 'secondary xylem'], '根冠柱细胞': ['columella-statocyte-root', 'columella statocyte'], '重力感应': ['columella-statocyte-root', 'gravitropism', 'statolith'],
+  '绒毡层': ['pollen-tetrad-tapetum', 'tapetum'], '四分体': ['pollen-tetrad-tapetum', 'microspore tetrad'], '叶片衰老': ['leaf-senescence-stages', 'leaf senescence'], '细胞壁质膜': ['cell-wall-pm-track', 'cell wall plasma membrane'],
+  '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'], '蚜虫': ['aphid-phloem-stylet', 'aphid'], '口针': ['aphid-phloem-stylet', 'whitefly-leaf-vector', 'root-knot-nematode', 'stylet'],
+  '烟粉虱': ['whitefly-leaf-vector', 'whitefly', 'bemisia tabaci'], '鳞翅目幼虫': ['caterpillar-leaf-herbivory', 'caterpillar', 'lepidopteran larva'], '毛虫': ['caterpillar-leaf-herbivory', 'caterpillar'],
+  '根结线虫': ['root-knot-nematode', 'root-knot nematode', 'meloidogyne'], '根际微生物组': ['rhizosphere-biofilm-exudate', 'rhizosphere microbiome'], '根系分泌物': ['rhizosphere-biofilm-exudate', 'root exudates'], '生物膜': ['rhizosphere-biofilm-exudate', 'biofilm'], '菟丝子': ['cuscuta-haustorium-stem', 'cuscuta', 'dodder'],
+
+  '左右边界': ['tdna-border-pair', 't-dna border', 'left border', 'right border'], '向导RNA表达盒': ['grna-scaffold-cassette', 'grna expression cassette', 'u6 grna'], '重组酶位点': ['cre-loxp-cassette', 'cre-loxp', 'loxp'], '病毒诱导基因沉默': ['vigs-trv-system', 'vigs', 'trv'],
+  '水培': ['hydroponic-culture-box', 'hydroponics', 'hydroponic'], '水培盒': ['hydroponic-culture-box', 'hydroponic culture box'], '营养液培养': ['hydroponic-culture-box', 'nutrient solution', 'hoagland'],
+  '无人机表型': ['uav-phenotyping-drone', 'uav phenotyping', 'drone'], '多光谱无人机': ['uav-phenotyping-drone', 'multispectral drone', 'uav'], '高通量表型': ['phenotyping-imaging-chamber', 'uav-phenotyping-drone', 'high-throughput phenotyping'],
+  '表型成像舱': ['phenotyping-imaging-chamber', 'phenotyping chamber'], '叶绿素荧光成像': ['chlorophyll-fluorescence-leaf', 'chlorophyll fluorescence', 'fv/fm', 'pam'], '叶绿素荧光': ['chlorophyll-fluorescence-leaf', 'photosynthesis-meter', 'chlorophyll fluorescence', 'fv/fm']
 };
 const ZH_TERMS_LOW = Object.fromEntries(
   Object.entries(ZH_TERMS).map(([k, v]) => [k.toLowerCase(), v])

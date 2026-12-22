@@ -1,0 +1,127 @@
+{
+  "id": "etr1-ctr1-ein2",
+  "name": "ETR1–CTR1–EIN2 ER-Membrane Ethylene Signaling Complex",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "ETR1",
+    "CTR1",
+    "EIN2",
+    "EIN2-CEND",
+    "ethylene receptor",
+    "ethylene signaling",
+    "ER membrane",
+    "copper cofactor"
+  ],
+  "description": {
+    "biology": "Endoplasmic-reticulum ethylene perception module docked to the `y = 104..152` ER lipid bilayer (ER lumen UP, cytosol DOWN). The transmembrane `ETR1` homodimer (`#etr1-tm-left`, `#etr1-tm-right`) coordinates a `Cu+` cofactor (`#cu-ethylene-site`) in its intramembrane pocket (`#etr1-cu-pocket`) to perceive gaseous ethylene (`#ethylene-gas`), shutting off the docked cytosolic Raf-like kinase `CTR1` (`#ctr1-kinase`) below the `ETR1` GAF/histidine-kinase domains (`#etr1-gaf-neck`, `#etr1-hk-lobe`). Inactivation of `CTR1` triggers proteolytic cleavage (`#ein2-cleave-line`) of the adjacent 12-TM NRAMP-like protein `EIN2` (`#ein2-nramp-tm`), releasing its `EIN2-CEND` fragment (`#ein2-cend`) toward the nucleus.",
+    "parts": {
+      "er-mem-left": "Left ER membrane bilayer (`y = 104..152`).",
+      "er-mem-left-mid": "Left ER bilayer midline.",
+      "er-mem-right": "Right ER membrane bilayer (`y = 104..152`).",
+      "er-mem-right-mid": "Right ER bilayer midline.",
+      "etr1-tm-left": "Left transmembrane helix bundle of `ETR1`.",
+      "etr1-tm-right": "Right transmembrane helix bundle of `ETR1`.",
+      "etr1-cu-pocket": "Central intramembrane copper-binding pocket of `ETR1`.",
+      "cu-ethylene-site": "`Cu+` cofactor coordinating ethylene inside `ETR1`.",
+      "etr1-gaf-neck": "Cytosolic `ETR1` GAF dimerization neck.",
+      "etr1-hk-lobe": "Cytosolic `ETR1` histidine-kinase catalytic lobe.",
+      "ctr1-kinase": "Docked cytosolic Raf-like negative regulator kinase `CTR1`.",
+      "ein2-nramp-tm": "12-TM NRAMP-like ER-membrane bundle of `EIN2`.",
+      "ein2-tm-seams": "Helix-bundle contours of `EIN2`.",
+      "ein2-cleave-line": "Dashed proteolytic cleavage plane releasing `EIN2-CEND`.",
+      "ein2-cend": "Cleaved cytosolic `EIN2-CEND` nuclear-signaling fragment.",
+      "cend-release-arrow": "Cleavage release arrow for `EIN2-CEND`.",
+      "cend-arrow-tip": "Arrowhead of `EIN2-CEND` release.",
+      "ethylene-gas": "Gaseous ethylene (`C2H4`) signal diffusing into `ETR1`.",
+      "ethylene-entry-arrow": "Ethylene binding trajectory arrow.",
+      "ethylene-arrow-tip": "Ethylene binding arrowhead.",
+      "label-c2h4": "Gas hormone symbol `C2H4`."
+    },
+    "scope": "Clean label-light ER-membrane ethylene signaling module (`y = 104..152`, retains only `C2H4`); pairs with `ethylene`, `endoplasmic-reticulum`, and `membrane-bilayer`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ethylene-er",
+      "name": "Mineral ER Ethylene Complex",
+      "rationale": "Teal ETR1 with copper-orange cofactor, violet CTR1 kinase, steel-blue EIN2 transducer/CEND, coral C2H4 gas pill, and gold ER bilayer.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "etr1-tm-left": "#8db9b3",
+        "etr1-tm-right": "#8db9b3",
+        "etr1-cu-pocket": "#e8f2f1",
+        "cu-ethylene-site": "#e3caba",
+        "etr1-gaf-neck": "#c2dbd8",
+        "etr1-hk-lobe": "#c2dbd8",
+        "ctr1-kinase": "#9f93b4",
+        "ein2-nramp-tm": "#c0cedd",
+        "ein2-tm-seams": "#4b698b",
+        "ein2-cleave-line": "#98473e",
+        "ein2-cend": "#e7edf3",
+        "cend-release-arrow": "#4b698b",
+        "cend-arrow-tip": "#4b698b",
+        "ethylene-gas": "#e2bfbb",
+        "ethylene-entry-arrow": "#98473e",
+        "ethylene-arrow-tip": "#98473e"
+      }
+    },
+    {
+      "id": "ripening-sage-ochre",
+      "name": "Fruit Ripening Sage & Ochre",
+      "rationale": "Sage ETR1 with ochre CTR1 and teal EIN2 for senescence and climacteric ripening diagrams.",
+      "fills": {
+        "er-mem-left": "#f7f2e3",
+        "er-mem-left-mid": "#9a813c",
+        "er-mem-right": "#f7f2e3",
+        "er-mem-right-mid": "#9a813c",
+        "etr1-tm-left": "#8bbb9a",
+        "etr1-tm-right": "#8bbb9a",
+        "etr1-cu-pocket": "#e8f3eb",
+        "cu-ethylene-site": "#e3caba",
+        "etr1-gaf-neck": "#c1dcc9",
+        "etr1-hk-lobe": "#c1dcc9",
+        "ctr1-kinase": "#c89c7e",
+        "ein2-nramp-tm": "#c2dbd8",
+        "ein2-tm-seams": "#4d8981",
+        "ein2-cleave-line": "#98473e",
+        "ein2-cend": "#e8f2f1",
+        "cend-release-arrow": "#4d8981",
+        "cend-arrow-tip": "#4d8981",
+        "ethylene-gas": "#e7dab6",
+        "ethylene-entry-arrow": "#9a813c",
+        "ethylene-arrow-tip": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "ethylene",
+      "endoplasmic-reticulum",
+      "membrane-bilayer"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "er-mem-left",
+      "er-mem-left-mid",
+      "er-mem-right",
+      "er-mem-right-mid"
+    ],
+    "schematicParts": [
+      "ethylene-gas",
+      "ethylene-entry-arrow",
+      "ethylene-arrow-tip",
+      "cend-release-arrow",
+      "cend-arrow-tip",
+      "ein2-cleave-line",
+      "label-c2h4"
+    ]
+  }
+}

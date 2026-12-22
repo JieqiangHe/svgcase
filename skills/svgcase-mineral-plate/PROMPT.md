@@ -36,18 +36,21 @@ GEOMETRY
 - Size: compact shapes' long side 188–194 px; elongated (aspect >= 1.5) up to 220 px; centered on (128,128).
 - Detail: textbook-standard; anatomical sections may be richer; marks and small molecules minimal.
   Remove any detail unreadable at 64 px. Dots r >= 3. Gaps >= 4 px or overlaps >= 6 px, no grazing tangents.
-- G1-smooth curves; endpoints land exactly on parent contours; circular DNA/RNA are closed shapes.
+- G1-smooth C/Q curves; endpoints land exactly on parent contours; circular DNA/RNA are closed shapes.
+- Molecular/membrane junctions: use smoothly flared tapered necks and plump rounded bilobed domains — never thin rigid stick wires, stacked flat bricks, floating cytosolic boxes, sharp 90° U-brackets, or floating internal crease/smiley arcs.
+- Plants & histology: airy organic botanical silhouettes (100% original Mineral Plate SVG, 1 px detail outlines on blades/leaflets/florets/cells, rear/front tone depth without harsh half-leaf dark split triangles, rounded annular cellular tiles in circular sections). Biotic/labware plates bridge smoothly between botanical and molecular styles.
 
 LABELS
 - Optional <text class="solid" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" text-anchor="middle">.
 - At most 3 labels; font-size 24 (identity), 14 (domain/part), 12 (polarity/minor) only.
-- Canonical notation only (A T C G U, 5', 3', Cas9, Pol II, P, Me, Ac, Ub, m6A, 5mC, Na+, pH 9+, 4°C); never captions or prose.
+- Essential functional notation only (ligands, ions, P, Me, Ac, Ub, 5'/3', g, track codes, scale ticks); omit redundant protein-name labels and never write captions or prose.
 
 SCIENCE
 - Correct topology, stoichiometry, polarity, handedness, membrane sidedness. Double vs single membranes distinguished;
   cristae are folds of ONE continuous inner membrane; B-DNA right-handed with major/minor grooves; nucleosome = ~1.67
   left-handed turns around an 8-subunit octamer; enzymes show their cleft, channels their pore.
 - Never: cloud outlines with floating eggs, Pac-Man wedges, dartboard/pizza wheels, stacked primitives with crossing seams,
+  floating internal crease/smiley lines or stray ticks/lasers/squiggles, harsh half-leaf split triangles,
   sausage roots, 5-pointed snowflakes, brick-wall soils, barcode transmembrane bundles, stick-figure tRNAs.
 ```
 

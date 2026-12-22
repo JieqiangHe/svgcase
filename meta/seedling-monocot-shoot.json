@@ -1,0 +1,77 @@
+{
+  "id": "seedling-monocot-shoot",
+  "name": "Germinating Monocot Cereal Seedling (Coleoptile & Shoot)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "monocot seedling",
+    "cereal seedling",
+    "coleoptile",
+    "Poaceae",
+    "germination",
+    "rice seedling",
+    "maize seedling",
+    "fibrous roots"
+  ],
+  "description": {
+    "biology": "Germinating grass/cereal (*Poaceae*) monocot seedling emerging from an intact caryopsis grain (`#caryopsis-grain`) anchored by dual-tone seminal and nodal fibrous roots (`#fibrous-roots-front`, `#fibrous-roots-rear`). The protective tubular coleoptile sheath (`#coleoptile-sheath`) splits apically to release the unfurling first true leaf (`#first-true-leaf`) and emerging second blade (`#second-leaf-tip`).",
+    "parts": {
+      "monocot-roots-rear": "Background seminal fibrous roots",
+      "monocot-roots-front": "Delicate foreground seminal and adventitious fibrous root system",
+      "soil-horizon": "Subtle substrate horizon separating shoot from seminal roots",
+      "seed-caryopsis": "Germinating cereal caryopsis grain with scutellum crease",
+      "second-leaf": "Emerging slender second rolled leaf blade",
+      "first-true-leaf": "Gracefully arching primary monocot true leaf with parallel midrib",
+      "coleoptile-sheath": "Slender translucent protective coleoptile sheath enveloping the young shoot"
+    },
+    "scope": "Monocot germination & coleoptile phototropism/auxin archetype; contrasts with `seedling-dicot-light` and `seedling-etiolated-dark`."
+  },
+  "palettes": [
+    {
+      "id": "light-germinated",
+      "name": "Light-Grown Cereal Seedling",
+      "rationale": "Delicate fresh green monocot seedling matching seedling-dicot-light clarity.",
+      "fills": {
+        "monocot-roots-rear": "#d4c2a3",
+        "monocot-roots-front": "#a0825d",
+        "soil-horizon": "#d4c2a3",
+        "caryopsis-hull": "#e7dab6",
+        "scutellum-seam": "#9a813c",
+        "second-leaf-blade": "#8bbb9a",
+        "second-leaf-midrib": "#4b8b5e",
+        "first-leaf-blade": "#c1dcc9",
+        "first-leaf-midrib": "#4b8b5e",
+        "coleoptile-body": "#e8f3eb",
+        "coleoptile-slit": "#4b8b5e"
+      }
+    },
+    {
+      "id": "etiolated-sprout",
+      "name": "Dark-Etiolated Shoot",
+      "rationale": "Pale yellow-ivory dark-grown coleoptile and emerging etiolated leaf before greening.",
+      "fills": {
+        "monocot-roots-rear": "#d4c2a3",
+        "monocot-roots-front": "#a0825d",
+        "soil-horizon": "#d4c2a3",
+        "caryopsis-hull": "#cdb779",
+        "scutellum-seam": "#6e5638",
+        "second-leaf-blade": "#cdb779",
+        "second-leaf-midrib": "#9a813c",
+        "first-leaf-blade": "#e7dab6",
+        "first-leaf-midrib": "#9a813c",
+        "coleoptile-body": "#f7f2e3",
+        "coleoptile-slit": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "seedling-dicot-light",
+      "seedling-etiolated-dark",
+      "rice-plant",
+      "maize-plant"
+    ]
+  }
+}

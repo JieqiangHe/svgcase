@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#9da3aa }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#e7edf3 }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#c2dbd8 }
+    .c6 { fill:#c8867e }
+    .c7 { fill:#f7f2e3 }
+    .c8 { fill:#98473e }
+    .s1 { stroke:#4b698b }
+    .s2 { stroke:#4d8981 }
+    .s3 { stroke:#98473e }
+    .c1.ink { stroke:#3c444d }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#365c82 }
+    .c4.ink { stroke:#51406e }
+    .c5.ink { stroke:#3a746d }
+    .c6.ink { stroke:#662a23 }
+    .c7.ink { stroke:#987a1f }
+  </style>
+  <g id="vigs-trv-system">
+    <g id="trv1-helper-track">
+      <line id="trv1-backbone" class="ink s1" fill="none" x1="24" y1="68" x2="232" y2="68" />
+      <rect id="trv1-lb" class="c1 ink" x="28" y="54" width="14" height="28" rx="3" />
+      <rect id="trv1-rdrp" class="c2 ink" x="48" y="52" width="76" height="32" rx="5" />
+      <rect id="trv1-mp" class="c3 ink" x="130" y="52" width="36" height="32" rx="5" />
+      <rect id="trv1-16k" class="c4 ink" x="172" y="52" width="32" height="32" rx="5" />
+      <rect id="trv1-rb" class="c1 ink" x="210" y="54" width="14" height="28" rx="3" />
+    </g>
+    <g id="trv2-target-track">
+      <line id="trv2-backbone" class="ink s2" fill="none" x1="24" y1="128" x2="232" y2="128" />
+      <rect id="trv2-lb" class="c1 ink" x="28" y="104" width="14" height="48" rx="4" />
+      <rect id="trv2-cp" class="c5 ink" x="48" y="104" width="46" height="48" rx="6" />
+      <rect id="trv2-goi-insert" class="c6 ink" x="100" y="104" width="72" height="48" rx="6" />
+      <rect id="trv2-rz" class="c7 ink" x="178" y="108" width="24" height="40" rx="5" />
+      <rect id="trv2-rb" class="c1 ink" x="210" y="104" width="14" height="48" rx="4" />
+    </g>
+    <path id="vigs-silencing-arrow" class="ink s3" fill="none" d="M136 154 V178" />
+    <polygon id="vigs-arrow-tip" class="c8" points="132,174 136,182 140,174" />
+    <g id="vigs-sirna-waves">
+      <path id="sirna-wave-1" class="ink s3" fill="none" d="M112 192 H156 M118 192 V202 M126 192 V202 M134 192 V202 M142 192 V202 M150 192 V202" />
+      <path id="sirna-wave-2" class="ink s3" fill="none" d="M116 202 H160" />
+    </g>
+    <text id="label-trv1" class="solid" x="86" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TRV1</text>
+    <text id="label-trv2" class="solid" x="71" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">TRV2</text>
+    <text id="label-goi" class="solid" x="136" y="132" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">GOI</text>
+  </g>
+</svg>

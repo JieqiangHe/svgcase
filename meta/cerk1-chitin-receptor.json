@@ -1,0 +1,123 @@
+{
+  "id": "cerk1-chitin-receptor",
+  "name": "LYK5–CERK1 Fungal Chitin Immune PRR Complex",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "CERK1",
+    "LYK5",
+    "CEBiP",
+    "OsCERK1",
+    "LysM receptor",
+    "chitin receptor",
+    "fungal PAMP",
+    "PTI immunity"
+  ],
+  "description": {
+    "biology": "Plasma-membrane fungal-PAMP immune pattern-recognition receptor (`LYK5–CERK1` / `CEBiP–OsCERK1`) docked to the `y = 104..152` lipid bilayer (apoplast UP, cytosol DOWN). Paired ectodomains bearing three sculpted tandem `LysM` modules (`#lyk5-lysm-ecto`, `#cerk1-lysm-ecto`) sandwich a fungal β-1,4-GlcNAc chitin oligosaccharide chain (`#chitin-oligomer`), driving dimerization between the `LYK5` pseudokinase (`#lyk5-pseudokinase-n`, `#lyk5-pseudokinase-c`) and the active bilobed `CERK1` kinase (`#cerk1-kinase-n`, `#cerk1-kinase-c`) for autophosphorylation (`#cerk1-phospho`) and MAPK/ROS immune activation.",
+    "parts": {
+      "pm-left": "Left plasma-membrane bilayer (`y = 104..152`).",
+      "pm-left-mid": "Left bilayer midline.",
+      "pm-right": "Right plasma-membrane bilayer (`y = 104..152`).",
+      "pm-right-mid": "Right bilayer midline.",
+      "lyk5-jm": "`LYK5` juxtamembrane linker.",
+      "cerk1-jm": "`CERK1` juxtamembrane linker.",
+      "lyk5-tm": "`LYK5` transmembrane helix.",
+      "cerk1-tm": "`CERK1` transmembrane helix.",
+      "lyk5-lysm-ecto": "Tandem `LysM1–3` ectodomain of `LYK5`.",
+      "cerk1-lysm-ecto": "Tandem `LysM1–3` ectodomain of `CERK1`.",
+      "chitin-oligomer": "Fungal β-1,4-GlcNAc chitin oligomer sandwiched between `LysM` domains.",
+      "lyk5-pseudokinase-n": "N-lobe of the `LYK5` cytosolic pseudokinase.",
+      "lyk5-pseudokinase-c": "C-lobe of the `LYK5` cytosolic pseudokinase.",
+      "cerk1-kinase-n": "N-lobe of the active `CERK1` cytosolic kinase.",
+      "cerk1-kinase-c": "C-lobe of the active `CERK1` cytosolic kinase.",
+      "cerk1-phospho": "Activating phosphorylation (`P`) badge on `CERK1`.",
+      "label-p": "Phosphorylation mark `P`."
+    },
+    "scope": "Clean label-light fungal chitin immune PRR complex (`y = 104..152`, retains only `P`); pairs with `fungal-appressorium-hypha`, `rbohd-nadph-oxidase`, and `mapk-kinase-cascade`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-chitin-prr",
+      "name": "Mineral Chitin PRR (Sage / Teal / Earth)",
+      "rationale": "Sage LYK5 with pale pseudokinase, teal CERK1 with deeper active kinase lobe, warm earth-ochre fungal chitin chain, and gold bilayer + P mark.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "lyk5-jm": "#8bbb9a",
+        "cerk1-jm": "#8db9b3",
+        "lyk5-tm": "#8bbb9a",
+        "cerk1-tm": "#8db9b3",
+        "lyk5-lysm-1": "#c1dcc9",
+        "lyk5-lysm-2": "#e8f3eb",
+        "lyk5-lysm-3": "#c1dcc9",
+        "cerk1-lysm-1": "#c2dbd8",
+        "cerk1-lysm-2": "#e8f2f1",
+        "cerk1-lysm-3": "#c2dbd8",
+        "glcnac-1": "#c89c7e",
+        "glcnac-2": "#c89c7e",
+        "glcnac-3": "#c89c7e",
+        "lyk5-pseudokinase-n": "#e8f3eb",
+        "lyk5-pseudokinase-c": "#e8f3eb",
+        "cerk1-kinase-n": "#c2dbd8",
+        "cerk1-kinase-c": "#8db9b3",
+        "cerk1-phospho": "#f7f2e3"
+      }
+    },
+    {
+      "id": "defense-blue-violet",
+      "name": "Fungal Defense Blue & Violet",
+      "rationale": "Steel-blue LYK5 paired with violet CERK1 and terracotta chitin oligomer.",
+      "fills": {
+        "pm-left": "#f7f2e3",
+        "pm-left-mid": "#9a813c",
+        "pm-right": "#f7f2e3",
+        "pm-right-mid": "#9a813c",
+        "lyk5-jm": "#8db9b3",
+        "cerk1-jm": "#89a1bd",
+        "lyk5-tm": "#89a1bd",
+        "cerk1-tm": "#9f93b4",
+        "lyk5-lysm-1": "#c0cedd",
+        "lyk5-lysm-2": "#e7edf3",
+        "lyk5-lysm-3": "#c0cedd",
+        "cerk1-lysm-1": "#ccc5d8",
+        "cerk1-lysm-2": "#ece9f1",
+        "cerk1-lysm-3": "#ccc5d8",
+        "glcnac-1": "#c8867e",
+        "glcnac-2": "#c8867e",
+        "glcnac-3": "#c8867e",
+        "lyk5-pseudokinase-n": "#e7edf3",
+        "lyk5-pseudokinase-c": "#e7edf3",
+        "cerk1-kinase-n": "#ccc5d8",
+        "cerk1-kinase-c": "#9f93b4",
+        "cerk1-phospho": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "fungal-appressorium-hypha",
+      "rbohd-nadph-oxidase",
+      "mapk-kinase-cascade"
+    ]
+  },
+  "assembly": {
+    "role": "structural-archetype",
+    "cytosolSide": "down",
+    "membraneStubs": [
+      "pm-left",
+      "pm-left-mid",
+      "pm-right",
+      "pm-right-mid"
+    ],
+    "schematicParts": [
+      "chitin-oligomer",
+      "cerk1-phospho",
+      "label-p"
+    ]
+  }
+}

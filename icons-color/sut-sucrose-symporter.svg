@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#c0cedd }
+    .c3 { fill:#89a1bd }
+    .c4 { fill:#ffffff }
+    .c5 { fill:#9a813c }
+    .c6 { fill:#e7dab6 }
+    .c7 { fill:#98473e }
+    .c8 { fill:#f5e7e6 }
+    .s1 { stroke:#9a813c }
+    .s2 { stroke:#98473e }
+    .c1.ink { stroke:#987a1f }
+    .c2.ink { stroke:#365678 }
+    .c3.ink { stroke:#2c435d }
+    .c4.ink { stroke:#605757 }
+    .c6.ink { stroke:#8b6f22 }
+    .c8.ink { stroke:#8c322c }
+  </style>
+  <g id="sut-sucrose-symporter">
+    <rect id="pm-left" class="c1 ink" x="22" y="104" width="44" height="48" rx="8" />
+    <line id="pm-left-mid" class="ink detail s1" fill="none" x1="26" y1="128" x2="62" y2="128" />
+    <rect id="pm-right" class="c1 ink" x="190" y="104" width="44" height="48" rx="8" />
+    <line id="pm-right-mid" class="ink detail s1" fill="none" x1="194" y1="128" x2="230" y2="128" />
+    <path id="sut-nlobe" class="c2 ink" d="M68 88 C80 80 108 86 120 108 L116 164 C104 174 74 170 66 154 C60 134 62 106 68 88 Z" />
+    <path id="sut-clobe" class="c3 ink" d="M188 88 C176 80 148 86 136 108 L140 164 C152 174 182 170 190 154 C196 134 194 106 188 88 Z" />
+    <path id="sut-vestibule" class="c4 ink detail" d="M110 92 H146 L138 160 H118 Z" />
+    <path id="suc-symport-arrow" class="ink s1" fill="none" d="M110 62 V194" />
+    <polygon id="suc-symport-tip" class="c5" points="106,190 110,200 114,190" />
+    <path id="suc-badge" class="c6 ink" d="M74 40 L86 28 H116 L126 40 L116 52 H86 Z" />
+    <path id="h-symport-arrow" class="ink s2" fill="none" d="M146 62 V194" />
+    <polygon id="h-symport-tip" class="c7" points="142,190 146,200 150,190" />
+    <circle id="h-badge" class="c8 ink" cx="152" cy="40" r="15" />
+    <text id="label-suc" class="solid" x="100" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">Suc</text>
+    <text id="label-h" class="solid" x="152" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">H+</text>
+  </g>
+</svg>

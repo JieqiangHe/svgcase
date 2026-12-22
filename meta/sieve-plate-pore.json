@@ -1,0 +1,102 @@
+{
+  "id": "sieve-plate-pore",
+  "name": "Phloem Sieve Plate Pore & Companion PPU Junction",
+  "kind": "complex",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "sieve plate",
+    "sieve pore",
+    "callose",
+    "P-protein",
+    "pore-plasmodesma unit",
+    "PPU",
+    "mobile mRNA",
+    "phloem translocation"
+  ],
+  "description": {
+    "biology": "High-detail longitudinal junction between two phloem sieve-tube elements (`#sieve-tube-lumen`) linked by a perforated sieve plate (`#sieve-plate-junction`) with three callose-collared open pores conducting P-protein strands (`#p-protein-filaments`) and mobile RNP/mRNA macromolecular cargo (`#mobile-rnp-cargo`), bordered by parietal sieve-element plastids (`#sieve-plastids`) and branched pore–plasmodesma units (`#ppu-channels`) communicating with a metabolically active nucleated companion cell (`#companion-cell-body`, `#companion-nucleus`, `#companion-mito-1`, `#companion-mito-2`).",
+    "parts": {
+      "vascular-wall": "Shared cell wall enclosing the sieve tube element and companion cell",
+      "sieve-element-lumen": "Enucleate phloem sieve element conduit",
+      "companion-cell-body": "Dense nucleated companion cell supporting phloem loading and maintenance",
+      "sieve-plate": "Transverse sieve plate with callose-collared open sieve pores",
+      "translocating-cargo": "Longitudinal P-protein strands, sieve-element plastid, and mobile RNP macromolecules",
+      "companion-organelles": "Companion cell nucleus and abundant mitochondria powering active phloem loading",
+      "ppu-channels": "Branched pore-plasmodesma units (PPUs) linking the companion cell to the sieve element"
+    },
+    "scope": "Ultrastructural phloem sieve-plate & macromolecular loading junction; pairs with `phloem-sieve-companion`, `plasmodesma`, and `sut-sucrose-symporter`."
+  },
+  "palettes": [
+    {
+      "id": "phloem-matched",
+      "name": "Phloem Matched View",
+      "rationale": "Harmonized 1:1 with phloem-sieve-companion.svg: emerald wall, white lumen, golden callose rings, crimson P-protein, and violet companion nucleus.",
+      "fills": {
+        "vascular-wall": "#8bbb9a",
+        "sieve-element-lumen": "#ffffff",
+        "companion-cell-body": "#c1dcc9",
+        "plate-wall": "#d4c2a3",
+        "callose-ring-1": "#e7dab6",
+        "callose-ring-2": "#e7dab6",
+        "callose-ring-3": "#e7dab6",
+        "sieve-pore-1": "#ffffff",
+        "sieve-pore-2": "#ffffff",
+        "sieve-pore-3": "#ffffff",
+        "pore-rim-1": "#9a813c",
+        "pore-rim-2": "#9a813c",
+        "pore-rim-3": "#9a813c",
+        "p-protein-1": "#c8867e",
+        "p-protein-2": "#c8867e",
+        "p-protein-3": "#c8867e",
+        "sieve-plastid": "#c1dcc9",
+        "mobile-rnp-1": "#9f93b4",
+        "mobile-rnp-2": "#9f93b4",
+        "companion-nucleus": "#ccc5d8",
+        "companion-nucleolus": "#655681",
+        "companion-mito-1": "#e3caba",
+        "companion-mito-2": "#e3caba",
+        "ppu-channels": "#ffffff"
+      }
+    },
+    {
+      "id": "callose-plugging",
+      "name": "Stress Callose Constriction",
+      "rationale": "Bright golden-amber callose accumulation highlighting defense pore plugging.",
+      "fills": {
+        "vascular-wall": "#8db9b3",
+        "sieve-element-lumen": "#ffffff",
+        "companion-cell-body": "#c2dbd8",
+        "plate-wall": "#d4c2a3",
+        "callose-ring-1": "#cdb779",
+        "callose-ring-2": "#cdb779",
+        "callose-ring-3": "#cdb779",
+        "sieve-pore-1": "#ffffff",
+        "sieve-pore-2": "#ffffff",
+        "sieve-pore-3": "#ffffff",
+        "pore-rim-1": "#9a813c",
+        "pore-rim-2": "#9a813c",
+        "pore-rim-3": "#9a813c",
+        "p-protein-1": "#98473e",
+        "p-protein-2": "#98473e",
+        "p-protein-3": "#98473e",
+        "sieve-plastid": "#c1dcc9",
+        "mobile-rnp-1": "#89a1bd",
+        "mobile-rnp-2": "#89a1bd",
+        "companion-nucleus": "#ccc5d8",
+        "companion-nucleolus": "#655681",
+        "companion-mito-1": "#e3caba",
+        "companion-mito-2": "#e3caba",
+        "ppu-channels": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "phloem-sieve-companion",
+      "plasmodesma",
+      "sut-sucrose-symporter"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "rhizosphere-biofilm-exudate",
+  "name": "Rhizosphere Microbiome, Root Exudates & PGPR Biofilm",
+  "kind": "complex",
+  "categories": [
+    "cells-membranes"
+  ],
+  "aliases": [
+    "rhizosphere",
+    "microbiome",
+    "root exudates",
+    "PGPR",
+    "biofilm",
+    "Streptomyces",
+    "rhizoplane",
+    "beneficial microbes"
+  ],
+  "description": {
+    "biology": "Root-epidermis and trichoblast root-hair rhizosphere interface (`#root-epidermis`, `#root-hair-vacuole`) secreting organic-acid, flavonoid, and strigolactone exudate droplets (`#root-exudates`) that recruit beneficial plant-growth-promoting rhizobacteria (`#pgpr-bacteria`) and filamentous *Streptomyces* actinobacteria (`#streptomyces-hyphae`) embedded in a protective extracellular polymeric substance (`EPS`) mucilage biofilm (`#eps-biofilm-halo`).",
+    "parts": {
+      "biofilm-matrix": "Two-zone rhizosphere exudate halo and extracellular polymeric substance (EPS) biofilm cloud",
+      "root-epidermis": "Root epidermal cells and smoothly tapering tubular trichoblast root hair with central vacuole",
+      "root-exudates": "Secreted root exudate metabolites (organic acids, flavonoids, strigolactones)",
+      "pgpr-microcolonies": "Recruited beneficial plant-growth-promoting rhizobacteria (PGPR) colonizing the rhizoplane",
+      "streptomyces-hyphae": "Branching filamentous rhizosphere actinomycete (Streptomyces) microcolony"
+    },
+    "scope": "Plant–microbiome rhizosphere recruitment interface; pairs with `root-hair-cell`, `mycorrhiza-arbuscule`, and `prokaryotic-cell-bacterium`."
+  },
+  "palettes": [
+    {
+      "id": "rhizoplane-biofilm",
+      "name": "Rhizoplane Microbiome",
+      "rationale": "Earth-toned root hair releasing amber exudate cues into a pale aqua biofilm housing verdant PGPR and violet Streptomyces.",
+      "fills": {
+        "eps-outer-cloud": "#e7edf3",
+        "exudate-inner-halo": "#e8f2f1",
+        "epi-upper": "#d4c2a3",
+        "epi-upper-vac": "#efe6d6",
+        "epi-lower": "#d4c2a3",
+        "epi-lower-vac": "#efe6d6",
+        "trichoblast-hair": "#d4c2a3",
+        "hair-vacuole": "#efe6d6",
+        "root-exudates": "#e7dab6",
+        "pgpr-rod-1": "#8bbb9a",
+        "pgpr-rod-2": "#8db9b3",
+        "pgpr-rod-3": "#8bbb9a",
+        "pgpr-rod-4": "#8db9b3",
+        "pgpr-rod-5": "#8bbb9a",
+        "pgpr-rod-6": "#8db9b3",
+        "pgpr-rod-7": "#8bbb9a",
+        "actino-main": "#655681",
+        "actino-br-1": "#655681",
+        "actino-br-2": "#655681",
+        "actino-spore-1": "#9f93b4",
+        "actino-spore-2": "#9f93b4"
+      }
+    },
+    {
+      "id": "fluorescent-rhizosphere",
+      "name": "Fluorescent Reporter Biofilm",
+      "rationale": "High-contrast cyan-green PGPR and coral exudate cues for microbiome assembly schematics.",
+      "fills": {
+        "eps-outer-cloud": "#e8f2f1",
+        "exudate-inner-halo": "#e8f3eb",
+        "epi-upper": "#d4c2a3",
+        "epi-upper-vac": "#efe6d6",
+        "epi-lower": "#d4c2a3",
+        "epi-lower-vac": "#efe6d6",
+        "trichoblast-hair": "#d4c2a3",
+        "hair-vacuole": "#efe6d6",
+        "root-exudates": "#e3caba",
+        "pgpr-rod-1": "#8db9b3",
+        "pgpr-rod-2": "#89a1bd",
+        "pgpr-rod-3": "#8db9b3",
+        "pgpr-rod-4": "#89a1bd",
+        "pgpr-rod-5": "#8db9b3",
+        "pgpr-rod-6": "#89a1bd",
+        "pgpr-rod-7": "#8db9b3",
+        "actino-main": "#98473e",
+        "actino-br-1": "#98473e",
+        "actino-br-2": "#98473e",
+        "actino-spore-1": "#c8867e",
+        "actino-spore-2": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "root-hair-cell",
+      "mycorrhiza-arbuscule",
+      "prokaryotic-cell-bacterium"
+    ]
+  }
+}

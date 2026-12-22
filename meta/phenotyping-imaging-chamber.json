@@ -1,0 +1,106 @@
+{
+  "id": "phenotyping-imaging-chamber",
+  "name": "High-Throughput Plant Phenotyping Imaging Chamber",
+  "kind": "complex",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "phenotyping chamber",
+    "imaging cabinet",
+    "high-throughput phenotyping",
+    "conveyor phenomics",
+    "RGB thermal 3D laser",
+    "smart breeding"
+  ],
+  "description": {
+    "biology": "Automated greenhouse high-throughput plant phenotyping imaging cabinet (`#chamber-frame`, `#chamber-interior`) integrating a top full-spectrum LED bar (`#led-light-bar`), overhead RGB/3D-laser (`#top-camera-head`) and side-view thermal/hyperspectral (`#side-camera-head`) sensor gantries inspecting a potted plant (`#potted-plant-subject`) transported on a barcoded RFID carrier (`#conveyor-carrier`, `#carrier-barcode`) over precision conveyor rollers (`#conveyor-belt`, `#conveyor-rollers`).",
+    "parts": {
+      "chamber-chassis": "Automated high-throughput plant phenotyping imaging cabinet housing and backdrop stage",
+      "led-illumination": "Overhead full-spectrum LED lighting panel illuminating the imaging stage",
+      "camera-gantry": "Top-view RGB/fluorescence camera and wall-mounted side-view hyperspectral/3D camera",
+      "potted-specimen": "Potted experimental plant mounted on a barcoded automated carrier tray",
+      "conveyor-base": "Automated conveyor belt and roller wheels transporting plant carriers through the booth"
+    },
+    "scope": "Automated controlled-environment phenomics cabinet; pairs with `uav-phenotyping-drone`, `growth-chamber`, and `chlorophyll-fluorescence-leaf`."
+  },
+  "palettes": [
+    {
+      "id": "phenomics-booth",
+      "name": "Automated Phenomics Cabinet",
+      "rationale": "Clean laboratory neutral-slate chassis, steel-blue imaging optics, warm LED illumination, and lush green potted specimen.",
+      "fills": {
+        "cabinet-outer": "#cbcfd2",
+        "cabinet-stage": "#ffffff",
+        "glass-sheen-1": "#ebedef",
+        "glass-sheen-2": "#ebedef",
+        "led-panel": "#e7dab6",
+        "light-cone": "#f7f2e3",
+        "top-camera": "#89a1bd",
+        "top-lens": "#e7edf3",
+        "side-camera": "#89a1bd",
+        "side-lens": "#e7edf3",
+        "spec-leaf-1": "#4b8b5e",
+        "spec-leaf-2": "#4b8b5e",
+        "spec-leaf-3": "#8bbb9a",
+        "spec-leaf-4": "#8bbb9a",
+        "spec-leaf-5": "#c1dcc9",
+        "pot-body": "#c89c7e",
+        "pot-rim": "#e3caba",
+        "carrier-tray": "#cbcfd2",
+        "barcode-1": "#606b76",
+        "barcode-2": "#606b76",
+        "barcode-3": "#606b76",
+        "barcode-4": "#606b76",
+        "barcode-5": "#606b76",
+        "conveyor-belt": "#9da3aa",
+        "roller-1": "#ebedef",
+        "roller-2": "#ebedef",
+        "roller-3": "#ebedef",
+        "roller-4": "#ebedef"
+      }
+    },
+    {
+      "id": "dark-fluor-cabinet",
+      "name": "Dark-Adapted Fluorescence Booth",
+      "rationale": "Deep dark-adapted slate interior for chlorophyll fluorescence and thermal imaging.",
+      "fills": {
+        "cabinet-outer": "#9da3aa",
+        "cabinet-stage": "#606b76",
+        "glass-sheen-1": "#9da3aa",
+        "glass-sheen-2": "#9da3aa",
+        "led-panel": "#c0cedd",
+        "light-cone": "#4b698b",
+        "top-camera": "#8db9b3",
+        "top-lens": "#e8f2f1",
+        "side-camera": "#8db9b3",
+        "side-lens": "#e8f2f1",
+        "spec-leaf-1": "#4b8b5e",
+        "spec-leaf-2": "#4b8b5e",
+        "spec-leaf-3": "#8bbb9a",
+        "spec-leaf-4": "#8bbb9a",
+        "spec-leaf-5": "#c1dcc9",
+        "pot-body": "#c89c7e",
+        "pot-rim": "#e3caba",
+        "carrier-tray": "#cbcfd2",
+        "barcode-1": "#606b76",
+        "barcode-2": "#606b76",
+        "barcode-3": "#606b76",
+        "barcode-4": "#606b76",
+        "barcode-5": "#606b76",
+        "conveyor-belt": "#9da3aa",
+        "roller-1": "#ebedef",
+        "roller-2": "#ebedef",
+        "roller-3": "#ebedef",
+        "roller-4": "#ebedef"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "uav-phenotyping-drone",
+      "growth-chamber",
+      "chlorophyll-fluorescence-leaf"
+    ]
+  }
+}

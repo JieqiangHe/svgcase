@@ -1,0 +1,87 @@
+{
+  "id": "vigs-trv-system",
+  "name": "TRV1/TRV2 Virus-Induced Gene Silencing (VIGS) Track",
+  "kind": "complex",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "VIGS",
+    "TRV1",
+    "TRV2",
+    "virus-induced gene silencing",
+    "tobacco rattle virus",
+    "transient silencing",
+    "genomic track"
+  ],
+  "description": {
+    "biology": "Bipartite Tobacco Rattle Virus (`TRV1 + TRV2`) T-DNA expression track for plant Virus-Induced Gene Silencing (`VIGS`, main `TRV2` silencing track port-locked at `y = 128`, `y = 104..152`). Helper plasmid `TRV1` (`#trv1-helper-track`: `RdRp`, `MP`, `16K`) supports systemic viral replication and movement while `TRV2` (`#trv2-target-track`: `CP`, target gene-of-interest `GOI` fragment `#trv2-goi-insert`, ribozyme `#trv2-rz`) drives host DCL/AGO generation of target-specific silencing `siRNA` duplexes (`#vigs-sirna-waves`).",
+    "parts": {
+      "trv1-helper-track": "Upper `TRV1` helper T-DNA encoding replicase (`RdRp`), movement protein (`MP`), and `16K`.",
+      "trv2-target-track": "Main `y = 104..152` `TRV2` silencing T-DNA encoding coat protein (`CP`), target `GOI` fragment, and ribozyme.",
+      "vigs-silencing-arrow": "Silencing RNA biogenesis arrow from `GOI`.",
+      "vigs-arrow-tip": "Silencing arrow tip.",
+      "vigs-sirna-waves": "Target-specific silencing `siRNA` duplex waves.",
+      "label-trv1": "Helper vector symbol `TRV1`.",
+      "label-trv2": "Target vector symbol `TRV2`.",
+      "label-goi": "Target insert symbol `GOI`."
+    },
+    "scope": "Genomic-track bipartite `VIGS` functional-genomics cassette (`y = 128`); pairs with `agroinfiltration-leaf`, `nicotiana-benthamiana`, `dicer`, and `tdna-border-pair`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-vigs-trv",
+      "name": "Mineral VIGS (Blue TRV1 / Teal TRV2 / Coral GOI)",
+      "rationale": "Steel-blue TRV1 helper track above teal TRV2 track highlighting the coral GOI silencing insert and siRNA waves.",
+      "fills": {
+        "trv1-backbone": "#4b698b",
+        "trv1-lb": "#9da3aa",
+        "trv1-rdrp": "#c0cedd",
+        "trv1-mp": "#e7edf3",
+        "trv1-16k": "#ccc5d8",
+        "trv1-rb": "#9da3aa",
+        "trv2-backbone": "#4d8981",
+        "trv2-lb": "#9da3aa",
+        "trv2-cp": "#c2dbd8",
+        "trv2-goi-insert": "#c8867e",
+        "trv2-rz": "#f7f2e3",
+        "trv2-rb": "#9da3aa",
+        "vigs-silencing-arrow": "#98473e",
+        "vigs-arrow-tip": "#98473e",
+        "sirna-wave-1": "#98473e",
+        "sirna-wave-2": "#98473e"
+      }
+    },
+    {
+      "id": "silencing-sage-amber",
+      "name": "Silencing Sage & Amber",
+      "rationale": "Sage TRV2 with amber GOI insert for cotton, tomato, and *N. benthamiana* VIGS workflows.",
+      "fills": {
+        "trv1-backbone": "#606b76",
+        "trv1-lb": "#9da3aa",
+        "trv1-rdrp": "#cbcfd2",
+        "trv1-mp": "#ebedef",
+        "trv1-16k": "#c0cedd",
+        "trv1-rb": "#9da3aa",
+        "trv2-backbone": "#4b8b5e",
+        "trv2-lb": "#9da3aa",
+        "trv2-cp": "#c1dcc9",
+        "trv2-goi-insert": "#c89c7e",
+        "trv2-rz": "#f7f2e3",
+        "trv2-rb": "#9da3aa",
+        "vigs-silencing-arrow": "#98623e",
+        "vigs-arrow-tip": "#98623e",
+        "sirna-wave-1": "#98623e",
+        "sirna-wave-2": "#98623e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "agroinfiltration-leaf",
+      "nicotiana-benthamiana",
+      "dicer",
+      "tdna-border-pair"
+    ]
+  }
+}
