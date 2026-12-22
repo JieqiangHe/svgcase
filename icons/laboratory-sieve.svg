@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="laboratory-sieve">
+    <circle id="mesh-field" class="fill ink detail" cx="128" cy="128" r="85" />
+    <g id="wire-mesh">
+      <line id="mesh-v-1" class="ink detail" x1="76" y1="61" x2="76" y2="195" />
+      <line id="mesh-v-2" class="ink detail" x1="102" y1="48" x2="102" y2="208" />
+      <line id="mesh-v-3" class="ink detail" x1="128" y1="43" x2="128" y2="213" />
+      <line id="mesh-v-4" class="ink detail" x1="154" y1="48" x2="154" y2="208" />
+      <line id="mesh-v-5" class="ink detail" x1="180" y1="61" x2="180" y2="195" />
+      <line id="mesh-h-1" class="ink detail" x1="61" y1="76" x2="195" y2="76" />
+      <line id="mesh-h-2" class="ink detail" x1="48" y1="102" x2="208" y2="102" />
+      <line id="mesh-h-3" class="ink detail" x1="43" y1="128" x2="213" y2="128" />
+      <line id="mesh-h-4" class="ink detail" x1="48" y1="154" x2="208" y2="154" />
+      <line id="mesh-h-5" class="ink detail" x1="61" y1="180" x2="195" y2="180" />
+    </g>
+    <path id="metal-rim" class="fill-accent ink" fill-rule="evenodd" d="M128 32 A96 96 0 1 0 128 224 A96 96 0 1 0 128 32 Z M128 48 A80 80 0 1 0 128 208 A80 80 0 1 0 128 48 Z" />
+  </g>
+</svg>
