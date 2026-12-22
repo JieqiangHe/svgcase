@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ph-meter">
+    <path id="cable" class="ink" fill="none" d="M194 106 C206 64 182 48 154 54 C132 58 140 96 144 132" />
+    <rect id="stand-pole" class="fill ink" x="138" y="58" width="8" height="110" />
+    <path id="meter-body" class="fill ink" d="M26 236 V190 Q26 172 42 170 L122 158 L150 170 V224 Q150 236 136 236 Z" />
+    <rect id="display-screen" class="fill-deep ink" x="52" y="172" width="64" height="30" rx="3" />
+    <text id="display-reading" class="solid" x="84" y="194" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">7.38</text>
+    <circle id="key-left" class="fill-accent ink" cx="56" cy="210" r="5" />
+    <circle id="key-right" class="fill-accent ink" cx="112" cy="210" r="5" />
+    <circle id="key-read" class="fill-accent ink" cx="84" cy="222" r="8" />
+    <rect id="clamp-arm" class="fill-accent ink" x="144" y="92" width="54" height="16" rx="3" />
+    <rect id="electrode-body" class="fill-accent ink" x="186" y="108" width="12" height="60" />
+    <path id="beaker-rim" class="fill-accent ink" d="M150 166 H214 V176 H158 L150 166 Z" />
+    <path id="beaker-body" class="fill ink" d="M158 176 V222 Q158 230 166 231 L206 231 Q214 230 214 222 V176 Z" />
+    <rect id="beaker-liquid" class="fill-accent ink" x="162" y="200" width="48" height="26" />
+    <rect id="electrode-tip" class="fill ink detail" x="188" y="168" width="6" height="50" />
+  </g>
+</svg>

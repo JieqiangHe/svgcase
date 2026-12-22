@@ -1,0 +1,85 @@
+{
+  "id": "ph-meter",
+  "name": "Benchtop pH Meter",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "ph-meter",
+    "benchtop-ph-meter",
+    "ph-stat",
+    "acidity-meter"
+  ],
+  "description": {
+    "biology": "Pure 2D front-view schematic of a benchtop **pH meter**: a wedge-shaped **meter body** (`meter-body`) carrying a **display screen** (`display-screen`) with the measured **reading** (`display-reading`) and three operation **keys** (`key-left`, `key-right`, `key-read`), a vertical **stand pole** (`stand-pole`) at the rear right with a **clamp arm** (`clamp-arm`) holding the glass **electrode body** (`electrode-body`) and thin **electrode tip** (`electrode-tip`) dipped into the buffer liquid of a **beaker** (`beaker-rim`, `beaker-body`, `beaker-liquid`), all linked by a shielded **cable** (`cable`).",
+    "parts": {
+      "meter-body": "White wedge-shaped benchtop console.",
+      "display-screen": "Dark liquid-crystal readout window.",
+      "display-reading": "Measured pH value shown on the display.",
+      "key-left": "Left round operation key.",
+      "key-right": "Right round operation key.",
+      "key-read": "Large center Read confirmation key.",
+      "stand-pole": "Vertical stainless rod mounted on the console rear right.",
+      "clamp-arm": "Horizontal clamp arm extending from the pole to hold the electrode.",
+      "electrode-body": "Thick upper body of the combination glass electrode.",
+      "electrode-tip": "Thin sensitive glass stem dipped into the sample liquid.",
+      "beaker-rim": "Poured rim band with the left pouring lip of the beaker.",
+      "beaker-body": "Clear flat-bottomed glass beaker holding the sample.",
+      "beaker-liquid": "Buffer or sample solution bath surrounding the electrode tip.",
+      "cable": "Shielded BNC cable linking the electrode to the console."
+    },
+    "scope": "Complete benchtop pH meter with electrode and sample beaker; pocket pH pens and flat-surface electrodes are separate icons."
+  },
+  "palettes": [
+    {
+      "id": "mineral-neutral-ph-meter",
+      "name": "Mineral Instrument Grey & Sky Buffer Palette",
+      "rationale": "Console, arm and glassware in the neutral family (tint and light tones), electrode body in neutral-3 steel, dark display in neutral-4, sample liquid in blue-2 per the liquids rule, and a green-2 Read key echoing common benchtop meters.",
+      "fills": {
+        "meter-body": "#ebedef",
+        "display-screen": "#606b76",
+        "display-reading": "#ffffff",
+        "key-left": "#cbcfd2",
+        "key-right": "#cbcfd2",
+        "key-read": "#c1dcc9",
+        "stand-pole": "#cbcfd2",
+        "clamp-arm": "#ebedef",
+        "electrode-body": "#9da3aa",
+        "electrode-tip": "#cbcfd2",
+        "beaker-rim": "#cbcfd2",
+        "beaker-body": "#ebedef",
+        "beaker-liquid": "#c0cedd",
+        "cable": "#606b76"
+      }
+    },
+    {
+      "id": "mineral-blue-display-ph-meter",
+      "name": "Mineral Blue Display Palette",
+      "rationale": "Variant with a blue-2 LCD face and blue-4 readout text over a neutral console, blue-3 electrode body and blue-2 liquid.",
+      "fills": {
+        "meter-body": "#ebedef",
+        "display-screen": "#c0cedd",
+        "display-reading": "#4b698b",
+        "key-left": "#cbcfd2",
+        "key-right": "#cbcfd2",
+        "key-read": "#c1dcc9",
+        "stand-pole": "#cbcfd2",
+        "clamp-arm": "#ebedef",
+        "electrode-body": "#89a1bd",
+        "electrode-tip": "#cbcfd2",
+        "beaker-rim": "#cbcfd2",
+        "beaker-body": "#ebedef",
+        "beaker-liquid": "#c0cedd",
+        "cable": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "centrifuge-tube-conical",
+      "flask-erlenmeyer"
+    ]
+  }
+}
