@@ -8,34 +8,43 @@
   "aliases": [
     "operating-scissors",
     "surgical-shears",
-    "tissue-scissors"
+    "tissue-scissors",
+    "curved-tip-scissors"
   ],
   "description": {
-    "biology": "Pure 2D horizontal side-profile schematic of closed **surgical scissors**: two overlapping **finger rings** (`ring-upper`, `ring-lower`) on the left, thin tapered **shanks** (`shank-upper`, `shank-lower`) converging to the right, a single closed **blade head** (`blade-head`) tapering to the tip with an inner cutting-edge line (`blade-edge`), and the **pivot screw** (`pivot-screw`) visible on the blade.",
+    "biology": "Pure 2D horizontal side-profile schematic of closed **surgical scissors** with curved, upward-sweeping blades: two overlapping **finger rings** at the left (lower ring on `rear-half`, upper ring on `front-half`), tapered **shanks** joined by a small **retaining collar** (`retaining-collar`), and the two blade halves sweeping up to the tip with the **pivot screw** (`pivot`, `pivot-slot`) at the crossing point.",
     "parts": {
-      "ring-upper": "Upper finger ring, typically the thumb ring.",
-      "ring-lower": "Lower finger ring, typically the index-finger ring.",
-      "shank-upper": "Upper tapered shank linking the upper ring to the blade head.",
-      "shank-lower": "Lower tapered shank linking the lower ring to the blade head.",
-      "blade-head": "Closed nearly-closed blade pair tapering to the cutting tip.",
-      "blade-edge": "Inner cutting-edge line of the opposing blade.",
-      "pivot-screw": "Pivot screw head where the two halves cross."
+      "rear-half": "Rear blade-and-shank half with the lower finger ring, sweeping to the upturned tip.",
+      "front-half": "Front blade-and-shank half with the upper finger ring.",
+      "retaining-collar": "Small collar binding the two shanks ahead of the crossing.",
+      "pivot": "Pivot screw head at the crossing point of the two halves.",
+      "pivot-slot": "Screw-slot marking on the pivot head."
     },
-    "scope": "Generic closed operating scissors harmonized with `forceps-tweezers` for dissection and surgery schematics; scalpels and microtome blades are separate icons."
+    "scope": "Curved-tip operating scissors harmonized with `forceps-tweezers` for dissection and surgery schematics; straight-blade patterns and scalpels are separate icons."
   },
   "palettes": [
     {
       "id": "mineral-steel-scissors",
       "name": "Mineral Stainless Steel Palette",
-      "rationale": "Instrument steel in the neutral family: rings and blade head (neutral-1), shanks (neutral-2), pivot screw (neutral-3).",
+      "rationale": "Instrument steel in the neutral family: rear half (neutral-2), front half (neutral-1), collar and pivot (neutral-3), slot marker ink-dark.",
       "fills": {
-        "ring-upper": "#ebedef",
-        "ring-lower": "#ebedef",
-        "shank-upper": "#cbcfd2",
-        "shank-lower": "#cbcfd2",
-        "blade-head": "#ebedef",
-        "blade-edge": "#606b76",
-        "pivot-screw": "#9da3aa"
+        "rear-half": "#cbcfd2",
+        "front-half": "#ebedef",
+        "retaining-collar": "#9da3aa",
+        "pivot": "#9da3aa",
+        "pivot-slot": "#1a1a1a"
+      }
+    },
+    {
+      "id": "mineral-teal-surgical-scissors",
+      "name": "Mineral Teal Surgical Palette",
+      "rationale": "Surgical variant with teal-2 rear half, teal-1 front half, and teal-3 collar and pivot over an ink-dark slot marker.",
+      "fills": {
+        "rear-half": "#c2dbd8",
+        "front-half": "#e8f2f1",
+        "retaining-collar": "#8db9b3",
+        "pivot": "#8db9b3",
+        "pivot-slot": "#1a1a1a"
       }
     }
   ],
