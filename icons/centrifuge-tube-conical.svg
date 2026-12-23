@@ -9,25 +9,37 @@
     .detail { stroke-width:1 }
   </style>
   <g id="centrifuge-tube-conical">
-    <path id="tube-body" class="fill ink" d="M94 58 H162 V164 C162 180 148 206 135 224 C131 230 125 230 121 224 C108 206 94 180 94 164 Z" />
-    <path id="meniscus-back" class="ink detail" fill="none" d="M94 126 Q128 120 162 126" />
-    <path id="liquid-sample" class="fill-accent ink" d="M94 126 Q128 134 162 126 V164 C162 180 148 206 135 224 C131 230 125 230 121 224 C108 206 94 180 94 164 Z" />
-    <rect id="tube-collar" class="fill-accent ink" x="92" y="54" width="72" height="8" rx="3" />
-    <path id="screw-cap" class="fill-accent ink" d="M92 32 C92 28 96 26 100 26 H156 C160 26 164 28 164 32 V54 H92 Z" />
-    <g id="cap-ridges">
-      <line id="cap-ridge-1" class="ink detail" x1="104" y1="30" x2="104" y2="50" />
-      <line id="cap-ridge-2" class="ink detail" x1="116" y1="30" x2="116" y2="50" />
-      <line id="cap-ridge-3" class="ink detail" x1="128" y1="30" x2="128" y2="50" />
-      <line id="cap-ridge-4" class="ink detail" x1="140" y1="30" x2="140" y2="50" />
-      <line id="cap-ridge-5" class="ink detail" x1="152" y1="30" x2="152" y2="50" />
+    <path id="tube-body" class="fill ink" d="M94.5 60 H161.5 V156 C161.5 176 145.5 207 134.2 224.5 C131 229.5 125 229.5 121.8 224.5 C110.5 207 94.5 176 94.5 156 Z" />
+    <path id="tube-shade" class="fill-accent" d="M152 65 H160.3 V156 C160.3 175 144.2 205 133.2 223 C131.2 226 129.4 225.5 130.5 222.5 C140.2 204 152 175 152 156 Z" />
+    <path id="liquid-sample" class="fill-accent ink detail" d="M98 124 V155 C98 173 113.2 203.5 123.5 221.2 C126 225.2 130 225.2 132.5 221.2 C142.8 203.5 158 173 158 155 V124 A30 6.9 0 0 1 98 124 Z" />
+    <path id="liquid-shade" class="fill-deep" d="M149 130.2 A30 6.9 0 0 0 158 124.5 V155 C158 173 142.8 203.5 132.5 221.2 C130.5 224.2 128.5 224.5 129.8 221 C138.6 203 149 173 149 155 Z" />
+    <ellipse id="liquid-meniscus" class="fill ink detail" cx="128" cy="124" rx="30" ry="6.9" />
+    <path id="writing-patch" class="fill ink detail" d="M108.0 84.18 Q118.0 85.75 127.5 85.7 V118.7 Q118.0 118.75 108.0 117.18 Z" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-upper" class="fill" d="M100 72 C100 70 104.5 70.4 104.5 72.5 V113 C104.5 115 100 115 100 113 Z" />
+      <path id="glass-highlight-lower" class="fill" d="M100 135.5 C100 133.5 104.5 133.8 104.5 136 V155 C104.5 168.5 111 185 118 199.5 C119 201.5 115 202.5 113.8 200.5 C106.6 185.5 100 169 100 155 Z" />
     </g>
     <g id="graduation-marks">
-      <line id="grad-mark-1" class="ink detail" x1="142" y1="78" x2="156" y2="78" />
-      <line id="grad-mark-2" class="ink detail" x1="146" y1="92" x2="156" y2="92" />
-      <line id="grad-mark-3" class="ink detail" x1="142" y1="106" x2="156" y2="106" />
-      <line id="grad-mark-4" class="ink detail" x1="146" y1="120" x2="156" y2="120" />
-      <line id="grad-mark-5" class="ink detail" x1="142" y1="138" x2="156" y2="138" />
-      <line id="grad-mark-6" class="ink detail" x1="146" y1="152" x2="156" y2="152" />
+      <line id="grad-spine" class="ink detail" x1="155.5" y1="82.4" x2="155.5" y2="154.4" />
+      <path id="grad-mark-1" class="ink detail" fill="none" d="M143.5 84.83 Q149.5 84.2 155.5 82.4" />
+      <path id="grad-mark-2" class="ink detail" fill="none" d="M148.5 96.09 Q152 95.5 155.5 94.4" />
+      <path id="grad-mark-3" class="ink detail" fill="none" d="M143.5 108.83 Q149.5 108.2 155.5 106.4" />
+      <path id="grad-mark-4" class="ink detail" fill="none" d="M148.5 120.09 Q152 119.5 155.5 118.4" />
+      <path id="grad-mark-5" class="ink detail" fill="none" d="M143.5 144.83 Q149.5 144.2 155.5 142.4" />
+      <path id="grad-mark-6" class="ink detail" fill="none" d="M148.5 156.09 Q152 155.5 155.5 154.4" />
+      <path id="grad-mark-7" class="ink detail" fill="none" d="M143.5 169.44 Q148.75 168.84 154 167.29" />
+    </g>
+    <path id="tube-collar" class="fill-accent ink detail" d="M92.5 56 V63 A35.5 8.17 0 0 0 163.5 63 V56 A35.5 8.17 0 0 1 92.5 56 Z" />
+    <path id="screw-cap" class="fill-deep ink" d="M90 31 V55.5 A38 8.74 0 0 0 166 55.5 V31 A38 8.74 0 0 1 90 31 Z" />
+    <ellipse id="cap-top" class="fill-accent ink detail" cx="128" cy="31.0" rx="38" ry="8.74" />
+    <g id="cap-ridges">
+      <line id="cap-ridge-1" class="ink detail" x1="93.85" y1="36.63" x2="93.85" y2="57.53" />
+      <line id="cap-ridge-2" class="ink detail" x1="103.57" y1="39.5" x2="103.57" y2="60.4" />
+      <line id="cap-ridge-3" class="ink detail" x1="116.26" y1="41.11" x2="116.26" y2="62.01" />
+      <line id="cap-ridge-4" class="ink detail" x1="128" y1="41.54" x2="128" y2="62.44" />
+      <line id="cap-ridge-5" class="ink detail" x1="139.74" y1="41.11" x2="139.74" y2="62.01" />
+      <line id="cap-ridge-6" class="ink detail" x1="152.43" y1="39.5" x2="152.43" y2="60.4" />
+      <line id="cap-ridge-7" class="ink detail" x1="162.15" y1="36.63" x2="162.15" y2="57.53" />
     </g>
   </g>
 </svg>

@@ -8,35 +8,43 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#64748b }
-    .c2 { fill:#f1f5f9 }
-    .c3 { fill:#475569 }
-    .c4 { fill:#cbd5e1 }
-    .c5 { fill:#3b82f6 }
-    .c6 { fill:#bae6fd }
-    .s1 { stroke:#94a3b8 }
-    .s2 { stroke:#0284c7 }
-    .c1.ink { stroke:#27303e }
-    .c2.ink { stroke:#2f5c89 }
-    .c3.ink { stroke:#1b232f }
-    .c4.ink { stroke:#3b5779 }
-    .c5.ink { stroke:#003180 }
-    .c6.ink { stroke:#0079b8 }
+    .c1 { fill:#606b76 }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#cbcfd2 }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#ffffff }
+    .s1 { stroke:#9da3aa }
+    .s2 { stroke:#4b698b }
+    .c1.ink { stroke:#262d34 }
+    .c2.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#4c5862 }
+    .c4.ink { stroke:#365678 }
+    .c5.ink { stroke:#2c435d }
   </style>
   <g id="liquid-nitrogen-dewar">
-    <path id="handle-left" class="c1 ink" d="M106 48 H76 C68 48 64 54 64 62 V80 H72 V64 C72 58 75 56 80 56 H106 Z" />
-    <path id="handle-right" class="c1 ink" d="M150 48 H180 C188 48 192 54 192 62 V80 H184 V64 C184 58 181 56 176 56 H150 Z" />
-    <path id="dewar-tank" class="c2 ink" d="M108 44 H148 V66 C148 76 196 80 198 108 V216 H58 V108 C60 80 108 76 108 66 Z" />
-    <path id="shoulder-seam" class="ink detail s1" fill="none" d="M60 106 H196" />
-    <rect id="dewar-base-bumper" class="c3 ink" x="54" y="214" width="148" height="16" rx="5" />
-    <rect id="neck-collar" class="c4 ink" x="102" y="38" width="52" height="8" rx="3" />
-    <rect id="insulated-plug" class="c5 ink" x="108" y="24" width="40" height="14" rx="4" />
-    <rect id="cryo-band" class="c6 ink detail" x="58" y="130" width="140" height="58" />
-    <g id="cryo-emblem">
-      <line id="cryo-axis-1" class="ink detail s2" x1="86" y1="145" x2="86" y2="173" />
-      <line id="cryo-axis-2" class="ink detail s2" x1="74" y1="152" x2="98" y2="166" />
-      <line id="cryo-axis-3" class="ink detail s2" x1="98" y1="152" x2="74" y2="166" />
+    <path id="handle-left" class="c1 ink" d="M108 55 C94 55 82 55.5 75 61 C67 67 65 78 65 92 L72.5 92 C72.5 80 74.5 72 80 67.5 C85 63.5 95 62.5 108 62.5 Z" />
+    <path id="handle-right" class="c1 ink" d="M148 55 C162 55 174 55.5 181 61 C189 67 191 78 191 92 L183.5 92 C183.5 80 181.5 72 176 67.5 C171 63.5 161 62.5 148 62.5 Z" />
+    <path id="dewar-tank" class="c2 ink" d="M108.5 48 H147.5 V68 C147.5 80 190 82 190 108 V208 A62 14.26 0 0 1 66 208 V108 C66 82 108.5 80 108.5 68 Z" />
+    <path id="tank-metal-shade" class="c3" d="M172 108 C172 86 142.5 80 142.5 68 H146.3 C146.3 80 188.8 82 188.8 108 V208 A62 14.26 0 0 1 172 218.05 Z" />
+    <path id="shoulder-seam" class="ink detail s1" fill="none" d="M67 110.55 A62 14.26 0 0 0 189 110.55" />
+    <path id="cryo-band" class="c4 ink detail" d="M66 134 V179 A62 14.26 0 0 0 190 179 V134 A62 14.26 0 0 1 66 134 Z" />
+    <path id="cryo-band-shade" class="c5" d="M172 144.05 A62 14.26 0 0 0 190 134 V179 A62 14.26 0 0 1 172 189.05 Z" />
+    <g id="tank-highlights">
+      <path id="tank-highlight-shoulder" class="c6" d="M76 104 C78 92 89 84 99 79 C101 78.2 102.5 80 100.8 81 C92 86 83 93 81.8 104 C81.4 106.4 75.6 106.4 76 104 Z" />
+      <path id="tank-highlight-upper" class="c6" d="M74 123 C74 121 80.5 121.6 80.5 123.8 V136.5 C80.5 138.6 74 138 74 135.8 Z" />
+      <path id="tank-highlight-lower" class="c6" d="M74 192.5 C74 190.5 80.5 191.2 80.5 193.2 V204.5 C80.5 206.8 74 205.8 74 203.5 Z" />
     </g>
-    <text id="ln2-label" class="solid" x="144" y="167" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">LN2</text>
+    <g id="cryo-emblem">
+      <line id="cryo-axis-1" class="ink detail s2" x1="91" y1="156" x2="91" y2="180" />
+      <line id="cryo-axis-2" class="ink detail s2" x1="80.61" y1="162" x2="101.39" y2="174" />
+      <line id="cryo-axis-3" class="ink detail s2" x1="101.39" y1="162" x2="80.61" y2="174" />
+    </g>
+    <text id="ln2-label" class="solid" x="142" y="177" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">LN2</text>
+    <path id="dewar-base-bumper" class="c1 ink" d="M62.5 205 V218.5 A65.5 15.07 0 0 0 193.5 218.5 V205 A65.5 15.07 0 0 1 62.5 205 Z" />
+    <path id="neck-collar" class="c3 ink detail" d="M104 43 V50 A24 5.52 0 0 0 152 50 V43 A24 5.52 0 0 1 104 43 Z" />
+    <ellipse id="neck-collar-top" class="c2 ink detail" cx="128" cy="43.0" rx="24" ry="5.52" />
+    <path id="insulated-plug" class="c5 ink" d="M110 27 V42.5 A18 4.14 0 0 0 146 42.5 V27 A18 4.14 0 0 1 110 27 Z" />
+    <ellipse id="plug-top" class="c4 ink detail" cx="128" cy="27.0" rx="18" ry="4.14" />
   </g>
 </svg>

@@ -14,35 +14,72 @@
     "supernatant"
   ],
   "description": {
-    "biology": "Canonical *Nature Protocols* pure 2D orthographic cross-section of a molded `1.5 mL` snap-cap polypropylene **Microcentrifuge / Reaction Tube** (Eppendorf format): an open **flat-top snap-cap** (`snap-cap`) with chamfered internal evaporation-sealing skirt (`cap-sealing-plug`) flows via an integral **polypropylene hinge strap** (`hinge-strap`) into the **stepped snap-collar rim** (`tube-collar`) with right-hand thumb-opening tab; the smooth `G1`-tapered cylindrical-to-conical **tube body** (`tube-body`, `graduation-marks`) holds an aqueous **supernatant / master-mix** (`reaction-liquid` and rear `meniscus-back` sitting flush wall-to-wall) above a centrifuged **DNA/RNA/protein pellet** (`tip-pellet`) nestled inside the conical tip.",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a molded `1.5 mL` snap-cap polypropylene **microcentrifuge / reaction tube** (Eppendorf format): an open tilted circular **snap-cap** (`snap-cap`, `snap-cap-top`) with concentric inner **sealing plug** (`cap-sealing-plug`, `cap-plug-ring`) flows via a delicate **living hinge strap** (`hinge-strap`) into a seamless **stepped rim collar** (`tube-collar`, `tube-collar-top`, `tube-cavity`) with ergonomic right thumb lip; the 3D-shaded translucent **tube body** (`tube-body`, `tube-shade`, `glass-highlights`, `graduation-marks`) holds an aqueous **supernatant / master-mix** (`reaction-liquid`, `liquid-shade`, `liquid-meniscus`) above a centrifuged **pellet** (`tip-pellet`) in the conical tip.",
     "parts": {
-      "hinge-strap": "Integral molded polypropylene hinge strap tethering the snap-cap to the collar rim.",
-      "cap-sealing-plug": "Chamfered inner sealing skirt ensuring leak-proof thermal closure.",
-      "snap-cap": "Open flat-top snap-cap.",
-      "tube-body": "Translucent cylindrical-to-conical polypropylene reaction vessel with smooth `G1` taper.",
-      "meniscus-back": "Subtle rear waterline arc completing the concave aqueous meniscus.",
-      "reaction-liquid": "Flush wall-to-wall aqueous buffer, PCR master mix, or supernatant.",
+      "hinge-strap": "Delicate molded polypropylene living-hinge strap tethering the snap-cap to the collar rim.",
+      "snap-cap": "Open snap-cap outer sidewall.",
+      "snap-cap-top": "Foreshortened circular top disc of the tilted open snap-cap.",
+      "cap-sealing-plug": "Cylindrical inner evaporation-sealing skirt.",
+      "cap-plug-ring": "Concentric bottom rim of the inner sealing plug.",
+      "tube-body": "Translucent 3/4 cylindrical-to-conical 1.5 mL polypropylene vessel.",
+      "tube-shade": "Right-wall cylindrical shading strip conveying translucent curvature.",
+      "reaction-liquid": "Aqueous buffer, PCR master mix, or supernatant seated cleanly inside the walls.",
+      "liquid-shade": "Right-side depth shading inside the liquid column.",
+      "liquid-meniscus": "Unbroken elliptical aqueous meniscus matching the vessel's 3/4 projection.",
       "tip-pellet": "Centrifuged nucleic acid, immunoprecipitate, or organelle pellet nestled flush in the conical tip.",
-      "tube-collar": "Stepped snap-collar rim with ergonomic right-hand thumb-opening lip.",
-      "graduation-marks": "Etched volumetric graduation ticks (`grad-mark-1`..`4`) along the upper barrel wall."
+      "glass-highlights": "Split flat stroke-free reflection bands (`glass-highlight-upper`, `glass-highlight-lower`).",
+      "tube-collar-top": "Seamless stepped collar flange and ergonomic right thumb-opening lip.",
+      "tube-cavity": "Open elliptical upper tube mouth interior.",
+      "tube-collar": "Front curved edge of the stepped snap-collar rim.",
+      "graduation-marks": "Four perspective-curved volumetric ticks (`grad-mark-1`..`4`)."
     },
-    "scope": "Foundational wet-lab benchwork vessel for `plasmid` minipreps, `crispr-cas9` RNP assembly, RNA extraction, and NGS library prep (`paired-end-reads`)."
+    "scope": "Foundational 3/4 wet-lab benchwork vessel for `plasmid` minipreps, `crispr-cas9` RNP assembly, RNA extraction, and NGS library prep (`paired-end-reads`)."
   },
   "palettes": [
     {
-      "id": "natprot-labware-aqua-slate",
-      "name": "Nat. Protocols Frost-Slate Tube, Sky Buffer & Gold Pellet Palette",
-      "rationale": "Clean laboratory benchwork palette: frosted cool-slate polypropylene cap, hinge, and collar (#cbd5e1 / #94a3b8), crisp ice-white vessel (#f8fafc), translucent sky-blue aqueous buffer (#bae6fd) with cobalt rear meniscus (#60a5fa), and visible amber-gold pellet (#f6d878).",
+      "id": "mineral-eppendorf-sky-gold",
+      "name": "Mineral Frosted Tube, Sky Supernatant & Gold Pellet Palette",
+      "rationale": "Canonical Mineral tokens harmonized with the labware suite: frosted polypropylene cap and collar (`neutral-2`/`3`), 3D-shaded clear vessel (`neutral-1`/`2`), sky supernatant (`blue-2`/`3`/`1`), and golden pellet (`yellow-3` `#cdb779`).",
       "fills": {
-        "hinge-strap": "#cbd5e1",
-        "cap-sealing-plug": "#94a3b8",
-        "snap-cap": "#cbd5e1",
-        "tube-body": "#f8fafc",
-        "meniscus-back": "#60a5fa",
-        "reaction-liquid": "#bae6fd",
-        "tip-pellet": "#f6d878",
-        "tube-collar": "#cbd5e1",
-        "graduation-marks": "#64748b"
+        "hinge-strap": "#cbcfd2",
+        "snap-cap": "#cbcfd2",
+        "snap-cap-top": "#ebedef",
+        "cap-sealing-plug": "#9da3aa",
+        "cap-plug-ring": "#cbcfd2",
+        "tube-body": "#ebedef",
+        "tube-shade": "#cbcfd2",
+        "reaction-liquid": "#c0cedd",
+        "liquid-shade": "#89a1bd",
+        "liquid-meniscus": "#e7edf3",
+        "tip-pellet": "#cdb779",
+        "glass-highlights": "#ffffff",
+        "tube-collar-top": "#ebedef",
+        "tube-cavity": "#cbcfd2",
+        "tube-collar": "#cbcfd2",
+        "graduation-marks": "#606b76"
+      }
+    },
+    {
+      "id": "mineral-eppendorf-mint-pellet",
+      "name": "Emerald Master-Mix & Terracotta Pellet Palette",
+      "rationale": "Plant lysate or SYBR reaction buffer (`green-2`/`3`/`1`) above a warm terracotta-ochre pellet (`orange-3` `#c89c7e`).",
+      "fills": {
+        "hinge-strap": "#cbcfd2",
+        "snap-cap": "#cbcfd2",
+        "snap-cap-top": "#ebedef",
+        "cap-sealing-plug": "#9da3aa",
+        "cap-plug-ring": "#cbcfd2",
+        "tube-body": "#ebedef",
+        "tube-shade": "#cbcfd2",
+        "reaction-liquid": "#c1dcc9",
+        "liquid-shade": "#8bbb9a",
+        "liquid-meniscus": "#e8f3eb",
+        "tip-pellet": "#c89c7e",
+        "glass-highlights": "#ffffff",
+        "tube-collar-top": "#ebedef",
+        "tube-cavity": "#cbcfd2",
+        "tube-collar": "#cbcfd2",
+        "graduation-marks": "#606b76"
       }
     }
   ],
@@ -50,7 +87,8 @@
     "pairsWith": [
       "plasmid",
       "paired-end-reads",
-      "crispr-cas9"
+      "crispr-cas9",
+      "centrifuge-tube-conical"
     ]
   }
 }

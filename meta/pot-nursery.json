@@ -13,44 +13,69 @@
     "greenhouse-pot"
   ],
   "description": {
-    "biology": "Pure 2D front elevation of a reusable **greenhouse / growth-chamber experimental plant pot**: a tapered **pot body** (`pot-body`) with a rolled **rim** (`pot-rim`), front genotype **sample label** (`pot-tag`), and drainage **saucer** (`pot-saucer`) filled with gently mounded **potting substrate** (`soil-mound`) dotted with white **perlite flecks** (`perlite-flecks`) ready to seat any model plant or crop icon at `y = 68`.",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a reusable **greenhouse / growth-chamber experimental plant pot**: a 3D-shaded tapered frustum **pot body** (`pot-body`, `pot-body-shade`, `pot-collar-shadow`, `pot-highlight`) with a rolled 3/4 **rim collar** (`pot-rim`, `pot-rim-shade`, `pot-rim-top`, `pot-cavity`), perspective-curved front genotype **sample label** (`pot-tag`, `tag-lines`), and nestled drainage **saucer** (`pot-saucer`, `pot-saucer-well`) filled with organically textured mounded **potting substrate** (`soil-mound`, `soil-texture`) dotted with white **perlite flecks** (`perlite-flecks`) centered at `(128, 68)`.",
     "parts": {
-      "soil-mound": "Organic peat-vermiculite potting substrate filling the pot.",
-      "perlite-flecks": "Three white aeration perlite granules in the potting mix.",
-      "pot-rim": "Rolled structural upper collar of the plant pot.",
-      "pot-body": "Tapered nursery pot container.",
-      "pot-tag": "Front sample/genotype labeling sticker on the pot wall.",
-      "pot-saucer": "Shallow lower irrigation and drainage catch tray."
+      "pot-saucer-well": "Inner recessed catch basin of the lower drainage saucer.",
+      "pot-body": "Tapered 3/4 frustum nursery pot container.",
+      "pot-body-shade": "Curved right-side cylindrical shadow band modeling clay form.",
+      "pot-collar-shadow": "Soft under-rim shadow cast beneath the rolled pot collar.",
+      "pot-highlight": "Subtle matte vertical clay sheen band along the left pot wall.",
+      "pot-saucer": "Front curved wall of the shallow lower irrigation catch tray.",
+      "pot-tag": "Perspective-curved front sample/genotype labeling sticker on the pot wall.",
+      "tag-lines": "Two curved schematic label writing lines (`tag-line-1`, `tag-line-2`).",
+      "pot-rim-top": "Elliptical upper lip of the rolled pot rim.",
+      "pot-cavity": "Recessed inner ceramic wall above the soil line.",
+      "soil-mound": "Gently domed organic peat-vermiculite potting substrate centered at `(128, 68)`.",
+      "soil-texture": "Organic humus clod contours (`soil-clod-1`..`3`) across the potting mix.",
+      "perlite-flecks": "Five white aeration perlite granules (`perlite-1`..`5`).",
+      "pot-rim": "Rolled 3/4 cylindrical structural upper collar of the plant pot.",
+      "pot-rim-shade": "Right-side cylindrical shadow band on the rolled collar."
     },
-    "scope": "Empty potted-soil container designed to compose seamlessly beneath `arabidopsis-rosette`, `tomato-plant`, `rice-plant`, or grafted crops."
+    "scope": "Empty 3/4 potted-soil container designed to compose seamlessly beneath `arabidopsis-rosette`, `tomato-plant`, `rice-plant`, or grafted crops."
   },
   "palettes": [
     {
       "id": "terracotta-greenhouse-pot",
       "name": "Scholarly Terracotta Clay & Peat-Perlite Palette",
-      "rationale": "Classic botanical terracotta clay pot (#d18560 / #bf724e / #a85f3e) with rich peat potting soil (#755a44), white perlite (#f8fafc), and clean sample tag (#ffffff).",
+      "rationale": "Canonical Mineral tokens: warm 3D-shaded terracotta clay (`orange-3` `#c89c7e` body, `orange-2` `#e3caba` highlight/lip, `orange-4` `#98623e` cylindrical shadow and saucer), textured peat soil (`earth-4` `#6e5638` / `earth-3` `#a0825d`), and white perlite/tag (`#ffffff`).",
       "fills": {
-        "soil-mound": "#755a44",
-        "perlite-flecks": "#f8fafc",
-        "pot-rim": "#d18560",
-        "pot-body": "#bf724e",
-        "pot-saucer": "#a85f3e",
+        "pot-saucer-well": "#98623e",
+        "pot-body": "#c89c7e",
+        "pot-body-shade": "#98623e",
+        "pot-collar-shadow": "#98623e",
+        "pot-highlight": "#e3caba",
+        "pot-saucer": "#98623e",
         "pot-tag": "#ffffff",
-        "tag-lines": "#94a3b8"
+        "tag-lines": "#9da3aa",
+        "pot-rim-top": "#e3caba",
+        "pot-cavity": "#98623e",
+        "soil-mound": "#6e5638",
+        "soil-texture": "#a0825d",
+        "perlite-flecks": "#ffffff",
+        "pot-rim": "#c89c7e",
+        "pot-rim-shade": "#98623e"
       }
     },
     {
       "id": "black-plastic-nursery-pot",
-      "name": "Greenhouse Charcoal-Plastic Nursery Pot Palette",
-      "rationale": "Modern dark slate-charcoal nursery plastic pot (#475569 / #64748b) used in Arabidopsis and crop phenotyping facilities.",
+      "name": "Greenhouse Slate-Plastic Nursery Pot Palette",
+      "rationale": "Modern 3D-shaded slate-charcoal nursery plastic pot (`neutral-3`/`4`/`2`) used in Arabidopsis and crop phenotyping facilities.",
       "fills": {
-        "soil-mound": "#755a44",
-        "perlite-flecks": "#f8fafc",
-        "pot-rim": "#64748b",
-        "pot-body": "#475569",
-        "pot-saucer": "#334155",
+        "pot-saucer-well": "#606b76",
+        "pot-body": "#9da3aa",
+        "pot-body-shade": "#606b76",
+        "pot-collar-shadow": "#606b76",
+        "pot-highlight": "#cbcfd2",
+        "pot-saucer": "#606b76",
         "pot-tag": "#ffffff",
-        "tag-lines": "#94a3b8"
+        "tag-lines": "#9da3aa",
+        "pot-rim-top": "#cbcfd2",
+        "pot-cavity": "#606b76",
+        "soil-mound": "#6e5638",
+        "soil-texture": "#a0825d",
+        "perlite-flecks": "#ffffff",
+        "pot-rim": "#9da3aa",
+        "pot-rim-shade": "#606b76"
       }
     }
   ],

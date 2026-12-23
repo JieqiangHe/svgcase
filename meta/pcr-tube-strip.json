@@ -13,39 +13,51 @@
     "0.2ml-pcr-strip"
   ],
   "description": {
-    "biology": "Pure 2D front elevation of an **8-tube 0.2 mL PCR strip**: eight thin-walled conical **PCR tubes** (`pcr-tubes`, `pcr-tube-1`..`8`) linked by a rigid horizontal **tube bridge** (`tube-linker-bar`) on an exact `24 px` pitch matching `multichannel-pipette` and `pipette-tip-box`, sealed by an 8-cap flat optical **cap strip** (`cap-linker-bar`, `pcr-caps`) and holding colored **PCR master-mix droplets** (`pcr-reactions`).",
+    "biology": "Precision 3/4 oblique view (`ry/rx = 0.23`) of an **8-tube 0.2 mL PCR strip**: eight thin-walled 3D-shaded conical **PCR tubes** (`pcr-tubes`, `tube-shades`, `tube-highlights`) linked by a sleek horizontal **tube bridge** (`tube-linker-bar`) on an exact `24 px` pitch matching `multichannel-pipette` and `pipette-tip-box`, sealed by an 8-cap flat optical **cap strip** (`cap-linker-bar`, `pcr-caps`, `pcr-cap-tops`) and holding wall-inset **PCR master-mix reactions** (`pcr-reactions`, `pcr-menisci`).",
     "parts": {
-      "cap-linker-bar": "Upper flexible strip linking all eight flat optical PCR caps.",
-      "pcr-caps": "Eight snap-fit flat optical tube caps (`pcr-cap-1`..`8`).",
-      "tube-linker-bar": "Continuous horizontal bridge uniting the eight PCR tube rims.",
+      "tube-linker-bar": "Continuous horizontal bridge uniting the eight PCR tube collars.",
       "pcr-tubes": "Eight thin-walled tapered 0.2 mL polypropylene PCR tubes (`pcr-tube-1`..`8`).",
-      "pcr-reactions": "Eight conical bottom PCR/qPCR reaction mixtures (`pcr-liquid-1`..`8`)."
+      "tube-shades": "Subtle right-wall cylindrical shading strips across the eight tubes (`tube-sh-1`..`8`).",
+      "pcr-reactions": "Eight conical bottom PCR/qPCR reaction mixtures (`pcr-liquid-1`..`8`).",
+      "pcr-menisci": "Eight elliptical reaction menisci (`pcr-meniscus-1`..`8`).",
+      "tube-highlights": "Eight fine vertical thin-wall specular strips (`tube-hi-1`..`8`).",
+      "cap-linker-bar": "Flexible strip linking all eight flat optical PCR caps.",
+      "pcr-caps": "Eight 3/4 snap-fit cylindrical optical tube caps (`pcr-cap-1`..`8`).",
+      "pcr-cap-tops": "Eight flat optical-grade elliptical cap windows (`pcr-cap-top-1`..`8`)."
     },
-    "scope": "8-tube PCR/qPCR strip aligned on a shared 24 px 8-channel pitch with `multichannel-pipette` and `pipette-tip-box`."
+    "scope": "8-tube 3/4 PCR/qPCR strip aligned on a shared 24 px 8-channel pitch with `multichannel-pipette` and `pipette-tip-box`."
   },
   "palettes": [
     {
-      "id": "natprot-pcr-strip-sky",
-      "name": "Nat. Protocols Clear Strip & Sky Master-Mix Palette",
-      "rationale": "Clear thin-walled polypropylene tubes (#f8fafc), cool-slate linkers and caps (#e2e8f0 / #cbd5e1), and translucent sky-blue PCR master mix (#bae6fd).",
+      "id": "mineral-pcr-strip-sky",
+      "name": "Mineral Clear Strip & Sky Master-Mix Palette",
+      "rationale": "Canonical Mineral tokens: thin-walled 3D-shaded polypropylene tubes (`neutral-1`/`2`), clear optical flat caps (`#ffffff`), and sky-blue PCR master mix (`blue-2` `#c0cedd` / `blue-1` `#e7edf3`).",
       "fills": {
-        "cap-linker-bar": "#e2e8f0",
-        "pcr-caps": "#cbd5e1",
-        "tube-linker-bar": "#e2e8f0",
-        "pcr-tubes": "#f8fafc",
-        "pcr-reactions": "#bae6fd"
+        "tube-linker-bar": "#cbcfd2",
+        "pcr-tubes": "#ebedef",
+        "tube-shades": "#cbcfd2",
+        "pcr-reactions": "#c0cedd",
+        "pcr-menisci": "#e7edf3",
+        "tube-highlights": "#ffffff",
+        "cap-linker-bar": "#cbcfd2",
+        "pcr-caps": "#cbcfd2",
+        "pcr-cap-tops": "#ffffff"
       }
     },
     {
       "id": "sybr-green-qpcr-strip",
       "name": "SYBR Green qPCR Master-Mix Palette",
-      "rationale": "Luminous mint-green SYBR qPCR reaction master mix (#a7f3d0) inside clear optical tubes.",
+      "rationale": "Mineral mint-green SYBR qPCR reaction master mix (`green-2` `#c1dcc9` / `green-1` `#e8f3eb`) inside optical PCR tubes.",
       "fills": {
-        "cap-linker-bar": "#e2e8f0",
-        "pcr-caps": "#cbd5e1",
-        "tube-linker-bar": "#e2e8f0",
-        "pcr-tubes": "#f8fafc",
-        "pcr-reactions": "#a7f3d0"
+        "tube-linker-bar": "#cbcfd2",
+        "pcr-tubes": "#ebedef",
+        "tube-shades": "#cbcfd2",
+        "pcr-reactions": "#c1dcc9",
+        "pcr-menisci": "#e8f3eb",
+        "tube-highlights": "#ffffff",
+        "cap-linker-bar": "#cbcfd2",
+        "pcr-caps": "#cbcfd2",
+        "pcr-cap-tops": "#ffffff"
       }
     }
   ],

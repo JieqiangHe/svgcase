@@ -9,10 +9,18 @@
     .detail { stroke-width:1 }
   </style>
   <g id="petri-dish-side">
-    <path id="dish-base" class="fill ink" d="M40 114 H216 V166 C216 172 211 176 205 176 H51 C45 176 40 172 40 166 Z" />
-    <path id="agar-surface" class="ink detail" fill="none" d="M42 142 Q128 137 214 142" />
-    <path id="agar-layer" class="fill-accent ink" d="M40 142 Q128 147 216 142 V166 C216 172 211 176 205 176 H51 C45 176 40 172 40 166 Z" />
-    <path id="dish-lid" class="fill-accent ink" d="M34 84 H222 C227 84 230 88 230 93 V148 H223 V98 H33 V148 H26 V93 C26 88 29 84 34 84 Z" />
-    <line id="lid-edge-line" class="ink detail" x1="42" y1="91" x2="214" y2="91" />
+    <path id="dish-lid-body" class="fill ink" d="M38 108 A90 26.1 0 0 1 218 108 V128 A90 26.1 0 0 1 38 128 Z" />
+    <path id="dish-base" class="fill ink detail" d="M44 120 A84 24.36 0 0 1 212 120 V158 A84 24.36 0 0 1 44 158 Z" />
+    <path id="agar-layer" class="fill-accent ink detail" d="M48.5 139 V155.5 A79.5 23.05 0 0 0 207.5 155.5 V139 A79.5 23.05 0 0 1 48.5 139 Z" />
+    <path id="agar-shade" class="fill-deep" d="M164 159.56 A79.5 23.05 0 0 0 207.5 139 V155.5 A79.5 23.05 0 0 1 164 176.06 Z" />
+    <ellipse id="agar-surface" class="fill ink detail" cx="128" cy="139" rx="79.5" ry="23.05" />
+    <path id="agar-highlight" class="fill" d="M68 134 C76 126.5 94 121.5 112 120.5 C114 120.4 114.2 123 112 123.3 C95.5 124.5 79.5 129 71.5 135.5 C69.8 137 66.5 135.5 68 134 Z" />
+    <ellipse id="lid-top-rim" class="ink detail" fill="none" cx="128" cy="108" rx="90" ry="26.1" />
+    <ellipse id="base-top-rim" class="ink detail" fill="none" cx="128" cy="120" rx="84" ry="24.36" />
+    <path id="lid-lower-rim" class="ink detail" fill="none" d="M38 128 A90 26.1 0 0 0 218 128" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-lid" class="fill" d="M49 124 C49 122 55 123.5 55 125.5 V138 C55 140 49 138.8 49 136.8 Z" />
+      <path id="glass-highlight-base" class="fill" d="M57 154 C57 152 63 153.2 63 155.2 V168 C63 170 57 169 57 167 Z" />
+    </g>
   </g>
 </svg>

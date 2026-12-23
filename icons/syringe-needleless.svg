@@ -9,20 +9,36 @@
     .detail { stroke-width:1 }
   </style>
   <g id="syringe-needleless">
-    <path id="syringe-barrel" class="fill ink" d="M94 72 H162 V196 L146 208 H110 L94 196 Z" />
-    <path id="luer-slip-tip" class="fill-accent ink" d="M118 208 H138 L135 230 H121 Z" />
-    <path id="infiltration-liquid" class="fill-accent ink" d="M94 126 H162 V196 L146 208 H110 L94 196 Z" />
-    <rect id="plunger-rod" class="fill-accent ink" x="122" y="34" width="12" height="76" />
-    <rect id="plunger-thumb-rest" class="fill-accent ink" x="100" y="24" width="56" height="10" rx="4" />
-    <rect id="barrel-flange" class="fill-accent ink" x="80" y="64" width="96" height="10" rx="4" />
-    <path id="plunger-stopper" class="fill-deep ink" d="M94 110 H162 V116 L158 118 L162 120 V126 H94 V120 L98 118 L94 116 Z" />
-    <g id="graduation-marks">
-      <line id="grad-mark-1" class="ink detail" x1="142" y1="90" x2="156" y2="90" />
-      <line id="grad-mark-2" class="ink detail" x1="146" y1="104" x2="156" y2="104" />
-      <line id="grad-mark-3" class="ink detail" x1="142" y1="138" x2="156" y2="138" />
-      <line id="grad-mark-4" class="ink detail" x1="146" y1="152" x2="156" y2="152" />
-      <line id="grad-mark-5" class="ink detail" x1="142" y1="166" x2="156" y2="166" />
-      <line id="grad-mark-6" class="ink detail" x1="146" y1="180" x2="156" y2="180" />
+    <path id="luer-slip-tip" class="fill-accent ink" d="M119.8 205 H136.2 L133.6 229.5 A5.6 1.3 0 0 1 122.4 229.5 Z" />
+    <path id="syringe-barrel" class="fill ink" d="M103.5 76 H152.5 V194 C152.5 203 143 207.5 128 207.5 C113 207.5 103.5 203 103.5 194 Z" />
+    <path id="barrel-shade" class="fill-accent" d="M145 81 H151.5 V194 C151.5 201 141 205.5 132 206.5 C140 203 145 199 145 194 Z" />
+    <path id="infiltration-liquid" class="fill-accent ink detail" d="M106.4 129 V193.5 C106.4 200 115 203.8 128 203.8 C141 203.8 149.6 200 149.6 193.5 V129 A21.6 4.97 0 0 1 106.4 129 Z" />
+    <path id="liquid-shade" class="fill-deep" d="M142.8 132.62 A21.6 4.97 0 0 0 149.6 129 V193.5 C149.6 200 141 203.8 132 203.5 C138 201 142.8 198 142.8 193.5 Z" />
+    <rect id="plunger-rod-inner" class="fill ink detail" x="122.5" y="74" width="11" height="40" />
+    <line id="plunger-inner-rib" class="ink detail" x1="128" y1="76" x2="128" y2="112" />
+    <path id="plunger-stopper" class="fill-deep ink detail" d="M106.4 114 V119.5 L108.4 121.8 L106.4 124 V129 A21.6 4.97 0 0 0 149.6 129 V124 L147.6 121.8 L149.6 119.5 V114 A21.6 4.97 0 0 1 106.4 114 Z" />
+    <path id="stopper-groove" class="ink detail" fill="none" d="M108.4 121.8 A19.6 4.51 0 0 0 147.6 121.8" />
+    <ellipse id="stopper-top" class="fill-accent ink detail" cx="128" cy="114" rx="21.6" ry="4.97" />
+    <path id="barrel-flange-top" class="fill ink detail" d="M84.5 74 C84.5 69.5 94 68.5 104 68.5 C112 66.8 144 66.8 152 68.5 C162 68.5 171.5 69.5 171.5 74 C171.5 78.2 162 79.2 152 79.2 C144 80.8 112 80.8 104 79.2 C94 79.2 84.5 78.2 84.5 74 Z" />
+    <ellipse id="barrel-opening" class="fill-accent ink detail" cx="128" cy="74" rx="22.0" ry="4.62" />
+    <rect id="plunger-rod" class="fill-accent ink detail" x="122.5" y="34" width="11" height="42" />
+    <line id="plunger-rod-rib" class="ink detail" x1="128" y1="36" x2="128" y2="75" />
+    <path id="barrel-flange" class="fill-accent ink detail" d="M84.5 74 C84.5 78.2 94 79.2 104 79.2 C112 80.8 144 80.8 152 79.2 C162 79.2 171.5 78.2 171.5 74 V77.8 C171.5 81.8 162 82.8 152 82.8 C144 84.4 112 84.4 104 82.8 C94 82.8 84.5 81.8 84.5 77.8 Z" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-upper" class="fill" d="M109.5 87 C109.5 85.2 113.5 85.5 113.5 87.3 V107.5 C113.5 109.3 109.5 109.3 109.5 107.5 Z" />
+      <path id="glass-highlight-lower" class="fill" d="M109.5 140 C109.5 138.2 113.5 138.5 113.5 140.3 V193 C113.5 195 109.5 194.2 109.5 192 Z" />
     </g>
+    <g id="graduation-marks">
+      <line id="grad-spine" class="ink detail" x1="148.5" y1="143.09" x2="148.5" y2="191.09" />
+      <path id="grad-mark-1" class="ink detail" fill="none" d="M139 95.04 Q143.75 94.57 148.5 93.09" />
+      <path id="grad-mark-2" class="ink detail" fill="none" d="M143 106.46 Q145.75 106 148.5 105.09" />
+      <path id="grad-mark-3" class="ink detail" fill="none" d="M139 145.04 Q143.75 144.57 148.5 143.09" />
+      <path id="grad-mark-4" class="ink detail" fill="none" d="M143 156.46 Q145.75 156 148.5 155.09" />
+      <path id="grad-mark-5" class="ink detail" fill="none" d="M139 169.04 Q143.75 168.57 148.5 167.09" />
+      <path id="grad-mark-6" class="ink detail" fill="none" d="M143 180.46 Q145.75 180 148.5 179.09" />
+      <path id="grad-mark-7" class="ink detail" fill="none" d="M139 193.04 Q143.75 192.57 148.5 191.09" />
+    </g>
+    <path id="plunger-thumb-rest" class="fill-accent ink" d="M104 28.5 V34 A24 5.52 0 0 0 152 34 V28.5 A24 5.52 0 0 1 104 28.5 Z" />
+    <ellipse id="thumb-rest-top" class="fill ink detail" cx="128" cy="28.5" rx="24" ry="5.52" />
   </g>
 </svg>

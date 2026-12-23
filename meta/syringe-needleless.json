@@ -12,40 +12,89 @@
     "infiltration-syringe"
   ],
   "description": {
-    "biology": "Pure 2D vertical orthographic schematic of a **needleless Luer-slip syringe** commonly used for *Agrobacterium*-mediated plant leaf agroinfiltration: a **plunger thumb rest** and **plunger rod** drive a ribbed elastomer **plunger stopper** inside a graduated **syringe barrel** with a top **barrel flange**, holding an **infiltration liquid** directly above an exposed bare **Luer-slip tip** (no needle).",
+    "biology": "Slender surgical 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a **needleless Luer-slip syringe** for *Agrobacterium*-mediated plant leaf agroinfiltration: a circular 3/4 **plunger thumb rest** (`plunger-thumb-rest`, `thumb-rest-top`) and fluted **plunger rod** (`plunger-rod`, `plunger-rod-rib`) pass through an ergonomic wing-style **barrel flange** (`barrel-flange`, `barrel-flange-top`, `barrel-opening`) and translucent inner shaft (`plunger-rod-inner`, `plunger-inner-rib`) to drive a twin-ribbed elastomer **plunger stopper** (`plunger-stopper`, `stopper-top`, `stopper-groove`) inside a 3D-shaded graduated **syringe barrel** (`syringe-barrel`, `barrel-shade`, `glass-highlights`, `graduation-marks`), holding an **infiltration liquid** (`infiltration-liquid`, `liquid-shade`) above an exposed tapered **Luer-slip tip** (`luer-slip-tip`).",
     "parts": {
-      "plunger-thumb-rest": "Upper thumb pad for pressing the plunger during infiltration.",
-      "plunger-rod": "Central plunger shaft connecting thumb rest to rubber stopper.",
-      "barrel-flange": "Wide upper finger-grip collar of the syringe barrel.",
-      "plunger-stopper": "Twin-ribbed elastomer sealing gasket flush against the barrel wall.",
-      "syringe-barrel": "Clear cylindrical polypropylene syringe body.",
+      "luer-slip-tip": "Exposed needleless 3/4 tapered Luer-slip nozzle pressed against the abaxial leaf epidermis.",
+      "syringe-barrel": "Slender translucent 3/4 polypropylene syringe body.",
+      "barrel-shade": "Right-wall cylindrical shading strip conveying clear barrel curvature.",
       "infiltration-liquid": "Aqueous suspension (e.g., *Agrobacterium* infiltration buffer) filling the lower barrel.",
-      "luer-slip-tip": "Exposed needleless Luer-slip nozzle pressed against the abaxial leaf epidermis.",
-      "graduation-marks": "Six etched volumetric graduation ticks (`grad-mark-1`..`6`) without numerals."
+      "liquid-shade": "Curved right-side depth shading inside the suspension column.",
+      "plunger-rod-inner": "Translucent portion of the fluted plunger shaft visible through the clear barrel.",
+      "plunger-inner-rib": "Subtle inner longitudinal rib of the plunger rod.",
+      "plunger-stopper": "Twin-ribbed cylindrical elastomer sealing gasket flush against the inner barrel wall.",
+      "stopper-groove": "Curved circumferential groove separating the twin sealing ribs.",
+      "stopper-top": "Elliptical upper surface of the elastomer stopper.",
+      "barrel-flange-top": "Ergonomic flattened wing-style finger flange upper surface.",
+      "barrel-opening": "Open circular upper mouth of the syringe barrel.",
+      "plunger-rod": "Exposed exterior fluted plunger shaft above the barrel flange.",
+      "plunger-rod-rib": "Central longitudinal reinforcing rib of the plunger rod.",
+      "barrel-flange": "Front curved edge of the wing-style finger flange.",
+      "glass-highlights": "Split flat specular reflection bands (`glass-highlight-upper`, `glass-highlight-lower`).",
+      "graduation-marks": "Curved graduation ruler spine and seven volumetric ticks (`grad-mark-1`..`7`).",
+      "plunger-thumb-rest": "Cylindrical sidewall of the upper thumb pad.",
+      "thumb-rest-top": "Elliptical top surface of the plunger thumb rest."
     },
-    "scope": "Needleless Luer-slip syringe for plant leaf infiltration (hypodermic needles are omitted). Pairs with `agrobacterium` and `leaf-cross-section`."
+    "scope": "Needleless 3/4 Luer-slip syringe for plant leaf infiltration (hypodermic needles are omitted). Pairs with `agrobacterium`, `nicotiana-benthamiana`, and `leaf-cross-section`."
   },
   "palettes": [
     {
-      "id": "natprot-labware-syringe",
-      "name": "Nat. Protocols Slate Syringe & Sky Suspension Palette",
-      "rationale": "Matches microcentrifuge-tube.json labware colors: cool-slate plunger, flange, and Luer tip (#cbd5e1), dark-slate rubber gasket (#94a3b8), clear barrel (#f8fafc), sky-blue infiltration liquid (#bae6fd), and muted slate ticks (#64748b).",
+      "id": "mineral-syringe-sky",
+      "name": "Mineral Clear Syringe & Sky Suspension Palette",
+      "rationale": "Canonical Mineral tokens harmonized with `microcentrifuge-tube` and `beaker`: frosted polypropylene plunger, wing-flange, and tip (`neutral-2`), dark elastomer stopper (`neutral-4`), 3D-shaded clear barrel (`neutral-1`/`2`), and sky-blue infiltration buffer (`blue-2`/`3`).",
       "fills": {
-        "plunger-thumb-rest": "#cbd5e1",
-        "plunger-rod": "#cbd5e1",
-        "barrel-flange": "#cbd5e1",
-        "plunger-stopper": "#94a3b8",
-        "syringe-barrel": "#f8fafc",
-        "infiltration-liquid": "#bae6fd",
-        "luer-slip-tip": "#cbd5e1",
-        "graduation-marks": "#64748b"
+        "luer-slip-tip": "#cbcfd2",
+        "syringe-barrel": "#ebedef",
+        "barrel-shade": "#cbcfd2",
+        "infiltration-liquid": "#c0cedd",
+        "liquid-shade": "#89a1bd",
+        "plunger-rod-inner": "#ebedef",
+        "plunger-inner-rib": "#9da3aa",
+        "plunger-stopper": "#606b76",
+        "stopper-groove": "#9da3aa",
+        "stopper-top": "#9da3aa",
+        "barrel-flange-top": "#ebedef",
+        "barrel-opening": "#cbcfd2",
+        "plunger-rod": "#cbcfd2",
+        "plunger-rod-rib": "#9da3aa",
+        "barrel-flange": "#cbcfd2",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76",
+        "plunger-thumb-rest": "#cbcfd2",
+        "thumb-rest-top": "#ebedef"
+      }
+    },
+    {
+      "id": "mineral-syringe-agro-mint",
+      "name": "Agroinfiltration Culture Mint Suspension Palette",
+      "rationale": "Pale-mint *Agrobacterium* resuspension medium (`green-2`/`3`) for leaf transient-expression figures.",
+      "fills": {
+        "luer-slip-tip": "#cbcfd2",
+        "syringe-barrel": "#ebedef",
+        "barrel-shade": "#cbcfd2",
+        "infiltration-liquid": "#c1dcc9",
+        "liquid-shade": "#8bbb9a",
+        "plunger-rod-inner": "#ebedef",
+        "plunger-inner-rib": "#9da3aa",
+        "plunger-stopper": "#606b76",
+        "stopper-groove": "#9da3aa",
+        "stopper-top": "#9da3aa",
+        "barrel-flange-top": "#ebedef",
+        "barrel-opening": "#cbcfd2",
+        "plunger-rod": "#cbcfd2",
+        "plunger-rod-rib": "#9da3aa",
+        "barrel-flange": "#cbcfd2",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76",
+        "plunger-thumb-rest": "#cbcfd2",
+        "thumb-rest-top": "#ebedef"
       }
     }
   ],
   "relations": {
     "pairsWith": [
       "agrobacterium",
-      "leaf-cross-section"
+      "leaf-cross-section",
+      "nicotiana-benthamiana"
     ]
   }
 }

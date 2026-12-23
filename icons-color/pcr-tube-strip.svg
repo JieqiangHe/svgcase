@@ -8,47 +8,89 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e2e8f0 }
-    .c2 { fill:#f8fafc }
-    .c3 { fill:#bae6fd }
-    .c4 { fill:#cbd5e1 }
-    .c1.ink { stroke:#375781 }
-    .c2.ink { stroke:#2f5c89 }
-    .c3.ink { stroke:#0079b8 }
-    .c4.ink { stroke:#3b5779 }
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#ffffff }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#365c82 }
+    .c5.ink { stroke:#605757 }
   </style>
   <g id="pcr-tube-strip">
-    <rect id="cap-linker-bar" class="c1 ink" x="32" y="70" width="192" height="7" rx="3" />
-    <rect id="tube-linker-bar" class="c1 ink" x="32" y="90" width="192" height="8" rx="2" />
+    <rect id="tube-linker-bar" class="c1 ink detail" x="36" y="92" width="184" height="6.2" rx="2.2" />
     <g id="pcr-tubes">
-      <path id="pcr-tube-1" class="c2 ink" d="M36 96 H52 V124 L48 181 C47 186 41 186 40 181 L36 124 Z" />
-      <path id="pcr-tube-2" class="c2 ink" d="M60 96 H76 V124 L72 181 C71 186 65 186 64 181 L60 124 Z" />
-      <path id="pcr-tube-3" class="c2 ink" d="M84 96 H100 V124 L96 181 C95 186 89 186 88 181 L84 124 Z" />
-      <path id="pcr-tube-4" class="c2 ink" d="M108 96 H124 V124 L120 181 C119 186 113 186 112 181 L108 124 Z" />
-      <path id="pcr-tube-5" class="c2 ink" d="M132 96 H148 V124 L144 181 C143 186 137 186 136 181 L132 124 Z" />
-      <path id="pcr-tube-6" class="c2 ink" d="M156 96 H172 V124 L168 181 C167 186 161 186 160 181 L156 124 Z" />
-      <path id="pcr-tube-7" class="c2 ink" d="M180 96 H196 V124 L192 181 C191 186 185 186 184 181 L180 124 Z" />
-      <path id="pcr-tube-8" class="c2 ink" d="M204 96 H220 V124 L216 181 C215 186 209 186 208 181 L204 124 Z" />
+      <path id="pcr-tube-1" class="c2 ink detail" d="M35.6 96.5 H52.4 V124 L48.3 181.5 C47.5 186.5 40.5 186.5 39.7 181.5 L35.6 124 Z" />
+      <path id="pcr-tube-2" class="c2 ink detail" d="M59.6 96.5 H76.4 V124 L72.3 181.5 C71.5 186.5 64.5 186.5 63.7 181.5 L59.6 124 Z" />
+      <path id="pcr-tube-3" class="c2 ink detail" d="M83.6 96.5 H100.4 V124 L96.3 181.5 C95.5 186.5 88.5 186.5 87.7 181.5 L83.6 124 Z" />
+      <path id="pcr-tube-4" class="c2 ink detail" d="M107.6 96.5 H124.4 V124 L120.3 181.5 C119.5 186.5 112.5 186.5 111.7 181.5 L107.6 124 Z" />
+      <path id="pcr-tube-5" class="c2 ink detail" d="M131.6 96.5 H148.4 V124 L144.3 181.5 C143.5 186.5 136.5 186.5 135.7 181.5 L131.6 124 Z" />
+      <path id="pcr-tube-6" class="c2 ink detail" d="M155.6 96.5 H172.4 V124 L168.3 181.5 C167.5 186.5 160.5 186.5 159.7 181.5 L155.6 124 Z" />
+      <path id="pcr-tube-7" class="c2 ink detail" d="M179.6 96.5 H196.4 V124 L192.3 181.5 C191.5 186.5 184.5 186.5 183.7 181.5 L179.6 124 Z" />
+      <path id="pcr-tube-8" class="c2 ink detail" d="M203.6 96.5 H220.4 V124 L216.3 181.5 C215.5 186.5 208.5 186.5 207.7 181.5 L203.6 124 Z" />
+    </g>
+    <g id="tube-shades">
+      <path id="tube-sh-1" class="c1" d="M48.2 98.5 H51.6 V124 L47.7 181 C46.8 184.5 45.2 184.5 45.8 181 L48.2 124 Z" />
+      <path id="tube-sh-2" class="c1" d="M72.2 98.5 H75.6 V124 L71.7 181 C70.8 184.5 69.2 184.5 69.8 181 L72.2 124 Z" />
+      <path id="tube-sh-3" class="c1" d="M96.2 98.5 H99.6 V124 L95.7 181 C94.8 184.5 93.2 184.5 93.8 181 L96.2 124 Z" />
+      <path id="tube-sh-4" class="c1" d="M120.2 98.5 H123.6 V124 L119.7 181 C118.8 184.5 117.2 184.5 117.8 181 L120.2 124 Z" />
+      <path id="tube-sh-5" class="c1" d="M144.2 98.5 H147.6 V124 L143.7 181 C142.8 184.5 141.2 184.5 141.8 181 L144.2 124 Z" />
+      <path id="tube-sh-6" class="c1" d="M168.2 98.5 H171.6 V124 L167.7 181 C166.8 184.5 165.2 184.5 165.8 181 L168.2 124 Z" />
+      <path id="tube-sh-7" class="c1" d="M192.2 98.5 H195.6 V124 L191.7 181 C190.8 184.5 189.2 184.5 189.8 181 L192.2 124 Z" />
+      <path id="tube-sh-8" class="c1" d="M216.2 98.5 H219.6 V124 L215.7 181 C214.8 184.5 213.2 184.5 213.8 181 L216.2 124 Z" />
     </g>
     <g id="pcr-reactions">
-      <path id="pcr-liquid-1" class="c3 ink detail" d="M38 152 Q44 156 50 152 L48 181 C47 186 41 186 40 181 Z" />
-      <path id="pcr-liquid-2" class="c3 ink detail" d="M62 152 Q68 156 74 152 L72 181 C71 186 65 186 64 181 Z" />
-      <path id="pcr-liquid-3" class="c3 ink detail" d="M86 152 Q92 156 98 152 L96 181 C95 186 89 186 88 181 Z" />
-      <path id="pcr-liquid-4" class="c3 ink detail" d="M110 152 Q116 156 122 152 L120 181 C119 186 113 186 112 181 Z" />
-      <path id="pcr-liquid-5" class="c3 ink detail" d="M134 152 Q140 156 146 152 L144 181 C143 186 137 186 136 181 Z" />
-      <path id="pcr-liquid-6" class="c3 ink detail" d="M158 152 Q164 156 170 152 L168 181 C167 186 161 186 160 181 Z" />
-      <path id="pcr-liquid-7" class="c3 ink detail" d="M182 152 Q188 156 194 152 L192 181 C191 186 185 186 184 181 Z" />
-      <path id="pcr-liquid-8" class="c3 ink detail" d="M206 152 Q212 156 218 152 L216 181 C215 186 209 186 208 181 Z" />
+      <path id="pcr-liquid-1" class="c3 ink detail" d="M38.1 147 L40.7 180.5 C41.5 184.2 46.5 184.2 47.3 180.5 L49.9 147 A5.9 1.36 0 0 1 38.1 147 Z" />
+      <path id="pcr-liquid-2" class="c3 ink detail" d="M62.1 147 L64.7 180.5 C65.5 184.2 70.5 184.2 71.3 180.5 L73.9 147 A5.9 1.36 0 0 1 62.1 147 Z" />
+      <path id="pcr-liquid-3" class="c3 ink detail" d="M86.1 147 L88.7 180.5 C89.5 184.2 94.5 184.2 95.3 180.5 L97.9 147 A5.9 1.36 0 0 1 86.1 147 Z" />
+      <path id="pcr-liquid-4" class="c3 ink detail" d="M110.1 147 L112.7 180.5 C113.5 184.2 118.5 184.2 119.3 180.5 L121.9 147 A5.9 1.36 0 0 1 110.1 147 Z" />
+      <path id="pcr-liquid-5" class="c3 ink detail" d="M134.1 147 L136.7 180.5 C137.5 184.2 142.5 184.2 143.3 180.5 L145.9 147 A5.9 1.36 0 0 1 134.1 147 Z" />
+      <path id="pcr-liquid-6" class="c3 ink detail" d="M158.1 147 L160.7 180.5 C161.5 184.2 166.5 184.2 167.3 180.5 L169.9 147 A5.9 1.36 0 0 1 158.1 147 Z" />
+      <path id="pcr-liquid-7" class="c3 ink detail" d="M182.1 147 L184.7 180.5 C185.5 184.2 190.5 184.2 191.3 180.5 L193.9 147 A5.9 1.36 0 0 1 182.1 147 Z" />
+      <path id="pcr-liquid-8" class="c3 ink detail" d="M206.1 147 L208.7 180.5 C209.5 184.2 214.5 184.2 215.3 180.5 L217.9 147 A5.9 1.36 0 0 1 206.1 147 Z" />
     </g>
+    <g id="pcr-menisci">
+      <ellipse id="pcr-meniscus-1" class="c4 ink detail" cx="44" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-2" class="c4 ink detail" cx="68" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-3" class="c4 ink detail" cx="92" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-4" class="c4 ink detail" cx="116" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-5" class="c4 ink detail" cx="140" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-6" class="c4 ink detail" cx="164" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-7" class="c4 ink detail" cx="188" cy="147" rx="5.9" ry="1.36" />
+      <ellipse id="pcr-meniscus-8" class="c4 ink detail" cx="212" cy="147" rx="5.9" ry="1.36" />
+    </g>
+    <g id="tube-highlights">
+      <path id="tube-hi-1" class="c5" d="M38 104 C38 102.8 40.2 102.8 40.2 104 V141 C40.2 142.2 38 142.2 38 141 Z" />
+      <path id="tube-hi-2" class="c5" d="M62 104 C62 102.8 64.2 102.8 64.2 104 V141 C64.2 142.2 62 142.2 62 141 Z" />
+      <path id="tube-hi-3" class="c5" d="M86 104 C86 102.8 88.2 102.8 88.2 104 V141 C88.2 142.2 86 142.2 86 141 Z" />
+      <path id="tube-hi-4" class="c5" d="M110 104 C110 102.8 112.2 102.8 112.2 104 V141 C112.2 142.2 110 142.2 110 141 Z" />
+      <path id="tube-hi-5" class="c5" d="M134 104 C134 102.8 136.2 102.8 136.2 104 V141 C136.2 142.2 134 142.2 134 141 Z" />
+      <path id="tube-hi-6" class="c5" d="M158 104 C158 102.8 160.2 102.8 160.2 104 V141 C160.2 142.2 158 142.2 158 141 Z" />
+      <path id="tube-hi-7" class="c5" d="M182 104 C182 102.8 184.2 102.8 184.2 104 V141 C184.2 142.2 182 142.2 182 141 Z" />
+      <path id="tube-hi-8" class="c5" d="M206 104 C206 102.8 208.2 102.8 208.2 104 V141 C208.2 142.2 206 142.2 206 141 Z" />
+    </g>
+    <rect id="cap-linker-bar" class="c1 ink detail" x="40" y="81.5" width="176" height="4.4" rx="1.8" />
     <g id="pcr-caps">
-      <rect id="pcr-cap-1" class="c4 ink" x="35" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-2" class="c4 ink" x="59" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-3" class="c4 ink" x="83" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-4" class="c4 ink" x="107" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-5" class="c4 ink" x="131" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-6" class="c4 ink" x="155" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-7" class="c4 ink" x="179" y="76" width="18" height="10" rx="2" />
-      <rect id="pcr-cap-8" class="c4 ink" x="203" y="76" width="18" height="10" rx="2" />
+      <path id="pcr-cap-1" class="c1 ink detail" d="M34.8 79.5 V91 A9.2 2.12 0 0 0 53.2 91 V79.5 A9.2 2.12 0 0 1 34.8 79.5 Z" />
+      <path id="pcr-cap-2" class="c1 ink detail" d="M58.8 79.5 V91 A9.2 2.12 0 0 0 77.2 91 V79.5 A9.2 2.12 0 0 1 58.8 79.5 Z" />
+      <path id="pcr-cap-3" class="c1 ink detail" d="M82.8 79.5 V91 A9.2 2.12 0 0 0 101.2 91 V79.5 A9.2 2.12 0 0 1 82.8 79.5 Z" />
+      <path id="pcr-cap-4" class="c1 ink detail" d="M106.8 79.5 V91 A9.2 2.12 0 0 0 125.2 91 V79.5 A9.2 2.12 0 0 1 106.8 79.5 Z" />
+      <path id="pcr-cap-5" class="c1 ink detail" d="M130.8 79.5 V91 A9.2 2.12 0 0 0 149.2 91 V79.5 A9.2 2.12 0 0 1 130.8 79.5 Z" />
+      <path id="pcr-cap-6" class="c1 ink detail" d="M154.8 79.5 V91 A9.2 2.12 0 0 0 173.2 91 V79.5 A9.2 2.12 0 0 1 154.8 79.5 Z" />
+      <path id="pcr-cap-7" class="c1 ink detail" d="M178.8 79.5 V91 A9.2 2.12 0 0 0 197.2 91 V79.5 A9.2 2.12 0 0 1 178.8 79.5 Z" />
+      <path id="pcr-cap-8" class="c1 ink detail" d="M202.8 79.5 V91 A9.2 2.12 0 0 0 221.2 91 V79.5 A9.2 2.12 0 0 1 202.8 79.5 Z" />
+    </g>
+    <g id="pcr-cap-tops">
+      <ellipse id="pcr-cap-top-1" class="c5 ink detail" cx="44" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-2" class="c5 ink detail" cx="68" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-3" class="c5 ink detail" cx="92" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-4" class="c5 ink detail" cx="116" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-5" class="c5 ink detail" cx="140" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-6" class="c5 ink detail" cx="164" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-7" class="c5 ink detail" cx="188" cy="79.5" rx="9.2" ry="2.12" />
+      <ellipse id="pcr-cap-top-8" class="c5 ink detail" cx="212" cy="79.5" rx="9.2" ry="2.12" />
     </g>
   </g>
 </svg>

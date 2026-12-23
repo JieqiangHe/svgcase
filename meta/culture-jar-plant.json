@@ -13,44 +13,59 @@
     "micropropagation-jar"
   ],
   "description": {
-    "biology": "Pure 2D front elevation of a sterile **plant tissue culture vessel (Magenta box / glass culture jar)**: a clear straight-walled **culture jar** (`jar-body`) topped by a slip-fit **sterile lid** (`jar-lid`) fitted with a central **microporous gas-exchange filter vent** (`filter-vent`), poured at the base with solidified **MS agar growth medium** (`ms-agar-bed`), leaving open sterile headspace ready to seat seedlings, regenerated shoots, or callus explants.",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a sterile shouldered **plant tissue culture jar**: a clear autoclavable wide-mouth **culture jar** (`jar-body`, `jar-shade`, `jar-neck-ring`, `glass-highlights`) topped by a slip-fit **sterile lid** (`jar-lid`, `lid-top`, `lid-seam`) fitted with a central **microporous PTFE filter vent** (`filter-vent`, `filter-vent-ring`), poured at the base with solidified **MS agar growth medium** (`ms-agar-bed`, `agar-shade`, `agar-meniscus`), leaving open sterile headspace ready to seat seedlings or regenerated shoots.",
     "parts": {
-      "jar-body": "Clear autoclavable polycarbonate or glass tissue culture chamber.",
-      "ms-agar-bed": "Solidified Murashige-Skoog (MS) nutrient agar layer.",
-      "agar-meniscus": "Rear surface contour of the translucent MS agar bed.",
-      "jar-lid": "Overhanging sterile lid preventing microbial contamination.",
-      "filter-vent": "Microporous PTFE filter patch enabling sterile gas exchange."
+      "jar-body": "Clear 3/4 cylindrical autoclavable glass tissue culture jar with curved shoulders.",
+      "jar-shade": "Right-wall cylindrical shading strip conveying curved glass depth.",
+      "ms-agar-bed": "Solidified Murashige-Skoog (MS) nutrient agar layer seated inside the jar walls.",
+      "agar-shade": "Curved right-side depth shading along the poured MS agar slab.",
+      "agar-meniscus": "Unbroken elliptical top surface of the translucent MS agar bed.",
+      "glass-highlights": "Split flat specular reflection bands (`glass-highlight-upper`, `glass-highlight-lower`).",
+      "jar-neck-ring": "Molded shoulder neck ring supporting the sterile lid.",
+      "jar-lid": "Overhanging cylindrical sterile lid preventing microbial contamination.",
+      "lid-seam": "Curved lower seating groove around the lid skirt.",
+      "lid-top": "Elliptical top surface of the autoclavable lid.",
+      "filter-vent-ring": "Molded raised collar framing the sterile gas-exchange filter.",
+      "filter-vent": "Elliptical microporous white PTFE membrane patch enabling sterile gas exchange."
     },
-    "scope": "Empty sterile plant tissue-culture container ready to compose with `seedling-dicot-light`, `graft-hypocotyl-seedling`, or regenerants."
+    "scope": "Empty sterile 3/4 plant tissue-culture container ready to compose with `seedling-dicot-light`, `graft-hypocotyl-seedling`, or regenerants."
   },
   "palettes": [
     {
       "id": "ms-agar-mint-magenta",
       "name": "Translucent MS Agar & Frosted Lid Palette",
-      "rationale": "Clean polycarbonate vessel (#f8fafc), cool frosted lid (#cbd5e1), crisp white PTFE vent (#ffffff), and translucent pale-mint plant MS agar medium (#d1fae5 / #34d399).",
+      "rationale": "Canonical Mineral tokens: 3D-shaded clear glass (`neutral-1`/`2`), frosted lid (`neutral-2`), crisp white PTFE vent (`#ffffff`), and pale-mint plant MS agar medium (`green-2`/`3`/`1`).",
       "fills": {
-        "jar-body": "#f8fafc",
-        "agar-meniscus": "#34d399",
-        "ms-agar-bed": "#d1fae5",
-        "jar-bevel-left": "#cbd5e1",
-        "jar-bevel-right": "#cbd5e1",
-        "jar-lid": "#cbd5e1",
-        "lid-seam": "#94a3b8",
+        "jar-body": "#ebedef",
+        "jar-shade": "#cbcfd2",
+        "ms-agar-bed": "#c1dcc9",
+        "agar-shade": "#8bbb9a",
+        "agar-meniscus": "#e8f3eb",
+        "glass-highlights": "#ffffff",
+        "jar-neck-ring": "#cbcfd2",
+        "jar-lid": "#cbcfd2",
+        "lid-seam": "#9da3aa",
+        "lid-top": "#ebedef",
+        "filter-vent-ring": "#9da3aa",
         "filter-vent": "#ffffff"
       }
     },
     {
       "id": "ms-agar-sky-blue",
-      "name": "Nat. Protocols Clear Glass & Sky Agar Palette",
-      "rationale": "Matches `petri-dish-side` & `flask-erlenmeyer`: sky-blue agar bed (#bae6fd / #60a5fa) and slate lid (#cbd5e1).",
+      "name": "Mineral Clear Glass & Sky Agar Palette",
+      "rationale": "Harmonizes with `petri-dish-side` & `flask-erlenmeyer`: sky-blue agar bed (`blue-2`/`3`/`1`) and frosted lid (`neutral-2`).",
       "fills": {
-        "jar-body": "#f8fafc",
-        "agar-meniscus": "#60a5fa",
-        "ms-agar-bed": "#bae6fd",
-        "jar-bevel-left": "#cbd5e1",
-        "jar-bevel-right": "#cbd5e1",
-        "jar-lid": "#cbd5e1",
-        "lid-seam": "#94a3b8",
+        "jar-body": "#ebedef",
+        "jar-shade": "#cbcfd2",
+        "ms-agar-bed": "#c0cedd",
+        "agar-shade": "#89a1bd",
+        "agar-meniscus": "#e7edf3",
+        "glass-highlights": "#ffffff",
+        "jar-neck-ring": "#cbcfd2",
+        "jar-lid": "#cbcfd2",
+        "lid-seam": "#9da3aa",
+        "lid-top": "#ebedef",
+        "filter-vent-ring": "#9da3aa",
         "filter-vent": "#ffffff"
       }
     }

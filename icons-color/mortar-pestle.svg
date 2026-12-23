@@ -8,25 +8,28 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#eef2f6 }
-    .c2 { fill:#cbd5e1 }
-    .c3 { fill:#86efac }
-    .c4 { fill:#f8fafc }
-    .c5 { fill:#e2e8f0 }
-    .s1 { stroke:#94a3b8 }
-    .c1.ink { stroke:#385c7f }
-    .c2.ink { stroke:#3b5779 }
-    .c3.ink { stroke:#08943b }
-    .c4.ink { stroke:#2f5c89 }
-    .c5.ink { stroke:#375781 }
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#ffffff }
+    .c4 { fill:#c1dcc9 }
+    .c5 { fill:#8bbb9a }
+    .s1 { stroke:#9da3aa }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#4c5c6c }
+    .c4.ink { stroke:#38764a }
   </style>
   <g id="mortar-pestle">
-    <path id="pestle-body" class="c1 ink" d="M116 122 L176 46 C183 36 196 34 205 41 C214 48 215 61 207 70 L146 132 Z" />
-    <path id="pestle-collar" class="ink detail s1" fill="none" d="M168 58 L194 78" />
-    <path id="mortar-interior" class="c2 ink" d="M40 120 Q128 106 216 120 Q128 134 40 120 Z" />
-    <path id="ground-sample" class="c3 ink detail" d="M84 124 C96 112 114 110 128 114 C142 110 158 114 166 124 Q128 132 84 124 Z" />
-    <path id="mortar-bowl" class="c4 ink" d="M36 120 C29 120 26 125 29 130 L42 140 C48 182 72 204 86 210 H170 C186 204 208 182 214 140 L220 132 C224 127 222 120 216 120 Q128 134 36 120 Z" />
-    <path id="mortar-foot" class="c5 ink" d="M84 208 H172 L178 224 C179 227 176 230 172 230 H84 C80 230 77 227 78 224 Z" />
-    <path id="mortar-lip-line" class="ink detail s1" fill="none" d="M46 136 Q128 148 210 136" />
+    <path id="mortar-foot" class="c1 ink" d="M85 200 H171 L175 215 A47 10.81 0 0 1 81 215 Z" />
+    <path id="mortar-bowl" class="c2 ink" d="M33 123 C32 118 40 114 52 110 C70 105 97 102.2 128 102.2 C175.5 102.2 213 111.1 213 122 C213 126.5 210 131 207 136 C201 178 181 200 168 206 C155 211.5 142 213.5 128 213.5 C114 213.5 100 211.5 87 206 C74 200 54 178 48 136 C44 132 35 129 33 123 Z" />
+    <path id="bowl-shade" class="c1" d="M164 146 C185 143 200 138 206 134 C200 176 180 198 167 204 C156 209 144 211.5 132 212 C152 204 166 184 164 146 Z" />
+    <path id="bowl-highlight" class="c3" d="M63 154 C64 151.5 70.5 153 71 155.5 C74.5 174 82.5 188.5 92.5 198 C94.2 199.8 89.2 203.2 87 201.2 C75.5 190.5 66.8 175 63 154 Z" />
+    <path id="mortar-interior" class="c1 ink detail" d="M41.5 122.2 C49.5 112.5 84 105.5 128 105.5 C170 105.5 203.5 113 203.5 122 C203.5 131.5 170 139.2 128 139.2 C84.5 139.2 50.5 132.2 41.5 122.2 Z" />
+    <path id="ground-sample" class="c4 ink detail" d="M70 133 C82 114.5 105 110.5 126 114.5 C146 110.5 169 115.5 182 133 C167 138.2 148 140 128 140 C108 140 87 138.2 70 133 Z" />
+    <path id="ground-sample-shade" class="c5" d="M124 118 C144 114.5 166 119 179 133 C165 138 146 139.8 128 139.8 C122 139.8 118 139.2 114 138.5 C126 134 128 125 124 118 Z" />
+    <path id="pestle-body" class="c2 ink" d="M103 130 C118 112 142 86 160 66 C166 59 171 50 177 44 C186 35 200 35 208.5 43.5 C217 52 217 66 207.5 74.5 C201 80.5 192 84.5 184 91 C168 104 152 121 139 137.5 C127 139.5 114 138.5 103 130 Z" />
+    <path id="pestle-shade" class="c1" d="M133 137.5 C148 120 165 102 182 88 C191 81 200 77 206 71.5 C214 64 214.5 52 208.5 44.5 C215.5 53 215.5 65.5 207 73.5 C200.5 79.5 191.5 83.5 183.5 90 C167.5 103 151.5 120.5 138.5 137 Z" />
+    <path id="pestle-highlight" class="c3" d="M132 103 C148 86 164 68 179 51 C182.5 47 187.5 50 184 54 C169 71 153 89 137 106 C134.5 108.5 130 105.5 132 103 Z" />
+    <path id="pestle-collar" class="ink detail s1" fill="none" d="M161 65 Q174 74 185 88" />
+    <path id="mortar-rim" class="c2 ink detail" d="M33 123 C37 128.5 44.5 131.5 48.5 134.5 C66 142.2 95.5 146 128 146 C173.5 146 208.5 137.2 212.8 122.5 C214 127.5 211 132.8 206.5 136.5 C195 146.5 165 151.5 128 151.5 C91.5 151.5 61 146.5 47.5 137.5 C39.5 133.5 33.5 129.5 33 123 Z" />
   </g>
 </svg>

@@ -13,51 +13,67 @@
     "liquid-nitrogen"
   ],
   "description": {
-    "biology": "Pure 2D front elevation of a **vacuum-insulated aluminum cryogenic liquid nitrogen (LN2) Dewar tank** used for instantaneous snap-freezing of plant tissues (`-196°C`) prior to RNA, protein, or metabolite extraction: an **insulated neck plug** (`insulated-plug`) and dual arched **carrying handles** (`handle-left`, `handle-right`) surmount a domed **Dewar tank** (`dewar-tank`) seated on a protective **rubber base bumper** (`dewar-base-bumper`) and marked with a cryogenic **LN2 band** (`cryo-band`, `cryo-emblem`, `ln2-label`).",
+    "biology": "Sleek 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a **vacuum-insulated brushed-aluminum cryogenic liquid nitrogen (LN2) Dewar tank** (`-196°C`): a 3/4 **insulated neck plug** (`insulated-plug`, `plug-top`), elliptical **neck collar** (`neck-collar`, `neck-collar-top`), and curved tubular **carrying handles** (`handle-left`, `handle-right`) surmount a brushed-metal domed **Dewar canister** (`dewar-tank`, `tank-metal-shade`, `shoulder-seam`, `tank-highlights`) seated inside a shock-absorbing **rubber base bumper** (`dewar-base-bumper`) and encircled by a 3D-shaded cryogenic **LN2 band** (`cryo-band`, `cryo-band-shade`, `cryo-emblem`, `ln2-label`).",
     "parts": {
-      "insulated-plug": "Insulated high-density foam neck stopper sealing the Dewar.",
-      "neck-collar": "Reinforced aluminum neck ring.",
-      "handle-left": "Left arched carrying handle.",
-      "handle-right": "Right arched carrying handle.",
-      "dewar-tank": "Double-walled vacuum-insulated aluminum cryogenic vessel.",
-      "cryo-band": "Horizontal cryogenic identification stripe.",
-      "cryo-emblem": "Six-ray cryogenic frost emblem.",
+      "handle-left": "Left sculpted curved tubular carrying handle.",
+      "handle-right": "Right sculpted curved tubular carrying handle.",
+      "dewar-tank": "Double-walled 3/4 vacuum-insulated aluminum cryogenic canister.",
+      "tank-metal-shade": "Vertical brushed-aluminum cylindrical shadow panel along the right tank wall.",
+      "shoulder-seam": "Curved elliptical weld seam along the domed shoulder.",
+      "cryo-band": "Perspective-curved horizontal cryogenic identification stripe.",
+      "cryo-band-shade": "Right-side cylindrical shadow band across the cryogenic stripe.",
+      "tank-highlights": "Split flat brushed-aluminum metallic sheen strips.",
+      "cryo-emblem": "Six-ray cryogenic frost emblem (`cryo-axis-1`..`3`).",
       "ln2-label": "Bold editable `LN2` liquid nitrogen designation.",
-      "dewar-base-bumper": "Shock-absorbing lower protective foot ring."
+      "dewar-base-bumper": "Curved 3/4 shock-absorbing lower protective rubber foot ring.",
+      "neck-collar": "Reinforced cylindrical aluminum neck collar.",
+      "neck-collar-top": "Elliptical top surface of the neck collar.",
+      "insulated-plug": "Insulated high-density foam cryogenic neck stopper.",
+      "plug-top": "Elliptical top cap of the cryogenic neck plug."
     },
-    "scope": "Laboratory liquid-nitrogen Dewar tank for tissue snap-freezing workflows. Pairs directly with `mortar-pestle`, `microcentrifuge-tube`, and `spin-column`."
+    "scope": "Laboratory 3/4 liquid-nitrogen Dewar tank for tissue snap-freezing workflows. Pairs directly with `mortar-pestle`, `microcentrifuge-tube`, and `spin-column`."
   },
   "palettes": [
     {
       "id": "aluminum-cryo-dewar",
       "name": "Brushed Aluminum & Cryo-Blue LN2 Dewar Palette",
-      "rationale": "Classic spun-aluminum Dewar body (#f1f5f9), icy-blue cryogenic identification band (#bae6fd / #0284c7), dark slate protective bumper and handles (#475569 / #64748b), and crisp dark `LN2` lettering.",
+      "rationale": "Canonical Mineral tokens: brushed spun-aluminum canister (`neutral-1`/`2`), icy-blue cryogenic band and plug (`blue-2`/`3`/`4`), slate handles and bumper (`neutral-4`), and dark `LN2` lettering.",
       "fills": {
-        "dewar-tank": "#f1f5f9",
-        "shoulder-seam": "#94a3b8",
-        "neck-collar": "#cbd5e1",
-        "insulated-plug": "#3b82f6",
-        "handle-left": "#64748b",
-        "handle-right": "#64748b",
-        "dewar-base-bumper": "#475569",
-        "cryo-band": "#bae6fd",
-        "cryo-emblem": "#0284c7"
+        "handle-left": "#606b76",
+        "handle-right": "#606b76",
+        "dewar-tank": "#ebedef",
+        "tank-metal-shade": "#cbcfd2",
+        "shoulder-seam": "#9da3aa",
+        "cryo-band": "#c0cedd",
+        "cryo-band-shade": "#89a1bd",
+        "tank-highlights": "#ffffff",
+        "cryo-emblem": "#4b698b",
+        "dewar-base-bumper": "#606b76",
+        "neck-collar": "#cbcfd2",
+        "neck-collar-top": "#ebedef",
+        "insulated-plug": "#89a1bd",
+        "plug-top": "#c0cedd"
       }
     },
     {
       "id": "white-clinical-dewar",
       "name": "Enamel-White & Cobalt Cryo Dewar Palette",
-      "rationale": "Clean enamel-white lab finish (#ffffff) with cobalt-blue plug and band (#dbeafe / #2563eb).",
+      "rationale": "Clean enamel-white finish (`#ffffff`/`#ebedef`) with pale-ice band (`blue-1`/`2`) and deep cobalt stopper (`blue-4`/`3`).",
       "fills": {
+        "handle-left": "#9da3aa",
+        "handle-right": "#9da3aa",
         "dewar-tank": "#ffffff",
-        "shoulder-seam": "#94a3b8",
-        "neck-collar": "#e2e8f0",
-        "insulated-plug": "#2563eb",
-        "handle-left": "#94a3b8",
-        "handle-right": "#94a3b8",
-        "dewar-base-bumper": "#334155",
-        "cryo-band": "#dbeafe",
-        "cryo-emblem": "#2563eb"
+        "tank-metal-shade": "#ebedef",
+        "shoulder-seam": "#9da3aa",
+        "cryo-band": "#e7edf3",
+        "cryo-band-shade": "#c0cedd",
+        "tank-highlights": "#ffffff",
+        "cryo-emblem": "#4b698b",
+        "dewar-base-bumper": "#606b76",
+        "neck-collar": "#cbcfd2",
+        "neck-collar-top": "#ebedef",
+        "insulated-plug": "#4b698b",
+        "plug-top": "#89a1bd"
       }
     }
   ],

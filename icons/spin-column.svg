@@ -9,24 +9,28 @@
     .detail { stroke-width:1 }
   </style>
   <g id="spin-column">
-    <path id="collection-tube" class="fill ink" d="M84 66 H172 V190 C172 214 152 230 128 230 C104 230 84 214 84 190 Z" />
-    <path id="filtrate-meniscus" class="ink detail" fill="none" d="M86 196 Q128 191 170 196" />
-    <path id="filtrate-liquid" class="fill-accent ink" d="M86 196 Q128 202 170 196 C168 216 150 230 128 230 C106 230 88 216 86 196 Z" />
-    <rect id="collection-rim" class="fill-accent ink" x="78" y="62" width="100" height="8" rx="3" />
-    <path id="column-cap-hinge" class="ink" fill="none" d="M84 50 C78 44 79 34 86 32" />
-    <path id="column-cap" class="fill-accent ink" d="M88 26 H134 C138 26 140 29 140 32 V36 C140 39 138 40 134 40 H90 C86 40 84 38 84 34 V30 C84 27 86 26 88 26 Z" />
-    <rect id="column-cap-plug" class="fill-deep ink detail" x="96" y="40" width="32" height="5" rx="2" />
-    <path id="column-body" class="fill ink" d="M94 58 H162 V146 C162 154 154 160 144 162 L136 180 H120 L112 162 C102 160 94 154 94 146 Z" />
-    <path id="lysate-meniscus" class="ink detail" fill="none" d="M96 96 Q128 91 160 96" />
-    <path id="lysate-liquid" class="fill-accent ink" d="M96 96 Q128 102 160 96 V136 H96 Z" />
-    <rect id="silica-membrane" class="fill ink" x="96" y="136" width="64" height="12" rx="2" />
+    <path id="collection-tube" class="fill ink" d="M93 70 H171 V190 C171 215 154 230 132 230 C110 230 93 215 93 190 Z" />
+    <path id="collection-shade" class="fill-accent" d="M161.5 76 H169.8 V190 C169.8 213 152 227 136 228.5 C146 224 161.5 210 161.5 190 Z" />
+    <path id="filtrate-liquid" class="fill-accent ink detail" d="M96.6 196 C96.6 215 113 226.4 132 226.4 C151 226.4 167.4 215 167.4 196 A35.4 8.14 0 0 1 96.6 196 Z" />
+    <ellipse id="filtrate-meniscus" class="fill ink detail" cx="132" cy="196" rx="35.4" ry="8.14" />
+    <path id="elution-droplet" class="fill-accent ink detail" d="M132 178.5 C136.4 184.5 136.4 190.5 132 190.5 C127.6 190.5 127.6 184.5 132 178.5 Z" />
+    <path id="column-cap-hinge" class="fill-accent ink detail" d="M89 65 C79 63 74.5 55.5 76.5 46.5 L81.2 48 C79.8 54.5 83 59.5 89.5 61 Z" />
+    <path id="column-cap" class="fill-accent ink detail" d="M68 52 L72.5 56.5 C77 61 88.5 58 98 50 C107.5 42 112 31.5 107.5 27 L103 23 C107.5 27.5 103 38 93.5 46 C84 54 72.5 56.5 68 52 Z" />
+    <path id="column-cap-top" class="fill ink detail" d="M68 52 C63.5 47.5 68 37 77.5 29 C87 21 98.5 18.5 103 23 C107.5 27.5 103 38 93.5 46 C84 54 72.5 56.5 68 52 Z" />
+    <path id="column-cap-plug" class="fill-deep ink detail" d="M78.5 52 C76.5 49.5 79.5 42.5 86 37.3 C92.5 32 99.5 30.5 101.8 33.3 L105 37.5 C107 40 103.5 46.5 97 51.7 C90.5 57 83.5 58.3 81.5 55.7 Z" />
+    <path id="column-body" class="fill ink detail" d="M103 66 H161 V144 C161 154 150 160 141.5 162 L138.5 174 A6.5 1.5 0 0 1 125.5 174 L122.5 162 C114 160 103 154 103 144 Z" />
+    <path id="lysate-liquid" class="fill-accent ink detail" d="M105.4 102 V131 A26.6 6.12 0 0 0 158.6 131 V102 A26.6 6.12 0 0 1 105.4 102 Z" />
+    <ellipse id="lysate-meniscus" class="fill ink detail" cx="132" cy="102" rx="26.6" ry="6.12" />
+    <path id="silica-membrane" class="fill ink detail" d="M105.4 131 V141.5 A26.6 6.12 0 0 0 158.6 141.5 V131 A26.6 6.12 0 0 1 105.4 131 Z" />
     <g id="membrane-pores">
-      <line id="pore-1" class="ink detail" x1="104" y1="142" x2="112" y2="142" />
-      <line id="pore-2" class="ink detail" x1="118" y1="142" x2="126" y2="142" />
-      <line id="pore-3" class="ink detail" x1="132" y1="142" x2="140" y2="142" />
-      <line id="pore-4" class="ink detail" x1="146" y1="142" x2="152" y2="142" />
+      <path id="pore-1" class="ink detail" fill="none" d="M112 140.23 Q116 141.23 120 141.66" />
+      <path id="pore-2" class="ink detail" fill="none" d="M126 142.16 Q130 142.37 134 142.3" />
+      <path id="pore-3" class="ink detail" fill="none" d="M140 142.03 Q144 141.76 148 141.09" />
     </g>
-    <rect id="retaining-ring" class="fill-deep ink detail" x="98" y="148" width="60" height="6" rx="2" />
-    <rect id="column-flange" class="fill-deep ink" x="78" y="50" width="100" height="10" rx="3" />
+    <path id="retaining-ring" class="fill-deep ink detail" d="M106.2 141.5 V146.5 A25.8 5.93 0 0 0 157.8 146.5 V141.5 A25.8 5.93 0 0 1 106.2 141.5 Z" />
+    <ellipse id="column-flange-top" class="fill-accent ink detail" cx="132" cy="62.0" rx="43" ry="9.89" />
+    <ellipse id="column-cavity" class="fill ink detail" cx="132" cy="62.0" rx="33" ry="7.59" />
+    <path id="column-flange" class="fill-deep ink detail" d="M89 62 V72.5 A43 9.89 0 0 0 175 72.5 V62 A43 9.89 0 0 1 89 62 Z" />
+    <path id="glass-highlight" class="fill" d="M98 84 C98 82.2 102 82.4 102 84.2 V186 C102 187.8 98 187.8 98 186 Z" />
   </g>
 </svg>

@@ -9,13 +9,20 @@
     .detail { stroke-width:1 }
   </style>
   <g id="culture-jar-plant">
-    <path id="jar-body" class="fill ink" d="M68 62 H188 C191 62 192 65 192 68 V218 C192 225 186 230 179 230 H77 C70 230 64 225 64 218 V68 C64 65 65 62 68 62 Z" />
-    <path id="agar-meniscus" class="ink detail" fill="none" d="M66 170 Q128 164 190 170" />
-    <path id="ms-agar-bed" class="fill-accent ink" d="M64 170 Q128 176 192 170 V218 C192 225 186 230 179 230 H77 C70 230 64 225 64 218 Z" />
-    <line id="jar-bevel-left" class="ink detail" x1="76" y1="76" x2="76" y2="158" />
-    <line id="jar-bevel-right" class="ink detail" x1="180" y1="76" x2="180" y2="158" />
-    <path id="jar-lid" class="fill-accent ink" d="M66 34 H190 C195 34 198 38 198 43 V64 H58 V43 C58 38 61 34 66 34 Z" />
-    <line id="lid-seam" class="ink detail" x1="60" y1="54" x2="196" y2="54" />
-    <rect id="filter-vent" class="fill ink" x="108" y="26" width="40" height="8" rx="3" />
+    <path id="jar-body" class="fill ink" d="M75 62 H181 V74 C181 82 192 84 192 98 V210 C192 222.5 162 227.5 128 227.5 C94 227.5 64 222.5 64 210 V98 C64 84 75 82 75 74 Z" />
+    <path id="jar-shade" class="fill-accent" d="M177 98 C177 86 171 82 171 74 H179.8 C179.8 82 190.8 84 190.8 98 V210 C190.8 220 162 225 144 226 C162 222 177 217 177 210 Z" />
+    <path id="ms-agar-bed" class="fill-accent ink detail" d="M68.2 166 V208.5 C68.2 219 97 223.4 128 223.4 C159 223.4 187.8 219 187.8 208.5 V166 A59.8 13.75 0 0 1 68.2 166 Z" />
+    <path id="agar-shade" class="fill-deep" d="M173.3 174.98 A59.8 13.75 0 0 0 187.8 166 V208.5 C187.8 219 159 223.4 140 223.2 C158 220 173.3 215 173.3 208.5 Z" />
+    <ellipse id="agar-meniscus" class="fill ink detail" cx="128" cy="166" rx="59.8" ry="13.75" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-upper" class="fill" d="M75 100 C75.5 91 81 86 88 81.5 C89.8 80.5 91.5 82.5 89.8 83.8 C84 88 81.2 92.5 81.2 100 V150.5 C81.2 152.8 75 152.8 75 150.5 Z" />
+      <path id="glass-highlight-lower" class="fill" d="M75 184 C75 181.6 81.2 182 81.2 184.5 V208.5 C81.2 211 75 210 75 207.5 Z" />
+    </g>
+    <path id="jar-neck-ring" class="fill-accent ink detail" d="M73 62 V70 A55 12.65 0 0 0 183 70 V62 A55 12.65 0 0 1 73 62 Z" />
+    <path id="jar-lid" class="fill-accent ink" d="M69 41 V62.5 A59 13.57 0 0 0 187 62.5 V41 A59 13.57 0 0 1 69 41 Z" />
+    <path id="lid-seam" class="ink detail" fill="none" d="M71 59 A59 13.57 0 0 0 185 59" />
+    <ellipse id="lid-top" class="fill ink detail" cx="128" cy="41.0" rx="59" ry="13.57" />
+    <path id="filter-vent-ring" class="fill-accent ink detail" d="M107.5 36.5 V40.5 A20.5 4.71 0 0 0 148.5 40.5 V36.5 A20.5 4.71 0 0 1 107.5 36.5 Z" />
+    <ellipse id="filter-vent" class="fill ink detail" cx="128" cy="36.5" rx="20.5" ry="4.71" />
   </g>
 </svg>

@@ -8,48 +8,46 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#cbd5e1 }
-    .c2 { fill:#94a3b8 }
-    .c3 { fill:#f8fafc }
-    .c4 { fill:#bae6fd }
-    .c5 { fill:#f6d878 }
-    .s1 { stroke:#60a5fa }
-    .s2 { stroke:#64748b }
-    .c1.ink { stroke:#3b5779 }
-    .c2.ink { stroke:#334359 }
-    .c3.ink { stroke:#2f5c89 }
-    .c4.ink { stroke:#0079b8 }
-    .c5.ink { stroke:#9a7500 }
+    .c1 { fill:#cbcfd2 }
+    .c2 { fill:#ebedef }
+    .c3 { fill:#9da3aa }
+    .c4 { fill:#c0cedd }
+    .c5 { fill:#89a1bd }
+    .c6 { fill:#e7edf3 }
+    .c7 { fill:#cdb779 }
+    .c8 { fill:#ffffff }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5862 }
+    .c2.ink { stroke:#4c5c6c }
+    .c3.ink { stroke:#3c444d }
+    .c4.ink { stroke:#365678 }
+    .c6.ink { stroke:#365c82 }
+    .c7.ink { stroke:#6a561f }
   </style>
   <g id="microcentrifuge-tube">
-    <!-- Molded integral polypropylene hinge strap flowing seamlessly from rim boss into snap-cap -->
-    <path id="hinge-strap" class="c1 ink" d="M108 77 C86 77 76 68 75 56 L82 54 C83 64 92 71 108 71 Z" />
-
-    <!-- Open flat-top snap-cap with chamfered inner sealing skirt -->
-    <path id="cap-sealing-plug" class="c2 ink" d="M86 58 L120 38 L124 46 C125 48 124 50 122 52 L96 67 C94 68 92 68 90 66 Z" />
-    <path id="snap-cap" class="c1 ink" d="M66 60 L126 25 C129 23 133 24 135 27 L138 32 L74 69 L69 67 C66 66 65 62 66 60 Z" />
-
-    <!-- Translucent polypropylene 1.5 mL tube body with smooth G1 barrel-to-cone taper -->
-    <path id="tube-body" class="c3 ink" d="M110 76 H174 V134 C174 156 160 189 148 216 C145 223 139 223 136 216 C124 189 110 156 110 134 Z" />
-
-    <!-- Rear meniscus waterline rim (1px detail behind liquid surface) -->
-    <path id="meniscus-back" class="ink detail s1" fill="none" d="M110 134 Q142 128 174 134" />
-
-    <!-- Aqueous reaction liquid sitting 100% FLUSH against exact inner/outer conical walls -->
-    <path id="reaction-liquid" class="c4 ink" d="M110 134 Q142 142 174 134 C174 156 160 189 148 216 C145 223 139 223 136 216 C124 189 110 156 110 134 Z" />
-
-    <!-- Centrifuged nucleic-acid / protein pellet nestled flush inside conical tip -->
-    <path id="tip-pellet" class="c5 ink" d="M133 207 Q142 203 151 207 L148 216 C145 223 139 223 136 216 Z" />
-
-    <!-- Molded stepped snap-collar rim + ergonomic right-hand thumb-opener tab -->
-    <path id="tube-collar" class="c1 ink" d="M104 71 C104 69 106 68 108 68 H180 C186 68 190 70 190 73 C190 75 186 76 180 76 H108 C106 76 104 75 104 73 Z" />
-
-    <!-- Crisp etched volumetric graduation marks cleanly along upper barrel wall -->
+    <path id="hinge-strap" class="c1 ink detail" d="M104 80.5 C90 80 80.5 72.5 78.5 61.5 L83.8 59.8 C85.5 68.5 92.5 74.5 104 75.2 Z" />
+    <path id="snap-cap" class="c1 ink detail" d="M70.5 55.5 L75.0 60.8 C80.0 66.8 94.5 65.5 107.5 56.5 C120.5 47.5 127.5 34.5 122.5 28.5 L118.0 23.5 C123.0 29.5 116.0 42.5 103.0 51.5 C90.0 60.5 75.5 61.5 70.5 55.5 Z" />
+    <path id="snap-cap-top" class="c2 ink detail" d="M70.5 55.5 C65.5 49.5 72.5 36.5 85.5 27.5 C98.5 18.5 113.0 17.5 118.0 23.5 C123.0 29.5 116.0 42.5 103.0 51.5 C90.0 60.5 75.5 61.5 70.5 55.5 Z" />
+    <path id="cap-sealing-plug" class="c3 ink detail" d="M83.5 56.5 C80.5 53.0 85.5 44.5 94.5 38.2 C103.5 32.0 113.0 30.8 116.0 34.2 L120.5 40.5 C123.2 44.0 118.2 52.0 109.2 58.2 C100.2 64.5 90.8 65.5 88.0 62.0 Z" />
+    <path id="cap-plug-ring" class="c1 ink detail" d="M88.0 62.0 C85.2 58.5 90.2 50.5 99.2 44.2 C108.2 38.0 117.8 37.0 120.5 40.5 C123.2 44.0 118.2 52.0 109.2 58.2 C100.2 64.5 90.8 65.5 88.0 62.0 Z" />
+    <path id="tube-body" class="c2 ink" d="M107.5 80 H168.5 V136 C168.5 160 156 194 144 224 C140.8 229.5 135.2 229.5 132 224 C120 194 107.5 160 107.5 136 Z" />
+    <path id="tube-shade" class="c1" d="M160 84 H167.3 V136 C167.3 159 154.5 192 142.8 222 C140.8 225.5 139 225 140.2 222 C150 192 160 159 160 136 Z" />
+    <path id="reaction-liquid" class="c4 ink detail" d="M111 134 V136 C111 158 122.4 191.5 133.6 220.8 C136 225.2 140 225.2 142.4 220.8 C153.6 191.5 165 158 165 136 V134 A27 6.21 0 0 1 111 134 Z" />
+    <path id="liquid-shade" class="c5" d="M156.8 139.5 A27 6.21 0 0 0 165 134.5 V136 C165 158 153.6 191.5 142.4 220.8 C140.2 224.2 138.5 224.5 139.8 221 C149.2 191 156.8 158 156.8 139.5 Z" />
+    <ellipse id="liquid-meniscus" class="c6 ink detail" cx="138" cy="134" rx="27" ry="6.21" />
+    <path id="tip-pellet" class="c7 ink detail" d="M128.2 207 C133 202.8 143 202.8 147.8 207 C145.8 213 143.8 217.5 142.4 220.8 C140 225.2 136 225.2 133.6 220.8 C132.2 217.5 130.2 213 128.2 207 Z" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-upper" class="c8" d="M114 94 C114 92 118.2 92.3 118.2 94.3 V123 C118.2 125 114 125 114 123 Z" />
+      <path id="glass-highlight-lower" class="c8" d="M114 145.5 C114 143.5 118.2 143.8 118.2 145.8 C119.2 161 124 178 129.2 193 C130 195 126.2 196 125.2 194 C119.8 178.5 114 161 114 145.5 Z" />
+    </g>
+    <path id="tube-collar-top" class="c2 ink detail" d="M103.5 78 C103.5 67.53 168.36 67.53 174 75.5 L185 76 C189 76.2 189 81.2 184.5 81.5 L172.5 82 C167.5 88.71 103.5 88.47 103.5 78 Z" />
+    <ellipse id="tube-cavity" class="c1 ink detail" cx="138" cy="78" rx="28.5" ry="6.56" />
+    <path id="tube-collar" class="c1 ink detail" d="M103.5 78 A34.5 7.94 0 0 0 172.5 78 L184.5 78.2 C187.7 78.2 187.7 82.6 184 82.8 L172 83.4 A34.5 7.94 0 0 1 103.5 83.4 Z" />
     <g id="graduation-marks">
-      <line id="grad-mark-1" class="ink detail s2" x1="154" y1="92" x2="166" y2="92" />
-      <line id="grad-mark-2" class="ink detail s2" x1="158" y1="104" x2="166" y2="104" />
-      <line id="grad-mark-3" class="ink detail s2" x1="154" y1="116" x2="166" y2="116" />
-      <line id="grad-mark-4" class="ink detail s2" x1="158" y1="126" x2="166" y2="126" />
+      <path id="grad-mark-1" class="ink detail s1" fill="none" d="M152.5 104.17 Q158 103.58 163.5 101.85" />
+      <path id="grad-mark-2" class="ink detail s1" fill="none" d="M156.5 115.58 Q160 115 163.5 113.85" />
+      <path id="grad-mark-3" class="ink detail s1" fill="none" d="M152.5 128.17 Q158 127.58 163.5 125.85" />
+      <path id="grad-mark-4" class="ink detail s1" fill="none" d="M152 153.84 Q157 153.29 162 151.74" />
     </g>
   </g>
 </svg>

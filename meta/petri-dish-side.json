@@ -12,38 +12,71 @@
     "petri-plate-profile"
   ],
   "description": {
-    "biology": "Pure 2D vertical side-profile cutaway of a **sterile Petri dish** matched directly with `petri-dish-top`: a wider overhanging clear **upper lid** (`dish-lid`) vents cleanly over a flat-bottomed **base dish** (`dish-base`) poured with a solidified horizontal **agar medium layer** (`agar-layer`, `agar-surface`), leaving clear sterile headspace for colonies, callus, or agar-grown seedlings.",
+    "biology": "Crystal-clear see-through 3/4 oblique view of a **sterile Petri dish** matched with `petri-dish-top`: a transparent overhanging clear polystyrene **upper lid** (`dish-lid-body`, `lid-top-rim`, `lid-lower-rim`) vents cleanly over a cylindrical **base dish** (`dish-base`, `base-top-rim`, `glass-highlights`) revealing the entire gleaming unbroken elliptical **agar medium surface** (`agar-layer`, `agar-shade`, `agar-surface`, `agar-highlight`) ready to seat colonies, callus, or seedlings.",
     "parts": {
-      "dish-base": "Flat-bottomed clear lower Petri dish container.",
-      "agar-surface": "Rear surface contour of the solidified agar slab.",
-      "agar-layer": "Poured solid nutrient agar bed (MS, LB, or PDA medium).",
-      "dish-lid": "Single-piece overhanging clear upper lid creating a sterile gas-exchange gap."
+      "dish-lid-body": "Clear overhanging polystyrene upper Petri dish enclosure.",
+      "dish-base": "Inner clear lower Petri dish base cylinder.",
+      "agar-layer": "Poured solid nutrient agar disc (MS, LB, or PDA medium).",
+      "agar-shade": "Curved right-side depth shading along the poured agar cylinder.",
+      "agar-surface": "Full unobstructed 3/4 elliptical top plane of the solidified agar slab.",
+      "agar-highlight": "Subtle gleaming crescent reflection across the smooth agar surface.",
+      "lid-top-rim": "Upper transparent elliptical rim edge of the overhanging Petri lid.",
+      "base-top-rim": "Inner rim contour of the lower dish visible through the clear lid.",
+      "lid-lower-rim": "Front curved skirt edge of the transparent lid.",
+      "glass-highlights": "Split flat specular reflection strips on lid and lower dish (`glass-highlight-lid`, `glass-highlight-base`)."
     },
-    "scope": "Matched side-profile companion to `petri-dish-top`. Ideal for stacking plates or seating seedlings/colonies on agar."
+    "scope": "Matched 3/4 side-profile companion to `petri-dish-top`. Ideal for stacking plates or seating seedlings/colonies on agar."
   },
   "palettes": [
     {
-      "id": "natprot-petri-sky",
-      "name": "Nat. Protocols Clear Dish & Sky Agar Palette",
-      "rationale": "Exact palette match to `petri-dish-top`: clear polystyrene dish (#f8fafc), cool-slate lid (#e2e8f0), and translucent sky-blue agar slab (#bae6fd / #60a5fa).",
+      "id": "mineral-petri-sky",
+      "name": "Mineral Clear Dish & Sky Agar Palette",
+      "rationale": "Canonical Mineral tokens: transparent clear polystyrene (`neutral-1` `#ebedef`, crisp `neutral-4`/`3` inner glass rims) revealing sky-blue agar (`blue-2`/`3`/`1`).",
       "fills": {
-        "dish-base": "#f8fafc",
-        "agar-surface": "#60a5fa",
-        "agar-layer": "#bae6fd",
-        "dish-lid": "#e2e8f0",
-        "lid-edge-line": "#94a3b8"
+        "dish-lid-body": "#ebedef",
+        "dish-base": "#ebedef",
+        "agar-layer": "#c0cedd",
+        "agar-shade": "#89a1bd",
+        "agar-surface": "#e7edf3",
+        "agar-highlight": "#ffffff",
+        "lid-top-rim": "#606b76",
+        "base-top-rim": "#9da3aa",
+        "lid-lower-rim": "#606b76",
+        "glass-highlights": "#ffffff"
       }
     },
     {
       "id": "lb-amber-agar",
-      "name": "Warm Amber LB / MS-Sucrose Agar Palette",
-      "rationale": "Classic translucent pale amber LB or MS plant-culture agar (#fde68a / #d97706).",
+      "name": "Warm Golden LB / MS-Sucrose Agar Palette",
+      "rationale": "Classic translucent pale-gold LB or YPD agar medium (`yellow-2`/`3`/`1`).",
       "fills": {
-        "dish-base": "#f8fafc",
-        "agar-surface": "#d97706",
-        "agar-layer": "#fde68a",
-        "dish-lid": "#e2e8f0",
-        "lid-edge-line": "#94a3b8"
+        "dish-lid-body": "#ebedef",
+        "dish-base": "#ebedef",
+        "agar-layer": "#e7dab6",
+        "agar-shade": "#cdb779",
+        "agar-surface": "#f7f2e3",
+        "agar-highlight": "#ffffff",
+        "lid-top-rim": "#606b76",
+        "base-top-rim": "#9da3aa",
+        "lid-lower-rim": "#606b76",
+        "glass-highlights": "#ffffff"
+      }
+    },
+    {
+      "id": "ms-mint-plant-agar",
+      "name": "Mint Plant MS Tissue-Culture Agar Palette",
+      "rationale": "Translucent pale-mint Murashige-Skoog plant agar (`green-2`/`3`/`1`) aligned with `culture-jar-plant`.",
+      "fills": {
+        "dish-lid-body": "#ebedef",
+        "dish-base": "#ebedef",
+        "agar-layer": "#c1dcc9",
+        "agar-shade": "#8bbb9a",
+        "agar-surface": "#e8f3eb",
+        "agar-highlight": "#ffffff",
+        "lid-top-rim": "#606b76",
+        "base-top-rim": "#9da3aa",
+        "lid-lower-rim": "#606b76",
+        "glass-highlights": "#ffffff"
       }
     }
   ],
