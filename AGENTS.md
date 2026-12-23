@@ -121,7 +121,7 @@ These rules are enforced or relied on by `scripts/sync_repo.py` and by `index.ht
 - **Open strokes**:
   - A `<g>` containing only open `fill="none"` paths (`root-hairs`, `acyl-tails`) takes its group hex as stroke color.
   - An open stroke that shares a `<g>` with filled siblings must be targeted by its own `#id`.
-- **Geometry**: all `d`, `cx`, `cy`, `r`, `rx`, `ry`, `x`, `y`, `x1`, `y1`, `x2`, `y2`, `width`, `height` values are integers, except faithful restorations (`provenance` handling `faithful-restoration`), which may use up to 2 decimal places so short source curves, stroke outlines, and blend-band edges stay smooth (`scripts/sync_repo.py` enforces this per icon; the MCP validator accepts up to 2 decimals in any SVG it is given). No `scale()`. `translate()` is allowed only in multi-tile exports.
+- **Geometry**: all `d`, `cx`, `cy`, `r`, `rx`, `ry`, `x`, `y`, `x1`, `y1`, `x2`, `y2`, `width`, `height` values are integers, except `plants-crops`, `plant-anatomy`, `labware`, and faithful restorations (`provenance` handling `faithful-restoration`), which may use up to 2 decimal places so fine botanical contours, smooth vessel rims/menisci, short source curves, stroke outlines, and blend-band edges stay smooth (`scripts/sync_repo.py` enforces this per icon; the MCP validator accepts up to 2 decimals in any SVG it is given). No `scale()`. `translate()` is allowed only in multi-tile exports.
 - **Tiling metadata**: tileable strips declare `meta.tiling` and follow the port coordinates in `DESIGN.md` §10.
 
 ## Design Migration Status

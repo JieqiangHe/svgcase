@@ -13,39 +13,59 @@
     "solution-vessel"
   ],
   "description": {
-    "biology": "Pure 2D vertical side-profile schematic of a **Griffin low-form borosilicate laboratory beaker**: a rolled top **rim** with a left-projecting pouring spout (`beaker-rim`), straight cylindrical **beaker body** (`beaker-body`), right-aligned etched **graduation marks** (`graduation-marks`), and wall-to-wall aqueous **liquid** (`beaker-liquid`) topped by a concave **meniscus** (`meniscus-back`).",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a **Griffin low-form borosilicate laboratory beaker**: a rolled open elliptical **rim** with a left-projecting pouring spout (`beaker-rim`, `beaker-cavity`), clear cylindrical **beaker body** with thick curved base (`beaker-body`), split stroke-free borosilicate **glass highlights** (`glass-highlights`), curved right-side etched **graduation marks** (`graduation-marks`), and aqueous **liquid** (`beaker-liquid`) topped by a luminous unbroken elliptical **meniscus** (`liquid-meniscus`).",
     "parts": {
-      "beaker-body": "Clear flat-bottomed borosilicate glass beaker vessel with left pouring lip.",
-      "beaker-rim": "Rolled upper glass rim and pouring spout lip.",
-      "meniscus-back": "Rear concave meniscus waterline arc.",
-      "beaker-liquid": "Flush wall-to-wall aqueous reagent, buffer, or extract.",
-      "graduation-marks": "Etched vertical graduation spine and five volumetric ticks without numerals."
+      "beaker-body": "Clear 3/4 cylindrical borosilicate glass beaker vessel with left pouring lip and curved base.",
+      "beaker-cavity": "Open elliptical top mouth interior behind the front glass lip.",
+      "beaker-rim": "Rolled front upper glass rim and pouring spout edge.",
+      "beaker-liquid": "Aqueous reagent, buffer, or extract resting cleanly inside the borosilicate walls and base.",
+      "liquid-meniscus": "Unbroken elliptical top aqueous meniscus surface matching the vessel's 3/4 projection.",
+      "glass-highlights": "Split flat stroke-free vertical borosilicate reflection band (`glass-highlight-upper`, `glass-highlight-lower`).",
+      "graduation-marks": "Curved etched graduation spine and seven alternating volumetric ticks (`grad-mark-1`..`7`)."
     },
-    "scope": "Standard graduated beaker harmonized with `flask-erlenmeyer` and `reagent-bottle` for solution prep and assay schematics."
+    "scope": "Standard 3/4 graduated beaker harmonized in projection (`ry/rx = 0.23`) and Mineral tokens with `flask-erlenmeyer` and `reagent-bottle` for solution-prep and assay figures."
   },
   "palettes": [
     {
-      "id": "natprot-labware-beaker",
-      "name": "Nat. Protocols Clear Glass & Sky Buffer Palette",
-      "rationale": "Matches `flask-erlenmeyer` palette: clear glass (#f8fafc), frosted slate rim (#cbd5e1), sky-blue aqueous solution (#bae6fd) with cobalt meniscus (#60a5fa), and slate ticks (#64748b).",
+      "id": "mineral-glass-sky-buffer",
+      "name": "Mineral Clear Glass & Sky Buffer Palette",
+      "rationale": "Uses canonical Mineral tokens harmonized with `flask-erlenmeyer` and `reagent-bottle`: borosilicate glass (`neutral-1` `#ebedef`, interior cavity `neutral-2` `#cbcfd2`, white highlights `#ffffff`), aqueous buffer (`blue-2` `#c0cedd` body, `blue-1` `#e7edf3` elliptical meniscus), and slate graduation marks (`neutral-4` `#606b76`).",
       "fills": {
-        "beaker-body": "#f8fafc",
-        "beaker-rim": "#cbd5e1",
-        "meniscus-back": "#60a5fa",
-        "beaker-liquid": "#bae6fd",
-        "graduation-marks": "#64748b"
+        "beaker-body": "#ebedef",
+        "beaker-cavity": "#cbcfd2",
+        "beaker-rim": "#ebedef",
+        "beaker-liquid": "#c0cedd",
+        "liquid-meniscus": "#e7edf3",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
       }
     },
     {
       "id": "chlorophyll-extract-beaker",
       "name": "Plant Extract Emerald Solution Palette",
-      "rationale": "Translucent botanical green extract (#bbf7d0 / #4ade80) for plant pigment or leaf-homogenate workflows.",
+      "rationale": "Botanical green extract (`green-2` `#c1dcc9` body, `green-1` `#e8f3eb` meniscus) for leaf-homogenate and pigment assays.",
       "fills": {
-        "beaker-body": "#f8fafc",
-        "beaker-rim": "#cbd5e1",
-        "meniscus-back": "#4ade80",
-        "beaker-liquid": "#bbf7d0",
-        "graduation-marks": "#64748b"
+        "beaker-body": "#ebedef",
+        "beaker-cavity": "#cbcfd2",
+        "beaker-rim": "#ebedef",
+        "beaker-liquid": "#c1dcc9",
+        "liquid-meniscus": "#e8f3eb",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
+      }
+    },
+    {
+      "id": "nutrient-broth-beaker",
+      "name": "Golden Nutrient Broth & Buffer Palette",
+      "rationale": "Warm golden culture broth (`yellow-2` `#e7dab6` body, `yellow-1` `#f7f2e3` meniscus) for LB/YPD media preparation.",
+      "fills": {
+        "beaker-body": "#ebedef",
+        "beaker-cavity": "#cbcfd2",
+        "beaker-rim": "#ebedef",
+        "beaker-liquid": "#e7dab6",
+        "liquid-meniscus": "#f7f2e3",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
       }
     }
   ],

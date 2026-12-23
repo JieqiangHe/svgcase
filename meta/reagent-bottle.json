@@ -13,50 +13,57 @@
     "glass-bottle"
   ],
   "description": {
-    "biology": "Pure 2D vertical front elevation of a standard **GL45 borosilicate laboratory reagent/media bottle**: a ribbed polypropylene **screw cap** (`screw-cap`, `cap-ribs`) and anti-drip **pouring ring** (`pouring-ring`) seal a curved-shoulder **bottle body** (`bottle-body`) featuring etched volumetric **graduation marks** (`graduation-marks`), a frosted **writing label** (`bottle-label`), and aqueous sterile **buffer or growth medium** (`bottle-liquid`).",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of a standard **GL45 borosilicate laboratory reagent/media bottle**: a 3/4 ribbed polypropylene **screw cap** (`screw-cap`, `cap-top`, `cap-ribs`) and curved anti-drip **pouring ring** (`pouring-ring`) seal a curved-shoulder borosilicate **bottle body** (`bottle-body`) featuring split stroke-free **glass highlights** (`glass-highlights`), perspective-curved volumetric **graduation marks** (`graduation-marks`), a curved cylindrical **writing label** (`bottle-label`, `label-lines`), and sterile aqueous **buffer or growth medium** (`bottle-liquid`, `liquid-meniscus`).",
     "parts": {
-      "screw-cap": "Iconic ribbed GL45 autoclavable polypropylene screw cap.",
-      "cap-ribs": "Vertical knurled grip ridges on the screw cap.",
-      "pouring-ring": "Anti-drip polypropylene collar below the cap.",
-      "bottle-body": "Clear borosilicate glass media bottle with curved shoulders.",
-      "meniscus-back": "Rear concave liquid meniscus arc.",
-      "bottle-liquid": "Sterile aqueous buffer, stock reagent, or MS/LB growth medium.",
-      "bottle-label": "Frosted rectangular glass labeling field.",
-      "graduation-marks": "Five right-aligned volumetric graduation ticks."
+      "bottle-body": "Clear 3/4 cylindrical borosilicate glass media bottle with curved Duran shoulders and curved base.",
+      "bottle-liquid": "Sterile aqueous buffer, stock reagent, or MS/LB growth medium inside the glass walls.",
+      "liquid-meniscus": "Unbroken elliptical top liquid meniscus surface matching the bottle's 3/4 projection.",
+      "glass-highlights": "Split flat stroke-free borosilicate reflection bands (`glass-highlight-upper`, `glass-highlight-lower`).",
+      "bottle-label": "Perspective-curved frosted labeling field wrapping the front-left glass wall.",
+      "label-lines": "Three curved schematic writing lines (`label-line-1`..`3`) across the label.",
+      "graduation-marks": "Five perspective-curved right-side volumetric ticks (`grad-mark-1`..`5`).",
+      "pouring-ring": "Curved 3/4 polypropylene anti-drip collar below the cap.",
+      "screw-cap": "Ribbed cylindrical GL45 autoclavable polypropylene screw cap sidewall.",
+      "cap-top": "Elliptical top lid surface of the GL45 screw cap.",
+      "cap-ribs": "Seven perspective-foreshortened vertical knurled grip ridges (`cap-rib-1`..`7`)."
     },
-    "scope": "Autoclavable GL45 buffer and culture-media bottle matching `flask-erlenmeyer` and `beaker`."
+    "scope": "Autoclavable 3/4 GL45 buffer and culture-media bottle harmonized in projection (`ry/rx = 0.23`) and Mineral tokens with `beaker` and `flask-erlenmeyer`."
   },
   "palettes": [
     {
-      "id": "gl45-cobalt-cap",
+      "id": "gl45-mineral-blue-cap",
       "name": "Iconic GL45 Blue-Cap & Clear Glass Palette",
-      "rationale": "Universally recognized laboratory Duran/Pyrex GL45 blue screw cap (#3b82f6) and collar (#60a5fa), clear glass (#f8fafc), sky-blue sterile buffer (#bae6fd), and crisp white label (#ffffff).",
+      "rationale": "Canonical Mineral token edition of the universal Duran/Pyrex GL45 media bottle: cobalt screw cap (`blue-3` `#89a1bd` sidewall, `blue-2` `#c0cedd` top and pouring ring, `blue-4` `#4b698b` knurled ribs), clear borosilicate glass (`neutral-1` `#ebedef`), aqueous buffer (`blue-2` `#c0cedd` body, `blue-1` `#e7edf3` meniscus), and crisp white label (`#ffffff`).",
       "fills": {
-        "screw-cap": "#3b82f6",
-        "cap-ribs": "#1d4ed8",
-        "pouring-ring": "#60a5fa",
-        "bottle-body": "#f8fafc",
-        "meniscus-back": "#60a5fa",
-        "bottle-liquid": "#bae6fd",
+        "bottle-body": "#ebedef",
+        "bottle-liquid": "#c0cedd",
+        "liquid-meniscus": "#e7edf3",
+        "glass-highlights": "#ffffff",
         "bottle-label": "#ffffff",
-        "label-lines": "#94a3b8",
-        "graduation-marks": "#64748b"
+        "label-lines": "#9da3aa",
+        "graduation-marks": "#606b76",
+        "pouring-ring": "#c0cedd",
+        "screw-cap": "#89a1bd",
+        "cap-top": "#c0cedd",
+        "cap-ribs": "#4b698b"
       }
     },
     {
       "id": "amber-light-sensitive",
       "name": "Amber Light-Sensitive Reagent Bottle Palette",
-      "rationale": "UV-blocking amber borosilicate glass (#e6b97a / #c99249) for photosensitive reagents such as phytohormones or antibiotics.",
+      "rationale": "UV-blocking amber borosilicate glass (`orange-2` `#e3caba` wall, `orange-3` `#c89c7e` liquid, `orange-1` `#f5ece5` meniscus) with iconic GL45 blue cap for light-sensitive phytohormones and antibiotics.",
       "fills": {
-        "screw-cap": "#3b82f6",
-        "cap-ribs": "#1d4ed8",
-        "pouring-ring": "#60a5fa",
-        "bottle-body": "#f3d8ad",
-        "meniscus-back": "#b87a30",
-        "bottle-liquid": "#d9a359",
-        "bottle-label": "#fffdf7",
-        "label-lines": "#9c8260",
-        "graduation-marks": "#7d5b2d"
+        "bottle-body": "#e3caba",
+        "bottle-liquid": "#c89c7e",
+        "liquid-meniscus": "#f5ece5",
+        "glass-highlights": "#ffffff",
+        "bottle-label": "#f7f2e3",
+        "label-lines": "#a0825d",
+        "graduation-marks": "#6e5638",
+        "pouring-ring": "#c0cedd",
+        "screw-cap": "#89a1bd",
+        "cap-top": "#c0cedd",
+        "cap-ribs": "#4b698b"
       }
     }
   ],

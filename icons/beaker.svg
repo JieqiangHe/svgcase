@@ -9,17 +9,24 @@
     .detail { stroke-width:1 }
   </style>
   <g id="beaker">
-    <path id="beaker-body" class="fill ink" d="M46 46 H202 C206 46 208 50 206 54 L200 60 V210 C200 220 192 228 182 228 H74 C64 228 56 220 56 210 V64 L44 54 C42 50 43 46 46 46 Z" />
-    <path id="meniscus-back" class="ink detail" fill="none" d="M56 120 Q128 111 200 120" />
-    <path id="beaker-liquid" class="fill-accent ink" d="M56 120 Q128 129 200 120 V210 C200 220 192 228 182 228 H74 C64 228 56 220 56 210 Z" />
-    <path id="beaker-rim" class="fill-accent ink" d="M46 46 H202 C206 46 208 50 206 54 L200 58 H56 L44 52 C42 49 43 46 46 46 Z" />
+    <path id="beaker-body" class="fill ink" d="M57.2 48.2 C66.5 39 96 35.28 130 35.28 C167.12 35.28 196.8 43.38 196.8 50.6 C196.8 54 194 56.8 194 62 V204 C194 217.57 165.2 222.72 130 222.72 C94.8 222.72 66 217.57 66 204 V66 C66 59.2 56.8 54.4 56.2 50.6 C55.9 49.4 56.4 48.6 57.2 48.2 Z" />
+    <path id="beaker-cavity" class="fill-accent ink detail" d="M60.5 49.8 C69.5 41.6 97.5 37.28 130 37.28 C165.17 37.28 193.8 44.66 193.8 50.4 C193.8 58.14 165.17 62.72 130 62.72 C97.34 62.72 70.5 58.65 60.5 51.6 C59.6 50.9 59.6 50.3 60.5 49.8 Z" />
+    <path id="beaker-liquid" class="fill-accent ink detail" d="M69.8 124 V202.6 C69.8 213.46 96.89 218.45 130 218.45 C163.11 218.45 190.2 213.46 190.2 202.6 V124 A60.2 13.85 0 0 1 69.8 124 Z" />
+    <ellipse id="liquid-meniscus" class="fill ink detail" cx="130" cy="124" rx="60.2" ry="13.85" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-upper" class="fill" d="M80 74.5 C80 71.8 87 72.4 87 75 V109.5 C87 112 80 112 80 109.5 Z" />
+      <path id="glass-highlight-lower" class="fill" d="M80 141 C80 138.4 87 139 87 141.6 V202.0 C87 205.2 80 204 80 200.6 Z" />
+    </g>
+    <path id="beaker-rim" class="fill-accent ink detail" d="M56.8 50 C67.2 60.6 96.72 63.72 130 63.72 C165.84 63.72 196.6 58.24 196.8 50.6 C196.8 53.6 194.5 55.8 193.5 56.6 C165.84 67.32 146 67.32 130 67.32 C95.44 67.32 66.5 65.45 57 52.8 C56 51.8 56 50.7 56.8 50 Z" />
     <g id="graduation-marks">
-      <line id="grad-spine" class="ink detail" x1="184" y1="78" x2="184" y2="202" />
-      <line id="grad-mark-1" class="ink detail" x1="164" y1="84" x2="184" y2="84" />
-      <line id="grad-mark-2" class="ink detail" x1="172" y1="112" x2="184" y2="112" />
-      <line id="grad-mark-3" class="ink detail" x1="164" y1="140" x2="184" y2="140" />
-      <line id="grad-mark-4" class="ink detail" x1="172" y1="168" x2="184" y2="168" />
-      <line id="grad-mark-5" class="ink detail" x1="164" y1="196" x2="184" y2="196" />
+      <line id="grad-spine" class="ink detail" x1="178" y1="93.74" x2="178" y2="201.74" />
+      <path id="grad-mark-1" class="ink detail" fill="none" d="M160 97 Q169 95.97 178 93.74" />
+      <path id="grad-mark-2" class="ink detail" fill="none" d="M167 114.01 Q172.5 113.14 178 111.74" />
+      <path id="grad-mark-3" class="ink detail" fill="none" d="M160 133 Q169 131.97 178 129.74" />
+      <path id="grad-mark-4" class="ink detail" fill="none" d="M167 150.01 Q172.5 149.14 178 147.74" />
+      <path id="grad-mark-5" class="ink detail" fill="none" d="M160 169 Q169 167.97 178 165.74" />
+      <path id="grad-mark-6" class="ink detail" fill="none" d="M167 186.01 Q172.5 185.14 178 183.74" />
+      <path id="grad-mark-7" class="ink detail" fill="none" d="M160 205 Q169 203.97 178 201.74" />
     </g>
   </g>
 </svg>

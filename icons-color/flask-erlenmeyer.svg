@@ -8,25 +8,34 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#f8fafc }
-    .c2 { fill:#bae6fd }
-    .c3 { fill:#cbd5e1 }
-    .s1 { stroke:#60a5fa }
-    .s2 { stroke:#64748b }
-    .c1.ink { stroke:#2f5c89 }
-    .c2.ink { stroke:#0079b8 }
-    .c3.ink { stroke:#3b5779 }
+    .c1 { fill:#ebedef }
+    .c2 { fill:#cbcfd2 }
+    .c3 { fill:#c0cedd }
+    .c4 { fill:#e7edf3 }
+    .c5 { fill:#ffffff }
+    .s1 { stroke:#606b76 }
+    .c1.ink { stroke:#4c5c6c }
+    .c2.ink { stroke:#4c5862 }
+    .c3.ink { stroke:#365678 }
+    .c4.ink { stroke:#365c82 }
   </style>
   <g id="flask-erlenmeyer">
-    <path id="flask-body" class="c1 ink" d="M108 34 H148 V86 L206 198 C212 212 206 226 192 226 H64 C50 226 44 212 50 198 L108 86 Z" />
-    <path id="meniscus-back" class="ink detail s1" fill="none" d="M72 156 Q128 148 184 156" />
-    <path id="culture-liquid" class="c2 ink" d="M72 156 Q128 164 184 156 L206 198 C212 212 206 226 192 226 H64 C50 226 44 212 50 198 Z" />
-    <rect id="flask-rim" class="c3 ink" x="102" y="26" width="52" height="8" rx="4" />
+    <path id="flask-body" class="c1 ink" d="M103 34 C103 29.86 113.5 28.25 128 28.25 C142.5 28.25 153 29.86 153 34 C153 37.4 149 39.6 149 43 V80 C149 89 151.5 95 154.68 98 L198.21 190 C204.2 200.5 199.04 216.53 181.28 221.81 C161.3 224.02 144.28 224.02 128 224.02 C111.72 224.02 94.7 224.02 74.72 221.81 C56.96 216.53 51.8 200.5 57.79 190 L101.32 98 C104.5 95 107 89 107 80 V43 C107 39.6 103 37.4 103 34 Z" />
+    <path id="flask-cavity" class="c2 ink detail" d="M105.5 34 A22.5 4.65 0 1 0 150.5 34 A22.5 4.65 0 1 0 105.5 34 Z" />
+    <path id="culture-liquid" class="c3 ink detail" d="M79.77 152 L62.02 189.5 C56.4 199 61.5 212.62 77.6 217.61 C96.5 219.7 112.6 219.7 128 219.7 C143.4 219.7 159.5 219.7 178.4 217.61 C194.5 212.62 199.6 199 193.98 189.5 L176.23 152 A48.23 11.09 0 0 1 79.77 152 Z" />
+    <ellipse id="liquid-meniscus" class="c4 ink detail" cx="128" cy="152" rx="48.23" ry="11.09" />
+    <g id="glass-highlights">
+      <path id="glass-highlight-neck" class="c5" d="M112.2 47 C112.2 45.2 116.4 45.2 116.4 47 V83.0 C116.4 85 112.2 85 112.2 83 Z" />
+      <path id="glass-highlight-upper" class="c5" d="M111.35 99 C112.45 96.6 117.75 96.9 117.35 99.5 L100.19 138 C99.49 140.8 93.19 140.4 93.69 137.6 Z" />
+      <path id="glass-highlight-lower" class="c5" d="M80.47 167 C81.57 164.6 87.27 164.9 86.87 167.5 L73.5 198 C72.8 200.8 66.1 200.4 66.6 197.6 Z" />
+    </g>
+    <path id="flask-rim" class="c1 ink detail" d="M103.4 34.5 A24.6 5.55 0 0 0 152.6 34.5 C152.4 37.2 151.4 38.4 149.4 39.4 A21.4 4.92 0 0 1 106.6 39.4 C104.6 38.4 103.6 37.2 103.4 34.5 Z" />
     <g id="graduation-marks">
-      <line id="grad-mark-1" class="ink detail s2" x1="145" y1="106" x2="155" y2="106" />
-      <line id="grad-mark-2" class="ink detail s2" x1="152" y1="124" x2="164" y2="124" />
-      <line id="grad-mark-3" class="ink detail s2" x1="160" y1="142" x2="173" y2="142" />
-      <line id="grad-mark-4" class="ink detail s2" x1="176" y1="178" x2="190" y2="178" />
+      <path id="grad-mark-1" class="ink detail s1" fill="none" d="M134.86 117.27 Q142.11 116.96 149.36 115.59" />
+      <path id="grad-mark-2" class="ink detail s1" fill="none" d="M148.38 136.15 Q153.12 135.55 157.88 134.42" />
+      <path id="grad-mark-3" class="ink detail s1" fill="none" d="M151.89 155.94 Q159.14 155.09 166.39 153.15" />
+      <path id="grad-mark-4" class="ink detail s1" fill="none" d="M165.41 174.17 Q170.16 173.27 174.91 171.81" />
+      <path id="grad-mark-5" class="ink detail s1" fill="none" d="M168.93 194.03 Q176.18 192.81 183.43 190.42" />
     </g>
   </g>
 </svg>

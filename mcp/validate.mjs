@@ -204,12 +204,12 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
   let nonIntCount = 0;
   while ((gm = geomRe.exec(src)) !== null) {
     const nums = gm[1].match(/-?\d+\.\d+/g);
-    // Decimal coordinates (up to 2 places) are accepted so faithful restorations can keep smooth short curves;
+    // Decimal coordinates (up to 2 places) are accepted for plants, labware, and faithful restorations;
     // more than 2 decimal places is still reported.
     if (nums) nonIntCount += nums.filter(n => n.split('.')[1].length > 2).length;
   }
   if (nonIntCount > 0) {
-    errors.push(`Found ${nonIntCount} coordinate value(s) with more than 2 decimal places; Mineral Plate requires integer coordinates (faithful restorations: at most 2 decimals)`);
+    errors.push(`Found ${nonIntCount} coordinate value(s) with more than 2 decimal places; Mineral Plate requires integer coordinates (plants, labware, and faithful restorations: at most 2 decimals)`);
   }
 
   if (textCount > 6) {

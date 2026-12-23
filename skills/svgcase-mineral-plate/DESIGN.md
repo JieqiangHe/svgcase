@@ -173,25 +173,31 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - 4–6 transmembrane cylinders;
   - 3–6 cristae;
   - 3–6 vein pairs.
+
+  For whole plants and complex botanical organs (`plants-crops`, `plant-anatomy`), prioritize graceful botanical silhouette and natural organ proportion at standard figure sizes (`256 px` / print plates) rather than fattening slender stems, leaves, spikelets, or florets into chunky stubs solely for `64×64` thumbnails.
 - **Clearance**: keep at least `4 px` between non-touching strokes. Adjacent parts either separate by at least `4 px` or overlap by at least `6 px`. Never let grazing tangents trap slivers under `3 px`.
-- **Dots**: standalone dots need `r ≥ 3`.
-- **Integer coordinates only.** No `scale()`. `translate()` is allowed only for multi-tile exports.
+- **Dots**: standalone dots need `r ≥ 3` (fine floral centers and botanical seed/anther details inside whole plants may scale proportionally smaller).
+- **Coordinates**: integer coordinates by default; no `scale()`; `translate()` is allowed only for multi-tile exports. **Targeted 2-decimal exception**: `plants-crops`, `plant-anatomy`, and `labware` plates (in addition to `faithful-restoration` icons) may use up to **2 decimal places** so fine tapering stems, leaf tips, floral petals, spikelets, awns, sculpted roots, and smooth vessel rims/menisci stay clean without integer stair-stepping.
 - **Precision tiers**:
   - Modular tracks and geometric symbols snap to the `4 px` grid.
-  - Organic contours use concise `1 px` integers. **G1 tangent continuity (no kinks)** and correct bond or symmetry angles take priority over grid snapping.
+  - Organic contours use concise `1 px` integers (or up to 2 decimal places in `plants-crops`, `plant-anatomy`, and `labware`). **G1 tangent continuity (no kinks)** and correct bond or symmetry angles take priority over grid snapping.
 - **Unified silhouettes**: each solid part is one closed path carrying both fill and stroke. Continuous bodies flow as one contour, with recolorable zones joined by shared tangents or `1 px` seams. Never stack raw `<rect>` / `<ellipse>` / `<circle>` primitives with `2 px` borders cutting across continuous tissue.
 
   Exceptions:
   - stroke-free organ-scale root silhouettes (§11.1);
-  - seamless tile fill + open rim pairs.
+  - seamless tile fill + open rim pairs;
+  - optional stroke-free flat `.fill` vertical glass highlight strips on 3/4 oblique cylindrical `labware` (§8).
 - **Endpoints**: membranes, rungs, rootlets, and veins terminate exactly on their parent contour or tuck behind a foreground part. No dangling or overshooting ends.
 - **Closure**: circular molecules (plasmid, cpDNA, mtDNA, circRNA) are closed shapes.
 
 ## 8. Projection
 
-- **Default**: pure 2D orthographic cross-section or profile. Use it for cells, organelles, membranes, enzymes, ribosomes, tissues, whole plants, soils, chemical structures, and tracks.
-- **Exception**: a coherent 2.5D oblique view, only when helical wrapping or barrel topology cannot be shown in 2D (nucleosome, B-DNA, microtubule, proteasome). Keep one ellipse ratio `ry/rx ≈ 0.30–0.35` throughout.
-- **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D tube).
+- **Default**: pure 2D orthographic cross-section or profile. Use it for cells, organelles, membranes, enzymes, ribosomes, tissues, soils, chemical structures, and tracks.
+- **Exceptions**:
+  - **2.5D helical / barrel structures**: a coherent 2.5D oblique view when helical wrapping or barrel topology cannot be shown in 2D (nucleosome, B-DNA, microtubule, proteasome). Keep one ellipse ratio `ry/rx ≈ 0.30–0.35` throughout.
+  - **Cylindrical labware (`labware`)**: glassware and vessels (beakers, flasks, bottles, test tubes, Petri dishes, wells) may use a coherent **3/4 oblique cylindrical view** (`ry/rx ≈ 0.20–0.26` with a rolled elliptical rim, curved bottom, elliptical liquid meniscus, `1 px` `.ink.detail` graduation ticks, and an optional stroke-free flat `.fill` glass reflection band) as an alternative to flat 2D schematic vessels.
+  - **Whole plants (`plants-crops`, `plant-anatomy`)**: natural botanical side/3/4 elevation (e.g., layered 3/4 basal rosettes, fanned multi-culm tillers, staggered overlapping blades) is encouraged while keeping flat Mineral Plate shading.
+- **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D flat-bottom tube).
 
 ## 9. Labels
 
@@ -235,9 +241,10 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - `1 px` earth-toned root hairs anchored on the primary root spline.
 
   Proportions: dicot collet width matches the stem 1:1, and mature plants have a shoot-to-root ratio of about 80:20.
-- **Whole plants & botanical organs**: draw with airy, organic BioRender-inspired botanical clarity harmonized with flagship plates (`rice-plant`, `wheat-plant`, `maize-plant`, `soybean-plant`, `arabidopsis-rosette`, `cotton-boll`, `seedling-dicot-light`, `tree-sapling-whole`, always 100% original Mineral Plate SVG).
-  - Use silky smooth cubic/quadratic (`C` / `Q`) blade and leaf contours (never jagged `L`-polyline facets) and crisp `1 px` (`.ink.detail`) outlines on delicate blades, leaflets, glumes, florets, and petals.
-  - Achieve foliage depth cleanly by layering rear leaves one tone deeper (`green-3`) behind bright foreground leaves (`green-2`); **never** slice individual leaves with harsh dark half-blade split triangles.
+- **Whole plants & botanical organs**: draw with airy, organic BioRender-inspired botanical clarity harmonized with flagship plates (`rice-plant`, `wheat-plant`, `maize-plant`, `soybean-plant`, `arabidopsis-rosette`, `arabidopsis-bolting`, `cotton-boll`, `seedling-dicot-light`, `tree-sapling-whole`, always 100% original Mineral Plate SVG).
+  - Use silky smooth cubic/quadratic (`C` / `Q`) blade, stem, and leaf contours (with up to 2 decimal places for crisp tapering tips; never jagged `L`-polyline facets) and crisp `1 px` (`.ink.detail`) outlines on slender stems/culms, blades, leaflets, siliques, glumes, spikelets, florets, and petals (avoid heavy `2 px` outlines on delicate foliage and stems).
+  - Keep stems and culms slender and organically curved (never thick blocky bamboo pipes or straight-ruled sticks), and compose with living botanical asymmetry: varied tiller/branch heights and angles, staggered clasping sheaths, layered 3/4-perspective rosettes (never flat horizontal pancakes), and countable reproductive organs (cruciform 4-petaled flowers, ascending two-valved siliques, tightly imbricate distichous awned spikelets).
+  - Achieve foliage depth cleanly by layering rear leaves one tone deeper (`green-3`) behind bright foreground leaves (`green-2`) and young inner leaves (`green-1`); **never** slice individual leaves with harsh dark half-blade split triangles.
   - Each leaf's petiole, blade, and veins share one local Z-layer.
   - Plant–biotic interactions, rhizosphere scenes, and phenotyping instruments sit in an intermediate bridge aesthetic between lush organic botanical craft and crisp molecular schematics.
 
@@ -284,16 +291,16 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 |---|---|
 | Black `2 px` outlines on colored fills | Tonal outlines derived from each fill |
 | Saturated UI colors (Tailwind `#f97316`, `#1d4ed8`) | Mineral tokens with tone parity |
-| Gloss arcs, crescent shadows, gradients | Flat fills; tone means structure |
+| Gloss arcs, crescent shadows, gradients | Flat fills; tone means structure (except flat `.fill` highlight strip on 3/4 cylindrical glassware) |
 | Floating curved crease/smiley lines or stray ticks | Clean uninterrupted domain silhouettes |
 | Thin rigid stick wires or stacked flat bricks | Smoothly flared organic necks & rounded bilobed domains |
-| Harsh dark half-leaf split triangles & `2 px` leaf outlines | Clean `C`/`Q` leaves with `1 px` outlines & rear/front tone depth |
+| Harsh dark half-leaf split triangles, chunky stems, or `2 px` leaf outlines | Slender curving stems, clean `C`/`Q` leaves with `1 px` outlines & rear/front tone depth |
 | Cristae drawn as detached capsules | One continuous folded inner membrane |
 | D3 detail on small objects (ridges, specks at 32 px) | D2 detail that survives 64 px |
 | Protein-name text captions & many labels | Essential functional symbols only (≤ 3 in L2 tiers) |
 | Compact shapes filling 100 % next to slim ones | Compact 85–88 %, elongated up to 100 % |
 | Veins or rungs overshooting their parent outline | Endpoints anchored on the parent contour |
-| 2.5D elliptical lid on a 2D tube | One projection per plate |
+| 2.5D elliptical lid on a 2D flat-bottom tube | One coherent projection per plate |
 
 **Banned AI anti-patterns**:
 
@@ -302,7 +309,7 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 - guitar-pick blobs with eyebrow lines or floating internal smiley/crease arcs;
 - pizza-slice / dartboard wheels;
 - stacked primitives with cross-cutting seams, flat horizontal brick stacks, or thin rigid stick connectors between protein domains;
-- harsh half-leaf split dark triangles, jagged polygonal leaves, or spiky star-shaped palmate leaves;
+- harsh half-leaf split dark triangles, jagged polygonal leaves, flat horizontal pancake rosettes, thick blocky bamboo-pipe stems, or spiky star-shaped palmate leaves;
 - floating stray lines/ticks (wound bursts, scratchy haustorial hairlines, wavy lines cutting through submerged roots, floating laser sightlines, or loose wavy RNA squiggles);
 - double-outlined sausage or crab-claw roots, rubber-noodle roots with matchstick caps;
 - centipede-leg root hairs;
@@ -318,11 +325,11 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 1. One object; correct topology, polarity, stoichiometry, and sidedness.
 2. One projection mode.
 3. Within `[18, 238]`; canvas fill rule met (or port-locked).
-4. Integer coordinates, G1-smooth curves, silky rounded domain junctions, no dangling ends, no stray decorative lines, clearance rules met.
+4. Integer coordinates (or up to 2 decimal places for `plants-crops`, `plant-anatomy`, `labware`, and `faithful-restoration`), G1-smooth curves, silky rounded domain junctions, no dangling ends, no stray decorative lines, clearance rules met.
 5. Every part is a closed, uniquely named `#id` shape. No gradients, filters, clip shading, floating crease arcs, or stray strokes.
 6. Mono uses the verbatim style block with tones by semantics. Color uses canonical tokens only (`0 errors, 0 warnings`), tone parity, and tonal outlines.
 7. Labels: at most 3, sizes 24 / 14 / 12, essential functional notation only.
-8. Renders legibly at `64×64` in both editions and matches flagship peer quality on side-by-side visual audit.
+8. Renders legibly at `64×64` in both editions (whole plants prioritize airy botanical proportion at figure scale) and matches flagship peer quality on side-by-side visual audit.
 
 ---
 
@@ -337,11 +344,11 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - 脂与小分子黄，修饰标记橙赭；
   - 活体植物绿，根土褐；
   - 器材中性灰，液体浅蓝。
-- **细节**：默认标准档（D2）。剖面解剖图可以用丰富档（D3），标记和小分子用极简档（D1）。64 px 下看不清的细节一律删掉。
+- **细节**：默认标准档（D2）。剖面解剖图可以用丰富档（D3），标记和小分子用极简档（D1）。64 px 下看不清的细节一律删掉；整株植物优先保证图版比例轻盈自然，不为缩略图强行画粗茎叶。
 - **画面占比**：紧凑形状最长边占安全区 85–88%，细长形状可以撑满。基因组轨道、脂双层、拼接横条等靠固定坐标对接的模块不受此限。
 - **文字**：最多 3 个标签，字号只用 24 / 14 / 12，仅保留关键功能符号（配体、离子、`P`、`g`、载体/刻度缩写），不写冗余蛋白名与说明性图注。
 - **造型与线条卫生**：
   - 分子与膜蛋白：连接处采用柔和外扩的连接颈与圆润双叶结构域，禁用细直线连接杆、直角 U 形框、生硬平底叠块及多余弯曲折痕线；
-  - 植物与组织切片：对标仓库旗舰素材与 BioRender 清爽植物学质感（100% 原创 Mineral Plate SVG），叶片用流畅贝塞尔曲线与 `1 px` 细描边（禁用半叶黑绿三角阴影），圆形切片用圆角环形细胞砖（禁用飞镖盘辐条）；
-  - 互作与仪器图标：介于植物与分子机制之间，清除所有无意义的零散线条、波浪线与悬空刻度。
-- **投影**：默认纯 2D 剖面。只有螺旋缠绕或桶状结构才用统一的 2.5D 斜视，同一张图不混用。
+  - 植物与组织切片：对标仓库旗舰素材与 BioRender 清爽植物学质感（100% 原创 Mineral Plate SVG，坐标允许至多 2 位小数以保证叶尖、茎秆、花瓣、颖片与须根顺滑），细长微弯茎秆与自然不对称舒展叶片统一用 `1 px`（`.ink.detail`）细描边、立体 3/4 莲座与前后深浅分层（禁用扁平饼状莲座、粗管竹节茎和半叶黑绿三角阴影），圆形切片用圆角环形细胞砖（禁用飞镖盘辐条）；
+  - 实验器皿（`labware`）：圆柱形玻璃器皿可用统一的 3/4 斜视圆柱视角（椭圆杯口、弧形底、椭圆液面、1 px 刻度与可选无描边纯白 `.fill` 高光条，坐标允许 2 位小数），与传统纯 2D 器皿并行且单图不混用视角；互作与仪器图标清除所有无意义的零散线条、波浪线与悬空刻度。
+- **投影**：默认纯 2D 剖面。螺旋缠绕或桶状结构用统一的 2.5D 斜视，圆柱形器皿可用 3/4 斜视，整株植物可用自然植物学侧/3/4 视角；同一张图不混用。

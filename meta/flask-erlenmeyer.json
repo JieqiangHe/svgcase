@@ -13,32 +13,66 @@
     "liquid-culture"
   ],
   "description": {
-    "biology": "Pure 2D vertical side-profile schematic of an open-mouthed borosilicate **Erlenmeyer (conical) flask**: a rolled **mouth rim** and cylindrical neck flare smoothly into a flat-bottomed conical **flask body** etched with schematic **graduation marks** and holding an aqueous **culture liquid** topped by a concave **meniscus**.",
+    "biology": "Coherent 3/4 oblique cylindrical view (`ry/rx = 0.23`) of an open-mouthed borosilicate **Erlenmeyer (conical) flask**: a rolled elliptical **mouth rim** and throat (`flask-rim`, `flask-cavity`) taper down a cylindrical neck into a smoothly flared conical **flask body** with thick curved base (`flask-body`), split stroke-free **glass highlights** (`glass-highlights`), perspective-curved **graduation marks** (`graduation-marks`), and aqueous **culture liquid** (`culture-liquid`) topped by an unbroken luminous elliptical **meniscus** (`liquid-meniscus`).",
     "parts": {
-      "flask-rim": "Rolled open glass rim at the top of the flask neck.",
-      "flask-body": "Clear cylindrical-neck conical borosilicate vessel.",
-      "meniscus-back": "Rear meniscus waterline arc completing the concave liquid surface.",
-      "culture-liquid": "Flush wall-to-wall aqueous growth medium or buffer.",
-      "graduation-marks": "Four etched volumetric graduation ticks (`grad-mark-1`..`4`) without numerals."
+      "flask-body": "Clear 3/4 cylindrical-neck conical borosilicate glass vessel with curved base.",
+      "flask-cavity": "Open elliptical flask mouth interior.",
+      "flask-rim": "Rolled front beaded glass rim at the top of the flask neck.",
+      "culture-liquid": "Aqueous growth medium, buffer, or suspension resting cleanly inside the conical glass walls.",
+      "liquid-meniscus": "Unbroken elliptical top aqueous meniscus surface matching the flask's 3/4 projection.",
+      "glass-highlights": "Split flat stroke-free borosilicate reflection bands (`glass-highlight-neck`, `glass-highlight-upper`, `glass-highlight-lower`).",
+      "graduation-marks": "Five perspective-curved etched volumetric ticks (`grad-mark-1`..`5`) along the right cone slope."
     },
-    "scope": "Open conical culture flask aligned in stroke weight, meniscus, and color system with `microcentrifuge-tube`. Pairs with `petri-dish-top` and `centrifuge-tube-conical`."
+    "scope": "Open conical culture flask harmonized in 3/4 projection (`ry/rx = 0.23`) and Mineral tokens with `beaker` and `reagent-bottle`. Pairs with `petri-dish-top`, `centrifuge-tube-conical`, and `agrobacterium`."
   },
   "palettes": [
     {
-      "id": "natprot-labware-flask",
-      "name": "Nat. Protocols Clear Glass & Sky Culture Palette",
-      "rationale": "Matches microcentrifuge-tube.json labware palette: frosted slate glass rim (#cbd5e1), crisp clear flask body (#f8fafc), translucent sky-blue liquid medium (#bae6fd) with cobalt rear meniscus (#60a5fa), and slate ticks (#64748b).",
+      "id": "mineral-glass-sky-flask",
+      "name": "Mineral Clear Glass & Sky Culture Palette",
+      "rationale": "Uses canonical Mineral tokens matching `beaker` and `reagent-bottle`: clear borosilicate glass (`neutral-1` `#ebedef`, mouth depth `neutral-2` `#cbcfd2`, white highlights `#ffffff`), sky-blue aqueous buffer (`blue-2` `#c0cedd`, meniscus `blue-1` `#e7edf3`), and slate ticks (`neutral-4` `#606b76`).",
       "fills": {
-        "flask-rim": "#cbd5e1",
-        "flask-body": "#f8fafc",
-        "meniscus-back": "#60a5fa",
-        "culture-liquid": "#bae6fd",
-        "graduation-marks": "#64748b"
+        "flask-body": "#ebedef",
+        "flask-cavity": "#cbcfd2",
+        "flask-rim": "#ebedef",
+        "culture-liquid": "#c0cedd",
+        "liquid-meniscus": "#e7edf3",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
+      }
+    },
+    {
+      "id": "lb-broth-flask",
+      "name": "Golden LB / YPD Bacterial Culture Palette",
+      "rationale": "Warm golden nutrient broth (`yellow-2` `#e7dab6`, meniscus `yellow-1` `#f7f2e3`) for *E. coli*, *Agrobacterium*, and yeast shaker cultures.",
+      "fills": {
+        "flask-body": "#ebedef",
+        "flask-cavity": "#cbcfd2",
+        "flask-rim": "#ebedef",
+        "culture-liquid": "#e7dab6",
+        "liquid-meniscus": "#f7f2e3",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
+      }
+    },
+    {
+      "id": "algae-suspension-flask",
+      "name": "Green Microalgae & Protoplast Culture Palette",
+      "rationale": "Fresh emerald green suspension (`green-2` `#c1dcc9`, meniscus `green-1` `#e8f3eb`) for *Chlamydomonas* or plant cell suspension cultures.",
+      "fills": {
+        "flask-body": "#ebedef",
+        "flask-cavity": "#cbcfd2",
+        "flask-rim": "#ebedef",
+        "culture-liquid": "#c1dcc9",
+        "liquid-meniscus": "#e8f3eb",
+        "glass-highlights": "#ffffff",
+        "graduation-marks": "#606b76"
       }
     }
   ],
   "relations": {
     "pairsWith": [
+      "beaker",
+      "reagent-bottle",
       "petri-dish-top",
       "centrifuge-tube-conical",
       "agrobacterium"
