@@ -1,0 +1,53 @@
+{
+  "id": "gel-comb-lifted",
+  "name": "Gel Comb Lifted from Polymerized Gel",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "comb-removal",
+    "formed-wells",
+    "gel-wells-formed"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of the **lifting step** after polymerization: the comb (`comb-spine`, `teeth`) is raised clear of the **polymerized gel slab** (`gel-slab`), leaving the eight **sample wells** (`wells`) open at its top edge. The wells now receive the samples loaded with a fine pipette tip, and the taper of the teeth keeps their edges intact.",
+    "parts": {
+      "comb-spine": "Comb spine lifted clear of the polymerized gel.",
+      "teeth": "Tapered teeth raised from the formed wells.",
+      "gel-slab": "Polymerized gel slab with the sample wells at its top edge.",
+      "wells": "Sample wells formed around the comb teeth."
+    },
+    "scope": "Lifted comb step after gel polymerization, leaving the sample wells open for sample loading. Pairs with `electrophoresis-tank` and `agarose-gel`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-gel-comb-lifted",
+      "name": "Mineral Gel Comb Lifted",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: comb spine in neutral-2 (fill-accent), teeth in neutral-3 (fill-deep), polymerized gel slab in blue-3, and the empty sample wells in blue-2.",
+      "fills": {
+        "comb-spine": "#cbcfd2",
+        "teeth": "#9da3aa",
+        "gel-slab": "#89a1bd",
+        "wells": "#c0cedd"
+      }
+    },
+    {
+      "id": "teal-gel-comb-lifted",
+      "name": "Teal Gel Slab Variant",
+      "rationale": "Polymerized gel slab and wells recolored to the teal family (teal-3 / teal-2) to harmonize with teal protein subunits; comb hardware keeps the neutral tokens of the first palette.",
+      "fills": {
+        "comb-spine": "#cbcfd2",
+        "teeth": "#9da3aa",
+        "gel-slab": "#8db9b3",
+        "wells": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "electrophoresis-tank",
+      "agarose-gel"
+    ]
+  }
+}
