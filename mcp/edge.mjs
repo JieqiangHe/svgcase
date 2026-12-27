@@ -5,7 +5,8 @@
 import { createHttpAssetLoader, createStreamableHttpHandler } from './http-handler.mjs';
 import { createSvgcaseMcpServer, prepareBundledIndex } from './core.mjs';
 import { mcpIndex, searchIndex } from './edge-index.mjs';
-import { blockOf, blocks } from './edge-assets.mjs';
+import { unpackBytes } from './unpack-assets.mjs';
+import { blockOf, blocks, blockSizes } from './edge-assets.mjs';
 
 // Share in-flight reads and a small set of decoded blocks across warm requests.
 const hot = new Map();
@@ -13,15 +14,8 @@ async function unpack(n) {
   const raw = atob(blocks[n]);
   const bytes = new Uint8Array(raw.length);
   for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
-  // A restored icon can exceed EdgeOne's 1 MB limit for Response.json().
-  const stream = new Response(bytes.buffer).body.pipeThrough(new DecompressionStream('deflate'));
-  const reader = stream.getReader(), decoder = new TextDecoder();
-  let text = '';
-  for (;;) {
-    const { value, done } = await reader.read();
-    if (done) return JSON.parse(text + decoder.decode());
-    text += decoder.decode(value, { stream: true });
-  }
+  const json = new TextDecoder().decode(unpackBytes(bytes, blockSizes[n]));
+  return JSON.parse(json);
 }
 
 async function icon(id) {
@@ -53,7 +47,7 @@ function getHandler(baseUrl, fallbackUrl, customBase) {
       if (oldestKey !== undefined) handlersByBase.delete(oldestKey);
     }
     const loader = createHttpAssetLoader(baseUrl, { fallbackBaseUrl: fallbackUrl, mcpIndex, searchIndex });
-    if (!customBase && typeof DecompressionStream === 'function') {
+    if (!customBase) {
       const { getGraySvg, getMeta } = loader;
       loader.getGraySvg = async id => (await icon(id))?.[0] ?? getGraySvg(id);
       loader.getMeta = async id => (await icon(id))?.[1] ?? getMeta(id);

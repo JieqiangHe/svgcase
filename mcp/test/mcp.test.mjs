@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { inflateSync } from 'node:zlib';
+import { deflateSync, inflateSync, constants } from 'node:zlib';
 
 import '../../catalog-core.js';
 import { createSvgcaseMcpServer, prepareBundledIndex } from '../core.mjs';
@@ -12,7 +12,8 @@ import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-hand
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
-import { blockOf, blocks } from '../edge-assets.mjs';
+import { unpackBytes } from '../unpack-assets.mjs';
+import { blockOf, blocks, blockSizes } from '../edge-assets.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
 const entry = new URL('../../edge-functions/mcp.js', import.meta.url);
@@ -426,7 +427,7 @@ test('EdgeOne serves SVG Chat from the bundle when both HTTP origins return 504'
   assert.match(remote[1].result.structuredContent.error, /HTTP 504 .*meta\/nucleus\.json/);
 });
 
-test('EdgeOne uses HTTP if decompression is absent or fails and retries failed blocks', async t => {
+test('EdgeOne works without Web Streams and retries corrupt asset blocks after HTTP fallback', async t => {
   const { onRequest } = await import('../edge.mjs?fallback');
   const fetch = t.mock.method(globalThis, 'fetch', async url =>
     new Response(fs.readFileSync(path.join(REPO_DIR, new URL(url).pathname))));
@@ -438,20 +439,38 @@ test('EdgeOne uses HTTP if decompression is absent or fails and retries failed b
     assert.ok(res.result.structuredContent.svg);
   }
   const original = globalThis.DecompressionStream;
+  const n = blockOf.nucleus;
+  const saved = blocks[n];
   try {
     globalThis.DecompressionStream = undefined;
-    await render('missing');
-    assert.equal(fetch.mock.callCount(), 2);
-    globalThis.DecompressionStream = class { constructor() { throw Error('unsupported format'); } };
+    blocks[n] = 'AAAA';
     await render('broken');
-    assert.equal(fetch.mock.callCount(), 4);
+    assert.equal(fetch.mock.callCount(), 2);
+    blocks[n] = saved;
+    const decode = t.mock.method(globalThis, 'atob');
+    await render('broken');
+    assert.equal(decode.mock.callCount(), 1);
+    await render('warm');
+    assert.equal(decode.mock.callCount(), 1);
+    assert.equal(fetch.mock.callCount(), 2);
   } finally {
+    blocks[n] = saved;
     globalThis.DecompressionStream = original;
   }
-  const decode = t.mock.method(globalThis, 'atob');
-  await render('broken');
-  assert.equal(decode.mock.callCount(), 1);
-  assert.equal(fetch.mock.callCount(), 4);
+});
+
+test('asset decoder matches Node for every catalog block and handles stored and fixed blocks', () => {
+  for (const [n, block] of blocks.entries()) {
+    const bytes = Buffer.from(block, 'base64');
+    assert.ok(inflateSync(bytes).equals(unpackBytes(bytes, blockSizes[n])));
+  }
+  const raw = Buffer.from('abcπabcπ'.repeat(18000));
+  for (const options of [{level: 0}, {strategy: constants.Z_FIXED}, {level: 9}]) {
+    const bytes = deflateSync(raw, options);
+    assert.ok(raw.equals(unpackBytes(bytes, raw.length)));
+    assert.throws(() => unpackBytes(bytes, 10));
+    assert.throws(() => unpackBytes(bytes.subarray(0, bytes.length - 5), raw.length));
+  }
 });
 
 test('leaf geometry decodes only on access and preserves repeated and zero-size boxes', () => {

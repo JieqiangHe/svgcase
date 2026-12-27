@@ -560,11 +560,13 @@ def load_cached_geometry():
 
 def edge_assets(ordered_ids, gray_by_id, metas_by_id):
     """Keep a full icon and its metadata together. Oversized icons each get their own block."""
-    blocks, block_of = [], {}
+    blocks, block_of, block_sizes = [], {}, []
     current, size = {}, 2
 
     def pack(items):
-        return base64.b64encode(zlib.compress(literal(items).encode(), 9)).decode("ascii")
+        raw = literal(items).encode()
+        block_sizes.append(len(raw))
+        return base64.b64encode(zlib.compress(raw, 9)).decode("ascii")
 
     for icon_id in ordered_ids:
         pair = [gray_by_id[icon_id], metas_by_id[icon_id]]
@@ -579,6 +581,7 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
         blocks.append(pack(current))
     return (HEADER + "// Artwork and metadata: CC BY 4.0, see LICENSE.md.\n"
             + "export const blockOf = " + literal(block_of) + ";\n"
+            + "export const blockSizes = " + literal(block_sizes) + ";\n"
             + "export const blocks = [\n" + ",\n".join(map(literal, blocks)) + "\n];\n")
 
 
@@ -986,7 +989,10 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     source = EDGE_ASSETS.read_text(encoding="utf-8")
     block_of = json.loads(source.split("export const blockOf = ", 1)[1].split(";\n", 1)[0])
     blocks = json.loads(source.split("export const blocks = ", 1)[1].split(";\n", 1)[0])
-    packed = [json.loads(zlib.decompress(base64.b64decode(b))) for b in blocks]
+    sizes = json.loads(source.split("export const blockSizes = ", 1)[1].split(";\n", 1)[0])
+    raw_blocks = [zlib.decompress(base64.b64decode(b)) for b in blocks]
+    assert sizes == list(map(len, raw_blocks)), "stale Edge asset sizes"
+    packed = [json.loads(block) for block in raw_blocks]
     assert set(block_of) == all_icon_ids and sum(map(len, packed)) == len(all_icon_ids), "stale Edge assets"
     ns = SVG_NS
     for p in svg_files:
