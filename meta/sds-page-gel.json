@@ -1,0 +1,55 @@
+{
+  "id": "sds-page-gel",
+  "name": "SDS-PAGE Gel, Front View (Stained)",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "sdspage-gel",
+    "protein-gel",
+    "polyacrylamide-gel",
+    "minigel",
+    "stained-gel-slab"
+  ],
+  "description": {
+    "biology": "Pure 2D front view of a **stained SDS-PAGE mini-gel** after electrophoresis: the **stacking gel** (`stacking-gel`) with four comb-formed **wells** (`wells`) sits over the **resolving gel** (`resolving-gel`), where SDS-protein **bands** (`bands`) have separated by molecular weight - a five-band ladder in lane one and one-to-two-band sample lanes toward the anode. Smaller proteins migrate farther, so band height encodes molecular mass.",
+    "parts": {
+      "stacking-gel": "Stacking gel zone with the comb-formed wells at its top edge.",
+      "resolving-gel": "Resolving gel zone where proteins are separated by molecular weight.",
+      "wells": "Four comb-formed sample wells at the top edge.",
+      "bands": "SDS-protein bands: a five-band ladder and three sample lanes."
+    },
+    "scope": "Stained SDS-PAGE mini-gel result after electrophoresis, with proteins separated by molecular weight. Pairs with `western-blot-membrane` and `electrophoresis-tank`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-sds-page-gel-blue",
+      "name": "Mineral SDS-PAGE Gel & Blue Zones",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: stacking gel in blue-1 (fill), resolving gel in blue-3 (fill-deep), wells in blue-2 (fill-accent), and SDS-protein bands in teal-4 (solid protein family).",
+      "fills": {
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "wells": "#c0cedd",
+        "bands": "#4d8981"
+      }
+    },
+    {
+      "id": "violet-bands-sds-page-gel",
+      "name": "Violet Protein Bands Variant",
+      "rationale": "SDS-protein bands recolored to violet-4 (second protein-subunit family) for figures that already use teal for other elements; gel zones keep the blue tokens of the first palette.",
+      "fills": {
+        "stacking-gel": "#e7edf3",
+        "resolving-gel": "#89a1bd",
+        "wells": "#c0cedd",
+        "bands": "#655681"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "western-blot-membrane",
+      "electrophoresis-tank"
+    ]
+  }
+}
