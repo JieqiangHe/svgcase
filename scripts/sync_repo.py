@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Repository sync & validation tool: syncs manifest.json, search-index.json, mcp-index.json, and icons-color/*.svg from icons/*.svg and meta/*.json."""
 import argparse
+import base64
 import hashlib
 import json
 import math
 import os
 import re
 import xml.etree.ElementTree as ET
+import zlib
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -376,6 +378,7 @@ EDGE_INDEX = REPO / "mcp" / "edge-index.mjs"
 
 
 EDGE_CATALOG = REPO / "mcp" / "edge-catalog.mjs"
+EDGE_ASSETS = REPO / "mcp" / "edge-assets.mjs"
 
 
 def edge_search(entries, primary=None):
@@ -555,7 +558,31 @@ def load_cached_geometry():
     return stubs, schematics, leaves
 
 
-def edge_modules(mcp, entries, geometry_bytes):
+def edge_assets(ordered_ids, gray_by_id, metas_by_id):
+    """Keep a full icon and its metadata together. Oversized icons each get their own block."""
+    blocks, block_of = [], {}
+    current, size = {}, 2
+
+    def pack(items):
+        return base64.b64encode(zlib.compress(literal(items).encode(), 9)).decode("ascii")
+
+    for icon_id in ordered_ids:
+        pair = [gray_by_id[icon_id], metas_by_id[icon_id]]
+        length = len(literal(pair).encode()) + len(icon_id) + 4
+        if current and size + length > 65536:
+            blocks.append(pack(current))
+            current, size = {}, 2
+        block_of[icon_id] = len(blocks)
+        current[icon_id] = pair
+        size += length
+    if current:
+        blocks.append(pack(current))
+    return (HEADER + "// Artwork and metadata: CC BY 4.0, see LICENSE.md.\n"
+            + "export const blockOf = " + literal(block_of) + ";\n"
+            + "export const blocks = [\n" + ",\n".join(map(literal, blocks)) + "\n];\n")
+
+
+def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
     # Store each word once. Its postings identify fields in catalog order:
     # biology, scope, palettes, then the descriptions of the named parts.
     postings = {}
@@ -633,7 +660,7 @@ def edge_modules(mcp, entries, geometry_bytes):
     index_bytes = len(index.encode())
     assert index_bytes <= 750000, f"Edge postings ({index_bytes} B) exceed the 750 KB budget"
     # Reserve space for the runtime within EdgeOne's 5 MiB package.
-    edge_data_bytes = index_bytes + len(catalog.encode()) + geometry_bytes
+    edge_data_bytes = index_bytes + len(catalog.encode()) + geometry_bytes + asset_bytes
     assert edge_data_bytes <= 4500000, f"Edge data modules ({edge_data_bytes} B) exceed the 4.5 MB budget"
     return index, catalog
 
@@ -890,7 +917,8 @@ def sync_all(use_browser=True):
     }
 
     geometry = geometry_module({k: leaves[k] for k in ordered_ids}).encode()
-    edge, catalog = edge_modules(mcp_payload, search_entries, len(geometry))
+    assets = edge_assets(ordered_ids, gray_by_id, metas_by_id).encode()
+    edge, catalog = edge_modules(mcp_payload, search_entries, len(geometry), len(assets))
     manifest_path.write_text(
         json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -906,6 +934,7 @@ def sync_all(use_browser=True):
     GEOMETRY.write_bytes(geometry)
     EDGE_INDEX.write_text(edge, encoding="utf-8")
     EDGE_CATALOG.write_text(catalog, encoding="utf-8")
+    EDGE_ASSETS.write_bytes(assets)
     idx_path = REPO / "index.html"
     idx_txt = idx_path.read_text(encoding="utf-8")
     new_idx_txt, n_sub = INDEX_CORE_SRC_RE.subn(rf"\1?v={ver}\2", idx_txt, count=1)
@@ -954,6 +983,11 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     measured = dict(fresh_measured or {})
     to_measure = []
     cache_errors = []
+    source = EDGE_ASSETS.read_text(encoding="utf-8")
+    block_of = json.loads(source.split("export const blockOf = ", 1)[1].split(";\n", 1)[0])
+    blocks = json.loads(source.split("export const blocks = ", 1)[1].split(";\n", 1)[0])
+    packed = [json.loads(zlib.decompress(base64.b64decode(b))) for b in blocks]
+    assert set(block_of) == all_icon_ids and sum(map(len, packed)) == len(all_icon_ids), "stale Edge assets"
     ns = SVG_NS
     for p in svg_files:
         stem = p.stem
@@ -998,6 +1032,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
         meta_raw = (REPO / "meta" / f"{stem}.json").read_text(encoding="utf-8")
         assert not CJK_RE.search(meta_raw), f"{stem}: non-English CJK characters in meta"
         meta = json.loads(meta_raw)
+        assert packed[block_of[stem]][stem] == [txt, meta], f"{stem}: stale Edge asset"
 
         attrs = re.findall(r'\b(?:d|points|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height)="([^"]+)"', txt)
         nums = [float(n) for a in attrs for n in re.findall(r"-?\d+(?:\.\d+)?", a)]
@@ -1101,7 +1136,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     assert list(leaves) == [m["id"] for m in mcp_index["icons"]], "stale geometry key order"
     geometry = geometry_module(leaves).encode()
     assert GEOMETRY.read_bytes() == geometry, "stale geometry"
-    edge, catalog = edge_modules(mcp_index, search_index, len(geometry))
+    edge, catalog = edge_modules(mcp_index, search_index, len(geometry), EDGE_ASSETS.stat().st_size)
     assert EDGE_INDEX.read_text(encoding="utf-8") == edge, "stale Edge postings"
     assert EDGE_CATALOG.read_text(encoding="utf-8") == catalog, "stale Edge dictionary or metadata"
     print(f"Validated {len(svg_files)} grayscale + {len(col_files)} colored SVGs and mcp-index.json successfully.")

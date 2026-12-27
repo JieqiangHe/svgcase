@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { inflateSync } from 'node:zlib';
 
 import '../../catalog-core.js';
 import { createSvgcaseMcpServer, prepareBundledIndex } from '../core.mjs';
@@ -11,6 +12,7 @@ import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-hand
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
+import { blockOf, blocks } from '../edge-assets.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
 const entry = new URL('../../edge-functions/mcp.js', import.meta.url);
@@ -27,10 +29,13 @@ const ICON_COUNT = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json
 test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   assert.ok(manifest.length >= 546);
+  const packed = blocks.map(s => JSON.parse(inflateSync(Buffer.from(s, 'base64'))));
+  assert.equal(Object.keys(blockOf).length, manifest.length);
   for (const item of manifest) {
     const gray = fs.readFileSync(path.join(REPO_DIR, 'icons', `${item.id}.svg`), 'utf8');
     const col = fs.readFileSync(path.join(REPO_DIR, 'icons-color', `${item.id}.svg`), 'utf8');
     const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', `${item.id}.json`), 'utf8'));
+    assert.deepEqual(packed[blockOf[item.id]][item.id], [gray, meta], item.id);
     const rendered = CORE.applyPaletteToSvg(gray, meta.palettes[0].fills);
     assert.equal(rendered, col, `Color render mismatch on ${item.id}`);
     const flat = CORE.flattenSvgClassesToInline(rendered, { idPrefix: 'p_' });
@@ -342,10 +347,10 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
     assert.equal(edgeRes.status, 200);
     const edgeBody = await edgeRes.json();
     assert.equal(edgeBody.result.structuredContent.totalIcons, ICON_COUNT);
-    const tool = async (name, args) => {
+    const tool = async (name, args, env = {}) => {
       const request = new Request(edgeReq.url, { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) });
-      const result = await (await edgeOnRequest({ request, env: {} })).json();
+      const result = await (await edgeOnRequest({ request, env })).json();
       return result.result.structuredContent;
     };
     assert.equal((await tool('search_icons', { query: '#granum' })).results[0].id, 'chloroplast');
@@ -353,12 +358,100 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
     assert.equal(batch.results_by_query['RNA-seq'].hits[0].id, 'strand-specific-rnaseq');
     assert.equal(batch.missing_guidance[0].archetype.id, batch.results_by_query.CAX1.missing_guidance.archetype.id);
     assert.deepEqual(requests, []);
-    assert.ok((await tool('render_icon_svg', { id: 'chloroplast' })).svg);
+    // A configured asset base still selects the HTTP path, even for the same URL.
+    const env = { SVGCASE_ASSET_BASE: new URL(edgeReq.url).origin };
+    assert.ok((await tool('render_icon_svg', { id: 'chloroplast' }, env)).svg);
     assert.equal(requests.length, 2);
     assert.ok(requests.every(url => /\/(icons|meta)\/chloroplast\./.test(url)));
   } finally {
     globalThis.fetch = origFetch;
   }
+});
+
+test('EdgeOne serves SVG Chat from the bundle when both HTTP origins return 504', async t => {
+  const fetch = t.mock.method(globalThis, 'fetch', async () => new Response('', { status: 504 }));
+  const decode = t.mock.method(globalThis, 'atob');
+  const url = 'https://offline.test/mcp';
+  const call = (id, name, args) => ({ jsonrpc: '2.0', id, method: 'tools/call', params: { name, arguments: args } });
+  async function post(payload, env = {}) {
+    const request = new Request(url, { method: 'POST', body: JSON.stringify(payload) });
+    const response = await edgeOnRequest({ request, env });
+    assert.equal(response.status, 200);
+    return response.json();
+  }
+  const stats = await post(call(1, 'list_catalog_overview', { section: 'stats' }));
+  assert.equal(stats.result.structuredContent.totalIcons, ICON_COUNT);
+  const query = await post(call(2, 'batch_search_icons', { queries: ['chloroplast'], limit_per_query: 3 }));
+  assert.equal(query.result.structuredContent.results_by_query.chloroplast.hits[0].id, 'chloroplast');
+  assert.equal(decode.mock.callCount(), 0);
+
+  const render = (id, i) => call(i + 1, 'render_icon_svg', {
+    id, edition: 'color', harmonize_tokens: true, tiles: 1,
+    css_mode: 'inline', strip_outer_svg: false, include_attribution: true
+  });
+  const ids = ['chloroplast', 'nucleus', 'soil-saline', 'prc1-canonical'];
+  const batch = ids.map(render);
+  Object.assign(batch[2].params.arguments, { tiles: 3, overrides: { 'crust-body': '#f7f2e3' } });
+  Object.assign(batch[3].params.arguments, { edition: 'mono', harmonize_tokens: false });
+  const expected = (await server.handleJsonRpc(batch)).body;
+  assert.ok(expected[3].result.structuredContent.attribution.length);
+  assert.deepEqual(await post(batch), expected);
+  assert.deepEqual(await post(batch), expected);
+  assert.equal(decode.mock.callCount(), new Set(ids.map(id => blockOf[id])).size);
+
+  // Check all icons with the four-item batch size and defaults used by svguest.
+  const all = Object.keys(blockOf);
+  for (let i = 0; i < all.length; i += 4) {
+    const group = all.slice(i, i + 4);
+    const renders = group.map(render);
+    const result = await post(renders);
+    for (const r of result) assert.ok(!r.result.isError && r.result.structuredContent.svg);
+    assert.deepEqual(result, (await server.handleJsonRpc(renders)).body);
+    const detail = call(5, 'get_icon_details', { ids: group });
+    assert.deepEqual(await post(detail), (await server.handleJsonRpc(detail)).body);
+  }
+  assert.equal(fetch.mock.callCount(), 0);
+
+  // Reproduce two per-item failures with the original loader at HTTP 200.
+  fetch.mock.mockImplementation(async url => {
+    const pathName = new URL(url).pathname.replace(/^\/svgcase\//, '/');
+    if (pathName === '/icons/chloroplast.svg' || pathName === '/meta/nucleus.json') {
+      return new Response('', { status: 504 });
+    }
+    return new Response(fs.readFileSync(path.join(REPO_DIR, pathName)));
+  });
+  const remote = await post(batch, { SVGCASE_ASSET_BASE: new URL(url).origin });
+  assert.deepEqual(remote.filter(r => r.result.isError).map(r => r.id), [1, 2]);
+  assert.match(remote[0].result.structuredContent.error, /HTTP 504 .*icons\/chloroplast\.svg/);
+  assert.match(remote[1].result.structuredContent.error, /HTTP 504 .*meta\/nucleus\.json/);
+});
+
+test('EdgeOne uses HTTP if decompression is absent or fails and retries failed blocks', async t => {
+  const { onRequest } = await import('../edge.mjs?fallback');
+  const fetch = t.mock.method(globalThis, 'fetch', async url =>
+    new Response(fs.readFileSync(path.join(REPO_DIR, new URL(url).pathname))));
+  const body = JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call',
+    params: { name: 'render_icon_svg', arguments: { id: 'nucleus' } } });
+  async function render(host) {
+    const request = new Request('https://' + host + '.test/mcp', { method: 'POST', body });
+    const res = await (await onRequest({ request })).json();
+    assert.ok(res.result.structuredContent.svg);
+  }
+  const original = globalThis.DecompressionStream;
+  try {
+    globalThis.DecompressionStream = undefined;
+    await render('missing');
+    assert.equal(fetch.mock.callCount(), 2);
+    globalThis.DecompressionStream = class { constructor() { throw Error('unsupported format'); } };
+    await render('broken');
+    assert.equal(fetch.mock.callCount(), 4);
+  } finally {
+    globalThis.DecompressionStream = original;
+  }
+  const decode = t.mock.method(globalThis, 'atob');
+  await render('broken');
+  assert.equal(decode.mock.callCount(), 1);
+  assert.equal(fetch.mock.callCount(), 4);
 });
 
 test('leaf geometry decodes only on access and preserves repeated and zero-size boxes', () => {
