@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="graduated-cylinder-filled">
+    <!-- Flared base foot for stability -->
+    <rect id="base-foot" class="fill ink" x="73" y="200" width="110" height="25" rx="8" />
+    <!-- Tall glass tube, closed across the top rim -->
+    <path id="cylinder-body" class="fill ink" d="M98 31 L98 192 Q98 203 108 203 L148 203 Q158 203 158 192 L158 31 Z" />
+    <!-- Liquid filled to about two thirds, surface forming a concave meniscus -->
+    <path id="liquid" class="fill-accent ink" d="M99 128 Q128 142 157 128 V193 Q157 201 147 201 L109 201 Q99 201 99 193 Z" />
+    <!-- Graduation ticks: longer major lines with shorter minor lines between -->
+    <g id="graduations">
+      <line id="tick-major-1" class="ink detail" x1="138" y1="56" x2="158" y2="56" />
+      <line id="tick-minor-1" class="ink detail" x1="148" y1="72" x2="158" y2="72" />
+      <line id="tick-major-2" class="ink detail" x1="138" y1="88" x2="158" y2="88" />
+      <line id="tick-minor-2" class="ink detail" x1="148" y1="104" x2="158" y2="104" />
+      <line id="tick-major-3" class="ink detail" x1="138" y1="120" x2="158" y2="120" />
+      <line id="tick-minor-3" class="ink detail" x1="148" y1="136" x2="158" y2="136" />
+      <line id="tick-major-4" class="ink detail" x1="138" y1="152" x2="158" y2="152" />
+      <line id="tick-minor-4" class="ink detail" x1="148" y1="168" x2="158" y2="168" />
+    </g>
+    <!-- Pouring spout at the top rim -->
+    <path id="spout" class="fill ink" d="M98 31 L80 38 L98 45 Z" />
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "id": "graduated-cylinder-filled",
+  "name": "Graduated Cylinder with Liquid",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "filled-graduated-cylinder",
+    "cylinder-with-liquid",
+    "measuring-cylinder-filled"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **graduated cylinder filled to about two thirds**: the tall glass **tube** (`cylinder-body`) on its flared **base foot** (`base-foot`) holds the **liquid** (`liquid`) with its surface forming the concave **meniscus** typical of water wetting glass; **graduation ticks** (`graduations`) run up the right side. The concave meniscus is read at its lowest point at eye level.",
+    "parts": {
+      "base-foot": "Flared base foot keeping the tall cylinder stable.",
+      "cylinder-body": "Tall glass tube with the rim closed across the top.",
+      "liquid": "Liquid filled to about two thirds, surface forming a concave meniscus.",
+      "graduations": "Graduation ticks: longer major lines with shorter minor lines between.",
+      "spout": "Pouring spout at the top rim."
+    },
+    "scope": "Filled measuring state of the graduated cylinder, with the liquid surface forming a concave meniscus. Pairs with `beaker` and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-graduated-cylinder-filled-blue",
+      "name": "Mineral Graduated Cylinder & Blue Liquid",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: glass body, spout, and base foot in white (fill), liquid in blue-2 (fill-accent, liquid family); ticks left as ink details.",
+      "fills": {
+        "cylinder-body": "#ffffff",
+        "base-foot": "#ffffff",
+        "liquid": "#c0cedd",
+        "spout": "#ffffff"
+      }
+    },
+    {
+      "id": "teal-sample-graduated-cylinder",
+      "name": "Teal Sample Variant",
+      "rationale": "The liquid recolored to teal-2 for a colored sample look; glass parts keep white; tone parity kept.",
+      "fills": {
+        "cylinder-body": "#ffffff",
+        "base-foot": "#ffffff",
+        "liquid": "#c2dbd8",
+        "spout": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "micropipette"
+    ]
+  }
+}
