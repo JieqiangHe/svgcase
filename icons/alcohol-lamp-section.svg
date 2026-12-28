@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="alcohol-lamp-section">
+    <!-- Alcohol fuel filling the sectioned vessel -->
+    <path id="alcohol-liquid" class="fill-accent ink" d="M36 185 C36 202 42 216 56 221 L200 221 C214 216 220 202 220 185 Z" />
+    <!-- Sectioned glass wall: left wall, bottom and right wall -->
+    <path id="lamp-wall" class="fill ink" d="M106 120 C80 121 56 133 44 157 C36 173 34 190 36 203 C37 217 44 223 58 223 L198 223 C212 223 219 217 220 203 C222 190 220 173 212 157 C200 133 176 121 150 120 L142 120 C166 121 194 135 206 159 C214 175 216 190 214 203 C213 208 206 213 196 213 L60 213 C50 213 43 208 42 203 C40 190 42 175 50 159 C62 135 90 121 114 120 L106 120 Z" />
+    <!-- Cotton wick dipping into the fuel and rising through the collar -->
+    <rect id="wick" class="fill ink" x="122" y="96" width="12" height="94" />
+    <!-- Two sectioned halves of the brass wick collar -->
+    <g id="collar-walls">
+      <rect id="collar-wall-1" class="fill-deep ink" x="104" y="108" width="8" height="12" />
+      <rect id="collar-wall-2" class="fill-deep ink" x="144" y="108" width="8" height="12" />
+    </g>
+    <!-- Outer flame mantle above the wick -->
+    <path id="flame-outer" class="fill-accent ink" d="M112 96 C110 74 118 50 128 33 C138 50 146 74 144 96 Z" />
+    <!-- Pale inner cone of the flame -->
+    <path id="flame-inner" class="fill ink detail" d="M120 96 C118 80 122 64 128 55 C134 64 136 80 136 96 Z" />
+  </g>
+</svg>

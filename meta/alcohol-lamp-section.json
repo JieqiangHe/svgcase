@@ -1,0 +1,59 @@
+{
+  "id": "alcohol-lamp-section",
+  "name": "Alcohol Lamp, Side Cross-Section",
+  "kind": "variant",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "spirit-lamp-cutaway",
+    "alcohol-lamp-anatomy",
+    "lamp-wick-section"
+  ],
+  "description": {
+    "biology": "Pure 2D side cross-section of the **burning alcohol lamp**: the sectioned glass **wall** (`lamp-wall`) holds the **alcohol** (`alcohol-liquid`); the cotton **wick** (`wick`) dips into the fuel and rises through the two sectioned halves of the brass **collar** (`collar-walls`) to the **flame** (`flame-outer`, `flame-inner`). Capillary rise keeps the wick wet so the flame burns steadily, and the section shows why the lamp is only filled to about two thirds of its capacity.",
+    "parts": {
+      "alcohol-liquid": "Alcohol fuel filling the sectioned vessel.",
+      "lamp-wall": "Sectioned glass wall: left wall, bottom and right wall.",
+      "wick": "Cotton wick dipping into the fuel and rising through the collar.",
+      "collar-walls": "Two sectioned halves of the brass wick collar.",
+      "flame-outer": "Outer flame mantle above the wick.",
+      "flame-inner": "Pale inner cone of the flame."
+    },
+    "scope": "Anatomy side section of the burning alcohol lamp, showing the fuel, wick, and collar. Pairs with `forceps-tweezers` and `culture-jar-plant`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-alcohol-lamp-section",
+      "name": "Mineral Alcohol Lamp Section",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: sectioned glass wall and cotton wick in white (fill), alcohol fuel in blue-2 (fill-accent, liquid family), brass collar halves in neutral-3 (fill-deep), outer flame in orange-2 and pale inner cone in blue-1.",
+      "fills": {
+        "alcohol-liquid": "#c0cedd",
+        "lamp-wall": "#ffffff",
+        "wick": "#ffffff",
+        "collar-walls": "#9da3aa",
+        "flame-outer": "#e3caba",
+        "flame-inner": "#e7edf3"
+      }
+    },
+    {
+      "id": "amber-collar-alcohol-lamp-section",
+      "name": "Amber Collar Section Variant",
+      "rationale": "The brass collar halves recolored to yellow-3 for a warm golden-metal look; glass, fuel, wick, and flame keep the tokens of the first palette.",
+      "fills": {
+        "alcohol-liquid": "#c0cedd",
+        "lamp-wall": "#ffffff",
+        "wick": "#ffffff",
+        "collar-walls": "#cdb779",
+        "flame-outer": "#e3caba",
+        "flame-inner": "#e7edf3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "forceps-tweezers",
+      "culture-jar-plant"
+    ]
+  }
+}
