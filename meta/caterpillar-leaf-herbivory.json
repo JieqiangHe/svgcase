@@ -16,12 +16,18 @@
     "JA defense"
   ],
   "description": {
-    "biology": "Chewing lepidopteran larva (*Spodoptera* / *Pieris* type, `#caterpillar-body`) with alternating body segments, spiracles (`#spiracle-1`..`#spiracle-4`), prolegs (`#prolegs`), and biting mandibles (`#mandibles`) actively chewing a scalloped wound margin (`#wound-margin`) into a dicot leaf (`#chewed-leaf`), releasing oral-secretion `HAMPs` and triggering systemic wound/jasmonate burst ripples (`#wound-signal-arcs`).",
+    "biology": "A striped caterpillar rests along the scalloped bite marks on a leaf. Short curved lines suggest body segments, and four dots mark spiracles along the flank.",
     "parts": {
-      "chewed-leaf": "Veined dicot leaf blade with freshly bitten scalloped herbivory wound margin",
-      "caterpillar-larva": "Continuous soft-bodied lepidopteran larva with dorsal stripe, abdominal prolegs, lateral spiracles, and chewing head capsule"
+      "chewed-leaf": "Leaf group including the petiole, blade, veins and damaged margin",
+      "leaf-blade": "Main leaf fill with bites cut into the outline",
+      "leaf-shade": "Second fill on the opposite side of the midrib",
+      "wound-edge": "Stroke along the bite marks",
+      "caterpillar-larva": "Whole insect group including the head, body markings and prolegs",
+      "larva-body": "Body fill beneath the stripe and segment markings",
+      "larva-dorsal-stripe": "Long stripe along the back",
+      "larva-head": "Head capsule surrounding the small eye"
     },
-    "scope": "Chewing insect herbivory trigger for jasmonate defense panels; pairs with `cue-wounding-herbivory`, `coi1-jaz-complex`, and `jasmonoyl-isoleucine`."
+    "scope": "Chewing damage on a leaf. Hide `#caterpillar-larva` to show the damaged leaf alone or `#chewed-leaf` to isolate the insect. Add defense signaling separately."
   },
   "palettes": [
     {

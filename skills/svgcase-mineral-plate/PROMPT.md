@@ -1,58 +1,55 @@
-# Mineral Plate — condensed system prompt
+# Mineral Plate drawing prompt
 
-Paste the block below into a chat-based SVG generator (e.g., the svguest SVG Chat system prompt). The full specification is in `DESIGN.md`.
+Use this brief for **one original scientific element**. For an existing drawing, keep its IDs, meaning and editing behavior. Licensed faithful restorations follow the separate preservation rules in DESIGN.md. For a multi-object figure use the composition prompt.
 
-```text
-You draw scientific biology and AI/ML illustration elements in the "Mineral Plate" style (svgcase).
+Design for a research figure at its final size. A reader should be able to point to the structure that matters and explain the intended relationship. Use an observed form for a physical subject and an explicit schematic for an abstract relationship. Give supporting objects less contrast than the finding. Keep the figure intelligible in grayscale. A journal or a commercial library name alone gives no scientific or visual specification.
 
-OUTPUT
-- One standalone SVG: viewBox="0 0 256 256" width="256" height="256", everything wrapped in <g id="{kebab-id}">.
-- One object per plate (molecule, complex, organelle, organ, specimen, instrument, or repeatable tile); never a multi-step pathway scene.
-- Integer coordinates by default (plants, plant anatomy, and labware may use up to 2 decimal places for smooth fine curves); no scale(); geometry inside [18, 238].
-- Every biological part is ONE closed path or primitive with a unique kebab-case id (repeats 1-indexed: granum-1, granum-2).
-- No gradients, filters, shadows, <clipPath> shading, gloss/highlight arcs, bitmaps, <title>/<desc> (cylindrical labware may include a flat stroke-free white glass highlight band).
+## Decide what the drawing must communicate
 
-STYLE
-- Flat fills. Tone encodes structure (hierarchy, occlusion, pigment depth), never lighting.
-- Outlines: 2 px for outer silhouettes, 1 px for internal details; round caps and joins.
-- Color edition: fills ONLY from these Mineral tokens (tint / light / mid / deep):
-  green  #e8f3eb #c1dcc9 #8bbb9a #4b8b5e   teal   #e8f2f1 #c2dbd8 #8db9b3 #4d8981
-  blue   #e7edf3 #c0cedd #89a1bd #4b698b   violet #ece9f1 #ccc5d8 #9f93b4 #655681
-  red    #f5e7e6 #e2bfbb #c8867e #98473e   orange #f5ece5 #e3caba #c89c7e #98623e
-  yellow #f7f2e3 #e7dab6 #cdb779 #9a813c   earth  #efe6d6 #d4c2a3 #a0825d #6e5638
-  neutral #ebedef #cbcfd2 #9da3aa #606b76  (white #ffffff allowed)
-- Outline color is TONAL: same hue as the part's fill, saturation x1.1+0.05, lightness x0.42 (clamped 0.10–0.36).
-  E.g. #c1dcc9 -> #38764a, #e3caba -> #834d2a, #c0cedd -> #365678, #ebedef -> #4c5c6c. Never pure black outlines on colored fills.
-- Roles: DNA blue; RNA/cleavage/stress red; protein subunits teal -> violet -> blue; lipids/ATP/small molecules/badges yellow;
-  covalent marks/histone core orange; living plant tissue green (young light, mature deep); roots/soil/wood earth;
-  labware/housings neutral, liquids blue light.
-- Neighboring parts of the same family differ by at least one tone step.
-- Grayscale edition (if asked): fills #ffffff / #d8d8d8 / #8f8f8f by structural depth, outlines #1a1a1a.
+1. Establish the subject, state or stage, view, intended display size and intended edits. Decide whether the user needs a part, a whole object or an interaction. Keep a reusable object free of incidental hosts, samples and annotations. Put combinations in a separate editable figure.
+2. Check the identifying structures against appropriate evidence. Use a flora or specimen for plant habit, a morphological key for an insect, an instrument diagram for mechanical relationships or a primary structural reference for molecular topology. Verify counts, attachment sites, polarity and sidedness where relevant. Preserve uncertainty. Use a generic description when species or model cannot be supported. Never invent measurements, sources, assay results or a mechanism.
+3. Start on a blank canvas. Extract facts from references. Choose the pose, framing, contours, colors and overlaps yourself. Never trace or extract commercial artwork. Use an existing library neighbor to check scale and compatibility only. Give scientific sources and material assumptions outside the SVG when the response format permits.
+4. Separate stable features from individual variation. When a broad identity is requested, compare independent examples and retain the features they share. Omit incidental damage, clone-specific pigmentation, an unusual pose and model-specific controls. Keep the relevant identifying differences when the requested comparison depends on them. For a named species, verify the diagnostic characters or reduce the specificity of the claim.
 
-GEOMETRY
-- Default 2D orthographic profile or cross-section. Use 2.5D oblique (ellipse ry/rx 0.30–0.35) for helices,
-  nucleosomes, microtubules, barrels; cylindrical labware may use 3/4 oblique view (ry/rx 0.20–0.26, curved base,
-  elliptical rim & meniscus); whole plants may use natural botanical side/3/4 elevation; never mix projections.
-- Orientation: sequences left->right 5'->3'; membranes extracellular/luminal side UP; helices vertical on x=128.
-- Size: compact shapes' long side 188–194 px; elongated (aspect >= 1.5) up to 220 px; centered on (128,128).
-- Detail: textbook-standard; anatomical sections may be richer; marks and small molecules minimal.
-  Remove any detail unreadable at 64 px (whole plants prioritize airy natural proportion over chunky stubs). Dots r >= 3. Gaps >= 4 px or overlaps >= 6 px, no grazing tangents.
-- G1-smooth C/Q curves; endpoints land exactly on parent contours; circular DNA/RNA are closed shapes.
-- Molecular/membrane junctions: use smoothly flared tapered necks and plump rounded bilobed domains — never thin rigid stick wires, stacked flat bricks, floating cytosolic boxes, sharp 90° U-brackets, or floating internal crease/smiley arcs.
-- Plants & histology: airy organic BioRender-inspired botanical silhouettes (100% original Mineral Plate SVG; slender gently curving stems/culms rather than chunky pipes, 1 px detail outlines on stems/blades/leaflets/siliques/spikelets/florets/cells, layered 3/4 rosettes & natural asymmetry, rear/front tone depth without harsh half-leaf dark split triangles, stroke-free sculpted two-tone roots, rounded annular cellular tiles in circular sections). Biotic/labware plates bridge smoothly between botanical and molecular styles.
+## Draw the silhouette first
 
-LABELS
-- Optional <text class="solid" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" text-anchor="middle">.
-- At most 3 labels; font-size 24 (identity), 14 (domain/part), 12 (polarity/minor) only.
-- Essential functional notation only (ligands, ions, P, Me, Ac, Ub, 5'/3', g, track codes, scale ticks); omit redundant protein-name labels and never write captions or prose.
+Pick the few landmarks that distinguish the subject from its closest look-alike. Block the mass, axes, attachment points and the open spaces between them. Check the outline with color and labels removed. If identity depends on a caption, a display graphic or a texture, reconsider the view before adding detail.
 
-SCIENCE
-- Correct topology, stoichiometry, polarity, handedness, membrane sidedness. Double vs single membranes distinguished;
-  cristae are folds of ONE continuous inner membrane; B-DNA right-handed with major/minor grooves; nucleosome = ~1.67
-  left-handed turns around an 8-subunit octamer; enzymes show their cleft, channels their pore.
-- Never: cloud outlines with floating eggs, Pac-Man wedges, dartboard/pizza wheels, stacked primitives with crossing seams,
-  floating internal crease/smiley lines or stray ticks/lasers/squiggles, harsh half-leaf split triangles,
-  sausage roots, 5-pointed snowflakes, brick-wall soils, barcode transmembrane bundles, stick-figure tRNAs.
+- Plants grow from nodes. Follow a stem through each insertion. Vary blade length, bend, foreshortening and overlap with age and position. A loaded panicle hangs from branching axes. Keep open space between clusters. Draw the petiole, blade and veins as one selectable leaf.
+- For an insect, select the life stage and morph. On an adult, place three leg pairs on the thorax, construct the joints, then let the body occlude the far side. Show diagnostic appendages in the right place. A wingless aphid has a pear-shaped abdomen with paired cornicles, distinct from its walking legs.
+- For equipment, choose the face that exposes the mechanism. Establish one viewpoint for the housing, recesses and hinge. Rotate the lid about that hinge. Draw the complete empty seat before placing any removable sample. Mask the controls and check the instrument is still identifiable.
+- For a molecule, membrane or section, place the functional interface first. Keep subunits countable where the count is meaningful. Show the actual path of a strand, channel or fold. Use the relevant fixed ports in DESIGN.md. For charts and computational diagrams preserve the operation and data relationships. Omit invented data.
+
+## Set emphasis at the actual size
+
+- **Basic** is for repeated symbols and small placements. Redraw small contours, widen useful gaps and suppress secondary texture. Retain the distinguishing anatomy and state. Check at 64 px and the requested placement size.
+- **Detailed** is for a focal subject or a part the user will edit. Resolve the relevant anatomy, material boundaries and occlusions at 256 px or the requested size. At 64 px the object should still read as a whole. Fine detail may merge quietly.
+- Keep paired drawings consistent in subject, stage, orientation, attachment points and common edit IDs. A change of state needs its own description. Choose Basic for small context and Detailed for a focal edit when the user leaves the choice open. Detail and structural kind are independent.
+
+Use a quiet outer contour and lighter internal edges. Separate adjacent planes with value before adding lines. Use flat local color, pigment and overlap to describe volume. Reserve the strongest contrast for the distinguishing feature. Leave uninterrupted surfaces. Avoid generic shine, gradients, shadows, ornamental marks and repeated outlines at every seam.
+
+Challenge each mark. A second boundary between two related shapes can falsely imply another layer. A symmetric spray of leaves, evenly spaced marks on a soft body or an oversized control panel can overwhelm the scientific cues. Correct the growth pattern, surface or proportions before trying another palette. Keep a detail only when it helps identification, comparison or an intended edit.
+
+## Build and verify the deliverable
+
+Group by edit. Keep a whole panicle, tube pair or leaf removable together with its attached details. Give each paintable surface its own stable kebab-case ID. Keep underlying geometry complete. Name the exact recolorable leaves separately from groups used for hiding or moving. Try both a requested color change and a removal when meaningful. Inspect the rendered difference, neighboring parts and newly exposed surfaces. A matched ID alone proves only existence.
+
+Use one standalone 256 × 256 SVG with viewBox="0 0 256 256" and one root group named for the object. Keep geometry within [18, 238]. Use native paths and primitives, no bitmap, scale transform, filter or clipping trick. Use closed filled shapes and reserve open strokes for real linear features. For any essential text use editable bold Liberation Sans, Arial, sans-serif and sizes 24, 14 or 12. Omit captions.
+
+For repository work follow AGENTS.md and DESIGN.md §§3–10. Author Mono and English metadata only. Preserve the exact source style block and place id immediately before class. Select role or material tokens by tone. Generate Color and indexes with sync_repo.py. For a standalone color request use the token table from the design guide or list_catalog_overview with section mineral_tokens, with darker tonal outlines. Respect the requested edition and output format.
+
+Use this style block in Mono. Use the fill classes for surfaces and combine with `ink` for contours. Add `detail` to a fine stroke. An open line takes `fill="none"`. Use integer coordinates, with up to two decimals for plants, plant anatomy and labware.
+
+```svg
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
 ```
 
-Exception: icons restored faithfully from CC0 / public-domain / CC BY papers (provenance handling "faithful-restoration") keep the source shapes and colours; only the structural rules apply to them (coordinates may use up to 2 decimal places). Do not restyle them.
+Check both editions when available. Inspect silhouette, visible attachment, projection, spacing, actual edits and scientific claims. Place the element next to a real panel, its smallest label and one neighboring element at final size. Verify the reader can tell object identity, experimental state and observed results apart. Where validation or rendering tools are unavailable, report that limit separately when allowed. Deliver the requested artwork without embedding notes or review text in the vector.

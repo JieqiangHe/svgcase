@@ -6,7 +6,22 @@ The scientific illustration asset library for [svguest](https://github.com/Jieqi
 
 **Catalog: https://svgcase.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svgcase/)
 
-All elements follow the **Mineral Plate** style. Its design language and an agent skill for drawing in it live in [`skills/svgcase-mineral-plate/`](skills/svgcase-mineral-plate/). A zero-dependency MCP server (Streamable HTTP + local `stdio`) for `svguest` SVG Chat and external AI hosts lives in [`mcp/`](mcp/).
+Original elements use **Mineral Plate**. Licensed restorations preserve the source artwork. See the [drawing prompt](skills/svgcase-mineral-plate/PROMPT.md), [design guide and scientific checks](skills/svgcase-mineral-plate/DESIGN.md) and [zero-dependency MCP server](mcp/).
+
+## Choosing an editable illustration
+
+Choose the subject and the change you need to make. **Basic** keeps the identifying features legible in a small placement. **Detailed** resolves more anatomy or construction for an inset or a focal subject. Both levels support individual edits and have Mono and Color editions.
+
+| Subject | Basic | Detailed | Try this edit |
+|---|---|---|---|
+| Rice at grain filling | [![Basic rice](icons-color/rice-plant-basic.svg)](meta/rice-plant-basic.json) | [![Detailed rice](icons-color/rice-plant-detailed.svg)](meta/rice-plant-detailed.json) | Hide `panicle-left` or recolor `leaf-front-blade` |
+| Apple on a fruiting spur | [![Basic apple](icons-color/apple-spur-basic.svg)](meta/apple-spur-basic.json) | [![Detailed apple](icons-color/apple-spur-detailed.svg)](meta/apple-spur-detailed.json) | Remove `leaf-west` with its petiole |
+| Wingless aphid | [![Basic aphid](icons-color/aphid-wingless-basic.svg)](meta/aphid-wingless-basic.json) | [![Detailed aphid](icons-color/aphid-wingless-detailed.svg)](meta/aphid-wingless-detailed.json) | Recolor `abdomen-wall` independently of the legs |
+| Open microcentrifuge | [![Basic centrifuge](icons-color/microcentrifuge-open-basic.svg)](meta/microcentrifuge-open-basic.json) | [![Detailed centrifuge](icons-color/microcentrifuge-open-detailed.svg)](meta/microcentrifuge-open-detailed.json) | Hide `tube-pair` to expose the empty sockets |
+
+Select a preview for its part names. The [rice figure template](mcp/examples/rice-views.svg) uses two elements to make four independently editable views. [Render it with MCP](mcp/README.md#illustration-detail-and-edits) before opening it in an editor. Existing icons remain available at their original IDs.
+
+For a [library review](skills/svgcase-mineral-plate/REVIEW.md), start a fresh worksheet with `node scripts/review_queue.mjs > review-queue.csv`. The worksheet groups candidates by figure context and identifies restorations to preserve. It leaves scientific and visual decisions to the reviewer.
 
 <h2>
   <a href="https://github.com/JieqiangHe/svguest"><picture><source media="(prefers-color-scheme: dark)" srcset="logo/svguest-logo-dark.svg"><img src="logo/svguest-logo.svg" alt="svguest" height="26"></picture></a>

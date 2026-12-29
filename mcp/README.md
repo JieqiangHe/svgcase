@@ -34,8 +34,36 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 | `get_icon_details` | Full `parts`, `palettes`, `biology`, `scope`, `relations` / `anchorPort`, `tiling`, and fuzzy `did_you_mean` suggestions |
 | `render_icon_svg` | Render mono/color SVG with palette selection, per-part `#id` hex overrides (auto B2 tonal outlines), `1×–4×` tiling, and collision-free inline CSS |
 | `hydrate_figure_svg` | Assemble `<g data-svgcase-ref="..." data-box="x y w h" .../>` placeholders into a standalone composite SVG with bbox/canvas fitting, optical stroke-width guard, unique IDs, `data-svgcase` provenance, and CC BY 4.0 credits |
-| `list_catalog_overview` | Browse categories, tileable strips, composable port families, or the 9×4 Mineral Plate token table |
-| `validate_mineral_plate_svg` | Validate custom SVGs against Mineral Plate rules, compute B2 tonal outlines, snap arbitrary hexes to T1 Mineral tokens, or check optional `provenance` records (`mode: "provenance"`) |
+| `list_catalog_overview` | Browse categories, tileable strips, composable port families, role tokens or material colors |
+| `validate_mineral_plate_svg` | Validate custom SVGs, compute B2 outlines, preserve exact tokens, map other colors to role tokens or check `provenance` records |
+
+## Illustration detail and edits
+
+Use `search_icons({"query":"wingless aphid","detail":"basic"})` for a small isolated insect. Use `batch_search_icons({"queries":["rice plant","open microcentrifuge"],"detail":"detailed"})` for two focal subjects. The optional filter applies to all queries in a batch. Omit it to include untagged assets. A missing filtered match says nothing about the rest of the library. The independent `kind` field describes structure.
+
+Search hits for tagged art include `illustration.family`, `illustration.detail`, `illustration.role`, top-level `view` and related views. Request `get_icon_details` for the complete record. Supply a group from `illustration.hide` to `hide_parts` and a direct paint target from `illustration.recolor` to `overrides`. For example, call `render_icon_svg` with the following arguments.
+
+```json
+{"id":"microcentrifuge-open-detailed","edition":"color","hide_parts":["tube-pair"],"overrides":{"rotor-face":"#55bcae"}}
+```
+
+The [rice template](examples/rice-views.svg) reuses the same plant twice and extracts two grain views. Each placement has its own group, and fitting uses the visible geometry. From the repository root, run this example to write a standalone figure and print its credit.
+
+```sh
+node --input-type=module <<'JS'
+import { readFile, writeFile } from 'node:fs/promises'
+import { createSvgcaseMcpServer } from './mcp/core.mjs'
+import { createFsLoader } from './mcp/stdio.mjs'
+const server = createSvgcaseMcpServer(createFsLoader(process.cwd()))
+const svg = await readFile('mcp/examples/rice-views.svg', 'utf8')
+const { isError, structuredContent: result } = await server.callTool('hydrate_figure_svg', { svg })
+if (isError || result.missing.length) throw Error(result.error || result.missing.join(', '))
+await writeFile('rice-views.svg', result.svg, { flag: 'wx' })
+console.log(result.credits)
+JS
+```
+
+For original artwork, `draw_mineral_plate_element` accepts `entity`, optional `edition`, optional `detail` and a free-text `brief` for view, scientific evidence, size and intended edits. The prompt is available through MCP prompts and resources. Clients that call tools directly can read edit targets from the results without loading the prompt. In `mineral_tokens`, `tokens` retains the nine role families and `materials` supplies seven optional ramps for observed objects.
 
 ## Fitting and rendering
 
@@ -59,7 +87,7 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 ## Testing
 
 ```bash
-node --test mcp/test/mcp.test.mjs
+node --test mcp/test/*.test.mjs
 ```
 
 ## Third-party provenance

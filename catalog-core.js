@@ -63,8 +63,19 @@ const MINERAL_TOKENS = {
   neutral: ['#ebedef', '#cbcfd2', '#9da3aa', '#606b76']
 };
 
+// Explicit pigment and material choices for illustrations. Keep the original
+// role palette and the nearest-family conversion of legacy colors unchanged.
+const MATERIAL_TOKENS = {
+  foliage: ['#e2e8ca', '#b3c78b', '#759963', '#456b51'],
+  olive:   ['#e7efbc', '#bed971', '#8da949', '#536339'],
+  straw:   ['#faf0d3', '#eace89', '#c29b51', '#886639'],
+  peel:    ['#f6d6b4', '#e39978', '#ce6458', '#a24646'],
+  ceramic: ['#f5f9fc', '#d4e1ed', '#a2bbd0', '#637f9b'],
+  steel:   ['#e5eef5', '#b6cbdc', '#7896af', '#354f68'],
+  aqua:    ['#e3f6f4', '#a6dfd7', '#55bcae', '#285e67']
+};
 const MINERAL_TOKEN_META = new Map();
-for (const [family, tones] of Object.entries(MINERAL_TOKENS)) {
+for (const [family, tones] of Object.entries({ ...MINERAL_TOKENS, ...MATERIAL_TOKENS })) {
   tones.forEach((hex, idx) => {
     MINERAL_TOKEN_META.set(hex, { family, tone: idx + 1, name: `${family}-${idx + 1}` });
   });
@@ -922,7 +933,10 @@ const ZH_TERMS = {
   '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['whip-tongue'],
   '芽接': ['budding'], '贴接': ['splice'],
 
-  '拟南芥': ['arabidopsis'], '水稻': ['rice'], '小麦': ['wheat'], '玉米': ['maize'],
+  '拟南芥': ['arabidopsis'], '水稻': ['rice'], '水稻植株': ['rice-plant'], '稻株': ['rice-plant'], '小麦': ['wheat'], '玉米': ['maize'],
+  '基础版': ['basic'], '简版': ['basic'], '详版': ['detailed'], '精细版': ['detailed'],
+  '苹果果枝': ['apple-spur'], '苹果枝': ['apple-spur'], '无翅蚜': ['aphid-wingless'], '粉虱': ['whitefly'],
+  '昆虫': ['insect'], '开盖离心机': ['microcentrifuge-open'], '开盖微量离心机': ['microcentrifuge-open'],
   '番茄': ['tomato'], '西红柿': ['tomato'], '大豆': ['soybean'], '黄豆': ['soybean'],
   '油菜': ['rapeseed'], '棉花': ['cotton'], '本氏烟': ['nicotiana', 'benthamiana'], '烟草': ['nicotiana', 'benthamiana'],
   '马铃薯': ['potato'], '土豆': ['potato'], '洋葱': ['onion'], '胡萝卜': ['carrot'],
@@ -948,7 +962,7 @@ const ZH_TERMS = {
   '三角瓶': ['flask-erlenmeyer', 'flask'], '锥形瓶': ['flask-erlenmeyer', 'flask'],
   '试剂瓶': ['reagent-bottle'], '注射器': ['syringe'], '针筒': ['syringe'],
   '镊子': ['forceps', 'tweezers'], '手术刀': ['scalpel'], '研钵': ['mortar', 'pestle'],
-  '载玻片': ['microscope-slide', 'slide'], '显微镜': ['microscope'], '天平': ['analytical-balance', 'balance'],
+  '载玻片': ['microscope-slide', 'slide'], '显微镜': ['microscope', 'microscope-compound'], '天平': ['analytical-balance', 'balance'],
   '摇床': ['shaker'], '灭菌锅': ['autoclave'], '高压灭菌': ['autoclave'],
   '超净台': ['laminar-flow-hood', 'laminar'], '超净工作台': ['laminar-flow-hood'],
   '培养箱': ['growth-chamber'], '超低温冰箱': ['freezer-ultra-low'], '冰箱': ['freezer'],
@@ -1199,7 +1213,8 @@ const ZH_TERMS = {
   '花环结构': ['leaf-cross-section-c4', 'kranz anatomy', 'c4 leaf'], '维管束鞘': ['leaf-cross-section-c4', 'bundle sheath'], '木质部导管': ['xylem-vessel-tracheid', 'xylem vessel'], '管胞': ['xylem-vessel-tracheid', 'tracheid'], '具缘纹孔': ['xylem-vessel-tracheid', 'bordered pit'],
   '维管形成层': ['woody-stem-cambium', 'vascular cambium'], '次生木质部': ['woody-stem-cambium', 'secondary xylem'], '根冠柱细胞': ['columella-statocyte-root', 'columella statocyte'], '重力感应': ['columella-statocyte-root', 'gravitropism', 'statolith'],
   '绒毡层': ['pollen-tetrad-tapetum', 'tapetum'], '四分体': ['pollen-tetrad-tapetum', 'microspore tetrad'], '叶片衰老': ['leaf-senescence-stages', 'leaf senescence'], '细胞壁质膜': ['cell-wall-pm-track', 'cell wall plasma membrane'],
-  '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'], '蚜虫': ['aphid-phloem-stylet', 'aphid'], '口针': ['aphid-phloem-stylet', 'whitefly-leaf-vector', 'root-knot-nematode', 'stylet'],
+  '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'], '蚜虫': ['aphid'],
+  '蚜虫取食': ['aphid-phloem-stylet'], '口针': ['aphid-phloem-stylet', 'whitefly-leaf-vector', 'root-knot-nematode', 'stylet'],
   '烟粉虱': ['whitefly-leaf-vector', 'whitefly', 'bemisia tabaci'], '鳞翅目幼虫': ['caterpillar-leaf-herbivory', 'caterpillar', 'lepidopteran larva'], '毛虫': ['caterpillar-leaf-herbivory', 'caterpillar'],
   '根结线虫': ['root-knot-nematode', 'root-knot nematode', 'meloidogyne'], '根际微生物组': ['rhizosphere-biofilm-exudate', 'rhizosphere microbiome'], '根系分泌物': ['rhizosphere-biofilm-exudate', 'root exudates'], '生物膜': ['rhizosphere-biofilm-exudate', 'biofilm'], '菟丝子': ['cuscuta-haustorium-stem', 'cuscuta', 'dodder'],
 
@@ -1235,6 +1250,7 @@ function extractZhBioHits(raw) {
 }
 
 const RELATED = new Map([
+  ['microscope', 'microscope-compound'], ['centrifuge', 'microcentrifuge'],
   ['h2o2', 'mark-ros-burst'], ['superoxide', 'mark-ros-burst'], ['ros', 'mark-ros-burst'],
   ['antioxidant', 'ros'], ['demethylation', 'methyl'], ['chaperone', 'chaperonin-barrel-groel'],
   ['ferredoxin', 'nadph'], ['redox', 'nadph']
@@ -1898,6 +1914,7 @@ const API = {
   CATEGORY_LABELS,
   REL_LABELS,
   MINERAL_TOKENS,
+  MATERIAL_TOKENS,
   MINERAL_TOKEN_META,
   MINERAL_TOKEN_SET,
   ROLE_FAMILIES,

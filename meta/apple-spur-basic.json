@@ -1,0 +1,89 @@
+{
+  "id": "apple-spur-basic",
+  "name": "Apple on a fruiting spur (Basic)",
+  "kind": "complex",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Basic apple spur",
+    "apple spur basic",
+    "apple spur",
+    "apple-spur",
+    "apple fruiting branch",
+    "Malus domestica",
+    "apple branch",
+    "apple on branch"
+  ],
+  "description": {
+    "biology": "Basic standalone apple on a short woody shoot. A curved pedicel joins the stem cavity to the shoot, opposite the persistent calyx.",
+    "parts": {
+      "apple-fruit": "Hide the apple together with the pedicel and calyx to leave the leafy shoot.",
+      "leaf-west": "Hide the complete left leaf with its petiole.",
+      "leaf-east": "Hide the upper right leaf and its petiole.",
+      "skin-blush": "Recolor the main field of red peel.",
+      "stem": "Recolor the stalk connecting fruit to shoot.",
+      "fruiting-branch": "Recolor the woody spur.",
+      "calyx-lobes": "Recolor the retained calyx lobes."
+    },
+    "scope": "A red apple and its leafy spur in external view. Fruit color and lenticels are schematic. No cultivar is implied. See `apple-spur-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Use warm peel pigments to distinguish the apple from the leaves and woody shoot.",
+      "fills": {
+        "fruiting-branch": "#a0825d",
+        "branch-cut": "#d4c2a3",
+        "bud-scale": "#a0825d",
+        "east-petiole": "#759963",
+        "east-blade-near": "#b3c78b",
+        "east-blade-far": "#759963",
+        "east-midrib": "#e2e8ca",
+        "east-edge": "#759963",
+        "west-node": "#6e5638",
+        "west-petiole": "#759963",
+        "west-blade-near": "#759963",
+        "west-blade-far": "#456b51",
+        "west-midrib": "#e2e8ca",
+        "west-edge": "#759963",
+        "skin-shadow": "#a24646",
+        "skin-blush": "#ce6458",
+        "calyx-basin": "#98473e",
+        "skin-contour": "#98473e",
+        "calyx-lobes": "#6e5638",
+        "stem-basin": "#a24646",
+        "stem": "#6e5638",
+        "stem-lip": "#98473e"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "apple-spur-detailed"
+    ],
+    "pairsWith": [
+      "apple-whole",
+      "apple-longitudinal",
+      "apple-cross-section"
+    ]
+  },
+  "illustration": {
+    "family": "apple-spur",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "apple-fruit",
+      "leaf-west",
+      "leaf-east"
+    ],
+    "recolor": [
+      "skin-blush",
+      "stem",
+      "fruiting-branch",
+      "calyx-lobes"
+    ]
+  }
+}

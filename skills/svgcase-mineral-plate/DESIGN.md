@@ -1,40 +1,43 @@
 # Mineral Plate — svgcase Design Language
 
-**Mineral Plate** is the house illustration style of the svgcase scientific vector library. "Mineral" names the desaturated mineral palette (ochre, malachite, lapis, clay). "Plate" refers to the full-page illustration plates of scientific monographs: precise, quiet, and ready for publication.
+**Mineral Plate** is the scientific illustration language of svgcase. Its starting point is a reader who must recognize an object, understand one aspect of its structure and adapt it to another figure. The same biological identity should survive changes of size, palette and context.
 
-This document is **tool-agnostic and normative**. It applies to:
-
-- icons authored in the svgcase repository;
-- any AI agent asked to draw publication-style biology figures (for example svguest SVG Chat).
-
-Repository workflow, file layout, metadata schema, and validation live in the root `AGENTS.md`.
-
-> Decisions in this document were calibrated through four review rounds (2026-12):
->
-> - **R1**: palette character A2 + tonal outline B2.
-> - **R2**: token set T1, role mapping, label tiers L2 + cap.
-> - **R3**: detail density D2 by default, canvas fill C2 + optical correction.
-> - **R4**: do/don't calibration.
-
----
+Use this specification for original library artwork and compatible figures. [PROMPT.md](PROMPT.md) is the short drawing brief. The repository contract in AGENTS.md governs source files, metadata, rights and synchronization.
 
 > **Scope exception: faithful restorations.** Icons whose `meta/*.json` provenance has `handling: "faithful-restoration"` (elements restored from CC0 / public-domain / CC BY papers; see `AGENTS.md` → Originality, restoration & tracing) keep the source element's shapes, composition, proportions, and colours. For them only the structural rules apply (256 canvas, safe area, integer coordinates, or up to 2 decimal places, verbatim style block, unique `#id`s, mono tones by luminance, metadata). The aesthetic rules in this document (Mineral tokens and tone parity, outline weights, label tiers, detail density, projection choice) do not override faithfulness. Never restyle a faithful restoration into Mineral Plate; draw a separate Mineral Plate icon instead.
 
-## 1. Principles
+## 1. Establish the scientific and visual brief
 
-1. **Science first.** Topology, stoichiometry, polarity, handedness, and membrane sidedness must be biologically correct. Decoration never overrides structure.
-2. **Quiet surfaces.** Use flat fills with no lighting, gradients, gloss, or shadows. Tone encodes *structure* (hierarchy, occlusion, pigment depth), never light direction.
-3. **One object per plate.** Each SVG depicts a single reusable object, component, mark, stable complex, or repeatable tile. Never draw a multi-step pathway scene.
-4. **Every part is editable.** Each biological part is one closed, named shape that can be recolored with a single click.
-5. **Legible at 64 px.** If a detail disappears or turns to noise at `64×64`, remove it.
-6. **Composable.** Shared axes, heights, and tile ports let icons snap together into figures. Reuse earlier icons where proportions agree, but do not force Lego-brick reuse when natural proportions differ.
+Before drawing, resolve five choices from the request and the evidence.
+
+| Choice | Decision to record | Example |
+|---|---|---|
+| Claim | What a reader should be able to infer | A rice plant carries branched panicles at grain filling |
+| Evidence | Which facts identify the subject and where they were checked | A botanical description of panicle branching and exsertion |
+| Scope | Component, independent object or interaction | One plant with roots, no treatment or soil |
+| View and size | What the view reveals, foreground role and placed size | Side elevation, repeated at 64 px |
+| Edits | Which operations must remain possible | Remove one panicle with its branches and recolor one blade |
+
+**Evidence.** Verify distinctive features, counts, attachment points, sidedness and orientation before styling. Choose a defensible level of specificity. A schematic sample count, pigment or pose must not imply a measured value, cultivar, instrument model or validated mechanism. Record factual sources in review notes and narrow uncertain claims in the metadata. For external artwork follow the separate provenance rules in AGENTS.md.
+
+**Originality.** Work from factual observations. Close the references and draw a new arrangement and contours from the anatomical or mechanical axes. Do not import, trace, reproduce or recolor a commercial illustration. Compare the finished drawing against independent evidence, then against neighboring library elements for scale, contrast and compatibility. Keep technical drawings free of branding.
+
+**Composition.** One plate holds one object, component, mark, stable complex or repeatable tile. Store assemblies of independent objects as editable figure templates with references, boxes and overrides. A reader asking for the insect alone must be able to obtain it without the host or an implied interaction.
+
+**Form.** Sketch the object as a single mass first. Decide which landmark should attract attention and preserve open space around it. Establish the positions of joints and contact surfaces before separating planes or adding texture. Check a second view when the first conceals the identifying structure. Let a branch taper, a leaf bend and a tube seat against a rim. Use symmetry where construction or anatomy calls for it.
+
+**Surface.** Use flat colors to show material, pigmentation, folds and occlusion. Reserve a firm contour for the silhouette and important boundaries. Neighboring tonal areas can share an unstroked edge. Keep a large quiet area next to a dense cluster. Avoid gradients, cast shadows, texture stamps and decorative light streaks. A small inset should earn its space by revealing information hidden in the main view.
+
+**Level of abstraction.** In an external view, use the proportions, posture and points of contact of an observed specimen or instrument. Generalize features that vary among individuals. In a section, prioritize connected tissues, layers and orientation. In a mechanism, prioritize topology, direction and explicit assumptions. In data graphics, preserve the quantities, labels and uncertainty. Do not use the same simulation of depth for all four tasks. See [REVIEW.md](REVIEW.md) for the review sequence and figure examples.
+
+**In context.** First place a supporting object at the intended final size alongside labels and the primary evidence. Keep a difference in color or shape for a result available to the author. Use achromatic or low-chroma surroundings and reserve stronger color for information. A colored specimen is appropriate when color is itself a subject. If the change is essential, support it with position, shape, a label or a line pattern. Compare the figure at final width and in grayscale before approving it.
 
 ## 2. Editions
 
 | Edition | Folder | Fills | Outlines | Use |
 |---|---|---|---|---|
 | **Mineral Plate · Mono** | `icons/` | 4-tone grayscale | `#1a1a1a` (`2 px` / `1 px`) | canonical geometry source; print-safe |
-| **Mineral Plate · Color** | `icons-color/` | Mineral tokens (§5) | **tonal**: a darker shade of each part's own fill (§6) | publication figures |
+| **Mineral Plate · Color** | `icons-color/` | Role or material tokens (§5) | **tonal**: a darker shade of each part's own fill (§6) | publication figures |
 
 Both editions share identical geometry and an identical `#id` hierarchy.
 
@@ -82,9 +85,9 @@ Every Mono SVG embeds this exact `<style>` block:
 
 Do not skip tone levels without a semantic reason. Mono files carry no inline color or `style` attributes. The only exception is `fill="none"`.
 
-## 5. Color: Mineral tokens (T1 "Herbarium")
+## 5. Color and material
 
-The palette has 9 families with 4 tones each. Tone names are 1-indexed: `-1` tint, `-2` light, `-3` mid, `-4` deep. Fills in the Color edition **must** come from this table. The only exceptions are `#ffffff` and ink-dark text or markers.
+The T1 Herbarium role palette has nine families. Each row runs from tint through light and mid to deep, numbered 1 to 4. For original Color plates use the role or material tables below, white or ink-dark text and markers. Keep one biological meaning consistent within a figure.
 
 | Family | `-1` tint | `-2` light | `-3` mid | `-4` deep |
 |---|---|---|---|---|
@@ -104,6 +107,22 @@ Tokens are generated in HSL. Lightness is fixed at L = `0.93 / 0.81 / 0.64 / 0.4
 - violet 262° (0.18–0.22), red 6° (0.40–0.42), orange 24° (0.40–0.45);
 - yellow 44° (0.44–0.55), neutral 210° (0.07–0.10);
 - earth is hand-fixed (the approved root and soil tones).
+
+### Material colors for observed objects
+
+Use these additional ramps for natural pigments and instrument materials. A mature blade may have a cooler rear neighbor and a yellow-green fold. A housing can meet a steel well at a single seam. A blush follows the curvature of the skin. Preserve contrast in Mono and let one region lead. Use the role palette for conceptual signals and avoid implying a treatment through an arbitrary accent.
+
+| Material | Tint | Light | Mid | Deep |
+|---|---|---|---|---|
+| foliage | `#e2e8ca` | `#b3c78b` | `#759963` | `#456b51` |
+| olive | `#e7efbc` | `#bed971` | `#8da949` | `#536339` |
+| straw | `#faf0d3` | `#eace89` | `#c29b51` | `#886639` |
+| peel | `#f6d6b4` | `#e39978` | `#ce6458` | `#a24646` |
+| ceramic | `#f5f9fc` | `#d4e1ed` | `#a2bbd0` | `#637f9b` |
+| steel | `#e5eef5` | `#b6cbdc` | `#7896af` | `#354f68` |
+| aqua | `#e3f6f4` | `#a6dfd7` | `#55bcae` | `#285e67` |
+
+The MCP token overview exposes these as `materials`. Exact tokens survive harmonization. The automatic legacy remap in §5.3 still targets T1. The original nine families remain under `tokens`.
 
 ### 5.1 Role → family mapping
 
@@ -127,9 +146,9 @@ Map Mono tones to Color tones so that hierarchy survives recoloring:
 | `.fill` | tone `-1` (or `#ffffff`) |
 | `.fill-accent` | tone `-2` |
 | `.fill-deep` | tone `-3` |
-| solid markers | tone `-4` |
+| `.solid` markers or deepest material areas, directly targeted by ID | tone `-4` |
 
-Neighboring parts of the same family must differ by at least one tone step.
+Use a tone step or a real boundary when adjacent forms need to separate. Repeated units of the same material may share a fill. Prefer separation by lightness where a distinction must survive monochrome printing.
 
 ### 5.3 Converting legacy colors (A2 mineral remap)
 
@@ -145,7 +164,7 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 
 ## 6. Outlines & line weights
 
-- **Mono**: outer physical silhouettes use `.ink` (`2 px`, `#1a1a1a`). Internal boundaries inside one continuous body use `.ink.detail` (`1 px`).
+- **Mono.** Use `.ink` (2 px) for the dominant outline and `.ink.detail` (1 px) for finer contours, slender organs and internal junctions. Allow the fill alone to define folds, pigment and facets. Stroke a shared edge once.
 - **Color: tonal outline (B2)**. Each stroked part's outline is a darker shade of its own fill. Keep the hue and set:
   - `s = min(1, s_fill · 1.1 + 0.05)`;
   - `l = clamp(l_fill · 0.42, 0.10, 0.36)`.
@@ -161,32 +180,31 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 - Open paths (`fill="none"`) are reserved for physical 1D entities:
   - single strands, polypeptide chains, filaments, bonds, baselines, arrows;
   - organ-scale fine botanical filaments (root hairs, fine veins, funiculi);
-  - open rims of seamless tiles.
+  - open rims of seamless tiles and boundaries of multi-surface objects that need a single shared contour.
 
-## 7. Geometry & detail density
+## 7. Geometry, detail and editing
 
-- **Default density is D2 "standard"**: textbook-level detail, typically 4–12 editable parts.
-- **D3 "rich"** is allowed only when internal structure *is* the identity: anatomical sections (leaf / stem / root cross-sections, flower and fruit longitudinal sections, tissue histology).
-- **D1 "minimal"** is used for attachable marks, tags, small molecules, cues, and arrows that are routinely shown tiny.
-- **64 px test**: every detail must remain distinguishable at `64×64`, or be removed. Use clear schematic counts:
-  - 3–5 thylakoids per granum;
-  - 4–6 transmembrane cylinders;
-  - 3–6 cristae;
-  - 3–6 vein pairs.
+Choose visual detail independently of `kind`, biological complexity and color edition. Make a pair when both uses exist. A small marker may need only one drawing.
 
-  For whole plants and complex botanical organs (`plants-crops`, `plant-anatomy`), prioritize graceful botanical silhouette and natural organ proportion at standard figure sizes (`256 px` / print plates) rather than fattening slender stems, leaves, spikelets, or florets into chunky stubs solely for `64×64` thumbnails.
-- **Clearance**: keep at least `4 px` between non-touching strokes. Adjacent parts either separate by at least `4 px` or overlap by at least `6 px`. Never let grazing tangents trap slivers under `3 px`.
-- **Dots**: standalone dots need `r ≥ 3` (fine floral centers and botanical seed/anther details inside whole plants may scale proportionally smaller).
+| Drawing | Intended work | Thumbnail check | Working-size check |
+|---|---|---|---|
+| Basic | Repeated object, overview, small figure | Silhouette and diagnostic landmarks read at 64 px | Clear open spaces and few competing edges |
+| Detailed | Focal specimen, apparatus or anatomy | Object and state remain identifiable | At 256 px inspect joints, materials, functional parts and intended edits |
+
+Preserve scientifically meaningful counts at both sizes. Reduce representative repeats, simplify small contours and widen clearances in Basic. In Detailed introduce evidence-backed structure, useful surface distinctions or additional controls. A resized duplicate gives no new function.
+
+**Pairing.** Match subject, stage, view, visual center and shared edit IDs across the pair. Use `-basic` and `-detailed` within the four-token name limit. Record the family and sibling. Opposite states or substantially different views require explicit descriptions. Keep existing IDs valid.
+
+**Edit hierarchy.** Place all geometry needed for an intended edit in a common group, including the supporting stalk, edge or fine markings. Give color targets their own IDs. For every promised removal, draw the complete geometry exposed behind it. If interleaved layers prevent grouping, document the dependency and leave that removal out of `illustration.hide`. Hide a complete sample set, recolor one component and inspect the result. Check visible paint as well as target existence.
+
+**Spacing.** Start with gaps of about 4 units or deliberate overlaps of 6. Use proportionate smaller gaps in a continuous anatomical or botanical structure. A meaningful narrow joint is appropriate if it reads cleanly at its intended size. Avoid grazes and slivers. Keep small texture within its parent and give the user a way to hide it.
+
 - **Coordinates**: integer coordinates by default; no `scale()`; `translate()` is allowed only for multi-tile exports. **Targeted 2-decimal exception**: `plants-crops`, `plant-anatomy`, and `labware` plates (in addition to `faithful-restoration` icons) may use up to **2 decimal places** so fine tapering stems, leaf tips, floral petals, spikelets, awns, sculpted roots, and smooth vessel rims/menisci stay clean without integer stair-stepping.
 - **Precision tiers**:
   - Modular tracks and geometric symbols snap to the `4 px` grid.
   - Organic contours use concise `1 px` integers (or up to 2 decimal places in `plants-crops`, `plant-anatomy`, and `labware`). **G1 tangent continuity (no kinks)** and correct bond or symmetry angles take priority over grid snapping.
-- **Unified silhouettes**: each solid part is one closed path carrying both fill and stroke. Continuous bodies flow as one contour, with recolorable zones joined by shared tangents or `1 px` seams. Never stack raw `<rect>` / `<ellipse>` / `<circle>` primitives with `2 px` borders cutting across continuous tissue.
+- **Unified silhouettes.** Use one closed shape per paintable surface. An organ can own multiple closed surfaces and linear features within one group. Use shared contour tangents, a continuous surface and inset details for an integrated body. Stacking outlined primitives across uninterrupted tissue creates false boundaries. Use stroke-free tapered roots, areas of pigment, leaf folds or material planes when they need no border. Give seamless tiles open rims.
 
-  Exceptions:
-  - stroke-free organ-scale root silhouettes (§11.1);
-  - seamless tile fill + open rim pairs;
-  - optional stroke-free flat `.fill` vertical glass highlight strips on 3/4 oblique cylindrical `labware` (§8).
 - **Endpoints**: membranes, rungs, rootlets, and veins terminate exactly on their parent contour or tuck behind a foreground part. No dangling or overshooting ends.
 - **Closure**: circular molecules (plasmid, cpDNA, mtDNA, circRNA) are closed shapes.
 
@@ -197,6 +215,8 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - **2.5D helical / barrel structures**: a coherent 2.5D oblique view when helical wrapping or barrel topology cannot be shown in 2D (nucleosome, B-DNA, microtubule, proteasome). Keep one ellipse ratio `ry/rx ≈ 0.30–0.35` throughout.
   - **Cylindrical labware (`labware`)**: glassware and vessels (beakers, flasks, bottles, test tubes, Petri dishes, wells) may use a coherent **3/4 oblique cylindrical view** (`ry/rx ≈ 0.20–0.26` with a rolled elliptical rim, curved bottom, elliptical liquid meniscus, `1 px` `.ink.detail` graduation ticks, and an optional stroke-free flat `.fill` glass reflection band) as an alternative to flat 2D schematic vessels.
   - **Whole plants (`plants-crops`, `plant-anatomy`)**: natural botanical side/3/4 elevation (e.g., layered 3/4 basal rosettes, fanned multi-culm tillers, staggered overlapping blades) is encouraged while keeping flat Mineral Plate shading.
+  - **Equipment.** A raised three-quarter view can separate the top deck, recess, lid, control plane and sidewall. Establish a common set of projected axes. Parallel circular features share foreshortening. A raised lid rotates around its hinges and therefore has a different apparent ellipse. Keep the assembly physically plausible with its display hidden.
+  - **Insects.** Choose a dorsal, lateral or oblique view that separates the diagnostic appendages and their attachment sites. Draw the far legs first and occlude them with the body.
 - **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D flat-bottom tube).
 
 ## 9. Labels
@@ -234,19 +254,9 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 - **Plasmodesmata**: the plasma membrane runs continuously through them.
 - **Grana**: drawn as side-profile stacks of rounded thylakoid sacs.
 - **Cell walls and histological rings**: packed rounded-polygonal cells or true rounded-corner annular cellular tiles (`A ... Q ...`) with staggered anticlinal walls and `1 px` (`.ink.detail`) internal cell walls (benchmark: `leaf-cross-section`, `root-cross-section-dicot`, `stem-cross-section-dicot`, `phloem-sieve-companion`). Never dartboard spokes, muddy concentric rings, or necklaces of identical circles.
-- **Organ-scale roots**: stroke-free sculpted brush silhouettes in two depth tones (foreground `earth-3 #a0825d`, rear `earth-2 #d4c2a3`). Draw them with:
-  - concave Y-axil flares;
-  - exponential taper down to needle tips (intermediate half-width `≥ 0.58 px`);
-  - flush stroke-free root caps;
-  - `1 px` earth-toned root hairs anchored on the primary root spline.
+- **Organ-scale roots.** Distinguish the root architecture of the subject. Keep the stem and crown connected and follow each visible root from its insertion to a tapering tip. Use stroke-free silhouettes in two depth tones where roots overlap. Reserve root hairs and caps for views where they are meaningful and resolvable. Set shoot-to-root proportions from stage and evidence. Identify abbreviated root systems in metadata.
 
-  Proportions: dicot collet width matches the stem 1:1, and mature plants have a shoot-to-root ratio of about 80:20.
-- **Whole plants & botanical organs**: draw with airy, organic BioRender-inspired botanical clarity harmonized with flagship plates (`rice-plant`, `wheat-plant`, `maize-plant`, `soybean-plant`, `arabidopsis-rosette`, `arabidopsis-bolting`, `cotton-boll`, `seedling-dicot-light`, `tree-sapling-whole`, always 100% original Mineral Plate SVG).
-  - Use silky smooth cubic/quadratic (`C` / `Q`) blade, stem, and leaf contours (with up to 2 decimal places for crisp tapering tips; never jagged `L`-polyline facets) and crisp `1 px` (`.ink.detail`) outlines on slender stems/culms, blades, leaflets, siliques, glumes, spikelets, florets, and petals (avoid heavy `2 px` outlines on delicate foliage and stems).
-  - Keep stems and culms slender and organically curved (never thick blocky bamboo pipes or straight-ruled sticks), and compose with living botanical asymmetry: varied tiller/branch heights and angles, staggered clasping sheaths, layered 3/4-perspective rosettes (never flat horizontal pancakes), and countable reproductive organs (cruciform 4-petaled flowers, ascending two-valved siliques, tightly imbricate distichous awned spikelets).
-  - Achieve foliage depth cleanly by layering rear leaves one tone deeper (`green-3`) behind bright foreground leaves (`green-2`) and young inner leaves (`green-1`); **never** slice individual leaves with harsh dark half-blade split triangles.
-  - Each leaf's petiole, blade, and veins share one local Z-layer.
-  - Plant–biotic interactions, rhizosphere scenes, and phenotyping instruments sit in an intermediate bridge aesthetic between lush organic botanical craft and crisp molecular schematics.
+- **Whole plants.** Establish the growth axis, node sequence and loading of reproductive branches. Turn each blade around its insertion. Vary the spacing and direction of successive leaves. Give rear and front leaves different values, with narrow folds only where the lamina turns. Keep the whole blade, petiole and veins selectable together. For grasses check that grain-bearing branches meet the rachis, the panicle meets the culm and the flag leaf belongs to the right tiller.
 
 ### 11.2 Crops, fruits & storage organs
 
@@ -256,6 +266,8 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
 - Curve surface grids (pineapple, maize cob) along the organ, with tightly abutting plump kernels/units and no dark background gaps.
 
 ### 11.3 Abiotic stress & pedology
+
+These examples identify the conventions of existing stress plates. Symptoms, thresholds and combinations depend on species, developmental stage and conditions. Include only features supported in the intended context. Do not diagnose a treatment from a single shape or color.
 
 - **Salt (`NaCl`)**: acropetal old-leaf marginal necrosis, a protected green apex, and a tilted halite druse crust (`Na+` / `Cl-`).
 - **Alkali (`pH > 8.5`)**: young-leaf interveinal Fe-chlorosis (green veins on ivory blades), darkened arrested root tips, `CaCO3` nodules, and `Fe(OH)3` flecks.
@@ -279,76 +291,44 @@ To convert an arbitrary authored color into the Mineral character, convert to HS
   - ribosome: subunits flank the mRNA channel, with E/P/A sites;
   - enzyme: catalytic cleft;
   - channel / transporter: central pore or V-shaped cavity.
-- **Silky, rounded domain junctions**: connect transmembrane helices, ectodomains, oligomerization lobes, and cytosolic domains via smoothly flared, tapered peptide necks and gently curved ribbons flowing into plump, softly rounded bilobed (peanut/cushion) silhouettes or semicircular cytosolic cradles. Never use thin rigid straight stick wires, rigidly stacked flat horizontal brick slabs, sharp 90° rectangular U-brackets, or floating disconnected cytosolic boxes.
+- **Domain junctions.** Preserve the relevant contact geometry, topology, subunit interfaces and flexibility. Build the silhouette from evidence about the domains. Keep a generic protein explicitly schematic when structural information is missing.
+
 - **Clean surfaces & minimal functional labels**: omit floating internal crease/smiley arcs and omit redundant protein-name text (`TIR1`, `SOS1`, `HKT1`, `PIN3`, etc.) on receptor/transporter silhouettes; retain only essential functional symbols (ligands/ions, `P`, `UV-B`, `g`, genomic-track codes, and instrument scale ticks).
 - **Stoichiometry and boundaries**: canonical subunit counts, each subunit a closed selectable shape. Generalized schematics need not match species-specific atomic coordinates, but they must carry authentic polarity, signature cavities, and true membrane / lumen topology. Never draw empty geometric shells.
 - **Bilayers** butt against transmembrane domains without gaps.
 - **Metabolites** use `120°` / `108°` skeletal angles and inset double bonds.
 
-## 12. Do / Don't
+### 11.6 Insects and apparatus
 
-| Don't | Do |
-|---|---|
-| Black `2 px` outlines on colored fills | Tonal outlines derived from each fill |
-| Saturated UI colors (Tailwind `#f97316`, `#1d4ed8`) | Mineral tokens with tone parity |
-| Gloss arcs, crescent shadows, gradients | Flat fills; tone means structure (except flat `.fill` highlight strip on 3/4 cylindrical glassware) |
-| Floating curved crease/smiley lines or stray ticks | Clean uninterrupted domain silhouettes |
-| Thin rigid stick wires or stacked flat bricks | Smoothly flared organic necks & rounded bilobed domains |
-| Harsh dark half-leaf split triangles, chunky stems, or `2 px` leaf outlines | Slender curving stems, clean `C`/`Q` leaves with `1 px` outlines & rear/front tone depth |
-| Cristae drawn as detached capsules | One continuous folded inner membrane |
-| D3 detail on small objects (ridges, specks at 32 px) | D2 detail that survives 64 px |
-| Protein-name text captions & many labels | Essential functional symbols only (≤ 3 in L2 tiers) |
-| Compact shapes filling 100 % next to slim ones | Compact 85–88 %, elongated up to 100 % |
-| Veins or rungs overshooting their parent outline | Endpoints anchored on the parent contour |
-| 2.5D elliptical lid on a 2D flat-bottom tube | One coherent projection per plate |
+For an adult insect, account for all three thoracic leg pairs even where parts are occluded. Locate antennae, mouthparts and abdominal appendages from the chosen morph. Distinguish an aphid's paired cornicles from its cauda and legs. Do not add wings, a host, damage or a pathogen to a request for an isolated wingless insect.
 
-**Banned AI anti-patterns**:
+For apparatus, identify the mechanism before the display. Match each socket to the rotor plane. Build sample tubes as separate groups over intact seats. Keep a raised lid visibly attached. Avoid incidental logos, settings, spectral traces or results that a reader might interpret as data.
 
-- cloud outlines with floating eggs;
-- Pac-Man wedge circles;
-- guitar-pick blobs with eyebrow lines or floating internal smiley/crease arcs;
-- pizza-slice / dartboard wheels;
-- stacked primitives with cross-cutting seams, flat horizontal brick stacks, or thin rigid stick connectors between protein domains;
-- harsh half-leaf split dark triangles, jagged polygonal leaves, flat horizontal pancake rosettes, thick blocky bamboo-pipe stems, or spiky star-shaped palmate leaves;
-- floating stray lines/ticks (wound bursts, scratchy haustorial hairlines, wavy lines cutting through submerged roots, floating laser sightlines, or loose wavy RNA squiggles);
-- double-outlined sausage or crab-claw roots, rubber-noodle roots with matchstick caps;
-- centipede-leg root hairs;
-- brick-wall soils and castle-battlement crusts;
-- 5-pointed snowflakes;
-- detached flakes and scars;
-- barcode transmembrane bundles;
-- giant ball-and-stick marbles;
-- stick-figure tRNAs.
+### 11.7 Charts and computational diagrams
+
+Make the encodings and operation legible. Distinguish a schematic distribution from measured data. Label dimensions, arrows and transformations only when the represented system warrants them. Separate repeatable layers from annotations and keep the reading direction consistent.
+
+## 12. Scientific reference checks for the first four families
+
+These sources support facts used to review original geometry. No illustrations were extracted or traced.
+
+| Family | Fact checked | Edit to exercise |
+|---|---|---|
+| `rice-plant` | [UC Davis rice anatomy](https://labs.plb.ucdavis.edu/rost/rice/stems/panicle.html) describes branching and variation in panicle posture | Hide `panicle-left` and inspect the other panicle and culms |
+| `apple-spur` | [University of Florida plant identification](https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/fruits-and-nuts/apple/) describes fruiting spurs, serrate leaves and lenticels | Remove `leaf-west` with its petiole or hide `apple-fruit` with its stalk |
+| `aphid-wingless` | [Oregon State University, General Aphid Body Form](https://extension.oregonstate.edu/sites/extd8/files/documents/1/potatopests.pdf#page=15) describes thoracic legs, cornicles and cauda | Recolor `abdomen-wall` without painting the legs or eye |
+| `microcentrifuge-open` | [Benchmark Scientific](https://www.benchmarkscientific.com/product/c1008-group/) documents an eight-position microtube rotor. Housing and controls are generic | Hide `tube-pair` to reveal all eight sockets, then inspect with `controls` absent |
 
 ## 13. Pre-flight checklist
 
-1. One object; correct topology, polarity, stoichiometry, and sidedness.
-2. One projection mode.
-3. Within `[18, 238]`; canvas fill rule met (or port-locked).
-4. Integer coordinates (or up to 2 decimal places for `plants-crops`, `plant-anatomy`, `labware`, and `faithful-restoration`), G1-smooth curves, silky rounded domain junctions, no dangling ends, no stray decorative lines, clearance rules met.
-5. Every part is a closed, uniquely named `#id` shape. No gradients, filters, clip shading, floating crease arcs, or stray strokes.
-6. Mono uses the verbatim style block with tones by semantics. Color uses canonical tokens only (`0 errors, 0 warnings`), tone parity, and tonal outlines.
-7. Labels: at most 3, sizes 24 / 14 / 12, essential functional notation only.
-8. Renders legibly at `64×64` in both editions (whole plants prioritize airy botanical proportion at figure scale) and matches flagship peer quality on side-by-side visual audit.
-
----
+1. State the claim, evidence, supported identity and limits. Check projection, topology, orientation, meaningful counts and attachments. Review third-party rights separately.
+2. Remove labels and reduce to the silhouette. Compare to the nearest confusing alternative. Verify that the important feature still leads at final size.
+3. Inspect 256 px and 64 px isolated previews in both editions. Look for cropped outlines, stray segments, corner kinks, accidental tangencies, misleading seams and texture noise. Check a tiled strip at its prescribed step if applicable.
+4. Confirm canvas bounds, port alignment, geometry precision, the verbatim Mono style, legal token fills, tonal outlines, label tiers and unique IDs.
+5. Exercise direct recolor and hide targets through the actual renderer. Verify the intended area changes, adjacent structures remain intact and removals leave no orphaned graphics. Check shared IDs and views for each pair.
+6. Confirm the summary names the subject, state and context. Check IDs in prose, parts, palettes, relations and edit lists. Inspect search results for the whole object and its nearest component. Assemble two instances to check ID isolation.
+7. Keep evidence of the review. Automated checks cover structure and stated operations. Visual quality and scientific meaning require inspection.
 
 ## 中文摘要
 
-**Mineral Plate（矿物图版）** 是 svgcase 的统一插图风格：低饱和矿物色、同色系深色描边、平涂不打光、结构科学准确、每个部件可单独改色、64 px 下仍清晰。
-
-- **两个版本**：Mono 是 4 级灰度源文件，黑色描边；Color 用 T1 标本馆色板（9 色系 × 4 深浅），描边取各部件填充色的同色深色。
-- **配色**：
-  - DNA 蓝，RNA 红；
-  - 蛋白亚基按青、紫、蓝依次使用；
-  - 脂与小分子黄，修饰标记橙赭；
-  - 活体植物绿，根土褐；
-  - 器材中性灰，液体浅蓝。
-- **细节**：默认标准档（D2）。剖面解剖图可以用丰富档（D3），标记和小分子用极简档（D1）。64 px 下看不清的细节一律删掉；整株植物优先保证图版比例轻盈自然，不为缩略图强行画粗茎叶。
-- **画面占比**：紧凑形状最长边占安全区 85–88%，细长形状可以撑满。基因组轨道、脂双层、拼接横条等靠固定坐标对接的模块不受此限。
-- **文字**：最多 3 个标签，字号只用 24 / 14 / 12，仅保留关键功能符号（配体、离子、`P`、`g`、载体/刻度缩写），不写冗余蛋白名与说明性图注。
-- **造型与线条卫生**：
-  - 分子与膜蛋白：连接处采用柔和外扩的连接颈与圆润双叶结构域，禁用细直线连接杆、直角 U 形框、生硬平底叠块及多余弯曲折痕线；
-  - 植物与组织切片：对标仓库旗舰素材与 BioRender 清爽植物学质感（100% 原创 Mineral Plate SVG，坐标允许至多 2 位小数以保证叶尖、茎秆、花瓣、颖片与须根顺滑），细长微弯茎秆与自然不对称舒展叶片统一用 `1 px`（`.ink.detail`）细描边、立体 3/4 莲座与前后深浅分层（禁用扁平饼状莲座、粗管竹节茎和半叶黑绿三角阴影），圆形切片用圆角环形细胞砖（禁用飞镖盘辐条）；
-  - 实验器皿（`labware`）：圆柱形玻璃器皿可用统一的 3/4 斜视圆柱视角（椭圆杯口、弧形底、椭圆液面、1 px 刻度与可选无描边纯白 `.fill` 高光条，坐标允许 2 位小数），与传统纯 2D 器皿并行且单图不混用视角；互作与仪器图标清除所有无意义的零散线条、波浪线与悬空刻度。
-- **投影**：默认纯 2D 剖面。螺旋缠绕或桶状结构用统一的 2.5D 斜视，圆柱形器皿可用 3/4 斜视，整株植物可用自然植物学侧/3/4 视角；同一张图不混用。
+先查清科学依据、对象状态、使用尺寸和读者需要修改的部件，再画轮廓和连接，最后分配颜色。基础版用于小图和重复排布，详版用于主图和局部编辑。两版保持对象、时期、视角和关键编辑 ID 一致。64 px 看辨识度，256 px 和实际使用尺寸看结构。每组能整体隐藏的部件都要检查移除后的画面，每个宣称可改色的部件都要实测。商业图库不作描摹底稿，许可复原另按来源和归属规则处理。

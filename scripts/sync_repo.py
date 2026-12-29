@@ -47,7 +47,7 @@ RELATION_LIST_KEYS = {
     "attachesTo", "acceptsMarks", "docksInto",
 }
 # Optional meta.provenance (see AGENTS.md "Originality & tracing"). Keep in sync with mcp/validate.mjs.
-OPTIONAL_META_KEYS = {"relations", "tiling", "provenance", "assembly"}
+OPTIONAL_META_KEYS = {"relations", "tiling", "provenance", "assembly", "illustration"}
 PROVENANCE_REQUIRED = {"title", "rightsHolder", "license", "handling", "figure"}
 PROVENANCE_OPTIONAL = {"doi", "url", "version"}
 PROVENANCE_HANDLING = {"faithful-restoration", "traced-adapted", "redrawn-from-reference"}
@@ -712,6 +712,39 @@ def validate_assembly(stem, asm, seen_ids):
                 and 18 <= b[0] < b[2] <= 238 and 18 <= b[1] < b[3] <= 238), f"{stem}: invalid lumenBox"
 
 
+def validate_illustration(stem: str, meta: dict, group: ET.Element) -> None:
+    """Check declared editing targets without imposing the new contract on legacy icons."""
+    info = meta["illustration"]
+    keys = {"family", "detail", "view", "role", "hide", "recolor"}
+    assert isinstance(info, dict) and info.keys() == keys, f"{stem}: invalid illustration keys"
+    assert isinstance(info["family"], str) and ID_RE.fullmatch(info["family"]), f"{stem}: invalid illustration.family"
+    assert info["detail"] in ("basic", "detailed"), f"{stem}: invalid illustration.detail"
+    assert info["role"] in ("object", "component", "context"), f"{stem}: invalid illustration.role"
+    assert info["view"] in ("side-profile", "oblique", "three-quarter", "top-down",
+                            "cross-section", "longitudinal-section"), f"{stem}: invalid illustration.view"
+    elements = {el.get("id"): el for el in group.iter() if el.get("id")}
+    parts = meta["description"]["parts"]
+    for key in ("hide", "recolor"):
+        ids = info[key]
+        assert isinstance(ids, list) and all(isinstance(i, str) for i in ids), f"{stem}: invalid illustration.{key}"
+        assert len(set(ids)) == len(ids), f"{stem}: duplicate illustration.{key} target"
+        for target in ids:
+            assert target in parts and target in elements and target != stem, (
+                f"{stem}: illustration.{key} target #{target} must name a documented SVG part"
+            )
+    for target in info["recolor"]:
+        el = elements[target]
+        tag = el.tag.removeprefix(SVG_NS)
+        classes = set(el.get("class", "").split())
+        # A parent group may have individually painted children that ignore group overrides.
+        stroke = (tag == "line" or el.get("fill") == "none") and "ink" in classes
+        fill = tag in FILLABLE_TAGS and el.get("fill") != "none" and classes & (GRAY_FILL_CLASSES | {"solid"})
+        assert el.tag in LEAF_TAGS and (stroke or fill), f"{stem}: #{target} is not directly recolorable"
+    for ref in re.findall(r"`#([^`\s]+)`", meta["description"]["biology"]):
+        if not re.fullmatch(r"(?:[a-fA-F0-9]{3,4}|[a-fA-F0-9]{6}|[a-fA-F0-9]{8})", ref):
+            assert ref in elements, f"{stem}: biology references missing SVG part #{ref}"
+
+
 def validate_provenance(stem: str, prov) -> None:
     """Validate optional meta.provenance: a non-empty list of source records."""
     assert isinstance(prov, list) and prov, f"{stem}: provenance must be a non-empty list"
@@ -770,6 +803,8 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
     }
     if "tiling" in meta:
         entry["tiling"] = meta["tiling"]
+    if "illustration" in meta:
+        entry["illustration"] = {k: meta["illustration"][k] for k in ("family", "detail", "role", "view")}
     pf = detect_port_family(meta)
     if pf:
         entry["portFamily"] = pf
@@ -888,6 +923,8 @@ def sync_all(use_browser=True):
         root = ET.fromstring(gray_txt)
         group = root.find(f"{SVG_NS}g[@id='{icon_id}']")
         assert group is not None, f"{icon_id}: missing icon group"
+        if "illustration" in data:
+            validate_illustration(icon_id, data, group)
         issue = geometry_cache_issue(cached_mcp.get(icon_id, {}), sh, gray_txt, group, leaves.get(icon_id), data.get("assembly", {}))
         if issue:
             if not use_browser:
@@ -1060,6 +1097,8 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
         }, f"{stem}: unexpected meta keys"
         if "assembly" in meta:
             validate_assembly(stem, meta["assembly"], seen_ids)
+        if "illustration" in meta:
+            validate_illustration(stem, meta, top_gs[0])
         assert meta["id"] == stem, f"{stem}: meta.id={meta['id']!r} mismatch"
         assert meta["kind"] in VALID_KINDS, f"{stem}: invalid kind"
         assert (

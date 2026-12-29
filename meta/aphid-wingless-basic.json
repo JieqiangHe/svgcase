@@ -1,0 +1,98 @@
+{
+  "id": "aphid-wingless-basic",
+  "name": "Wingless aphid (Basic)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "Basic wingless aphid",
+    "wingless aphid basic",
+    "wingless aphid",
+    "aphid-wingless",
+    "aphid",
+    "aphid alone",
+    "aphid insect",
+    "insect",
+    "apterous aphid"
+  ],
+  "description": {
+    "biology": "An isolated wingless aphid in side view has a small head, paired antennae and a broad, soft abdomen. Three pairs of legs arise from the thorax. Two cornicles project above the cauda.",
+    "parts": {
+      "head-capsule": "Recolor the head while retaining the eye.",
+      "eye": "Recolor the visible compound eye.",
+      "abdomen-wall": "Recolor the main body surface from the thorax to the abdomen.",
+      "cornicle-wall": "Recolor the nearer cornicle.",
+      "far-legs": "Hide the far legs for a near-side diagram.",
+      "foreleg": "Select the front leg on the near side.",
+      "midleg": "Select the middle leg on the near side.",
+      "hindleg": "Select the hind leg on the near side.",
+      "cauda": "Recolor the terminal cauda.",
+      "abdominal-flank": "Recolor the lower flank separately."
+    },
+    "scope": "A generalized plant-associated aphid. The host and feeding path are omitted. The drawing does not establish a species or vector status. See `aphid-wingless-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Cool greens distinguish the body and appendages. Muted earth tones separate the far legs from the near ones. A small red eye marks the head.",
+      "fills": {
+        "far-front-leg": "#a0825d",
+        "far-mid-leg": "#a0825d",
+        "far-hind-leg": "#a0825d",
+        "far-flagellum": "#536339",
+        "cauda": "#8bbb9a",
+        "far-cornicle": "#8bbb9a",
+        "far-cornicle-tip": "#536339",
+        "abdomen-wall": "#c1dcc9",
+        "abdominal-flank": "#8bbb9a",
+        "cornicle-wall": "#8bbb9a",
+        "cornicle-tip": "#536339",
+        "cornicle-rim": "#6e5638",
+        "rostrum": "#d4c2a3",
+        "beak-tip": "#536339",
+        "head-capsule": "#8bbb9a",
+        "eye": "#98473e",
+        "scape": "#8bbb9a",
+        "pedicel": "#8bbb9a",
+        "flagellum": "#536339",
+        "fore-tibia": "#d4c2a3",
+        "fore-femur": "#8bbb9a",
+        "fore-tarsus": "#536339",
+        "mid-tibia": "#d4c2a3",
+        "mid-femur": "#8bbb9a",
+        "mid-tarsus": "#536339",
+        "hind-tibia": "#d4c2a3",
+        "hind-femur": "#8bbb9a",
+        "hind-tarsus": "#536339"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "aphid-wingless-detailed"
+    ],
+    "pairsWith": [
+      "aphid-phloem-stylet",
+      "whitefly-leaf-vector"
+    ]
+  },
+  "illustration": {
+    "family": "aphid-wingless",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "far-legs"
+    ],
+    "recolor": [
+      "head-capsule",
+      "eye",
+      "abdomen-wall",
+      "cornicle-wall",
+      "cauda",
+      "abdominal-flank"
+    ]
+  }
+}

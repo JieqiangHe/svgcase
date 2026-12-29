@@ -21,7 +21,7 @@ const SERVER_INSTRUCTIONS = [
   'Workflow for publication-grade mechanistic/model scientific figures:',
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
   '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
-  '3. Focal-weighted compactness & creative seam-bridging: keep schematic/contextual zones (overview plants, soil strips, cues, headers, outcomes) ultra-compact and devote primary (yet still tight, zero-void) breathing room to the focal mechanistic interaction. Whenever elements cannot splice cleanly directly (e.g. curved organelle membrane + straight transporter, cross-scale tissue-to-cell transition, protein docking interfaces, or a rigid organelle icon like vacuole whose baked-in pumps collide with custom transporters), actively craft custom Mineral Plate transitional bridges (zoom-callout tangent lines, rotated stripped transporters with local membrane collar, regulatory tails/pockets/complex halos, or a clean custom Mineral Plate compartment contour hosting stripped svgcase transporters) rather than forcing awkward overlapping stamps.',
+  '3. Identify the focal claim and verify each subject, state, view and attachment. A component, isolated object and interaction serve different purposes. Use detail="basic" for a repeated symbol or "detailed" for focal anatomy when tagged. Retry without this filter for legacy artwork. Structural kind is independent of detail. Inspect get_icon_details before editing. Use illustration.hide for complete removable groups and illustration.recolor for direct targets. Check the visible change. Preserve white space around the focal structure. Join compartments at compatible ports or draw a local interface and use explicit insets across scales.',
   '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-schematic="1", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
   '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg only when you need raw SVG markup of a single element.'
 ].join('\n');
@@ -121,6 +121,10 @@ const REDOX_NOTE = 'Use a single rounded enzyme capsule (rx=22) with an internal
 const EXCLUDE_CATEGORIES = {
   type: 'array', items: { type: 'string', enum: CORE.CATEGORY_ORDER },
   description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts, labware, and ai-ml for a biological mechanism.'
+};
+const DETAIL_FILTER = {
+  type: 'string', enum: ['basic', 'detailed'],
+  description: 'Require this visual detail level for each query. Omit to include untagged icons. This is independent of kind.'
 };
 const VACUOLAR_PUMP = /\bv[- ]?atpase\b|\b(?:vacuol(?:e|ar)|tonoplast)[ -]+(?:(?:proton|h[+⁺]?)[ -]+)?(?:pump|atpase)\b|液泡膜?(?:质子泵|H[+⁺]?-?ATPase)/i;
 const CBL_CIPK = /\b(?:[a-z]{2})?(?:sos[23]|cbl\d*|cipk\d*)\b/i;
@@ -271,8 +275,9 @@ export const TOOL_DEFINITIONS = [
         kind: {
           type: 'string',
           enum: ['base', 'complex', 'variant'],
-          description: 'Filter by element complexity kind.'
+          description: 'Filter by structural kind. Use detail for the level of visual detail.'
         },
+        detail: DETAIL_FILTER,
         tileable_only: {
           type: 'boolean',
           description: 'If true, return only seamlessly tileable strip icons (soil-*, plant-*, etc.).'
@@ -317,6 +322,7 @@ export const TOOL_DEFINITIONS = [
           description: 'Max candidates returned per query (default 3, max 8).'
         },
         exclude_categories: EXCLUDE_CATEGORIES,
+        detail: DETAIL_FILTER,
         category: {
           type: 'string',
           enum: CORE.CATEGORY_ORDER,
@@ -331,7 +337,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'get_icon_details',
     title: 'Get Icon Metadata, Parts & Palettes',
-    description: 'Inspect detailed metadata for 1 to 8 svgcase icons: full part #id map (for per-part recoloring overrides), all palettes with fills & rationale, biology & scope descriptions, relations/anchorPort, tiling, bbox, and optional provenance (source, license, faithful-restoration, traced-adapted, or redrawn-from-reference) with third-party attribution. Returns fuzzy suggestions if an ID is not found.',
+    description: 'Inspect 1 to 8 icons for scope, parts, palettes, relations, ports, bounds and attribution. Reviewed illustrations list removable groups in illustration.hide and direct color targets in illustration.recolor. Other parts may be selection groups whose children have separate colors. Unknown IDs return suggestions.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -379,7 +385,7 @@ export const TOOL_DEFINITIONS = [
           items: { type: 'string' },
           description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
         },
-        harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
+        harmonize_tokens: { type: 'boolean', description: 'Preserve exact Mineral role and material colors. Map other fills to role tokens before explicit overrides.' },
         strip_schematic: { type: 'boolean', description: 'Hide showcase cargo, labels and badges while retaining membrane stubs.' },
         keep_flux: { type: 'boolean', description: 'Retain built-in schematic flux arrows and labels when stripping the membrane.' },
         strip_membrane: {
@@ -436,7 +442,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           description: 'Composite <svg>...</svg> containing one or more <g data-svgcase-ref="..." data-box="x y w h" .../> placeholders.'
         },
-        harmonize_tokens: { type: 'boolean', description: 'Snap catalog fills to T1 Mineral tokens before explicit color overrides.' },
+        harmonize_tokens: { type: 'boolean', description: 'Preserve exact Mineral role and material colors. Map other fills to role tokens before explicit overrides.' },
         default_edition: {
           type: 'string',
           enum: ['color', 'mono'],
@@ -458,7 +464,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'list_catalog_overview',
     title: 'Browse Catalog Categories, Ports & Tokens',
-    description: 'Inspect catalog categories & counts, all tileable strips, composable port families (genomic tracks, lipid bilayers, soil/plant strips, anchor marks), or the normative 9x4 Mineral Plate color token table.',
+    description: 'Inspect catalog categories & counts, all tileable strips, composable port families (genomic tracks, lipid bilayers, soil/plant strips, anchor marks), or the Mineral Plate role and material color tables.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -476,7 +482,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'validate_mineral_plate_svg',
     title: 'Validate Mineral Plate SVG & Compute Tonal Outlines',
-    description: 'Validate a custom-drawn SVG against Mineral Plate design rules (XML, forbidden tags, integer coordinates, kebab-case IDs, label tiers, Mineral token audit) OR compute exact B2 tonal outline hexes / A2 Mineral token snaps for arbitrary colors.',
+    description: 'Validate a custom-drawn SVG against Mineral Plate design rules (XML, forbidden tags, coordinate precision, kebab-case IDs, label tiers, Mineral token audit) OR compute exact B2 tonal outline hexes / A2 Mineral token snaps for arbitrary colors.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -484,7 +490,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           enum: ['validate', 'tonal_outline', 'snap_tokens', 'provenance'],
           default: 'validate',
-          description: '"validate" checks an SVG document; "tonal_outline" computes B2 stroke hexes for given fill colors; "snap_tokens" remaps arbitrary hex colors to nearest T1 Mineral tokens; "provenance" checks an optional meta.provenance array (traced-adapted sources must be CC0, public domain, or CC BY).'
+          description: '"validate" checks an SVG document; "tonal_outline" computes B2 stroke hexes for given fill colors; "snap_tokens" preserves exact tokens and maps other hex colors to role tokens; "provenance" checks an optional meta.provenance array (traced-adapted sources must be CC0, public domain, or CC BY).'
         },
         provenance: {
           type: 'array',
@@ -525,14 +531,14 @@ export const STATIC_RESOURCES = [
     uri: 'svgcase://guide/mineral-plate-design',
     name: 'mineral-plate-design',
     title: 'Mineral Plate Normative Design Specification (DESIGN.md)',
-    description: 'Full normative visual language for svgcase: canvas fill, 4-tone mono, 9x4 Mineral tokens, B2 tonal outlines, detail density, ports, and scientific benchmarks.',
+    description: 'Full normative visual language for svgcase: canvas fill, 4-tone mono, role and material tokens, B2 tonal outlines, detail density, ports, and scientific benchmarks.',
     mimeType: 'text/markdown'
   },
   {
     uri: 'svgcase://catalog/tokens',
     name: 'mineral-tokens',
-    title: 'Mineral Plate T1 Herbarium Tokens & Role Mapping',
-    description: 'Machine-readable JSON of the 9x4 Mineral Plate color tokens, biological role mapping, and B2 tonal outline formula.',
+    title: 'Mineral Plate Role and Material Colors',
+    description: 'Machine-readable JSON of the role and material colors, biological role mapping, and B2 tonal outline formula.',
     mimeType: 'application/json'
   },
   {
@@ -585,7 +591,9 @@ export const PROMPT_DEFINITIONS = [
     description: 'Author a new standalone 256x256 svgcase-compliant element following DESIGN.md.',
     arguments: [
       { name: 'entity', description: 'Biological object, organelle, molecule, or instrument to draw.', required: true },
-      { name: 'edition', description: '"mono" (canonical source) or "color".', required: false }
+      { name: 'edition', description: '"mono" (canonical source) or "color".', required: false },
+      { name: 'detail', description: 'Use "basic" for small placements or "detailed" for focal artwork. Omit to infer from use.', required: false },
+      { name: 'brief', description: 'Optional state, view, target size, evidence and edits the drawing must support.', required: false }
     ]
   },
   {
@@ -728,6 +736,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   }
 
   function inferViewKind(mcp, item) {
+    if (mcp?.illustration?.view) return mcp.illustration.view;
     const id = item.id || '';
     const txt = `${item.name || ''} ${(mcp && mcp.summary) || ''}`.toLowerCase();
     if (/top-down|top view|rosette|petri-dish-top|tray-plug|96well/.test(id + ' ' + txt)) return 'top-down';
@@ -840,6 +849,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (id === 'chloroplast' || id === 'nucleus-nuclear-pore') {
       return 'detailed organelle/cell icon ideal for compact schematic context; if mounting multiple custom transmembrane proteins or dense internal pathways across its boundary, draw a clean custom Mineral Plate compartment contour and embed stripped svgcase proteins along it instead of forcing overlapping stamps';
     }
+    // An explicit view alone does not identify a rooted plant or a rosette (e.g. a fruiting spur).
+    if (mcp?.illustration) return '';
     if (view === 'top-down' && item.categories && item.categories[0] === 'plants-crops') {
       return 'top-down orthographic rosette view (no visible root profile); use for top-down phenotype/canopy panels — do NOT embed into a side-view soil cutaway (use arabidopsis-bolting or plant-* strips for soil-root scenes)';
     }
@@ -864,6 +875,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     };
     const view = inferViewKind(mcp, item);
     if (view) out.view = view;
+    if (mcp?.illustration) {
+      const { family, detail, role } = mcp.illustration;
+      out.illustration = { family, detail, role };
+    }
     if (item.tiling) {
       out.tiling = item.tiling;
       const ta = computeTiledAspects(mcp, item);
@@ -885,7 +900,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (mcp && mcp.relations) {
       const rel = {};
       let hasRel = false;
-      for (const rk of ['pairsWith', 'attachesTo', 'acceptsMarks', 'docksInto', 'formsComplexes']) {
+      const keys = ['pairsWith', 'attachesTo', 'acceptsMarks', 'docksInto', 'formsComplexes'];
+      if (mcp.illustration) keys.push('matchedViews');
+      for (const rk of keys) {
         if (Array.isArray(mcp.relations[rk]) && mcp.relations[rk].length) {
           rel[rk] = mcp.relations[rk].slice(0, 4);
           hasRel = true;
@@ -910,6 +927,10 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   }
 
   async function runSearch(args = {}) {
+    const detail = args.detail;
+    if (detail !== undefined && !DETAIL_FILTER.enum.includes(detail)) {
+      throw new Error('detail must be "basic" or "detailed"');
+    }
     const query = typeof args.query === 'string' ? args.query.trim() : '';
     const idxState = query ? await ensureIndex() : await ensureCatalogIndex();
     const category = args.category && CORE.CATEGORY_ORDER.includes(args.category) ? args.category : 'all';
@@ -920,7 +941,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    const key = JSON.stringify([idxState.version, query, category, excluded, kind, tileableOnly, limit, offset]);
+    const key = JSON.stringify([idxState.version, query, category, excluded, kind, detail, tileableOnly, limit, offset]);
     if (recent.has(key)) {
       const hit = recent.get(key);
       recent.delete(key);
@@ -948,7 +969,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     // A named protein is not interchangeable with a related pathway or its host.
     const proteinOnly = customProtein && !/\b(?:assay|protocol|workflow|kit|pathway|cycle|reaction|complex)\b/i.test(query);
     const exactId = query.toLowerCase().replace(/\s+/g, '-');
-    const filtered = items.filter(it => {
+    const candidates = items.filter(it => {
       if (vacuolarPump && it.id !== 'v-atpase-vacuolar-pump') return false;
       if (it.id === 'calmodulin-ca2' && CBL_CIPK.test(query)) return false;
       if (proteinOnly && it.id !== exactId && it.name.toLowerCase() !== query.toLowerCase()) return false;
@@ -960,6 +981,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (tileableOnly && !it.tiling) return false;
       return true;
     });
+    const filtered = detail
+      ? candidates.filter(it => idxState.mcpById.get(it.id)?.illustration?.detail === detail)
+      : candidates;
     const page = filtered.slice(offset, offset + limit).map(it => compactSearchHit(idxState, it, matchById.get(it.id)));
 
     const expanded = query
@@ -967,9 +991,15 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       : [];
 
     const topScore = page.length && typeof page[0].score === 'number' ? page[0].score : 0;
-    const missingGuidance = query && (!page.length || topScore < 180 || customProtein || reader)
-      ? inferMissingGuidance(query, idxState, excluded)
-      : null;
+    let missingGuidance = null;
+    if (query && !filtered.length && detail && candidates.length && matchById.get(candidates[0].id)?.score >= 180) {
+      missingGuidance = {
+        retry_without_detail: true,
+        advice: 'Search again without detail to inspect other levels and untagged assets before drawing a replacement.'
+      };
+    } else if (query && (!page.length || topScore < 180 || customProtein || reader)) {
+      missingGuidance = inferMissingGuidance(query, idxState, excluded);
+    }
 
     const result = {
       total: filtered.length,
@@ -996,7 +1026,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const out = Object.create(null);
     const unmatched = [];
     for (const q of queries) {
-      const res = await runSearch({ query: q, category, exclude_categories: args.exclude_categories, limit: limitPer, offset: 0 });
+      const res = await runSearch({ query: q, category, exclude_categories: args.exclude_categories,
+        detail: args.detail, limit: limitPer, offset: 0 });
       const topScore = res.results.length && typeof res.results[0].score === 'number' ? res.results[0].score : 0;
       const quality = res.results.length ? classifyMatchQuality(topScore) : 'none';
       const entry = {
@@ -1047,7 +1078,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         not_found.push({ id, did_you_mean: [] });
         continue;
       }
-      const view = inferViewKind(mcp, item);
+      const view = meta.illustration?.view || inferViewKind(mcp, item);
       const dock = dockHintFor(mcp, item, view);
       const tiledAspects = meta.tiling ? computeTiledAspects(mcp, item) : null;
       const partKeys = new Set(Object.keys((meta.description && meta.description.parts) || {}));
@@ -1075,6 +1106,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         name: meta.name,
         kind: meta.kind,
         category: meta.categories[0],
+        ...(meta.illustration ? { illustration: meta.illustration } : {}),
         ...assemblyInfo(mcp),
         ...(CONTEXT_ICONS.has(meta.id) ? { usageRole: 'context-organelle' } : {}),
         aliases: meta.aliases,
@@ -1349,21 +1381,21 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   async function runListOverview(args = {}) {
     const section = args.section || 'categories';
     if (section === 'mineral_tokens') {
-      const tokensWithOutlines = {};
-      for (const [family, hexes] of Object.entries(CORE.MINERAL_TOKENS)) {
-        tokensWithOutlines[family] = hexes.map((hex, i) => ({
+      const withOutlines = families => Object.fromEntries(
+        Object.entries(families).map(([family, hexes]) => [family, hexes.map((hex, i) => ({
           name: `${family}-${i + 1}`,
           tone: i + 1,
           fill: hex,
           tonalOutline: CORE.tonalOutline(hex)
-        }));
-      }
+        }))])
+      );
       return {
         section,
         paletteName: 'T1 Herbarium',
         neutralOutline: CORE.NEUTRAL_OUTLINE,
         outlineFormula: 'same hue, s = min(1, s*1.1 + 0.05), l = clamp(l*0.42, 0.10, 0.36)',
-        tokens: tokensWithOutlines,
+        tokens: withOutlines(CORE.MINERAL_TOKENS),
+        materials: withOutlines(CORE.MATERIAL_TOKENS),
         roleFamilies: CORE.ROLE_FAMILIES
       };
     }
@@ -1545,10 +1577,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
               text: [
                 `Create a publication-grade scientific figure illustrating: ${topic}.`,
                 `Target canvas: ${layout}, edition: ${edition}.`,
-                'Step 1: Call batch_search_icons with all biological entities, organelles, crops, molecules, labware, or charts needed.',
-                'Step 2: Call get_icon_details for any icon needing custom part recoloring or docking ports.',
-                'Step 3: Compose the figure <svg> using <g data-svgcase-ref="<id>" data-box="x y w h" data-edition="' + edition + '" data-fit="bbox|canvas" .../> placeholders for every matched svgcase asset, and draw arrows, compartment boundaries, labels, and any missing custom elements in matching Mineral Plate style (flat fills from T1 Herbarium tokens, B2 tonal outlines, no gradients/shadows).',
-                'Step 4: Call hydrate_figure_svg on your composed <svg> to assemble the final standalone figure and collect the CC BY 4.0 attribution.'
+                '1. Establish one supported claim, the focal structure and the scale of each view. Keep mechanisms and quantities grounded in supplied or verified evidence. Use observed proportions for physical subjects and explicit schematic conventions for relationships.',
+                '2. Call batch_search_icons with short entity names. Check subject, stage, view and host context. Choose Basic for small repeats and Detailed for a focal edit. Where available use the detail filter or matchedViews. Retry without detail for legacy artwork.',
+                '3. Call get_icon_details to inspect scope, ports and parts. Keep each subject independently replaceable. Use illustration.hide for optional groups and illustration.recolor for paintable parts. Check the exposed surfaces.',
+                '4. Place verified IDs with <g data-svgcase-ref="<id>" data-box="x y w h" data-edition="' + edition + '" data-fit="bbox"/>. Keep labels, callouts and links separate. Mark changes of scale. Draw missing objects independently from their scientific landmarks.',
+                '5. Call hydrate_figure_svg. Inspect at final width and in grayscale for collisions, incorrect attachments and missing assets. Keep supporting objects quiet so the main evidence leads. Retain the standalone SVG and all credits.'
               ].join('\n')
             }
           }
@@ -1558,7 +1591,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (name === 'draw_mineral_plate_element') {
       const entity = args.entity || 'biological element';
       const edition = args.edition === 'color' ? 'color' : 'mono';
-      const promptDoc = (await loadAsset('getDoc', 'PROMPT.md')) || '';
+      if (args.detail !== undefined && !DETAIL_FILTER.enum.includes(args.detail)) {
+        throw Object.assign(new Error('detail must be "basic" or "detailed"'), { code: -32602 });
+      }
+      const promptDoc = (await loadAsset('getDoc', 'PROMPT.md')) ||
+        'Verify the distinguishing scientific structures. Draw an original silhouette with editable groups and test the requested edits.';
       return {
         description: `Draw a standalone 256x256 Mineral Plate element for "${entity}".`,
         messages: [
@@ -1568,8 +1605,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
               type: 'text',
               text: [
                 `Draw a single standalone 256x256 svgcase Mineral Plate element depicting: ${entity} (edition: ${edition}).`,
-                'First search svgcase with search_icons to check existing related elements for proportion and style consistency.',
-                'Follow the Mineral Plate rules below, then validate your SVG with validate_mineral_plate_svg:',
+                ...(args.detail ? [`Draw the ${args.detail} version.`] : []),
+                ...(args.brief ? [`Design brief — ${args.brief}`] : []),
+                'Use search_icons and get_icon_details to check for a suitable subject and existing edit IDs. Use validate_mineral_plate_svg for structural checks and inspect the rendered drawing separately.',
                 '',
                 promptDoc
               ].join('\n')
@@ -1591,8 +1629,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
               text: [
                 `Recolor svgcase icon "${iconId}" to fit the theme: ${theme}.`,
                 `1. Call get_icon_details(ids=["${iconId}"]) to inspect all editable #part IDs and existing palettes.`,
-                '2. Call list_catalog_overview(section="mineral_tokens") to pick harmonious T1 Herbarium tokens maintaining tone parity.',
-                `3. Call render_icon_svg(id="${iconId}", edition="color", overrides={...}, css_mode="inline") and return the customized SVG + palette rationale.`
+                '2. Prefer illustration.recolor targets when available. Call list_catalog_overview(section="mineral_tokens") to select role or material colors preserving tone order.',
+                `3. Call render_icon_svg(id="${iconId}", edition="color", overrides={...}, css_mode="inline"). Compare the target to its original appearance. If a group matches but stays unchanged, inspect its child colors. Return the customized SVG and palette rationale.`
               ].join('\n')
             }
           }
