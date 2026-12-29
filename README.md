@@ -2,7 +2,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="logo/svgcase-lockup-dark.svg"><img src="logo/svgcase-lockup.svg" alt="svgcase" height="40"></picture>
 </h1>
 
-The scientific illustration asset library for [svguest](https://github.com/JieqiangHe/svguest). Each element is a standalone SVG, in a grayscale source (`icons/`) and a publication-colored edition (`icons-color/`), with selectable parts.
+An editable scientific illustration library for plant molecular biology, biotechnology, bioinformatics and related research in [svguest](https://github.com/JieqiangHe/svguest). Each element is a standalone SVG, in a grayscale source (`icons/`) and a publication-colored edition (`icons-color/`), with selectable parts.
 
 **Catalog: https://svgcase.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svgcase/)
 
@@ -16,10 +16,14 @@ Choose the subject and the change you need to make. **Basic** keeps the identify
 |---|---|---|---|
 | Rice at grain filling | [![Basic rice](icons-color/rice-plant-basic.svg)](meta/rice-plant-basic.json) | [![Detailed rice](icons-color/rice-plant-detailed.svg)](meta/rice-plant-detailed.json) | Hide `panicle-left` or recolor `leaf-front-blade` |
 | Apple on a fruiting spur | [![Basic apple](icons-color/apple-spur-basic.svg)](meta/apple-spur-basic.json) | [![Detailed apple](icons-color/apple-spur-detailed.svg)](meta/apple-spur-detailed.json) | Remove `leaf-west` with its petiole |
-| Wingless aphid | [![Basic aphid](icons-color/aphid-wingless-basic.svg)](meta/aphid-wingless-basic.json) | [![Detailed aphid](icons-color/aphid-wingless-detailed.svg)](meta/aphid-wingless-detailed.json) | Recolor `abdomen-wall` independently of the legs |
+| Seedling | [![Basic Seedling](icons-color/plant-seedling-basic.svg)](meta/plant-seedling-basic.json) | [![Detailed Seedling](icons-color/plant-seedling-detailed.svg)](meta/plant-seedling-detailed.json) | Switch to the vegetative stage at the same detail |
+| Young plant | [![Basic Young plant](icons-color/plant-whole-basic.svg)](meta/plant-whole-basic.json) | [![Detailed Young plant](icons-color/plant-whole-detailed.svg)](meta/plant-whole-detailed.json) | Hide `roots` or `shoot` to isolate the other half |
+| Broad leaf | [![Basic Broad leaf](icons-color/leaf-blade-basic.svg)](meta/leaf-blade-basic.json) | [![Detailed Broad leaf](icons-color/leaf-blade-detailed.svg)](meta/leaf-blade-detailed.json) | Change `blade` or hide `side-veins` |
 | Open microcentrifuge | [![Basic centrifuge](icons-color/microcentrifuge-open-basic.svg)](meta/microcentrifuge-open-basic.json) | [![Detailed centrifuge](icons-color/microcentrifuge-open-detailed.svg)](meta/microcentrifuge-open-detailed.json) | Hide `tube-pair` to expose the empty sockets |
 
-Select a preview for its part names. The [rice figure template](mcp/examples/rice-views.svg) uses two elements to make four independently editable views. [Render it with MCP](mcp/README.md#illustration-detail-and-edits) before opening it in an editor. Existing icons remain available at their original IDs.
+Choose **Fit artwork** in the inspector for a compact SVG when copying, downloading or inserting the selection. Leave it off to keep the original coordinate frame for aligned tracks. The catalog offers **Stage** or **Form** where a series supports it. Changing stage keeps the detail level. In the plant stress series compare the healthy and wilted examples. The morphology is illustrative and cannot diagnose a cause on its own.
+
+Select a preview for its part names. The [rice figure template](mcp/examples/rice-views.svg) uses two elements to make four independently editable views. [Render it with MCP](mcp/README.md#illustration-detail-and-edits) before opening it in an editor. The [plant research template](mcp/examples/plant-research.svg) combines independent botanical, molecular and analytical views. Retired insect drawings are absent from this catalog.
 
 For a [library review](skills/svgcase-mineral-plate/REVIEW.md), start a fresh worksheet with `node scripts/review_queue.mjs > review-queue.csv`. The worksheet groups candidates by figure context and identifies restorations to preserve. It leaves scientific and visual decisions to the reviewer.
 

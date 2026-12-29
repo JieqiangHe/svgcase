@@ -10,40 +10,70 @@
     "pipettor",
     "Gilson",
     "Eppendorf-pipette",
-    "air-displacement-pipette"
+    "air-displacement-pipette",
+    "single-channel pipette",
+    "adjustable pipette"
   ],
   "description": {
-    "biology": "Pure 2D vertical side-profile schematic of a **single-channel air-displacement micropipette** without a mounted tip: an upper **plunger button** and **plunger rod**, curved ergonomic **finger hook**, contoured **handle body** with a blank **volume window** frame (no digits), left-mounted **tip-ejector button** and **ejector shaft**, tapered **lower shaft**, and exposed bare **tip cone** ready to dock a disposable `pipette-tip`.",
+    "biology": "A side view of a single-channel air-displacement micropipette. The thumb plunger and tip release are separate. The ejector rod runs beside the barrel to a sleeve above the exposed mounting cone.",
     "parts": {
-      "plunger-button": "Upper thumb-actuated aspiration/dispensing plunger cap.",
-      "plunger-rod": "Plunger stem descending into the handle.",
-      "finger-hook": "Curved ergonomic finger rest projecting from the upper handle.",
-      "handle-body": "Contoured main micropipette grip housing.",
-      "volume-window": "Framed volumetric indicator window (numeric digits omitted).",
-      "window-dividers": "Horizontal wheel-slot divider lines inside the volume window.",
-      "ejector-button": "Thumb-actuated tip-ejector release button.",
-      "ejector-shaft": "Lateral tip-ejector collar rod flanking the lower barrel.",
-      "lower-shaft": "Tapered lower air-displacement barrel.",
-      "tip-cone": "Exposed terminal tip-mounting cone (`anchorPort` at `(128, 230)`)."
+      "plunger": "Select the thumb control, stem and adjustment wheel.",
+      "plunger-button": "Recolor the thumb pad.",
+      "plunger-rod": "Moving stem below the thumb pad.",
+      "finger-hook": "Finger rest behind the grip.",
+      "handle-body": "Molded grip around the piston mechanism.",
+      "indicator": "Hide the entire volume indicator to expose a plain grip.",
+      "volume-window": "Blank counter face. No volume is implied.",
+      "window-dividers": "Separators between three counter positions.",
+      "ejector-button": "Separate release for the disposable tip.",
+      "ejector-shaft": "Lateral linkage from the grip to the ejector sleeve.",
+      "ejector-sleeve": "Lower edge meets the rim of the mounted tip.",
+      "lower-shaft": "Tapered barrel below the grip.",
+      "tip-cone": "Bare mounting cone. Its end at `(128, 230)` is the anchor for `pipette-tip`."
     },
-    "scope": "Unmounted single-channel micropipette; multichannel pipettors belong to separate future icons. Pairs directly with `pipette-tip` and `microcentrifuge-tube`."
+    "scope": "The tip is supplied separately. See `multichannel-pipette` for a row of channels. For an upright assembly, give both objects the same `data-anchor`. Place `micropipette` first at `data-size` 208 and `pipette-tip` over it at 52. Scale both heights together to keep the 4 to 1 ratio."
   },
   "palettes": [
     {
       "id": "natprot-labware-pipette",
-      "name": "Nat. Protocols Frost-Slate Micropipette Palette",
-      "rationale": "Consistent with microcentrifuge-tube.json labware palette: crisp white handle (#f8fafc), cool-slate lower shaft, hook, ejector, and window (#cbd5e1), and deeper slate plunger, ejector button, and tip cone (#94a3b8).",
+      "name": "Ceramic and teal",
+      "rationale": "A muted teal pad distinguishes the plunger from the smaller gray release. The two shaft edges remain visible against white.",
       "fills": {
-        "plunger-button": "#94a3b8",
-        "plunger-rod": "#cbd5e1",
-        "finger-hook": "#cbd5e1",
-        "handle-body": "#f8fafc",
-        "volume-window": "#cbd5e1",
-        "window-dividers": "#64748b",
-        "ejector-button": "#94a3b8",
-        "ejector-shaft": "#cbd5e1",
-        "lower-shaft": "#cbd5e1",
-        "tip-cone": "#94a3b8"
+        "tip-cone": "#7896af",
+        "cone-edge": "#606b76",
+        "lower-shaft": "#e5eef5",
+        "shaft-facet": "#b6cbdc",
+        "shaft-edge": "#606b76",
+        "ejector-shaft": "#7896af",
+        "ejector-edge": "#606b76",
+        "ejector-sleeve": "#cbcfd2",
+        "sleeve-facet": "#9da3aa",
+        "sleeve-edge": "#606b76",
+        "barrel-lock": "#d4e1ed",
+        "lock-facet": "#a2bbd0",
+        "lock-edge": "#606b76",
+        "lock-seam": "#7896af",
+        "plunger-rod": "#cbcfd2",
+        "rod-facet": "#9da3aa",
+        "rod-edge": "#606b76",
+        "plunger-button": "#4d8981",
+        "button-edge": "#285e67",
+        "adjustment-wheel": "#7896af",
+        "wheel-rim": "#606b76",
+        "wheel-edge": "#606b76",
+        "release-stem": "#9da3aa",
+        "ejector-button": "#7896af",
+        "release-edge": "#606b76",
+        "finger-hook": "#d4e1ed",
+        "hook-edge": "#606b76",
+        "handle-body": "#f5f9fc",
+        "handle-flank": "#d4e1ed",
+        "handle-heel": "#cbcfd2",
+        "handle-edge": "#606b76",
+        "upper-seam": "#9da3aa",
+        "window-recess": "#606b76",
+        "volume-window": "#ebedef",
+        "window-dividers": "#9da3aa"
       }
     }
   ],
@@ -56,6 +86,21 @@
     "pairsWith": [
       "pipette-tip",
       "microcentrifuge-tube"
+    ]
+  },
+  "illustration": {
+    "family": "micropipette",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "indicator"
+    ],
+    "recolor": [
+      "plunger-button",
+      "ejector-button",
+      "handle-body",
+      "volume-window"
     ]
   }
 }

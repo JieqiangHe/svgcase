@@ -144,7 +144,7 @@ button {
   cursor: pointer;
 }
 button:hover { background: var(--btnh-s); }
-button:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible, [tabindex]:focus-visible {
   outline: 1.5px solid var(--onb);
   outline-offset: 2px;
 }
@@ -936,6 +936,36 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 #detailSeg { flex: none; margin: -3px 0; }
 #detailSeg button { flex: 1; }
+.series-bar {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: -2px 0;
+}
+.series-bar label {
+  display: flex;
+  flex: 1 1 140px;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  color: var(--h4);
+  font-size: 11.5px;
+}
+.series-bar select {
+  flex: 1;
+  min-width: 0;
+  height: 26px;
+  padding: 0 4px;
+  border: 1px solid var(--btnb);
+  border-radius: 6px;
+  background: var(--btn);
+  color: var(--fg);
+  font: inherit;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.series-bar select:hover { background: var(--btnh-s); }
 
 /* Stage */
 .stage-frame {
@@ -1098,6 +1128,25 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
 }
 
 /* Action buttons */
+.export-fit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin: -5px 0;
+  font-size: 11.5px;
+  color: var(--h4);
+}
+.export-fit label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  cursor: pointer;
+}
+.export-fit input { margin: 0; accent-color: var(--pri); }
+.export-fit label:hover { color: var(--fg); }
+#exportSize { font: 10.5px/1.25 var(--font-mono); }
 .action-row {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
@@ -3333,6 +3382,11 @@ html.in-embed .seg-report .report-nav-btn span {
         </div>
       </div>
 
+      <div id="seriesBar" class="series-bar" hidden>
+        <label hidden>Stage<select id="seriesStage"></select></label>
+        <label hidden>Form<select id="seriesForm"></select></label>
+      </div>
+
       <div id="detailSeg" class="seg seg-sm" role="group" aria-label="Illustration detail" hidden>
         <span class="seg-thumb" aria-hidden="true"></span>
         <button type="button" data-detail="basic" aria-pressed="false">Basic</button>
@@ -3364,6 +3418,13 @@ html.in-embed .seg-report .report-nav-btn span {
           <button type="button" data-tiles="3" aria-pressed="false" title="3× seamless horizontal repeat">3×</button>
           <button type="button" data-tiles="4" aria-pressed="false" title="4× seamless horizontal repeat">4×</button>
         </div>
+      </div>
+
+      <div class="export-fit">
+        <label title="Trim the exported SVG to the artwork with a 2-unit margin. Leave off to preserve the original canvas and alignment ports.">
+          <input type="checkbox" id="fitArtwork" autocomplete="off">Fit artwork
+        </label>
+        <output id="exportSize" for="fitArtwork" aria-label="SVG export size"></output>
       </div>
 
       <div id="embedActRow" class="embed-act-row embed-only">
@@ -3572,7 +3633,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=1.9.4"></script>
+<script src="catalog-core.js?v=1.10.0"></script>
 <script>
 'use strict';
 
@@ -3779,7 +3840,8 @@ function embedAttribution(meta) {
 }
 
 function buildCurrentPayload() {
-  if (!state.selectedId || !state.currentSvg) return null;
+  const svg = currentExportSvg();
+  if (!svg) return null;
   const meta = state.metaCache.get(state.selectedId);
   const item = state.byId.get(state.selectedId);
   const tiles = meta && meta.tiling ? Math.max(1, Math.min(4, state.tileCount || 1)) : 1;
@@ -3790,7 +3852,7 @@ function buildCurrentPayload() {
     palette,
     tiles,
     attribution: embedAttribution(meta),
-    svg: state.currentSvg
+    svg
   };
 }
 
@@ -4764,6 +4826,7 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   }
 
   const token = ++activeReqToken;
+  renderSeriesSwitch(id, token);
   let meta, graySvg;
   try {
     [meta, graySvg] = await Promise.all([getMeta(id), getGraySvg(id)]);
@@ -4815,6 +4878,41 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   renderParts(meta);
   renderRelations(meta);
   applySearchSpotlight(meta.id, true);
+}
+
+function renderSeriesSwitch(id, token) {
+  const bar = $('seriesBar');
+  const series = state.byId.get(id)?.series;
+  if (!series?.id) {
+    bar.hidden = true;
+    return;
+  }
+  // A stage or form change keeps the other axis and the level of detail fixed.
+  const detail = state.byId.get(id).detail;
+  const peers = state.manifest.filter(item => item.series?.id === series.id && item.detail === detail);
+  function populate(select, axis, fixed) {
+    const options = new Map();
+    for (const item of peers) {
+      const value = item.series[axis];
+      if (value && item.series[fixed] === series[fixed]) options.set(value, item.id);
+    }
+    const show = options.size > 1 && options.get(series[axis]) === id;
+    select.parentElement.hidden = !show;
+    if (!show) return false;
+    select.replaceChildren(...Array.from(options, ([value]) => new Option(fmtCategory(value), value)));
+    select.value = series[axis];
+    select.title = select.selectedOptions[0].text;
+    select.onchange = () => {
+      const target = options.get(select.value);
+      if (!target || target === id || token !== activeReqToken) return;
+      ensureIconVisiblePage(target);
+      selectIcon(target, state.selectedPaletteId);
+    };
+    return true;
+  }
+  const stage = populate($('seriesStage'), 'stage', 'form');
+  const form = populate($('seriesForm'), 'form', 'stage');
+  bar.hidden = !stage && !form;
 }
 
 async function renderDetailSwitch(meta, token) {
@@ -5015,6 +5113,8 @@ function renderStageAndPalettes(meta, graySvg) {
   hoverTag.hidden = true;
   s256.innerHTML = renderedSvg;
   s256.appendChild(hoverTag);
+  s256.dataset.renderedId = meta.id;
+  updateExportSize();
 
   const s64 = $('stage64');
   s64.innerHTML = `<img src="${toSvgDataUri(singleSvg)}" alt="${escHtml(meta.name)} 64px preview">`;
@@ -5190,11 +5290,41 @@ function setTileCount(n) {
   syncTileBarUI(meta, true);
 }
 
+// Measure in SVG units, including every repeated tile. Only the clean source is exported.
+function exportBounds(svg) {
+  const canvas = svg.viewBox.baseVal;
+  if (!$('fitArtwork').checked) return canvas;
+  const { x, y, width, height } = svg.getBBox();
+  if (![x, y, width, height].every(Number.isFinite) || (!width && !height)) return canvas;
+  // Use the same outward rounding and stroke clearance as MCP fit="bbox".
+  const tenth = n => Math.round(n * 10) / 10;
+  const left = Math.floor(tenth(x)) - 2, top = Math.floor(tenth(y)) - 2;
+  return { x: left, y: top, width: Math.ceil(tenth(x + width)) + 2 - left, height: Math.ceil(tenth(y + height)) + 2 - top };
+}
+
+function updateExportSize() {
+  const svg = $('stage256').querySelector('svg');
+  if (!svg) return;
+  const { width, height } = exportBounds(svg);
+  $('exportSize').value = `${width} × ${height} px`;
+}
+
+function currentExportSvg() {
+  const stage = $('stage256');
+  if (!state.currentSvg || stage.dataset.renderedId !== state.selectedId) return '';
+  if (!$('fitArtwork').checked) return state.currentSvg;
+  const { x, y, width, height } = exportBounds(stage.querySelector('svg'));
+  const attrs = { viewBox: `${x} ${y} ${width} ${height}`, width, height };
+  return state.currentSvg.replace(/<svg\b[^>]*>/, tag =>
+    tag.replace(/\b(viewBox|width|height)="[^"]*"/g, (_, key) => `${key}="${attrs[key]}"`));
+}
+
 async function copyCurrentSvg() {
-  if (!state.selectedId || !state.currentSvg) return;
+  const svg = currentExportSvg();
+  if (!svg) return;
   const meta = state.metaCache.get(state.selectedId);
   const tileSuffix = meta && meta.tiling && state.tileCount > 1 ? `-${state.tileCount}x` : '';
-  const ok = await copyText(state.currentSvg, `Copied ${state.selectedId}${tileSuffix}.svg — paste into svguest`);
+  const ok = await copyText(svg, `Copied ${state.selectedId}${tileSuffix}.svg — paste into svguest`);
   if (ok) {
     const btn = $('btnCopy');
     const lbl = $('copyLabel');
@@ -5208,7 +5338,8 @@ async function copyCurrentSvg() {
 }
 
 function downloadCurrentSvg() {
-  if (!state.selectedId || !state.currentSvg) return;
+  const svg = currentExportSvg();
+  if (!svg) return;
   const meta = state.metaCache.get(state.selectedId);
   const defaultPalId = meta && meta.palettes[0] ? meta.palettes[0].id : null;
   const tileSuffix = meta && meta.tiling && state.tileCount > 1 ? `-${state.tileCount}x` : '';
@@ -5218,7 +5349,7 @@ function downloadCurrentSvg() {
   } else if (state.selectedPaletteId === 'gray') {
     filename = `${state.selectedId}-gray${tileSuffix}.svg`;
   }
-  const blob = new Blob([state.currentSvg], { type: 'image/svg+xml;charset=utf-8' });
+  const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
@@ -6302,7 +6433,7 @@ addEventListener('keydown', e => {
   const aboutDlg = $('aboutDialog');
   const aboutOpenNow = Boolean(aboutDlg && aboutDlg.open);
   const input = $('searchInput');
-  const inInput = e.target && e.target.closest('input, textarea, select');
+  const inInput = e.target && e.target.closest('input:not(#fitArtwork), textarea, select');
 
   if (state.reportOpen) {
     if (e.key === 'Escape') {
@@ -6499,6 +6630,7 @@ async function init() {
     }
   });
   $('btnClearFilters').onclick = resetFilters;
+  $('fitArtwork').onchange = updateExportSize;
   $('btnCopy').onclick = copyCurrentSvg;
   $('btnDownload').onclick = downloadCurrentSvg;
   $('btnCopyCredit').onclick = async () => {

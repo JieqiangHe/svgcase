@@ -1,0 +1,57 @@
+{
+  "id": "neural-network-deep",
+  "name": "Deep feedforward neural network",
+  "kind": "complex",
+  "categories": [
+    "ai-ml"
+  ],
+  "aliases": [
+    "deep learning",
+    "DNN",
+    "deep neural network",
+    "deep multilayer perceptron",
+    "deep MLP",
+    "dense network",
+    "fully connected network",
+    "feature encoder",
+    "neural network architecture",
+    "phenotype prediction"
+  ],
+  "description": {
+    "biology": "An input layer, two hidden layers and an output layer form a dense feedforward network read from left to right. Edges show connectivity only.",
+    "parts": {
+      "projection-1": "All connections between adjacent layers 1 and 2.",
+      "projection-2": "All connections between adjacent layers 2 and 3.",
+      "projection-3": "All connections between adjacent layers 3 and 4.",
+      "input": "Input features.",
+      "hidden-1": "First hidden layer.",
+      "hidden-2": "Second hidden layer.",
+      "output": "Model outputs."
+    },
+    "scope": "Generic model architecture. Widths are illustrative. No fitted weights, performance, activation values or causal links are encoded. Use separate labels for predicted traits and observed phenotypes."
+  },
+  "palettes": [
+    {
+      "id": "layers",
+      "name": "Dense network",
+      "rationale": "Node colors separate stages and subdued edges leave the layer structure visible.",
+      "fills": {
+        "projection-1": "#9da3aa",
+        "projection-2": "#9da3aa",
+        "projection-3": "#9da3aa",
+        "input": "#e7edf3",
+        "hidden-1": "#c0cedd",
+        "hidden-2": "#ccc5d8",
+        "output": "#8db9b3"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "mlp-feedforward-network",
+      "multiomics-integration",
+      "feature-attribution-shap",
+      "activation-relu-gelu"
+    ]
+  }
+}

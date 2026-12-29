@@ -86,6 +86,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 ## File Layout, Naming & Metadata
 
 - **`meta/{id}.json`** schema: `{ "id", "name", "kind", "categories", "aliases", "description": { "biology", "parts", "scope" }, "palettes", "relations", "tiling", "provenance" }`.
+  - Optional `series` contains a common `id` and at least one of `stage` or `form` as lowercase slugs. Keep the view and common part IDs consistent. A series may contain multiple Basic/Detailed pairs. Each tuple of series, stage, form and detail must be unique. Use `illustration.detail` for drawing density independently of stage.
   - `kind` is `"base" | "complex" | "variant"`. `categories` is a 1-element list from the 9 canonical slugs. `relations`, `tiling`, and `provenance` are optional.
   - Write `description` and palette `rationale` in concise plain English Markdown. Use only `` `code` ``, `**bold**`, and plain Unicode (`Na+`, `pH 9+`, `4°C`, `5′`). Never use LaTeX (`$...$`, `\text{}`): `index.html` cannot render it, and Python strings corrupt it.
   - `biology`: structural topology, stoichiometry, polarity, and hallmarks.
@@ -95,7 +96,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - `relations`: list-valued keys `pairsWith`, `formsComplexes`, `components`, `matchedViews`, `attachesTo`, `acceptsMarks`, `docksInto`. Optional `anchorPort` is an object `{ "id": "<svg-id>", "x": <int>, "y": <int> }`, never a plain string.
   - `tiling`: `{ "axis": "x" | "y", "step": 216, "span": [20, 236] }`.
   - `provenance` (optional; required in practice for any externally derived icon): a non-empty list of `{ "title", "doi"?, "url"?, "rightsHolder", "license", "handling", "figure", "version"? }` records. At least one of `doi` / `url` (https) is required; `license` is an SPDX-style id (`CC-BY-4.0`, `CC0-1.0`, `public-domain`, `All-rights-reserved`, `Unknown`, ...); `handling` is `"faithful-restoration"` or `"traced-adapted"` (both only allowed for CC0 / public-domain / CC BY licenses) or `"redrawn-from-reference"`; `figure` names the source panel. Faithful-restoration and traced/adapted records are surfaced as attribution lines in `mcp-index.json`, `get_icon_details`, and `hydrate_figure_svg` credits.
-- **`manifest.json`**: `{ "id", "name", "kind", "categories", "aliases", "tiling"? }`, synchronized from `meta/`.
+- **`manifest.json`**: `{ "id", "name", "kind", "categories", "aliases", "tiling"?, "series"?, "detail"? }`, synchronized from `meta/`. Members of a series expose `illustration.detail` as `detail` when present.
 - **`search-index.json`**: compact `{ "<id>": { "p": { "<part-id>": "<desc>" }, "b": "<biology>", "s": "<scope>", "l": ["<palette-name>"] } }`, synchronized from `meta/` for part-aware catalog search.
 - **Ids**: every `id` (file stem and root `<g id>`) is globally unique and matches `^[a-z][a-z0-9]*(-[a-z0-9]+)*$`, using 1–4 tokens with no numeric prefix.
   - Use singular nouns unless the concept is inherently plural (`paired-end-reads`, `homologous-chromosomes`).

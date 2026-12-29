@@ -1,0 +1,90 @@
+{
+  "id": "multiomics-integration",
+  "name": "Multi-omics integration by feature concatenation",
+  "kind": "complex",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "multi-omics integration",
+    "multiomics",
+    "multi-omics",
+    "multi omics",
+    "omics integration",
+    "early integration",
+    "data integration",
+    "feature concatenation",
+    "multiomics fusion",
+    "matched samples",
+    "multi-omics fusion"
+  ],
+  "description": {
+    "biology": "Three input matrices share the same ordered sample rows. The combined matrix preserves rows and appends the features of each modality as a separate column block.",
+    "parts": {
+      "first-input": "Input matrix 1. Keep the sample rows aligned with the other inputs.",
+      "first-samples": "Row markers for the four illustrative samples.",
+      "first-link": "Guide from input 1 to its matching output block.",
+      "first-block": "The same input columns after concatenation. Preserve sample order.",
+      "second-input": "Input matrix 2. Keep the sample rows aligned with the other inputs.",
+      "second-samples": "Row markers for the four illustrative samples.",
+      "second-link": "Guide from input 2 to its matching output block.",
+      "second-block": "The same input columns after concatenation. Preserve sample order.",
+      "third-input": "Input matrix 3. Keep the sample rows aligned with the other inputs.",
+      "third-samples": "Row markers for the four illustrative samples.",
+      "third-link": "Guide from input 3 to its matching output block.",
+      "third-block": "The same input columns after concatenation. Preserve sample order.",
+      "matched-samples": "Common sample axis in the combined feature table."
+    },
+    "scope": "A schematic of early integration with matched samples. Colors denote input blocks. No values, inferred mechanism, learned representation or joint assay are implied. For separate modality encoders see `multimodal-fusion-encoder`."
+  },
+  "palettes": [
+    {
+      "id": "modalities",
+      "name": "Matched modalities",
+      "rationale": "Blue, teal and ochre follow each block through concatenation. Neutral row markers indicate shared samples.",
+      "fills": {
+        "first-input": "#c0cedd",
+        "first-samples": "#9da3aa",
+        "first-link": "#4b698b",
+        "first-block": "#c0cedd",
+        "second-input": "#c2dbd8",
+        "second-samples": "#9da3aa",
+        "second-link": "#4d8981",
+        "second-block": "#c2dbd8",
+        "third-input": "#e3caba",
+        "third-samples": "#9da3aa",
+        "third-link": "#98623e",
+        "third-block": "#e3caba",
+        "matched-samples": "#9da3aa"
+      }
+    },
+    {
+      "id": "alternative",
+      "name": "Alternate series",
+      "rationale": "Violet, blue and teal retain input order without changing sample markers.",
+      "fills": {
+        "first-input": "#ccc5d8",
+        "first-samples": "#9da3aa",
+        "first-link": "#655681",
+        "first-block": "#ccc5d8",
+        "second-input": "#c0cedd",
+        "second-samples": "#9da3aa",
+        "second-link": "#4b698b",
+        "second-block": "#c0cedd",
+        "third-input": "#c2dbd8",
+        "third-samples": "#9da3aa",
+        "third-link": "#4d8981",
+        "third-block": "#c2dbd8",
+        "matched-samples": "#9da3aa"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "omics-feature-matrix",
+      "neural-network-deep",
+      "multimodal-fusion-encoder",
+      "single-cell-multiome"
+    ]
+  }
+}

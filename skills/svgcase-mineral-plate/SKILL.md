@@ -15,6 +15,10 @@ Use [PROMPT.md](PROMPT.md) to plan an original drawing. Read [DESIGN.md](DESIGN.
 
 For a revision, separate the reader's comments about recognition, shape, color, detail and comfort. Check which version appeared on each side for that subject and which sizes were viewed. Preserve each useful quality while redrawing the weak parts. For a physical object, prefer convincing posture and construction, softly related surface colors and selective internal detail. For a diagram, let the topology or data lead. Keep personal review records outside the catalog.
 
+## Variation across a series
+
+Record a shared `series.id` and a `stage` or `form` for comparable subjects. Use a separate `illustration.family` for each Basic and Detailed pair. Keep stable edit IDs for homologous parts. At the same detail level, verify a stage change in the catalog and check the aspect ratio after hiding the root or shoot. Use `fit: "bbox"` to export a compact standalone drawing. Retain canvas coordinates for aligned tracks.
+
 ## Repository delivery
 
 Author `icons/{id}.svg` in canonical Mono and `meta/{id}.json` in English. Derive the palette from the role and material tables. Populate the optional `illustration` record for reviewed pairs. Run `python scripts/sync_repo.py --sync`, then `python scripts/sync_repo.py` and `node --test mcp/test/*.test.mjs`. Inspect isolated image previews. Never edit the generated editions or indexes by hand.

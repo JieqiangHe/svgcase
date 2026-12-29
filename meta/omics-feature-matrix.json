@@ -1,0 +1,81 @@
+{
+  "id": "omics-feature-matrix",
+  "name": "Omics feature matrix",
+  "kind": "base",
+  "categories": [
+    "omics-charts"
+  ],
+  "aliases": [
+    "expression matrix",
+    "gene expression matrix",
+    "RNA abundance matrix",
+    "RNA expression",
+    "transcriptome",
+    "transcriptomics",
+    "proteome",
+    "proteomics",
+    "metabolome",
+    "metabolomics",
+    "feature table",
+    "sample feature matrix",
+    "omics data"
+  ],
+  "description": {
+    "biology": "Rows represent samples and columns represent features from one assay. The row and column bands mark identifiers. Cells are empty placeholders. A palette selects the assay type.",
+    "parts": {
+      "sample-index": "Sample identifiers in row order.",
+      "feature-index": "Feature identifiers in column order.",
+      "matrix": "Empty cells. Hue distinguishes modalities across a figure."
+    },
+    "scope": "Use as a schematic data block. The number of cells is illustrative. No expression level, fold change, sample size or clustering result is encoded. Use a data plot for measured values."
+  },
+  "palettes": [
+    {
+      "id": "neutral",
+      "name": "Unassigned assay",
+      "rationale": "A neutral table leaves the assay unspecified. Select a modality palette when the assay is known.",
+      "fills": {
+        "sample-index": "#9da3aa",
+        "feature-index": "#cbcfd2",
+        "matrix": "#ebedef"
+      }
+    },
+    {
+      "id": "transcriptome",
+      "name": "Transcripts",
+      "rationale": "Use transcripts as a series label. Color carries no quantitative information.",
+      "fills": {
+        "sample-index": "#9da3aa",
+        "feature-index": "#c0cedd",
+        "matrix": "#e7edf3"
+      }
+    },
+    {
+      "id": "proteome",
+      "name": "Proteins",
+      "rationale": "Use proteins as a series label. Color carries no quantitative information.",
+      "fills": {
+        "sample-index": "#9da3aa",
+        "feature-index": "#c2dbd8",
+        "matrix": "#e8f2f1"
+      }
+    },
+    {
+      "id": "metabolome",
+      "name": "Metabolites",
+      "rationale": "Use metabolites as a series label. Color carries no quantitative information.",
+      "fills": {
+        "sample-index": "#9da3aa",
+        "feature-index": "#e3caba",
+        "matrix": "#f5ece5"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "multiomics-integration",
+      "heatmap-cluster",
+      "dotplot-expression-matrix"
+    ]
+  }
+}

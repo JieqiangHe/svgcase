@@ -8,44 +8,119 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#f8fafc }
-    .c2 { fill:#334155 }
-    .c3 { fill:#bae6fd }
-    .c4 { fill:#475569 }
-    .c5 { fill:#e0f2fe }
-    .c6 { fill:#cbd5e1 }
-    .c7 { fill:#e2e8f0 }
-    .c8 { fill:#3b82f6 }
-    .c1.ink { stroke:#2f5c89 }
-    .c2.ink { stroke:#131b26 }
-    .c3.ink { stroke:#0079b8 }
-    .c4.ink { stroke:#1b232f }
-    .c5.ink { stroke:#006eb8 }
-    .c6.ink { stroke:#3b5779 }
-    .c7.ink { stroke:#375781 }
-    .c8.ink { stroke:#003180 }
+    .c1 { fill:#606b76 }
+    .c2 { fill:#7896af }
+    .c3 { fill:#ebedef }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#f5f9fc }
+    .c6 { fill:#d4e1ed }
+    .c7 { fill:#a2bbd0 }
+    .c8 { fill:#9da3aa }
+    .c9 { fill:#637f9b }
+    .c10 { fill:#354f68 }
+    .c11 { fill:#b6cbdc }
+    .c12 { fill:#e5eef5 }
+    .c13 { fill:#4b698b }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#9da3aa }
+    .s3 { stroke:#637f9b }
   </style>
   <g id="microscope-compound">
-    <path id="microscope-base" class="c1 ink" d="M58 198 H198 C203 198 206 202 206 207 V220 C206 225 202 228 197 228 H59 C54 228 50 225 50 220 V207 C50 202 53 198 58 198 Z" />
-    <rect id="base-trim" class="c2 ink detail" x="50" y="218" width="156" height="10" rx="3" />
-    <path id="illuminator-lens" class="c3 ink" d="M98 198 C100 186 128 186 130 198 Z" />
-    <path id="microscope-arm" class="c1 ink" d="M142 66 H172 C188 66 198 84 198 118 V198 H164 V120 C164 98 158 88 142 88 Z" />
-    <path id="condenser" class="c4 ink" d="M98 152 H130 L124 172 H104 Z" />
-    <rect id="mechanical-stage" class="c2 ink" x="68" y="142" width="98" height="10" rx="2" />
-    <rect id="stage-slide" class="c5 ink detail" x="80" y="136" width="66" height="6" rx="1" />
-    <g id="objectives">
-      <path id="objective-left" class="c6 ink" d="M94 98 L104 102 L96 124 L86 120 Z" />
-      <path id="objective-center" class="c7 ink" d="M108 100 H120 V128 H108 Z" />
-      <path id="objective-right" class="c6 ink" d="M124 102 L134 98 L142 120 L132 124 Z" />
-      <rect id="objective-band" class="c8" x="109" y="118" width="10" height="4" />
+    <g id="stand">
+      <rect id="front-foot" class="c1" x="59" y="215.5" width="24" height="8.5" rx="2" />
+      <rect id="rear-foot" class="c1" x="177" y="215.5" width="23" height="8.5" rx="2" />
+      <path id="base-trim" class="c2" d="M48 207 H210 V214 Q210 220 203 220 H55 Q48 220 48 214 Z" />
+      <path id="microscope-base" class="c3" d="M47.5 207 Q48 201 54 198.5 C76 192.5 94 192 129 192 H197 Q211.5 192 211.5 204 V212 Q211.5 216 206 216 H52 Q47.5 216 47.5 212 Z" />
+      <path id="base-facet" class="c4" d="M192 192 H197 Q211.5 192 211.5 204 V212 Q211.5 216 206 216 H193 Q201 214 201 210 V204 Q201 195 192 192 Z" />
+      <path id="base-edge" class="ink detail s1" fill="none" d="M47.5 207 Q48 201 54 198.5 C76 192.5 94 192 129 192 H197 Q211.5 192 211.5 204 V212 Q211.5 216 206 216 H52 Q47.5 216 47.5 212 Z" />
+      <path id="microscope-arm" class="c5" d="M130 68 H160 C193 68 201.5 83 201.5 117 V169 Q201.5 184 207 195 C207.5 199 202 202 199 202 H164 C158 202 155.5 199 155.5 194 L160.5 168 V116 C160.5 100 153 94 136 94 H130 Z" />
+      <path id="rear-facet" class="c6" d="M158 68 H160 C193 68 201.5 83 201.5 117 V169 Q201.5 184 207 195 C207.5 199 202 202 199 202 H192 C194 193 191 182 191 166 V115 C191 84 184 72 158 68 Z" />
+      <path id="column-facet" class="c4" d="M135 86 H138 Q169 86 169 117 V169 L164 202 C158 202 155.5 199 155.5 194 L160.5 168 V116 C160.5 100 153 94 136 94 Z" />
+      <path id="arm-edge" class="ink detail s1" fill="none" d="M130 68 H160 C193 68 201.5 83 201.5 117 V169 Q201.5 184 207 195 C207.5 199 202 202 199 202 H164 C158 202 155.5 199 155.5 194 L160.5 168 V116 C160.5 100 153 94 136 94 H130 Z" />
+      <path id="stand-joint" class="ink detail s2" fill="none" d="M47.7 208 H211" />
     </g>
-    <path id="nosepiece" class="c4 ink" d="M90 88 H138 C142 96 138 102 132 102 H96 C90 102 86 96 90 88 Z" />
-    <path id="eyepiece-tube" class="c6 ink" d="M74 36 L90 26 L112 60 L96 70 Z" />
-    <path id="eyepiece-cup" class="c2 ink" d="M68 32 L88 20 L94 28 L74 40 Z" />
-    <path id="optical-head" class="c1 ink" d="M96 56 H148 C154 56 158 60 158 66 V82 C158 86 154 88 148 88 H94 C88 88 86 84 88 78 Z" />
+    <g id="illumination">
+      <path id="illuminator-lens" class="c7" d="M94 188 C94 180 126 180 126 188 Z" />
+      <rect id="field-stop" class="c1" x="92" y="186" width="36" height="6" rx="1.4" />
+      <rect id="illuminator-housing" class="c2" x="87.5" y="190.5" width="45" height="5" rx="1.5" />
+      <path id="housing-edge" class="ink detail s1" fill="none" d="M89 190.5 H131 Q132.5 190.5 132.5 192 V194 Q132.5 195.5 131 195.5 H89 Q87.5 195.5 87.5 194 V192 Q87.5 190.5 89 190.5 Z" />
+    </g>
+    <g id="stage-carriage">
+      <path id="guide" class="c2" d="M155 115 H165 V173 H156 Q152 172 152 165 V119 Q152 115 155 115 Z" />
+      <rect id="carriage-rail" class="c1" x="156.5" y="115" width="5" height="58" rx="0.5" />
+      <path id="condenser-bracket" class="c8" d="M121 156 H155 L163 160 V169 H152 L145 162 H121 Z" />
+      <path id="bracket-edge" class="ink detail s1" fill="none" d="M121 156 H155 L163 160 V169 H152 L145 162 H121" />
+      <g id="substage">
+        <rect id="condenser-neck" class="c2" x="99" y="146" width="22" height="8" rx="1" />
+        <path id="condenser" class="c1" d="M94 153 H126 V160 L122 165 V169 H98 V165 L94 160 Z" />
+        <path id="condenser-side" class="c9" d="M94 153 H100 V160 L103 165 V169 H98 V165 L94 160 Z" />
+        <rect id="iris-ring" class="c2" x="92.5" y="158" width="35" height="3.5" rx="0.75" />
+        <rect id="aperture-lever" class="c1" x="84" y="158.5" width="11" height="2.5" rx="1" />
+        <rect id="condenser-rim" class="c9" x="97" y="167" width="26" height="4" rx="1" />
+      </g>
+      <path id="stage-support" class="c2" d="M71 146 H167 V154 H139 Q135 154 131 150 H74 Z" />
+      <rect id="mechanical-stage" class="c10" x="57" y="139" width="108" height="8" rx="1.5" />
+      <rect id="stage-ledge" class="c1" x="57" y="139" width="108" height="3" rx="1" />
+      <g id="specimen-slide">
+        <rect id="stage-slide" class="c11" x="73" y="136" width="73" height="3" rx="0.65" />
+        <path id="slide-edge" class="ink detail s3" fill="none" d="M73 138.8 V136 H146 V138.8" />
+      </g>
+      <path id="slide-holder" class="c2" d="M134 134 H146 Q147 130.5 151 130.5 H159 V139 H144 V136 H134 Z" />
+      <path id="clip-edge" class="ink detail s1" fill="none" d="M134 134 H146 Q147 130.5 151 130.5 H159 V139" />
+    </g>
     <g id="focus-knobs">
-      <circle id="coarse-focus" class="c6 ink" cx="178" cy="172" r="15" />
-      <circle id="fine-focus" class="c8 ink" cx="178" cy="172" r="7" />
+      <circle id="focus-collar" class="c4" cx="178" cy="166" r="19.5" />
+      <path id="collar-ring" class="ink detail s2" fill="none" d="M158.5 166 A19.5 19.5 0 1 1 197.5 166 A19.5 19.5 0 1 1 158.5 166 Z" />
+      <circle id="focus-grip" class="c1" cx="178" cy="166" r="16.8" />
+      <circle id="coarse-focus" class="c2" cx="178" cy="166" r="13.4" />
+      <circle id="focus-axle" class="c10" cx="178" cy="166" r="8.5" />
+      <circle id="fine-focus" class="c7" cx="178" cy="166" r="6.5" />
+    </g>
+    <g id="objectives">
+      <g id="left-assembly">
+        <path id="left-seat" class="c1" d="M89.33 93.05 L98.43 97.89 Q99.31 98.36 98.84 99.24 L95.08 106.3 Q94.61 107.18 93.73 106.72 L84.64 101.88 Q83.75 101.41 84.22 100.53 L87.98 93.46 Q88.45 92.58 89.33 93.05 Z" />
+        <path id="left-front" class="c10" d="M81.28 112.55 L86.76 115.47 Q87.46 115.84 87.09 116.55 L85.02 120.43 Q84.65 121.14 83.94 120.76 L78.47 117.85 Q77.76 117.48 78.13 116.77 L80.2 112.89 Q80.58 112.18 81.28 112.55 Z" />
+        <path id="objective-left" class="c6" d="M84.03 99.29 L96.21 105.77 L91.05 115.48 L86.05 118.49 L79.17 114.83 L78.87 109 Z" />
+        <path id="left-facet" class="c7" d="M92.68 103.89 L96.21 105.77 L91.05 115.48 L86.05 118.49 L83.41 117.08 L87.52 113.61 Z" />
+        <path id="left-barrel-edge" class="ink detail s1" fill="none" d="M84.03 99.29 L96.21 105.77 L91.05 115.48 L86.05 118.49 L79.17 114.83 L78.87 109 Z" />
+        <path id="left-shoulder" class="c2" d="M84.07 99.32 L96.17 105.75 Q96.83 106.1 96.48 106.76 L95.31 108.97 Q94.95 109.63 94.29 109.28 L82.2 102.85 Q81.53 102.5 81.89 101.83 L83.06 99.63 Q83.41 98.96 84.07 99.32 Z" />
+      </g>
+      <g id="right-assembly">
+        <path id="right-seat" class="c1" d="M121.31 98.03 L130.93 92.91 Q131.82 92.44 132.29 93.32 L136.04 100.39 Q136.51 101.27 135.63 101.74 L126 106.86 Q125.12 107.33 124.65 106.44 L120.9 99.38 Q120.43 98.5 121.31 98.03 Z" />
+        <path id="right-front" class="c10" d="M134.86 119.14 L140.86 115.95 Q141.57 115.57 141.94 116.28 L144.01 120.16 Q144.38 120.87 143.68 121.24 L137.67 124.44 Q136.97 124.81 136.59 124.11 L134.53 120.22 Q134.15 119.51 134.86 119.14 Z" />
+        <path id="objective-right" class="c6" d="M123.52 105.91 L136.24 99.15 L143.28 112.4 L142.98 118.22 L135.56 122.16 L130.56 119.16 Z" />
+        <path id="right-facet" class="c7" d="M132.7 101.03 L136.24 99.15 L143.28 112.4 L142.98 118.22 L140.33 119.63 L139.75 114.27 Z" />
+        <path id="right-barrel-edge" class="ink detail s1" fill="none" d="M123.52 105.91 L136.24 99.15 L143.28 112.4 L142.98 118.22 L135.56 122.16 L130.56 119.16 Z" />
+        <path id="right-shoulder" class="c2" d="M123.56 105.89 L136.19 99.18 Q136.85 98.82 137.21 99.49 L138.38 101.69 Q138.73 102.35 138.07 102.71 L125.44 109.42 Q124.78 109.77 124.43 109.11 L123.25 106.9 Q122.9 106.24 123.56 105.89 Z" />
+      </g>
+      <g id="center-assembly">
+        <path id="center-seat" class="c1" d="M103.45 96 L116.55 96 Q117.55 96 117.55 97 L117.55 105 Q117.55 106 116.55 106 L103.45 106 Q102.45 106 102.45 105 L102.45 97 Q102.45 96 103.45 96 Z" />
+        <path id="center-front" class="c10" d="M105.5 125 L114.5 125 Q115.3 125 115.3 125.8 L115.3 130.2 Q115.3 131 114.5 131 L105.5 131 Q104.7 131 104.7 130.2 L104.7 125.8 Q104.7 125 105.5 125 Z" />
+        <path id="objective-center" class="c12" d="M101.7 104 L118.3 104 L118.3 123 L115.3 128 L104.7 128 L101.7 123 Z" />
+        <path id="center-facet" class="c11" d="M114.3 104 L118.3 104 L118.3 123 L115.3 128 L112.3 128 L114.3 123 Z" />
+        <path id="center-barrel-edge" class="ink detail s1" fill="none" d="M101.7 104 L118.3 104 L118.3 123 L115.3 128 L104.7 128 L101.7 123 Z" />
+        <path id="center-shoulder" class="c2" d="M101.75 104 L118.25 104 Q119 104 119 104.75 L119 107.25 Q119 108 118.25 108 L101.75 108 Q101 108 101 107.25 L101 104.75 Q101 104 101.75 104 Z" />
+        <rect id="objective-band" class="c13" x="101.7" y="118" width="16.6" height="3" rx="0.3" />
+      </g>
+    </g>
+    <g id="turret">
+      <path id="nosepiece" class="c1" d="M82 90 H138 V95 Q138 97 136 98 L121 103 H99 L84 98 Q82 97 82 95 Z" />
+      <path id="turret-facet" class="c2" d="M82 90 H97 L101 103 H99 L84 98 Q82 97 82 95 Z" />
+      <rect id="turret-ring" class="c10" x="80" y="89.5" width="60" height="5" rx="1.5" />
+      <rect id="turret-bearing" class="c8" x="87" y="84.5" width="46" height="5" rx="0.8" />
+    </g>
+    <g id="observation">
+      <path id="eyepiece-tube" class="c9" d="M57.38 47.39 L65.81 36.21 Q66.41 35.41 67.21 36.02 L100.75 61.29 Q101.55 61.89 100.95 62.69 L92.52 73.87 Q91.92 74.67 91.12 74.07 L57.58 48.79 Q56.78 48.19 57.38 47.39 Z" />
+      <path id="tube-facet" class="c2" d="M58.98 48.6 L62.59 43.81 L92.14 66.07 L88.53 70.86 Z" />
+      <path id="eyepiece-cup" class="c10" d="M52.69 46.98 L64.12 31.81 Q65.32 30.21 66.92 31.42 L69.32 33.22 Q70.91 34.42 69.71 36.02 L58.28 51.2 Q57.07 52.79 55.48 51.59 L53.08 49.78 Q51.48 48.58 52.69 46.98 Z" />
+      <path id="ocular-collar" class="c1" d="M62.07 52.8 L72.3 39.23 Q72.9 38.43 73.7 39.03 L76.9 41.44 Q77.7 42.04 77.09 42.84 L66.86 56.42 Q66.26 57.21 65.46 56.61 L62.27 54.21 Q61.47 53.6 62.07 52.8 Z" />
+      <path id="ocular-sleeve" class="c4" d="M69.95 60.62 L81.99 44.65 Q82.59 43.85 83.39 44.45 L100.16 57.09 Q100.96 57.69 100.36 58.49 L88.32 74.46 Q87.72 75.26 86.92 74.66 L70.15 62.02 Q69.35 61.42 69.95 60.62 Z" />
+      <path id="sleeve-edge" class="ink detail s1" fill="none" d="M69.95 60.62 L81.99 44.65 Q82.59 43.85 83.39 44.45 L100.16 57.09 Q100.96 57.69 100.36 58.49 L88.32 74.46 Q87.72 75.26 86.92 74.66 L70.15 62.02 Q69.35 61.42 69.95 60.62 Z" />
+      <path id="ocular-mount" class="c2" d="M77.64 67.04 L90.28 50.27 Q91.18 49.07 92.38 49.97 L100.37 55.99 Q101.56 56.89 100.66 58.09 L88.02 74.86 Q87.12 76.06 85.92 75.16 L77.94 69.14 Q76.74 68.24 77.64 67.04 Z" />
+      <path id="optical-head" class="c5" d="M84.5 73 L92.5 58.5 Q94.5 55 99 55 H135 Q143 55 146 63 L149 78 Q150.5 86 143 86 H88.5 Q81 86 82.5 78 Z" />
+      <path id="head-facet" class="c6" d="M129 55 H135 Q143 55 146 63 L149 78 Q150.5 86 143 86 H134 C138 83 138 79 137 74 L135 62 Q134 56 129 55 Z" />
+      <path id="head-skirt" class="c4" d="M82.3 80 H149.2 Q149.6 86 143 86 H88.5 Q81.9 86 82.3 80 Z" />
+      <path id="head-edge" class="ink detail s1" fill="none" d="M84.5 73 L92.5 58.5 Q94.5 55 99 55 H135 Q143 55 146 63 L149 78 Q150.5 86 143 86 H88.5 Q81 86 82.5 78 Z" />
     </g>
   </g>
 </svg>

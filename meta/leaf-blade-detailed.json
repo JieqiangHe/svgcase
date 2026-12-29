@@ -1,0 +1,152 @@
+{
+  "id": "leaf-blade-detailed",
+  "name": "Simple broad leaf (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "leaf",
+    "leaf blade",
+    "leaf-blade",
+    "single leaf",
+    "broad leaf",
+    "broadleaf",
+    "simple leaf",
+    "whole leaf",
+    "leaf lamina",
+    "pinnate venation",
+    "petiole",
+    "midrib",
+    "leaf detailed",
+    "detailed leaf"
+  ],
+  "description": {
+    "biology": "A single broad leaf viewed from above has a short petiole, an undivided blade and a tapered apex. The midrib continues from the petiole and gives rise to lateral veins on both sides. Fine branches extend from selected lateral veins.",
+    "parts": {
+      "petiole": "Hide the stalk to isolate the leaf blade.",
+      "petiole-shaft": "Recolor the stalk at the base of the leaf.",
+      "lamina": "Select the complete blade with its vein network.",
+      "blade": "Recolor the continuous lamina beneath the veins.",
+      "midrib": "Recolor the central vein from the base toward the tip.",
+      "side-veins": "Hide the lateral veins while retaining the midrib.",
+      "vein-left-1": "Recolor the first lateral vein on the left looking toward the apex.",
+      "vein-right-1": "Recolor the first lateral vein on the opposite side.",
+      "turned-margin": "Recolor the narrow fold along the lower edge.",
+      "fine-veins": "Hide the small branches on the lateral veins."
+    },
+    "scope": "A generic simple leaf with an entire margin and pinnate venation. Vein counts are schematic. The drawing implies no species, treatment or measured trait. See `leaf-blade-basic` for the paired view."
+  },
+  "palettes": [
+    {
+      "id": "sage",
+      "name": "Sage",
+      "rationale": "A cool green blade contrasts with the pale midrib and lateral veins.",
+      "fills": {
+        "petiole-shaft": "#b3c78b",
+        "petiole-ridge": "#e2e8ca",
+        "blade": "#75a380",
+        "turned-margin": "#759963",
+        "vein-left-1": "#eaf1d7",
+        "vein-left-2": "#eaf1d7",
+        "vein-left-3": "#eaf1d7",
+        "vein-left-4": "#eaf1d7",
+        "vein-left-5": "#eaf1d7",
+        "vein-left-6": "#eaf1d7",
+        "vein-left-7": "#eaf1d7",
+        "vein-right-1": "#eaf1d7",
+        "vein-right-2": "#eaf1d7",
+        "vein-right-3": "#eaf1d7",
+        "vein-right-4": "#eaf1d7",
+        "vein-right-5": "#eaf1d7",
+        "vein-right-6": "#eaf1d7",
+        "vein-right-7": "#eaf1d7",
+        "branch-1": "#eaf1d7",
+        "branch-2": "#eaf1d7",
+        "branch-3": "#eaf1d7",
+        "branch-4": "#eaf1d7",
+        "branch-5": "#eaf1d7",
+        "branch-6": "#eaf1d7",
+        "branch-7": "#eaf1d7",
+        "branch-8": "#eaf1d7",
+        "branch-9": "#eaf1d7",
+        "branch-10": "#eaf1d7",
+        "branch-11": "#eaf1d7",
+        "branch-12": "#eaf1d7",
+        "branch-13": "#eaf1d7",
+        "branch-14": "#eaf1d7",
+        "branch-15": "#eaf1d7",
+        "midrib": "#eaf1d7"
+      }
+    },
+    {
+      "id": "foliage",
+      "name": "Foliage",
+      "rationale": "Warm green foliage and muted veins distinguish a second leaf in a comparison without specifying a biological state.",
+      "fills": {
+        "petiole-shaft": "#aecb9d",
+        "petiole-ridge": "#eaf1d7",
+        "blade": "#759963",
+        "turned-margin": "#75a380",
+        "vein-left-1": "#e2e8ca",
+        "vein-left-2": "#e2e8ca",
+        "vein-left-3": "#e2e8ca",
+        "vein-left-4": "#e2e8ca",
+        "vein-left-5": "#e2e8ca",
+        "vein-left-6": "#e2e8ca",
+        "vein-left-7": "#e2e8ca",
+        "vein-right-1": "#e2e8ca",
+        "vein-right-2": "#e2e8ca",
+        "vein-right-3": "#e2e8ca",
+        "vein-right-4": "#e2e8ca",
+        "vein-right-5": "#e2e8ca",
+        "vein-right-6": "#e2e8ca",
+        "vein-right-7": "#e2e8ca",
+        "branch-1": "#e2e8ca",
+        "branch-2": "#e2e8ca",
+        "branch-3": "#e2e8ca",
+        "branch-4": "#e2e8ca",
+        "branch-5": "#e2e8ca",
+        "branch-6": "#e2e8ca",
+        "branch-7": "#e2e8ca",
+        "branch-8": "#e2e8ca",
+        "branch-9": "#e2e8ca",
+        "branch-10": "#e2e8ca",
+        "branch-11": "#e2e8ca",
+        "branch-12": "#e2e8ca",
+        "branch-13": "#e2e8ca",
+        "branch-14": "#e2e8ca",
+        "branch-15": "#e2e8ca",
+        "midrib": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "leaf-blade-basic"
+    ],
+    "pairsWith": [
+      "leaf-cross-section",
+      "stoma-kidney-open"
+    ]
+  },
+  "illustration": {
+    "family": "leaf-blade",
+    "detail": "detailed",
+    "view": "top-down",
+    "role": "object",
+    "hide": [
+      "petiole",
+      "side-veins",
+      "fine-veins"
+    ],
+    "recolor": [
+      "blade",
+      "midrib",
+      "petiole-shaft",
+      "vein-left-1",
+      "vein-right-1",
+      "turned-margin"
+    ]
+  }
+}

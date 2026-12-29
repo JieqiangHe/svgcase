@@ -1,6 +1,6 @@
 {
   "id": "rna-binding-rrm",
-  "name": "Tandem RNA recognition motifs",
+  "name": "RNA-binding protein with three tandem RRMs",
   "kind": "base",
   "categories": [
     "proteins"
@@ -9,32 +9,31 @@
     "RNA-binding protein",
     "RBP",
     "RRM domain",
-    "KH domain",
-    "PTB",
-    "hnRNP",
-    "Pumilio",
+    "RNA recognition motif",
+    "tandem RRM",
+    "RNA binding protein",
     "working model",
     "model archetype"
   ],
   "description": {
-    "biology": "Three tandem RNA recognition motifs connected by flexible linkers orient their ventral binding pads along a continuous concave RNA-binding arch.",
+    "biology": "Three RNA recognition motifs (RRMs) in one polypeptide are linked in sequence. The lower bands mark possible RNA-facing surfaces in a domain schematic.",
     "parts": {
       "linker-1": "Flexible polypeptide linker joining RRM1 and RRM2.",
       "linker-2": "Flexible polypeptide linker joining RRM2 and RRM3.",
-      "rrm-1": "First RNA recognition motif tilted along the left arch.",
-      "rna-contact-pad-1": "Ventral RNA-binding beta-sheet face of RRM1.",
-      "rrm-2": "Central RNA recognition motif at the arch apex.",
-      "rna-contact-pad-2": "Ventral RNA-binding beta-sheet face of RRM2.",
-      "rrm-3": "Third RNA recognition motif tilted along the right arch.",
-      "rna-contact-pad-3": "Ventral RNA-binding beta-sheet face of RRM3."
+      "rrm-1": "First RNA recognition motif in sequence order.",
+      "rna-contact-pad-1": "Optional highlight on the RNA-facing side of domain 1.",
+      "rrm-2": "Second RNA recognition motif in sequence order.",
+      "rna-contact-pad-2": "Optional highlight on the RNA-facing side of domain 2.",
+      "rrm-3": "Third RNA recognition motif in sequence order.",
+      "rna-contact-pad-3": "Optional highlight on the RNA-facing side of domain 3."
     },
-    "scope": "Use for RNA-binding protein diagrams. Pairs with an RNA strand."
+    "scope": "Illustrative three-domain arrangement. Domain counts and binding faces vary by protein. Use a supported architecture for a named protein. No specific structure, sequence or binding event is asserted."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Mineral",
-      "rationale": "Teal, violet, and blue RRM domains with deep ventral contact pads bridge smoothly through neutral peptide linkers.",
+      "rationale": "Separate colors follow the three domains. The narrow bands can be removed together when only the domain order matters.",
       "fills": {
         "linker-1": "#cbcfd2",
         "linker-2": "#cbcfd2",
@@ -64,5 +63,11 @@
   ],
   "assembly": {
     "role": "soluble-archetype"
+  },
+  "relations": {
+    "pairsWith": [
+      "mrna",
+      "rna-stem-loop"
+    ]
   }
 }

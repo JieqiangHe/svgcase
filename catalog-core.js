@@ -6,7 +6,7 @@
 (function (global) {
 'use strict';
 
-const VERSION = '1.9.4';
+const VERSION = '1.10.0';
 const CREDIT_STANDARD = 'Scientific vector elements from svgcase / svguest (https://www.svguest.online/), licensed under CC BY 4.0.';
 const CREDIT_COMPACT = 'Icons via svgcase (https://www.svguest.online/, CC BY 4.0)';
 
@@ -714,7 +714,7 @@ const ZH_TERMS = {
   '脂锚定': ['mark-lipid-anchor'],
   '阻断': ['mark-blocked-cross'],
   '生物胁迫': ['cue-biotic-pathogen'],
-  '虫咬': ['cue-wounding-herbivory', 'caterpillar-leaf-herbivory'],
+  '叶片损伤': ['cue-wounding-herbivory'],
   '机械损伤': ['cue-wounding-herbivory'],
   '淹水': ['cue-hypoxia-flooding'],
   '涝害': ['cue-hypoxia-flooding'],
@@ -730,7 +730,7 @@ const ZH_TERMS = {
   '果树': ['tree-sapling-whole'],
   '树苗': ['tree-sapling-whole'],
   '作物': ['plants-crops'], '果蔬': ['plants-crops'], '植物解剖': ['plant-anatomy'],
-  '植物细胞': ['cells-membranes', 'plant-protoplast'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
+  '植物细胞': ['plant-cell-overview', 'plant cell'], '细胞器': ['cells-membranes'], '膜结构': ['cells-membranes', 'membrane'],
   '植物互作': ['nlr-resistosome', 'receptor-kinase-lrr', 'agrobacterium', 'root-nodule-section'],
   '非生物胁迫': ['abiotic stress', 'drought', 'salt', 'alkali', 'chilling', 'freezing', 'heat'],
   '表观遗传': ['epigenetics', 'methyl', '5mc'], '表观': ['epigenetics'],
@@ -857,7 +857,10 @@ const ZH_TERMS = {
   '酶切': ['restriction-digest-ends', 'restriction-digest'], '限制性内切酶': ['restriction-digest-ends'],
   '花序浸染': ['arabidopsis-floral-dip', 'floral-dip'], '沾花': ['arabidopsis-floral-dip', 'floral-dip'],
   '遗传转化': ['arabidopsis-floral-dip', 'tdna-binary-vector', 'tissue-culture-callus', 'agrobacterium'],
+  '植物组织培养': ['tissue-culture-callus', 'tissue-culture-plantlet', 'culture-jar-plant'],
   '组织培养': ['tissue-culture-callus', 'tissue-culture-plantlet', 'culture-jar-plant'],
+  '组培': ['tissue-culture-callus', 'tissue-culture-plantlet'], '生根苗': ['tissue-culture-plantlet'],
+  '组培苗': ['tissue-culture-plantlet'], '再生苗': ['tissue-culture-plantlet'], '培养瓶': ['culture-jar-plant'],
   '组培': ['tissue-culture-callus', 'tissue-culture-plantlet', 'culture-jar-plant'],
   '再生': ['tissue-culture-callus', 'tissue-culture-plantlet'], '生根': ['tissue-culture-plantlet', 'in-vitro-rooting'],
   '扩增曲线': ['qpcr-amplification-curve', 'amplification-curve'],
@@ -880,6 +883,7 @@ const ZH_TERMS = {
   '色谱峰': ['lcms-chromatogram-peaks', 'chromatogram'], '色谱': ['lcms-chromatogram-peaks', 'affinity-chromatography-column'],
   '串联质谱': ['msms-fragment-spectrum', 'ms2'], '质谱图': ['msms-fragment-spectrum', 'lcms-chromatogram-peaks'], '碎片谱': ['msms-fragment-spectrum'],
   '主成分分析': ['pca-scatter-plot', 'pca'], '主成分': ['pca-scatter-plot', 'pca'],
+  '通路富集': ['enrichment-bubble-plot'], 'GO富集': ['enrichment-bubble-plot'], 'KEGG富集': ['enrichment-bubble-plot'],
   '富集气泡图': ['enrichment-bubble-plot', 'bubble-plot'], '富集分析': ['enrichment-bubble-plot', 'enrichment'], '气泡图': ['enrichment-bubble-plot'],
   '维恩图': ['venn-diagram-three', 'venn'], '韦恩图': ['venn-diagram-three', 'venn'],
   '箱线图': ['box-violin-plot', 'boxplot'], '小提琴图': ['box-violin-plot', 'violin'],
@@ -911,11 +915,13 @@ const ZH_TERMS = {
   '角质层': ['cuticle-wax-barrier', 'cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
-  '叶片': ['leaf'], '叶子': ['leaf'], '叶': ['leaf'],
+  '叶片': ['leaf-blade', 'leaf'], '叶子': ['leaf-blade', 'leaf'], '叶': ['leaf'],
+  '营养生长期': ['vegetative plant'], '幼苗期': ['plant-seedling'], '植株萎蔫': ['plant-drought-wilted'],
+  '植株': ['plant-whole', 'plant'], '整株植物': ['plant-whole', 'whole plant'],
   '主根': ['taproot'], '须根': ['fibrous'], '侧根': ['root-lateral-primordium', 'lateral'], '根毛': ['root-hair-cell', 'root-hair', 'root hair'],
   '根冠': ['root-cap', 'root cap'], '根尖': ['root-tip', 'root tip'], '根瘤': ['nodule'],
   '根系': ['root'], '根': ['root'], '分生组织': ['meristem'], '茎尖': ['shoot-apex', 'shoot apex'],
-  '茎': ['stem'], '幼苗': ['tree-sapling-whole', 'seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
+  '茎': ['stem'], '幼苗': ['plant-seedling', 'seedling'], '下胚轴': ['hypocotyl'], '胚轴': ['hypocotyl'],
   '花序': ['floral', 'flower'], '花程式': ['floral-diagram'], '花图式': ['floral-diagram'],
   '花药': ['anther'], '花丝': ['filament'], '雄蕊': ['stamen'], '雌蕊': ['pistil'],
   '柱头': ['stigma'], '花柱': ['style'], '子房': ['ovary'], '胚珠': ['ovule'],
@@ -931,15 +937,17 @@ const ZH_TERMS = {
   '胚根': ['radicle'], '胚': ['embryo'], '种子': ['seed'], '果实': ['fruit'], '块茎': ['tuber'],
   '双子叶': ['dicot'], '单子叶': ['monocot'], '农杆菌': ['agrobacterium'],
 
-  '嫁接': ['graft'], '接穗': ['scion'], '砧木': ['rootstock', 'stock'], '愈伤组织': ['callus'],
+  '嫁接植株': ['graft-plant-scion-stock'], '嫁接苗': ['graft-plant-scion-stock', 'graft-hypocotyl-seedling'],
+  '移动mrna': ['mrna-mobile'], '可移动mrna': ['mrna-mobile'], '移动转录本': ['mrna-mobile'],
+  '嫁接': ['graft'], '接穗': ['scion'], '砧木': ['rootstock', 'stock'], '愈伤组织': ['tissue-culture-callus', 'callus'],
   '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['whip-tongue'],
   '芽接': ['budding'], '贴接': ['splice'],
 
   '拟南芥': ['arabidopsis'], '水稻': ['rice'], '水稻植株': ['rice-plant'], '稻株': ['rice-plant'], '小麦': ['wheat'], '玉米': ['maize'],
   '基础版': ['basic'], '简版': ['basic'], '详版': ['detailed'], '精细版': ['detailed'],
-  '苹果果枝': ['apple-spur'], '苹果枝': ['apple-spur'], '无翅蚜': ['aphid-wingless'], '粉虱': ['whitefly'],
+  '苹果果枝': ['apple-spur'], '苹果枝': ['apple-spur'],
   '果蝇': ['drosophila'], '叶蝉': ['leafhopper'], '甲虫': ['beetle'],
-  '昆虫': ['insect'], '开盖离心机': ['microcentrifuge-open'], '开盖微量离心机': ['microcentrifuge-open'],
+  '开盖离心机': ['microcentrifuge-open'], '开盖微量离心机': ['microcentrifuge-open'],
   '闭盖离心机': ['microcentrifuge-closed'], '闭盖微量离心机': ['microcentrifuge-closed'],
   '番茄': ['tomato'], '西红柿': ['tomato'], '大豆': ['soybean'], '黄豆': ['soybean'],
   '油菜': ['rapeseed'], '棉花': ['cotton'], '本氏烟': ['nicotiana', 'benthamiana'], '烟草': ['nicotiana', 'benthamiana'],
@@ -976,6 +984,7 @@ const ZH_TERMS = {
   '基因枪': ['gene-gun'], '酶标仪': ['plate-reader'], '测序仪': ['sequencer'], '测序': ['sequencer', 'reads'],
   '纳米孔': ['nanopore'], '质谱': ['lc-ms-system', 'lc-ms'], '光合仪': ['photosynthesis-meter'],
   '荧光定量': ['qpcr-system', 'qpcr'], '热循环仪': ['thermal-cycler'],
+  'PCR仪': ['thermal-cycler'], 'qPCR仪': ['qpcr-system'], 'PCR管': ['pcr-tube-strip'],
   '育苗盘': ['seedling-tray-plug'], '穴盘': ['seedling-tray-plug'], '花盆': ['pot-nursery', 'pot'],
   '弯月面': ['meniscus'], '液面': ['meniscus'], '管': ['tube'], '瓶': ['bottle', 'flask', 'jar'],
 
@@ -1073,7 +1082,13 @@ const ZH_TERMS = {
   '自适应采样': ['nanopore-adaptive-sampling', 'adaptive sampling'], '电压翻转': ['nanopore-adaptive-sampling', 'voltage reversal'], '实时靶向富集': ['nanopore-adaptive-sampling', 'read until'],
   '双链测序': ['duplex-sequencing-consensus', 'duplex sequencing'], '双链一致性': ['duplex-sequencing-consensus', 'duplex consensus'], '双链共识': ['duplex-sequencing-consensus', 'dcs'],
   '端粒到端粒': ['t2t-genome-assembly', 'telomere to telomere'], 'T2T组装': ['t2t-genome-assembly', 't2t'], '无缺口基因组': ['t2t-genome-assembly', 'gapless genome'], '基因组组装': ['t2t-genome-assembly', 'genome assembly'],
-  '单细胞多组学': ['single-cell-multiome', 'single-cell multiome'], '多组学联合': ['single-cell-multiome', 'multiome'], '核内多组学': ['single-cell-multiome', 'snatac-seq', 'snrna-seq'],
+  '单细胞多组学': ['single-cell-multiome', 'single-cell multiome'], '多组学联合': ['multiomics-integration'], '核内多组学': ['single-cell-multiome', 'snatac-seq', 'snrna-seq'],
+  '多组学': ['multiomics-integration', 'multi-omics'], '多组学整合': ['multiomics-integration'], '多组学融合': ['multiomics-integration'],
+  '转录组': ['omics-feature-matrix', 'transcriptome'], '蛋白质组': ['omics-feature-matrix', 'proteome'], '蛋白组': ['omics-feature-matrix', 'proteome'],
+  '代谢组': ['omics-feature-matrix', 'metabolome'], '表达矩阵': ['omics-feature-matrix', 'expression matrix'],
+  '基因表达矩阵': ['omics-feature-matrix', 'gene expression matrix'], '特征矩阵': ['omics-feature-matrix'],
+  'RNA结合蛋白': ['rna-binding-rrm', 'rna-binding protein'], 'RNA识别基序': ['rna-binding-rrm'],
+  '深度神经网络': ['neural-network-deep'], '表型预测': ['neural-network-deep', 'phenotype prediction'],
   '链特异性建库': ['strand-specific-rnaseq', 'strand-specific rna-seq'], '链特异性转录组': ['strand-specific-rnaseq', 'directional rna-seq'], 'dUTP建库': ['strand-specific-rnaseq', 'dutp method'], '方向性RNA测序': ['strand-specific-rnaseq', 'directional rna-seq'],
   'DAP测序': ['dap-seq-tf-binding', 'dap-seq'], 'DNA亲和纯化测序': ['dap-seq-tf-binding', 'dna affinity purification sequencing'], '顺反组': ['dap-seq-tf-binding', 'cistrome'], '体外转录因子结合': ['dap-seq-tf-binding', 'dap-seq'],
   '双标签索引': ['multiplex-dual-indexing', 'dual indexing'], '文库混池': ['multiplex-dual-indexing', 'library pooling'], '多重混样': ['multiplex-dual-indexing', 'multiplexing'], '双端标签': ['multiplex-dual-indexing', 'unique dual index'],
@@ -1144,7 +1159,7 @@ const ZH_TERMS = {
   '全长转录本测序': ['isoseq-full-length', 'full-length cdna sequencing'], 'Iso-Seq': ['isoseq-full-length', 'iso-seq'], '互斥外显子定相': ['isoseq-full-length', 'mutually exclusive exons'], 'MAS-Seq': ['isoseq-full-length', 'mas-seq'],
   '原位测序': ['xenium-padlock-iss', 'in situ sequencing'], '锁式探针': ['xenium-padlock-iss', 'padlock probe'], 'Xenium空间': ['xenium-padlock-iss', 'xenium'], '滚环原位解码': ['xenium-padlock-iss', 'rolling circle amplicon'],
 
-  '人工智能': ['ai-ml', 'artificial intelligence', 'deep learning'], '机器学习': ['ai-ml', 'machine learning'], '深度学习': ['ai-ml', 'deep learning', 'neural network'],
+  '人工智能': ['ai-ml', 'artificial intelligence', 'deep learning'], '机器学习': ['ai-ml', 'machine learning'], '深度学习': ['neural-network-deep', 'ai-ml', 'deep learning'],
   '大模型': ['transformer-encoder-block', 'moe-sparse-router', 'rag-retrieval-pipeline', 'kv-cache-buffer', 'scaling-law-plot', 'llm'],
   '大语言模型': ['transformer-encoder-block', 'kv-cache-buffer', 'beam-search-decoding', 'rlhf-reward-loop', 'llm'],
   '语言模型': ['transformer-encoder-block', 'protein-language-model', 'genomic-foundation-model', 'language model'],
@@ -1217,9 +1232,8 @@ const ZH_TERMS = {
   '花环结构': ['leaf-cross-section-c4', 'kranz anatomy', 'c4 leaf'], '维管束鞘': ['leaf-cross-section-c4', 'bundle sheath'], '木质部导管': ['xylem-vessel-tracheid', 'xylem vessel'], '管胞': ['xylem-vessel-tracheid', 'tracheid'], '具缘纹孔': ['xylem-vessel-tracheid', 'bordered pit'],
   '维管形成层': ['woody-stem-cambium', 'vascular cambium'], '次生木质部': ['woody-stem-cambium', 'secondary xylem'], '根冠柱细胞': ['columella-statocyte-root', 'columella statocyte'], '重力感应': ['columella-statocyte-root', 'gravitropism', 'statolith'],
   '绒毡层': ['pollen-tetrad-tapetum', 'tapetum'], '四分体': ['pollen-tetrad-tapetum', 'microspore tetrad'], '叶片衰老': ['leaf-senescence-stages', 'leaf senescence'], '细胞壁质膜': ['cell-wall-pm-track', 'cell wall plasma membrane'],
-  '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'], '蚜虫': ['aphid'],
-  '蚜虫取食': ['aphid-phloem-stylet'], '口针': ['aphid-phloem-stylet', 'whitefly-leaf-vector', 'root-knot-nematode', 'stylet'],
-  '烟粉虱': ['whitefly-leaf-vector', 'whitefly', 'bemisia tabaci'], '鳞翅目幼虫': ['caterpillar-leaf-herbivory', 'caterpillar', 'lepidopteran larva'], '毛虫': ['caterpillar-leaf-herbivory', 'caterpillar'],
+  '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'],
+  '口针': ['root-knot-nematode', 'stylet'],
   '根结线虫': ['root-knot-nematode', 'root-knot nematode', 'meloidogyne'], '根际微生物组': ['rhizosphere-biofilm-exudate', 'rhizosphere microbiome'], '根系分泌物': ['rhizosphere-biofilm-exudate', 'root exudates'], '生物膜': ['rhizosphere-biofilm-exudate', 'biofilm'], '菟丝子': ['cuscuta-haustorium-stem', 'cuscuta', 'dodder'],
 
   '左右边界': ['tdna-border-pair', 't-dna border', 'left border', 'right border'], '向导RNA表达盒': ['grna-scaffold-cassette', 'grna expression cassette', 'u6 grna'], '重组酶位点': ['cre-loxp-cassette', 'cre-loxp', 'loxp'], '病毒诱导基因沉默': ['vigs-trv-system', 'vigs', 'trv'],
@@ -1243,7 +1257,14 @@ function zhAt(low, i) {
   if (keys) for (const key of keys) if (low.startsWith(key, i)) return key;
 }
 
+// Treat "RNA 结合蛋白" and "RNA结合蛋白" as the same dictionary entry.
+function joinMixedTerms(raw) {
+  return String(raw || '').replace(/([a-z0-9]+)[ -]+([\u3400-\u9fff]+)/gi,
+    (all, en, zh) => zhAt((en + zh).toLowerCase(), 0) ? en + zh : all);
+}
+
 function extractZhBioHits(raw) {
+  raw = joinMixedTerms(raw);
   const low = String(raw || '').toLowerCase(), hits = new Set();
   for (let i = 0; i < low.length;) {
     const key = zhAt(low, i);
@@ -1580,7 +1601,7 @@ function pushAsciiRun(run, groups) {
 
 function parseSearchQuery(raw) {
   const groups = [];
-  const chunks = String(raw || '').trim().split(/\s+/).filter(Boolean);
+  const chunks = joinMixedTerms(raw).trim().split(/\s+/).filter(Boolean);
   for (const chunk of chunks) {
     if (!/[\u3400-\u9fff]/.test(chunk)) {
       pushAsciiRun(chunk, groups);
@@ -1751,6 +1772,20 @@ function scoreVariant(doc, variant, partOnly, singleGroup, context) {
 // A missing state word can similarly turn a closed instrument into an open one.
 const REQUIRED_SUBJECT_TERM = /^(?:fly|flies|fruit-?fly|drosophila|beetle|leafhopper|weevil|moth|caterpillar|aphid|whitefly|wingless|winged|closed|closed-lid)$/;
 
+// Prefer the isolated subject over incidental mentions in an assay or a part.
+// Only exact, unqualified queries get this preference, and only among full hits.
+const DEFAULT_SUBJECTS = new Map([
+  ['plant-whole', ['plant', 'whole plant', '植物', '植株', '整株植物']],
+  ['leaf-blade', ['leaf', 'leaf blade', '叶片', '叶子', '叶']],
+  ['plant-seedling', ['plant seedling', 'seedling', '幼苗']],
+  ['plant-cell-overview', ['plant cell', '植物细胞']],
+  ['rna-binding-rrm', ['rna binding protein', 'rna结合蛋白', 'rbp']],
+  ['tissue-culture-callus', ['callus', '愈伤组织']],
+  ['omics-feature-matrix', ['feature matrix', 'expression matrix', 'gene expression matrix']],
+  ['multiomics-integration', ['multi omics', 'multiomics', 'multi omics integration', '多组学']],
+  ['neural-network-deep', ['deep learning', '深度学习']]
+].flatMap(([id, terms]) => terms.map(term => [term, id])));
+
 function filterSearchItems(manifest, searchDocs, query, category, mixed = false, excluded = []) {
   const matchById = new Map();
   const q = String(query || '').trim();
@@ -1766,6 +1801,7 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
   const fullNorm = normSearchText(q);
   const singleGroup = groups.length === 1;
   const phrase = fullNorm.replace(/[- ]+/g, ' ');
+  const preferred = DEFAULT_SUBJECTS.get(joinMixedTerms(phrase));
   const strictScored = [], softScored = [];
   const allowSoft = !singleGroup && !groups.some(g => g.partOnly) && (mixed || !/[\u3400-\u9fff]/.test(q));
   const qualifier = /(?:^|-)(incompatible|chilling|freezing|necrosis|gun|crispr|amplicon|upset|active|repressed)(?:-|$)/;
@@ -1870,6 +1906,10 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
       }
     }
 
+    if (ok && preferred) {
+      if (item.id === preferred || item.id === preferred + '-basic') total += 1000;
+      if (item.id === preferred + '-detailed') total += 850;
+    }
     const state = item.id.match(qualifier);
     // A species-specific alias should not outrank a general anatomical match.
     if (item.id.includes('-grass-') && !/grass|monocot|poaceae|rice|maize|wheat|dumbbell/.test(phrase) &&

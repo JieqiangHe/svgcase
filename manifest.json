@@ -1241,7 +1241,7 @@
   },
   {
     "id": "microcentrifuge-tube",
-    "name": "Microcentrifuge / PCR Reaction Tube",
+    "name": "Open microcentrifuge tube with liquid and pellet",
     "kind": "base",
     "categories": [
       "labware"
@@ -1249,10 +1249,14 @@
     "aliases": [
       "Eppendorf-tube",
       "1.5mL-tube",
-      "PCR-tube",
       "reaction-tube",
       "pellet",
-      "supernatant"
+      "supernatant",
+      "microfuge tube",
+      "open tube",
+      "snap cap",
+      "centrifuge tube",
+      "1.5 mL tube"
     ]
   },
   {
@@ -2713,7 +2717,9 @@
       "pipettor",
       "Gilson",
       "Eppendorf-pipette",
-      "air-displacement-pipette"
+      "air-displacement-pipette",
+      "single-channel pipette",
+      "adjustable pipette"
     ]
   },
   {
@@ -3734,7 +3740,7 @@
   },
   {
     "id": "plant-alkali-chlorosis",
-    "name": "Alkali-Stressed Plant (Seamless Young-Leaf Interveinal Chlorosis)",
+    "name": "Plant with interveinal chlorosis under alkali stress",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
@@ -3747,6 +3753,11 @@
       "interveinal-chlorosis",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "chlorotic"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3758,7 +3769,7 @@
   },
   {
     "id": "plant-chilling-injured",
-    "name": "Chilling-Injured Plant (Seamless 4°C Epinasty & Purpling)",
+    "name": "Plant with downward-curving leaves under chilling stress",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
@@ -3767,9 +3778,16 @@
       "chilling-phenotype",
       "cold-purpling",
       "chilling-epinasty",
-      "4C-plant",
+      "chilling injury",
+      "chilling stress",
+      "leaf epinasty",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "chilling-injury"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3781,19 +3799,24 @@
   },
   {
     "id": "plant-control-healthy",
-    "name": "Healthy Control Plant (Seamless 3-Tier Dicot Baseline)",
+    "name": "Healthy control plant",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
     ],
     "aliases": [
+      "healthy plant",
+      "control plant",
       "control-plant",
-      "healthy-seedling",
-      "mock-control",
-      "well-watered-plant",
-      "wild-type-control",
+      "reference plant",
+      "dicot control",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "healthy"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3805,18 +3828,27 @@
   },
   {
     "id": "plant-drought-wilted",
-    "name": "Drought-Wilted Plant (Seamless Turgor Loss & Deep Roots)",
+    "name": "Wilted plant on cracked soil",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
     ],
     "aliases": [
-      "wilted-plant",
-      "drought-phenotype",
-      "leaf-rolling",
-      "water-deficit-plant",
+      "wilted plant",
+      "wilting",
+      "drought",
+      "drought stress",
+      "leaf rolling",
+      "water deficit",
+      "drooping leaves",
+      "cracked soil",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "wilted"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3828,18 +3860,26 @@
   },
   {
     "id": "plant-freezing-injured",
-    "name": "Freezing-Injured Plant (Seamless Sub-Zero Frost & Collapse)",
+    "name": "Drooping plant with ground frost",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
     ],
     "aliases": [
-      "freezing-phenotype",
-      "frost-bitten-plant",
-      "sub-zero-injury",
-      "vitreous-water-soaking",
+      "frost",
+      "frost injury",
+      "freezing injury",
+      "plant freezing",
+      "freezing stress",
+      "frost on soil",
+      "drooping plant",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "freezing-injury"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3851,7 +3891,7 @@
   },
   {
     "id": "plant-saline-alkali",
-    "name": "Saline-Alkali Stressed Plant (Seamless Synergistic Injury & Dwarfing)",
+    "name": "Compact plant with pale shoot and scorched leaves (saline-alkali stress)",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
@@ -3862,6 +3902,11 @@
       "combined-salt-alkali-plant",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "stunted"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -3873,7 +3918,7 @@
   },
   {
     "id": "plant-salt-necrosis",
-    "name": "Salt-Stressed Plant (Seamless Acropetal Old-Leaf Salt Burn)",
+    "name": "Plant with scorched lower leaves (salt stress)",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
@@ -3885,6 +3930,11 @@
       "old-leaf-necrosis",
       "abiotic stress"
     ],
+    "series": {
+      "id": "plant-stress",
+      "form": "necrotic"
+    },
+    "detail": "detailed",
     "tiling": {
       "axis": "x",
       "step": 216,
@@ -4045,7 +4095,7 @@
   },
   {
     "id": "graft-plant-scion-stock",
-    "name": "Grafted Whole Dicot Plant (Seamless Scion-Rootstock Tile)",
+    "name": "Grafted dicot plant with a split sleeve",
     "kind": "complex",
     "categories": [
       "plant-anatomy"
@@ -4056,7 +4106,12 @@
       "vegetable-grafting",
       "tube-graft-plant",
       "tileable-grafted-plant",
-      "abiotic stress"
+      "grafting",
+      "splice graft",
+      "graft union",
+      "grafting sleeve",
+      "scion",
+      "rootstock"
     ],
     "tiling": {
       "axis": "x",
@@ -4573,7 +4628,7 @@
   },
   {
     "id": "microscope-compound",
-    "name": "Compound Optical / Fluorescence Microscope",
+    "name": "Upright compound light microscope",
     "kind": "complex",
     "categories": [
       "labware"
@@ -4581,9 +4636,10 @@
     "aliases": [
       "microscope",
       "light-microscope",
-      "fluorescence-microscope",
       "brightfield-microscope",
-      "upright-microscope"
+      "upright-microscope",
+      "compound microscope",
+      "transmitted light microscopy"
     ]
   },
   {
@@ -5850,35 +5906,52 @@
   },
   {
     "id": "tissue-culture-callus",
-    "name": "Plant Tissue Culture Callus & Shoot Organogenesis",
+    "name": "Callus with emerging shoots in a culture dish",
     "kind": "complex",
     "categories": [
       "labware"
     ],
     "aliases": [
       "callus",
-      "tissue-culture",
-      "shoot-regeneration",
-      "organogenesis",
-      "somatic-embryogenesis",
-      "ms-medium"
-    ]
+      "plant callus",
+      "callus with shoots",
+      "shoot emergence",
+      "shoot regeneration",
+      "tissue culture",
+      "tissue culture callus",
+      "plant tissue culture",
+      "culture dish",
+      "shoot buds"
+    ],
+    "series": {
+      "id": "plant-tissue-culture",
+      "stage": "shoot-emergence"
+    },
+    "detail": "detailed"
   },
   {
     "id": "tissue-culture-plantlet",
-    "name": "In Vitro Regenerated Plantlet Rooting in Culture Tube",
+    "name": "Rooted plantlet in a culture tube",
     "kind": "complex",
     "categories": [
       "labware"
     ],
     "aliases": [
       "plantlet",
-      "in-vitro-rooting",
-      "micropropagation",
-      "regeneration-tube",
-      "transgenic-plantlet",
-      "tissue-culture-tube"
-    ]
+      "rooted plantlet",
+      "in vitro plantlet",
+      "plantlet with roots",
+      "tissue culture plantlet",
+      "culture tube",
+      "tissue culture tube",
+      "plant tissue culture",
+      "plantlet in tube"
+    ],
+    "series": {
+      "id": "plant-tissue-culture",
+      "stage": "rooted-plantlet"
+    },
+    "detail": "detailed"
   },
   {
     "id": "abc-transporter",
@@ -7745,7 +7818,7 @@
       "roc curve",
       "classifier",
       "machine learning",
-      "deep learning",
+      "classifier evaluation",
       "genomic prediction",
       "biomarker",
       "sensitivity specificity",
@@ -7786,7 +7859,7 @@
       "river plot",
       "cell state transition",
       "pathway mapping",
-      "multi-omics integration",
+      "weighted flow",
       "module to trait",
       "correspondence"
     ]
@@ -10361,7 +10434,7 @@
   },
   {
     "id": "rna-binding-rrm",
-    "name": "Tandem RNA recognition motifs",
+    "name": "RNA-binding protein with three tandem RRMs",
     "kind": "base",
     "categories": [
       "proteins"
@@ -10370,10 +10443,9 @@
       "RNA-binding protein",
       "RBP",
       "RRM domain",
-      "KH domain",
-      "PTB",
-      "hnRNP",
-      "Pumilio",
+      "RNA recognition motif",
+      "tandem RRM",
+      "RNA binding protein",
       "working model",
       "model archetype"
     ]
@@ -10442,7 +10514,7 @@
     "aliases": [
       "ATP hydrolysis arc",
       "energy coupling arc",
-      "phosphorylation cofactor arc",
+      "inorganic phosphate release",
       "working model",
       "model archetype"
     ]
@@ -10952,18 +11024,18 @@
   },
   {
     "id": "cue-wounding-herbivory",
-    "name": "Wounding and herbivory",
+    "name": "Leaf margin injury",
     "kind": "base",
     "categories": [
       "plant-anatomy"
     ],
     "aliases": [
       "mechanical wounding cue",
-      "insect herbivory stress",
-      "leaf bite damage",
-      "DAMP trigger",
-      "working model",
-      "model archetype"
+      "damaged leaf",
+      "leaf margin injury",
+      "wounded leaf",
+      "tissue damage",
+      "working model"
     ]
   },
   {
@@ -11115,10 +11187,15 @@
       "plants-crops"
     ],
     "aliases": [
+      "tree",
+      "young tree",
+      "sapling",
+      "tree sapling",
+      "generic tree",
+      "broadleaf tree",
+      "tree seedling",
+      "woody plant",
       "woody perennial tree",
-      "fruit tree sapling",
-      "orchard rootstock-scion tree",
-      "forest tree seedling",
       "whole woody plant",
       "working model",
       "model archetype"
@@ -11809,7 +11886,7 @@
       "multimodal",
       "VLM",
       "vision-language",
-      "multi-omics fusion",
+      "vision-language-signal fusion",
       "cross-modal encoder",
       "foundation model"
     ]
@@ -12215,23 +12292,6 @@
     ]
   },
   {
-    "id": "aphid-phloem-stylet",
-    "name": "Phloem-Feeding Aphid & Intercellular Stylet Penetration",
-    "kind": "complex",
-    "categories": [
-      "plant-anatomy"
-    ],
-    "aliases": [
-      "aphid",
-      "Myzus persicae",
-      "stylet",
-      "phloem feeding",
-      "sap-sucking insect",
-      "viral vector",
-      "plant virus transmission"
-    ]
-  },
-  {
     "id": "arf-auxin-factor",
     "name": "ARF Auxin Response Factor Dimer on AuxRE DNA",
     "kind": "base",
@@ -12264,24 +12324,6 @@
       "LRR-RLK",
       "island domain",
       "trans-phosphorylation"
-    ]
-  },
-  {
-    "id": "caterpillar-leaf-herbivory",
-    "name": "Lepidopteran Caterpillar Chewing Leaf Herbivory",
-    "kind": "complex",
-    "categories": [
-      "plant-anatomy"
-    ],
-    "aliases": [
-      "caterpillar",
-      "herbivory",
-      "chewing insect",
-      "Spodoptera",
-      "Pieris",
-      "HAMPs",
-      "leaf wounding",
-      "JA defense"
     ]
   },
   {
@@ -13142,23 +13184,6 @@
     ]
   },
   {
-    "id": "whitefly-leaf-vector",
-    "name": "Whitefly Begomovirus Vector (Bemisia tabaci)",
-    "kind": "base",
-    "categories": [
-      "plant-anatomy"
-    ],
-    "aliases": [
-      "whitefly",
-      "Bemisia tabaci",
-      "begomovirus vector",
-      "TYLCV",
-      "hemipteran",
-      "piercing-sucking insect",
-      "tri-trophic"
-    ]
-  },
-  {
     "id": "woody-stem-cambium",
     "name": "Woody Stem Secondary Growth & Vascular Cambium",
     "kind": "complex",
@@ -13191,44 +13216,6 @@
       "torus margo",
       "transpiration stream",
       "secondary cell wall"
-    ]
-  },
-  {
-    "id": "aphid-wingless-basic",
-    "name": "Wingless aphid (Basic)",
-    "kind": "base",
-    "categories": [
-      "plant-anatomy"
-    ],
-    "aliases": [
-      "Basic wingless aphid",
-      "wingless aphid basic",
-      "wingless aphid",
-      "aphid-wingless",
-      "aphid",
-      "aphid alone",
-      "aphid insect",
-      "insect",
-      "apterous aphid"
-    ]
-  },
-  {
-    "id": "aphid-wingless-detailed",
-    "name": "Wingless aphid (Detailed)",
-    "kind": "base",
-    "categories": [
-      "plant-anatomy"
-    ],
-    "aliases": [
-      "Detailed wingless aphid",
-      "wingless aphid detailed",
-      "wingless aphid",
-      "aphid-wingless",
-      "aphid",
-      "aphid alone",
-      "aphid insect",
-      "insect",
-      "apterous aphid"
     ]
   },
   {
@@ -13342,5 +13329,249 @@
       "rice tillers",
       "editable rice plant"
     ]
+  },
+  {
+    "id": "leaf-blade-basic",
+    "name": "Simple broad leaf (Basic)",
+    "kind": "base",
+    "categories": [
+      "plant-anatomy"
+    ],
+    "aliases": [
+      "leaf",
+      "leaf blade",
+      "leaf-blade",
+      "single leaf",
+      "broad leaf",
+      "broadleaf",
+      "simple leaf",
+      "whole leaf",
+      "leaf lamina",
+      "pinnate venation",
+      "petiole",
+      "midrib",
+      "leaf basic",
+      "basic leaf"
+    ]
+  },
+  {
+    "id": "leaf-blade-detailed",
+    "name": "Simple broad leaf (Detailed)",
+    "kind": "base",
+    "categories": [
+      "plant-anatomy"
+    ],
+    "aliases": [
+      "leaf",
+      "leaf blade",
+      "leaf-blade",
+      "single leaf",
+      "broad leaf",
+      "broadleaf",
+      "simple leaf",
+      "whole leaf",
+      "leaf lamina",
+      "pinnate venation",
+      "petiole",
+      "midrib",
+      "leaf detailed",
+      "detailed leaf"
+    ]
+  },
+  {
+    "id": "mrna-mobile",
+    "name": "Mobile mRNA schematic",
+    "kind": "variant",
+    "categories": [
+      "nucleic-acids"
+    ],
+    "aliases": [
+      "mobile mRNA",
+      "mobile transcript",
+      "messenger RNA",
+      "mRNA tracking",
+      "mRNA mobility",
+      "RNA transport",
+      "transcript localization",
+      "poly(A) tail"
+    ]
+  },
+  {
+    "id": "multiomics-integration",
+    "name": "Multi-omics integration by feature concatenation",
+    "kind": "complex",
+    "categories": [
+      "omics-charts"
+    ],
+    "aliases": [
+      "multi-omics integration",
+      "multiomics",
+      "multi-omics",
+      "multi omics",
+      "omics integration",
+      "early integration",
+      "data integration",
+      "feature concatenation",
+      "multiomics fusion",
+      "matched samples",
+      "multi-omics fusion"
+    ]
+  },
+  {
+    "id": "neural-network-deep",
+    "name": "Deep feedforward neural network",
+    "kind": "complex",
+    "categories": [
+      "ai-ml"
+    ],
+    "aliases": [
+      "deep learning",
+      "DNN",
+      "deep neural network",
+      "deep multilayer perceptron",
+      "deep MLP",
+      "dense network",
+      "fully connected network",
+      "feature encoder",
+      "neural network architecture",
+      "phenotype prediction"
+    ]
+  },
+  {
+    "id": "omics-feature-matrix",
+    "name": "Omics feature matrix",
+    "kind": "base",
+    "categories": [
+      "omics-charts"
+    ],
+    "aliases": [
+      "expression matrix",
+      "gene expression matrix",
+      "RNA abundance matrix",
+      "RNA expression",
+      "transcriptome",
+      "transcriptomics",
+      "proteome",
+      "proteomics",
+      "metabolome",
+      "metabolomics",
+      "feature table",
+      "sample feature matrix",
+      "omics data"
+    ]
+  },
+  {
+    "id": "plant-seedling-basic",
+    "name": "Dicot seedling with cotyledons and first true leaves (Basic)",
+    "kind": "base",
+    "categories": [
+      "plants-crops"
+    ],
+    "aliases": [
+      "seedling",
+      "plant seedling",
+      "dicot seedling",
+      "young seedling",
+      "seedling with roots",
+      "cotyledons",
+      "seed leaves",
+      "first true leaves",
+      "seedling stage",
+      "epigeal seedling",
+      "dicotyledonous seedling",
+      "basic seedling",
+      "seedling basic"
+    ],
+    "series": {
+      "id": "broadleaf-plant",
+      "stage": "seedling",
+      "form": "upright"
+    },
+    "detail": "basic"
+  },
+  {
+    "id": "plant-seedling-detailed",
+    "name": "Dicot seedling with cotyledons and first true leaves (Detailed)",
+    "kind": "base",
+    "categories": [
+      "plants-crops"
+    ],
+    "aliases": [
+      "seedling",
+      "plant seedling",
+      "dicot seedling",
+      "young seedling",
+      "seedling with roots",
+      "cotyledons",
+      "seed leaves",
+      "first true leaves",
+      "seedling stage",
+      "epigeal seedling",
+      "dicotyledonous seedling",
+      "detailed seedling",
+      "seedling detailed"
+    ],
+    "series": {
+      "id": "broadleaf-plant",
+      "stage": "seedling",
+      "form": "upright"
+    },
+    "detail": "detailed"
+  },
+  {
+    "id": "plant-whole-basic",
+    "name": "Young broadleaf plant with roots (Basic)",
+    "kind": "base",
+    "categories": [
+      "plants-crops"
+    ],
+    "aliases": [
+      "plant",
+      "whole plant",
+      "leafy plant",
+      "young plant",
+      "young dicot",
+      "shoot and root",
+      "plant with roots",
+      "herbaceous plant",
+      "basic plant",
+      "plant basic",
+      "vegetative plant",
+      "vegetative stage"
+    ],
+    "series": {
+      "id": "broadleaf-plant",
+      "stage": "vegetative",
+      "form": "upright"
+    },
+    "detail": "basic"
+  },
+  {
+    "id": "plant-whole-detailed",
+    "name": "Young broadleaf plant with roots (Detailed)",
+    "kind": "base",
+    "categories": [
+      "plants-crops"
+    ],
+    "aliases": [
+      "plant",
+      "whole plant",
+      "leafy plant",
+      "young plant",
+      "young dicot",
+      "shoot and root",
+      "plant with roots",
+      "herbaceous plant",
+      "detailed plant",
+      "plant detailed",
+      "vegetative plant",
+      "vegetative stage"
+    ],
+    "series": {
+      "id": "broadleaf-plant",
+      "stage": "vegetative",
+      "form": "upright"
+    },
+    "detail": "detailed"
   }
 ]

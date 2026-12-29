@@ -16,7 +16,7 @@ const DEFAULT_PROTOCOL_VERSION = '2025-06-18';
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
-const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Keep the same family and role when switching levels. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically.';
+const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Compare series_members to change growth stage or form while preserving detail and viewpoint. Keep the same family and role when switching levels. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically. Separate plants, tissue sections, cellular compartments and molecular interfaces by scale. Keep observed traits, predictions and proposed mechanisms distinct.';
 const SERVER_INSTRUCTIONS = [
   'svgcase is a scientific illustration vector library of 700+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
@@ -25,7 +25,7 @@ const SERVER_INSTRUCTIONS = [
   '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Identify the focal claim and verify each subject, state, view and attachment. A component, isolated object and interaction serve different purposes. Use detail="basic" for a repeated symbol or "detailed" for focal anatomy when tagged. Retry without this filter for legacy artwork. Structural kind is independent of detail. Inspect get_icon_details before editing. Use illustration.hide for complete removable groups and illustration.recolor for direct targets. Check the visible change. Preserve white space around the focal structure. Join compartments at compatible ports or draw a local interface and use explicit insets across scales.',
   '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-schematic="1", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
-  '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg only when you need raw SVG markup of a single element.'
+  '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). For a tightly framed standalone SVG use render_icon_svg with fit="bbox". Use render_icon_svg only when you need raw SVG markup of a single element.'
 ].join('\n');
 
 const PORT_FAMILIES_SPEC = {
@@ -123,6 +123,11 @@ const REDOX_NOTE = 'Use a single rounded enzyme capsule (rx=22) with an internal
 const EXCLUDE_CATEGORIES = {
   type: 'array', items: { type: 'string', enum: CORE.CATEGORY_ORDER },
   description: 'Omit these primary categories before ranking and pagination, e.g. omics-charts, labware, and ai-ml for a biological mechanism.'
+};
+const SERIES_FILTERS = {
+  series: { type: 'string', description: 'Exact asset series ID, e.g. broadleaf-plant. Omit query to browse the series.' },
+  stage: { type: 'string', description: 'Exact developmental stage within a series, e.g. seedling or vegetative.' },
+  form: { type: 'string', description: 'Exact form within a series, e.g. healthy or wilted. Independent of illustration detail.' }
 };
 const DETAIL_FILTER = {
   type: 'string', enum: ['basic', 'detailed'],
@@ -243,11 +248,14 @@ const ARCHETYPE_RULES = [
 ];
 
 // Match the subject before a word that may describe its host or location.
-const INSECT_VIEW = 'Use a settled side view for an overview. Keep diagnostic appendages, soften distal limbs and show a small eye where appropriate. Adult leg pairs attach to the thorax. Reserve enlarged mouthparts and segment texture for anatomical questions.';
+// Keep missing organism names from falling back to a host, tool or drawing suggestion.
+const UNAVAILABLE_ORGANISM = /\b(insects?|aphids?|beetles?|whitefl(?:y|ies)|fruit[- ]fl(?:y|ies)|drosophila|weevils?|caterpillars?|moths?|leafhoppers?)\b|昆虫|蚜虫|甲虫|果蝇|粉虱|叶蝉|毛毛虫/i;
 const EQUIPMENT_VIEW = 'Show the requested open or closed state. Align the housing, hinge and working surfaces in one projection. Use a pale casing and readable recesses. Keep controls quiet and omit invented readings.';
 const FRUIT_VIEW = 'Check the stalk insertion, shoulder and base. Use broad related peel colors, an irregular profile and sparse pores. Avoid gloss or a dark rim. Verify pigment against the subject.';
 const PLANT_VIEW = 'Follow the growth axis and leaf insertions. Use continuous blades with tapering veins and gentle turns. Let loaded branches bend and leave space between grain clusters.';
 const CUSTOM_ROLE_RULES = [
+  { re: /\b(multi[- ]?omics|feature matrix|deep learning|neural network|phenotype prediction)\b|多组学|特征矩阵|深度学习|神经网络|表型预测/i, family: 'blue', tone: 1, note: 'Label sample and feature axes. Show which observations correspond across modalities. Distinguish measured traits from predictions. Do not invent scores or imply causal effects.' },
+  { re: /\b(plantlet|plant tissue culture|callus)\b|组培苗|愈伤组织|植物组织培养/i, family: 'green', tone: 1, note: 'Show the visible developmental stage. Keep the vessel, medium and plant material editable. Do not infer genotype, treatment or transformation status from morphology.' },
   { re: CBL_CIPK, family: 'blue', tone: 1, note: 'Use interlocking amber CBL/SOS3 calcium sensor and blue CIPK/SOS2 kinase lobes when paired. Dock near the cytosolic SOS1 tail if present.' },
   { re: DNA_READER, family: 'teal', tone: 1, note: READER_NOTE },
   { re: COCHAPERONE, family: 'violet', tone: 1, note: CHAPERONE_NOTE },
@@ -256,7 +264,6 @@ const CUSTOM_ROLE_RULES = [
   { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft mineral red fill with tonal red outline.' },
   { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed Mineral Plate shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
   { re: /\b(ion|na\+|k\+|ca2\+|fe2\+|fe3\+|h\+|cl-|no3-|nh4\+|mg2\+|zn2\+|atp|adp|camp|cgmp|aba|iaa|auxin|ja|sa|ga|ethylene|br|hormone|metabolite|sugar|sucrose|proline|betaine|chelator|citrate|malate|mugineic|phytosiderophore|lipid|signal)\b|离子|激素|代谢|信号分子|铁|钙|钾|钠/i, family: 'yellow', tone: 1, note: 'Ion/hormone/small molecule: crisp circular badge or small pill in mineral yellow (or orange #e3caba/#834d2a for metal/PTM) with tonal outline and 6-7 pt bold text.' },
-  { re: /\b(insects?|aphids?|beetles?|whitefl(?:y|ies)|fruit[- ]fl(?:y|ies)|drosophila|weevils?|caterpillars?|moths?|leafhoppers?)\b|昆虫|蚜虫|甲虫|果蝇|粉虱|叶蝉/i, family: 'green', tone: 1, note: INSECT_VIEW },
   { re: /\b(tube|plate|dish|beaker|flask|pipette|microscope|chamber|device|instrument|microcentrifuge|centrifuge|evaporator|spectrometer|incubator)\b|器皿|仪器|离心机|显微镜|蒸发仪/i, family: 'neutral', tone: 1, note: EQUIPMENT_VIEW },
   { re: /\b(chloroplast|stomata|guard\s*cell|mesophyll|photosynthesis)\b|气孔|保卫细胞|叶绿体|叶肉/i, family: 'green', tone: 1, note: 'Preserve compartment boundaries and orientation. Show the relevant tissue or organelle at a separate scale.' },
   { re: /\b(leaf|leaves|shoot|plant|seedling|canopy|crop|tree|panicle|spur|branch|rice|arabidopsis|wheat|maize)\b|叶|植株|果枝|树|稻穗|水稻/i, family: 'green', tone: 1, note: PLANT_VIEW },
@@ -292,6 +299,7 @@ export const TOOL_DEFINITIONS = [
           enum: ['base', 'complex', 'variant'],
           description: 'Filter by structural kind. Use detail for the level of visual detail.'
         },
+        ...SERIES_FILTERS,
         detail: DETAIL_FILTER,
         tileable_only: {
           type: 'boolean',
@@ -337,6 +345,7 @@ export const TOOL_DEFINITIONS = [
           description: 'Max candidates returned per query (default 3, max 8).'
         },
         exclude_categories: EXCLUDE_CATEGORIES,
+        ...SERIES_FILTERS,
         detail: DETAIL_FILTER,
         category: {
           type: 'string',
@@ -352,7 +361,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'get_icon_details',
     title: 'Get Icon Metadata, Parts & Palettes',
-    description: 'Inspect 1 to 8 icons for scope, parts, palettes, relations, ports, bounds and attribution. Reviewed illustrations list removable groups in illustration.hide and direct color targets in illustration.recolor. Other parts may be selection groups whose children have separate colors. Unknown IDs return suggestions.',
+    description: 'Inspect 1 to 8 icons for scope, parts, palettes, relations, ports, bounds and attribution. Use series_members to switch stage or form. Reviewed illustrations list removable groups in illustration.hide and direct color targets in illustration.recolor. Other parts may be selection groups whose children have separate colors. Unknown IDs return suggestions.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -419,6 +428,12 @@ export const TOOL_DEFINITIONS = [
           maximum: 4,
           default: 1,
           description: 'Seamless repeat count (1..4) for tileable icons declaring meta.tiling.'
+        },
+        fit: {
+          type: 'string',
+          enum: ['canvas', 'bbox'],
+          default: 'canvas',
+          description: '"canvas" keeps the original artboard. "bbox" fits the visible artwork with a small stroke margin and returns viewBox, width and height even for a group fragment. Coordinates stay unchanged. Replacement label bounds are conservative estimates.'
         },
         css_mode: {
           type: 'string',
@@ -647,7 +662,9 @@ const prepared = new WeakMap();
 function catalogState(index, fallback) {
   const manifest = index?.icons?.length ? index.icons.map(ic => ({
     id: ic.id, name: ic.name, kind: ic.kind, categories: [ic.category],
-    aliases: ic.aliases || [], ...(ic.tiling ? { tiling: ic.tiling } : {})
+    aliases: ic.aliases || [],
+    ...(ic.series ? { series: ic.series, detail: ic.illustration?.detail } : {}),
+    ...(ic.tiling ? { tiling: ic.tiling } : {})
   })) : fallback;
   return {
     version: index?.version || CORE.VERSION,
@@ -780,6 +797,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
 
   function inferMissingGuidance(query, idxState, excluded = []) {
     const q = String(query || '').trim();
+    if (UNAVAILABLE_ORGANISM.test(q)) {
+      return { advice: 'No matching organism is available. Leave the subject unresolved and avoid substituting its host or an unrelated species.' };
+    }
     const out = {};
     for (const rule of ARCHETYPE_RULES) {
       if (!rule.re.test(q)) continue;
@@ -884,6 +904,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     };
     const view = inferViewKind(mcp, item);
     if (view) out.view = view;
+    if (item.series) out.series = item.series;
     if (mcp?.illustration) {
       const { family, detail, role } = mcp.illustration;
       out.illustration = { family, detail, role };
@@ -946,11 +967,17 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const excluded = Array.isArray(args.exclude_categories)
       ? CORE.CATEGORY_ORDER.filter(cat => args.exclude_categories.includes(cat)) : [];
     const kind = args.kind || null;
+    const filters = Object.keys(SERIES_FILTERS).filter(key => args[key] !== undefined);
+    for (const key of filters) {
+      if (typeof args[key] !== 'string' || !/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/.test(args[key])) {
+        throw new Error(key + ' must be a lowercase slug');
+      }
+    }
     const tileableOnly = Boolean(args.tileable_only);
     const limit = Math.max(1, Math.min(25, Number(args.limit) || 10));
     const offset = Math.max(0, Number(args.offset) || 0);
 
-    const key = JSON.stringify([idxState.version, query, category, excluded, kind, detail, tileableOnly, limit, offset]);
+    const key = JSON.stringify([idxState.version, query, category, excluded, kind, detail, args.series, args.stage, args.form, tileableOnly, limit, offset]);
     if (recent.has(key)) {
       const hit = recent.get(key);
       recent.delete(key);
@@ -978,7 +1005,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     // A named protein is not interchangeable with a related pathway or its host.
     const proteinOnly = customProtein && !/\b(?:assay|protocol|workflow|kit|pathway|cycle|reaction|complex)\b/i.test(query);
     const exactId = query.toLowerCase().replace(/\s+/g, '-');
-    const candidates = items.filter(it => {
+    const candidates = UNAVAILABLE_ORGANISM.test(query) ? [] : items.filter(it => {
       if (vacuolarPump && it.id !== 'v-atpase-vacuolar-pump') return false;
       if (it.id === 'calmodulin-ca2' && CBL_CIPK.test(query)) return false;
       if (proteinOnly && it.id !== exactId && it.name.toLowerCase() !== query.toLowerCase()) return false;
@@ -987,6 +1014,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (reader && !/^(dna-5mc-site|mark-methyl)$/.test(it.id)) return false;
       if (customProtein && /^(?:chaperonin-barrel-groel|coip-protein-complex|protein-heterodimer-complex|y2h-interaction-complex|bifc-split-yfp)$/.test(it.id)) return false;
       if (kind && it.kind !== kind) return false;
+      if (filters.some(key => it.series?.[key === 'series' ? 'id' : key] !== args[key])) return false;
       if (tileableOnly && !it.tiling) return false;
       return true;
     });
@@ -1036,7 +1064,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const unmatched = [];
     for (const q of queries) {
       const res = await runSearch({ query: q, category, exclude_categories: args.exclude_categories,
-        detail: args.detail, limit: limitPer, offset: 0 });
+        series: args.series, stage: args.stage, form: args.form, detail: args.detail, limit: limitPer, offset: 0 });
       const topScore = res.results.length && typeof res.results[0].score === 'number' ? res.results[0].score : 0;
       const quality = res.results.length ? classifyMatchQuality(topScore) : 'none';
       const entry = {
@@ -1116,6 +1144,15 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         kind: meta.kind,
         category: meta.categories[0],
         ...(meta.illustration ? { illustration: meta.illustration } : {}),
+        ...(meta.series ? {
+          series: meta.series,
+          series_members: idxState.manifest.filter(it => it.series?.id === meta.series.id).map(it => ({
+            id: it.id,
+            ...(it.series.stage ? { stage: it.series.stage } : {}),
+            ...(it.series.form ? { form: it.series.form } : {}),
+            ...(it.detail ? { detail: it.detail } : {})
+          }))
+        } : {}),
         ...assemblyInfo(mcp),
         ...(CONTEXT_ICONS.has(meta.id) ? { usageRole: 'context-organelle' } : {}),
         aliases: meta.aliases,
@@ -1179,6 +1216,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   }
 
   async function runRenderIcon(args = {}) {
+    const fit = args.fit === undefined ? 'canvas' : args.fit;
+    if (fit !== 'canvas' && fit !== 'bbox') throw new Error('fit must be "canvas" or "bbox"');
     const idxState = await ensureCatalogIndex();
     const id = String(args.id || '').trim();
     const item = idxState.manifestById.get(id);
@@ -1292,10 +1331,84 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
 
     const isY = meta.tiling && meta.tiling.axis === 'y';
-    const totalW = meta.tiling && tiles > 1 && !isY ? 256 + (tiles - 1) * meta.tiling.step : 256;
-    const totalH = meta.tiling && tiles > 1 && isY ? 256 + (tiles - 1) * meta.tiling.step : 256;
+    const step = meta.tiling?.step || 0;
+    const dx = isY ? 0 : step;
+    const dy = isY ? step : 0;
+    let width = 256 + (tiles - 1) * dx;
+    let height = 256 + (tiles - 1) * dy;
+    let viewBox = `0 0 ${width} ${height}`;
+    const sourceBox = (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
+    let effBbox;
+    if (fit === 'bbox') {
+      // The measured leaf boxes are in the source coordinate system. Match
+      // the renderer's per-tile removals before taking their translated union.
+      const root = CORE.parseSvgTree(svg);
+      function include([left, top, right, bottom], tile) {
+        const x = tile * dx, y = tile * dy;
+        if (!effBbox) effBbox = [left + x, top + y, right + x, bottom + y];
+        else effBbox = [Math.min(effBbox[0], left + x), Math.min(effBbox[1], top + y),
+          Math.max(effBbox[2], right + x), Math.max(effBbox[3], bottom + y)];
+      }
+      for (let i = 0; i < tiles; i++) {
+        const hidden = new Set(hideSet);
+        const suffix = tiles > 1 ? '-t' + (i + 1) : '';
+        if (suffix) {
+          for (const key of hideSet) if (key.endsWith(suffix)) hidden.add(CORE.stripTileSuffix(key));
+          if (hideSet.has(`${id}-tiled-${tiles}x`)) break;
+        }
+        // Drop the original measurements even for replacements with empty text.
+        for (const key of textOverrides ? Object.keys(mcp?.textIds || {}) : []) {
+          if (Object.hasOwn(textOverrides, key) || Object.hasOwn(textOverrides, key + suffix)) hidden.add(key);
+        }
+        if (hidden.has(id)) continue;
+        const box = (hidden.size && visibleBounds(graySvg, id, hidden)) || sourceBox;
+        if (box.some(Boolean)) include(box, i);
+      }
+      if (textOverrides) {
+        // Only surviving labels contribute. The offline renderer has no font
+        // metrics, so leave space for wide glyphs, ascenders and descenders.
+        CORE.walkElements(root, el => {
+          if (el.tag !== 'text') return;
+          const key = CORE.getAttr(el, 'id');
+          const base = CORE.stripTileSuffix(key);
+          const target = Object.hasOwn(textOverrides, key) ? key : base;
+          if (!Object.hasOwn(textOverrides, target)) return;
+          const length = String(textOverrides[target] ?? '').trim().length;
+          if (!length) return;
+          const em = Number(CORE.getAttr(el, 'font-size'));
+          const x = Number(CORE.getAttr(el, 'x')), y = Number(CORE.getAttr(el, 'y'));
+          const anchor = CORE.getAttr(el, 'text-anchor');
+          const span = Math.ceil(em * (1.1 * length + 0.25));
+          const left = x - (anchor === 'end' ? span : anchor === 'middle' ? span / 2 : 0);
+          const tile = tiles > 1 ? Number(key.slice(base.length + 2)) - 1 : 0;
+          include([Math.floor(left), Math.floor(y - em * 1.25), Math.ceil(left + span), Math.ceil(y + em * 0.5)], tile);
+        });
+      }
+      if (effBbox) {
+        // Canonical round strokes are at most two units wide. Reserve their
+        // radius and one extra unit for measurement rounding and antialiasing.
+        const pad = 1 + Math.ceil(cssMode === 'inline' ? strokeScale : 1);
+        const [left, top, right, bottom] = effBbox;
+        width = right - left + pad * 2;
+        height = bottom - top + pad * 2;
+        viewBox = `${left - pad} ${top - pad} ${width} ${height}`;
+        CORE.setAttr(root, 'viewBox', viewBox);
+        CORE.setAttr(root, 'width', width);
+        CORE.setAttr(root, 'height', height);
+        svg = CORE.serializeSvgNode(root) + '\n';
+      } else {
+        effBbox = [0, 0, 0, 0];
+        warning = [warning, 'No visible parts remain. Kept the original canvas.'].filter(Boolean).join('. ');
+      }
+    } else {
+      const base = ((args.hide_parts?.length || args.strip_schematic || (args.keep_flux && args.strip_membrane)) &&
+        visibleBounds(graySvg, id, hideSet)) || sourceBox;
+      effBbox = [base[0], base[1], base[2] + (tiles - 1) * dx, base[3] + (tiles - 1) * dy];
+    }
 
-    if (cssMode === 'inline') {
+    if (stripOuterSvg && hideSet.has(tiles > 1 ? `${id}-tiled-${tiles}x` : id)) {
+      svg = '<g />';
+    } else if (cssMode === 'inline') {
       svg = CORE.flattenSvgClassesToInline(svg, {
         idPrefix,
         stripOuterSvg,
@@ -1306,27 +1419,23 @@ export function createSvgcaseMcpServer(loader, options = {}) {
           ...(tiles > 1 ? { 'data-svgcase-tiles': String(tiles) } : {})
         }
       });
-    } else if (idPrefix) {
+    } else if (idPrefix || stripOuterSvg) {
       const root = CORE.parseSvgTree(svg);
       if (root) {
-        CORE.walkElements(root, el => {
+        if (idPrefix) CORE.walkElements(root, el => {
           const eid = CORE.getAttr(el, 'id');
           if (eid) CORE.setAttr(el, 'id', idPrefix + eid);
         });
-        svg = CORE.serializeSvgNode(root) + '\n';
+        if (stripOuterSvg) {
+          const group = CORE.elementChildren(root).find(el => el.tag === 'g');
+          const style = CORE.elementChildren(root).find(el => el.tag === 'style');
+          if (group && style) group.children.unshift(style);
+          svg = group ? CORE.serializeSvgNode(group) : '<g />';
+        } else {
+          svg = CORE.serializeSvgNode(root) + '\n';
+        }
       }
     }
-
-    const baseBox = ((args.hide_parts?.length || args.strip_schematic || (args.keep_flux && args.strip_membrane)) && visibleBounds(graySvg, id, hideSet)) ||
-      (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
-    const effBbox = meta.tiling && tiles > 1
-      ? [
-          baseBox[0],
-          baseBox[1],
-          isY ? baseBox[2] : baseBox[2] + (tiles - 1) * meta.tiling.step,
-          isY ? baseBox[3] + (tiles - 1) * meta.tiling.step : baseBox[3]
-        ]
-      : baseBox;
 
     return {
       id,
@@ -1336,7 +1445,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       palette: usedPalette,
       tiles,
       css_mode: cssMode,
-      viewBox: `0 0 ${totalW} ${totalH}`,
+      viewBox,
+      ...(fit === 'bbox' ? { fit, width, height } : {}),
       bbox: effBbox,
       ...assemblyInfo(mcp),
       ...(overrides ? { unknown_parts: unknownParts, matched_parts: matchedParts } : {}),

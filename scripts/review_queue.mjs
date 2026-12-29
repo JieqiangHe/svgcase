@@ -13,9 +13,19 @@ const samples = {
     'rice-plant-basic', 'rice-plant-detailed', 'rice-plant', 'soil-drought-cracked',
     'stoma-grass-dumbbell', 'abscisic-acid', 'pyr1-pp2c-snrk2', 'membrane-bilayer', 'ion-channel-gated'
   ],
-  'Apple and aphid': [
-    'apple-spur-basic', 'apple-spur-detailed', 'aphid-wingless-basic', 'aphid-wingless-detailed',
-    'aphid-phloem-stylet', 'phloem-sieve-companion', 'leaf-cross-section', 'microscope-compound'
+  'Plant development and form': [
+    'plant-seedling-basic', 'plant-seedling-detailed', 'plant-whole-basic', 'plant-whole-detailed',
+    'leaf-blade-basic', 'leaf-blade-detailed', 'plant-control-healthy', 'plant-drought-wilted'
+  ],
+  'Plant biotechnology': [
+    'tissue-culture-callus', 'tissue-culture-plantlet', 'micropipette', 'pipette-tip', 'microscope-compound'
+  ],
+  'Grafting and RNA transport': [
+    'graft-plant-scion-stock', 'mrna-mobile', 'phloem-sieve-companion', 'leaf-cross-section',
+    'apple-spur-basic', 'apple-spur-detailed'
+  ],
+  'Multi-omics and prediction': [
+    'omics-feature-matrix', 'multiomics-integration', 'neural-network-deep', 'feature-attribution-shap'
   ],
   'RNA research overview': [
     'microcentrifuge-open-basic', 'microcentrifuge-open-detailed', 'microcentrifuge-tube',
@@ -45,7 +55,7 @@ function peerFor(meta) {
 }
 const fields = [
   'ID', 'Subject', 'Category', 'Kind', 'Editorial policy', 'Provenance handling', 'Source license',
-  'Family', 'Visual detail', 'View', 'Matched basic or detailed peer', 'Example scene',
+  'Series', 'Stage', 'Form', 'Family', 'Visual detail', 'View', 'Matched basic or detailed peer', 'Example scene',
   'Color SVG', 'Mono SVG', 'Metadata', 'Review status', 'Reviewer', 'Evidence or figure link',
   'Silhouette at 64 px', 'Structure at 256 px', 'Print size and context', 'Edit test and outcome',
   'Decision', 'Notes'
@@ -66,7 +76,7 @@ for (const id of [...sceneFor.keys(), ...remaining]) {
   const sources = key => [...new Set((meta.provenance || []).map(p => p[key]))].join(' | ');
   emit([
     id, meta.name, meta.categories[0], meta.kind, policy(meta), sources('handling'), sources('license'),
-    info?.family, info?.detail, info?.view, peerFor(meta), sceneFor.get(id),
+    meta.series?.id, meta.series?.stage, meta.series?.form, info?.family, info?.detail, info?.view, peerFor(meta), sceneFor.get(id),
     'icons-color/' + id + '.svg', 'icons/' + id + '.svg', 'meta/' + id + '.json',
     'Pending', '', '', '', '', '', '', '', ''
   ]);

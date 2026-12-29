@@ -8,27 +8,68 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#94a3b8 }
-    .c2 { fill:#cbd5e1 }
-    .c3 { fill:#f8fafc }
-    .s1 { stroke:#64748b }
-    .c1.ink { stroke:#334359 }
-    .c2.ink { stroke:#3b5779 }
-    .c3.ink { stroke:#2f5c89 }
+    .c1 { fill:#7896af }
+    .c2 { fill:#e5eef5 }
+    .c3 { fill:#b6cbdc }
+    .c4 { fill:#cbcfd2 }
+    .c5 { fill:#9da3aa }
+    .c6 { fill:#d4e1ed }
+    .c7 { fill:#a2bbd0 }
+    .c8 { fill:#4d8981 }
+    .c9 { fill:#606b76 }
+    .c10 { fill:#f5f9fc }
+    .c11 { fill:#ebedef }
+    .s1 { stroke:#606b76 }
+    .s2 { stroke:#7896af }
+    .s3 { stroke:#285e67 }
+    .s4 { stroke:#9da3aa }
   </style>
   <g id="micropipette">
-    <rect id="ejector-button" class="c1 ink" x="103" y="42" width="12" height="16" rx="3" />
-    <path id="ejector-shaft" class="c2 ink" d="M107 58 H115 V192 H109 V146 L107 140 Z" />
-    <path id="finger-hook" class="c2 ink" d="M142 46 H166 C174 46 178 52 176 59 C174 65 166 66 158 64 L142 60 Z" />
-    <rect id="plunger-rod" class="c2 ink" x="122" y="34" width="12" height="14" />
-    <rect id="plunger-button" class="c1 ink" x="115" y="24" width="26" height="10" rx="4" />
-    <path id="handle-body" class="c3 ink" d="M114 46 H142 C146 68 148 106 144 136 L140 144 H116 L112 136 C110 106 112 68 114 46 Z" />
-    <rect id="volume-window" class="c2 ink" x="120" y="72" width="16" height="36" rx="3" />
-    <g id="window-dividers">
-      <line id="window-bar-1" class="ink detail s1" x1="122" y1="84" x2="134" y2="84" />
-      <line id="window-bar-2" class="ink detail s1" x1="122" y1="96" x2="134" y2="96" />
+    <g id="barrel">
+      <path id="tip-cone" class="c1" d="M124 220 H132 L130.45 230 H125.55 Z" />
+      <path id="cone-edge" class="ink detail s1" fill="none" d="M124.24 222 L125.55 230 H130.45 L131.76 222" />
+      <path id="lower-shaft" class="c2" d="M120.5 146 H135.5 L132.3 216 H123.7 Z" />
+      <path id="shaft-facet" class="c3" d="M131.4 146 H135.5 L132.3 216 H130 Z" />
+      <path id="shaft-edge" class="ink detail s1" fill="none" d="M120.5 146 L123.7 216 M135.5 146 L132.3 216" />
+      <path id="ejector-shaft" class="c1" d="M114.5 129 L117.8 128 L121.7 209 Q121.9 213 125 214 H127 V218 H123.5 Q119 218 118.6 210 Z" />
+      <path id="ejector-edge" class="ink detail s1" fill="none" d="M114.5 129 L118.6 210 Q119 218 123.5 218 M117.8 128 L121.7 209 Q121.9 213 125 214" />
+      <path id="ejector-sleeve" class="c4" d="M120.7 213 H134.7 L134 222 H122 L121.4 217.6 Z" />
+      <path id="sleeve-facet" class="c5" d="M130.3 213 H134.7 L134 222 H130 Z" />
+      <path id="sleeve-edge" class="ink detail s1" fill="none" d="M121 213 H134.7 L134 222 H122 L121.4 217.6" />
+      <path id="barrel-lock" class="c6" d="M116.5 129 H140 L139.2 139 Q139 143 135 149 H121 Q117 143 116.8 139 Z" />
+      <path id="lock-facet" class="c7" d="M134 133 H139.7 L139.2 139 Q139 143 135 149 H131 Q133 143 134 133 Z" />
+      <path id="lock-edge" class="ink detail s1" fill="none" d="M116.5 134 L116.8 139 Q117 143 121 149 H135 Q139 143 139.2 139 L139.6 134" />
+      <path id="lock-seam" class="ink detail s2" fill="none" d="M117 140 H139" />
     </g>
-    <path id="lower-shaft" class="c2 ink" d="M116 144 H140 L136 206 H120 Z" />
-    <path id="tip-cone" class="c1 ink" d="M120 206 H136 L132 230 H124 Z" />
+    <g id="plunger">
+      <rect id="plunger-rod" class="c4" x="124" y="28" width="8" height="21" rx="1" />
+      <rect id="rod-facet" class="c5" x="129" y="28" width="3" height="21" rx="0" />
+      <path id="rod-edge" class="ink detail s1" fill="none" d="M124 30 V44 M132 30 V44" />
+      <path id="plunger-button" class="c8" d="M116 25.3 Q116 22 119.5 22 H136.5 Q140 22 140 25.3 V28 Q140 30 137.4 30.4 L133 31 H123 L118.6 30.4 Q116 30 116 28 Z" />
+      <path id="button-edge" class="ink detail s3" fill="none" d="M116 25.3 Q116 22 119.5 22 H136.5 Q140 22 140 25.3 V28 Q140 30 137.4 30.4 L133 31 H123 L118.6 30.4 Q116 30 116 28 Z" />
+      <rect id="adjustment-wheel" class="c1" x="117.5" y="39.5" width="21" height="11" rx="2" />
+      <rect id="wheel-rim" class="c9" x="117.5" y="44" width="21" height="3" rx="0.6" />
+      <path id="wheel-edge" class="ink detail s1" fill="none" d="M117.5 44 V41.5 Q117.5 39.5 119.5 39.5 H136.5 Q138.5 39.5 138.5 41.5 V44" />
+    </g>
+    <g id="grip">
+      <rect id="release-stem" class="c5" x="107.75" y="47.5" width="6.5" height="14" rx="2" />
+      <path id="ejector-button" class="c1" d="M104.5 45 Q104.5 42.5 107 42.5 H113.5 Q115.5 42.5 115.5 45 V50 H104.5 Z" />
+      <path id="release-edge" class="ink detail s1" fill="none" d="M104.5 45 Q104.5 42.5 107 42.5 H113.5 Q115.5 42.5 115.5 45 V50 H104.5 Z" />
+      <path id="finger-hook" class="c6" d="M136 48.5 C145 48.5 160.5 50 163 58 Q164 63.5 159.5 63.5 C152 62 145 62 142 69 L138 74 Z" />
+      <path id="hook-edge" class="ink detail s1" fill="none" d="M136 48.5 C145 48.5 160.5 50 163 58 Q164 63.5 159.5 63.5 C152 62 145 62 142 69 L138 74" />
+      <path id="handle-body" class="c10" d="M119 47 H137 Q144 47 144 56 V61 C144 73 140.5 82 140.5 100 C140.5 111 143.5 119 143.5 125 Q143.5 136 136 136 H118 Q112 136 111.5 130 C109 107 108 90 108 66 V58 C108 51.5 114.5 47 119 47 Z" />
+      <path id="handle-flank" class="c6" d="M135 47 H137 Q144 47 144 56 V61 C144 73 140.5 82 140.5 100 C140.5 111 143.5 119 143.5 125 Q143.5 136 136 136 H130 C137 129 134 116 134 98 C134 79 141 55 135 47 Z" />
+      <path id="handle-heel" class="c4" d="M111.4 128.6 Q127 131 143.3 128 Q142.6 136 136 136 H118 Q112 136 111.5 130 Z" />
+      <path id="handle-edge" class="ink detail s1" fill="none" d="M119 47 H137 Q144 47 144 56 V61 C144 73 140.5 82 140.5 100 C140.5 111 143.5 119 143.5 125 Q143.5 136 136 136 H118 Q112 136 111.5 130 C109 107 108 90 108 66 V58 C108 51.5 114.5 47 119 47 Z" />
+      <path id="upper-seam" class="ink detail s4" fill="none" d="M108 62 Q123 59.5 144 61" />
+      <g id="indicator">
+        <rect id="window-recess" class="c9" x="115" y="72" width="16.5" height="34" rx="3" />
+        <rect id="volume-window" class="c11" x="117.2" y="74.5" width="12.1" height="29" rx="1" />
+        <g id="window-dividers">
+          <path id="window-bar-1" class="ink detail s4" fill="none" d="M117 84 H129.5" />
+          <path id="window-bar-2" class="ink detail s4" fill="none" d="M117 94 H129.5" />
+        </g>
+      </g>
+    </g>
   </g>
 </svg>

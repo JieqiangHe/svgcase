@@ -12,31 +12,62 @@
     "polypropylene-tip"
   ],
   "description": {
-    "biology": "Pure 2D vertical side-profile schematic of an empty transparent polypropylene **pipette tip**: an upper flanged **mounting rim** and **sealing collar band** transition into a smoothly tapering conical **tip body** ending in a narrow dispensing orifice, marked with subtle volumetric **reference ticks** (no numerals).",
+    "biology": "Side view of an empty disposable polypropylene tip. A ribbed sleeve fits over a pipette cone. The long taper ends in a short, narrow outlet.",
     "parts": {
-      "tip-rim": "Flanged upper mounting rim lip for air-tight seating on a micropipette cone.",
-      "collar-band": "Tapered upper polypropylene mounting sleeve reinforced with vertical molded stiffening ribs above a stepped sealing shoulder.",
-      "tip-body": "Empty clear tapered polypropylene cone narrowing to a fine terminal orifice.",
-      "reference-marks": "Side-aligned etched volumetric reference ticks along the right barrel wall (no numerals)."
+      "tip-rim": "Flange where the ejector sleeve contacts the tip.",
+      "collar-band": "Select the mounting sleeve and its four molded ribs. Recolor the sleeve through this group.",
+      "collar-sleeve": "Insertion anchor at `(128, 56)`, inside the sleeve and 32 units below the upper rim.",
+      "tip-body": "Tapered wall of the empty tip.",
+      "orifice": "Dispensing opening at the narrow end.",
+      "reference-marks": "Hide or recolor the four unnumbered side marks together."
     },
-    "scope": "Empty disposable pipette tip docking onto `micropipette`."
+    "scope": "The side marks are schematic. For an upright assembly, give both objects the same `data-anchor`. Place `micropipette` first at `data-size` 208 and `pipette-tip` over it at 52. Scale both heights together to keep the 4 to 1 ratio."
   },
   "palettes": [
     {
       "id": "natprot-labware-tip",
-      "name": "Nat. Protocols Clear Polypropylene Tip Palette",
-      "rationale": "Matches microcentrifuge-tube.json transparent plastic tones: frost-slate rim and collar (#cbd5e1 / #e2e8f0), clean translucent ice-white body (#f8fafc), and subtle slate reference ticks (#64748b).",
+      "name": "Clear polypropylene",
+      "rationale": "Pale wall and collar tones separate the material from the opening. Blue-gray edges define the taper.",
       "fills": {
-        "tip-rim": "#cbd5e1",
-        "collar-band": "#e2e8f0",
-        "tip-body": "#f8fafc",
-        "reference-marks": "#64748b"
+        "tip-body": "#f5f9fc",
+        "tip-wall": "#d4e1ed",
+        "tip-edge": "#637f9b",
+        "orifice": "#354f68",
+        "collar-band": "#e5eef5",
+        "collar-wall": "#b6cbdc",
+        "collar-edge": "#637f9b",
+        "collar-rib-1": "#7896af",
+        "collar-rib-2": "#7896af",
+        "collar-rib-3": "#7896af",
+        "collar-rib-4": "#7896af",
+        "tip-rim": "#d4e1ed",
+        "rim-edge": "#637f9b",
+        "reference-marks": "#637f9b"
       }
     }
   ],
   "relations": {
     "attachesTo": [
       "micropipette"
+    ],
+    "anchorPort": {
+      "id": "collar-sleeve",
+      "x": 128,
+      "y": 56
+    }
+  },
+  "illustration": {
+    "family": "pipette-tip",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "component",
+    "hide": [
+      "reference-marks"
+    ],
+    "recolor": [
+      "tip-rim",
+      "tip-body",
+      "collar-sleeve"
     ]
   }
 }

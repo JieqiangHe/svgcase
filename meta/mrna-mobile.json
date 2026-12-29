@@ -1,0 +1,79 @@
+{
+  "id": "mrna-mobile",
+  "name": "Mobile mRNA schematic",
+  "kind": "variant",
+  "categories": [
+    "nucleic-acids"
+  ],
+  "aliases": [
+    "mobile mRNA",
+    "mobile transcript",
+    "messenger RNA",
+    "mRNA tracking",
+    "mRNA mobility",
+    "RNA transport",
+    "transcript localization",
+    "poly(A) tail"
+  ],
+  "description": {
+    "biology": "A schematic messenger RNA runs from a round 5′ cap on the left to a dotted 3′ poly(A) tail on the right. The bends distinguish the flexible strand from a linear feature map.",
+    "parts": {
+      "rna-strand": "Continuous RNA strand beneath the optional highlight.",
+      "cap-5p": "Round symbol for the 5′ cap. Hide it independently of the strand.",
+      "rna-highlight": "Optional emphasis on one interval. Hide it to reveal the uninterrupted strand.",
+      "poly-a-tail": "Hide the dotted 3′ tail as a unit. The dots do not specify a nucleotide count."
+    },
+    "scope": "Use this small symbol to identify a transcript across panels. It encodes no sequence, measured structure, direction of travel or evidence of movement. Use `mrna` for a feature map with coding and untranslated regions."
+  },
+  "palettes": [
+    {
+      "id": "rna-red",
+      "name": "RNA red",
+      "rationale": "Red identifies RNA. A wider gold interval marks a region of interest without assigning a function.",
+      "fills": {
+        "rna-strand": "#98473e",
+        "cap-5p": "#98473e",
+        "rna-highlight": "#c29b51",
+        "poly-a-1": "#98473e",
+        "poly-a-2": "#98473e",
+        "poly-a-3": "#98473e",
+        "poly-a-4": "#98473e"
+      }
+    },
+    {
+      "id": "tracked-blue",
+      "name": "Tracked transcript in blue",
+      "rationale": "Use blue consistently for one tracked transcript among red RNAs. Define this color in the figure legend, especially when DNA is also present.",
+      "fills": {
+        "rna-strand": "#4b698b",
+        "cap-5p": "#4b698b",
+        "rna-highlight": "#c29b51",
+        "poly-a-1": "#4b698b",
+        "poly-a-2": "#4b698b",
+        "poly-a-3": "#4b698b",
+        "poly-a-4": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mrna"
+    ]
+  },
+  "illustration": {
+    "family": "mrna-mobile",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "cap-5p",
+      "rna-highlight",
+      "poly-a-tail"
+    ],
+    "recolor": [
+      "rna-strand",
+      "cap-5p",
+      "rna-highlight"
+    ]
+  }
+}

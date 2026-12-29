@@ -1,0 +1,106 @@
+{
+  "id": "leaf-blade-basic",
+  "name": "Simple broad leaf (Basic)",
+  "kind": "base",
+  "categories": [
+    "plant-anatomy"
+  ],
+  "aliases": [
+    "leaf",
+    "leaf blade",
+    "leaf-blade",
+    "single leaf",
+    "broad leaf",
+    "broadleaf",
+    "simple leaf",
+    "whole leaf",
+    "leaf lamina",
+    "pinnate venation",
+    "petiole",
+    "midrib",
+    "leaf basic",
+    "basic leaf"
+  ],
+  "description": {
+    "biology": "A single broad leaf viewed from above has a short petiole, an undivided blade and a tapered apex. The midrib continues from the petiole and gives rise to lateral veins on both sides.",
+    "parts": {
+      "petiole": "Hide the stalk to isolate the leaf blade.",
+      "petiole-shaft": "Recolor the stalk at the base of the leaf.",
+      "lamina": "Select the complete blade with its vein network.",
+      "blade": "Recolor the continuous lamina beneath the veins.",
+      "midrib": "Recolor the central vein from the base toward the tip.",
+      "side-veins": "Hide the lateral veins while retaining the midrib.",
+      "vein-left-1": "Recolor the first lateral vein on the left looking toward the apex.",
+      "vein-right-1": "Recolor the first lateral vein on the opposite side."
+    },
+    "scope": "A generic simple leaf with an entire margin and pinnate venation. Vein counts are schematic. The drawing implies no species, treatment or measured trait. See `leaf-blade-detailed` for the paired view."
+  },
+  "palettes": [
+    {
+      "id": "sage",
+      "name": "Sage",
+      "rationale": "A cool green blade contrasts with the pale midrib and lateral veins.",
+      "fills": {
+        "petiole-shaft": "#b3c78b",
+        "blade": "#75a380",
+        "vein-left-1": "#eaf1d7",
+        "vein-left-2": "#eaf1d7",
+        "vein-left-3": "#eaf1d7",
+        "vein-left-4": "#eaf1d7",
+        "vein-left-5": "#eaf1d7",
+        "vein-right-1": "#eaf1d7",
+        "vein-right-2": "#eaf1d7",
+        "vein-right-3": "#eaf1d7",
+        "vein-right-4": "#eaf1d7",
+        "vein-right-5": "#eaf1d7",
+        "midrib": "#eaf1d7"
+      }
+    },
+    {
+      "id": "foliage",
+      "name": "Foliage",
+      "rationale": "Warm green foliage and muted veins distinguish a second leaf in a comparison without specifying a biological state.",
+      "fills": {
+        "petiole-shaft": "#aecb9d",
+        "blade": "#759963",
+        "vein-left-1": "#e2e8ca",
+        "vein-left-2": "#e2e8ca",
+        "vein-left-3": "#e2e8ca",
+        "vein-left-4": "#e2e8ca",
+        "vein-left-5": "#e2e8ca",
+        "vein-right-1": "#e2e8ca",
+        "vein-right-2": "#e2e8ca",
+        "vein-right-3": "#e2e8ca",
+        "vein-right-4": "#e2e8ca",
+        "vein-right-5": "#e2e8ca",
+        "midrib": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "leaf-blade-detailed"
+    ],
+    "pairsWith": [
+      "leaf-cross-section",
+      "stoma-kidney-open"
+    ]
+  },
+  "illustration": {
+    "family": "leaf-blade",
+    "detail": "basic",
+    "view": "top-down",
+    "role": "object",
+    "hide": [
+      "petiole",
+      "side-veins"
+    ],
+    "recolor": [
+      "blade",
+      "midrib",
+      "petiole-shaft",
+      "vein-left-1",
+      "vein-right-1"
+    ]
+  }
+}

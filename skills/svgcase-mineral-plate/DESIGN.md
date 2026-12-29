@@ -22,7 +22,7 @@ Before drawing, resolve five choices from the request and the evidence.
 
 **Originality.** Work from factual observations. Close the references and draw a new arrangement and contours from the anatomical or mechanical axes. Do not import, trace, reproduce or recolor a commercial illustration. Compare the finished drawing against independent evidence, then against neighboring library elements for scale, contrast and compatibility. Keep technical drawings free of branding.
 
-**Composition.** One plate holds one object, component, mark, stable complex or repeatable tile. Store assemblies of independent objects as editable figure templates with references, boxes and overrides. A reader asking for the insect alone must be able to obtain it without the host or an implied interaction.
+**Composition.** One plate holds one object, component, mark, stable complex or repeatable tile. Store assemblies of independent objects as editable figure templates with references, boxes and overrides. A single leaf should be reusable without an implied treatment. Add movement arrows, response labels and magnification guides at figure level.
 
 **Form.** Sketch the object as a single mass first. Decide which landmark should attract attention and preserve open space around it. Establish the positions of joints and contact surfaces before separating planes or adding texture. Check a second view when the first conceals the identifying structure. Let a branch taper, a leaf bend and a tube seat against a rim. Use symmetry where construction or anatomy calls for it.
 
@@ -44,6 +44,10 @@ Before drawing, resolve five choices from the request and the evidence.
 Both editions share identical geometry and an identical `#id` hierarchy.
 
 ## 3. Canvas & composition
+
+Use the square canvas as a shared coordinate system for editing. Let the subject set the aspect ratio. For a narrow instrument leave open space at the sides. A horizontal transcript can occupy a shallow band. Avoid enlarging a blade, compressing a root or bending a tube to fill the shorter axis. Place an object at uniform scale using the bounds of its visible parts. Check these bounds again after a part is hidden. Preserve registration for tiles, tracks and attachments.
+
+A plant series holds a consistent viewpoint, color roles and drawing weight. Keep the root collar, branch points and leaf insertion readable across stages. Use cotyledons and first true leaves to distinguish a seedling from an established shoot. Draw each stage independently. Scaling a mature plant down leaves its developmental characters unchanged. For a phenotype series, change the structures affected by the condition and hold unrelated landmarks steady. Use a common physical scale only when supported by the data.
 
 - **Canvas**: `viewBox="0 0 256 256" width="256" height="256"`. The safe area is `16..240`. Geometric `getBBox()` must stay within `[18, 238]`, so `2 px` strokes stay inside the safe area.
 - **Orientation**:
@@ -222,7 +226,6 @@ Preserve scientifically meaningful counts at both sizes. Reduce representative r
   - **Cylindrical labware (`labware`)**: glassware and vessels (beakers, flasks, bottles, test tubes, Petri dishes, wells) may use a coherent **3/4 oblique cylindrical view** (`ry/rx ≈ 0.20–0.26` with a rolled elliptical rim, curved bottom, elliptical liquid meniscus, `1 px` `.ink.detail` graduation ticks, and an optional stroke-free flat `.fill` glass reflection band) as an alternative to flat 2D schematic vessels.
   - **Whole plants (`plants-crops`, `plant-anatomy`)**: natural botanical side/3/4 elevation (e.g., layered 3/4 basal rosettes, fanned multi-culm tillers, staggered overlapping blades) is encouraged while keeping flat Mineral Plate shading.
   - **Equipment.** A raised three-quarter view can separate the top deck, recess, lid, control plane and sidewall. Establish a common set of projected axes. Parallel circular features share foreshortening. A raised lid rotates around its hinges and therefore has a different apparent ellipse. Keep the assembly physically plausible with its display hidden.
-  - **Insects.** Choose a dorsal, lateral or oblique view that separates the diagnostic appendages and their attachment sites. Draw the far legs first and occlude them with the body.
 - **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D flat-bottom tube).
 
 ## 9. Labels
@@ -306,11 +309,9 @@ These examples identify the conventions of existing stress plates. Symptoms, thr
 - **Bilayers** butt against transmembrane domains without gaps.
 - **Metabolites** use `120°` / `108°` skeletal angles and inset double bonds.
 
-### 11.6 Insects and apparatus
+### 11.6 Plant biotechnology and apparatus
 
-For an adult insect, account for all three thoracic leg pairs even where parts are occluded. Locate antennae, mouthparts and abdominal appendages from the chosen morph. Distinguish an aphid's paired cornicles from its cauda and legs. Do not add wings, a host, damage or a pathogen to a request for an isolated wingless insect.
-
-In an overview, favor a settled posture, compact leg spread and a readable body contour. Keep the far limbs lower in contrast. Give eyes, hairs, claws and segment boundaries only the prominence needed for identification. Inspect the figure at its placed size before enlarging for anatomy. Reserve a large, high-contrast inset for a question about that structure. Do not add a face or change diagnostic proportions to soften an animal.
+For plant tissue culture, draw the visible tissue, shoots, roots and support as distinct parts. A developing shoot, a rooted plantlet and a graft union have different diagnostic features. Check the seam and continuity of stem and root at a graft. The drawing alone cannot establish genotype, sterility, hormone treatment or experimental success.
 
 For apparatus, identify the mechanism before the display. Match each socket to the rotor plane. Build sample tubes as separate groups over intact seats. Keep a raised lid visibly attached. Avoid incidental logos, settings, spectral traces or results that a reader might interpret as data.
 
@@ -320,7 +321,9 @@ Use a light, low-chroma housing around the functional opening. Show the wall thi
 
 Make the encodings and operation legible. Distinguish a schematic distribution from measured data. Label dimensions, arrows and transformations only when the represented system warrants them. Separate repeatable layers from annotations and keep the reading direction consistent.
 
-## 12. Scientific reference checks for the first four families
+For an omics panel, specify which dimension indexes samples. If matrices share rows, check sample identity and ordering before joining columns. Give each assay a stable color and a written label. A prediction needs a separate label from an observation. A neural network diagram describes connectivity. The trained weights, model performance and causal mechanism require independent evidence.
+
+## 12. Scientific reference checks
 
 These sources support facts used to review original geometry. No illustrations were extracted or traced.
 
@@ -329,7 +332,9 @@ These sources support facts used to review original geometry. No illustrations w
 | `rice-plant` | [UC Davis rice anatomy](https://labs.plb.ucdavis.edu/rost/rice/stems/panicle.html) describes branching and variation in panicle posture | Hide `panicle-left` and inspect the other panicle and culms |
 | `apple-spur` | [University of Florida plant identification](https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/fruits-and-nuts/apple/) describes fruiting spurs, serrate leaves and lenticels | Remove `leaf-west` with its petiole or hide `apple-fruit` with its stalk |
 | Apple sections | [Apple vascular anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4554951/) distinguishes the ten primary cortical bundles from the core boundary. [Rosaceae fruit development](https://pmc.ncbi.nlm.nih.gov/articles/PMC8766977/) describes the five fused carpels | Compare the longitudinal and transverse planes. Change the peel color and verify the flesh and core stay intact |
-| `aphid-wingless` | [Oregon State University, General Aphid Body Form](https://extension.oregonstate.edu/sites/extd8/files/documents/1/potatopests.pdf#page=15) describes thoracic legs, cornicles and cauda | Recolor `abdomen-wall` without painting the legs or eye |
+| Broadleaf series | [NC State Extension botany](https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany) describes cotyledons, nodes and leaf structure | Compare seedling and vegetative stages at the same level of detail. Hide roots, then recolor a blade |
+| `rna-binding-rrm` | [RNA-binding domain families](https://pmc.ncbi.nlm.nih.gov/articles/PMC2858862/) distinguishes RRMs, KH domains and PUF domains | Remove the contact highlights. Check that the linked domains read as one polypeptide |
+| `multiomics-integration` | [Multi-omics modelling](https://www.nature.com/articles/s42003-026-11413-3) describes early integration by feature concatenation | Trace the same row through the three inputs and check the output widths against the input features |
 | `microcentrifuge-open` | [Benchmark Scientific](https://www.benchmarkscientific.com/product/c1008-group/) documents an eight-position microtube rotor. Housing and controls are generic | Hide `tube-pair` to reveal all eight sockets, then inspect with `controls` absent |
 
 ## 13. Pre-flight checklist

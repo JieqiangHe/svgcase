@@ -7,7 +7,7 @@ import { createFsLoader } from '../stdio.mjs';
 
 const loader = createFsLoader(fileURLToPath(new URL('../../', import.meta.url)));
 const server = createSvgcaseMcpServer(loader);
-const families = ['rice-plant', 'aphid-wingless', 'microcentrifuge-open', 'apple-spur'];
+const families = ['rice-plant', 'plant-whole', 'plant-seedling', 'leaf-blade', 'microcentrifuge-open', 'apple-spur'];
 const levels = ['basic', 'detailed'];
 
 async function call(name, args) {
@@ -18,8 +18,13 @@ async function call(name, args) {
 
 test('bare subjects stay distinct from interactions, slides and tubes', async () => {
   const targets = {
-    '蚜虫': 'aphid-wingless-basic', '蚜虫取食': 'aphid-phloem-stylet',
-    '蚜虫口针': 'aphid-phloem-stylet', '水稻植株': 'rice-plant',
+    '植物': 'plant-whole-basic', 'plant': 'plant-whole-basic', '幼苗': 'plant-seedling-basic',
+    'leaf': 'leaf-blade-basic', '叶片': 'leaf-blade-basic', '水稻植株': 'rice-plant',
+    '愈伤组织': 'tissue-culture-callus', '组培苗': 'tissue-culture-plantlet',
+    '植物细胞': 'plant-cell-overview', 'RNA 结合蛋白': 'rna-binding-rrm', '移动mRNA': 'mrna-mobile',
+    '多组学整合': 'multiomics-integration', 'multi-omics integration': 'multiomics-integration',
+    '基因表达矩阵': 'omics-feature-matrix', '单细胞多组学': 'single-cell-multiome',
+    '深度学习': 'neural-network-deep', 'deep learning': 'neural-network-deep',
     'microscope': 'microscope-compound', '显微镜': 'microscope-compound',
     'microscope slide': 'microscope-slide', '载玻片': 'microscope-slide',
     'centrifuge': 'microcentrifuge', '离心机': 'microcentrifuge',
@@ -32,16 +37,16 @@ test('bare subjects stay distinct from interactions, slides and tubes', async ()
 });
 
 test('the drawing prompt carries the brief, scientific constraints and canonical source style', async () => {
-  const brief = 'Show the near leg joints at 256 px.';
-  const prompt = await server.getPrompt('draw_mineral_plate_element', { entity: 'aphid', detail: 'detailed', brief });
+  const brief = 'Show fine lateral veins at 256 px.';
+  const prompt = await server.getPrompt('draw_mineral_plate_element', { entity: 'broad leaf', detail: 'detailed', brief });
   const text = prompt.messages[0].content.text;
   assert.match(text, /Draw the detailed version/);
   assert.ok(text.includes(brief));
-  assert.match(text, /three leg pairs on the thorax/i);
+  assert.match(text, /genotype/i);
   assert.match(text, /continuous leaf surface/i);
   assert.match(text, /recess the stalk and calyx/i);
   assert.match(text, /seat before placing/i);
-  const sample = await loader.getGraySvg('aphid-wingless-basic');
+  const sample = await loader.getGraySvg('leaf-blade-basic');
   assert.ok(text.includes(sample.match(/<style>[\s\S]+?<\/style>/)[0]));
   await assert.rejects(server.getPrompt('draw_mineral_plate_element', { detail: 'complex' }), /detail/);
 });
@@ -51,14 +56,15 @@ test('a weak match on the host or color does not supply the wrong organism', asy
   const { results_by_query: rows } = await call('batch_search_icons', { queries });
   for (const q of queries.slice(0, 4)) {
     assert.equal(rows[q].total, 0, q);
-    assert.match(rows[q].missing_guidance.custom_mineral_plate.note, /thorax/i);
+    assert.ok(!rows[q].missing_guidance.custom_mineral_plate);
+    assert.match(rows[q].missing_guidance.advice, /unresolved/);
   }
   for (const [q, pattern] of [['open rotary evaporator', /hinge/i], ['unlisted pome', /peel/i], ['unlisted panicle', /growth axis/i]]) {
     assert.match(rows[q].missing_guidance.custom_mineral_plate.note, pattern);
   }
   const noDocs = createSvgcaseMcpServer({ ...loader, getDoc: async () => null });
-  const prompt = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'fruit fly' });
-  assert.match(prompt.messages[0].content.text, /thorax/i);
+  const prompt = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'rotary evaporator' });
+  assert.match(prompt.messages[0].content.text, /hinge/i);
   const composition = await server.getPrompt('compose_scientific_figure', { topic: 'sample inspection' });
   assert.match(composition.messages[0].content.text, /same family and role/i);
 });
@@ -150,7 +156,7 @@ test('detail filters isolate cached searches, preserve unfiltered results and sk
     const single = await call('search_icons', { query, detail });
     assert.ok(single.results.some(r => r.id === 'rice-plant-' + detail));
     assert.ok(single.results.every(r => r.illustration.detail === detail));
-    const queries = [query, 'aphid', '开盖微量离心机', '苹果果枝'];
+    const queries = [query, 'whole plant', 'plant seedling', 'leaf blade', '开盖微量离心机', '苹果果枝'];
     const batch = await call('batch_search_icons', { queries, detail });
     for (const [i, q] of queries.entries()) {
       const { hits } = batch.results_by_query[q];
@@ -197,5 +203,74 @@ test('paired illustrations expose compact discovery data and working edit target
         assert.ok(!result.svg.includes('id="' + part + '"'));
       }
     }
+  }
+});
+
+test('series, stage, form and detail are independent of one another and of search caching', async () => {
+  const series = 'broadleaf-plant';
+  const all = await call('search_icons', { series });
+  assert.equal(all.total, 4);
+  for (const [stage, family] of [['seedling', 'plant-seedling'], ['vegetative', 'plant-whole']]) {
+    for (const detail of levels) {
+      const id = family + '-' + detail;
+      const args = { series, stage, detail, form: 'upright' };
+      const single = await call('search_icons', args);
+      assert.equal(single.total, 1);
+      assert.equal(single.results[0].id, id);
+      assert.deepEqual(single.results[0].series, { id: series, stage, form: 'upright' });
+      const batch = await call('batch_search_icons', { queries: ['plant'], ...args });
+      assert.deepEqual(batch.results_by_query.plant.hits.map(r => r.id), [id]);
+      const { icons: [asset] } = await call('get_icon_details', { ids: [id] });
+      assert.deepEqual(asset.series, single.results[0].series);
+      assert.deepEqual(asset.series_members.map(m => m.id).sort(), all.results.map(m => m.id).sort());
+    }
+  }
+  assert.deepEqual(await call('search_icons', { series }), all);
+  assert.equal((await call('search_icons', { series, form: 'wilted' })).total, 0);
+  assert.equal((await call('search_icons', { series: 'plant-stress', form: 'wilted' })).results[0].id, 'plant-drought-wilted');
+  const forms = await call('search_icons', { series: 'plant-stress', detail: 'detailed' });
+  assert.equal(new Set(forms.results.map(hit => hit.series.form)).size, 7);
+  assert.ok(forms.results.every(hit => hit.tiling.step === 216));
+  assert.equal((await call('search_icons', { series: 'plant-tissue-culture' })).total, 2);
+  assert.equal((await call('search_icons', { series, exclude_categories: ['plants-crops'] })).total, 0);
+  assert.equal((await call('search_icons', { query: 'deep learning', exclude_categories: ['ai-ml'] })).results.some(i => i.id === 'neural-network-deep'), false);
+});
+
+test('a removed organism leaves no image, host substitute or automatic drawing suggestion', async () => {
+  for (const query of ['aphid', 'whitefly', '蚜虫口针', '昆虫', 'caterpillar on leaf']) {
+    const result = await call('search_icons', { query });
+    assert.equal(result.total, 0, query);
+    assert.equal(result.missing_guidance.custom_mineral_plate, undefined);
+  }
+  assert.equal((await call('search_icons', { query: 'root-knot-nematode' })).results[0].id, 'root-knot-nematode');
+});
+
+test('omics tables change modality without inventing measurements', async () => {
+  const id = 'omics-feature-matrix';
+  const base = await call('render_icon_svg', { id });
+  assert.equal(base.palette, 'neutral');
+  for (const palette of ['transcriptome', 'proteome', 'metabolome']) {
+    const r = await call('render_icon_svg', { id, palette });
+    assert.equal(r.palette, palette);
+    assert.notEqual(r.svg, base.svg);
+    assert.doesNotMatch(r.svg, /<text\b/);
+  }
+});
+
+test('the plant template preserves proportions across botanical, RNA and data panels', async () => {
+  const svg = await readFile(new URL('../examples/plant-research.svg', import.meta.url), 'utf8');
+  const result = await call('hydrate_figure_svg', { svg });
+  assert.deepEqual(result.missing, []);
+  assert.deepEqual(result.warnings, []);
+  assert.equal(result.resolved.length, 10);
+  const ids = Array.from(result.svg.matchAll(/\sid="([^"]+)"/g), match => match[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  assert.ok(ids.some(id => id.endsWith('__rrm-1')));
+  assert.ok(!ids.some(id => id.includes('__rna-contact-pad-')));
+  for (const slot of result.resolved) {
+    const hidden = slot.id === 'rna-binding-rrm' ? [1, 2, 3].map(n => 'rna-contact-pad-' + n) : [];
+    const { bbox: [x, y, right, bottom] } = await call('render_icon_svg', { id: slot.id, hide_parts: hidden, fit: 'bbox' });
+    const [, , width, height] = slot.renderedBox;
+    assert.ok(Math.abs(width / height - (right - x) / (bottom - y)) < 0.01, slot.id);
   }
 });

@@ -47,7 +47,7 @@ RELATION_LIST_KEYS = {
     "attachesTo", "acceptsMarks", "docksInto",
 }
 # Optional meta.provenance (see AGENTS.md "Originality & tracing"). Keep in sync with mcp/validate.mjs.
-OPTIONAL_META_KEYS = {"relations", "tiling", "provenance", "assembly", "illustration"}
+OPTIONAL_META_KEYS = {"relations", "tiling", "provenance", "assembly", "illustration", "series"}
 PROVENANCE_REQUIRED = {"title", "rightsHolder", "license", "handling", "figure"}
 PROVENANCE_OPTIONAL = {"doi", "url", "version"}
 PROVENANCE_HANDLING = {"faithful-restoration", "traced-adapted", "redrawn-from-reference"}
@@ -712,6 +712,20 @@ def validate_assembly(stem, asm, seen_ids):
                 and 18 <= b[0] < b[2] <= 238 and 18 <= b[1] < b[3] <= 238), f"{stem}: invalid lumenBox"
 
 
+def validate_series(stem: str, meta: dict, members: dict) -> None:
+    """A series may vary in developmental stage, morphology or both, independently of detail."""
+    if "series" not in meta:
+        return
+    info = meta["series"]
+    assert isinstance(info, dict) and "id" in info and len(info) > 1, f"{stem}: series needs id and stage or form"
+    assert info.keys() <= {"id", "stage", "form"}, f"{stem}: invalid series keys"
+    assert all(isinstance(v, str) and ID_RE.fullmatch(v) for v in info.values()), f"{stem}: invalid series slug"
+    art = meta.get("illustration", {})
+    key = (info["id"], info.get("stage"), info.get("form"), art.get("detail"))
+    assert key not in members, f"{stem}: duplicate series entry with {members.get(key)}"
+    members[key] = stem
+
+
 def validate_illustration(stem: str, meta: dict, group: ET.Element) -> None:
     """Check declared editing targets without imposing the new contract on legacy icons."""
     info = meta["illustration"]
@@ -803,6 +817,8 @@ def build_mcp_entry(meta: dict, bbox: list[int], svg_hash: str, svg_txt: str = "
     }
     if "tiling" in meta:
         entry["tiling"] = meta["tiling"]
+    if "series" in meta:
+        entry["series"] = meta["series"]
     if "illustration" in meta:
         entry["illustration"] = {k: meta["illustration"][k] for k in ("family", "detail", "role", "view")}
     pf = detect_port_family(meta)
@@ -876,7 +892,7 @@ def geometry_cache_issue(item, svg_hash, svg, group, boxes, asm):
     return None
 
 
-def sync_all(use_browser=True):
+def sync_all(use_browser=True, full_bbox=False):
     manifest_path = REPO / "manifest.json"
     search_index_path = REPO / "search-index.json"
     mcp_index_path = REPO / "mcp-index.json"
@@ -902,6 +918,7 @@ def sync_all(use_browser=True):
     index_entries = []
     search_entries = {}
     metas_by_id = {}
+    series_members = {}
     gray_by_id = {}
     hash_by_id = {}
     to_measure: list[tuple[str, str, dict]] = []
@@ -911,7 +928,12 @@ def sync_all(use_browser=True):
     for icon_id in ordered_ids:
         data = json.loads(meta_files[icon_id].read_text(encoding="utf-8"))
         metas_by_id[icon_id] = data
+        validate_series(icon_id, data, series_members)
         entry = {k: data[k] for k in INDEX_KEYS}
+        if "series" in data:
+            entry["series"] = data["series"]
+            if "illustration" in data:
+                entry["detail"] = data["illustration"]["detail"]
         if "tiling" in data:
             entry["tiling"] = data["tiling"]
         index_entries.append(entry)
@@ -926,7 +948,7 @@ def sync_all(use_browser=True):
         if "illustration" in data:
             validate_illustration(icon_id, data, group)
         issue = geometry_cache_issue(cached_mcp.get(icon_id, {}), sh, gray_txt, group, leaves.get(icon_id), data.get("assembly", {}))
-        if issue:
+        if issue or full_bbox:
             if not use_browser:
                 raise ValueError(f"{icon_id}: {issue}, rerun --sync with Chromium")
             to_measure.append((icon_id, gray_txt, data.get("assembly", {})))
@@ -1007,6 +1029,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
 
     manifest = json.loads((REPO / "manifest.json").read_text(encoding="utf-8"))
     manifest_by_id = {m["id"]: m for m in manifest}
+    series_members = {}
     assert set(manifest_by_id.keys()) == all_icon_ids, "manifest.json vs icons/ mismatch"
 
     search_index = json.loads((REPO / "search-index.json").read_text(encoding="utf-8"))
@@ -1106,7 +1129,12 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
             and len(meta["categories"]) == 1
             and meta["categories"][0] in VALID_CATEGORIES
         ), f"{stem}: categories must be a 1-element list in VALID_CATEGORIES, got {meta['categories']}"
+        validate_series(stem, meta, series_members)
         expected_manifest = {k: meta[k] for k in INDEX_KEYS}
+        if "series" in meta:
+            expected_manifest["series"] = meta["series"]
+            if "illustration" in meta:
+                expected_manifest["detail"] = meta["illustration"]["detail"]
         if "tiling" in meta:
             t = meta["tiling"]
             assert isinstance(t, dict) and set(t.keys()) == {"axis", "step", "span"}, f"{stem}: invalid tiling keys"
@@ -1125,7 +1153,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
         mcp_entry = mcp_by_id[stem]
         sh = svg_short_hash(txt)
         issue = geometry_cache_issue(mcp_entry, sh, txt, top_gs[0], leaves.get(stem), meta.get("assembly", {}))
-        if check_bbox and (full_bbox or not rules_match or (issue and stem not in measured)):
+        if check_bbox and stem not in measured and (full_bbox or not rules_match or issue):
             to_measure.append((stem, txt, meta.get("assembly", {})))
         if issue:
             cache_errors.append(f"{stem}: {issue}")
@@ -1194,5 +1222,5 @@ if __name__ == "__main__":
     browser.add_argument("--no-browser", action="store_true", help="only validate cached geometry in Python")
     browser.add_argument("--full-bbox", action="store_true", help="remeasure all SVGs in Chromium")
     args = ap.parse_args()
-    measured = sync_all(use_browser=not args.no_browser) if args.sync else {}
+    measured = sync_all(use_browser=not args.no_browser, full_bbox=args.full_bbox) if args.sync else {}
     validate(check_bbox=not args.no_browser, full_bbox=args.full_bbox, fresh_measured=measured)

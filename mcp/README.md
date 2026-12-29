@@ -37,9 +37,17 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 | `list_catalog_overview` | Browse categories, tileable strips, composable port families, role tokens or material colors |
 | `validate_mineral_plate_svg` | Validate custom SVGs, compute B2 outlines, preserve exact tokens, map other colors to role tokens or check `provenance` records |
 
+## Natural proportions and plant series
+
+A square 256-unit source preserves editing coordinates. For a standalone element use `render_icon_svg({"id":"mrna-mobile","fit":"bbox"})`. The fitted viewport includes stroke clearance. Omit `fit` for the original canvas. In figures, `data-box` fits the artwork uniformly by default for ordinary objects. Use `data-fit="canvas"` to preserve registered ports. Genomic tracks default to canvas. Recheck positioning after removing parts.
+
+Use `search_icons({"series":"broadleaf-plant","stage":"seedling","detail":"basic"})` and change `stage` to `vegetative` for the later stage. `search_icons({"series":"plant-stress","form":"wilted"})` selects a morphology. Omit the query to browse a series. In `batch_search_icons` the same filters apply to every query. `get_icon_details` lists `series_members` including available stages, forms and detail. Untagged assets remain searchable without these filters.
+
+Try the [plant research template](examples/plant-research.svg) with the rendering example below. The layers have different natural proportions. Colors on the sample matrices identify example assays. Cells carry no measured values.
+
 ## Illustration detail and edits
 
-Use `search_icons({"query":"wingless aphid","detail":"basic"})` for a small isolated insect. Use `batch_search_icons({"queries":["rice plant","open microcentrifuge"],"detail":"detailed"})` for two focal subjects. The optional filter applies to all queries in a batch. Omit it to include untagged assets. A missing filtered match says nothing about the rest of the library. The independent `kind` field describes structure.
+Use `search_icons({"query":"leaf blade","detail":"basic"})` for a small isolated leaf. Use `batch_search_icons({"queries":["rice plant","open microcentrifuge"],"detail":"detailed"})` for two focal subjects. The optional filter applies to all queries in a batch. Omit it to include untagged assets. A missing filtered match says nothing about the rest of the library. The independent `kind` field describes structure.
 
 Search hits for tagged art include `illustration.family`, `illustration.detail`, `illustration.role`, top-level `view` and related views. Request `get_icon_details` for the complete record. Supply a group from `illustration.hide` to `hide_parts` and a direct paint target from `illustration.recolor` to `overrides`. For example, call `render_icon_svg` with the following arguments.
 

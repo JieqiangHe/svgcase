@@ -355,6 +355,14 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
       return result.result.structuredContent;
     };
     assert.equal((await tool('search_icons', { query: '#granum' })).results[0].id, 'chloroplast');
+    const seedling = await tool('search_icons', { series: 'broadleaf-plant', stage: 'seedling', detail: 'detailed' });
+    assert.deepEqual(seedling.results.map(item => item.id), ['plant-seedling-detailed']);
+    const transcript = await tool('render_icon_svg', { id: 'mrna-mobile', fit: 'bbox' });
+    assert.equal(transcript.viewBox, '18 104 220 49');
+    const research = await tool('batch_search_icons', { queries: ['多组学整合', 'RNA 结合蛋白', 'deep learning'] });
+    assert.equal(research.results_by_query['多组学整合'].hits[0].id, 'multiomics-integration');
+    assert.equal(research.results_by_query['RNA 结合蛋白'].hits[0].id, 'rna-binding-rrm');
+    assert.equal(research.results_by_query['deep learning'].hits[0].id, 'neural-network-deep');
     const batch = await tool('batch_search_icons', { queries: ['CAX1', 'RNA-seq'] });
     assert.equal(batch.results_by_query['RNA-seq'].hits[0].id, 'strand-specific-rnaseq');
     assert.equal(batch.missing_guidance[0].archetype.id, batch.results_by_query.CAX1.missing_guidance.archetype.id);
@@ -1119,13 +1127,15 @@ test('Chinese archetype queries carry usage roles in single and batch results', 
   }
 });
 
-test('ai-ml category exposes 60 schematic icons with EN/ZH search and exclusion support', async () => {
+test('ai-ml category exposes its schematic icons with EN/ZH search and exclusion support', async () => {
   const overview = (await server.callTool('list_catalog_overview', { section: 'categories' })).structuredContent;
   assert.equal(overview.categories.length, 9);
   const aiCat = overview.categories.find(c => c.slug === 'ai-ml');
   assert.ok(aiCat);
   assert.equal(aiCat.label, 'AI & Machine Learning');
-  assert.equal(aiCat.count, 60);
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
+  assert.equal(aiCat.count, manifest.filter(item => item.categories[0] === 'ai-ml').length);
+  assert.ok(aiCat.count >= 61);
 
   const zhCases = [
     ['多层感知机', 'mlp-feedforward-network'],
