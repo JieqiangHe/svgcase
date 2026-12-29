@@ -20,6 +20,10 @@ The [Nature research figure guide](https://research-figure-guide.nature.com/figu
 | Omics charts | The intended comparison, legible axes and documented data | Placeholder values presented as measurements |
 | AI and ML | Inputs, transforms, outputs and direction of information | A generic motif that obscures how the model is used |
 
+### Botanical junctions
+
+Inspect the Basic and Detailed drawings at 4× or larger in both editions. Follow each contour through the node. A visible petiole should meet the stem smoothly. A hidden end should extend under the organ in front of it. Look for short flat caps, crossed outlines and slivers of background. Check that each fine root tapers away from a thicker parent. Hide a leaf on each side in turn and inspect the exposed stem. Hide the shoot and check for leftover leaf parts. Restore the complete plant and check it again at 256 and 64 px.
+
 ### Two briefs
 
 - **Small subject.** Place a seedling at a width of 12 mm. Compare it with the vegetative stage at the same level of detail. Can a reader identify the cotyledons? Hide the roots and check the remaining shoot at the same scale.

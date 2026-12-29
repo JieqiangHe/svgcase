@@ -44,6 +44,7 @@ test('the drawing prompt carries the brief, scientific constraints and canonical
   assert.ok(text.includes(brief));
   assert.match(text, /genotype/i);
   assert.match(text, /continuous leaf surface/i);
+  assert.match(text, /shared tangent/i);
   assert.match(text, /recess the stalk and calyx/i);
   assert.match(text, /seat before placing/i);
   const sample = await loader.getGraySvg('leaf-blade-basic');
@@ -63,6 +64,8 @@ test('a weak match on the host or color does not supply the wrong organism', asy
     assert.match(rows[q].missing_guidance.custom_mineral_plate.note, pattern);
   }
   const noDocs = createSvgcaseMcpServer({ ...loader, getDoc: async () => null });
+  const seedling = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'seedling' });
+  assert.match(seedling.messages[0].content.text, /intact stem/i);
   const prompt = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'rotary evaporator' });
   assert.match(prompt.messages[0].content.text, /hinge/i);
   const composition = await server.getPrompt('compose_scientific_figure', { topic: 'sample inspection' });
@@ -203,6 +206,38 @@ test('paired illustrations expose compact discovery data and working edit target
         assert.ok(!result.svg.includes('id="' + part + '"'));
       }
     }
+  }
+});
+
+test('hiding a leaf removes its entire junction and preserves the opposite leaf and stem', async () => {
+  for (const detail of levels) for (const stage of ['seedling', 'whole', 'flowering', 'fruiting']) {
+    const id = `plant-${stage}-${detail}`;
+    const args = { id, edition: 'mono' };
+    const { svg } = await call('render_icon_svg', args);
+    const stem = svg.match(/<path id="stem"[^>]*>/)?.[0];
+    assert.ok(stem, id);
+    const pairs = stage === 'seedling' ? ['cotyledon', 'upper'] : ['upper', 'lower', 'rear'];
+    for (const pair of pairs) for (const side of ['left', 'right']) {
+      const key = pair + '-' + side;
+      const group = pair === 'cotyledon' ? key : 'leaf-' + key;
+      const opposite = pair + (side === 'left' ? '-right' : '-left');
+      const edited = await call('render_icon_svg', { ...args, hide_parts: [group] });
+      for (const part of ['blade', 'petiole', 'channel', 'midrib']) {
+        assert.ok(svg.includes(`id="${key}-${part}"`), id + ' ' + key);
+        assert.ok(!edited.svg.includes(`id="${key}-${part}"`), id + ' ' + key);
+        assert.ok(edited.svg.includes(`id="${opposite}-${part}"`), id + ' ' + opposite);
+      }
+      assert.ok(edited.svg.includes(stem), id);
+    }
+  }
+});
+
+test('hiding a seedling shoot leaves only the root system', async () => {
+  for (const detail of levels) for (const plant of ['cucumber', 'watermelon', 'carrot', 'strawberry']) {
+    const id = `${plant}-seedling-${detail}`;
+    const { svg } = await call('render_icon_svg', { id, hide_parts: ['shoot'] });
+    assert.ok(svg.includes('id="primary-root"'), id);
+    assert.doesNotMatch(svg, /id="(?:hypocotyl|cotyledon-|leaf-petiole|first-leaf|true-leaf)/, id);
   }
 });
 
