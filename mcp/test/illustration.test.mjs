@@ -66,6 +66,10 @@ test('a weak match on the host or color does not supply the wrong organism', asy
   const noDocs = createSvgcaseMcpServer({ ...loader, getDoc: async () => null });
   const seedling = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'seedling' });
   assert.match(seedling.messages[0].content.text, /intact stem/i);
+  for (const entity of ['germinating seed', '玉米萌发']) {
+    const sprout = await noDocs.getPrompt('draw_mineral_plate_element', { entity });
+    assert.match(sprout.messages[0].content.text, /pole of emergence/i);
+  }
   const prompt = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'rotary evaporator' });
   assert.match(prompt.messages[0].content.text, /hinge/i);
   const composition = await server.getPrompt('compose_scientific_figure', { topic: 'sample inspection' });
@@ -104,7 +108,7 @@ test('apple peel variants replace all dependent pigments while retaining wood an
 
 test('material colors survive harmonization and both editions validate', async () => {
   const { tokens, materials } = await call('list_catalog_overview', { section: 'mineral_tokens' });
-  assert.ok(tokens.green && materials.foliage && materials.steel);
+  assert.ok(tokens.green && materials.foliage && materials.fern && materials.steel);
   const colors = Object.values(materials).flat().map(t => t.fill);
   const snap = await call('validate_mineral_plate_svg', { mode: 'snap_tokens', colors });
   assert.deepEqual(snap.results.map(t => t.token), colors);
@@ -343,6 +347,28 @@ test('each plant stage has reciprocal Basic and Detailed entries with biology an
       }
       const drawings = await Promise.all(pair.map(async x => (await loader.getGraySvg(x.id)).replace(x.id, '')));
       assert.notEqual(drawings[0], drawings[1], id + ' ' + stage);
+    }
+  }
+});
+
+test('germination preserves the dispersal unit and editable emergence site at both levels', async () => {
+  for (const [query, family, organ, growth] of [
+    ['拟南芥萌发', 'arabidopsis', 'seed-coat', 'radicle'],
+    ['本氏烟草萌发', 'nicotiana', 'seed-coat', 'radicle'],
+    ['玉米发芽', 'maize', 'grain-body', 'coleoptile'],
+    ['胡萝卜萌发', 'carrot', 'covering', 'axis'],
+    ['草莓萌发', 'strawberry', 'covering', 'axis']
+  ]) {
+    const { results } = await call('search_icons', { query });
+    assert.deepEqual(results.map(x => x.id), levels.map(level => family + '-germination-' + level));
+    for (const { id } of results) {
+      const meta = await loader.getMeta(id);
+      assert.ok(meta.description.parts[organ] && meta.description.parts[growth], id);
+      const { svg, matched_parts } = await call('render_icon_svg', {
+        id, edition: 'color', overrides: { [organ]: '#123456', [growth]: '#789abc' }
+      });
+      for (const part of [organ, growth]) assert.ok(matched_parts.includes(part), id);
+      assert.ok(svg.includes('#123456') && svg.includes('#789abc'), id);
     }
   }
 });

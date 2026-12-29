@@ -17,27 +17,34 @@
     "mango sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a broad flattened kernel. A short shoot emerges beside it.",
+    "biology": "Two broad cotyledons surround the developing axis of a mango kernel. The radicle turns downward and a bronze shoot emerges above the split.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "plumule": "Remove the emerging shoot and its folded tip.",
-      "shoot-axis": "Recolor the emerging shoot.",
-      "seed-body": "Recolor the outer surface of the mango kernel."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "plumule": "Hide the shoot together with the folded leaves.",
+      "shoot-axis": "Recolor the axis beneath the folded leaves.",
+      "seed-body": "Near cotyledon of the exposed mango kernel.",
+      "shoot-scale-blade": "Smaller folded blade beside the shoot tip.",
+      "folded-shoot-blade": "Larger blade at the tip of the emerging shoot.",
+      "far-cotyledon": "Cotyledon behind the upper rim of the kernel."
     },
-    "scope": "Enlarged side view of a germinating mango kernel. The fibrous outer stone is omitted. Timing and germination conditions are unspecified."
+    "scope": "One axis is shown with the fibrous outer stone removed. The view does not specify embryo number."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering. Young blades differ in tone from the emerging axis.",
       "fills": {
-        "primary-root": "#d4c2a3",
-        "shoot-axis": "#b3c78b",
+        "primary-root": "#faf0d3",
+        "shoot-axis": "#c8867e",
+        "shoot-scale-blade": "#c89c7e",
+        "shoot-scale-midrib": "#f6d6b4",
         "folded-shoot-blade": "#c8867e",
-        "folded-shoot-midrib": "#eaf1d7",
-        "seed-body": "#eace89"
+        "folded-shoot-midrib": "#e3caba",
+        "far-cotyledon": "#b3c78b",
+        "seed-body": "#e7dab6",
+        "cotyledon-edge": "#b3c78b"
       }
     }
   ],
@@ -58,7 +65,10 @@
     "recolor": [
       "primary-root",
       "shoot-axis",
-      "seed-body"
+      "seed-body",
+      "shoot-scale-blade",
+      "folded-shoot-blade",
+      "far-cotyledon"
     ]
   },
   "series": {

@@ -17,23 +17,29 @@
     "grape sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a pip with a short beak.",
+    "biology": "Two elongated hollows flank the midline of the grape pip. The root grows out of the narrowed beak.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "seed-body": "Recolor the outer surface of the grape pip."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "seed-body": "Hard brown seed coat around the two ventral hollows.",
+      "seed-surface": "The hollow to the left of the raphe.",
+      "second-furrow": "The hollow to the right of the raphe.",
+      "seed-ridge": "Raphe running between the paired depressions."
     },
-    "scope": "Enlarged side view of a germinating grape pip. Timing and germination conditions are unspecified."
+    "scope": "The ventral face is visible in this view of an intact germinating pip."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering.",
       "fills": {
-        "primary-root": "#d4c2a3",
-        "seed-body": "#a0825d",
-        "seed-surface": "#6e5638"
+        "primary-root": "#f7f2e3",
+        "seed-body": "#d4c2a3",
+        "seed-surface": "#a0825d",
+        "second-furrow": "#a0825d",
+        "seed-ridge": "#cdb779",
+        "beak-rim": "#e7dab6"
       }
     }
   ],
@@ -52,7 +58,10 @@
     ],
     "recolor": [
       "primary-root",
-      "seed-body"
+      "seed-body",
+      "seed-surface",
+      "second-furrow",
+      "seed-ridge"
     ]
   },
   "series": {

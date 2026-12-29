@@ -39,6 +39,10 @@ Pick the few landmarks that distinguish the subject from its closest look-alike.
 - **Sections and molecules.** Place the functional interface first. Keep subunits countable where the count matters. Show the path of a strand, channel or fold. Use the fixed ports in DESIGN.md. Distinguish a section from an external view, a schematic protein from a resolved structure and an annotation from a chemical bond.
 - **Charts and computational diagrams.** Preserve the operation, direction and data relationships. Use one visual encoding per variable across panels. Distinguish matched sample rows from feature columns. Separate measured phenotypes from predicted traits. Reserve quantitative colors and accuracy values for real data. Keep schematic examples clearly identified.
 
+For germination, check the shape of the actual seed, grain or fruit and the site of root or shoot emergence. Sketch its silhouette and growth direction before drawing the opening. Carry the radicle smoothly between curved margins to a rounded taper. Leave the tip free of root hairs. Show the coleoptile only when present. Keep relief such as a hilum or groove subordinate to the opening. Omit enlarged cell networks and decorative cracks from whole seeds.
+
+At each join, follow both edges through the turn. Round an exposed shoulder and place a hidden end fully behind the nearer part. Narrow the dark face at a fold and lighten it until the boundary between organs is the stronger cue. Inspect the silhouette with the shaded surface hidden.
+
 ## Set emphasis at the actual size
 
 - **Basic** is for repeated symbols and small placements. Redraw small contours, widen useful gaps and suppress secondary texture. Retain the distinguishing anatomy and state. Check at 64 px and the requested placement size.

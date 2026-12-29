@@ -17,25 +17,36 @@
     "pear sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a pear pip with a narrow pointed end.",
+    "biology": "A short ivory radicle extends from the narrow end of a flattened, obovate pear seed.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "seed-body": "Recolor the outer surface of the pear pip."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "seed-body": "Brown coat over the broad part of the pip.",
+      "root-cap": "Rounded end of the emerging root.",
+      "testa-flap": "Lifted margin of the seed coat.",
+      "seed-ridge": "A narrow ridge follows the curve of the seed covering.",
+      "seed-keeled-edge": "A shallow turn near the edge of the coat.",
+      "seed-cleft": "Inner margin beside the radicle."
     },
-    "scope": "Enlarged side view of a germinating pear pip. Timing and germination conditions are unspecified."
+    "scope": "An external view of the pip just after the seed coat opens."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering.",
       "fills": {
-        "primary-root": "#d4c2a3",
-        "root-axis": "#efe6d6",
-        "seed-body": "#6e5638",
+        "primary-root": "#faf0d3",
+        "root-axis": "#e7dab6",
+        "root-cap": "#e7dab6",
+        "seed-body": "#c89c7e",
+        "seed-cleft": "#a0825d",
+        "opening": "#e7dab6",
+        "testa-flap": "#c89c7e",
+        "testa-edge": "#a0825d",
         "seed-surface": "#a0825d",
-        "seed-ridge": "#a0825d"
+        "seed-ridge": "#e3caba",
+        "seed-keeled-edge": "#cdb779"
       }
     }
   ],
@@ -54,7 +65,10 @@
     ],
     "recolor": [
       "primary-root",
-      "seed-body"
+      "seed-body",
+      "root-cap",
+      "testa-flap",
+      "seed-ridge"
     ]
   },
   "series": {

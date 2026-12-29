@@ -17,26 +17,41 @@
     "peach sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from an elongated stone with an opening along the suture. A short shoot emerges beside it.",
+    "biology": "The peach stone is split at one end. A stout primary root descends below the deeply pitted shell, beside a shoot with narrow unfolding leaves.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "plumule": "Remove the emerging shoot and its folded tip.",
-      "shoot-axis": "Recolor the emerging shoot.",
-      "seed-body": "Recolor the outer surface of the peach stone."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "plumule": "Hide the shoot together with the folded leaves.",
+      "shoot-axis": "Recolor the axis beneath the folded leaves.",
+      "seed-body": "Outer wall of the peach stone.",
+      "root-cap": "Rounded end of the emerging root.",
+      "shoot-scale-blade": "Smaller folded blade beside the shoot tip.",
+      "folded-shoot-blade": "Larger blade at the tip of the emerging shoot.",
+      "pit-1": "One of the elongated pits in the endocarp.",
+      "seed-ridge": "Raised seam along the stone."
     },
-    "scope": "Enlarged side view of a germinating peach stone. Timing and germination conditions are unspecified."
+    "scope": "The ridged covering is the woody endocarp of the fruit. The kernel remains inside."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering. Young blades differ in tone from the emerging axis.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#e7dab6",
         "root-axis": "#efe6d6",
+        "root-cap": "#f7f2e3",
         "shoot-axis": "#b3c78b",
-        "folded-shoot-blade": "#aecb9d",
+        "shoot-ridge": "#759963",
+        "shoot-scale-blade": "#75a380",
+        "shoot-scale-turn": "#759963",
+        "shoot-scale-midrib": "#aecb9d",
+        "shoot-scale-vein-1": "#aecb9d",
+        "shoot-scale-vein-2": "#aecb9d",
+        "shoot-scale-vein-3": "#aecb9d",
+        "shoot-scale-vein-4": "#aecb9d",
+        "folded-shoot-blade": "#b3c78b",
+        "folded-shoot-turn": "#aecb9d",
         "folded-shoot-midrib": "#e2e8ca",
         "folded-shoot-vein-1": "#e2e8ca",
         "folded-shoot-vein-2": "#e2e8ca",
@@ -44,21 +59,21 @@
         "folded-shoot-vein-4": "#e2e8ca",
         "folded-shoot-vein-5": "#e2e8ca",
         "folded-shoot-vein-6": "#e2e8ca",
-        "shoot-scale-blade": "#759963",
-        "shoot-scale-midrib": "#eaf1d7",
-        "shoot-scale-vein-1": "#eaf1d7",
-        "shoot-scale-vein-2": "#eaf1d7",
-        "shoot-scale-vein-3": "#eaf1d7",
-        "shoot-scale-vein-4": "#eaf1d7",
         "seed-body": "#a0825d",
-        "seed-surface": "#d4c2a3",
+        "stone-opening": "#e7dab6",
+        "stone-lip": "#c89c7e",
+        "seed-surface": "#6e5638",
+        "furrow": "#886639",
         "seed-ridge": "#d4c2a3",
+        "crest": "#c89c7e",
         "pit-1": "#6e5638",
         "pit-2": "#6e5638",
         "pit-3": "#6e5638",
         "pit-4": "#6e5638",
         "pit-5": "#6e5638",
-        "pit-6": "#6e5638"
+        "pit-6": "#6e5638",
+        "furrow-lip": "#c89c7e",
+        "basal-groove": "#886639"
       }
     }
   ],
@@ -79,7 +94,12 @@
     "recolor": [
       "primary-root",
       "shoot-axis",
-      "seed-body"
+      "seed-body",
+      "root-cap",
+      "shoot-scale-blade",
+      "folded-shoot-blade",
+      "pit-1",
+      "seed-ridge"
     ]
   },
   "series": {

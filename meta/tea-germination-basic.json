@@ -17,27 +17,35 @@
     "tea sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a nearly spherical seed. A short shoot emerges beside it.",
+    "biology": "The rounded seed of tea (Camellia sinensis) has opened on one side. The primary root descends and a young shoot with folded leaves rises from the same region.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "plumule": "Remove the emerging shoot and its folded tip.",
-      "shoot-axis": "Recolor the emerging shoot.",
-      "seed-body": "Recolor the outer surface of the tea seed."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "plumule": "Hide the shoot together with the folded leaves.",
+      "shoot-axis": "Recolor the axis beneath the folded leaves.",
+      "seed-body": "Rounded outer coat of the tea seed.",
+      "shoot-scale-blade": "Smaller folded blade beside the shoot tip.",
+      "folded-shoot-blade": "Larger blade at the tip of the emerging shoot.",
+      "testa-flap": "Lifted margin of the seed coat.",
+      "coat-opening": "Pale tissue visible at the short opening in the seed coat."
     },
-    "scope": "Enlarged side view of a germinating tea seed. Timing and germination conditions are unspecified."
+    "scope": "A germinating tea seed shown without the capsule. The cotyledons remain within the seed coat."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering. Young blades differ in tone from the emerging axis.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#e7dab6",
         "shoot-axis": "#b3c78b",
-        "folded-shoot-blade": "#aecb9d",
-        "folded-shoot-midrib": "#e2e8ca",
-        "seed-body": "#a0825d"
+        "shoot-scale-blade": "#b3c78b",
+        "shoot-scale-midrib": "#e2e8ca",
+        "folded-shoot-blade": "#75a380",
+        "folded-shoot-midrib": "#aecb9d",
+        "seed-body": "#a0825d",
+        "coat-opening": "#e7dab6",
+        "testa-flap": "#a0825d"
       }
     }
   ],
@@ -58,7 +66,10 @@
     "recolor": [
       "primary-root",
       "shoot-axis",
-      "seed-body"
+      "seed-body",
+      "shoot-scale-blade",
+      "folded-shoot-blade",
+      "testa-flap"
     ]
   },
   "series": {

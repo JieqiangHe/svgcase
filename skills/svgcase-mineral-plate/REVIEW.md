@@ -24,6 +24,8 @@ The [Nature research figure guide](https://research-figure-guide.nature.com/figu
 
 Inspect the Basic and Detailed drawings at 4× or larger in both editions. Follow each contour through the node. A visible petiole should meet the stem smoothly. A hidden end should extend under the organ in front of it. Look for short flat caps, crossed outlines and slivers of background. Check that each fine root tapers away from a thicker parent. Hide a leaf on each side in turn and inspect the exposed stem. Hide the shoot and check for leftover leaf parts. Restore the complete plant and check it again at 256 and 64 px.
 
+For a revision, present the previous drawing on the left and the revision on the right. Start with the entire object and offer a close view centered on the same anatomical landmark in each drawing. Keep Basic and Detailed available at either scale. Let the reader move to the next or previous pair without answering a form. For germination, inspect the narrow point where a root or shoot leaves its covering. Check for hard caps, dark wedges, false cracks and texture drawn at the wrong magnification. For tissue shading, verify that a shallow fold is quieter than the edge separating two organs.
+
 ### Two briefs
 
 - **Small subject.** Place a seedling at a width of 12 mm. Compare it with the vegetative stage at the same level of detail. Can a reader identify the cotyledons? Hide the roots and check the remaining shoot at the same scale.

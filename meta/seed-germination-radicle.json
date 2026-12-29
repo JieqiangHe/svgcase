@@ -1,6 +1,6 @@
 {
   "id": "seed-germination-radicle",
-  "name": "Seed Germination (Testa Rupture & Radicle Emergence)",
+  "name": "Germinating Dicot · Exposed Cotyledons and Emerging Shoot",
   "kind": "complex",
   "categories": [
     "plant-anatomy"
@@ -15,48 +15,67 @@
     "gibberellin",
     "aba dormancy",
     "seed coat",
-    "plumule"
+    "plumule",
+    "emerging shoot",
+    "seed coat rupture",
+    "exposed cotyledons",
+    "germinating dicot"
   ],
   "description": {
-    "biology": "Imbibed dicot seed undergoing **germination**: rupture of the warm brown **seed coat (testa)** exposes plump paired **cotyledons** while the positively gravitropic **radicle** (sheathed by its root cap and root hairs) curves downward and veined young **plumule leaves** unfurl upward.",
+    "biology": "A dicot seed shown after radicle emergence. Part of the seed coat has opened, exposing the storage cotyledons. The plumule extends upward and the primary root curves down. Root hairs occur behind the growing tip.",
     "parts": {
-      "seed-coat-testa": "Ruptured protective brown seed coat (testa).",
-      "testa-hilum": "Seed coat hilum scar contour.",
-      "cotyledon-exposed": "Swollen pale nutrient-storing cotyledons visible at the testa split.",
-      "cotyledon-seam": "Cleft separating the paired cotyledons.",
-      "shoot-leaf-left": "Left unfurling young plumule leaf.",
+      "seed-coat-testa": "Remaining testa curving around the two storage cotyledons.",
+      "testa-hilum": "Hilum on the remaining testa.",
+      "cotyledon-exposed": "Exposed faces of the two swollen storage cotyledons.",
+      "cotyledon-seam": "Cleft between the exposed cotyledons.",
+      "shoot-leaf-left": "Unfolding leaf at the tip of the shoot.",
       "leaf-vein-left": "Left plumule midvein.",
-      "shoot-leaf-right": "Right unfurling young plumule leaf.",
+      "shoot-leaf-right": "Second folded leaf of the expanding plumule.",
       "leaf-vein-right": "Right plumule midvein.",
-      "radicle": "Emerging embryonic primary root (radicle) curving downward with gravity.",
+      "radicle": "Primary root extending from the embryonic axis into a rounded growing tip.",
       "radicle-cap": "Protective apical root cap on the emerging radicle.",
-      "radicle-hairs": "Early absorptive root hairs along the radicle elongation zone.",
-      "rh-1": "Radicle hair 1.",
-      "rh-2": "Radicle hair 2.",
-      "rh-3": "Radicle hair 3.",
-      "rh-4": "Radicle hair 4.",
-      "rh-5": "Radicle hair 5.",
-      "rh-6": "Radicle hair 6."
+      "radicle-hairs": "Fine root hairs in the zone of differentiation behind the growing tip.",
+      "rh-1": "Root hair in the differentiation zone behind the tip.",
+      "rh-2": "Root hair in the differentiation zone behind the tip.",
+      "rh-3": "Root hair in the differentiation zone behind the tip.",
+      "rh-4": "Root hair in the differentiation zone behind the tip.",
+      "rh-5": "Root hair in the differentiation zone behind the tip.",
+      "rh-6": "Root hair in the differentiation zone behind the tip.",
+      "radicle-face": "Pale surface of the primary root.",
+      "coat-shoulder": "Upper shoulder of the remaining seed coat.",
+      "cotyledon-margin": "Lower turn of the exposed cotyledon.",
+      "shoot-axis": "Short ascending shoot axis between the cotyledons and the young leaves.",
+      "shoot-margin": "Turn along the outside of the curved shoot."
     },
-    "scope": "Active sprouting stage bridging dormant `seed-arabidopsis-longitudinal` and established `seedling-dicot-light`."
+    "scope": "An enlarged schematic with a retained seed coat and a developing shoot. Use the species series for the earlier stage of radicle emergence and the subsequent seedling."
   },
   "palettes": [
     {
       "id": "mineral-germination",
       "name": "Mineral Germination",
-      "rationale": "Warm earth-brown ruptured testa with ochre hilum, cream cotyledons and radicle, and fresh malachite-green veined plumule leaves.",
+      "rationale": "Warm colors separate the testa and storage tissue. A green shoot contrasts with the continuous cream root.",
       "fills": {
+        "rh-1": "#d4c2a3",
+        "rh-2": "#d4c2a3",
+        "rh-3": "#d4c2a3",
+        "rh-4": "#d4c2a3",
+        "rh-5": "#d4c2a3",
+        "rh-6": "#d4c2a3",
+        "radicle": "#d4c2a3",
+        "radicle-face": "#f7f2e3",
+        "radicle-cap": "#e7dab6",
         "seed-coat-testa": "#a0825d",
+        "coat-shoulder": "#c89c7e",
         "testa-hilum": "#d4c2a3",
-        "cotyledon-exposed": "#f7f2e3",
-        "cotyledon-seam": "#a0825d",
-        "shoot-leaf-left": "#c1dcc9",
-        "leaf-vein-left": "#4b8b5e",
-        "shoot-leaf-right": "#8bbb9a",
-        "leaf-vein-right": "#4b8b5e",
-        "radicle": "#f7f2e3",
-        "radicle-cap": "#d4c2a3",
-        "radicle-hairs": "#6e5638"
+        "cotyledon-exposed": "#faf0d3",
+        "cotyledon-seam": "#cdb779",
+        "cotyledon-margin": "#e7dab6",
+        "shoot-axis": "#b3c78b",
+        "shoot-margin": "#759963",
+        "shoot-leaf-left": "#aecb9d",
+        "leaf-vein-left": "#eaf1d7",
+        "shoot-leaf-right": "#75a380",
+        "leaf-vein-right": "#e2e8ca"
       }
     }
   ],

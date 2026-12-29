@@ -17,25 +17,33 @@
     "coffee sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a green coffee seed with a longitudinal groove.",
+    "biology": "A pale root emerges near one end of a green coffee seed. The lengthwise groove is visible across the flattened face.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "seed-body": "Recolor the outer surface of the coffee seed."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "seed-body": "Green seed body around the central groove.",
+      "root-cap": "Rounded end of the emerging root.",
+      "seed-surface": "Curved groove on the flattened face of the seed.",
+      "seed-ridge": "Inner margin of the longitudinal groove."
     },
-    "scope": "Enlarged side view of a germinating coffee seed. Timing and germination conditions are unspecified."
+    "scope": "An unroasted Arabica seed shown before the cotyledons expand. Outer fruit tissues and parchment are omitted."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#e7dab6",
         "root-axis": "#efe6d6",
+        "root-cap": "#f7f2e3",
         "seed-body": "#b3c78b",
-        "seed-surface": "#759963",
-        "seed-ridge": "#759963"
+        "seed-surface": "#89aa70",
+        "micropylar-rim": "#e7dab6",
+        "seed-ridge": "#759963",
+        "groove-edge": "#e2e8ca",
+        "outer-margin": "#75a380",
+        "seed-film": "#aecb9d"
       }
     }
   ],
@@ -54,7 +62,10 @@
     ],
     "recolor": [
       "primary-root",
-      "seed-body"
+      "seed-body",
+      "root-cap",
+      "seed-surface",
+      "seed-ridge"
     ]
   },
   "series": {

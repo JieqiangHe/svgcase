@@ -121,6 +121,7 @@ Use these additional ramps for natural pigments and instrument materials. A matu
 | Material | Tint | Light | Mid | Deep |
 |---|---|---|---|---|
 | foliage | `#e2e8ca` | `#b3c78b` | `#759963` | `#456b51` |
+| fern | `#e8efd4` | `#b9cc96` | `#89aa70` | `#567b5f` |
 | sage | `#eaf1d7` | `#aecb9d` | `#75a380` | `#47735b` |
 | olive | `#e7efbc` | `#bed971` | `#8da949` | `#536339` |
 | straw | `#faf0d3` | `#eace89` | `#c29b51` | `#886639` |
@@ -263,7 +264,9 @@ Preserve scientifically meaningful counts at both sizes. Reduce representative r
 - **Plasmodesmata**: the plasma membrane runs continuously through them.
 - **Grana**: drawn as side-profile stacks of rounded thylakoid sacs.
 - **Cell walls and histological rings**: packed rounded-polygonal cells or true rounded-corner annular cellular tiles (`A ... Q ...`) with staggered anticlinal walls and `1 px` (`.ink.detail`) internal cell walls (benchmark: `leaf-cross-section`, `root-cross-section-dicot`, `stem-cross-section-dicot`, `phloem-sieve-companion`). Never dartboard spokes, muddy concentric rings, or necklaces of identical circles.
+- **Germination.** Identify the dispersal unit and the pole of emergence. Follow the axis through a short opening between curved margins. Preserve species-specific features such as the grain shoulders or fruit ribs. Keep surface relief quiet. Show cellular patterns in a separate magnified view. A branching line on an intact seed reads as damage.
 - **Organ-scale roots.** Distinguish the root architecture of the subject. Keep the stem and crown connected and follow each visible root from its insertion to a tapering tip. Use stroke-free silhouettes in two depth tones where roots overlap. Reserve root hairs and caps for views where they are meaningful and resolvable. Set shoot-to-root proportions from stage and evidence. Identify abbreviated root systems in metadata.
+- **Tissue boundaries.** Carry the contour smoothly through a visible join or continue it behind the nearer structure. Round the shoulder where a narrow part widens. End a shaded facet along the surface before it can form a false seam. Use fern for a softer shaded plane on a green blade. Keep a small value difference within one tissue and a clear boundary between organs.
 
 - **Whole plants.** Establish the growth axis, node sequence and loading of reproductive branches. Turn each blade around its insertion. Vary the spacing and direction of successive leaves. Give rear and front leaves different values, with narrow folds only where the lamina turns. Keep the whole blade, petiole and veins selectable together. For grasses check that grain-bearing branches meet the rachis, the panicle meets the culm and the flag leaf belongs to the right tiller.
 - **Foliage.** Draw a continuous blade with gently changing curvature. Taper the midrib and let secondary veins fade toward the margin. Preserve diagnostic teeth at a useful scale. Avoid a rigid two-tone split down every leaf. For a drooping panicle inspect the change in direction from the supporting stalk to each hanging cluster and the spaces between clusters.

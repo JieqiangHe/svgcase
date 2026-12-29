@@ -17,30 +17,34 @@
     "apple sprout"
   ],
   "description": {
-    "biology": "A radicle curves down through an opening at the narrow end of a brown apple pip.",
+    "biology": "A radicle emerges between the parted edges of a chestnut brown apple pip and turns down.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "seed-body": "Recolor the outer surface of the apple pip.",
-      "testa-flap": "Recolor the lifted edge of the seed coat."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "seed-body": "Main body of the seed coat.",
+      "testa-flap": "Lifted margin of the seed coat.",
+      "root-cap": "Rounded end of the emerging root.",
+      "seed-ridge": "A narrow ridge follows the curve of the seed covering."
     },
-    "scope": "Enlarged side view of a germinating apple seed before shoot emergence."
+    "scope": "Whole pip at root emergence, before the cotyledons unfold."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#e7dab6",
         "root-axis": "#efe6d6",
-        "root-cap": "#a0825d",
+        "root-cap": "#f7f2e3",
         "seed-body": "#a0825d",
+        "opening": "#e7dab6",
         "testa-flap": "#a0825d",
+        "testa-edge": "#c29b51",
         "seed-surface": "#6e5638",
-        "seed-ridge": "#d4c2a3",
-        "seed-rim": "#d4c2a3",
-        "testa-edge": "#6e5638"
+        "seed-ridge": "#c89c7e",
+        "seed-rim": "#886639",
+        "coat-fold": "#a0825d"
       }
     }
   ],
@@ -60,7 +64,9 @@
     "recolor": [
       "primary-root",
       "seed-body",
-      "testa-flap"
+      "testa-flap",
+      "root-cap",
+      "seed-ridge"
     ]
   },
   "series": {

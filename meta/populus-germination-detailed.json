@@ -17,43 +17,52 @@
     "populus sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a small seed with a cottony tuft.",
+    "biology": "A small, tapered cottonwood seed retains a loose tuft of fibres as the radicle emerges.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
       "seed-hairs": "Remove the seed tuft as one group.",
-      "seed-body": "Recolor the outer surface of the cottonwood seed."
+      "seed-body": "Pale coat of the seed below the silky fibres.",
+      "root-cap": "Rounded end of the emerging root.",
+      "seed-ridge": "A narrow ridge follows the curve of the seed covering."
     },
-    "scope": "Enlarged side view of a germinating cottonwood seed. Timing and germination conditions are unspecified."
+    "scope": "One germinating seed of black cottonwood. Only part of the silky tuft is drawn."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#e7dab6",
         "root-axis": "#efe6d6",
-        "hair-1": "#a0825d",
+        "root-cap": "#f7f2e3",
+        "tuft-left": "#f7f2e3",
+        "tuft-core": "#f7f2e3",
+        "tuft-near": "#f7f2e3",
+        "tuft-bend": "#f7f2e3",
+        "hair-1": "#e7dab6",
         "hair-2": "#d4c2a3",
         "hair-3": "#d4c2a3",
-        "hair-4": "#a0825d",
+        "hair-4": "#e7dab6",
         "hair-5": "#d4c2a3",
         "hair-6": "#d4c2a3",
-        "hair-7": "#a0825d",
+        "hair-7": "#e7dab6",
         "hair-8": "#d4c2a3",
         "hair-9": "#d4c2a3",
-        "hair-10": "#a0825d",
+        "hair-10": "#e7dab6",
         "hair-11": "#d4c2a3",
         "hair-12": "#d4c2a3",
-        "hair-13": "#a0825d",
+        "hair-13": "#e7dab6",
         "hair-14": "#d4c2a3",
         "hair-15": "#d4c2a3",
-        "hair-16": "#a0825d",
+        "hair-16": "#e7dab6",
         "hair-17": "#d4c2a3",
         "seed-body": "#eace89",
+        "seed-lip": "#e7dab6",
         "seed-surface": "#c29b51",
-        "seed-ridge": "#c29b51"
+        "seed-ridge": "#cdb779",
+        "attachment": "#c29b51"
       }
     }
   ],
@@ -73,7 +82,9 @@
     ],
     "recolor": [
       "primary-root",
-      "seed-body"
+      "seed-body",
+      "root-cap",
+      "seed-ridge"
     ]
   },
   "series": {

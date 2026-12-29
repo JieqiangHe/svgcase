@@ -17,42 +17,55 @@
     "lychee sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from an oblong brown seed with a pale scar. A short shoot emerges beside it.",
+    "biology": "A reddish young shoot and the radicle diverge at the pale scar on a dark lychee seed.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "plumule": "Remove the emerging shoot and its folded tip.",
-      "shoot-axis": "Recolor the emerging shoot.",
-      "seed-body": "Recolor the outer surface of the lychee seed."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "plumule": "Hide the shoot together with the folded leaves.",
+      "shoot-axis": "Recolor the axis beneath the folded leaves.",
+      "seed-body": "Brown seed coat around the pale attachment scar.",
+      "root-cap": "Rounded end of the emerging root.",
+      "shoot-scale-blade": "Smaller folded blade beside the shoot tip.",
+      "folded-shoot-blade": "Larger blade at the tip of the emerging shoot.",
+      "hilum": "The hilum marks the attachment of the seed.",
+      "seed-ridge": "Contour of the seed coat beside the scar."
     },
-    "scope": "Enlarged side view of a germinating lychee seed. Timing and germination conditions are unspecified."
+    "scope": "External view of the germinating seed after removal of the fleshy aril."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering. Young blades differ in tone from the emerging axis.",
       "fills": {
-        "primary-root": "#d4c2a3",
-        "root-axis": "#efe6d6",
-        "shoot-axis": "#b3c78b",
-        "folded-shoot-blade": "#c8867e",
-        "folded-shoot-midrib": "#eaf1d7",
-        "folded-shoot-vein-1": "#eaf1d7",
-        "folded-shoot-vein-2": "#eaf1d7",
-        "folded-shoot-vein-3": "#eaf1d7",
-        "folded-shoot-vein-4": "#eaf1d7",
-        "folded-shoot-vein-5": "#eaf1d7",
-        "folded-shoot-vein-6": "#eaf1d7",
-        "shoot-scale-blade": "#759963",
-        "shoot-scale-midrib": "#eaf1d7",
-        "shoot-scale-vein-1": "#eaf1d7",
-        "shoot-scale-vein-2": "#eaf1d7",
-        "shoot-scale-vein-3": "#eaf1d7",
-        "shoot-scale-vein-4": "#eaf1d7",
-        "seed-body": "#6e5638",
-        "seed-surface": "#d4c2a3",
-        "seed-ridge": "#d4c2a3"
+        "primary-root": "#faf0d3",
+        "root-axis": "#e7dab6",
+        "root-cap": "#e7dab6",
+        "shoot-axis": "#c89c7e",
+        "shoot-ridge": "#e3caba",
+        "shoot-scale-blade": "#c8867e",
+        "shoot-scale-turn": "#c89c7e",
+        "shoot-scale-midrib": "#e3caba",
+        "shoot-scale-vein-1": "#e3caba",
+        "shoot-scale-vein-2": "#e3caba",
+        "shoot-scale-vein-3": "#e3caba",
+        "shoot-scale-vein-4": "#e3caba",
+        "folded-shoot-blade": "#c89c7e",
+        "folded-shoot-turn": "#e39978",
+        "folded-shoot-midrib": "#e3caba",
+        "folded-shoot-vein-1": "#e3caba",
+        "folded-shoot-vein-2": "#e3caba",
+        "folded-shoot-vein-3": "#e3caba",
+        "folded-shoot-vein-4": "#e3caba",
+        "folded-shoot-vein-5": "#e3caba",
+        "folded-shoot-vein-6": "#e3caba",
+        "seed-body": "#a0825d",
+        "seed-surface": "#886639",
+        "hilum": "#d4c2a3",
+        "opening": "#e7dab6",
+        "seed-ridge": "#c89c7e",
+        "hilum-edge": "#cdb779",
+        "coat-fold": "#6e5638"
       }
     }
   ],
@@ -73,7 +86,12 @@
     "recolor": [
       "primary-root",
       "shoot-axis",
-      "seed-body"
+      "seed-body",
+      "root-cap",
+      "shoot-scale-blade",
+      "folded-shoot-blade",
+      "hilum",
+      "seed-ridge"
     ]
   },
   "series": {

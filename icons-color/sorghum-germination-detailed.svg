@@ -11,33 +11,43 @@
     .c1 { fill:#c89c7e }
     .c2 { fill:#a0825d }
     .c3 { fill:#e3caba }
-    .c4 { fill:#faf0d3 }
-    .c5 { fill:#c29b51 }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#efe6d6 }
     .c6 { fill:#d4c2a3 }
-    .c7 { fill:#efe6d6 }
-    .c8 { fill:#b3c78b }
+    .c7 { fill:#b3c78b }
+    .c8 { fill:#e2e8ca }
     .c9 { fill:#759963 }
-    .c10 { fill:#e2e8ca }
+    .c10 { fill:#f7f2e3 }
     .c1.ink { stroke:#663e23 }
-    .c6.ink { stroke:#72582b }
-    .c8.ink { stroke:#516628 }
+    .c5.ink { stroke:#8d692b }
+    .c7.ink { stroke:#516628 }
+    .c10.ink { stroke:#987a1f }
   </style>
   <g id="sorghum-germination-detailed">
     <g id="grain">
-      <path id="grain-body" class="c1 ink detail" d="M96 149C78 129 78 92 101 82C127 70 163 82 171 107C181 137 154 164 121 161Q105 160 96 149Z" />
-      <path id="grain-flank" class="c2" d="M93 142C116 170 160 144 171 108C180 138 154 165 121 161Q105 160 93 142Z" />
-      <path id="surface-1" class="c3" d="M96 126Q102 99 123 105C149 113 138 141 114 153Q100 147 96 126Z" />
-      <path id="surface-2" class="c4" d="M113 92Q134 84 150 98Q133 88 113 92Z" />
-      <path id="surface-3" class="c5" d="M115 142Q131 128 132 117Q133 134 115 142Z" />
+      <path id="grain-body" class="c1 ink detail" d="M62 123C60 98 77 75 103 75C121 75 128 77 138 86C149 96 150 105 149 118C148 130 150 138 141 147C135 154 127 159 117 161C106 163 101 159 93 157C74 152 63 140 62 123Z" />
+      <path id="grain-flank" class="c2" d="M74 145C81 149 99 147 106 143C110 147 119 153 129 156C110 164 87 157 74 145Z" />
+      <path id="surface-1" class="c3" d="M105 151C99 145 99 139 101 131C104 118 106 102 124 96C138 91 145 101 147 113C149 126 147 139 140 147Q130 156 117 157Q110 156 105 151Z" />
+      <g id="kernel-features">
+        <path id="germ-fold" class="c4" d="M109 144C104 138 114 119 117 118C114 131 117 142 131 151Q116 153 109 144Z" />
+        <path id="germ-ridge" class="c2" d="M107 146Q101 132 119 110Q103 131 107 146Z" />
+        <path id="remnant" class="c2" d="M83 93Q93 89 102 82Q96 89 83 93Z" />
+        <path id="pericarp-crease" class="c2" d="M75 122Q76 139 93 147Q75 142 75 122Z" />
+        <path id="surface-2" class="c2" d="M100 129C97 107 115 93 126 95C114 96 101 110 100 129Z" />
+        <path id="surface-3" class="c3" d="M65 115C65 99 81 81 98 79C82 86 78 91 74 102Q69 119 65 122Z" />
+        <path id="basal-scar" class="c2" d="M103 158Q113 154 129 156Q115 163 103 158Z" />
+      </g>
     </g>
     <g id="roots">
-      <path id="radicle" class="c6 ink detail" d="M101.6 148.6C91.3 173.3 127.6 192.2 108.8 213.1 102.9 221.5 106.9 228.8 112.6 233.4L113.4 232.6C109.1 227.2 107.1 222.5 113.2 216.9 134.4 189.8 98.7 168.7 110.4 153.4Z" />
-      <path id="root-flank" class="c7" d="M104.8 150.3C94 171.6 130.1 191.3 110.4 214.5 104.5 221.9 107.8 228.2 112.9 233.1L113.1 232.9C108.2 227.8 105.5 222.1 111.6 215.5 131.9 190.7 96 170.4 107.2 151.7Z" />
+      <path id="radicle" class="c5 ink detail" d="M131 135C142 150 153 152 155 164C158 182 140 195 144 212Q146 221 138 234C149 225 147 216 148 210C150 196 164 182 162 163C161 149 144 144 138 132Z" />
+      <path id="root-flank" class="c6" d="M140 140C150 149 161 156 159 169C157 181 149 192 146 200C149 190 156 180 157 168C158 156 147 149 140 140Z" />
     </g>
     <g id="shoot">
-      <path id="coleoptile" class="c8 ink detail" d="M103 157C75 147 70 122 71 96C72 70 64 49 72 23C78 58 88 65 86 92C84 117 90 128 115 141Q117 151 103 157Z" />
-      <path id="coleoptile-ridge" class="c9" d="M91 140Q71 114 80 82Q76 115 91 140Z" />
-      <path id="coleoptile-base" class="c10" d="M89 145Q96 146 103 137Q106 142 114 143Q112 151 103 155Q95 153 89 145Z" />
+      <path id="coleoptile" class="c7 ink detail" d="M126 131C127 123 140 120 148 117C160 112 170 96 170 78C170 62 159 39 162 22C172 34 185 53 186 77C188 106 172 131 138 138Q123 141 126 131Z" />
+      <path id="coleoptile-base" class="c8" d="M127 131C129 124 141 121 156 114Q153 117 146 122Q162 118 173 99C166 119 149 134 136 137Q125 139 127 131Z" />
+      <path id="coleoptile-ridge" class="c9" d="M162 119C184 97 178 65 168 38C181 66 187 97 162 119Z" />
+      <path id="sheath-fold" class="c8" d="M169 101Q178 81 170 53Q181 81 169 101Z" />
     </g>
+    <path id="coleorhiza" class="c10 ink detail" d="M121 139C118 134 119 126 127 118C127 128 135 131 142 134Q146 139 147 144C144 140 140 143 138 146Q126 147 121 139Z" />
   </g>
 </svg>

@@ -8,46 +8,56 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#eace89 }
-    .c2 { fill:#c29b51 }
-    .c3 { fill:#f7f2e3 }
-    .c4 { fill:#faf0d3 }
-    .c5 { fill:#a0825d }
-    .c6 { fill:#d4c2a3 }
-    .c7 { fill:#efe6d6 }
-    .c8 { fill:#b3c78b }
-    .c9 { fill:#759963 }
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#d4c2a3 }
+    .c3 { fill:#a0825d }
+    .c4 { fill:#eace89 }
+    .c5 { fill:#e7dab6 }
+    .c6 { fill:#c29b51 }
+    .c7 { fill:#faf0d3 }
+    .c8 { fill:#f7f2e3 }
+    .c9 { fill:#aecb9d }
     .c10 { fill:#e2e8ca }
-    .c1.ink { stroke:#8e690e }
-    .c6.ink { stroke:#72582b }
-    .c8.ink { stroke:#516628 }
+    .c11 { fill:#759963 }
+    .c1.ink { stroke:#8d692b }
+    .c4.ink { stroke:#8e690e }
+    .c9.ink { stroke:#44692e }
   </style>
   <g id="wheat-germination-detailed">
-    <g id="grain">
-      <path id="grain-body" class="c1 ink detail" d="M80 128C82 107 119 89 154 90C179 91 195 105 188 123C179 146 133 159 99 148Q82 144 80 128Z" />
-      <path id="grain-flank" class="c2" d="M87 140Q122 151 161 136Q183 127 188 113C195 138 135 163 95 146Z" />
-      <path id="surface-1" class="c3" d="M89 130Q137 124 185 106Q160 121 93 134Z" />
-      <path id="surface-2" class="c4" d="M97 114Q141 90 172 100Q140 95 97 114Z" />
-      <path id="surface-3" class="c2" d="M82 137Q94 121 111 136Q100 151 82 137Z" />
-      <path id="brush-1" class="c5" d="M185.5 115.5C191.3 109.3 191.1 108.2 196 106C190.9 107.8 190.7 108.7 184.5 114.5Z" />
-      <path id="brush-2" class="c5" d="M184.5 113.5C191.3 108.3 191.1 107.2 195.5 104.6C190.9 106.8 190.7 107.7 183.8 112.5Z" />
-      <path id="brush-3" class="c5" d="M183.6 111.6C191.2 107.4 191.1 106.2 195 103.2C190.9 105.8 190.8 106.6 183 110.4Z" />
-      <path id="brush-4" class="c5" d="M182.7 109.6C191.2 106.4 191.2 105.1 194.5 101.8C190.8 104.9 190.8 105.6 182.2 108.4Z" />
-      <path id="brush-5" class="c5" d="M181.7 107.6C191.1 105.4 191.2 104.1 194 100.4C190.8 103.9 190.9 104.6 181.5 106.4Z" />
-      <path id="brush-6" class="c5" d="M180.8 105.6C191.1 104.4 191.2 103.1 193.5 99C190.8 102.9 190.9 103.6 180.7 104.4Z" />
-      <path id="brush-7" class="c5" d="M179.9 103.7C191 103.4 191.2 102.1 193 97.6C190.8 101.9 191 102.6 179.9 102.3Z" />
-    </g>
     <g id="roots">
-      <path id="radicle" class="c6 ink detail" d="M83.8 133.2C65.9 164.4 100.7 183.4 86.5 205.5 83.9 212.2 88.9 219.8 93.6 224.3L94.4 223.7C91.1 218.2 88.1 211.8 91.5 208.5 107.3 180.6 74.1 161.6 92.2 138.8Z" />
-      <path id="root-flank" class="c7" d="M86.8 135.2C68.9 163.4 103.1 182.4 88.4 206.6 85.5 212 89.7 219.2 93.9 224L94.1 224C90.3 218.8 86.5 212 89.6 207.4 104.9 181.6 71.1 162.6 89.2 136.8Z" />
-      <path id="seminal-root-1" class="c6 ink detail" d="M88.7 140.4C112.7 177.9 140.7 148.1 159.8 191.1L160.2 190.9C141.3 145.9 113.3 174.1 93.3 137.6Z" />
-      <path id="seminal-root-2" class="c6 ink detail" d="M83.1 133.5C63.7 141.6 51.9 164.7 49.8 191L50.2 191C54.1 165.3 66.3 144.4 84.9 138.5Z" />
-      <path id="seminal-root-3" class="c6 ink detail" d="M88.1 142.6C108.5 148.2 134.9 199.2 122.9 214.9L123.1 215.1C137.1 198.8 111.5 145.8 89.9 137.4Z" />
+      <path id="seminal-root-2" class="c1 ink detail" d="M104 132C91 163 64 155 54 179C50 190 50 195 44 202C51 199 53 188 57 181C69 160 96 167 109 137Z" />
+      <path id="seminal-root-1" class="c1 ink detail" d="M106 137C117 159 133 162 158 163C178 164 189 178 197 184C193 175 182 162 163 160C136 157 118 154 112 132Z" />
+      <path id="seminal-root-3" class="c1 ink detail" d="M108 132C106 158 129 165 137 183C145 199 141 207 147 214C143 202 151 199 141 181C133 163 111 154 115 135Z" />
+      <path id="radicle" class="c1 ink detail" d="M101 133C102 149 87 161 91 181C94 197 108 204 104 224C113 211 98 192 97 180C95 162 108 158 110 134Z" />
+      <path id="root-flank" class="c2" d="M105 141C103 153 91 164 94 180C96 193 108 205 106 216C107 202 94 193 93 180C90 162 103 152 105 141Z" />
+    </g>
+    <g id="brush">
+      <path id="brush-1" class="c3" d="M192 94Q197 94 203 90Q201 93 193 96Z" />
+      <path id="brush-2" class="c3" d="M195 96Q206 94 210 86Q209 93 195 97Z" />
+      <path id="brush-3" class="c3" d="M195 98Q205 97 208 94Q204 98 196 99Z" />
+      <path id="brush-4" class="c3" d="M195 101Q209 99 215 94Q210 100 196 102Z" />
+      <path id="brush-5" class="c3" d="M194 104Q201 102 206 103Q205 104 194 106Z" />
+      <path id="brush-6" class="c3" d="M192 108Q205 106 210 102Q205 108 193 109Z" />
+      <path id="brush-7" class="c3" d="M193 110Q197 109 203 111Q201 111 193 111Z" />
+    </g>
+    <g id="grain">
+      <path id="grain-body" class="c4 ink detail" d="M95 129C97 113 115 94 132 86C147 79 174 68 191 84Q207 100 194 117C179 139 148 153 117 148Q93 145 95 129Z" />
+      <path id="grain-flank" class="c5" d="M111 141C128 137 155 134 169 123Q188 111 198 102C194 127 143 157 111 141Z" />
+      <path id="embryo-furrow" class="c3" d="M103 122Q110 118 122 118Q111 119 105 126Z" />
+      <path id="crease" class="c6" d="M108 130C137 117 156 122 197 97C179 116 133 121 108 130Z" />
+      <g id="pericarp">
+        <path id="surface-1" class="c7" d="M118 130C141 123 174 119 191 106C174 121 142 125 118 130Z" />
+        <path id="surface-2" class="c5" d="M105 117C118 97 158 78 174 80C159 84 125 99 105 117Z" />
+        <path id="surface-3" class="c6" d="M138 144Q170 138 187 116Q169 134 138 144Z" />
+        <path id="germ-fold" class="c6" d="M101 124C108 117 123 119 124 130C119 122 109 120 101 124Z" />
+      </g>
+      <path id="germ" class="c8" d="M98 132Q103 120 114 123C125 126 115 142 107 143Q98 143 98 132Z" />
     </g>
     <g id="shoot">
-      <path id="coleoptile" class="c8 ink detail" d="M85 141C74 137 60 114 62 95C64 74 80 51 78 32C91 55 73 81 78 99Q81 111 99 130Q103 139 85 141Z" />
-      <path id="coleoptile-ridge" class="c9" d="M73 112Q63 93 76 67Q67 94 73 112Z" />
-      <path id="coleoptile-base" class="c10" d="M70 125Q78 128 84 119Q86 128 97 132Q91 138 85 139Q76 135 70 125Z" />
+      <path id="coleoptile" class="c9 ink detail" d="M110 137C101 145 89 139 82 131C71 118 72 98 70 83C68 60 59 46 63 32C74 44 82 67 84 83C86 99 90 111 104 122Q116 130 110 137Z" />
+      <path id="coleoptile-base" class="c10" d="M84 130C76 119 75 95 73 83Q79 112 92 121Q84 109 84 101C89 116 114 125 109 137C103 143 91 138 84 130Z" />
+      <path id="coleoptile-ridge" class="c11" d="M85 119C75 103 77 72 68 50C79 71 78 103 85 119Z" />
+      <path id="fold" class="c10" d="M66 40C77 57 82 77 82 89C78 70 72 57 66 40Z" />
     </g>
   </g>
 </svg>

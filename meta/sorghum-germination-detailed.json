@@ -21,14 +21,21 @@
     "radicle"
   ],
   "description": {
-    "biology": "Grain sorghum (Sorghum bicolor). A rounded grain shows a coleoptile emerging near its base. One primary root extends below the grain.",
+    "biology": "Grain sorghum (Sorghum bicolor). A single primary root emerges beside the embryo on a rounded kernel. The young shoot bends upward.",
     "parts": {
-      "grain": "Select the grain and its surface features together.",
-      "grain-body": "Outer surface of the grain.",
-      "roots": "Remove the visible root system.",
-      "radicle": "Emerging primary root.",
-      "shoot": "Separate the coleoptile from the grain.",
-      "coleoptile": "Protective sheath enclosing the emerging shoot."
+      "grain": "Grain and surface features.",
+      "grain-body": "Rounded kernel with a reddish brown pericarp.",
+      "surface-1": "Exposed embryo region on one face of the kernel.",
+      "kernel-features": "Margin of the germ and irregular pericarp near its base.",
+      "roots": "Visible root system.",
+      "radicle": "Tapering primary root.",
+      "shoot": "Emerging shoot and its sheath.",
+      "coleoptile": "Coleoptile enclosing the young leaves.",
+      "coleorhiza": "Tissue around the emerging root at the base of the embryo.",
+      "grain-flank": "Side of the grain turning away from view.",
+      "root-flank": "Subtle relief along the primary root.",
+      "coleoptile-ridge": "Longitudinal ridge of the sheath.",
+      "coleoptile-base": "Pale base of the sheath close to the embryo."
     },
     "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `sorghum-germination-basic` for the companion drawing."
   },
@@ -36,18 +43,25 @@
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "rationale": "The reddish brown pericarp of this example surrounds a paler germ. The shoot grades from cream at its base to green near the tip.",
       "fills": {
         "grain-body": "#c89c7e",
         "grain-flank": "#a0825d",
         "surface-1": "#e3caba",
-        "surface-2": "#faf0d3",
-        "surface-3": "#c29b51",
-        "radicle": "#d4c2a3",
-        "root-flank": "#efe6d6",
+        "germ-fold": "#e7dab6",
+        "germ-ridge": "#a0825d",
+        "remnant": "#a0825d",
+        "pericarp-crease": "#a0825d",
+        "surface-2": "#a0825d",
+        "surface-3": "#e3caba",
+        "basal-scar": "#a0825d",
+        "radicle": "#efe6d6",
+        "root-flank": "#d4c2a3",
         "coleoptile": "#b3c78b",
+        "coleoptile-base": "#e2e8ca",
         "coleoptile-ridge": "#759963",
-        "coleoptile-base": "#e2e8ca"
+        "sheath-fold": "#e2e8ca",
+        "coleorhiza": "#f7f2e3"
       }
     }
   ],

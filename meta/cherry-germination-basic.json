@@ -17,27 +17,33 @@
     "cherry sprout"
   ],
   "description": {
-    "biology": "A radicle curves downward from a rounded stone. A short shoot emerges beside it.",
+    "biology": "A shoot with two emerging blades rises beside the opening in a rounded cherry stone. The pale radicle extends below it.",
     "parts": {
-      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
-      "radicle": "Hide the emerging root.",
-      "plumule": "Remove the emerging shoot and its folded tip.",
-      "shoot-axis": "Recolor the emerging shoot.",
-      "seed-body": "Recolor the outer surface of the cherry stone."
+      "primary-root": "Recolor the radicle from its base to the rounded tip.",
+      "radicle": "Hide the entire emerging root.",
+      "plumule": "Hide the shoot together with the folded leaves.",
+      "shoot-axis": "Recolor the axis beneath the folded leaves.",
+      "seed-body": "Rounded stone enclosing the seed.",
+      "shoot-scale-blade": "Smaller folded blade beside the shoot tip.",
+      "folded-shoot-blade": "Larger blade at the tip of the emerging shoot."
     },
-    "scope": "Enlarged side view of a germinating cherry stone. Timing and germination conditions are unspecified."
+    "scope": "An early stage of sweet cherry with the kernel still enclosed by the endocarp."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "rationale": "A pale radicle separates the growing root from the seed covering. Young blades differ in tone from the emerging axis.",
       "fills": {
-        "primary-root": "#d4c2a3",
+        "primary-root": "#f7f2e3",
         "shoot-axis": "#b3c78b",
-        "folded-shoot-blade": "#aecb9d",
+        "shoot-scale-blade": "#aecb9d",
+        "shoot-scale-midrib": "#e2e8ca",
+        "folded-shoot-blade": "#b3c78b",
         "folded-shoot-midrib": "#e2e8ca",
-        "seed-body": "#d4c2a3"
+        "seed-body": "#d4c2a3",
+        "split-edge": "#a0825d",
+        "seed-opening": "#f7f2e3"
       }
     }
   ],
@@ -58,7 +64,9 @@
     "recolor": [
       "primary-root",
       "shoot-axis",
-      "seed-body"
+      "seed-body",
+      "shoot-scale-blade",
+      "folded-shoot-blade"
     ]
   },
   "series": {

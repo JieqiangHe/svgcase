@@ -67,6 +67,7 @@ const MINERAL_TOKENS = {
 // role palette and the nearest-family conversion of legacy colors unchanged.
 const MATERIAL_TOKENS = {
   foliage: ['#e2e8ca', '#b3c78b', '#759963', '#456b51'],
+  fern:    ['#e8efd4', '#b9cc96', '#89aa70', '#567b5f'],
   sage:    ['#eaf1d7', '#aecb9d', '#75a380', '#47735b'],
   olive:   ['#e7efbc', '#bed971', '#8da949', '#536339'],
   straw:   ['#faf0d3', '#eace89', '#c29b51', '#886639'],

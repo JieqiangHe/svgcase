@@ -18,6 +18,17 @@ One pair represents a given subject, stage, form and view. Select a series membe
 
 Retain separate organ views, sections and top views when the figure asks a different question. For instance, the top view of an Arabidopsis rosette preserves leaf arrangement while a side view shows the relationship to the root. A harvested carrot, onion or potato is a different object from a fruiting plant.
 
+## Reading a germination view
+
+The stage groups several early events. A radicle just clearing the seed coat, a cereal shoot still enclosed by the coleoptile and a looped onion cotyledon represent different moments. Read the entry before comparing them. Use the external view for the emergence site and a separate section or micrograph for cellular detail. The standalone `seed-germination-radicle` shows a later, schematic dicot with exposed storage tissue and an expanding shoot.
+
+The following sources informed anatomical choices. All paths are original. The number of visible roots, root hairs and surface marks is illustrative.
+
+- **Seed surface and opening.** Distinguish the [cellular relief of Arabidopsis testa](https://pmc.ncbi.nlm.nih.gov/articles/PMC58872/) from [rupture of the covering layers at germination](https://pmc.ncbi.nlm.nih.gov/articles/PMC3532262/). At whole-seed scale, keep the coat continuous away from the emergence site. Check the ovate outline of [Nicotiana benthamiana](https://www.dcceew.gov.au/sites/default/files/env/pages/94a0be92-9b0b-42f6-b37e-b3c0798f94fa/files/flora-australia-29-solanaceae.pdf#page=56), the hairy [tomato seed](https://idtools.org/seedimages/index.cfm?entityID=62859&packageID=2289) and the rounded [Brassica napus seed](https://idtools.org/id/weed-tool/key/GrapeSeedKey/Media/Html/fact_sheets/Bra-nap.html).
+- **Dispersal unit.** The [carrot mericarp](https://pmc.ncbi.nlm.nih.gov/articles/PMC6883720/) and the strawberry achene each enclose a seed. Identify the surrounding fruit wall in the part list. For cucurbits check the [covering layers at the cucumber radicle](https://journals.ashs.org/downloadpdf/view/journals/jashs/134/4/article-p479.pdf) and [the coat of watermelon](https://www.cambridge.org/core/journals/seed-science-research/article/abs/watermelon-seed-germination-1-effects-of-light-temperature-and-osmotica/2AF7194F428B67906E60842BA3B54BDD).
+- **Emerging organs.** In [maize](https://www.agry.purdue.edu/ext/corn/news/timeless/germinationgallery.html) the primary root emerges near the kernel tip. Keep the [other seminal roots](https://www.agry.purdue.edu/ext/corn/news/timeless/roots.html) separate from branches of that root. In the [onion loop stage](https://www.rma.usda.gov/sites/default/files/handbooks/2023-25290-Onion-Loss-Adjustment-Standards.pdf#page=40) follow the bent cotyledon back to the seed. [Dodder](https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-1051.1985.tb02074.x) has a transient basal structure.
+- **Woody species.** Preserve relief such as the [paired depressions on the grape seed](https://digital.library.adelaide.edu.au/server/api/core/bitstreams/3c7f6286-6be5-446b-94c0-ee431e0aeeb1/content#page=28). Check the [coffee emergence site](https://pmc.ncbi.nlm.nih.gov/articles/PMC2701795/) and the [hairy dispersal structures of cottonwood](https://landscapeplants.oregonstate.edu/plants/populus-trichocarpa).
+
 ## Crop and nonvascular plant checks
 
 These sources document biological traits. All outlines and arrangements are original. The choice of outline and color does not identify a particular genotype.
