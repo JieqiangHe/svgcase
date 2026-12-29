@@ -1,0 +1,67 @@
+{
+  "id": "ph-meter",
+  "name": "pH Meter with Electrode in Sample",
+  "kind": "base",
+  "categories": [
+    "labware"
+  ],
+  "aliases": [
+    "ph-meter-setup",
+    "ph-meter-with-electrode",
+    "benchtop-ph-meter"
+  ],
+  "description": {
+    "biology": "Pure 2D front elevation of a **benchtop pH meter** measuring a sample: the meter **housing** (`meter-housing`) carries the liquid-crystal **display** (`meter-display`) showing the reading as pH=7.00 (`display-value`) and control **buttons** (`buttons`); the **electrode arm** (`electrode-arm`) holds the **probe** (`probe-body`) whose **glass body** (`glass-body`) - a narrow tube flaring into the sensing bulb - dips into the sample **solution** (`beaker-liquid`) in a **beaker** (`beaker`), with the internal `reference-wire` seen through the glass. The glass-bulb membrane develops a pH-dependent electrochemical potential that the meter converts to the displayed reading.",
+    "parts": {
+      "meter-housing": "Benchtop meter housing.",
+      "meter-display": "Liquid-crystal display showing the pH reading.",
+      "display-value": "Reading shown on the display as pH=7.00.",
+      "buttons": "Control buttons of the meter.",
+      "electrode-arm": "Electrode arm holding the probe over the beaker.",
+      "probe-body": "pH probe body hanging from the arm.",
+      "beaker": "Sample beaker on the bench.",
+      "beaker-liquid": "Sample solution filling the beaker.",
+      "glass-body": "Narrow glass tube flaring into the sensing bulb, dipped into the sample.",
+      "reference-wire": "Internal reference wire seen through the glass."
+    },
+    "scope": "Working front elevation of a benchtop pH meter measuring a sample in a beaker. Pairs with `beaker` and `micropipette`."
+  },
+  "palettes": [
+    {
+      "id": "mineral-ph-meter-setup",
+      "name": "Mineral pH Meter Setup",
+      "rationale": "Mineral tokens per DESIGN.md 5.1 with tone parity: meter housing and probe body in neutral-2 (fill-accent), buttons and electrode arm in neutral-3 (fill-deep), display and glass bulb in white (fill), sample solution in blue-2 (liquid family).",
+      "fills": {
+        "meter-housing": "#cbcfd2",
+        "meter-display": "#ffffff",
+        "buttons": "#9da3aa",
+        "electrode-arm": "#9da3aa",
+        "probe-body": "#cbcfd2",
+        "beaker": "#ffffff",
+        "beaker-liquid": "#c0cedd",
+        "glass-body": "#ffffff"
+      }
+    },
+    {
+      "id": "teal-sample-ph-meter",
+      "name": "Teal Sample Variant",
+      "rationale": "The sample solution recolored to teal-2 for a colored sample look; meter hardware keeps the neutral tokens of the first palette.",
+      "fills": {
+        "meter-housing": "#cbcfd2",
+        "meter-display": "#ffffff",
+        "buttons": "#9da3aa",
+        "electrode-arm": "#9da3aa",
+        "probe-body": "#cbcfd2",
+        "beaker": "#ffffff",
+        "beaker-liquid": "#c2dbd8",
+        "glass-body": "#ffffff"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "beaker",
+      "micropipette"
+    ]
+  }
+}
