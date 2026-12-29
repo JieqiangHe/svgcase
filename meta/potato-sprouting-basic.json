@@ -1,0 +1,80 @@
+{
+  "id": "potato-sprouting-basic",
+  "name": "Potato · Sprouting seed tuber (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "potato",
+    "Solanum tuberosum",
+    "potato plant",
+    "potato sprouting",
+    "sprouting",
+    "potato eye",
+    "sprouted tuber"
+  ],
+  "description": {
+    "biology": "Potato (Solanum tuberosum). A bud on the mother tuber gives rise to a leafy shoot.",
+    "parts": {
+      "seed-tuber": "Parent tuber, a stem storage organ with buds in the eyes.",
+      "skin": "Surface of the seed tuber.",
+      "eye-1": "Bud site on the tuber.",
+      "eye-2": "Bud site on the tuber.",
+      "eye-3": "Bud site on the tuber.",
+      "sprout": "Shoot developing from an eye.",
+      "leaf-1": "Expanding foliage of a young sprout.",
+      "leaf-2": "Expanding foliage of a young sprout.",
+      "leaf-3": "Expanding foliage of a young sprout.",
+      "leaf-4": "Expanding foliage of a young sprout."
+    },
+    "scope": "Clonal propagation via a seed tuber. A true seed is not shown."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "skin": "#d4c2a3",
+        "eye-1": "#6e5638",
+        "eye-2": "#6e5638",
+        "eye-3": "#6e5638",
+        "sprout": "#b3c78b",
+        "leaf-1": "#759963",
+        "leaf-1-midrib": "#eaf1d7",
+        "leaf-2": "#aecb9d",
+        "leaf-2-midrib": "#eaf1d7",
+        "leaf-3": "#759963",
+        "leaf-3-midrib": "#eaf1d7",
+        "leaf-4": "#aecb9d",
+        "leaf-4-midrib": "#eaf1d7"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "potato-sprouting-detailed"
+    ],
+    "pairsWith": [
+      "potato-tuber"
+    ]
+  },
+  "series": {
+    "id": "potato",
+    "stage": "sprouting"
+  },
+  "illustration": {
+    "family": "potato-sprouting",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed-tuber"
+    ],
+    "recolor": [
+      "skin",
+      "sprout"
+    ]
+  }
+}

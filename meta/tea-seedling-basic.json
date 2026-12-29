@@ -1,0 +1,87 @@
+{
+  "id": "tea-seedling-basic",
+  "name": "Tea seedling (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Camellia sinensis",
+    "tea",
+    "tea seedling",
+    "seedling tea",
+    "Camellia sinensis seedling",
+    "tea seedling basic",
+    "tea young plant",
+    "tea seedling with roots"
+  ],
+  "description": {
+    "biology": "A round seed remains beside the base of a leafy axis. Alternate blades widen toward the tip.",
+    "parts": {
+      "roots": "Hide the complete root system to isolate the shoot.",
+      "primary-root": "Recolor the descending root at the base of the stem.",
+      "stem": "Main stem from the root collar to the shoot tip.",
+      "seed-remnant": "Hide the retained seed covering.",
+      "seed-body": "Recolor the retained seed covering.",
+      "leaf-1": "Remove the complete leaf with its petiole.",
+      "leaf-1-blade": "Recolor this blade independently of its veins.",
+      "shoot": "Hide all shoot tissue to isolate the roots."
+    },
+    "scope": "Seed-grown tea with a schematic root system. Leaf counts and relative sizes vary during establishment."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Greens separate the young blades from the stem and earth tones identify the primary root.",
+      "fills": {
+        "lateral-root-1": "#a0825d",
+        "lateral-root-2": "#a0825d",
+        "lateral-root-3": "#d4c2a3",
+        "lateral-root-4": "#a0825d",
+        "primary-root": "#a0825d",
+        "stem": "#b3c78b",
+        "seed-body": "#a0825d",
+        "leaf-1-petiole": "#759963",
+        "leaf-1-blade": "#759963",
+        "leaf-1-midrib": "#eaf1d7",
+        "leaf-2-petiole": "#759963",
+        "leaf-2-blade": "#75a380",
+        "leaf-2-midrib": "#eaf1d7",
+        "leaf-3-petiole": "#759963",
+        "leaf-3-blade": "#759963",
+        "leaf-3-midrib": "#eaf1d7",
+        "leaf-4-petiole": "#759963",
+        "leaf-4-blade": "#b3c78b",
+        "leaf-4-midrib": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "tea-seedling-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "tea-seedling",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "seed-remnant",
+      "leaf-1",
+      "shoot"
+    ],
+    "recolor": [
+      "primary-root",
+      "stem",
+      "seed-body",
+      "leaf-1-blade"
+    ]
+  },
+  "series": {
+    "id": "tea",
+    "stage": "seedling"
+  }
+}

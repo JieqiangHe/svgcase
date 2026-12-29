@@ -1,0 +1,68 @@
+{
+  "id": "carrot-germination-basic",
+  "name": "Carrot · Radicle emergence (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "carrot",
+    "Daucus carota",
+    "carrot plant",
+    "carrot germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Carrot (Daucus carota). The radicle emerges from a ribbed mericarp, the dispersal unit often called a carrot seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Ribbed fruit wall surrounding the germinating seed."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "covering": "#d4c2a3",
+        "ridge-2": "#a0825d",
+        "ridge-3": "#a0825d",
+        "ridge-4": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "carrot-germination-detailed"
+    ],
+    "pairsWith": [
+      "carrot-whole"
+    ]
+  },
+  "series": {
+    "id": "carrot",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "carrot-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

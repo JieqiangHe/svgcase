@@ -1,0 +1,89 @@
+{
+  "id": "peach-germination-detailed",
+  "name": "Peach germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Prunus persica",
+    "peach",
+    "peach germination",
+    "germination peach",
+    "Prunus persica germination",
+    "peach germination detailed",
+    "peach stone",
+    "radicle",
+    "peach sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from an elongated stone with an opening along the suture. A short shoot emerges beside it.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "plumule": "Remove the emerging shoot and its folded tip.",
+      "shoot-axis": "Recolor the emerging shoot.",
+      "seed-body": "Recolor the outer surface of the peach stone."
+    },
+    "scope": "Enlarged side view of a germinating peach stone. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "root-axis": "#efe6d6",
+        "shoot-axis": "#b3c78b",
+        "folded-shoot-blade": "#aecb9d",
+        "folded-shoot-midrib": "#e2e8ca",
+        "folded-shoot-vein-1": "#e2e8ca",
+        "folded-shoot-vein-2": "#e2e8ca",
+        "folded-shoot-vein-3": "#e2e8ca",
+        "folded-shoot-vein-4": "#e2e8ca",
+        "folded-shoot-vein-5": "#e2e8ca",
+        "folded-shoot-vein-6": "#e2e8ca",
+        "shoot-scale-blade": "#759963",
+        "shoot-scale-midrib": "#eaf1d7",
+        "shoot-scale-vein-1": "#eaf1d7",
+        "shoot-scale-vein-2": "#eaf1d7",
+        "shoot-scale-vein-3": "#eaf1d7",
+        "shoot-scale-vein-4": "#eaf1d7",
+        "seed-body": "#a0825d",
+        "seed-surface": "#d4c2a3",
+        "seed-ridge": "#d4c2a3",
+        "pit-1": "#6e5638",
+        "pit-2": "#6e5638",
+        "pit-3": "#6e5638",
+        "pit-4": "#6e5638",
+        "pit-5": "#6e5638",
+        "pit-6": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "peach-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "peach-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "plumule"
+    ],
+    "recolor": [
+      "primary-root",
+      "shoot-axis",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "peach",
+    "stage": "germination"
+  }
+}

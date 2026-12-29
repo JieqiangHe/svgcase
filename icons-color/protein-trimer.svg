@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#9f93b4 }
+    .c3 { fill:#89a1bd }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#403456 }
+    .c3.ink { stroke:#2c435d }
+  </style>
+  <g id="protein-trimer">
+    <path id="subunit-a" class="c1 ink" d="M67 90C66 60 86 36 121 36C165 33 190 51 190 86C190 108 167 100 152 107C142 112 139 124 128 124C112 124 114 107 95 104C82 102 68 104 67 90Z" />
+    <path id="subunit-b" class="c2 ink" d="M32 154C32 116 53 105 86 108C109 109 107 125 125 129C125 147 112 151 114 166C115 181 129 191 118 207C106 222 72 216 56 202C42 190 32 177 32 154Z" />
+    <path id="subunit-c" class="c3 ink" d="M131 129C146 127 146 110 166 109C200 105 224 121 224 154C224 191 203 217 164 219C147 220 126 215 128 199C130 185 119 178 120 164C121 151 134 149 131 129Z" />
+    <text id="label-a" class="solid" x="128" y="84" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">A</text>
+    <text id="label-b" class="solid" x="76" y="170" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">B</text>
+    <text id="label-c" class="solid" x="172" y="170" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">C</text>
+  </g>
+</svg>

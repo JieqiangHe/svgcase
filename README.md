@@ -10,6 +10,8 @@ Original elements use **Mineral Plate**. Licensed restorations preserve the sour
 
 ## Choosing an editable illustration
 
+Browse [plant stages and anatomical references](skills/svgcase-mineral-plate/PLANTS.md). The 36 whole-plant and developmental series include 181 Basic and Detailed pairs. In the inspector, **Stage** preserves the current level of detail. A thumbnail is fitted independently for each drawing. Use a shared scale only when supported by measurements. Organ close-ups, sections, growth forms and experimental treatments remain separate entries.
+
 Choose the subject and the change you need to make. **Basic** keeps the identifying features legible in a small placement. **Detailed** resolves more anatomy or construction for an inset or a focal subject. For paired illustrations, use the switch above the catalog preview to compare both levels in the same view. Both levels support individual edits and have Mono and Color editions.
 
 | Subject | Basic | Detailed | Try this edit |

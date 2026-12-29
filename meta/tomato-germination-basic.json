@@ -1,0 +1,75 @@
+{
+  "id": "tomato-germination-basic",
+  "name": "Tomato germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Solanum lycopersicum",
+    "tomato plant"
+  ],
+  "description": {
+    "biology": "A radicle bends away from the narrow end of a flattened, hairy tomato seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "fuzz": "Fine hairs along the seed margin."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "seed-coat": "#e7dab6",
+        "coat-flank": "#cdb779",
+        "seed-hair-1": "#a0825d",
+        "seed-hair-2": "#a0825d",
+        "seed-hair-3": "#a0825d",
+        "seed-hair-4": "#a0825d",
+        "seed-hair-5": "#a0825d",
+        "seed-hair-6": "#a0825d",
+        "seed-hair-7": "#a0825d",
+        "seed-hair-8": "#a0825d",
+        "seed-hair-9": "#a0825d",
+        "seed-hair-10": "#a0825d",
+        "seed-hair-11": "#a0825d",
+        "seed-hair-12": "#a0825d",
+        "seed-hair-13": "#a0825d",
+        "seed-hair-14": "#a0825d",
+        "seed-hair-15": "#a0825d",
+        "seed-hair-16": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "tomato-germination-detailed"
+    ]
+  },
+  "series": {
+    "id": "tomato",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "tomato-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed",
+      "fuzz"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

@@ -10,7 +10,7 @@ const items = new Map(manifest.map(({ id }) => [id, read('meta/' + id + '.json')
 assert.equal(items.size, manifest.length, 'Duplicate catalog ID');
 const samples = {
   'Rice water stress': [
-    'rice-plant-basic', 'rice-plant-detailed', 'rice-plant', 'soil-drought-cracked',
+    'rice-plant-basic', 'rice-plant-detailed', 'rice-flowering-detailed', 'soil-drought-cracked',
     'stoma-grass-dumbbell', 'abscisic-acid', 'pyr1-pp2c-snrk2', 'membrane-bilayer', 'ion-channel-gated'
   ],
   'Plant development and form': [

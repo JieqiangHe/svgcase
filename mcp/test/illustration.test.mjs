@@ -19,7 +19,7 @@ async function call(name, args) {
 test('bare subjects stay distinct from interactions, slides and tubes', async () => {
   const targets = {
     '植物': 'plant-whole-basic', 'plant': 'plant-whole-basic', '幼苗': 'plant-seedling-basic',
-    'leaf': 'leaf-blade-basic', '叶片': 'leaf-blade-basic', '水稻植株': 'rice-plant',
+    'leaf': 'leaf-blade-basic', '叶片': 'leaf-blade-basic', '水稻植株': 'rice-plant-basic',
     '愈伤组织': 'tissue-culture-callus', '组培苗': 'tissue-culture-plantlet',
     '植物细胞': 'plant-cell-overview', 'RNA 结合蛋白': 'rna-binding-rrm', '移动mRNA': 'mrna-mobile',
     '多组学整合': 'multiomics-integration', 'multi-omics integration': 'multiomics-integration',
@@ -150,7 +150,7 @@ test('both search tools advertise and enforce exact visual detail values', async
 test('detail filters isolate cached searches, preserve unfiltered results and skip untagged icons', async () => {
   const query = 'rice plant';
   const unfiltered = await call('search_icons', { query });
-  const legacy = unfiltered.results.find(r => r.id === 'rice-plant');
+  const legacy = (await call('search_icons', { query: 'rice panicle grain' })).results.find(r => r.id === 'rice-panicle-grain');
   assert.ok(legacy && !('illustration' in legacy));
   for (const detail of levels) {
     const single = await call('search_icons', { query, detail });
@@ -209,7 +209,7 @@ test('paired illustrations expose compact discovery data and working edit target
 test('series, stage, form and detail are independent of one another and of search caching', async () => {
   const series = 'broadleaf-plant';
   const all = await call('search_icons', { series });
-  assert.equal(all.total, 4);
+  assert.equal(all.total, 10);
   for (const [stage, family] of [['seedling', 'plant-seedling'], ['vegetative', 'plant-whole']]) {
     for (const detail of levels) {
       const id = family + '-' + detail;
@@ -273,4 +273,88 @@ test('the plant template preserves proportions across botanical, RNA and data pa
     const [, , width, height] = slot.renderedBox;
     assert.ok(Math.abs(width / height - (right - x) / (bottom - y)) < 0.01, slot.id);
   }
+});
+
+test('each plant stage has reciprocal Basic and Detailed entries with biology and editable organs', async () => {
+  const manifest = JSON.parse(await readFile(new URL('../../manifest.json', import.meta.url)));
+  const paired = manifest.filter(x => x.categories[0] === 'plants-crops' && x.series?.stage && x.detail);
+  const series = new Set(paired.map(x => x.series.id));
+  assert.ok(series.size >= 36);
+  for (const id of series) {
+    const browse = await call('search_icons', { series: id, limit: 25 });
+    const stages = [...new Set(browse.results.map(x => x.series.stage))];
+    assert.equal(browse.total, paired.filter(x => x.series.id === id).length);
+    const ordinary = ['germination', 'seedling', 'vegetative', 'flowering', 'fruiting'];
+    const required = {
+      marchantia: ['gemma', 'thallus', 'gemma-cups', 'female', 'male'],
+      physcomitrium: ['spore', 'protonema', 'gametophore', 'sporophyte'],
+      dodder: ['germination', 'seedling', 'attachment', 'flowering', 'fruiting']
+    }[id] || (['banana', 'potato', 'pineapple'].includes(id)
+      ? ['sprouting', 'establishment', ...ordinary.slice(2)] : ordinary);
+    assert.deepEqual(stages.filter(s => required.includes(s)), required, id);
+    for (const stage of stages) {
+      const pair = browse.results.filter(x => x.series.stage === stage);
+      assert.deepEqual(pair.map(x => x.illustration.detail), levels, id + ' ' + stage);
+      const [a, b] = await Promise.all(pair.map(item => loader.getMeta(item.id)));
+      assert.equal(a.illustration.family, b.illustration.family);
+      assert.equal(a.illustration.view, b.illustration.view);
+      for (const [entry, mate] of [[a, b], [b, a]]) {
+        assert.ok(entry.relations.matchedViews.includes(mate.id), entry.id);
+        const { biology, parts, scope } = entry.description;
+        assert.ok(biology && scope && Object.keys(parts).length, entry.id);
+        for (const key of ['hide', 'recolor']) {
+          assert.ok(entry.illustration[key].length && entry.illustration[key].every(p => parts[p]), entry.id);
+        }
+      }
+      const drawings = await Promise.all(pair.map(async x => (await loader.getGraySvg(x.id)).replace(x.id, '')));
+      assert.notEqual(drawings[0], drawings[1], id + ' ' + stage);
+    }
+  }
+});
+
+test('species and stage intent wins over incidental matches without changing the taxon or organ', async () => {
+  const queries = {
+    '拟南芥莲座': 'arabidopsis-rosette', '本氏烟草幼苗': 'nicotiana-seedling-basic',
+    'Oryza sativa seedling': 'rice-seedling-basic', '水稻灌浆': 'rice-plant-basic',
+    '马铃薯块茎膨大': 'potato-tuber-bulking-basic', '马铃薯结果期': 'potato-fruiting-basic',
+    '棉花结铃': 'cotton-fruiting-basic', '玉米吐丝': 'maize-flowering-basic',
+    '大豆结荚': 'soybean-fruiting-basic', '草莓匍匐茎': 'strawberry-runner-basic',
+    '苹果树': 'apple-vegetative-basic', '苹果开花期详细版': 'apple-flowering-detailed',
+    'pineapple flowering': 'pineapple-flowering-basic', '小立碗藓原丝体': 'physcomitrium-protonema-basic',
+    '地钱雄托': 'marchantia-male-basic', '番茄结果期': 'tomato-fruiting-basic',
+    '狗尾草开花': 'setaria-flowering-basic', '蛋白RNA复合体': 'protein-rna-complex'
+  };
+  for (const [query, id] of Object.entries(queries)) {
+    const hits = await call('search_icons', { query });
+    assert.equal(hits.results[0]?.id, id, query);
+  }
+  for (const query of ['Setaria italica', 'foxtail millet', '谷子', '地钱开花', '小立碗藓结果']) {
+    assert.equal((await call('search_icons', { query })).total, 0, query);
+  }
+  assert.equal((await call('search_icons', { query: '水稻灌浆', kind: 'base' })).total, 2);
+  assert.equal((await call('search_icons', { query: '水稻灌浆', stage: 'seedling' })).total, 0);
+});
+
+test('retired entries resolve in search, details and rendering without duplicating old artwork', async () => {
+  const { RETIRED_ICONS } = globalThis.SVGCASE_CORE;
+  for (const [old, id] of Object.entries(RETIRED_ICONS)) {
+    const search = await call('search_icons', { query: old });
+    assert.equal(search.results[0]?.id, id, old);
+    assert.equal((await call('get_icon_details', { id: old })).icons[0].id, id);
+    const { svg } = await call('render_icon_svg', { id: old, edition: 'mono' });
+    assert.ok(svg.includes('id="' + id + '"'), old);
+    if (id === 'complex-symbol') {
+      assert.ok(svg.includes('>' + old.slice(0, 4).toUpperCase() + '</text>'));
+      assert.doesNotMatch(svg, /#c0cedd|#e3caba/i);
+    }
+  }
+  const slots = ['tomato-plant', 'prc1-disc', 'prc2-disc'].map((id, i) =>
+    '<g data-svgcase-ref="' + id + '" data-box="' + 200*i + ' 0 190 200" data-hide="root-system"/>');
+  const result = await call('hydrate_figure_svg', { svg: '<svg xmlns="http://www.w3.org/2000/svg">' + slots.join('') + '</svg>' });
+  assert.deepEqual(result.missing, []);
+  assert.doesNotMatch(result.svg, /__roots"/);
+  assert.match(result.svg, />PRC1<\/text>/);
+  assert.match(result.svg, />PRC2<\/text>/);
+  const custom = await call('render_icon_svg', { id: 'protein-trimer', text_overrides: { 'label-b': 'B2' } });
+  assert.match(custom.svg, />B2<\/text>/);
 });

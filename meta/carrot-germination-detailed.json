@@ -1,0 +1,80 @@
+{
+  "id": "carrot-germination-detailed",
+  "name": "Carrot · Radicle emergence (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "carrot",
+    "Daucus carota",
+    "carrot plant",
+    "carrot germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Carrot (Daucus carota). The radicle emerges from a ribbed mericarp, the dispersal unit often called a carrot seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Ribbed fruit wall surrounding the germinating seed.",
+      "seed-flank": "A slight turn along the lower face.",
+      "opening": "Break in the covering near the radicle."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "covering": "#d4c2a3",
+        "seed-flank": "#a0825d",
+        "opening": "#a0825d",
+        "ridge-1": "#a0825d",
+        "ridge-2": "#a0825d",
+        "ridge-3": "#a0825d",
+        "ridge-4": "#a0825d",
+        "ridge-5": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "carrot-germination-basic"
+    ],
+    "pairsWith": [
+      "carrot-whole"
+    ]
+  },
+  "series": {
+    "id": "carrot",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "carrot-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

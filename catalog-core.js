@@ -943,7 +943,12 @@ const ZH_TERMS = {
   '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['whip-tongue'],
   '芽接': ['budding'], '贴接': ['splice'],
 
+  '复合体符号': ['complex-symbol'], '蛋白复合体': ['protein complex'], '蛋白质复合体': ['protein complex'],
+  '三元复合体': ['protein-trimer'], '蛋白三聚体': ['protein-trimer'],
+  '蛋白质dna复合体': ['protein-dna-complex'], '蛋白dna复合体': ['protein-dna-complex'],
+  '蛋白质rna复合体': ['protein-rna-complex'], '蛋白rna复合体': ['protein-rna-complex'],
   '拟南芥': ['arabidopsis'], '水稻': ['rice'], '水稻植株': ['rice-plant'], '稻株': ['rice-plant'], '小麦': ['wheat'], '玉米': ['maize'],
+  '拟南芥莲座': ['arabidopsis-rosette'], '莲座叶': ['rosette'], '本氏烟草': ['nicotiana benthamiana'],
   '基础版': ['basic'], '简版': ['basic'], '详版': ['detailed'], '精细版': ['detailed'],
   '苹果果枝': ['apple-spur'], '苹果枝': ['apple-spur'],
   '果蝇': ['drosophila'], '叶蝉': ['leafhopper'], '甲虫': ['beetle'],
@@ -1225,9 +1230,9 @@ const ZH_TERMS = {
   '蔗糖转运蛋白': ['sut-sucrose-symporter', 'sweet-sugar-transporter', 'sucrose transporter', 'sut1'], '渗透压钙通道': ['osca1-calcium-channel', 'osmosensor calcium channel', 'osca1'], '呼吸爆发氧化酶': ['rbohd-nadph-oxidase', 'respiratory burst oxidase', 'rbohd'], '几丁质受体': ['cerk1-chitin-receptor', 'chitin receptor', 'cerk1'],
 
   '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'], '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
-  '单子叶幼苗': ['seedling-monocot-shoot', 'monocot seedling'], '胚芽鞘': ['seedling-monocot-shoot', 'coleoptile'], '地钱': ['marchantia-thallus-gemma', 'marchantia', 'liverwort'], '胞芽杯': ['marchantia-thallus-gemma', 'gemma cup'],
-  '小立碗藓': ['physcomitrium-gametophyte', 'physcomitrium', 'moss'], '狗尾草': ['setaria-viridis-plant', 'setaria viridis'], '谷子': ['setaria-viridis-plant', 'foxtail millet', 'setaria italica'],
-  '蒺藜苜蓿': ['medicago-truncatula-plant', 'medicago truncatula'], '杨树': ['populus-tree-sapling', 'populus', 'poplar'], '棉株': ['cotton-plant-bolling', 'cotton plant', 'gossypium'], '高粱': ['sorghum-panicle-plant', 'sorghum bicolor', 'sorghum'],
+  '单子叶幼苗': ['seedling-monocot-shoot', 'monocot seedling'], '胚芽鞘': ['seedling-monocot-shoot', 'coleoptile'], '地钱': ['marchantia-gemma-cups-detailed', 'marchantia', 'liverwort'], '胞芽杯': ['marchantia-gemma-cups-detailed', 'gemma cup'],
+  '小立碗藓': ['physcomitrium-gametophore-detailed', 'physcomitrium', 'moss'], '狗尾草': ['setaria-fruiting-detailed', 'setaria viridis'], '谷子': ['foxtail millet', 'setaria italica'],
+  '蒺藜苜蓿': ['medicago-fruiting-detailed', 'medicago truncatula'], '杨树': ['populus-vegetative-detailed', 'populus', 'poplar'], '棉株': ['cotton-fruiting-detailed', 'cotton plant', 'gossypium'], '高粱': ['sorghum-fruiting-detailed', 'sorghum bicolor', 'sorghum'],
 
   '花环结构': ['leaf-cross-section-c4', 'kranz anatomy', 'c4 leaf'], '维管束鞘': ['leaf-cross-section-c4', 'bundle sheath'], '木质部导管': ['xylem-vessel-tracheid', 'xylem vessel'], '管胞': ['xylem-vessel-tracheid', 'tracheid'], '具缘纹孔': ['xylem-vessel-tracheid', 'bordered pit'],
   '维管形成层': ['woody-stem-cambium', 'vascular cambium'], '次生木质部': ['woody-stem-cambium', 'secondary xylem'], '根冠柱细胞': ['columella-statocyte-root', 'columella statocyte'], '重力感应': ['columella-statocyte-root', 'gravitropism', 'statolith'],
@@ -1775,6 +1780,10 @@ const REQUIRED_SUBJECT_TERM = /^(?:fly|flies|fruit-?fly|drosophila|beetle|leafho
 // Prefer the isolated subject over incidental mentions in an assay or a part.
 // Only exact, unqualified queries get this preference, and only among full hits.
 const DEFAULT_SUBJECTS = new Map([
+  ['complex-symbol', ['complex symbol', 'protein complex', '复合体符号', '蛋白复合体', '蛋白质复合体']],
+  ['protein-trimer', ['protein trimer', 'ternary complex', '三元复合体', '蛋白三聚体']],
+  ['protein-dna-complex', ['protein dna complex', 'dna protein complex', '蛋白质dna复合体', '蛋白dna复合体']],
+  ['protein-rna-complex', ['protein rna complex', 'rna protein complex', '蛋白质rna复合体', '蛋白rna复合体']],
   ['plant-whole', ['plant', 'whole plant', '植物', '植株', '整株植物']],
   ['leaf-blade', ['leaf', 'leaf blade', '叶片', '叶子', '叶']],
   ['plant-seedling', ['plant seedling', 'seedling', '幼苗']],
@@ -1786,9 +1795,132 @@ const DEFAULT_SUBJECTS = new Map([
   ['neural-network-deep', ['deep learning', '深度学习']]
 ].flatMap(([id, terms]) => terms.map(term => [term, id])));
 
+// Keep retired object IDs addressable without indexing duplicate artwork.
+const RETIRED_ICONS = Object.freeze({
+  'rice-plant': 'rice-plant-detailed',
+  'wheat-plant': 'wheat-fruiting-detailed',
+  'maize-plant': 'maize-flowering-detailed',
+  'sorghum-panicle-plant': 'sorghum-fruiting-detailed',
+  'setaria-viridis-plant': 'setaria-fruiting-detailed',
+  'arabidopsis-bolting': 'arabidopsis-fruiting-detailed',
+  'nicotiana-benthamiana': 'nicotiana-flowering-detailed',
+  'rapeseed-plant': 'rapeseed-flowering-detailed',
+  'tomato-plant': 'tomato-fruiting-detailed',
+  'soybean-plant': 'soybean-fruiting-detailed',
+  'cotton-plant-bolling': 'cotton-fruiting-detailed',
+  'medicago-truncatula-plant': 'medicago-fruiting-detailed',
+  'populus-tree-sapling': 'populus-vegetative-detailed',
+  'marchantia-thallus-gemma': 'marchantia-gemma-cups-detailed',
+  'physcomitrium-gametophyte': 'physcomitrium-sporophyte-detailed',
+  'prc1-disc': 'complex-symbol',
+  'prc2-disc': 'complex-symbol'
+});
+
+function canonicalIconId(id) {
+  return Object.hasOwn(RETIRED_ICONS, id) ? RETIRED_ICONS[id] : id;
+}
+
+// Only match a complete species + stage phrase. Keep organ names, #parts,
+// experimental conditions and more specific queries on the normal search path.
+const plantNames = {
+  apple: '苹果 苹果树 Malus_domestica', pear: '梨 梨树 Pyrus_communis',
+  peach: '桃 桃树 Prunus_persica', cherry: '樱桃 甜樱桃 Prunus_avium',
+  grape: '葡萄 葡萄藤 Vitis_vinifera', lychee: '荔枝 Litchi_chinensis',
+  citrus: '柑橘 甜橙 橙树 Citrus_sinensis sweet_orange', mango: '芒果 Mangifera_indica',
+  tea: '茶 茶树 Camellia_sinensis', coffee: '咖啡 咖啡树 Coffea_arabica',
+  populus: '杨树 毛果杨 poplar Populus_trichocarpa',
+  arabidopsis: '拟南芥 Arabidopsis_thaliana thale_cress', nicotiana: '本氏烟草 Nicotiana_benthamiana',
+  tomato: '番茄 西红柿 Solanum_lycopersicum', pepper: '辣椒 Capsicum_annuum',
+  cotton: '棉花 棉株 Gossypium_hirsutum', rapeseed: '油菜 甘蓝型油菜 Brassica_napus canola',
+  soybean: '大豆 黄豆 Glycine_max', medicago: '蒺藜苜蓿 Medicago_truncatula barrel_medic',
+  rice: '稻 水稻 Oryza_sativa', wheat: '小麦 Triticum_aestivum', maize: '玉米 corn Zea_mays',
+  sorghum: '高粱 Sorghum_bicolor', setaria: '狗尾草 Setaria_viridis green_foxtail',
+  potato: '马铃薯 土豆 Solanum_tuberosum', banana: '香蕉 Musa', pineapple: '菠萝 凤梨 Ananas_comosus',
+  cucumber: '黄瓜 Cucumis_sativus', watermelon: '西瓜 Citrullus_lanatus',
+  strawberry: '草莓 garden_strawberry Fragaria_×_ananassa', carrot: '胡萝卜 Daucus_carota',
+  onion: '洋葱 Allium_cepa', dodder: '菟丝子 Cuscuta',
+  marchantia: '地钱 liverwort Marchantia_polymorpha',
+  physcomitrium: '小立碗藓 moss Physcomitrium_patens Physcomitrella_patens',
+  'broadleaf-plant': '阔叶植物 双子叶植物 broadleaf_plant'
+};
+const stageTerms = {
+  germination: '萌发 发芽 种子萌发 germinating seed_germination', sprouting: '萌芽 出芽 抽芽 sprout',
+  seedling: '幼苗 苗 幼株 苗期 seedlings', establishment: '定植 建株 生根',
+  vegetative: '营养期 营养生长 营养生长期 vegetative_growth',
+  attachment: '附着 寄生', flowering: '开花 花期 盛花 bloom blooming in_flower',
+  fruiting: '结果 结实 果期 挂果 fruit_set fruit_bearing',
+  'tuber-bulking': '块茎膨大 块茎形成 结薯 tuber_formation tuberization',
+  runner: '匍匐茎 子株 stolon', gemma: '胞芽 芽体', thallus: '叶状体', 'gemma-cups': '胞芽杯 gemma_cup',
+  female: '雌托 archegoniophore', male: '雄托 antheridiophore',
+  spore: '孢子', protonema: '原丝体', gametophore: '配子体 gametophyte', sporophyte: '孢子体'
+};
+const stageOrder = Object.keys(stageTerms);
+function compareSeries(a, b) {
+  return stageOrder.indexOf(a.series.stage) - stageOrder.indexOf(b.series.stage)
+    || Number(a.detail === 'detailed') - Number(b.detail === 'detailed');
+}
+const plantKey = text => text.toLowerCase().replace(/[-_\s]+/g, '');
+function termMap(terms) {
+  return new Map(Object.entries(terms).flatMap(([id, synonyms]) =>
+    [id, ...synonyms.split(' ')].map(s => [plantKey(s), id])));
+}
+const stageNames = termMap(stageTerms);
+const speciesNames = [...termMap(plantNames)].sort((a, b) => b[0].length - a[0].length);
+const taxonStages = {
+  arabidopsis: { vegetative: /^(莲座期|rosettestage)$/, flowering: /^(抽薹|抽苔|bolting)$/, fruiting: /^(结荚|长角果期)$/ },
+  maize: { flowering: /^(吐丝|抽雄|silking|tasseling)$/ },
+  cotton: { fruiting: /^(结铃|吐絮|bolling)$/ },
+  strawberry: { runner: /^(走茎|匍匐枝|runners)$/ }
+};
+function namedStage(id, term) {
+  const short = term.replace(/期$/, '');
+  for (const [stage, pattern] of Object.entries(taxonStages[id] || {})) {
+    if (pattern.test(term) || pattern.test(short)) return stage;
+  }
+  if (['soybean', 'medicago', 'rapeseed'].includes(id) && /^(结荚|podset|podding)$/.test(short)) return 'fruiting';
+  if (['rice', 'maize', 'wheat', 'sorghum', 'setaria'].includes(id)) {
+    if (/^(灌浆|grainfilling)$/.test(short)) return 'fruiting';
+    if (/^(分蘖|tillering)$/.test(short) && ['rice', 'wheat'].includes(id)) return 'vegetative';
+  }
+  if (['banana', 'potato', 'pineapple'].includes(id)) {
+    if (/^(发芽|萌发)$/.test(short)) return 'sprouting';
+    if (/^(幼苗|幼株|苗)$/.test(short)) return 'establishment';
+  }
+  if (/^(树|树苗|整株|树整株|植株全貌|sapling)$/.test(term)) return 'vegetative';
+  return stageNames.get(term) || stageNames.get(short);
+}
+function plantIntent(query) {
+  const key = plantKey(query).replace(/(基础版?|简版|精细版?|详细版?|basic|detailed)$/, '');
+  const detail = key === plantKey(query) ? null : /(?:基础版?|简版|basic)$/i.test(query) ? 'basic' : 'detailed';
+  for (const [name, id] of speciesNames) {
+    const term = key.startsWith(name) ? key.slice(name.length) : key.endsWith(name) ? key.slice(0, -name.length) : '';
+    if (key === name && /树$/.test(key)) return { id, stage: 'vegetative', detail };
+    if (!term) continue;
+    const stage = namedStage(id, term);
+    if (stage) return { id, stage, detail };
+  }
+  return null;
+}
+
+
 function filterSearchItems(manifest, searchDocs, query, category, mixed = false, excluded = []) {
   const matchById = new Map();
   const q = String(query || '').trim();
+  const target = canonicalIconId(q);
+  const intent = q && q === target && plantIntent(q);
+  if (intent || q !== target) {
+    const items = manifest.filter(it => !excluded.includes(it.categories[0])
+      && (category === 'all' || it.categories.includes(category))
+      && (intent ? it.series?.id === intent.id && it.series.stage === intent.stage
+        && (!intent.detail || it.detail === intent.detail) : it.id === target));
+    if (intent) items.sort(compareSeries);
+    for (const it of items) matchById.set(it.id, {
+      score: 1000, highlightOnOpen: false, badgeSource: 'primary', matchedParts: []
+    });
+    return { items, matchById };
+  }
+  // Never soften an explicit request for foxtail millet into green foxtail.
+  if (/谷子|(?:foxtail[ -]millet|setaria[ -]italica)\b/i.test(q)) return { items: [], matchById };
   const groups = q ? parseSearchQuery(q) : [];
 
   if (!groups.length) {
@@ -1802,6 +1934,10 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
   const singleGroup = groups.length === 1;
   const phrase = fullNorm.replace(/[- ]+/g, ' ');
   const preferred = DEFAULT_SUBJECTS.get(joinMixedTerms(phrase));
+  // Preserve the requested organism among partial results for multi-topic
+  // searches, even when many assays mention the same stress.
+  const words = mixed ? new Set(phrase.split(' ')) : null;
+  const subject = mixed && speciesNames.find(([name]) => words.has(name))?.[1];
   const strictScored = [], softScored = [];
   const allowSoft = !singleGroup && !groups.some(g => g.partOnly) && (mixed || !/[\u3400-\u9fff]/.test(q));
   const qualifier = /(?:^|-)(incompatible|chilling|freezing|necrosis|gun|crispr|amplicon|upset|active|repressed)(?:-|$)/;
@@ -1891,6 +2027,9 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
       }
       total = mixed ? Math.round(Math.min(499, total + mainHits * 100) * matched / groups.length)
         : Math.min(399, Math.round(total * 0.55 * matched / groups.length));
+      if (subject && item.series?.id === subject && item.series.stage === (subject === 'rice' ? 'fruiting' : 'vegetative')) {
+        total = Math.max(total, item.detail === 'basic' ? 350 : 345);
+      }
       allPrimary = false;
     } else if (groups.length > 1) {
       if (doc._lazy && !doc._primDone) hydrateDocPrim(doc);
@@ -2003,6 +2142,7 @@ const API = {
   parseSearchQuery,
   scoreSingleToken,
   scoreVariant,
+  RETIRED_ICONS, canonicalIconId, compareSeries, plantIntent,
   filterSearchItems
 };
 

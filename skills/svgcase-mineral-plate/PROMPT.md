@@ -19,6 +19,12 @@ For plant research, first choose the scale that carries the claim. Draw a whole 
 
 For each growth series, hold the viewpoint and common part IDs steady. Draw a new silhouette for a change of stage or form. Choose Basic or Detailed separately. Leave the background empty. Use the 256-unit source canvas as a coordinate system. Keep the natural aspect of a narrow root, flat transcript or instrument. Fit the visible drawing uniformly in the figure.
 
+Review one representative plant beside `rice-plant-detailed` at the same apparent height before extending a series. Look at how the silhouette carries weight, where the foreground turns over a darker leaf and how supporting axes narrow towards their ends. Give each species its own habit. At 64 px, distinguish it from its nearest neighbor without using a caption. At 256 px, follow each petiole to its node and each fruit to its stalk. At enlarged scale, check that secondary veins meet their midrib, folds stay inside the blade and fine roots join their parent. Redraw repeated mirror pairs, blunt cut ends, floating fruit, crossing leaf margins and mechanically spaced roots. Adding vein lines cannot rescue a weak outline.
+
+Consult [the stage and anatomy notes](PLANTS.md) for species-specific choices. Compare homologous organs between editions. Basic retains the features that identify the stage. Detailed can add branches, folds and vascular or reproductive structures where they can be resolved. Put the diagnostic feature in the first descriptive sentence. Give every editable biological group a part ID and explain what it represents. State which structures, stages or measurements the drawing cannot support.
+
+For complexes, check whether the claim establishes binding, partner count and composition. Reuse `complex-symbol` for a named assembly of unresolved composition, a dimer or trimer for supported partners, and a protein–DNA or protein–RNA element for a known interaction. Set labels and colors at rendering time. Store a distinct assembly only when the arrangement, contact, topology or scientific scope changes. A new protein name alone belongs in a figure edit. Never infer a homodimer solely from matching colors.
+
 ## Draw the silhouette first
 
 Pick the few landmarks that distinguish the subject from its closest look-alike. Block the mass, axes, attachment points and the open spaces between them. Check the outline with color and labels removed. If identity depends on a caption, a display graphic or a texture, reconsider the view before adding detail.

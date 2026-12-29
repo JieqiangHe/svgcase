@@ -1,0 +1,112 @@
+{
+  "id": "setaria-vegetative-basic",
+  "name": "Green foxtail during vegetative growth (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "setaria",
+    "green foxtail",
+    "Setaria viridis",
+    "setaria plant",
+    "setaria vegetative",
+    "setaria vegetative growth",
+    "Setaria viridis vegetative growth",
+    "basic setaria vegetative growth",
+    "setaria tillering",
+    "tillering setaria"
+  ],
+  "description": {
+    "biology": "Green foxtail (Setaria viridis). A low tuft has spreading lateral shoots and an upright center. The blades extend in loose arcs from the sheaths.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Entire shoot above the roots.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-left-1": "Blade on the left shoot, extending to the left.",
+      "leaf-right-1": "Blade on the right shoot, extending to the right.",
+      "leaf-right-1-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-1": "Blade on the main shoot, extending to the right.",
+      "leaf-main-2": "Blade on the main shoot, extending to the left.",
+      "leaf-left-2": "Blade on the left shoot, extending to the left.",
+      "leaf-left-2-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-right-2": "Blade on the right shoot, extending to the right.",
+      "leaf-main-3": "Blade on the main shoot, extending to the right.",
+      "leaf-left-3": "Blade on the left shoot, extending to the left.",
+      "leaf-right-3": "Blade on the right shoot, extending to the right.",
+      "leaf-main-4": "Blade on the main shoot, extending to the left.",
+      "leaf-main-5": "Blade on the main shoot, extending to the left.",
+      "leaf-left-4": "Blade on the left shoot, extending to the left.",
+      "leaf-left-4-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-right-4": "Blade on the right shoot, extending to the right.",
+      "crown": "Overlapping leaf sheaths at the base of the shoot."
+    },
+    "scope": "Vegetative plant before visible heading. The number of leaves and roots is illustrative. See `setaria-vegetative-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-1": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#d4c2a3",
+        "central-root": "#a0825d",
+        "root-6": "#a0825d",
+        "root-7": "#d4c2a3",
+        "root-8": "#a0825d",
+        "main-stalk": "#759963",
+        "left-stalk": "#75a380",
+        "right-stalk": "#759963",
+        "leaf-left-1-blade": "#759963",
+        "leaf-right-1-blade": "#456b51",
+        "leaf-main-1-blade": "#b3c78b",
+        "leaf-main-2-blade": "#759963",
+        "leaf-left-2-blade": "#8da949",
+        "leaf-right-2-blade": "#456b51",
+        "leaf-main-3-blade": "#456b51",
+        "leaf-left-3-blade": "#456b51",
+        "leaf-right-3-blade": "#b3c78b",
+        "leaf-main-4-blade": "#456b51",
+        "leaf-main-5-blade": "#b3c78b",
+        "leaf-left-4-blade": "#759963",
+        "leaf-right-4-blade": "#456b51",
+        "crown-left": "#759963",
+        "crown-right": "#b3c78b",
+        "crown-center": "#aecb9d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "setaria-vegetative-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "setaria-vegetative",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-right-1",
+      "leaf-left-2",
+      "leaf-left-4"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-right-1-blade",
+      "leaf-left-2-blade",
+      "leaf-left-4-blade"
+    ]
+  },
+  "series": {
+    "id": "setaria",
+    "stage": "vegetative"
+  }
+}

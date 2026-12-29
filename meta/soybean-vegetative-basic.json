@@ -1,0 +1,112 @@
+{
+  "id": "soybean-vegetative-basic",
+  "name": "Soybean vegetative plant (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Glycine max",
+    "soy bean",
+    "soybean plant"
+  ],
+  "description": {
+    "biology": "The first opposite pair has one blade per leaf. Alternate leaves above it have three pointed leaflets each.",
+    "parts": {
+      "roots": "Abbreviated root system. Hide it to isolate the shoot.",
+      "lateral-roots": "Remove the lateral axes with their fine branches.",
+      "primary-root": "Primary root descending from the collar.",
+      "shoot": "Shoot above the root collar. Hide it to isolate the root system.",
+      "first-left": "One blade of the first opposite pair.",
+      "first-right": "One blade of the first opposite pair.",
+      "leaf-1": "Trifoliolate leaf. The petiole, three leaflets and their veins move together.",
+      "leaf-1-leaflet-3-blade": "Terminal leaflet blade.",
+      "leaf-1-leaflet-3-fold": "Folded half of the lamina.",
+      "stem": "Main shoot axis."
+    },
+    "scope": "An upright soybean with a shortened root system. Nodulation and cultivar-specific traits are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Earth tones separate roots from sage and foliage greens.",
+      "fills": {
+        "lateral-1-axis": "#a0825d",
+        "lateral-1-branch-1": "#a0825d",
+        "lateral-2-axis": "#a0825d",
+        "lateral-2-branch-1": "#a0825d",
+        "lateral-3-axis": "#a0825d",
+        "lateral-4-axis": "#a0825d",
+        "lateral-5-axis": "#a0825d",
+        "lateral-6-axis": "#a0825d",
+        "lateral-7-axis": "#a0825d",
+        "primary-root": "#a0825d",
+        "first-left-petiole": "#75a380",
+        "first-left-blade": "#75a380",
+        "first-left-fold": "#aecb9d",
+        "first-right-petiole": "#759963",
+        "first-right-blade": "#759963",
+        "first-right-fold": "#b3c78b",
+        "leaf-1-petiole": "#759963",
+        "leaf-1-leaflet-1-stalk": "#759963",
+        "leaf-1-leaflet-1-blade": "#75a380",
+        "leaf-1-leaflet-1-fold": "#47735b",
+        "leaf-1-leaflet-2-stalk": "#759963",
+        "leaf-1-leaflet-2-blade": "#759963",
+        "leaf-1-leaflet-2-fold": "#b3c78b",
+        "leaf-1-leaflet-3-stalk": "#759963",
+        "leaf-1-leaflet-3-blade": "#759963",
+        "leaf-1-leaflet-3-fold": "#b3c78b",
+        "leaf-2-petiole": "#759963",
+        "leaf-2-leaflet-1-stalk": "#759963",
+        "leaf-2-leaflet-1-blade": "#759963",
+        "leaf-2-leaflet-1-fold": "#456b51",
+        "leaf-2-leaflet-2-stalk": "#759963",
+        "leaf-2-leaflet-2-blade": "#75a380",
+        "leaf-2-leaflet-2-fold": "#aecb9d",
+        "leaf-2-leaflet-3-stalk": "#759963",
+        "leaf-2-leaflet-3-blade": "#75a380",
+        "leaf-2-leaflet-3-fold": "#759963",
+        "leaf-3-petiole": "#759963",
+        "leaf-3-leaflet-1-stalk": "#759963",
+        "leaf-3-leaflet-1-blade": "#aecb9d",
+        "leaf-3-leaflet-1-midrib": "#75a380",
+        "leaf-3-leaflet-2-stalk": "#759963",
+        "leaf-3-leaflet-2-blade": "#b3c78b",
+        "leaf-3-leaflet-2-fold": "#759963",
+        "leaf-3-leaflet-3-stalk": "#759963",
+        "leaf-3-leaflet-3-blade": "#b3c78b",
+        "leaf-3-leaflet-3-fold": "#759963",
+        "stem": "#759963"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "soybean-vegetative-detailed"
+    ]
+  },
+  "series": {
+    "id": "soybean",
+    "stage": "vegetative"
+  },
+  "illustration": {
+    "family": "soybean-vegetative",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "lateral-roots",
+      "shoot",
+      "leaf-1"
+    ],
+    "recolor": [
+      "primary-root",
+      "leaf-1-leaflet-3-blade",
+      "leaf-1-leaflet-3-fold",
+      "stem"
+    ]
+  }
+}

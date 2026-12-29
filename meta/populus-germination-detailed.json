@@ -1,0 +1,83 @@
+{
+  "id": "populus-germination-detailed",
+  "name": "Black cottonwood germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Populus trichocarpa",
+    "populus",
+    "populus germination",
+    "germination populus",
+    "Populus trichocarpa germination",
+    "populus germination detailed",
+    "cottonwood seed",
+    "radicle",
+    "populus sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a small seed with a cottony tuft.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-hairs": "Remove the seed tuft as one group.",
+      "seed-body": "Recolor the outer surface of the cottonwood seed."
+    },
+    "scope": "Enlarged side view of a germinating cottonwood seed. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "root-axis": "#efe6d6",
+        "hair-1": "#a0825d",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#a0825d",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#a0825d",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "hair-10": "#a0825d",
+        "hair-11": "#d4c2a3",
+        "hair-12": "#d4c2a3",
+        "hair-13": "#a0825d",
+        "hair-14": "#d4c2a3",
+        "hair-15": "#d4c2a3",
+        "hair-16": "#a0825d",
+        "hair-17": "#d4c2a3",
+        "seed-body": "#eace89",
+        "seed-surface": "#c29b51",
+        "seed-ridge": "#c29b51"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "populus-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "populus-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "seed-hairs"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "populus",
+    "stage": "germination"
+  }
+}

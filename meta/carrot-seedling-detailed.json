@@ -1,0 +1,110 @@
+{
+  "id": "carrot-seedling-detailed",
+  "name": "Carrot · Seedling (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "carrot",
+    "Daucus carota",
+    "carrot plant",
+    "carrot seedling",
+    "seedling"
+  ],
+  "description": {
+    "biology": "Carrot (Daucus carota). Narrow cotyledons spread below the first divided true leaf.",
+    "parts": {
+      "roots": "Primary root with tapering lateral roots.",
+      "primary-root": "Central axis of the root system.",
+      "shoot": "Seedling axis and photosynthetic organs.",
+      "hypocotyl": "Axis below the cotyledonary node.",
+      "cotyledon-1": "One of two seed leaves.",
+      "cotyledon-blade-1": "Expanded cotyledon.",
+      "cotyledon-2": "One of two seed leaves.",
+      "cotyledon-blade-2": "Expanded cotyledon.",
+      "first-leaf": "Finely divided carrot leaf with a tapering rachis.",
+      "first-leaf-rachis": "Axis bearing lateral divisions.",
+      "first-leaf-pinna-1-1": "Divided lateral pinna.",
+      "first-leaf-pinna-1-2": "Divided lateral pinna.",
+      "first-leaf-pinna-2-1": "Divided lateral pinna.",
+      "first-leaf-pinna-2-2": "Divided lateral pinna.",
+      "first-leaf-pinna-3-1": "Divided lateral pinna.",
+      "first-leaf-pinna-3-2": "Divided lateral pinna.",
+      "first-leaf-pinna-4-1": "Divided lateral pinna.",
+      "first-leaf-pinna-4-2": "Divided lateral pinna.",
+      "first-leaf-pinna-5-1": "Divided lateral pinna.",
+      "first-leaf-pinna-5-2": "Divided lateral pinna."
+    },
+    "scope": "Young seedling before storage-root expansion."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "primary-root": "#a0825d",
+        "root-1": "#a0825d",
+        "rootlet-1": "#a0825d",
+        "root-2": "#a0825d",
+        "rootlet-2": "#a0825d",
+        "root-3": "#a0825d",
+        "rootlet-3": "#a0825d",
+        "root-4": "#a0825d",
+        "rootlet-4": "#a0825d",
+        "root-5": "#a0825d",
+        "rootlet-5": "#a0825d",
+        "root-6": "#d4c2a3",
+        "hypocotyl": "#b3c78b",
+        "cotyledon-stalk-1": "#b3c78b",
+        "cotyledon-blade-1": "#b3c78b",
+        "cotyledon-stalk-2": "#b3c78b",
+        "cotyledon-blade-2": "#aecb9d",
+        "first-leaf-rachis": "#75a380",
+        "first-leaf-pinna-1-1": "#75a380",
+        "first-leaf-pinna-1-2": "#75a380",
+        "first-leaf-pinna-2-1": "#759963",
+        "first-leaf-pinna-2-2": "#759963",
+        "first-leaf-pinna-3-1": "#75a380",
+        "first-leaf-pinna-3-2": "#75a380",
+        "first-leaf-pinna-4-1": "#759963",
+        "first-leaf-pinna-4-2": "#759963",
+        "first-leaf-pinna-5-1": "#75a380",
+        "first-leaf-pinna-5-2": "#75a380"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "carrot-seedling-basic"
+    ],
+    "pairsWith": [
+      "carrot-whole"
+    ]
+  },
+  "series": {
+    "id": "carrot",
+    "stage": "seedling"
+  },
+  "illustration": {
+    "family": "carrot-seedling",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "shoot",
+      "cotyledon-1",
+      "cotyledon-2",
+      "first-leaf"
+    ],
+    "recolor": [
+      "primary-root",
+      "hypocotyl",
+      "cotyledon-blade-1",
+      "cotyledon-blade-2",
+      "first-leaf-rachis"
+    ]
+  }
+}

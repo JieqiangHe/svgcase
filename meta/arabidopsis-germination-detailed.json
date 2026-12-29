@@ -1,0 +1,77 @@
+{
+  "id": "arabidopsis-germination-detailed",
+  "name": "Arabidopsis germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Arabidopsis thaliana",
+    "thale cress",
+    "Arabidopsis"
+  ],
+  "description": {
+    "biology": "A curved radicle protrudes through a split near one pole of the small, oblong seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "root-hairs": "Representative root hairs on the older part of the exposed root.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "testa-detail": "Surface detail on the coat. Hide for an untextured seed."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "radicle-facet": "#e7dab6",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#d4c2a3",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "seed-coat": "#a0825d",
+        "coat-flank": "#6e5638",
+        "testa-cell-1": "#6e5638",
+        "testa-cell-2": "#6e5638",
+        "testa-cell-3": "#6e5638",
+        "testa-cell-4": "#6e5638",
+        "testa-cell-5": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "arabidopsis-germination-basic"
+    ]
+  },
+  "series": {
+    "id": "arabidopsis",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "arabidopsis-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "root-hairs",
+      "seed",
+      "testa-detail"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

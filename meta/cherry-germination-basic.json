@@ -1,0 +1,68 @@
+{
+  "id": "cherry-germination-basic",
+  "name": "Sweet cherry germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Prunus avium",
+    "cherry",
+    "cherry germination",
+    "germination cherry",
+    "Prunus avium germination",
+    "cherry germination basic",
+    "cherry stone",
+    "radicle",
+    "cherry sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a rounded stone. A short shoot emerges beside it.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "plumule": "Remove the emerging shoot and its folded tip.",
+      "shoot-axis": "Recolor the emerging shoot.",
+      "seed-body": "Recolor the outer surface of the cherry stone."
+    },
+    "scope": "Enlarged side view of a germinating cherry stone. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "shoot-axis": "#b3c78b",
+        "folded-shoot-blade": "#aecb9d",
+        "folded-shoot-midrib": "#e2e8ca",
+        "seed-body": "#d4c2a3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cherry-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "cherry-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "plumule"
+    ],
+    "recolor": [
+      "primary-root",
+      "shoot-axis",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "cherry",
+    "stage": "germination"
+  }
+}

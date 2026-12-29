@@ -1,0 +1,64 @@
+{
+  "id": "grape-germination-detailed",
+  "name": "Grapevine germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Vitis vinifera",
+    "grape",
+    "grape germination",
+    "germination grape",
+    "Vitis vinifera germination",
+    "grape germination detailed",
+    "grape pip",
+    "radicle",
+    "grape sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a pip with a short beak.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-body": "Recolor the outer surface of the grape pip."
+    },
+    "scope": "Enlarged side view of a germinating grape pip. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "root-axis": "#efe6d6",
+        "seed-body": "#a0825d",
+        "seed-surface": "#6e5638",
+        "seed-ridge": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "grape-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "grape-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "grape",
+    "stage": "germination"
+  }
+}

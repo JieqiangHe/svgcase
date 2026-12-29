@@ -1,0 +1,138 @@
+{
+  "id": "sorghum-vegetative-detailed",
+  "name": "Grain sorghum during vegetative growth (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "sorghum",
+    "grain sorghum",
+    "Sorghum bicolor",
+    "sorghum plant",
+    "sorghum vegetative",
+    "sorghum vegetative growth",
+    "Sorghum bicolor vegetative growth",
+    "detailed sorghum vegetative growth"
+  ],
+  "description": {
+    "biology": "Grain sorghum (Sorghum bicolor). A stout lower stem bears arching blades with prominent pale midribs. Newer leaves rise from the central whorl.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Entire shoot above the roots.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "nodes": "Short bands mark visible nodes of the stalk.",
+      "leaf-main-1": "Blade on the main shoot, extending to the left.",
+      "leaf-main-2": "Blade on the main shoot, extending to the right.",
+      "leaf-main-2-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-3": "Blade on the main shoot, extending to the left.",
+      "leaf-main-4": "Blade on the main shoot, extending to the right.",
+      "leaf-main-5": "Blade on the main shoot, extending to the left.",
+      "leaf-main-5-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-main-6": "Blade on the main shoot, extending to the right.",
+      "leaf-main-7": "Blade on the main shoot, extending to the left.",
+      "leaf-main-8": "Blade on the main shoot, extending to the right.",
+      "leaf-main-8-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-9": "Blade on the main shoot, extending to the right.",
+      "crown": "Overlapping leaf sheaths at the base of the shoot."
+    },
+    "scope": "Vegetative plant before visible heading. The number of leaves and roots is illustrative. See `sorghum-vegetative-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-10": "#d4c2a3",
+        "root-11": "#d4c2a3",
+        "root-12": "#d4c2a3",
+        "root-13": "#d4c2a3",
+        "root-14": "#d4c2a3",
+        "root-1": "#d4c2a3",
+        "root-1-branch-1": "#d4c2a3",
+        "root-1-branch-2": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-2-branch-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#d4c2a3",
+        "root-4-branch-1": "#d4c2a3",
+        "root-4-branch-2": "#d4c2a3",
+        "central-root": "#a0825d",
+        "central-root-branch-2": "#a0825d",
+        "root-6": "#a0825d",
+        "root-7": "#d4c2a3",
+        "root-7-branch-1": "#d4c2a3",
+        "root-7-branch-2": "#d4c2a3",
+        "root-8": "#a0825d",
+        "root-8-branch-2": "#a0825d",
+        "root-9": "#a0825d",
+        "main-stalk": "#759963",
+        "main-ridge": "#b3c78b",
+        "node-1": "#b3c78b",
+        "node-2": "#b3c78b",
+        "node-3": "#b3c78b",
+        "node-4": "#b3c78b",
+        "leaf-main-1-blade": "#b3c78b",
+        "leaf-main-1-fold": "#8da949",
+        "leaf-main-1-midrib": "#b3c78b",
+        "leaf-main-2-blade": "#759963",
+        "leaf-main-2-fold": "#b3c78b",
+        "leaf-main-2-midrib": "#b3c78b",
+        "leaf-main-3-blade": "#456b51",
+        "leaf-main-3-fold": "#759963",
+        "leaf-main-3-midrib": "#b3c78b",
+        "leaf-main-4-blade": "#456b51",
+        "leaf-main-4-fold": "#759963",
+        "leaf-main-4-midrib": "#b3c78b",
+        "leaf-main-5-blade": "#b3c78b",
+        "leaf-main-5-fold": "#8da949",
+        "leaf-main-5-midrib": "#b3c78b",
+        "leaf-main-6-blade": "#759963",
+        "leaf-main-6-fold": "#b3c78b",
+        "leaf-main-6-midrib": "#b3c78b",
+        "leaf-main-7-blade": "#759963",
+        "leaf-main-7-fold": "#b3c78b",
+        "leaf-main-7-midrib": "#b3c78b",
+        "leaf-main-8-blade": "#b3c78b",
+        "leaf-main-8-fold": "#8da949",
+        "leaf-main-8-midrib": "#b3c78b",
+        "leaf-main-9-blade": "#b3c78b",
+        "leaf-main-9-fold": "#8da949",
+        "crown-left": "#759963",
+        "crown-right": "#b3c78b",
+        "crown-center": "#aecb9d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "sorghum-vegetative-basic"
+    ]
+  },
+  "illustration": {
+    "family": "sorghum-vegetative",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-main-2",
+      "leaf-main-5",
+      "leaf-main-8"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-main-2-blade",
+      "leaf-main-5-blade",
+      "leaf-main-8-blade"
+    ]
+  },
+  "series": {
+    "id": "sorghum",
+    "stage": "vegetative"
+  }
+}

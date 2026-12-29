@@ -1,0 +1,59 @@
+{
+  "id": "medicago-germination-basic",
+  "name": "Barrel medic germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Medicago truncatula",
+    "barrel clover",
+    "Medicago",
+    "M. truncatula"
+  ],
+  "description": {
+    "biology": "The primary root emerges from the concave side of a yellowish, strongly curved barrel medic seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "seed-coat": "#eace89",
+        "coat-flank": "#c29b51"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "medicago-germination-detailed"
+    ]
+  },
+  "series": {
+    "id": "medicago",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "medicago-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

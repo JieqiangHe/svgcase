@@ -1,0 +1,67 @@
+{
+  "id": "cotton-germination-basic",
+  "name": "Upland cotton germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Gossypium hirsutum",
+    "cotton plant",
+    "cotton"
+  ],
+  "description": {
+    "biology": "A thick primary root extends from the narrower end of the pear-shaped cotton seed. A little residual fuzz is shown.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "fuzz": "Residual seed hairs. Hide as one group."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "seed-coat": "#a0825d",
+        "coat-flank": "#6e5638",
+        "fiber-1": "#d4c2a3",
+        "fiber-2": "#d4c2a3",
+        "fiber-3": "#d4c2a3",
+        "fiber-4": "#d4c2a3",
+        "fiber-5": "#d4c2a3",
+        "fiber-6": "#d4c2a3",
+        "fiber-7": "#d4c2a3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-germination-detailed"
+    ]
+  },
+  "series": {
+    "id": "cotton",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "cotton-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed",
+      "fuzz"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "coffee-germination-basic",
+  "name": "Arabica coffee germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Coffea arabica",
+    "coffee",
+    "coffee germination",
+    "germination coffee",
+    "Coffea arabica germination",
+    "coffee germination basic",
+    "coffee seed",
+    "radicle",
+    "coffee sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a green coffee seed with a longitudinal groove.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-body": "Recolor the outer surface of the coffee seed."
+    },
+    "scope": "Enlarged side view of a germinating coffee seed. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "seed-body": "#b3c78b",
+        "seed-surface": "#759963"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "coffee-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "coffee-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "coffee",
+    "stage": "germination"
+  }
+}

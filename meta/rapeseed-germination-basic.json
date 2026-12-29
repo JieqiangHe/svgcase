@@ -1,0 +1,59 @@
+{
+  "id": "rapeseed-germination-basic",
+  "name": "Oilseed rape germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Brassica napus",
+    "canola",
+    "rapeseed",
+    "oilseed rape"
+  ],
+  "description": {
+    "biology": "A white radicle breaks through the dark coat of a nearly spherical rapeseed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "seed-coat": "#6e5638",
+        "coat-flank": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rapeseed-germination-detailed"
+    ]
+  },
+  "series": {
+    "id": "rapeseed",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "rapeseed-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

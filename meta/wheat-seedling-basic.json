@@ -1,0 +1,79 @@
+{
+  "id": "wheat-seedling-basic",
+  "name": "Bread wheat seedling (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "wheat",
+    "bread wheat",
+    "Triticum aestivum",
+    "wheat plant",
+    "wheat seedling",
+    "Triticum aestivum seedling",
+    "basic wheat seedling"
+  ],
+  "description": {
+    "biology": "Bread wheat (Triticum aestivum). Slender, tapering blades emerge from successive sheaths on a single shoot. Several long roots splay out below the base.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Leaves and their supporting sheaths.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-back": "Leaf extending right from the central shoot.",
+      "leaf-upright": "Leaf extending right from the central shoot.",
+      "leaf-upright-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-front": "Leaf extending left from the central shoot.",
+      "leaf-front-blade": "Recolor the blade extending left from the shoot.",
+      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+    },
+    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `wheat-seedling-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-1": "#d4c2a3",
+        "root-2": "#a0825d",
+        "central-root": "#a0825d",
+        "root-4": "#d4c2a3",
+        "root-5": "#a0825d",
+        "main-stalk": "#75a380",
+        "leaf-back-blade": "#759963",
+        "leaf-upright-blade": "#b3c78b",
+        "leaf-front-blade": "#456b51",
+        "basal-sheath": "#b3c78b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "wheat-seedling-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "wheat-seedling",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-upright",
+      "leaf-front"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-upright-blade",
+      "leaf-front-blade"
+    ]
+  },
+  "series": {
+    "id": "wheat",
+    "stage": "seedling"
+  }
+}

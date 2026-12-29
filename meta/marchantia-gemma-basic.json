@@ -1,0 +1,57 @@
+{
+  "id": "marchantia-gemma-basic",
+  "name": "Liverwort · Gemma (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "liverwort",
+    "Marchantia polymorpha",
+    "liverwort plant",
+    "liverwort gemma",
+    "gemma",
+    "asexual propagule"
+  ],
+  "description": {
+    "biology": "Liverwort (Marchantia polymorpha). A flat clonal propagule bears two opposed apical notches from which new thallus growth can begin.",
+    "parts": {
+      "disc": "Flattened multicellular propagule with two opposing notches.",
+      "notches": "Apical notches containing the growth regions."
+    },
+    "scope": "Enlarged dorsal view of a single gemma released from a cup."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "disc": "#aecb9d",
+        "apex-1": "#75a380",
+        "apex-2": "#75a380"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "marchantia-gemma-detailed"
+    ]
+  },
+  "series": {
+    "id": "marchantia",
+    "stage": "gemma"
+  },
+  "illustration": {
+    "family": "marchantia-gemma",
+    "detail": "basic",
+    "role": "object",
+    "view": "top-down",
+    "hide": [
+      "notches"
+    ],
+    "recolor": [
+      "disc"
+    ]
+  }
+}

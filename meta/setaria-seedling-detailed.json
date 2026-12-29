@@ -1,0 +1,95 @@
+{
+  "id": "setaria-seedling-detailed",
+  "name": "Green foxtail seedling (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "setaria",
+    "green foxtail",
+    "Setaria viridis",
+    "setaria plant",
+    "setaria seedling",
+    "Setaria viridis seedling",
+    "detailed setaria seedling"
+  ],
+  "description": {
+    "biology": "Green foxtail (Setaria viridis). Three blades spread from a narrow base. The youngest blade rises between two arched leaves.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Leaves and their supporting sheaths.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-back": "Leaf extending right from the central shoot.",
+      "leaf-upright": "Leaf extending left from the central shoot.",
+      "leaf-upright-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-front": "Leaf extending right from the central shoot.",
+      "leaf-front-blade": "Recolor the blade extending right from the shoot.",
+      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+    },
+    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `setaria-seedling-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-6": "#d4c2a3",
+        "root-7": "#d4c2a3",
+        "root-8": "#d4c2a3",
+        "root-1": "#d4c2a3",
+        "root-1-branch-1": "#d4c2a3",
+        "root-1-branch-2": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-2-branch-2": "#a0825d",
+        "central-root": "#a0825d",
+        "root-4": "#d4c2a3",
+        "root-4-branch-1": "#d4c2a3",
+        "root-4-branch-2": "#d4c2a3",
+        "root-5": "#a0825d",
+        "root-5-branch-2": "#a0825d",
+        "main-stalk": "#759963",
+        "main-ridge": "#b3c78b",
+        "leaf-back-blade": "#b3c78b",
+        "leaf-back-fold": "#8da949",
+        "leaf-upright-blade": "#759963",
+        "leaf-upright-fold": "#b3c78b",
+        "leaf-upright-midrib": "#b3c78b",
+        "leaf-front-blade": "#759963",
+        "leaf-front-fold": "#b3c78b",
+        "leaf-front-midrib": "#b3c78b",
+        "basal-sheath": "#b3c78b",
+        "sheath-seam": "#759963"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "setaria-seedling-basic"
+    ]
+  },
+  "illustration": {
+    "family": "setaria-seedling",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-upright",
+      "leaf-front"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-upright-blade",
+      "leaf-front-blade"
+    ]
+  },
+  "series": {
+    "id": "setaria",
+    "stage": "seedling"
+  }
+}

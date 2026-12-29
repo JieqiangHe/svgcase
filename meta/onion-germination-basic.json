@@ -1,0 +1,65 @@
+{
+  "id": "onion-germination-basic",
+  "name": "Onion · Radicle emergence (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "onion",
+    "Allium cepa",
+    "onion plant",
+    "onion germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Onion (Allium cepa). A short radicle emerges from the dark, angular seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Dark testa surrounding the germinating seed."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "covering": "#606b76"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "onion-germination-detailed"
+    ],
+    "pairsWith": [
+      "onion-whole"
+    ]
+  },
+  "series": {
+    "id": "onion",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "onion-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

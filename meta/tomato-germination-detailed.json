@@ -1,0 +1,110 @@
+{
+  "id": "tomato-germination-detailed",
+  "name": "Tomato germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Solanum lycopersicum",
+    "tomato plant"
+  ],
+  "description": {
+    "biology": "A radicle bends away from the narrow end of a flattened, hairy tomato seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "root-hairs": "Representative root hairs on the older part of the exposed root.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "fuzz": "Fine hairs along the seed margin.",
+      "testa-detail": "Surface detail on the coat. Hide for an untextured seed."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "radicle-facet": "#e7dab6",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#d4c2a3",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "seed-coat": "#e7dab6",
+        "coat-flank": "#cdb779",
+        "seed-hair-1": "#a0825d",
+        "seed-hair-2": "#a0825d",
+        "seed-hair-3": "#a0825d",
+        "seed-hair-4": "#a0825d",
+        "seed-hair-5": "#a0825d",
+        "seed-hair-6": "#a0825d",
+        "seed-hair-7": "#a0825d",
+        "seed-hair-8": "#a0825d",
+        "seed-hair-9": "#a0825d",
+        "seed-hair-10": "#a0825d",
+        "seed-hair-11": "#a0825d",
+        "seed-hair-12": "#a0825d",
+        "seed-hair-13": "#a0825d",
+        "seed-hair-14": "#a0825d",
+        "seed-hair-15": "#a0825d",
+        "seed-hair-16": "#a0825d",
+        "seed-hair-17": "#a0825d",
+        "seed-hair-18": "#a0825d",
+        "seed-hair-19": "#a0825d",
+        "seed-hair-20": "#a0825d",
+        "seed-hair-21": "#a0825d",
+        "seed-hair-22": "#a0825d",
+        "seed-hair-23": "#a0825d",
+        "seed-hair-24": "#a0825d",
+        "seed-hair-25": "#a0825d",
+        "seed-hair-26": "#a0825d",
+        "seed-hair-27": "#a0825d",
+        "seed-hair-28": "#a0825d",
+        "seed-hair-29": "#a0825d",
+        "seed-hair-30": "#a0825d",
+        "seed-hair-31": "#a0825d",
+        "seed-hair-32": "#a0825d",
+        "seed-hair-33": "#a0825d",
+        "seed-hair-34": "#a0825d",
+        "seed-hair-35": "#a0825d",
+        "seed-hair-36": "#a0825d",
+        "testa-ridge": "#9a813c"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "tomato-germination-basic"
+    ]
+  },
+  "series": {
+    "id": "tomato",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "tomato-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "root-hairs",
+      "seed",
+      "fuzz",
+      "testa-detail"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

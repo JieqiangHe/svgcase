@@ -1,0 +1,82 @@
+{
+  "id": "sorghum-seedling-basic",
+  "name": "Grain sorghum seedling (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "sorghum",
+    "grain sorghum",
+    "Sorghum bicolor",
+    "sorghum plant",
+    "sorghum seedling",
+    "Sorghum bicolor seedling",
+    "basic sorghum seedling"
+  ],
+  "description": {
+    "biology": "Grain sorghum (Sorghum bicolor). A short shoot supports curved, overlapping blades. The center of the whorl remains upright above the older leaves.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Leaves and their supporting sheaths.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-back": "Leaf extending right from the central shoot.",
+      "leaf-upright": "Leaf extending left from the central shoot.",
+      "leaf-upright-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-front": "Leaf extending right from the central shoot.",
+      "leaf-front-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-lower": "Leaf extending left from the central shoot.",
+      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+    },
+    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `sorghum-seedling-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-1": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "central-root": "#a0825d",
+        "root-5": "#a0825d",
+        "root-6": "#a0825d",
+        "main-stalk": "#759963",
+        "leaf-back-blade": "#b3c78b",
+        "leaf-upright-blade": "#759963",
+        "leaf-front-blade": "#759963",
+        "leaf-lower-blade": "#b3c78b",
+        "basal-sheath": "#b3c78b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "sorghum-seedling-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "sorghum-seedling",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-upright",
+      "leaf-front"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-upright-blade",
+      "leaf-front-blade"
+    ]
+  },
+  "series": {
+    "id": "sorghum",
+    "stage": "seedling"
+  }
+}

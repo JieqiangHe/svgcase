@@ -1,0 +1,83 @@
+{
+  "id": "mango-germination-detailed",
+  "name": "Mango germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Mangifera indica",
+    "mango",
+    "mango germination",
+    "germination mango",
+    "Mangifera indica germination",
+    "mango germination detailed",
+    "mango kernel",
+    "radicle",
+    "mango sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a broad flattened kernel. A short shoot emerges beside it.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "plumule": "Remove the emerging shoot and its folded tip.",
+      "shoot-axis": "Recolor the emerging shoot.",
+      "seed-body": "Recolor the outer surface of the mango kernel."
+    },
+    "scope": "Enlarged side view of a germinating mango kernel. The fibrous outer stone is omitted. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "root-axis": "#efe6d6",
+        "shoot-axis": "#b3c78b",
+        "folded-shoot-blade": "#c8867e",
+        "folded-shoot-midrib": "#eaf1d7",
+        "folded-shoot-vein-1": "#eaf1d7",
+        "folded-shoot-vein-2": "#eaf1d7",
+        "folded-shoot-vein-3": "#eaf1d7",
+        "folded-shoot-vein-4": "#eaf1d7",
+        "folded-shoot-vein-5": "#eaf1d7",
+        "folded-shoot-vein-6": "#eaf1d7",
+        "shoot-scale-blade": "#759963",
+        "shoot-scale-midrib": "#eaf1d7",
+        "shoot-scale-vein-1": "#eaf1d7",
+        "shoot-scale-vein-2": "#eaf1d7",
+        "shoot-scale-vein-3": "#eaf1d7",
+        "shoot-scale-vein-4": "#eaf1d7",
+        "seed-body": "#eace89",
+        "seed-surface": "#c29b51",
+        "seed-ridge": "#c29b51"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "mango-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "mango-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "plumule"
+    ],
+    "recolor": [
+      "primary-root",
+      "shoot-axis",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "mango",
+    "stage": "germination"
+  }
+}

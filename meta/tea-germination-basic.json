@@ -1,0 +1,68 @@
+{
+  "id": "tea-germination-basic",
+  "name": "Tea germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Camellia sinensis",
+    "tea",
+    "tea germination",
+    "germination tea",
+    "Camellia sinensis germination",
+    "tea germination basic",
+    "tea seed",
+    "radicle",
+    "tea sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a nearly spherical seed. A short shoot emerges beside it.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "plumule": "Remove the emerging shoot and its folded tip.",
+      "shoot-axis": "Recolor the emerging shoot.",
+      "seed-body": "Recolor the outer surface of the tea seed."
+    },
+    "scope": "Enlarged side view of a germinating tea seed. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "shoot-axis": "#b3c78b",
+        "folded-shoot-blade": "#aecb9d",
+        "folded-shoot-midrib": "#e2e8ca",
+        "seed-body": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "tea-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "tea-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "plumule"
+    ],
+    "recolor": [
+      "primary-root",
+      "shoot-axis",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "tea",
+    "stage": "germination"
+  }
+}

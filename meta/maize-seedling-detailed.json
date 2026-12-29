@@ -1,0 +1,101 @@
+{
+  "id": "maize-seedling-detailed",
+  "name": "Maize seedling (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "maize",
+    "Zea mays",
+    "corn",
+    "maize plant",
+    "maize seedling",
+    "corn seedling",
+    "Zea mays seedling",
+    "detailed maize seedling"
+  ],
+  "description": {
+    "biology": "Maize (Zea mays). Broad blades fan out from a short central whorl. A rounded first leaf sits below the pointed upper leaves.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Leaves and their supporting sheaths.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-back": "Leaf extending right from the central shoot.",
+      "leaf-upright": "Leaf extending right from the central shoot.",
+      "leaf-upright-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-front": "Leaf extending left from the central shoot.",
+      "leaf-front-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-lower": "Rounded first leaf on the lower right.",
+      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+    },
+    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `maize-seedling-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-7": "#d4c2a3",
+        "root-8": "#d4c2a3",
+        "root-9": "#d4c2a3",
+        "root-1": "#d4c2a3",
+        "root-1-branch-1": "#d4c2a3",
+        "root-1-branch-2": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-2-branch-1": "#a0825d",
+        "root-3": "#a0825d",
+        "central-root": "#a0825d",
+        "central-root-branch-1": "#a0825d",
+        "central-root-branch-2": "#a0825d",
+        "root-5": "#a0825d",
+        "root-5-branch-1": "#a0825d",
+        "root-6": "#a0825d",
+        "main-stalk": "#759963",
+        "main-ridge": "#b3c78b",
+        "leaf-back-blade": "#8da949",
+        "leaf-back-fold": "#b3c78b",
+        "leaf-back-midrib": "#b3c78b",
+        "leaf-upright-blade": "#759963",
+        "leaf-upright-fold": "#b3c78b",
+        "leaf-upright-midrib": "#b3c78b",
+        "leaf-front-blade": "#759963",
+        "leaf-front-fold": "#b3c78b",
+        "leaf-front-midrib": "#b3c78b",
+        "leaf-lower-blade": "#b3c78b",
+        "leaf-lower-midrib": "#759963",
+        "basal-sheath": "#b3c78b",
+        "sheath-seam": "#759963"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "maize-seedling-basic"
+    ]
+  },
+  "illustration": {
+    "family": "maize-seedling",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-upright",
+      "leaf-front"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-upright-blade",
+      "leaf-front-blade"
+    ]
+  },
+  "series": {
+    "id": "maize",
+    "stage": "seedling"
+  }
+}

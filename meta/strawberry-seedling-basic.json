@@ -1,0 +1,83 @@
+{
+  "id": "strawberry-seedling-basic",
+  "name": "Garden strawberry · Seedling (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "garden strawberry",
+    "Fragaria × ananassa",
+    "garden strawberry plant",
+    "garden strawberry seedling",
+    "seedling"
+  ],
+  "description": {
+    "biology": "Garden strawberry (Fragaria × ananassa). Two cotyledons spread below a simple first true leaf.",
+    "parts": {
+      "roots": "Primary root with tapering lateral roots.",
+      "primary-root": "Central axis of the root system.",
+      "shoot": "Seedling axis and photosynthetic organs.",
+      "hypocotyl": "Axis below the cotyledonary node.",
+      "cotyledon-1": "One of two seed leaves.",
+      "cotyledon-blade-1": "Expanded cotyledon.",
+      "cotyledon-2": "One of two seed leaves.",
+      "cotyledon-blade-2": "Expanded cotyledon.",
+      "first-leaf": "First serrated true leaf."
+    },
+    "scope": "Early seedling raised from an achene. Clonal propagation has a separate runner view."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "primary-root": "#a0825d",
+        "root-1": "#a0825d",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#a0825d",
+        "hypocotyl": "#b3c78b",
+        "cotyledon-stalk-1": "#b3c78b",
+        "cotyledon-blade-1": "#b3c78b",
+        "cotyledon-stalk-2": "#b3c78b",
+        "cotyledon-blade-2": "#aecb9d",
+        "leaf-petiole": "#b3c78b",
+        "first-leaf": "#75a380",
+        "first-leaf-midrib": "#eaf1d7"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "strawberry-seedling-detailed"
+    ],
+    "pairsWith": [
+      "strawberry-whole"
+    ]
+  },
+  "series": {
+    "id": "strawberry",
+    "stage": "seedling"
+  },
+  "illustration": {
+    "family": "strawberry-seedling",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "shoot",
+      "cotyledon-1",
+      "cotyledon-2"
+    ],
+    "recolor": [
+      "primary-root",
+      "hypocotyl",
+      "cotyledon-blade-1",
+      "cotyledon-blade-2",
+      "first-leaf"
+    ]
+  }
+}

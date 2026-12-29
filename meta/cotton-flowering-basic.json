@@ -1,0 +1,135 @@
+{
+  "id": "cotton-flowering-basic",
+  "name": "Upland cotton flowering plant (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Gossypium hirsutum",
+    "cotton plant",
+    "cotton"
+  ],
+  "description": {
+    "biology": "Broad, cream-colored petals surround the staminal column. Pointed green bracts enclose younger buds on lateral branches.",
+    "parts": {
+      "roots": "Abbreviated root system. Hide it to isolate the shoot.",
+      "lateral-roots": "Remove the lateral axes with their fine branches.",
+      "primary-root": "Primary root descending from the collar.",
+      "shoot": "Shoot above the root collar. Hide it to isolate the root system.",
+      "stem": "Main shoot axis.",
+      "branch-1": "Lateral fruiting branch.",
+      "leaf-1": "Palmately lobed leaf.",
+      "leaf-1-blade": "Blade of the palmately lobed leaf.",
+      "leaf-1-fold": "Folded half of the lamina.",
+      "flowers": "Open cream flowers and green flower buds.",
+      "flower-1": "Select this reproductive structure together with the surrounding bracts.",
+      "flower-1-petal-1": "Cream petal."
+    },
+    "scope": "Upland cotton with shortened roots and representative branches. Counts of leaves and reproductive structures are schematic."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Earth tones separate roots from sage and foliage greens.",
+      "fills": {
+        "lateral-1-axis": "#a0825d",
+        "lateral-1-branch-1": "#a0825d",
+        "lateral-2-axis": "#a0825d",
+        "lateral-2-branch-1": "#a0825d",
+        "lateral-3-axis": "#a0825d",
+        "lateral-4-axis": "#a0825d",
+        "lateral-5-axis": "#a0825d",
+        "lateral-6-axis": "#a0825d",
+        "lateral-7-axis": "#a0825d",
+        "primary-root": "#a0825d",
+        "stem": "#b3c78b",
+        "branch-1": "#759963",
+        "branch-2": "#75a380",
+        "branch-3": "#759963",
+        "branch-4": "#75a380",
+        "leaf-1-petiole": "#75a380",
+        "leaf-1-blade": "#75a380",
+        "leaf-1-fold": "#aecb9d",
+        "leaf-2-petiole": "#759963",
+        "leaf-2-blade": "#759963",
+        "leaf-2-fold": "#75a380",
+        "leaf-3-petiole": "#759963",
+        "leaf-3-blade": "#456b51",
+        "leaf-3-fold": "#759963",
+        "leaf-4-petiole": "#75a380",
+        "leaf-4-blade": "#75a380",
+        "leaf-4-fold": "#aecb9d",
+        "leaf-5-petiole": "#75a380",
+        "leaf-5-blade": "#aecb9d",
+        "leaf-5-fold": "#75a380",
+        "leaf-6-petiole": "#759963",
+        "leaf-6-blade": "#b3c78b",
+        "leaf-6-midrib": "#759963",
+        "leaf-6-vein-1": "#759963",
+        "leaf-6-vein-2": "#759963",
+        "leaf-6-vein-3": "#759963",
+        "leaf-6-vein-4": "#759963",
+        "flower-1-bract-1": "#75a380",
+        "flower-1-bract-2": "#75a380",
+        "flower-1-bract-3": "#b3c78b",
+        "flower-1-petal-1": "#f7f2e3",
+        "flower-1-petal-2": "#faf0d3",
+        "flower-1-petal-3": "#f7f2e3",
+        "flower-1-petal-4": "#faf0d3",
+        "flower-1-petal-5": "#f7f2e3",
+        "flower-1-center": "#eace89",
+        "flower-1-column": "#c29b51",
+        "flower-2-bract-1": "#75a380",
+        "flower-2-bract-2": "#75a380",
+        "flower-2-bract-3": "#b3c78b",
+        "flower-2-petal-1": "#f7f2e3",
+        "flower-2-petal-2": "#faf0d3",
+        "flower-2-petal-3": "#f7f2e3",
+        "flower-2-petal-4": "#faf0d3",
+        "flower-2-petal-5": "#f7f2e3",
+        "flower-2-center": "#eace89",
+        "flower-2-column": "#c29b51",
+        "flower-3-bract-1": "#75a380",
+        "flower-3-bract-2": "#75a380",
+        "flower-3-bract-3": "#b3c78b",
+        "flower-3-body": "#b3c78b",
+        "flower-4-bract-1": "#75a380",
+        "flower-4-bract-2": "#75a380",
+        "flower-4-bract-3": "#b3c78b",
+        "flower-4-body": "#b3c78b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-flowering-detailed"
+    ]
+  },
+  "series": {
+    "id": "cotton",
+    "stage": "flowering"
+  },
+  "illustration": {
+    "family": "cotton-flowering",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "lateral-roots",
+      "shoot",
+      "leaf-1",
+      "flowers",
+      "flower-1"
+    ],
+    "recolor": [
+      "primary-root",
+      "stem",
+      "leaf-1-blade",
+      "leaf-1-fold",
+      "flower-1-petal-1"
+    ]
+  }
+}

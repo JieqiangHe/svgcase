@@ -1,0 +1,79 @@
+{
+  "id": "rice-germination-detailed",
+  "name": "Germinating rice (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "rice",
+    "Oryza sativa",
+    "paddy rice",
+    "rice plant",
+    "rice germination",
+    "paddy rice germination",
+    "Oryza sativa germination",
+    "detailed rice germination",
+    "germinating rice",
+    "rice seed",
+    "rice grain",
+    "rice sprout",
+    "coleoptile",
+    "radicle"
+  ],
+  "description": {
+    "biology": "Rice (Oryza sativa). An elongated, husked grain bears a pointed coleoptile and a single emerging primary root at its basal end.",
+    "parts": {
+      "grain": "Select the grain and its surface features together.",
+      "grain-body": "Outer surface of the grain.",
+      "roots": "Remove the visible root system.",
+      "radicle": "Emerging primary root.",
+      "shoot": "Separate the coleoptile from the grain.",
+      "coleoptile": "Protective sheath enclosing the emerging shoot."
+    },
+    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `rice-germination-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "fills": {
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "surface-1": "#faf0d3",
+        "surface-2": "#c29b51",
+        "surface-3": "#c29b51",
+        "radicle": "#d4c2a3",
+        "root-flank": "#efe6d6",
+        "coleoptile": "#b3c78b",
+        "coleoptile-ridge": "#759963",
+        "coleoptile-base": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rice-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "rice-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot"
+    ],
+    "recolor": [
+      "grain-body",
+      "radicle",
+      "coleoptile"
+    ]
+  },
+  "series": {
+    "id": "rice",
+    "stage": "germination"
+  }
+}

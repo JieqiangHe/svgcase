@@ -105,3 +105,51 @@ export function unpackBytes(bytes, size) {
   if (written !== size || Math.ceil(pos / 8) !== bytes.length - 4) throw Error('Unexpected asset length');
   return output;
 }
+
+export function unpackJSON(data, size) {
+  const raw = atob(data);
+  const bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  return JSON.parse(new TextDecoder().decode(unpackBytes(bytes, size)));
+}
+
+// Reverse asset_block in sync_repo.py. The first varints encode alternating
+// coordinate deltas, followed by the path references in SVG document order.
+export function unpackAssetBlock(data, size) {
+  const [metas, templates, patterns, stream, alphabet] = unpackJSON(data, size);
+  const radix = alphabet.length / 2;
+  let pos = 0;
+  function read() {
+    let value = 0, scale = 1;
+    while (pos < stream.length) {
+      const d = alphabet.indexOf(stream[pos++]);
+      if (d < 0) throw Error('Invalid path digit');
+      value += (d % radix) * scale;
+      if (d < radix) return value;
+      scale *= radix;
+    }
+    throw Error('Truncated path data');
+  }
+  const units = { '@': 1, '#': 10, '%': 100 };
+  const paths = patterns.map(pattern => {
+    let a = 0, b = 0;
+    return pattern.replace(/[@#%]/g, marker => {
+      const gap = read();
+      const value = a + ((gap >> 1) ^ -(gap & 1));
+      a = b;
+      b = value;
+      return String(value / units[marker]);
+    });
+  });
+  const result = Object.create(null);
+  for (let i = 0; i < metas.length; i++) {
+    const svg = templates[i].replace(/ d=""/g, () => {
+      const path = paths[read()];
+      if (path === undefined) throw Error('Invalid path reference');
+      return ' d="' + path + '"';
+    });
+    result[metas[i].id] = [svg, metas[i]];
+  }
+  if (pos !== stream.length) throw Error('Unused path data');
+  return result;
+}

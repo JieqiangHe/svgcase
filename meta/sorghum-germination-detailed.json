@@ -1,0 +1,78 @@
+{
+  "id": "sorghum-germination-detailed",
+  "name": "Germinating grain sorghum (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "sorghum",
+    "grain sorghum",
+    "Sorghum bicolor",
+    "sorghum plant",
+    "sorghum germination",
+    "Sorghum bicolor germination",
+    "detailed sorghum germination",
+    "germinating sorghum",
+    "sorghum seed",
+    "sorghum grain",
+    "sorghum sprout",
+    "coleoptile",
+    "radicle"
+  ],
+  "description": {
+    "biology": "Grain sorghum (Sorghum bicolor). A rounded grain shows a coleoptile emerging near its base. One primary root extends below the grain.",
+    "parts": {
+      "grain": "Select the grain and its surface features together.",
+      "grain-body": "Outer surface of the grain.",
+      "roots": "Remove the visible root system.",
+      "radicle": "Emerging primary root.",
+      "shoot": "Separate the coleoptile from the grain.",
+      "coleoptile": "Protective sheath enclosing the emerging shoot."
+    },
+    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `sorghum-germination-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "fills": {
+        "grain-body": "#c89c7e",
+        "grain-flank": "#a0825d",
+        "surface-1": "#e3caba",
+        "surface-2": "#faf0d3",
+        "surface-3": "#c29b51",
+        "radicle": "#d4c2a3",
+        "root-flank": "#efe6d6",
+        "coleoptile": "#b3c78b",
+        "coleoptile-ridge": "#759963",
+        "coleoptile-base": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "sorghum-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "sorghum-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot"
+    ],
+    "recolor": [
+      "grain-body",
+      "radicle",
+      "coleoptile"
+    ]
+  },
+  "series": {
+    "id": "sorghum",
+    "stage": "germination"
+  }
+}

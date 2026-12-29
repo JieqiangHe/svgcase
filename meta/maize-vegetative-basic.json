@@ -1,0 +1,106 @@
+{
+  "id": "maize-vegetative-basic",
+  "name": "Maize during vegetative growth (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "maize",
+    "Zea mays",
+    "corn",
+    "maize plant",
+    "maize vegetative",
+    "maize vegetative growth",
+    "corn vegetative growth",
+    "Zea mays vegetative growth",
+    "basic maize vegetative growth"
+  ],
+  "description": {
+    "biology": "Maize (Zea mays). Long, broad blades spread from successive nodes of the central stalk. The youngest leaves remain upright in the whorl.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Entire shoot above the roots.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-main-1": "Blade on the main shoot, extending to the right.",
+      "leaf-main-2": "Blade on the main shoot, extending to the left.",
+      "leaf-main-3": "Blade on the main shoot, extending to the right.",
+      "leaf-main-3-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-4": "Blade on the main shoot, extending to the left.",
+      "leaf-main-5": "Blade on the main shoot, extending to the right.",
+      "leaf-main-6": "Blade on the main shoot, extending to the right.",
+      "leaf-lower-left": "Long arching lower left leaf including its turned edge.",
+      "leaf-lower-left-blade": "Recolor the main surface of the arching leaf.",
+      "leaf-lower-right": "Long arching lower right leaf including its turned edge.",
+      "leaf-lower-right-blade": "Recolor the main surface of the arching leaf.",
+      "leaf-basal-left": "Long arching basal left leaf including its turned edge.",
+      "leaf-basal-left-blade": "Recolor the main surface of the arching leaf.",
+      "crown": "Overlapping leaf sheaths at the base of the shoot."
+    },
+    "scope": "Vegetative plant before visible heading. The number of leaves and roots is illustrative. See `maize-vegetative-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-1": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#d4c2a3",
+        "root-5": "#a0825d",
+        "central-root": "#a0825d",
+        "root-7": "#d4c2a3",
+        "root-8": "#a0825d",
+        "root-9": "#a0825d",
+        "root-10": "#d4c2a3",
+        "main-stalk": "#759963",
+        "leaf-main-1-blade": "#b3c78b",
+        "leaf-main-2-blade": "#759963",
+        "leaf-main-3-blade": "#759963",
+        "leaf-main-4-blade": "#456b51",
+        "leaf-main-5-blade": "#b3c78b",
+        "leaf-main-6-blade": "#759963",
+        "leaf-lower-left-blade": "#759963",
+        "leaf-lower-right-blade": "#759963",
+        "leaf-basal-left-blade": "#b3c78b",
+        "crown-left": "#759963",
+        "crown-right": "#b3c78b",
+        "crown-center": "#aecb9d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "maize-vegetative-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "maize-vegetative",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-main-3",
+      "leaf-lower-left",
+      "leaf-lower-right",
+      "leaf-basal-left"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-main-3-blade",
+      "leaf-lower-left-blade",
+      "leaf-lower-right-blade",
+      "leaf-basal-left-blade"
+    ]
+  },
+  "series": {
+    "id": "maize",
+    "stage": "vegetative"
+  }
+}

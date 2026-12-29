@@ -1,0 +1,77 @@
+{
+  "id": "cucumber-germination-detailed",
+  "name": "Cucumber · Radicle emergence (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "cucumber",
+    "Cucumis sativus",
+    "cucumber plant",
+    "cucumber germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Cucumber (Cucumis sativus). The radicle emerges from the narrow end of a pale, flattened seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Pale seed coat surrounding the germinating seed.",
+      "seed-flank": "A slight turn along the lower face.",
+      "opening": "Break in the covering near the radicle."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "covering": "#faf0d3",
+        "seed-flank": "#e7dab6",
+        "opening": "#a0825d",
+        "ridge-2": "#f7f2e3",
+        "ridge-4": "#f7f2e3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cucumber-germination-basic"
+    ],
+    "pairsWith": [
+      "cucumber-whole"
+    ]
+  },
+  "series": {
+    "id": "cucumber",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "cucumber-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

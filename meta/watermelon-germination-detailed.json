@@ -1,0 +1,77 @@
+{
+  "id": "watermelon-germination-detailed",
+  "name": "Watermelon · Radicle emergence (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "watermelon",
+    "Citrullus lanatus",
+    "watermelon plant",
+    "watermelon germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Watermelon (Citrullus lanatus). The radicle curves out of a flattened seed with a dark coat.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Dark seed coat surrounding the germinating seed.",
+      "seed-flank": "A slight turn along the lower face.",
+      "opening": "Break in the covering near the radicle."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "covering": "#6e5638",
+        "seed-flank": "#a0825d",
+        "opening": "#d4c2a3",
+        "ridge-2": "#d4c2a3",
+        "ridge-4": "#d4c2a3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "watermelon-germination-basic"
+    ],
+    "pairsWith": [
+      "watermelon-whole"
+    ]
+  },
+  "series": {
+    "id": "watermelon",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "watermelon-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

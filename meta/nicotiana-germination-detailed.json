@@ -1,0 +1,78 @@
+{
+  "id": "nicotiana-germination-detailed",
+  "name": "Wild tobacco germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Nicotiana benthamiana",
+    "N. benthamiana",
+    "Nicotiana",
+    "Australian wild tobacco"
+  ],
+  "description": {
+    "biology": "The radicle emerges near the indentation of the small kidney-shaped tobacco seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "root-hairs": "Representative root hairs on the older part of the exposed root.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "testa-detail": "Surface detail on the coat. Hide for an untextured seed."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "radicle-facet": "#e7dab6",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#d4c2a3",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "seed-coat": "#c89c7e",
+        "coat-flank": "#6e5638",
+        "testa-cell-1": "#a0825d",
+        "testa-cell-2": "#a0825d",
+        "testa-cell-3": "#a0825d",
+        "testa-cell-4": "#a0825d",
+        "testa-cell-5": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "nicotiana-germination-basic"
+    ]
+  },
+  "series": {
+    "id": "nicotiana",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "nicotiana-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "root-hairs",
+      "seed",
+      "testa-detail"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

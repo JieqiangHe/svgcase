@@ -1,7 +1,7 @@
 {
   "id": "rice-plant-detailed",
   "name": "Rice plant at grain filling (Detailed)",
-  "kind": "complex",
+  "kind": "base",
   "categories": [
     "plants-crops"
   ],
@@ -14,7 +14,15 @@
     "Oryza sativa",
     "whole rice plant",
     "rice tillers",
-    "editable rice plant"
+    "editable rice plant",
+    "Oryza-sativa",
+    "paddy-rice",
+    "rice-panicle",
+    "monocot-model",
+    "tiller-architecture",
+    "flag-leaf",
+    "rice grain filling",
+    "rice fruiting"
   ],
   "description": {
     "biology": "Detailed standalone rice plant at grain filling, with a clump of tillers, two drooping branched panicles and fibrous crown roots.",
@@ -387,8 +395,9 @@
       "rice-plant-basic"
     ],
     "pairsWith": [
-      "rice-plant",
-      "rice-panicle-grain"
+      "rice-panicle-grain",
+      "wheat-fruiting-detailed",
+      "maize-flowering-detailed"
     ]
   },
   "illustration": {
@@ -407,5 +416,9 @@
       "center-tiller-stalk",
       "leaf-front-right-blade"
     ]
+  },
+  "series": {
+    "id": "rice",
+    "stage": "fruiting"
   }
 }

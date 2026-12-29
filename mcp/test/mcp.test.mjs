@@ -12,7 +12,7 @@ import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-hand
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
-import { unpackBytes } from '../unpack-assets.mjs';
+import { unpackBytes, unpackAssetBlock } from '../unpack-assets.mjs';
 import { blockOf, blocks, blockSizes } from '../edge-assets.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
@@ -30,7 +30,7 @@ const ICON_COUNT = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json
 test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   assert.ok(manifest.length >= 546);
-  const packed = blocks.map(s => JSON.parse(inflateSync(Buffer.from(s, 'base64'))));
+  const packed = blocks.map((s, i) => unpackAssetBlock(s, blockSizes[i]));
   assert.equal(Object.keys(blockOf).length, manifest.length);
   for (const item of manifest) {
     const gray = fs.readFileSync(path.join(REPO_DIR, 'icons', `${item.id}.svg`), 'utf8');
@@ -467,6 +467,14 @@ test('EdgeOne works without Web Streams and retries corrupt asset blocks after H
   }
 });
 
+test('Edge discovery records survive compression within the combined data budget', async () => {
+  const { mcpIndex } = await import('../edge-index.mjs');
+  assert.deepEqual(mcpIndex, JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'mcp-index.json'), 'utf8')));
+  const modules = ['edge-catalog', 'edge-index', 'edge-assets', 'geometry'];
+  const sizes = modules.map(name => fs.statSync(path.join(REPO_DIR, 'mcp', name + '.mjs')).size);
+  assert.ok(sizes.reduce((sum, size) => sum + size, 0) <= 4_500_000);
+});
+
 test('asset decoder matches Node for every catalog block and handles stored and fixed blocks', () => {
   for (const [n, block] of blocks.entries()) {
     const bytes = Buffer.from(block, 'base64');
@@ -757,7 +765,7 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
 
   const det = await server.callTool('get_icon_details', { ids: ['arabidopsis-bolting', 'arabidopsis-rosette', 'proton-pump-atpase', 'vacuole'] });
   const byId = Object.fromEntries(det.structuredContent.icons.map(x => [x.id, x]));
-  assert.ok(byId['arabidopsis-bolting'].dock && byId['arabidopsis-bolting'].dock.includes('roots'));
+  assert.ok(byId['arabidopsis-fruiting-detailed'].dock && byId['arabidopsis-fruiting-detailed'].dock.includes('roots'));
   assert.equal(byId['arabidopsis-rosette'].view, 'top-down');
   assert.ok(byId['arabidopsis-rosette'].dock && byId['arabidopsis-rosette'].dock.includes('do NOT embed'));
   assert.ok(byId['proton-pump-atpase'].dock && byId['proton-pump-atpase'].dock.includes('data-strip-membrane="1"'));
@@ -774,7 +782,7 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
   assert.equal(sto.structuredContent.results[0].id, 'stoma-kidney-closed');
 
   const comp = await server.callTool('search_icons', { query: '水稻干旱胁迫', limit: 6 });
-  assert.ok(comp.structuredContent.results.some(r => r.id === 'rice-plant'));
+  assert.ok(comp.structuredContent.results.some(r => r.id.startsWith('rice-plant-')));
   assert.ok(comp.structuredContent.results.some(r => r.id.includes('drought')));
 
   const none = await server.callTool('search_icons', { query: '恐龙化石', limit: 3 });
@@ -894,7 +902,8 @@ test('protein guidance and organelle and root docking respect actual roles', asy
     assert.match(guide.custom_mineral_plate.note, q.startsWith('HSP') || q === 'MdDNAJ1' ? /co-chaperone/ : /rx=22/);
   }
   assert.equal(rows.vacuole.hits[0].usageRole, 'context-organelle');
-  for (const q of queries.slice(-2)) assert.match(rows[q].hits[0].dock, /0\.78 .*0\.28/);
+  assert.match(rows['arabidopsis-bolting'].hits[0].dock, /stem base.*roots below/);
+  assert.match(rows['soil-saline'].hits[0].dock, /0\.78 .*0\.28/);
   const details = (await server.callTool('get_icon_details', { ids: ['vacuole', 'nucleus', 'plant-cell-overview', 'animal-cell-overview'] })).structuredContent;
   assert.equal(details.icons.length, 4);
   for (const icon of details.icons) {

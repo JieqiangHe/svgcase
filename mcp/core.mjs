@@ -7,7 +7,7 @@
  */
 import '../catalog-core.js';
 import { stubIds, schematicIds, leafBoxes } from './geometry.mjs';
-import { hydrateFigureSvg } from './hydrate.mjs';
+import { hydrateFigureSvg, resolveLegacyEdits } from './hydrate.mjs';
 import { analyzeColors, validateMineralPlateSvg, validateProvenance } from './validate.mjs';
 
 const CORE = globalThis.SVGCASE_CORE;
@@ -16,9 +16,9 @@ const DEFAULT_PROTOCOL_VERSION = '2025-06-18';
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
-const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Compare series_members to change growth stage or form while preserving detail and viewpoint. Keep the same family and role when switching levels. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically. Separate plants, tissue sections, cellular compartments and molecular interfaces by scale. Keep observed traits, predictions and proposed mechanisms distinct.';
+const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Compare series_members to change growth stage or form while preserving detail and viewpoint. Keep the same family and role when switching levels. For an unspecified complex use complex-symbol. For supported binding geometry use protein-heterodimer-complex, protein-trimer, protein-rna-complex or protein-dna-complex with short data-text labels. Never infer stoichiometry from a name or recoloring. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically. Separate plants, tissue sections, cellular compartments and molecular interfaces by scale. Keep observed traits, predictions and proposed mechanisms distinct.';
 const SERVER_INSTRUCTIONS = [
-  'svgcase is a scientific illustration vector library of 700+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
+  'svgcase is a scientific illustration vector library of 1,100+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
   FIGURE_DIRECTION,
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
@@ -840,7 +840,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const bb = (mcp && mcp.bbox) || [18, 18, 238, 238];
     const bh = Math.max(1, bb[3] - bb[1]);
     if (CONTEXT_ICONS.has(id)) return CONTEXT_DOCK;
-    if (/^(arabidopsis-bolting|(?:rice|wheat|maize|tomato|soybean|rapeseed)-plant)$/.test(id)) return SOIL_DOCK;
+    if (mcp?.canHideRoots && mcp.illustration?.view === 'side-profile') {
+      return 'Align the stem base to the soil surface, with roots below it. Root depth varies by stage. Hide roots for a shoot-only view.';
+    }
     if (pf === 'soil-strip' || id.startsWith('soil-')) {
       const surfPct = Math.round(Math.max(0.05, Math.min(0.45, (84 - bb[1]) / bh)) * 100);
       const ta = computeTiledAspects(mcp, item);
@@ -986,7 +988,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
     const mixed = /[\u3400-\u9fff]/.test(query);
     let terms = query;
-    if (mixed) {
+    if (mixed && !CORE.plantIntent(query)) {
       const glossary = CORE.extractZhBioHits(query);
       const english = (query.match(/[a-z0-9][a-z0-9+_-]*/gi) || [])
         .filter(term => !glossary.some(hit => hit.includes(term.toLowerCase())));
@@ -1018,6 +1020,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (tileableOnly && !it.tiling) return false;
       return true;
     });
+    if (args.series && !query) candidates.sort(CORE.compareSeries);
     const filtered = detail
       ? candidates.filter(it => idxState.mcpById.get(it.id)?.illustration?.detail === detail)
       : candidates;
@@ -1089,7 +1092,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   async function runGetDetails(args = {}) {
     const idxState = await ensureCatalogIndex();
     const rawIds = Array.isArray(args.ids) ? args.ids : (typeof args.id === 'string' ? [args.id] : []);
-    const ids = rawIds.map(s => String(s || '').trim()).filter(Boolean).slice(0, 8);
+    const ids = rawIds.map(s => CORE.canonicalIconId(String(s || '').trim())).filter(Boolean).slice(0, 8);
     if (!ids.length) {
       throw new Error('ids must be a non-empty array of icon IDs');
     }
@@ -1146,7 +1149,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         ...(meta.illustration ? { illustration: meta.illustration } : {}),
         ...(meta.series ? {
           series: meta.series,
-          series_members: idxState.manifest.filter(it => it.series?.id === meta.series.id).map(it => ({
+          series_members: idxState.manifest.filter(it => it.series?.id === meta.series.id).sort(CORE.compareSeries).map(it => ({
             id: it.id,
             ...(it.series.stage ? { stage: it.series.stage } : {}),
             ...(it.series.form ? { form: it.series.form } : {}),
@@ -1219,7 +1222,9 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const fit = args.fit === undefined ? 'canvas' : args.fit;
     if (fit !== 'canvas' && fit !== 'bbox') throw new Error('fit must be "canvas" or "bbox"');
     const idxState = await ensureCatalogIndex();
-    const id = String(args.id || '').trim();
+    const requested = String(args.id || '').trim();
+    const id = CORE.canonicalIconId(requested);
+    args = resolveLegacyEdits(requested, args);
     const item = idxState.manifestById.get(id);
     if (!ID_RE.test(id) || !item) {
       const fuzzy = id ? await runSearch({ query: id.replace(/-/g, ' '), limit: 3 }) : { results: [] };
@@ -1658,7 +1663,13 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     }
     const iconMatch = /^svgcase:\/\/icon\/([a-z][a-z0-9-]*)\/(meta|mono\.svg|color\.svg)$/.exec(u);
     if (iconMatch) {
-      const [, id, kind] = iconMatch;
+      const [, requested, kind] = iconMatch;
+      const id = CORE.canonicalIconId(requested);
+      if (id === 'complex-symbol' && requested !== id && kind !== 'meta') {
+        const edition = kind === 'mono.svg' ? 'mono' : 'color';
+        const rendered = await runRenderIcon({ id: requested, edition, css_mode: 'classes' });
+        return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: rendered.svg }] };
+      }
       if (kind === 'meta') {
         const meta = await loadAsset('getMeta', id);
         if (!meta) throw Object.assign(new Error(`Icon not found: ${id}`), { code: -32002 });

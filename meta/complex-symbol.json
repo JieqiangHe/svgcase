@@ -1,0 +1,42 @@
+{
+  "id": "complex-symbol",
+  "name": "Named protein complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "complex symbol",
+    "protein assembly",
+    "complex disc",
+    "protein complex label",
+    "PRC1 disc",
+    "PRC2 disc"
+  ],
+  "description": {
+    "biology": "One symbol stands for an assembly whose subunits are intentionally unresolved. Replace the short label with the name of a supported complex.",
+    "parts": {
+      "disc-body": "Single outline for the entire assembly.",
+      "label-complex": "Editable assembly name. Use a short label or place a longer name outside the symbol."
+    },
+    "scope": "Use for a pathway overview. The outline conveys neither subunit count nor binding geometry."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "A neutral protein color keeps the name legible.",
+      "fills": {
+        "disc-body": "#c2dbd8"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "protein-heterodimer-complex",
+      "protein-trimer",
+      "prc1-canonical",
+      "prc2-core"
+    ]
+  }
+}

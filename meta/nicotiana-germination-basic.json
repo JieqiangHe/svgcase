@@ -1,0 +1,59 @@
+{
+  "id": "nicotiana-germination-basic",
+  "name": "Wild tobacco germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Nicotiana benthamiana",
+    "N. benthamiana",
+    "Nicotiana",
+    "Australian wild tobacco"
+  ],
+  "description": {
+    "biology": "The radicle emerges near the indentation of the small kidney-shaped tobacco seed.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "seed-coat": "#c89c7e",
+        "coat-flank": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "nicotiana-germination-detailed"
+    ]
+  },
+  "series": {
+    "id": "nicotiana",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "nicotiana-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "seed"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

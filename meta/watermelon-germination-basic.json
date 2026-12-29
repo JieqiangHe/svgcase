@@ -1,0 +1,65 @@
+{
+  "id": "watermelon-germination-basic",
+  "name": "Watermelon · Radicle emergence (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "watermelon",
+    "Citrullus lanatus",
+    "watermelon plant",
+    "watermelon germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Watermelon (Citrullus lanatus). The radicle curves out of a flattened seed with a dark coat.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Dark seed coat surrounding the germinating seed."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "covering": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "watermelon-germination-detailed"
+    ],
+    "pairsWith": [
+      "watermelon-whole"
+    ]
+  },
+  "series": {
+    "id": "watermelon",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "watermelon-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

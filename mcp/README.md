@@ -47,6 +47,12 @@ Try the [plant research template](examples/plant-research.svg) with the renderin
 
 ## Illustration detail and edits
 
+The [plant reference notes](../skills/svgcase-mineral-plate/PLANTS.md) distinguish seed, clonal, reproductive and nonvascular views. Browse a complete set with `search_icons({"series":"potato","limit":25})`. For aboveground berries use `stage:"fruiting"`. For storage organs on underground stolons use `stage:"tuber-bulking"`. Attach soil at the visible root collar. A fixed percentage of the viewport is unreliable across stages.
+
+The catalog and MCP resolve the retired object IDs in `catalog-core.js` through `RETIRED_ICONS`. Use the returned current ID for new figures. Raw files at retired paths are no longer distributed. Inspect the current part names before replaying old per-part edits. The historical `root-system` hide command is mapped to `roots` on the five affected whole plants.
+
+Reuse `complex-symbol` for an assembly with unspecified stoichiometry. The former `prc1-disc` and `prc2-disc` render requests supply presets for that symbol. The detailed PRC assemblies remain independent entries. For a supported three-part assembly try `render_icon_svg({"id":"protein-trimer","text_overrides":{"label-a":"X","label-b":"Y","label-c":"Z"},"fit":"bbox"})`. Use `protein-dna-complex` or `protein-rna-complex` for a contact without sequence detail. The binding partner has ID `protein` and its text has ID `label-protein`.
+
 Use `search_icons({"query":"leaf blade","detail":"basic"})` for a small isolated leaf. Use `batch_search_icons({"queries":["rice plant","open microcentrifuge"],"detail":"detailed"})` for two focal subjects. The optional filter applies to all queries in a batch. Omit it to include untagged assets. A missing filtered match says nothing about the rest of the library. The independent `kind` field describes structure.
 
 Search hits for tagged art include `illustration.family`, `illustration.detail`, `illustration.role`, top-level `view` and related views. Request `get_icon_details` for the complete record. Supply a group from `illustration.hide` to `hide_parts` and a direct paint target from `illustration.recolor` to `overrides`. For example, call `render_icon_svg` with the following arguments.

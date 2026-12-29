@@ -1,0 +1,62 @@
+{
+  "id": "dodder-seedling-basic",
+  "name": "Dodder · Searching seedling (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "dodder",
+    "Cuscuta",
+    "dodder plant",
+    "dodder seedling",
+    "seedling"
+  ],
+  "description": {
+    "biology": "Dodder (Cuscuta). A yellow, threadlike shoot emerges without a pair of expanded cotyledons. The basal end is short-lived.",
+    "parts": {
+      "base": "Seed coat and short-lived basal end.",
+      "coat": "Residual seed coat.",
+      "basal-end": "Transient basal attachment, without a persistent root system.",
+      "axis": "Free shoot searching for a host."
+    },
+    "scope": "Free seedling before attachment to a host."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "coat": "#a0825d",
+        "basal-end": "#eace89",
+        "axis": "#eace89"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "dodder-seedling-detailed"
+    ],
+    "pairsWith": [
+      "cuscuta-haustorium-stem"
+    ]
+  },
+  "series": {
+    "id": "dodder",
+    "stage": "seedling"
+  },
+  "illustration": {
+    "family": "dodder-seedling",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "base"
+    ],
+    "recolor": [
+      "coat",
+      "axis"
+    ]
+  }
+}

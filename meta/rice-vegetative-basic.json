@@ -1,0 +1,114 @@
+{
+  "id": "rice-vegetative-basic",
+  "name": "Rice during vegetative growth (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "rice",
+    "Oryza sativa",
+    "paddy rice",
+    "rice plant",
+    "rice vegetative",
+    "rice vegetative growth",
+    "paddy rice vegetative growth",
+    "Oryza sativa vegetative growth",
+    "basic rice vegetative growth",
+    "rice tillering",
+    "tillering rice"
+  ],
+  "description": {
+    "biology": "Rice (Oryza sativa). Several tillers rise in a fan from a compact base. The narrow inner blades stand above the arching outer leaves.",
+    "parts": {
+      "roots": "Hide all roots to isolate the shoot.",
+      "central-root": "Root descending below the center of the shoot.",
+      "shoot": "Entire shoot above the roots.",
+      "main-stalk": "Main stem below the upper leaves.",
+      "leaf-left-1": "Blade on the left shoot, extending to the left.",
+      "leaf-right-1": "Blade on the right shoot, extending to the right.",
+      "leaf-right-1-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-1": "Blade on the main shoot, extending to the right.",
+      "leaf-left-2": "Blade on the left shoot, extending to the left.",
+      "leaf-right-2": "Blade on the right shoot, extending to the right.",
+      "leaf-right-2-blade": "Recolor the blade extending right from the shoot.",
+      "leaf-main-2": "Blade on the main shoot, extending to the left.",
+      "leaf-main-3": "Blade on the main shoot, extending to the right.",
+      "leaf-left-3": "Blade on the left shoot, extending to the left.",
+      "leaf-right-3": "Blade on the right shoot, extending to the right.",
+      "leaf-main-4": "Blade on the main shoot, extending to the left.",
+      "leaf-main-5": "Blade on the main shoot, extending to the right.",
+      "leaf-left-4": "Blade on the left shoot, extending to the left.",
+      "leaf-left-4-blade": "Recolor the blade extending left from the shoot.",
+      "leaf-main-6": "Blade on the main shoot, extending to the left.",
+      "crown": "Overlapping leaf sheaths at the base of the shoot."
+    },
+    "scope": "Vegetative plant before visible heading. The number of leaves and roots is illustrative. See `rice-vegetative-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "fills": {
+        "root-1": "#d4c2a3",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#d4c2a3",
+        "central-root": "#a0825d",
+        "root-6": "#a0825d",
+        "root-7": "#d4c2a3",
+        "root-8": "#a0825d",
+        "root-9": "#a0825d",
+        "main-stalk": "#759963",
+        "left-stalk": "#75a380",
+        "right-stalk": "#759963",
+        "leaf-left-1-blade": "#456b51",
+        "leaf-right-1-blade": "#759963",
+        "leaf-main-1-blade": "#759963",
+        "leaf-left-2-blade": "#759963",
+        "leaf-right-2-blade": "#759963",
+        "leaf-main-2-blade": "#759963",
+        "leaf-main-3-blade": "#b3c78b",
+        "leaf-left-3-blade": "#b3c78b",
+        "leaf-right-3-blade": "#456b51",
+        "leaf-main-4-blade": "#759963",
+        "leaf-main-5-blade": "#b3c78b",
+        "leaf-left-4-blade": "#456b51",
+        "leaf-main-6-blade": "#b3c78b",
+        "crown-left": "#759963",
+        "crown-right": "#b3c78b",
+        "crown-center": "#aecb9d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rice-vegetative-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "rice-vegetative",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot",
+      "leaf-right-1",
+      "leaf-right-2",
+      "leaf-left-4"
+    ],
+    "recolor": [
+      "central-root",
+      "main-stalk",
+      "leaf-right-1-blade",
+      "leaf-right-2-blade",
+      "leaf-left-4-blade"
+    ]
+  },
+  "series": {
+    "id": "rice",
+    "stage": "vegetative"
+  }
+}

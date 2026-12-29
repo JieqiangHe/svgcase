@@ -1,0 +1,61 @@
+{
+  "id": "pear-germination-basic",
+  "name": "European pear germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Pyrus communis",
+    "pear",
+    "pear germination",
+    "germination pear",
+    "Pyrus communis germination",
+    "pear germination basic",
+    "pear pip",
+    "radicle",
+    "pear sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a pear pip with a narrow pointed end.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-body": "Recolor the outer surface of the pear pip."
+    },
+    "scope": "Enlarged side view of a germinating pear pip. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "seed-body": "#6e5638"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "pear-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "pear-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "pear",
+    "stage": "germination"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "protein-rna-complex",
+  "name": "Protein bound to RNA",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protein RNA complex",
+    "RNA protein complex",
+    "RNA binding complex",
+    "RNA bound protein",
+    "nucleoprotein complex"
+  ],
+  "description": {
+    "biology": "A schematic protein contacts a single-stranded segment of RNA.",
+    "parts": {
+      "protein": "Protein contacting a segment of RNA.",
+      "label-protein": "Editable short identifier for the protein.",
+      "strand": "One continuous single-stranded RNA segment. Ends are unlabelled."
+    },
+    "scope": "No sequence, binding motif, polarity or regulatory consequence is specified. The protein contour represents one binding partner of unspecified domain composition."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Distinct tones separate the binding partners.",
+      "fills": {
+        "protein": "#c2dbd8",
+        "strand": "#c8867e"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "rna-binding-rrm",
+      "protein-dna-complex"
+    ]
+  }
+}

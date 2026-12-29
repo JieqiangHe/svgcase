@@ -1,0 +1,64 @@
+{
+  "id": "apple-germination-basic",
+  "name": "Apple germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Malus domestica",
+    "apple",
+    "apple germination",
+    "germination apple",
+    "Malus domestica germination",
+    "apple germination basic",
+    "apple pip",
+    "radicle",
+    "apple sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves down through an opening at the narrow end of a brown apple pip.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-body": "Recolor the outer surface of the apple pip.",
+      "testa-flap": "Recolor the lifted edge of the seed coat."
+    },
+    "scope": "Enlarged side view of a germinating apple seed before shoot emergence."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "seed-body": "#a0825d",
+        "testa-flap": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "apple-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "apple-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body",
+      "testa-flap"
+    ]
+  },
+  "series": {
+    "id": "apple",
+    "stage": "germination"
+  }
+}

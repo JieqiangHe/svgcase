@@ -1,0 +1,65 @@
+{
+  "id": "strawberry-germination-basic",
+  "name": "Garden strawberry · Radicle emergence (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "garden strawberry",
+    "Fragaria × ananassa",
+    "garden strawberry plant",
+    "garden strawberry germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Garden strawberry (Fragaria × ananassa). A radicle extends from a single achene. The achene encloses one seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Achene wall surrounding the germinating seed."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "covering": "#eace89"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "strawberry-germination-detailed"
+    ],
+    "pairsWith": [
+      "strawberry-whole"
+    ]
+  },
+  "series": {
+    "id": "strawberry",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "strawberry-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

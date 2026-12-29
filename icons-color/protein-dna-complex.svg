@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+
+    .c1 { fill:#c2dbd8 }
+    .c2 { fill:#89a1bd }
+    .c3 { fill:#c0cedd }
+    .s1 { stroke:#4b698b }
+    .c1.ink { stroke:#3a746d }
+    .c2.ink { stroke:#2c435d }
+    .c3.ink { stroke:#365678 }
+  </style>
+  <g id="protein-dna-complex">
+    <path id="protein" class="c1 ink" d="M61 125C53 96 62 72 90 65C105 61 115 68 131 65C146 62 154 55 170 63C193 73 203 100 194 128C188 146 178 149 162 149C147 149 140 139 122 139C106 139 96 150 83 149C73 148 64 140 61 125Z" />
+    <text id="label-protein" class="solid" x="127" y="112" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">P</text>
+    <g id="duplex">
+      <rect id="strand-1" class="c2 ink" x="23" y="150" width="210" height="11" rx="5" />
+      <rect id="strand-2" class="c3 ink" x="23" y="178" width="210" height="11" rx="5" />
+      <g id="pairs">
+        <line id="pair-1" class="ink s1" fill="none" x1="38" y1="161" x2="38" y2="178" />
+        <line id="pair-2" class="ink s1" fill="none" x1="53" y1="161" x2="53" y2="178" />
+        <line id="pair-3" class="ink s1" fill="none" x1="68" y1="161" x2="68" y2="178" />
+        <line id="pair-4" class="ink s1" fill="none" x1="83" y1="161" x2="83" y2="178" />
+        <line id="pair-5" class="ink s1" fill="none" x1="98" y1="161" x2="98" y2="178" />
+        <line id="pair-6" class="ink s1" fill="none" x1="113" y1="161" x2="113" y2="178" />
+        <line id="pair-7" class="ink s1" fill="none" x1="128" y1="161" x2="128" y2="178" />
+        <line id="pair-8" class="ink s1" fill="none" x1="143" y1="161" x2="143" y2="178" />
+        <line id="pair-9" class="ink s1" fill="none" x1="158" y1="161" x2="158" y2="178" />
+        <line id="pair-10" class="ink s1" fill="none" x1="173" y1="161" x2="173" y2="178" />
+        <line id="pair-11" class="ink s1" fill="none" x1="188" y1="161" x2="188" y2="178" />
+        <line id="pair-12" class="ink s1" fill="none" x1="203" y1="161" x2="203" y2="178" />
+        <line id="pair-13" class="ink s1" fill="none" x1="218" y1="161" x2="218" y2="178" />
+      </g>
+    </g>
+  </g>
+</svg>

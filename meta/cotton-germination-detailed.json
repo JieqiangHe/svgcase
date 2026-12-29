@@ -1,0 +1,89 @@
+{
+  "id": "cotton-germination-detailed",
+  "name": "Upland cotton germination (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Gossypium hirsutum",
+    "cotton plant",
+    "cotton"
+  ],
+  "description": {
+    "biology": "A thick primary root extends from the narrower end of the pear-shaped cotton seed. A little residual fuzz is shown.",
+    "parts": {
+      "embryonic-axis": "Emerging axis attached at the seed opening.",
+      "radicle": "Embryonic root emerging through the seed coat.",
+      "root-hairs": "Representative root hairs on the older part of the exposed root.",
+      "seed": "Select the seed and its split coat together.",
+      "seed-coat": "Outer surface of the seed coat.",
+      "coat-flank": "Shaded flank of the coat.",
+      "fuzz": "Residual seed hairs. Hide as one group.",
+      "testa-detail": "Surface detail on the coat. Hide for an untextured seed."
+    },
+    "scope": "Enlarged single seed at radicle emergence. The drawing omits the substrate and does not assign a germination time."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale radicle contrasts with the seed coat.",
+      "fills": {
+        "radicle": "#f7f2e3",
+        "radicle-facet": "#e7dab6",
+        "hair-1": "#d4c2a3",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#d4c2a3",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#d4c2a3",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "seed-coat": "#a0825d",
+        "coat-flank": "#6e5638",
+        "fiber-1": "#d4c2a3",
+        "fiber-2": "#d4c2a3",
+        "fiber-3": "#d4c2a3",
+        "fiber-4": "#d4c2a3",
+        "fiber-5": "#d4c2a3",
+        "fiber-6": "#d4c2a3",
+        "fiber-7": "#d4c2a3",
+        "fiber-8": "#d4c2a3",
+        "fiber-9": "#d4c2a3",
+        "fiber-10": "#d4c2a3",
+        "fiber-11": "#d4c2a3",
+        "fiber-12": "#d4c2a3",
+        "fiber-13": "#d4c2a3",
+        "fiber-14": "#d4c2a3",
+        "testa-ridge": "#a0825d"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-germination-basic"
+    ]
+  },
+  "series": {
+    "id": "cotton",
+    "stage": "germination"
+  },
+  "illustration": {
+    "family": "cotton-germination",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "root-hairs",
+      "seed",
+      "fuzz",
+      "testa-detail"
+    ],
+    "recolor": [
+      "radicle",
+      "seed-coat"
+    ]
+  }
+}

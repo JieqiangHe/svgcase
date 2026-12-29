@@ -1,0 +1,66 @@
+{
+  "id": "plant-germination-basic",
+  "name": "Broadleaf plant · Radicle emergence (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "broadleaf plant",
+    "generic dicot",
+    "broadleaf plant plant",
+    "broadleaf plant germination",
+    "germination",
+    "radicle emergence",
+    "sprouting seed"
+  ],
+  "description": {
+    "biology": "Broadleaf plant (generic dicot). A radicle emerges through a break in the coat of a broad seed.",
+    "parts": {
+      "embryonic-axis": "Exposed embryonic axis and its growing tip.",
+      "axis": "Curved emergent axis.",
+      "radicle": "Tapered distal portion of the emerging root.",
+      "dispersal-unit": "Exterior of the dispersed unit around the embryo.",
+      "covering": "Seed coat surrounding the germinating seed."
+    },
+    "scope": "Enlarged germination view. The internal embryo and later shoot expansion are omitted."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "axis": "#f7f2e3",
+        "radicle": "#eace89",
+        "covering": "#d4c2a3"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "plant-germination-detailed"
+    ],
+    "pairsWith": [
+      "leaf-blade-detailed"
+    ]
+  },
+  "series": {
+    "id": "broadleaf-plant",
+    "stage": "germination",
+    "form": "upright"
+  },
+  "illustration": {
+    "family": "plant-germination",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "embryonic-axis"
+    ],
+    "recolor": [
+      "axis",
+      "covering"
+    ]
+  }
+}

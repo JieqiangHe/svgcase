@@ -1,0 +1,135 @@
+{
+  "id": "cotton-seedling-detailed",
+  "name": "Upland cotton seedling (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Gossypium hirsutum",
+    "cotton plant",
+    "cotton"
+  ],
+  "description": {
+    "biology": "Two broad, heart-shaped cotyledons stand on opposite petioles. A first true leaf unfolds above them.",
+    "parts": {
+      "roots": "Abbreviated root system. Hide it to isolate the shoot.",
+      "lateral-roots": "Remove the lateral axes with their fine branches.",
+      "primary-root": "Primary root descending from the collar.",
+      "root-hairs": "Representative hairs above the root tip.",
+      "shoot": "Shoot above the root collar. Hide it to isolate the root system.",
+      "hypocotyl": "Axis below the cotyledon node.",
+      "cotyledons": "Two seed leaves with their attachments.",
+      "cotyledon-1": "First cotyledon.",
+      "cotyledon-1-blade": "Recolor the blade independently of its petiole.",
+      "cotyledon-1-fold": "Folded half of the lamina.",
+      "cotyledon-2": "First cotyledon.",
+      "stem": "Main shoot axis.",
+      "leaf-1": "Young true leaf.",
+      "leaf-1-blade": "Blade of the young true leaf.",
+      "leaf-1-fold": "Folded half of the lamina."
+    },
+    "scope": "Early seedling with an abbreviated primary root system. Growth is shown without a substrate or a cultivar-specific time scale."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Earth tones separate roots from sage and foliage greens.",
+      "fills": {
+        "lateral-1-axis": "#a0825d",
+        "lateral-1-branch-1": "#a0825d",
+        "lateral-1-branch-2": "#a0825d",
+        "lateral-2-axis": "#a0825d",
+        "lateral-2-branch-1": "#a0825d",
+        "lateral-2-branch-2": "#a0825d",
+        "lateral-3-axis": "#a0825d",
+        "lateral-3-branch-1": "#a0825d",
+        "lateral-3-branch-2": "#a0825d",
+        "lateral-4-axis": "#a0825d",
+        "lateral-4-branch-1": "#a0825d",
+        "lateral-4-branch-2": "#a0825d",
+        "primary-root": "#a0825d",
+        "root-hair-1": "#d4c2a3",
+        "root-hair-2": "#d4c2a3",
+        "root-hair-3": "#d4c2a3",
+        "root-hair-4": "#d4c2a3",
+        "root-hair-5": "#d4c2a3",
+        "root-hair-6": "#d4c2a3",
+        "root-hair-7": "#d4c2a3",
+        "root-hair-8": "#d4c2a3",
+        "hypocotyl": "#b3c78b",
+        "cotyledon-1-petiole": "#75a380",
+        "cotyledon-1-blade": "#47735b",
+        "cotyledon-1-fold": "#75a380",
+        "cotyledon-1-midrib": "#aecb9d",
+        "cotyledon-1-vein-1": "#aecb9d",
+        "cotyledon-1-vein-2": "#aecb9d",
+        "cotyledon-1-vein-3": "#aecb9d",
+        "cotyledon-1-vein-4": "#aecb9d",
+        "cotyledon-1-vein-5": "#aecb9d",
+        "cotyledon-2-petiole": "#759963",
+        "cotyledon-2-blade": "#759963",
+        "cotyledon-2-fold": "#b3c78b",
+        "cotyledon-2-midrib": "#b3c78b",
+        "cotyledon-2-vein-1": "#b3c78b",
+        "cotyledon-2-vein-2": "#b3c78b",
+        "cotyledon-2-vein-3": "#b3c78b",
+        "cotyledon-2-vein-4": "#b3c78b",
+        "cotyledon-2-vein-5": "#b3c78b",
+        "stem": "#b3c78b",
+        "leaf-1-petiole": "#759963",
+        "leaf-1-blade": "#759963",
+        "leaf-1-fold": "#b3c78b",
+        "leaf-1-midrib": "#b3c78b",
+        "leaf-1-vein-1": "#b3c78b",
+        "leaf-1-vein-2": "#b3c78b",
+        "leaf-1-vein-3": "#b3c78b",
+        "leaf-2-petiole": "#75a380",
+        "leaf-2-blade": "#aecb9d",
+        "leaf-2-fold": "#75a380",
+        "leaf-2-midrib": "#75a380",
+        "leaf-2-vein-1": "#75a380",
+        "leaf-2-vein-2": "#75a380",
+        "leaf-2-vein-3": "#75a380",
+        "leaf-2-vein-4": "#75a380",
+        "leaf-2-branch-1": "#75a380",
+        "leaf-2-branch-2": "#75a380",
+        "leaf-2-branch-3": "#75a380",
+        "leaf-2-branch-4": "#75a380"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cotton-seedling-basic"
+    ]
+  },
+  "series": {
+    "id": "cotton",
+    "stage": "seedling"
+  },
+  "illustration": {
+    "family": "cotton-seedling",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "lateral-roots",
+      "root-hairs",
+      "shoot",
+      "cotyledons",
+      "cotyledon-1",
+      "leaf-1"
+    ],
+    "recolor": [
+      "primary-root",
+      "cotyledon-1-blade",
+      "cotyledon-1-fold",
+      "stem",
+      "leaf-1-blade",
+      "leaf-1-fold"
+    ]
+  }
+}

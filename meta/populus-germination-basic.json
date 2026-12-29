@@ -1,0 +1,73 @@
+{
+  "id": "populus-germination-basic",
+  "name": "Black cottonwood germination (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "Populus trichocarpa",
+    "populus",
+    "populus germination",
+    "germination populus",
+    "Populus trichocarpa germination",
+    "populus germination basic",
+    "cottonwood seed",
+    "radicle",
+    "populus sprout"
+  ],
+  "description": {
+    "biology": "A radicle curves downward from a small seed with a cottony tuft.",
+    "parts": {
+      "primary-root": "Recolor the radicle from its point of emergence to the tip.",
+      "radicle": "Hide the emerging root.",
+      "seed-hairs": "Remove the seed tuft as one group.",
+      "seed-body": "Recolor the outer surface of the cottonwood seed."
+    },
+    "scope": "Enlarged side view of a germinating cottonwood seed. Timing and germination conditions are unspecified."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "A pale emerging root contrasts with the seed covering.",
+      "fills": {
+        "primary-root": "#d4c2a3",
+        "hair-1": "#a0825d",
+        "hair-2": "#d4c2a3",
+        "hair-3": "#d4c2a3",
+        "hair-4": "#a0825d",
+        "hair-5": "#d4c2a3",
+        "hair-6": "#d4c2a3",
+        "hair-7": "#a0825d",
+        "hair-8": "#d4c2a3",
+        "hair-9": "#d4c2a3",
+        "hair-10": "#a0825d",
+        "seed-body": "#eace89"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "populus-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "populus-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "radicle",
+      "seed-hairs"
+    ],
+    "recolor": [
+      "primary-root",
+      "seed-body"
+    ]
+  },
+  "series": {
+    "id": "populus",
+    "stage": "germination"
+  }
+}

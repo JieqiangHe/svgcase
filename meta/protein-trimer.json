@@ -1,0 +1,46 @@
+{
+  "id": "protein-trimer",
+  "name": "Three-subunit protein complex",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "ternary complex",
+    "heterotrimer",
+    "protein trimer",
+    "three protein complex",
+    "trimeric complex",
+    "three subunits"
+  ],
+  "description": {
+    "biology": "Three protein partners form a compact ternary assembly. The three schematic regions meet near the center.",
+    "parts": {
+      "subunit-a": "Independently colored partner A.",
+      "subunit-b": "Independently colored partner B.",
+      "subunit-c": "Independently colored partner C.",
+      "label-a": "Short editable identifier for partner A.",
+      "label-b": "Short editable identifier for partner B.",
+      "label-c": "Short editable identifier for partner C."
+    },
+    "scope": "Use only when three partners are known. The contours do not establish atomic contacts, recruitment order or binding affinity."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Distinct tones separate the binding partners.",
+      "fills": {
+        "subunit-a": "#c2dbd8",
+        "subunit-b": "#9f93b4",
+        "subunit-c": "#89a1bd"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "protein-heterodimer-complex",
+      "homotetramer-rosette"
+    ]
+  }
+}

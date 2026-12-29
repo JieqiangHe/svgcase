@@ -1,0 +1,104 @@
+{
+  "id": "cucumber-fruiting-basic",
+  "name": "Cucumber · Fruit-bearing vine (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "cucumber",
+    "Cucumis sativus",
+    "cucumber plant",
+    "cucumber fruiting",
+    "fruiting"
+  ],
+  "description": {
+    "biology": "Cucumber (Cucumis sativus). A climbing or trailing stem carries angular leaves and slender tendrils. One elongated fruit hangs from a short peduncle.",
+    "parts": {
+      "roots": "Primary root with tapering lateral roots.",
+      "primary-root": "Central axis of the root system.",
+      "vine": "Trailing shoot with leaves and axillary tendrils.",
+      "stem": "Trailing main stem with a bent base.",
+      "tip": "Ascending vine tip.",
+      "leaf-1": "Petiolate, angular leaf at a shoot node.",
+      "blade-1": "Lobed photosynthetic blade.",
+      "leaf-2": "Petiolate, angular leaf at a shoot node.",
+      "blade-2": "Lobed photosynthetic blade.",
+      "leaf-3": "Petiolate, angular leaf at a shoot node.",
+      "blade-3": "Lobed photosynthetic blade.",
+      "leaf-4": "Petiolate, angular leaf at a shoot node.",
+      "blade-4": "Lobed photosynthetic blade.",
+      "tendril": "Coiled tendril at the node.",
+      "fruit": "Developing pepo and its stalk.",
+      "rind": "Elongated edible cucumber fruit.",
+      "flower": "A younger flower on another node."
+    },
+    "scope": "Side view of a short vine. Node count and fruit size are schematic."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "primary-root": "#a0825d",
+        "root-1": "#a0825d",
+        "root-2": "#a0825d",
+        "root-3": "#a0825d",
+        "root-4": "#a0825d",
+        "stem": "#b3c78b",
+        "tip": "#b3c78b",
+        "petiole-1": "#b3c78b",
+        "blade-1": "#75a380",
+        "blade-1-midrib": "#eaf1d7",
+        "petiole-2": "#b3c78b",
+        "blade-2": "#759963",
+        "blade-2-midrib": "#eaf1d7",
+        "petiole-3": "#b3c78b",
+        "blade-3": "#75a380",
+        "blade-3-midrib": "#eaf1d7",
+        "petiole-4": "#b3c78b",
+        "blade-4": "#759963",
+        "blade-4-midrib": "#eaf1d7",
+        "tendril": "#456b51",
+        "peduncle": "#b3c78b",
+        "rind": "#759963",
+        "flower-petal-1": "#eace89",
+        "flower-petal-2": "#eace89",
+        "flower-petal-3": "#eace89",
+        "flower-petal-4": "#eace89",
+        "flower-petal-5": "#eace89",
+        "flower-center": "#c29b51"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "cucumber-fruiting-detailed"
+    ],
+    "pairsWith": [
+      "cucumber-whole"
+    ]
+  },
+  "series": {
+    "id": "cucumber",
+    "stage": "fruiting"
+  },
+  "illustration": {
+    "family": "cucumber-fruiting",
+    "detail": "basic",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "leaf-1",
+      "fruit"
+    ],
+    "recolor": [
+      "primary-root",
+      "stem",
+      "blade-2",
+      "rind"
+    ]
+  }
+}

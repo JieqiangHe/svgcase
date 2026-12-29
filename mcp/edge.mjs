@@ -5,17 +5,13 @@
 import { createHttpAssetLoader, createStreamableHttpHandler } from './http-handler.mjs';
 import { createSvgcaseMcpServer, prepareBundledIndex } from './core.mjs';
 import { mcpIndex, searchIndex } from './edge-index.mjs';
-import { unpackBytes } from './unpack-assets.mjs';
+import { unpackAssetBlock } from './unpack-assets.mjs';
 import { blockOf, blocks, blockSizes } from './edge-assets.mjs';
 
 // Share in-flight reads and a small set of decoded blocks across warm requests.
 const hot = new Map();
 async function unpack(n) {
-  const raw = atob(blocks[n]);
-  const bytes = new Uint8Array(raw.length);
-  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
-  const json = new TextDecoder().decode(unpackBytes(bytes, blockSizes[n]));
-  return JSON.parse(json);
+  return unpackAssetBlock(blocks[n], blockSizes[n]);
 }
 
 async function icon(id) {

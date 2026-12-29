@@ -1,0 +1,83 @@
+{
+  "id": "maize-germination-detailed",
+  "name": "Germinating maize (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "maize",
+    "Zea mays",
+    "corn",
+    "maize plant",
+    "maize germination",
+    "corn germination",
+    "Zea mays germination",
+    "detailed maize germination",
+    "germinating maize",
+    "maize seed",
+    "maize grain",
+    "maize sprout",
+    "coleoptile",
+    "radicle"
+  ],
+  "description": {
+    "biology": "Maize (Zea mays). A broad maize kernel retains the embryo region beside a rising coleoptile. The primary root and additional seminal roots extend below it.",
+    "parts": {
+      "grain": "Select the grain and its surface features together.",
+      "grain-body": "Outer surface of the grain.",
+      "roots": "Remove the visible root system.",
+      "radicle": "Emerging primary root.",
+      "seminal-root-1": "Additional seminal root.",
+      "seminal-root-2": "Additional seminal root.",
+      "shoot": "Separate the coleoptile from the grain.",
+      "coleoptile": "Protective sheath enclosing the emerging shoot."
+    },
+    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `maize-germination-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "fills": {
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "surface-1": "#f7f2e3",
+        "surface-2": "#faf0d3",
+        "surface-3": "#c29b51",
+        "radicle": "#d4c2a3",
+        "root-flank": "#efe6d6",
+        "seminal-root-1": "#d4c2a3",
+        "seminal-root-2": "#d4c2a3",
+        "coleoptile": "#b3c78b",
+        "coleoptile-ridge": "#759963",
+        "coleoptile-base": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "maize-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "maize-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot"
+    ],
+    "recolor": [
+      "grain-body",
+      "radicle",
+      "coleoptile"
+    ]
+  },
+  "series": {
+    "id": "maize",
+    "stage": "germination"
+  }
+}

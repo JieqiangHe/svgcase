@@ -1,0 +1,73 @@
+{
+  "id": "rice-germination-basic",
+  "name": "Germinating rice (Basic)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "rice",
+    "Oryza sativa",
+    "paddy rice",
+    "rice plant",
+    "rice germination",
+    "paddy rice germination",
+    "Oryza sativa germination",
+    "basic rice germination",
+    "germinating rice",
+    "rice seed",
+    "rice grain",
+    "rice sprout",
+    "coleoptile",
+    "radicle"
+  ],
+  "description": {
+    "biology": "Rice (Oryza sativa). An elongated, husked grain bears a pointed coleoptile and a single emerging primary root at its basal end.",
+    "parts": {
+      "grain": "Select the grain and its surface features together.",
+      "grain-body": "Outer surface of the grain.",
+      "roots": "Remove the visible root system.",
+      "radicle": "Emerging primary root.",
+      "shoot": "Separate the coleoptile from the grain.",
+      "coleoptile": "Protective sheath enclosing the emerging shoot."
+    },
+    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `rice-germination-detailed` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "fills": {
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "radicle": "#d4c2a3",
+        "coleoptile": "#b3c78b"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "rice-germination-detailed"
+    ]
+  },
+  "illustration": {
+    "family": "rice-germination",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot"
+    ],
+    "recolor": [
+      "grain-body",
+      "radicle",
+      "coleoptile"
+    ]
+  },
+  "series": {
+    "id": "rice",
+    "stage": "germination"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "onion-seedling-detailed",
+  "name": "Onion · Loop stage (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "onion",
+    "Allium cepa",
+    "onion plant",
+    "onion seedling",
+    "seedling",
+    "crook stage",
+    "cotyledon loop"
+  ],
+  "description": {
+    "biology": "Onion (Allium cepa). The single cotyledon emerges as a curved loop and can carry the dark seed coat at its tip.",
+    "parts": {
+      "roots": "Primary root with tapering lateral roots.",
+      "primary-root": "Central axis of the root system.",
+      "loop": "Single cotyledon bent into a loop, with the seed coat still attached.",
+      "rising-arm": "Basal arm of the cotyledon.",
+      "descending-arm": "Bent distal arm carrying the seed coat.",
+      "testa": "Dark testa at the cotyledon tip."
+    },
+    "scope": "Early emergence before expansion of the first true leaf."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Related tones distinguish the visible organs at this stage. Pigments are illustrative.",
+      "fills": {
+        "primary-root": "#a0825d",
+        "root-1": "#a0825d",
+        "rootlet-1": "#a0825d",
+        "root-2": "#a0825d",
+        "rootlet-2": "#a0825d",
+        "root-3": "#a0825d",
+        "rootlet-3": "#a0825d",
+        "root-4": "#a0825d",
+        "rootlet-4": "#a0825d",
+        "root-5": "#a0825d",
+        "rootlet-5": "#a0825d",
+        "root-6": "#d4c2a3",
+        "rising-arm": "#75a380",
+        "descending-arm": "#75a380",
+        "testa": "#606b76",
+        "sulcus": "#cbcfd2"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "onion-seedling-basic"
+    ],
+    "pairsWith": [
+      "onion-whole"
+    ]
+  },
+  "series": {
+    "id": "onion",
+    "stage": "seedling"
+  },
+  "illustration": {
+    "family": "onion-seedling",
+    "detail": "detailed",
+    "role": "object",
+    "view": "side-profile",
+    "hide": [
+      "roots",
+      "loop"
+    ],
+    "recolor": [
+      "primary-root",
+      "rising-arm",
+      "testa"
+    ]
+  }
+}

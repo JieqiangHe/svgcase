@@ -1,0 +1,91 @@
+{
+  "id": "wheat-germination-detailed",
+  "name": "Germinating bread wheat (Detailed)",
+  "kind": "base",
+  "categories": [
+    "plants-crops"
+  ],
+  "aliases": [
+    "wheat",
+    "bread wheat",
+    "Triticum aestivum",
+    "wheat plant",
+    "wheat germination",
+    "Triticum aestivum germination",
+    "detailed wheat germination",
+    "germinating wheat",
+    "wheat seed",
+    "wheat grain",
+    "wheat sprout",
+    "coleoptile",
+    "radicle"
+  ],
+  "description": {
+    "biology": "Bread wheat (Triticum aestivum). An oval wheat grain bears a pointed coleoptile at the embryo end. Several seminal roots spread below the grain.",
+    "parts": {
+      "grain": "Select the grain and its surface features together.",
+      "grain-body": "Outer surface of the grain.",
+      "roots": "Remove the visible root system.",
+      "radicle": "Emerging primary root.",
+      "seminal-root-1": "Additional seminal root.",
+      "seminal-root-2": "Additional seminal root.",
+      "seminal-root-3": "Additional seminal root.",
+      "shoot": "Separate the coleoptile from the grain.",
+      "coleoptile": "Protective sheath enclosing the emerging shoot."
+    },
+    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `wheat-germination-basic` for the companion drawing."
+  },
+  "palettes": [
+    {
+      "id": "natural",
+      "name": "Natural colors",
+      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "fills": {
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "surface-1": "#f7f2e3",
+        "surface-2": "#faf0d3",
+        "surface-3": "#c29b51",
+        "brush-1": "#a0825d",
+        "brush-2": "#a0825d",
+        "brush-3": "#a0825d",
+        "brush-4": "#a0825d",
+        "brush-5": "#a0825d",
+        "brush-6": "#a0825d",
+        "brush-7": "#a0825d",
+        "radicle": "#d4c2a3",
+        "root-flank": "#efe6d6",
+        "seminal-root-1": "#d4c2a3",
+        "seminal-root-2": "#d4c2a3",
+        "seminal-root-3": "#d4c2a3",
+        "coleoptile": "#b3c78b",
+        "coleoptile-ridge": "#759963",
+        "coleoptile-base": "#e2e8ca"
+      }
+    }
+  ],
+  "relations": {
+    "matchedViews": [
+      "wheat-germination-basic"
+    ]
+  },
+  "illustration": {
+    "family": "wheat-germination",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "roots",
+      "shoot"
+    ],
+    "recolor": [
+      "grain-body",
+      "radicle",
+      "coleoptile"
+    ]
+  },
+  "series": {
+    "id": "wheat",
+    "stage": "germination"
+  }
+}

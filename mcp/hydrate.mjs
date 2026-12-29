@@ -9,6 +9,28 @@ const CORE = globalThis.SVGCASE_CORE;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 const MAX_HYDRATE_ICONS = 30;
 
+// Resolve the edits before both box calculation and rendering. Old symbol
+// requests retain their names, with color defaults only in the color edition.
+export function resolveLegacyEdits(ref, args) {
+  const target = CORE.canonicalIconId(ref);
+  if (target === ref) return args;
+  if (target === 'complex-symbol') {
+    const name = ref.slice(0, 4);
+    const mono = args.edition === 'mono' || args.edition === 'gray';
+    const label = args.text_overrides?.['label-' + name] ?? name.toUpperCase();
+    return {
+      ...args,
+      ...(!mono && { overrides: { 'disc-body': name === 'prc1' ? '#c0cedd' : '#e3caba', ...args.overrides } }),
+      text_overrides: { 'label-complex': label, ...args.text_overrides }
+    };
+  }
+  if (Array.isArray(args.hide_parts) &&
+      /^(arabidopsis-bolting|nicotiana-benthamiana|rapeseed-plant|tomato-plant|soybean-plant)$/.test(ref)) {
+    return { ...args, hide_parts: args.hide_parts.map(id => id === 'root-system' ? 'roots' : id) };
+  }
+  return args;
+}
+
 function fmtNum(v) {
   const rounded = Math.round(v * 1000) / 1000;
   return Object.is(rounded, -0) ? '0' : String(rounded);
@@ -269,7 +291,7 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
   // Resolve each slot in parallel
   const renderedSlots = await Promise.all(slots.map(async (slot, idx) => {
     const el = slot.el;
-    let iconId = slot.refId;
+    let iconId = CORE.canonicalIconId(slot.refId);
     const rawEd = (CORE.getAttr(el, 'data-edition') || CORE.getAttr(el, 'edition') || defaultEdition).toLowerCase();
     const edition = rawEd === 'mono' || rawEd === 'gray' ? 'mono' : 'color';
     const palette = (CORE.getAttr(el, 'data-palette') || CORE.getAttr(el, 'palette') || '').trim();
@@ -277,9 +299,14 @@ export async function hydrateFigureSvg(svgText, provider, options = {}) {
     const flip = (CORE.getAttr(el, 'data-flip') || CORE.getAttr(el, 'flip') || '').toLowerCase();
     const rotate = parseFloat(CORE.getAttr(el, 'data-rotate') || CORE.getAttr(el, 'rotate') || '0') || 0;
     const strokeMode = (CORE.getAttr(el, 'data-stroke') || defaultStrokeMode).toLowerCase();
-    const overrides = parseOverrides(CORE.getAttr(el, 'data-overrides') || CORE.getAttr(el, 'overrides'));
-    const textOverrides = parseTextOverrides(CORE.getAttr(el, 'data-text') || CORE.getAttr(el, 'text-overrides'));
-    let hideParts = parseHideParts(CORE.getAttr(el, 'data-hide') || CORE.getAttr(el, 'hide'));
+    const rawColors = parseOverrides(CORE.getAttr(el, 'data-overrides') || CORE.getAttr(el, 'overrides'));
+    const rawText = parseTextOverrides(CORE.getAttr(el, 'data-text') || CORE.getAttr(el, 'text-overrides'));
+    const edits = resolveLegacyEdits(slot.refId, {
+      edition, overrides: rawColors, text_overrides: rawText,
+      hide_parts: parseHideParts(CORE.getAttr(el, 'data-hide') || CORE.getAttr(el, 'hide'))
+    });
+    const { overrides, text_overrides: textOverrides } = edits;
+    let hideParts = edits.hide_parts;
     const keepFlux = CORE.getAttr(el, 'data-keep-flux') === '1';
     const badges = CORE.getAttr(el, 'data-strip-badges');
     if (/^soil-(saline|saline-alkali|alkaline)$/.test(iconId) &&

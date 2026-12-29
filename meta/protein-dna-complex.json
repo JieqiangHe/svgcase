@@ -1,0 +1,46 @@
+{
+  "id": "protein-dna-complex",
+  "name": "Protein bound to DNA",
+  "kind": "complex",
+  "categories": [
+    "proteins"
+  ],
+  "aliases": [
+    "protein DNA complex",
+    "DNA protein complex",
+    "DNA binding complex",
+    "DNA bound protein",
+    "nucleoprotein complex"
+  ],
+  "description": {
+    "biology": "A schematic protein contacts a short segment of double-stranded DNA.",
+    "parts": {
+      "protein": "Protein contacting a segment of DNA.",
+      "label-protein": "Editable short identifier for the protein.",
+      "duplex": "Short duplex presented as a flat ladder.",
+      "strand-1": "Backbone nearest the binding partner.",
+      "strand-2": "Complementary DNA backbone.",
+      "pairs": "Illustrative base-pair rungs without sequence information."
+    },
+    "scope": "No sequence, binding motif, polarity or regulatory consequence is specified. The protein contour represents one binding partner of unspecified domain composition."
+  },
+  "palettes": [
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "rationale": "Distinct tones separate the binding partners.",
+      "fills": {
+        "protein": "#c2dbd8",
+        "strand-1": "#89a1bd",
+        "strand-2": "#c0cedd",
+        "pairs": "#4b698b"
+      }
+    }
+  ],
+  "relations": {
+    "pairsWith": [
+      "transcription-factor",
+      "protein-rna-complex"
+    ]
+  }
+}
