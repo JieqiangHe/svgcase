@@ -1232,7 +1232,7 @@ const ZH_TERMS = {
 
   '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'], '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
   '单子叶幼苗': ['seedling-monocot-shoot', 'monocot seedling'], '胚芽鞘': ['seedling-monocot-shoot', 'coleoptile'], '地钱': ['marchantia-gemma-cups-detailed', 'marchantia', 'liverwort'], '胞芽杯': ['marchantia-gemma-cups-detailed', 'gemma cup'],
-  '小立碗藓': ['physcomitrium-gametophore-detailed', 'physcomitrium', 'moss'], '狗尾草': ['setaria-fruiting-detailed', 'setaria viridis'], '谷子': ['foxtail millet', 'setaria italica'],
+  '狗尾草': ['setaria-fruiting-detailed', 'setaria viridis'], '谷子': ['foxtail millet', 'setaria italica'],
   '蒺藜苜蓿': ['medicago-fruiting-detailed', 'medicago truncatula'], '杨树': ['populus-vegetative-detailed', 'populus', 'poplar'], '棉株': ['cotton-fruiting-detailed', 'cotton plant', 'gossypium'], '高粱': ['sorghum-fruiting-detailed', 'sorghum bicolor', 'sorghum'],
 
   '花环结构': ['leaf-cross-section-c4', 'kranz anatomy', 'c4 leaf'], '维管束鞘': ['leaf-cross-section-c4', 'bundle sheath'], '木质部导管': ['xylem-vessel-tracheid', 'xylem vessel'], '管胞': ['xylem-vessel-tracheid', 'tracheid'], '具缘纹孔': ['xylem-vessel-tracheid', 'bordered pit'],
@@ -1812,7 +1812,6 @@ const RETIRED_ICONS = Object.freeze({
   'medicago-truncatula-plant': 'medicago-fruiting-detailed',
   'populus-tree-sapling': 'populus-vegetative-detailed',
   'marchantia-thallus-gemma': 'marchantia-gemma-cups-detailed',
-  'physcomitrium-gametophyte': 'physcomitrium-sporophyte-detailed',
   'prc1-disc': 'complex-symbol',
   'prc2-disc': 'complex-symbol'
 });
@@ -1841,7 +1840,6 @@ const plantNames = {
   strawberry: '草莓 garden_strawberry Fragaria_×_ananassa', carrot: '胡萝卜 Daucus_carota',
   onion: '洋葱 Allium_cepa', dodder: '菟丝子 Cuscuta',
   marchantia: '地钱 liverwort Marchantia_polymorpha',
-  physcomitrium: '小立碗藓 moss Physcomitrium_patens Physcomitrella_patens',
   'broadleaf-plant': '阔叶植物 双子叶植物 broadleaf_plant'
 };
 const stageTerms = {

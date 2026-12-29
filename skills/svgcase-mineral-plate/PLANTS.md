@@ -13,7 +13,6 @@ One pair represents a given subject, stage, form and view. Select a series membe
 | Strawberry | A runner with a rooted daughter plant shows a separate clonal route. |
 | Dodder | Host attachment replaces the free vegetative view. |
 | Marchantia | A gemma, thallus and gemma cups show vegetative propagation. The last two views show separate female and male plants. |
-| Physcomitrium | A spore, protonema, leafy gametophore and attached sporophyte represent selected stages. |
 | Tissue culture and stress | These are separate experimental contexts. A wilted form is not a developmental age. |
 
 Retain separate organ views, sections and top views when the figure asks a different question. For instance, the top view of an Arabidopsis rosette preserves leaf arrangement while a side view shows the relationship to the root. A harvested carrot, onion or potato is a different object from a fruiting plant.
@@ -34,14 +33,20 @@ The following sources informed anatomical choices. All paths are original. The n
 These sources document biological traits. All outlines and arrangements are original. The choice of outline and color does not identify a particular genotype.
 
 - **Banana**. A sucker, the sheathing pseudostem, a pendent inflorescence and hands of developing fingers identify the selected cultivated form. [Texas A&M, banana](https://aggie-horticulture.tamu.edu/fruit-nut/fact-sheets/banana/) and [Indiana University, Musa](https://greenhouse.biology.indiana.edu/features/crops/Musa-nana.html).
-- **Pineapple**. Crown propagation leads to a leaf rosette, inflorescence and multiple fruit. [University of Florida, pineapple](https://ask.ifas.ufl.edu/publication/MG055).
+- **Pineapple**. Use the [UF/IFAS photographs of the plant, flower and fruit](https://ask.ifas.ufl.edu/publication/FP039/pdf) to check the wide basal rosette, the single central peduncle, the compact spike and the narrow crown above the multiple fruit. Surface eyes follow the curvature of the fruit.
 - **Potato**. Eyes are bud sites. Underground stolon tips swell into tubers. The aerial fruits are seed-bearing berries. [Michigan State, growing potatoes](https://www.canr.msu.edu/uploads/files/growingPotatoes.pdf) and [Iowa State, potato fruit](https://yardandgarden.extension.iastate.edu/how-to/tomato-fruit-potato-plants).
 - **Garden strawberry**. A short crown supports trifoliate leaves. Runners form daughter plants. Achenes sit on an expanded receptacle. [University of Minnesota, strawberry development](https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/strawberry-farming/how-strawberry-plants-grow).
 - **Carrot and onion**. Distinguish the storage axis of a carrot from the leaf bases of an onion bulb. At bolting compare the branched umbels of carrot and the rounded head on the onion scape. [Virginia Tech, carrot](https://welbaum.spes.vt.edu/seedproduction/carrot.html) and [onion](https://welbaum.spes.vt.edu/seedproduction/onion.html).
 - **Cucumber and watermelon**. Compare the broad, angular, toothed [cucumber blade](https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200022616) with the deeply divided [watermelon blade](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A291938-1/general-information). Follow the main veins into their lobes. Check the tendril at the node and the ovary behind the female flower. The upward cucumber shoot and the low watermelon runner show two possible postures. Rind patterns and posture alone cannot identify the species. [University of Florida, cucumber](https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/vegetables/cucumber/) and [watermelon](https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/vegetables/watermelon/).
 - **Dodder**. A thin searching shoot acquires support and resources after attaching to a host. The externally visible coil and internal host interface require different views. [Iowa State, dodder](https://crops.extension.iastate.edu/encyclopedia/dodder).
 - **Marchantia**. Gemma cups occur on the thallus. Male discs differ from the radiating female heads. [SUNY Geneseo, Marchantia](https://milnepublishing.geneseo.edu/botany/chapter/marchantia/).
-- **Physcomitrium patens**. Distinguish a branching juvenile filament from the leafy gametophore with its short attached sporophyte. [The moss Physcomitrium as a model](https://pmc.ncbi.nlm.nih.gov/articles/PMC7203925/) and [development of three-dimensional growth](https://pmc.ncbi.nlm.nih.gov/articles/PMC9750851/).
+
+### Interpreting attachments
+
+- **Onion**. At the loop stage the dark structure on the descending arm is the seed covering with residual endosperm. The bend is part of one cotyledon. See the [seedling evaluation manual](https://csi-ics.com/sites/default/files/MP_2020%20Edition_English_compressed%20%282%29.pdf#page=134).
+- **Banana**. Trace the blade and petiole into a sheath of the pseudostem. The corm lies at its base. Exposed flower groups lie below reflexed bracts. Developing fruit hands share the hanging axis above the male bud. See [Indiana University, banana morphology](https://greenhouse.biology.indiana.edu/features/crops/Musa-nana.html).
+- **Potato**. At sprouting, keep the young leaves close to the bud. At establishment, roots arise on the new shoot. Distinguish the later swollen tips of underground stolons from the roots using the [potato anatomy diagrams](https://vric.ucdavis.edu/sites/g/files/dgvnsk17751/files/crop-resources/2025-11/Commercial%20Potato%20Production%20in%20North%20America%202010.pdf#page=10).
+- **Strawberry**. A flower stalk branches above the crown. A runner extends from the parent to a daughter crown with its own roots. See [NC State Extension, strawberry morphology](https://content.ces.ncsu.edu/southern-regional-strawberry-plasticulture-production-guide).
 
 ## Botanical checks for the grass series
 

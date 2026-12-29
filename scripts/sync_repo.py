@@ -454,9 +454,9 @@ def literal(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
 
-def pack_json(value):
+def pack_json(value, encode=base64.b64encode):
     raw = literal(value).encode()
-    return base64.b64encode(zlib.compress(raw, 9)).decode("ascii"), len(raw)
+    return encode(zlib.compress(raw, 9)).decode("ascii"), len(raw)
 
 
 def packed_expression(value):
@@ -666,7 +666,8 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
     def pack(items):
         for key in items:
             block_of[key] = len(blocks)
-        data, size = pack_json(asset_block(items, gray_by_id, metas_by_id))
+        # Only the lazy SVG blocks use Base85. Its alphabet needs no JSON escapes.
+        data, size = pack_json(asset_block(items, gray_by_id, metas_by_id), base64.b85encode)
         blocks.append(data)
         block_sizes.append(size)
 
@@ -1146,7 +1147,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     block_of = json.loads(source.split("export const blockOf = ", 1)[1].split(";\n", 1)[0])
     blocks = json.loads(source.split("export const blocks = ", 1)[1].split(";\n", 1)[0])
     sizes = json.loads(source.split("export const blockSizes = ", 1)[1].split(";\n", 1)[0])
-    raw_blocks = [zlib.decompress(base64.b64decode(b)) for b in blocks]
+    raw_blocks = [zlib.decompress(base64.b85decode(b)) for b in blocks]
     assert sizes == list(map(len, raw_blocks)), "stale Edge asset sizes"
     packed = [unpack_asset_block(json.loads(block)) for block in raw_blocks]
     assert set(block_of) == all_icon_ids and sum(map(len, packed)) == len(all_icon_ids), "stale Edge assets"

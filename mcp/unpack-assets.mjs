@@ -113,10 +113,33 @@ export function unpackJSON(data, size) {
   return JSON.parse(new TextDecoder().decode(unpackBytes(bytes, size)));
 }
 
+// Python base64.b85encode uses the RFC 1924 alphabet and omits final padding.
+const digits = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_`{|}~';
+const base85 = new Int16Array(128).fill(-1);
+for (let i = 0; i < digits.length; i++) base85[digits.charCodeAt(i)] = i;
+
+export function decodeAssetBytes(data) {
+  if (data.length % 5 === 1) throw Error('Truncated Base85 group');
+  const bytes = new Uint8Array(Math.floor(data.length * 4 / 5));
+  for (let i = 0, offset = 0; i < data.length; i += 5) {
+    const count = Math.min(data.length - i, 5);
+    let value = 0;
+    for (let j = 0; j < 5; j++) {
+      const digit = j < count ? base85[data.charCodeAt(i + j)] : 84;
+      if (!(digit >= 0)) throw Error('Invalid Base85 digit');
+      value = value * 85 + digit;
+    }
+    if (value > 0xffffffff) throw Error('Base85 group overflow');
+    for (let j = 0; j < count - 1; j++) bytes[offset++] = value >>> (24 - 8 * j);
+  }
+  return bytes;
+}
+
 // Reverse asset_block in sync_repo.py. The first varints encode alternating
 // coordinate deltas, followed by the path references in SVG document order.
 export function unpackAssetBlock(data, size) {
-  const [metas, templates, patterns, stream, alphabet] = unpackJSON(data, size);
+  const bytes = unpackBytes(decodeAssetBytes(data), size);
+  const [metas, templates, patterns, stream, alphabet] = JSON.parse(new TextDecoder().decode(bytes));
   const radix = alphabet.length / 2;
   let pos = 0;
   function read() {

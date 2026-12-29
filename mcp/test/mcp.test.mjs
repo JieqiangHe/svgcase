@@ -12,7 +12,7 @@ import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-hand
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
-import { unpackBytes, unpackAssetBlock } from '../unpack-assets.mjs';
+import { decodeAssetBytes, unpackBytes, unpackAssetBlock } from '../unpack-assets.mjs';
 import { blockOf, blocks, blockSizes } from '../edge-assets.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
@@ -377,9 +377,24 @@ test('Streamable HTTP server & EdgeOne Function handle CORS, GET card, POST JSON
   }
 });
 
+// Count reads of the lazy blocks independently of their text encoding.
+function watchAssetReads(t) {
+  const read = t.mock.fn();
+  const original = Object.getOwnPropertyDescriptors(blocks);
+  blocks.forEach((value, index) => {
+    Object.defineProperty(blocks, index, {
+      configurable: true, enumerable: true,
+      get() { read(index); return value; },
+      set(next) { value = next; }
+    });
+  });
+  t.after(() => Object.defineProperties(blocks, original));
+  return read;
+}
+
 test('EdgeOne serves SVG Chat from the bundle when both HTTP origins return 504', async t => {
   const fetch = t.mock.method(globalThis, 'fetch', async () => new Response('', { status: 504 }));
-  const decode = t.mock.method(globalThis, 'atob');
+  const read = watchAssetReads(t);
   const url = 'https://offline.test/mcp';
   const call = (id, name, args) => ({ jsonrpc: '2.0', id, method: 'tools/call', params: { name, arguments: args } });
   async function post(payload, env = {}) {
@@ -392,7 +407,7 @@ test('EdgeOne serves SVG Chat from the bundle when both HTTP origins return 504'
   assert.equal(stats.result.structuredContent.totalIcons, ICON_COUNT);
   const query = await post(call(2, 'batch_search_icons', { queries: ['chloroplast'], limit_per_query: 3 }));
   assert.equal(query.result.structuredContent.results_by_query.chloroplast.hits[0].id, 'chloroplast');
-  assert.equal(decode.mock.callCount(), 0);
+  assert.equal(read.mock.callCount(), 0);
 
   const render = (id, i) => call(i + 1, 'render_icon_svg', {
     id, edition: 'color', harmonize_tokens: true, tiles: 1,
@@ -406,7 +421,7 @@ test('EdgeOne serves SVG Chat from the bundle when both HTTP origins return 504'
   assert.ok(expected[3].result.structuredContent.attribution.length);
   assert.deepEqual(await post(batch), expected);
   assert.deepEqual(await post(batch), expected);
-  assert.equal(decode.mock.callCount(), new Set(ids.map(id => blockOf[id])).size);
+  assert.deepEqual(read.mock.calls.map(c => c.arguments[0]).sort(), [...new Set(ids.map(id => blockOf[id]))].sort());
 
   // Check all icons with the four-item batch size and defaults used by svguest.
   const all = Object.keys(blockOf);
@@ -455,11 +470,11 @@ test('EdgeOne works without Web Streams and retries corrupt asset blocks after H
     await render('broken');
     assert.equal(fetch.mock.callCount(), 2);
     blocks[n] = saved;
-    const decode = t.mock.method(globalThis, 'atob');
+    const read = watchAssetReads(t);
     await render('broken');
-    assert.equal(decode.mock.callCount(), 1);
+    assert.equal(read.mock.callCount(), 1);
     await render('warm');
-    assert.equal(decode.mock.callCount(), 1);
+    assert.equal(read.mock.callCount(), 1);
     assert.equal(fetch.mock.callCount(), 2);
   } finally {
     blocks[n] = saved;
@@ -475,9 +490,18 @@ test('Edge discovery records survive compression within the combined data budget
   assert.ok(sizes.reduce((sum, size) => sum + size, 0) <= 4_500_000);
 });
 
+test('Base85 asset blocks decode full and partial groups and reject malformed data', () => {
+  for (const [text, raw] of [['', ''], ['VE', 'a'], ['VPX', 'ab'], ['VPaz', 'abc'],
+    ['VPa!s', 'abcd'], ['VPa!sWd', 'abcde']]) {
+    assert.deepEqual(Buffer.from(decodeAssetBytes(text)), Buffer.from(raw));
+  }
+  assert.deepEqual([...decodeAssetBytes('|NsC0')], [255, 255, 255, 255]);
+  for (const data of ['0', '00 00', '00π00', '~~~~~']) assert.throws(() => decodeAssetBytes(data));
+});
+
 test('asset decoder matches Node for every catalog block and handles stored and fixed blocks', () => {
   for (const [n, block] of blocks.entries()) {
-    const bytes = Buffer.from(block, 'base64');
+    const bytes = decodeAssetBytes(block);
     assert.ok(inflateSync(bytes).equals(unpackBytes(bytes, blockSizes[n])));
   }
   const raw = Buffer.from('abcπabcπ'.repeat(18000));

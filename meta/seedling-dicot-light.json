@@ -13,36 +13,52 @@
     "cotyledons-hypocotyl"
   ],
   "description": {
-    "biology": "Pure 2D vertical profile of a light-grown (photomorphogenic) epigeal **dicot seedling** (such as *Arabidopsis thaliana*): two expanded, gently cupped petiolate **cotyledons** (`cotyledons`) with delicate central midribs flank paired nascent true-leaf primordia (**shoot apex bud**, `shoot-apex-bud`) atop a slender upright **hypocotyl** (`hypocotyl`). The hypocotyl flows flush at the collet into a *Nature Plants* stroke-free sculpted **primary root** (`primary-root`) bearing acropetally graduated **lateral roots** (`lateral-roots`), softer depth-layered **rear laterals** (`lateral-roots-rear`), wispy maturation-zone **root hairs** (`root-hairs`), and a flush apical **root cap** (`root-cap`).",
+    "biology": "Open cotyledons flank two emerging leaves in this light-grown dicot seedling. The hypocotyl narrows into a primary root with lateral branches.",
     "parts": {
-      "cotyledons": "Paired expanded photomorphogenic obovate cotyledons with slender petioles and delicate central midrib veins.",
-      "shoot-apex-bud": "Paired nascent true-leaf primordia emerging cleanly from the shoot apical meristem axil.",
-      "hypocotyl": "Slender upright embryonic stem axis transitioning flush at the root collet.",
-      "primary-root": "Stroke-free sculpted sinuous radicle/primary root tapering smoothly to a fine apex.",
-      "lateral-roots": "Four acropetally graduated tapering lateral roots with concave axil flares and two fine second-order rootlets.",
-      "lateral-roots-rear": "Softer background depth-layered lateral roots adding subtle three-dimensional root volume.",
-      "root-hairs": "Delicate 1D maturation-zone epidermal root hairs anchored cleanly along the lower primary root.",
-      "root-cap": "Flush streamlined apical root cap sheathing the primary root meristem."
+      "cotyledons": "Expanded seed leaves and their midribs.",
+      "shoot-apex-bud": "Two emerging leaves above the cotyledonary node.",
+      "hypocotyl": "Stem below the cotyledons.",
+      "primary-root": "Main root axis.",
+      "lateral-roots": "Lateral branches and smaller rootlets.",
+      "lateral-roots-rear": "More distant lateral roots.",
+      "root-hairs": "Root hairs in the differentiation zone, enlarged for visibility.",
+      "root-cap": "Cap over the primary root apex."
     },
-    "scope": "Includes light-grown epigeal dicot seedling morphology. Excludes dark-grown etiolated seedlings (apical hook, closed cotyledons; reserved for seedling-dicot-dark) and monocot seedlings."
+    "scope": "Schematic epigeal seedling before the first true leaves expand."
   },
   "palettes": [
     {
       "id": "botanical-seedling-photomorph",
-      "name": "Botanical Photomorphogenic Seedling Palette",
-      "rationale": "Chlorophyll-green open cotyledons (#8ac998), deep green shoot bud (#5a9e6f), pale green hypocotyl (#b0dbb9), matched with Nature Plants stroke-free warm earth roots (#a0825d foreground, #d4c2a3 rear depth), earthy umber root cap (#7f6140), and warm brown root hairs (#9b8264).",
+      "name": "Light-grown dicot",
+      "rationale": "Greens distinguish leaves and their veins. Earth tones show the roots.",
       "fills": {
-        "cotyledon-left": "#8ac998",
-        "cotyledon-right": "#8ac998",
-        "cotyledon-vein-left": "#3f7350",
-        "cotyledon-vein-right": "#3f7350",
-        "shoot-apex-bud": "#5a9e6f",
-        "hypocotyl": "#b0dbb9",
-        "lateral-roots-rear": "#d4c2a3",
-        "lateral-roots": "#a0825d",
+        "hypocotyl": "#759963",
         "primary-root": "#a0825d",
-        "root-hairs": "#9b8264",
-        "root-cap": "#7f6140"
+        "root-cap": "#6e5638",
+        "root-hair-1": "#d4c2a3",
+        "root-hair-2": "#d4c2a3",
+        "root-hair-3": "#d4c2a3",
+        "root-hair-4": "#d4c2a3",
+        "root-hair-5": "#d4c2a3",
+        "root-hair-6": "#d4c2a3",
+        "root-hair-7": "#d4c2a3",
+        "root-hair-8": "#d4c2a3",
+        "lateral-root-1": "#a0825d",
+        "lateral-branch-1": "#a0825d",
+        "lateral-root-2": "#a0825d",
+        "lateral-branch-2": "#a0825d",
+        "lateral-root-3": "#a0825d",
+        "lateral-root-4": "#a0825d",
+        "seed-rear-1": "#d4c2a3",
+        "seed-rear-2": "#d4c2a3",
+        "cotyledon-left": "#75a380",
+        "cotyledon-right": "#759963",
+        "cotyledon-vein-left": "#eaf1d7",
+        "cotyledon-vein-right": "#eaf1d7",
+        "primordium-left": "#89aa70",
+        "primordium-right": "#b3c78b",
+        "cotyledon-left-fold": "#759963",
+        "cotyledon-right-fold": "#89aa70"
       }
     }
   ],

@@ -12,19 +12,62 @@
     "awned head",
     "glume",
     "spikelet",
-    "cereal yield"
+    "cereal yield",
+    "wheat rachis",
+    "awn",
+    "lemma",
+    "bread wheat"
   ],
   "description": {
-    "biology": "An awned bread wheat (Triticum aestivum) spike has two ranks of spikelets along its central axis. The long awns project from the lemmas.",
+    "biology": "Bread wheat (Triticum aestivum) bears alternating, stalkless spikelets on a central rachis. Each spikelet has two basal glumes and several florets. In this awned form the awns extend from the lemmas.",
     "parts": {
-      "spike-peduncle": "Upper wheat culm peduncle supporting the spike head",
-      "peduncle-sheath": "Curled flag-leaf tip clasping the base of the peduncle",
+      "spike-peduncle": "Peduncle continuing into the central rachis of the ear.",
+      "peduncle-sheath": "Upper part of a clasping sheath. The exposed peduncle continues above it.",
       "spike-awns": "Awns extending from the spikelets on either side of the spike.",
-      "spikelets-outer": "Outer braided flanking glumes along the distichous rachis",
-      "spikelets-inner": "Foreground plump alternating wheat spikelets",
-      "floret-highlights": "Warm sunlit inner palea highlight facets"
+      "spikelets-outer": "Awned lemmas emerging from the glumes on either side of the spike.",
+      "spikelets-inner": "Overlapping glumes and a terminal spikelet.",
+      "floret-highlights": "Light along the ridges of selected glumes.",
+      "sheath-ridge": "Fold of the leaf sheath against the peduncle.",
+      "rachis": "Axis of the spike. Spikelets attach directly to successive nodes and alternate between the two sides.",
+      "lemma-ribs": "Raised ribs along the outer faces of the awned lemmas.",
+      "glume-folds": "Turned inner edges of the glumes, most visible halfway up the ear.",
+      "secondary-florets": "Shorter exposed portions of florets on the inner side of the spikelets.",
+      "rachis-nodes": "Points of direct attachment at alternating nodes of the spike.",
+      "spikelet-outer-1": "Outer lemma of spikelet 1. Its awn extends beyond the glumes.",
+      "spikelet-inner-1": "Front glume partially enclosing spikelet 1.",
+      "spikelet-outer-2": "Outer lemma of spikelet 2. Its awn extends beyond the glumes.",
+      "spikelet-inner-2": "Front glume partially enclosing spikelet 2.",
+      "spikelet-outer-3": "Outer lemma of spikelet 3. Its awn extends beyond the glumes.",
+      "spikelet-inner-3": "Front glume partially enclosing spikelet 3.",
+      "spikelet-outer-4": "Outer lemma of spikelet 4. Its awn extends beyond the glumes.",
+      "spikelet-inner-4": "Front glume partially enclosing spikelet 4.",
+      "spikelet-outer-5": "Outer lemma of spikelet 5. Its awn extends beyond the glumes.",
+      "spikelet-inner-5": "Front glume partially enclosing spikelet 5.",
+      "spikelet-outer-6": "Outer lemma of spikelet 6. Its awn extends beyond the glumes.",
+      "spikelet-inner-6": "Front glume partially enclosing spikelet 6.",
+      "spikelet-outer-7": "Outer lemma of spikelet 7. Its awn extends beyond the glumes.",
+      "spikelet-inner-7": "Front glume partially enclosing spikelet 7.",
+      "spikelet-outer-8": "Outer lemma of spikelet 8. Its awn extends beyond the glumes.",
+      "spikelet-inner-8": "Front glume partially enclosing spikelet 8.",
+      "spikelet-outer-9": "Outer lemma of spikelet 9. Its awn extends beyond the glumes.",
+      "spikelet-inner-9": "Front glume partially enclosing spikelet 9.",
+      "spikelet-outer-10": "Outer lemma of spikelet 10. Its awn extends beyond the glumes.",
+      "spikelet-inner-10": "Front glume partially enclosing spikelet 10.",
+      "spikelet-outer-11": "Outer lemma of spikelet 11. Its awn extends beyond the glumes.",
+      "spikelet-inner-11": "Front glume partially enclosing spikelet 11.",
+      "spikelet-outer-12": "Outer lemma of spikelet 12. Its awn extends beyond the glumes.",
+      "spikelet-inner-12": "Front glume partially enclosing spikelet 12.",
+      "spikelet-outer-13": "Outer lemma of spikelet 13. Its awn extends beyond the glumes.",
+      "spikelet-inner-13": "Front glume partially enclosing spikelet 13.",
+      "spikelet-outer-14": "Outer lemma of spikelet 14. Its awn extends beyond the glumes.",
+      "spikelet-inner-14": "Front glume partially enclosing spikelet 14.",
+      "spikelet-outer-15": "Outer lemma of spikelet 15. Its awn extends beyond the glumes.",
+      "spikelet-inner-15": "Front glume partially enclosing spikelet 15.",
+      "spikelet-outer-16": "Outer lemma of spikelet 16. Its awn extends beyond the glumes.",
+      "spikelet-inner-16": "Front glume partially enclosing spikelet 16.",
+      "spikelet-inner-17": "Terminal spikelet at the end of the rachis."
     },
-    "scope": "Isolated mature wheat ear for spike-architecture and yield-trait figures; pairs with `wheat-fruiting-detailed`."
+    "scope": "Side view of a bread wheat ear. The front glumes, awned lemmas and a second floret are visible in side view. Floret number is not shown. See the whole plant in `wheat-fruiting-detailed`."
   },
   "palettes": [
     {
@@ -33,11 +76,17 @@
       "rationale": "Plump sun-ripened golden Triticum aestivum ear with layered glumes and silky awns.",
       "fills": {
         "spike-peduncle": "#cdb779",
-        "peduncle-sheath": "#8bbb9a",
-        "spike-awns": "#9a813c",
+        "peduncle-sheath": "#89aa70",
+        "spike-awns": "#c29b51",
         "spikelets-outer": "#cdb779",
         "spikelets-inner": "#e7dab6",
-        "floret-highlights": "#f7f2e3"
+        "floret-highlights": "#f7f2e3",
+        "sheath-ridge": "#b3c78b",
+        "rachis": "#c29b51",
+        "lemma-ribs": "#e7dab6",
+        "glume-folds": "#cdb779",
+        "secondary-florets": "#cdb779",
+        "rachis-nodes": "#cdb779"
       }
     },
     {
@@ -46,11 +95,17 @@
       "rationale": "Photosynthetically active green wheat ear shortly after anthesis.",
       "fills": {
         "spike-peduncle": "#8bbb9a",
-        "peduncle-sheath": "#c1dcc9",
-        "spike-awns": "#4b8b5e",
+        "peduncle-sheath": "#75a380",
+        "spike-awns": "#759963",
         "spikelets-outer": "#8bbb9a",
         "spikelets-inner": "#c1dcc9",
-        "floret-highlights": "#e8f3eb"
+        "floret-highlights": "#e8f3eb",
+        "sheath-ridge": "#aecb9d",
+        "rachis": "#759963",
+        "lemma-ribs": "#c1dcc9",
+        "glume-folds": "#8bbb9a",
+        "secondary-florets": "#8bbb9a",
+        "rachis-nodes": "#8bbb9a"
       }
     }
   ],

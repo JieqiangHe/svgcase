@@ -318,7 +318,15 @@ test('each plant stage has reciprocal Basic and Detailed entries with biology an
   const manifest = JSON.parse(await readFile(new URL('../../manifest.json', import.meta.url)));
   const paired = manifest.filter(x => x.categories[0] === 'plants-crops' && x.series?.stage && x.detail);
   const series = new Set(paired.map(x => x.series.id));
-  assert.ok(series.size >= 36);
+  const expected = [
+    'apple', 'arabidopsis', 'banana', 'broadleaf-plant', 'carrot', 'cherry', 'citrus',
+    'coffee', 'cotton', 'cucumber', 'dodder', 'grape', 'lychee', 'maize', 'mango',
+    'marchantia', 'medicago', 'nicotiana', 'onion', 'peach', 'pear', 'pepper',
+    'pineapple', 'populus', 'potato', 'rapeseed', 'rice', 'setaria', 'sorghum',
+    'soybean', 'strawberry', 'tea', 'tomato', 'watermelon', 'wheat'
+  ];
+  assert.deepEqual(expected.filter(id => !series.has(id)), []);
+  assert.ok(!manifest.some(x => x.id.startsWith('physcomitrium-')));
   for (const id of series) {
     const browse = await call('search_icons', { series: id, limit: 25 });
     const stages = [...new Set(browse.results.map(x => x.series.stage))];
@@ -326,7 +334,6 @@ test('each plant stage has reciprocal Basic and Detailed entries with biology an
     const ordinary = ['germination', 'seedling', 'vegetative', 'flowering', 'fruiting'];
     const required = {
       marchantia: ['gemma', 'thallus', 'gemma-cups', 'female', 'male'],
-      physcomitrium: ['spore', 'protonema', 'gametophore', 'sporophyte'],
       dodder: ['germination', 'seedling', 'attachment', 'flowering', 'fruiting']
     }[id] || (['banana', 'potato', 'pineapple'].includes(id)
       ? ['sprouting', 'establishment', ...ordinary.slice(2)] : ordinary);
@@ -381,7 +388,7 @@ test('species and stage intent wins over incidental matches without changing the
     '棉花结铃': 'cotton-fruiting-basic', '玉米吐丝': 'maize-flowering-basic',
     '大豆结荚': 'soybean-fruiting-basic', '草莓匍匐茎': 'strawberry-runner-basic',
     '苹果树': 'apple-vegetative-basic', '苹果开花期详细版': 'apple-flowering-detailed',
-    'pineapple flowering': 'pineapple-flowering-basic', '小立碗藓原丝体': 'physcomitrium-protonema-basic',
+    'pineapple flowering': 'pineapple-flowering-basic',
     '地钱雄托': 'marchantia-male-basic', '番茄结果期': 'tomato-fruiting-basic',
     '狗尾草开花': 'setaria-flowering-basic', '蛋白RNA复合体': 'protein-rna-complex'
   };
@@ -389,7 +396,8 @@ test('species and stage intent wins over incidental matches without changing the
     const hits = await call('search_icons', { query });
     assert.equal(hits.results[0]?.id, id, query);
   }
-  for (const query of ['Setaria italica', 'foxtail millet', '谷子', '地钱开花', '小立碗藓结果']) {
+  for (const query of ['Setaria italica', 'foxtail millet', '谷子', '地钱开花',
+    '小立碗藓结果', '小立碗藓原丝体', 'physcomitrium-gametophyte', 'Physcomitrium patens']) {
     assert.equal((await call('search_icons', { query })).total, 0, query);
   }
   assert.equal((await call('search_icons', { query: '水稻灌浆', kind: 'base' })).total, 2);
