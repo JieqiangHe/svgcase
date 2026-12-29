@@ -23,27 +23,32 @@
     "germinating corn kernel",
     "maize seminal roots",
     "embryo face",
-    "primary root"
+    "primary root",
+    "caryopsis",
+    "maize coleoptile",
+    "lateral seminal root",
+    "mesocotyl",
+    "embryo side"
   ],
   "description": {
-    "biology": "Maize (Zea mays). A single kernel is turned to show the germ. The primary root emerges near the tip cap. Two younger seminal roots spread from the embryo region behind the rising shoot. The coleoptile still encloses the first foliage leaf.",
+    "biology": "The radicle and coleoptile emerge on the embryo side of a maize kernel (Zea mays). The primary root descends near the tip cap. Two lateral seminal roots emerge separately behind the mesocotyl. The first foliage leaf is still inside the coleoptile.",
     "parts": {
       "grain": "The remaining kernel with a broad crown and narrow tip cap.",
       "grain-body": "Pericarp over a broad kernel, tapering to the former attachment to the cob.",
-      "roots": "Primary root and two visible lateral seminal roots of the kernel.",
-      "radicle": "The primary root emerging at the narrow end of the kernel.",
-      "seminal-root-1": "A younger seminal root curving down behind the grain.",
-      "seminal-root-2": "A second lateral seminal root, distinct from a branch of the primary root.",
-      "shoot": "The elongating shoot and intact protective coleoptile.",
-      "coleoptile": "Tapered coleoptile enclosing the first blade.",
-      "radicle-margin": "Shaded edge of the same primary root.",
-      "grain-flank": "Narrow turn of the outer surface along the lower side of the kernel.",
       "surface-1": "Pale germ region visible on the embryo face of the kernel.",
       "tip-cap": "Tip cap at the basal end of the kernel.",
-      "mesocotyl": "Pale shoot axis between the kernel and the coleoptile base.",
+      "shoot": "The elongating shoot and intact protective coleoptile.",
+      "mesocotyl": "Mesocotyl extending from the region of the scutellar node to the base of the coleoptile.",
+      "coleoptile": "Tapered coleoptile enclosing the first blade.",
+      "roots": "Primary root and two visible lateral seminal roots of the kernel.",
+      "radicle": "Radicle emerging near the tip cap and elongating into the primary root.",
+      "seminal-root-1": "A younger seminal root curving down behind the grain.",
+      "seminal-root-2": "A second lateral seminal root, distinct from a branch of the primary root.",
+      "radicle-margin": "Shaded edge of the same primary root.",
+      "grain-flank": "Narrow turn of the outer surface along the lower side of the kernel.",
       "germ-margin": "Raised margin around the shoot insertion."
     },
-    "scope": "A germinating kernel before blade emergence. The two lateral seminal roots are illustrative. Later crown and brace roots are omitted. The near face shows the germ region through the outer covering, without an anatomical section."
+    "scope": "External view of a germinating kernel. The number of seminal roots varies. The shoot has started to green. See the seedling for the first leaf and the nodal root system."
   },
   "palettes": [
     {
@@ -53,12 +58,12 @@
       "fills": {
         "seminal-root-1": "#d4c2a3",
         "seminal-root-2": "#d4c2a3",
-        "radicle": "#d4c2a3",
-        "radicle-margin": "#a0825d",
+        "radicle": "#e7dab6",
+        "radicle-margin": "#d4c2a3",
         "grain-body": "#eace89",
-        "grain-flank": "#cdb779",
+        "grain-flank": "#c29b51",
         "surface-1": "#faf0d3",
-        "tip-cap": "#d4c2a3",
+        "tip-cap": "#e7dab6",
         "mesocotyl": "#e7dab6",
         "germ-margin": "#faf0d3",
         "coleoptile": "#b3c78b"
@@ -82,11 +87,32 @@
     "recolor": [
       "grain-body",
       "radicle",
-      "coleoptile"
+      "coleoptile",
+      "mesocotyl",
+      "surface-1",
+      "seminal-root-1"
     ]
   },
   "series": {
     "id": "maize",
     "stage": "germination"
-  }
+  },
+  "provenance": [
+    {
+      "title": "Maize morphology and anatomy",
+      "url": "https://evolution.earthathome.org/grasses/andropogoneae/maize-morphology/",
+      "rightsHolder": "Rasbak",
+      "license": "CC-BY-SA-3.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Root photographs of a germinating kernel and a seedling with the kernel still attached."
+    },
+    {
+      "title": "Corn Growth and Development",
+      "url": "https://www.agronomy.k-state.edu/extension/crop-production/corn/corn-growth-development.html",
+      "rightsHolder": "Kansas State University, Department of Agronomy",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Germination photograph. First root at the basal end of the kernel."
+    }
+  ]
 }

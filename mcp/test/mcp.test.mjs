@@ -32,11 +32,15 @@ test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', ()
   assert.ok(manifest.length >= 546);
   const packed = blocks.map((s, i) => unpackAssetBlock(s, blockSizes[i]));
   assert.equal(Object.keys(blockOf).length, manifest.length);
+  // Part order breaks ties in the catalog. Palette maps can use a different order.
+  const partOrders = m => [m.description.parts, ...m.palettes.map(p => p.fills)].map(Object.keys);
   for (const item of manifest) {
     const gray = fs.readFileSync(path.join(REPO_DIR, 'icons', `${item.id}.svg`), 'utf8');
     const col = fs.readFileSync(path.join(REPO_DIR, 'icons-color', `${item.id}.svg`), 'utf8');
     const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', `${item.id}.json`), 'utf8'));
-    assert.deepEqual(packed[blockOf[item.id]][item.id], [gray, meta], item.id);
+    const decoded = packed[blockOf[item.id]][item.id];
+    assert.deepEqual(decoded, [gray, meta], item.id);
+    assert.deepEqual(partOrders(decoded[1]), partOrders(meta), item.id);
     const rendered = CORE.applyPaletteToSvg(gray, meta.palettes[0].fills);
     assert.equal(rendered, col, `Color render mismatch on ${item.id}`);
     const flat = CORE.flattenSvgClassesToInline(rendered, { idPrefix: 'p_' });

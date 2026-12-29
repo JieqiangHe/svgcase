@@ -423,6 +423,45 @@ test('banana organ queries retain part matches and distinguish a bearing shoot f
   }
 });
 
+test('maize searches distinguish the silking plant, terminal tassel and opened ear', async () => {
+  for (const [query, id, part] of [
+    ['玉米胚芽鞘', 'maize-germination-basic', 'coleoptile'],
+    ['玉米第一叶', 'maize-seedling-basic', 'leaf-lower'],
+    ['玉米叶鞘', 'maize-vegetative-basic', 'leaf-lower-right-sheath'],
+    ['玉米穗位叶', 'maize-flowering-basic', 'leaf-lower-right'],
+    ['玉米雌穗', 'maize-flowering-basic', 'ear'],
+    ['玉米花丝', 'maize-flowering-basic', 'silks'],
+    ['玉米雄穗', 'maize-tassel'],
+    ['玉米花药', 'maize-tassel', 'exerted-anthers'],
+    ['玉米棒', 'maize-ear-cob'],
+    ['玉米籽粒', 'maize-ear-cob', 'kernel-rows'],
+    ['玉米拔节', 'maize-vegetative-basic'],
+    ['玉米灌浆详细版', 'maize-fruiting-detailed']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('maize organ edits retain the support and remove associated details', async () => {
+  for (const [id, group, detail, support] of [
+    ['maize-tassel', 'exerted-anthers', 'anther-lobes', 'central-rachis'],
+    ['maize-ear-cob', 'kernel-rows', 'crown-mid-1', 'cob-base'],
+    ...levels.flatMap(level => [
+      ['maize-seedling-' + level, 'seed-roots', 'central-root', 'mesocotyl'],
+      ['maize-flowering-' + level, 'ear', 'silks', 'leaf-lower-right-sheath'],
+      ['maize-fruiting-' + level, 'silks', 'silk-1', 'ear-shank']
+    ])
+  ]) {
+    const original = await loader.getGraySvg(id);
+    assert.ok(original.includes(`id="${detail}"`), id);
+    const { svg } = await call('render_icon_svg', { id, hide_parts: [group], overrides: { [support]: '#123456' } });
+    assert.ok(!svg.includes(`id="${detail}"`), id);
+    assert.ok(svg.includes(`id="${support}"`) && svg.includes('#123456'), id);
+  }
+});
+
 test('retired entries resolve in search, details and rendering without duplicating old artwork', async () => {
   const { RETIRED_ICONS } = globalThis.SVGCASE_CORE;
   for (const [old, id] of Object.entries(RETIRED_ICONS)) {

@@ -136,7 +136,8 @@ export function decodeAssetBytes(data) {
 }
 
 // Reverse asset_block in sync_repo.py. The first varints encode alternating
-// coordinate deltas, followed by the path references in SVG document order.
+// coordinate deltas. Each SVG then has path references followed by part
+// references for the descriptions and each palette, in metadata order.
 export function unpackAssetBlock(data, size) {
   const bytes = unpackBytes(decodeAssetBytes(data), size);
   const [metas, templates, patterns, stream, alphabet] = JSON.parse(new TextDecoder().decode(bytes));
@@ -153,12 +154,26 @@ export function unpackAssetBlock(data, size) {
     }
     throw Error('Truncated path data');
   }
+  function delta() {
+    const n = read();
+    return (n >> 1) ^ -(n & 1);
+  }
+  function fields(entries, ids) {
+    let index = 0;
+    const result = {};
+    for (const value of entries) {
+      index += delta();
+      const id = ids[index];
+      if (id === undefined || Object.hasOwn(result, id)) throw Error('Invalid part reference');
+      result[id] = value;
+    }
+    return result;
+  }
   const units = { '@': 1, '#': 10, '%': 100 };
   const paths = patterns.map(pattern => {
     let a = 0, b = 0;
     return pattern.replace(/[@#%]/g, marker => {
-      const gap = read();
-      const value = a + ((gap >> 1) ^ -(gap & 1));
+      const value = a + delta();
       a = b;
       b = value;
       return String(value / units[marker]);
@@ -171,7 +186,11 @@ export function unpackAssetBlock(data, size) {
       if (path === undefined) throw Error('Invalid path reference');
       return ' d="' + path + '"';
     });
-    result[metas[i].id] = [svg, metas[i]];
+    const ids = Array.from(templates[i].matchAll(/\bid="([^"]+)"/g), m => m[1]);
+    const meta = metas[i];
+    meta.description.parts = fields(meta.description.parts, ids);
+    for (const palette of meta.palettes) palette.fills = fields(palette.fills, ids);
+    result[meta.id] = [svg, meta];
   }
   if (pos !== stream.length) throw Error('Unused path data');
   return result;

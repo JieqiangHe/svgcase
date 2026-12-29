@@ -917,6 +917,11 @@ const ZH_TERMS = {
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
   '叶鞘': ['leaf sheath'], '假茎': ['pseudostem'], '卷叶': ['rolled leaf', 'cigar leaf'],
+  '叶领': ['leaf collar'], '心叶': ['whorl'], '第一叶': ['first leaf'], '穗位叶': ['ear leaf'], '穗柄': ['ear shank', 'shank'],
+  '中胚轴': ['mesocotyl'], '种子根': ['seminal root'], '冠根': ['crown root'],
+  '茎秆': ['stalk', 'culm'], '穗轴': ['rachis', 'cob'], '雄花': ['male flower'], '授粉': ['pollination'],
+  '节根': ['nodal root'], '支柱根': ['brace root', 'prop root'], '苞叶': ['husk'], '小穗': ['spikelet'],
+  '籽粒': ['kernel', 'grain'], '雌穗': ['female ear'], '雄穗': ['tassel'],
   '吸芽': ['sucker'], '剑叶吸芽': ['sword sucker'], '球茎': ['corm'],
   '苞片': ['bract'], '花被': ['perianth'], '雌花': ['female flower'], '雄花蕾': ['male bud'],
   '果梳': ['banana hand'], '果指': ['banana finger'], '花序轴': ['rachis'],
@@ -1234,7 +1239,10 @@ const ZH_TERMS = {
   '磷酸盐转运蛋白': ['pht1-phosphate-transporter', 'phosphate transporter', 'pht1'], '钾离子通道': ['akt1-potassium-channel', 'potassium channel', 'akt1'], '糖转运蛋白': ['sweet-sugar-transporter', 'sut-sucrose-symporter', 'sugar transporter', 'sweet'],
   '蔗糖转运蛋白': ['sut-sucrose-symporter', 'sweet-sugar-transporter', 'sucrose transporter', 'sut1'], '渗透压钙通道': ['osca1-calcium-channel', 'osmosensor calcium channel', 'osca1'], '呼吸爆发氧化酶': ['rbohd-nadph-oxidase', 'respiratory burst oxidase', 'rbohd'], '几丁质受体': ['cerk1-chitin-receptor', 'chitin receptor', 'cerk1'],
 
-  '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'], '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
+  '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'],
+  '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
+  '玉米棒': ['maize-ear-cob'], '玉米棒子': ['maize-ear-cob'], '玉米芯': ['maize-ear-cob', 'cob-base'],
+  '玉米须': ['maize silks', 'silks'], '玉米花丝': ['maize silks', 'silks'],
   '单子叶幼苗': ['seedling-monocot-shoot', 'monocot seedling'], '胚芽鞘': ['seedling-monocot-shoot', 'coleoptile'], '地钱': ['marchantia-gemma-cups-detailed', 'marchantia', 'liverwort'], '胞芽杯': ['marchantia-gemma-cups-detailed', 'gemma cup'],
   '狗尾草': ['setaria-fruiting-detailed', 'setaria viridis'], '谷子': ['foxtail millet', 'setaria italica'],
   '蒺藜苜蓿': ['medicago-fruiting-detailed', 'medicago truncatula'], '杨树': ['populus-vegetative-detailed', 'populus', 'poplar'], '棉株': ['cotton-fruiting-detailed', 'cotton plant', 'gossypium'], '高粱': ['sorghum-fruiting-detailed', 'sorghum bicolor', 'sorghum'],
@@ -1792,6 +1800,10 @@ const DEFAULT_SUBJECTS = new Map([
   ['plant-whole', ['plant', 'whole plant', '植物', '植株', '整株植物']],
   ['leaf-blade', ['leaf', 'leaf blade', '叶片', '叶子', '叶']],
   ['plant-seedling', ['plant seedling', 'seedling', '幼苗']],
+  ['maize-germination', ['玉米胚芽鞘', 'maize coleoptile', 'corn coleoptile']],
+  ['maize-vegetative', ['玉米叶鞘', '玉米心叶', '玉米茎秆', 'maize leaf sheath', 'corn leaf sheath', 'maize whorl']],
+  ['maize-flowering', ['玉米', 'maize', 'corn', '玉米雌穗', 'maize female ear', 'corn female ear']],
+  ['maize-ear-cob', ['玉米籽粒', 'maize kernels', 'corn kernels', 'maize cob', 'corn cob']],
   ['plant-cell-overview', ['plant cell', '植物细胞']],
   ['rna-binding-rrm', ['rna binding protein', 'rna结合蛋白', 'rbp']],
   ['tissue-culture-callus', ['callus', '愈伤组织']],
@@ -1872,7 +1884,7 @@ const speciesNames = [...termMap(plantNames)].sort((a, b) => b[0].length - a[0].
 const taxonStages = {
   arabidopsis: { vegetative: /^(莲座期|rosettestage)$/, flowering: /^(抽薹|抽苔|bolting)$/, fruiting: /^(结荚|长角果期)$/ },
   banana: { sprouting: /^(剑叶吸芽|吸芽|swordsucker)$/, flowering: /^抽蕾$/ },
-  maize: { flowering: /^(吐丝|抽雄|silking|tasseling)$/ },
+  maize: { vegetative: /^(拔节|stemelongation)$/, flowering: /^(吐丝|抽雄|散粉|silking|tasseling|anthesis|r1)$/ },
   cotton: { fruiting: /^(结铃|吐絮|bolling)$/ },
   strawberry: { runner: /^(走茎|匍匐枝|runners)$/ }
 };
@@ -1937,7 +1949,9 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
   const fullNorm = normSearchText(q);
   const singleGroup = groups.length === 1;
   const phrase = fullNorm.replace(/[- ]+/g, ' ');
-  const preferred = DEFAULT_SUBJECTS.get(joinMixedTerms(phrase));
+  // MCP separates adjacent glossary hits with spaces, e.g. 玉米 雌穗.
+  // Normalize only the exact preference key, leaving token groups intact.
+  const preferred = DEFAULT_SUBJECTS.get(joinMixedTerms(phrase).replace(/([\u3400-\u9fff]) +(?=[\u3400-\u9fff])/g, '$1'));
   // Preserve the requested organism among partial results for multi-topic
   // searches, even when many assays mention the same stress.
   const words = mixed ? new Set(phrase.split(' ')) : null;

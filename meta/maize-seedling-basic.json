@@ -15,42 +15,79 @@
     "Zea mays seedling",
     "basic maize seedling",
     "rounded first leaf",
-    "maize whorl"
+    "maize whorl",
+    "maize first leaf",
+    "maize seedling roots",
+    "attached kernel",
+    "leaf sheath",
+    "maize mesocotyl",
+    "seminal roots",
+    "crown roots",
+    "nodal roots"
   ],
   "description": {
-    "biology": "Maize (Zea mays). Broad blades fan out from a short central whorl. A rounded first leaf sits below the pointed upper leaves.",
+    "biology": "The first leaf of this maize seedling (Zea mays) has a rounded tip. The next blades are pointed and a young leaf is still rolled. The mesocotyl connects the attached kernel to the crown. Nodal roots start at the crown above the seminal roots.",
     "parts": {
-      "roots": "Hide all roots to isolate the shoot.",
-      "central-root": "An elongated root near the center of the fibrous root system.",
-      "shoot": "Leaves and their supporting sheaths.",
-      "main-stalk": "Short shoot enclosed by overlapping leaf sheaths.",
-      "leaf-back": "Narrow, partially rolled blade rising from the whorl.",
-      "leaf-upright": "Pointed blade spreading from the upper whorl.",
-      "leaf-upright-blade": "Recolor the blade extending right from the shoot.",
-      "leaf-front": "Second blade arching to the left above the first leaf.",
-      "leaf-front-blade": "Recolor the blade extending left from the shoot.",
-      "leaf-lower": "Rounded first leaf on the lower right.",
-      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+      "shoot": "Leaf whorl and short stem at the crown.",
+      "leaf-lower": "Rounded first leaf of the seedling, including its sheath.",
+      "leaf-lower-blade": "Short first leaf blade with a blunt, rounded apex.",
+      "leaf-lower-sheath": "Leaf sheath clasping the stalk below the blade.",
+      "leaf-front": "Second blade arching to the left, with a small turn near the tip.",
+      "leaf-upright": "Pointed third leaf with the base still held in the whorl.",
+      "leaf-back": "Partly rolled new leaf emerging from the whorl.",
+      "roots": "The attached grain and two levels of roots, joined to the shoot by the mesocotyl.",
+      "grain": "Attached residual kernel below the crown.",
+      "mesocotyl": "Mesocotyl between the scutellar node at the grain and the coleoptilar node at the crown.",
+      "seed-roots": "The primary root and lateral seminal roots emerging from the attached grain.",
+      "central-root": "Primary root extending below the basal end of the kernel.",
+      "nodal-roots": "First whorl of crown roots arising above the mesocotyl.",
+      "root-1": "New nodal root emerging from the crown.",
+      "root-2": "New nodal root emerging from the crown.",
+      "root-3": "Lateral seminal root emerging from the embryo region.",
+      "root-5": "Lateral seminal root emerging from the embryo region.",
+      "root-6": "New nodal root emerging from the crown.",
+      "grain-body": "Remaining pericarp and endosperm of the maize kernel.",
+      "germ": "Embryo side of the old grain surrounding the shoot and root insertions.",
+      "main": "Short axis enclosed by overlapping sheaths.",
+      "main-stalk": "Short axis enclosed by overlapping sheaths.",
+      "leaf-back-sheath": "Leaf sheath clasping the stalk below the blade.",
+      "leaf-back-blade": "Visible surface of a young leaf still rolling out of the whorl.",
+      "leaf-back-turn": "Turn of the leaf margin.",
+      "leaf-upright-sheath": "Leaf sheath clasping the stalk below the blade.",
+      "leaf-upright-blade": "Expanded blade distal to the leaf collar.",
+      "leaf-front-sheath": "Leaf sheath clasping the stalk below the blade.",
+      "leaf-front-blade": "Expanded blade distal to the leaf collar.",
+      "leaf-lower-turn": "Turn of the leaf margin.",
+      "basal-sheath": "Pale lower sheath around the stem base immediately above the roots."
     },
-    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `maize-seedling-detailed` for the companion drawing."
+    "scope": "Early seedling with four visible blades. Roots are shortened. The drawing illustrates two root origins and does not assign a V stage by counting tips."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "rationale": "The pale mesocotyl joins the ochre grain to the green leaf sheaths. Brown roots emerge at two levels.",
       "fills": {
         "root-1": "#a0825d",
         "root-2": "#a0825d",
         "root-3": "#a0825d",
         "central-root": "#a0825d",
         "root-5": "#a0825d",
-        "root-6": "#a0825d",
+        "root-6": "#d4c2a3",
+        "mesocotyl": "#e7dab6",
+        "grain-body": "#c29b51",
+        "germ": "#e7dab6",
         "main-stalk": "#759963",
-        "leaf-back-blade": "#b3c78b",
-        "leaf-upright-blade": "#759963",
-        "leaf-front-blade": "#75a380",
-        "leaf-lower-blade": "#89aa70",
+        "leaf-back-sheath": "#b9cc96",
+        "leaf-back-blade": "#b9cc96",
+        "leaf-back-turn": "#759963",
+        "leaf-upright-sheath": "#b9cc96",
+        "leaf-upright-blade": "#89aa70",
+        "leaf-front-sheath": "#b9cc96",
+        "leaf-front-blade": "#759963",
+        "leaf-lower-sheath": "#b9cc96",
+        "leaf-lower-blade": "#75a380",
+        "leaf-lower-turn": "#89aa70",
         "basal-sheath": "#b3c78b"
       }
     }
@@ -69,17 +106,58 @@
       "roots",
       "shoot",
       "leaf-upright",
-      "leaf-front"
+      "leaf-front",
+      "seed-roots",
+      "nodal-roots"
     ],
     "recolor": [
       "central-root",
       "main-stalk",
       "leaf-upright-blade",
-      "leaf-front-blade"
+      "leaf-front-blade",
+      "mesocotyl",
+      "grain-body",
+      "leaf-lower-blade",
+      "leaf-lower-sheath",
+      "root-1"
     ]
   },
   "series": {
     "id": "maize",
     "stage": "seedling"
-  }
+  },
+  "provenance": [
+    {
+      "title": "Corn Leaf Staging. Plant Morphology Details",
+      "url": "https://www.agry.purdue.edu/ext/corn/news/articles.01/Corn_Leaf_Staging-0423-Gallery.html",
+      "rightsHolder": "R. L. Nielsen, Purdue University",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "V1 seedling photograph. Rounded first leaf tip."
+    },
+    {
+      "title": "Corn Growth and Development",
+      "url": "https://www.agronomy.k-state.edu/extension/crop-production/corn/corn-growth-development.html",
+      "rightsHolder": "Kansas State University, Department of Agronomy",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "V2 photograph. Lower leaf shape and position of the visible collars."
+    },
+    {
+      "title": "Maize morphology and anatomy",
+      "url": "https://evolution.earthathome.org/grasses/andropogoneae/maize-morphology/",
+      "rightsHolder": "Rasbak",
+      "license": "CC-BY-SA-3.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Root photographs of a germinating kernel and a seedling with the kernel still attached."
+    },
+    {
+      "title": "Corn Leaf Staging. Plant Morphology Details",
+      "url": "https://www.agry.purdue.edu/ext/corn/news/articles.01/Corn_Leaf_Staging-0423-Gallery.html",
+      "rightsHolder": "R. L. Nielsen, Purdue University",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf parts photograph. Blade, collar and sheath junction."
+    }
+  ]
 }

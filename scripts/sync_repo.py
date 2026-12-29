@@ -474,11 +474,16 @@ def encode_varint(n: int) -> str:
     return "".join(out)
 
 
+def zigzag(d):
+    return d << 1 if d >= 0 else (-d << 1) - 1
+
+
+def unzig(u):
+    return (u >> 1) ^ -(u & 1)
+
+
 def pack_leaf_boxes(boxes):
     """Encode runs of equal quads in SVG document order, relative to the previous quad."""
-    def zigzag(d):
-        return d << 1 if d >= 0 else (-d << 1) - 1
-
     prev = (0, 0, 0, 0)
     out = []
     i = 0
@@ -520,9 +525,6 @@ def unpack_leaf_boxes(raw, max_boxes=None):
             return next(values)
         except StopIteration as exc:
             raise ValueError("truncated leaf box") from exc
-
-    def unzig(u):
-        return (u >> 1) ^ -(u & 1)
 
     boxes = []
     prev = [0, 0, 0, 0]
@@ -589,6 +591,7 @@ def load_cached_geometry():
 
 
 PATH_DATA = re.compile(r' d="([^"]*)"')
+ASSET_ID = re.compile(r'\bid="([^"]+)"')
 PATH_NUMBER = re.compile(r'[0-9]+(?:\.[0-9]+)?')
 PATH_UNITS = {"@": 1, "#": 10, "%": 100}
 
@@ -601,7 +604,29 @@ def asset_block(items, gray_by_id, metas_by_id):
         indices.append(encode_varint(paths.setdefault(match[1], len(paths))))
         return ' d=""'
 
-    templates = [PATH_DATA.sub(reference, gray_by_id[key]) for key in items]
+    # Each template already contains the full part names. Encode the keys of
+    # each metadata map as deltas between SVG positions, retaining map order
+    # even when a palette skips parts or lists them in a different order.
+    def fields(mapping, positions):
+        prev = 0
+        for key in mapping:
+            pos = positions[key]
+            indices.append(encode_varint(zigzag(pos - prev)))
+            prev = pos
+        return list(mapping.values())
+
+    templates, metas = [], []
+    for key in items:
+        template = PATH_DATA.sub(reference, gray_by_id[key])
+        templates.append(template)
+        positions = {name: i for i, name in enumerate(ASSET_ID.findall(template))}
+        meta = metas_by_id[key]
+        desc = meta["description"]
+        metas.append({
+            **meta,
+            "description": {**desc, "parts": fields(desc["parts"], positions)},
+            "palettes": [{**p, "fills": fields(p["fills"], positions)} for p in meta["palettes"]],
+        })
     patterns = []
     for path in paths:
         assert not set(PATH_UNITS).intersection(path), "invalid path data"
@@ -621,11 +646,11 @@ def asset_block(items, gray_by_id, metas_by_id):
                 return token  # Preserve noncanonical spellings and extra precision.
             gap = value - a
             a, b = b, value
-            coordinates.append(encode_varint(gap << 1 if gap >= 0 else (-gap << 1) - 1))
+            coordinates.append(encode_varint(zigzag(gap)))
             return marker
 
         patterns.append(PATH_NUMBER.sub(number, path))
-    return [[metas_by_id[key] for key in items], templates, patterns,
+    return [metas, templates, patterns,
             "".join(coordinates) + "".join(indices), ALPHABET]
 
 
@@ -644,13 +669,30 @@ def unpack_asset_block(block):
         def number(match):
             nonlocal a, b
             gap = next(values)
-            a, b = b, a + ((gap >> 1) ^ -(gap & 1))
+            a, b = b, a + unzig(gap)
             return format_coordinate(b, PATH_UNITS[match[0]])
 
         paths.append(re.sub(r"[@#%]", number, pattern))
+
+    def fields(entries, ids):
+        pos, mapping = 0, {}
+        for value in entries:
+            pos += unzig(next(values))
+            if not 0 <= pos < len(ids) or ids[pos] in mapping:
+                raise ValueError("invalid Edge part reference")
+            mapping[ids[pos]] = value
+        return mapping
+
     result = {}
     for meta, template in zip(metas, templates, strict=True):
         svg = re.sub(' d=""', lambda _: ' d="' + paths[next(values)] + '"', template)
+        ids = ASSET_ID.findall(template)
+        desc = meta["description"]
+        meta = {
+            **meta,
+            "description": {**desc, "parts": fields(desc["parts"], ids)},
+            "palettes": [{**p, "fills": fields(p["fills"], ids)} for p in meta["palettes"]],
+        }
         result[meta["id"]] = [svg, meta]
     assert next(values, None) is None, "unused Edge path data"
     return result
