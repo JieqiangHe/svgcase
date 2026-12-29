@@ -389,6 +389,8 @@ test('species and stage intent wins over incidental matches without changing the
     '大豆结荚': 'soybean-fruiting-basic', '草莓匍匐茎': 'strawberry-runner-basic',
     '苹果树': 'apple-vegetative-basic', '苹果开花期详细版': 'apple-flowering-detailed',
     'pineapple flowering': 'pineapple-flowering-basic',
+    '香蕉剑叶吸芽': 'banana-sprouting-basic', 'Musa sword sucker': 'banana-sprouting-basic',
+    '香蕉幼株': 'banana-establishment-basic', '香蕉抽蕾详细版': 'banana-flowering-detailed',
     '地钱雄托': 'marchantia-male-basic', '番茄结果期': 'tomato-fruiting-basic',
     '狗尾草开花': 'setaria-flowering-basic', '蛋白RNA复合体': 'protein-rna-complex'
   };
@@ -402,6 +404,23 @@ test('species and stage intent wins over incidental matches without changing the
   }
   assert.equal((await call('search_icons', { query: '水稻灌浆', kind: 'base' })).total, 2);
   assert.equal((await call('search_icons', { query: '水稻灌浆', stage: 'seedling' })).total, 0);
+});
+
+test('banana organ queries retain part matches and distinguish a bearing shoot from a detached hand', async () => {
+  for (const [query, id, part] of [
+    ['香蕉卷叶', 'banana-vegetative-basic', 'cigar'],
+    ['香蕉叶鞘', 'banana-vegetative-detailed', 'outer-sheath'],
+    ['香蕉假茎', 'banana-establishment-basic', 'pseudostem'],
+    ['香蕉雌花子房', 'banana-flowering-detailed', 'flower-1-1-1-ovary'],
+    ['香蕉雄花蕾', 'banana-fruiting-basic', 'terminal-bud'],
+    ['香蕉花序轴', 'banana-fruiting-detailed', 'rachis'],
+    ['香蕉果梳', 'banana-fruiting-basic', 'hand-1'],
+    ['香蕉果指', 'banana-hand', 'banana-finger-1']
+  ]) {
+    const { results } = await call('search_icons', { query });
+    const hit = results.find(item => item.id === id);
+    assert.ok(hit?.matched_parts.includes(part), query + ' / ' + id + ' / ' + part);
+  }
 });
 
 test('retired entries resolve in search, details and rendering without duplicating old artwork', async () => {

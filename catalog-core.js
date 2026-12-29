@@ -916,6 +916,10 @@ const ZH_TERMS = {
   '角质层': ['cuticle-wax-barrier', 'cuticle'], '栅栏组织': ['palisade'], '海绵组织': ['spongy'], '叶肉': ['mesophyll'],
   '保卫细胞': ['guard'], '副卫细胞': ['subsidiary'], '气孔关闭': ['stoma-kidney-closed', 'closed stoma'], '气孔开放': ['stoma-kidney-open', 'open stoma'], '气孔张开': ['stoma-kidney-open', 'open stoma'], '气孔': ['stoma'],
   '叶脉': ['vein', 'midrib'], '中脉': ['midrib'], '叶柄': ['petiole'], '托叶': ['stipule'],
+  '叶鞘': ['leaf sheath'], '假茎': ['pseudostem'], '卷叶': ['rolled leaf', 'cigar leaf'],
+  '吸芽': ['sucker'], '剑叶吸芽': ['sword sucker'], '球茎': ['corm'],
+  '苞片': ['bract'], '花被': ['perianth'], '雌花': ['female flower'], '雄花蕾': ['male bud'],
+  '果梳': ['banana hand'], '果指': ['banana finger'], '花序轴': ['rachis'],
   '叶片': ['leaf-blade', 'leaf'], '叶子': ['leaf-blade', 'leaf'], '叶': ['leaf'],
   '营养生长期': ['vegetative plant'], '幼苗期': ['plant-seedling'], '植株萎蔫': ['plant-drought-wilted'],
   '植株': ['plant-whole', 'plant'], '整株植物': ['plant-whole', 'whole plant'],
@@ -1867,6 +1871,7 @@ const stageNames = termMap(stageTerms);
 const speciesNames = [...termMap(plantNames)].sort((a, b) => b[0].length - a[0].length);
 const taxonStages = {
   arabidopsis: { vegetative: /^(莲座期|rosettestage)$/, flowering: /^(抽薹|抽苔|bolting)$/, fruiting: /^(结荚|长角果期)$/ },
+  banana: { sprouting: /^(剑叶吸芽|吸芽|swordsucker)$/, flowering: /^抽蕾$/ },
   maize: { flowering: /^(吐丝|抽雄|silking|tasseling)$/ },
   cotton: { fruiting: /^(结铃|吐絮|bolling)$/ },
   strawberry: { runner: /^(走茎|匍匐枝|runners)$/ }
