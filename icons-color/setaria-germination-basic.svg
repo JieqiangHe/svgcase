@@ -8,31 +8,33 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#d4c2a3 }
-    .c3 { fill:#cdb779 }
-    .c4 { fill:#efe6d6 }
-    .c5 { fill:#b3c78b }
-    .c6 { fill:#e2e8ca }
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#b3c78b }
+    .c3 { fill:#e2e8ca }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#d4c2a3 }
+    .c6 { fill:#cdb779 }
     .c7 { fill:#eace89 }
-    .c1.ink { stroke:#8b6f22 }
-    .c4.ink { stroke:#8d692b }
-    .c5.ink { stroke:#516628 }
-    .c7.ink { stroke:#8e690e }
+    .s1 { stroke:#886639 }
+    .s2 { stroke:#c29b51 }
+    .c1.ink { stroke:#8d692b }
+    .c2.ink { stroke:#516628 }
   </style>
   <g id="setaria-germination-basic">
-    <g id="grain">
-      <path id="grain-body" class="c1 ink detail" d="M63 86C76 71 116 75 136 89C156 102 165 130 152 144C127 163 93 141 82 121C77 112 71 94 63 86Z" />
-      <path id="grain-flank" class="c2" d="M71 90C101 119 138 127 151 143Q113 146 91 124Q78 110 71 90Z" />
-      <path id="lemma-edge" class="c3" d="M69 86C97 117 139 119 152 142C134 121 97 121 69 86Z" />
-    </g>
     <g id="roots">
-      <path id="radicle" class="c4 ink detail" d="M145 139C147 157 136 169 123 181C107 196 113 218 97 233C116 222 111 197 127 185C143 172 155 155 152 138Z" />
+      <path id="radicle" class="c1 ink detail" d="M143.8 134.92C148.39 156.88 136 169 123 181C107 196 113 218 97 233C116 222 111 197 127 185C143 172 155.95 154.67 152 136.8Z" />
     </g>
     <g id="shoot">
-      <path id="coleoptile" class="c5 ink detail" d="M149 136C170 125 175 110 173 88C171 69 160 42 168 23C173 44 184 64 186 87C189 116 175 136 154 145Q147 147 144 143Q143 140 149 136Z" />
-      <path id="coleoptile-base" class="c6" d="M151 137C162 132 173 120 176 101Q176 121 164 132L171 128Q164 141 149 144Q144 143 151 137Z" />
+      <path id="coleoptile" class="c2 ink detail" d="M149 136C170 125 175 110 173 88C171 69 160 42 168 23C173 44 184 64 186 87C189 116 175 136 154 145Q147 147 144 143Q143 140 149 136Z" />
+      <path id="coleoptile-base" class="c3" d="M151 137C162 132 173 120 176 101Q176 121 164 132L171 128Q164 141 149 144Q144 143 151 137Z" />
     </g>
-    <path id="glume" class="c7 ink detail" d="M127 149Q136 143 141 137L155 132C156 141 151 145 143 147Q136 149 127 149Z" />
+    <g id="grain">
+      <path id="grain-body" class="c4" d="M63 86C76 71 116 75 136 89C149.07 97.5 159.92 115.83 157.99 130.7C157.34 135.7 154.99 139.12 152 144Q149.14 147.05 144 148.53C120.18 157.09 91.52 138.31 82 121C77 112 71 94 63 86Z" />
+      <path id="grain-flank" class="c5" d="M71 90C101 119 130.74 125.13 143.09 138.09Q113 146 91 124Q78 110 71 90Z" />
+      <path id="lemma-edge" class="c6" d="M69 86C97 117 130.26 118.31 146.19 136.33C128.26 120.18 97 121 69 86Z" />
+      <path id="hull-outline" class="ink detail s1" fill="none" d="M144 148.53C120.18 157.09 91.52 138.31 82 121C77 112 71 94 63 86C76 71 116 75 136 89C149.07 97.5 159.92 115.83 157.99 130.7" />
+    </g>
+    <path id="glume" class="c7" d="M127.02 149.22C138.55 145.71 144.12 137.09 157.99 130.7C158.31 138.89 154.24 145.79 144 148.53C138.19 150.07 131.74 150.39 127.02 149.22Z" />
+    <path id="glume-margin" class="ink detail s2" fill="none" d="M158.22 131.61C157.79 141.28 153.12 146.35 143.93 148.48" />
   </g>
 </svg>

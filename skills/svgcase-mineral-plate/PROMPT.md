@@ -21,6 +21,8 @@ Draw an intact stem first. At a visible junction, curve each side of the petiole
 
 For each growth series, hold the viewpoint and common part IDs steady. Draw a new silhouette for a change of stage or form. Choose Basic or Detailed separately. Leave the background empty. Use the 256-unit source canvas as a coordinate system. Keep the natural aspect of a narrow root, flat transcript or instrument. Fit the visible drawing uniformly in the figure.
 
+Before extending a series, set two similar species side by side and hide their flowers and fruit. Identify the growth habit and leaf architecture that remain visible. Check the spacing of nodes, blade bases, lobes, venation and the direction of the growing tip. In a compound leaf, trace each leaflet back to the rachis and leave space for the terminal leaflet. Restore the fruit and check its weight, support and attachment. Where young stages genuinely look alike, preserve that similarity and explain the identification limit in the entry.
+
 Review one representative plant beside `rice-plant-detailed` at the same apparent height before extending a series. Look at how the silhouette carries weight, where the foreground turns over a darker leaf and how supporting axes narrow towards their ends. Give each species its own habit. At 64 px, distinguish it from its nearest neighbor without using a caption. At 256 px, follow each petiole to its node and each fruit to its stalk. At enlarged scale, check that secondary veins meet their midrib, folds stay inside the blade and fine roots join their parent. Redraw repeated mirror pairs, blunt cut ends, floating fruit, crossing leaf margins and mechanically spaced roots. Adding vein lines cannot rescue a weak outline.
 
 Consult [the stage and anatomy notes](PLANTS.md) for species-specific choices. Compare homologous organs between editions. Basic retains the features that identify the stage. Detailed can add branches, folds and vascular or reproductive structures where they can be resolved. Put the diagnostic feature in the first descriptive sentence. Give every editable biological group a part ID and explain what it represents. State which structures, stages or measurements the drawing cannot support.
@@ -41,7 +43,9 @@ Pick the few landmarks that distinguish the subject from its closest look-alike.
 
 For germination, check the shape of the actual seed, grain or fruit and the site of root or shoot emergence. Sketch its silhouette and growth direction before drawing the opening. Carry the radicle smoothly between curved margins to a rounded taper. Leave the tip free of root hairs. Show the coleoptile only when present. Keep relief such as a hilum or groove subordinate to the opening. Omit enlarged cell networks and decorative cracks from whole seeds.
 
-At each join, follow both edges through the turn. Round an exposed shoulder and place a hidden end fully behind the nearer part. Narrow the dark face at a fold and lighten it until the boundary between organs is the stronger cue. Inspect the silhouette with the shaded surface hidden.
+At each join, follow both edges through the turn. Round an exposed shoulder and place a hidden end fully behind the nearer part. Keep a visible edge where one organ covers another. At emergence, overlap the radicle with a short curved margin of the covering. Avoid a socket cut into the seed and a line across the emerging root. At a branch, inspect the uninterrupted parent axis with the branch hidden.
+
+Choose shade depth separately for each overlap. Keep a dark plane when it clarifies which organ is closer. Remove a fold, shorten its edge or move the overlapping organ when the reader could mistake the shading for an extra blade, a slit or a branch. Check the result in color and grayscale. At 4× and 8× follow tapered tips and inspect both sides of each junction. Recheck vein origins on the final curved blade after reshaping it.
 
 ## Set emphasis at the actual size
 

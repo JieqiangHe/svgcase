@@ -8,37 +8,38 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#e7dab6 }
-    .c2 { fill:#f7f2e3 }
-    .c3 { fill:#a0825d }
-    .c4 { fill:#d4c2a3 }
-    .c5 { fill:#6e5638 }
-    .c6 { fill:#eace89 }
-    .c7 { fill:#bed971 }
-    .c8 { fill:#faf0d3 }
-    .c1.ink { stroke:#8b6f22 }
-    .c3.ink { stroke:#473723 }
-    .c6.ink { stroke:#8e690e }
+    .c1 { fill:#eace89 }
+    .c2 { fill:#bed971 }
+    .c3 { fill:#faf0d3 }
+    .c4 { fill:#e7dab6 }
+    .c5 { fill:#f7f2e3 }
+    .c6 { fill:#a0825d }
+    .c7 { fill:#d4c2a3 }
+    .c8 { fill:#6e5638 }
+    .s1 { stroke:#6e5638 }
+    .c1.ink { stroke:#8e690e }
+    .c4.ink { stroke:#8b6f22 }
   </style>
   <g id="dodder-germination-detailed">
+    <path id="axis" class="c1 ink detail" d="M110.94 169.02C138.41 154.62 170 146 171 118C172 97 159 96 140 79C114 56 119 34 137 25C145 21 161 22 164 31Q165 35 162 34C142 22 118 45 145 67C157 77 180 89 183 109C188.14 143.24 164.96 162.44 137.21 171.03C131.43 172.82 128.35 173.52 126.94 176.55C119.99 176.65 111.56 173.55 110.94 169.02Z" />
+    <path id="growing-tip" class="c2" d="M147 24Q160 24 163 31Q164 34 161 32Q156 28 147 28Z" />
+    <path id="axis-flank" class="c3" d="M133 162C157 147 175 137 174 116C173 100 164 94 148 83C163 92 176 100 176 116C177 139 159 150 133 162Z" />
     <g id="base">
-      <path id="basal-end" class="c1 ink detail" d="M132 160C132 178 118 186 118 201C118 210 121 219 116 226Q112 233 105 230C95 225 98 211 103 204Q110 194 114 188C121 176 120 166 118 158Z" />
-      <path id="basal-flank" class="c2" d="M102 223C98 214 113 198 116 191C115 200 103 211 102 223Z" />
-      <path id="coat" class="c3 ink detail" d="M63 164C62 142 76 122 97 122C111 122 125 127 131 139Q134 147 128 154C133 160 121 175 114 178C105 182 106 192 91 192C78 192 64 179 63 164Z" />
-      <path id="seed-lip" class="c4" d="M86 190Q96 183 101 172C105 161 116 149 129 144Q122 152 115 164Q109 179 99 186Q95 192 86 190Z" />
-      <path id="hilum" class="c5" d="M98 146Q103 134 117 139Q106 139 98 146Z" />
+      <path id="basal-end" class="c4 ink detail" d="M126.94 176.55C123.43 184.09 118 192.64 118 201C118 210 121 219 116 226Q112 233 105 230C95 225 98 211 103 204Q110 194 114 188C121 176 120 166 118 158" />
+      <path id="basal-flank" class="c5" d="M102 223C98 214 113 198 116 191C115 200 103 211 102 223Z" />
+      <path id="coat" class="c6" d="M63 164C62 142 76 122 97 122C111 122 125 127 131 139Q134 147 128.57 154.81Q130.08 157.41 129.79 160.04C128.94 167.75 122.62 174.17 116.93 176.69C104.2 182.33 106 192 91 192C78 192 64 179 63 164Z" />
+      <path id="seed-lip" class="c7" d="M86 190Q96 183 101 172C105 161 116 149 129 144Q122 152 115 164Q109 179 99 186Q95 192 86 190Z" />
+      <path id="hilum" class="c8" d="M98 146Q103 134 117 139Q106 139 98 146Z" />
       <g id="coat-texture">
-        <path id="coat-pit-1" class="c4" d="M71 151Q72 140 83 135Q76 141 71 151Z" />
-        <path id="coat-pit-2" class="c4" d="M80 156Q80 150 87 151Q82 152 80 156Z" />
-        <path id="coat-pit-3" class="c4" d="M94 132Q90 130 88 136Q91 132 94 132Z" />
-        <path id="coat-pit-4" class="c4" d="M90 165Q87 161 84 165Q86 159 90 165Z" />
-        <path id="coat-pit-5" class="c4" d="M99 154Q102 150 108 153Q102 152 99 154Z" />
-        <path id="coat-pit-6" class="c4" d="M72 166Q70 161 75 160Q72 162 72 166Z" />
-        <path id="coat-pit-7" class="c4" d="M82 178Q83 173 88 177Q84 176 82 178Z" />
+        <path id="coat-pit-1" class="c7" d="M71 151Q72 140 83 135Q76 141 71 151Z" />
+        <path id="coat-pit-2" class="c7" d="M80 156Q80 150 87 151Q82 152 80 156Z" />
+        <path id="coat-pit-3" class="c7" d="M94 132Q90 130 88 136Q91 132 94 132Z" />
+        <path id="coat-pit-4" class="c7" d="M90 165Q87 161 84 165Q86 159 90 165Z" />
+        <path id="coat-pit-5" class="c7" d="M99 154Q102 150 108 153Q102 152 99 154Z" />
+        <path id="coat-pit-6" class="c7" d="M72 166Q70 161 75 160Q72 162 72 166Z" />
+        <path id="coat-pit-7" class="c7" d="M82 178Q83 173 88 177Q84 176 82 178Z" />
       </g>
+      <path id="coat-outline" class="ink detail s1" fill="none" d="M116.93 176.69C104.2 182.33 106 192 91 192C78 192 64 179 63 164C62 142 76 122 97 122C111 122 125 127 131 139Q134 147 128.57 154.81Q130.08 157.41 129.79 160.04" />
     </g>
-    <path id="axis" class="c6 ink detail" d="M119 166C143 153 170 146 171 118C172 97 159 96 140 79C114 56 119 34 137 25C145 21 161 22 164 31Q165 35 162 34C142 22 118 45 145 67C157 77 180 89 183 109C189 149 151 170 122 179Q113 177 119 166Z" />
-    <path id="growing-tip" class="c7" d="M147 24Q160 24 163 31Q164 34 161 32Q156 28 147 28Z" />
-    <path id="axis-flank" class="c8" d="M133 162C157 147 175 137 174 116C173 100 164 94 148 83C163 92 176 100 176 116C177 139 159 150 133 162Z" />
   </g>
 </svg>

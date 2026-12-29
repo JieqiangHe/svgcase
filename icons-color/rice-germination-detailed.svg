@@ -8,42 +8,44 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#eace89 }
-    .c2 { fill:#e7dab6 }
-    .c3 { fill:#c29b51 }
-    .c4 { fill:#faf0d3 }
-    .c5 { fill:#efe6d6 }
-    .c6 { fill:#d4c2a3 }
-    .c7 { fill:#b3c78b }
-    .c8 { fill:#e2e8ca }
-    .c9 { fill:#759963 }
-    .c1.ink { stroke:#8e690e }
-    .c2.ink { stroke:#8b6f22 }
-    .c5.ink { stroke:#8d692b }
-    .c7.ink { stroke:#516628 }
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#d4c2a3 }
+    .c3 { fill:#b3c78b }
+    .c4 { fill:#e2e8ca }
+    .c5 { fill:#759963 }
+    .c6 { fill:#eace89 }
+    .c7 { fill:#e7dab6 }
+    .c8 { fill:#c29b51 }
+    .c9 { fill:#faf0d3 }
+    .s1 { stroke:#886639 }
+    .s2 { stroke:#cdb779 }
+    .c1.ink { stroke:#8d692b }
+    .c3.ink { stroke:#516628 }
   </style>
   <g id="rice-germination-detailed">
-    <g id="grain">
-      <path id="grain-body" class="c1 ink detail" d="M38 91C50 94 62 88 84 91C110 94 132 107 151 119C156 122 161 123 166 125Q171 127 170 133C168 143 155 149 144 149C112 149 82 132 63 114C52 103 46 100 38 97Q31 94 38 91Z" />
-      <path id="grain-flank" class="c2" d="M52 101C76 112 103 136 137 139Q150 141 163 136C150 155 103 148 65 114Q58 107 52 101Z" />
-      <path id="hull-seam" class="c3" d="M42 95C80 99 110 132 158 134C110 136 82 103 42 95Z" />
-      <g id="hull-ribs">
-        <path id="surface-1" class="c4" d="M53 95C90 88 126 111 148 123C118 110 89 92 53 95Z" />
-        <path id="surface-2" class="c3" d="M68 99C106 105 119 120 148 129C123 123 100 106 68 99Z" />
-        <path id="surface-3" class="c3" d="M69 111C94 128 126 141 149 142C120 143 91 129 69 111Z" />
-        <path id="beak" class="c3" d="M37 94C44 94 50 95 57 99Q49 97 45 97Q39 96 37 94Z" />
-      </g>
-    </g>
     <g id="roots">
-      <path id="radicle" class="c5 ink detail" d="M157 139C159 152 175 157 173 170C170 188 147 192 144 208C142 215 144 221 147 224C147 218 145 213 148 207C154 193 178 189 180 170C182 152 165 147 165 137Z" />
-      <path id="root-flank" class="c6" d="M162 143C167 151 178 156 176 171C174 188 150 193 146 208C148 193 171 188 174 171C176 159 164 153 162 143Z" />
+      <path id="radicle" class="c1 ink detail" d="M153.57 135.93C156.76 149.64 175 157 173 170C170 188 147 192 144 208C142 215 144 221 147 224C147 218 145 213 148 207C154 193 178 189 180 170C182 152 164.57 147.74 165.09 134.46Z" />
+      <path id="root-flank" class="c2" d="M162 143C167 151 178 156 176 171C174 188 150 193 146 208C148 193 171 188 174 171C176 159 164 153 162 143Z" />
     </g>
     <g id="shoot">
-      <path id="coleoptile" class="c7 ink detail" d="M157 136C156 132 159 128 165 125C184 116 192 96 197 78C202 59 208 44 217 32C215 49 211 62 209 79C206 105 192 130 174 138Q161 145 157 136Z" />
-      <path id="coleoptile-base" class="c8" d="M159 135C159 132 162 129 169 125C178 120 189 109 196 90C192 108 184 120 172 129C180 126 185 123 190 119C183 132 164 145 159 135Z" />
-      <path id="coleoptile-ridge" class="c9" d="M178 128C201 106 199 78 211 52C201 80 202 106 178 128Z" />
-      <path id="sheath-edge" class="c8" d="M199 75Q206 51 215 38Q208 52 199 75Z" />
+      <path id="coleoptile" class="c3 ink detail" d="M156.7 137.2C155 132 159 128 165 125C184 116 192 96 197 78C202 59 208 44 217 32C215 49 211 62 209 79C206 105 192 130 174 138Q161 143.76 156.7 137.2Z" />
+      <path id="coleoptile-base" class="c4" d="M159 135C159 132 162 129 169 125C178 120 189 109 196 90C192 108 184 120 172 129C180 126 185 123 190 119C183 132 164 145 159 135Z" />
+      <path id="coleoptile-ridge" class="c5" d="M178 128C201 106 199 78 211 52C201 80 202 106 178 128Z" />
+      <path id="sheath-edge" class="c4" d="M199 75Q206 51 215 38Q208 52 199 75Z" />
     </g>
-    <path id="basal-husk" class="c2 ink detail" d="M146 145C154 142 160 136 162 129Q166 129 165 135C165 141 157 148 146 145Z" />
+    <g id="grain">
+      <path id="grain-body" class="c6" d="M38 91C50 94 62 88 84 91C110 94 132 107 151 119C156 122 161 123 165.52 124.73C166.52 130.84 162.38 140.83 158.52 145.35C154.78 147.55 149 149 144 149C112 149 82 132 63 114C52 103 46 100 38 97Q31 94 38 91Z" />
+      <path id="grain-flank" class="c7" d="M52 101C76 112 103 136 137 139Q150 141 162.83 135.37C150 155 103 148 65 114Q58 107 52 101Z" />
+      <path id="hull-seam" class="c8" d="M42 95C80 99 110 132 158.76 133.94C110 136 82 103 42 95Z" />
+      <g id="hull-ribs">
+        <path id="surface-1" class="c9" d="M53 95C90 88 126 111 148 123C118 110 89 92 53 95Z" />
+        <path id="surface-2" class="c8" d="M68 99C106 105 119 120 148 129C123 123 100 106 68 99Z" />
+        <path id="surface-3" class="c8" d="M69 111C94 128 126 141 149 142C120 143 91 129 69 111Z" />
+        <path id="beak" class="c8" d="M37 94C44 94 50 95 57 99Q49 97 45 97Q39 96 37 94Z" />
+      </g>
+      <path id="hull-outline" class="ink detail s1" fill="none" d="M158.52 145.35C154.78 147.55 149 149 144 149C112 149 82 132 63 114C52 103 46 100 38 97Q31 94 38 91C50 94 62 88 84 91C110 94 132 107 151 119C156 122 161 123 165.52 124.73" />
+    </g>
+    <path id="basal-husk" class="c7" d="M145.65 147.26C156.95 145.09 161.1 132.79 165.52 124.73C167.7 127.97 167.53 135.33 165.35 139.07C161.86 145.04 155.93 147.53 145.65 147.26Z" />
+    <path id="husk-edge" class="ink detail s2" fill="none" d="M166.69 132.58C166.79 137.97 163.01 143.24 158.33 145.38" />
   </g>
 </svg>
