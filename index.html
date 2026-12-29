@@ -934,6 +934,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font: 11px/1.3 var(--font-mono);
   color: var(--t3);
 }
+#detailSeg { flex: none; margin: -3px 0; }
+#detailSeg button { flex: 1; }
 
 /* Stage */
 .stage-frame {
@@ -3331,6 +3333,12 @@ html.in-embed .seg-report .report-nav-btn span {
         </div>
       </div>
 
+      <div id="detailSeg" class="seg seg-sm" role="group" aria-label="Illustration detail" hidden>
+        <span class="seg-thumb" aria-hidden="true"></span>
+        <button type="button" data-detail="basic" aria-pressed="false">Basic</button>
+        <button type="button" data-detail="detailed" aria-pressed="false">Detailed</button>
+      </div>
+
       <div id="stageFrame" class="stage-frame">
         <div id="stage256" class="stage-main">
           <span id="hoverTag" class="hover-tag" hidden></span>
@@ -4212,6 +4220,7 @@ function positionThumb(seg, animate = true) {
 function syncSegThumbs(animate = false) {
   positionThumb($('editionSeg'), animate);
   positionThumb($('themeSeg'), animate);
+  if (!$('detailSeg').hidden) positionThumb($('detailSeg'), animate);
   if (!$('tileBar').hidden) positionThumb($('tileSeg'), animate);
   if (state.reportOpen) positionThumb($('repTabs'), false);
 }
@@ -4802,9 +4811,49 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   }
 
   renderStageAndPalettes(meta, graySvg);
+  renderDetailSwitch(meta, token);
   renderParts(meta);
   renderRelations(meta);
   applySearchSpotlight(meta.id, true);
+}
+
+async function renderDetailSwitch(meta, token) {
+  const seg = $('detailSeg');
+  const info = meta.illustration;
+  // Legacy matched views can represent a different pose, section or biological state.
+  if (!info || !['basic', 'detailed'].includes(info.detail) || meta.id !== `${info.family}-${info.detail}`) {
+    seg.hidden = true;
+    return;
+  }
+  const other = info.detail === 'basic' ? 'detailed' : 'basic';
+  const peerId = `${info.family}-${other}`;
+  if (!state.byId.has(peerId) || !meta.relations?.matchedViews?.includes(peerId)) {
+    seg.hidden = true;
+    return;
+  }
+  const switching = !seg.hidden && seg.dataset.family === info.family;
+  if (!switching) seg.hidden = true;
+  const peer = await getMeta(peerId).catch(() => null);
+  if (token !== activeReqToken) return;
+  const pair = peer?.illustration;
+  if (!pair || peer.id !== peerId || pair.family !== info.family || pair.detail !== other ||
+      pair.role !== info.role || pair.view !== info.view || !peer.relations?.matchedViews?.includes(meta.id)) {
+    seg.hidden = true;
+    return;
+  }
+  seg.dataset.family = info.family;
+  for (const btn of seg.querySelectorAll('button')) {
+    const on = btn.dataset.detail === info.detail;
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-pressed', String(on));
+    btn.onclick = () => {
+      if (on || token !== activeReqToken) return;
+      ensureIconVisiblePage(peerId);
+      selectIcon(peerId, state.selectedPaletteId);
+    };
+  }
+  seg.hidden = false;
+  positionThumb(seg, switching);
 }
 
 function highlightSvgParts(partIds, isSpotlight = false) {

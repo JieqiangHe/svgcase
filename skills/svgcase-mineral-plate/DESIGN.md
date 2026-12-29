@@ -28,6 +28,8 @@ Before drawing, resolve five choices from the request and the evidence.
 
 **Surface.** Use flat colors to show material, pigmentation, folds and occlusion. Reserve a firm contour for the silhouette and important boundaries. Neighboring tonal areas can share an unstroked edge. Keep a large quiet area next to a dense cluster. Avoid gradients, cast shadows, texture stamps and decorative light streaks. A small inset should earn its space by revealing information hidden in the main view.
 
+**Default for physical objects.** Use observed proportions with selective detail. Review the geometry and the prominence of each feature separately. A specimen can feel more convincing after simplifying its markings if its weight, attachment and posture read clearly. Keep the largest surfaces continuous and the small moving parts easy to find. Restrict strong value changes to real depth, distinct materials or a meaningful boundary. Test a proposed edit against the same subject, state and view.
+
 **Level of abstraction.** In an external view, use the proportions, posture and points of contact of an observed specimen or instrument. Generalize features that vary among individuals. In a section, prioritize connected tissues, layers and orientation. In a mechanism, prioritize topology, direction and explicit assumptions. In data graphics, preserve the quantities, labels and uncertainty. Do not use the same simulation of depth for all four tasks. See [REVIEW.md](REVIEW.md) for the review sequence and figure examples.
 
 **In context.** First place a supporting object at the intended final size alongside labels and the primary evidence. Keep a difference in color or shape for a result available to the author. Use achromatic or low-chroma surroundings and reserve stronger color for information. A colored specimen is appropriate when color is itself a subject. If the change is essential, support it with position, shape, a label or a line pattern. Compare the figure at final width and in grayscale before approving it.
@@ -115,14 +117,18 @@ Use these additional ramps for natural pigments and instrument materials. A matu
 | Material | Tint | Light | Mid | Deep |
 |---|---|---|---|---|
 | foliage | `#e2e8ca` | `#b3c78b` | `#759963` | `#456b51` |
+| sage | `#eaf1d7` | `#aecb9d` | `#75a380` | `#47735b` |
 | olive | `#e7efbc` | `#bed971` | `#8da949` | `#536339` |
 | straw | `#faf0d3` | `#eace89` | `#c29b51` | `#886639` |
 | peel | `#f6d6b4` | `#e39978` | `#ce6458` | `#a24646` |
+| blush | `#f9e1c9` | `#edac84` | `#dc7660` | `#b84e4b` |
 | ceramic | `#f5f9fc` | `#d4e1ed` | `#a2bbd0` | `#637f9b` |
 | steel | `#e5eef5` | `#b6cbdc` | `#7896af` | `#354f68` |
 | aqua | `#e3f6f4` | `#a6dfd7` | `#55bcae` | `#285e67` |
 
 The MCP token overview exposes these as `materials`. Exact tokens survive harmonization. The automatic legacy remap in §5.3 still targets T1. The original nine families remain under `tokens`.
+
+For a subtle change on one continuous surface, combine related materials at the same tone. Sage and foliage can meet at a turned leaf margin. Blush and peel can meet on a fruit shoulder. These changes merge in Mono, so essential features must survive their removal. When a color variant changes the whole surface, map the edge and dependent pigments in the alternate palette together.
 
 ### 5.1 Role → family mapping
 
@@ -257,10 +263,12 @@ Preserve scientifically meaningful counts at both sizes. Reduce representative r
 - **Organ-scale roots.** Distinguish the root architecture of the subject. Keep the stem and crown connected and follow each visible root from its insertion to a tapering tip. Use stroke-free silhouettes in two depth tones where roots overlap. Reserve root hairs and caps for views where they are meaningful and resolvable. Set shoot-to-root proportions from stage and evidence. Identify abbreviated root systems in metadata.
 
 - **Whole plants.** Establish the growth axis, node sequence and loading of reproductive branches. Turn each blade around its insertion. Vary the spacing and direction of successive leaves. Give rear and front leaves different values, with narrow folds only where the lamina turns. Keep the whole blade, petiole and veins selectable together. For grasses check that grain-bearing branches meet the rachis, the panicle meets the culm and the flag leaf belongs to the right tiller.
+- **Foliage.** Draw a continuous blade with gently changing curvature. Taper the midrib and let secondary veins fade toward the margin. Preserve diagnostic teeth at a useful scale. Avoid a rigid two-tone split down every leaf. For a drooping panicle inspect the change in direction from the supporting stalk to each hanging cluster and the spaces between clusters.
 
 ### 11.2 Crops, fruits & storage organs
 
 - Pair external emblems (`-whole`) with botanical sections (`-longitudinal` / `-cross-section`).
+- For a pome, establish the shoulder, stem cavity and calyx basin in profile before adding pigmentation. Keep the axis and core position consistent with the longitudinal section. A slight asymmetry can imply mass. Describe the skin with large, closely related color fields and sparse, uneven lenticels. Avoid hard crescent rims, glossy spots or regular speckling. Preserve a simple whole-fruit view for small use.
 - Sections show true pericarp layers, placentation, carpels, tunics, or nodes.
 - Keep silhouettes clean: no floating flakes, stray ticks, or unexplained scars.
 - Curve surface grids (pineapple, maize cob) along the organ, with tightly abutting plump kernels/units and no dark background gaps.
@@ -302,7 +310,11 @@ These examples identify the conventions of existing stress plates. Symptoms, thr
 
 For an adult insect, account for all three thoracic leg pairs even where parts are occluded. Locate antennae, mouthparts and abdominal appendages from the chosen morph. Distinguish an aphid's paired cornicles from its cauda and legs. Do not add wings, a host, damage or a pathogen to a request for an isolated wingless insect.
 
+In an overview, favor a settled posture, compact leg spread and a readable body contour. Keep the far limbs lower in contrast. Give eyes, hairs, claws and segment boundaries only the prominence needed for identification. Inspect the figure at its placed size before enlarging for anatomy. Reserve a large, high-contrast inset for a question about that structure. Do not add a face or change diagnostic proportions to soften an animal.
+
 For apparatus, identify the mechanism before the display. Match each socket to the rotor plane. Build sample tubes as separate groups over intact seats. Keep a raised lid visibly attached. Avoid incidental logos, settings, spectral traces or results that a reader might interpret as data.
+
+Use a light, low-chroma housing around the functional opening. Show the wall thickness, recess, seal and pivots through overlap and visible edges. The display, buttons and trim should recede. Check the open and closed views separately. An empty seat should still have depth after removing its tube.
 
 ### 11.7 Charts and computational diagrams
 
@@ -316,6 +328,7 @@ These sources support facts used to review original geometry. No illustrations w
 |---|---|---|
 | `rice-plant` | [UC Davis rice anatomy](https://labs.plb.ucdavis.edu/rost/rice/stems/panicle.html) describes branching and variation in panicle posture | Hide `panicle-left` and inspect the other panicle and culms |
 | `apple-spur` | [University of Florida plant identification](https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/fruits-and-nuts/apple/) describes fruiting spurs, serrate leaves and lenticels | Remove `leaf-west` with its petiole or hide `apple-fruit` with its stalk |
+| Apple sections | [Apple vascular anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4554951/) distinguishes the ten primary cortical bundles from the core boundary. [Rosaceae fruit development](https://pmc.ncbi.nlm.nih.gov/articles/PMC8766977/) describes the five fused carpels | Compare the longitudinal and transverse planes. Change the peel color and verify the flesh and core stay intact |
 | `aphid-wingless` | [Oregon State University, General Aphid Body Form](https://extension.oregonstate.edu/sites/extd8/files/documents/1/potatopests.pdf#page=15) describes thoracic legs, cornicles and cauda | Recolor `abdomen-wall` without painting the legs or eye |
 | `microcentrifuge-open` | [Benchmark Scientific](https://www.benchmarkscientific.com/product/c1008-group/) documents an eight-position microtube rotor. Housing and controls are generic | Hide `tube-pair` to reveal all eight sockets, then inspect with `controls` absent |
 

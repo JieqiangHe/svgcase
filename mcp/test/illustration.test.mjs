@@ -38,9 +38,59 @@ test('the drawing prompt carries the brief, scientific constraints and canonical
   assert.match(text, /Draw the detailed version/);
   assert.ok(text.includes(brief));
   assert.match(text, /three leg pairs on the thorax/i);
+  assert.match(text, /continuous leaf surface/i);
+  assert.match(text, /recess the stalk and calyx/i);
+  assert.match(text, /seat before placing/i);
   const sample = await loader.getGraySvg('aphid-wingless-basic');
   assert.ok(text.includes(sample.match(/<style>[\s\S]+?<\/style>/)[0]));
   await assert.rejects(server.getPrompt('draw_mineral_plate_element', { detail: 'complex' }), /detail/);
+});
+
+test('a weak match on the host or color does not supply the wrong organism', async () => {
+  const queries = ['fruit fly', '果蝇', 'green leaf beetle', '叶蝉', 'open rotary evaporator', 'unlisted pome', 'unlisted panicle'];
+  const { results_by_query: rows } = await call('batch_search_icons', { queries });
+  for (const q of queries.slice(0, 4)) {
+    assert.equal(rows[q].total, 0, q);
+    assert.match(rows[q].missing_guidance.custom_mineral_plate.note, /thorax/i);
+  }
+  for (const [q, pattern] of [['open rotary evaporator', /hinge/i], ['unlisted pome', /peel/i], ['unlisted panicle', /growth axis/i]]) {
+    assert.match(rows[q].missing_guidance.custom_mineral_plate.note, pattern);
+  }
+  const noDocs = createSvgcaseMcpServer({ ...loader, getDoc: async () => null });
+  const prompt = await noDocs.getPrompt('draw_mineral_plate_element', { entity: 'fruit fly' });
+  assert.match(prompt.messages[0].content.text, /thorax/i);
+  const composition = await server.getPrompt('compose_scientific_figure', { topic: 'sample inspection' });
+  assert.match(composition.messages[0].content.text, /same family and role/i);
+});
+
+test('closed and open housings are different states even with a detail filter', async () => {
+  for (const query of ['closed centrifuge', '闭盖离心机', '闭盖微量离心机']) {
+    const { results } = await call('search_icons', { query });
+    assert.equal(results[0].id, 'microcentrifuge');
+    for (const detail of levels) {
+      const filtered = await call('search_icons', { query, detail });
+      assert.equal(filtered.total, 0);
+      assert.equal(filtered.missing_guidance.retry_without_detail, true);
+    }
+  }
+  const { results } = await call('search_icons', { query: '开盖离心机', detail: 'basic' });
+  assert.equal(results[0].id, 'microcentrifuge-open-basic');
+});
+
+test('apple peel variants replace all dependent pigments while retaining wood and leaf colors', async () => {
+  for (const level of levels) {
+    const id = 'apple-spur-' + level;
+    const { palettes: [red, green] } = await loader.getMeta(id);
+    assert.equal(green.id, 'green-apple');
+    for (const [part, hex] of Object.entries(red.fills)) {
+      const skin = /^(skin-|cheek-|stem-(basin|recess|lip)|calyx-basin)/.test(part);
+      assert.ok(green.fills[part], part);
+      assert.equal(green.fills[part] !== hex, skin, part);
+    }
+    const { svg } = await call('render_icon_svg', { id, palette: green.id, edition: 'color' });
+    assert.ok(svg.includes(green.fills['skin-blush']));
+    assert.ok(!svg.includes(red.fills['skin-blush']));
+  }
 });
 
 test('material colors survive harmonization and both editions validate', async () => {

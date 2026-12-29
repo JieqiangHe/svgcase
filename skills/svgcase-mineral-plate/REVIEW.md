@@ -25,6 +25,12 @@ The [Nature research figure guide](https://research-figure-guide.nature.com/figu
 - **Small subject.** Show an isolated wingless aphid in side view in a 12 mm overview. Preserve thoracic attachments, paired cornicles and the cauda. The user will change the abdominal color. Leave the host and transmission claim out. A reader should distinguish the insect from a feeding interaction and should not infer a species from the selected colors.
 - **Focal subject.** Show rice morphology at grain filling with one inset for the panicle. Keep branching visible when it is separated from the plant. Draw representative spikelets without implying a yield measurement. In the [editable example](../../mcp/examples/rice-views.svg), the two grain views represent anatomy at a second magnification. The enlarged views are schematic. Do not add a scale bar.
 
+## Turn comparisons into revisions
+
+Resolve left and right against the version IDs for **each subject**. Count a size comparison only if the reader viewed that size. Preserve a tie, a rejection of both versions and an unanswered question as separate outcomes. A forced preference can coexist with a serious objection. Check free text in every field. Record recognition only if a subject or state was actually named.
+
+Separate the response into shape, color, prominence and intended use. If the reader likes the color of one instrument and the depth of the other, retain the first housing palette and reconstruct the second recess in the correct projection. If both insect drawings feel uncomfortable, try a settled posture at figure scale while keeping diagnostic anatomy. Review the resulting drawing against both inputs, including the unaltered parts. Treat these choices as design hypotheses until checked. Keep raw answers and private reference material outside the distributed library.
+
 ## Review in batches
 
 1. Run `node scripts/review_queue.mjs > review-queue.csv` in the checkout to start a new review. Keep completed notes separately. Each row links the two SVG editions, metadata, sibling and source policy. A missing provenance record establishes no rights on its own. Preserve faithful restorations and their attribution. Review any other source records before changing artwork.

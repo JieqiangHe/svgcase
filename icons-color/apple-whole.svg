@@ -8,34 +8,47 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#7a5438 }
-    .c2 { fill:#42783e }
-    .c3 { fill:#5a9952 }
-    .c4 { fill:#736145 }
-    .c5 { fill:#c94b45 }
-    .c1.ink { stroke:#362314 }
-    .c2.ink { stroke:#193617 }
-    .c3.ink { stroke:#23441e }
-    .c4.ink { stroke:#33291a }
-    .c5.ink { stroke:#5e1714 }
+    .c1 { fill:#ce6458 }
+    .c2 { fill:#dc7660 }
+    .c3 { fill:#b84e4b }
+    .c4 { fill:#6e5638 }
+    .c5 { fill:#a0825d }
+    .c6 { fill:#aecb9d }
+    .c7 { fill:#eaf1d7 }
+    .c8 { fill:#75a380 }
+    .s1 { stroke:#a24646 }
+    .s2 { stroke:#75a380 }
+    .s3 { stroke:#47735b }
+    .c1.ink { stroke:#661e16 }
+    .c4.ink { stroke:#312415 }
+    .c5.ink { stroke:#473723 }
+    .c6.ink { stroke:#44692e }
   </style>
   <g id="apple-whole">
-    <path id="apple-pedicel" class="c1 ink" d="M121 82 C120 60 124 41 134 27 C137 24 142 26 141 31 C133 44 130 62 130 82 Z" />
+    <path id="apple-body" class="c1 ink detail" d="M126 87C114 87 104 79 87 79C57 79 36 101 36 136C36 174 65 215 94 221C111 225 119 219 131 219C142 219 150 224 164 219C195 209 220 167 220 130C220 98 195 74 167 74C149 74 139 87 126 87Z" />
+    <path id="apple-cheek" class="c2" d="M126 87C114 87 104 79 87 79C57 79 36 101 36 136C36 156 44 178 60 196Q48 172 50 156Q52 166 57 172C52 142 66 115 81 107Q70 119 70 132C84 104 98 97 117 97Q104 95 97 96Q112 91 126 93Q141 90 153 79Q138 87 126 87Z" />
+    <path id="apple-base" class="c3" d="M219 143C214 176 192 210 164 219C150 224 142 219 131 219C119 219 111 225 94 221Q76 217 61 199C101 231 115 204 136 207Q169 213 191 192L181 204Q203 191 219 143Z" />
+    <path id="stem-basin-rim" class="ink detail s1" fill="none" d="M100 99C113 95 119 105 128 105C139 105 146 92 156 94" />
+    <path id="stem-cavity" class="c3" d="M99 99Q113 95 126 96C140 95 142 90 156 94C146 92 138 105 128 105C117 105 113 95 99 99Z" />
+    <path id="apple-pedicel" class="c4" d="M124 103C126 83 122 60 113 43L119 39C128 55 134 84 130 103Q126 106 124 103Z" />
+    <path id="apple-spur-tip" class="c5 ink detail" d="M102 35Q104 31 107 32Q118 42 135 36L135 41Q118 47 111 43Z" />
     <g id="apple-leaf-back">
-      <path id="apple-leaf-back-blade" class="c2 ink" d="M123 64 C110 49 91 44 74 51 C82 66 100 73 118 69 Z" />
-      <path id="apple-leaf-back-midrib" class="ink detail" fill="none" d="M120 66 C105 59 91 55 78 52" />
+      <path id="back-petiole" class="c6 ink detail" d="M113 40L115 43L102 50L100 48Z" />
+      <path id="apple-leaf-back-blade" class="c6" d="M103 48C84 33 66 48 57 67C78 60 97 71 103 48Z" />
+      <path id="apple-leaf-back-midrib" class="c7" d="M102.79 47.84C84.95 48.13 77 55 57 67C77 55 85.66 50.2 102.93 48.25Z" />
+      <path id="apple-leaf-back-edge" class="ink detail s2" fill="none" d="M103 48C84 33 66 48 57 67M103 48C97 71 78 60 57 67" />
     </g>
     <g id="apple-leaf">
-      <path id="apple-leaf-blade" class="c3 ink" d="M131 61 C144 37 171 25 203 33 C199 57 180 79 152 79 C141 79 134 72 131 61 Z" />
-      <path id="apple-leaf-midrib" class="ink detail" fill="none" d="M133 61 C153 52 175 43 200 34" />
-      <path id="apple-leaf-vein-1" class="ink detail" fill="none" d="M148 54 C153 45 159 40 167 36" />
-      <path id="apple-leaf-vein-2" class="ink detail" fill="none" d="M167 46 C173 40 180 36 187 34" />
-      <path id="apple-leaf-vein-3" class="ink detail" fill="none" d="M150 54 C158 59 166 63 175 64" />
-      <path id="apple-leaf-vein-4" class="ink detail" fill="none" d="M169 45 C176 49 183 51 190 51" />
+      <path id="apple-petiole" class="c6 ink detail" d="M126 39Q139 41 149 48L148 51Q139 45 125 42Z" />
+      <path id="apple-leaf-blade" class="c8" d="M146 48C163 24 186 43 210 45C191 62 160 82 146 48Z" />
+      <path id="apple-leaf-vein-1" class="c6" d="M157.59 50.2C162.38 46.19 167.07 39.38 173.53 38.23C167.4 39.93 163.13 46.86 158.5 50.33Z" />
+      <path id="apple-leaf-vein-2" class="c6" d="M174.97 51.41C180.22 46.5 182.5 41.08 189.62 42.12C182.8 41.49 180.94 47.02 175.84 51.39Z" />
+      <path id="apple-leaf-vein-3" class="c6" d="M159.64 50.49C164.23 55.99 170.43 63.2 177.64 62.96C170.75 62.65 165 55.39 160.53 50.61Z" />
+      <path id="apple-leaf-vein-4" class="c6" d="M176.94 51.34C182.77 55.12 185.6 59.56 193.13 56.53C185.85 59.1 183.43 54.47 177.81 51.29Z" />
+      <path id="apple-leaf-midrib" class="c7" d="M146.19 47.74C168.69 51.52 182 53 210 45C182 53 168.54 54.48 146.15 48.37Z" />
+      <path id="apple-leaf-edge" class="ink detail s3" fill="none" d="M146 48C163 24 186 43 210 45M146 48C160 82 191 62 210 45" />
     </g>
-    <path id="calyx-remnant" class="c4 ink detail" d="M117 222 L121 232 L126 226 L131 232 L135 222 Z" />
-    <path id="apple-body" class="c5 ink" d="M125 82 C107 68 75 70 57 93 C39 116 41 156 59 189 C73 216 95 229 112 226 C119 225 123 222 126 222 C129 222 133 226 141 227 C160 230 183 214 196 186 C212 151 209 110 189 88 C172 70 144 69 125 82 Z" />
-    <path id="stem-basin-rim" class="ink detail" fill="none" d="M104 83 C115 91 136 91 148 83" />
-    <path id="calyx-basin-rim" class="ink detail" fill="none" d="M113 219 C121 215 131 215 139 219" />
+    <path id="calyx-basin-rim" class="ink detail s1" fill="none" d="M109 220Q130 211 152 221" />
+    <path id="calyx-remnant" class="c4 ink detail" d="M119 222Q126 219 124 216L131 218L136 215Q135 219 143 221L135 221L131 224L128 220Z" />
   </g>
 </svg>

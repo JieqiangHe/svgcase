@@ -2,7 +2,9 @@
 
 Use this brief for **one original scientific element**. For an existing drawing, keep its IDs, meaning and editing behavior. Licensed faithful restorations follow the separate preservation rules in DESIGN.md. For a multi-object figure use the composition prompt.
 
-Design for a research figure at its final size. A reader should be able to point to the structure that matters and explain the intended relationship. Use an observed form for a physical subject and an explicit schematic for an abstract relationship. Give supporting objects less contrast than the finding. Keep the figure intelligible in grayscale. A journal or a commercial library name alone gives no scientific or visual specification.
+Draw for a research figure at its final size. **Use observed proportions and a selective level of detail.** Aim for a recognizable physical subject with a relaxed silhouette, coherent surfaces and restrained local color. Let weight, growth or construction explain each bend and overlap. A reader should be able to point to the structure that matters. For an abstract relationship use an explicit diagram and reserve the strongest emphasis for the finding.
+
+When revising, separate what to keep from what to change. A reader can prefer the color in one version, the physical construction in another and still reject both overall. Identify the useful property in each. Rebuild a weak shape from its attachments before changing color. Keep a disliked detail only if the science requires it, then reduce its prominence or show it in a separate close-up. Treat a style reference as a guide to qualities such as leaf posture and edge contrast. Invent the contours yourself.
 
 ## Decide what the drawing must communicate
 
@@ -15,20 +17,22 @@ Design for a research figure at its final size. A reader should be able to point
 
 Pick the few landmarks that distinguish the subject from its closest look-alike. Block the mass, axes, attachment points and the open spaces between them. Check the outline with color and labels removed. If identity depends on a caption, a display graphic or a texture, reconsider the view before adding detail.
 
-- Plants grow from nodes. Follow a stem through each insertion. Vary blade length, bend, foreshortening and overlap with age and position. A loaded panicle hangs from branching axes. Keep open space between clusters. Draw the petiole, blade and veins as one selectable leaf.
-- For an insect, select the life stage and morph. On an adult, place three leg pairs on the thorax, construct the joints, then let the body occlude the far side. Show diagnostic appendages in the right place. A wingless aphid has a pear-shaped abdomen with paired cornicles, distinct from its walking legs.
-- For equipment, choose the face that exposes the mechanism. Establish one viewpoint for the housing, recesses and hinge. Rotate the lid about that hinge. Draw the complete empty seat before placing any removable sample. Mask the controls and check the instrument is still identifiable.
-- For a molecule, membrane or section, place the functional interface first. Keep subunits countable where the count is meaningful. Show the actual path of a strand, channel or fold. Use the relevant fixed ports in DESIGN.md. For charts and computational diagrams preserve the operation and data relationships. Omit invented data.
+- **Plants.** Trace each leaf back to a node. Let blades turn, arch and taper at different heights. Use a continuous leaf surface, a fine tapering midrib and lighter secondary veins that turn toward the tip. Keep small teeth subordinate to the outline. Group the petiole, blade and veins. Follow the load of a panicle from culm to curved axis to uneven groups of hanging grains. Leave air between clusters.
+- **Fruit.** Start at the stalk insertion and trace the profile around the shoulders and base. For an apple, recess the stalk and calyx into opposite ends. Vary shoulder height slightly. Model the peel with broad related colors that follow growth. Keep pores small, sparse and removable. Avoid a polished sphere, white shine, dark rim bands or a regular dot pattern.
+- **Insects.** Choose a life stage and morph. Default to a calm side view for an overview. On an adult, place three leg pairs on the thorax, bend the legs close to the body and let the body occlude the far side. Keep the eye small when anatomically appropriate. Let the body carry the color. Use lighter, quieter distal limbs. Show paired cornicles on a wingless aphid. Emphasize hooks, mouthparts or segment texture only when the question concerns them. Keep natural anatomy and omit facial expressions.
+- **Equipment.** Establish a plausible housing, lid pivot, recess depth and seat thickness in one projection. Use pale casing, a quieter control panel and more contrast at the working interface. Rotate the lid about the hinge. Draw each complete empty seat before placing a removable sample. Mask the controls and check that the mechanism still reads. Omit fictitious readouts.
+- **Sections and molecules.** Place the functional interface first. Keep subunits countable where the count matters. Show the path of a strand, channel or fold. Use the fixed ports in DESIGN.md. Distinguish a section from an external view, a schematic protein from a resolved structure and an annotation from a chemical bond.
+- **Charts and computational diagrams.** Preserve the operation, direction and data relationships. Use one visual encoding per variable across panels. Omit invented data. Keep schematic examples clearly identified.
 
 ## Set emphasis at the actual size
 
 - **Basic** is for repeated symbols and small placements. Redraw small contours, widen useful gaps and suppress secondary texture. Retain the distinguishing anatomy and state. Check at 64 px and the requested placement size.
 - **Detailed** is for a focal subject or a part the user will edit. Resolve the relevant anatomy, material boundaries and occlusions at 256 px or the requested size. At 64 px the object should still read as a whole. Fine detail may merge quietly.
-- Keep paired drawings consistent in subject, stage, orientation, attachment points and common edit IDs. A change of state needs its own description. Choose Basic for small context and Detailed for a focal edit when the user leaves the choice open. Detail and structural kind are independent.
+- Select the subject, stage, view and state before filtering by detail. Check the family and role in matched views. Never replace a requested part with its parent or a closed instrument with an open one to obtain a detail level. Keep paired drawings consistent in posture, attachment points and common edit IDs. Choose Basic for small context and Detailed for a focal edit when the user leaves the choice open. Detail and structural kind are independent.
 
 Use a quiet outer contour and lighter internal edges. Separate adjacent planes with value before adding lines. Use flat local color, pigment and overlap to describe volume. Reserve the strongest contrast for the distinguishing feature. Leave uninterrupted surfaces. Avoid generic shine, gradients, shadows, ornamental marks and repeated outlines at every seam.
 
-Challenge each mark. A second boundary between two related shapes can falsely imply another layer. A symmetric spray of leaves, evenly spaced marks on a soft body or an oversized control panel can overwhelm the scientific cues. Correct the growth pattern, surface or proportions before trying another palette. Keep a detail only when it helps identification, comparison or an intended edit.
+Check the silhouette in one color, then inspect both versions side by side at the final size. Zoom in to review the joints and surface transitions. Hide the finest layer. If the subject becomes easier to recognize, simplify the default illustration. Detail should reveal a meaningful part, attachment or edit.
 
 ## Build and verify the deliverable
 

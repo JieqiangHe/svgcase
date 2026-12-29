@@ -16,9 +16,11 @@ const DEFAULT_PROTOCOL_VERSION = '2025-06-18';
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
+const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Keep the same family and role when switching levels. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically.';
 const SERVER_INSTRUCTIONS = [
   'svgcase is a scientific illustration vector library of 700+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
+  FIGURE_DIRECTION,
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
   '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Identify the focal claim and verify each subject, state, view and attachment. A component, isolated object and interaction serve different purposes. Use detail="basic" for a repeated symbol or "detailed" for focal anatomy when tagged. Retry without this filter for legacy artwork. Structural kind is independent of detail. Inspect get_icon_details before editing. Use illustration.hide for complete removable groups and illustration.recolor for direct targets. Check the visible change. Preserve white space around the focal structure. Join compartments at compatible ports or draw a local interface and use explicit insets across scales.',
@@ -124,7 +126,7 @@ const EXCLUDE_CATEGORIES = {
 };
 const DETAIL_FILTER = {
   type: 'string', enum: ['basic', 'detailed'],
-  description: 'Require this visual detail level for each query. Omit to include untagged icons. This is independent of kind.'
+  description: 'Filter by visual detail only after checking subject, state and view. Omit to include untagged icons. This is independent of kind.'
 };
 const VACUOLAR_PUMP = /\bv[- ]?atpase\b|\b(?:vacuol(?:e|ar)|tonoplast)[ -]+(?:(?:proton|h[+⁺]?)[ -]+)?(?:pump|atpase)\b|液泡膜?(?:质子泵|H[+⁺]?-?ATPase)/i;
 const CBL_CIPK = /\b(?:[a-z]{2})?(?:sos[23]|cbl\d*|cipk\d*)\b/i;
@@ -240,6 +242,11 @@ const ARCHETYPE_RULES = [
   { re: /\banimal[- ]cell\b|动物细胞/i, id: 'animal-cell-overview', tip: CONTEXT_DOCK }
 ];
 
+// Match the subject before a word that may describe its host or location.
+const INSECT_VIEW = 'Use a settled side view for an overview. Keep diagnostic appendages, soften distal limbs and show a small eye where appropriate. Adult leg pairs attach to the thorax. Reserve enlarged mouthparts and segment texture for anatomical questions.';
+const EQUIPMENT_VIEW = 'Show the requested open or closed state. Align the housing, hinge and working surfaces in one projection. Use a pale casing and readable recesses. Keep controls quiet and omit invented readings.';
+const FRUIT_VIEW = 'Check the stalk insertion, shoulder and base. Use broad related peel colors, an irregular profile and sparse pores. Avoid gloss or a dark rim. Verify pigment against the subject.';
+const PLANT_VIEW = 'Follow the growth axis and leaf insertions. Use continuous blades with tapering veins and gentle turns. Let loaded branches bend and leave space between grain clusters.';
 const CUSTOM_ROLE_RULES = [
   { re: CBL_CIPK, family: 'blue', tone: 1, note: 'Use interlocking amber CBL/SOS3 calcium sensor and blue CIPK/SOS2 kinase lobes when paired. Dock near the cytosolic SOS1 tail if present.' },
   { re: DNA_READER, family: 'teal', tone: 1, note: READER_NOTE },
@@ -249,10 +256,18 @@ const CUSTOM_ROLE_RULES = [
   { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft mineral red fill with tonal red outline.' },
   { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed Mineral Plate shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
   { re: /\b(ion|na\+|k\+|ca2\+|fe2\+|fe3\+|h\+|cl-|no3-|nh4\+|mg2\+|zn2\+|atp|adp|camp|cgmp|aba|iaa|auxin|ja|sa|ga|ethylene|br|hormone|metabolite|sugar|sucrose|proline|betaine|chelator|citrate|malate|mugineic|phytosiderophore|lipid|signal)\b|离子|激素|代谢|信号分子|铁|钙|钾|钠/i, family: 'yellow', tone: 1, note: 'Ion/hormone/small molecule: crisp circular badge or small pill in mineral yellow (or orange #e3caba/#834d2a for metal/PTM) with tonal outline and 6-7 pt bold text.' },
-  { re: /\b(leaf|shoot|chloroplast|stomata|guard\s*cell|mesophyll|photosynthesis|plant|seedling|canopy|crop|tree|fruit|apple|rice|arabidopsis|wheat|maize)\b|叶|植株|气孔|保卫细胞|光合|果|树/i, family: 'green', tone: 1, note: 'Living plant tissue/organ: botanical green mineral fill with tonal green outline.' },
+  { re: /\b(insects?|aphids?|beetles?|whitefl(?:y|ies)|fruit[- ]fl(?:y|ies)|drosophila|weevils?|caterpillars?|moths?|leafhoppers?)\b|昆虫|蚜虫|甲虫|果蝇|粉虱|叶蝉/i, family: 'green', tone: 1, note: INSECT_VIEW },
+  { re: /\b(tube|plate|dish|beaker|flask|pipette|microscope|chamber|device|instrument|microcentrifuge|centrifuge|evaporator|spectrometer|incubator)\b|器皿|仪器|离心机|显微镜|蒸发仪/i, family: 'neutral', tone: 1, note: EQUIPMENT_VIEW },
+  { re: /\b(chloroplast|stomata|guard\s*cell|mesophyll|photosynthesis)\b|气孔|保卫细胞|叶绿体|叶肉/i, family: 'green', tone: 1, note: 'Preserve compartment boundaries and orientation. Show the relevant tissue or organelle at a separate scale.' },
+  { re: /\b(leaf|leaves|shoot|plant|seedling|canopy|crop|tree|panicle|spur|branch|rice|arabidopsis|wheat|maize)\b|叶|植株|果枝|树|稻穗|水稻/i, family: 'green', tone: 1, note: PLANT_VIEW },
+  { re: /\b(fruits?|apples?|pomes?|pears?)\b|果实|苹果|梨果/i, family: 'red', tone: 1, note: FRUIT_VIEW },
   { re: /\b(root|soil|rhizosphere|xylem|bark|wood|seed|cortex|endodermis|casparian|stele|epidermis)\b|根|土|木质部|皮层|内皮层|凯氏带/i, family: 'earth', tone: 1, note: 'Root/soil/structural barrier: warm earth mineral fill with tonal earth outline.' },
-  { re: /\b(tube|plate|dish|beaker|flask|pipette|microscope|gel|assay|chamber|sensor|device|instrument)\b|实验|器皿|仪器/i, family: 'neutral', tone: 1, note: 'Labware/apparatus: mineral neutral fill with tonal slate outline.' }
+  { re: /\b(gel|assay)\b|实验/i, family: 'neutral', tone: 1, note: 'Keep apparatus, sample identity and measurements distinct. Omit unverified results.' }
 ];
+
+function drawingRule(subject) {
+  return CUSTOM_ROLE_RULES.find(rule => rule.re.test(subject));
+}
 
 export const TOOL_DEFINITIONS = [
   {
@@ -786,13 +801,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         break;
       }
     }
-    let roleRule = null;
-    for (const r of CUSTOM_ROLE_RULES) {
-      if (r.re.test(q)) {
-        roleRule = r;
-        break;
-      }
-    }
+    const roleRule = drawingRule(q);
     const family = roleRule ? roleRule.family : 'teal';
     const fill = CORE.MINERAL_TOKENS[family][roleRule ? roleRule.tone : 1];
     out.custom_mineral_plate = {
@@ -800,7 +809,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       family,
       fill,
       stroke: CORE.tonalOutline(fill),
-      note: roleRule ? roleRule.note : 'Draw clean flat Mineral Plate geometry using this fill and darker tonal outline (no pure black strokes, gradients, or shadows).'
+      note: roleRule?.note || FIGURE_DIRECTION
     };
     return out;
   }
@@ -1578,7 +1587,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
                 `Create a publication-grade scientific figure illustrating: ${topic}.`,
                 `Target canvas: ${layout}, edition: ${edition}.`,
                 '1. Establish one supported claim, the focal structure and the scale of each view. Keep mechanisms and quantities grounded in supplied or verified evidence. Use observed proportions for physical subjects and explicit schematic conventions for relationships.',
-                '2. Call batch_search_icons with short entity names. Check subject, stage, view and host context. Choose Basic for small repeats and Detailed for a focal edit. Where available use the detail filter or matchedViews. Retry without detail for legacy artwork.',
+                '2. Call batch_search_icons with short entity names. Check subject, stage, view and host context. Choose Basic for small repeats and Detailed for a focal edit. Check matchedViews. Drop the detail filter if a part, state or subject changes.',
+                FIGURE_DIRECTION,
                 '3. Call get_icon_details to inspect scope, ports and parts. Keep each subject independently replaceable. Use illustration.hide for optional groups and illustration.recolor for paintable parts. Check the exposed surfaces.',
                 '4. Place verified IDs with <g data-svgcase-ref="<id>" data-box="x y w h" data-edition="' + edition + '" data-fit="bbox"/>. Keep labels, callouts and links separate. Mark changes of scale. Draw missing objects independently from their scientific landmarks.',
                 '5. Call hydrate_figure_svg. Inspect at final width and in grayscale for collisions, incorrect attachments and missing assets. Keep supporting objects quiet so the main evidence leads. Retain the standalone SVG and all credits.'
@@ -1594,8 +1604,11 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (args.detail !== undefined && !DETAIL_FILTER.enum.includes(args.detail)) {
         throw Object.assign(new Error('detail must be "basic" or "detailed"'), { code: -32602 });
       }
-      const promptDoc = (await loadAsset('getDoc', 'PROMPT.md')) ||
-        'Verify the distinguishing scientific structures. Draw an original silhouette with editable groups and test the requested edits.';
+      const promptDoc = await loadAsset('getDoc', 'PROMPT.md');
+      const fallback = [
+        FIGURE_DIRECTION, drawingRule(entity)?.note,
+        'Verify the distinguishing scientific structures. Draw an original silhouette with editable groups and test the requested edits. Use flat fills and tonal outlines in color. Avoid gradients, shadows and decorative shine.'
+      ].filter(Boolean).join('\n');
       return {
         description: `Draw a standalone 256x256 Mineral Plate element for "${entity}".`,
         messages: [
@@ -1609,7 +1622,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
                 ...(args.brief ? [`Design brief — ${args.brief}`] : []),
                 'Use search_icons and get_icon_details to check for a suitable subject and existing edit IDs. Use validate_mineral_plate_svg for structural checks and inspect the rendered drawing separately.',
                 '',
-                promptDoc
+                promptDoc || fallback
               ].join('\n')
             }
           }

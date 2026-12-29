@@ -9,29 +9,58 @@
     .detail { stroke-width:1 }
   </style>
   <g id="microcentrifuge">
-    <rect id="foot-left" class="fill-deep ink" x="48" y="206" width="24" height="10" rx="3" />
-    <rect id="foot-right" class="fill-deep ink" x="184" y="206" width="24" height="10" rx="3" />
-    <path id="chassis-body" class="fill ink" d="M36 106 H220 C224 106 226 110 226 114 V196 C226 202 221 206 215 206 H41 C35 206 30 202 30 196 V114 C30 110 32 106 36 106 Z" />
-    <path id="centrifuge-lid" class="fill-accent ink" d="M54 68 C78 60 178 60 202 68 L220 106 H36 Z" />
-    <rect id="lid-viewport" class="fill ink detail" x="108" y="72" width="40" height="10" rx="4" />
-    <rect id="lid-seam-trim" class="fill-deep ink" x="30" y="102" width="196" height="8" rx="2" />
-    <rect id="control-fascia" class="fill-accent ink detail" x="42" y="120" width="172" height="74" rx="8" />
-    <rect id="lcd-screen" class="fill ink" x="54" y="132" width="96" height="34" rx="4" />
-    <text id="rpm-label" class="solid" x="102" y="155" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700">12000</text>
-    <g id="control-buttons">
-      <rect id="btn-start" class="fill-deep ink detail" x="56" y="174" width="26" height="12" rx="3" />
-      <rect id="btn-short" class="fill ink detail" x="89" y="174" width="26" height="12" rx="3" />
-      <rect id="btn-open" class="fill ink detail" x="122" y="174" width="26" height="12" rx="3" />
+    <g id="mounts">
+      <rect id="foot-left" class="solid" x="47" y="174" width="24" height="10" rx="2.7" />
+      <rect id="foot-right" class="solid" x="185" y="174" width="24" height="10" rx="2.7" />
+      <path id="base-plinth" class="fill-deep" d="M37 160 H219 V166 C219 174 214 178 206 178 H50 C42 178 37 174 37 166 Z" />
     </g>
-    <g id="rotor-dial">
-      <circle id="dial-outer" class="fill ink" cx="184" cy="157" r="20" />
-      <circle id="dial-hub" class="fill-deep ink detail" cx="184" cy="157" r="6" />
-      <circle id="rotor-slot-1" class="fill-accent" cx="184" cy="144" r="3" />
-      <circle id="rotor-slot-2" class="fill-accent" cx="195" cy="151" r="3" />
-      <circle id="rotor-slot-3" class="fill-accent" cx="195" cy="163" r="3" />
-      <circle id="rotor-slot-4" class="fill-accent" cx="184" cy="170" r="3" />
-      <circle id="rotor-slot-5" class="fill-accent" cx="173" cy="163" r="3" />
-      <circle id="rotor-slot-6" class="fill-accent" cx="173" cy="151" r="3" />
+    <g id="housing">
+      <path id="chassis-body" class="fill" d="M42 100 H214 C221 100 224 106 224 114 V153 C224 167 219 174 206 174 H50 C37 174 32 167 32 153 V114 C32 106 35 100 42 100 Z" />
+      <path id="left-cheek" class="fill-accent" d="M41 102 H48 C41 110 40 121 40 138 V156 Q40 169 47 173.8 C36 173 32 166 32 153 V114 Q32 103 41 102 Z" />
+      <path id="right-cheek" class="fill-accent" d="M215 102 H208 C215 110 216 121 216 138 V156 Q216 169 209 173.8 C220 173 224 166 224 153 V114 Q224 103 215 102 Z" />
+      <path id="upper-shoulder" class="fill-accent" d="M42 100 H214 Q222 100 223.5 109 C219 108 215 108 210 108 H46 C41 108 37 108 32.5 109 Q34 100 42 100 Z" />
+      <path id="chassis-contour" class="ink detail" fill="none" d="M42 100 H214 C221 100 224 106 224 114 V153 C224 167 219 174 206 174 H50 C37 174 32 167 32 153 V114 C32 106 35 100 42 100 Z" />
+      <path id="case-joint" class="ink detail" fill="none" d="M32.7 161 Q34.4 167.5 49 167.5 H207 Q221.6 167.5 223.3 161" />
+    </g>
+    <g id="lid">
+      <path id="centrifuge-lid" class="fill" d="M38 101 C40 94 43 87 50 81.5 C60 74 77 72 103 72 H153 C179 72 196 74 206 81.5 C213 87 216 94 218 101 Z" />
+      <path id="lid-fascia" class="fill-accent" d="M38 101 C43 90 61 88 86 88 H170 C195 88 213 90 218 101 Z" />
+      <path id="lid-front-inset" class="fill" d="M53 101 Q54 91 84 91 H172 Q202 91 203 101 Z" />
+      <path id="lid-contour" class="ink detail" fill="none" d="M38 101 C40 94 43 87 50 81.5 C60 74 77 72 103 72 H153 C179 72 196 74 206 81.5 C213 87 216 94 218 101 Z" />
+      <rect id="viewport-rim" class="fill-deep" x="110" y="76" width="36" height="8.5" rx="3.6" />
+      <rect id="lid-viewport" class="solid" x="111.5" y="77.35" width="33" height="5.8" rx="2.6" />
+      <rect id="lid-seam-trim" class="solid" x="36.5" y="100.25" width="183" height="4" rx="1.7" />
+      <rect id="catch-slot" class="solid" x="117" y="97.5" width="22" height="5.5" rx="2.6" />
+    </g>
+    <g id="controls">
+      <rect id="fascia-seat" class="solid" x="47.5" y="114" width="161" height="46" rx="8.2" />
+      <rect id="control-fascia" class="fill-deep" x="49" y="115.75" width="158" height="43" rx="7" />
+      <g id="speed-display">
+        <rect id="lcd-recess" class="solid" x="56.5" y="123" width="60.5" height="28" rx="3.2" />
+        <rect id="lcd-screen" class="fill-accent" x="58.25" y="125" width="57" height="24.5" rx="1.9" />
+        <rect id="lcd-edge" class="fill-deep" x="58.25" y="125" width="57" height="2.5" rx="1.2" />
+        <text id="rpm-label" class="solid" x="86.75" y="141" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">rpm</text>
+      </g>
+      <g id="control-buttons">
+        <circle id="key-seat-1" class="solid" cx="128.3" cy="137.4" r="5.9" />
+        <circle id="btn-start" class="solid" cx="128.3" cy="136.95" r="5.1" />
+        <circle id="key-seat-2" class="solid" cx="143.3" cy="137.4" r="5.9" />
+        <circle id="btn-short" class="fill" cx="143.3" cy="136.95" r="5.1" />
+        <circle id="key-seat-3" class="solid" cx="158.3" cy="137.4" r="5.9" />
+        <circle id="btn-open" class="fill" cx="158.3" cy="136.95" r="5.1" />
+      </g>
+      <g id="rotor-dial">
+        <circle id="dial-seat" class="solid" cx="185" cy="137.5" r="16.5" />
+        <circle id="dial-outer" class="fill-accent" cx="185" cy="137" r="15.25" />
+        <path id="rotor-slot-1" class="fill-deep" d="M199.22 141.86 Q198.26 144.66 196.32 146.88 L194.85 145.34 Q196.34 143.55 197.15 141.36 Z" />
+        <path id="rotor-slot-2" class="fill-deep" d="M187.9 151.74 Q185 152.31 182.1 151.74 L182.7 149.7 Q185 150.1 187.3 149.7 Z" />
+        <path id="rotor-slot-3" class="fill-deep" d="M173.68 146.88 Q171.74 144.66 170.78 141.86 L172.85 141.36 Q173.66 143.55 175.15 145.34 Z" />
+        <path id="rotor-slot-4" class="fill-deep" d="M170.78 132.14 Q171.74 129.34 173.68 127.12 L175.15 128.66 Q173.66 130.45 172.85 132.64 Z" />
+        <path id="rotor-slot-5" class="fill-deep" d="M182.1 122.26 Q185 121.69 187.9 122.26 L187.3 124.3 Q185 123.9 182.7 124.3 Z" />
+        <path id="rotor-slot-6" class="fill-deep" d="M196.32 127.12 Q198.26 129.34 199.22 132.14 L197.15 132.64 Q196.34 130.45 194.85 128.66 Z" />
+        <circle id="dial-hub" class="fill" cx="185" cy="137" r="11.35" />
+        <path id="dial-index" class="ink detail" fill="none" d="M185 127.4 V132" />
+      </g>
     </g>
   </g>
 </svg>

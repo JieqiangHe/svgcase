@@ -12,41 +12,74 @@
     "apple-fruit"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **apple (*Malus domestica*)** pome: sculpted slightly asymmetric fleshy hypanthium (`apple-body`) tapering smoothly from broad upper shoulders to a contoured basal **calyx basin** (`calyx-basin-rim`, `calyx-remnant`), crowned by a concave **stem-cavity basin** (`stem-basin-rim`), curved woody **pedicel** (`apple-pedicel`), and paired veined ovate **leaves** (`apple-leaf`, `apple-leaf-back`).",
+    "biology": "An intact apple in profile with a short leafy spur. The pedicel enters the depressed upper surface. The persistent calyx lies at the opposite end.",
     "parts": {
       "apple-pedicel": "Curved woody fruiting pedicel emerging from the stem basin.",
-      "apple-leaf-back": "Smaller secondary leaf tucked behind the pedicel.",
+      "apple-leaf-back": "Smaller leaf on the far side of the spur.",
       "apple-leaf": "Arching ovate-elliptic Malus leaf with midrib and pinnate lateral veins.",
       "calyx-remnant": "Persistent dried calyx sepals recessed in the basal eye.",
-      "apple-body": "Sculpted fleshy pome exterior with authentic shoulder-to-base taper.",
+      "apple-body": "Main peel surface, with a broad shoulder and a recessed base.",
       "stem-basin-rim": "Concave stem-cavity indentation encircling the pedicel insertion.",
-      "calyx-basin-rim": "Subtle basal eye depression framing the dried calyx remnant."
+      "calyx-basin-rim": "Subtle basal eye depression framing the dried calyx remnant.",
+      "apple-spur-tip": "Short woody spur carrying the leaves and pedicel."
     },
-    "scope": "Simple species emblem for Rosaceae fruit genomics, post-harvest ripening, and orchard schematics. Pairs with `apple-longitudinal` and `apple-cross-section`."
+    "scope": "Use for an external fruit view. Leaf and peel colors do not identify a cultivar. See `apple-longitudinal` and `apple-cross-section` for sections, or `apple-spur-detailed` for the supporting branch."
   },
   "palettes": [
     {
       "id": "crimson-apple",
-      "name": "Crimson Fuji / Gala Apple Palette",
-      "rationale": "Classic scholarly crimson-red pome skin (#c94b45), woody russet stem (#7a5438), muted olive calyx (#736145), and two-tone orchard green foliage (#5a9952 / #42783e).",
+      "name": "Red apple",
+      "rationale": "Red peel matches the corresponding sections. Leaf and stem colors stay the same across peel colors.",
       "fills": {
-        "apple-pedicel": "#7a5438",
-        "apple-leaf-back-blade": "#42783e",
-        "apple-leaf-blade": "#5a9952",
-        "calyx-remnant": "#736145",
-        "apple-body": "#c94b45"
+        "apple-body": "#ce6458",
+        "apple-cheek": "#dc7660",
+        "apple-base": "#b84e4b",
+        "stem-basin-rim": "#a24646",
+        "stem-cavity": "#b84e4b",
+        "apple-pedicel": "#6e5638",
+        "apple-spur-tip": "#a0825d",
+        "back-petiole": "#aecb9d",
+        "apple-leaf-back-blade": "#aecb9d",
+        "apple-leaf-back-midrib": "#eaf1d7",
+        "apple-leaf-back-edge": "#75a380",
+        "apple-petiole": "#aecb9d",
+        "apple-leaf-blade": "#75a380",
+        "apple-leaf-vein-1": "#aecb9d",
+        "apple-leaf-vein-2": "#aecb9d",
+        "apple-leaf-vein-3": "#aecb9d",
+        "apple-leaf-vein-4": "#aecb9d",
+        "apple-leaf-midrib": "#eaf1d7",
+        "apple-leaf-edge": "#47735b",
+        "calyx-basin-rim": "#a24646",
+        "calyx-remnant": "#6e5638"
       }
     },
     {
       "id": "green-apple",
-      "name": "Granny Smith Green Apple Palette",
-      "rationale": "Crisp chartreuse-emerald skin (#98bf54) for non-anthocyanin cultivar comparisons.",
+      "name": "Green apple",
+      "rationale": "Green peel matches the corresponding sections. Leaf and stem colors stay the same across peel colors.",
       "fills": {
-        "apple-pedicel": "#7a5438",
-        "apple-leaf-back-blade": "#3d733a",
-        "apple-leaf-blade": "#538f4c",
-        "calyx-remnant": "#736145",
-        "apple-body": "#98bf54"
+        "apple-body": "#8da949",
+        "apple-cheek": "#759963",
+        "apple-base": "#456b51",
+        "stem-basin-rim": "#536339",
+        "stem-cavity": "#456b51",
+        "apple-pedicel": "#6e5638",
+        "apple-spur-tip": "#a0825d",
+        "back-petiole": "#aecb9d",
+        "apple-leaf-back-blade": "#aecb9d",
+        "apple-leaf-back-midrib": "#eaf1d7",
+        "apple-leaf-back-edge": "#75a380",
+        "apple-petiole": "#aecb9d",
+        "apple-leaf-blade": "#75a380",
+        "apple-leaf-vein-1": "#aecb9d",
+        "apple-leaf-vein-2": "#aecb9d",
+        "apple-leaf-vein-3": "#aecb9d",
+        "apple-leaf-vein-4": "#aecb9d",
+        "apple-leaf-midrib": "#eaf1d7",
+        "apple-leaf-edge": "#47735b",
+        "calyx-basin-rim": "#536339",
+        "calyx-remnant": "#6e5638"
       }
     }
   ],

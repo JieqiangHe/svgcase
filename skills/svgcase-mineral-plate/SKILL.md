@@ -13,6 +13,8 @@ Use [PROMPT.md](PROMPT.md) to plan an original drawing. Read [DESIGN.md](DESIGN.
 4. Keep the drawing editable at two levels. A group owns the elements that move or disappear together. Its children own separately colored surfaces and real linear features. In paired drawings preserve shared edit IDs. In an existing asset preserve all public IDs and check its related views and ports.
 5. Render at 256 and 64 px and at the intended placement size. Actually exercise the edits. Compare with the closest alternative and check the exposed surfaces. Follow the checklist in §13.
 
+For a revision, separate the reader's comments about recognition, shape, color, detail and comfort. Check which version appeared on each side for that subject and which sizes were viewed. Preserve each useful quality while redrawing the weak parts. For a physical object, prefer convincing posture and construction, softly related surface colors and selective internal detail. For a diagram, let the topology or data lead. Keep personal review records outside the catalog.
+
 ## Repository delivery
 
 Author `icons/{id}.svg` in canonical Mono and `meta/{id}.json` in English. Derive the palette from the role and material tables. Populate the optional `illustration` record for reviewed pairs. Run `python scripts/sync_repo.py --sync`, then `python scripts/sync_repo.py` and `node --test mcp/test/*.test.mjs`. Inspect isolated image previews. Never edit the generated editions or indexes by hand.

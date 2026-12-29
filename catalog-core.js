@@ -67,9 +67,11 @@ const MINERAL_TOKENS = {
 // role palette and the nearest-family conversion of legacy colors unchanged.
 const MATERIAL_TOKENS = {
   foliage: ['#e2e8ca', '#b3c78b', '#759963', '#456b51'],
+  sage:    ['#eaf1d7', '#aecb9d', '#75a380', '#47735b'],
   olive:   ['#e7efbc', '#bed971', '#8da949', '#536339'],
   straw:   ['#faf0d3', '#eace89', '#c29b51', '#886639'],
   peel:    ['#f6d6b4', '#e39978', '#ce6458', '#a24646'],
+  blush:   ['#f9e1c9', '#edac84', '#dc7660', '#b84e4b'],
   ceramic: ['#f5f9fc', '#d4e1ed', '#a2bbd0', '#637f9b'],
   steel:   ['#e5eef5', '#b6cbdc', '#7896af', '#354f68'],
   aqua:    ['#e3f6f4', '#a6dfd7', '#55bcae', '#285e67']
@@ -936,7 +938,9 @@ const ZH_TERMS = {
   '拟南芥': ['arabidopsis'], '水稻': ['rice'], '水稻植株': ['rice-plant'], '稻株': ['rice-plant'], '小麦': ['wheat'], '玉米': ['maize'],
   '基础版': ['basic'], '简版': ['basic'], '详版': ['detailed'], '精细版': ['detailed'],
   '苹果果枝': ['apple-spur'], '苹果枝': ['apple-spur'], '无翅蚜': ['aphid-wingless'], '粉虱': ['whitefly'],
+  '果蝇': ['drosophila'], '叶蝉': ['leafhopper'], '甲虫': ['beetle'],
   '昆虫': ['insect'], '开盖离心机': ['microcentrifuge-open'], '开盖微量离心机': ['microcentrifuge-open'],
+  '闭盖离心机': ['microcentrifuge-closed'], '闭盖微量离心机': ['microcentrifuge-closed'],
   '番茄': ['tomato'], '西红柿': ['tomato'], '大豆': ['soybean'], '黄豆': ['soybean'],
   '油菜': ['rapeseed'], '棉花': ['cotton'], '本氏烟': ['nicotiana', 'benthamiana'], '烟草': ['nicotiana', 'benthamiana'],
   '马铃薯': ['potato'], '土豆': ['potato'], '洋葱': ['onion'], '胡萝卜': ['carrot'],
@@ -1743,6 +1747,10 @@ function scoreVariant(doc, variant, partOnly, singleGroup, context) {
   };
 }
 
+// A partial match on "fruit" or "leaf" alone changes the requested organism.
+// A missing state word can similarly turn a closed instrument into an open one.
+const REQUIRED_SUBJECT_TERM = /^(?:fly|flies|fruit-?fly|drosophila|beetle|leafhopper|weevil|moth|caterpillar|aphid|whitefly|wingless|winged|closed|closed-lid)$/;
+
 function filterSearchItems(manifest, searchDocs, query, category, mixed = false, excluded = []) {
   const matchById = new Map();
   const q = String(query || '').trim();
@@ -1776,7 +1784,7 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
   }
   const tolerance = Math.min(2, groups.length - 2);
   const minHits = mixed ? 1 : allowSoft ? groups.length - (unknown === 2 && tolerance === 2 ? 2 : 1) : groups.length;
-  for (const [i, count] of candCount) {
+  candidate: for (const [i, count] of candCount) {
     if (count < minHits) continue;
     const doc = searchDocs[i];
     const item = doc.item;
@@ -1800,6 +1808,7 @@ function filterSearchItems(manifest, searchDocs, query, category, mixed = false,
         if (r.best > 0 && (!bestG || r.best > bestG.best)) bestG = r;
       }
       if (!bestG) {
+        if (g.variants.some(v => REQUIRED_SUBJECT_TERM.test(v))) continue candidate;
         ok = false;
         if (!allowSoft) break;
         continue;

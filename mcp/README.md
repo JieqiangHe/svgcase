@@ -63,7 +63,9 @@ console.log(result.credits)
 JS
 ```
 
-For original artwork, `draw_mineral_plate_element` accepts `entity`, optional `edition`, optional `detail` and a free-text `brief` for view, scientific evidence, size and intended edits. The prompt is available through MCP prompts and resources. Clients that call tools directly can read edit targets from the results without loading the prompt. In `mineral_tokens`, `tokens` retains the nine role families and `materials` supplies seven optional ramps for observed objects.
+For original artwork, `draw_mineral_plate_element` accepts `entity`, optional `edition`, optional `detail` and a free-text `brief` for view, scientific evidence, size and intended edits. Describe the form, color and features to emphasize separately when refining a drawing. The prompt is available through MCP prompts and resources. Clients calling tools directly receive edit targets in icon details and suggestions in `missing_guidance` for unmatched subjects. In `mineral_tokens`, `tokens` retains the nine role families and `materials` supplies optional ramps for observed objects.
+
+Check the unfiltered subject and state first. A closed microcentrifuge, an open one and a sample tube are distinct assets. To switch levels, use a reciprocal `matchedViews` entry with the same illustration family, view and role. Ordinary matched views may describe sections or different poses. A weak search hit still needs review.
 
 ## Fitting and rendering
 

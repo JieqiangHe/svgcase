@@ -10,7 +10,7 @@ Original elements use **Mineral Plate**. Licensed restorations preserve the sour
 
 ## Choosing an editable illustration
 
-Choose the subject and the change you need to make. **Basic** keeps the identifying features legible in a small placement. **Detailed** resolves more anatomy or construction for an inset or a focal subject. Both levels support individual edits and have Mono and Color editions.
+Choose the subject and the change you need to make. **Basic** keeps the identifying features legible in a small placement. **Detailed** resolves more anatomy or construction for an inset or a focal subject. For paired illustrations, use the switch above the catalog preview to compare both levels in the same view. Both levels support individual edits and have Mono and Color editions.
 
 | Subject | Basic | Detailed | Try this edit |
 |---|---|---|---|
