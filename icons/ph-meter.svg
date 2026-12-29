@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .ink { stroke:#1a1a1a; stroke-width:2;
+           stroke-linecap:round; stroke-linejoin:round }
+    .solid { fill:#1a1a1a }
+    .fill { fill:#ffffff }
+    .fill-accent { fill:#d8d8d8 }
+    .fill-deep { fill:#8f8f8f }
+    .detail { stroke-width:1 }
+  </style>
+  <g id="ph-meter">
+    <!-- Electrode arm with its post, holding the probe over the beaker -->
+    <path id="electrode-arm" class="fill-deep ink" d="M131 75 H197 V85 H141 V101 H131 Z" />
+    <!-- Benchtop meter housing -->
+    <rect id="meter-housing" class="fill-accent ink" x="31" y="101" width="104" height="80" rx="8" />
+    <!-- Liquid-crystal display with the pH reading -->
+    <rect id="meter-display" class="fill ink" x="41" y="113" width="58" height="24" rx="3" />
+    <text id="display-value" class="solid" x="70" y="130" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="700">pH=7.00</text>
+    <!-- Control buttons -->
+    <g id="buttons">
+      <rect id="btn-1" class="fill-deep ink" x="41" y="145" width="16" height="10" rx="2" />
+      <rect id="btn-2" class="fill-deep ink" x="61" y="145" width="16" height="10" rx="2" />
+      <rect id="btn-3" class="fill-deep ink" x="81" y="145" width="16" height="10" rx="2" />
+    </g>
+    <!-- Sample beaker on the bench -->
+    <path id="beaker" class="fill ink" d="M162 122 V167 Q162 181 176 181 L211 181 Q225 181 225 167 V122 Z" />
+    <!-- Sample solution filling the beaker -->
+    <path id="beaker-liquid" class="fill-accent ink" d="M166 150 V167 Q166 175 179 175 L213 175 Q221 175 221 167 V150 Z" />
+    <!-- pH probe body hanging from the arm -->
+    <rect id="probe-body" class="fill-accent ink" x="172" y="85" width="20" height="50" rx="5" />
+    <!-- Narrow glass tube flaring into the sensing bulb -->
+    <path id="glass-body" class="fill ink" d="M176 135 L176 144 C176 148 171 150 171 156 C171 162 176 167 182 167 C188 167 193 162 193 156 C193 150 188 148 188 144 L188 135 Z" />
+    <!-- Internal reference wire seen through the glass -->
+    <line id="reference-wire" class="ink detail" fill="none" x1="182" y1="136" x2="182" y2="154" />
+  </g>
+</svg>
