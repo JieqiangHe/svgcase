@@ -450,6 +450,48 @@ test('maize searches distinguish the silking plant, terminal tassel and opened e
   }
 });
 
+test('soybean searches distinguish attached pods from the opened legume and its seeds', async () => {
+  for (const [query, id, part] of [
+    ['大豆', 'soybean-fruiting-basic'],
+    ['大豆胚根', 'soybean-germination-basic', 'radicle'],
+    ['大豆子叶', 'soybean-seedling-basic', 'cotyledons'],
+    ['大豆三出复叶', 'soybean-vegetative-basic', 'leaf-1'],
+    ['大豆花序', 'soybean-flowering-basic', 'raceme-1'],
+    ['大豆结荚', 'soybean-fruiting-basic'],
+    ['大豆鼓粒期详细版', 'soybean-fruiting-detailed'],
+    ['大豆荚簇', 'soybean-fruiting-basic', 'pod-cluster-1'],
+    ['大豆总花梗', 'soybean-fruiting-basic', 'peduncle-1'],
+    ['大豆荚柄', 'soybean-fruiting-basic', 'pod-1-pedicel'],
+    ['soybean pedicel', 'soybean-fruiting-basic', 'pod-1-pedicel'],
+    ['大豆荚果', 'soybean-pod'],
+    ['soybean pod', 'soybean-pod'],
+    ['大豆荚壁', 'soybean-pod', 'pod-valve-upper'],
+    ['大豆种脐', 'soybean-pod', 'seed-hilum-1'],
+    ['大豆珠柄', 'soybean-pod', 'funiculus-1']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('a soybean pod can be removed with its own stalk and calyx while retaining its neighbor', async () => {
+  for (const level of levels) {
+    const id = 'soybean-fruiting-' + level;
+    const original = await loader.getGraySvg(id);
+    const { svg } = await call('render_icon_svg', {
+      id, hide_parts: ['pod-1'], overrides: { 'pod-2-valve': '#123456' }
+    });
+    for (const part of ['pod-1', 'pod-1-pedicel', 'pod-1-calyx', 'pod-1-valve']) {
+      assert.ok(original.includes(`id="${part}"`) && !svg.includes(`id="${part}"`), part);
+    }
+    for (const part of ['peduncle-1', 'pod-2-pedicel', 'pod-2-calyx', 'pod-2-valve']) {
+      assert.ok(svg.includes(`id="${part}"`), part);
+    }
+    assert.ok(svg.includes('#123456'));
+  }
+});
+
 test('rice searches distinguish flowering, panicle attachments and dehulled grain', async () => {
   for (const [query, id, part] of [
     ['水稻', 'rice-plant-basic'],

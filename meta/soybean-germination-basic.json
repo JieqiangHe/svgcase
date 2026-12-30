@@ -8,34 +8,42 @@
   "aliases": [
     "Glycine max",
     "soy bean",
-    "soybean plant"
+    "soybean plant",
+    "soybean radicle",
+    "soybean germinating seed",
+    "soybean seed coat",
+    "epigeal germination"
   ],
   "description": {
-    "biology": "The primary root emerges next to one end of the elongated hilum on a swollen soybean. The fleshy cotyledons remain enclosed.",
+    "biology": "In soybean the radicle emerges through the seed coat near one end of the hilum and grows into the taproot. The cotyledons remain enclosed at this early stage.",
     "parts": {
-      "embryonic-axis": "Emerging axis, with its base partly covered by the seed coat.",
-      "radicle": "Embryonic root emerging through the seed coat.",
-      "seed": "Select the seed and its split coat together.",
-      "seed-coat": "Outer surface of the seed coat.",
-      "coat-flank": "Shaded flank of the coat.",
-      "hilum": "Scar marking the former funiculus attachment.",
-      "split-edge": "Thin, pale inner edge of the seed coat overlapping the base of the radicle.",
-      "coat-outline": "Visible outer contour of the seed coat, ending at the root."
+      "seed": "Swollen seed with testa and hilum still visible.",
+      "seed-coat": "Testa stretched around the imbibed cotyledons.",
+      "hilum": "Elongated hilum left by the former attachment to the funiculus.",
+      "germinal-end": "Broad base of the emerging axis at the micropylar end of the hilum.",
+      "split-edge": "Small raised edge of the testa where the radicle emerges.",
+      "radicle": "Radicle elongating into the primary root, emerging by the micropyle.",
+      "embryonic-axis": "The embryonic axis leaves the seed beside the hilum.",
+      "root-face": "Light-facing side of the root.",
+      "coat-flank": "Turn of the seed surface below the hilum.",
+      "coat-outline": "Thin light along the curved shoulder of the testa."
     },
-    "scope": "Enlarged external view during germination. Root length and surface features are schematic."
+    "scope": "One imbibed seed at radicle emergence, before hypocotyl arching and cotyledon expansion. The hilum is the old attachment scar."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale radicle contrasts with the seed coat.",
+      "rationale": "A warm straw testa turns toward the pale radicle beside the darker hilum.",
       "fills": {
-        "radicle": "#f7f2e3",
-        "seed-coat": "#eace89",
+        "radicle": "#d4c2a3",
+        "root-face": "#efe6d6",
+        "seed-coat": "#e7dab6",
         "coat-flank": "#cdb779",
-        "split-edge": "#e7dab6",
-        "hilum": "#a0825d",
-        "coat-outline": "#886639"
+        "coat-outline": "#f7f2e3",
+        "germinal-end": "#d4c2a3",
+        "split-edge": "#faf0d3",
+        "hilum": "#a0825d"
       }
     }
   ],
@@ -59,7 +67,26 @@
     "recolor": [
       "radicle",
       "seed-coat",
-      "hilum"
+      "hilum",
+      "germinal-end"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "The soybean growth cycle",
+      "url": "https://www.sciencesocieties.org/publications/crops-soils/2026/march/soybean-growth-cycle",
+      "rightsHolder": "Crops and Soils, Science Societies",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2, sequence of radicle emergence and curvature relative to the hilum."
+    },
+    {
+      "title": "Preparation and Antioxidant Properties of Germinated Soybean Protein Hydrolysates",
+      "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.866239/full",
+      "rightsHolder": "Qi et al. (2022)",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1, visible radicle and swollen testa of a germinating yellow soybean."
+    }
+  ]
 }
