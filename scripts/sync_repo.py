@@ -768,14 +768,16 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
     for key in ordered_ids:
         groups.setdefault(metas_by_id[key].get("series", {}).get("id"), []).append(key)
 
-    def pack(items, limit=None):
+    block_limit = 524288
+
+    def pack(items):
         block = asset_block(items, gray_by_id, metas_by_id)
         # Related views share paths, descriptions and palettes. Bound the
         # decoded block after this sharing, before compression on the wire.
-        if limit and len(items) > 1 and len(literal(block).encode()) > limit:
+        if len(items) > 1 and len(literal(block).encode()) > block_limit:
             mid = len(items) // 2
-            pack(items[:mid], limit)
-            pack(items[mid:], limit)
+            pack(items[:mid])
+            pack(items[mid:])
             return
         for key in items:
             block_of[key] = len(blocks)
@@ -785,13 +787,14 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
 
     for series, keys in groups.items():
         if series:
-            pack(keys, 524288)
+            pack(keys)
             continue
-        limit = 131072
+        # Let adjacent standalone drawings share the same compression window
+        # as a series. pack() checks the decoded size after adding metadata.
         current, size = [], 0
         for key in keys:
             length = len(gray_by_id[key].encode()) + len(literal(metas_by_id[key]).encode())
-            if current and size + length > limit:
+            if current and size + length > block_limit:
                 pack(current)
                 current, size = [], 0
             current.append(key)

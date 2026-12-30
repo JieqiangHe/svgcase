@@ -31,6 +31,8 @@ For a fruit or inflorescence, draw the supporting axis and its attachment first.
 
 Trace each bud back to the bearing shoot or the shared inflorescence axis. Lay down the hidden bases and stalks before the nearer petals. At the centre of an open flower, check where each visible filament ends and whether its anther reads at figure size. Compare every fruit in a cluster, including those recessed behind others. Keep the skin edge consistent and show depth through overlap and restrained changes of tone.
 
+Hide the foliage and follow each flower or fruit stalk back to a branch. Check that the stalk meets the branch along a smooth curve. Hide the flowers and fruit in turn and inspect the exposed branches for stray tips, sharp steps and loops. Restore the layers and check that no hidden stem crosses a petal or the skin of a fruit.
+
 For a section, establish the cutting plane from the stalk and blossom ends. Check which walls, cavities, seed coats and kernels it intersects. Keep each tissue boundary continuous and place each visible vascular trace within the tissue it serves. Omit isolated strokes that could be mistaken for hairs or cracks. Inspect the section at 64 px, then enlarge the point where each trace terminates.
 
 Before extending a series, set two similar species side by side and hide their flowers and fruit. Identify the growth habit and leaf architecture that remain visible. Check the spacing of nodes, blade bases, lobes, venation and the direction of the growing tip. In a compound leaf, trace each leaflet back to the rachis and leave space for the terminal leaflet. Restore the fruit and check its weight, support and attachment. Where young stages genuinely look alike, preserve that similarity and explain the identification limit in the entry.
