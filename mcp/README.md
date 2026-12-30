@@ -1,6 +1,6 @@
-# svgcase MCP Server
+# SVG Case MCP Server
 
-Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase](https://svgcase.svguest.online/) scientific vector illustration library (**760+ Mineral Plate elements** across biology, omics, and AI/ML schematics, CC BY 4.0). Zero runtime dependencies.
+Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [SVG Case](https://svgcase.svguest.online/) scientific vector illustration library (biology, omics and AI/ML, CC BY 4.0). Zero runtime dependencies.
 
 ## Transports
 
@@ -32,10 +32,10 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [svgcase
 | `search_icons` | Tiered EN/ZH bio-glossary + `#part` search returning compact metadata (`bbox`, `aspect`, `palettes`, `tiling`, `summary`) without raw SVG paths |
 | `batch_search_icons` | Search up to 15 biological concepts in a single round-trip |
 | `get_icon_details` | Full `parts`, `palettes`, `biology`, `scope`, `relations` / `anchorPort`, `tiling`, and fuzzy `did_you_mean` suggestions |
-| `render_icon_svg` | Render mono/color SVG with palette selection, per-part `#id` hex overrides (auto B2 tonal outlines), `1×–4×` tiling, and collision-free inline CSS |
+| `render_icon_svg` | Render mono/color SVG with palette selection, per-part `#id` hex overrides (automatic tonal outlines), `1×–4×` tiling, and collision-free inline CSS |
 | `hydrate_figure_svg` | Assemble `<g data-svgcase-ref="..." data-box="x y w h" .../>` placeholders into a standalone composite SVG with bbox/canvas fitting, optical stroke-width guard, unique IDs, `data-svgcase` provenance, and CC BY 4.0 credits |
 | `list_catalog_overview` | Browse categories, tileable strips, composable port families, role tokens or material colors |
-| `validate_mineral_plate_svg` | Validate custom SVGs, compute B2 outlines, preserve exact tokens, map other colors to role tokens or check `provenance` records |
+| `validate_svg` | Validate custom SVGs, compute tonal outlines, preserve exact tokens, map other colors to role tokens or check `provenance` records |
 
 ## Natural proportions and plant series
 
@@ -77,7 +77,7 @@ console.log(result.credits)
 JS
 ```
 
-For original artwork, `draw_mineral_plate_element` accepts `entity`, optional `edition`, optional `detail` and a free-text `brief` for view, scientific evidence, size and intended edits. Describe the form, color and features to emphasize separately when refining a drawing. The prompt is available through MCP prompts and resources. Clients calling tools directly receive edit targets in icon details and suggestions in `missing_guidance` for unmatched subjects. In `mineral_tokens`, `tokens` retains the nine role families and `materials` supplies optional ramps for observed objects.
+For original artwork, `draw_svgcase_element` accepts `entity`, optional `edition`, optional `detail` and a free-text `brief` for view, scientific evidence, size and intended edits. Describe the form, color and features to emphasize separately when refining a drawing. The prompt is available through MCP prompts and resources. Clients calling tools directly receive edit targets in icon details and suggestions in `missing_guidance` for unmatched subjects. In `color_tokens`, `tokens` retains the nine role families and `materials` supplies optional ramps for observed objects.
 
 Check the unfiltered subject and state first. A closed microcentrifuge, an open one and a sample tube are distinct assets. To switch levels, use a reciprocal `matchedViews` entry with the same illustration family, view and role. Ordinary matched views may describe sections or different poses. A weak search hit still needs review.
 
@@ -87,7 +87,7 @@ Check the unfiltered subject and state first. A closed microcentrifuge, an open 
 - Search results and details include `strippedBbox`, `strippedAspect` and the source membrane centerline `membraneY` for icons with removable membrane segments. Use `data-strip-membrane="1"` to remove stubs, arrows and schematic badges. To retain annotations, add `data-keep-flux="1"` (or `keep_flux: true` on `render_icon_svg`).
 - `nativeCytosolSide` describes the untransformed drawing. `bandPct` and `bandPctFlipY` locate the membrane within the cleaned body before and after a vertical flip. In svguest, set `data-membrane-y="620" data-cytosol="up"` to place a V-ATPase above the vacuolar lumen. Use `data-membrane-x` for lateral membranes.
 - Genomic tracks default to canvas fitting. Use square boxes of equal height and space their centers by 0.8125 times that height.
-- Set `harmonize_tokens: true` on either render tool to map catalog colors to Mineral tokens. Explicit color overrides take priority. An unknown palette returns the first palette and a warning.
+- Set `harmonize_tokens: true` on either render tool to map unrecognized colors to library colors. Explicit color overrides take priority. An unknown palette returns the first palette and a warning.
 - Batch search returns adaptation guidance both under each unmatched query and in the top-level `missing_guidance` array.
 - EdgeOne searches without origin reads. The generated `edge-index.mjs` holds description postings. Its companion `edge-catalog.mjs` holds discovery metadata, vocabulary, primary postings and part IDs. Include both files, `edge-assets.mjs` and `geometry.mjs` when measuring deployment size. The first nonempty search builds the shared search documents. The worker expands vocabulary blocks on demand and caches up to 256 search results per server.
 - EdgeOne renders from the SVG and metadata blocks generated by `scripts/sync_repo.py --sync` in `edge-assets.mjs`. The blocks store part and palette keys as references to IDs in the SVG, preserving the original order of each map. Growth stages share repeated paths and metadata. The generator splits a series if the shared block exceeds 512 KiB before compression. Individual SVG files stay intact. Coordinate deltas and references are variable-length integers, grouped by digit position before zlib compression and unpadded Base85 encoding. Search and geometry use the same zlib and Base85 decoder. The worker decodes only the artwork blocks requested and caches up to 16 blocks. It uses HTTP if decoding fails or `SVGCASE_ASSET_BASE` selects a custom origin.
@@ -97,8 +97,8 @@ Check the unfiltered subject and state first. A closed microcentrifuge, an open 
 
 ## Resources & Prompts
 
-- **Resources**: `svgcase://guide/mineral-plate-prompt`, `svgcase://guide/mineral-plate-design`, `svgcase://catalog/tokens`, `svgcase://catalog/categories`, and templates `svgcase://icon/{id}/meta`, `mono.svg`, `color.svg`.
-- **Prompts**: `compose_scientific_figure`, `draw_mineral_plate_element`, `recolor_icon_for_journal`.
+- **Resources**: `svgcase://guide/drawing-prompt`, `svgcase://guide/design`, `svgcase://catalog/tokens`, `svgcase://catalog/categories`, and templates `svgcase://icon/{id}/meta`, `mono.svg`, `color.svg`.
+- **Prompts**: `compose_scientific_figure`, `draw_svgcase_element`, `recolor_icon_for_journal`.
 
 ## Testing
 

@@ -1,14 +1,14 @@
 ---
 name: svgcase-mineral-plate
-description: Create, edit and review original scientific SVG elements for svgcase and svguest. Choose a scientific view and Basic or Detailed drawing, preserve editable groups and parts, and prepare compatible Mono and Color artwork.
+description: Create, edit and review original scientific SVG elements for SVG Case and svguest. Choose a scientific view and Basic or Detailed drawing, preserve editable groups and parts, and prepare compatible Mono and Color artwork.
 ---
 
-# svgcase · Mineral Plate
+# SVG Case
 
 Use [PROMPT.md](PROMPT.md) to plan an original drawing. Read [DESIGN.md](DESIGN.md) for the normative specification and [REVIEW.md](REVIEW.md) when comparing alternatives or planning a library migration. In the repository also follow the root AGENTS.md.
 
 1. Establish what the user needs to recognize, which state is supported by evidence, the final size and the parts they will change. Preserve a record of the scientific basis in the review. Separate factual evidence from permission to reuse artwork.
-2. Search for the object and its related views. Inspect the actual render and parts before reuse. Use Basic for a small repeated subject or Detailed for an editable focal subject. A component, complete object and contextual interaction have different uses. The catalog field `kind` describes structure.
+2. Search for the object and its related views. For a revision, check the replacement procedure in [REVIEW.md](REVIEW.md#replacing-an-entry). Inspect the actual render and parts before reuse. Use Basic for a small repeated subject or Detailed for an editable focal subject. A component, complete object and contextual interaction have different uses. The catalog field `kind` describes structure.
 3. Sketch the silhouette, joints and occlusions. Inspect the unlabelled outline at the intended size. Resolve the distinguishing structure first. Apply the palette after geometry works. Use §11 for subject-specific tests.
 4. Keep the drawing editable at two levels. A group owns the elements that move or disappear together. Its children own separately colored surfaces and real linear features. In paired drawings preserve shared edit IDs. In an existing asset preserve all public IDs and check its related views and ports.
 5. Render at 256 and 64 px and at the intended placement size. Actually exercise the edits. Compare with the closest alternative and check the exposed surfaces. Follow the checklist in §13.

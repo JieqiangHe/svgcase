@@ -53,7 +53,7 @@ test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', ()
   }
 });
 
-test('Mineral Plate B2 tonal outline and A2 token remap match DESIGN.md', () => {
+test('SVG Case tonal outline and color conversion match DESIGN.md', () => {
   assert.equal(CORE.tonalOutline('#c1dcc9'), '#38764a');
   assert.equal(CORE.tonalOutline('#e3caba'), '#834d2a');
   assert.equal(CORE.tonalOutline('#c0cedd'), '#365678');
@@ -206,15 +206,44 @@ test('hydrate_figure_svg assembles multi-icon composite figure with zero ID/CSS 
   assert.equal(ids.length, new Set(ids).size, 'Duplicate IDs detected in hydrated composite SVG');
 });
 
-test('list_catalog_overview, validate_mineral_plate_svg, resources, and prompts work', async () => {
-  for (const section of ['categories', 'tileable', 'port_families', 'mineral_tokens', 'stats']) {
+test('MCP advertises SVG Case names and accepts earlier requests', async () => {
+  const listed = await server.handleJsonRpc(['tools/list', 'prompts/list', 'resources/list'].map(
+    (method, id) => ({ jsonrpc: '2.0', method, id })
+  ));
+  const [{ tools }, { prompts }, { resources }] = listed.body.map(r => r.result);
+  assert.doesNotMatch(JSON.stringify([tools, prompts, resources]), /mineral|herbarium/i);
+  assert.ok(tools.some(t => t.name === 'validate_svg'));
+  assert.ok(prompts.some(p => p.name === 'draw_svgcase_element'));
+  const validation = { mode: 'tonal_outline', colors: ['#c1dcc9'] };
+  assert.deepEqual(await server.callTool('validate_svg', validation),
+    await server.callTool('validate_mineral_plate_svg', validation));
+  const brief = { entity: 'leaf' };
+  const prompt = await server.getPrompt('draw_svgcase_element', brief);
+  assert.deepEqual(prompt, await server.getPrompt('draw_mineral_plate_element', brief));
+  assert.match(prompt.messages[0].content.text, /Use validate_svg/);
+  for (const [current, old] of [['drawing-prompt', 'mineral-plate-prompt'], ['design', 'mineral-plate-design']]) {
+    const uri = 'svgcase://guide/' + current;
+    assert.ok(resources.some(r => r.uri === uri));
+    const doc = (await server.readResource(uri)).contents[0];
+    assert.equal(doc.uri, uri);
+    assert.equal(doc.text, (await server.readResource('svgcase://guide/' + old)).contents[0].text);
+    assert.doesNotMatch(doc.text, /Mineral Plate|Herbarium/i);
+  }
+  const overview = async section => (await server.callTool('list_catalog_overview', { section })).structuredContent;
+  const colors = await overview('color_tokens');
+  assert.equal(colors.paletteName, 'SVG Case');
+  assert.deepEqual(colors.tokens, (await overview('mineral_tokens')).tokens);
+});
+
+test('catalog overview, SVG validation, resources and prompts work', async () => {
+  for (const section of ['categories', 'tileable', 'port_families', 'color_tokens', 'mineral_tokens', 'stats']) {
     const res = await server.callTool('list_catalog_overview', { section });
     assert.ok(!res.isError);
     assert.equal(res.structuredContent.section, section);
   }
 
   const goodMono = fs.readFileSync(path.join(REPO_DIR, 'icons', 'chloroplast.svg'), 'utf8');
-  const valOk = await server.callTool('validate_mineral_plate_svg', { mode: 'validate', svg: goodMono, edition: 'mono' });
+  const valOk = await server.callTool('validate_svg', { mode: 'validate', svg: goodMono, edition: 'mono' });
   assert.equal(valOk.structuredContent.valid, true);
 
   const badSvg = '<svg viewBox="0 0 256 256"><g id="bad"><linearGradient id="g1"/><path id="p1" transform="scale(2)" d="M10.555 20 L30 40"/></g></svg>';
@@ -226,7 +255,7 @@ test('list_catalog_overview, validate_mineral_plate_svg, resources, and prompts 
   assert.equal(tonal.structuredContent.results[0].tonalOutline, '#38764a');
 
   const promptDoc = await server.readResource('svgcase://guide/mineral-plate-prompt');
-  assert.ok(promptDoc.contents[0].text.includes('Mineral Plate'));
+  assert.ok(promptDoc.contents[0].text.startsWith('# SVG Case drawing prompt'));
   const iconRes = await server.readResource('svgcase://icon/chloroplast/meta');
   assert.equal(JSON.parse(iconRes.contents[0].text).id, 'chloroplast');
 

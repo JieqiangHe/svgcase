@@ -1,10 +1,10 @@
-# Mineral Plate — svgcase Design Language
+# SVG Case drawing guide
 
-**Mineral Plate** is the scientific illustration language of svgcase. Its starting point is a reader who must recognize an object, understand one aspect of its structure and adapt it to another figure. The same biological identity should survive changes of size, palette and context.
+A reader should be able to recognize an object, understand its relevant structure and adapt it to another figure. The same biological identity should survive changes of size, palette and context.
 
 Use this specification for original library artwork and compatible figures. [PROMPT.md](PROMPT.md) is the short drawing brief. The repository contract in AGENTS.md governs source files, metadata, rights and synchronization.
 
-> **Scope exception: faithful restorations.** Icons whose `meta/*.json` provenance has `handling: "faithful-restoration"` (elements restored from CC0 / public-domain / CC BY papers; see `AGENTS.md` → Originality, restoration & tracing) keep the source element's shapes, composition, proportions, and colours. For them only the structural rules apply (256 canvas, safe area, integer coordinates, or up to 2 decimal places, verbatim style block, unique `#id`s, mono tones by luminance, metadata). The aesthetic rules in this document (Mineral tokens and tone parity, outline weights, label tiers, detail density, projection choice) do not override faithfulness. Never restyle a faithful restoration into Mineral Plate; draw a separate Mineral Plate icon instead.
+> **Scope exception: faithful restorations.** Icons whose `meta/*.json` provenance has `handling: "faithful-restoration"` (elements restored from CC0 / public-domain / CC BY papers; see `AGENTS.md` → Originality, restoration & tracing) keep the source element's shapes, composition, proportions, and colours. For them only the structural rules apply (256 canvas, safe area, integer coordinates, or up to 2 decimal places, verbatim style block, unique `#id`s, mono tones by luminance, metadata). The aesthetic rules in this document (library colors and tone parity, outline weights, label tiers, detail density, projection choice) do not override faithfulness. Preserve each faithful restoration. A separate original drawing needs its own scientific or editing purpose.
 
 ## 1. Establish the scientific and visual brief
 
@@ -38,8 +38,8 @@ Before drawing, resolve five choices from the request and the evidence.
 
 | Edition | Folder | Fills | Outlines | Use |
 |---|---|---|---|---|
-| **Mineral Plate · Mono** | `icons/` | 4-tone grayscale | `#1a1a1a` (`2 px` / `1 px`) | canonical geometry source; print-safe |
-| **Mineral Plate · Color** | `icons-color/` | Role or material tokens (§5) | **tonal**: a darker shade of each part's own fill (§6) | publication figures |
+| **Mono** | `icons/` | 4-tone grayscale | `#1a1a1a` (`2 px` / `1 px`) | canonical geometry source; print-safe |
+| **Color** | `icons-color/` | Role or material tokens (§5) | **tonal**: a darker shade of each part's own fill (§6) | publication figures |
 
 Both editions share identical geometry and an identical `#id` hierarchy.
 
@@ -93,7 +93,7 @@ Do not skip tone levels without a semantic reason. Mono files carry no inline co
 
 ## 5. Color and material
 
-The T1 Herbarium role palette has nine families. Each row runs from tint through light and mid to deep, numbered 1 to 4. For original Color plates use the role or material tables below, white or ink-dark text and markers. Keep one biological meaning consistent within a figure.
+The SVG Case role palette has nine families. Each row runs from tint through light and mid to deep, numbered 1 to 4. For original Color plates use the role or material tables below, white or ink-dark text and markers. Keep one biological meaning consistent within a figure.
 
 | Family | `-1` tint | `-2` light | `-3` mid | `-4` deep |
 |---|---|---|---|---|
@@ -131,7 +131,7 @@ Use these additional ramps for natural pigments and instrument materials. A matu
 | steel | `#e5eef5` | `#b6cbdc` | `#7896af` | `#354f68` |
 | aqua | `#e3f6f4` | `#a6dfd7` | `#55bcae` | `#285e67` |
 
-The MCP token overview exposes these as `materials`. Exact tokens survive harmonization. The automatic legacy remap in §5.3 still targets T1. The original nine families remain under `tokens`.
+The MCP token overview exposes these as `materials`. Exact tokens survive harmonization. The automatic legacy remap in §5.3 still targets the nine role families. The original nine families remain under `tokens`.
 
 For a subtle change on one continuous surface, combine related materials at the same tone. Sage and foliage can meet at a turned leaf margin. Blush and peel can meet on a fruit shoulder. These changes merge in Mono, so essential features must survive their removal. When a color variant changes the whole surface, map the edge and dependent pigments in the alternate palette together.
 
@@ -161,9 +161,9 @@ Map Mono tones to Color tones so that hierarchy survives recoloring:
 
 Use a tone step or a real boundary when adjacent forms need to separate. Repeated units of the same material may share a fill. Prefer separation by lightness where a distinction must survive monochrome printing.
 
-### 5.3 Converting legacy colors (A2 mineral remap)
+### 5.3 Converting legacy colors
 
-To convert an arbitrary authored color into the Mineral character, convert to HSL and keep the hue:
+To map a legacy color to the library palette, convert to HSL and keep the hue.
 
 - Skip the color if `s < 0.06`, `l < 0.16`, or `l > 0.975`.
 - Otherwise set `s′ = 0.10 + 0.30·s` and `l′ = clamp(0.24 + 0.70·l, 0, 0.95)`.
@@ -225,7 +225,7 @@ Preserve scientifically meaningful counts at both sizes. Reduce representative r
 - **Exceptions**:
   - **2.5D helical / barrel structures**: a coherent 2.5D oblique view when helical wrapping or barrel topology cannot be shown in 2D (nucleosome, B-DNA, microtubule, proteasome). Keep one ellipse ratio `ry/rx ≈ 0.30–0.35` throughout.
   - **Cylindrical labware (`labware`)**: glassware and vessels (beakers, flasks, bottles, test tubes, Petri dishes, wells) may use a coherent **3/4 oblique cylindrical view** (`ry/rx ≈ 0.20–0.26` with a rolled elliptical rim, curved bottom, elliptical liquid meniscus, `1 px` `.ink.detail` graduation ticks, and an optional stroke-free flat `.fill` glass reflection band) as an alternative to flat 2D schematic vessels.
-  - **Whole plants (`plants-crops`, `plant-anatomy`)**: natural botanical side/3/4 elevation (e.g., layered 3/4 basal rosettes, fanned multi-culm tillers, staggered overlapping blades) is encouraged while keeping flat Mineral Plate shading.
+  - **Whole plants (`plants-crops`, `plant-anatomy`)**: natural botanical side/3/4 elevation (e.g., layered 3/4 basal rosettes, fanned multi-culm tillers, staggered overlapping blades) is encouraged while keeping flat shading.
   - **Equipment.** A raised three-quarter view can separate the top deck, recess, lid, control plane and sidewall. Establish a common set of projected axes. Parallel circular features share foreshortening. A raised lid rotates around its hinges and therefore has a different apparent ellipse. Keep the assembly physically plausible with its display hidden.
 - **Never mix projections** in one plate (e.g., an elliptical 2.5D lid on a 2D flat-bottom tube).
 

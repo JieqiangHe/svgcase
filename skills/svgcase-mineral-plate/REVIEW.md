@@ -1,10 +1,10 @@
-# Reviewing svgcase for research figures
+# Reviewing SVG Case for research figures
 
 ## What should survive reduction?
 
 A reviewer should be able to identify a subject, distinguish its state from a plausible alternative and make the edit needed for a figure. At final size, the figure's primary evidence should receive attention before supporting equipment or decorative surface detail. Check these goals separately from personal preference.
 
-The [Nature research figure guide](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/) discusses accessible colors, editing and the removal of distracting graphics. The [Cell Press graphical abstract examples](https://crosstalk.cell.com/hubfs/Files/GA_guide.pdf#page=2) demonstrate simplifying a particular message, including changing the reading order and emphasis. [Science's revised manuscript guide](https://spj.science.org/content/page/instructions-preparing-revised-manuscript) discusses the size of lettering after reduction. Each has its own scope. A graphical abstract and a research data panel serve different purposes. The proposals below are svgcase design choices. No reader preference or publisher endorsement is assumed.
+The [Nature research figure guide](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/) discusses accessible colors, editing and the removal of distracting graphics. The [Cell Press graphical abstract examples](https://crosstalk.cell.com/hubfs/Files/GA_guide.pdf#page=2) demonstrate simplifying a particular message, including changing the reading order and emphasis. [Science's revised manuscript guide](https://spj.science.org/content/page/instructions-preparing-revised-manuscript) discusses the size of lettering after reduction. Each has its own scope. A graphical abstract and a research data panel serve different purposes. The proposals below are SVG Case design choices. No reader preference or publisher endorsement is assumed.
 
 ## Draw to the question
 
@@ -37,9 +37,43 @@ Resolve left and right against the version IDs for **each subject**. Count a siz
 
 Separate the response into shape, color, prominence and intended use. If the reader likes the color of one instrument and the depth of the other, retain the first housing palette and reconstruct the second recess in the correct projection. If both plant drawings look stiff, revisit insertion angles, blade turns and branch taper before adjusting the palette. Review the resulting drawing against both inputs, including the unaltered parts. Treat these choices as design hypotheses until checked. Keep raw answers and private reference material outside the distributed library.
 
+## Replacing an entry
+
+1. Search the ID, aliases, biology and part names. Compare the closest drawings at the same size. Check the species, stage, state, section plane, detail level, editable parts, attachment points and source credits. A similar outline is a reason to compare two entries. Opposite transport directions, different stages, sections and Basic or Detailed views can each serve a distinct purpose.
+2. Revise the existing ID when the new drawing serves the same purpose. Keep useful search terms, biological scope, part descriptions, editable groups and provenance. Keep the previous drawing in Git history only.
+3. If another ID is fully superseded, move its useful terms to the surviving record. Update incoming relations, examples, search and saved figure references. Register the old ID in `RETIRED_ICONS` and check any required part mappings. Remove the redundant source and metadata together. Regenerate the color edition and indexes with `scripts/sync_repo.py --sync` and check for orphan files.
+4. Search the old terms in the catalog and through MCP. Render a saved placement with a part edit, verify attribution and check both export sizes. Resolve any matching artwork warnings from the validator. Verify that only the intended entry appears. Test every alternate palette on the actual drawing. A group fill can be hidden by more specific fills on its children.
+
+## Plant anatomy review plan
+
+At `b0a5c58`, 71 of the 87 plant anatomy sources were unchanged relative to `5ff3c10`. This is a review queue. The number counts unchanged files, including soil tiles, stress symbols and grafting diagrams. It does not measure scientific accuracy or prescribe 71 redraws.
+
+Start with four proposed examples before extending the approach to other tissues.
+
+| Existing ID | What to check against the reference |
+|---|---|
+| `root-cross-section-dicot` | Locate the section along the root. Trace the tissue layers into the stele and compare the arrangement of xylem and phloem. |
+| `leaf-cross-section` | Check the upper and lower surfaces, mesophyll, air spaces and orientation of the vascular bundle. Keep the C4 view separate. |
+| `anther-cross-section` | Match the developmental stage, wall layers and pollen sacs. Check what connects the sacs and what changes at dehiscence. |
+| `embryo-heart-stage` | Confirm the stage, cotyledon primordia, axis and suspensor attachment. Distinguish a whole mount from a section. |
+
+For each example, compare independent micrographs with a labelled literature figure. Record the species, stage, plane, scale, source panel, rights and permitted use. Document what has been simplified. First trace the order of tissues, contacts and open spaces in a sketch. Smooth the contours only where continuity is supported. Preserve real boundaries, avoid double outlines and use shading only when it separates structures. Check the unlabelled drawing at 64 and 256 px and the junctions at 4×. Hide and recolor each key tissue. Present the old and revised views side by side at matching landmarks. Use whole-organ photographs for grafts and check tile seams and meaning separately for soil and treatment symbols.
+
+## Other review priorities
+
+These are starting points from the same catalog snapshot. The counts describe entire categories. Preserve the source appearance and credits of faithful restorations.
+
+| Order | Collection | First comparison |
+|---|---|---|
+| 1 | Cells and membranes (83) | Review the wall and membrane in `plant-cell-overview`, the junction in `root-hair-cell` and the membrane paths in `plasmodesma` and `chloroplast`. Check continuity across whole-cell and magnified views. |
+| 2 | Labware (62) | Compare `thermal-cycler`, `qpcr-system`, `growth-chamber` and `sequencer-ngs` with the open microcentrifuge. Align the perspective of housings, lids and wells. Reduce distracting screen detail. |
+| 3 | Proteins (104) and nucleic acids (89) | Follow the strand through `rna-pol-ii-elongating`. Check whether labels obscure parts in `rna-m6a-writer` and whether `pre-mrna` and `mrna` remain legible as a pair. |
+| 4 | Omics charts (140) and AI/ML (61) | Compare `single-cell-multiome`, `multiomics-integration` and `transformer-encoder-block` at final size. Check the flow and the distinction between inputs, observations and predictions. Keep any essential text editable. |
+| 5 | Molecules and marks (74) | Compare `mark-nitrosyl` with `ptm-s-nitrosylation`. Check attachment points, editable chemical labels and their size on a carrier before considering a merge. |
+
 ## Review in batches
 
-For an asset series, keep the category separate from stage, form and the preview. The [Blender Asset Browser](https://docs.blender.org/manual/en/5.3/editors/asset_browser.html) provides a useful example of catalogs, tags and previews. In svgcase, compare each stage with its neighbors under the same view and detail. Switch from seedling to vegetative growth at both detail levels. Compare stress forms at the same ground line and test an edit common to both. Avoid drawing conclusions about size or treatment from independently fitted thumbnails.
+For an asset series, keep the category separate from stage, form and the preview. The [Blender Asset Browser](https://docs.blender.org/manual/en/5.3/editors/asset_browser.html) provides a useful example of catalogs, tags and previews. In SVG Case, compare each stage with its neighbors under the same view and detail. Switch from seedling to vegetative growth at both detail levels. Compare stress forms at the same ground line and test an edit common to both. Avoid drawing conclusions about size or treatment from independently fitted thumbnails.
 
 1. Run `node scripts/review_queue.mjs > review-queue.csv` in the checkout to start a new review. Keep completed notes separately. Each row links the two SVG editions, metadata, sibling and source policy. A missing provenance record establishes no rights on its own. Preserve faithful restorations and their attribution. Review any other source records before changing artwork.
 2. Start with mixed selections. For rice water stress compare a whole plant, a stoma and a membrane component. Check that changes of scale are clear. For tissue culture compare shoot emergence with a rooted plantlet. Check that the figure makes no claims about genotype. For an RNA overview compare labware, a strand and a matrix. Separate observations from model output. These are sets for review, not assertions of a mechanism.

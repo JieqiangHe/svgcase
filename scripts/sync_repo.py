@@ -61,7 +61,7 @@ NEUTRAL_OUTLINE = "#4a4a4a"
 
 
 def tonal_outline(hex_color: str) -> str:
-    """Mineral Plate B2 outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36].
+    """SVG Case tonal outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36].
 
     Operation order mirrors `tonalOutline` in index.html exactly so both engines emit identical hexes.
     """
@@ -154,7 +154,7 @@ def render_color_svg(gray_svg_text: str, fills_map: dict[str, str], root=None) -
         if h not in stroke_hex_to_cls:
             stroke_hex_to_cls[h] = f"s{len(stroke_hex_to_cls) + 1}"
 
-    # Mineral Plate tonal outlines (DESIGN.md §6): stroked filled parts take a darker shade of their own fill.
+    # SVG Case tonal outlines (DESIGN.md §6): stroked filled parts take a darker shade of their own fill.
     inked_fill_hex: set[str] = set()
     gray_inked_left = False
     for d in root.iter():
@@ -1274,6 +1274,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     packed = [unpack_asset_block(json.loads(block)) for block in raw_blocks]
     assert set(block_of) == all_icon_ids and sum(map(len, packed)) == len(all_icon_ids), "stale Edge assets"
     ns = SVG_NS
+    drawings = {}
     for p in svg_files:
         stem = p.stem
         assert ID_RE.match(stem) and len(stem.split("-")) <= 4, f"Invalid stem: {stem}"
@@ -1286,6 +1287,14 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
 
         top_gs = [c for c in root if c.tag == f"{ns}g"]
         assert len(top_gs) == 1 and top_gs[0].attrib.get("id") == stem
+
+        # Flag renamed copies for review. Keep labels, geometry and painting order.
+        # Identical shapes alone cannot establish biological equivalence.
+        drawing = ET.canonicalize(txt, strip_text=True, exclude_attrs={"id"})
+        key = hashlib.sha256(drawing.encode()).digest()
+        previous = drawings.setdefault(key, stem)
+        if previous != stem:
+            print(f"Review matching artwork in {previous} and {stem} before publishing.")
 
         seen_ids = set()
         for el in root.iter():
@@ -1384,6 +1393,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
             assert part_id in seen_ids, f"{stem}: missing #{part_id}"
         assert meta["palettes"], f"{stem}: empty palettes list"
         seen_pal_ids = set()
+        palette_outputs = {}
         for idx, pal in enumerate(meta["palettes"]):
             assert set(pal.keys()) == {"id", "name", "rationale", "fills"}
             assert ID_RE.match(pal["id"]) and pal["id"] not in seen_pal_ids, f"{stem}: invalid/duplicate palette id {pal['id']!r}"
@@ -1391,6 +1401,9 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
             for fid, hexv in pal["fills"].items():
                 assert fid in seen_ids and HEX_RE.match(hexv)
             rendered = render_color_svg(txt, pal["fills"], root)
+            # Child fills may override the only change made to a parent group.
+            previous = palette_outputs.setdefault(rendered, pal["id"])
+            assert previous == pal["id"], f"{stem}: {previous} and {pal['id']} produce identical SVGs"
             if idx == 0:
                 col_txt = (REPO / "icons-color" / f"{stem}.svg").read_text(encoding="utf-8")
                 assert col_txt == rendered, f"{stem}: icons-color out of sync"

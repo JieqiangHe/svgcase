@@ -1,6 +1,6 @@
-# svgcase Repository Guidelines
+# SVG Case Repository Guidelines
 
-svgcase is a library of composable scientific vector elements: original elements drawn in the **Mineral Plate** style, plus faithful restorations of good elements from openly licensed (CC0 / public-domain / CC BY) papers.
+SVG Case is a library of composable scientific vector elements. It includes original drawings and faithful restorations from CC0, public domain and CC BY papers.
 
 - **Visual language (normative)**: [`skills/svgcase-mineral-plate/DESIGN.md`](skills/svgcase-mineral-plate/DESIGN.md). It covers canvas, fill rule, tones, color tokens, outlines, detail density, projection, labels, ports, scientific benchmarks, anti-patterns, and the checklist.
 - **This file**: repository workflow, file layout, naming, metadata, color-engine invariants, and validation.
@@ -13,16 +13,16 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
   | Path | Content |
   |---|---|
-  | `icons/{id}.svg` | canonical **Mineral Plate · Mono** source |
-  | `icons-color/{id}.svg` | auto-generated **Mineral Plate · Color** edition |
+  | `icons/{id}.svg` | canonical **Mono** source |
+  | `icons-color/{id}.svg` | auto-generated **Color** edition |
   | `meta/{id}.json` | per-icon metadata |
   | `manifest.json` | auto-generated lightweight catalog index |
   | `search-index.json` | auto-generated full-text part + biology search index |
   | `mcp-index.json` | auto-generated MCP discovery index (includes `bbox`, `aspect`, `portFamily`, `summary`) |
   | `index.html` | zero-build static catalog (also supports `?embed=1` via `svgcase:v1` postMessage + `mcp-call` fallback for svguest) |
-  | `catalog-core.js` | isomorphic Mineral Plate color/tiling/inline-CSS engine & EN/ZH search core |
+  | `catalog-core.js` | isomorphic color/tiling/inline-CSS engine & EN/ZH search core |
   | `embed/v1/index.html` | redirect shim forwarding `/embed/v1/` to `index.html?embed=1&proto=1` |
-  | `mcp/` | zero-dependency MCP (`2025-06-18`) server core, figure hydrator, Mineral Plate validator, `stdio` CLI, Streamable HTTP server & tests |
+  | `mcp/` | zero-dependency MCP (`2025-06-18`) server core, figure hydrator, SVG validator, `stdio` CLI, Streamable HTTP server & tests |
   | `edge-functions/mcp.js` | EdgeOne Pages Edge Function exposing stateless Streamable HTTP MCP at `/mcp` |
   | `edge-functions/report.js` | EdgeOne Pages Edge Function relaying in-app user feedback & diagnostic logs at `/report` to GitHub Issues |
   | `report/` | zero-dependency Fetch API report relay core (`handler.mjs`), unit tests (`report.test.mjs`), and EdgeOne setup notes |
@@ -52,7 +52,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - related-icon thumbnails from `meta.relations`.
 
 - **Add or update an icon**:
-  1. Draw `icons/{id}.svg` following `DESIGN.md`. Write `meta/{id}.json` in English. Every `description.parts` key and every `palettes[].fills` key must match an existing SVG `#id`.
+  1. [Check for an existing entry](skills/svgcase-mineral-plate/REVIEW.md#replacing-an-entry) and preserve its ID when replacing it. Draw `icons/{id}.svg` following `DESIGN.md`. Write `meta/{id}.json` in English. Every `description.parts` key and every `palettes[].fills` key must match an existing SVG `#id`.
   2. Regenerate: `python scripts/sync_repo.py --sync`.
   3. Validate: `python scripts/sync_repo.py` (details below). Add `--no-browser` to skip the bbox check.
   4. Commit `icons/`, `meta/`, `icons-color/`, `manifest.json`, and `search-index.json` together in one change. Remove `scripts/__pycache__/`. Never commit raster previews or scratch scripts.
@@ -65,7 +65,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 - **Versioning & Releases** (`vMAJOR.MINOR.PATCH` annotated tags + GitHub Releases on `main`, published to the `release` branch):
   - **Minor (`vX.Y.0`, e.g., `v1.0.0` → `v1.1.0`)**: cut a new minor release whenever **60 new icons** (one full catalog page) are added since the previous minor baseline (e.g., `v1.0.0` baseline = 546 icons → `v1.1.0` at 606 icons), **or** when a new catalog / tooling feature ships.
   - **Patch (`vX.Y.Z`, e.g., `v1.0.0` → `v1.0.1`)**: bug fixes, UI/layout refinements, metadata/doc fixes, or redraws/edits of existing icons.
-  - **Major (`v(X+1).0.0`)**: breaking changes to the SVG `#id` structure, color engine, `meta/*.json` schema (a new **required** field, or a removed / renamed / retyped field), or Mineral Plate design specification.
+  - **Major (`v(X+1).0.0`)**: breaking changes to the SVG `#id` structure, color engine, `meta/*.json` schema (a new **required** field, or a removed / renamed / retyped field), or design specification.
   - **Schema additions**: adding an **optional** `meta/*.json` field that existing icons may omit (they stay valid without edits) is a **minor** feature release, not a major one.
   - **Live deployment (`release` branch)**: EdgeOne Pages (`https://svgcase.svguest.online/`) and GitHub Pages (`https://jieqianghe.github.io/svgcase/`) both deploy from the `release` branch. After tagging `vX.Y.Z` on `main` and creating the GitHub Release, always fast-forward `origin/release` to the release tag (`git push origin vX.Y.Z^{commit}:refs/heads/release`) so both live catalogs update.
 
@@ -75,9 +75,9 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
 
   `plants-crops`, `plant-anatomy`, `cells-membranes`, `nucleic-acids`, `proteins`, `molecules-marks`, `labware`, `omics-charts`, `ai-ml`.
 - **Originality, restoration & tracing**: svgcase is a library, not a remix project. Do not make derivative re-creations ("二创") of published figures. Use a published element only when its license permits it and doing so creates no copyright infringement or legal dispute. Every resulting asset is distributed under `LICENSE.md` (CC BY 4.0), so the source must be compatible with that license.
-  - **Faithful restoration (preferred for CC0 / public-domain / CC BY sources)**: sources under CC0, public domain, or CC BY (4.0, or an earlier version granting equivalent rights), including CC BY preprints or author manuscripts of paywalled articles. Restore individual reusable elements as faithfully as possible: keep the source element's shapes, composition, proportions, and colours. Prefer vector extraction from the CC BY PDF; otherwise make a precise manual vector reconstruction. Split composite panels into single reusable elements (one object per SVG still applies). Normalise only what the library structurally needs: 256 canvas and safe-area fit, integer coordinates (up to 2 decimal places allowed), the verbatim style block, unique part `#id`s, mono derivation (luminance → `solid` / `fill-deep` / `fill-accent` / `fill`), and metadata. Put the source colours in `palettes[0]` (`source-faithful`); keep near-black source outlines as separate unfilled `.ink` outline paths (`{id}-line`) so the colour engine leaves them ink-black. Keep the source's own blend-shading steps in full rather than thinning them (thinning can drop DNA wraps and other shapes interleaved with the shading). Gradients (`linearGradient` / `radialGradient`) remain forbidden, so source gradient shading is represented by its full blend-step stack with smooth decimal boundaries. Strip text labels and legends unless the label sits inside the element and is part of it. **The Mineral Plate style rules (tokens, tone parity, outline weights, label tiers, detail density) do not override faithfulness for these icons**; only the structural rules enforced by `scripts/sync_repo.py` apply. Record full attribution with `handling: "faithful-restoration"`.
+  - **Faithful restoration (preferred for CC0 / public-domain / CC BY sources)**: sources under CC0, public domain, or CC BY (4.0, or an earlier version granting equivalent rights), including CC BY preprints or author manuscripts of paywalled articles. Restore individual reusable elements as faithfully as possible: keep the source element's shapes, composition, proportions, and colours. Prefer vector extraction from the CC BY PDF; otherwise make a precise manual vector reconstruction. Split composite panels into single reusable elements (one object per SVG still applies). Normalise only what the library structurally needs: 256 canvas and safe-area fit, integer coordinates (up to 2 decimal places allowed), the verbatim style block, unique part `#id`s, mono derivation (luminance → `solid` / `fill-deep` / `fill-accent` / `fill`), and metadata. Put the source colours in `palettes[0]` (`source-faithful`); keep near-black source outlines as separate unfilled `.ink` outline paths (`{id}-line`) so the colour engine leaves them ink-black. Keep the source's own blend-shading steps in full rather than thinning them (thinning can drop DNA wraps and other shapes interleaved with the shading). Gradients (`linearGradient` / `radialGradient`) remain forbidden, so source gradient shading is represented by its full blend-step stack with smooth decimal boundaries. Strip text labels and legends unless the label sits inside the element and is part of it. **The design rules (tokens, tone parity, outline weights, label tiers, detail density) do not override faithfulness for these icons**; only the structural rules enforced by `scripts/sync_repo.py` apply. Record full attribution with `handling: "faithful-restoration"`.
   - **Excluded even inside CC BY papers**: elements credited to BioRender ("created with BioRender.com") or other icon services whose terms forbid extraction, and third-party panels marked "adapted/reprinted with permission" from another publisher. Treat them as reference only.
-  - **Reference only**: NC or ND licenses (e.g., CC BY-NC, CC BY-ND, CC BY-NC-ND), all-rights-reserved or subscription content, and sources with unknown licenses. Use them only to learn the generic scientific concept, then redraw it independently in svgcase's own Mineral Plate style (`handling: "redrawn-from-reference"`). Do not make close copies of a source's distinctive composition, shapes, or artwork, and do not auto-trace its pixels.
+  - **Reference only**: NC or ND licenses (e.g., CC BY-NC, CC BY-ND, CC BY-NC-ND), all-rights-reserved or subscription content, and sources with unknown licenses. Use them only to learn the generic scientific concept, then redraw it independently following the SVG Case design guide (`handling: "redrawn-from-reference"`). Do not make close copies of a source's distinctive composition, shapes, or artwork, and do not auto-trace its pixels.
   - **Never**: copy Bioicons or incompatible third-party icon sets as-is.
   - **Provenance**: record the source, its license, the source figure/panel, and the handling (`faithful-restoration`, `traced-adapted`, or `redrawn-from-reference`) for every asset derived from external material, so attribution and license compatibility can be checked later.
 - **One object per SVG**: an object, component, attachable mark, stable complex, or repeatable tile. Never a pathway scene.
@@ -92,7 +92,7 @@ If this file and `DESIGN.md` ever disagree on a visual question, `DESIGN.md` win
   - `biology`: structural topology, stoichiometry, polarity, and hallmarks.
   - `parts`: SVG `#id` → biological role.
   - `scope`: what is included vs companion or variant icons.
-  - `palettes`: `[{ "id", "name", "rationale", "fills": { "<svg-id>": "#rrggbb" } }]`. New or edited palettes must use **Mineral tokens** with tone parity (`DESIGN.md` §5). `palettes[0]` drives `icons-color/`.
+  - `palettes`: `[{ "id", "name", "rationale", "fills": { "<svg-id>": "#rrggbb" } }]`. New or edited palettes must use **library color tokens** with tone parity (`DESIGN.md` §5). `palettes[0]` drives `icons-color/`.
   - `relations`: list-valued keys `pairsWith`, `formsComplexes`, `components`, `matchedViews`, `attachesTo`, `acceptsMarks`, `docksInto`. Optional `anchorPort` is an object `{ "id": "<svg-id>", "x": <int>, "y": <int> }`, never a plain string.
   - `tiling`: `{ "axis": "x" | "y", "step": 216, "span": [20, 236] }`.
   - `provenance` (optional; required in practice for any externally derived icon): a non-empty list of `{ "title", "doi"?, "url"?, "rightsHolder", "license", "handling", "figure", "version"? }` records. At least one of `doi` / `url` (https) is required; `license` is an SPDX-style id (`CC-BY-4.0`, `CC0-1.0`, `public-domain`, `All-rights-reserved`, `Unknown`, ...); `handling` is `"faithful-restoration"` or `"traced-adapted"` (both only allowed for CC0 / public-domain / CC BY licenses) or `"redrawn-from-reference"`; `figure` names the source panel. Faithful-restoration and traced/adapted records are surfaced as attribution lines in `mcp-index.json`, `get_icon_details`, and `hydrate_figure_svg` credits.
@@ -127,10 +127,10 @@ These rules are enforced or relied on by `scripts/sync_repo.py` and by `index.ht
 
 ## Design Migration Status
 
-The Mineral Plate language was finalized after most icons were drawn. Until migration is done:
+The design guide was finalized after most icons were drawn. Until migration is done:
 
 - **Tonal outlines (B2)**: implemented. `sync_repo.py` (`tonal_outline`) and `index.html` (`tonalOutline`) both append `.cN.ink { stroke: … }` per recolored fill, and `#4a4a4a` for leftover grayscale `.ink` parts. The two functions must stay bit-identical (same operation order); re-test parity after any edit.
-- **Palettes**: legacy `palettes` contain about 990 distinct hexes, including Tailwind defaults. They are not yet snapped to Mineral tokens. Any palette you touch must be migrated to tokens.
+- **Palettes**: legacy `palettes` contain about 990 distinct hexes, including Tailwind defaults. They are not yet snapped to library color tokens. Any palette you touch must be migrated to tokens.
 - **Labels**: legacy text uses sizes `9–28`. Move to the `24 / 14 / 12` tiers, at most 3 labels, when editing an icon.
 - **Canvas fill**: legacy icons (median long side 93 % of the safe area) are not resized. The C2 rule applies to new icons.
 
@@ -140,7 +140,7 @@ The Mineral Plate language was finalized after most icons were drawn. Until migr
   - XML well-formedness, the verbatim style block, and the id regex;
   - integer geometry and English-only metadata;
   - `icons/ ↔ meta/ ↔ manifest.json ↔ search-index.json ↔ icons-color/` consistency;
-  - palette hex values, `parts` / `fills` ↔ `#id` correspondence, relation targets, and `tiling` metadata;
+  - duplicate drawing warnings, distinct rendered palettes per icon, palette hex values, `parts` / `fills` ↔ `#id` correspondence, relation targets, and `tiling` metadata;
   - with Playwright + Chromium, root `getBBox()` within `[18, 238]`.
 - **Previews**: render `256×256` and `64×64` previews, plus `Δx = 216` multi-tile strips for tileable icons, in scratch space. Run the `DESIGN.md` §13 checklist. Check for:
   - no dangling lines, grazing tangents, kinks, mixed projections, or stray scraps;

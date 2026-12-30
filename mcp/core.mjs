@@ -1,4 +1,4 @@
-/* svgcase transport-agnostic MCP Server core (MIT License)
+/* SVG Case transport-agnostic MCP Server core (MIT License)
  * Implements Model Context Protocol (2025-06-18 / 2025-03-26 / 2024-11-05) over
  * JSON-RPC 2.0 with zero external dependencies. Runs identically over:
  *   1. Remote Streamable HTTP (EdgeOne Pages Functions / Cloudflare Workers)
@@ -18,11 +18,11 @@ const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
 const FIGURE_DIRECTION = 'Resolve subject, state and view before detail. Compare series_members to change growth stage or form while preserving detail and viewpoint. Keep the same family and role when switching levels. For an unspecified complex use complex-symbol. For supported binding geometry use protein-heterodimer-complex, protein-trimer, protein-rna-complex or protein-dna-complex with short data-text labels. Never infer stoichiometry from a name or recoloring. Use observed proportions, restrained local color and selective detail. Let weight, attachment and overlap explain form. Keep surface texture secondary and show abstract relationships schematically. Separate plants, tissue sections, cellular compartments and molecular interfaces by scale. Keep observed traits, predictions and proposed mechanisms distinct.';
 const SERVER_INSTRUCTIONS = [
-  'svgcase is a scientific illustration vector library of 1,100+ editable Mineral Plate elements (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
+  'SVG Case is a library of editable scientific illustrations (plants, anatomy, cells, organelles, nucleic acids, proteins, molecules, labware, omics charts, and AI/ML schematics).',
   'Workflow for publication-grade mechanistic/model scientific figures:',
   FIGURE_DIRECTION,
   '1. Call batch_search_icons (preferred for 2+ concepts) or search_icons first to resolve biological entities, their true bbox/aspect, tiledAspects, view orientation, built-in textIds, relations, and docking hints. Translate Chinese or non-English terms into concise standard English scientific terms first.',
-  '2. Apply the 3-tier asset policy: (a) Use exact verified svgcase IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from svgcase, draw clean custom Mineral Plate native SVG using the role fill + tonal outline tokens returned in missing_guidance.custom_mineral_plate (flat fills, darker tonal strokes, no gradients/shadows).',
+  '2. Apply the 3-tier asset policy: (a) Use exact verified SVG Case IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from SVG Case, draw clean custom native SVG using the role fill + tonal outline tokens returned in missing_guidance (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Identify the focal claim and verify each subject, state, view and attachment. A component, isolated object and interaction serve different purposes. Use detail="basic" for a repeated symbol or "detailed" for focal anatomy when tagged. Retry without this filter for legacy artwork. Structural kind is independent of detail. Inspect get_icon_details before editing. Use illustration.hide for complete removable groups and illustration.recolor for direct targets. Check the visible change. Preserve white space around the focal structure. Join compartments at compatible ports or draw a local interface and use explicit insets across scales.',
   '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-schematic="1", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
   '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). For a tightly framed standalone SVG use render_icon_svg with fit="bbox". Use render_icon_svg only when you need raw SVG markup of a single element.'
@@ -214,7 +214,7 @@ const ARCHETYPE_RULES = [
   {
     re: /\b(?:[a-z]{2})?(mpk\d+|mkk\d+|snrk\d*|cipk\d*|cdpk\d*|cpk\d+|sos2|ost1|bin2)\b|\b(mapk|mapkk|kinase\s*cascade|kinase)\b|激酶|级联/i,
     id: 'mapk-kinase-cascade',
-    tip: 'For a multi-step cascade use mapk-kinase-cascade; for a single kinase (e.g. SnRK2/SOS2/CIPK), draw a compact Mineral Plate teal/violet capsule with a mark-phospho pin.'
+    tip: 'For a multi-step cascade use mapk-kinase-cascade; for a single kinase (e.g. SnRK2/SOS2/CIPK), draw a compact teal/violet capsule with a mark-phospho pin.'
   },
   {
     re: /\b(?:[a-z]{2})?(myb\d+|nac\d+|wrky\d+|bzip\d+|bhlh\d+|erf\d+|dreb\d+|arf\d+|abf\d+|abi\d+|cbf\d+|hsf\d+|ein3|bzr1|bes1|pif\d+|hy5)\b|\b(tf|transcription\s*factor|mads|ap2)\b|转录因子/i,
@@ -263,14 +263,14 @@ const CUSTOM_ROLE_RULES = [
   { re: COCHAPERONE, family: 'violet', tone: 1, note: CHAPERONE_NOTE },
   { re: REDOX_ENZYME, family: 'teal', tone: 1, note: REDOX_NOTE },
   { re: /\b(dna|gene|promoter|exon|intron|chromatin|chromosome|locus|cis-?element|mrna|transcript)\b|基因|启动子|染色质/i, family: 'blue', tone: 1, note: 'DNA/gene/transcript module: blue fill with darker tonal blue outline; italicize gene symbols.' },
-  { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft mineral red fill with tonal red outline.' },
-  { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed Mineral Plate shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
-  { re: /\b(ion|na\+|k\+|ca2\+|fe2\+|fe3\+|h\+|cl-|no3-|nh4\+|mg2\+|zn2\+|atp|adp|camp|cgmp|aba|iaa|auxin|ja|sa|ga|ethylene|br|hormone|metabolite|sugar|sucrose|proline|betaine|chelator|citrate|malate|mugineic|phytosiderophore|lipid|signal)\b|离子|激素|代谢|信号分子|铁|钙|钾|钠/i, family: 'yellow', tone: 1, note: 'Ion/hormone/small molecule: crisp circular badge or small pill in mineral yellow (or orange #e3caba/#834d2a for metal/PTM) with tonal outline and 6-7 pt bold text.' },
+  { re: /\b(rna|ros|h2o2|stress|damage|inhibition|cleavage|pathogen|toxin|death|necrosis|apoptosis|hypoxia|heat|salt|drought)\b|胁迫|损伤|抑制|活性氧|病原/i, family: 'red', tone: 1, note: 'Stress/RNA/damage cue: soft red fill with tonal red outline.' },
+  { re: /\b(protein|kinase|phosphatase|enzyme|receptor|tf|factor|complex|sensor|chaperone|regulator|sos\d|snrk|pyl|pyr|pp2c|cbl|cipk|cam|calmodulin|g-?protein|ubiquitin)\b|蛋白|酶|受体|感应|因子/i, family: 'teal', tone: 1, note: 'Signaling protein/complex: clean rounded capsule or bilobed shape in teal (or violet #ccc5d8/#4f4169 for partner subunit) with tonal outline.' },
+  { re: /\b(ion|na\+|k\+|ca2\+|fe2\+|fe3\+|h\+|cl-|no3-|nh4\+|mg2\+|zn2\+|atp|adp|camp|cgmp|aba|iaa|auxin|ja|sa|ga|ethylene|br|hormone|metabolite|sugar|sucrose|proline|betaine|chelator|citrate|malate|mugineic|phytosiderophore|lipid|signal)\b|离子|激素|代谢|信号分子|铁|钙|钾|钠/i, family: 'yellow', tone: 1, note: 'Ion/hormone/small molecule: crisp circular badge or small pill in yellow (or orange #e3caba/#834d2a for metal/PTM) with tonal outline and 6-7 pt bold text.' },
   { re: /\b(tube|plate|dish|beaker|flask|pipette|microscope|chamber|device|instrument|microcentrifuge|centrifuge|evaporator|spectrometer|incubator)\b|器皿|仪器|离心机|显微镜|蒸发仪/i, family: 'neutral', tone: 1, note: EQUIPMENT_VIEW },
   { re: /\b(chloroplast|stomata|guard\s*cell|mesophyll|photosynthesis)\b|气孔|保卫细胞|叶绿体|叶肉/i, family: 'green', tone: 1, note: 'Preserve compartment boundaries and orientation. Show the relevant tissue or organelle at a separate scale.' },
   { re: /\b(leaf|leaves|shoot|plant|seedling|canopy|crop|tree|panicle|spur|branch|rice|arabidopsis|wheat|maize)\b|叶|植株|果枝|树|稻穗|水稻/i, family: 'green', tone: 1, note: PLANT_VIEW },
   { re: /\b(fruits?|apples?|pomes?|pears?)\b|果实|苹果|梨果/i, family: 'red', tone: 1, note: FRUIT_VIEW },
-  { re: /\b(root|soil|rhizosphere|xylem|bark|wood|seed|cortex|endodermis|casparian|stele|epidermis)\b|根|土|木质部|皮层|内皮层|凯氏带/i, family: 'earth', tone: 1, note: 'Root/soil/structural barrier: warm earth mineral fill with tonal earth outline.' },
+  { re: /\b(root|soil|rhizosphere|xylem|bark|wood|seed|cortex|endodermis|casparian|stele|epidermis)\b|根|土|木质部|皮层|内皮层|凯氏带/i, family: 'earth', tone: 1, note: 'Root/soil/structural barrier: warm earth fill with tonal earth outline.' },
   { re: /\b(gel|assay)\b|实验/i, family: 'neutral', tone: 1, note: 'Keep apparatus, sample identity and measurements distinct. Omit unverified results.' }
 ];
 
@@ -281,8 +281,8 @@ function drawingRule(subject) {
 export const TOOL_DEFINITIONS = [
   {
     name: 'search_icons',
-    title: 'Search svgcase Icons',
-    description: 'Search 700+ scientific SVG elements (biology, omics, and AI/ML schematics) using standard English terms (preferred — translate Chinese/non-English terms into English first so newly added icons always match), icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
+    title: 'Search SVG Case Icons',
+    description: 'Search scientific SVG elements (biology, omics, and AI/ML schematics) using standard English terms (preferred — translate Chinese/non-English terms into English first so newly added icons always match), icon IDs, aliases, #part IDs (prefix with #), category, kind, or tileability. Returns compact metadata including bbox, aspect ratio, palettes, and matched parts (no raw SVG paths).',
     inputSchema: {
       type: 'object',
       properties: {
@@ -327,7 +327,7 @@ export const TOOL_DEFINITIONS = [
   },
   {
     name: 'batch_search_icons',
-    title: 'Batch Search svgcase Icons',
+    title: 'Batch Search SVG Case Icons',
     description: 'Search multiple biological concepts in a single round-trip (up to 15 queries at once). Always translate Chinese or other non-English concepts into concise standard English scientific terms first so newly added catalog icons match immediately.',
     inputSchema: {
       type: 'object',
@@ -372,7 +372,7 @@ export const TOOL_DEFINITIONS = [
           items: { type: 'string' },
           minItems: 1,
           maxItems: 8,
-          description: 'List of svgcase icon IDs to inspect (e.g. ["chloroplast", "soil-saline"]).'
+          description: 'List of SVG Case icon IDs to inspect (e.g. ["chloroplast", "soil-saline"]).'
         }
       },
       required: ['ids'],
@@ -382,20 +382,20 @@ export const TOOL_DEFINITIONS = [
   },
   {
     name: 'render_icon_svg',
-    title: 'Render Custom svgcase SVG',
-    description: 'Deterministically render a single svgcase icon as standalone SVG or embeddable <g> fragment in Mono or Color edition, with palette selection, per-part #id hex overrides (auto-computing Mineral Plate B2 tonal outlines), 1x-4x seamless tiling, and collision-free inline CSS flattening.',
+    title: 'Render Custom SVG Case SVG',
+    description: 'Deterministically render a single SVG Case icon as standalone SVG or embeddable <g> fragment in Mono or Color edition, with palette selection, per-part #id hex overrides (auto-computing tonal outlines), 1x-4x seamless tiling, and collision-free inline CSS flattening.',
     inputSchema: {
       type: 'object',
       properties: {
         id: {
           type: 'string',
-          description: 'Canonical svgcase icon ID (e.g. "chloroplast").'
+          description: 'Canonical SVG Case icon ID (e.g. "chloroplast").'
         },
         edition: {
           type: 'string',
           enum: ['color', 'mono'],
           default: 'color',
-          description: 'Color edition (default) or Mineral Plate Mono grayscale source.'
+          description: 'Color edition (default) or Mono grayscale source.'
         },
         palette: {
           type: 'string',
@@ -411,7 +411,7 @@ export const TOOL_DEFINITIONS = [
           items: { type: 'string' },
           description: 'Optional list of SVG part #ids to omit before rendering (e.g. ["pm-left","pm-right"] or built-in text IDs).'
         },
-        harmonize_tokens: { type: 'boolean', description: 'Preserve exact Mineral role and material colors. Map other fills to role tokens before explicit overrides.' },
+        harmonize_tokens: { type: 'boolean', description: 'Preserve exact role and material colors. Map other fills to role tokens before explicit overrides.' },
         strip_schematic: { type: 'boolean', description: 'Hide showcase cargo, labels and badges while retaining membrane stubs.' },
         keep_flux: { type: 'boolean', description: 'Retain built-in schematic flux arrows and labels when stripping the membrane.' },
         strip_membrane: {
@@ -466,7 +466,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'hydrate_figure_svg',
     title: 'Hydrate Composite Figure SVG',
-    description: 'Deterministically assemble a composite scientific figure SVG by replacing all <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders with collision-free inline-styled svgcase vector groups, exact bbox/canvas port fitting, optical publication stroke-width guard, data-svgcase provenance tags, and CC BY 4.0 credit list.',
+    description: 'Deterministically assemble a composite scientific figure SVG by replacing all <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders with collision-free inline-styled SVG Case vector groups, exact bbox/canvas port fitting, optical publication stroke-width guard, data-svgcase provenance tags, and CC BY 4.0 credit list.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -474,7 +474,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           description: 'Composite <svg>...</svg> containing one or more <g data-svgcase-ref="..." data-box="x y w h" .../> placeholders.'
         },
-        harmonize_tokens: { type: 'boolean', description: 'Preserve exact Mineral role and material colors. Map other fills to role tokens before explicit overrides.' },
+        harmonize_tokens: { type: 'boolean', description: 'Preserve exact role and material colors. Map other fills to role tokens before explicit overrides.' },
         default_edition: {
           type: 'string',
           enum: ['color', 'mono'],
@@ -496,13 +496,13 @@ export const TOOL_DEFINITIONS = [
   {
     name: 'list_catalog_overview',
     title: 'Browse Catalog Categories, Ports & Tokens',
-    description: 'Inspect catalog categories & counts, all tileable strips, composable port families (genomic tracks, lipid bilayers, soil/plant strips, anchor marks), or the Mineral Plate role and material color tables.',
+    description: 'Inspect catalog categories & counts, all tileable strips, composable port families (genomic tracks, lipid bilayers, soil/plant strips, anchor marks), or the role and material color tables.',
     inputSchema: {
       type: 'object',
       properties: {
         section: {
           type: 'string',
-          enum: ['categories', 'tileable', 'port_families', 'mineral_tokens', 'stats'],
+          enum: ['categories', 'tileable', 'port_families', 'color_tokens', 'stats'],
           default: 'categories',
           description: 'Overview section to return.'
         }
@@ -512,9 +512,9 @@ export const TOOL_DEFINITIONS = [
     annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }
   },
   {
-    name: 'validate_mineral_plate_svg',
-    title: 'Validate Mineral Plate SVG & Compute Tonal Outlines',
-    description: 'Validate a custom-drawn SVG against Mineral Plate design rules (XML, forbidden tags, coordinate precision, kebab-case IDs, label tiers, Mineral token audit) OR compute exact B2 tonal outline hexes / A2 Mineral token snaps for arbitrary colors.',
+    name: 'validate_svg',
+    title: 'Validate SVG & Compute Tonal Outlines',
+    description: 'Validate a custom-drawn SVG against SVG Case design rules (XML, forbidden tags, coordinate precision, kebab-case IDs, label tiers, color checks) or compute the tonal outline and closest library color for a given fill.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -522,7 +522,7 @@ export const TOOL_DEFINITIONS = [
           type: 'string',
           enum: ['validate', 'tonal_outline', 'snap_tokens', 'provenance'],
           default: 'validate',
-          description: '"validate" checks an SVG document; "tonal_outline" computes B2 stroke hexes for given fill colors; "snap_tokens" preserves exact tokens and maps other hex colors to role tokens; "provenance" checks an optional meta.provenance array (traced-adapted sources must be CC0, public domain, or CC BY).'
+          description: '"validate" checks an SVG document; "tonal_outline" computes stroke hexes for given fill colors; "snap_tokens" preserves exact tokens and maps other hex colors to role tokens; "provenance" checks an optional meta.provenance array (traced-adapted sources must be CC0, public domain, or CC BY).'
         },
         provenance: {
           type: 'array',
@@ -553,30 +553,30 @@ export const TOOL_DEFINITIONS = [
 
 export const STATIC_RESOURCES = [
   {
-    uri: 'svgcase://guide/mineral-plate-prompt',
-    name: 'mineral-plate-prompt',
-    title: 'Mineral Plate Condensed Drawing Prompt',
-    description: 'Condensed system-prompt specification for drawing custom scientific elements in Mineral Plate style so they harmonize with svgcase icons.',
+    uri: 'svgcase://guide/drawing-prompt',
+    name: 'drawing-prompt',
+    title: 'SVG Case Drawing Prompt',
+    description: 'How to draw an editable scientific illustration for SVG Case.',
     mimeType: 'text/markdown'
   },
   {
-    uri: 'svgcase://guide/mineral-plate-design',
-    name: 'mineral-plate-design',
-    title: 'Mineral Plate Normative Design Specification (DESIGN.md)',
-    description: 'Full normative visual language for svgcase: canvas fill, 4-tone mono, role and material tokens, B2 tonal outlines, detail density, ports, and scientific benchmarks.',
+    uri: 'svgcase://guide/design',
+    name: 'design',
+    title: 'SVG Case Design Guide',
+    description: 'Full normative visual language for SVG Case: canvas fill, 4-tone mono, role and material tokens, tonal outlines, detail density, ports, and scientific benchmarks.',
     mimeType: 'text/markdown'
   },
   {
     uri: 'svgcase://catalog/tokens',
-    name: 'mineral-tokens',
-    title: 'Mineral Plate Role and Material Colors',
-    description: 'Machine-readable JSON of the role and material colors, biological role mapping, and B2 tonal outline formula.',
+    name: 'color-tokens',
+    title: 'SVG Case Colors',
+    description: 'Machine-readable JSON of the role and material colors, biological role mapping, and tonal outline formula.',
     mimeType: 'application/json'
   },
   {
     uri: 'svgcase://catalog/categories',
     name: 'catalog-categories',
-    title: 'svgcase Categories & Statistics',
+    title: 'SVG Case Categories & Statistics',
     description: 'JSON summary of the 9 canonical categories, element counts, tileable strips, and port families.',
     mimeType: 'application/json'
   }
@@ -586,22 +586,22 @@ export const RESOURCE_TEMPLATES = [
   {
     uriTemplate: 'svgcase://icon/{id}/meta',
     name: 'icon-metadata',
-    title: 'svgcase Icon Metadata JSON',
+    title: 'SVG Case Icon Metadata JSON',
     description: 'Per-icon metadata including biology, parts map, palettes, relations, and tiling.',
     mimeType: 'application/json'
   },
   {
     uriTemplate: 'svgcase://icon/{id}/mono.svg',
     name: 'icon-mono-svg',
-    title: 'svgcase Mono SVG Source',
-    description: 'Canonical Mineral Plate Mono 4-tone grayscale SVG.',
+    title: 'SVG Case Mono SVG Source',
+    description: 'Canonical Mono 4-tone grayscale SVG.',
     mimeType: 'image/svg+xml'
   },
   {
     uriTemplate: 'svgcase://icon/{id}/color.svg',
     name: 'icon-color-svg',
-    title: 'svgcase Color SVG Edition',
-    description: 'Publication-colored Mineral Plate SVG (palettes[0]) with tonal outlines.',
+    title: 'SVG Case Color SVG Edition',
+    description: 'Publication-colored SVG (palettes[0]) with tonal outlines.',
     mimeType: 'image/svg+xml'
   }
 ];
@@ -609,8 +609,8 @@ export const RESOURCE_TEMPLATES = [
 export const PROMPT_DEFINITIONS = [
   {
     name: 'compose_scientific_figure',
-    title: 'Compose Scientific Figure Using svgcase',
-    description: 'Workflow prompt for composing a publication-grade scientific figure using svgcase placeholders + deterministic hydration.',
+    title: 'Compose Scientific Figure Using SVG Case',
+    description: 'Workflow prompt for composing a publication-grade scientific figure using SVG Case placeholders + deterministic hydration.',
     arguments: [
       { name: 'topic', description: 'Biological mechanism, pathway, or experimental workflow to illustrate.', required: true },
       { name: 'edition', description: 'Visual edition: "color" (default) or "mono".', required: false },
@@ -618,9 +618,9 @@ export const PROMPT_DEFINITIONS = [
     ]
   },
   {
-    name: 'draw_mineral_plate_element',
-    title: 'Draw New Mineral Plate Element',
-    description: 'Author a new standalone 256x256 svgcase-compliant element following DESIGN.md.',
+    name: 'draw_svgcase_element',
+    title: 'Draw a New SVG Case Element',
+    description: 'Author a new standalone 256x256 element for SVG Case following DESIGN.md.',
     arguments: [
       { name: 'entity', description: 'Biological object, organelle, molecule, or instrument to draw.', required: true },
       { name: 'edition', description: '"mono" (canonical source) or "color".', required: false },
@@ -630,10 +630,10 @@ export const PROMPT_DEFINITIONS = [
   },
   {
     name: 'recolor_icon_for_journal',
-    title: 'Recolor svgcase Icon with Mineral Tokens',
-    description: 'Inspect an existing svgcase icon parts list and produce a Mineral-token-compliant color override.',
+    title: 'Recolor SVG Case Icon with Library Colors',
+    description: 'Inspect an existing SVG Case icon parts list and produce a color override using the library palette.',
     arguments: [
-      { name: 'icon_id', description: 'Target svgcase icon ID (e.g. "chloroplast").', required: true },
+      { name: 'icon_id', description: 'Target SVG Case icon ID (e.g. "chloroplast").', required: true },
       { name: 'journal_theme', description: 'Desired visual mood or contrast emphasis (e.g. "muted green monochrome", "high-contrast stress highlight").', required: false }
     ]
   }
@@ -880,7 +880,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       return 'attachable mark pin; dock stem tip directly onto target site';
     }
     if (id === 'chloroplast' || id === 'nucleus-nuclear-pore') {
-      return 'detailed organelle/cell icon ideal for compact schematic context; if mounting multiple custom transmembrane proteins or dense internal pathways across its boundary, draw a clean custom Mineral Plate compartment contour and embed stripped svgcase proteins along it instead of forcing overlapping stamps';
+      return 'detailed organelle/cell icon ideal for compact schematic context; if mounting multiple custom transmembrane proteins or dense internal pathways across its boundary, draw a clean custom compartment contour and embed stripped SVG Case proteins along it instead of forcing overlapping stamps';
     }
     // An explicit view alone does not identify a rooted plant or a rosette (e.g. a fruiting spur).
     if (mcp?.illustration) return '';
@@ -934,8 +934,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     if (mcp && mcp.relations) {
       const rel = {};
       let hasRel = false;
-      const keys = ['pairsWith', 'attachesTo', 'acceptsMarks', 'docksInto', 'formsComplexes'];
-      if (mcp.illustration) keys.push('matchedViews');
+      const keys = ['pairsWith', 'attachesTo', 'acceptsMarks', 'docksInto', 'formsComplexes', 'matchedViews'];
       for (const rk of keys) {
         if (Array.isArray(mcp.relations[rk]) && mcp.relations[rk].length) {
           rel[rk] = mcp.relations[rk].slice(0, 4);
@@ -1506,7 +1505,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
 
   async function runListOverview(args = {}) {
     const section = args.section || 'categories';
-    if (section === 'mineral_tokens') {
+    if (section === 'color_tokens' || section === 'mineral_tokens') {
       const withOutlines = families => Object.fromEntries(
         Object.entries(families).map(([family, hexes]) => [family, hexes.map((hex, i) => ({
           name: `${family}-${i + 1}`,
@@ -1517,7 +1516,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       );
       return {
         section,
-        paletteName: 'T1 Herbarium',
+        paletteName: 'SVG Case',
         neutralOutline: CORE.NEUTRAL_OUTLINE,
         outlineFormula: 'same hue, s = min(1, s*1.1 + 0.05), l = clamp(l*0.42, 0.10, 0.36)',
         tokens: withOutlines(CORE.MINERAL_TOKENS),
@@ -1631,6 +1630,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
           return toolResult(await runHydrateFigure(args));
         case 'list_catalog_overview':
           return toolResult(await runListOverview(args));
+        case 'validate_svg':
         case 'validate_mineral_plate_svg':
           return toolResult(await runValidate(args));
         default:
@@ -1645,18 +1645,18 @@ export function createSvgcaseMcpServer(loader, options = {}) {
 
   async function readResource(uri) {
     const u = String(uri || '').trim();
-    if (u === 'svgcase://guide/mineral-plate-prompt') {
+    if (u === 'svgcase://guide/drawing-prompt' || u === 'svgcase://guide/mineral-plate-prompt') {
       const text = await loadAsset('getDoc', 'PROMPT.md');
       if (!text) throw Object.assign(new Error(`Resource unavailable: ${u}`), { code: -32002 });
       return { contents: [{ uri: u, mimeType: 'text/markdown', text }] };
     }
-    if (u === 'svgcase://guide/mineral-plate-design') {
+    if (u === 'svgcase://guide/design' || u === 'svgcase://guide/mineral-plate-design') {
       const text = await loadAsset('getDoc', 'DESIGN.md');
       if (!text) throw Object.assign(new Error(`Resource unavailable: ${u}`), { code: -32002 });
       return { contents: [{ uri: u, mimeType: 'text/markdown', text }] };
     }
     if (u === 'svgcase://catalog/tokens') {
-      const data = await runListOverview({ section: 'mineral_tokens' });
+      const data = await runListOverview({ section: 'color_tokens' });
       return { contents: [{ uri: u, mimeType: 'application/json', text: JSON.stringify(data, null, 2) }] };
     }
     if (u === 'svgcase://catalog/categories') {
@@ -1700,7 +1700,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const edition = args.edition === 'mono' ? 'mono' : 'color';
       const layout = args.layout === 'single-column' ? '85mm wide (viewBox="0 0 850 650")' : '180mm wide (viewBox="0 0 1800 1100")';
       return {
-        description: `Compose a Mineral Plate scientific figure on "${topic}" using svgcase elements.`,
+        description: `Compose a scientific figure on "${topic}" using SVG Case elements.`,
         messages: [
           {
             role: 'user',
@@ -1721,7 +1721,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         ]
       };
     }
-    if (name === 'draw_mineral_plate_element') {
+    if (name === 'draw_svgcase_element' || name === 'draw_mineral_plate_element') {
       const entity = args.entity || 'biological element';
       const edition = args.edition === 'color' ? 'color' : 'mono';
       if (args.detail !== undefined && !DETAIL_FILTER.enum.includes(args.detail)) {
@@ -1733,17 +1733,17 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         'Verify the distinguishing scientific structures. Draw an original silhouette with editable groups and test the requested edits. Use flat fills and tonal outlines in color. Avoid gradients, shadows and decorative shine.'
       ].filter(Boolean).join('\n');
       return {
-        description: `Draw a standalone 256x256 Mineral Plate element for "${entity}".`,
+        description: `Draw a standalone 256x256 SVG Case element for "${entity}".`,
         messages: [
           {
             role: 'user',
             content: {
               type: 'text',
               text: [
-                `Draw a single standalone 256x256 svgcase Mineral Plate element depicting: ${entity} (edition: ${edition}).`,
+                `Draw a single standalone 256x256 SVG Case element depicting: ${entity} (edition: ${edition}).`,
                 ...(args.detail ? [`Draw the ${args.detail} version.`] : []),
                 ...(args.brief ? [`Design brief — ${args.brief}`] : []),
-                'Use search_icons and get_icon_details to check for a suitable subject and existing edit IDs. Use validate_mineral_plate_svg for structural checks and inspect the rendered drawing separately.',
+                'Use search_icons and get_icon_details to check for a suitable subject and existing edit IDs. Use validate_svg for structural checks and inspect the rendered drawing separately.',
                 '',
                 promptDoc || fallback
               ].join('\n')
@@ -1756,16 +1756,16 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const iconId = args.icon_id || 'chloroplast';
       const theme = args.journal_theme || 'muted botanical review figure';
       return {
-        description: `Recolor svgcase icon "${iconId}" with Mineral Plate tokens.`,
+        description: `Recolor SVG Case icon "${iconId}" with SVG Case colors.`,
         messages: [
           {
             role: 'user',
             content: {
               type: 'text',
               text: [
-                `Recolor svgcase icon "${iconId}" to fit the theme: ${theme}.`,
+                `Recolor SVG Case icon "${iconId}" to fit the theme: ${theme}.`,
                 `1. Call get_icon_details(ids=["${iconId}"]) to inspect all editable #part IDs and existing palettes.`,
-                '2. Prefer illustration.recolor targets when available. Call list_catalog_overview(section="mineral_tokens") to select role or material colors preserving tone order.',
+                '2. Prefer illustration.recolor targets when available. Call list_catalog_overview(section="color_tokens") to select role or material colors preserving tone order.',
                 `3. Call render_icon_svg(id="${iconId}", edition="color", overrides={...}, css_mode="inline"). Compare the target to its original appearance. If a group matches but stays unchanged, inspect its child colors. Return the customized SVG and palette rationale.`
               ].join('\n')
             }
@@ -1803,7 +1803,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
             },
             serverInfo: {
               name: 'svgcase',
-              title: 'svgcase Scientific Vector Library',
+              title: 'SVG Case Scientific Vector Library',
               version: idxState.version
             },
             instructions: SERVER_INSTRUCTIONS
@@ -1882,7 +1882,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const idxState = await ensureCatalogIndex();
       return {
         name: 'svgcase',
-        title: 'svgcase Scientific Vector Library MCP',
+        title: 'SVG Case Scientific Vector Library MCP',
         version: idxState.version,
         protocolVersions: SUPPORTED_PROTOCOL_VERSIONS,
         transport: 'streamable-http',

@@ -36,9 +36,23 @@ test('bare subjects stay distinct from interactions, slides and tubes', async ()
   }
 });
 
+test('search preserves distinct views and separates them from related organs', async () => {
+  async function find(id) {
+    const { results } = await call('search_icons', { query: id });
+    return results.find(m => m.id === id).relations;
+  }
+  const rosette = await find('arabidopsis-rosette');
+  assert.deepEqual(rosette.matchedViews, ['arabidopsis-vegetative-basic', 'arabidopsis-vegetative-detailed']);
+  assert.ok((await find('petri-dish-top')).matchedViews.includes('petri-dish-side'));
+  assert.ok((await find('silique-cross-section')).pairsWith.includes('rapeseed-silique'));
+  const nodule = await find('root-nodule-section');
+  assert.ok(nodule.pairsWith.includes('soybean-pod'));
+  assert.equal(nodule.matchedViews, undefined);
+});
+
 test('the drawing prompt carries the brief, scientific constraints and canonical source style', async () => {
   const brief = 'Show fine lateral veins at 256 px.';
-  const prompt = await server.getPrompt('draw_mineral_plate_element', { entity: 'broad leaf', detail: 'detailed', brief });
+  const prompt = await server.getPrompt('draw_svgcase_element', { entity: 'broad leaf', detail: 'detailed', brief });
   const text = prompt.messages[0].content.text;
   assert.match(text, /Draw the detailed version/);
   assert.ok(text.includes(brief));
@@ -49,7 +63,7 @@ test('the drawing prompt carries the brief, scientific constraints and canonical
   assert.match(text, /seat before placing/i);
   const sample = await loader.getGraySvg('leaf-blade-basic');
   assert.ok(text.includes(sample.match(/<style>[\s\S]+?<\/style>/)[0]));
-  await assert.rejects(server.getPrompt('draw_mineral_plate_element', { detail: 'complex' }), /detail/);
+  await assert.rejects(server.getPrompt('draw_svgcase_element', { detail: 'complex' }), /detail/);
 });
 
 test('a weak match on the host or color does not supply the wrong organism', async () => {

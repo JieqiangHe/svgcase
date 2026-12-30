@@ -1,4 +1,4 @@
-/* svgcase Mineral Plate validator & token/outline helper (MIT License) */
+/* SVG Case validator & token/outline helper (MIT License) */
 import '../catalog-core.js';
 
 const CORE = globalThis.SVGCASE_CORE;
@@ -94,7 +94,7 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
 
   const vb = CORE.getAttr(root, 'viewBox');
   if (vb !== '0 0 256 256') {
-    warnings.push(`Expected canonical plate viewBox="0 0 256 256", found ${JSON.stringify(vb)} (acceptable only for tiled plates or composite figures)`);
+    warnings.push(`Expected source viewBox="0 0 256 256", found ${JSON.stringify(vb)} (acceptable only for tiles or composite figures)`);
   }
 
   const topGs = CORE.elementChildren(root).filter(c => c.tag.toLowerCase() === 'g');
@@ -115,7 +115,7 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
   CORE.walkElements(root, el => {
     const tag = el.tag.toLowerCase();
     if (FORBIDDEN_TAGS.has(tag)) {
-      errors.push(`Forbidden element <${el.tag}> (Mineral Plate prohibits gradients, filters, clipPath, tspan, bitmaps, scripts, title/desc)`);
+      errors.push(`Forbidden element <${el.tag}> (SVG Case excludes gradients, filters, clipPath, tspan, bitmaps, scripts, title/desc)`);
     }
     const tf = CORE.getAttr(el, 'transform') || '';
     if (/scale\s*\(/i.test(tf)) {
@@ -163,14 +163,14 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
         if (!CORE.MINERAL_TOKEN_SET.has(hx) && !seenNonTokens.has(hx)) {
           seenNonTokens.add(hx);
           const snap = CORE.remapToMineralToken(hx);
-          warnings.push(`Fill ${hx} is not a canonical Mineral token; suggested ${snap.token} (${snap.tokenName}) with tonal outline ${snap.tonalOutline}`);
+          warnings.push(`Fill ${hx} is not in the SVG Case palette. Suggested ${snap.token} (${snap.tokenName}) with tonal outline ${snap.tonalOutline}`);
           tokenSuggestions.push(snap);
         }
       }
       if (detectedEdition === 'color' && low === 'stroke' && (av.toLowerCase() === '#000000' || av.toLowerCase() === '#1a1a1a')) {
         const fillVal = (CORE.getAttr(el, 'fill') || '').toLowerCase();
         if (HEX6_RE.test(fillVal) && fillVal !== '#ffffff' && fillVal !== '#d8d8d8' && fillVal !== '#8f8f8f') {
-          warnings.push(`Element #${CORE.getAttr(el, 'id') || tag} uses dark/black stroke ${av} on colored fill ${fillVal}; Mineral Plate B2 requires tonal outline ${CORE.tonalOutline(fillVal)}`);
+          warnings.push(`Element #${CORE.getAttr(el, 'id') || tag} uses dark/black stroke ${av} on colored fill ${fillVal}; use tonal outline ${CORE.tonalOutline(fillVal)}`);
         }
       }
     }
@@ -191,7 +191,7 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
         if (!CORE.MINERAL_TOKEN_SET.has(hx) && !seenNonTokens.has(hx)) {
           seenNonTokens.add(hx);
           const snap = CORE.remapToMineralToken(hx);
-          warnings.push(`Palette fill ${hx} is not a canonical Mineral token; suggested ${snap.token} (${snap.tokenName})`);
+          warnings.push(`Palette fill ${hx} is not in the SVG Case palette. Suggested ${snap.token} (${snap.tokenName})`);
           tokenSuggestions.push(snap);
         }
       }
@@ -209,11 +209,11 @@ export function validateMineralPlateSvg(svgText, edition = 'auto') {
     if (nums) nonIntCount += nums.filter(n => n.split('.')[1].length > 2).length;
   }
   if (nonIntCount > 0) {
-    errors.push(`Found ${nonIntCount} coordinate value(s) with more than 2 decimal places; Mineral Plate requires integer coordinates (plants, labware, and faithful restorations: at most 2 decimals)`);
+    errors.push(`Found ${nonIntCount} coordinate value(s) with more than 2 decimal places; SVG Case uses integer coordinates (plants, labware, and faithful restorations: at most 2 decimals)`);
   }
 
   if (textCount > 6) {
-    warnings.push(`Found ${textCount} <text> elements; DESIGN.md §9 caps labels at 3 groups per plate (short canonical notation only)`);
+    warnings.push(`Found ${textCount} <text> elements; DESIGN.md §9 caps labels at 3 groups per element (short canonical notation only)`);
   }
 
   return {

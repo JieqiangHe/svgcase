@@ -1,10 +1,14 @@
-# Mineral Plate drawing prompt
+# SVG Case drawing prompt
 
 Use this brief for **one original scientific element**. For an existing drawing, keep its IDs, meaning and editing behavior. Licensed faithful restorations follow the separate preservation rules in DESIGN.md. For a multi-object figure use the composition prompt.
 
 Draw for a research figure at its final size. **Use observed proportions and a selective level of detail.** Aim for a recognizable physical subject with a relaxed silhouette, coherent surfaces and restrained local color. Let weight, growth or construction explain each bend and overlap. A reader should be able to point to the structure that matters. For an abstract relationship use an explicit diagram and reserve the strongest emphasis for the finding.
 
 When revising, separate what to keep from what to change. A reader can prefer the color in one version, the physical construction in another and still reject both overall. Identify the useful property in each. Rebuild a weak shape from its attachments before changing color. Keep a disliked detail only if the science requires it, then reduce its prominence or show it in a separate close-up. Treat a style reference as a guide to qualities such as leaf posture and edge contrast. Invent the contours yourself.
+
+Search the library by subject, synonyms, stage, view and editable parts before drafting. Revise the existing entry when these match. A different name, palette or line treatment alone does not justify another entry. For a replacement, retain the scientific description, useful search terms, citations, part IDs and attachment points. Verify the replacement before retiring redundant files.
+
+For a tissue section, identify the organism, developmental stage and cutting plane. Compare micrographs with a labelled anatomical figure. Follow tissue boundaries, real openings and obscured connections through the section. Keep the drawing editable by tissue. Avoid copying incidental stain patterns or inventing scale.
 
 ## Decide what the drawing must communicate
 
@@ -77,7 +81,7 @@ Group by edit. Keep a whole panicle, tube pair or leaf removable together with i
 
 Use one standalone 256 × 256 SVG with viewBox="0 0 256 256" and one root group named for the object. Keep geometry within [18, 238]. Use native paths and primitives, no bitmap, scale transform, filter or clipping trick. Use closed filled shapes and reserve open strokes for real linear features. For any essential text use editable bold Liberation Sans, Arial, sans-serif and sizes 24, 14 or 12. Omit captions.
 
-For repository work follow AGENTS.md and DESIGN.md §§3–10. Author Mono and English metadata only. Preserve the exact source style block and place id immediately before class. Select role or material tokens by tone. Generate Color and indexes with sync_repo.py. For a standalone color request use the token table from the design guide or list_catalog_overview with section mineral_tokens, with darker tonal outlines. Respect the requested edition and output format.
+For repository work follow AGENTS.md and DESIGN.md §§3–10. Author Mono and English metadata only. Preserve the exact source style block and place id immediately before class. Select role or material tokens by tone. Generate Color and indexes with sync_repo.py. For a standalone color request use the token table from the design guide or list_catalog_overview with section color_tokens, with darker tonal outlines. Respect the requested edition and output format.
 
 Use this style block in Mono. Use the fill classes for surfaces and combine with `ink` for contours. Add `detail` to a fine stroke. An open line takes `fill="none"`. Use integer coordinates, with up to two decimals for plants, plant anatomy and labware.
 

@@ -1,5 +1,5 @@
 /* svgcase shared catalog & MCP core engine (MIT License)
- * Single source of truth for Mineral Plate tokens, color/tonal-outline engine,
+ * Single source of truth for SVG Case color tokens, color/tonal-outline engine,
  * seamless tiling composer, inline-CSS flattener, categories, and tiered EN/ZH search.
  * Isomorphic: runs in Browser, Node.js, EdgeOne Pages Functions, and Cloudflare Workers.
  */
@@ -50,7 +50,7 @@ const REL_LABELS = {
   docksInto: 'Docks into'
 };
 
-// Normative T1 "Herbarium" Mineral tokens (DESIGN.md §5): [tint (-1), light (-2), mid (-3), deep (-4)]
+// Role colors (DESIGN.md §5): [tint (-1), light (-2), mid (-3), deep (-4)]
 const MINERAL_TOKENS = {
   green:   ['#e8f3eb', '#c1dcc9', '#8bbb9a', '#4b8b5e'],
   teal:    ['#e8f2f1', '#c2dbd8', '#8db9b3', '#4d8981'],
@@ -169,7 +169,7 @@ function hslToHex(h, s, l) {
   return '#' + (s === 0 ? ch(l) + ch(l) + ch(l) : ch(v(h + 1 / 3)) + ch(v(h)) + ch(v(h - 1 / 3)));
 }
 
-// Mineral Plate B2 outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36] (mirrors sync_repo.py tonal_outline).
+// SVG Case tonal outline: same hue, s*1.1+0.05, l*0.42 clamped to [0.10, 0.36] (mirrors sync_repo.py tonal_outline).
 function tonalOutline(hex) {
   const r = parseInt(hex.slice(1, 3), 16) / 255;
   const g = parseInt(hex.slice(3, 5), 16) / 255;
@@ -202,7 +202,7 @@ function tonalOutline(hex) {
   return '#' + (s2 === 0 ? ch(l2) + ch(l2) + ch(l2) : ch(v(h + 1 / 3)) + ch(v(h)) + ch(v(h - 1 / 3)));
 }
 
-// A2 mineral remap + snap to nearest T1 Herbarium token (DESIGN.md §5.3).
+// Map legacy colors to the nearest role token (DESIGN.md §5.3).
 const FAMILY_HUE_CENTERS = [
   ['red', 6],
   ['orange', 24],
@@ -463,7 +463,7 @@ function applyPaletteToSvg(graySvgText, fillsOrPalette) {
     if (!strokeHexToCls.has(hx)) strokeHexToCls.set(hx, 's' + (strokeHexToCls.size + 1));
   }
 
-  // Mineral Plate tonal outlines (DESIGN.md §6), mirrored from scripts/sync_repo.py.
+  // SVG Case tonal outlines (DESIGN.md §6), mirrored from scripts/sync_repo.py.
   const inkedFill = new Set();
   let grayInkedLeft = false;
   walkElements(root, d => {
