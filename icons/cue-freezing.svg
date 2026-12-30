@@ -9,34 +9,54 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cue-freezing">
-    <path id="thermometer-glass" class="fill ink detail" d="M45 159L45 40C45 15 81 15 81 40L81 159C81 170 99 172 99 198C99 246 27 246 27 198C27 172 45 170 45 159Z" />
-    <path id="capillary-bore" class="fill" d="M63 33L63 33Q70 33 70 40L70 189Q70 196 63 196L63 196Q56 196 56 189L56 40Q56 33 63 33Z" />
-    <path id="liquid-column" class="fill-deep" d="M57 157Q63 158.8 69 157L69 166C69 179 86 174 86 198C86 229 40 229 40 198C40 174 57 179 57 166Z" />
+    <path id="thermometer-glass" class="fill ink detail" d="M43 157V41C43 19 77 19 77 41V157C77 170 94 171 94 196C94 241.3 26 241.3 26 196C26 171 43 170 43 157Z" />
+    <path id="capillary-bore" class="fill" d="M53 41C53 31.7 67 31.7 67 41L67 170H53Z" />
+    <path id="liquid-column" class="fill-deep" d="M53 159.0Q60 160.0 67 159.0L67 164C67 176 83 175 83 196C83 226.7 37 226.7 37 196C37 175 53 176 53 164Z" />
     <g id="scale-ticks">
-      <path id="tick-1" class="ink detail" fill="none" d="M80 56L92 56" />
-      <path id="tick-2" class="ink detail" fill="none" d="M80 101L92 101" />
-      <path id="tick-0c" class="ink detail" fill="none" d="M80 146L92 146" />
-      <path id="tick-sub1" class="ink detail" fill="none" d="M80 151.5L92 151.5" />
-      <path id="tick-neg4c" class="ink" fill="none" d="M80 157L101 157" />
+      <path id="tick-1" class="ink detail" fill="none" d="M82 49L95 49" />
+      <path id="tick-2" class="ink detail" fill="none" d="M82 99L95 99" />
+      <path id="tick-0c" class="ink detail" fill="none" d="M82 149L95 149" />
+      <path id="tick-sub1" class="ink detail" fill="none" d="M82 154L89 154" />
+      <path id="tick-neg4c" class="ink" fill="none" d="M82 159L102 159" />
+      <path id="tick-scale-1" class="ink detail" fill="none" d="M82 39L89 39" />
+      <path id="tick-scale-3" class="ink detail" fill="none" d="M82 44L89 44" />
+      <path id="tick-scale-7" class="ink detail" fill="none" d="M82 54L89 54" />
+      <path id="tick-scale-9" class="ink detail" fill="none" d="M82 59L89 59" />
+      <path id="tick-scale-11" class="ink detail" fill="none" d="M82 64L89 64" />
+      <path id="tick-scale-13" class="ink detail" fill="none" d="M82 69L89 69" />
+      <path id="tick-scale-15" class="ink detail" fill="none" d="M82 74L95 74" />
+      <path id="tick-scale-17" class="ink detail" fill="none" d="M82 79L89 79" />
+      <path id="tick-scale-19" class="ink detail" fill="none" d="M82 84L89 84" />
+      <path id="tick-scale-21" class="ink detail" fill="none" d="M82 89L89 89" />
+      <path id="tick-scale-23" class="ink detail" fill="none" d="M82 94L89 94" />
+      <path id="tick-scale-27" class="ink detail" fill="none" d="M82 104L89 104" />
+      <path id="tick-scale-29" class="ink detail" fill="none" d="M82 109L89 109" />
+      <path id="tick-scale-31" class="ink detail" fill="none" d="M82 114L89 114" />
+      <path id="tick-scale-33" class="ink detail" fill="none" d="M82 119L89 119" />
+      <path id="tick-scale-35" class="ink detail" fill="none" d="M82 124L95 124" />
+      <path id="tick-scale-37" class="ink detail" fill="none" d="M82 129L89 129" />
+      <path id="tick-scale-39" class="ink detail" fill="none" d="M82 134L89 134" />
+      <path id="tick-scale-41" class="ink detail" fill="none" d="M82 139L89 139" />
+      <path id="tick-scale-43" class="ink detail" fill="none" d="M82 144L89 144" />
     </g>
     <g id="temperature-mark">
-      <path id="frost-badge" class="fill ink detail" d="M132 40L217 40Q227 40 227 50L227 77Q227 87 217 87L132 87Q122 87 122 77L122 50Q122 40 132 40Z" />
+      <path id="frost-badge" class="fill ink detail" d="M132 42L216 42Q227 42 227 53L227 74Q227 85 216 85L132 85Q121 85 121 74L121 53Q121 42 132 42Z" />
       <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">-4°C</text>
     </g>
     <g id="frost-snowflake">
-      <path id="frost-branch-1" class="fill-accent ink detail" d="M170 146L170 113L173 104L176 113L176 146Z" />
-      <path id="frost-arm-1" class="fill-accent" d="M173 124L190 114L188 120L173 131L158 120L156 114Z" />
-      <path id="frost-branch-2" class="fill-accent ink detail" d="M181.9 149.4L210.5 132.9L219.8 131L213.5 138.1L184.9 154.6Z" />
-      <path id="frost-arm-2" class="fill-accent" d="M202.4 141L219.6 150.7L213.4 152L196.4 144.5L198.4 126L202.6 121.3Z" />
-      <path id="frost-branch-3" class="fill-accent ink detail" d="M184.9 161.4L213.5 177.9L219.8 185L210.5 183.1L181.9 166.6Z" />
-      <path id="frost-arm-3" class="fill-accent" d="M202.4 175L202.6 194.7L198.4 190L196.4 171.5L213.4 164L219.6 165.3Z" />
-      <path id="frost-branch-4" class="fill-accent ink detail" d="M176 170L176 203L173 212L170 203L170 170Z" />
-      <path id="frost-arm-4" class="fill-accent" d="M173 192L156 202L158 196L173 185L188 196L190 202Z" />
-      <path id="frost-branch-5" class="fill-accent ink detail" d="M164.1 166.6L135.5 183.1L126.2 185L132.5 177.9L161.1 161.4Z" />
-      <path id="frost-arm-5" class="fill-accent" d="M143.6 175L126.4 165.3L132.6 164L149.6 171.5L147.6 190L143.4 194.7Z" />
-      <path id="frost-branch-6" class="fill-accent ink detail" d="M161.1 154.6L132.5 138.1L126.2 131L135.5 132.9L164.1 149.4Z" />
-      <path id="frost-arm-6" class="fill-accent" d="M143.6 141L143.4 121.3L147.6 126L149.6 144.5L132.6 152L126.4 150.7Z" />
-      <path id="frost-core-hex" class="fill ink detail" d="M187.8 157.7Q188 158 187.8 158.3L180.7 170.6Q180.5 171 180.1 171L165.9 171Q165.5 171 165.3 170.6L158.2 158.3Q158 158 158.2 157.7L165.3 145.4Q165.5 145 165.9 145L180.1 145Q180.5 145 180.7 145.4L187.8 157.7Z" />
+      <path id="frost-branch-1" class="fill-deep" d="M174 128L160 115Q156 113 157 118L174 134L191 118Q192 113 188 115Z" />
+      <path id="frost-arm-1" class="fill-deep" d="M171.8 159L171.8 108Q174 104 176.2 108L176.2 159Z" />
+      <path id="frost-branch-2" class="fill-deep" d="M200.85 143.5L205.11 124.88Q204.84 120.41 201.01 123.78L195.65 146.5L218.01 153.22Q222.84 151.59 219.11 149.12Z" />
+      <path id="frost-arm-2" class="fill-deep" d="M172.9 157.09L217.07 131.59Q221.63 131.5 219.27 135.41L175.1 160.91Z" />
+      <path id="frost-branch-3" class="fill-deep" d="M200.85 174.5L219.11 168.88Q222.84 166.41 218.01 164.78L195.65 171.5L201.01 194.22Q204.84 197.59 205.11 193.12Z" />
+      <path id="frost-arm-3" class="fill-deep" d="M175.1 157.09L219.27 182.59Q221.63 186.5 217.07 186.41L172.9 160.91Z" />
+      <path id="frost-branch-4" class="fill-deep" d="M174 190L188 203Q192 205 191 200L174 184L157 200Q156 205 160 203Z" />
+      <path id="frost-arm-4" class="fill-deep" d="M176.2 159L176.2 210Q174 214 171.8 210L171.8 159Z" />
+      <path id="frost-branch-5" class="fill-deep" d="M147.15 174.5L142.89 193.12Q143.16 197.59 146.99 194.22L152.35 171.5L129.99 164.78Q125.16 166.41 128.89 168.88Z" />
+      <path id="frost-arm-5" class="fill-deep" d="M175.1 160.91L130.93 186.41Q126.37 186.5 128.73 182.59L172.9 157.09Z" />
+      <path id="frost-branch-6" class="fill-deep" d="M147.15 143.5L128.89 149.12Q125.16 151.59 129.99 153.22L152.35 146.5L146.99 123.78Q143.16 120.41 142.89 124.88Z" />
+      <path id="frost-arm-6" class="fill-deep" d="M172.9 160.91L128.73 135.41Q126.37 131.5 130.93 131.59L175.1 157.09Z" />
+      <path id="frost-core-hex" class="fill ink detail" d="M188.7 158.48Q189 159 188.7 159.52L181.8 171.47Q181.5 171.99 180.9 171.99L167.1 171.99Q166.5 171.99 166.2 171.47L159.3 159.52Q159 159 159.3 158.48L166.2 146.53Q166.5 146.01 167.1 146.01L180.9 146.01Q181.5 146.01 181.8 146.53L188.7 158.48Z" />
     </g>
   </g>
 </svg>

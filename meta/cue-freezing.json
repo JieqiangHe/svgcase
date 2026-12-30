@@ -19,7 +19,7 @@
       "thermometer-glass": "Outer glass and bulb.",
       "liquid-column": "Colored liquid indicating the example temperature.",
       "capillary-bore": "Upper capillary.",
-      "scale-ticks": "Illustrative graduations.",
+      "scale-ticks": "Two-degree graduations on a shared illustrative scale. All marks sit outside the glass.",
       "frost-badge": "Temperature in degrees Celsius.",
       "frost-snowflake": "Six-fold ice motif.",
       "temperature-mark": "Optional example treatment temperature."
@@ -33,11 +33,11 @@
       "rationale": "The column and the treatment marker share one color family.",
       "fills": {
         "thermometer-glass": "#f5f9fc",
-        "capillary-bore": "#e5eef5",
-        "liquid-column": "#89a1bd",
+        "capillary-bore": "#e7edf3",
+        "liquid-column": "#7896af",
         "scale-ticks": "#7896af",
         "temperature-mark": "#e7edf3",
-        "frost-snowflake": "#c0cedd",
+        "frost-snowflake": "#7896af",
         "frost-core-hex": "#e7edf3"
       }
     },
@@ -48,10 +48,10 @@
       "fills": {
         "thermometer-glass": "#f5f9fc",
         "capillary-bore": "#e7edf3",
-        "liquid-column": "#9f93b4",
-        "scale-ticks": "#89a1bd",
+        "liquid-column": "#89a1bd",
+        "scale-ticks": "#7896af",
         "temperature-mark": "#ece9f1",
-        "frost-snowflake": "#ccc5d8",
+        "frost-snowflake": "#7896af",
         "frost-core-hex": "#ece9f1"
       }
     }
@@ -89,7 +89,8 @@
     "role": "context",
     "hide": [
       "temperature-mark",
-      "frost-snowflake"
+      "frost-snowflake",
+      "scale-ticks"
     ],
     "recolor": [
       "liquid-column",

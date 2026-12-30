@@ -8,50 +8,55 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c1dcc9 }
-    .c2 { fill:#aecb9d }
-    .c3 { fill:#f7f2e3 }
-    .c4 { fill:#8bbb9a }
-    .c5 { fill:#75a380 }
-    .c6 { fill:#eace89 }
-    .c7 { fill:#e3f6f4 }
-    .c1.ink { stroke:#38764a }
-    .c2.ink { stroke:#44692e }
-    .c3.ink { stroke:#987a1f }
-    .c6.ink { stroke:#8e690e }
+    .c1 { fill:#aecb9d }
+    .c2 { fill:#f7f2e3 }
+    .c3 { fill:#c1dcc9 }
+    .c4 { fill:#75a380 }
+    .c5 { fill:#eace89 }
+    .c6 { fill:#eaf1d7 }
+    .s1 { stroke:#47735b }
+    .c1.ink { stroke:#44692e }
+    .c2.ink { stroke:#987a1f }
+    .c3.ink { stroke:#38764a }
+    .c5.ink { stroke:#8e690e }
   </style>
   <g id="pistil-longitudinal">
-    <path id="receptacle" class="c1 ink detail" d="M89 190Q128 205 168 190C169 211 145 206 143 235L112 235C111 206 88 211 89 190Z" />
-    <path id="carpel-wall" class="c2 ink detail" d="M115 39C117 111 77 102 74 153C71 192 95 211 129 211C165 211 184 192 182 156C178 103 138 113 141 39Z" />
-    <path id="ovary-locule" class="c3 ink detail" d="M128 113C149 114 171 135 170 164C169 186 152 198 128 198C101 198 85 181 86 160C87 137 107 114 128 113Z" />
-    <path id="placenta" class="c2 ink detail" d="M118 114Q127 99 137 114C132 139 132 175 138 198L118 198Q125 162 118 114Z" />
-    <path id="transmitting-tract" class="c4" d="M123 33C124 92 125 102 121 114Q128 110 135 114C130 102 132 57 133 33Z" />
-    <path id="stigma" class="c1 ink detail" d="M109 42C89 41 89 29 100 27Q106 20 115 25Q122 19 129 25Q137 19 145 25Q161 20 164 34Q163 47 140 46Q127 42 109 42Z" />
-    <ellipse id="stigma-papilla-1" class="c1 ink detail" cx="101" cy="27.6" rx="3.5" ry="4" transform="rotate(-18 101 27.6)" />
-    <ellipse id="stigma-papilla-2" class="c1 ink detail" cx="107.7" cy="25.2" rx="3.5" ry="4" transform="rotate(-13 107.7 25.2)" />
-    <ellipse id="stigma-papilla-3" class="c1 ink detail" cx="114.4" cy="25.2" rx="3.5" ry="4" transform="rotate(-8 114.4 25.2)" />
-    <ellipse id="stigma-papilla-4" class="c1 ink detail" cx="121.1" cy="27.5" rx="3.5" ry="4" transform="rotate(-3 121.1 27.5)" />
-    <ellipse id="stigma-papilla-5" class="c1 ink detail" cx="127.8" cy="25.2" rx="3.5" ry="4" transform="rotate(2 127.8 25.2)" />
-    <ellipse id="stigma-papilla-6" class="c1 ink detail" cx="134.5" cy="25.3" rx="3.5" ry="4" transform="rotate(7 134.5 25.3)" />
-    <ellipse id="stigma-papilla-7" class="c1 ink detail" cx="141.2" cy="27.5" rx="3.5" ry="4" transform="rotate(12 141.2 27.5)" />
-    <ellipse id="stigma-papilla-8" class="c1 ink detail" cx="147.9" cy="25.2" rx="3.5" ry="4" transform="rotate(17 147.9 25.2)" />
-    <ellipse id="stigma-papilla-9" class="c1 ink detail" cx="154.6" cy="25.3" rx="3.5" ry="4" transform="rotate(22 154.6 25.3)" />
+    <path id="receptacle" class="c1 ink detail" d="M89 188C103 210 112 205 112 233H144C144 205 153 210 167 188Z" />
+    <path id="carpel-wall" class="c1 ink detail" d="M119 47C120 77 113 84 99 99C81 117 71 134 71 158C71 192 94 209 128 209C162 209 185 192 185 158C185 134 175 117 157 99C143 84 136 77 137 47Q128 41 119 47Z" />
+    <path id="ovary-locule" class="c2 ink detail" d="M128 100C103 100 81 131 81 158C81 185 100 198 128 198C156 198 175 185 175 158C175 131 153 100 128 100Z" />
+    <path id="placenta" class="c3" d="M118 101Q128 99 138 101C133 114 134 131 134 151C134 177 136 192 141 197Q128 199 115 197C120 192 122 177 122 151C122 131 123 114 118 101Z" />
+    <path id="transmitting-tract" class="c3" d="M124 37Q127 79 120 104Q125 105 128 111Q131 105 136 104Q129 79 132 37Z" />
+    <path id="stigma-papilla-1" class="c3 ink detail" d="M101.24 41.36C100.21 37.49 97.81 35.15 97.77 31.99Q98.89 26.09 103.43 30.01C105.36 32.52 104.93 35.84 106.53 39.52Z" />
+    <path id="stigma-papilla-2" class="c3 ink detail" d="M107.22 38.76C106.52 34.81 104.32 32.28 104.54 29.12Q106.16 23.34 110.36 27.63C112.07 30.29 111.36 33.56 112.65 37.36Z" />
+    <path id="stigma-papilla-3" class="c3 ink detail" d="M113.21 36.83C112.84 32.83 110.86 30.13 111.34 27Q113.43 21.37 117.26 26C118.74 28.79 117.77 32 118.73 35.89Z" />
+    <path id="stigma-papilla-4" class="c3 ink detail" d="M119.2 35.57C119.16 31.56 117.42 28.7 118.16 25.63Q120.71 20.19 124.14 25.12C125.39 28.03 124.14 31.14 124.78 35.11Z" />
+    <path id="stigma-papilla-5" class="c3 ink detail" d="M125.2 35C125.5 31 124 28 125 25Q128 19.8 131 25C132 28 130.5 31 130.8 35Z" />
+    <path id="stigma-papilla-6" class="c3 ink detail" d="M131.22 35.11C131.86 31.14 130.61 28.03 131.86 25.12Q135.29 20.19 137.84 25.63C138.58 28.7 136.84 31.56 136.8 35.57Z" />
+    <path id="stigma-papilla-7" class="c3 ink detail" d="M137.27 35.89C138.23 32 137.26 28.79 138.74 26Q142.57 21.37 144.66 27C145.14 30.13 143.16 32.83 142.79 36.83Z" />
+    <path id="stigma-papilla-8" class="c3 ink detail" d="M143.35 37.36C144.64 33.56 143.93 30.29 145.64 27.63Q149.84 23.34 151.46 29.12C151.68 32.28 149.48 34.81 148.78 38.76Z" />
+    <path id="stigma-papilla-9" class="c3 ink detail" d="M149.47 39.52C151.07 35.84 150.64 32.52 152.57 30.01Q157.11 26.09 158.23 31.99C158.19 35.15 155.79 37.49 154.76 41.36Z" />
+    <path id="stigma" class="c4" d="M103 30C112 26 117 28 128 27C139 28 144 26 153 30C169 37 154 46 146 48Q138 50 137 58Q128 55 119 58Q118 50 110 48C102 46 87 37 103 30Z" />
+    <path id="stigma-margin" class="ink detail s1" fill="none" d="M103 30C87 37 102 46 110 48Q119 51 119.1 57M153 30C169 37 154 46 146 48Q137 51 136.9 57" />
     <g id="ovule-attachments">
       <g id="funiculi">
-        <path id="funiculus-1" class="c5" d="M122 128C110 115 102 124 103 137L109 137Q111 126 122 132Z" />
-        <path id="funiculus-2" class="c5" d="M131 126Q148 117 153 137L147 137Q145 127 131 132Z" />
-        <path id="funiculus-3" class="c5" d="M125 153Q107 146 100 166L106 169Q109 153 125 159Z" />
-        <path id="funiculus-4" class="c5" d="M131 153Q149 146 156 167L150 169Q147 153 131 159Z" />
+        <path id="funiculus-1" class="c3" d="M123 107C123 116 107 114 106 127L112 130C113 119 122 126 123 132Z" />
+        <path id="funiculus-2" class="c3" d="M133 107C133 116 149 114 150 127L144 130C143 119 134 126 133 132Z" />
+        <path id="funiculus-3" class="c3" d="M123 138C122 151 105 145 102 162L108 165C109 151 121 161 123 170Z" />
+        <path id="funiculus-4" class="c3" d="M133 138C134 151 151 145 154 162L148 165C147 151 135 161 133 170Z" />
       </g>
       <g id="ovules">
-        <ellipse id="ovule-1" class="c6 ink detail" cx="110" cy="142" rx="9.2" ry="12.4" transform="rotate(28 110 142)" />
-        <ellipse id="ovule-sac-1" class="c7" cx="110" cy="142" rx="5.3" ry="8.4" transform="rotate(28 110 142)" />
-        <ellipse id="ovule-2" class="c6 ink detail" cx="146" cy="142" rx="9.2" ry="12.4" transform="rotate(-28 146 142)" />
-        <ellipse id="ovule-sac-2" class="c7" cx="146" cy="142" rx="5.3" ry="8.4" transform="rotate(-28 146 142)" />
-        <ellipse id="ovule-3" class="c6 ink detail" cx="108" cy="174" rx="9.2" ry="12.4" transform="rotate(-36 108 174)" />
-        <ellipse id="ovule-sac-3" class="c7" cx="108" cy="174" rx="5.3" ry="8.4" transform="rotate(-36 108 174)" />
-        <ellipse id="ovule-4" class="c6 ink detail" cx="148" cy="174" rx="9.2" ry="12.4" transform="rotate(36 148 174)" />
-        <ellipse id="ovule-sac-4" class="c7" cx="148" cy="174" rx="5.3" ry="8.4" transform="rotate(36 148 174)" />
+        <path id="ovule-1" class="c5 ink detail" d="M113.18 125.65C118.06 126.09 118.77 133.63 117.02 139.37C114.39 147.97 109.25 151.63 101.91 149.39C93.64 146.86 91.73 140 93.77 133.31C96.11 125.66 101.83 120.09 107.34 121.77Q111.01 122.89 113.18 125.65Z" />
+        <path id="ovule-nucellus-1" class="c2 ink detail" d="M111.72 130.43C115.51 141 107.67 146.97 103.08 145.56C96.65 143.6 96.53 134.15 101.95 129.53Q108.59 124.24 111.72 130.43Z" />
+        <path id="ovule-sac-1" class="c6" d="M108.09 132.46C111.18 135.49 108.21 141.9 104.25 141.74Q100.87 139.66 102.04 135.83Q104.71 130.38 108.09 132.46Z" />
+        <path id="ovule-2" class="c5 ink detail" d="M142.82 125.65C137.94 126.09 137.23 133.63 138.98 139.37C141.61 147.97 146.75 151.63 154.09 149.39C162.36 146.86 164.27 140 162.23 133.31C159.89 125.66 154.17 120.09 148.66 121.77Q144.99 122.89 142.82 125.65Z" />
+        <path id="ovule-nucellus-2" class="c2 ink detail" d="M144.28 130.43C140.49 141 148.33 146.97 152.92 145.56C159.35 143.6 159.47 134.15 154.05 129.53Q147.41 124.24 144.28 130.43Z" />
+        <path id="ovule-sac-2" class="c6" d="M147.91 132.46C144.82 135.49 147.79 141.9 151.75 141.74Q155.13 139.66 153.96 135.83Q151.29 130.38 147.91 132.46Z" />
+        <path id="ovule-3" class="c5 ink detail" d="M103.98 158.39C108.59 156.21 113.19 162.28 114.64 168.1C116.82 176.83 114.15 182.65 106.39 184.58C97.65 186.76 92.32 181.91 90.63 175.12C88.69 167.35 90.88 159.59 96.7 158.14Q100.58 157.17 103.98 158.39Z" />
+        <path id="ovule-nucellus-3" class="c2 ink detail" d="M105.19 163.24C114.16 170.28 110.27 179.49 105.42 180.7C98.63 182.4 93.54 174.39 95.97 167.6Q99.13 159.6 105.19 163.24Z" />
+        <path id="ovule-sac-3" class="c6" d="M103 166.88C107.37 167.85 108.09 174.88 104.45 176.82Q100.33 176.82 99.36 172.94Q98.88 166.87 103 166.88Z" />
+        <path id="ovule-4" class="c5 ink detail" d="M152.02 158.39C147.41 156.21 142.81 162.28 141.36 168.1C139.18 176.83 141.85 182.65 149.61 184.58C158.35 186.76 163.68 181.91 165.37 175.12C167.31 167.35 165.12 159.59 159.3 158.14Q155.42 157.17 152.02 158.39Z" />
+        <path id="ovule-nucellus-4" class="c2 ink detail" d="M150.81 163.24C141.84 170.28 145.73 179.49 150.58 180.7C157.37 182.4 162.46 174.39 160.03 167.6Q156.87 159.6 150.81 163.24Z" />
+        <path id="ovule-sac-4" class="c6" d="M153 166.88C148.63 167.85 147.91 174.88 151.55 176.82Q155.67 176.82 156.64 172.94Q157.12 166.87 153 166.88Z" />
       </g>
     </g>
   </g>

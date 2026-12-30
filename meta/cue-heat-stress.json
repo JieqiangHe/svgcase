@@ -24,7 +24,7 @@
       "thermometer-glass": "Glass thermometer stem and bulb matching `cue-chilling` and `cue-freezing`.",
       "liquid-column": "High-temperature crimson liquid column rising to the 42°C mark.",
       "capillary-bore": "Upper empty capillary bore.",
-      "scale-ticks": "Thermometer graduation marks with emphasized 42°C line.",
+      "scale-ticks": "Two-degree graduations on a shared illustrative scale. All marks sit outside the glass.",
       "tick-42c": "Example temperature mark for the heat exposure.",
       "tick-1": "Upper graduation tick.",
       "tick-2": "Mid-upper tick.",
@@ -50,11 +50,12 @@
       "rationale": "The column and the treatment marker share one color family.",
       "fills": {
         "thermometer-glass": "#f5f9fc",
-        "capillary-bore": "#e5eef5",
-        "liquid-column": "#ce6458",
+        "capillary-bore": "#e7edf3",
+        "liquid-column": "#c8867e",
         "scale-ticks": "#7896af",
         "temperature-mark": "#f6d6b4",
-        "heat-waves": "#ce6458"
+        "heat-waves": "#c8867e",
+        "tick-42c": "#c8867e"
       }
     }
   ],
@@ -91,7 +92,8 @@
     "role": "context",
     "hide": [
       "temperature-mark",
-      "heat-waves"
+      "heat-waves",
+      "scale-ticks"
     ],
     "recolor": [
       "liquid-column",

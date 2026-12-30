@@ -10,40 +10,43 @@
     "high-light photoinhibition",
     "ultraviolet stress",
     "working model",
-    "model archetype"
+    "model archetype",
+    "ROS response",
+    "reactive oxygen species"
   ],
   "description": {
-    "biology": "Ultraviolet radiation reaches a leaf surface. Violet waves indicate incident UV and the small mark represents possible localized injury under excessive exposure.",
+    "biology": "Incident UV-B reaches the leaf surface. Excess UV-B can increase reactive oxygen species (ROS), depending on dose, acclimation and antioxidant capacity.",
     "parts": {
       "epidermal-strip": "Leaf surface beneath the incident radiation.",
       "cell-boundaries": "Anticlinal epidermal walls.",
       "solar-disc": "Solar source of UV-B photons.",
       "solar-core": "Photosphere.",
-      "corona-ray-1": "Solar corona.",
-      "corona-ray-2": "Solar corona.",
-      "corona-ray-3": "Solar corona.",
-      "corona-ray-4": "Solar corona.",
-      "corona-ray-5": "Solar corona.",
-      "corona-ray-6": "Solar corona.",
+      "corona-ray-1": "Ray of the illumination symbol.",
+      "corona-ray-2": "Ray of the illumination symbol.",
+      "corona-ray-3": "Ray of the illumination symbol.",
+      "corona-ray-4": "Ray of the illumination symbol.",
+      "corona-ray-5": "Ray of the illumination symbol.",
+      "corona-ray-6": "Ray of the illumination symbol.",
       "uv-ray-1": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-1": "Photon propagation direction.",
       "uv-ray-2": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-2": "Photon propagation direction.",
       "uv-ray-3": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-3": "Photon propagation direction.",
-      "lesion-spark": "Local photodamage."
+      "lesion-spark": "Optional reactive oxygen species (ROS) response label. Its placement does not identify a production site.",
+      "uv-band": "Incident UV-B exposure."
     },
-    "scope": "A radiation cue. UV responses range from photomorphogenesis to damage and depend on spectrum and dose."
+    "scope": "Hide the ROS label to show exposure alone. The label illustrates one possible response and does not establish damage, concentration or a specific ROS species."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Violet incident waves and a warm injury marker separate exposure from response.",
+      "rationale": "Parallel violet arrows identify incident UV-B. A separate red label identifies the example response.",
       "fills": {
         "epidermal-strip": "#aecb9d",
-        "cuticle": "#b9cc96",
-        "cell-boundaries": "#75a380",
+        "cuticle": "#89aa70",
+        "cell-boundaries": "#47735b",
         "solar-disc": "#eace89",
         "solar-core": "#faf0d3",
         "corona-ray-1": "#c29b51",
@@ -58,7 +61,8 @@
         "uv-tip-2": "#9f93b4",
         "uv-ray-3": "#9f93b4",
         "uv-tip-3": "#9f93b4",
-        "lesion-spark": "#e39978"
+        "lesion-spark": "#98473e",
+        "uv-band": "#655681"
       }
     },
     {
@@ -66,9 +70,9 @@
       "name": "Comparison",
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "epidermal-strip": "#c1dcc9",
-        "cuticle": "#b9cc96",
-        "cell-boundaries": "#8bbb9a",
+        "epidermal-strip": "#aecb9d",
+        "cuticle": "#89aa70",
+        "cell-boundaries": "#47735b",
         "solar-disc": "#eace89",
         "solar-core": "#faf0d3",
         "corona-ray-1": "#c29b51",
@@ -77,13 +81,14 @@
         "corona-ray-4": "#c29b51",
         "corona-ray-5": "#c29b51",
         "corona-ray-6": "#c29b51",
-        "uv-ray-1": "#89a1bd",
-        "uv-tip-1": "#89a1bd",
-        "uv-ray-2": "#89a1bd",
-        "uv-tip-2": "#89a1bd",
-        "uv-ray-3": "#89a1bd",
-        "uv-tip-3": "#89a1bd",
-        "lesion-spark": "#e2bfbb"
+        "uv-ray-1": "#9f93b4",
+        "uv-tip-1": "#9f93b4",
+        "uv-ray-2": "#9f93b4",
+        "uv-tip-2": "#9f93b4",
+        "uv-ray-3": "#9f93b4",
+        "uv-tip-3": "#9f93b4",
+        "lesion-spark": "#98623e",
+        "uv-band": "#655681"
       }
     }
   ],
@@ -98,6 +103,14 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "UV-B perception and responses"
+    },
+    {
+      "title": "The Role of Reactive Oxygen Species in Plant Response to Radiation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968129/",
+      "rightsHolder": "Tan et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "UV exposure and oxidative responses in plants."
     }
   ],
   "illustration": {
@@ -106,7 +119,8 @@
     "view": "side-profile",
     "role": "context",
     "hide": [
-      "lesion-spark"
+      "lesion-spark",
+      "uv-band"
     ],
     "recolor": [
       "epidermal-strip",

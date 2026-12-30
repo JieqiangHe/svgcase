@@ -24,16 +24,18 @@
       "germ-tube": "Germ tube leading to the appressorium.",
       "conidium": "Fusiform three-celled fungal spore.",
       "conidium-septa": "Two internal septa in a three-celled conidium.",
-      "penetration-peg": "Penetration peg entering the leaf.",
+      "penetration-peg": "Fine projection at the basal pore, shown at entry into the outer epidermis.",
       "appressorium": "Appressorium over the host cuticle.",
-      "infection-pore": "Basal appressorial pore at the origin of the penetration peg.",
-      "elicitor-1": "Released microbial elicitor.",
-      "elicitor-2": "Released microbial elicitor.",
-      "elicitor-3": "Released microbial elicitor.",
-      "elicitor-4": "Released microbial elicitor.",
-      "released-signals": "Elicitor symbols near the epidermal surface."
+      "infection-pore": "Narrow basal opening aligned with the cuticle breach.",
+      "elicitor-1": "Example signal near the point of contact.",
+      "elicitor-2": "Example signal near the point of contact.",
+      "elicitor-3": "Example signal near the point of contact.",
+      "elicitor-4": "Example signal near the point of contact.",
+      "released-signals": "Optional illustrative elicitor marks around the contact site.",
+      "host-cytoplasm": "Local host cytoplasm around the breach in the outer wall.",
+      "appressorium-lumen": "Interior of the appressorium."
     },
-    "scope": "Conceptual view of one surface contact. Small marks denote elicitor signals. Their number and positions are illustrative."
+    "scope": "Conceptual early contact and localized entry at one epidermal cell. The optional signal layer does not define a molecule or release rate. Subsequent invasive growth is omitted."
   },
   "palettes": [
     {
@@ -41,18 +43,23 @@
       "name": "Default",
       "rationale": "Violet fungal structures contrast with the cuticle and green host cells.",
       "fills": {
-        "host-epidermis": "#eaf1d7",
-        "pavement-cell-1": "#e8efd4",
-        "pavement-cell-2": "#e8efd4",
-        "pavement-cell-3": "#e8efd4",
-        "cuticle": "#eace89",
-        "germ-tube": "#b6cbdc",
+        "host-epidermis": "#aecb9d",
+        "pavement-cell-1": "#e8f3eb",
+        "pavement-cell-2": "#e8f3eb",
+        "pavement-cell-3": "#e8f3eb",
+        "cuticle": "#e7dab6",
+        "germ-tube": "#ccc5d8",
         "conidium": "#ccc5d8",
-        "conidium-septa": "#9f93b4",
+        "conidium-septa": "#655681",
         "penetration-peg": "#9f93b4",
         "appressorium": "#9f93b4",
         "infection-pore": "#ece9f1",
-        "released-signals": "#ce6458"
+        "released-signals": "#c8867e",
+        "cell-vacuole-1": "#e3f6f4",
+        "cell-vacuole-2": "#e3f6f4",
+        "cell-vacuole-3": "#e3f6f4",
+        "appressorium-lumen": "#ccc5d8",
+        "host-cytoplasm": "#c1dcc9"
       }
     },
     {
@@ -60,18 +67,23 @@
       "name": "Comparison",
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "host-epidermis": "#eaf1d7",
+        "host-epidermis": "#aecb9d",
         "pavement-cell-1": "#e8f3eb",
         "pavement-cell-2": "#e8f3eb",
         "pavement-cell-3": "#e8f3eb",
-        "cuticle": "#eace89",
-        "germ-tube": "#e39978",
-        "conidium": "#d4c2a3",
-        "conidium-septa": "#a0825d",
-        "penetration-peg": "#a0825d",
-        "appressorium": "#a0825d",
-        "infection-pore": "#efe6d6",
-        "released-signals": "#ce6458"
+        "cuticle": "#e7dab6",
+        "germ-tube": "#b6cbdc",
+        "conidium": "#ccc5d8",
+        "conidium-septa": "#655681",
+        "penetration-peg": "#9f93b4",
+        "appressorium": "#9f93b4",
+        "infection-pore": "#ece9f1",
+        "released-signals": "#c8867e",
+        "cell-vacuole-1": "#e3f6f4",
+        "cell-vacuole-2": "#e3f6f4",
+        "cell-vacuole-3": "#e3f6f4",
+        "appressorium-lumen": "#ccc5d8",
+        "host-cytoplasm": "#c1dcc9"
       }
     }
   ],
@@ -86,6 +98,14 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Appressorial penetration of leaf surfaces"
+    },
+    {
+      "title": "Plant pathology lecture, fungal entry into host tissue",
+      "url": "https://science.umd.edu/classroom/BSCI411/Liu/lecture%2018-19.pdf",
+      "rightsHolder": "University of Maryland",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 21.6, relation of appressorium, cuticle and epidermal wall."
     }
   ],
   "illustration": {

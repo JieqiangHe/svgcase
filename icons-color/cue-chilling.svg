@@ -9,7 +9,7 @@
     .detail { stroke-width:1 }
 
     .c1 { fill:#f5f9fc }
-    .c2 { fill:#e5eef5 }
+    .c2 { fill:#e7edf3 }
     .c3 { fill:#55bcae }
     .c4 { fill:#e3f6f4 }
     .s1 { stroke:#7896af }
@@ -18,25 +18,44 @@
     .c4.ink { stroke:#239488 }
   </style>
   <g id="cue-chilling">
-    <path id="thermometer-glass" class="c1 ink detail" d="M45 159L45 40C45 15 81 15 81 40L81 159C81 170 99 172 99 198C99 246 27 246 27 198C27 172 45 170 45 159Z" />
-    <path id="capillary-bore" class="c2" d="M63 33L63 33Q70 33 70 40L70 189Q70 196 63 196L63 196Q56 196 56 189L56 40Q56 33 63 33Z" />
-    <path id="liquid-column" class="c3" d="M57 135Q63 136.8 69 135L69 166C69 179 86 174 86 198C86 229 40 229 40 198C40 174 57 179 57 166Z" />
+    <path id="thermometer-glass" class="c1 ink detail" d="M43 157V41C43 19 77 19 77 41V157C77 170 94 171 94 196C94 241.3 26 241.3 26 196C26 171 43 170 43 157Z" />
+    <path id="capillary-bore" class="c2" d="M53 41C53 31.7 67 31.7 67 41L67 170H53Z" />
+    <path id="liquid-column" class="c3" d="M53 139.0Q60 140.0 67 139.0L67 164C67 176 83 175 83 196C83 226.7 37 226.7 37 196C37 175 53 176 53 164Z" />
     <g id="scale-ticks">
-      <path id="tick-1" class="ink detail s1" fill="none" d="M80 45L92 45" />
-      <path id="tick-2" class="ink detail s1" fill="none" d="M80 75L92 75" />
-      <path id="tick-3" class="ink detail s1" fill="none" d="M80 105L92 105" />
-      <path id="tick-4c" class="ink s1" fill="none" d="M80 135L101 135" />
-      <path id="tick-0c" class="ink detail s1" fill="none" d="M80 146L92 146" />
-      <path id="tick-sub" class="ink detail s1" fill="none" d="M80 157L92 157" />
+      <path id="tick-1" class="ink detail s1" fill="none" d="M82 49L95 49" />
+      <path id="tick-2" class="ink detail s1" fill="none" d="M82 89L89 89" />
+      <path id="tick-3" class="ink detail s1" fill="none" d="M82 119L89 119" />
+      <path id="tick-4c" class="ink s2" fill="none" d="M82 139L102 139" />
+      <path id="tick-0c" class="ink detail s1" fill="none" d="M82 149L95 149" />
+      <path id="tick-sub" class="ink detail s1" fill="none" d="M82 159L89 159" />
+      <path id="tick-scale-1" class="ink detail s1" fill="none" d="M82 39L89 39" />
+      <path id="tick-scale-3" class="ink detail s1" fill="none" d="M82 44L89 44" />
+      <path id="tick-scale-7" class="ink detail s1" fill="none" d="M82 54L89 54" />
+      <path id="tick-scale-9" class="ink detail s1" fill="none" d="M82 59L89 59" />
+      <path id="tick-scale-11" class="ink detail s1" fill="none" d="M82 64L89 64" />
+      <path id="tick-scale-13" class="ink detail s1" fill="none" d="M82 69L89 69" />
+      <path id="tick-scale-15" class="ink detail s1" fill="none" d="M82 74L95 74" />
+      <path id="tick-scale-17" class="ink detail s1" fill="none" d="M82 79L89 79" />
+      <path id="tick-scale-19" class="ink detail s1" fill="none" d="M82 84L89 84" />
+      <path id="tick-scale-23" class="ink detail s1" fill="none" d="M82 94L89 94" />
+      <path id="tick-scale-25" class="ink detail s1" fill="none" d="M82 99L95 99" />
+      <path id="tick-scale-27" class="ink detail s1" fill="none" d="M82 104L89 104" />
+      <path id="tick-scale-29" class="ink detail s1" fill="none" d="M82 109L89 109" />
+      <path id="tick-scale-31" class="ink detail s1" fill="none" d="M82 114L89 114" />
+      <path id="tick-scale-35" class="ink detail s1" fill="none" d="M82 124L95 124" />
+      <path id="tick-scale-37" class="ink detail s1" fill="none" d="M82 129L89 129" />
+      <path id="tick-scale-39" class="ink detail s1" fill="none" d="M82 134L89 134" />
+      <path id="tick-scale-43" class="ink detail s1" fill="none" d="M82 144L89 144" />
+      <path id="tick-scale-47" class="ink detail s1" fill="none" d="M82 154L89 154" />
     </g>
     <g id="temperature-mark">
-      <path id="temp-badge" class="c4 ink detail" d="M132 40L217 40Q227 40 227 50L227 77Q227 87 217 87L132 87Q122 87 122 77L122 50Q122 40 132 40Z" />
+      <path id="temp-badge" class="c4 ink detail" d="M132 42L216 42Q227 42 227 53L227 74Q227 85 216 85L132 85Q121 85 121 74L121 53Q121 42 132 42Z" />
       <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">4°C</text>
     </g>
     <g id="cold-breeze">
-      <path id="breeze-1" class="ink s2" fill="none" d="M114 129C149 120 211 143 211 117C211 105 196 103 193 116" />
-      <path id="breeze-2" class="ink s2" fill="none" d="M127 149C144 145 184 151 209 147Q226 145 233 137" />
-      <path id="breeze-3" class="ink s2" fill="none" d="M117 169C154 164 205 164 205 188Q204 204 188 199Q181 196 183 188" />
+      <path id="breeze-1" class="ink s2" fill="none" d="M119 133H190C206 133 206 111 192 111Q183 111 183 120" />
+      <path id="breeze-2" class="ink s2" fill="none" d="M134 150H208Q221 150 223 139" />
+      <path id="breeze-3" class="ink s2" fill="none" d="M119 167H183C201 167 201 190 186 190Q176 190 176 180" />
     </g>
   </g>
 </svg>

@@ -81,6 +81,51 @@ test('plant sections keep tissue edits when retrieved by their Chinese names', a
   assert.equal(c4.results[0]?.id, 'leaf-cross-section-c4');
 });
 
+test('a graft joint can be extracted and each partner recolored without its growth extensions', async () => {
+  for (const id of ['graft-cleft', 'graft-splice', 'graft-union-wrapped']) {
+    const args = { id, edition: 'color', fit: 'bbox', css_mode: 'inline',
+      hide_parts: ['shoot-extension', 'stock-extension', 'roots'],
+      overrides: { 'scion-stem': '#ac824b', 'rootstock-stem': '#385c70' } };
+    const joint = await call('render_icon_svg', args);
+    assert.doesNotMatch(joint.svg, /id="(?:root-axis|shoot-neck|stock-neck|scion-leaf-lower|rootstock-basal-leaf)"/);
+    assert.match(joint.svg, /#ac824b/);
+    assert.match(joint.svg, /#385c70/);
+    assert.ok(joint.height < 100 && joint.height > 60, id);
+    if (id === 'graft-union-wrapped') {
+      assert.match(joint.svg, /id="tape-band-1"/);
+      const bare = await call('render_icon_svg', { ...args, hide_parts: [...args.hide_parts, 'graft-tape-wrap'] });
+      assert.doesNotMatch(bare.svg, /id="tape-/);
+      assert.match(bare.svg, /id="wrapped-wedge"/);
+    }
+  }
+});
+
+test('stress cues retain an editable exposure independently of response or ion labels', async () => {
+  const uv = await call('render_icon_svg', { id: 'cue-uv-radiation', hide_parts: ['lesion-spark'] });
+  assert.match(uv.svg, />UV-B</);
+  assert.doesNotMatch(uv.svg, />ROS</);
+  for (const id of ['cue-heavy-metal', 'cue-salt-nacl']) {
+    const hide_parts = id === 'cue-heavy-metal' ? ['exposure-ions'] : ['ion-sodium', 'ion-chloride'];
+    const body = await call('render_icon_svg', { id, hide_parts });
+    assert.doesNotMatch(body.svg, /<text\b/);
+    assert.match(body.svg, /id="(?:main-prism|halite-cube-front)"/);
+  }
+});
+
+test('temperature ticks clear the capillary and the highlighted graduation meets the liquid level', async () => {
+  for (const [id, mark] of [['cue-chilling', 'tick-4c'], ['cue-freezing', 'tick-neg4c'], ['cue-heat-stress', 'tick-42c']]) {
+    const svg = await loader.getGraySvg(id);
+    const column = Number(svg.match(/id="liquid-column"[^>]*d="M[\d.]+ ([\d.]+)/)[1]);
+    const ticks = Array.from(svg.matchAll(/id="(tick-[^"]+)"[^>]*d="M([\d.]+) ([\d.]+)L([\d.]+) ([\d.]+)"/g));
+    assert.equal(ticks.length, 25);
+    for (const [, key, x, y, end, y2] of ticks) {
+      assert.ok(Number(x) > 77 && Number(end) > Number(x), key);
+      assert.equal(y, y2);
+    }
+    assert.equal(Number(ticks.find(([, key]) => key === mark)[3]), column);
+  }
+});
+
 test('the drawing prompt carries the brief, scientific constraints and canonical source style', async () => {
   const brief = 'Show fine lateral veins at 256 px.';
   const prompt = await server.getPrompt('draw_svgcase_element', { entity: 'broad leaf', detail: 'detailed', brief });

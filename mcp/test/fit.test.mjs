@@ -78,13 +78,13 @@ test('removing groups and stubs changes bounds, while zero-height strokes retain
 test('compact tiling respects the tile axis, local hiding and label replacements', async () => {
   const args = { id: 'soil-saline', fit: 'bbox', tiles: 3 };
   const row = await render(args);
-  assert.deepEqual(row.bbox, [20, 68, 668, 216]);
+  assert.deepEqual(row.bbox, [20, 76, 668, 216]);
   const partial = await render({ ...args, hide_parts: ['soil-saline-t1'] });
-  assert.deepEqual(partial.bbox, [236, 68, 668, 216]);
+  assert.deepEqual(partial.bbox, [236, 76, 668, 216]);
   assert.match(partial.svg, /translate\(216 0\)/);
   const label = 'WWWWWWWWWWWWWWWWWWWWWW';
   const named = await render({ ...args, text_overrides: { 'label-pore-na-t3': label } });
-  assert.ok(named.bbox[2] >= 432 + 104 + label.length * 15 / 2);
+  assert.ok(named.bbox[2] >= 432 + 156 + label.length * 14 / 2);
   // The bundled library uses horizontal repeats. Exercise the other supported
   // axis with the same measured geometry and a local index entry.
   const info = (await loader.getMcpIndex()).icons.find(ic => ic.id === args.id);
@@ -92,7 +92,7 @@ test('compact tiling respects the tile axis, local hiding and label replacements
     icons: [{ ...info, tiling: { ...info.tiling, axis: 'y' } }]
   }) });
   const column = await render({ ...args, edition: 'mono' }, vertical);
-  assert.deepEqual(column.bbox, [20, 68, 236, 648]);
+  assert.deepEqual(column.bbox, [20, 76, 236, 648]);
   assert.match(column.svg, /translate\(0 432\)/);
 });
 

@@ -8,53 +8,56 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d4c2a3 }
+    .c1 { fill:#e7dab6 }
     .c2 { fill:#faf0d3 }
-    .c3 { fill:#a0825d }
+    .c3 { fill:#d4c2a3 }
+    .c4 { fill:#a0825d }
     .s1 { stroke:#a0825d }
-    .c2.ink { stroke:#b18507 }
+    .s2 { stroke:#6e5638 }
   </style>
   <g id="soil-drought-cracked">
-    <path id="parched-matrix" class="c1" d="M20 84C40 84 52 88 69 80L81 81C99 90 133 89 155 79L165 82C184 89 210 84 236 84L236 216L20 216Z" />
+    <path id="parched-matrix" class="c1" d="M20 84C34 84 45 85 60 78L72 81C89 88 128 86 149 77L161 79C184 87 210 84 236 84L236 216L20 216Z" />
     <g id="curled-crust-plates">
-      <path id="crust-plate-left" class="c2" d="M20 84C40 84 52 88 69 80L66 96C52 98 43 94 20 94Z" />
-      <path id="crust-seam-left" class="ink detail s1" fill="none" d="M20 94C43 94 52 98 66 96L69 80" />
-      <path id="crust-plate-mid" class="c2 ink detail" d="M81 81C99 90 133 89 155 79L152 94Q120 105 84 95Z" />
-      <path id="crust-plate-right" class="c2" d="M165 82C184 89 210 84 236 84L236 94C198 94 188 98 168 95Z" />
-      <path id="crust-seam-right" class="ink detail s1" fill="none" d="M165 82L168 95C188 98 198 94 236 94" />
+      <path id="crust-plate-left" class="c2" d="M20 84C34 84 45 85 60 78L58 92Q44 96 20 94Z" />
+      <path id="crust-seam-left" class="ink detail s1" fill="none" d="M20 94Q44 96 58 92" />
+      <path id="crust-plate-mid" class="c2" d="M72 81C89 88 128 86 149 77L145 94Q100 103 75 94Z" />
+      <path id="crust-plate-right" class="c2" d="M161 79C184 87 210 84 236 84L236 94Q193 96 165 92Z" />
+      <path id="crust-seam-right" class="ink detail s1" fill="none" d="M165 92Q193 96 236 94" />
+      <path id="crust-seam-central" class="ink detail s1" fill="none" d="M75 94Q100 103 145 94" />
+      <path id="parched-subsoil" class="c3" d="M20 200C45 200 79 210 103 209C139 208 150 203 183 204C198 204 211 200 236 200L236 216H20Z" />
     </g>
     <g id="dry-fractures">
-      <path id="fracture-wrap-l1" class="ink detail s1" fill="none" d="M20 142L38 142L54 133L72 139" />
-      <path id="fracture-wrap-r1" class="ink detail s1" fill="none" d="M161 131L184 138L201 135L218 142L236 142" />
-      <path id="fracture-wrap-l2" class="ink detail s1" fill="none" d="M20 178Q40 178 76 186" />
-      <path id="fracture-wrap-r2" class="ink detail s1" fill="none" d="M157 176Q200 178 236 178" />
-      <path id="fracture-mid-1" class="ink detail s1" fill="none" d="M71 141L96 146L103 140L132 134L159 139" />
-      <path id="fracture-mid-2" class="ink detail s1" fill="none" d="M74 186L94 180L121 184L129 177L153 176" />
-      <path id="fracture-vert-1" class="ink detail s1" fill="none" d="M32 96Q40 116 34 141" />
-      <path id="fracture-vert-2" class="ink detail s1" fill="none" d="M209 98L202 141" />
+      <path id="fracture-wrap-l1" class="ink detail s1" fill="none" d="M20 106H36L61 120" />
+      <path id="fracture-wrap-r1" class="ink detail s1" fill="none" d="M236 106H212L196 100L159 104" />
+      <path id="fracture-wrap-l2" class="ink detail s1" fill="none" d="M20 172H39L62 161" />
+      <path id="fracture-wrap-r2" class="ink detail s1" fill="none" d="M236 172H207L191 182L156 176" />
+      <path id="fracture-mid-1" class="ink detail s1" fill="none" d="M69 110L104 115L123 109L151 115" />
+      <path id="fracture-mid-2" class="ink detail s1" fill="none" d="M108 170L121 164L151 156" />
+      <path id="fracture-vert-1" class="ink detail s1" fill="none" d="M104 115L100 133L91 151" />
+      <path id="fracture-vert-2" class="ink detail s1" fill="none" d="M191 182L181 159L186 127" />
     </g>
     <g id="desiccation-fissures">
-      <path id="fissure-1" class="c3" d="M69 80L81 81L74 112L80 141L67 166L76 200L61 166L71 141L65 112Z" />
-      <path id="fissure-2" class="c3" d="M155 79L165 82L169 124L154 151L160 181L140 207L152 179L145 149L157 122Z" />
-      <path id="fissure-3" class="c3" d="M72 132Q59 148 44 159L72 140Z" />
-      <path id="fissure-4" class="c3" d="M162 113L188 155L164 129Z" />
-      <path id="fissure-5" class="c3" d="M65 162L100 191L68 171Z" />
+      <path id="fissure-1" class="c4" d="M60 78L72 81L73 108L65 121L73 143L64 159L66 182L60 202L62 180L59 158L67 142L58 120L65 106Z" />
+      <path id="fissure-2" class="c4" d="M149 77L161 79L165 97L156 116L164 140L154 156L159 178L151 201L154 179L149 154L157 140L149 117L157 98Z" />
+      <path id="fissure-3" class="c4" d="M66 122L44 127L30 140L43 124L64 118Z" />
+      <path id="fissure-4" class="c4" d="M69 142L93 151L108 170L91 153L69 146Z" />
+      <path id="fissure-5" class="c4" d="M160 138L184 124L201 127L216 116L202 129L184 128L160 142Z" />
     </g>
     <g id="mineral-inclusions">
-      <ellipse id="mineral-1" class="c3" cx="45" cy="116" rx="3.2" ry="2" />
-      <ellipse id="mineral-2" class="c3" cx="46" cy="124" rx="2" ry="1.3" transform="rotate(26 46 124)" />
-      <ellipse id="mineral-3" class="c3" cx="113" cy="110" rx="3" ry="1.9" transform="rotate(52 113 110)" />
-      <ellipse id="mineral-4" class="c3" cx="88" cy="118" rx="2" ry="1.3" transform="rotate(78 88 118)" />
-      <ellipse id="mineral-5" class="c3" cx="136" cy="159" rx="2.7" ry="1.7" transform="rotate(-76 136 159)" />
-      <ellipse id="mineral-6" class="c3" cx="190" cy="124" rx="3.2" ry="2" transform="rotate(-50 190 124)" />
-      <ellipse id="mineral-7" class="c3" cx="197" cy="129" rx="1.8" ry="1.1" transform="rotate(-24 197 129)" />
-      <ellipse id="mineral-8" class="c3" cx="41" cy="192" rx="2.3" ry="1.4" transform="rotate(2 41 192)" />
-      <ellipse id="mineral-9" class="c3" cx="184" cy="192" rx="2.6" ry="1.6" transform="rotate(28 184 192)" />
-      <ellipse id="mineral-10" class="c3" cx="102" cy="206" rx="2.7" ry="1.7" transform="rotate(54 102 206)" />
-      <ellipse id="mineral-11" class="c3" cx="109" cy="208" rx="1.6" ry="1" transform="rotate(80 109 208)" />
-      <ellipse id="mineral-12" class="c3" cx="224" cy="169" rx="2" ry="1.3" transform="rotate(-74 224 169)" />
+      <path id="mineral-1" class="c4" d="M38.96 114.53C39.14 115.62 37.95 116.72 36.31 116.98C34.68 117.23 33.21 116.56 33.04 115.47C32.86 114.38 34.05 113.28 35.69 113.02C37.32 112.77 38.79 113.44 38.96 114.53Z" />
+      <path id="mineral-2" class="c4" d="M54 155C54 155.55 52.21 156 50 156C47.79 156 46 155.55 46 155C46 154.45 47.79 154 50 154C52.21 154 54 154.45 54 155Z" />
+      <path id="mineral-3" class="c4" d="M96.94 127.78C96.77 128.87 94.41 129.41 91.69 128.98C88.96 128.54 86.89 127.31 87.06 126.22C87.23 125.13 89.59 124.59 92.31 125.02C95.04 125.46 97.11 126.69 96.94 127.78Z" />
+      <path id="mineral-4" class="c4" d="M133.9 143.62C133.73 144.14 132.74 144.29 131.69 143.95C130.64 143.61 129.93 142.91 130.1 142.38C130.27 141.86 131.26 141.71 132.31 142.05C133.36 142.39 134.07 143.09 133.9 143.62Z" />
+      <path id="mineral-5" class="c4" d="M179.85 105.07C180.19 106.12 179.19 107.39 177.62 107.9C176.04 108.41 174.49 107.98 174.15 106.93C173.81 105.88 174.81 104.61 176.38 104.1C177.96 103.59 179.51 104.02 179.85 105.07Z" />
+      <path id="mineral-6" class="c4" d="M199.95 151.37C200.04 151.92 198.34 152.64 196.16 152.99C193.97 153.33 192.14 153.17 192.05 152.63C191.96 152.08 193.66 151.36 195.84 151.01C198.03 150.67 199.86 150.83 199.95 151.37Z" />
+      <path id="mineral-7" class="c4" d="M230 143C230 144.1 227.76 145 225 145C222.24 145 220 144.1 220 143C220 141.9 222.24 141 225 141C227.76 141 230 141.9 230 143Z" />
+      <path id="mineral-8" class="c4" d="M86.98 193.31C86.89 193.86 85.93 194.16 84.84 193.99C83.75 193.81 82.94 193.23 83.02 192.69C83.11 192.14 84.07 191.84 85.16 192.01C86.25 192.19 87.06 192.77 86.98 193.31Z" />
+      <path id="mineral-9" class="c4" d="M111.85 199.93C111.51 200.98 109.96 201.41 108.38 200.9C106.81 200.39 105.81 199.12 106.15 198.07C106.49 197.02 108.04 196.59 109.62 197.1C111.19 197.61 112.19 198.88 111.85 199.93Z" />
+      <path id="mineral-10" class="c4" d="M207.8 195.76C207.97 196.29 206.41 197.27 204.31 197.95C202.21 198.63 200.37 198.76 200.2 198.24C200.03 197.71 201.59 196.73 203.69 196.05C205.79 195.37 207.63 195.24 207.8 195.76Z" />
+      <path id="mineral-11" class="c4" d="M35.94 191.22C36.11 192.31 34.04 193.54 31.31 193.98C28.59 194.41 26.23 193.87 26.06 192.78C25.89 191.69 27.96 190.46 30.69 190.02C33.41 189.59 35.77 190.13 35.94 191.22Z" />
+      <path id="mineral-12" class="c4" d="M131 181C131 181.55 130.1 182 129 182C127.9 182 127 181.55 127 181C127 180.45 127.9 180 129 180C130.1 180 131 180.45 131 181Z" />
     </g>
-    <path id="surface-horizon" class="ink s1" fill="none" d="M20 84C40 84 52 88 69 80L81 81C99 90 133 89 155 79L165 82C184 89 210 84 236 84" />
-    <path id="subsoil-base" class="ink detail s1" fill="none" d="M20 216L236 216" />
+    <path id="surface-horizon" class="ink detail s2" fill="none" d="M20 84C34 84 45 85 60 78M72 81C89 88 128 86 149 77M161 79C184 87 210 84 236 84" />
+    <path id="subsoil-base" class="ink detail s1" fill="none" d="M20 216H236" />
   </g>
 </svg>

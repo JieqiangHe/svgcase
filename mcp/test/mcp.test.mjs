@@ -844,7 +844,7 @@ test('MCP search & details expose built-in texts, spatial docking hints, and sma
 
   const soil = await server.callTool('search_icons', { query: 'soil-saline', limit: 3 });
   const soilHit = soil.structuredContent.results.find(r => r.id === 'soil-saline');
-  assert.ok(soilHit && Array.isArray(soilHit.texts) && soilHit.texts.includes('Na+'));
+  assert.ok(soilHit?.texts?.includes('Na⁺') && soilHit.texts.includes('Cl⁻'));
   assert.ok(soilHit.dock && soilHit.dock.includes('overlap vertical plant root zone'));
   assert.ok(soilHit.tiledAspects && soilHit.tiledAspects['3'] > 4);
 

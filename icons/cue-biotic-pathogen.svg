@@ -9,22 +9,27 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cue-biotic-pathogen">
-    <path id="host-epidermis" class="fill ink detail" d="M22 169Q126 146 234 169L234 224Q122 205 22 224Z" />
-    <path id="pavement-cell-1" class="fill ink detail" d="M24 180Q24 174 30 173.3L82 166.7Q88 166 87.6 172L85.4 206Q85 212 79.1 212.8L29.9 219.2Q24 220 24 214L24 180Z" />
-    <path id="pavement-cell-2" class="fill ink detail" d="M87.6 172Q88 166 94 166L161 166Q167 166 166.2 171.9L161.8 206.1Q161 212 155 212L91 212Q85 212 85.4 206L87.6 172Z" />
-    <path id="pavement-cell-3" class="fill ink detail" d="M166.2 171.9Q167 166 173 166.7L225 173.3Q231 174 231 180L231 214Q231 220 225 219.3L167 212.7Q161 212 161.8 206.1L166.2 171.9Z" />
-    <path id="cuticle" class="fill-accent ink detail" d="M22 161Q123 137 234 161L234 171Q134 149 22 171Z" />
-    <path id="germ-tube" class="fill-accent ink detail" d="M97 90C124 90 124 120 143 133Q150 126 151 120C135 113 131 78 106 77Z" />
-    <path id="conidium" class="fill-accent ink detail" d="M32 33C38 21 91 31 110 60C129 92 94 101 68 86Q28 59 32 33Z" />
-    <path id="conidium-septa" class="ink detail" fill="none" d="M49 70Q54 43 74 35M76 90Q76 61 101 49" />
-    <path id="penetration-peg" class="fill-deep" d="M169 144L177 144C174 161 181 176 171 188Q170 158 169 144Z" />
-    <path id="appressorium" class="fill-deep ink detail" d="M132 150C135 118 149 112 170 112C192 112 207 131 208 157Q171 151 132 150Z" />
-    <path id="infection-pore" class="fill" d="M165 151Q171 140 181 152Q172 157 165 151Z" />
+    <path id="host-epidermis" class="fill-accent" d="M22 145H234V222H22Z" />
+    <path id="pavement-cell-1" class="fill ink detail" d="M27 151L79 151Q84 151 84 156L84 217Q84 222 79 222L27 222Q22 222 22 217L22 156Q22 151 27 151Z" />
+    <path id="pavement-cell-2" class="fill ink detail" d="M89 151L185 151Q190 151 190 156L190 217Q190 222 185 222L89 222Q84 222 84 217L84 156Q84 151 89 151Z" />
+    <path id="pavement-cell-3" class="fill ink detail" d="M195 151L229 151Q234 151 234 156L234 217Q234 222 229 222L195 222Q190 222 190 217L190 156Q190 151 195 151Z" />
+    <path id="cuticle" class="fill-accent ink detail" d="M22 145H136L136 151H22ZM140 145H234V151H140Z" />
+    <path id="germ-tube" class="fill-accent ink detail" d="M80 88C115 84 98 109 122 112L117 132C83 127 105 99 78 102Z" />
+    <path id="conidium" class="fill-accent ink detail" d="M29 44C41 31 74 42 89 65Q108 95 87 104C65 112 37 92 27 69Q20 52 29 44Z" />
+    <path id="conidium-septa" class="ink detail" fill="none" d="M36.6 84C35 67 48 51 62 43.7M60 101Q59 72 85 60.5" />
+    <path id="penetration-peg" class="fill-deep" d="M134 142Q138 140 142 142C139 146 140 152 140 155Q138 159 136 155C136 152 137 146 134 142Z" />
+    <path id="appressorium" class="fill-deep ink detail" d="M98 145C98 122 110 102 136 101C158 100 177 114 179 135Q181 145 172 145H145Q138 140 131 145Z" />
+    <path id="infection-pore" class="fill" d="M130 145Q138 139 146 145Z" />
+    <path id="cell-vacuole-1" class="fill" d="M38 159L68 159Q78 159 78 169L78 205Q78 215 68 215L38 215Q28 215 28 205L28 169Q28 159 38 159Z" />
+    <path id="cell-vacuole-3" class="fill" d="M206 159L218 159Q228 159 228 169L228 205Q228 215 218 215L206 215Q196 215 196 205L196 169Q196 159 206 159Z" />
+    <path id="appressorium-lumen" class="fill-accent" d="M108 136C110 100 161 102 168 132Q168 136 162 136Q137 129 115 136Q107 139 108 136Z" />
+    <path id="host-cytoplasm" class="fill-accent" d="M85 156Q85 152 90 152H134Q138 164 142 152H185Q189 152 189 156L189 199Q184 164 157 164H115Q90 164 85 199Z" />
+    <path id="cell-vacuole-2" class="fill" d="M100 159L174 159Q184 159 184 169L184 205Q184 215 174 215L100 215Q90 215 90 205L90 169Q90 159 100 159Z" />
     <g id="released-signals">
-      <circle id="elicitor-1" class="fill-deep" cx="95" cy="138" r="3.9" />
-      <circle id="elicitor-2" class="fill-deep" cx="110" cy="143" r="3.1" />
-      <circle id="elicitor-3" class="fill-deep" cx="213" cy="140" r="4" />
-      <circle id="elicitor-4" class="fill-deep" cx="223" cy="131" r="3.5" />
+      <path id="elicitor-1" class="fill-deep" d="M120.7 157C120.7 157.94 119.94 158.7 119 158.7C118.06 158.7 117.3 157.94 117.3 157C117.3 156.06 118.06 155.3 119 155.3C119.94 155.3 120.7 156.06 120.7 157Z" />
+      <path id="elicitor-2" class="fill-deep" d="M127.7 160C127.7 160.94 126.94 161.7 126 161.7C125.06 161.7 124.3 160.94 124.3 160C124.3 159.06 125.06 158.3 126 158.3C126.94 158.3 127.7 159.06 127.7 160Z" />
+      <path id="elicitor-3" class="fill-deep" d="M151.7 160C151.7 160.94 150.94 161.7 150 161.7C149.06 161.7 148.3 160.94 148.3 160C148.3 159.06 149.06 158.3 150 158.3C150.94 158.3 151.7 159.06 151.7 160Z" />
+      <path id="elicitor-4" class="fill-deep" d="M158.7 157C158.7 157.94 157.94 158.7 157 158.7C156.06 158.7 155.3 157.94 155.3 157C155.3 156.06 156.06 155.3 157 155.3C157.94 155.3 158.7 156.06 158.7 157Z" />
     </g>
   </g>
 </svg>

@@ -10,10 +10,14 @@
     "cadmium/aluminum/arsenic stress",
     "metal ion excess",
     "working model",
-    "model archetype"
+    "model archetype",
+    "Cd2+",
+    "Pb2+",
+    "Cu2+",
+    "metal toxicity"
   ],
   "description": {
-    "biology": "Faceted solids and separate ion symbols indicate exposure to potentially toxic metals. Soluble metal species can affect root physiology.",
+    "biology": "Cd²⁺, Pb²⁺ and Cu²⁺ illustrate examples of metal exposure. Copper is essential at appropriate concentrations and can be toxic in excess.",
     "parts": {
       "ground-line": "Mineral substrate.",
       "crystal-main": "Faceted heavy-metal mineral prism.",
@@ -31,35 +35,41 @@
       "right-facet": "Side cleavage plane.",
       "right-cap": "Terminal crystal face.",
       "right-ridge": "Prism ridge.",
-      "metal-ion-1": "Dissociated metal cation.",
-      "metal-ion-2": "Dissociated metal cation.",
-      "metal-ion-3": "Dissociated metal cation.",
-      "stress-ticks": "Toxicity response.",
-      "exposure-ions": "Optional soluble metal ion marks."
+      "metal-ion-1": "Example divalent ion marker for cadmium.",
+      "metal-ion-2": "Example divalent ion marker for lead.",
+      "metal-ion-3": "Example divalent ion marker for copper.",
+      "stress-ticks": "Optional shared backing for the three ion labels.",
+      "exposure-ions": "Three independently labeled examples of divalent metal cations.",
+      "cation-1": "Cadmium ion and its illustrative charge.",
+      "cation-2": "Lead ion and its illustrative charge.",
+      "cation-3": "Copper ion and its illustrative charge."
     },
-    "scope": "Generic contaminant marker. The prisms do not identify a mineral, elemental species or exposure level."
+    "scope": "The three labels denote possible ions, without implying simultaneous exposure, speciation of a particular mineral, or equal concentrations."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Neutral mineral faces keep the contrasting ion markers distinguishable.",
+      "rationale": "Matching badges separate chemical notation from the symbolic solid phase.",
       "fills": {
         "ground-line": "#a0825d",
         "crystal-main": "#ccc5d8",
         "main-facet": "#9f93b4",
         "main-cap": "#ece9f1",
-        "main-ridge": "#9f93b4",
+        "main-ridge": "#655681",
         "crystal-left": "#b6cbdc",
         "left-facet": "#7896af",
         "left-cap": "#e5eef5",
-        "left-ridge": "#7896af",
+        "left-ridge": "#354f68",
         "crystal-right": "#c0cedd",
         "right-facet": "#89a1bd",
         "right-cap": "#e7edf3",
-        "right-ridge": "#89a1bd",
-        "exposure-ions": "#e39978",
-        "stress-ticks": "#ce6458"
+        "right-ridge": "#4b698b",
+        "exposure-ions": "#f5ece5",
+        "stress-ticks": "#e3caba",
+        "cation-1": "#98473e",
+        "cation-2": "#98473e",
+        "cation-3": "#98473e"
       }
     },
     {
@@ -68,20 +78,23 @@
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
         "ground-line": "#a0825d",
-        "crystal-main": "#b6cbdc",
-        "main-facet": "#7896af",
-        "main-cap": "#e5eef5",
-        "main-ridge": "#7896af",
-        "crystal-left": "#d4c2a3",
-        "left-facet": "#a0825d",
-        "left-cap": "#efe6d6",
-        "left-ridge": "#a0825d",
+        "crystal-main": "#c2dbd8",
+        "main-facet": "#8db9b3",
+        "main-cap": "#e8f2f1",
+        "main-ridge": "#655681",
+        "crystal-left": "#c2dbd8",
+        "left-facet": "#8db9b3",
+        "left-cap": "#e8f2f1",
+        "left-ridge": "#354f68",
         "crystal-right": "#c2dbd8",
         "right-facet": "#8db9b3",
         "right-cap": "#e8f2f1",
-        "right-ridge": "#8db9b3",
-        "exposure-ions": "#e39978",
-        "stress-ticks": "#ce6458"
+        "right-ridge": "#4b698b",
+        "exposure-ions": "#f5e7e6",
+        "stress-ticks": "#e2bfbb",
+        "cation-1": "#98473e",
+        "cation-2": "#98473e",
+        "cation-3": "#98473e"
       }
     }
   ],
@@ -104,6 +117,14 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Abiotic stress categories"
+    },
+    {
+      "title": "Progress in our understanding of plant responses to the stress of heavy metal cadmium",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7781755/",
+      "rightsHolder": "Zhu et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Divalent cadmium as an example exposure."
     }
   ],
   "illustration": {

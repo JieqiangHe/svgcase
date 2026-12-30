@@ -9,30 +9,33 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cue-heavy-metal">
-    <path id="ground-line" class="ink" fill="none" d="M22 218L234 218" />
+    <path id="ground-line" class="ink" fill="none" d="M30 223H226" />
     <g id="crystal-main">
-      <path id="main-prism" class="fill-accent ink detail" d="M97.5 202L101.8 78L131.1 70.1L161.8 80.1L157.5 204.1L127 217Z" />
-      <path id="main-facet" class="fill-deep" d="M127 217L132.2 97.1L161.8 80.1L157.5 204.1Z" />
-      <path id="main-cap" class="fill ink detail" d="M101.8 78L127.2 38.9L161.8 80.1L132.2 97.1Z" />
-      <path id="main-ridge" class="ink detail" fill="none" d="M127.2 38.9L132.2 97.1L127 216" />
+      <path id="main-prism" class="fill-accent ink detail" d="M93 101L131 124L163 105L155 223L102 223Z" />
+      <path id="main-facet" class="fill-deep" d="M131 124L163 105L155 223L137 223Z" />
+      <path id="main-cap" class="fill ink detail" d="M93 101L123 79L163 105L131 124Z" />
+      <path id="main-ridge" class="ink detail" fill="none" d="M131 124L137 223" />
     </g>
     <g id="crystal-left">
-      <path id="left-prism" class="fill-accent ink detail" d="M62.7 219.5L31.9 150.4L49.8 136.4L73.6 131.8L104.4 200.9L87 218Z" />
-      <path id="left-facet" class="fill-deep" d="M87 218L57.9 150.8L73.6 131.8L104.4 200.9Z" />
-      <path id="left-cap" class="fill ink detail" d="M31.9 150.4L38.7 120.7L73.6 131.8L57.9 150.8Z" />
-      <path id="left-ridge" class="ink detail" fill="none" d="M38.7 120.7L57.9 150.8L86.8 217.4" />
+      <path id="left-prism" class="fill-accent ink detail" d="M36 154L71 152L88 124L132 223L69 223Z" />
+      <path id="left-facet" class="fill-deep" d="M71 152L88 124L132 223L99 223Z" />
+      <path id="left-cap" class="fill ink detail" d="M36 154L54 120L88 124L71 152Z" />
+      <path id="left-ridge" class="ink detail" fill="none" d="M71 152L99 223" />
     </g>
     <g id="crystal-right">
-      <path id="right-prism" class="fill-accent ink detail" d="M150.1 200.6L180.2 117.8L204 119.7L224.8 134L194.7 216.8L169 218Z" />
-      <path id="right-facet" class="fill-deep" d="M169 218L198.9 138.2L224.8 134L194.7 216.8Z" />
-      <path id="right-cap" class="fill ink detail" d="M180.2 117.8L207.8 97.6L224.8 134L198.9 138.2Z" />
-      <path id="right-ridge" class="ink detail" fill="none" d="M207.8 97.6L198.9 138.2L169.2 217.3" />
+      <path id="right-prism" class="fill-accent ink detail" d="M153 150L181 173L211 156L185 223L128 223Z" />
+      <path id="right-facet" class="fill-deep" d="M181 173L211 156L185 223L160 223Z" />
+      <path id="right-cap" class="fill ink detail" d="M153 150L193 133L211 156L181 173Z" />
+      <path id="right-ridge" class="ink detail" fill="none" d="M181 173L160 223" />
     </g>
     <g id="exposure-ions">
-      <circle id="metal-ion-1" class="fill-accent ink detail" cx="52" cy="74" r="9" />
-      <circle id="metal-ion-2" class="fill-accent ink detail" cx="164" cy="30" r="8" />
-      <circle id="metal-ion-3" class="fill-accent ink detail" cx="198" cy="63" r="7.5" />
+      <path id="stress-ticks" class="fill-accent" d="M42 25L214 25Q227 25 227 38L227 53Q227 66 214 66L42 66Q29 66 29 53L29 38Q29 25 42 25Z" />
+      <path id="metal-ion-1" class="fill ink detail" d="M42 31L82 31Q90 31 90 39L90 52Q90 60 82 60L42 60Q34 60 34 52L34 39Q34 31 42 31Z" />
+      <path id="metal-ion-2" class="fill ink detail" d="M108 31L148 31Q156 31 156 39L156 52Q156 60 148 60L108 60Q100 60 100 52L100 39Q100 31 108 31Z" />
+      <path id="metal-ion-3" class="fill ink detail" d="M174 31L214 31Q222 31 222 39L222 52Q222 60 214 60L174 60Q166 60 166 52L166 39Q166 31 174 31Z" />
+      <text id="cation-1" class="solid" x="62" y="51" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Cd²⁺</text>
+      <text id="cation-2" class="solid" x="128" y="51" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Pb²⁺</text>
+      <text id="cation-3" class="solid" x="194" y="51" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Cu²⁺</text>
     </g>
-    <path id="stress-ticks" class="ink" fill="none" d="M65 61L73 53M68 70L77 68M207 75L213 83" />
   </g>
 </svg>

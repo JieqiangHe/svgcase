@@ -9,7 +9,7 @@
     .detail { stroke-width:1 }
   </style>
   <g id="flower-dicot-longitudinal">
-    <path id="pedicel" class="fill-accent ink detail" d="M117 234C122 209 119 198 111 184L144 184C134 199 135 218 136 234Z" />
+    <path id="pedicel" class="fill-accent" d="M120 203Q128 201 136 203V234H120Z" />
     <g id="petals">
       <path id="petal-left" class="fill ink detail" d="M111 181C82 157 80 123 52 100C31 83 19 52 23 36C29 28 47 38 57 56C80 96 74 142 115 176Z" />
       <path id="petal-vein-left" class="fill-accent" d="M31 43C66 69 67 113 92 151C64 112 64 76 31 43Z" />
@@ -19,9 +19,9 @@
       <path id="petal-fold-right" class="fill" d="M230 42.3Q231 69.9 204 97Q221 72.9 230 42.3Z" />
     </g>
     <g id="sepals">
-      <path id="sepal-left" class="fill-accent ink detail" d="M115 188C75 180 70 154 43 140Q31 132 22 132C43 126 65 137 81 153C95 169 106 177 121 178Z" />
+      <path id="sepal-left" class="fill-accent ink detail" d="M86 170C69 154 47 133 22 132C47 125 68 138 83 153Q102 173 117 175Q105 185 86 170Z" />
       <path id="calyx-vein-left" class="fill" d="M38 135C74 144 71 170 114 182C74 173 71 146 38 135Z" />
-      <path id="sepal-right" class="fill-accent ink detail" d="M141 187.6C181 179.9 186 154.8 213 141.2Q225 133.5 234 133.5C213 127.6 191 138.3 175 153.9C161 169.3 150 177 135 178Z" />
+      <path id="sepal-right" class="fill-accent ink detail" d="M170 170C188 152 207 136 234 133C210 127 190 139 173 154Q154 173 139 175Q151 185 170 170Z" />
       <path id="calyx-vein-right" class="fill" d="M218 136.4C182 145.1 185 170.3 142 181.9C182 173.2 185 147.1 218 136.4Z" />
     </g>
     <g id="stamens">
@@ -34,35 +34,40 @@
       <path id="anther-cleft-right" class="fill-deep" d="M176 56.7Q176 68.9 171 94C172 77.9 174 66.8 176 56.7Z" />
       <path id="anther-lip-right" class="fill" d="M182 56.7Q185 76.9 176 90Q188 71.9 182 56.7Z" />
     </g>
-    <path id="receptacle" class="fill-accent ink detail" d="M86 166Q104 174 116 165L140 165Q152 174 170 166C162 180 141 182 137 200Q128 203 119 200C115 182 94 180 86 166Z" />
-    <path id="axial-trace" class="fill" d="M125 234C127 201 125 192 111 181Q118 182 128 188Q138 182 145 181C131 192 129 201 130 234Z" />
+    <path id="receptacle" class="fill-accent" d="M86 170C102 177 109 167 128 167C147 167 154 177 170 170C154 187 136 186 136 210L120 210C120 187 102 187 86 170Z" />
+    <path id="axial-trace" class="fill" d="M125 233C125 212 130 199 111 182Q123 186 128 196Q133 186 145 182C126 199 131 212 131 233Z" />
     <g id="pistil">
-      <path id="pistil-body" class="fill-accent ink detail" d="M121 37C125 89 117 93 106 112C92 138 100 172 118 178Q128 182 138 178C156 172 164 138 150 112C139 93 131 89 135 37Z" />
-      <path id="stylar-tract" class="fill" d="M126 35C127 71 126 97 122 107L134 107Q129 76 130 35Z" />
-      <path id="ovary-cavity" class="fill ink detail" d="M128 104C146 110 157 150 137 168Q128 175 119 168C99 150 110 110 128 104Z" />
-      <path id="placenta" class="fill-accent" d="M124 105Q128 102 132 105Q129 146 134 169L122 169Q127 151 124 105Z" />
-      <path id="funicle-1" class="fill-deep" d="M127.6 117.8C125.2 118.5 122.8 119.2 121.3 120.7C120.4 121.7 119.8 123 119.3 124.4L121.7 125.6C122.3 124.7 122.9 123.8 123.7 123.3C124.9 122.3 126.6 122.2 128.4 122.2Z" />
-      <ellipse id="ovule-1" class="fill-accent ink detail" cx="118.5" cy="128" rx="6.3" ry="8.6" transform="rotate(20 118.5 128)" />
-      <ellipse id="ovule-sac-1" class="fill" cx="118.5" cy="128.4" rx="3.4" ry="5.3" transform="rotate(20 118.5 128.4)" />
-      <path id="funicle-2" class="fill-deep" d="M127.6 122.2C129.4 122.2 131.1 122.3 132.3 123.3C133.1 123.8 133.7 124.7 134.3 125.6L136.7 124.4C136.2 123 135.6 121.7 134.7 120.7C133.2 119.2 130.8 118.5 128.4 117.8Z" />
-      <ellipse id="ovule-2" class="fill-accent ink detail" cx="137.5" cy="128" rx="6.3" ry="8.6" transform="rotate(-20 137.5 128)" />
-      <ellipse id="ovule-sac-2" class="fill" cx="137.5" cy="128.4" rx="3.4" ry="5.3" transform="rotate(-20 137.5 128.4)" />
-      <path id="funicle-3" class="fill-deep" d="M127.7 138.8C125.1 139.4 122.5 140.1 120.8 141.8C119.9 142.7 119.3 144 118.8 145.4L121.2 146.6C121.8 145.7 122.4 144.8 123.2 144.2C124.5 143.2 126.4 143.2 128.3 143.2Z" />
-      <ellipse id="ovule-3" class="fill-accent ink detail" cx="118" cy="149" rx="6.3" ry="8.6" transform="rotate(-21 118 149)" />
-      <ellipse id="ovule-sac-3" class="fill" cx="118" cy="149.4" rx="3.4" ry="5.3" transform="rotate(-21 118 149.4)" />
-      <path id="funicle-4" class="fill-deep" d="M127.7 143.2C129.6 143.2 131.5 143.2 132.8 144.2C133.6 144.8 134.2 145.7 134.8 146.6L137.2 145.4C136.7 144 136.1 142.7 135.2 141.8C133.5 140.1 130.9 139.4 128.3 138.8Z" />
-      <ellipse id="ovule-4" class="fill-accent ink detail" cx="138" cy="149" rx="6.3" ry="8.6" transform="rotate(21 138 149)" />
-      <ellipse id="ovule-sac-4" class="fill" cx="138" cy="149.4" rx="3.4" ry="5.3" transform="rotate(21 138 149.4)" />
-      <path id="stigma" class="fill-deep ink detail" d="M120 44C100 40 112 22 125 28Q128 30 131 28C144 22 156 40 136 44Z" />
-      <ellipse id="papilla-1" class="fill-accent ink detail" cx="114" cy="30.7" rx="2" ry="3" transform="rotate(-28 114 30.7)" />
-      <ellipse id="papilla-2" class="fill-accent ink detail" cx="117.5" cy="28.1" rx="2" ry="3" transform="rotate(-21 117.5 28.1)" />
-      <ellipse id="papilla-3" class="fill-accent ink detail" cx="121" cy="27.3" rx="2" ry="3" transform="rotate(-14 121 27.3)" />
-      <ellipse id="papilla-4" class="fill-accent ink detail" cx="124.5" cy="28.2" rx="2" ry="3" transform="rotate(-7 124.5 28.2)" />
-      <ellipse id="papilla-5" class="fill-accent ink detail" cx="128" cy="30.7" rx="2" ry="3" />
-      <ellipse id="papilla-6" class="fill-accent ink detail" cx="131.5" cy="28.1" rx="2" ry="3" transform="rotate(7 131.5 28.1)" />
-      <ellipse id="papilla-7" class="fill-accent ink detail" cx="135" cy="27.3" rx="2" ry="3" transform="rotate(14 135 27.3)" />
-      <ellipse id="papilla-8" class="fill-accent ink detail" cx="138.5" cy="28.3" rx="2" ry="3" transform="rotate(21 138.5 28.3)" />
-      <ellipse id="papilla-9" class="fill-accent ink detail" cx="142" cy="30.7" rx="2" ry="3" transform="rotate(28 142 30.7)" />
+      <path id="pistil-body" class="fill-accent ink detail" d="M122.78 43.33C123.8 68.74 120.12 74.67 112.78 87.37C103.33 102.62 98.08 117.02 98.08 137.34C98.08 166.14 110.15 180.54 128 180.54C145.85 180.54 157.93 166.14 157.93 137.34C157.93 117.02 152.68 102.62 143.22 87.37C135.88 74.67 132.2 68.74 133.22 43.33Q128 38.25 122.78 43.33Z" />
+      <path id="stylar-tract" class="fill-accent" d="M125.68 34.86Q127.47 70.43 123.8 91.61Q126.42 92.45 128 97.54Q129.57 92.45 132.2 91.61Q128.53 70.43 130.32 34.86Z" />
+      <path id="ovary-cavity" class="fill ink detail" d="M128 88.22C114.88 88.22 103.33 114.48 103.33 137.34C103.33 160.21 113.3 171.22 128 171.22C142.7 171.22 152.68 160.21 152.68 137.34C152.68 114.48 141.12 88.22 128 88.22Z" />
+      <path id="placenta" class="fill-accent" d="M122.75 89.07Q128 87.37 133.25 89.07C130.62 100.08 131.15 114.48 131.15 131.42C131.15 153.44 132.2 166.14 134.82 170.38Q128 172.07 121.17 170.38C123.8 166.14 124.85 153.44 124.85 131.42C124.85 114.48 125.38 100.08 122.75 89.07Z" />
+      <path id="papilla-1" class="fill-accent ink detail" d="M112.48 38.55C111.88 35.27 110.49 33.29 110.47 30.61Q111.12 25.62 113.75 28.94C114.87 31.06 114.62 33.88 115.55 36.99Z" />
+      <path id="papilla-2" class="fill-accent ink detail" d="M115.95 36.35C115.54 33 114.27 30.86 114.39 28.18Q115.33 23.29 117.77 26.92C118.76 29.17 118.35 31.94 119.1 35.16Z" />
+      <path id="papilla-3" class="fill-accent ink detail" d="M119.42 34.71C119.21 31.33 118.06 29.04 118.34 26.39Q119.55 21.62 121.77 25.54C122.63 27.9 122.07 30.62 122.62 33.92Z" />
+      <path id="papilla-4" class="fill-accent ink detail" d="M122.9 33.65C122.87 30.25 121.86 27.83 122.29 25.23Q123.77 20.62 125.76 24.8C126.49 27.26 125.76 29.89 126.13 33.26Z" />
+      <path id="papilla-5" class="fill-accent ink detail" d="M126.38 33.16C126.55 29.78 125.68 27.23 126.26 24.69Q128 20.29 129.74 24.69C130.32 27.23 129.45 29.78 129.62 33.16Z" />
+      <path id="papilla-6" class="fill-accent ink detail" d="M129.87 33.26C130.24 29.89 129.51 27.26 130.24 24.8Q132.23 20.62 133.71 25.23C134.14 27.83 133.13 30.25 133.1 33.65Z" />
+      <path id="papilla-7" class="fill-accent ink detail" d="M133.38 33.92C133.93 30.62 133.37 27.9 134.23 25.54Q136.45 21.62 137.66 26.39C137.94 29.04 136.79 31.33 136.58 34.71Z" />
+      <path id="papilla-8" class="fill-accent ink detail" d="M136.9 35.16C137.65 31.94 137.24 29.17 138.23 26.92Q140.67 23.29 141.61 28.18C141.73 30.86 140.46 33 140.05 36.35Z" />
+      <path id="papilla-9" class="fill-accent ink detail" d="M140.45 36.99C141.38 33.88 141.13 31.06 142.25 28.94Q144.88 25.62 145.53 30.61C145.51 33.29 144.12 35.27 143.52 38.55Z" />
+      <path id="stigma" class="fill-deep" d="M113.5 28.93C118.72 25.54 121.62 27.23 128 26.39C134.38 27.23 137.28 25.54 142.5 28.93C151.78 34.86 143.08 42.48 138.44 44.17Q133.8 45.87 133.22 52.64Q128 50.1 122.78 52.64Q122.2 45.87 117.56 44.17C112.92 42.48 104.22 34.86 113.5 28.93Z" />
+      <path id="stigma-margin" class="ink detail" fill="none" d="M113.5 28.93C104.22 34.86 112.92 42.48 117.56 44.17Q122.78 46.72 122.78 52.64M142.5 28.93C151.78 34.86 143.08 42.48 138.44 44.17Q133.22 46.72 133.22 52.64" />
+      <g id="ovule-attachments">
+        <path id="funicle-1" class="fill-accent" d="M125.38 94.15C125.38 101.77 116.97 100.08 116.45 111.09L119.6 113.63C120.12 104.31 124.85 110.24 125.38 115.32Z" />
+        <path id="ovule-1" class="fill-accent ink detail" d="M120.22 109.94C122.78 110.32 123.15 116.7 122.24 121.57C120.85 128.85 118.16 131.95 114.3 130.05C109.96 127.91 108.96 122.1 110.03 116.43C111.26 109.95 114.26 105.24 117.15 106.66Q119.08 107.61 120.22 109.94Z" />
+        <path id="ovule-sac-1" class="fill" d="M119.45 113.99C121.44 122.95 117.33 128 114.92 126.81C111.54 125.15 111.48 117.14 114.32 113.23Q117.81 108.75 119.45 113.99Z" />
+        <path id="funicle-2" class="fill-accent" d="M130.62 94.15C130.62 101.77 139.03 100.08 139.55 111.09L136.4 113.63C135.88 104.31 131.15 110.24 130.62 115.32Z" />
+        <path id="ovule-2" class="fill-accent ink detail" d="M135.78 109.94C133.22 110.32 132.85 116.7 133.76 121.57C135.15 128.85 137.84 131.95 141.7 130.05C146.04 127.91 147.04 122.1 145.97 116.43C144.74 109.95 141.74 105.24 138.85 106.66Q136.92 107.61 135.78 109.94Z" />
+        <path id="ovule-sac-2" class="fill" d="M136.55 113.99C134.56 122.95 138.67 128 141.08 126.81C144.46 125.15 144.52 117.14 141.68 113.23Q138.19 108.75 136.55 113.99Z" />
+        <path id="funicle-3" class="fill-accent" d="M125.38 120.41C124.85 131.42 115.92 126.33 114.35 140.73L117.5 143.27C118.03 131.42 124.33 139.89 125.38 147.51Z" />
+        <path id="ovule-3" class="fill-accent ink detail" d="M115.39 137.68C117.81 135.83 120.22 140.97 120.99 145.9C122.13 153.29 120.73 158.22 116.65 159.86C112.07 161.7 109.27 157.6 108.38 151.85C107.36 145.26 108.51 138.69 111.57 137.46Q113.6 136.64 115.39 137.68Z" />
+        <path id="ovule-sac-3" class="fill" d="M116.02 141.78C120.73 147.75 118.69 155.55 116.15 156.57C112.58 158.01 109.91 151.23 111.18 145.48Q112.84 138.7 116.02 141.78Z" />
+        <path id="funicle-4" class="fill-accent" d="M130.62 120.41C131.15 131.42 140.07 126.33 141.65 140.73L138.5 143.27C137.97 131.42 131.68 139.89 130.62 147.51Z" />
+        <path id="ovule-4" class="fill-accent ink detail" d="M140.61 137.68C138.19 135.83 135.78 140.97 135.01 145.9C133.87 153.29 135.27 158.22 139.35 159.86C143.93 161.7 146.73 157.6 147.62 151.85C148.64 145.26 147.49 138.69 144.43 137.46Q142.4 136.64 140.61 137.68Z" />
+        <path id="ovule-sac-4" class="fill" d="M139.98 141.78C135.27 147.75 137.31 155.55 139.85 156.57C143.42 158.01 146.09 151.23 144.82 145.48Q143.16 138.7 139.98 141.78Z" />
+      </g>
     </g>
+    <path id="receptacle-margin" class="ink detail" fill="none" d="M86 170C102 187 120 187 120 210M170 170C154 187 136 186 136 210" />
+    <path id="pedicel-edges" class="ink detail" fill="none" d="M120 210V234H136V210" />
   </g>
 </svg>

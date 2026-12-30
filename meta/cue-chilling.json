@@ -19,7 +19,7 @@
       "thermometer-glass": "Outer glass and bulb.",
       "liquid-column": "Colored liquid indicating the example temperature.",
       "capillary-bore": "Upper capillary.",
-      "scale-ticks": "Illustrative graduations.",
+      "scale-ticks": "Two-degree graduations on a shared illustrative scale. All marks sit outside the glass.",
       "temp-badge": "Temperature in degrees Celsius.",
       "cold-breeze": "Cool airflow beside the thermometer.",
       "temperature-mark": "Optional example treatment temperature."
@@ -33,11 +33,12 @@
       "rationale": "The column and the treatment marker share one color family.",
       "fills": {
         "thermometer-glass": "#f5f9fc",
-        "capillary-bore": "#e5eef5",
+        "capillary-bore": "#e7edf3",
         "liquid-column": "#55bcae",
         "scale-ticks": "#7896af",
         "temperature-mark": "#e3f6f4",
-        "cold-breeze": "#55bcae"
+        "cold-breeze": "#55bcae",
+        "tick-4c": "#55bcae"
       }
     },
     {
@@ -48,9 +49,10 @@
         "thermometer-glass": "#f5f9fc",
         "capillary-bore": "#e7edf3",
         "liquid-column": "#7896af",
-        "scale-ticks": "#89a1bd",
+        "scale-ticks": "#7896af",
         "temperature-mark": "#e5eef5",
-        "cold-breeze": "#7896af"
+        "cold-breeze": "#7896af",
+        "tick-4c": "#55bcae"
       }
     }
   ],
@@ -78,7 +80,8 @@
     "role": "context",
     "hide": [
       "temperature-mark",
-      "cold-breeze"
+      "cold-breeze",
+      "scale-ticks"
     ],
     "recolor": [
       "liquid-column",

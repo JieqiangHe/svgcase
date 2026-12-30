@@ -81,6 +81,10 @@ Start with the edit the scientist will make. Name the structure that must stay v
 
 Trace each interface from one tissue into the next. Match the tangents of continuous surfaces, draw one shared edge at an actual boundary and leave a gap only where a cavity exists. A funiculus ends at the hilum. An oblique graft has complementary faces. A lower petiole widens into the axis. In a section, keep openings continuous through the wall. Avoid a line down the middle of a lumen unless it represents a specific removable signal.
 
+Use the library's eudicot root, leaf and anther sections to judge the clarity of tissue boundaries. Name the biological structure or observation behind every line. Fit partitions to the contour of their host cell. Follow the curvature of an organelle with its internal membrane. Keep adjacent cell layers legible when either one is recolored. Inspect both ends of each joint at high magnification and at the intended print size.
+
+Separate exposure from response. Make a proposed response such as ROS independently removable. Use an explicit chemical symbol and charge for a named ion. Keep instrument ticks clear of the glass and align a highlighted tick with the liquid surface. In a soil profile, draw the diagnostic feature in context, such as a surface crust or a tapered crack. Keep chemistry and treatment labels on removable layers. Check three adjacent repeats with labels hidden.
+
 Plan a second use of the element. Hide a signal with its arrowhead, a seed with its funiculus, or a tape wrap to expose an intact joint. Test a different genotype color on each graft partner. Put transport arrows, data values, leader lines and experimental labels in the containing figure. A stock and scion touching in profile alone cannot establish vascular reconnection. Use a separate tissue inset for that claim.
 
 ## Build and verify the deliverable
