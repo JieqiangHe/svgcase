@@ -602,6 +602,34 @@ PATH_NUMBER = re.compile(r'[0-9]+(?:\.[0-9]+)?')
 PATH_UNITS = {"@": 1, "#": 10, "%": 100}
 
 
+def compact_part_ids(template):
+    """Reuse the common prefix of consecutive part IDs within one SVG."""
+    previous = ""
+
+    def encode(match):
+        nonlocal previous
+        name = match[1]
+        n = min(len(ALPHABET) - 1, len(os.path.commonprefix((previous, name))))
+        previous = name
+        return f'id="{ALPHABET[n]}{name[n:]}"'
+
+    return ASSET_ID.sub(encode, template)
+
+
+def expand_part_ids(template):
+    previous = ""
+
+    def decode(match):
+        nonlocal previous
+        n = ALPHABET.index(match[1][0])
+        if n > len(previous):
+            raise ValueError("Invalid Edge part prefix")
+        previous = previous[:n] + match[1][1:]
+        return f'id="{previous}"'
+
+    return ASSET_ID.sub(decode, template)
+
+
 def asset_block(items, gray_by_id, metas_by_id):
     """Store identical paths once per block and split their syntax from their coordinates."""
     paths, indices, coordinates = {}, [], []
@@ -610,7 +638,7 @@ def asset_block(items, gray_by_id, metas_by_id):
         indices.append(encode_varint(paths.setdefault(match[1], len(paths))))
         return ' d=""'
 
-    # Each template already contains the full part names. Encode the keys of
+    # Each template already contains the part names. Encode the keys of
     # each metadata map as deltas between SVG positions, retaining map order
     # even when a palette skips parts or lists them in a different order.
     def fields(mapping, positions):
@@ -624,7 +652,7 @@ def asset_block(items, gray_by_id, metas_by_id):
     templates, metas = [], []
     for key in items:
         template = PATH_DATA.sub(reference, gray_by_id[key])
-        templates.append(template)
+        templates.append(compact_part_ids(template))
         positions = {name: i for i, name in enumerate(ASSET_ID.findall(template))}
         meta = metas_by_id[key]
         desc = meta["description"]
@@ -664,7 +692,7 @@ def asset_block(items, gray_by_id, metas_by_id):
             if i == len(columns):
                 columns.append([])
             columns[i].append(digit)
-    return [metas, templates, patterns, ["".join(c) for c in columns], ALPHABET]
+    return [metas, templates, patterns, ["".join(c) for c in columns], ALPHABET, "prefix"]
 
 
 def format_coordinate(value, scale):
@@ -692,8 +720,9 @@ def asset_values(columns):
 
 
 def unpack_asset_block(block):
-    metas, templates, patterns, columns, alphabet = block
+    metas, templates, patterns, columns, alphabet, encoding = block
     assert alphabet == ALPHABET
+    assert encoding == "prefix"
     values = asset_values(columns)
     paths = []
     for pattern in patterns:
@@ -718,6 +747,7 @@ def unpack_asset_block(block):
 
     result = {}
     for meta, template in zip(metas, templates, strict=True):
+        template = expand_part_ids(template)
         svg = re.sub(' d=""', lambda _: ' d="' + paths[next(values)] + '"', template)
         ids = ASSET_ID.findall(template)
         desc = meta["description"]

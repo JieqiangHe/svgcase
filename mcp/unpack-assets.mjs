@@ -137,7 +137,8 @@ export function unpackJSON85(data, size) {
 // coordinate deltas. Each SVG then has path references followed by part
 // references for the descriptions and each palette, in metadata order.
 export function unpackAssetBlock(data, size) {
-  const [metas, templates, patterns, columns, alphabet] = unpackJSON85(data, size);
+  const [metas, templates, patterns, columns, alphabet, encoding] = unpackJSON85(data, size);
+  if (encoding !== undefined && encoding !== 'prefix') throw Error('Unknown part encoding');
   const radix = alphabet.length / 2;
   // Each column contains the next digit of the values that continued.
   const offsets = columns.map(() => 0);
@@ -180,12 +181,22 @@ export function unpackAssetBlock(data, size) {
   });
   const result = Object.create(null);
   for (let i = 0; i < metas.length; i++) {
-    const svg = templates[i].replace(/ d=""/g, () => {
+    // The dictionary starts over at the root of each SVG. Older blocks
+    // already contain full IDs and have no encoding field.
+    const ids = [];
+    let previous = '';
+    const template = templates[i].replace(/\bid="([^"]+)"/g, (_, code) => {
+      const n = encoding ? alphabet.indexOf(code[0]) : 0;
+      if (n < 0 || n > previous.length) throw Error('Invalid part prefix');
+      previous = encoding ? previous.slice(0, n) + code.slice(1) : code;
+      ids.push(previous);
+      return 'id="' + previous + '"';
+    });
+    const svg = template.replace(/ d=""/g, () => {
       const path = paths[read()];
       if (path === undefined) throw Error('Invalid path reference');
       return ' d="' + path + '"';
     });
-    const ids = Array.from(templates[i].matchAll(/\bid="([^"]+)"/g), m => m[1]);
     const meta = metas[i];
     meta.description.parts = fields(meta.description.parts, ids);
     for (const palette of meta.palettes) palette.fills = fields(palette.fills, ids);
