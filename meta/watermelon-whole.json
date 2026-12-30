@@ -12,45 +12,61 @@
     "melon"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **watermelon (*Citrullus lanatus*)** pepo: plump ellipsoid rind (`watermelon-body`) patterned with wavy longitudinal dark-green **rind stripes** (`rind-stripes`), topped by a curved **pedicel** (`watermelon-pedicel`) with attachment collar (`pedicel-collar`), a coiled Cucurbitaceae **vine tendril** (`vine-tendril`), and a deeply lobed **watermelon leaf** (`watermelon-leaf`).",
+    "biology": "A watermelon pepo has a continuous rind, a short stalk and a distal blossom scar. A divided leaf and a tendril identify the adjoining vine.",
     "parts": {
       "watermelon-pedicel": "Curved woody vine pedicel attaching the pepo.",
       "vine-tendril": "Coiled Cucurbitaceae climbing tendril.",
       "watermelon-leaf": "Deeply lobed pinnatifid Citrullus lanatus vine leaf.",
-      "watermelon-body": "Plump pale-green outer pepo rind.",
+      "watermelon-body": "Pale-green outer pepo rind.",
       "rind-stripes": "Five characteristic wavy dark-green longitudinal rind stripes.",
       "pedicel-collar": "Thickened stem attachment scar at the fruit apex.",
-      "blossom-scar": "Small dried floral blossom scar at the fruit base."
+      "blossom-scar": "Small dried floral blossom scar at the fruit base.",
+      "watermelon-leaf-vein-1": "A primary vein entering one lobe of the blade.",
+      "watermelon-leaf-vein-2": "A primary vein entering one lobe of the blade.",
+      "watermelon-leaf-vein-3": "A primary vein entering one lobe of the blade.",
+      "watermelon-leaf-vein-4": "A primary vein entering one lobe of the blade.",
+      "watermelon-leaf-vein-5": "A primary vein entering one lobe of the blade.",
+      "watermelon-leaf-blade": "A strongly divided leaf borne beside the fruit stalk."
     },
-    "scope": "Species emblem for Cucurbitaceae genomics, lycopene/citrulline metabolism, and pepo fruit biology. Pairs with `watermelon-cross-section`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "crimson-sweet-watermelon",
       "name": "Crimson Sweet Striped Watermelon Palette",
-      "rationale": "Classic light emerald rind (#87b863) striped with deep forest-pine wavy bands (#376938), fresh vine leaf (#54944e), and woody pedicel (#618040).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "watermelon-pedicel": "#5c7a3d",
-        "vine-tendril": "#4f8545",
-        "watermelon-leaf-blade": "#54944e",
-        "watermelon-body": "#87b863",
-        "rind-stripes": "#376938",
-        "pedicel-collar": "#5c7a3d",
-        "blossom-scar": "#6b5c42"
+        "watermelon-pedicel": "#759963",
+        "vine-tendril": "#759963",
+        "watermelon-leaf-blade": "#759963",
+        "watermelon-body": "#89aa70",
+        "rind-stripes": "#759963",
+        "pedicel-collar": "#759963",
+        "blossom-scar": "#c29b51",
+        "watermelon-leaf-vein-1": "#e2e8ca",
+        "watermelon-leaf-vein-2": "#e2e8ca",
+        "watermelon-leaf-vein-3": "#e2e8ca",
+        "watermelon-leaf-vein-4": "#e2e8ca",
+        "watermelon-leaf-vein-5": "#e2e8ca",
+        "rind-stripe-1": "#759963",
+        "rind-stripe-2": "#759963",
+        "rind-stripe-3": "#456b51",
+        "rind-stripe-4": "#759963",
+        "rind-stripe-5": "#759963"
       }
     },
     {
       "id": "dark-sugar-baby-watermelon",
       "name": "Sugar Baby Dark-Rind Watermelon Palette",
-      "rationale": "Deep forest rind (#477d44) with subtle darker charcoal-green stripes (#2b522c) for dark-skinned cultivars.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "watermelon-pedicel": "#5c7a3d",
-        "vine-tendril": "#4f8545",
-        "watermelon-leaf-blade": "#54944e",
-        "watermelon-body": "#477d44",
-        "rind-stripes": "#2b522c",
-        "pedicel-collar": "#5c7a3d",
-        "blossom-scar": "#6b5c42"
+        "watermelon-pedicel": "#759963",
+        "vine-tendril": "#759963",
+        "watermelon-leaf-blade": "#759963",
+        "watermelon-body": "#759963",
+        "rind-stripes": "#456b51",
+        "pedicel-collar": "#759963",
+        "blossom-scar": "#c29b51"
       }
     }
   ],
@@ -58,5 +74,15 @@
     "matchedViews": [
       "watermelon-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Watermelon",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/vegetables/watermelon/",
+      "rightsHolder": "University of Florida",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Deeply lobed leaves along a trailing vine"
+    }
+  ]
 }

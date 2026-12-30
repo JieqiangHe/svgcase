@@ -12,7 +12,7 @@
     "apple-half"
   ],
   "description": {
-    "biology": "Apple cut through the pedicel and calyx. The core lies inside the fleshy hypanthium. Two seed chambers are visible in this schematic plane through a five-carpellate pome.",
+    "biology": "The stalk and persistent calyx define opposite ends of the apple. Two locules are visible in this section through the core and surrounding fleshy hypanthium.",
     "parts": {
       "apple-pedicel": "Curved woody fruiting pedicel supplying the axial vascular strand.",
       "exocarp": "Pigmented outer apple epidermis and cuticle.",
@@ -22,13 +22,13 @@
       "apple-seeds": "One representative seed in each visible chamber.",
       "calyx-remnant": "Basal persistent calyx tube and dried floral sepal remnants."
     },
-    "scope": "Anatomical schematic. Skin thickness is exaggerated for legibility. Seed number varies. Compare `apple-whole` and `apple-cross-section`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "crimson-apple-section",
       "name": "Red apple · longitudinal section",
-      "rationale": "Red peel matches the corresponding whole fruit. Keep the skin distinct from the flesh, core and seeds.",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
         "apple-pedicel": "#6e5638",
         "exocarp": "#ce6458",
@@ -40,13 +40,16 @@
         "apple-seed-1": "#6e5638",
         "apple-seed-2": "#6e5638",
         "calyx-tube": "#d4c2a3",
-        "calyx-sepals": "#6e5638"
+        "calyx-sepals": "#6e5638",
+        "pedicel-vascular-axis": "#a0825d",
+        "core-vascular-left": "#a0825d",
+        "core-vascular-right": "#a0825d"
       }
     },
     {
       "id": "green-apple-section",
       "name": "Green apple · longitudinal section",
-      "rationale": "Green peel matches the corresponding whole fruit. Keep the skin distinct from the flesh, core and seeds.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
         "apple-pedicel": "#6e5638",
         "exocarp": "#8da949",
@@ -67,5 +70,15 @@
       "apple-whole",
       "apple-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Malus domestica",
+      "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf, flower cluster and fruit on short shoots"
+    }
+  ]
 }

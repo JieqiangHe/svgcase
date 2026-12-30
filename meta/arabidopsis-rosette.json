@@ -14,46 +14,106 @@
     "thale-cress"
   ],
   "description": {
-    "biology": "Pure 2D top-down orthographic view of a vegetative **Arabidopsis thaliana** (*Col-0*) rosette organized in canonical **137.5° Fibonacci spiral phyllotaxy**: six mature petiolate **spatulate-obovate outer leaves** (`outer-rosette-leaves`, `outer-midveins`), five expanding **middle rosette leaves** (`mid-rosette-leaves`, `mid-midveins`), and four compact ovate **young inner leaves** (`inner-rosette-leaves`) spiral inward around nascent **leaf primordia** and the central **shoot apical meristem (`SAM`)** (`apical-meristem`).",
+    "biology": "Arabidopsis thaliana leaves expand in a basal rosette around the shoot apex. The youngest visible blades and leaf primordia occupy the centre.",
     "parts": {
       "outer-rosette-leaves": "Five oldest mature spatulate-obovate rosette leaves (`outer-leaf-1`..`5`) with narrow petioles.",
-      "outer-midveins": "Primary midrib veins (`outer-vein-1`..`5`) of the mature outer rosette leaves.",
+      "outer-midveins": "Central and lateral veins of the six expanded outer leaves.",
       "mid-rosette-leaves": "Five intermediate expanding rosette leaves (`mid-leaf-1`..`5`) nested along the 137.5° spiral.",
-      "mid-midveins": "Primary midrib veins (`mid-vein-1`..`5`) of the middle rosette tier.",
+      "mid-midveins": "Primary and lateral veins of the five intermediate leaves.",
       "inner-rosette-leaves": "Four young ovate inner rosette leaves (`inner-leaf-1`..`4`) emerging around the apex.",
       "apical-meristem": "Central shoot apical meristem dome (`meristem-core`) and nascent leaf primordia (`primordium-1`, `primordium-2`)."
     },
-    "scope": "Vegetative pre-bolting *Arabidopsis* rosette in top view for growth, photosynthesis, and leaf-stress assays; reproductive inflorescence architecture is represented in `arabidopsis-fruiting-detailed`."
+    "scope": "Dorsal view centred on the shoot apex. Use the vegetative side view to show petioles and roots."
   },
   "palettes": [
     {
       "id": "plantcell-col0-phyllotaxy",
       "name": "Col-0 Developmental Phyllotaxy Chlorophyll Palette",
-      "rationale": "Encodes true developmental leaf age across the spiral rosette: deep mature chlorophyll green on outer leaves (#4e8f61), medium herbaceous green on middle leaves (#7ec08d), fresh yellow-green on young inner leaves (#b5df9e), and pale meristematic cream-green at the SAM core (#eef8e3).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "outer-rosette-leaves": "#4f8d63",
-        "outer-midveins": "#2f5f3f",
-        "mid-rosette-leaves": "#7dbc8d",
-        "mid-midveins": "#3f7450",
-        "inner-rosette-leaves": "#b4dc9f",
-        "primordium-1": "#cde8b9",
-        "primordium-2": "#cde8b9",
-        "meristem-core": "#eff8e4"
+        "outer-rosette-leaves": "#75a380",
+        "outer-midveins": "#47735b",
+        "mid-rosette-leaves": "#75a380",
+        "mid-midveins": "#75a380",
+        "inner-rosette-leaves": "#b3c78b",
+        "primordium-1": "#b3c78b",
+        "primordium-2": "#b3c78b",
+        "meristem-core": "#e8efd4",
+        "outer-leaf-1": "#759963",
+        "outer-vein-1": "#e2e8ca",
+        "outer-vein-2": "#aecb9d",
+        "outer-vein-3": "#aecb9d",
+        "outer-vein-4": "#aecb9d",
+        "outer-vein-5": "#aecb9d",
+        "outer-leaf-2": "#759963",
+        "outer-vein-6": "#e2e8ca",
+        "outer-vein-7": "#aecb9d",
+        "outer-vein-8": "#aecb9d",
+        "outer-vein-9": "#aecb9d",
+        "outer-vein-10": "#aecb9d",
+        "outer-leaf-3": "#759963",
+        "outer-vein-11": "#e2e8ca",
+        "outer-vein-12": "#aecb9d",
+        "outer-vein-13": "#aecb9d",
+        "outer-vein-14": "#aecb9d",
+        "outer-vein-15": "#aecb9d",
+        "outer-leaf-4": "#759963",
+        "outer-vein-16": "#e2e8ca",
+        "outer-vein-17": "#aecb9d",
+        "outer-vein-18": "#aecb9d",
+        "outer-vein-19": "#aecb9d",
+        "outer-vein-20": "#aecb9d",
+        "outer-leaf-5": "#759963",
+        "outer-vein-21": "#e2e8ca",
+        "outer-vein-22": "#aecb9d",
+        "outer-vein-23": "#aecb9d",
+        "outer-vein-24": "#aecb9d",
+        "outer-vein-25": "#aecb9d",
+        "outer-leaf-6": "#759963",
+        "outer-vein-26": "#e2e8ca",
+        "outer-vein-27": "#aecb9d",
+        "outer-vein-28": "#aecb9d",
+        "outer-vein-29": "#aecb9d",
+        "outer-vein-30": "#aecb9d",
+        "mid-leaf-1": "#89aa70",
+        "mid-vein-1": "#e2e8ca",
+        "mid-vein-2": "#eaf1d7",
+        "mid-vein-3": "#eaf1d7",
+        "mid-leaf-2": "#89aa70",
+        "mid-vein-4": "#e2e8ca",
+        "mid-vein-5": "#eaf1d7",
+        "mid-vein-6": "#eaf1d7",
+        "mid-leaf-3": "#89aa70",
+        "mid-vein-7": "#e2e8ca",
+        "mid-vein-8": "#eaf1d7",
+        "mid-vein-9": "#eaf1d7",
+        "mid-leaf-4": "#89aa70",
+        "mid-vein-10": "#e2e8ca",
+        "mid-vein-11": "#eaf1d7",
+        "mid-vein-12": "#eaf1d7",
+        "mid-leaf-5": "#89aa70",
+        "mid-vein-13": "#e2e8ca",
+        "mid-vein-14": "#eaf1d7",
+        "mid-vein-15": "#eaf1d7",
+        "inner-leaf-1": "#b3c78b",
+        "inner-leaf-2": "#b3c78b",
+        "inner-leaf-3": "#b3c78b",
+        "inner-leaf-4": "#b3c78b"
       }
     },
     {
       "id": "arabidopsis-senescence-assay",
       "name": "Age-Dependent Leaf Senescence & Drought Assay Palette",
-      "rationale": "Depicts classic centrifugal rosette senescence (carotenoid yellowing on oldest outer leaves #e6c267, olive transition on middle leaves #94bd7b, and retained chlorophyll in young inner leaves #76b884).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "outer-rosette-leaves": "#b4bc64",
-        "outer-midveins": "#6e7a3f",
-        "mid-rosette-leaves": "#82bd7d",
-        "mid-midveins": "#4c794e",
-        "inner-rosette-leaves": "#a8d898",
-        "primordium-1": "#c8e6b4",
-        "primordium-2": "#c8e6b4",
-        "meristem-core": "#edf7e2"
+        "outer-rosette-leaves": "#b9cc96",
+        "outer-midveins": "#89aa70",
+        "mid-rosette-leaves": "#759963",
+        "mid-midveins": "#759963",
+        "inner-rosette-leaves": "#b3c78b",
+        "primordium-1": "#b3c78b",
+        "primordium-2": "#b3c78b",
+        "meristem-core": "#e2e8ca"
       }
     }
   ],
@@ -68,5 +128,15 @@
       "auxin-iaa",
       "abscisic-acid"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Arabidopsis thaliana",
+      "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A277970-1/general-information",
+      "rightsHolder": "Royal Botanic Gardens, Kew",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Basal rosette, inflorescence and silique form"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
     "secondary-phloem"
   ],
   "description": {
-    "biology": "Pure 2D transverse cross-section of a **carrot (*Daucus carota*)** illustrating secondary-growth storage taproot anatomy: beneath the thin **periderm** (`periderm`), an expanded carotenoid-rich **secondary phloem** (`secondary-phloem`) traversed by radial **phloem rays** (`phloem-rays`) forms the bulk of the fleshy root, separated by a crisp circular **vascular cambium** (`vascular-cambium`) from the paler central **secondary xylem core** (`secondary-xylem`, `xylem-rays`) and central **primary xylem** (`primary-xylem`).",
+    "biology": "The vascular cambium separates outer secondary phloem from inner secondary xylem in the carrot storage root.",
     "parts": {
       "periderm": "Thin outer protective periderm skin.",
       "secondary-phloem": "Expanded sweet fleshy secondary phloem storage cortex.",
@@ -24,39 +24,57 @@
       "lateral-root-traces": "Paired diarch lateral-root vascular traces originating opposite the primary xylem poles.",
       "xylem-vessels": "Scattered secondary xylem vessel elements within the central woody-parenchymatous core."
     },
-    "scope": "Canonical textbook diagram of storage taproot secondary growth contrasting with stem tubers and bulbs. Pairs with `carrot-whole`, `potato-tuber-section`, and `onion-longitudinal`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "orange-carrot-slice",
       "name": "Orange Carrot Cross-Section Palette",
-      "rationale": "Deep carrot-orange periderm (#d6681e), bright beta-carotene secondary phloem (#f28f36) with tonal rays (#cc6d1d), crisp burnt-orange cambium ring (#cc6318), luminous golden-amber xylem core (#fad07a), and pale cream-gold primary xylem star (#fae4a8).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "periderm": "#d6681e",
-        "secondary-phloem": "#f28f36",
-        "phloem-rays": "#cc6d1d",
-        "vascular-cambium": "#c96218",
-        "secondary-xylem": "#fad07a",
-        "xylem-rays": "#d49b3b",
-        "primary-xylem": "#fae4a8",
-        "lateral-root-traces": "#fad68a",
-        "xylem-vessels": "#e3a642"
+        "periderm": "#c89c7e",
+        "secondary-phloem": "#edac84",
+        "phloem-rays": "#dc7660",
+        "vascular-cambium": "#dc7660",
+        "secondary-xylem": "#eace89",
+        "xylem-rays": "#c29b51",
+        "primary-xylem": "#faf0d3",
+        "lateral-root-traces": "#eace89",
+        "xylem-vessels": "#c29b51",
+        "phloem-ray-1": "#dc7660",
+        "phloem-ray-2": "#dc7660",
+        "phloem-ray-3": "#dc7660",
+        "phloem-ray-5": "#dc7660",
+        "phloem-ray-6": "#dc7660",
+        "phloem-ray-7": "#dc7660",
+        "phloem-ray-8": "#dc7660",
+        "phloem-ray-9": "#dc7660",
+        "phloem-ray-11": "#dc7660",
+        "phloem-ray-12": "#dc7660",
+        "xylem-ray-1": "#c29b51",
+        "xylem-ray-2": "#c29b51",
+        "xylem-ray-3": "#c29b51",
+        "xylem-ray-4": "#c29b51",
+        "xylem-ray-5": "#c29b51",
+        "xylem-ray-6": "#c29b51",
+        "xylem-ray-7": "#c29b51",
+        "xylem-ray-8": "#c29b51"
       }
     },
     {
       "id": "purple-haze-carrot-slice",
       "name": "Purple-Haze Bicolor Carrot Section Palette",
-      "rationale": "Anthocyanin-purple outer periderm & phloem (#82427a / #9e5c94) framing a bright golden-orange xylem core (#f5b84c).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "periderm": "#6e3366",
-        "secondary-phloem": "#9e5c94",
-        "phloem-rays": "#753c6c",
-        "vascular-cambium": "#c97a2b",
-        "secondary-xylem": "#f5b84c",
-        "xylem-rays": "#cf8c25",
-        "primary-xylem": "#fae096",
-        "lateral-root-traces": "#f2c56b",
-        "xylem-vessels": "#d4922c"
+        "periderm": "#655681",
+        "secondary-phloem": "#9f93b4",
+        "phloem-rays": "#655681",
+        "vascular-cambium": "#a0825d",
+        "secondary-xylem": "#eace89",
+        "xylem-rays": "#c29b51",
+        "primary-xylem": "#eace89",
+        "lateral-root-traces": "#eace89",
+        "xylem-vessels": "#c29b51"
       }
     }
   ],
@@ -68,5 +86,15 @@
       "potato-tuber-section",
       "onion-longitudinal"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Virginia Tech, carrot",
+      "url": "https://welbaum.spes.vt.edu/seedproduction/carrot.html",
+      "rightsHolder": "Virginia Tech",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Dissected foliage, storage root and compound umbel"
+    }
+  ]
 }

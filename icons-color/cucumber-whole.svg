@@ -8,46 +8,44 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#508546 }
-    .c2 { fill:#5ba154 }
-    .c3 { fill:#6b5e42 }
-    .c4 { fill:#428246 }
-    .c5 { fill:#8cc26e }
-    .s1 { stroke:#508546 }
-    .s2 { stroke:#2b5e30 }
-    .c1.ink { stroke:#1f3b1a }
-    .c2.ink { stroke:#23481f }
-    .c3.ink { stroke:#302819 }
-    .c4.ink { stroke:#183a1a }
+    .c1 { fill:#759963 }
+    .c2 { fill:#75a380 }
+    .c3 { fill:#e2e8ca }
+    .c4 { fill:#c29b51 }
+    .c5 { fill:#456b51 }
+    .c6 { fill:#aecb9d }
+    .s1 { stroke:#759963 }
+    .s2 { stroke:#b3c78b }
   </style>
   <g id="cucumber-whole">
-    <path id="cucumber-pedicel" class="c1 ink" d="M77 65 C68 51 64 38 69 27 C72 23 78 25 77 30 C74 39 77 50 84 61 Z" />
+    <path id="cucumber-pedicel" class="c1" d="M77 65 C68 51 64 38 69 27 C72 23 78 25 77 30 C74 39 77 50 84 61 Z" />
     <path id="vine-tendril" class="ink detail s1" fill="none" d="M76 47 C89 31 110 25 120 36 C126 43 121 54 114 51 C108 49 109 40 118 39 C130 37 142 44 140 56" />
     <g id="cucumber-leaf">
-      <path id="cucumber-leaf-blade" class="c2 ink" d="M84 61 C97 44 118 34 139 39 C143 47 151 52 164 55 C160 72 148 86 130 93 C114 98 96 89 84 69 Z" />
-      <path id="cucumber-leaf-vein-1" class="ink detail" fill="none" d="M88 64 C112 62 136 59 160 56" />
-      <path id="cucumber-leaf-vein-2" class="ink detail" fill="none" d="M107 62 C117 53 127 46 137 42" />
-      <path id="cucumber-leaf-vein-3" class="ink detail" fill="none" d="M108 64 C118 74 126 82 135 87" />
-      <path id="cucumber-leaf-vein-4" class="ink detail" fill="none" d="M128 60 C135 55 141 51 147 49" />
-      <path id="cucumber-leaf-vein-5" class="ink detail" fill="none" d="M129 61 C136 68 142 73 148 76" />
+      <path id="cucumber-leaf-blade" class="c2" d="M84 63C81.53 59.42 73.92 58.23 72.61 52.94Q74.02 53.41 75.35 53.16Q72.92 49.87 75.85 45.95L78.03 47.12Q78.29 43.68 81.46 41.75L83.72 43.56Q86.03 40.14 93.97 38.39Q95.61 46.39 102.46 46.82Q103.56 44.66 102.55 41.91L105.41 43.13Q108.28 38.68 116.71 35.3L116.96 37.39Q120.01 34.49 125.26 32.95Q123.93 38.86 127.59 41.08L124.93 41.54Q128.55 43.4 128.71 44.79C119.37 51.94 131.91 48.82 133.86 48.07Q132.79 50.43 132.25 51.61L137.55 50.51Q140.12 54.93 151 55C146.56 57.65 144.42 62.5 141.95 64.53L139.26 64.79Q139.47 66.53 141.66 67.82Q131.67 69.53 130.05 73.02L132.42 75.8L130.34 75.46Q133.37 78.12 131.88 82.66L129.88 83Q130.79 84.98 133.08 87.07Q121.57 87.38 119.31 85.53L119.47 86.92Q113.85 85.37 112.85 82.64L111.67 84.14Q108.09 82.63 106.32 79.23C102.74 77.64 100.06 83.67 101.19 87.49Q98.44 87.19 95.6 86.17L96.45 87.56Q90.11 85.76 87.65 82.21L86.41 83.21Q82.75 80.95 82.33 77.47L79.72 78.35Q76.52 74.31 77.6 71.98L75.66 72.86C74.96 66.94 82.53 67.79 84 63Z" />
+      <path id="cucumber-leaf-vein-1" class="c3" d="M83.98 63.82C105.85 64.02 125.84 60.49 148.37 55.74L148.37 55.72C125.76 59.94 105.76 62.92 84.02 62.18Z" />
+      <path id="cucumber-leaf-vein-2" class="c3" d="M84.1 63.12C98.53 58.5 117.69 48.41 124.06 34.22L124.05 34.22C117.47 48.15 98.23 57.91 83.81 62.18Z" />
+      <path id="cucumber-leaf-vein-3" class="c3" d="M83.85 63.47C102.25 69.21 118.69 75.49 131.66 86.61L131.68 86.6C118.86 75.2 102.5 68.6 84.15 62.53Z" />
+      <path id="cucumber-leaf-vein-4" class="c3" d="M84.38 62.9C88.18 56 94.19 50.32 93.43 39.45L93.41 39.45C93.87 50.2 87.62 55.64 83.53 62.41Z" />
+      <path id="cucumber-leaf-vein-5" class="c3" d="M83.61 63.3C89.41 70.69 99.81 77.13 101.02 86.09L101.04 86.09C100.08 76.93 89.88 70.22 84.39 62.7Z" />
     </g>
-    <path id="blossom-scar" class="c3 ink detail" d="M201 217 L210 223 L207 212 Z" />
-    <path id="cucumber-body" class="c4 ink" d="M76 62 C64 68 58 84 65 103 C79 144 108 187 148 217 C168 232 193 231 205 216 C216 202 212 179 194 164 C161 138 133 104 113 71 C104 56 88 55 76 62 Z" />
-    <g id="cucumber-ribs">
+    <path id="blossom-scar" class="c4" d="M201 217 L210 223 L207 212 Z" />
+    <path id="cucumber-body" class="c1" d="M76 62 C64 68 58 84 65 103 C79 144 108 187 148 217 C168 232 193 231 205 216 C216 202 212 179 194 164 C161 138 133 104 113 71 C104 56 88 55 76 62 Z" />
+    <path id="cucumber-body-flank" class="c5" d="M65 103C79 144 108 187 148 217C168 232 193 231 205 216C172 232 97 159 65 103Z" />
+    <g id="cucumber-ribs" class="fill-accent">
       <path id="cucumber-rib-1" class="ink detail s2" fill="none" d="M90 64 C107 104 140 150 189 189" />
       <path id="cucumber-rib-2" class="ink detail s2" fill="none" d="M75 80 C92 124 127 171 177 211" />
     </g>
-    <g id="cucumber-warts">
-      <path id="wart-1" class="c5" d="M90 91 Q96 91 98 97 Q92 97 90 91 Z" />
-      <path id="wart-2" class="c5" d="M111 115 Q116 116 117 121 Q112 120 111 115 Z" />
-      <path id="wart-3" class="c5" d="M135 141 Q140 142 141 147 Q136 146 135 141 Z" />
-      <path id="wart-4" class="c5" d="M163 168 Q168 169 169 174 Q164 173 163 168 Z" />
-      <path id="wart-5" class="c5" d="M84 125 Q90 125 92 131 Q86 131 84 125 Z" />
-      <path id="wart-6" class="c5" d="M110 155 Q115 156 116 161 Q111 160 110 155 Z" />
-      <path id="wart-7" class="c5" d="M140 185 Q145 186 146 191 Q141 190 140 185 Z" />
-      <path id="wart-8" class="c5" d="M176 203 Q181 204 182 209 Q177 208 176 203 Z" />
-      <path id="wart-9" class="c5" d="M118 94 Q124 94 126 100 Q120 100 118 94 Z" />
-      <path id="wart-10" class="c5" d="M151 131 Q156 132 157 137 Q152 136 151 131 Z" />
+    <g id="cucumber-warts" class="fill-accent">
+      <path id="wart-1" class="c6" d="M90 91 Q96 91 98 97 Q92 97 90 91 Z" />
+      <path id="wart-2" class="c6" d="M111 115 Q116 116 117 121 Q112 120 111 115 Z" />
+      <path id="wart-3" class="c6" d="M135 141 Q140 142 141 147 Q136 146 135 141 Z" />
+      <path id="wart-4" class="c6" d="M163 168 Q168 169 169 174 Q164 173 163 168 Z" />
+      <path id="wart-5" class="c6" d="M84 125 Q90 125 92 131 Q86 131 84 125 Z" />
+      <path id="wart-6" class="c6" d="M110 155 Q115 156 116 161 Q111 160 110 155 Z" />
+      <path id="wart-7" class="c6" d="M140 185 Q145 186 146 191 Q141 190 140 185 Z" />
+      <path id="wart-8" class="c6" d="M176 203 Q181 204 182 209 Q177 208 176 203 Z" />
+      <path id="wart-9" class="c6" d="M118 94 Q124 94 126 100 Q120 100 118 94 Z" />
+      <path id="wart-10" class="c6" d="M151 131 Q156 132 157 137 Q152 136 151 131 Z" />
     </g>
   </g>
 </svg>

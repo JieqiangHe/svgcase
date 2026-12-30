@@ -12,43 +12,97 @@
     "pyriform-pome"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **pear (*Pyrus communis*)**: graceful slightly asymmetric **pyriform pome** (`pear-body`) with a naturally leaning slender neck sweeping into a full lower belly, soft epidermal **lenticels** (`pear-lenticels`), basal **calyx remnants** (`calyx-remnant`), a curved woody **pedicel** (`pear-pedicel`), and paired glossy **leaves** (`pear-leaf`, `pear-leaf-back`).",
+    "biology": "A pear is a pome with a narrow stalk end and a broad base carrying the calyx remnant. Small lenticels interrupt the skin.",
     "parts": {
       "pear-pedicel": "Curved woody fruiting stalk with swollen abscission end.",
-      "pear-leaf-back": "Secondary glossy pear leaf emerging behind the stalk.",
+      "pear-leaf-back": "Secondary pear leaf emerging behind the stalk.",
       "pear-leaf": "Arching elliptic foreground Pyrus leaf with curved lateral veins.",
       "calyx-remnant": "Dried persistent calyx sepals nestled in the basal eye.",
-      "pear-body": "Gracefully asymmetric pyriform pome transitioning from curved neck to full belly.",
+      "pear-body": "Asymmetric pyriform pome transitioning from curved neck to full belly.",
       "pear-neck-collar": "Subtle apical depression around the stem insertion.",
-      "pear-lenticels": "Soft russet epidermal lenticels scattered across the lower belly."
+      "pear-lenticels": "Soft russet epidermal lenticels scattered across the lower belly.",
+      "pear-leaf-back-blade-turn": "Turned surface of the lamina beside the midrib.",
+      "pear-leaf-back-midrib": "Primary vein extending into the blade.",
+      "pear-leaf-back-lateral-1": "Lateral vein tapering toward the margin.",
+      "pear-leaf-back-lateral-2": "Lateral vein tapering toward the margin.",
+      "pear-leaf-back-lateral-3": "Lateral vein tapering toward the margin.",
+      "pear-leaf-back-lateral-4": "Lateral vein tapering toward the margin.",
+      "pear-leaf-back-lateral-5": "Lateral vein tapering toward the margin.",
+      "pear-leaf-back-lateral-6": "Lateral vein tapering toward the margin.",
+      "pear-leaf-blade-turn": "Turned surface of the lamina beside the midrib.",
+      "pear-leaf-midrib": "Primary vein extending into the blade.",
+      "pear-leaf-vein-1": "Lateral vein tapering toward the margin.",
+      "pear-leaf-vein-2": "Lateral vein tapering toward the margin.",
+      "pear-leaf-vein-3": "Lateral vein tapering toward the margin.",
+      "pear-leaf-lateral-4": "Lateral vein tapering toward the margin.",
+      "pear-leaf-lateral-5": "Lateral vein tapering toward the margin.",
+      "pear-leaf-lateral-6": "Lateral vein tapering toward the margin.",
+      "pear-body-flank": "Turn of the fruit wall away from the light.",
+      "pear-body-shoulder": "Soft turn beneath the neck of the pome."
     },
-    "scope": "Species emblem for Pyrus lignin/stone-cell research, fruit-shape genetics, and orchard diagrams. Pairs with `pear-longitudinal`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "bartlett-pear",
       "name": "Bartlett / Anjou Chartreuse Pear Palette",
-      "rationale": "Luminous yellow-green Bartlett skin (#b6c95b) with soft tonal olive-russet lenticels (#99ab48), deep woody pedicel (#755338), and orchard foliage greens (#55944e / #3f753c).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "pear-pedicel": "#755338",
-        "pear-leaf-back-blade": "#3f753c",
-        "pear-leaf-blade": "#55944e",
-        "calyx-remnant": "#6e5c42",
-        "pear-body": "#b6c95b",
-        "pear-lenticels": "#99ab48"
+        "pear-pedicel": "#a0825d",
+        "pear-leaf-back-blade": "#759963",
+        "pear-leaf-blade": "#75a380",
+        "calyx-remnant": "#c29b51",
+        "pear-body": "#b3c78b",
+        "pear-lenticels": "#89aa70",
+        "pear-leaf-back-blade-turn": "#89aa70",
+        "pear-leaf-back-midrib": "#e2e8ca",
+        "pear-leaf-back-lateral-1": "#e2e8ca",
+        "pear-leaf-back-lateral-2": "#e2e8ca",
+        "pear-leaf-back-lateral-3": "#e2e8ca",
+        "pear-leaf-back-lateral-4": "#e2e8ca",
+        "pear-leaf-back-lateral-5": "#e2e8ca",
+        "pear-leaf-back-lateral-6": "#e2e8ca",
+        "pear-leaf-blade-turn": "#89aa70",
+        "pear-leaf-midrib": "#e2e8ca",
+        "pear-leaf-vein-1": "#e2e8ca",
+        "pear-leaf-vein-2": "#e2e8ca",
+        "pear-leaf-vein-3": "#e2e8ca",
+        "pear-leaf-lateral-4": "#e2e8ca",
+        "pear-leaf-lateral-5": "#e2e8ca",
+        "pear-leaf-lateral-6": "#e2e8ca",
+        "pear-neck-collar": "#a0825d",
+        "pear-lenticel-1": "#89aa70",
+        "pear-lenticel-2": "#89aa70",
+        "pear-lenticel-3": "#89aa70",
+        "pear-lenticel-4": "#89aa70",
+        "pear-body-flank": "#89aa70",
+        "pear-body-shoulder": "#e2e8ca"
       }
     },
     {
       "id": "asian-golden-pear",
       "name": "Asian Golden Sand Pear (Pyrus pyrifolia) Palette",
-      "rationale": "Warm golden-ochre Asian pear skin (#dfb65c) with subtle russet freckles (#c29642).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "pear-pedicel": "#755338",
-        "pear-leaf-back-blade": "#3f753c",
-        "pear-leaf-blade": "#55944e",
-        "calyx-remnant": "#6e5c42",
-        "pear-body": "#dfb65c",
-        "pear-lenticels": "#c29642"
+        "pear-pedicel": "#a0825d",
+        "pear-leaf-back-blade": "#759963",
+        "pear-leaf-blade": "#759963",
+        "calyx-remnant": "#c29b51",
+        "pear-body": "#eace89",
+        "pear-lenticels": "#c29b51",
+        "pear-leaf-back-blade-turn": "#89aa70",
+        "pear-leaf-back-lateral-1": "#e2e8ca",
+        "pear-leaf-back-lateral-2": "#e2e8ca",
+        "pear-leaf-back-lateral-3": "#e2e8ca",
+        "pear-leaf-back-lateral-4": "#e2e8ca",
+        "pear-leaf-back-lateral-5": "#e2e8ca",
+        "pear-leaf-back-lateral-6": "#e2e8ca",
+        "pear-leaf-blade-turn": "#89aa70",
+        "pear-leaf-lateral-4": "#e2e8ca",
+        "pear-leaf-lateral-5": "#e2e8ca",
+        "pear-leaf-lateral-6": "#e2e8ca",
+        "pear-body-flank": "#c29b51",
+        "pear-body-shoulder": "#e2e8ca"
       }
     }
   ],
@@ -56,5 +110,15 @@
     "matchedViews": [
       "pear-longitudinal"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Pyrus communis",
+      "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf shape, white flower clusters and pome"
+    }
+  ]
 }

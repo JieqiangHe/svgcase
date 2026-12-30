@@ -12,7 +12,7 @@
     "basal-plate"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of an **onion (*Allium cepa*)** tunicate bulb illustrating monocot storage-leaf modification: encased in a thin dry **papery tunic** (`papery-tunic`), concentric thickened **fleshy scale leaves** (`fleshy-scales`) arise directly from the flattened conical **basal plate** (`basal-plate`, the compressed stem), enclosing a central emerging **apical shoot bud** (`apical-shoot-bud`) above a tuft of fibrous adventitious **basal roots** (`basal-roots-front`, `basal-roots-rear`).",
+    "biology": "A short basal plate supports fleshy scale leaves and a central shoot. Roots arise below the plate and lateral buds may develop beside the shoot.",
     "parts": {
       "basal-roots-rear": "Rear-depth fibrous adventitious roots.",
       "basal-roots-front": "Foreground fibrous adventitious roots emerging from the basal plate.",
@@ -21,45 +21,46 @@
       "apical-shoot-bud": "Central nascent green foliage shoot rising from the apical meristem.",
       "basal-plate": "Compact flattened conical stem plate uniting the scale leaves and adventitious roots."
     },
-    "scope": "Canonical textbook tunicate-bulb histology contrasting modified leaf bases against stem tubers and taproots. Pairs with `onion-whole`, `potato-tuber-section`, and `carrot-cross-section`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "golden-onion-section",
       "name": "Yellow Onion Longitudinal Section Palette",
-      "rationale": "Copper-tan dry tunic (#d49348), alternating luminous ivory-cream fleshy scale leaves (#fcfbf5 / #f0ece0), tender chartreuse-green central apical shoot (#b8d977), warm tan compressed basal plate (#c4a778), and earth-tone Style A roots (#a0825d / #d4c2a3).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
         "basal-roots-rear": "#d4c2a3",
         "basal-roots-front": "#a0825d",
-        "papery-tunic": "#d49348",
-        "scale-leaf-1": "#fcfbf5",
-        "scale-leaf-2": "#f0ece0",
-        "scale-leaf-3": "#fcfbf5",
-        "scale-leaf-4": "#ece7d8",
-        "shoot-bud-body": "#b8d977",
-        "shoot-bud-midline": "#739942",
-        "basal-plate-stem": "#c4a778",
-        "basal-plate-vascular": "#7a5e39",
-        "lateral-bulblet": "#cbe396"
+        "papery-tunic": "#c29b51",
+        "scale-leaf-1": "#e7dab6",
+        "scale-leaf-2": "#f7f2e3",
+        "scale-leaf-3": "#e7dab6",
+        "scale-leaf-4": "#f7f2e3",
+        "shoot-bud-body": "#b9cc96",
+        "shoot-bud-midline": "#89aa70",
+        "basal-plate-stem": "#c29b51",
+        "basal-plate-vascular": "#c29b51",
+        "lateral-bulblet": "#b9cc96",
+        "root-front-3": "#a0825d"
       }
     },
     {
       "id": "red-onion-section",
       "name": "Red / Purple Onion Longitudinal Section Palette",
-      "rationale": "Deep magenta tunic (#9c3d5e) framing white scales banded with anthocyanin rose-violet epidermis (#e6bfd0 / #fcf7fa).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
         "basal-roots-rear": "#d4c2a3",
         "basal-roots-front": "#a0825d",
-        "papery-tunic": "#9c3d5e",
-        "scale-leaf-1": "#fcf7fa",
-        "scale-leaf-2": "#e8c5d6",
-        "scale-leaf-3": "#fcf7fa",
-        "scale-leaf-4": "#e3bad0",
-        "shoot-bud-body": "#b8d977",
-        "shoot-bud-midline": "#739942",
-        "basal-plate-stem": "#b89098",
-        "basal-plate-vascular": "#754d58",
-        "lateral-bulblet": "#cbe396"
+        "papery-tunic": "#ce6458",
+        "scale-leaf-1": "#ebedef",
+        "scale-leaf-2": "#e2bfbb",
+        "scale-leaf-3": "#ebedef",
+        "scale-leaf-4": "#ccc5d8",
+        "shoot-bud-body": "#b9cc96",
+        "shoot-bud-midline": "#89aa70",
+        "basal-plate-stem": "#c8867e",
+        "basal-plate-vascular": "#c8867e",
+        "lateral-bulblet": "#b9cc96"
       }
     }
   ],
@@ -71,5 +72,15 @@
       "potato-tuber-section",
       "carrot-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Vegetable Seed Production, Onion",
+      "url": "https://welbaum.spes.vt.edu/seedproduction/onion.html",
+      "rightsHolder": "Virginia Tech",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Tubular leaves, fleshy leaf bases and inflorescence"
+    }
+  ]
 }

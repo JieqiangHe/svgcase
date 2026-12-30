@@ -13,7 +13,7 @@
     "seed-trichome"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal developmental schematic of a **cotton ovule (*Gossypium hirsutum*)** undergoing **single-cell epidermal fiber elongation**: anchored by its **funiculus** (`ovule-funiculus`), the sectioned ovule resolves the outer integument's single-cell **epidermal layer** (`outer-integument`, `epidermal-cells`), **inner integument** (`inner-integument`), **nucellus** (`ovule-nucellus`), and developing dicot **embryo** (`ovule-embryo`), blossoming into a softly scalloped billowing cotton **lint cloud** (`lint-halo`) threaded with sweeping unicellular **lint filaments** (`lint-fibers`) and shorter basal **fuzz trichomes** (`fuzz-fibers`).",
+    "biology": "Cotton fibres arise as outgrowths of individual epidermal cells on the ovule. The diagram distinguishes long lint from shorter fuzz.",
     "parts": {
       "lint-halo": "Softly scalloped billowing cellulose cotton-lint plume enveloping the elongating fibers.",
       "lint-fibers": "Twelve sweeping silky unicellular lint filaments elongating from single epidermal cells.",
@@ -25,43 +25,81 @@
       "ovule-nucellus": "Nutritive nucellar tissue surrounding the embryo sac.",
       "ovule-embryo": "Developing Gossypium dicot embryo with emerging cotyledon division."
     },
-    "scope": "Canonical developmental biology diagram for single-cell elongation, MYB-bHLH-WD40 trichome initiation, and secondary cell-wall cellulose deposition. Pairs with `cotton-boll`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "developing-green-ovule",
       "name": "Developing Cotton Ovule & Silky White Lint Palette",
-      "rationale": "Luminous ivory-white billowing cotton-lint halo (#fcfbf7 / #f2efe5) threaded with delicate warm-taupe silky fiber curves (#8f887a lint / #7e8f7e fuzz), fresh green outer integument & epidermis (#8fb870 / #547a42), pale cream inner integument (#edf5dc), soft green nucellus (#c8de9e), and deep emerald developing embryo (#508749).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "lint-halo-outer": "#fcfbf7",
-        "lint-halo-inner": "#f2efe5",
-        "lint-fibers": "#8c8678",
-        "fuzz-fibers": "#7e8f7e",
-        "ovule-funiculus": "#738f4f",
-        "outer-integument": "#8fb870",
-        "epidermal-cells": "#547a42",
-        "inner-integument": "#edf5dc",
-        "ovule-nucellus": "#c8de9e",
-        "embryo-body": "#508749",
-        "embryo-cotyledon-seam": "#2f572c"
+        "lint-halo-outer": "#ebedef",
+        "lint-halo-inner": "#ebedef",
+        "lint-fibers": "#9da3aa",
+        "fuzz-fibers": "#9da3aa",
+        "ovule-funiculus": "#89aa70",
+        "outer-integument": "#759963",
+        "epidermal-cells": "#759963",
+        "inner-integument": "#e8efd4",
+        "ovule-nucellus": "#b9cc96",
+        "embryo-body": "#759963",
+        "embryo-cotyledon-seam": "#456b51",
+        "lint-strand-1": "#9da3aa",
+        "lint-strand-2": "#9da3aa",
+        "lint-strand-3": "#9da3aa",
+        "lint-strand-4": "#9da3aa",
+        "lint-strand-5": "#9da3aa",
+        "lint-strand-6": "#9da3aa",
+        "lint-strand-7": "#9da3aa",
+        "lint-strand-8": "#9da3aa",
+        "lint-strand-9": "#9da3aa",
+        "lint-strand-10": "#9da3aa",
+        "lint-strand-11": "#9da3aa",
+        "lint-strand-12": "#9da3aa",
+        "fuzz-fiber-1": "#9da3aa",
+        "fuzz-fiber-2": "#9da3aa",
+        "fuzz-fiber-3": "#9da3aa",
+        "fuzz-fiber-4": "#9da3aa",
+        "fuzz-fiber-5": "#9da3aa",
+        "fuzz-fiber-6": "#9da3aa",
+        "epi-wall-1": "#759963",
+        "epi-wall-2": "#759963",
+        "epi-wall-3": "#759963",
+        "epi-wall-4": "#759963",
+        "epi-wall-5": "#759963",
+        "epi-wall-6": "#759963",
+        "epi-wall-7": "#759963",
+        "epi-wall-8": "#759963",
+        "epi-wall-9": "#759963",
+        "epi-wall-10": "#759963",
+        "epi-wall-11": "#759963",
+        "epi-wall-12": "#759963",
+        "epi-wall-13": "#759963",
+        "epi-wall-14": "#759963",
+        "epi-wall-15": "#759963",
+        "epi-wall-16": "#759963",
+        "epi-wall-17": "#759963",
+        "epi-wall-18": "#759963",
+        "epi-wall-19": "#759963",
+        "epi-wall-20": "#759963"
       }
     },
     {
       "id": "mature-brown-seed-ovule",
       "name": "Maturing Brown-Seed Cotton Ovule Palette",
-      "rationale": "Lignifying chestnut seed-coat integuments (#b88a58 / #f2e4c9) with naturally pigmented camel-tan cotton plume (#ebd8be / #dfc5a4).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "lint-halo-outer": "#f2e4cf",
-        "lint-halo-inner": "#e3ccb0",
-        "lint-fibers": "#8c7258",
-        "fuzz-fibers": "#8f7a65",
-        "ovule-funiculus": "#8c6b43",
-        "outer-integument": "#b88a58",
-        "epidermal-cells": "#7d5a32",
-        "inner-integument": "#f2e4c9",
-        "ovule-nucellus": "#dec69b",
-        "embryo-body": "#759e54",
-        "embryo-cotyledon-seam": "#4a6e32"
+        "lint-halo-outer": "#efe6d6",
+        "lint-halo-inner": "#d4c2a3",
+        "lint-fibers": "#a0825d",
+        "fuzz-fibers": "#a0825d",
+        "ovule-funiculus": "#a0825d",
+        "outer-integument": "#a0825d",
+        "epidermal-cells": "#a0825d",
+        "inner-integument": "#efe6d6",
+        "ovule-nucellus": "#d4c2a3",
+        "embryo-body": "#759963",
+        "embryo-cotyledon-seam": "#759963"
       }
     }
   ],
@@ -69,5 +107,15 @@
     "matchedViews": [
       "cotton-boll"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Gossypium hirsutum",
+      "url": "https://plants.ces.ncsu.edu/plants/gossypium-hirsutum/common-name/upland-cotton/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Lobed leaves, bracts and open bolls"
+    }
+  ]
 }

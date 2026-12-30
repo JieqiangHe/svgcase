@@ -12,39 +12,100 @@
     "sapindaceae-fruit"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **lychee (*Litchi chinensis*)**: heart-ovoid leathery pericarp with an authentically **scalloped tuberculate silhouette** (`lychee-body`) textured with polygonal **scale-like tubercles** (`lychee-tubercles`), suspended from a curved woody **twig** (`lychee-twig`) bearing two glossy asymmetrical oblong-lanceolate **leaflets** (`lychee-leaf-left`, `lychee-leaf-right`).",
+    "biology": "A lychee fruit has a leathery outer wall with low, angular tubercles. The leaflets are narrow and entire.",
     "parts": {
       "lychee-twig": "Curved woody fruiting panicle stalk.",
-      "lychee-leaf-left": "Upper-left glossy oblong-lanceolate Litchi leaflet.",
-      "lychee-leaf-right": "Longer drooping glossy Litchi leaflet sweeping right.",
+      "lychee-leaf-left": "Upper-left oblong-lanceolate Litchi leaflet.",
+      "lychee-leaf-right": "Longer drooping Litchi leaflet sweeping right.",
       "lychee-body": "Scalloped heart-ovoid leathery pericarp shell.",
-      "lychee-tubercles": "Polygonal pointed epidermal tubercles characteristic of Litchi pericarp."
+      "lychee-tubercles": "Polygonal pointed epidermal tubercles characteristic of Litchi pericarp.",
+      "lychee-leaf-left-blade-turn": "Turned surface of the lamina beside the midrib.",
+      "lychee-leaf-left-midrib": "Primary vein extending into the blade.",
+      "lychee-leaf-left-vein-1": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-left-vein-2": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-left-lateral-3": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-left-lateral-4": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-left-lateral-5": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-left-lateral-6": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-blade-turn": "Turned surface of the lamina beside the midrib.",
+      "lychee-leaf-right-midrib": "Primary vein extending into the blade.",
+      "lychee-leaf-right-vein-1": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-vein-2": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-lateral-3": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-lateral-4": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-lateral-5": "Lateral vein tapering toward the margin.",
+      "lychee-leaf-right-lateral-6": "Lateral vein tapering toward the margin."
     },
-    "scope": "Species emblem for Sapindaceae genomics, anthocyanin pericarp reddening, and subtropical fruit figures. Pairs with `lychee-longitudinal`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "ripe-crimson-lychee",
       "name": "Ripe Crimson Lychee Palette",
-      "rationale": "Vibrant anthocyanin crimson-rose pericarp (#d64752) with subtle deeper ruby tubercle facets (#9e2634), glossy deep green leaflets (#4d8c4d / #386e3b), and woody twig (#735238).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "lychee-twig": "#735238",
-        "lychee-leaf-left-blade": "#386e3b",
-        "lychee-leaf-right-blade": "#4d8c4d",
-        "lychee-body": "#d64752",
-        "lychee-tubercles": "#9e2634"
+        "lychee-twig": "#a0825d",
+        "lychee-leaf-left-blade": "#759963",
+        "lychee-leaf-right-blade": "#75a380",
+        "lychee-body": "#ce6458",
+        "lychee-tubercles": "#a24646",
+        "lychee-leaf-left-blade-turn": "#89aa70",
+        "lychee-leaf-left-midrib": "#e2e8ca",
+        "lychee-leaf-left-vein-1": "#e2e8ca",
+        "lychee-leaf-left-vein-2": "#e2e8ca",
+        "lychee-leaf-left-lateral-3": "#e2e8ca",
+        "lychee-leaf-left-lateral-4": "#e2e8ca",
+        "lychee-leaf-left-lateral-5": "#e2e8ca",
+        "lychee-leaf-left-lateral-6": "#e2e8ca",
+        "lychee-leaf-right-blade-turn": "#89aa70",
+        "lychee-leaf-right-midrib": "#e2e8ca",
+        "lychee-leaf-right-vein-1": "#e2e8ca",
+        "lychee-leaf-right-vein-2": "#e2e8ca",
+        "lychee-leaf-right-lateral-3": "#e2e8ca",
+        "lychee-leaf-right-lateral-4": "#e2e8ca",
+        "lychee-leaf-right-lateral-5": "#e2e8ca",
+        "lychee-leaf-right-lateral-6": "#e2e8ca",
+        "tubercle-1": "#edac84",
+        "tubercle-2": "#edac84",
+        "tubercle-3": "#b84e4b",
+        "tubercle-4": "#edac84",
+        "tubercle-5": "#edac84",
+        "tubercle-6": "#b84e4b",
+        "tubercle-7": "#b84e4b",
+        "tubercle-8": "#edac84",
+        "tubercle-9": "#edac84",
+        "tubercle-10": "#edac84",
+        "tubercle-11": "#b84e4b",
+        "tubercle-12": "#b84e4b",
+        "tubercle-13": "#edac84",
+        "tubercle-14": "#edac84",
+        "tubercle-15": "#b84e4b",
+        "tubercle-16": "#b84e4b",
+        "tubercle-17": "#edac84",
+        "tubercle-18": "#edac84",
+        "tubercle-19": "#b84e4b"
       }
     },
     {
       "id": "feizixiao-blush-lychee",
       "name": "Feizixiao Green-Blush Lychee Palette",
-      "rationale": "Warm coral-rose ripening shell (#e07a64) for early-maturing Feizixiao cultivar comparisons.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "lychee-twig": "#735238",
-        "lychee-leaf-left-blade": "#386e3b",
-        "lychee-leaf-right-blade": "#4d8c4d",
-        "lychee-body": "#e07a64",
-        "lychee-tubercles": "#ab4838"
+        "lychee-twig": "#a0825d",
+        "lychee-leaf-left-blade": "#759963",
+        "lychee-leaf-right-blade": "#759963",
+        "lychee-body": "#dc7660",
+        "lychee-tubercles": "#ce6458",
+        "lychee-leaf-left-blade-turn": "#89aa70",
+        "lychee-leaf-left-lateral-3": "#e2e8ca",
+        "lychee-leaf-left-lateral-4": "#e2e8ca",
+        "lychee-leaf-left-lateral-5": "#e2e8ca",
+        "lychee-leaf-left-lateral-6": "#e2e8ca",
+        "lychee-leaf-right-blade-turn": "#89aa70",
+        "lychee-leaf-right-lateral-3": "#e2e8ca",
+        "lychee-leaf-right-lateral-4": "#e2e8ca",
+        "lychee-leaf-right-lateral-5": "#e2e8ca",
+        "lychee-leaf-right-lateral-6": "#e2e8ca"
       }
     }
   ],
@@ -52,5 +113,15 @@
     "matchedViews": [
       "lychee-longitudinal"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "UF, Litchi chinensis",
+      "url": "https://edis.ifas.ufl.edu/publication/ST364/pdf",
+      "rightsHolder": "University of Florida",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Paired leaflets and terminal panicles"
+    }
+  ]
 }

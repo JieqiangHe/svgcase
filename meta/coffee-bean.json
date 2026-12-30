@@ -13,36 +13,39 @@
     "coffee-seed"
   ],
   "description": {
-    "biology": "Pure 2D botanical pair of **coffee beans (*Coffea arabica* seeds)**: a foreground bean (`coffee-bean-front`) shown in full ventral aspect revealing its smoothly tapered sigmoidal **endosperm center cut** with retained **silverskin (chaff)** trace, paired with an overlapping rear bean (`coffee-bean-back`) angled in oblique three-quarter view to convey authentic planoconvex seed volume.",
+    "biology": "Each coffee bean is a seed. A longitudinal crease runs along its flattened face, and the endosperm accounts for most of its volume.",
     "parts": {
       "coffee-bean-back": "Rear overlapping coffee seed angled in oblique three-quarter view.",
-      "coffee-bean-front": "Foreground coffee seed displaying the tapered sigmoidal ventral center cut and silverskin."
+      "coffee-bean-front": "Foreground coffee seed displaying the tapered sigmoidal ventral center cut and silverskin.",
+      "bean-back-body-flank": "Rounded outer margin of the seed."
     },
-    "scope": "Species emblem for caffeine biosynthesis, Rubiaceae genomics, and beverage metabolomics. Pairs with `coffee-cherry-section` and `coffee-branch`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "medium-roast-arabica",
       "name": "Medium-Roast Arabica Coffee Palette",
-      "rationale": "Rich chestnut-espresso roast tones (#663e26 rear / #875536 foreground) with pale toasted parchment-chaff center cut (#d6bd98) and deep cocoa silverskin trace (#4a2c1a).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "bean-back-body": "#663e26",
-        "bean-back-crease": "#c4a880",
-        "bean-front-body": "#875536",
-        "bean-front-crease": "#d6bd98",
-        "bean-front-silverskin": "#4a2c1a"
+        "bean-back-body": "#6e5638",
+        "bean-back-crease": "#d4c2a3",
+        "bean-front-body": "#a0825d",
+        "bean-front-crease": "#d4c2a3",
+        "bean-front-silverskin": "#6e5638",
+        "bean-back-body-flank": "#6e5638"
       }
     },
     {
       "id": "green-unroasted-arabica",
       "name": "Raw Green Unroasted Coffee Bean Palette",
-      "rationale": "Pale sage-jade green seed tones (#7d9968 / #9eb884) with cream silverskin (#e6dfc5) for pre-roast metabolomics.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "bean-back-body": "#7d9968",
-        "bean-back-crease": "#dbd3b4",
-        "bean-front-body": "#9eb884",
-        "bean-front-crease": "#e8e1c8",
-        "bean-front-silverskin": "#647a52"
+        "bean-back-body": "#759963",
+        "bean-back-crease": "#d4c2a3",
+        "bean-front-body": "#759963",
+        "bean-front-crease": "#d4c2a3",
+        "bean-front-silverskin": "#759963",
+        "bean-back-body-flank": "#456b51"
       }
     }
   ],
@@ -51,5 +54,15 @@
       "coffee-cherry-section",
       "coffee-branch"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Coffea arabica",
+      "url": "https://plants.ces.ncsu.edu/plants/coffea-arabica/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Opposite leaves and axillary flower and fruit clusters"
+    }
+  ]
 }

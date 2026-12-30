@@ -13,45 +13,53 @@
     "capsicum"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **chili pepper (*Capsicum annuum*)** Solanaceae berry: a sleek, gracefully curving tapered pericarp (`pepper-body`) marked by a subtle carpellary **lobe seam** (`pepper-lobe-seam`), crowned by a snug five-toothed persistent green **calyx cup** (`pepper-calyx`) and arched **pedicel** (`pepper-pedicel`).",
+    "biology": "A persistent calyx covers the proximal end of a pepper berry. The lobes converge toward the narrow distal tip.",
     "parts": {
-      "pepper-pedicel": "Gracefully arched herbaceous fruiting pedicel.",
+      "pepper-pedicel": "Arched herbaceous fruiting pedicel.",
       "pedicel-scar": "Flared basal abscission scar at the stem node.",
-      "pepper-body": "Sleek curved tapering glossy Capsicum berry pericarp.",
-      "pepper-lobes": "Dual longitudinal carpellary grooves tracing the plump three-lobed fruit curvature.",
-      "pepper-calyx": "Snug cupped five-toothed persistent green calyx with delicate sepal veins."
+      "pepper-body": "Sleek curved tapering Capsicum berry pericarp.",
+      "pepper-lobes": "Dual longitudinal carpellary grooves tracing the three-lobed fruit curvature.",
+      "pepper-calyx": "Snug cupped five-toothed persistent green calyx with delicate sepal veins.",
+      "pepper-body-flank": "Turn of the fruit wall away from the light.",
+      "pepper-body-shoulder": "Turn of an outer lobe below the calyx."
     },
-    "scope": "Species emblem for Solanaceae capsaicinoid biosynthesis, carotenoid ripening, and fruit shape genomics. Pairs with `pepper-cross-section`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "crimson-chili-pepper",
       "name": "Ripe Crimson Chili Pepper Palette",
-      "rationale": "Deep capsanthin crimson-red pericarp (#d13838) with subtle ruby lobe trace (#9c2224), and fresh herbaceous green calyx and pedicel (#4f8c47 / #5fa352).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "pepper-pedicel": "#5fa352",
-        "pepper-body": "#d13838",
-        "pedicel-scar": "#87a868",
-        "pepper-lobes": "#9c2224",
-        "calyx-cup": "#4f8c47",
-        "calyx-rib-1": "#2f5e2c",
-        "calyx-rib-2": "#2f5e2c",
-        "calyx-rib-3": "#2f5e2c"
+        "pepper-pedicel": "#759963",
+        "pepper-body": "#ce6458",
+        "pedicel-scar": "#759963",
+        "pepper-lobes": "#a24646",
+        "calyx-cup": "#759963",
+        "calyx-rib-1": "#456b51",
+        "calyx-rib-2": "#456b51",
+        "calyx-rib-3": "#456b51",
+        "pepper-body-flank": "#b84e4b",
+        "pepper-body-shoulder": "#edac84",
+        "pepper-lobe-seam-1": "#a24646",
+        "pepper-lobe-seam-2": "#a24646"
       }
     },
     {
       "id": "emerald-green-pepper",
       "name": "Unripe Green Chili / Jalapeño Palette",
-      "rationale": "Vibrant chlorophyll emerald pericarp (#4c9149) for pre-ripening or green chili comparisons.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "pepper-pedicel": "#5fa352",
-        "pepper-body": "#4c9149",
-        "pedicel-scar": "#87a868",
-        "pepper-lobes": "#316932",
-        "calyx-cup": "#3c753d",
-        "calyx-rib-1": "#2f5e2c",
-        "calyx-rib-2": "#2f5e2c",
-        "calyx-rib-3": "#2f5e2c"
+        "pepper-pedicel": "#759963",
+        "pepper-body": "#759963",
+        "pedicel-scar": "#759963",
+        "pepper-lobes": "#759963",
+        "calyx-cup": "#759963",
+        "calyx-rib-1": "#456b51",
+        "calyx-rib-2": "#456b51",
+        "calyx-rib-3": "#456b51",
+        "pepper-body-flank": "#456b51",
+        "pepper-body-shoulder": "#edac84"
       }
     }
   ],
@@ -59,5 +67,15 @@
     "matchedViews": [
       "pepper-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Capsicum annuum",
+      "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/common-name/chili-pepper/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Undivided foliage, axillary flowers and persistent calyx"
+    }
+  ]
 }

@@ -13,42 +13,75 @@
     "sour-cherry"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of paired **sweet cherries (*Prunus avium*)**: a swollen woody **fruiting spur** (`cherry-spur`) bearing an arching pinnately-veined **cherry leaf** (`cherry-leaf`) and two gracefully S-curved slender **pedicels** (`cherry-pedicel-left`, `cherry-pedicel-right`) suspending two plump, heart-rounded, depth-layered **cherry drupes** (`cherry-left`, `cherry-right`) with concave apical stem basins.",
+    "biology": "Two sweet cherry drupes (Prunus avium) hang by separate pedicels from a short leafy spur.",
     "parts": {
       "cherry-spur": "Woody fruiting node uniting the paired pedicels and leaf.",
       "cherry-leaf": "Arching elliptic-acuminate Prunus leaf with pinnate lateral veins.",
-      "cherry-pedicel-left": "Gracefully S-curved slender pedicel suspending the rear-left cherry.",
-      "cherry-pedicel-right": "Gracefully S-curved slender pedicel suspending the foreground-right cherry.",
-      "cherry-left": "Rear plump sweet cherry drupe with concave apical stem cavity.",
-      "cherry-right": "Foreground overlapping sweet cherry drupe with concave apical stem cavity."
+      "cherry-pedicel-left": "S-curved slender pedicel suspending the rear-left cherry.",
+      "cherry-pedicel-right": "S-curved slender pedicel suspending the foreground-right cherry.",
+      "cherry-left": "Rear sweet cherry drupe with concave apical stem cavity.",
+      "cherry-right": "Foreground overlapping sweet cherry drupe with concave apical stem cavity.",
+      "cherry-leaf-blade-turn": "Turned surface of the lamina beside the midrib.",
+      "cherry-leaf-midrib": "Primary vein extending into the blade.",
+      "cherry-leaf-vein-1": "Lateral vein tapering toward the margin.",
+      "cherry-leaf-vein-2": "Lateral vein tapering toward the margin.",
+      "cherry-leaf-vein-3": "Lateral vein tapering toward the margin.",
+      "cherry-leaf-vein-4": "Lateral vein tapering toward the margin.",
+      "cherry-leaf-lateral-5": "Lateral vein tapering toward the margin.",
+      "cherry-leaf-lateral-6": "Lateral vein tapering toward the margin.",
+      "cherry-left-body-flank": "Turn of the fruit wall away from the light.",
+      "cherry-left-body-cheek": "Turn of the fruit wall below the pedicel.",
+      "cherry-right-body-flank": "Turn of the fruit wall away from the light.",
+      "cherry-right-body-cheek": "Turn of the fruit wall below the pedicel."
     },
-    "scope": "Species emblem for Prunus avium anthocyanin, self-incompatibility, and stone-fruit diagrams. Pairs with `cherry-longitudinal`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "bing-crimson-cherry",
       "name": "Bing / Sweet Ruby Cherry Palette",
-      "rationale": "Two-tone glossy ruby-crimson depth pairing (#a32433 rear / #cf3a47 foreground), fresh orchard green pedicels & leaf (#52914d), and woody spur (#755338).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "cherry-spur": "#755338",
-        "cherry-leaf-blade": "#52914d",
-        "cherry-pedicel-left": "#528c48",
-        "cherry-pedicel-right": "#528c48",
-        "cherry-left-body": "#a32433",
-        "cherry-right-body": "#cf3a47"
+        "cherry-spur": "#a0825d",
+        "cherry-leaf-blade": "#75a380",
+        "cherry-pedicel-left": "#759963",
+        "cherry-pedicel-right": "#759963",
+        "cherry-left-body": "#b84e4b",
+        "cherry-right-body": "#ce6458",
+        "cherry-leaf-blade-turn": "#89aa70",
+        "cherry-leaf-midrib": "#e2e8ca",
+        "cherry-leaf-vein-1": "#e2e8ca",
+        "cherry-leaf-vein-2": "#e2e8ca",
+        "cherry-leaf-vein-3": "#e2e8ca",
+        "cherry-leaf-vein-4": "#e2e8ca",
+        "cherry-leaf-lateral-5": "#e2e8ca",
+        "cherry-leaf-lateral-6": "#e2e8ca",
+        "cherry-left-basin": "#a0825d",
+        "cherry-right-basin": "#a0825d",
+        "cherry-left-body-flank": "#98473e",
+        "cherry-left-body-cheek": "#edac84",
+        "cherry-right-body-flank": "#a24646",
+        "cherry-right-body-cheek": "#edac84"
       }
     },
     {
       "id": "rainier-golden-cherry",
       "name": "Rainier Blush-Gold Cherry Palette",
-      "rationale": "Warm golden-apricot and rose-blush tones (#de8a54 / #f0bd65) representing bicolored Rainier cherries.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "cherry-spur": "#755338",
-        "cherry-leaf-blade": "#52914d",
-        "cherry-pedicel-left": "#528c48",
-        "cherry-pedicel-right": "#528c48",
-        "cherry-left-body": "#de8a54",
-        "cherry-right-body": "#f0bd65"
+        "cherry-spur": "#a0825d",
+        "cherry-leaf-blade": "#759963",
+        "cherry-pedicel-left": "#759963",
+        "cherry-pedicel-right": "#759963",
+        "cherry-left-body": "#dc7660",
+        "cherry-right-body": "#eace89",
+        "cherry-leaf-blade-turn": "#89aa70",
+        "cherry-leaf-lateral-5": "#e2e8ca",
+        "cherry-leaf-lateral-6": "#e2e8ca",
+        "cherry-left-body-flank": "#b84e4b",
+        "cherry-left-body-cheek": "#edac84",
+        "cherry-right-body-flank": "#c29b51",
+        "cherry-right-body-cheek": "#edac84"
       }
     }
   ],
@@ -56,5 +89,15 @@
     "matchedViews": [
       "cherry-longitudinal"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Prunus avium",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Serrate leaves, flower clusters and paired stalked drupes"
+    }
+  ]
 }

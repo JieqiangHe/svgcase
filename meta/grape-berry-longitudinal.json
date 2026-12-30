@@ -12,7 +12,7 @@
     "grape-seed-section"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of a **grape berry (*Vitis vinifera*)**, a true simple berry: attached to a woody **pedicel** (`grape-pedicel`) via a flared **receptacle capstem** (`grape-receptacle`), a thin anthocyanin-rich **exocarp** (`exocarp`) encloses juicy translucent **outer mesocarp** (`outer-mesocarp`) and softer **inner endocarp** (`inner-endocarp`), traversed by the diagnostic branching **vascular brush** (`vascular-brush`) supplying two pyriform, narrow-beaked **grape seeds** (`grape-seeds`) with dorsal chalazal grooves.",
+    "biology": "The skin bounds a fleshy grape berry. Vascular strands extend from the pedicel into the pulp and toward the seeds.",
     "parts": {
       "grape-pedicel": "Slender woody berry pedicel.",
       "grape-receptacle": "Swollen receptacle torus (capstem) anchoring the vascular brush.",
@@ -22,41 +22,46 @@
       "vascular-brush": "Diagnostic axial and peripheral vascular bundle network feeding the berry.",
       "grape-seeds": "Two pyriform narrow-beaked grape seeds showing dorsal chalazal grooves."
     },
-    "scope": "Canonical true-berry histology for veraison, sugar-acid partitioning, and tannin/seed biology. Pairs with `grape-cluster`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "purple-berry-section",
       "name": "Purple Wine Grape Berry Section Palette",
-      "rationale": "Deep plum-purple exocarp (#6e438f), luminous pale lavender-ivory outer pulp (#f4eef7), soft lilac inner endocarp (#dfd1eb), subtle violet vascular brush (#9c7db5), warm walnut pyriform seeds (#85583a), and olive-green pedicel/receptacle (#628a48).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "grape-pedicel": "#628a48",
-        "grape-receptacle": "#587d40",
-        "exocarp": "#6e438f",
-        "outer-mesocarp": "#f4eef7",
-        "inner-endocarp": "#dfd1eb",
-        "vascular-brush": "#9c7db5",
-        "grape-seed-1": "#85583a",
-        "grape-seed-2": "#85583a",
-        "seed-groove-1": "#543520",
-        "seed-groove-2": "#543520"
+        "grape-pedicel": "#759963",
+        "grape-receptacle": "#759963",
+        "exocarp": "#9f93b4",
+        "outer-mesocarp": "#ebedef",
+        "inner-endocarp": "#ccc5d8",
+        "vascular-brush": "#9f93b4",
+        "grape-seed-1": "#a0825d",
+        "grape-seed-2": "#a0825d",
+        "seed-groove-1": "#6e5638",
+        "seed-groove-2": "#6e5638",
+        "brush-axial": "#9f93b4",
+        "brush-ovule-left": "#9f93b4",
+        "brush-ovule-right": "#9f93b4",
+        "brush-periph-left": "#9f93b4",
+        "brush-periph-right": "#9f93b4"
       }
     },
     {
       "id": "green-berry-section",
       "name": "Green Muscat Berry Section Palette",
-      "rationale": "Fresh emerald-chartreuse skin (#86b050) framing pale translucent jade pulp (#f2f7e4 / #dce8be).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "grape-pedicel": "#628a48",
-        "grape-receptacle": "#587d40",
-        "exocarp": "#86b050",
-        "outer-mesocarp": "#f2f7e4",
-        "inner-endocarp": "#dce8be",
-        "vascular-brush": "#92ad68",
-        "grape-seed-1": "#85583a",
-        "grape-seed-2": "#85583a",
-        "seed-groove-1": "#543520",
-        "seed-groove-2": "#543520"
+        "grape-pedicel": "#759963",
+        "grape-receptacle": "#759963",
+        "exocarp": "#89aa70",
+        "outer-mesocarp": "#e8efd4",
+        "inner-endocarp": "#b9cc96",
+        "vascular-brush": "#89aa70",
+        "grape-seed-1": "#a0825d",
+        "grape-seed-2": "#a0825d",
+        "seed-groove-1": "#6e5638",
+        "seed-groove-2": "#6e5638"
       }
     }
   ],
@@ -64,5 +69,15 @@
     "matchedViews": [
       "grape-cluster"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Vitis vinifera",
+      "url": "https://plants.ces.ncsu.edu/plants/vitis-vinifera/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Climbing shoots, leaves, tendrils and clusters"
+    }
+  ]
 }

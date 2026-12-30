@@ -8,44 +8,42 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#8cb357 }
-    .c2 { fill:#a7cf6d }
-    .c3 { fill:#d9b473 }
-    .c4 { fill:#bd9553 }
-    .c5 { fill:#b8904f }
-    .s1 { stroke:#876537 }
-    .c1.ink { stroke:#3c521e }
-    .c2.ink { stroke:#4a6b1a }
-    .c3.ink { stroke:#755316 }
+    .c1 { fill:#89aa70 }
+    .c2 { fill:#b9cc96 }
+    .c3 { fill:#d4c2a3 }
+    .c4 { fill:#a0825d }
+    .c5 { fill:#c29b51 }
+    .s1 { stroke:#c29b51 }
   </style>
   <g id="potato-tuber">
     <g id="apical-sprout">
-      <path id="sprout-bud-back" class="c1 ink detail" d="M188 85 C191 73 198 65 205 62 C205 71 201 81 194 89 Z" />
-      <path id="sprout-bud-main" class="c2 ink detail" d="M194 89 C203 75 215 66 226 65 C222 77 214 88 202 96 Z" />
-      <path id="sprout-bud-low" class="c1 ink detail" d="M201 96 C211 88 221 84 229 86 C223 94 214 100 204 101 Z" />
+      <path id="sprout-bud-back" class="c1" d="M188 85 C191 73 198 65 205 62 C205 71 201 81 194 89 Z" />
+      <path id="sprout-bud-main" class="c2" d="M194 89 C203 75 215 66 226 65 C222 77 214 88 202 96 Z" />
+      <path id="sprout-bud-low" class="c1" d="M201 96 C211 88 221 84 229 86 C223 94 214 100 204 101 Z" />
     </g>
-    <path id="lateral-sprout" class="c2 ink detail" d="M119 78 C122 70 128 65 135 64 C133 72 129 77 123 81 Z" />
-    <path id="tuber-body" class="c3 ink" d="M46 146 C37 172 52 201 83 207 C111 212 138 207 163 196 C195 182 222 150 216 116 C211 88 184 70 151 73 C129 75 109 80 88 94 C65 108 53 127 46 146 Z" />
+    <path id="lateral-sprout" class="c2" d="M119 78 C122 70 128 65 135 64 C133 72 129 77 123 81 Z" />
+    <path id="tuber-body" class="c3" d="M46 146 C37 172 52 201 83 207 C111 212 138 207 163 196 C195 182 222 150 216 116 C211 88 184 70 151 73 C129 75 109 80 88 94 C65 108 53 127 46 146 Z" />
+    <path id="tuber-body-flank" class="c4" d="M46 146C37 172 52 201 83 207C111 212 138 207 163 196C195 182 222 150 216 116C202 185 68 234 46 146Z" />
     <g id="tuber-eyes">
-      <path id="eye-pit-1" class="c4" d="M91 104 Q98 102 104 108 Q97 109 91 104 Z" />
+      <path id="eye-pit-1" class="c5" d="M91 104 Q98 102 104 108 Q97 109 91 104 Z" />
       <path id="eye-scar-1" class="ink detail s1" fill="none" d="M89 104 Q99 100 106 108" />
-      <path id="eye-pit-2" class="c4" d="M142 94 Q146 88 153 90 Q148 95 142 94 Z" />
+      <path id="eye-pit-2" class="c5" d="M142 94 Q146 88 153 90 Q148 95 142 94 Z" />
       <path id="eye-scar-2" class="ink detail s1" fill="none" d="M140 94 Q146 86 155 90" />
-      <path id="eye-pit-3" class="c4" d="M119 141 Q126 136 133 139 Q126 143 119 141 Z" />
+      <path id="eye-pit-3" class="c5" d="M119 141 Q126 136 133 139 Q126 143 119 141 Z" />
       <path id="eye-scar-3" class="ink detail s1" fill="none" d="M116 141 Q126 134 136 139" />
-      <path id="eye-pit-4" class="c4" d="M174 132 Q177 126 184 127 Q180 133 174 132 Z" />
+      <path id="eye-pit-4" class="c5" d="M174 132 Q177 126 184 127 Q180 133 174 132 Z" />
       <path id="eye-scar-4" class="ink detail s1" fill="none" d="M172 133 Q176 124 186 127" />
-      <path id="eye-pit-5" class="c4" d="M79 158 Q87 156 92 162 Q84 163 79 158 Z" />
+      <path id="eye-pit-5" class="c5" d="M79 158 Q87 156 92 162 Q84 163 79 158 Z" />
       <path id="eye-scar-5" class="ink detail s1" fill="none" d="M77 157 Q87 154 94 163" />
-      <path id="eye-pit-6" class="c4" d="M146 174 Q152 168 159 170 Q153 175 146 174 Z" />
+      <path id="eye-pit-6" class="c5" d="M146 174 Q152 168 159 170 Q153 175 146 174 Z" />
       <path id="eye-scar-6" class="ink detail s1" fill="none" d="M144 174 Q151 166 161 170" />
     </g>
     <g id="tuber-lenticels">
-      <circle id="lenticel-1" class="c5" cx="73" cy="131" r="3" />
-      <circle id="lenticel-2" class="c5" cx="112" cy="179" r="3" />
-      <circle id="lenticel-3" class="c5" cx="171" cy="105" r="3" />
-      <circle id="lenticel-4" class="c5" cx="192" cy="153" r="3" />
-      <circle id="lenticel-5" class="c5" cx="135" cy="114" r="3" />
+      <path id="lenticel-1" class="c5" d="M75.07 131.92C74.65 132.86 73.38 133.21 72.24 132.7C71.1 132.19 70.51 131.01 70.93 130.08C71.35 129.14 72.62 128.79 73.76 129.3C74.9 129.81 75.49 130.99 75.07 131.92Z" />
+      <path id="lenticel-2" class="c5" d="M114.31 180.03C113.84 181.07 112.43 181.46 111.16 180.89C109.88 180.32 109.23 179.01 109.69 177.97C110.16 176.93 111.57 176.54 112.84 177.11C114.12 177.68 114.77 178.99 114.31 180.03Z" />
+      <path id="lenticel-3" class="c5" d="M173.54 106.14C173.03 107.29 171.47 107.71 170.07 107.08C168.67 106.46 167.94 105.02 168.46 103.86C168.97 102.71 170.53 102.29 171.93 102.92C173.33 103.54 174.06 104.98 173.54 106.14Z" />
+      <path id="lenticel-4" class="c5" d="M193.3 153.58C193.04 154.17 192.24 154.39 191.52 154.07C190.81 153.74 190.44 153.01 190.7 152.42C190.96 151.83 191.76 151.61 192.48 151.93C193.19 152.26 193.56 152.99 193.3 153.58Z" />
+      <path id="lenticel-5" class="c5" d="M136.53 114.69C136.22 115.38 135.29 115.64 134.44 115.26C133.59 114.88 133.16 114.01 133.47 113.31C133.78 112.62 134.71 112.36 135.56 112.74C136.41 113.12 136.84 113.99 136.53 114.69Z" />
     </g>
   </g>
 </svg>

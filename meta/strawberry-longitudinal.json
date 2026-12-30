@@ -12,7 +12,7 @@
     "receptacle-pith"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of a **strawberry (*Fragaria × ananassa*)** illustrating classic aggregate accessory fruit anatomy: persistent green **calyx sepals** (`calyx-sepals`) and **pedicel** (`strawberry-pedicel`) connect into the central pale **receptacle pith** (`receptacle-pith`), which sends branching **vascular traces** (`vascular-traces`) across the crimson **receptacle cortex** (`receptacle-cortex`, `receptacle-inner`) to nourish every single surface **marginal achene** (`marginal-achenes`) — the true fruits.",
+    "biology": "The receptacle connects directly to the pedicel at the calyx. Vascular strands extend through the fleshy tissue to the surface achenes.",
     "parts": {
       "strawberry-pedicel": "Curved fruiting pedicel supplying the central receptacle stele.",
       "calyx-sepals": "Persistent green calyx and epicalyx sepals crowning the receptacle.",
@@ -22,43 +22,56 @@
       "receptacle-pith": "Pale central fleshy pith core of the expanded floral axis.",
       "marginal-achenes": "Eleven true dry achenes seated in shallow surface pits along the cut margin."
     },
-    "scope": "Canonical aggregate accessory fruit anatomy contrasting floral-axis flesh against true pericarp fruits. Pairs with `strawberry-whole`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "ripe-strawberry-section",
       "name": "Ripe Crimson Strawberry Section Palette",
-      "rationale": "Deep crimson outer receptacle (#cf3a42), juicy rose-pink inner flesh (#f29b9d), luminous blush-ivory central pith (#fcf0ed), delicate ruby vascular traces (#b8424a), golden-tan marginal achenes (#ebd078), and fresh green calyx (#427d44 / #5ba154).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "strawberry-pedicel": "#4b8248",
-        "calyx-left-back": "#427d44",
-        "calyx-right-back": "#427d44",
-        "calyx-left-front": "#5ba154",
-        "calyx-right-front": "#5ba154",
-        "receptacle-cortex": "#cf3a42",
-        "receptacle-inner": "#f29b9d",
-        "vascular-traces": "#b8424a",
-        "marginal-achenes": "#ebd078",
-        "pith-core": "#fcf0ed",
-        "pith-cavity": "#f5d4d0"
+        "strawberry-pedicel": "#759963",
+        "calyx-left-back": "#759963",
+        "calyx-right-back": "#759963",
+        "calyx-left-front": "#759963",
+        "calyx-right-front": "#759963",
+        "receptacle-cortex": "#ce6458",
+        "receptacle-inner": "#e2bfbb",
+        "vascular-traces": "#ce6458",
+        "marginal-achenes": "#eace89",
+        "pith-core": "#ebedef",
+        "pith-cavity": "#e2bfbb",
+        "calyx-left-vein": "#a0825d",
+        "calyx-right-vein": "#a0825d",
+        "achene-vascular-1": "#ce6458",
+        "achene-vascular-2": "#ce6458",
+        "achene-vascular-3": "#ce6458",
+        "achene-vascular-4": "#ce6458",
+        "achene-vascular-5": "#ce6458",
+        "achene-vascular-6": "#ce6458",
+        "achene-vascular-7": "#ce6458",
+        "achene-vascular-8": "#ce6458",
+        "achene-vascular-9": "#ce6458",
+        "achene-vascular-10": "#ce6458",
+        "achene-vascular-11": "#ce6458"
       }
     },
     {
       "id": "white-strawberry-section",
       "name": "White Pineberry Section Palette",
-      "rationale": "Creamy ivory receptacle (#f5e4df / #fbf4f0) with ruby-red achenes (#c94048) for Fragaria pigmentation comparisons.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "strawberry-pedicel": "#4b8248",
-        "calyx-left-back": "#427d44",
-        "calyx-right-back": "#427d44",
-        "calyx-left-front": "#5ba154",
-        "calyx-right-front": "#5ba154",
-        "receptacle-cortex": "#f0d3cc",
-        "receptacle-inner": "#f8eae6",
-        "vascular-traces": "#d49a96",
-        "marginal-achenes": "#c94048",
-        "pith-core": "#fdfaf7",
-        "pith-cavity": "#f2e4df"
+        "strawberry-pedicel": "#759963",
+        "calyx-left-back": "#759963",
+        "calyx-right-back": "#759963",
+        "calyx-left-front": "#759963",
+        "calyx-right-front": "#759963",
+        "receptacle-cortex": "#d4c2a3",
+        "receptacle-inner": "#efe6d6",
+        "vascular-traces": "#c8867e",
+        "marginal-achenes": "#ce6458",
+        "pith-core": "#ebedef",
+        "pith-cavity": "#efe6d6"
       }
     }
   ],
@@ -66,5 +79,15 @@
     "matchedViews": [
       "strawberry-whole"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "How strawberry plants grow",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/strawberry-farming/how-strawberry-plants-grow",
+      "rightsHolder": "University of Minnesota",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf, stolon and inflorescence attachment at the crown"
+    }
+  ]
 }

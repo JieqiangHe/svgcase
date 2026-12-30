@@ -12,7 +12,7 @@
     "mango-stone"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of a **mango (*Mangifera indica*)** drupe: an elongated asymmetric beaked **exocarp** (`exocarp`) and thick saffron **mesocarp flesh** (`mesocarp-flesh`) surrounding the diagnostic flattened kidney-curved **fibrous endocarp husk** (`endocarp-husk`) with sweeping vascular **endocarp fibers** (`endocarp-fibers`) fanning gracefully into the pulp, enclosing the **seed chamber** (`seed-chamber`) and curved **mango seed kernel** (`mango-seed`).",
+    "biology": "The fleshy mango mesocarp surrounds a broad fibrous stone. The seed and its enclosing endocarp are separate structures.",
     "parts": {
       "mango-pedicel": "Curved woody fruiting pedicel.",
       "exocarp": "Elongated asymmetric beaked mango peel.",
@@ -23,37 +23,45 @@
       "mango-seed": "Large curved dicotyledonous mango embryo kernel.",
       "seed-cotyledon-seam": "Subtle longitudinal seam between the paired mango cotyledons."
     },
-    "scope": "Canonical Anacardiaceae fibrous-drupe longitudinal diagram for tropical fruit genomics. Pairs with `mango-whole`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "alphonso-mango-section",
       "name": "Alphonso Golden Mango Section Palette",
-      "rationale": "Deep golden-amber skin (#e3912b), rich saffron-mango mesocarp (#fcc84b), warm fibrous parchment husk (#e3d1a3) with soft golden-tan fiber strands (#c4933b), papery brown testa cavity (#b38d5b), and creamy-ivory seed kernel (#f5edd4).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "mango-pedicel": "#75543a",
-        "exocarp": "#e3912b",
-        "mesocarp-flesh": "#fcc84b",
-        "endocarp-fibers": "#b88228",
-        "endocarp-husk": "#e3d1a3",
-        "seed-chamber": "#b38d5b",
-        "mango-seed": "#f5edd4",
-        "seed-cotyledon-seam": "#baa67b"
+        "mango-pedicel": "#a0825d",
+        "exocarp": "#c29b51",
+        "mesocarp-flesh": "#eace89",
+        "endocarp-fibers": "#c29b51",
+        "endocarp-husk": "#d4c2a3",
+        "seed-chamber": "#c29b51",
+        "mango-seed": "#efe6d6",
+        "seed-cotyledon-seam": "#c29b51",
+        "stone-fiber-1": "#c29b51",
+        "stone-fiber-2": "#c29b51",
+        "stone-fiber-3": "#c29b51",
+        "stone-fiber-4": "#c29b51",
+        "stone-fiber-5": "#c29b51",
+        "stone-fiber-6": "#c29b51",
+        "stone-fiber-7": "#c29b51",
+        "stone-fiber-8": "#c29b51"
       }
     },
     {
       "id": "kent-blush-mango-section",
       "name": "Crimson-Blush Mango Section Palette",
-      "rationale": "Coral-crimson blush skin (#d45c42) framing bright saffron-gold flesh (#fcc84b).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "mango-pedicel": "#75543a",
-        "exocarp": "#d45c42",
-        "mesocarp-flesh": "#fcc84b",
-        "endocarp-fibers": "#b88228",
-        "endocarp-husk": "#e3d1a3",
-        "seed-chamber": "#b38d5b",
-        "mango-seed": "#f5edd4",
-        "seed-cotyledon-seam": "#baa67b"
+        "mango-pedicel": "#a0825d",
+        "exocarp": "#dc7660",
+        "mesocarp-flesh": "#eace89",
+        "endocarp-fibers": "#c29b51",
+        "endocarp-husk": "#d4c2a3",
+        "seed-chamber": "#c29b51",
+        "mango-seed": "#efe6d6",
+        "seed-cotyledon-seam": "#c29b51"
       }
     }
   ],
@@ -61,5 +69,15 @@
     "matchedViews": [
       "mango-whole"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "UF, mango",
+      "url": "https://edis.ifas.ufl.edu/publication/MG216/pdf",
+      "rightsHolder": "University of Florida",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Long blades, terminal panicles and fruit shape"
+    }
+  ]
 }

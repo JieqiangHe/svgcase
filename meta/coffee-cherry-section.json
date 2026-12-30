@@ -12,7 +12,7 @@
     "parchment-silverskin"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of a **coffee cherry (*Coffea arabica*)**, a bi-seeded Rubiaceae drupe resolving all six classic processing layers: deep crimson **exocarp** (`exocarp`) with short **pedicel** (`coffee-pedicel`) and basal **calyx disc** (`calyx-disc`), juicy **mesocarp pulp** (`mesocarp-pulp`), sweet translucent **pectin mucilage** (`mucilage-layer`), twin individual **parchment endocarp hulls** (`parchment-endocarp`) flanking the **carpel septum** (`carpel-septum`), delicate **silverskin perisperm** (`silverskin-perisperm`), and paired planoconvex green **coffee seeds** (`coffee-seeds`) showing their characteristic ventral endosperm infoldings.",
+    "biology": "A coffee fruit usually contains two seeds facing one another. Each is enclosed by a parchment layer inside the pulp.",
     "parts": {
       "coffee-pedicel": "Short fruiting pedicel attaching the cherry to the axillary glomerule.",
       "calyx-disc": "Persistent circular floral calyx navel at the cherry apex.",
@@ -24,49 +24,49 @@
       "coffee-seeds": "Paired planoconvex green coffee seeds displaying ventral endosperm infoldings.",
       "carpel-septum": "Thin central septum dividing the bi-locular drupe."
     },
-    "scope": "Canonical six-layer coffee cherry diagram for wet/dry post-harvest processing and caffeine biology. Pairs with `coffee-bean` and `coffee-branch`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "red-bourbon-coffee-cherry",
       "name": "Red Bourbon Coffee Cherry Section Palette",
-      "rationale": "Ripe crimson skin (#c9383c), peach-gold pulp (#f2b97c), pale translucent mucilage (#fbf4df), golden-tan parchment hulls (#dfc082), ivory silverskin (#f7f2e1), sage-jade raw coffee beans (#8cab68), and green pedicel (#548a4a).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "coffee-pedicel": "#548a4a",
-        "calyx-disc": "#695138",
-        "exocarp": "#c9383c",
-        "mesocarp-pulp": "#f2b97c",
-        "mucilage-layer": "#fbf4df",
-        "parchment-left": "#dfc082",
-        "parchment-right": "#dfc082",
-        "silverskin-left": "#f7f2e1",
-        "silverskin-right": "#f7f2e1",
-        "coffee-seed-left": "#8cab68",
-        "coffee-seed-right": "#8cab68",
-        "endosperm-fold-left": "#526b39",
-        "endosperm-fold-right": "#526b39",
-        "carpel-septum": "#b3965e"
+        "coffee-pedicel": "#759963",
+        "calyx-disc": "#a0825d",
+        "exocarp": "#ce6458",
+        "mesocarp-pulp": "#eace89",
+        "mucilage-layer": "#efe6d6",
+        "parchment-left": "#eace89",
+        "parchment-right": "#eace89",
+        "silverskin-left": "#efe6d6",
+        "silverskin-right": "#efe6d6",
+        "coffee-seed-left": "#89aa70",
+        "coffee-seed-right": "#89aa70",
+        "endosperm-fold-left": "#759963",
+        "endosperm-fold-right": "#759963",
+        "carpel-septum": "#c29b51"
       }
     },
     {
       "id": "yellow-bourbon-coffee-cherry",
       "name": "Yellow Bourbon Coffee Cherry Section Palette",
-      "rationale": "Golden-amber exocarp (#e6b340) representing yellow-fruited Coffea arabica cultivars.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "coffee-pedicel": "#548a4a",
-        "calyx-disc": "#695138",
-        "exocarp": "#e6b340",
-        "mesocarp-pulp": "#f7d488",
-        "mucilage-layer": "#fcf7e6",
-        "parchment-left": "#dfc082",
-        "parchment-right": "#dfc082",
-        "silverskin-left": "#f7f2e1",
-        "silverskin-right": "#f7f2e1",
-        "coffee-seed-left": "#8cab68",
-        "coffee-seed-right": "#8cab68",
-        "endosperm-fold-left": "#526b39",
-        "endosperm-fold-right": "#526b39",
-        "carpel-septum": "#b3965e"
+        "coffee-pedicel": "#759963",
+        "calyx-disc": "#a0825d",
+        "exocarp": "#eace89",
+        "mesocarp-pulp": "#eace89",
+        "mucilage-layer": "#efe6d6",
+        "parchment-left": "#eace89",
+        "parchment-right": "#eace89",
+        "silverskin-left": "#efe6d6",
+        "silverskin-right": "#efe6d6",
+        "coffee-seed-left": "#89aa70",
+        "coffee-seed-right": "#89aa70",
+        "endosperm-fold-left": "#759963",
+        "endosperm-fold-right": "#759963",
+        "carpel-septum": "#c29b51"
       }
     }
   ],
@@ -75,5 +75,15 @@
       "coffee-bean",
       "coffee-branch"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Coffea arabica",
+      "url": "https://plants.ces.ncsu.edu/plants/coffea-arabica/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Opposite leaves and axillary flower and fruit clusters"
+    }
+  ]
 }

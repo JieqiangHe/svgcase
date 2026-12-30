@@ -12,7 +12,7 @@
     "brachysclereids"
   ],
   "description": {
-    "biology": "Pure 2D longitudinal cutaway of a **pear (*Pyrus communis*)** pome highlighting the key histological feature distinguishing *Pyrus* from *Malus*: beneath the chartreuse **exocarp** (`exocarp`), the pyriform **hypanthium flesh** (`hypanthium-flesh`) contains lignified **brachysclereid stone-cell clusters** (`stone-cells`) concentrated around the **vascular core line** (`vascular-core-line`), framing twin cartilaginous **carpel locules** (`endocarp-core`), teardrop **pear pips** (`pear-seeds`), woody **pedicel** (`pear-pedicel`), and basal **calyx tube** (`calyx-remnant`).",
+    "biology": "The pear core contains seed-bearing locules. Scattered sclereid groups account for the gritty texture of the flesh.",
     "parts": {
       "pear-pedicel": "Curved woody pedicel supplying the axial vascular bundle.",
       "exocarp": "Outer chartreuse-green pear epidermis.",
@@ -23,45 +23,58 @@
       "pear-seeds": "Two teardrop chestnut pear pips inside the carpel chambers.",
       "calyx-remnant": "Basal calyx tube and persistent dried sepals."
     },
-    "scope": "Canonical Pyrus lignin/stone-cell developmental anatomy diagram. Pairs with `pear-whole`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "bartlett-pear-section",
       "name": "Bartlett Pear Section Palette",
-      "rationale": "Chartreuse pear skin (#b2c756), creamy flesh (#faf5e1), warm lignified ochre stone-cell nests (#cbb378), parchment locules (#ebe0be), dark chestnut pips (#694026), and woody pedicel (#755338).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "pear-pedicel": "#755338",
-        "exocarp": "#b2c756",
-        "hypanthium-flesh": "#faf5e1",
-        "vascular-core-line": "#a6a66c",
-        "stone-cells": "#cbb378",
-        "carpel-locule-1": "#ebe0be",
-        "carpel-locule-2": "#ebe0be",
-        "central-core-axis": "#969460",
-        "pear-seed-1": "#694026",
-        "pear-seed-2": "#694026",
-        "calyx-tube": "#c7b689",
-        "calyx-sepals": "#6e5c42"
+        "pear-pedicel": "#a0825d",
+        "exocarp": "#b9cc96",
+        "hypanthium-flesh": "#efe6d6",
+        "vascular-core-line": "#cdb779",
+        "stone-cells": "#eace89",
+        "carpel-locule-1": "#d4c2a3",
+        "carpel-locule-2": "#d4c2a3",
+        "central-core-axis": "#cdb779",
+        "pear-seed-1": "#6e5638",
+        "pear-seed-2": "#6e5638",
+        "calyx-tube": "#d4c2a3",
+        "calyx-sepals": "#c29b51",
+        "sclereid-1": "#eace89",
+        "sclereid-2": "#eace89",
+        "sclereid-3": "#eace89",
+        "sclereid-4": "#eace89",
+        "sclereid-5": "#eace89",
+        "sclereid-6": "#eace89",
+        "sclereid-7": "#eace89",
+        "sclereid-8": "#eace89",
+        "sclereid-9": "#eace89",
+        "sclereid-10": "#eace89",
+        "pedicel-vascular-axis": "#cdb779",
+        "core-vascular-left": "#cdb779",
+        "core-vascular-right": "#cdb779"
       }
     },
     {
       "id": "asian-pear-section",
       "name": "Asian Golden Sand Pear Section Palette",
-      "rationale": "Golden-russet skin (#dbb258) framing crisp ivory flesh (#fbf7e8) with ochre stone-cell clusters.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "pear-pedicel": "#755338",
-        "exocarp": "#dbb258",
-        "hypanthium-flesh": "#fbf7e8",
-        "vascular-core-line": "#b89c60",
-        "stone-cells": "#cfa965",
-        "carpel-locule-1": "#eee3c4",
-        "carpel-locule-2": "#eee3c4",
-        "central-core-axis": "#a68b54",
-        "pear-seed-1": "#694026",
-        "pear-seed-2": "#694026",
-        "calyx-tube": "#c9b382",
-        "calyx-sepals": "#6e5c42"
+        "pear-pedicel": "#a0825d",
+        "exocarp": "#eace89",
+        "hypanthium-flesh": "#efe6d6",
+        "vascular-core-line": "#c29b51",
+        "stone-cells": "#c29b51",
+        "carpel-locule-1": "#efe6d6",
+        "carpel-locule-2": "#efe6d6",
+        "central-core-axis": "#c29b51",
+        "pear-seed-1": "#6e5638",
+        "pear-seed-2": "#6e5638",
+        "calyx-tube": "#eace89",
+        "calyx-sepals": "#c29b51"
       }
     }
   ],
@@ -69,5 +82,15 @@
     "matchedViews": [
       "pear-whole"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "NC State, Pyrus communis",
+      "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf shape, white flower clusters and pome"
+    }
+  ]
 }

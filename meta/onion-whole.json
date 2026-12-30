@@ -12,48 +12,56 @@
     "onion-bulb"
   ],
   "description": {
-    "biology": "Pure 2D botanical profile of an intact **onion (*Allium cepa*)** tunicate bulb: plump teardrop-globose dry papery **tunic** (`onion-tunic`) traced by longitudinal **tunic veins** (`tunic-veins`), tapering upward into a dried papery **neck** (`onion-neck`) and anchored below by a flattened **basal plate** (`basal-plate`) bearing fibrous adventitious **basal roots** (`basal-roots-front`, `basal-roots-rear`).",
+    "biology": "An onion bulb consists mainly of fleshy leaf bases surrounded by a dry tunic. Adventitious roots arise from the compressed basal stem.",
     "parts": {
       "basal-roots-rear": "Rear-depth fibrous adventitious onion roots.",
       "basal-roots-front": "Foreground fibrous adventitious roots emerging from the basal plate.",
       "basal-plate": "Compressed disc-like stem plate at the bulb base.",
       "onion-neck": "Tapered dried papery leaf-sheath neck.",
       "onion-tunic": "Dry protective papery outer tunic enveloping the fleshy bulb.",
-      "tunic-veins": "Longitudinal parallel venation curving cleanly across the papery tunic."
+      "tunic-veins": "Longitudinal parallel venation curving cleanly across the papery tunic.",
+      "onion-tunic-flank": "Turn of the papery tunic above the stem disc."
     },
-    "scope": "Species emblem for Allium bulb formation, photoperiod bulbing, and sulfur-metabolite biology. Pairs with `onion-longitudinal`."
+    "scope": "Isolated organ or organ group. Positions and proportions are schematic. Colour variants do not establish cultivar identity."
   },
   "palettes": [
     {
       "id": "golden-yellow-onion",
       "name": "Golden-Copper Yellow Onion Palette",
-      "rationale": "Quercetin-rich warm copper-amber papery tunic (#de9f54) with subtle darker bronze veins (#ab6d29), dried straw neck (#c78742), and earth-tone Style A fibrous roots (#a0825d / #d4c2a3).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
         "basal-roots-rear": "#d4c2a3",
         "basal-roots-front": "#a0825d",
-        "basal-plate": "#8a6842",
-        "neck-tip-left": "#b57a3a",
-        "neck-tip-right": "#b57a3a",
-        "onion-tunic": "#de9f54",
-        "tunic-veins": "#a86c28",
-        "neck-tip-mid-l": "#cf934c",
-        "neck-tip-mid-r": "#e8b976"
+        "basal-plate": "#a0825d",
+        "neck-tip-left": "#a0825d",
+        "neck-tip-right": "#a0825d",
+        "onion-tunic": "#e7dab6",
+        "tunic-veins": "#a0825d",
+        "neck-tip-mid-l": "#c29b51",
+        "neck-tip-mid-r": "#eace89",
+        "onion-tunic-flank": "#cdb779",
+        "tunic-vein-1": "#a0825d",
+        "tunic-vein-2": "#a0825d",
+        "tunic-vein-3": "#a0825d",
+        "tunic-vein-4": "#a0825d",
+        "tunic-vein-5": "#a0825d"
       }
     },
     {
       "id": "ruby-red-onion",
       "name": "Anthocyanin Red / Purple Onion Palette",
-      "rationale": "Deep magenta-plum papery tunic (#a34666) with wine-violet veins (#702843) for red onion cultivars.",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
         "basal-roots-rear": "#d4c2a3",
         "basal-roots-front": "#a0825d",
-        "basal-plate": "#784852",
-        "neck-tip-left": "#853552",
-        "neck-tip-right": "#853552",
-        "onion-tunic": "#a34666",
-        "tunic-veins": "#6e2540",
-        "neck-tip-mid-l": "#a34666",
-        "neck-tip-mid-r": "#c46888"
+        "basal-plate": "#c8867e",
+        "neck-tip-left": "#a24646",
+        "neck-tip-right": "#a24646",
+        "onion-tunic": "#ce6458",
+        "tunic-veins": "#a24646",
+        "neck-tip-mid-l": "#ce6458",
+        "neck-tip-mid-r": "#c8867e",
+        "onion-tunic-flank": "#a24646"
       }
     }
   ],
@@ -61,5 +69,15 @@
     "matchedViews": [
       "onion-longitudinal"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Vegetable Seed Production, Onion",
+      "url": "https://welbaum.spes.vt.edu/seedproduction/onion.html",
+      "rightsHolder": "Virginia Tech",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Tubular leaves, fleshy leaf bases and inflorescence"
+    }
+  ]
 }

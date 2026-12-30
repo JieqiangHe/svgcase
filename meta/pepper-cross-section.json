@@ -13,9 +13,9 @@
     "capsaicin-placenta"
   ],
   "description": {
-    "biology": "Pure 2D equatorial cross-section of a **pepper (*Capsicum annuum*)** illustrating Solanaceae **hollow inflated berry** anatomy: a thick three-lobed fleshy **pericarp wall** (`pericarp-wall`) encloses three air-filled **hollow locules** (`hollow-locules`) divided by fleshy capsaicinoid-rich **axile placenta and septal ribs** (`axile-placenta`, `placenta-axis`), which carry clusters of flat discoid **pepper seeds** (`pepper-seeds`).",
+    "biology": "A pepper berry has a fleshy wall around hollow locules. Seeds attach to the placenta by short funiculi.",
     "parts": {
-      "exocarp-skin": "Glossy outer three-lobed Capsicum exocarp epidermis.",
+      "exocarp-skin": "Outer three-lobed Capsicum exocarp epidermis.",
       "pericarp-wall": "Thick fleshy succulent mesocarp wall.",
       "pericarp-bundles": "Nine peripheral pericarp vascular bundles embedded in the fleshy wall.",
       "hollow-locules": "Three air-filled hollow berry locules characteristic of Capsicum.",
@@ -24,37 +24,46 @@
       "seed-funiculi": "Short funicular stalks anchoring the seeds onto the axile placenta.",
       "pepper-seeds": "Nine flat disc-ovoid Capsicum seeds clustered along the axile placenta."
     },
-    "scope": "Canonical Solanaceae hollow-berry and capsaicinoid-localization cross-section. Pairs with `pepper-whole` and `fruit-tomato-cross-section`."
+    "scope": "Section through a single organ. Tissue boundaries, dimensions and counts are schematic."
   },
   "palettes": [
     {
       "id": "red-capsicum-slice",
       "name": "Ripe Crimson Capsicum Section Palette",
-      "rationale": "Glossy capsanthin crimson pericarp (#d43d3d), luminous open hollow locules (#fffaf7), pale blush-cream capsaicin-rich placental ribs (#f7e1d7), and warm straw-gold flat seeds (#f0d484).",
+      "rationale": "Organ colour separates the diagnostic tissues and their attachments.",
       "fills": {
-        "exocarp-skin": "#b8292b",
-        "pericarp-wall": "#e35654",
-        "pericarp-bundles": "#b8292b",
-        "hollow-locules": "#fffaf7",
-        "axile-placenta": "#f7e1d7",
-        "placenta-axis": "#fcf5f0",
-        "seed-funiculi": "#c9a675",
-        "pepper-seeds": "#f0d484"
+        "exocarp-skin": "#a24646",
+        "pericarp-wall": "#ce6458",
+        "pericarp-bundles": "#a24646",
+        "hollow-locules": "#f5f9fc",
+        "axile-placenta": "#f9e1c9",
+        "placenta-axis": "#e7dab6",
+        "seed-funiculi": "#c29b51",
+        "pepper-seeds": "#eace89",
+        "seed-funiculus-1": "#c29b51",
+        "seed-funiculus-2": "#c29b51",
+        "seed-funiculus-3": "#c29b51",
+        "seed-funiculus-4": "#c29b51",
+        "seed-funiculus-5": "#c29b51",
+        "seed-funiculus-6": "#c29b51",
+        "seed-funiculus-7": "#c29b51",
+        "seed-funiculus-8": "#c29b51",
+        "seed-funiculus-9": "#c29b51"
       }
     },
     {
       "id": "green-capsicum-slice",
       "name": "Green Bell / Chili Pepper Section Palette",
-      "rationale": "Fresh emerald pericarp (#4c9149) with pale jade-ivory placental ribs (#e8f2dc) and straw seeds (#f0d484).",
+      "rationale": "Alternative hues for comparison. The anatomy and proportions are unchanged.",
       "fills": {
-        "exocarp-skin": "#367338",
-        "pericarp-wall": "#66ab5e",
-        "pericarp-bundles": "#367338",
-        "hollow-locules": "#fbfdf7",
-        "axile-placenta": "#e8f2dc",
-        "placenta-axis": "#f5faed",
-        "seed-funiculi": "#b5a875",
-        "pepper-seeds": "#f0d484"
+        "exocarp-skin": "#759963",
+        "pericarp-wall": "#759963",
+        "pericarp-bundles": "#759963",
+        "hollow-locules": "#ebedef",
+        "axile-placenta": "#e8efd4",
+        "placenta-axis": "#ebedef",
+        "seed-funiculi": "#c29b51",
+        "pepper-seeds": "#eace89"
       }
     }
   ],
@@ -65,5 +74,15 @@
     "pairsWith": [
       "fruit-tomato-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Capsicum annuum",
+      "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/common-name/chili-pepper/",
+      "rightsHolder": "NC State Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Undivided foliage, axillary flowers and persistent calyx"
+    }
+  ]
 }
