@@ -738,15 +738,26 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
     for key in ordered_ids:
         groups.setdefault(metas_by_id[key].get("series", {}).get("id"), []).append(key)
 
-    def pack(items):
+    def pack(items, limit=None):
+        block = asset_block(items, gray_by_id, metas_by_id)
+        # Related views share paths, descriptions and palettes. Bound the
+        # decoded block after this sharing, before compression on the wire.
+        if limit and len(items) > 1 and len(literal(block).encode()) > limit:
+            mid = len(items) // 2
+            pack(items[:mid], limit)
+            pack(items[mid:], limit)
+            return
         for key in items:
             block_of[key] = len(blocks)
-        data, size = pack_json(asset_block(items, gray_by_id, metas_by_id))
+        data, size = pack_json(block)
         blocks.append(data)
         block_sizes.append(size)
 
     for series, keys in groups.items():
-        limit = 524288 if series else 131072
+        if series:
+            pack(keys, 524288)
+            continue
+        limit = 131072
         current, size = [], 0
         for key in keys:
             length = len(gray_by_id[key].encode()) + len(literal(metas_by_id[key]).encode())

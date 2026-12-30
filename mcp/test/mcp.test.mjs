@@ -31,6 +31,9 @@ test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', ()
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   assert.ok(manifest.length >= 546);
   const packed = blocks.map((s, i) => unpackAssetBlock(s, blockSizes[i]));
+  for (const [i, block] of packed.entries()) {
+    if (Object.keys(block).length > 1) assert.ok(blockSizes[i] <= 524288, 'Oversized shared asset block ' + i);
+  }
   assert.equal(Object.keys(blockOf).length, manifest.length);
   // Part order breaks ties in the catalog. Palette maps can use a different order.
   const partOrders = m => [m.description.parts, ...m.palettes.map(p => p.fills)].map(Object.keys);

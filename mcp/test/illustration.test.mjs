@@ -450,6 +450,51 @@ test('maize searches distinguish the silking plant, terminal tassel and opened e
   }
 });
 
+test('tea searches distinguish plant stages, the plucked shoot and individual organs', async () => {
+  for (const [query, id, part] of [
+    ['茶树', 'tea-vegetative-basic'],
+    ['茶树胚根', 'tea-germination-basic', 'radicle'],
+    ['茶树幼苗', 'tea-seedling-basic'],
+    ['茶树开花期详细版', 'tea-flowering-detailed'],
+    ['茶树花梗', 'tea-flowering-basic', 'flower-1-stalk'],
+    ['茶树果梗', 'tea-fruiting-basic', 'fruit-1-stalk'],
+    ['一芽二叶', 'tea-shoot'],
+    ['茶树嫩梢', 'tea-shoot'],
+    ['茶树顶芽', 'tea-shoot', 'tea-bud'],
+    ['茶树叶柄', 'tea-shoot', 'tea-leaf-2-petiole'],
+    ['茶树叶脉', 'tea-shoot', 'tea-leaf-2-midrib'],
+    ['茶树侧脉', 'tea-shoot', 'tea-leaf-2-vein-1'],
+    ['tea leaf venation', 'tea-shoot'],
+    ['茶树雄蕊', 'tea-flower', 'stamen-anthers'],
+    ['茶树蒴果', 'tea-capsule'],
+    ['茶籽', 'tea-capsule', 'tea-seeds']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('tea shoot veins use light filled paths and each leaf owns its petiole', async () => {
+  const id = 'tea-shoot';
+  const original = await loader.getGraySvg(id);
+  const { palettes } = await loader.getMeta(id);
+  for (const n of [1, 2]) {
+    const leaf = 'tea-leaf-' + n;
+    const { svg } = await call('render_icon_svg', { id, hide_parts: [leaf] });
+    assert.ok(!svg.includes('id="' + leaf + '-'));
+    for (const part of ['tea-leaf-' + (3 - n) + '-petiole', 'tea-stem', 'tea-bud']) {
+      assert.ok(svg.includes('id="' + part + '"'), part);
+    }
+    const veins = Object.keys(palettes[0].fills).filter(k => k.startsWith(leaf + '-vein-'));
+    assert.equal(veins.length, 14);
+    for (const part of [leaf + '-midrib', ...veins]) {
+      assert.match(original, new RegExp('id="' + part + '" class="fill(-accent)?"'));
+      for (const { fills } of palettes) assert.ok(fills[part], part);
+    }
+  }
+});
+
 test('rapeseed searches separate the flowering shoot, attached siliques and opened fruit', async () => {
   for (const [query, id, part] of [
     ['油菜', 'rapeseed-flowering-basic'],
