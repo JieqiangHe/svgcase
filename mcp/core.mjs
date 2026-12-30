@@ -1005,7 +1005,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     const reader = DNA_READER.test(query);
     const dnaMark = !/\b(?:rna|mrna|m6a|yth)\b/i.test(query) &&
       (reader || /5mc|dna.*methyl|甲基化|^methylation$/i.test(query));
-    const customProtein = CBL_CIPK.test(query) || COCHAPERONE.test(query) || (REDOX_ENZYME.test(query) && !/\b(?:soybean|pea|bean|seed) pod\b/i.test(query));
+    const customProtein = CBL_CIPK.test(query) || COCHAPERONE.test(query) || (REDOX_ENZYME.test(query) && !/\b(?:soybean|pea|bean|seed|canola|rapeseed|oilseed rape) pod\b/i.test(query));
     // A named protein is not interchangeable with a related pathway or its host.
     const proteinOnly = customProtein && !/\b(?:assay|protocol|workflow|kit|pathway|cycle|reaction|complex)\b/i.test(query);
     const exactId = query.toLowerCase().replace(/\s+/g, '-');

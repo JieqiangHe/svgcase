@@ -450,6 +450,58 @@ test('maize searches distinguish the silking plant, terminal tassel and opened e
   }
 });
 
+test('rapeseed searches separate the flowering shoot, attached siliques and opened fruit', async () => {
+  for (const [query, id, part] of [
+    ['油菜', 'rapeseed-flowering-basic'],
+    ['油菜胚根', 'rapeseed-germination-basic', 'radicle'],
+    ['油菜子叶', 'rapeseed-seedling-basic', 'cotyledons'],
+    ['油菜莲座叶', 'rapeseed-vegetative-basic', 'rosette'],
+    ['油菜盛花期详细版', 'rapeseed-flowering-detailed'],
+    ['油菜花序', 'rapeseed-flowering-basic', 'cluster-1'],
+    ['油菜花梗', 'rapeseed-flowering-basic', 'cluster-1-stalk-1'],
+    ['油菜花瓣', 'rapeseed-flowering-basic', 'cluster-1-flower-1-petal-1'],
+    ['油菜花蕾', 'rapeseed-flowering-basic', 'cluster-1-bud-1'],
+    ['油菜结角期', 'rapeseed-fruiting-basic'],
+    ['油菜长角果期详细版', 'rapeseed-fruiting-detailed'],
+    ['油菜果梗', 'rapeseed-fruiting-basic', 'raceme-1-silique-1-pedicel'],
+    ['rapeseed pedicel', 'rapeseed-fruiting-basic', 'raceme-1-silique-1-pedicel'],
+    ['油菜长角果', 'rapeseed-silique'],
+    ['canola pod', 'rapeseed-silique'],
+    ['rapeseed pod', 'rapeseed-silique'],
+    ['oilseed rape pod', 'rapeseed-silique'],
+    ['油菜果瓣', 'rapeseed-silique', 'silique-valve-left'],
+    ['油菜假隔膜', 'rapeseed-silique', 'false-septum'],
+    ['油菜果喙', 'rapeseed-silique', 'silique-beak'],
+    ['油菜种柄', 'rapeseed-silique', 'funiculus-1']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('removing a rapeseed flower or silique takes its own stalk but leaves the adjacent organ and axis', async () => {
+  for (const level of levels) {
+    for (const [stage, group, parts, neighbor, axis] of [
+      ['flowering', 'cluster-1-flower-1', ['cluster-1-stalk-1', 'cluster-1-flower-1-calyx', 'cluster-1-flower-1-petal-1'],
+        'cluster-1-stalk-2', 'cluster-1-branch'],
+      ['fruiting', 'raceme-1-silique-1', ['pedicel', 'receptacle', 'body', 'beak'].map(k => 'raceme-1-silique-1-' + k),
+        'raceme-1-silique-2-pedicel', 'stem']
+    ]) {
+      const id = 'rapeseed-' + stage + '-' + level;
+      const original = await loader.getGraySvg(id);
+      const { svg } = await call('render_icon_svg', {
+        id, hide_parts: [group], overrides: { [neighbor]: '#123456' }
+      });
+      for (const part of [group, ...parts]) {
+        assert.ok(original.includes(`id="${part}"`) && !svg.includes(`id="${part}"`), part);
+      }
+      for (const part of [axis, neighbor]) assert.ok(svg.includes(`id="${part}"`), part);
+      assert.ok(svg.includes('#123456'));
+    }
+  }
+});
+
 test('soybean searches distinguish attached pods from the opened legume and its seeds', async () => {
   for (const [query, id, part] of [
     ['大豆', 'soybean-fruiting-basic'],

@@ -9,31 +9,48 @@
     "Brassica napus",
     "canola",
     "rapeseed",
-    "oilseed rape"
+    "oilseed rape",
+    "canola germination",
+    "rapeseed radicle",
+    "germinating rapeseed",
+    "rapeseed hilum",
+    "rapeseed testa"
   ],
   "description": {
-    "biology": "A pale root breaks through the dark coat of a nearly spherical rapeseed, beside a short, light-colored hilar scar.",
+    "biology": "The curved radicle emerges beside the hilum of the round rapeseed. The testa still encloses the cotyledons. The radicle develops into the primary root.",
     "parts": {
-      "embryonic-axis": "Emerging axis, with its base partly covered by the seed coat.",
-      "radicle": "Embryonic root emerging through the seed coat.",
-      "root-hairs": "Representative root hairs on the older part of the exposed root.",
-      "seed": "Select the seed and its split coat together.",
-      "seed-coat": "Outer surface of the seed coat.",
-      "coat-flank": "Shaded flank of the coat.",
-      "testa-detail": "A shallow groove leading toward the opening.",
-      "radicle-facet": "Narrow shaded side of the exposed root.",
-      "split-edge": "Thin, pale inner edge of the seed coat overlapping the base of the radicle.",
-      "hilum": "Scar marking the former funiculus attachment.",
-      "testa-ridge": "A shallow groove leading toward the opening.",
-      "coat-outline": "Visible outer contour of the seed coat, ending at the root."
+      "seed": "Nearly round black seed, showing a small area of the loosened coat.",
+      "seed-coat": "Dark testa surrounding the swollen embryo and folded cotyledons.",
+      "hilum": "Small pale hilum next to the site of radicle emergence.",
+      "split-edge": "Short area of inner testa exposed only at the radicle exit.",
+      "embryonic-axis": "Emerging axis of the embryo. Only the radicle is exposed.",
+      "radicle": "Curved primary root extending from the micropylar region of the seed.",
+      "root-hairs": "A few fine hairs are shown proximal to the elongating tip.",
+      "hair-1": "Root hair behind the tip of the primary root.",
+      "hair-2": "Root hair behind the tip of the primary root.",
+      "hair-3": "Root hair behind the tip of the primary root.",
+      "hair-4": "Root hair behind the tip of the primary root.",
+      "hair-5": "Root hair behind the tip of the primary root.",
+      "hair-6": "Root hair behind the tip of the primary root.",
+      "hair-7": "Root hair behind the tip of the primary root.",
+      "hair-8": "Root hair behind the tip of the primary root.",
+      "hair-9": "Root hair behind the tip of the primary root.",
+      "root-light": "Light face following the bend of the radicle.",
+      "radicle-facet": "Narrow pale fold near the emergence site.",
+      "coat-flank": "Shaded flank of the rounded testa.",
+      "coat-outline": "Soft reflected edge on the shoulder of the testa.",
+      "testa-detail": "Local relief around the hilum and the emergence margin.",
+      "testa-ridge": "Short ridge bordering the hilar region.",
+      "hilar-scar": "Narrow central groove of the hilum.",
+      "testa-lip": "Curving lip of the coat against the emerging root."
     },
-    "scope": "Enlarged external view during germination. Root length and surface features are schematic."
+    "scope": "A single imbibed seed at radicle emergence. Only the local opening in the seed coat is exposed."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "A pale radicle contrasts with the seed coat.",
+      "rationale": "A pale root and small buff hilum stand out against the slate seed coat.",
       "fills": {
         "hair-1": "#d4c2a3",
         "hair-2": "#d4c2a3",
@@ -44,14 +61,17 @@
         "hair-7": "#d4c2a3",
         "hair-8": "#d4c2a3",
         "hair-9": "#d4c2a3",
-        "radicle": "#f7f2e3",
-        "radicle-facet": "#e7dab6",
-        "seed-coat": "#886639",
-        "coat-flank": "#6e5638",
-        "split-edge": "#d4c2a3",
-        "hilum": "#cdb779",
-        "testa-ridge": "#a0825d",
-        "coat-outline": "#6e5638"
+        "radicle": "#d4c2a3",
+        "root-light": "#efe6d6",
+        "radicle-facet": "#f7f2e3",
+        "seed-coat": "#606b76",
+        "coat-flank": "#354f68",
+        "coat-outline": "#9da3aa",
+        "split-edge": "#e7dab6",
+        "hilum": "#d4c2a3",
+        "testa-ridge": "#354f68",
+        "hilar-scar": "#a0825d",
+        "testa-lip": "#f7f2e3"
       }
     }
   ],
@@ -76,7 +96,26 @@
     ],
     "recolor": [
       "radicle",
-      "seed-coat"
+      "seed-coat",
+      "hilum"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Rapeseed or mustard as a cover crop",
+      "url": "https://www.prihoz.ru/articles/full/ogorod_ogorodniki/Raps-ili-gorchitca-kakoj-siderat-vybrat/",
+      "rightsHolder": "Prihoz, original photographer unspecified",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Germinating rapeseeds, round dark coats and pale root tips."
+    },
+    {
+      "title": "Are You Burning Canola Seed Without Realizing It?",
+      "url": "https://www.realagriculture.com/2013/10/are-you-burning-canola-seed-without-realizing-it-very-possibly/",
+      "rightsHolder": "RealAgriculture",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Uprooted plants showing the transition from radicle to cotyledon emergence."
+    }
+  ]
 }

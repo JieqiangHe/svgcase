@@ -106,13 +106,6 @@ export function unpackBytes(bytes, size) {
   return output;
 }
 
-export function unpackJSON(data, size) {
-  const raw = atob(data);
-  const bytes = new Uint8Array(raw.length);
-  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
-  return JSON.parse(new TextDecoder().decode(unpackBytes(bytes, size)));
-}
-
 // Python base64.b85encode uses the RFC 1924 alphabet and omits final padding.
 const digits = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_`{|}~';
 const base85 = new Int16Array(128).fill(-1);
@@ -135,12 +128,16 @@ export function decodeAssetBytes(data) {
   return bytes;
 }
 
+export function unpackJSON85(data, size) {
+  const bytes = unpackBytes(decodeAssetBytes(data), size);
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+
 // Reverse asset_block in sync_repo.py. The first varints encode alternating
 // coordinate deltas. Each SVG then has path references followed by part
 // references for the descriptions and each palette, in metadata order.
 export function unpackAssetBlock(data, size) {
-  const bytes = unpackBytes(decodeAssetBytes(data), size);
-  const [metas, templates, patterns, columns, alphabet] = JSON.parse(new TextDecoder().decode(bytes));
+  const [metas, templates, patterns, columns, alphabet] = unpackJSON85(data, size);
   const radix = alphabet.length / 2;
   // Each column contains the next digit of the values that continued.
   const offsets = columns.map(() => 0);

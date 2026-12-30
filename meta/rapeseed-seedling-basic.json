@@ -9,52 +9,80 @@
     "Brassica napus",
     "canola",
     "rapeseed",
-    "oilseed rape"
+    "oilseed rape",
+    "canola seedling",
+    "rapeseed cotyledons",
+    "canola hypocotyl",
+    "first true leaves"
   ],
   "description": {
-    "biology": "Paired cotyledons have a shallow notch at the outer end. The first foliage leaf rises between them.",
+    "biology": "Oilseed rape has epigeal emergence. The hypocotyl raises two kidney-shaped cotyledons. The first true leaves unfold between them, above a primary root with young lateral roots.",
     "parts": {
-      "roots": "Abbreviated root system. Hide it to isolate the shoot.",
-      "lateral-roots": "Remove the lateral axes with their fine branches.",
-      "primary-root": "Primary root descending from the collar.",
-      "shoot": "Shoot above the root collar. Hide it to isolate the root system.",
-      "hypocotyl": "Axis below the cotyledon node.",
-      "cotyledons": "Two seed leaves with their attachments.",
-      "cotyledon-1": "First cotyledon.",
-      "cotyledon-1-blade": "Recolor the blade independently of its petiole.",
-      "cotyledon-2": "Second cotyledon.",
-      "leaf-1": "First foliage leaf.",
-      "leaf-1-blade": "Blade of the first foliage leaf.",
-      "leaf-1-fold": "Turned margin of the blade."
+      "cotyledons": "The two opposed seed leaves spread above the hypocotyl.",
+      "cotyledon-1": "One kidney-shaped cotyledon on a slender stalk.",
+      "cotyledon-2": "One kidney-shaped cotyledon on a slender stalk.",
+      "hypocotyl": "Hypocotyl below the cotyledonary node. This is continuous with the primary root.",
+      "leaf-1": "A first foliage leaf with a wavy margin.",
+      "leaf-2": "A first foliage leaf with a wavy margin.",
+      "primary-root": "Taproot continuous with the radicle and narrowing toward its tip.",
+      "lateral-roots": "Lateral roots borne along the taproot, with a few fine branches shown.",
+      "roots": "A dominant tapering primary root with lateral roots and selected finer branches.",
+      "lateral-1": "One lateral root with its own branches where visible.",
+      "lateral-1-axis": "First-order root diverging from the primary root.",
+      "lateral-1-branch-1": "Fine branch emerging from the lateral root.",
+      "lateral-2": "One lateral root with its own branches where visible.",
+      "lateral-2-axis": "First-order root diverging from the primary root.",
+      "lateral-2-branch-1": "Fine branch emerging from the lateral root.",
+      "lateral-3": "One lateral root with its own branches where visible.",
+      "lateral-3-axis": "First-order root diverging from the primary root.",
+      "lateral-4": "One lateral root with its own branches where visible.",
+      "lateral-4-axis": "First-order root diverging from the primary root.",
+      "shoot": "Main shoot, its nodes, foliage and apical growth.",
+      "leaf-2-petiole": "Petiole continuing into the midrib of the blade.",
+      "leaf-2-blade": "A first foliage leaf with a wavy margin.",
+      "leaf-2-fold": "Underside curving away along the midrib.",
+      "leaf-1-petiole": "Petiole continuing into the midrib of the blade.",
+      "leaf-1-blade": "A first foliage leaf with a wavy margin.",
+      "leaf-1-fold": "Underside curving away along the midrib.",
+      "cotyledon-1-petiole": "Petiole leading to the cotyledon.",
+      "cotyledon-1-blade": "One kidney-shaped cotyledon on a slender stalk.",
+      "cotyledon-1-fold": "Turn of the cotyledon below its central axis.",
+      "cotyledon-1-midrib": "Pale vein ending near the distal notch.",
+      "cotyledon-2-petiole": "Petiole leading to the cotyledon.",
+      "cotyledon-2-blade": "One kidney-shaped cotyledon on a slender stalk.",
+      "cotyledon-2-fold": "Turn of the cotyledon below its central axis.",
+      "cotyledon-2-midrib": "Pale vein ending near the distal notch."
     },
-    "scope": "Early seedling with an abbreviated primary root system. Growth is shown without a substrate or a cultivar-specific time scale."
+    "scope": "Early establishment with the cotyledons still expanded. The larger rosette follows at the vegetative stage."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Greens distinguish leaves and their veins. Earth tones show the roots.",
+      "rationale": "Two sage tones distinguish the shallow notch of the cotyledons from the wavy margins of the first true leaves.",
       "fills": {
-        "hypocotyl": "#759963",
-        "primary-root": "#a0825d",
         "lateral-1-axis": "#a0825d",
         "lateral-1-branch-1": "#a0825d",
         "lateral-2-axis": "#a0825d",
         "lateral-2-branch-1": "#a0825d",
         "lateral-3-axis": "#a0825d",
         "lateral-4-axis": "#a0825d",
-        "cotyledon-1-petiole": "#759963",
-        "cotyledon-1-blade": "#75a380",
-        "cotyledon-1-midrib": "#e2e8ca",
-        "cotyledon-2-petiole": "#759963",
-        "cotyledon-2-blade": "#89aa70",
-        "cotyledon-2-midrib": "#eaf1d7",
-        "leaf-1-petiole": "#759963",
-        "leaf-1-blade": "#759963",
-        "leaf-1-fold": "#89aa70",
-        "leaf-2-petiole": "#759963",
-        "leaf-2-blade": "#aecb9d",
-        "leaf-2-fold": "#89aa70"
+        "primary-root": "#a0825d",
+        "hypocotyl": "#89aa70",
+        "leaf-2-petiole": "#89aa70",
+        "leaf-2-blade": "#b9cc96",
+        "leaf-2-fold": "#89aa70",
+        "leaf-1-petiole": "#89aa70",
+        "leaf-1-blade": "#aecb9d",
+        "leaf-1-fold": "#75a380",
+        "cotyledon-1-petiole": "#89aa70",
+        "cotyledon-1-blade": "#aecb9d",
+        "cotyledon-1-fold": "#75a380",
+        "cotyledon-1-midrib": "#eaf1d7",
+        "cotyledon-2-petiole": "#89aa70",
+        "cotyledon-2-blade": "#aecb9d",
+        "cotyledon-2-fold": "#89aa70",
+        "cotyledon-2-midrib": "#eaf1d7"
       }
     }
   ],
@@ -78,13 +106,43 @@
       "shoot",
       "cotyledons",
       "cotyledon-1",
-      "leaf-1"
+      "leaf-1",
+      "leaf-2",
+      "cotyledon-2"
     ],
     "recolor": [
       "primary-root",
       "cotyledon-1-blade",
       "leaf-1-blade",
-      "leaf-1-fold"
+      "leaf-1-fold",
+      "hypocotyl",
+      "cotyledon-2-blade"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Determining Canola Growth Stages",
+      "url": "https://www.cropscience.bayer.ca/articles/2021/determining-canola-growth-stages",
+      "rightsHolder": "Corbin Tindall, Bayer Crop Science Canada",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cotyledon stage, opposed kidney-shaped seed leaves."
+    },
+    {
+      "title": "Oilseed crops: Canola",
+      "url": "https://extension.oregonstate.edu/catalog/em-8955-oilseed-crops-canola",
+      "rightsHolder": "Oregon State University Extension Service",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Young canola plant, first foliage leaves and petioles."
+    },
+    {
+      "title": "Are You Burning Canola Seed Without Realizing It?",
+      "url": "https://www.realagriculture.com/2013/10/are-you-burning-canola-seed-without-realizing-it-very-possibly/",
+      "rightsHolder": "RealAgriculture",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Uprooted plants showing the transition from radicle to cotyledon emergence."
+    }
+  ]
 }
