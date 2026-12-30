@@ -579,6 +579,28 @@ test('leaf geometry decodes only on access and preserves repeated and zero-size 
   assert.deepEqual(reads, ['lines', 'band', 'wide']);
 });
 
+test('the catalog recognizes full Chinese anatomy names without a partial-match fallback', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
+  const index = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
+  const examples = [
+    ['拟南芥根尖纵切面', 'root-tip-longitudinal'],
+    ['小孢子四分体', 'pollen-tetrad-tapetum'],
+    ['禾本科哑铃型气孔', 'stoma-grass-dumbbell'],
+    ['叶片横切面', 'leaf-cross-section'],
+    ['C4 叶片横切面', 'leaf-cross-section-c4'],
+    ['双子叶植物茎横切面', 'stem-cross-section-dicot'],
+    ['单子叶植物茎横切面', 'stem-cross-section-monocot'],
+    ['直根系', 'root-system-taproot'],
+    ['须根系', 'root-system-fibrous']
+  ];
+  for (const source of [null, index]) {
+    const docs = CORE.buildSearchDocs(manifest, source, { lazy: true });
+    for (const [query, id] of examples) {
+      assert.equal(CORE.filterSearchItems(manifest, docs, query, 'all').items[0]?.id, id, query);
+    }
+  }
+});
+
 test('lazy catalog search matches eager results and scores before and after index load', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   const searchIndex = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
