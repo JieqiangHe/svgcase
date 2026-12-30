@@ -14,40 +14,73 @@
     "Triticum aestivum seedling",
     "basic wheat seedling",
     "wheat main shoot",
-    "wheat before tillering"
+    "wheat before tillering",
+    "wheat first leaf",
+    "wheat leaf sheath",
+    "wheat crown roots",
+    "wheat seedling roots",
+    "seminal roots",
+    "nodal roots",
+    "subcrown internode",
+    "attached grain"
   ],
   "description": {
-    "biology": "Bread wheat (Triticum aestivum). Slender, tapering blades emerge from successive sheaths on a single shoot. Several long roots splay out below the base.",
+    "biology": "The first two leaf blades have expanded and a third emerges within the preceding sheath. The subcrown internode links the residual grain to the crown. Seminal roots extend from the grain, while the first nodal roots extend from the crown.",
     "parts": {
-      "roots": "Hide all roots to isolate the shoot.",
-      "central-root": "An elongated root near the center of the fibrous root system.",
-      "shoot": "Leaves and their supporting sheaths.",
-      "main-stalk": "Overlapping inner sheaths of the primary shoot.",
-      "leaf-back": "Leaf extending right from the central shoot.",
-      "leaf-upright": "Young, partly folded blade at the center of the shoot.",
-      "leaf-upright-blade": "Recolor the blade extending right from the shoot.",
-      "leaf-front": "Leaf extending left from the central shoot.",
-      "leaf-front-blade": "Recolor the blade extending left from the shoot.",
-      "basal-sheath": "Leaf sheath wrapping the base of the shoot."
+      "shoot": "One shoot with nested leaf sheaths and an emerging third blade.",
+      "leaf-front": "First expanded leaf arching outward from its clasping base.",
+      "leaf-front-blade": "Tapering blade expanding from the sheath.",
+      "leaf-front-sheath": "Sheath wrapping around the stem below the blade.",
+      "leaf-back": "Elongated second blade above the first.",
+      "leaf-upright": "Unfolding third blade emerging within the preceding leaf.",
+      "basal-sheath": "Overlapping sheath at the base of the shoot.",
+      "roots": "Seminal system attached to the residual grain and young roots emerging at the crown.",
+      "nodal-roots": "Early nodal roots from the base of the seedling above the residual grain.",
+      "seminal-roots": "Roots descending from the germinating seed.",
+      "subcrown": "Subcrown internode from seed to crown.",
+      "grain": "Residual wheat caryopsis at the lower end of the subcrown internode.",
+      "central-root": "Primary seminal root.",
+      "root-1": "Young nodal root extending from the crown.",
+      "root-2": "Young nodal root extending from the crown.",
+      "root-4": "Lateral seminal root from the grain.",
+      "root-5": "Lateral seminal root from the grain.",
+      "grain-body": "Remains of the grain supplying reserves to the seedling.",
+      "grain-flank": "Turn under the residual caryopsis.",
+      "germ": "Germ end joining the subcrown internode and seminal roots.",
+      "main": "Short shoot enclosed by the leaf sheaths.",
+      "main-stalk": "Continuous axis of this shoot.",
+      "leaf-upright-sheath": "Sheath wrapping around the stem below the blade.",
+      "leaf-upright-blade": "Tapering blade expanding from the sheath.",
+      "leaf-back-sheath": "Sheath wrapping around the stem below the blade.",
+      "leaf-back-blade": "Tapering blade expanding from the sheath.",
+      "leaf-front-fold": "Other face of the leaf as the blade turns."
     },
-    "scope": "A single young shoot. The original grain is omitted and the roots are abbreviated. Seedling silhouettes can overlap among grasses. See `wheat-seedling-detailed` for the companion drawing."
+    "scope": "Side view before visible tillering. Root lengths are abbreviated. The positions of grain and crown depend on sowing depth."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Tones of green distinguish leaf surfaces. Warm root colors separate the root system from the base of the shoot.",
+      "rationale": "The light subcrown internode separates the two root origins. The upright inner blade is lighter than the older leaves.",
       "fills": {
         "root-1": "#a0825d",
         "root-2": "#a0825d",
-        "central-root": "#a0825d",
         "root-4": "#a0825d",
         "root-5": "#a0825d",
-        "main-stalk": "#75a380",
-        "leaf-back-blade": "#75a380",
-        "leaf-upright-blade": "#89aa70",
-        "leaf-front-blade": "#759963",
-        "basal-sheath": "#b3c78b"
+        "central-root": "#a0825d",
+        "subcrown": "#e7dab6",
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "germ": "#e7dab6",
+        "main-stalk": "#759963",
+        "leaf-upright-sheath": "#b9cc96",
+        "leaf-upright-blade": "#b9cc96",
+        "leaf-back-sheath": "#b9cc96",
+        "leaf-back-blade": "#759963",
+        "leaf-front-sheath": "#b9cc96",
+        "leaf-front-blade": "#75a380",
+        "leaf-front-fold": "#b9cc96",
+        "basal-sheath": "#b9cc96"
       }
     }
   ],
@@ -65,17 +98,58 @@
       "roots",
       "shoot",
       "leaf-upright",
-      "leaf-front"
+      "leaf-front",
+      "seminal-roots",
+      "nodal-roots",
+      "leaf-back"
     ],
     "recolor": [
       "central-root",
       "main-stalk",
       "leaf-upright-blade",
-      "leaf-front-blade"
+      "leaf-front-blade",
+      "grain-body",
+      "subcrown",
+      "leaf-front-sheath",
+      "root-1"
     ]
   },
   "series": {
     "id": "wheat",
     "stage": "seedling"
-  }
+  },
+  "provenance": [
+    {
+      "title": "Spring wheat growth and development guide",
+      "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/spring-wheat-growth-and-development-guide",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 3. First blade emerging from the coleoptile."
+    },
+    {
+      "title": "Spring wheat growth and development guide",
+      "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/spring-wheat-growth-and-development-guide",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 4. Early leaf development."
+    },
+    {
+      "title": "Wheat Development Stages",
+      "url": "https://extension.arizona.edu/publication/wheat-development-stages",
+      "rightsHolder": "University of Arizona Cooperative Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 2. Young plant with a basal tiller."
+    },
+    {
+      "title": "Wheat Triticum aestivum L. germination test",
+      "url": "https://commons.wikimedia.org/wiki/File:Wheat_Triticum_aestivum_L._germination_test.jpg",
+      "rightsHolder": "Oksana Lastochkina",
+      "license": "CC-BY-SA-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Photograph of the kernels and diverging seminal roots."
+    }
+  ]
 }

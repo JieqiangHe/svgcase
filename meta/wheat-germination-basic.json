@@ -18,44 +18,53 @@
     "wheat grain",
     "wheat sprout",
     "coleoptile",
-    "radicle"
+    "radicle",
+    "wheat coleoptile",
+    "wheat radicle",
+    "wheat seminal roots",
+    "caryopsis",
+    "germ end",
+    "wheat kernel"
   ],
   "description": {
-    "biology": "Bread wheat (Triticum aestivum). The grain has a longitudinal crease. A coleoptile and several seminal roots emerge at the embryo end.",
+    "biology": "The embryo lies at one end of the bread wheat caryopsis. The radicle elongates into the primary seminal root. Lateral seminal roots emerge nearby. The coleoptile encloses the first foliage leaf as it grows away from the grain.",
     "parts": {
-      "roots": "Visible root system.",
-      "seminal-root-2": "Seminal root bending away to the left.",
-      "seminal-root-1": "Seminal root extending under the grain.",
-      "seminal-root-3": "Shorter seminal root beside the primary root.",
-      "radicle": "Tapering primary root.",
-      "grain": "Grain and surface features.",
-      "grain-body": "Plump grain with a brush end and a lower embryo end.",
-      "crease": "Lengthwise crease of the grain.",
-      "germ": "Embryo area at the base of the grain.",
-      "shoot": "Emerging shoot and its sheath.",
-      "coleoptile": "Coleoptile enclosing the young leaves.",
-      "grain-flank": "Side of the grain turning away from view.",
-      "coleoptile-base": "Pale base of the sheath close to the embryo."
+      "grain": "Wheat caryopsis in oblique view, showing the ventral crease and the germ end.",
+      "grain-body": "Elongate grain supplying reserves to the developing seedling.",
+      "germ": "Embryo end of the grain where the shoot and seminal roots emerge.",
+      "radicle": "Primary seminal root derived from the radicle.",
+      "roots": "Primary root and two pairs of lateral seminal roots at the embryo end of the grain.",
+      "seminal-root-1": "One of the lateral seminal roots at the embryo end.",
+      "coleoptile": "Protective coleoptile enclosing the first leaf.",
+      "shoot": "Shoot at the coleoptile stage before emergence of a foliage leaf.",
+      "crease": "Lengthwise ventral crease of the caryopsis.",
+      "seminal-root-4": "One of the lateral seminal roots at the embryo end.",
+      "seminal-root-2": "One of the lateral seminal roots at the embryo end.",
+      "seminal-root-3": "One of the lateral seminal roots at the embryo end.",
+      "grain-flank": "Underside of the pericarp turning around the end of the grain.",
+      "embryo-furrow": "Shoulder at the proximal end, partly covered by the emerging shoot.",
+      "coleoptile-base": "Pale bend of the shoot continuous with the end of the grain."
     },
-    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `wheat-germination-detailed` for the companion drawing."
+    "scope": "A single germinating grain seen from the side before the first blade emerges. The number and spread of seminal roots vary."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "rationale": "A pale base joins the green coleoptile to the amber grain. Narrow warm brown roots mark the embryo end.",
       "fills": {
-        "seminal-root-2": "#efe6d6",
-        "seminal-root-1": "#efe6d6",
-        "seminal-root-3": "#efe6d6",
-        "radicle": "#efe6d6",
+        "seminal-root-4": "#d4c2a3",
+        "seminal-root-2": "#e7dab6",
+        "seminal-root-1": "#e7dab6",
+        "seminal-root-3": "#d4c2a3",
+        "radicle": "#d4c2a3",
         "grain-body": "#eace89",
-        "grain-flank": "#e7dab6",
-        "embryo-furrow": "#a0825d",
+        "grain-flank": "#c29b51",
         "crease": "#c29b51",
-        "germ": "#f7f2e3",
-        "coleoptile": "#aecb9d",
-        "coleoptile-base": "#e2e8ca"
+        "embryo-furrow": "#cdb779",
+        "germ": "#e7dab6",
+        "coleoptile": "#b9cc96",
+        "coleoptile-base": "#e7dab6"
       }
     }
   ],
@@ -76,11 +85,47 @@
     "recolor": [
       "grain-body",
       "radicle",
-      "coleoptile"
+      "coleoptile",
+      "germ",
+      "seminal-root-1"
     ]
   },
   "series": {
     "id": "wheat",
     "stage": "germination"
-  }
+  },
+  "provenance": [
+    {
+      "title": "Spring wheat growth and development guide",
+      "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/spring-wheat-growth-and-development-guide",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 2. Germinating kernels, first roots and coleoptile."
+    },
+    {
+      "title": "Wheat Development Stages",
+      "url": "https://extension.arizona.edu/publication/wheat-development-stages",
+      "rightsHolder": "University of Arizona Cooperative Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 1.1. The emerging radicle."
+    },
+    {
+      "title": "Wheat Development Stages",
+      "url": "https://extension.arizona.edu/publication/wheat-development-stages",
+      "rightsHolder": "University of Arizona Cooperative Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Fig. 1.2. Emergence of the coleoptile."
+    },
+    {
+      "title": "Wheat Triticum aestivum L. germination test",
+      "url": "https://commons.wikimedia.org/wiki/File:Wheat_Triticum_aestivum_L._germination_test.jpg",
+      "rightsHolder": "Oksana Lastochkina",
+      "license": "CC-BY-SA-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Photograph of the kernels and diverging seminal roots."
+    }
+  ]
 }

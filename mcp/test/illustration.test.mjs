@@ -444,11 +444,43 @@ test('maize searches distinguish the silking plant, terminal tassel and opened e
   }
 });
 
-test('maize organ edits retain the support and remove associated details', async () => {
+test('wheat searches distinguish the growing plant, flowering parts and the isolated spike', async () => {
+  for (const [query, id, part] of [
+    ['小麦', 'wheat-fruiting-basic'],
+    ['小麦胚芽鞘', 'wheat-germination-basic', 'coleoptile'],
+    ['小麦种子根', 'wheat-germination-basic', 'seminal-root-1'],
+    ['小麦第一叶', 'wheat-seedling-basic', 'leaf-front'],
+    ['小麦叶鞘', 'wheat-vegetative-basic', 'leaf-main-1-sheath'],
+    ['小麦分蘖', 'wheat-vegetative-basic'],
+    ['小麦旗叶', 'wheat-flowering-basic', 'leaf-flag-main'],
+    ['小麦扬花期详细版', 'wheat-flowering-detailed'],
+    ['小麦花药', 'wheat-flowering-basic', 'spike-center-spikelet-6-anther'],
+    ['小麦灌浆', 'wheat-fruiting-basic'],
+    ['小麦的麦穗', 'wheat-spike-head'],
+    ['小麦穗轴', 'wheat-spike-head', 'rachis'],
+    ['小麦穗下节间', 'wheat-spike-head', 'spike-peduncle'],
+    ['小麦顶生小穗', 'wheat-spike-head', 'spikelet-inner-17'],
+    ['小麦颖片', 'wheat-spike-head', 'far-glumes'],
+    ['小麦外稃', 'wheat-spike-head', 'lemma-ribs'],
+    ['麦芒', 'wheat-spike-head', 'spike-awns'],
+    ['wheat awns', 'wheat-spike-head', 'spike-awns']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('maize and wheat organ edits retain the support and remove associated details', async () => {
   for (const [id, group, detail, support] of [
     ['maize-tassel', 'exerted-anthers', 'anther-lobes', 'central-rachis'],
     ['maize-ear-cob', 'kernel-rows', 'crown-mid-1', 'cob-base'],
+    ['wheat-spike-head', 'spike-awns', 'awn-17', 'spikelet-outer-8'],
+    ['wheat-spike-head', 'glume-veins', 'glume-nerve-8', 'spikelet-inner-8'],
     ...levels.flatMap(level => [
+      ['wheat-seedling-' + level, 'seminal-roots', 'central-root', 'subcrown'],
+      ['wheat-flowering-' + level, 'spike-center-spikelet-6-stamens', 'spike-center-spikelet-6-anther', 'spike-center-spikelet-6-glume'],
+      ['wheat-fruiting-' + level, 'spike-center-awns', 'spike-center-awn-5', 'spike-center-rachis'],
       ['maize-seedling-' + level, 'seed-roots', 'central-root', 'mesocotyl'],
       ['maize-flowering-' + level, 'ear', 'silks', 'leaf-lower-right-sheath'],
       ['maize-fruiting-' + level, 'silks', 'silk-1', 'ear-shank']

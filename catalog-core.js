@@ -1240,6 +1240,12 @@ const ZH_TERMS = {
   '蔗糖转运蛋白': ['sut-sucrose-symporter', 'sweet-sugar-transporter', 'sucrose transporter', 'sut1'], '渗透压钙通道': ['osca1-calcium-channel', 'osmosensor calcium channel', 'osca1'], '呼吸爆发氧化酶': ['rbohd-nadph-oxidase', 'respiratory burst oxidase', 'rbohd'], '几丁质受体': ['cerk1-chitin-receptor', 'chitin receptor', 'cerk1'],
 
   '稻穗': ['rice-panicle-grain', 'rice panicle'], '麦穗': ['wheat-spike-head', 'wheat spike'],
+  '小麦穗': ['wheat-spike-head', 'wheat spike'], '麦芒': ['wheat awns', 'spike-awns'],
+  '小麦穗轴': ['wheat rachis', 'rachis'], '麦穗轴': ['wheat rachis', 'rachis'],
+  '小麦穗下节间': ['peduncle', 'spike-peduncle'], '小麦芒': ['wheat awns', 'spike-awns'],
+  '小麦粒': ['wheat grain', 'grain-body'], '麦粒': ['wheat grain', 'grain-body'], '小麦麦粒': ['wheat grain', 'grain-body'],
+  '颖片': ['glume'], '外稃': ['lemma'], '旗叶': ['flag leaf'], '穗下节间': ['peduncle'],
+  '分蘖': ['tillering', 'tiller'], '种子根': ['seminal root'], '顶生小穗': ['terminal spikelet'],
   '玉米果穗': ['maize-ear-cob', 'maize ear'], '玉米雄穗': ['maize-tassel', 'maize tassel'],
   '玉米棒': ['maize-ear-cob'], '玉米棒子': ['maize-ear-cob'], '玉米芯': ['maize-ear-cob', 'cob-base'],
   '玉米须': ['maize silks', 'silks'], '玉米花丝': ['maize silks', 'silks'],
@@ -1800,6 +1806,12 @@ const DEFAULT_SUBJECTS = new Map([
   ['plant-whole', ['plant', 'whole plant', '植物', '植株', '整株植物']],
   ['leaf-blade', ['leaf', 'leaf blade', '叶片', '叶子', '叶']],
   ['plant-seedling', ['plant seedling', 'seedling', '幼苗']],
+  ['wheat-fruiting', ['小麦', 'wheat', 'bread wheat']],
+  ['wheat-germination', ['小麦胚芽鞘', '小麦种子根', '小麦种子', '小麦粒', '麦粒', '小麦麦粒', '小麦籽粒', 'wheat coleoptile', 'wheat seminal roots']],
+  ['wheat-vegetative', ['小麦叶鞘', 'wheat leaf sheath']],
+  ['wheat-flowering', ['小麦旗叶', '小麦花药', 'wheat flag leaf', 'wheat anthers']],
+  ['wheat-spike-head', ['小麦麦穗', '小麦小穗', '小麦穗轴', '麦穗轴', '小麦穗下节间', '小麦颖片', '小麦外稃', '小麦芒', '小麦麦芒',
+    'wheat ear', 'wheat spike', 'wheat spikelet', 'wheat rachis', 'wheat glume', 'wheat lemma', 'wheat awns']],
   ['maize-germination', ['玉米胚芽鞘', 'maize coleoptile', 'corn coleoptile']],
   ['maize-vegetative', ['玉米叶鞘', '玉米心叶', '玉米茎秆', 'maize leaf sheath', 'corn leaf sheath', 'maize whorl']],
   ['maize-flowering', ['玉米', 'maize', 'corn', '玉米雌穗', 'maize female ear', 'corn female ear']],
@@ -1885,6 +1897,7 @@ const taxonStages = {
   arabidopsis: { vegetative: /^(莲座期|rosettestage)$/, flowering: /^(抽薹|抽苔|bolting)$/, fruiting: /^(结荚|长角果期)$/ },
   banana: { sprouting: /^(剑叶吸芽|吸芽|swordsucker)$/, flowering: /^抽蕾$/ },
   maize: { vegetative: /^(拔节|stemelongation)$/, flowering: /^(吐丝|抽雄|散粉|silking|tasseling|anthesis|r1)$/ },
+  wheat: { vegetative: /^(拔节|stemelongation)$/, flowering: /^(扬花|anthesis)$/ },
   cotton: { fruiting: /^(结铃|吐絮|bolling)$/ },
   strawberry: { runner: /^(走茎|匍匐枝|runners)$/ }
 };
