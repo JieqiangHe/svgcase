@@ -19,50 +19,59 @@
     "rice grain",
     "rice sprout",
     "coleoptile",
-    "radicle"
+    "radicle",
+    "rice coleoptile",
+    "rice radicle",
+    "rice seminal root",
+    "germinating paddy grain"
   ],
   "description": {
-    "biology": "Rice (Oryza sativa). A slender husk encloses the grain. The coleoptile turns upward and the radicle curves down from the same basal end.",
+    "biology": "The coleoptile protects the emerging shoot. The radicle grows into a single primary seminal root. Both emerge near the embryo at the basal end of the enclosed rice grain.",
     "parts": {
-      "grain": "Grain and surrounding hull.",
-      "grain-body": "Elongated grain in its straw-colored hull.",
-      "hull-seam": "Overlapping margins of the husk.",
-      "hull-ribs": "Longitudinal ribs following the taper of the husk.",
-      "roots": "Visible root system.",
-      "radicle": "Tapering primary root.",
-      "shoot": "Emerging shoot and its sheath.",
-      "coleoptile": "Coleoptile enclosing the young leaves.",
-      "basal-husk": "Narrow, turned edge of the hull covering the bases of the root and shoot.",
-      "grain-flank": "Side of the grain turning away from view.",
-      "root-flank": "Subtle relief along the primary root.",
-      "coleoptile-ridge": "Longitudinal ridge of the sheath.",
-      "coleoptile-base": "Pale base of the sheath close to the embryo.",
-      "hull-outline": "Hull contour ending where the root and coleoptile emerge.",
-      "husk-edge": "Turn of the husk in front of the emerging root."
+      "grain": "Paddy grain with the embryo at the right and the distal end to the left.",
+      "grain-body": "Grain enclosed by the lemma and palea.",
+      "basal-husk": "Short basal bract and attachment at the germ end, lifted by the growing seedling.",
+      "hull-seam": "Longitudinal margin where lemma and palea meet.",
+      "shoot": "Shoot at germination before any leaf blade expands.",
+      "coleoptile": "Coleoptile protecting the elongating rice shoot.",
+      "coleoptile-base": "Pale basal part of the emerging shoot against the seed.",
+      "roots": "One primary seminal root emerging from the embryo end of the grain.",
+      "radicle": "The radicle extends into the primary seminal root.",
+      "root-flank": "Light surface following the curve of the young root.",
+      "coleoptile-ridge": "Narrow shaded side of the coleoptile.",
+      "sheath-edge": "Faint longitudinal ridge on the coleoptile.",
+      "grain-flank": "Curved lower margin of the lemma.",
+      "hull-outline": "Turn of the hull above the emerging shoot.",
+      "hull-ribs": "Fine longitudinal ribs following the shape of the husk.",
+      "surface-1": "Longitudinal nerve of the lemma.",
+      "surface-2": "Longitudinal nerve of the lemma.",
+      "surface-3": "Longitudinal nerve of the lemma.",
+      "beak": "Short beak at the distal end opposite the embryo.",
+      "husk-edge": "Inner edge of the displaced lemma at the base of the grain."
     },
-    "scope": "Enlarged side view of one germinating grain. Size, orientation and root length vary. See `rice-germination-basic` for the companion drawing."
+    "scope": "One sprouting paddy grain with the embryo end at the right. The first blade is still enclosed. The relative lengths of root and shoot vary with germination conditions."
   },
   "palettes": [
     {
       "id": "natural",
       "name": "Natural colors",
-      "rationale": "Warm grain colors separate the remaining seed from the green shoot and the pale root.",
+      "rationale": "The buff base of the shoot meets the straw-colored hull at the same end as the slender root.",
       "fills": {
-        "grain-body": "#eace89",
-        "grain-flank": "#e7dab6",
-        "hull-seam": "#c29b51",
-        "surface-1": "#faf0d3",
-        "surface-2": "#c29b51",
-        "surface-3": "#c29b51",
-        "beak": "#c29b51",
-        "radicle": "#efe6d6",
-        "root-flank": "#d4c2a3",
-        "coleoptile": "#b3c78b",
-        "coleoptile-base": "#e2e8ca",
-        "coleoptile-ridge": "#759963",
+        "radicle": "#d4c2a3",
+        "root-flank": "#f7f2e3",
+        "coleoptile": "#b9cc96",
+        "coleoptile-base": "#e7dab6",
+        "coleoptile-ridge": "#89aa70",
         "sheath-edge": "#e2e8ca",
+        "grain-body": "#eace89",
+        "grain-flank": "#c29b51",
+        "hull-seam": "#c29b51",
+        "hull-outline": "#cdb779",
+        "surface-1": "#faf0d3",
+        "surface-2": "#cdb779",
+        "surface-3": "#e7dab6",
+        "beak": "#c29b51",
         "basal-husk": "#e7dab6",
-        "hull-outline": "#886639",
         "husk-edge": "#cdb779"
       }
     }
@@ -84,11 +93,48 @@
     "recolor": [
       "grain-body",
       "radicle",
-      "coleoptile"
+      "coleoptile",
+      "basal-husk"
     ]
   },
   "series": {
     "id": "rice",
     "stage": "germination"
-  }
+  },
+  "provenance": [
+    {
+      "title": "The role of the rice grain in early seedling growth",
+      "url": "https://ameblo.jp/koboshifarm/entry-12269162884.html",
+      "rightsHolder": "Koboshi Farm",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Photograph of the attached grain, shoot and young roots."
+    },
+    {
+      "title": "VanillaNet-YOLOv8 segment: detection of nano-iron oxide regulation on rice seedling growth vitality under salt stress",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1631279/full",
+      "rightsHolder": "Jiang, Li, Zhao, Wang, Li, Fu, Zhong, Bai, Peng and Pan",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 3. Rice from dry grain to emergence of the primary leaf.",
+      "doi": "10.3389/fpls.2025.1631279"
+    },
+    {
+      "title": "Alleviation of Submergence Stress in Rice Seedlings by Plant Growth-Promoting Rhizobacteria With ACC Deaminase Activity",
+      "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.606158/full",
+      "rightsHolder": "Bal and Adhya",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1. Sprouting grains showing emerging shoots and roots.",
+      "doi": "10.3389/fsufs.2021.606158"
+    },
+    {
+      "title": "Stages of Seedling Growth in a Rice Plant, Oryza sativa",
+      "url": "https://ipm.ucanr.edu/PMG/V/S-RI-VEGG-MC.003.html",
+      "rightsHolder": "University of California Statewide Integrated Pest Management Program",
+      "license": "All-rights-reserved",
+      "handling": "redrawn-from-reference",
+      "figure": "S-RI-VEGG-MC.003. Sequence from coleoptile to fourth leaf."
+    }
+  ]
 }

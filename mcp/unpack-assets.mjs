@@ -140,13 +140,15 @@ export function decodeAssetBytes(data) {
 // references for the descriptions and each palette, in metadata order.
 export function unpackAssetBlock(data, size) {
   const bytes = unpackBytes(decodeAssetBytes(data), size);
-  const [metas, templates, patterns, stream, alphabet] = JSON.parse(new TextDecoder().decode(bytes));
+  const [metas, templates, patterns, columns, alphabet] = JSON.parse(new TextDecoder().decode(bytes));
   const radix = alphabet.length / 2;
-  let pos = 0;
+  // Each column contains the next digit of the values that continued.
+  const offsets = columns.map(() => 0);
   function read() {
     let value = 0, scale = 1;
-    while (pos < stream.length) {
-      const d = alphabet.indexOf(stream[pos++]);
+    for (let i = 0; i < columns.length; i++) {
+      if (offsets[i] >= columns[i].length) throw Error('Truncated path data');
+      const d = alphabet.indexOf(columns[i][offsets[i]++]);
       if (d < 0) throw Error('Invalid path digit');
       value += (d % radix) * scale;
       if (d < radix) return value;
@@ -192,6 +194,6 @@ export function unpackAssetBlock(data, size) {
     for (const palette of meta.palettes) palette.fills = fields(palette.fills, ids);
     result[meta.id] = [svg, meta];
   }
-  if (pos !== stream.length) throw Error('Unused path data');
+  if (columns.some((column, i) => offsets[i] !== column.length)) throw Error('Unused path data');
   return result;
 }

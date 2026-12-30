@@ -138,6 +138,12 @@ test('rice figure reuses editable geometry and isolates the inset and grain view
   assert.ok(present(1, 'panicle-right') && !present(1, 'roots') && !present(1, 'panicle-left'));
   assert.ok(present(2, 'hulled-grain') && !present(2, 'caryopsis-grain'));
   assert.ok(present(3, 'caryopsis-grain') && !present(3, 'hulled-grain'));
+  assert.ok(present(1, 'panicle-right-branch-1-grain-7-pedicel'));
+  assert.ok(present(2, 'grain-sterile-lemma') && present(3, 'caryopsis-embryo'));
+  for (const i of [2, 3]) {
+    const prefix = result.resolved[i].slotId + '__';
+    assert.ok(!ids.some(id => id.startsWith(prefix + 'pedicel-') || id.startsWith(prefix + 'spikelet-')));
+  }
   assert.ok(result.resolved[1].renderedBox[3] > 180);
   assert.deepEqual(result.credits.ids, ['rice-plant-detailed', 'rice-panicle-grain']);
 });
@@ -441,6 +447,50 @@ test('maize searches distinguish the silking plant, terminal tassel and opened e
     const { results: [hit] } = await call('search_icons', { query });
     assert.equal(hit?.id, id, query);
     if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('rice searches distinguish flowering, panicle attachments and dehulled grain', async () => {
+  for (const [query, id, part] of [
+    ['水稻', 'rice-plant-basic'],
+    ['水稻种子根', 'rice-germination-basic', 'radicle'],
+    ['水稻胚芽鞘', 'rice-germination-basic', 'coleoptile'],
+    ['水稻叶鞘', 'rice-seedling-basic', 'leaf-front-sheath'],
+    ['水稻分蘖期', 'rice-vegetative-basic'],
+    ['水稻扬花期详细版', 'rice-flowering-detailed'],
+    ['水稻花药', 'rice-flowering-basic', 'panicle-right-branch-3-spikelet-3-anther'],
+    ['水稻旗叶', 'rice-flowering-basic', 'leaf-flag-main'],
+    ['水稻灌浆', 'rice-plant-basic'],
+    ['稻穗', 'rice-panicle-grain'],
+    ['水稻穗轴', 'rice-panicle-grain', 'rachis-axis'],
+    ['水稻一次枝梗', 'rice-panicle-grain', 'rachis-branch-1'],
+    ['水稻二次枝梗', 'rice-panicle-grain', 'secondary-branch-1'],
+    ['水稻小穗梗', 'rice-panicle-grain', 'pedicel-front-12'],
+    ['rice pedicel', 'rice-panicle-grain', 'pedicel-front-12'],
+    ['水稻内稃', 'rice-panicle-grain', 'grain-palea'],
+    ['带壳稻谷', 'rice-panicle-grain', 'hulled-grain'],
+    ['糙米', 'rice-panicle-grain', 'caryopsis-grain'],
+    ['brown rice', 'rice-panicle-grain', 'caryopsis-grain']
+  ]) {
+    const { results: [hit] } = await call('search_icons', { query });
+    assert.equal(hit?.id, id, query);
+    if (part) assert.ok(hit.matched_parts.includes(part), query + ' / ' + part);
+  }
+});
+
+test('a rice spikelet can be removed together with its pedicel while retaining the branch', async () => {
+  for (const [id, group, pedicel, support] of [
+    ['rice-panicle-grain', 'spikelet-front-12-unit', 'pedicel-front-12', 'rachis-branch-3'],
+    ...levels.flatMap(level => [
+      ['rice-plant-' + level, 'panicle-right-branch-1-grain-7', 'panicle-right-branch-1-grain-7-pedicel', 'panicle-right-branch-1-axis'],
+      ['rice-flowering-' + level, 'panicle-right-branch-3-spikelet-3-unit', 'panicle-right-branch-3-spikelet-3-pedicel', 'panicle-right-branch-3-stalk']
+    ])
+  ]) {
+    const original = await loader.getGraySvg(id);
+    assert.ok(original.includes(`id="${pedicel}"`), id);
+    const { svg } = await call('render_icon_svg', { id, hide_parts: [group], overrides: { [support]: '#123456' } });
+    assert.ok(!svg.includes(`id="${pedicel}"`) && !svg.includes(`id="${group}"`), id);
+    assert.ok(svg.includes(`id="${support}"`) && svg.includes('#123456'), id);
   }
 });
 

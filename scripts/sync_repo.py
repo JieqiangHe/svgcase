@@ -3,6 +3,7 @@
 import argparse
 import base64
 import hashlib
+import itertools
 import json
 import math
 import os
@@ -650,18 +651,45 @@ def asset_block(items, gray_by_id, metas_by_id):
             return marker
 
         patterns.append(PATH_NUMBER.sub(number, path))
-    return [metas, templates, patterns,
-            "".join(coordinates) + "".join(indices), ALPHABET]
+    # Keep the noisy low digits apart from the much more repetitive high
+    # digits before zlib compression. Only continuations use the next column.
+    columns = []
+    for encoded in itertools.chain(coordinates, indices):
+        for i, digit in enumerate(encoded):
+            if i == len(columns):
+                columns.append([])
+            columns[i].append(digit)
+    return [metas, templates, patterns, ["".join(c) for c in columns], ALPHABET]
 
 
 def format_coordinate(value, scale):
     return str(value // scale) if value % scale == 0 else str(value / scale)
 
 
+def asset_values(columns):
+    streams = list(map(iter, columns))
+    for _ in range(len(columns[0]) if columns else 0):
+        value, scale = 0, 1
+        for stream in streams:
+            digit = next(stream, None)
+            if digit is None:
+                raise ValueError("truncated Edge path data")
+            d = ALPHABET.index(digit)
+            value += (d % RADIX) * scale
+            if d < RADIX:
+                break
+            scale *= RADIX
+        else:
+            raise ValueError("truncated Edge path data")
+        yield value
+    if any(next(stream, None) is not None for stream in streams[1:]):
+        raise ValueError("unused Edge path digits")
+
+
 def unpack_asset_block(block):
-    metas, templates, patterns, data, alphabet = block
+    metas, templates, patterns, columns, alphabet = block
     assert alphabet == ALPHABET
-    values = decode_varints(data)
+    values = asset_values(columns)
     paths = []
     for pattern in patterns:
         a = b = 0
