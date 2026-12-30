@@ -14,10 +14,12 @@
     "root branching",
     "endogenous origin",
     "quiescent center",
-    "root development"
+    "root development",
+    "lateral root emergence",
+    "xylem pole pericycle"
   ],
   "description": {
-    "biology": "Longitudinal section of an emerging **lateral root primordium (Stage VI–VII)** harmonized with `root-tip-longitudinal`. Initiated endogenously from xylem-pole **pericycle** founder cells, the parabolic meristematic dome organizes a new apical **quiescent center (QC)** as it emerges through the parting parent **endodermis**, **cortex**, and **epidermis**.",
+    "biology": "Longitudinal view through a late **Arabidopsis** lateral root primordium. The inner cell files are continuous with the parent pericycle at a xylem pole. The dome displaces endodermis and cortex and separates the overlying epidermis.",
     "parts": {
       "parent-stele": "Parent root central vascular cylinder (xylem & phloem).",
       "stele-xylem-1": "Vascular strand 1.",
@@ -32,11 +34,11 @@
       "parent-cell-walls": "Staggered anticlinal cell walls of parent root files.",
       "lrp-outer-dome": "Outer epidermis / root-cap dome of the emerging lateral root primordium.",
       "lrp-middle-dome": "Middle ground-tissue dome of the primordium.",
-      "lrp-inner-stele": "Central provascular core connecting to the parent stele.",
-      "lrp-cell-lines": "Curved anticlinal meristematic division arcs of the primordium.",
+      "lrp-inner-stele": "Provascular cells continuous with the parent stele.",
+      "lrp-cell-lines": "Additional longitudinal divisions near the base of the dome.",
       "lrp-cl-1": "Basal curved division arc.",
       "lrp-cl-2": "Distal curved division arc.",
-      "lrp-qc": "Newly organized apical quiescent center (QC) of the lateral root.",
+      "lrp-qc": "Organizing domain behind the developing root cap.",
       "cw-1": "Parent tissue cross-wall 1.",
       "cw-2": "Parent tissue cross-wall 2.",
       "cw-3": "Parent tissue cross-wall 3.",
@@ -46,30 +48,30 @@
       "cw-7": "Parent tissue cross-wall 7.",
       "cw-8": "Parent tissue cross-wall 8."
     },
-    "scope": "Lateral root organogenesis from parent root pericycle; primary apex is `root-tip-longitudinal`."
+    "scope": "The parent root runs vertically at left. This is a late pre-emergence profile. The quiescent centre domain and the incipient vascular connection are simplified."
   },
   "palettes": [
     {
       "id": "mineral-lrp",
       "name": "Root Histology",
-      "rationale": "Warm botanical histology matching `root-tip-longitudinal`: golden stele, soft ochre pericycle and endodermis, parchment cortex/epidermis, fresh sage LRP domes, and terracotta QC.",
+      "rationale": "The blue core narrows behind the violet organizer. Warm flanking cells are the displaced parent tissues.",
       "fills": {
-        "parent-stele": "#cdb779",
-        "stele-xylem-1": "#6e5638",
-        "stele-xylem-2": "#6e5638",
-        "parent-pericycle": "#e3caba",
-        "endodermis-top": "#e7dab6",
-        "endodermis-bot": "#e7dab6",
-        "cortex-top": "#efe6d6",
-        "cortex-bot": "#efe6d6",
-        "epidermis-top": "#f7f2e3",
-        "epidermis-bot": "#f7f2e3",
-        "parent-cell-walls": "#6e5638",
-        "lrp-outer-dome": "#e8f3eb",
-        "lrp-middle-dome": "#c1dcc9",
-        "lrp-inner-stele": "#c2dbd8",
-        "lrp-cell-lines": "#4b8b5e",
-        "lrp-qc": "#c8867e"
+        "parent-stele": "#f7f2e3",
+        "stele-xylem-1": "#e39978",
+        "stele-xylem-2": "#e39978",
+        "parent-pericycle": "#e5eef5",
+        "endodermis-top": "#c1dcc9",
+        "cortex-top": "#faf0d3",
+        "epidermis-top": "#f5ece5",
+        "endodermis-bot": "#c1dcc9",
+        "cortex-bot": "#faf0d3",
+        "epidermis-bot": "#f5ece5",
+        "lrp-outer-dome": "#aecb9d",
+        "lrp-middle-dome": "#e8efd4",
+        "lrp-inner-stele": "#c0cedd",
+        "lrp-qc": "#ccc5d8",
+        "parent-cell-walls": "#a0825d",
+        "lrp-cell-lines": "#8da949"
       }
     }
   ],
@@ -79,5 +81,23 @@
       "root-system-taproot",
       "auxin-iaa"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Real-time Analysis of Lateral Root Organogenesis in Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4910864/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Staging scheme for primordia from initiation through emergence"
+    },
+    {
+      "title": "In-Depth Quantification of Cell Division and Elongation Dynamics at the Tip of Growing Arabidopsis Roots Using 4D Microscopy, AI-Assisted Image Processing and Data Sonification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10700013/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1A-C, cell files and the quiescent centre in a median plane"
+    }
+  ]
 }

@@ -10,29 +10,32 @@
     "monocot-root-system",
     "adventitious-roots",
     "crown-roots",
-    "nodal-roots"
+    "nodal-roots",
+    "crown root system",
+    "fibrous root architecture"
   ],
   "description": {
-    "biology": "Pure 2D whole-organ vertical profile of a **monocot fibrous root system** (such as rice, maize, or wheat): a cut basal **stem base** (`stem-base`) showing concentric leaf-sheath overlap gives rise beneath its rounded nodal crown to a two-depth stroke-free sculpted cascade of sinuous **adventitious (crown) roots** (`adventitious-roots`, `adventitious-roots-rear`) tapering continuously to hair-fine living tips and bearing gracefully sweeping **secondary lateral rootlets** (`lateral-roots`) with smooth concave branch axils.",
+    "biology": "Crown roots emerge from basal nodes of a grass culm. Several adventitious axes of comparable calibre give rise to finer laterals.",
     "parts": {
-      "stem-base": "Cut monocot culm base (`culm-base`, `culm-leaf-sheath`) with concentric leaf-sheath contour and rounded basal crown.",
-      "adventitious-roots": "Six slender undulating foreground crown roots of comparable thickness tapering cleanly to needle-fine tips.",
-      "adventitious-roots-rear": "Softer background tier of undulating crown roots and fine rear branchlets adding 3D fibrous density.",
-      "lateral-roots": "Twelve delicate sweeping second-order branch rootlets flaring smoothly off the foreground crown roots."
+      "stem-base": "Overlapping leaf sheath and the basal crown that bears the nodal roots.",
+      "adventitious-roots": "Foreground crown roots arising from stem nodes.",
+      "adventitious-roots-rear": "Rear crown roots, separated by tone.",
+      "lateral-roots": "Finer first-order lateral roots attached to crown roots."
     },
-    "scope": "Includes organ-scale monocot fibrous root architecture with nodal crown base, adventitious crown roots, and fine secondary rootlets. Excludes taproot systems (see root-system-taproot) and cellular histology."
+    "scope": "Frontal view with a short shoot base and a subset of lateral roots. Angles and lengths vary with age and substrate."
   },
   "palettes": [
     {
       "id": "botanical-fibrous-earth",
-      "name": "Botanical Monocot Shoot-Base & Earth Root Palette",
-      "rationale": "Nature Plants stroke-free warm earth fibrous root tones (#a0825d foreground crown roots, #a68862 lateral rootlets, #d4c2a3 softer rear depth tier) paired with a fresh chlorophyll monocot culm base (#8ac998 / #b0dbb9).",
+      "name": "Grass crown roots",
+      "rationale": "Two earth tones separate depth planes at the crown and along the root axes.",
       "fills": {
         "adventitious-roots-rear": "#d4c2a3",
-        "lateral-roots": "#a68862",
+        "lateral-roots": "#d4c2a3",
         "adventitious-roots": "#a0825d",
-        "culm-base": "#8ac998",
-        "culm-leaf-sheath": "#b0dbb9"
+        "stem-base": "#b9cc96",
+        "culm-leaf-sheath": "#75a380",
+        "nodal-rim": "#d4c2a3"
       }
     }
   ],
@@ -40,5 +43,23 @@
     "pairsWith": [
       "root-system-taproot"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Root system architecture: insights from Arabidopsis and cereal crops",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3321685/",
+      "rightsHolder": "Smith and De Smet",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Root system architecture in Arabidopsis and cereals"
+    },
+    {
+      "title": "Novel QTL for Lateral Root Density and Length Improve Phosphorus Uptake in Rice (Oryza sativa L.) | Rice",
+      "url": "https://link.springer.com/article/10.1186/s12284-023-00654-z",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1, branching of nodal and lateral roots"
+    }
+  ]
 }

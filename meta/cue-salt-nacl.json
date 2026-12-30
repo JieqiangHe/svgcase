@@ -14,43 +14,47 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D environmental trigger badge for **neutral salt stress (`NaCl`)**: clustered cubic **halite crystals** (`halite-crystals`) showing characteristic concentric hopper-crystal cleavage steps, paired with dissociated **sodium (`Na+`)** (`ion-sodium`) and **chloride (`Cl-`)** (`ion-chloride`) ion spheres.",
+    "biology": "A halite habit with stepped faces appears beside sodium and chloride symbols. Dissolved ions contribute to ionic and osmotic stress.",
     "parts": {
-      "halite-crystals": "Clustered cubic NaCl halite crystals with stepped hopper-crystal cleavage.",
-      "ion-sodium": "Sodium cation (Na+) sphere driving SOS-pathway ionic toxicity.",
-      "ion-chloride": "Larger chloride anion (Cl-) sphere contributing to hyperosmotic and ionic stress."
+      "halite-crystals": "Cubic salt crystals and stepped hopper faces.",
+      "ion-sodium": "Sodium ion.",
+      "ion-chloride": "Chloride ion."
     },
-    "scope": "Treatment badge for neutral NaCl salinity experiments, clearly distinguished from high-pH alkaline stress (`cue-alkali-ph`). Pairs with `soil-saline`, `plant-salt-necrosis`, and `cell-plasmolysis`."
+    "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
   "palettes": [
     {
       "id": "halite-nacl-salinity",
       "name": "Crystalline Halite & Na+/Cl- Palette",
-      "rationale": "Sparkling mineral-white and pale-ice halite cubes (#fafbfc / #dce6ed), warm amber-ochre Na+ cation (#f0b454), and muted sea-teal Cl- anion (#76b3a6) with dark legible labels (#1a1a1a).",
+      "rationale": "Pale symbols support dark editable labels. A shared color identifies each ion across the stress and soil series.",
       "fills": {
-        "halite-cube-back": "#d9e3eb",
-        "halite-cube-side": "#cfdbe6",
-        "halite-cube-front": "#fafcfd",
-        "halite-hopper-1": "#e4ecf2",
-        "halite-hopper-2": "#fafcfd",
-        "halite-hopper-3": "#d9e3eb",
-        "na-sphere": "#f0b454",
-        "cl-sphere": "#76b3a6"
+        "halite-crystals": "#f5f9fc",
+        "halite-cube-back": "#e7edf3",
+        "halite-cleavage-back": "#c0cedd",
+        "halite-cube-side": "#e5eef5",
+        "halite-cleavage-side": "#b6cbdc",
+        "halite-hopper-1": "#c0cedd",
+        "halite-hopper-2": "#c0cedd",
+        "halite-hopper-3": "#c0cedd",
+        "ion-sodium": "#faf0d3",
+        "ion-chloride": "#e3f6f4"
       }
     },
     {
       "id": "violet-green-cpk-nacl",
       "name": "CPK Sodium-Violet & Chloride-Green Palette",
-      "rationale": "Classic crystallographic CPK ion coloring: soft violet Na+ (#b89cd9) and halide green Cl- (#88c27a).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "halite-cube-back": "#dfe3eb",
-        "halite-cube-side": "#d5dae6",
-        "halite-cube-front": "#fbfcfe",
-        "halite-hopper-1": "#e8ebf2",
-        "halite-hopper-2": "#fbfcfe",
-        "halite-hopper-3": "#dfe3eb",
-        "na-sphere": "#b89cd9",
-        "cl-sphere": "#88c27a"
+        "halite-crystals": "#f5f9fc",
+        "halite-cube-back": "#e8f2f1",
+        "halite-cleavage-back": "#c2dbd8",
+        "halite-cube-side": "#e7edf3",
+        "halite-cleavage-side": "#c0cedd",
+        "halite-hopper-1": "#c2dbd8",
+        "halite-hopper-2": "#c2dbd8",
+        "halite-hopper-3": "#c2dbd8",
+        "ion-sodium": "#ece9f1",
+        "ion-chloride": "#e8f3eb"
       }
     }
   ],
@@ -61,5 +65,23 @@
       "cue-alkali-ph",
       "cue-saline-alkali"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "3. SALINE SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e04.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil salts and surface efflorescence"
+    },
+    {
+      "title": "Plant Abiotic Stress Proteomics: The Major Factors Determining Alterations in Cellular Proteome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810178/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Abiotic stress categories"
+    }
+  ]
 }

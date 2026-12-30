@@ -8,60 +8,60 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c1dcc9 }
-    .c2 { fill:#98623e }
-    .c3 { fill:#ffffff }
-    .c4 { fill:#e7edf3 }
-    .c5 { fill:#f7f2e3 }
-    .c6 { fill:#e7dab6 }
-    .s1 { stroke:#6e5638 }
-    .s2 { stroke:#4b8b5e }
-    .s3 { stroke:#4b698b }
-    .s4 { stroke:#9a813c }
-    .c6.ink { stroke:#8b6f22 }
+    .c1 { fill:#eaf1d7 }
+    .c2 { fill:#f5f9fc }
+    .c3 { fill:#e3f6f4 }
+    .c4 { fill:#faf0d3 }
+    .c5 { fill:#8db9b3 }
+    .c6 { fill:#eace89 }
+    .s1 { stroke:#8db9b3 }
+    .s2 { stroke:#75a380 }
+    .s3 { stroke:#a6dfd7 }
+    .s4 { stroke:#a0825d }
+    .c6.ink { stroke:#8e690e }
   </style>
   <g id="cell-wall-pm-track">
-    <rect id="cell-wall-matrix" class="c1" x="20" y="44" width="216" height="48" />
+    <path id="cell-wall-matrix" class="c1" d="M20 44L236 44L236 92L20 92Z" />
+    <path id="apoplast-cleft" class="c2" d="M20 92L236 92L236 104L20 104Z" />
+    <path id="cytosol-band" class="c3" d="M20 152L236 152L236 212L20 212Z" />
+    <path id="bilayer-core" class="c4" d="M20 112L236 112L236 144L20 144Z" />
     <g id="pectin-crosslinks">
-      <path id="pectin-1" class="ink detail s1" fill="none" d="M38 52 V84" />
-      <path id="pectin-2" class="ink detail s1" fill="none" d="M74 52 V84" />
-      <path id="pectin-3" class="ink detail s1" fill="none" d="M110 52 V84" />
-      <path id="pectin-4" class="ink detail s1" fill="none" d="M146 52 V84" />
-      <path id="pectin-5" class="ink detail s1" fill="none" d="M182 52 V84" />
-      <path id="pectin-6" class="ink detail s1" fill="none" d="M218 52 V84" />
+      <path id="pectin-1" class="ink detail s1" fill="none" d="M28 50Q42 56 38 68Q34 76 45 86M29 56Q32 59 38 68Q42 75 50 77" />
+      <path id="pectin-2" class="ink detail s1" fill="none" d="M64 50Q78 56 74 68Q70 76 81 86M65 56Q68 59 74 68Q78 75 86 77" />
+      <path id="pectin-3" class="ink detail s1" fill="none" d="M100 50Q114 56 110 68Q106 76 117 86M101 56Q104 59 110 68Q114 75 122 77" />
+      <path id="pectin-4" class="ink detail s1" fill="none" d="M136 50Q150 56 146 68Q142 76 153 86M137 56Q140 59 146 68Q150 75 158 77" />
+      <path id="pectin-5" class="ink detail s1" fill="none" d="M172 50Q186 56 182 68Q178 76 189 86M173 56Q176 59 182 68Q186 75 194 77" />
+      <path id="pectin-6" class="ink detail s1" fill="none" d="M208 50Q222 56 218 68Q214 76 225 86M209 56Q212 59 218 68Q222 75 230 77" />
     </g>
     <g id="cellulose-fibrils">
-      <path id="fibril-1" class="ink s2" fill="none" d="M20 56 C47 56 47 68 74 68 C101 68 101 56 128 56 C155 56 155 68 182 68 C209 68 209 56 236 56" />
-      <path id="fibril-2" class="ink s2" fill="none" d="M20 74 C47 74 47 62 74 62 C101 62 101 74 128 74 C155 74 155 62 182 62 C209 62 209 74 236 74" />
-      <path id="fibril-3" class="ink detail s2" fill="none" d="M20 82 C47 82 47 86 74 86 C101 86 101 82 128 82 C155 82 155 86 182 86 C209 86 209 82 236 82" />
+      <path id="fibril-1" class="ink s2" fill="none" d="M20 55C67 55 67 72 127 61C172 53 201 55 236 55" />
+      <path id="fibril-2" class="ink s2" fill="none" d="M20 72C40 72 94 54 142 69C184 82 201 72 236 72" />
+      <path id="fibril-3" class="ink s2" fill="none" d="M20 84C68 84 95 73 139 80C170 85 202 84 236 84" />
     </g>
     <g id="pectin-ca-nodes">
-      <circle id="ca-bridge-1" class="c2" cx="38" cy="68" r="3" />
-      <circle id="ca-bridge-2" class="c2" cx="74" cy="68" r="3" />
-      <circle id="ca-bridge-3" class="c2" cx="110" cy="68" r="3" />
-      <circle id="ca-bridge-4" class="c2" cx="146" cy="68" r="3" />
-      <circle id="ca-bridge-5" class="c2" cx="182" cy="68" r="3" />
-      <circle id="ca-bridge-6" class="c2" cx="218" cy="68" r="3" />
+      <circle id="ca-bridge-1" class="c5" cx="38" cy="68" r="3.2" />
+      <circle id="ca-bridge-2" class="c5" cx="74" cy="68" r="3.2" />
+      <circle id="ca-bridge-3" class="c5" cx="110" cy="68" r="3.2" />
+      <circle id="ca-bridge-4" class="c5" cx="146" cy="68" r="3.2" />
+      <circle id="ca-bridge-5" class="c5" cx="182" cy="68" r="3.2" />
+      <circle id="ca-bridge-6" class="c5" cx="218" cy="68" r="3.2" />
     </g>
-    <line id="cell-wall-top" class="ink s2" fill="none" x1="20" y1="44" x2="236" y2="44" />
-    <line id="cell-wall-bot" class="ink s2" fill="none" x1="20" y1="92" x2="236" y2="92" />
-    <rect id="apoplast-cleft" class="c3" x="20" y="92" width="216" height="12" />
-    <rect id="cytosol-band" class="c4" x="20" y="152" width="216" height="60" />
-    <line id="cytosol-base" class="ink detail s3" fill="none" x1="20" y1="212" x2="236" y2="212" />
-    <rect id="bilayer-core" class="c5" x="20" y="112" width="216" height="32" />
+    <path id="cell-wall-top" class="ink detail s2" fill="none" d="M20 44L236 44" />
+    <path id="cell-wall-bot" class="ink detail s2" fill="none" d="M20 92L236 92" />
+    <path id="cytosol-base" class="ink detail s3" fill="none" d="M20 212L236 212" />
     <g id="acyl-tails">
-      <path id="tail-pair-1" class="ink detail s4" fill="none" d="M27 114 V126 M31 114 Q33 120 31 126 M27 142 V130 M31 142 Q33 136 31 130" />
-      <path id="tail-pair-2" class="ink detail s4" fill="none" d="M45 114 V126 M49 114 Q51 120 49 126 M45 142 V130 M49 142 Q51 136 49 130" />
-      <path id="tail-pair-3" class="ink detail s4" fill="none" d="M63 114 V126 M67 114 Q69 120 67 126 M63 142 V130 M67 142 Q69 136 67 130" />
-      <path id="tail-pair-4" class="ink detail s4" fill="none" d="M81 114 V126 M85 114 Q87 120 85 126 M81 142 V130 M85 142 Q87 136 85 130" />
-      <path id="tail-pair-5" class="ink detail s4" fill="none" d="M99 114 V126 M103 114 Q105 120 103 126 M99 142 V130 M103 142 Q105 136 103 130" />
-      <path id="tail-pair-6" class="ink detail s4" fill="none" d="M117 114 V126 M121 114 Q123 120 121 126 M117 142 V130 M121 142 Q123 136 121 130" />
-      <path id="tail-pair-7" class="ink detail s4" fill="none" d="M135 114 V126 M139 114 Q141 120 139 126 M135 142 V130 M139 142 Q141 136 139 130" />
-      <path id="tail-pair-8" class="ink detail s4" fill="none" d="M153 114 V126 M157 114 Q159 120 157 126 M153 142 V130 M157 142 Q159 136 157 130" />
-      <path id="tail-pair-9" class="ink detail s4" fill="none" d="M171 114 V126 M175 114 Q177 120 175 126 M171 142 V130 M175 142 Q177 136 175 130" />
-      <path id="tail-pair-10" class="ink detail s4" fill="none" d="M189 114 V126 M193 114 Q195 120 193 126 M189 142 V130 M193 142 Q195 136 193 130" />
-      <path id="tail-pair-11" class="ink detail s4" fill="none" d="M207 114 V126 M211 114 Q213 120 211 126 M207 142 V130 M211 142 Q213 136 211 130" />
-      <path id="tail-pair-12" class="ink detail s4" fill="none" d="M225 114 V126 M229 114 Q231 120 229 126 M225 142 V130 M229 142 Q231 136 229 130" />
+      <path id="tail-pair-1" class="ink detail s4" fill="none" d="M27 113L27 126M31 113L34 119L32 126M27 143L27 130M31 143L34 137L32 130" />
+      <path id="tail-pair-2" class="ink detail s4" fill="none" d="M45 113L45 126M49 113L52 119L50 126M45 143L45 130M49 143L52 137L50 130" />
+      <path id="tail-pair-3" class="ink detail s4" fill="none" d="M63 113L63 126M67 113L70 119L68 126M63 143L63 130M67 143L70 137L68 130" />
+      <path id="tail-pair-4" class="ink detail s4" fill="none" d="M81 113L81 126M85 113L88 119L86 126M81 143L81 130M85 143L88 137L86 130" />
+      <path id="tail-pair-5" class="ink detail s4" fill="none" d="M99 113L99 126M103 113L106 119L104 126M99 143L99 130M103 143L106 137L104 130" />
+      <path id="tail-pair-6" class="ink detail s4" fill="none" d="M117 113L117 126M121 113L124 119L122 126M117 143L117 130M121 143L124 137L122 130" />
+      <path id="tail-pair-7" class="ink detail s4" fill="none" d="M135 113L135 126M139 113L142 119L140 126M135 143L135 130M139 143L142 137L140 130" />
+      <path id="tail-pair-8" class="ink detail s4" fill="none" d="M153 113L153 126M157 113L160 119L158 126M153 143L153 130M157 143L160 137L158 130" />
+      <path id="tail-pair-9" class="ink detail s4" fill="none" d="M171 113L171 126M175 113L178 119L176 126M171 143L171 130M175 143L178 137L176 130" />
+      <path id="tail-pair-10" class="ink detail s4" fill="none" d="M189 113L189 126M193 113L196 119L194 126M189 143L189 130M193 143L196 137L194 130" />
+      <path id="tail-pair-11" class="ink detail s4" fill="none" d="M207 113L207 126M211 113L214 119L212 126M207 143L207 130M211 143L214 137L212 130" />
+      <path id="tail-pair-12" class="ink detail s4" fill="none" d="M225 113L225 126M229 113L232 119L230 126M225 143L225 130M229 143L232 137L230 130" />
     </g>
     <g id="outer-leaflet-heads">
       <circle id="head-top-1" class="c6 ink detail" cx="29" cy="109" r="5" />

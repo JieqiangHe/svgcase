@@ -10,10 +10,12 @@
     "plant cuticle thickness",
     "epidermal water-loss barrier",
     "working model",
-    "model archetype"
+    "model archetype",
+    "epicuticular wax crystal",
+    "cutin"
   ],
   "description": {
-    "biology": "Epicuticular wax platelets rise above a cuticle film and the outer epidermal wall.",
+    "biology": "Outer surface of a leaf in section. Epicuticular wax crystals project from a cutin-rich cuticle over the outer epidermal walls. A peripheral layer of cytoplasm surrounds each large vacuole.",
     "parts": {
       "cellulose-wall": "Continuous cellulosic outer and anticlinal walls.",
       "epidermis-1": "Turgid pavement cell.",
@@ -41,67 +43,93 @@
       "wax-platelet-10": "Epicuticular wax crystal.",
       "wax-platelet-11": "Epicuticular wax crystal."
     },
-    "scope": "Use for epicuticular wax barrier diagrams. Pairs with a leaf water-loss model."
+    "scope": "One platelet habit of crystalline wax. The cuticle and crystals are enlarged relative to the cells. Intracuticular wax is included in the cuticle."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Yellow wax and cuticle cover the green epidermis and its cellulosic wall.",
+      "rationale": "Amber surface layers contrast with pale vacuoles and the epidermal walls.",
       "fills": {
-        "cellulose-wall": "#8bbb9a",
-        "cytoplasm-1": "#c1dcc9",
-        "vacuole-1": "#e8f3eb",
-        "cytoplasm-2": "#c1dcc9",
-        "vacuole-2": "#e8f3eb",
-        "cytoplasm-3": "#c1dcc9",
-        "vacuole-3": "#e8f3eb",
-        "cytoplasm-4": "#c1dcc9",
-        "vacuole-4": "#e8f3eb",
-        "cuticular-membrane": "#e7dab6",
-        "wax-platelet-1": "#cdb779",
+        "epidermis-1": "#aecb9d",
+        "cytoplasm-1": "#e8efd4",
+        "vacuole-1": "#e3f6f4",
+        "epidermis-2": "#aecb9d",
+        "cytoplasm-2": "#e8efd4",
+        "vacuole-2": "#e3f6f4",
+        "epidermis-3": "#aecb9d",
+        "cytoplasm-3": "#e8efd4",
+        "vacuole-3": "#e3f6f4",
+        "epidermis-4": "#aecb9d",
+        "cytoplasm-4": "#e8efd4",
+        "vacuole-4": "#e3f6f4",
+        "cellulose-wall": "#faf0d3",
+        "cuticular-membrane": "#eace89",
+        "wax-platelet-1": "#f7f2e3",
         "wax-platelet-2": "#f7f2e3",
-        "wax-platelet-3": "#cdb779",
+        "wax-platelet-3": "#f7f2e3",
         "wax-platelet-4": "#f7f2e3",
-        "wax-platelet-5": "#cdb779",
+        "wax-platelet-5": "#f7f2e3",
         "wax-platelet-6": "#f7f2e3",
-        "wax-platelet-7": "#cdb779",
+        "wax-platelet-7": "#f7f2e3",
         "wax-platelet-8": "#f7f2e3",
-        "wax-platelet-9": "#cdb779",
+        "wax-platelet-9": "#f7f2e3",
         "wax-platelet-10": "#f7f2e3",
-        "wax-platelet-11": "#cdb779"
+        "wax-platelet-11": "#f7f2e3"
       }
     },
     {
       "id": "contrast",
       "name": "Comparison",
-      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "cellulose-wall": "#8db9b3",
-        "cytoplasm-1": "#c2dbd8",
-        "vacuole-1": "#e8f2f1",
-        "cytoplasm-2": "#c2dbd8",
-        "vacuole-2": "#e8f2f1",
-        "cytoplasm-3": "#c2dbd8",
-        "vacuole-3": "#e8f2f1",
-        "cytoplasm-4": "#c2dbd8",
-        "vacuole-4": "#e8f2f1",
-        "cuticular-membrane": "#e7dab6",
-        "wax-platelet-1": "#cdb779",
-        "wax-platelet-2": "#f7f2e3",
-        "wax-platelet-3": "#cdb779",
-        "wax-platelet-4": "#f7f2e3",
-        "wax-platelet-5": "#cdb779",
-        "wax-platelet-6": "#f7f2e3",
-        "wax-platelet-7": "#cdb779",
-        "wax-platelet-8": "#f7f2e3",
-        "wax-platelet-9": "#cdb779",
-        "wax-platelet-10": "#f7f2e3",
-        "wax-platelet-11": "#cdb779"
+        "epidermis-1": "#aecb9d",
+        "cytoplasm-1": "#e8f3eb",
+        "vacuole-1": "#e3f6f4",
+        "epidermis-2": "#aecb9d",
+        "cytoplasm-2": "#e8f3eb",
+        "vacuole-2": "#e3f6f4",
+        "epidermis-3": "#aecb9d",
+        "cytoplasm-3": "#e8f3eb",
+        "vacuole-3": "#e3f6f4",
+        "epidermis-4": "#aecb9d",
+        "cytoplasm-4": "#e8f3eb",
+        "vacuole-4": "#e3f6f4",
+        "cellulose-wall": "#f5ece5",
+        "cuticular-membrane": "#e3caba",
+        "wax-platelet-1": "#efe6d6",
+        "wax-platelet-2": "#efe6d6",
+        "wax-platelet-3": "#efe6d6",
+        "wax-platelet-4": "#efe6d6",
+        "wax-platelet-5": "#efe6d6",
+        "wax-platelet-6": "#efe6d6",
+        "wax-platelet-7": "#efe6d6",
+        "wax-platelet-8": "#efe6d6",
+        "wax-platelet-9": "#efe6d6",
+        "wax-platelet-10": "#efe6d6",
+        "wax-platelet-11": "#efe6d6"
       }
     }
   ],
   "assembly": {
     "role": "structural-archetype"
-  }
+  },
+  "provenance": [
+    {
+      "title": "The Formation and Function of Plant Cuticles",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3762664/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cuticle, outer wall and epidermis"
+    },
+    {
+      "title": "Cuticular Waxes of Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3243341/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Wax crystal morphologies"
+    }
+  ]
 }

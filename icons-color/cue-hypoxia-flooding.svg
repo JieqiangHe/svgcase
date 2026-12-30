@@ -8,36 +8,35 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c0cedd }
+    .c1 { fill:#e7edf3 }
     .c2 { fill:#d4c2a3 }
-    .c3 { fill:#c1dcc9 }
-    .c4 { fill:#e8f3eb }
-    .c5 { fill:#a0825d }
-    .c6 { fill:#e7edf3 }
-    .s1 { stroke:#6e5638 }
-    .s2 { stroke:#4b8b5e }
-    .s3 { stroke:#4b698b }
-    .c1.ink { stroke:#365678 }
+    .c3 { fill:#aecb9d }
+    .c4 { fill:#e3f6f4 }
+    .c5 { fill:#c1dcc9 }
+    .c6 { fill:#f5f9fc }
+    .s1 { stroke:#a0825d }
+    .s2 { stroke:#89a1bd }
     .c2.ink { stroke:#72582b }
-    .c3.ink { stroke:#38764a }
-    .c4.ink { stroke:#37804b }
-    .c6.ink { stroke:#365c82 }
+    .c3.ink { stroke:#44692e }
+    .c4.ink { stroke:#239488 }
+    .c5.ink { stroke:#38764a }
+    .c6.ink { stroke:#216497 }
   </style>
   <g id="cue-hypoxia-flooding">
-    <path id="floodwater" class="c1 ink" d="M28 92 Q53 80 78 92 T128 92 T178 92 T228 92 V190 H28 Z" />
-    <path id="soil-bed" class="c2 ink" d="M28 184 Q74 178 128 184 T228 184 V220 H28 Z" />
-    <path id="soil-peds" class="ink detail s1" fill="none" d="M28 203 Q53 197 73 201 T124 201 M147 204 Q180 196 202 200 T228 200 M65 182 L58 199 M82 202 L88 220 M194 186 L188 199 M165 201 L160 220" />
-    <path id="stem-base" class="c3 ink" d="M114 54 Q128 48 142 54 C136 104 140 169 149 202 Q128 209 107 202 C119 139 115 95 114 54 Z" />
-    <path id="stem-node" class="ink s2" fill="none" d="M113 151 Q127 158 142 151" />
-    <ellipse id="lacuna-1" class="c4 ink detail" cx="123" cy="113" rx="4" ry="17" />
-    <ellipse id="lacuna-2" class="c4 ink detail" cx="133" cy="127" rx="4" ry="16" />
-    <ellipse id="lacuna-3" class="c4 ink detail" cx="122" cy="174" rx="5" ry="12" />
-    <path id="adventitious-root-left" class="c5" d="M117 151 C100 161 89 157 79 180 Q90 168 102 167 Q109 167 115 160 Z" />
-    <path id="adventitious-root-right" class="c5" d="M139 151 C156 161 167 157 177 180 Q166 168 154 167 Q147 167 141 160 Z" />
-    <path id="waterline" class="ink s3" fill="none" d="M28 92 Q53 80 78 92 T128 92 T178 92 T228 92" />
-    <circle id="gas-bubble-1" class="c6 ink" cx="65" cy="153" r="10" />
-    <circle id="gas-bubble-2" class="c6 ink" cx="82" cy="124" r="7" />
-    <circle id="gas-bubble-3" class="c6 ink" cx="189" cy="111" r="5" />
-    <circle id="gas-bubble-4" class="c6 ink" cx="177" cy="78" r="4" />
+    <path id="floodwater" class="c1" d="M21 92Q49 81 78 92T134 92T190 92Q211 83 235 92L235 215L21 215Z" />
+    <path id="soil-bed" class="c2 ink detail" d="M21 183Q72 177 126 185Q172 189 235 180L235 232L21 232Z" />
+    <path id="soil-peds" class="ink detail s1" fill="none" d="M21 207Q65 199 131 208Q187 214 235 204M57 181Q68 192 60 203M89 205L83 232M177 186L174 210M202 208L208 232" />
+    <path id="adventitious-root-left" class="c2" d="M117 123C89 126 83 145 66 155Q49 164 44 182Q54 166 71 161C97 151 86 142 119 135Z" />
+    <path id="adventitious-root-right" class="c2" d="M139 124C158 123 163 146 182 148Q200 150 207 170Q197 158 181 155C153 152 158 134 139 135Z" />
+    <path id="stem-base" class="c3 ink detail" d="M109 24Q120 125 101 201L154 201Q138 123 146 24Z" />
+    <ellipse id="lacuna-1" class="c4 ink detail" cx="121" cy="78" rx="4.6" ry="26" />
+    <ellipse id="lacuna-2" class="c4 ink detail" cx="135" cy="80" rx="4.8" ry="28" />
+    <ellipse id="lacuna-3" class="c4 ink detail" cx="128" cy="161" rx="8" ry="22" />
+    <path id="stem-node" class="c5 ink detail" d="M109 119Q127 126 147 119Q153 124 148 134Q129 139 109 134Q104 126 109 119Z" />
+    <path id="waterline" class="ink s2" fill="none" d="M21 92Q49 81 78 92T134 92T190 92Q211 83 235 92" />
+    <circle id="gas-bubble-1" class="c6 ink detail" cx="56" cy="120" r="6" />
+    <circle id="gas-bubble-2" class="c6 ink detail" cx="77" cy="105" r="3.7" />
+    <circle id="gas-bubble-3" class="c6 ink detail" cx="196" cy="111" r="6.8" />
+    <circle id="gas-bubble-4" class="c6 ink detail" cx="188" cy="131" r="4" />
   </g>
 </svg>

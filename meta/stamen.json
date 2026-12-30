@@ -10,28 +10,30 @@
     "anther-and-filament",
     "androecium",
     "theca",
-    "connective"
+    "connective",
+    "dithecous anther",
+    "anther connective"
   ],
   "description": {
-    "biology": "Pure 2D side profile of an angiosperm **stamen** oriented base-down: a closed, smoothly tapering **filament** supports a dithecal **anther** composed of two side-by-side pollen-bearing **thecae** (`theca-left`, `theca-right`) joined by a central **connective** (`connective`), with longitudinal **dehiscence grooves** (`dehiscence-grooves`) along each theca face.",
+    "biology": "The filament supports a bilobed anther through the connective. Each theca has a longitudinal dehiscence line. The two lines follow the outer contours of their respective thecae.",
     "parts": {
-      "filament": "Closed tapering stalk supporting the anther.",
-      "connective": "Central vascularized tissue uniting the two anther thecae.",
-      "anther-thecae": "Paired lateral anther lobes (`theca-left`, `theca-right`).",
-      "dehiscence-grooves": "Longitudinal stomium lines (`stomium-left`, `stomium-right`) marking the future pollen-release line."
+      "filament": "Slender stalk carrying the anther.",
+      "connective": "Sterile tissue between both thecae.",
+      "anther-thecae": "Two anther halves before opening.",
+      "dehiscence-grooves": "Longitudinal stomia where the anther opens."
     },
-    "scope": "Whole-organ external side profile of a stamen. Internal four-locule anther wall histology appears in `anther-cross-section`."
+    "scope": "External face of an undehisced stamen. The four pollen sacs are resolved in the transverse companion view."
   },
   "palettes": [
     {
       "id": "botanical-stamen-gold",
       "name": "Botanical Pollen-Gold Stamen Palette",
-      "rationale": "Warm pollen-gold anther thecae (#f6d878), muted chlorophyll connective (#8ac998), and soft cream filament (#f3e8d2).",
+      "rationale": "Two ochre thecae remain distinct from the pale filament.",
       "fills": {
-        "filament": "#f3e8d2",
-        "connective": "#8ac998",
-        "anther-thecae": "#f2cf66",
-        "dehiscence-grooves": "#9a7420"
+        "filament": "#aecb9d",
+        "connective": "#c29b51",
+        "anther-thecae": "#eace89",
+        "dehiscence-grooves": "#a0825d"
       }
     }
   ],
@@ -41,5 +43,23 @@
       "flower-dicot-longitudinal",
       "pollen-grain-tricellular"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Auxin polar transport in stamen formation and development: how many actors?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100440/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Stamen anatomy and development"
+    },
+    {
+      "title": "The Science of Plants",
+      "url": "https://open.lib.umn.edu/horticulture/open/download?type=pdf",
+      "rightsHolder": "University of Minnesota Libraries Publishing",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Flowers, reproductive organs and their position"
+    }
+  ]
 }

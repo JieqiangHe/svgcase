@@ -14,39 +14,39 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D environmental trigger badge for **drought / water-deficit stress**: a radiant twelve-ray **scorching sun** (`scorching-sun`) paired with a **depleted water droplet** (`depleted-droplet`) showing falling gauge marks, a low residual meniscus, and a bold **water-deficit slash** (`deficit-slash`).",
+    "biology": "A low water level inside a droplet and a diagonal deficit mark indicate reduced water availability. The adjacent sun is a high evaporative demand cue.",
     "parts": {
-      "scorching-sun": "Radiant solar corona with twelve alternating rays driving evaporative demand.",
-      "depleted-droplet": "Graduated water droplet depleted to a low residual meniscus.",
-      "deficit-slash": "Diagonal prohibition bar denoting acute water deficit."
+      "scorching-sun": "Incident sunlight.",
+      "depleted-droplet": "Partially depleted water reserve.",
+      "deficit-slash": "Deficit mark."
     },
-    "scope": "Header and timeline treatment cue for drought, PEG osmotic stress, and stomatal closure figures. Pairs with `soil-drought-cracked`, `plant-drought-wilted`, and `cell-plasmolysis`."
+    "scope": "Drought cue with no quantitative moisture scale. Drought and heat can also occur independently."
   },
   "palettes": [
     {
       "id": "arid-sun-drought",
       "name": "Arid Amber Sun & Depleted Water Palette",
-      "rationale": "Warm solar amber-gold sun (#eb9d38 / #fad678), pale parched droplet shell (#f7f4eb) with receding slate-blue residual water (#6ba3c9), and muted terracotta deficit bar (#c94b42).",
+      "rationale": "The residual water stays blue under the warm deficit mark.",
       "fills": {
-        "scorching-sun": "#f5c35b",
-        "sun-disc": "#eb9d38",
-        "sun-core": "#fad87d",
-        "droplet-shell": "#f7f4eb",
-        "droplet-meniscus": "#6ba3c9",
-        "deficit-slash": "#c94b42"
+        "scorching-sun": "#eace89",
+        "sun-core": "#f7f2e3",
+        "depleted-droplet": "#e3f6f4",
+        "droplet-meniscus": "#c0cedd",
+        "water-level-ticks": "#89a1bd",
+        "deficit-slash": "#ce6458"
       }
     },
     {
       "id": "severe-heat-drought",
       "name": "Severe Heat-Drought Ochre Palette",
-      "rationale": "Deep vermilion-orange sun (#de6a33) and warm ochre tones for combined heat-and-drought treatments.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "scorching-sun": "#ed944d",
-        "sun-disc": "#de6a33",
-        "sun-core": "#f7bc68",
-        "droplet-shell": "#f7efe4",
-        "droplet-meniscus": "#7aa8bd",
-        "deficit-slash": "#b53c35"
+        "scorching-sun": "#e3caba",
+        "sun-core": "#f7f2e3",
+        "depleted-droplet": "#faf0d3",
+        "droplet-meniscus": "#c0cedd",
+        "water-level-ticks": "#89a1bd",
+        "deficit-slash": "#c8867e"
       }
     }
   ],
@@ -56,5 +56,23 @@
       "plant-drought-wilted",
       "cell-plasmolysis"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "11.1 Plants and Water",
+      "url": "https://open.lib.umn.edu/horticulture/chapter/11-1-plants-and-water/",
+      "rightsHolder": "University of Minnesota Libraries Publishing",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Water status and turgor"
+    },
+    {
+      "title": "Plant Abiotic Stress Proteomics: The Major Factors Determining Alterations in Cellular Proteome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810178/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Abiotic stress categories"
+    }
+  ]
 }

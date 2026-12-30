@@ -14,7 +14,7 @@
     "autophagy"
   ],
   "description": {
-    "biology": "Four-stage dicot leaf developmental and senescence series progressing from young expanding green blade (`#leaf-stage-young`), to mature dark-green photosynthetically active blade (`#leaf-stage-mature`), to early senescence showing apical/marginal chlorosis (`#leaf-stage-early-sen`, `#leaf-3-yellow-tip`), to late golden-amber senescent chlorophyll breakdown with necrotic flecks (`#leaf-stage-late-sen`), above a left-to-right developmental timeline arrow (`#senescence-arrow`).",
+    "biology": "A developmental series shows an expanding blade, a mature blade and two examples of age-associated chlorophyll loss. Discoloration begins toward the tip in this example.",
     "parts": {
       "stage-young": "Young expanding bright-green leaf",
       "stage-mature": "Mature fully expanded dark-green photosynthetic leaf",
@@ -22,67 +22,67 @@
       "stage-late-sen": "Late senescent golden-amber leaf following chlorophyll breakdown",
       "progression-arrow": "Developmental and senescence timeline progression arrow"
     },
-    "scope": "Progressive leaf aging & stay-green assay reference; pairs with `chlorophyll-fluorescence-leaf`, `etr1-ctr1-ein2`, and `plant-alkali-chlorosis`."
+    "scope": "Four relative leaf states displayed on a common baseline. Chlorosis patterns vary and the arrow has no calibrated time units. The second palette illustrates retention of green color."
   },
   "palettes": [
     {
       "id": "chlorophyll-breakdown",
       "name": "Chlorophyll Breakdown Progression",
-      "rationale": "Clean luminous botanical transition from bright young green to mature emerald, apical yellowing, and golden-ochre senescence.",
+      "rationale": "Leaf expansion precedes the shift from deep green to straw yellow.",
       "fills": {
-        "petiole-young": "#4b8b5e",
-        "leaf-young": "#c1dcc9",
-        "vein-young": "#4b8b5e",
-        "lat-young-1": "#4b8b5e",
-        "lat-young-2": "#4b8b5e",
-        "petiole-mature": "#4b8b5e",
-        "leaf-mature": "#8bbb9a",
-        "vein-mature": "#4b8b5e",
-        "lat-mature-1": "#4b8b5e",
-        "lat-mature-2": "#4b8b5e",
-        "petiole-early-sen": "#4b8b5e",
-        "leaf-early-sen": "#c1dcc9",
-        "chlorosis-tip": "#e7dab6",
-        "leaf-early-rim": "#9a813c",
-        "vein-early-sen": "#4b8b5e",
-        "lat-early-sen-1": "#4b8b5e",
-        "lat-early-sen-2": "#4b8b5e",
-        "petiole-late-sen": "#a0825d",
-        "leaf-late-sen": "#cdb779",
-        "vein-late-sen": "#6e5638",
-        "lat-late-sen-1": "#6e5638",
-        "lat-late-sen-2": "#6e5638",
-        "prog-shaft": "#606b76"
+        "stage-young": "#aecb9d",
+        "petiole-young": "#75a380",
+        "vein-young": "#e8efd4",
+        "lat-young-1": "#e8efd4",
+        "lat-young-2": "#e8efd4",
+        "stage-mature": "#759963",
+        "petiole-mature": "#75a380",
+        "vein-mature": "#eaf1d7",
+        "lat-mature-1": "#eaf1d7",
+        "lat-mature-2": "#eaf1d7",
+        "stage-early-sen": "#b9cc96",
+        "petiole-early-sen": "#75a380",
+        "chlorosis-tip": "#eace89",
+        "leaf-early-rim": "#c29b51",
+        "vein-early-sen": "#faf0d3",
+        "lat-early-sen-1": "#faf0d3",
+        "lat-early-sen-2": "#faf0d3",
+        "stage-late-sen": "#eace89",
+        "petiole-late-sen": "#75a380",
+        "vein-late-sen": "#faf0d3",
+        "lat-late-sen-1": "#faf0d3",
+        "lat-late-sen-2": "#faf0d3",
+        "progression-arrow": "#7896af"
       }
     },
     {
       "id": "stay-green-mutant",
-      "name": "Stay-Green Comparison",
-      "rationale": "Delayed chlorophyll degradation retaining verdant leaf tone through late senescence.",
+      "name": "Stay-green comparison",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "petiole-young": "#4b8b5e",
-        "leaf-young": "#c1dcc9",
-        "vein-young": "#4b8b5e",
-        "lat-young-1": "#4b8b5e",
-        "lat-young-2": "#4b8b5e",
-        "petiole-mature": "#4b8b5e",
-        "leaf-mature": "#8bbb9a",
-        "vein-mature": "#4b8b5e",
-        "lat-mature-1": "#4b8b5e",
-        "lat-mature-2": "#4b8b5e",
-        "petiole-early-sen": "#4b8b5e",
-        "leaf-early-sen": "#8bbb9a",
-        "chlorosis-tip": "#c1dcc9",
-        "leaf-early-rim": "#4b8b5e",
-        "vein-early-sen": "#4b8b5e",
-        "lat-early-sen-1": "#4b8b5e",
-        "lat-early-sen-2": "#4b8b5e",
-        "petiole-late-sen": "#4b8b5e",
-        "leaf-late-sen": "#c1dcc9",
-        "vein-late-sen": "#4b8b5e",
-        "lat-late-sen-1": "#4b8b5e",
-        "lat-late-sen-2": "#4b8b5e",
-        "prog-shaft": "#606b76"
+        "stage-young": "#aecb9d",
+        "petiole-young": "#75a380",
+        "vein-young": "#e8efd4",
+        "lat-young-1": "#e8efd4",
+        "lat-young-2": "#e8efd4",
+        "stage-mature": "#759963",
+        "petiole-mature": "#75a380",
+        "vein-mature": "#eaf1d7",
+        "lat-mature-1": "#eaf1d7",
+        "lat-mature-2": "#eaf1d7",
+        "stage-early-sen": "#b9cc96",
+        "petiole-early-sen": "#75a380",
+        "chlorosis-tip": "#aecb9d",
+        "leaf-early-rim": "#75a380",
+        "vein-early-sen": "#eaf1d7",
+        "lat-early-sen-1": "#eaf1d7",
+        "lat-early-sen-2": "#eaf1d7",
+        "stage-late-sen": "#aecb9d",
+        "petiole-late-sen": "#75a380",
+        "vein-late-sen": "#eaf1d7",
+        "lat-late-sen-1": "#eaf1d7",
+        "lat-late-sen-2": "#eaf1d7",
+        "progression-arrow": "#7896af"
       }
     }
   ],
@@ -92,5 +92,23 @@
       "etr1-ctr1-ein2",
       "plant-alkali-chlorosis"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Turnover of Fatty Acids during Natural Senescence of Arabidopsis, Brachypodium, and Switchgrass and in Arabidopsis β-Oxidation Mutants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719120/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Age-dependent progression of leaf senescence"
+    },
+    {
+      "title": "Chlorophyll catabolism precedes changes in chloroplast structure and proteome during leaf senescence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6508775/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Leaf chlorophyll and plastids during senescence"
+    }
+  ]
 }

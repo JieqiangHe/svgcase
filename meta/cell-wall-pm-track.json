@@ -15,10 +15,10 @@
     "plant surface track"
   ],
   "description": {
-    "biology": "Seamlessly tileable horizontal plant cell-surface architecture (`Δx = 216 px`, `x = 20..236`): a primary cell wall band (`#cell-wall-matrix`, `y = 44..92`) woven with C1-periodic cellulose microfibrils (`#cellulose-fibrils`), pectin/hemicellulose cross-links (`#pectin-crosslinks`), and Ca2+ homogalacturonan nodes (`#pectin-ca-nodes`); a narrow periplasmic apoplastic cleft (`#apoplast-cleft`, `y = 92..104`); a canonical phospholipid bilayer locked strictly to `y = 104..152` (`#outer-leaflet-heads`, `#inner-leaflet-heads`, `#acyl-tails`, `#bilayer-core`); and an underlying cytosolic zone (`#cytosol-band`, `y = 152..212`).",
+    "biology": "Repeating cell-surface section with cellulose microfibrils in a pectin-rich primary wall, a narrow apoplastic space and a phospholipid bilayer. Both polar leaflets face aqueous compartments.",
     "parts": {
       "cell-wall-matrix": "Primary cell-wall polysaccharide matrix (`y = 44..92`).",
-      "pectin-crosslinks": "Vertical hemicellulose/pectin cross-linking tethers.",
+      "pectin-crosslinks": "Interacting pectin chains within the wall matrix.",
       "cellulose-fibrils": "Periodic woven cellulose microfibril ribbons with horizontal end tangents.",
       "pectin-ca-nodes": "Calcium-bridged pectin cross-link nodes.",
       "cell-wall-top": "Outer open rim of the primary cell wall (`y = 44`).",
@@ -27,61 +27,51 @@
       "cytosol-band": "Underlying cytosolic compartment (`y = 152..212`).",
       "cytosol-base": "Lower cytosolic cutline (`y = 212`).",
       "bilayer-core": "Hydrophobic lipid bilayer core (`y = 112..144`).",
-      "acyl-tails": "Twelve pairs of saturated and cis-unsaturated fatty-acyl tails.",
+      "acyl-tails": "Opposed acyl chains project toward the bilayer centre.",
       "outer-leaflet-heads": "Apoplastic phospholipid headgroups (`y_top = 104`).",
       "inner-leaflet-heads": "Cytosolic phospholipid headgroups (`y_bot = 152`)."
     },
-    "scope": "Seamless `1×–4×` repeatable plant cell-surface backdrop (`y = 104..152` bilayer port); any `lipid-bilayer` receptor or transporter (`bri1-bak1-receptor`, `sos1-na-antiporter`, `cerk1-chitin-receptor`) snaps directly onto its plasma membrane."
+    "scope": "The horizontal repeat is 216 units. Membrane lipids and wall polymers are shown at different magnifications. The calcium symbols indicate selected pectic junctions."
   },
   "palettes": [
     {
       "id": "mineral-plant-surface",
       "name": "Cell Wall Sage & Bilayer Gold",
-      "rationale": "Sage primary cell wall with emerald cellulose fibrils, earth pectin cross-links, ivory apoplast, golden bilayer (y = 104..152), and pale-blue cytosol.",
+      "rationale": "Amber lipids separate the wall matrix from the aqueous cytosol.",
       "fills": {
-        "cell-wall-matrix": "#c1dcc9",
-        "pectin-crosslinks": "#6e5638",
-        "cellulose-fibrils": "#4b8b5e",
-        "ca-bridge-1": "#98623e",
-        "ca-bridge-2": "#98623e",
-        "ca-bridge-3": "#98623e",
-        "ca-bridge-4": "#98623e",
-        "ca-bridge-5": "#98623e",
-        "ca-bridge-6": "#98623e",
-        "cell-wall-top": "#4b8b5e",
-        "cell-wall-bot": "#4b8b5e",
-        "apoplast-cleft": "#ffffff",
-        "cytosol-band": "#e7edf3",
-        "cytosol-base": "#4b698b",
-        "bilayer-core": "#f7f2e3",
-        "acyl-tails": "#9a813c",
-        "outer-leaflet-heads": "#e7dab6",
-        "inner-leaflet-heads": "#e7dab6"
+        "cell-wall-matrix": "#eaf1d7",
+        "apoplast-cleft": "#f5f9fc",
+        "cytosol-band": "#e3f6f4",
+        "bilayer-core": "#faf0d3",
+        "pectin-crosslinks": "#8db9b3",
+        "cellulose-fibrils": "#75a380",
+        "pectin-ca-nodes": "#8db9b3",
+        "cell-wall-top": "#75a380",
+        "cell-wall-bot": "#75a380",
+        "cytosol-base": "#a6dfd7",
+        "acyl-tails": "#a0825d",
+        "outer-leaflet-heads": "#eace89",
+        "inner-leaflet-heads": "#eace89"
       }
     },
     {
       "id": "woody-earth-wall",
-      "name": "Lignified Earth Cell Wall & Gold Bilayer",
-      "rationale": "Warm earth-ochre cell wall with neutral cytosol for root/vascular surface figures.",
+      "name": "Wall contrast",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "cell-wall-matrix": "#d4c2a3",
-        "pectin-crosslinks": "#98623e",
-        "cellulose-fibrils": "#6e5638",
-        "ca-bridge-1": "#98473e",
-        "ca-bridge-2": "#98473e",
-        "ca-bridge-3": "#98473e",
-        "ca-bridge-4": "#98473e",
-        "ca-bridge-5": "#98473e",
-        "ca-bridge-6": "#98473e",
-        "cell-wall-top": "#6e5638",
-        "cell-wall-bot": "#6e5638",
-        "apoplast-cleft": "#ffffff",
-        "cytosol-band": "#ebedef",
-        "cytosol-base": "#606b76",
-        "bilayer-core": "#f7f2e3",
-        "acyl-tails": "#9a813c",
-        "outer-leaflet-heads": "#e7dab6",
-        "inner-leaflet-heads": "#e7dab6"
+        "cell-wall-matrix": "#efe6d6",
+        "apoplast-cleft": "#f5f9fc",
+        "cytosol-band": "#e3f6f4",
+        "bilayer-core": "#faf0d3",
+        "pectin-crosslinks": "#c89c7e",
+        "cellulose-fibrils": "#a0825d",
+        "pectin-ca-nodes": "#c89c7e",
+        "cell-wall-top": "#a0825d",
+        "cell-wall-bot": "#a0825d",
+        "cytosol-base": "#a6dfd7",
+        "acyl-tails": "#a0825d",
+        "outer-leaflet-heads": "#eace89",
+        "inner-leaflet-heads": "#eace89"
       }
     }
   ],
@@ -101,5 +91,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Cryo-electron tomography of the onion cell wall shows bimodally oriented cellulose fibers and reticulated homogalacturonan networks",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9240970/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Primary wall cellulose organization in cryotomograms"
+    },
+    {
+      "title": "Advanced imaging-enabled understanding of cell wall remodeling mechanisms mediating plant drought stress tolerance",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12371428/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cellulose and matrix architecture in primary walls"
+    }
+  ]
 }

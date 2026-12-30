@@ -14,53 +14,65 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **high-pH alkaline / calcareous soil profile** (`pH > 8.5`): an open-sided chalky **alkaline marl matrix** (`alkaline-matrix`, `calcareous-aggregates`) with C1-continuous wrap-around boundary peds, botryoidal whitish **carbonate concretions** (`carbonate-nodules`), pore-precipitated **ferric hydroxide flecks** (`insoluble-iron-flecks`), and **`pH 9+` / `OH-`** markers (`alkaline-ions`).",
+    "biology": "Carbonate nodules and iron-rich flecks accompany a high-pH cue. Alkalinity can lower the availability of iron to roots.",
     "parts": {
       "alkaline-matrix": "Open-sided 216 px calcareous soil band (x = 20..236).",
       "calcareous-aggregates": "Staggered calcareous peds plus three wrap-around boundary ped pairs at x = 20 / 236.",
       "carbonate-nodules": "Six botryoidal whitish calcium/sodium carbonate concretions.",
       "insoluble-iron-flecks": "Six pore-precipitated insoluble Fe(III) hydroxide mineral flecks.",
-      "alkaline-ions": "Rhizosphere `pH 9+` and `OH-` proton-depletion markers.",
+      "alkaline-ions": "Elevated soil pH and a hydroxide symbol.",
       "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
       "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Repeatable modular alkaline soil tile (`Δx = 216 px`) contrasting with `soil-saline` and `soil-hydrated`. Pairs with `cue-alkali-ph` and `plant-alkali-chlorosis`."
+    "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
   "palettes": [
     {
       "id": "chalky-calcareous-alkali",
       "name": "Chalky Calcareous & Violet High-pH Palette",
-      "rationale": "Chalky pale-buff calcareous matrix (#d6cebd / #b8ae99), bright chalk-white carbonate nodules (#faf8f2), rust-ochre precipitated insoluble Fe(III) flecks (#a84e2c), and alkaline lavender pH 9+ / OH- badges (#b59ee0 / #d4c7f0).",
+      "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "alkaline-matrix": "#d6cebd",
-        "calcareous-aggregates": "#b8ae99",
-        "carbonate-nodules": "#faf8f2",
-        "fe-fleck-1": "#a84e2c",
-        "fe-fleck-2": "#a84e2c",
-        "fe-fleck-3": "#a84e2c",
-        "fe-fleck-4": "#a84e2c",
-        "fe-fleck-5": "#a84e2c",
-        "fe-fleck-6": "#a84e2c",
-        "soil-ph-pill": "#b59ee0",
-        "soil-oh-sphere": "#d4c7f0"
+        "alkaline-matrix": "#efe6d6",
+        "calcareous-aggregates": "#faf0d3",
+        "alkali-wrap-1-l-rim": "#a0825d",
+        "alkali-wrap-1-r-rim": "#a0825d",
+        "alkali-wrap-2-l-rim": "#a0825d",
+        "alkali-wrap-2-r-rim": "#a0825d",
+        "alkali-wrap-3-l-rim": "#a0825d",
+        "alkali-wrap-3-r-rim": "#a0825d",
+        "alkaline-ped-2": "#d4c2a3",
+        "alkaline-ped-4": "#d4c2a3",
+        "alkaline-ped-5": "#d4c2a3",
+        "alkali-basal-ped": "#d4c2a3",
+        "carbonate-nodules": "#f7f2e3",
+        "insoluble-iron-flecks": "#ce6458",
+        "alkaline-ions": "#ece9f1",
+        "surface-horizon": "#a0825d",
+        "subsoil-base": "#a0825d"
       }
     },
     {
       "id": "cool-ash-alkaline-soil",
       "name": "Cool Ash-Grey Alkaline Soil Palette",
-      "rationale": "Cool grey-ash calcareous marl (#cfd4d9 / #adb5bd) with slate-blue alkaline indicators (#9bb0de).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "alkaline-matrix": "#cfd4d9",
-        "calcareous-aggregates": "#adb5bd",
-        "carbonate-nodules": "#f7f9fa",
-        "fe-fleck-1": "#a84e2c",
-        "fe-fleck-2": "#a84e2c",
-        "fe-fleck-3": "#a84e2c",
-        "fe-fleck-4": "#a84e2c",
-        "fe-fleck-5": "#a84e2c",
-        "fe-fleck-6": "#a84e2c",
-        "soil-ph-pill": "#9bb0de",
-        "soil-oh-sphere": "#c4d3eb"
+        "alkaline-matrix": "#f5ece5",
+        "calcareous-aggregates": "#efe6d6",
+        "alkali-wrap-1-l-rim": "#c89c7e",
+        "alkali-wrap-1-r-rim": "#c89c7e",
+        "alkali-wrap-2-l-rim": "#c89c7e",
+        "alkali-wrap-2-r-rim": "#c89c7e",
+        "alkali-wrap-3-l-rim": "#c89c7e",
+        "alkali-wrap-3-r-rim": "#c89c7e",
+        "alkaline-ped-2": "#e3caba",
+        "alkaline-ped-4": "#e3caba",
+        "alkaline-ped-5": "#e3caba",
+        "alkali-basal-ped": "#e3caba",
+        "carbonate-nodules": "#f7f2e3",
+        "insoluble-iron-flecks": "#ce6458",
+        "alkaline-ions": "#e7edf3",
+        "surface-horizon": "#c89c7e",
+        "subsoil-base": "#c89c7e"
       }
     }
   ],
@@ -80,5 +92,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "4. SODIC SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e05.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sodium, structure, alkalinity and carbonate chemistry"
+    },
+    {
+      "title": "Soil properties | UMN Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-properties",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil aggregates, pores and water"
+    }
+  ]
 }

@@ -15,56 +15,52 @@
     "host vasculature"
   ],
   "description": {
-    "biology": "Stem-parasitic dodder (*Cuscuta* spp.) twining around a host dicot stem (`#host-stem-outer`, `#host-cortex`) via upper and lower clasping coils (`#cuscuta-coil-top`, `#cuscuta-coil-bot`) and driving an endophytic haustorial wedge (`#haustorium-wedge`, `#haustorium-vascular-core`) through the host cortex. Branching searching hyphae (`#searching-hyphae`) differentiate into xylem and phloem bridges tapping directly into host xylem vessels (`#host-xylem-band`) and phloem sieve tubes (`#host-phloem-band`) for inter-species water, nutrient, protein, and mobile mRNA exchange.",
+    "biology": "A dodder stem twines around a host. At the contact site a haustorium passes through the cortex. The invading tissue connects with host xylem and reaches the phloem domain.",
     "parts": {
       "cuscuta-rear-coils": "Rear shaded coils of the twining dodder vine wrapping behind the host stem",
       "host-stem": "Host plant stem cutaway exposing longitudinal phloem and xylem vascular bundles",
       "cuscuta-haustorium": "Penetrating parasitic haustorium wedge and vascular bridges docking onto host phloem and xylem",
       "cuscuta-front-vine": "Foreground golden-amber Cuscuta vine stem and oblique clasping coils"
     },
-    "scope": "Parasitic plant–host vascular connection; pairs with `vascular-bundle-dicot`, `xylem-vessel-tracheid`, and `sieve-plate-pore`."
+    "scope": "Schematic cutaway combining an external coil with an internal vascular interface. Phloem contacts vary between host and parasite combinations."
   },
   "palettes": [
     {
       "id": "dodder-parasitism",
       "name": "Golden Dodder Haustorium",
-      "rationale": "Signature chlorophyll-free golden-amber Cuscuta vine wrapping a green host stem and bridging into teal phloem and terracotta xylem.",
+      "rationale": "Ochre parasite tissue surrounds a green stem. Contrasting inner strands distinguish vascular contacts.",
       "fills": {
-        "cuscuta-rear-coils": "#cdb779",
-        "host-cortex": "#8bbb9a",
-        "host-cortex-shade": "#4b8b5e",
-        "host-cutaway": "#e8f3eb",
-        "host-phloem": "#8db9b3",
-        "host-xylem": "#c8867e",
-        "haustorium-bridge-phloem": "#e3caba",
-        "haustorium-bridge-xylem": "#c89c7e",
-        "haustorium-wedge": "#c89c7e",
-        "haustorium-core": "#e3caba",
-        "cuscuta-stem": "#e7dab6",
-        "cuscuta-coil-top": "#e7dab6",
-        "cuscuta-coil-bot": "#e7dab6",
-        "coil-top-hl": "#f7f2e3",
-        "coil-bot-hl": "#f7f2e3"
+        "cuscuta-rear-coils": "#a0825d",
+        "host-stem": "#aecb9d",
+        "host-cortex-shade": "#75a380",
+        "host-cutaway": "#faf0d3",
+        "host-xylem": "#e39978",
+        "host-phloem": "#c0cedd",
+        "cuscuta-haustorium": "#eace89",
+        "haustorium-core": "#c29b51",
+        "haustorium-bridge-xylem": "#ce6458",
+        "haustorium-bridge-phloem": "#89a1bd",
+        "cuscuta-front-vine": "#eace89",
+        "coil-top-hl": "#faf0d3",
+        "coil-bot-hl": "#faf0d3"
       }
     },
     {
       "id": "orange-dodder",
       "name": "Deep-Ochre Dodder",
-      "rationale": "Carotenoid-rich orange Cuscuta campestris coils contrasting vividly against emerald host stem.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "cuscuta-rear-coils": "#c89c7e",
-        "host-cortex": "#8bbb9a",
-        "host-cortex-shade": "#4b8b5e",
-        "host-cutaway": "#e8f3eb",
-        "host-phloem": "#89a1bd",
-        "host-xylem": "#c8867e",
-        "haustorium-bridge-phloem": "#e3caba",
-        "haustorium-bridge-xylem": "#c89c7e",
-        "haustorium-wedge": "#c89c7e",
-        "haustorium-core": "#e7dab6",
-        "cuscuta-stem": "#e3caba",
-        "cuscuta-coil-top": "#e3caba",
-        "cuscuta-coil-bot": "#e3caba",
+        "cuscuta-rear-coils": "#ce6458",
+        "host-stem": "#aecb9d",
+        "host-cortex-shade": "#75a380",
+        "host-cutaway": "#f5ece5",
+        "host-xylem": "#e39978",
+        "host-phloem": "#c0cedd",
+        "cuscuta-haustorium": "#e3caba",
+        "haustorium-core": "#c89c7e",
+        "haustorium-bridge-xylem": "#ce6458",
+        "haustorium-bridge-phloem": "#89a1bd",
+        "cuscuta-front-vine": "#e3caba",
         "coil-top-hl": "#f5ece5",
         "coil-bot-hl": "#f5ece5"
       }
@@ -76,5 +72,23 @@
       "xylem-vessel-tracheid",
       "sieve-plate-pore"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Cuscuta species: Model organisms for haustorium development in stem holoparasitic plants",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1086384/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Attachment and intrusive haustorial development"
+    },
+    {
+      "title": "The native stem holoparasitic Cuscuta japonica suppresses the invasive plant Ambrosia trifida and related mechanisms in different light conditions in northeast China",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.904326/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cuscuta and host stem junction"
+    }
+  ]
 }

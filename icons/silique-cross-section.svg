@@ -9,29 +9,37 @@
     .detail { stroke-width:1 }
   </style>
   <g id="silique-cross-section">
-    <path id="locule-cavity" class="fill" d="M128 66 C176 62 214 88 214 128 C214 168 176 194 128 190 C80 194 42 168 42 128 C42 88 80 62 128 66 Z" />
-    <path id="false-septum" class="fill-accent ink detail" d="M122 68 Q128 69 134 68 C131 86 131 170 134 188 Q128 187 122 188 C125 170 125 86 122 68 Z" />
-    <g id="funiculi">
-      <path id="funiculus-left" class="fill ink detail" d="M122 72 C113 84 102 98 94 114 L99 117 C107 101 117 88 125 76 Z" />
-      <path id="funiculus-right" class="fill ink detail" d="M134 184 C143 172 154 158 162 142 L157 139 C149 155 139 168 131 180 Z" />
-    </g>
-    <g id="seeds">
-      <path id="seed-left" class="fill-deep ink" d="M87 104 C102 104 110 116 109 131 C108 147 97 156 84 155 C70 154 62 142 64 127 C66 113 75 104 87 104 Z" />
-      <path id="seed-right" class="fill-deep ink" d="M169 152 C154 152 146 140 147 125 C148 109 159 100 172 101 C186 102 194 114 192 129 C190 143 181 152 169 152 Z" />
-    </g>
+    <ellipse id="locule-cavity" class="fill" cx="128" cy="128" rx="98" ry="62" />
     <g id="valves">
-      <path id="valve-left" class="fill-accent ink" d="M112 52 C64 52 26 84 26 128 C26 172 64 204 112 204 L114 190 C74 190 42 164 42 128 C42 92 74 66 114 66 Z" />
-      <path id="valve-right" class="fill-accent ink" d="M144 52 C192 52 230 84 230 128 C230 172 192 204 144 204 L142 190 C182 190 214 164 214 128 C214 92 182 66 142 66 Z" />
+      <path id="valve-left" class="fill-accent ink detail" d="M114 62C78 46 22 75 22 127C22 171 66 211 114 194L110 176C76 186 42 162 42 127C42 89 80 70 110 80Z" />
+      <path id="inner-left" class="fill-deep" d="M110 74C78 63 36 88 36 127C36 165 74 191 110 182L110 176C76 186 42 162 42 127C42 89 80 70 110 80Z" />
+      <path id="valve-right" class="fill-accent ink detail" d="M142 62C178 46 234 75 234 127C234 171 190 211 142 194L146 176C180 186 214 162 214 127C214 89 176 70 146 80Z" />
+      <path id="inner-right" class="fill-deep" d="M146 74C178 63 220 88 220 127C220 165 182 191 146 182L146 176C180 186 214 162 214 127C214 89 176 70 146 80Z" />
     </g>
+    <path id="false-septum" class="fill-accent ink detail" d="M120 73C126 107 127 145 120 184L136 184Q128 133 136 73Z" />
     <g id="dehiscence-zones">
-      <path id="dehiscence-tl" class="fill ink detail" d="M112 52 L120 54 L121 67 L114 66 Z" />
-      <path id="dehiscence-tr" class="fill ink detail" d="M144 52 L136 54 L135 67 L142 66 Z" />
-      <path id="dehiscence-bl" class="fill ink detail" d="M112 204 L120 202 L121 189 L114 190 Z" />
-      <path id="dehiscence-br" class="fill ink detail" d="M144 204 L136 202 L135 189 L142 190 Z" />
+      <path id="dehiscence-tl" class="fill-accent ink detail" d="M108 60L118 61Q123 73 114 83L106 80Z" />
+      <path id="dehiscence-tr" class="fill-accent ink detail" d="M148 60L138 61Q133 73 142 83L150 80Z" />
+      <path id="dehiscence-bl" class="fill-accent ink detail" d="M108 196L118 195Q123 183 114 173L106 176Z" />
+      <path id="dehiscence-br" class="fill-accent ink detail" d="M148 196L138 195Q133 183 142 173L150 176Z" />
     </g>
     <g id="repla">
-      <path id="replum-top" class="fill-deep ink" d="M120 54 Q128 56 136 54 L135 68 Q128 70 121 68 Z" />
-      <path id="replum-bottom" class="fill-deep ink" d="M120 202 Q128 200 136 202 L135 188 Q128 186 121 188 Z" />
+      <ellipse id="replum-top" class="fill-accent ink detail" cx="128" cy="64" rx="14.2" ry="19" />
+      <ellipse id="bundle-top" class="fill-accent ink detail" cx="128" cy="64" rx="7" ry="6.1" />
+      <ellipse id="replum-bottom" class="fill-accent ink detail" cx="128" cy="192" rx="14.2" ry="19" />
+      <ellipse id="bundle-bottom" class="fill-accent ink detail" cx="128" cy="192" rx="7" ry="6.1" />
+    </g>
+    <g id="funiculi">
+      <path id="funiculus-left" class="fill-deep ink detail" d="M122 77Q114 98 92 105L93 96Q109 91 114 73Z" />
+      <path id="funiculus-right" class="fill-deep ink detail" d="M134 179Q143 162 169 156L164 164Q147 172 141 183Z" />
+    </g>
+    <g id="seeds">
+      <ellipse id="seed-left" class="fill-accent ink detail" cx="84" cy="131" rx="33" ry="38" transform="rotate(-13 84 131)" />
+      <ellipse id="seed-core-left" class="fill ink detail" cx="84" cy="131" rx="28" ry="33" transform="rotate(-13 84 131)" />
+      <ellipse id="developing-embryo-left" class="fill-accent ink detail" cx="85" cy="134" rx="15.8" ry="21.8" transform="rotate(-13 85 134)" />
+      <ellipse id="seed-right" class="fill-accent ink detail" cx="169" cy="124" rx="30" ry="35" transform="rotate(16 169 124)" />
+      <ellipse id="seed-core-right" class="fill ink detail" cx="169" cy="124" rx="25" ry="30" transform="rotate(16 169 124)" />
+      <ellipse id="developing-embryo-right" class="fill-accent ink detail" cx="170" cy="127" rx="14.4" ry="19.8" transform="rotate(16 170 127)" />
     </g>
   </g>
 </svg>

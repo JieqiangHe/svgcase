@@ -11,70 +11,65 @@
     "apoplastic barrier",
     "symplastic transport",
     "lignin suberin",
-    "root radial transport"
+    "root radial transport",
+    "apoplastic block",
+    "radial transport",
+    "lignin barrier"
   ],
   "description": {
-    "biology": "Root radial solute-transport barrier from cortex (`#cortex-cells`) across the endodermis (`#endodermis-cells`) into the pericycle (`#pericycle-layer`) and stele xylem (`#xylem-stele-wall`). Lignin- and suberin-impregnated Casparian strip bands (`#casparian-strip-bands`) sealing the radial/transverse endodermal cell walls abruptly block apoplastic bypass flow (`#apoplast-blocked-path`, `#apoplast-stop-bar`), forcing ions and water through selective symplastic/transmembrane passage (`#symplast-route`) to reach the xylem.",
+    "biology": "Radial transport in a primary root, with cortex on the left and a xylem vessel on the right. Localized **lignin** seals the wall space between adjacent endodermal cells. The symplast remains connected across living cells via plasmodesmata.",
     "parts": {
-      "cortex-cells": "Root cortical parenchyma cells with cell walls framing apoplastic and symplastic routes",
-      "endodermis-cells": "Endodermal cell layer controlling selective radial solute entry into the stele",
-      "casparian-bands": "Lignin-suberin Casparian strip bands waterproofing radial anticlinal walls",
-      "pericycle-cell": "Pericycle layer between endodermis and vascular xylem",
-      "stele-xylem": "Stele xylem vessel receiving selectively filtered water and mineral ions",
-      "apoplastic-route": "Apoplastic extracellular pathway arrested cleanly at the Casparian strip barrier",
-      "symplastic-route": "Selective symplastic/transmembrane pathway passing through the endodermis into the xylem"
+      "cortex-cells": "Cortical cell files outside the endodermis.",
+      "endodermis-cells": "Living endodermal cells.",
+      "casparian-bands": "Localized lignified domains at shared walls.",
+      "pericycle-cell": "Living pericycle immediately inside the endodermis.",
+      "stele-xylem": "The vessel lumen lies outside the living symplast.",
+      "apoplastic-route": "Wall path ending at the lignified strip.",
+      "symplastic-route": "Cytoplasmic route between living cells, omitting individual plasmodesmata."
     },
-    "scope": "Radial root endodermal barrier mechanism; pairs with `root-cross-section-dicot`, `xylem-vessel-tracheid`, and `hkt1-na-transporter`."
+    "scope": "A longitudinal detail. The apoplastic route stops at the strip. The second arrow ends within the pericycle because release to the xylem requires membrane transport. Later suberin lamellae are omitted."
   },
   "palettes": [
     {
       "id": "casparian-barrier",
       "name": "Casparian Strip Barrier",
-      "rationale": "Warm earth cortex, emerald endodermis, crimson Casparian bands blocking the red apoplastic arrow, and blue symplastic entry into xylem.",
+      "rationale": "A brown stop at the wall contrasts with the blue path across living cells.",
       "fills": {
-        "cortex-wall-1": "#d4c2a3",
-        "cortex-wall-2": "#d4c2a3",
-        "cortex-wall-3": "#d4c2a3",
-        "cortex-cyto-1": "#f7f2e3",
-        "cortex-cyto-2": "#f7f2e3",
-        "cortex-cyto-3": "#f7f2e3",
-        "endo-wall-1": "#8bbb9a",
-        "endo-wall-2": "#8bbb9a",
-        "endo-wall-3": "#8bbb9a",
-        "endo-cyto-1": "#e8f3eb",
-        "endo-cyto-2": "#e8f3eb",
-        "endo-cyto-3": "#e8f3eb",
-        "casparian-bands": "#98473e",
+        "cortex-cells": "#faf0d3",
+        "cortex-wall-1": "#efe6d6",
+        "cortex-wall-2": "#efe6d6",
+        "cortex-wall-3": "#efe6d6",
+        "endodermis-cells": "#c1dcc9",
+        "endo-wall-1": "#efe6d6",
+        "endo-wall-2": "#efe6d6",
+        "endo-wall-3": "#efe6d6",
+        "casparian-bands": "#a0825d",
         "pericycle-cell": "#f7f2e3",
-        "xylem-outer": "#a0825d",
-        "xylem-lumen": "#e7edf3",
-        "apoplastic-route": "#98473e",
-        "symplast-arrow": "#4b698b"
+        "stele-xylem": "#ce6458",
+        "xylem-lumen": "#faf0d3",
+        "apoplastic-route": "#a0825d",
+        "symplastic-route": "#7896af"
       }
     },
     {
       "id": "suberin-fluor",
-      "name": "Fluorol-Yellow Suberin",
-      "rationale": "High-contrast ochre suberin-lignin barrier against teal endodermis and steel-blue stele.",
+      "name": "Lignin contrast",
+      "rationale": "Gold marks the lignified strip. This is a schematic palette, independent of staining chemistry.",
       "fills": {
-        "cortex-wall-1": "#d4c2a3",
-        "cortex-wall-2": "#d4c2a3",
-        "cortex-wall-3": "#d4c2a3",
-        "cortex-cyto-1": "#ffffff",
-        "cortex-cyto-2": "#ffffff",
-        "cortex-cyto-3": "#ffffff",
-        "endo-wall-1": "#8db9b3",
-        "endo-wall-2": "#8db9b3",
-        "endo-wall-3": "#8db9b3",
-        "endo-cyto-1": "#e8f2f1",
-        "endo-cyto-2": "#e8f2f1",
-        "endo-cyto-3": "#e8f2f1",
-        "casparian-bands": "#98623e",
+        "cortex-cells": "#faf0d3",
+        "cortex-wall-1": "#efe6d6",
+        "cortex-wall-2": "#efe6d6",
+        "cortex-wall-3": "#efe6d6",
+        "endodermis-cells": "#c2dbd8",
+        "endo-wall-1": "#efe6d6",
+        "endo-wall-2": "#efe6d6",
+        "endo-wall-3": "#efe6d6",
+        "casparian-bands": "#c29b51",
         "pericycle-cell": "#f7f2e3",
-        "xylem-outer": "#89a1bd",
-        "xylem-lumen": "#e7edf3",
-        "apoplastic-route": "#98473e",
-        "symplast-arrow": "#4b698b"
+        "stele-xylem": "#a0825d",
+        "xylem-lumen": "#faf0d3",
+        "apoplastic-route": "#c29b51",
+        "symplastic-route": "#7896af"
       }
     }
   ],
@@ -84,5 +79,23 @@
       "xylem-vessel-tracheid",
       "hkt1-na-transporter"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Casparian strip diffusion barrier in Arabidopsis is made of a lignin polymer without suberin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3382560/",
+      "rightsHolder": "Naseer et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Endodermal wall lignification and apoplastic tracer exclusion"
+    },
+    {
+      "title": "Directed growth and fusion of membrane-wall microdomains requires CASP-mediated inhibition and displacement of secretory foci",
+      "url": "https://www.nature.com/articles/s41467-023-37265-7",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1, localized endodermal wall domains"
+    }
+  ]
 }

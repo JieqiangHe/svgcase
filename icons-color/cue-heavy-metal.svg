@@ -11,52 +11,49 @@
     .c1 { fill:#ccc5d8 }
     .c2 { fill:#9f93b4 }
     .c3 { fill:#ece9f1 }
-    .c4 { fill:#cbcfd2 }
-    .c5 { fill:#9da3aa }
-    .c6 { fill:#ebedef }
+    .c4 { fill:#b6cbdc }
+    .c5 { fill:#7896af }
+    .c6 { fill:#e5eef5 }
     .c7 { fill:#c0cedd }
     .c8 { fill:#89a1bd }
     .c9 { fill:#e7edf3 }
-    .c10 { fill:#c8867e }
-    .s1 { stroke:#6e5638 }
-    .s2 { stroke:#655681 }
-    .s3 { stroke:#606b76 }
-    .s4 { stroke:#4b698b }
-    .s5 { stroke:#98473e }
+    .c10 { fill:#e39978 }
+    .s1 { stroke:#a0825d }
+    .s2 { stroke:#9f93b4 }
+    .s3 { stroke:#7896af }
+    .s4 { stroke:#89a1bd }
+    .s5 { stroke:#ce6458 }
     .c1.ink { stroke:#51406e }
-    .c2.ink { stroke:#403456 }
     .c3.ink { stroke:#554177 }
-    .c4.ink { stroke:#4c5862 }
-    .c5.ink { stroke:#3c444d }
-    .c6.ink { stroke:#4c5c6c }
+    .c4.ink { stroke:#305879 }
+    .c6.ink { stroke:#2a628d }
     .c7.ink { stroke:#365678 }
-    .c8.ink { stroke:#2c435d }
     .c9.ink { stroke:#365c82 }
-    .c10.ink { stroke:#662a23 }
+    .c10.ink { stroke:#813311 }
   </style>
   <g id="cue-heavy-metal">
-    <path id="ground-line" class="ink s1" fill="none" d="M32 204 H224" />
+    <path id="ground-line" class="ink s1" fill="none" d="M22 218L234 218" />
     <g id="crystal-main">
-      <path id="main-prism" class="c1 ink" d="M84 184 L85 74 L123 34 L159 77 L160 197 L123 204 Z" />
-      <path id="main-facet" class="c2 ink detail" d="M120 94 L159 77 L160 197 L123 204 Z" />
-      <path id="main-cap" class="c3 ink detail" d="M85 74 L123 34 L159 77 L120 94 Z" />
-      <path id="main-ridge" class="ink detail s2" fill="none" d="M123 34 L120 94" />
+      <path id="main-prism" class="c1 ink detail" d="M97.6 200L101.8 78L131.1 70.1L161.8 80.1L157.5 202.1L127 217Z" />
+      <path id="main-facet" class="c2" d="M127 217L132.2 97.1L161.8 80.1L157.5 202.1Z" />
+      <path id="main-cap" class="c3 ink detail" d="M101.8 78L127.2 38.9L161.8 80.1L132.2 97.1Z" />
+      <path id="main-ridge" class="ink detail s2" fill="none" d="M127.2 38.9L132.2 97.1L127 216" />
     </g>
     <g id="crystal-left">
-      <path id="left-prism" class="c4 ink" d="M62 203 L28 127 L47 94 L84 111 L119 188 L92 204 Z" />
-      <path id="left-facet" class="c5 ink detail" d="M63 138 L84 111 L119 188 L92 204 Z" />
-      <path id="left-cap" class="c6 ink detail" d="M28 127 L47 94 L84 111 L63 138 Z" />
-      <path id="left-ridge" class="ink detail s3" fill="none" d="M47 94 L63 138" />
+      <path id="left-prism" class="c4 ink detail" d="M62.2 218.4L31.9 150.4L49.8 136.4L73.6 131.8L103.9 199.8L87 218Z" />
+      <path id="left-facet" class="c5" d="M87 218L57.9 150.8L73.6 131.8L103.9 199.8Z" />
+      <path id="left-cap" class="c6 ink detail" d="M31.9 150.4L38.7 120.7L73.6 131.8L57.9 150.8Z" />
+      <path id="left-ridge" class="ink detail s3" fill="none" d="M38.7 120.7L57.9 150.8L86.8 217.4" />
     </g>
     <g id="crystal-right">
-      <path id="right-prism" class="c7 ink" d="M129 189 L167 120 L207 105 L223 142 L187 204 L158 204 Z" />
-      <path id="right-facet" class="c8 ink detail" d="M189 151 L223 142 L187 204 L158 204 Z" />
-      <path id="right-cap" class="c9 ink detail" d="M167 120 L207 105 L223 142 L189 151 Z" />
-      <path id="right-ridge" class="ink detail s4" fill="none" d="M207 105 L189 151" />
+      <path id="right-prism" class="c7 ink detail" d="M150.6 199.2L180.2 117.8L204 119.7L224.8 134L195.2 215.4L169 218Z" />
+      <path id="right-facet" class="c8" d="M169 218L198.9 138.2L224.8 134L195.2 215.4Z" />
+      <path id="right-cap" class="c9 ink detail" d="M180.2 117.8L207.8 97.6L224.8 134L198.9 138.2Z" />
+      <path id="right-ridge" class="ink detail s4" fill="none" d="M207.8 97.6L198.9 138.2L169.2 217.3" />
     </g>
-    <circle id="metal-ion-1" class="c10 ink" cx="58" cy="53" r="9" />
-    <circle id="metal-ion-2" class="c10 ink" cx="184" cy="42" r="7" />
-    <circle id="metal-ion-3" class="c10 ink" cx="213" cy="75" r="8" />
-    <path id="stress-ticks" class="ink s5" fill="none" d="M38 77 L28 65 M76 38 L80 27 M177 94 L190 72 M166 87 L168 73" />
+    <circle id="metal-ion-1" class="c10 ink detail" cx="52" cy="74" r="9" />
+    <circle id="metal-ion-2" class="c10 ink detail" cx="164" cy="30" r="8" />
+    <circle id="metal-ion-3" class="c10 ink detail" cx="198" cy="63" r="7.5" />
+    <path id="stress-ticks" class="ink s5" fill="none" d="M66 55L72 43M76 68L87 61M207 84L216 93" />
   </g>
 </svg>

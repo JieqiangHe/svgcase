@@ -13,50 +13,54 @@
     "growth rings",
     "bark periderm",
     "medullary rays",
-    "wood formation"
+    "wood formation",
+    "woody eudicot",
+    "earlywood",
+    "latewood",
+    "wood ray"
   ],
   "description": {
-    "biology": "Secondary-growth woody dicot stem cross-section displaying furrowed outer periderm/bark (`#outer-bark-periderm`), conducting secondary phloem (`#secondary-phloem`), the active meristematic vascular cambium ring (`#vascular-cambium`), concentric annual growth rings of secondary xylem (`#xylem-ring-outer`, `#xylem-ring-inner`) dotted with open earlywood vessels (`#secondary-xylem-vessels`), radial medullary parenchyma rays (`#medullary-rays`), and central pith (`#central-pith`).",
+    "biology": "Woody eudicot stem in transverse section. The continuous vascular cambium produces secondary xylem inward and secondary phloem outward. Rays cross two representative increments of wood. Larger vessel lumina occur toward the earlywood edge in this example.",
     "parts": {
-      "outer-bark": "Corrugated protective cork and outer bark periderm",
-      "secondary-phloem": "Annular ring of secondary phloem tissue conducting photoassimilates",
-      "vascular-cambium": "Meristematic vascular cambium cylinder driving radial secondary growth",
-      "xylem-ring-outer": "Outer annual secondary xylem growth ring",
-      "xylem-ring-inner": "Inner older annual secondary xylem growth ring",
-      "medullary-rays": "Radial parenchyma rays mediating lateral nutrient storage and transport",
-      "xylem-vessel-pores": "Wide earlywood secondary xylem vessel elements arranged along growth rings",
-      "stem-pith": "Central parenchymatous pith core"
+      "outer-bark": "External protective tissues.",
+      "secondary-phloem": "Conducting tissue outside the vascular cambium.",
+      "vascular-cambium": "Continuous zone separating phloem and wood.",
+      "xylem-ring-outer": "Younger wood increment.",
+      "xylem-ring-inner": "Older wood increment toward the centre.",
+      "medullary-rays": "Radial parenchyma crossing the wood.",
+      "xylem-vessel-pores": "Vessel profiles in secondary xylem.",
+      "stem-pith": "Central primary parenchyma."
     },
-    "scope": "Secondary wood-formation cross-section; pairs with `populus-vegetative-detailed`, `stem-cross-section-dicot`, and `graft-union-reconnected`."
+    "scope": "A schematic stem with distinct growth increments. Ring widths and vessel distributions vary across species and climates. The periderm and outer bark are condensed."
   },
   "palettes": [
     {
       "id": "secondary-wood",
       "name": "Woody Stem Secondary Growth",
-      "rationale": "Matches stem-cross-section-dicot: earth bark, blue phloem cells, emerald cambium ring, warm wood growth rings, and terracotta vessel pores.",
+      "rationale": "Neighboring wood increments share a warm hue. A cool boundary locates the cambial zone.",
       "fills": {
         "outer-bark": "#a0825d",
         "secondary-phloem": "#c0cedd",
-        "vascular-cambium": "#8bbb9a",
-        "xylem-ring-outer": "#efe6d6",
-        "xylem-ring-inner": "#f7f2e3",
-        "medullary-rays": "#a0825d",
-        "xylem-vessel-pores": "#e3caba",
-        "stem-pith": "#ffffff"
+        "vascular-cambium": "#c2dbd8",
+        "xylem-ring-outer": "#d4c2a3",
+        "xylem-ring-inner": "#faf0d3",
+        "medullary-rays": "#f7f2e3",
+        "xylem-vessel-pores": "#f5ece5",
+        "stem-pith": "#f7f2e3"
       }
     },
     {
       "id": "poplar-section",
-      "name": "Toluidine-Stained Poplar Wood",
-      "rationale": "Histological blue-teal lignin vs violet cambium/phloem differentiation.",
+      "name": "Wood increment contrast",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "outer-bark": "#6e5638",
-        "secondary-phloem": "#ccc5d8",
-        "vascular-cambium": "#8db9b3",
-        "xylem-ring-outer": "#e7edf3",
-        "xylem-ring-inner": "#ffffff",
-        "medullary-rays": "#4b698b",
-        "xylem-vessel-pores": "#c0cedd",
+        "outer-bark": "#c89c7e",
+        "secondary-phloem": "#c2dbd8",
+        "vascular-cambium": "#c2dbd8",
+        "xylem-ring-outer": "#e3caba",
+        "xylem-ring-inner": "#f7f2e3",
+        "medullary-rays": "#f7f2e3",
+        "xylem-vessel-pores": "#f5ece5",
         "stem-pith": "#f7f2e3"
       }
     }
@@ -67,5 +71,23 @@
       "stem-cross-section-dicot",
       "graft-union-reconnected"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Phloem labelled",
+      "url": "https://dob.botany.wisc.edu/botany_130/anatomy/secondary_growth/Phloem_lab%202.html",
+      "rightsHolder": "University of Wisconsin-Madison",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Radial order of the cambial zone and phloem"
+    },
+    {
+      "title": "7.1: Meristem Morphology - Biology LibreTexts",
+      "url": "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_%28Michaels_et_al.%29/07%3A_Meristems_and_Flowers/7.01%3A_Meristem_Morphology",
+      "rightsHolder": "Michaels et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Secondary growth of a woody stem"
+    }
+  ]
 }

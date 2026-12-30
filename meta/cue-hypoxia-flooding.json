@@ -14,7 +14,7 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A water table overtops a submerged zone with sparse gas bubbles.",
+    "biology": "Water covers the soil and part of a nodal stem. Gas-filled lacunae and adventitious roots illustrate traits found in some flood-tolerant plants.",
     "parts": {
       "floodwater": "High water level surrounding the stem.",
       "soil-bed": "Waterlogged soil.",
@@ -32,55 +32,73 @@
       "gas-bubble-3": "Gas bubble at the flooded interface.",
       "gas-bubble-4": "Gas bubble at the flooded interface."
     },
-    "scope": "Use for hypoxia cue diagrams. Pairs with a waterlogged plant."
+    "scope": "Flooding can limit root oxygen supply. The bubbles are a water cue and do not measure dissolved oxygen or gas release."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Blue floodwater covers green stem tissue above the earth-colored substrate.",
+      "rationale": "Pale blue water lies above brown soil. A darker line locates the water surface.",
       "fills": {
-        "floodwater": "#c0cedd",
+        "floodwater": "#e7edf3",
         "soil-bed": "#d4c2a3",
-        "soil-peds": "#6e5638",
-        "stem-base": "#c1dcc9",
-        "stem-node": "#4b8b5e",
-        "lacuna-1": "#e8f3eb",
-        "lacuna-2": "#e8f3eb",
-        "lacuna-3": "#e8f3eb",
-        "adventitious-root-left": "#a0825d",
-        "adventitious-root-right": "#a0825d",
-        "waterline": "#4b698b",
-        "gas-bubble-1": "#e7edf3",
-        "gas-bubble-2": "#e7edf3",
-        "gas-bubble-3": "#e7edf3",
-        "gas-bubble-4": "#e7edf3"
+        "soil-peds": "#a0825d",
+        "adventitious-root-left": "#d4c2a3",
+        "adventitious-root-right": "#d4c2a3",
+        "stem-base": "#aecb9d",
+        "lacuna-1": "#e3f6f4",
+        "lacuna-2": "#e3f6f4",
+        "lacuna-3": "#e3f6f4",
+        "stem-node": "#c1dcc9",
+        "waterline": "#89a1bd",
+        "gas-bubble-1": "#f5f9fc",
+        "gas-bubble-2": "#f5f9fc",
+        "gas-bubble-3": "#f5f9fc",
+        "gas-bubble-4": "#f5f9fc"
       }
     },
     {
       "id": "contrast",
       "name": "Comparison",
-      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "floodwater": "#ccc5d8",
-        "soil-bed": "#d4c2a3",
-        "soil-peds": "#6e5638",
-        "stem-base": "#c2dbd8",
-        "stem-node": "#4d8981",
-        "lacuna-1": "#e8f2f1",
-        "lacuna-2": "#e8f2f1",
-        "lacuna-3": "#e8f2f1",
-        "adventitious-root-left": "#a0825d",
-        "adventitious-root-right": "#a0825d",
-        "waterline": "#655681",
-        "gas-bubble-1": "#ece9f1",
-        "gas-bubble-2": "#ece9f1",
-        "gas-bubble-3": "#ece9f1",
-        "gas-bubble-4": "#ece9f1"
+        "floodwater": "#e3f6f4",
+        "soil-bed": "#eace89",
+        "soil-peds": "#c29b51",
+        "adventitious-root-left": "#eace89",
+        "adventitious-root-right": "#eace89",
+        "stem-base": "#b9cc96",
+        "lacuna-1": "#e3f6f4",
+        "lacuna-2": "#e3f6f4",
+        "lacuna-3": "#e3f6f4",
+        "stem-node": "#c1dcc9",
+        "waterline": "#55bcae",
+        "gas-bubble-1": "#f5f9fc",
+        "gas-bubble-2": "#f5f9fc",
+        "gas-bubble-3": "#f5f9fc",
+        "gas-bubble-4": "#f5f9fc"
       }
     }
   ],
   "assembly": {
     "role": "structural-archetype"
-  }
+  },
+  "provenance": [
+    {
+      "title": "Regulation of Root Traits for Internal Aeration and Tolerance to Soil Waterlogging-Flooding Stress",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812745/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Adventitious roots and internal air spaces"
+    },
+    {
+      "title": "Plant Abiotic Stress Proteomics: The Major Factors Determining Alterations in Cellular Proteome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810178/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Abiotic stress categories"
+    }
+  ]
 }

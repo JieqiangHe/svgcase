@@ -19,20 +19,20 @@
     "cue"
   ],
   "description": {
-    "biology": "Abiotic **heat-stress (`42°C`)** environmental cue pixel-aligned with `cue-chilling` (`4°C`) and `cue-freezing` (`-4°C`): a white glass thermometer with a surging high crimson liquid column, a matching `42°C` badge, and three staggered rising thermal convection waves.",
+    "biology": "Heat exposure at 42°C is shown as an environmental treatment. Temperature response depends on species, acclimation and exposure duration.",
     "parts": {
       "thermometer-glass": "Glass thermometer stem and bulb matching `cue-chilling` and `cue-freezing`.",
       "liquid-column": "High-temperature crimson liquid column rising to the 42°C mark.",
       "capillary-bore": "Upper empty capillary bore.",
       "scale-ticks": "Thermometer graduation marks with emphasized 42°C line.",
-      "tick-42c": "42°C heat-stress threshold tick.",
+      "tick-42c": "Example temperature mark for the heat exposure.",
       "tick-1": "Upper graduation tick.",
       "tick-2": "Mid-upper tick.",
       "tick-3": "Mid-lower tick.",
       "tick-4": "Lower tick.",
       "temp-badge": "Rounded temperature readout badge.",
-      "label-temp": "42°C notation.",
-      "heat-waves": "Three staggered rising sinusoidal thermal heat waves.",
+      "label-temp": "Example treatment value.",
+      "heat-waves": "Three heat plumes.",
       "heat-wave-1": "Left rising heat wave.",
       "heat-wave-2": "Central tallest rising heat wave.",
       "heat-wave-3": "Right rising heat wave.",
@@ -40,23 +40,20 @@
       "heat-tip-2": "Central heat arrowhead.",
       "heat-tip-3": "Right heat arrowhead."
     },
-    "scope": "High-temperature abiotic stress cue completing the thermal triplet with `cue-chilling` and `cue-freezing`."
+    "scope": "Treatment marker with an editable example temperature. The thermometer is symbolic and the value is not a threshold for injury."
   },
   "palettes": [
     {
       "id": "mineral-heat",
       "name": "Heat Stress",
-      "rationale": "Neutral-tinted glass thermometer with crimson high liquid column, rose-red 42°C badge, and deep-red staggered rising heat waves.",
+      "rationale": "The column and the treatment marker share one color family.",
       "fills": {
-        "thermometer-glass": "#ebedef",
-        "liquid-column": "#c8867e",
-        "capillary-bore": "#606b76",
-        "scale-ticks": "#606b76",
-        "temp-badge": "#e2bfbb",
-        "heat-waves": "#98473e",
-        "heat-tip-1": "#98473e",
-        "heat-tip-2": "#98473e",
-        "heat-tip-3": "#98473e"
+        "thermometer-glass": "#f5f9fc",
+        "capillary-bore": "#e5eef5",
+        "liquid-column": "#ce6458",
+        "scale-ticks": "#7896af",
+        "temp-badge": "#f6d6b4",
+        "heat-waves": "#ce6458"
       }
     }
   ],
@@ -67,5 +64,23 @@
       "cue-drought",
       "cue-light-sun"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "HSP101: A key component for the acquisition of thermotolerance in plants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC526003/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Acquired thermotolerance"
+    },
+    {
+      "title": "Exploring the Temperature-Stress Metabolome of Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC535846/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Contrasting temperature stresses"
+    }
+  ]
 }

@@ -15,45 +15,61 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D environmental trigger badge for **alkaline (high-pH) stress**: a graduated four-sector **pH meter arch** (`ph-scale-arch`) with its **indicator needle** (`ph-needle`) deflected into the strong alkaline zone (`ph-badge`, `pH 9+`), paired with **hydroxide (`OH-`)** (`ion-hydroxide`) and **bicarbonate (`HCO3-`)** (`ion-bicarbonate`) badges that drive rhizosphere proton depletion and `Fe3+` precipitation.",
+    "biology": "An elevated pH cue with a qualitative indicator, hydroxide and bicarbonate symbols. The two ions illustrate different aspects of alkaline solutions.",
     "parts": {
-      "ph-scale-arch": "Graduated four-zone semicircular pH indicator scale.",
-      "ph-needle": "Gauge needle pointing into the high-pH alkaline sector.",
-      "ph-badge": "Editable high-pH threshold callout pill (`pH 9+`).",
-      "ion-hydroxide": "Hydroxide anion (OH-) sphere representing apoplastic proton depletion.",
-      "ion-bicarbonate": "Bicarbonate anion (HCO3-) capsule representing carbonate/bicarbonate buffering."
+      "ph-scale-arch": "Qualitative color scale.",
+      "ph-needle": "Pointer in the alkaline region.",
+      "ph-badge": "Example pH label.",
+      "ion-hydroxide": "Hydroxide.",
+      "ion-bicarbonate": "Bicarbonate."
     },
-    "scope": "Treatment badge for NaHCO3 / Na2CO3 / high-pH alkaline stress, explicitly distinguished from neutral NaCl (`cue-salt-nacl`). Pairs with `soil-alkaline`, `plant-alkali-chlorosis`, and `cue-saline-alkali`."
+    "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
   "palettes": [
     {
       "id": "universal-indicator-alkali",
       "name": "Universal pH Indicator Alkaline Violet Palette",
-      "rationale": "Classic universal-indicator spectrum from warm coral acid (#e6856e) through green neutral (#84bd71) and teal (#64abba) to deep alkaline indigo-violet (#7e63b8), paired with lavender OH- (#a188d4) and cool slate-blue HCO3- (#a8c8de).",
+      "rationale": "Pale symbols support dark editable labels. A shared color identifies each ion across the stress and soil series.",
       "fills": {
-        "ph-zone-acid": "#e6856e",
-        "ph-zone-neutral": "#84bd71",
-        "ph-zone-mild-alkali": "#64abba",
-        "ph-zone-high-alkali": "#7e63b8",
-        "needle-hub": "#faf9f5",
-        "ph-badge": "#efeaf7",
-        "oh-sphere": "#a188d4",
-        "hco3-pill": "#a8c8de"
+        "ph-scale-arch": "#ccc5d8",
+        "ph-zone-acid": "#e39978",
+        "ph-zone-neutral": "#b9cc96",
+        "ph-zone-mild-alkali": "#c2dbd8",
+        "ph-tick-1": "#7896af",
+        "ph-tick-2": "#7896af",
+        "ph-tick-3": "#7896af",
+        "ph-tick-4": "#7896af",
+        "ph-tick-5": "#7896af",
+        "ph-tick-6": "#7896af",
+        "ph-tick-7": "#7896af",
+        "ph-needle": "#b6cbdc",
+        "needle-pointer": "#354f68",
+        "ph-badge": "#ece9f1",
+        "ion-hydroxide": "#ece9f1",
+        "ion-bicarbonate": "#e3f6f4"
       }
     },
     {
       "id": "cobalt-teal-alkali",
       "name": "Scholarly Cobalt-Teal Alkaline Palette",
-      "rationale": "Desaturated mineral cobalt and slate-violet tones (#5a78b5 / #859ad1) for calm multi-panel review figures.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "ph-zone-acid": "#d99b78",
-        "ph-zone-neutral": "#8fb884",
-        "ph-zone-mild-alkali": "#749ec2",
-        "ph-zone-high-alkali": "#5a78b5",
-        "needle-hub": "#faf9f5",
-        "ph-badge": "#eaeff7",
-        "oh-sphere": "#859ad1",
-        "hco3-pill": "#b0c7db"
+        "ph-scale-arch": "#c0cedd",
+        "ph-zone-acid": "#e39978",
+        "ph-zone-neutral": "#b9cc96",
+        "ph-zone-mild-alkali": "#c2dbd8",
+        "ph-tick-1": "#89a1bd",
+        "ph-tick-2": "#89a1bd",
+        "ph-tick-3": "#89a1bd",
+        "ph-tick-4": "#89a1bd",
+        "ph-tick-5": "#89a1bd",
+        "ph-tick-6": "#89a1bd",
+        "ph-tick-7": "#89a1bd",
+        "ph-needle": "#c0cedd",
+        "needle-pointer": "#4b698b",
+        "ph-badge": "#e7edf3",
+        "ion-hydroxide": "#e7edf3",
+        "ion-bicarbonate": "#e8f3eb"
       }
     }
   ],
@@ -64,5 +80,15 @@
       "cue-salt-nacl",
       "cue-saline-alkali"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "4. SODIC SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e05.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sodium, structure, alkalinity and carbonate chemistry"
+    }
+  ]
 }

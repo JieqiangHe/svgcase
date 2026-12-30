@@ -14,7 +14,7 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **well-watered fertile loam soil profile**: an open-sided **humus topsoil band** (`humus-horizon`) and **soil matrix** (`soil-matrix`) with C1-continuous wrap-around boundary peds and staggered **crumb aggregates** (`soil-aggregates`) bridged by concave **capillary water films** (`capillary-water`).",
+    "biology": "An organic surface horizon overlies staggered soil aggregates. Water occupies some of the narrow pore spaces between them.",
     "parts": {
       "soil-matrix": "Open-sided 216 px modular soil matrix band (x = 20..236, y = 84..216).",
       "humus-horizon": "Continuous organic-rich surface A-horizon band.",
@@ -24,29 +24,47 @@
       "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
       "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Repeatable modular soil tile (`Δx = 216 px`) matching `soil-drought-cracked`, `soil-saline`, `soil-alkaline`, and `soil-saline-alkali` to build wide field or gradient transect scenes."
+    "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
   "palettes": [
     {
       "id": "moist-humus-loam",
       "name": "Moist Rich Loam & Capillary Water Palette",
-      "rationale": "Dark humus surface rim (#5c422a), rich moist loam matrix (#8c6d4e), deeper crumb peds (#6e5237), and clear sky-blue capillary pore-water films (#6cb6e0).",
+      "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "soil-matrix": "#8c6d4e",
-        "humus-horizon": "#5c422a",
-        "soil-aggregates": "#6e5237",
-        "capillary-water": "#6cb6e0"
+        "soil-matrix": "#efe6d6",
+        "humus-horizon": "#a0825d",
+        "humus-seam": "#a0825d",
+        "capillary-water": "#a6dfd7",
+        "soil-aggregates": "#d4c2a3",
+        "soil-wrap-1-l-rim": "#a0825d",
+        "soil-wrap-1-r-rim": "#a0825d",
+        "soil-wrap-2-l-rim": "#a0825d",
+        "soil-wrap-2-r-rim": "#a0825d",
+        "soil-wrap-3-l-rim": "#a0825d",
+        "soil-wrap-3-r-rim": "#a0825d",
+        "surface-horizon": "#a0825d",
+        "subsoil-base": "#a0825d"
       }
     },
     {
       "id": "warm-silt-loam",
       "name": "Warm Silt-Loam Control Palette",
-      "rationale": "Lighter warm earth-brown silt loam (#a68563 / #876949) with turquoise pore-water films (#68b0bf).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "soil-matrix": "#a68563",
-        "humus-horizon": "#73563a",
-        "soil-aggregates": "#876949",
-        "capillary-water": "#68b0bf"
+        "soil-matrix": "#f5ece5",
+        "humus-horizon": "#c89c7e",
+        "humus-seam": "#c89c7e",
+        "capillary-water": "#c0cedd",
+        "soil-aggregates": "#e3caba",
+        "soil-wrap-1-l-rim": "#c89c7e",
+        "soil-wrap-1-r-rim": "#c89c7e",
+        "soil-wrap-2-l-rim": "#c89c7e",
+        "soil-wrap-2-r-rim": "#c89c7e",
+        "soil-wrap-3-l-rim": "#c89c7e",
+        "soil-wrap-3-r-rim": "#c89c7e",
+        "surface-horizon": "#c89c7e",
+        "subsoil-base": "#c89c7e"
       }
     }
   ],
@@ -66,5 +84,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Soil properties | UMN Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-properties",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil aggregates, pores and water"
+    },
+    {
+      "title": "Soil organic matter in cropping systems",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-organic-matter-in-cropping-systems",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Surface organic matter and aggregation"
+    }
+  ]
 }

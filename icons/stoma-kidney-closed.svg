@@ -9,26 +9,44 @@
     .detail { stroke-width:1 }
   </style>
   <g id="stoma-kidney-closed">
-    <path id="stomatal-pore" class="fill ink" d="M128 74 C131 92 132 110 132 128 C132 146 131 164 128 182 C125 164 124 146 124 128 C124 110 125 92 128 74 Z" />
-    <path id="guard-cell-left" class="fill-accent ink" d="M128 38 C86 38 60 76 60 128 C60 180 86 218 128 218 V182 C124 164 122 146 122 128 C122 110 124 92 128 74 Z" />
-    <path id="guard-cell-right" class="fill-accent ink" d="M128 38 C170 38 196 76 196 128 C196 180 170 218 128 218 V182 C132 164 134 146 134 128 C134 110 132 92 128 74 Z" />
-    <path id="ventral-wall-left" class="fill-deep ink" d="M128 74 C124 92 122 110 122 128 C122 146 124 164 128 182 L120 186 C114 166 112 146 112 128 C112 110 114 90 120 70 Z" />
-    <path id="ventral-wall-right" class="fill-deep ink" d="M128 74 C132 92 134 110 134 128 C134 146 132 164 128 182 L136 186 C142 166 144 146 144 128 C144 110 142 90 136 70 Z" />
-    <g id="guard-nuclei">
-      <ellipse id="nucleus-left" class="fill ink" cx="88" cy="128" rx="11" ry="14" />
-      <ellipse id="nucleus-right" class="fill ink" cx="168" cy="128" rx="11" ry="14" />
-    </g>
+    <path id="stomatal-pore" class="ink detail" fill="none" d="M128 60L128 196" />
+    <path id="guard-cell-left" class="fill-accent ink detail" d="M128 60C128 29 113 18 91 27C48 46 37 93 37 129C37 177 55 218 94 230C115 237 128 222 128 196L128 60Z" />
+    <path id="ventral-wall-left" class="fill-deep" d="M128 52C120 77 120 176 128 205Z" />
     <g id="chloroplasts-left">
-      <circle id="chl-left-1" class="fill-deep ink" cx="108" cy="58" r="7" />
-      <circle id="chl-left-2" class="fill-deep ink" cx="88" cy="86" r="7" />
-      <circle id="chl-left-3" class="fill-deep ink" cx="88" cy="170" r="7" />
-      <circle id="chl-left-4" class="fill-deep ink" cx="108" cy="198" r="7" />
+      <ellipse id="chl-left-1" class="fill-deep" cx="98" cy="44" rx="13.1" ry="6.7" transform="rotate(-21 98 44)" />
+      <ellipse id="starch-left-1" class="fill" cx="96" cy="44" rx="4.1" ry="1.8" transform="rotate(-21 96 44)" />
+      <ellipse id="chl-left-2" class="fill-deep" cx="78" cy="68" rx="9.6" ry="6.7" transform="rotate(-51 78 68)" />
+      <ellipse id="starch-left-2" class="fill" cx="76" cy="68" rx="4.1" ry="1.8" transform="rotate(-51 76 68)" />
+      <ellipse id="chl-left-3" class="fill-deep" cx="64" cy="100" rx="13.3" ry="6.7" transform="rotate(-75 64 100)" />
+      <ellipse id="starch-left-3" class="fill" cx="62" cy="100" rx="4.1" ry="1.8" transform="rotate(-75 62 100)" />
+      <ellipse id="chl-left-4" class="fill-deep" cx="61" cy="154" rx="9.5" ry="6.7" transform="rotate(71 61 154)" />
+      <ellipse id="starch-left-4" class="fill" cx="59" cy="154" rx="4.1" ry="1.8" transform="rotate(71 59 154)" />
+      <ellipse id="chl-left-5" class="fill-deep" cx="78" cy="188" rx="13.3" ry="6.7" transform="rotate(49 78 188)" />
+      <ellipse id="starch-left-5" class="fill" cx="76" cy="188" rx="4.1" ry="1.8" transform="rotate(49 76 188)" />
+      <ellipse id="chl-left-6" class="fill-deep" cx="99" cy="211" rx="9.6" ry="6.7" transform="rotate(16 99 211)" />
+      <ellipse id="starch-left-6" class="fill" cx="97" cy="211" rx="4.1" ry="1.8" transform="rotate(16 97 211)" />
     </g>
+    <path id="guard-cell-right" class="fill-accent ink detail" d="M128 60C128 29 143 18 165 27C208 46 219 93 219 129C219 177 201 218 162 230C141 237 128 222 128 196L128 60Z" />
+    <path id="ventral-wall-right" class="fill-deep" d="M128 52C136 77 136 176 128 205Z" />
     <g id="chloroplasts-right">
-      <circle id="chl-right-1" class="fill-deep ink" cx="148" cy="58" r="7" />
-      <circle id="chl-right-2" class="fill-deep ink" cx="168" cy="86" r="7" />
-      <circle id="chl-right-3" class="fill-deep ink" cx="168" cy="170" r="7" />
-      <circle id="chl-right-4" class="fill-deep ink" cx="148" cy="198" r="7" />
+      <ellipse id="chl-right-1" class="fill-deep" cx="155" cy="47.4" rx="13.1" ry="6.7" transform="rotate(32 155 47.4)" />
+      <ellipse id="starch-right-1" class="fill" cx="157" cy="47.4" rx="4.1" ry="1.8" transform="rotate(32 157 47.4)" />
+      <ellipse id="chl-right-2" class="fill-deep" cx="181" cy="65" rx="9.6" ry="6.7" transform="rotate(45 181 65)" />
+      <ellipse id="starch-right-2" class="fill" cx="183" cy="65" rx="4.1" ry="1.8" transform="rotate(45 183 65)" />
+      <ellipse id="chl-right-3" class="fill-deep" cx="189.1" cy="102.6" rx="13.3" ry="6.7" transform="rotate(70 189.1 102.6)" />
+      <ellipse id="starch-right-3" class="fill" cx="191.1" cy="102.6" rx="4.1" ry="1.8" transform="rotate(70 191.1 102.6)" />
+      <ellipse id="chl-right-4" class="fill-deep" cx="197.7" cy="151.8" rx="9.5" ry="6.7" transform="rotate(-60 197.7 151.8)" />
+      <ellipse id="starch-right-4" class="fill" cx="199.7" cy="151.8" rx="4.1" ry="1.8" transform="rotate(-60 199.7 151.8)" />
+      <ellipse id="chl-right-5" class="fill-deep" cx="175.5" cy="189.7" rx="13.3" ry="6.7" transform="rotate(-55 175.5 189.7)" />
+      <ellipse id="starch-right-5" class="fill" cx="177.5" cy="189.7" rx="4.1" ry="1.8" transform="rotate(-55 177.5 189.7)" />
+      <ellipse id="chl-right-6" class="fill-deep" cx="159.3" cy="209.8" rx="9.6" ry="6.7" transform="rotate(-21 159.3 209.8)" />
+      <ellipse id="starch-right-6" class="fill" cx="161.3" cy="209.8" rx="4.1" ry="1.8" transform="rotate(-21 161.3 209.8)" />
+    </g>
+    <g id="guard-nuclei">
+      <ellipse id="nucleus-left" class="fill-accent ink detail" cx="90" cy="128" rx="14" ry="18" />
+      <ellipse id="nucleolus-left" class="fill-deep" cx="87" cy="125" rx="5.3" ry="6" />
+      <ellipse id="nucleus-right" class="fill-accent ink detail" cx="166" cy="128" rx="14" ry="18" />
+      <ellipse id="nucleolus-right" class="fill-deep" cx="163" cy="125" rx="5.3" ry="6" />
     </g>
   </g>
 </svg>

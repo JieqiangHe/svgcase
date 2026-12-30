@@ -13,51 +13,57 @@
     "woody-scion"
   ],
   "description": {
-    "biology": "Side view of **whip-and-tongue woody bench grafting** (canonical for apple, pear, grapevine, walnut, and stone fruit trees): a gracefully curved 1-year dormant **woody scion cane** (`scion`, with horizontal bark lenticels and pointed imbricate buds `scion-bud-left`, `scion-bud-right`, `scion-apical-bud`) and matched **woody rootstock** (`rootstock`) each carry a long oblique whip bevel with an exact vertically interlocking **tongue-and-slot notch** (`scion-cut-face`, `rootstock-cut-face`) that locks mechanically and doubles cambial contact.",
+    "biology": "Dormant scion and stock with oblique cut surfaces. Each face has a second cut into the wood. The two opposing tongues interlock when the stem segments are seated.",
     "parts": {
-      "rootstock": "Curved woody rootstock cane with lenticels, lower dormant bud, and interlocking whip-and-tongue slot.",
-      "rootstock-cut-face": "Exposed pale sapwood and cambial rim lining the rootstock whip-and-tongue cut.",
-      "scion": "One-year dormant orchard scion cane with lenticels and complementary interlocking tongue.",
-      "scion-cut-face": "Exposed pale sapwood bevel and downward-pointing interlocking scion tongue.",
-      "scion-bud-left": "Dormant scaly lateral bud on left scion node.",
-      "scion-bud-right": "Dormant scaly lateral bud on right scion node.",
-      "scion-apical-bud": "Pointed terminal dormant bud crowning the scion cane."
+      "rootstock": "Lower woody partner.",
+      "rootstock-cut-face": "Bevel and upward tongue.",
+      "scion": "Dormant upper partner.",
+      "scion-cut-face": "Opposing bevel and downward tongue.",
+      "scion-bud-left": "Lower axillary bud.",
+      "scion-bud-right": "Upper axillary bud.",
+      "scion-apical-bud": "Terminal bud."
     },
-    "scope": "Dormant woody bench-grafting profile. Pairs with `graft-t-budding`, `graft-cleft`, `graft-union-wrapped`, and `graft-union-reconnected`."
+    "scope": "Side view with the mating surfaces separated. Buds retain their apical orientation."
   },
   "palettes": [
     {
       "id": "woody-orchard-whip-tongue",
       "name": "One-Year Olive-Wood Scion & Cinnamon-Bark Rootstock Palette",
-      "rationale": "Authentic orchard-wood contrast: young olive-sage 1-year scion shoot (#7fa365) with russet imbricate bud scales (#8c5738) and creamy sapwood bevels (#faf3df), contrasted against deeper cinnamon-brown woody rootstock bark (#8f6540).",
+      "rationale": "Pale freshly exposed faces distinguish the tongues from the outer bark.",
       "fills": {
-        "rootstock-stem": "#8f6540",
-        "rootstock-cut-face": "#faf3df",
-        "rootstock-bud": "#704d2f",
-        "rootstock-lenticels": "#5e4026",
-        "scion-stem": "#7fa365",
-        "scion-cut-face": "#faf3df",
-        "scion-bud-left": "#8c5738",
-        "scion-bud-right": "#8c5738",
-        "scion-apical-bud": "#8c5738",
-        "scion-lenticels": "#527040"
+        "rootstock": "#d4c2a3",
+        "rootstock-bud-scale": "#a0825d",
+        "rootstock-cut-face": "#faf0d3",
+        "rootstock-lenticels": "#a0825d",
+        "scion": "#aecb9d",
+        "scion-cut-face": "#faf0d3",
+        "scion-bud-left": "#d4c2a3",
+        "scion-bud-left-scale": "#a0825d",
+        "scion-bud-right": "#d4c2a3",
+        "scion-bud-right-scale": "#a0825d",
+        "scion-apical-bud": "#d4c2a3",
+        "scion-apical-scale": "#a0825d",
+        "scion-lenticels": "#75a380"
       }
     },
     {
       "id": "dormant-hardwood-duotone",
       "name": "Dormant Hardwood Ash & Walnut Duotone Palette",
-      "rationale": "Scholarly muted hardwood contrast between pale ash-tan scion (#bfa37c) and rich walnut rootstock (#735138).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "rootstock-stem": "#735138",
-        "rootstock-cut-face": "#f7efe0",
-        "rootstock-bud": "#5c3f2a",
-        "rootstock-lenticels": "#4d3523",
-        "scion-stem": "#bfa37c",
-        "scion-cut-face": "#f7efe0",
-        "scion-bud-left": "#6e8c54",
-        "scion-bud-right": "#6e8c54",
-        "scion-apical-bud": "#6e8c54",
-        "scion-lenticels": "#8c7454"
+        "rootstock": "#e39978",
+        "rootstock-bud-scale": "#ce6458",
+        "rootstock-cut-face": "#faf0d3",
+        "rootstock-lenticels": "#ce6458",
+        "scion": "#b6cbdc",
+        "scion-cut-face": "#faf0d3",
+        "scion-bud-left": "#e39978",
+        "scion-bud-left-scale": "#ce6458",
+        "scion-bud-right": "#e39978",
+        "scion-bud-right-scale": "#ce6458",
+        "scion-apical-bud": "#e39978",
+        "scion-apical-scale": "#ce6458",
+        "scion-lenticels": "#7896af"
       }
     }
   ],
@@ -69,5 +75,23 @@
       "graft-union-wrapped",
       "graft-union-reconnected"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Grafting Types, Whip-and-Tongue Grafting",
+      "url": "https://propg.ifas.ufl.edu/06-grafting/02-graftingtypes/18-grafting-whipandtongue.html",
+      "rightsHolder": "University of Florida IFAS",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Interlocking tongues"
+    },
+    {
+      "title": "Growing Fruit: Grafting Fruit Trees in the Home Orchard [fact sheet] | Extension",
+      "url": "https://extension.unh.edu/resource/growing-fruit-grafting-fruit-trees-home-orchard-fact-sheet",
+      "rightsHolder": "University of New Hampshire Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cleft and whip grafting"
+    }
+  ]
 }

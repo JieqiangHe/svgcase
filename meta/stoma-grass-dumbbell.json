@@ -16,10 +16,11 @@
     "maize stoma",
     "wheat stoma",
     "gas exchange",
-    "transpiration"
+    "transpiration",
+    "grass subsidiary cell"
   ],
   "description": {
-    "biology": "Four-cell paracytic **Poaceae (grass) stomatal complex** paired directly with `stoma-kidney-open`. Two **dumbbell-shaped guard cells** with thickened rigid curved central walls and bulbous chloroplast-bearing ends flank a slit-like **stomatal pore**, tightly coupled to two winged lateral **subsidiary cells** for rapid stomatal kinetics in rice, maize, wheat, and barley.",
+    "biology": "Paradermal view of a four-cell grass stomatal complex. The two guard cells have thickened narrow shafts and expanded poles. Each lateral subsidiary cell shares a long interface with one guard cell.",
     "parts": {
       "subsidiary-left": "Left lateral subsidiary cell exchanging K+ and water with the guard cell.",
       "subsidiary-right": "Right lateral subsidiary cell.",
@@ -32,32 +33,36 @@
       "guard-cell-right": "Right dumbbell-shaped guard cell.",
       "shaft-wall-left": "Rigid thickened ventral wall along the left guard-cell middle shaft.",
       "shaft-wall-right": "Rigid thickened ventral wall along the right guard-cell middle shaft.",
-      "polar-chloroplasts": "Four chloroplasts localized in the swollen bulbous polar ends of the guard cells.",
+      "polar-chloroplasts": "Chloroplast profiles in the expanded guard-cell ends.",
       "chl-1": "Upper-left polar chloroplast.",
       "chl-2": "Upper-right polar chloroplast.",
       "chl-3": "Lower-left polar chloroplast.",
-      "chl-4": "Lower-right polar chloroplast."
+      "chl-4": "Lower-right polar chloroplast.",
+      "isthmus-nucleus-left": "Elongated guard-cell nucleus.",
+      "isthmus-nucleus-right": "Nucleus in the opposite guard cell."
     },
-    "scope": "Monocot / Poaceae grass stomatal complex; dicot kidney-shaped stomata are `stoma-kidney-open` and `stoma-kidney-closed`."
+    "scope": "Open maize-type complex. The cuticular ridges and surrounding pavement cells are omitted. Plastids are representative profiles."
   },
   "palettes": [
     {
       "id": "mineral-grass-stoma",
       "name": "Grass Stoma",
-      "rationale": "Pale-green lateral subsidiary cells with parchment nuclei flanking malachite dumbbell guard cells, sculpted deep-green shaft thickenings, and dark-green polar chloroplasts.",
+      "rationale": "Cooler guard cells separate the pale subsidiary pair from the slit.",
       "fills": {
-        "subsidiary-left": "#e8f3eb",
-        "subsidiary-right": "#e8f3eb",
-        "subsidiary-nucleus-left": "#f7f2e3",
-        "subsidiary-nucleolus-left": "#cdb779",
-        "subsidiary-nucleus-right": "#f7f2e3",
-        "subsidiary-nucleolus-right": "#cdb779",
-        "stomatal-pore": "#ffffff",
+        "subsidiary-left": "#eaf1d7",
+        "subsidiary-nucleus-left": "#ccc5d8",
+        "subsidiary-nucleolus-left": "#9f93b4",
+        "subsidiary-right": "#eaf1d7",
+        "subsidiary-nucleus-right": "#ccc5d8",
+        "subsidiary-nucleolus-right": "#9f93b4",
+        "stomatal-pore": "#e5eef5",
         "guard-cell-left": "#c1dcc9",
-        "guard-cell-right": "#c1dcc9",
         "shaft-wall-left": "#8bbb9a",
+        "isthmus-nucleus-left": "#ccc5d8",
+        "guard-cell-right": "#c1dcc9",
         "shaft-wall-right": "#8bbb9a",
-        "polar-chloroplasts": "#4b8b5e"
+        "isthmus-nucleus-right": "#ccc5d8",
+        "polar-chloroplasts": "#759963"
       }
     }
   ],
@@ -69,5 +74,31 @@
       "rice-plant-detailed",
       "maize-flowering-detailed"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "A maize epimerase modulates cell wall synthesis and glycosylation during stomatal morphogenesis",
+      "url": "https://www.nature.com/articles/s41467-023-40013-6",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1, wild-type maize surface views"
+    },
+    {
+      "title": "Flanking Support: How Subsidiary Cells Contribute to Stomatal Form and Function",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.00881/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Subsidiary and guard cell arrangements"
+    },
+    {
+      "title": "Pores for Thought: Can Genetic Manipulation of Stomatal Density Protect Future Rice Yields?",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01783/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Guard cell morphology and paired stomata"
+    }
+  ]
 }

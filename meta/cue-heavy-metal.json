@@ -13,7 +13,7 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Three intersecting mineral prisms release dissociated metal ions.",
+    "biology": "Faceted solids and separate ion symbols indicate exposure to potentially toxic metals. Soluble metal species can affect root physiology.",
     "parts": {
       "ground-line": "Mineral substrate.",
       "crystal-main": "Faceted heavy-metal mineral prism.",
@@ -36,59 +36,77 @@
       "metal-ion-3": "Dissociated metal cation.",
       "stress-ticks": "Toxicity response."
     },
-    "scope": "Use for heavy metal toxicity cue diagrams. Pairs with a metal transporter."
+    "scope": "Generic contaminant marker. The prisms do not identify a mineral, elemental species or exposure level."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Cool crystal planes contrast with dissociated red metal ions.",
+      "rationale": "Neutral mineral faces keep the contrasting ion markers distinguishable.",
       "fills": {
-        "ground-line": "#6e5638",
-        "main-prism": "#ccc5d8",
+        "ground-line": "#a0825d",
+        "crystal-main": "#ccc5d8",
         "main-facet": "#9f93b4",
         "main-cap": "#ece9f1",
-        "main-ridge": "#655681",
-        "left-prism": "#cbcfd2",
-        "left-facet": "#9da3aa",
-        "left-cap": "#ebedef",
-        "left-ridge": "#606b76",
-        "right-prism": "#c0cedd",
+        "main-ridge": "#9f93b4",
+        "crystal-left": "#b6cbdc",
+        "left-facet": "#7896af",
+        "left-cap": "#e5eef5",
+        "left-ridge": "#7896af",
+        "crystal-right": "#c0cedd",
         "right-facet": "#89a1bd",
         "right-cap": "#e7edf3",
-        "right-ridge": "#4b698b",
-        "metal-ion-1": "#c8867e",
-        "metal-ion-2": "#c8867e",
-        "metal-ion-3": "#c8867e",
-        "stress-ticks": "#98473e"
+        "right-ridge": "#89a1bd",
+        "metal-ion-1": "#e39978",
+        "metal-ion-2": "#e39978",
+        "metal-ion-3": "#e39978",
+        "stress-ticks": "#ce6458"
       }
     },
     {
       "id": "contrast",
       "name": "Comparison",
-      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "ground-line": "#6e5638",
-        "main-prism": "#c2dbd8",
-        "main-facet": "#8db9b3",
-        "main-cap": "#e8f2f1",
-        "main-ridge": "#4d8981",
-        "left-prism": "#cbcfd2",
-        "left-facet": "#9da3aa",
-        "left-cap": "#ebedef",
-        "left-ridge": "#606b76",
-        "right-prism": "#ccc5d8",
-        "right-facet": "#9f93b4",
-        "right-cap": "#ece9f1",
-        "right-ridge": "#655681",
-        "metal-ion-1": "#c89c7e",
-        "metal-ion-2": "#c89c7e",
-        "metal-ion-3": "#c89c7e",
-        "stress-ticks": "#98623e"
+        "ground-line": "#a0825d",
+        "crystal-main": "#b6cbdc",
+        "main-facet": "#7896af",
+        "main-cap": "#e5eef5",
+        "main-ridge": "#7896af",
+        "crystal-left": "#d4c2a3",
+        "left-facet": "#a0825d",
+        "left-cap": "#efe6d6",
+        "left-ridge": "#a0825d",
+        "crystal-right": "#c2dbd8",
+        "right-facet": "#8db9b3",
+        "right-cap": "#e8f2f1",
+        "right-ridge": "#8db9b3",
+        "metal-ion-1": "#e39978",
+        "metal-ion-2": "#e39978",
+        "metal-ion-3": "#e39978",
+        "stress-ticks": "#ce6458"
       }
     }
   ],
   "assembly": {
     "role": "structural-archetype"
-  }
+  },
+  "provenance": [
+    {
+      "title": "The Mechanisms of Cadmium Toxicity in Living Organisms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11679562/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Metal ion stress in plants"
+    },
+    {
+      "title": "Plant Abiotic Stress Proteomics: The Major Factors Determining Alterations in Cellular Proteome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810178/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Abiotic stress categories"
+    }
+  ]
 }

@@ -10,31 +10,33 @@
   </style>
   <g id="cue-saline-alkali">
     <g id="alkali-gauge">
-      <path id="sa-zone-neutral" class="fill ink" d="M99 87 A70 70 0 0 1 148 66 L148 92 A44 44 0 0 0 117 105 Z" />
-      <path id="sa-zone-mild" class="fill-accent ink" d="M148 66 A70 70 0 0 1 197 87 L179 105 A44 44 0 0 0 148 92 Z" />
-      <path id="sa-zone-high" class="fill-deep ink" d="M197 87 A70 70 0 0 1 218 136 L192 136 A44 44 0 0 0 179 105 Z" />
-      <path id="sa-tick-1" class="ink detail" fill="none" d="M113 75 L111 71" />
-      <path id="sa-tick-2" class="ink detail" fill="none" d="M148 66 L148 61" />
-      <path id="sa-tick-3" class="ink detail" fill="none" d="M183 75 L186 71" />
-      <path id="sa-tick-4" class="ink detail" fill="none" d="M209 101 L213 98" />
-      <path id="sa-needle" class="solid ink detail" d="M145 130 L204 109 L151 142 Z" />
-      <circle id="sa-hub" class="fill ink" cx="148" cy="136" r="9" />
+      <path id="sa-zone-neutral" class="fill-accent ink detail" d="M63 113C63 98.7 66.8 84.4 74 72C81.1 59.6 91.6 49.1 104 42L115.5 61.9C106.6 67.1 99.1 74.6 93.9 83.5C88.8 92.4 86 102.7 86 113L63 113Z" />
+      <path id="sa-zone-mild" class="fill-accent ink detail" d="M104 42C116.4 34.8 130.7 31 145 31C159.3 31 173.6 34.8 186 42L174.5 61.9C165.6 56.8 155.3 54 145 54C134.7 54 124.4 56.8 115.5 61.9L104 42Z" />
+      <path id="sa-zone-high" class="fill-accent ink detail" d="M186 42C198.4 49.1 208.9 59.6 216 72C223.2 84.4 227 98.7 227 113L204 113C204 102.7 201.2 92.4 196.1 83.5C190.9 74.6 183.4 67.1 174.5 61.9L186 42Z" />
+      <path id="sa-tick-1" class="ink" fill="none" d="M67 113L58 113" />
+      <path id="sa-tick-2" class="ink" fill="none" d="M106 45.5L101.5 37.7" />
+      <path id="sa-tick-3" class="ink" fill="none" d="M184 45.5L188.5 37.7" />
+      <path id="sa-tick-4" class="ink" fill="none" d="M223 113L232 113" />
+      <path id="sa-needle" class="solid" d="M142.5 107.6L215 86.1L147.5 118.4Z" />
+      <circle id="sa-hub" class="fill-accent ink detail" cx="145" cy="113" r="9" />
     </g>
-    <rect id="sa-ph-pill" class="fill ink" x="148" y="24" width="80" height="30" rx="9" ry="9" />
-    <text id="label-sa-ph" class="solid" x="188" y="45" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="700">pH 9+</text>
+    <g id="sa-ph-pill">
+      <path id="ph-panel" class="fill" d="M104 133L152 133Q162 133 162 143L162 153Q162 163 152 163L104 163Q94 163 94 153L94 143Q94 133 104 133Z" />
+      <text id="label-sa-ph" class="solid" x="128" y="153" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">pH 9+</text>
+    </g>
     <g id="soda-salt-crystals">
-      <path id="sa-cube-back" class="fill-accent ink" d="M32 104 L82 90 L96 140 L46 154 Z" />
-      <rect id="sa-cube-front" class="fill ink" x="42" y="126" width="68" height="68" rx="4" ry="4" />
-      <rect id="sa-hopper-1" class="fill-accent ink detail" x="55" y="139" width="42" height="42" />
-      <rect id="sa-hopper-2" class="fill ink detail" x="66" y="150" width="20" height="20" />
+      <path id="sa-cube-back" class="fill ink detail" d="M31.9 124.1L86.6 124.8L86.6 180.2L31.9 179.5Z" />
+      <path id="sa-cube-front" class="fill ink detail" d="M23.4 151.1L81.6 151.1L81.6 209.3L23.4 209.3Z" />
+      <path id="sa-hopper-1" class="ink detail" fill="none" d="M30.5 158.2L74.5 158.2L74.5 202.2L30.5 202.2Z" />
+      <path id="sa-hopper-2" class="ink detail" fill="none" d="M37.6 165.3L67.4 165.3L67.4 195.1L37.6 195.1Z" />
     </g>
     <g id="sa-ion-na">
-      <circle id="sa-na-sphere" class="fill-accent ink" cx="104" cy="204" r="26" />
-    <text id="label-sa-na" class="solid" x="104" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">Na+</text>
+      <circle id="sa-na-sphere" class="fill ink detail" cx="125" cy="199" r="27" />
+      <text id="label-sa-na" class="solid" x="125" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">Na+</text>
     </g>
     <g id="sa-ion-oh">
-      <circle id="sa-oh-sphere" class="fill-deep ink" cx="178" cy="194" r="28" />
-    <text id="label-sa-oh" class="solid" x="178" y="202" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">OH-</text>
+      <circle id="sa-oh-sphere" class="fill ink detail" cx="199" cy="199" r="27" />
+      <text id="label-sa-oh" class="solid" x="199" y="204" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">OH-</text>
     </g>
   </g>
 </svg>

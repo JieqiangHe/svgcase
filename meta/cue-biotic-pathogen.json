@@ -14,7 +14,7 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A germinating spore extends an infection peg across a halo of elicitors.",
+    "biology": "A septate fungal spore gives rise to a germ tube and an appressorium on the cuticle. A narrow penetration peg extends through the surface into the underlying host epidermis.",
     "parts": {
       "host-epidermis": "Outer tissue of the host leaf.",
       "pavement-cell-1": "Underlying epidermal cell.",
@@ -23,64 +23,74 @@
       "cuticle": "Thin cuticle facing the pathogen.",
       "germ-tube": "Germ tube leading to the appressorium.",
       "conidium": "Fusiform three-celled fungal spore.",
-      "conidium-septa": "Two transverse septa.",
+      "conidium-septa": "Two internal septa in a three-celled conidium.",
       "penetration-peg": "Penetration peg entering the leaf.",
       "appressorium": "Appressorium over the host cuticle.",
-      "infection-pore": "Appressorial cavity above the peg.",
+      "infection-pore": "Basal appressorial pore at the origin of the penetration peg.",
       "elicitor-1": "Released microbial elicitor.",
       "elicitor-2": "Released microbial elicitor.",
       "elicitor-3": "Released microbial elicitor.",
       "elicitor-4": "Released microbial elicitor."
     },
-    "scope": "Use for biotic stress cue diagrams. Pairs with a surface receptor."
+    "scope": "Conceptual view of one surface contact. Small marks denote elicitor signals. Their number and positions are illustrative."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "A violet conidium releases red elicitors over the green epidermis.",
+      "rationale": "Violet fungal structures contrast with the cuticle and green host cells.",
       "fills": {
-        "host-epidermis": "#c1dcc9",
-        "pavement-cell-1": "#e8f3eb",
-        "pavement-cell-2": "#e8f3eb",
-        "pavement-cell-3": "#e8f3eb",
-        "cuticle": "#e7dab6",
-        "germ-tube": "#ccc5d8",
+        "host-epidermis": "#eaf1d7",
+        "pavement-cell-1": "#e8efd4",
+        "pavement-cell-2": "#e8efd4",
+        "pavement-cell-3": "#e8efd4",
+        "cuticle": "#eace89",
+        "germ-tube": "#b6cbdc",
         "conidium": "#ccc5d8",
-        "conidium-septa": "#655681",
-        "penetration-peg": "#ccc5d8",
+        "conidium-septa": "#9f93b4",
+        "penetration-peg": "#9f93b4",
         "appressorium": "#9f93b4",
         "infection-pore": "#ece9f1",
-        "elicitor-1": "#c8867e",
-        "elicitor-2": "#c8867e",
-        "elicitor-3": "#c8867e",
-        "elicitor-4": "#c8867e"
+        "elicitor-1": "#ce6458",
+        "elicitor-2": "#ce6458",
+        "elicitor-3": "#ce6458",
+        "elicitor-4": "#ce6458"
       }
     },
     {
       "id": "contrast",
       "name": "Comparison",
-      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "host-epidermis": "#c2dbd8",
-        "pavement-cell-1": "#e8f2f1",
-        "pavement-cell-2": "#e8f2f1",
-        "pavement-cell-3": "#e8f2f1",
-        "cuticle": "#e7dab6",
-        "germ-tube": "#c2dbd8",
-        "conidium": "#c2dbd8",
-        "conidium-septa": "#4d8981",
-        "penetration-peg": "#c2dbd8",
-        "appressorium": "#8db9b3",
-        "infection-pore": "#e8f2f1",
-        "elicitor-1": "#c89c7e",
-        "elicitor-2": "#c89c7e",
-        "elicitor-3": "#c89c7e",
-        "elicitor-4": "#c89c7e"
+        "host-epidermis": "#eaf1d7",
+        "pavement-cell-1": "#e8f3eb",
+        "pavement-cell-2": "#e8f3eb",
+        "pavement-cell-3": "#e8f3eb",
+        "cuticle": "#eace89",
+        "germ-tube": "#e39978",
+        "conidium": "#d4c2a3",
+        "conidium-septa": "#a0825d",
+        "penetration-peg": "#a0825d",
+        "appressorium": "#a0825d",
+        "infection-pore": "#efe6d6",
+        "elicitor-1": "#ce6458",
+        "elicitor-2": "#ce6458",
+        "elicitor-3": "#ce6458",
+        "elicitor-4": "#ce6458"
       }
     }
   ],
   "assembly": {
     "role": "structural-archetype"
-  }
+  },
+  "provenance": [
+    {
+      "title": "PLS1, a gene encoding a tetraspanin-like protein, is required for penetration of rice leaf by the fungal pathogen Magnaporthe grisea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC34461/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Appressorial penetration of leaf surfaces"
+    }
+  ]
 }

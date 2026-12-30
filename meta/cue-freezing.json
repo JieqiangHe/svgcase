@@ -14,40 +14,44 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D environmental trigger badge for **sub-zero freezing stress (`< 0°C`)**: a laboratory **thermometer** (`thermometer-glass`, `scale-ticks`) whose **liquid column** (`liquid-column`) drops below the bold `0°C` threshold to editable **`-4°C`** inside an icicle-draped **frost badge** (`frost-badge`), paired with a faceted hexagonal **dendritic ice crystal** (`frost-snowflake`) representing lethal apoplastic ice nucleation.",
+    "biology": "Freezing exposure at -4°C is shown as an environmental treatment. Temperature response depends on species, acclimation and exposure duration.",
     "parts": {
-      "thermometer-glass": "Unified glass capillary stem and bulb.",
-      "liquid-column": "Deep sub-zero indicator column dropped below the 0°C freezing line.",
-      "capillary-bore": "Upper capillary bore.",
-      "scale-ticks": "Graduated ticks highlighting the 0°C threshold above the sub-zero column.",
-      "frost-badge": "Unified icicle-draped sub-zero `-4°C` temperature callout badge.",
-      "frost-snowflake": "Six-fold faceted hexagonal dendritic ice crystal denoting sub-zero ice formation."
+      "thermometer-glass": "Outer glass and bulb.",
+      "liquid-column": "Colored liquid indicating the example temperature.",
+      "capillary-bore": "Upper capillary.",
+      "scale-ticks": "Illustrative graduations.",
+      "frost-badge": "Temperature in degrees Celsius.",
+      "frost-snowflake": "Six-fold ice motif."
     },
-    "scope": "Treatment cue for sub-zero freezing survival assays (e.g., cold acclimation, CBF/ICE1, AFP). Contrasts directly with positive-temperature `cue-chilling`; pairs with `ice-crystal`, `plant-freezing-injured`, and `cell-freezing-ice`."
+    "scope": "Treatment marker with an editable example temperature. The thermometer is symbolic and the value is not a threshold for injury."
   },
   "palettes": [
     {
       "id": "subzero-indigo-frost",
       "name": "Sub-Zero Glacial Indigo & Frost Palette",
-      "rationale": "Deep sub-zero glacial cobalt-indigo liquid column (#3d5fa8), icy pale-cyan frost badge (#d6ecf7), and crisp glacier-blue snowflake crystal (#e8f5fc / #b5dcf2).",
+      "rationale": "The column and the treatment marker share one color family.",
       "fills": {
         "thermometer-glass": "#f5f9fc",
-        "liquid-column": "#3d5fa8",
-        "frost-badge": "#d6ecf7",
-        "frost-snowflake": "#e8f5fc",
-        "frost-core-hex": "#b5dcf2"
+        "capillary-bore": "#e5eef5",
+        "liquid-column": "#89a1bd",
+        "scale-ticks": "#7896af",
+        "frost-badge": "#e7edf3",
+        "frost-snowflake": "#c0cedd",
+        "frost-core-hex": "#e7edf3"
       }
     },
     {
       "id": "arctic-violet-frost",
       "name": "Arctic Slate-Violet Freezing Palette",
-      "rationale": "Cool arctic violet-blue (#5559a6) distinguishing severe freezing (-8°C / -12°C) treatments.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "thermometer-glass": "#f7f7fc",
-        "liquid-column": "#5559a6",
-        "frost-badge": "#dfe2f5",
-        "frost-snowflake": "#eceef9",
-        "frost-core-hex": "#c5cbf0"
+        "thermometer-glass": "#f5f9fc",
+        "capillary-bore": "#e7edf3",
+        "liquid-column": "#9f93b4",
+        "scale-ticks": "#89a1bd",
+        "frost-badge": "#ece9f1",
+        "frost-snowflake": "#ccc5d8",
+        "frost-core-hex": "#ece9f1"
       }
     }
   ],
@@ -58,5 +62,23 @@
       "plant-freezing-injured",
       "cell-freezing-ice"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Chemical screening approach using single leaves identifies compounds that affect cold signaling in Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10469520/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Freezing tolerance of Arabidopsis leaves"
+    },
+    {
+      "title": "Exploring the Temperature-Stress Metabolome of Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC535846/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Contrasting temperature stresses"
+    }
+  ]
 }

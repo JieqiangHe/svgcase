@@ -17,34 +17,35 @@
     "unicellular trichome"
   ],
   "description": {
-    "biology": "Single-celled **three-branched stellate leaf trichome** of *Arabidopsis thaliana* sweeping gracefully from domed epidermal **socket cells** and **pavement cells**, housing an enlarged **32C endoreduplicated polyploid nucleus** at the branching junction.",
+    "biology": "A single branched Arabidopsis leaf trichome extends from a ring of supporting epidermal cells. The three tapered arms share a continuous interior. An enlarged, endoreduplicated nucleus occupies the stalk.",
     "parts": {
-      "trichome-cell": "Single continuous unicellular three-branched curved stellate trichome.",
-      "trichome-lumen-crease": "Subtle tubular stalk contour lines.",
-      "polyploid-nucleus": "Enlarged 32C endoreduplicated nucleus localized at the branch fork.",
-      "polyploid-nucleolus": "Prominent nucleolus inside the polyploid nucleus.",
-      "epidermis-base": "Leaf epidermis supporting the trichome stalk.",
-      "socket-left": "Left domed epidermal socket cell.",
-      "socket-right": "Right domed epidermal socket cell.",
-      "pavement-left": "Left flanking epidermal pavement cell.",
-      "pavement-right": "Right flanking epidermal pavement cell."
+      "trichome-cell": "One cell with a stalk and three unseptate arms.",
+      "trichome-lumen-crease": "Relief along the inner branch surface.",
+      "polyploid-nucleus": "Enlarged nucleus in the stalk.",
+      "polyploid-nucleolus": "Nucleolus.",
+      "epidermis-base": "Local epidermal base.",
+      "socket-left": "Left socket cell.",
+      "socket-right": "Right socket cell.",
+      "pavement-left": "Neighboring pavement cell.",
+      "pavement-right": "Neighboring pavement cell."
     },
-    "scope": "Unicellular model leaf trichome pairing with `leaf-cross-section` and `arabidopsis-rosette`."
+    "scope": "A non-glandular leaf hair in side view. Branch number and nuclear position vary with development."
   },
   "palettes": [
     {
       "id": "mineral-trichome",
       "name": "Trichome",
-      "rationale": "Translucent pale-green curved unicellular trichome rising from deeper green domed socket and pavement cells with a violet 32C polyploid nucleus.",
+      "rationale": "A pale hair and its darker socket distinguish the unicellular outgrowth from supporting cells.",
       "fills": {
-        "trichome-cell": "#e8f3eb",
-        "trichome-lumen-crease": "#4b8b5e",
+        "epidermis-base": "#eaf1d7",
+        "pavement-left": "#e8efd4",
+        "pavement-right": "#e8efd4",
+        "socket-left": "#aecb9d",
+        "socket-right": "#aecb9d",
+        "trichome-cell": "#eaf1d7",
+        "trichome-lumen-crease": "#aecb9d",
         "polyploid-nucleus": "#ccc5d8",
-        "polyploid-nucleolus": "#9f93b4",
-        "socket-left": "#8bbb9a",
-        "socket-right": "#8bbb9a",
-        "pavement-left": "#c1dcc9",
-        "pavement-right": "#c1dcc9"
+        "polyploid-nucleolus": "#9f93b4"
       }
     }
   ],
@@ -54,5 +55,23 @@
       "arabidopsis-rosette",
       "stoma-kidney-open"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Microtubule Stabilization Leads to Growth Reorientation in Arabidopsis Trichomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC139846/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Branched Arabidopsis leaf trichomes"
+    },
+    {
+      "title": "Arabidopsis SCARs Function Interchangeably to Meet Actin-Related Protein 2/3 Activation Thresholds during Morphogenesis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2390748/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Trichome branch development"
+    }
+  ]
 }

@@ -10,31 +10,33 @@
   </style>
   <g id="cue-alkali-ph">
     <g id="ph-scale-arch">
-      <path id="ph-zone-acid" class="fill ink" d="M44 152 A84 84 0 0 1 69 93 L91 115 A53 53 0 0 0 75 152 Z" />
-      <path id="ph-zone-neutral" class="fill-accent ink" d="M69 93 A84 84 0 0 1 128 68 L128 99 A53 53 0 0 0 91 115 Z" />
-      <path id="ph-zone-mild-alkali" class="fill-accent ink" d="M128 68 A84 84 0 0 1 187 93 L165 115 A53 53 0 0 0 128 99 Z" />
-      <path id="ph-zone-high-alkali" class="fill-deep ink" d="M187 93 A84 84 0 0 1 212 152 L181 152 A53 53 0 0 0 165 115 Z" />
-      <path id="ph-tick-1" class="ink detail" fill="none" d="M47 130 L41 129" />
-      <path id="ph-tick-2" class="ink detail" fill="none" d="M69 93 L64 88" />
-      <path id="ph-tick-3" class="ink detail" fill="none" d="M106 71 L105 65" />
-      <path id="ph-tick-4" class="ink detail" fill="none" d="M128 68 L128 62" />
-      <path id="ph-tick-5" class="ink detail" fill="none" d="M150 71 L151 65" />
-      <path id="ph-tick-6" class="ink detail" fill="none" d="M187 93 L192 88" />
-      <path id="ph-tick-7" class="ink detail" fill="none" d="M209 130 L215 129" />
+      <path id="ph-zone-acid" class="fill-accent ink detail" d="M30 130C30 117.2 32.6 104.3 37.5 92.5C42.4 80.6 49.6 69.8 58.7 60.7L75 77C68 83.9 62.5 92.2 58.7 101.3C55 110.4 53 120.2 53 130L30 130Z" />
+      <path id="ph-zone-neutral" class="fill-accent ink detail" d="M58.7 60.7C67.8 51.6 78.6 44.4 90.5 39.5C102.3 34.6 115.2 32 128 32L128 55C118.2 55 108.4 57 99.3 60.7C90.2 64.5 81.9 70 75 77L58.7 60.7Z" />
+      <path id="ph-zone-mild-alkali" class="fill-accent ink detail" d="M128 32C140.8 32 153.7 34.6 165.5 39.5C177.4 44.4 188.2 51.6 197.3 60.7L181 77C174.1 70 165.8 64.5 156.7 60.7C147.6 57 137.8 55 128 55L128 32Z" />
+      <path id="ph-zone-high-alkali" class="fill-accent ink detail" d="M197.3 60.7C206.4 69.8 213.6 80.6 218.5 92.5C223.4 104.3 226 117.2 226 130L203 130C203 120.2 201 110.4 197.3 101.3C193.5 92.2 188 83.9 181 77L197.3 60.7Z" />
+      <path id="ph-tick-1" class="ink" fill="none" d="M34 130L25 130" />
+      <path id="ph-tick-2" class="ink" fill="none" d="M46.6 83L38.8 78.5" />
+      <path id="ph-tick-3" class="ink" fill="none" d="M81 48.6L76.5 40.8" />
+      <path id="ph-tick-4" class="ink" fill="none" d="M128 36L128 27" />
+      <path id="ph-tick-5" class="ink" fill="none" d="M175 48.6L179.5 40.8" />
+      <path id="ph-tick-6" class="ink" fill="none" d="M209.4 83L217.2 78.5" />
+      <path id="ph-tick-7" class="ink" fill="none" d="M222 130L231 130" />
     </g>
     <g id="ph-needle">
-      <path id="needle-pointer" class="solid ink detail" d="M124 145 L195 120 L132 159 Z" />
-      <circle id="needle-hub" class="fill ink" cx="128" cy="152" r="11" />
+      <path id="needle-pointer" class="solid" d="M125.5 124.6L213 97.4L130.5 135.4Z" />
+      <circle id="needle-hub" class="fill-accent ink detail" cx="128" cy="130" r="9" />
     </g>
-    <rect id="ph-badge" class="fill ink" x="138" y="24" width="84" height="32" rx="10" ry="10" />
-    <text id="label-ph" class="solid" x="180" y="47" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">pH 9+</text>
+    <g id="ph-badge">
+      <path id="ph-panel" class="fill" d="M104 72L152 72Q162 72 162 82L162 92Q162 102 152 102L104 102Q94 102 94 92L94 82Q94 72 104 72Z" />
+      <text id="label-ph" class="solid" x="128" y="92" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">pH 9+</text>
+    </g>
     <g id="ion-hydroxide">
-      <circle id="oh-sphere" class="fill-deep ink" cx="76" cy="202" r="27" />
-    <text id="label-oh" class="solid" x="76" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">OH-</text>
+      <circle id="oh-sphere" class="fill ink detail" cx="72" cy="192" r="32" />
+      <text id="label-oh" class="solid" x="72" y="197" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">OH-</text>
     </g>
     <g id="ion-bicarbonate">
-      <rect id="hco3-pill" class="fill-accent ink" x="122" y="178" width="96" height="48" rx="24" ry="24" />
-    <text id="label-hco3" class="solid" x="170" y="210" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="700">HCO3-</text>
+      <path id="hco3-pill" class="fill ink detail" d="M144 165L196 165Q222 165 222 191L222 193Q222 219 196 219L144 219Q118 219 118 193L118 191Q118 165 144 165Z" />
+      <text id="label-hco3" class="solid" x="170" y="197" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">HCO3-</text>
     </g>
   </g>
 </svg>

@@ -8,36 +8,35 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c1dcc9 }
-    .c2 { fill:#e7dab6 }
-    .c3 { fill:#f7f2e3 }
-    .c4 { fill:#655681 }
-    .c5 { fill:#c8867e }
-    .s1 { stroke:#4b8b5e }
-    .s2 { stroke:#9a813c }
-    .s3 { stroke:#655681 }
-    .c1.ink { stroke:#38764a }
-    .c2.ink { stroke:#8b6f22 }
-    .c3.ink { stroke:#987a1f }
-    .c5.ink { stroke:#662a23 }
+    .c1 { fill:#aecb9d }
+    .c2 { fill:#eace89 }
+    .c3 { fill:#faf0d3 }
+    .c4 { fill:#9f93b4 }
+    .c5 { fill:#e39978 }
+    .s1 { stroke:#75a380 }
+    .s2 { stroke:#c29b51 }
+    .s3 { stroke:#9f93b4 }
+    .c1.ink { stroke:#44692e }
+    .c2.ink { stroke:#8e690e }
+    .c5.ink { stroke:#813311 }
   </style>
   <g id="cue-uv-radiation">
-    <path id="epidermal-strip" class="c1 ink" d="M56 191 Q119 161 184 178 L193 188 L203 182 L226 191 V216 L204 208 L192 214 L180 204 Q120 188 56 216 Z" />
-    <path id="cell-boundaries" class="ink detail s1" fill="none" d="M88 179 L93 204 M127 173 L129 198 M161 174 L158 200 M204 182 V208" />
-    <circle id="solar-disc" class="c2 ink" cx="54" cy="54" r="27" />
-    <circle id="solar-core" class="c3 ink detail" cx="54" cy="54" r="18" />
-    <line id="corona-ray-1" class="ink s2" fill="none" x1="82" y1="38" x2="89" y2="34" />
-    <line id="corona-ray-2" class="ink s2" fill="none" x1="86" y1="54" x2="94" y2="54" />
-    <line id="corona-ray-3" class="ink s2" fill="none" x1="82" y1="70" x2="89" y2="74" />
-    <line id="corona-ray-4" class="ink s2" fill="none" x1="70" y1="82" x2="74" y2="89" />
-    <line id="corona-ray-5" class="ink s2" fill="none" x1="54" y1="86" x2="54" y2="94" />
-    <line id="corona-ray-6" class="ink s2" fill="none" x1="38" y1="82" x2="34" y2="89" />
-    <path id="uv-ray-1" class="ink s3" fill="none" d="M99 62 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12" />
-    <path id="uv-tip-1" class="c4" d="M190 161 L204 167 L198 153 Z" />
-    <path id="uv-ray-2" class="ink s3" fill="none" d="M87 87 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12" />
-    <path id="uv-tip-2" class="c4" d="M166 174 L180 180 L174 166 Z" />
-    <path id="uv-ray-3" class="ink s3" fill="none" d="M63 99 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12 q16 -4 12 12 q-4 16 12 12" />
-    <path id="uv-tip-3" class="c4" d="M130 174 L144 180 L138 166 Z" />
-    <path id="lesion-spark" class="c5 ink" d="M190 168 L196 181 L212 175 L205 190 L215 200 L198 198 L190 208 L186 195 L173 192 L184 184 Z" />
+    <path id="epidermal-strip" class="c1 ink detail" d="M24 192Q127 140 232 192L232 224Q126 175 24 224Z" />
+    <path id="cell-boundaries" class="ink detail s1" fill="none" d="M65 176L68 208M105 167L106 200M148 167L147 200M191 176L188 208" />
+    <circle id="solar-disc" class="c2 ink detail" cx="62" cy="62" r="26" />
+    <circle id="solar-core" class="c3" cx="62" cy="62" r="18" />
+    <path id="corona-ray-1" class="ink s2" fill="none" d="M93 62L102 62" />
+    <path id="corona-ray-2" class="ink s2" fill="none" d="M77.5 88.8L82 96.6" />
+    <path id="corona-ray-3" class="ink s2" fill="none" d="M46.5 88.8L42 96.6" />
+    <path id="corona-ray-4" class="ink s2" fill="none" d="M31 62L22 62" />
+    <path id="corona-ray-5" class="ink s2" fill="none" d="M46.5 35.2L42 27.4" />
+    <path id="corona-ray-6" class="ink s2" fill="none" d="M77.5 35.2L82 27.4" />
+    <path id="uv-ray-1" class="ink s3" fill="none" d="M60 108C76.1 104 79.3 109.6 67.6 121.4C55.9 133.2 59.1 138.8 75.2 134.8C91.4 130.8 94.5 136.3 82.8 148.2Q69.7 161.5 90.1 161" />
+    <path id="uv-tip-1" class="c4" d="M92 154L99.1 162.5L83.8 166.1Z" />
+    <path id="uv-ray-2" class="ink s3" fill="none" d="M92 92C108 86.3 113.2 92.7 104.5 107.2C95.7 121.8 100.9 128.2 116.9 122.5C132.9 116.8 138.1 123.1 129.4 137.7Q119.6 154.2 141.3 152.3" />
+    <path id="uv-tip-2" class="c4" d="M141 144L151.4 153.6L136.2 158.6Z" />
+    <path id="uv-ray-3" class="ink s3" fill="none" d="M112 68C129.9 64.3 137.9 73.8 131.4 90.8C124.8 107.9 132.9 117.4 150.8 113.7C168.6 110 176.7 119.5 170.2 136.5Q162.9 155.8 188.7 158.4" />
+    <path id="uv-tip-3" class="c4" d="M186.1 147.6L201.3 162.5L184.2 165.5Z" />
+    <path id="lesion-spark" class="c5 ink detail" d="M181.6 189.8Q181 189 182 188.9L189 188.1Q190 188 190.3 187.1L193.7 176.9Q194 176 194.5 176.8L200.5 186.2Q201 187 202 186.8L214 184.2Q215 184 214.6 184.9L210.4 195.1Q210 196 210.8 196.6L219.2 203.4Q220 204 219 204.1L206 205.9Q205 206 204.7 206.9L201.3 217.1Q201 218 200.5 217.1L194.5 205.9Q194 205 193 205.2L182 206.8Q181 207 181.5 206.1L186.5 197.9Q187 197 186.4 196.2L181.6 189.8Z" />
   </g>
 </svg>

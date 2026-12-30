@@ -13,7 +13,7 @@
     "model archetype"
   ],
   "description": {
-    "biology": "A turgid blade contrasts with a drooping chlorotic blade with marginal necrosis.",
+    "biology": "Leaf posture and color are shown side by side. The turgid blade is supported by an upright petiole. The affected blade droops and has patchy chlorosis and a necrotic margin.",
     "parts": {
       "healthy-petiole": "Upright petiole.",
       "healthy-lamina": "Turgid ovate blade with an acuminate apex.",
@@ -31,55 +31,73 @@
       "wilted-vein-3": "Secondary veins folding with the blade.",
       "wilted-vein-4": "Secondary veins folding with the blade."
     },
-    "scope": "Use for stress phenotype leaf pair diagrams. Pairs with a stress cue."
+    "scope": "Wilting may be reversible. This second example combines loss of turgor and tissue injury and cannot identify a specific causal stress."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Green turgid tissue contrasts with yellow chlorosis and red marginal necrosis.",
+      "rationale": "Cool green tissue is distinct from the pale affected blade and the brown necrotic margin.",
       "fills": {
-        "healthy-petiole": "#8bbb9a",
-        "healthy-lamina": "#c1dcc9",
-        "healthy-midrib": "#e8f3eb",
-        "healthy-vein-1": "#4b8b5e",
-        "healthy-vein-2": "#4b8b5e",
-        "healthy-vein-3": "#4b8b5e",
-        "healthy-vein-4": "#4b8b5e",
+        "healthy-petiole": "#75a380",
+        "healthy-lamina": "#b9cc96",
+        "healthy-midrib": "#eaf1d7",
+        "healthy-vein-1": "#eaf1d7",
+        "healthy-vein-2": "#eaf1d7",
+        "healthy-vein-3": "#eaf1d7",
+        "healthy-vein-4": "#eaf1d7",
         "wilted-petiole": "#d4c2a3",
-        "marginal-necrosis": "#c8867e",
-        "wilted-lamina": "#e7dab6",
-        "wilted-midrib": "#f7f2e3",
-        "wilted-vein-1": "#6e5638",
-        "wilted-vein-2": "#6e5638",
-        "wilted-vein-3": "#6e5638",
-        "wilted-vein-4": "#6e5638"
+        "marginal-necrosis": "#a0825d",
+        "wilted-lamina": "#eace89",
+        "wilted-midrib": "#faf0d3",
+        "wilted-vein-1": "#faf0d3",
+        "wilted-vein-2": "#faf0d3",
+        "wilted-vein-3": "#faf0d3",
+        "wilted-vein-4": "#faf0d3"
       }
     },
     {
       "id": "contrast",
       "name": "Comparison",
-      "rationale": "Alternate hues distinguish a second copy while preserving the tonal hierarchy.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "healthy-petiole": "#8db9b3",
-        "healthy-lamina": "#c2dbd8",
-        "healthy-midrib": "#e8f2f1",
-        "healthy-vein-1": "#4d8981",
-        "healthy-vein-2": "#4d8981",
-        "healthy-vein-3": "#4d8981",
-        "healthy-vein-4": "#4d8981",
-        "wilted-petiole": "#d4c2a3",
-        "marginal-necrosis": "#c89c7e",
-        "wilted-lamina": "#e7dab6",
-        "wilted-midrib": "#f7f2e3",
-        "wilted-vein-1": "#6e5638",
-        "wilted-vein-2": "#6e5638",
-        "wilted-vein-3": "#6e5638",
-        "wilted-vein-4": "#6e5638"
+        "healthy-petiole": "#75a380",
+        "healthy-lamina": "#c1dcc9",
+        "healthy-midrib": "#eaf1d7",
+        "healthy-vein-1": "#eaf1d7",
+        "healthy-vein-2": "#eaf1d7",
+        "healthy-vein-3": "#eaf1d7",
+        "healthy-vein-4": "#eaf1d7",
+        "wilted-petiole": "#e39978",
+        "marginal-necrosis": "#ce6458",
+        "wilted-lamina": "#e3caba",
+        "wilted-midrib": "#f5ece5",
+        "wilted-vein-1": "#f5ece5",
+        "wilted-vein-2": "#f5ece5",
+        "wilted-vein-3": "#f5ece5",
+        "wilted-vein-4": "#f5ece5"
       }
     }
   ],
   "assembly": {
     "role": "structural-archetype"
-  }
+  },
+  "provenance": [
+    {
+      "title": "11.1 Plants and Water",
+      "url": "https://open.lib.umn.edu/horticulture/chapter/11-1-plants-and-water/",
+      "rightsHolder": "University of Minnesota Libraries Publishing",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Water status and turgor"
+    },
+    {
+      "title": "Turnover of Fatty Acids during Natural Senescence of Arabidopsis, Brachypodium, and Switchgrass and in Arabidopsis β-Oxidation Mutants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719120/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Age-dependent progression of leaf senescence"
+    }
+  ]
 }

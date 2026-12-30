@@ -14,36 +14,48 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D crystallographic profile of a **hexagonal dendritic ice crystal (`Ih` lattice)**: a central **ice-nucleation core** (`crystal-nucleus`) and **basal hexagonal plate** (`hexagonal-plate`) radiating six 60°-symmetric spear-tipped **primary arms** (`primary-arms`) and twenty-four faceted **secondary dendritic branches** (`dendritic-branches`).",
+    "biology": "Plan view of a stellar ice dendrite. Six primary arms radiate from a central hexagonal plate. Side branches follow equivalent crystallographic directions.",
     "parts": {
-      "dendritic-branches": "Twenty-four 60°-angled secondary hexagonal fern branches.",
-      "primary-arms": "Six faceted spear-tipped primary crystallographic axes.",
-      "hexagonal-plate": "Central hexagonal prism plate.",
-      "crystal-nucleus": "Inner hexagonal ice-nucleation core."
+      "dendritic-branches": "Two pairs of side branches on each primary arm.",
+      "primary-arms": "Six crystallographically equivalent arms.",
+      "hexagonal-plate": "Basal plate.",
+      "crystal-nucleus": "Central growth region."
     },
-    "scope": "Standalone attachable frost/cryobiology element for sub-zero freezing, ice-binding antifreeze proteins (AFPs), and cryopreservation diagrams. Pairs with `cue-freezing`, `plant-freezing-injured`, and `cell-freezing-ice`."
+    "scope": "A macroscopic snow crystal symbol. The central hexagon represents the growth centre. It does not show a molecular lattice or ice inside a cell."
   },
   "palettes": [
     {
       "id": "glacial-ice-blue",
       "name": "Glacial Ice-Blue Crystal Palette",
-      "rationale": "Crystalline ice-white primary axes (#f5fbff) paired with translucent glacier-cyan hexagonal plates and side branches (#b8dff5).",
+      "rationale": "Pale ridges identify the six principal growth axes.",
       "fills": {
-        "dendritic-branches": "#b8dff5",
-        "primary-arms": "#f5fbff",
-        "hexagonal-plate": "#cde9f7",
-        "crystal-nucleus": "#ffffff"
+        "dendritic-branches": "#a6dfd7",
+        "primary-arms": "#c0cedd",
+        "ridge-1": "#e3f6f4",
+        "ridge-2": "#e3f6f4",
+        "ridge-3": "#e3f6f4",
+        "ridge-4": "#e3f6f4",
+        "ridge-5": "#e3f6f4",
+        "ridge-6": "#e3f6f4",
+        "hexagonal-plate": "#e7edf3",
+        "crystal-nucleus": "#a6dfd7"
       }
     },
     {
       "id": "deep-frost-cobalt",
       "name": "Deep Frost Cobalt-Ice Palette",
-      "rationale": "Higher-contrast arctic sky-blue (#8cc4e8 / #e6f4fc) for light paper backgrounds.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "dendritic-branches": "#8cc4e8",
-        "primary-arms": "#e6f4fc",
-        "hexagonal-plate": "#a8d5f0",
-        "crystal-nucleus": "#f7fcff"
+        "dendritic-branches": "#c0cedd",
+        "primary-arms": "#b6cbdc",
+        "ridge-1": "#e7edf3",
+        "ridge-2": "#e7edf3",
+        "ridge-3": "#e7edf3",
+        "ridge-4": "#e7edf3",
+        "ridge-5": "#e7edf3",
+        "ridge-6": "#e7edf3",
+        "hexagonal-plate": "#e5eef5",
+        "crystal-nucleus": "#c0cedd"
       }
     }
   ],
@@ -53,5 +65,15 @@
       "plant-freezing-injured",
       "cell-freezing-ice"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Guide to Snowflakes - SnowCrystals.com",
+      "url": "https://www.snowcrystals.com/guide/guide.html",
+      "rightsHolder": "Kenneth G. Libbrecht",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Stellar dendrite morphology"
+    }
+  ]
 }

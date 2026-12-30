@@ -11,34 +11,36 @@
     "primary-root",
     "lateral-roots",
     "root-hairs",
-    "root-architecture"
+    "root-architecture",
+    "primary root system",
+    "dicot tap root"
   ],
   "description": {
-    "biology": "Pure 2D whole-organ vertical profile of a generalized **dicot taproot system** rendered in clean *Nature Plants* stroke-free sculpted brush silhouette: a tapering, subtly sinuous **primary root** (`primary-root`) descends from a cut basal collar to a flush streamlined **root cap** (`root-cap`), enclosing a centered **vascular stele** (`vascular-stele`). Six acropetally graduated **primary lateral roots** (`lateral-roots`) with smooth concave Y-axil flares and twelve fine **secondary rootlets** (`secondary-roots`) taper continuously to hair-fine living tips, backed by softer depth-layered **rear laterals** (`lateral-roots-rear`) and wispy maturation-zone **root hairs** (`root-hairs`).",
+    "biology": "A persistent primary root carries first-order laterals and finer second-order branches. A pale central strip indicates the stele. A short band of root hairs lies proximal to the elongation zone.",
     "parts": {
-      "primary-root": "Stroke-free sculpted dominant central taproot tapering continuously from the basal collar to the meristematic apex.",
-      "vascular-stele": "Centered stroke-free golden vascular cylinder running smoothly down the core of the primary root.",
-      "lateral-roots": "Six acropetally graduated topsoil-foraging primary lateral roots flaring smoothly from the taproot to fine needle tips.",
-      "lateral-roots-rear": "Softer background depth-layered lateral roots conveying three-dimensional soil foraging volume.",
-      "secondary-roots": "Twelve delicate second-order branch rootlets tapering seamlessly to fine living tips.",
-      "root-hairs": "Delicate 1D maturation-zone epidermal root hairs anchored along the lower primary root above the root cap.",
-      "root-cap": "Flush streamlined protective root cap sheathing the primary root meristematic tip."
+      "primary-root": "Thick dominant axis continuous from the collar to the distal meristem.",
+      "vascular-stele": "Central vascular cylinder exposed for orientation.",
+      "lateral-roots": "Six branches of the primary root.",
+      "lateral-roots-rear": "Two laterals in the rear plane.",
+      "secondary-roots": "Fine branches of first-order laterals.",
+      "root-hairs": "Representative epidermal outgrowths above the growing tip.",
+      "root-cap": "Protective cap over the distal meristem."
     },
-    "scope": "Includes organ-scale taproot architecture (primary root, stele, multi-order lateral roots, fine maturation-zone root hairs, and streamlined primary root cap). Excludes cellular tissue layers (see root-tip-longitudinal and root-cross-section-dicot) and fibrous monocot systems (see root-system-fibrous)."
+    "scope": "A generalized eudicot root system shown in profile, with a schematic cutaway of the main axis. Root hair length is enlarged."
   },
   "palettes": [
     {
       "id": "botanical-root-earth",
-      "name": "Botanical Warm Cream & Earth Root Palette",
-      "rationale": "Modern Nature Plants stroke-free warm earth root tones: sculpted warm ochre-brown primary and lateral roots (#a0825d / #a68862), softer sand rear depth roots (#d4c2a3), pale golden-cream central stele (#ebd28c), deeper umber root cap (#7f6140), and delicate earth-toned root hairs (#9b8264).",
+      "name": "Taproot architecture",
+      "rationale": "The pale axis locates the stele within the dominant root. Branches taper in two earth tones.",
       "fills": {
-        "root-hairs": "#9b8264",
         "lateral-roots-rear": "#d4c2a3",
-        "secondary-roots": "#a68862",
+        "secondary-roots": "#d4c2a3",
         "lateral-roots": "#a0825d",
+        "root-hairs": "#d4c2a3",
         "primary-root": "#a0825d",
-        "vascular-stele": "#ebd28c",
-        "root-cap": "#7f6140"
+        "vascular-stele": "#eace89",
+        "root-cap": "#d4c2a3"
       }
     }
   ],
@@ -47,5 +49,15 @@
       "root-system-fibrous",
       "leaf-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Root system architecture: insights from Arabidopsis and cereal crops",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3321685/",
+      "rightsHolder": "Smith and De Smet",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Root system architecture in Arabidopsis and cereals"
+    }
+  ]
 }

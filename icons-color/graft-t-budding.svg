@@ -8,47 +8,40 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#8f6745 }
-    .c2 { fill:#f5ebd4 }
-    .c3 { fill:#faf2dc }
-    .c4 { fill:#bda079 }
-    .c5 { fill:#f5f7e6 }
-    .c6 { fill:#5fa358 }
-    .c7 { fill:#3d7a42 }
-    .c8 { fill:#73b567 }
-    .c9 { fill:#f2f5e4 }
-    .s1 { stroke:#5c3f27 }
-    .s2 { stroke:#c9ba9b }
-    .c1.ink { stroke:#402b19 }
-    .c2.ink { stroke:#9f7618 }
-    .c3.ink { stroke:#ac810b }
-    .c4.ink { stroke:#5d4525 }
-    .c5.ink { stroke:#879423 }
-    .c6.ink { stroke:#244921 }
-    .c7.ink { stroke:#163619 }
-    .c8.ink { stroke:#2a5522 }
-    .c9.ink { stroke:#7d8f29 }
+    .c1 { fill:#d4c2a3 }
+    .c2 { fill:#faf0d3 }
+    .c3 { fill:#a0825d }
+    .c4 { fill:#eace89 }
+    .c5 { fill:#aecb9d }
+    .c6 { fill:#8bbb9a }
+    .c7 { fill:#c1dcc9 }
+    .s1 { stroke:#a0825d }
+    .c1.ink { stroke:#72582b }
+    .c2.ink { stroke:#b18507 }
+    .c5.ink { stroke:#44692e }
+    .c6.ink { stroke:#2d5c3c }
+    .c7.ink { stroke:#38764a }
   </style>
   <g id="graft-t-budding">
     <g id="rootstock-trunk">
-      <path id="rootstock-twig-stub" class="c1 ink" d="M72 62 C62 57 54 50 50 43 L58 39 C62 45 67 50 73 53 Z" />
-      <path id="rootstock-twig-cut" class="c2 ink detail" d="M50 43 L58 39 L57 42 L51 45 Z" />
-      <path id="rootstock-bark" class="c1 ink" d="M71 24 C84 23 96 23 109 24 C110 92 112 162 114 232 L66 232 C68 162 70 92 71 24 Z" />
-      <path id="bark-lenticels" class="ink detail s1" fill="none" d="M78 44 L86 44 M94 62 L102 62 M76 78 L84 78 M78 192 L86 192 M93 208 L101 208 M75 218 L83 218" />
-      <path id="cambium-window" class="c3 ink detail" d="M78 95 L102 95 C101 122 97 146 90 166 C83 146 79 122 78 95 Z" />
-      <path id="cambium-grain" class="ink detail s2" fill="none" d="M90 99 L90 160 M85 101 L86 146 M95 101 L94 146" />
-      <path id="bark-flap-left" class="c4 ink detail" d="M71 95 L78 95 C82 102 86 108 88 114 C84 132 84 150 90 166 C75 150 67 124 68 103 C68 98 69 96 71 95 Z" />
-      <path id="bark-flap-right" class="c4 ink detail" d="M109 95 L102 95 C98 102 94 108 92 114 C96 132 96 150 90 166 C105 150 113 124 112 103 C112 98 111 96 109 95 Z" />
-      <path id="t-incision-top" class="ink" fill="none" d="M70 95 Q90 97 110 95" />
-      <path id="t-incision-tip" class="ink detail" fill="none" d="M90 166 L90 173" />
+      <path id="rootstock-twig-stub" class="c1 ink detail" d="M63 87Q36 81 27 60L41 52Q53 67 67 67Z" />
+      <ellipse id="rootstock-twig-cut" class="c2 ink detail" cx="34" cy="56" rx="9.4" ry="4.4" transform="rotate(-32 34 56)" />
+      <path id="rootstock-bark" class="c1 ink detail" d="M53 22Q62 96 49 234L119 234Q107 145 116 22Z" />
+      <path id="bark-lenticels" class="c3" d="M63 37Q68 33 75 37Q70 38 63 37ZM94 48Q98 44 104 48Q97 50 94 48ZM66 197Q73 191 81 196Q72 199 66 197ZM87 218Q93 212 101 217Q95 219 87 218Z" />
     </g>
+    <path id="cambium-window" class="c2 ink detail" d="M59 88Q82 93 111 88Q90 101 83 173Q78 105 59 88Z" />
+    <path id="cambium-grain" class="c4" d="M73 89Q84 120 83 166Q84 122 94 90Z" />
+    <path id="bark-flap-left" class="c1 ink detail" d="M82 165C75 144 73 119 72 93Q62 82 48 85Q56 89 56 104Q57 136 82 165Z" />
+    <path id="bark-flap-right" class="c1 ink detail" d="M84 165Q112 141 113 106Q113 90 122 85Q104 83 95 92Q95 121 84 165Z" />
+    <path id="t-incision-top" class="ink s1" fill="none" d="M54 87Q84 94 115 87" />
+    <path id="t-incision-tip" class="ink s1" fill="none" d="M83 163L83 180" />
     <g id="scion-bud-chip">
-      <path id="bud-shield-cambium" class="c5 ink" d="M162 88 C154 106 152 126 153 144 C154 156 158 165 163 170 C169 158 171 142 171 128 C171 112 168 98 162 88 Z" />
-      <path id="bud-shield-bark" class="c6 ink" d="M162 88 C171 98 176 112 176 129 C176 146 171 160 163 170 C167 156 168 142 168 128 C168 113 166 99 162 88 Z" />
-      <path id="scion-axillary-bud" class="c7 ink" d="M175 126 C186 120 193 110 191 99 C183 103 177 110 174 119 Z" />
-      <path id="scion-bud-scale" class="ink detail" fill="none" d="M176 122 C182 118 186 112 188 105" />
-      <path id="petiole-stub" class="c8 ink" d="M175 128 C187 129 199 134 210 140 L207 146 C196 140 185 136 174 135 Z" />
-      <path id="petiole-cut-end" class="c9 ink detail" d="M210 140 C212 141 211 145 207 146 C207 143 208 141 210 140 Z" />
+      <path id="bud-shield-cambium" class="c2 ink detail" d="M157 80Q177 86 196 80Q199 133 176 179Q150 136 157 80Z" />
+      <path id="bud-shield-bark" class="c5 ink detail" d="M164 85Q179 90 192 85Q193 133 176 170Q158 129 164 85Z" />
+      <path id="scion-axillary-bud" class="c6 ink detail" d="M178 120C178 107 190 95 205 90Q203 114 183 123Z" />
+      <path id="scion-bud-scale" class="c5" d="M181 119Q194 117 198 101Q183 107 181 119Z" />
+      <path id="petiole-stub" class="c7 ink detail" d="M179 126Q200 112 228 131L224 140Q198 128 181 134Z" />
+      <ellipse id="petiole-cut-end" class="c2 ink detail" cx="226" cy="135" rx="5.8" ry="3.4" transform="rotate(-62 226 135)" />
     </g>
   </g>
 </svg>

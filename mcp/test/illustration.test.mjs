@@ -55,7 +55,17 @@ test('plant sections keep tissue edits when retrieved by their Chinese names', a
     ['双子叶植物根横切面', 'root-cross-section-dicot', 'casparian-strips', 'epidermis-cell-2'],
     ['叶片横切面', 'leaf-cross-section', 'gas-exchange', 'guard-cell-left'],
     ['花药横切面', 'anther-cross-section', 'tapetum', 'microspores'],
-    ['心形胚', 'embryo-heart-stage', 'hypophysis-qc', 'suspensor']
+    ['心形胚', 'embryo-heart-stage', 'hypophysis-qc', 'suspensor'],
+    ['拟南芥根尖纵切面', 'root-tip-longitudinal', 'endodermis', 'cortex'],
+    ['根冠平衡细胞', 'columella-statocyte-root', 'gravity-vector', 'amyloplast-statoliths'],
+    ['内皮层凯氏带', 'endodermis-casparian-strip', 'symplastic-route', 'apoplastic-route'],
+    ['侧根原基', 'root-lateral-primordium', 'lrp-outer-dome', 'lrp-inner-stele'],
+    ['筛板与筛孔', 'sieve-plate-pore', 'translocating-cargo', 'companion-organelles'],
+    ['蓼型胚囊', 'ovule-embryo-sac-polygonum', 'egg-cell-group', 'synergid-cells'],
+    ['导管与管胞', 'xylem-vessel-tracheid', 'spiral-tracheid', 'xylem-vessel'],
+    ['嫁接不亲和', 'graft-union-incompatible', 'necrotic-barrier', 'stunted-callus'],
+    ['嫁接口维管重连', 'graft-union-reconnected', 'phloem-bridges', 'xylem-bridges'],
+    ['盐渍土壤', 'soil-saline', 'pore-ions', 'salt-efflorescence-crust']
   ];
   for (const [query, id, part, neighbor] of sections) {
     const { results } = await call('search_icons', { query, limit: 1 });

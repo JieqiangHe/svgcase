@@ -8,40 +8,39 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d6b485 }
-    .c2 { fill:#ebd7b7 }
-    .c3 { fill:#4f3824 }
-    .s1 { stroke:#876443 }
-    .c2.ink { stroke:#93651d }
-    .c3.ink { stroke:#25190e }
+    .c1 { fill:#eace89 }
+    .c2 { fill:#faf0d3 }
+    .c3 { fill:#a0825d }
+    .s1 { stroke:#a0825d }
+    .c2.ink { stroke:#b18507 }
   </style>
   <g id="soil-drought-cracked">
-    <path id="parched-matrix" class="c1" d="M20 84 C36 84 52 90 68 82 L82 83 C104 92 130 92 150 82 L164 83 C184 91 212 84 236 84 L236 216 L20 216 Z" />
+    <path id="parched-matrix" class="c1" d="M20 84C40 84 52 88 69 80L81 81C99 90 133 89 155 79L165 82C184 89 210 84 236 84L236 216L20 216Z" />
     <g id="curled-crust-plates">
-      <path id="crust-plate-left" class="c2" d="M20 84 C36 84 52 90 68 82 L66 94 C50 99 36 95 20 95 Z" />
-      <path id="crust-seam-left" class="ink detail" fill="none" d="M20 95 C36 95 50 99 66 94 L68 82" />
-      <path id="crust-plate-mid" class="c2 ink detail" d="M82 83 C104 92 130 92 150 82 L147 95 C129 101 105 101 84 95 Z" />
-      <path id="crust-plate-right" class="c2" d="M164 83 C184 91 212 84 236 84 L236 95 C212 95 186 100 166 95 Z" />
-      <path id="crust-seam-right" class="ink detail" fill="none" d="M164 83 L166 95 C186 100 212 95 236 95" />
-    </g>
-    <g id="desiccation-fissures">
-      <path id="fissure-1" class="c3 ink detail" d="M68 82 L75 124 L52 158 L73 136 L79 174 L64 204 L84 180 L94 198 L86 166 L85 126 L82 83 Z" />
-      <path id="fissure-2" class="c3 ink detail" d="M150 82 L154 128 L127 164 L152 142 L143 208 L159 164 L181 198 L164 150 L163 122 L164 83 Z" />
-      <path id="fissure-3" class="c3 ink detail" d="M38 96 L41 130 L31 152 L45 128 L44 96 Z" />
-      <path id="fissure-4" class="c3 ink detail" d="M198 97 L202 136 L214 166 L207 134 L205 97 Z" />
-      <path id="fissure-5" class="c3 ink detail" d="M114 99 L117 138 L110 162 L121 136 L120 99 Z" />
+      <path id="crust-plate-left" class="c2" d="M20 84C40 84 52 88 69 80L66 96Q43 99 20 97Z" />
+      <path id="crust-seam-left" class="ink detail s1" fill="none" d="M20 97Q43 99 66 96L69 80" />
+      <path id="crust-plate-mid" class="c2 ink detail" d="M81 81C99 90 133 89 155 79L152 94Q120 105 84 95Z" />
+      <path id="crust-plate-right" class="c2" d="M165 82C184 89 210 84 236 84L236 97Q198 98 168 95Z" />
+      <path id="crust-seam-right" class="ink detail s1" fill="none" d="M165 82L168 95Q198 98 236 97" />
     </g>
     <g id="dry-fractures">
-      <path id="fracture-wrap-l1" class="ink detail s1" fill="none" d="M20 128 L41 126 L74 122" />
-      <path id="fracture-mid-1" class="ink detail s1" fill="none" d="M85 124 L116 130 L153 122" />
-      <path id="fracture-wrap-r1" class="ink detail s1" fill="none" d="M164 125 L202 132 L236 128" />
-      <path id="fracture-wrap-l2" class="ink detail s1" fill="none" d="M20 172 L52 175 L78 173" />
-      <path id="fracture-mid-2" class="ink detail s1" fill="none" d="M86 168 L116 176 L148 168" />
-      <path id="fracture-wrap-r2" class="ink detail s1" fill="none" d="M165 164 L198 174 L236 172" />
-      <path id="fracture-vert-1" class="ink detail s1" fill="none" d="M106 175 L112 208" />
-      <path id="fracture-vert-2" class="ink detail s1" fill="none" d="M198 174 L194 208" />
+      <path id="fracture-wrap-l1" class="ink detail s1" fill="none" d="M20 142Q38 142 60 135" />
+      <path id="fracture-wrap-r1" class="ink detail s1" fill="none" d="M183 137Q205 142 236 142" />
+      <path id="fracture-wrap-l2" class="ink detail s1" fill="none" d="M20 178Q40 178 76 186" />
+      <path id="fracture-wrap-r2" class="ink detail s1" fill="none" d="M157 176Q200 178 236 178" />
+      <path id="fracture-mid-1" class="ink detail s1" fill="none" d="M71 141Q111 130 163 138" />
+      <path id="fracture-mid-2" class="ink detail s1" fill="none" d="M74 186Q108 169 153 176" />
+      <path id="fracture-vert-1" class="ink detail s1" fill="none" d="M32 96Q40 116 34 141" />
+      <path id="fracture-vert-2" class="ink detail s1" fill="none" d="M209 98L202 141" />
     </g>
-    <path id="surface-horizon" class="ink" fill="none" d="M20 84 C36 84 52 90 68 82 M82 83 C104 92 130 92 150 82 M164 83 C184 91 212 84 236 84" />
-    <path id="subsoil-base" class="ink detail" fill="none" d="M20 216 L236 216" />
+    <g id="desiccation-fissures">
+      <path id="fissure-1" class="c3" d="M69 80L81 81L75 111L80 143L68 167L76 200L60 166L70 142L63 112Z" />
+      <path id="fissure-2" class="c3" d="M155 79L165 82L169 124L154 151L160 181L140 207L152 179L145 149L157 122Z" />
+      <path id="fissure-3" class="c3" d="M72 130L44 159L71 140Z" />
+      <path id="fissure-4" class="c3" d="M162 113L188 155L164 129Z" />
+      <path id="fissure-5" class="c3" d="M65 162L100 191L68 171Z" />
+    </g>
+    <path id="surface-horizon" class="ink s1" fill="none" d="M20 84C40 84 52 88 69 80L81 81C99 90 133 89 155 79L165 82C184 89 210 84 236 84" />
+    <path id="subsoil-base" class="ink detail s1" fill="none" d="M20 216L236 216" />
   </g>
 </svg>

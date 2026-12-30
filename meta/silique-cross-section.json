@@ -11,34 +11,44 @@
     "brassicaceae-fruit",
     "replum",
     "false-septum",
-    "dehiscence-zone"
+    "dehiscence-zone",
+    "Arabidopsis fruit",
+    "valve margin"
   ],
   "description": {
-    "biology": "Pure 2D transverse section of a Brassicaceae **silique** (such as *Arabidopsis thaliana* or *Brassica napus*): two lateral carpel **valves** (`valves`) meet two sturdy median **repla** (`repla`, placental frames) across four narrow **valve-margin dehiscence zones** (`dehiscence-zones`) where pod shattering occurs upon maturity. A thin central **false septum** (`false-septum`) divides the fruit into two locules, each containing a **seed** (`seeds`) suspended from a replum by a closed curved **funiculus** (`funiculi`).",
+    "biology": "A transverse section of a two-valved silique. A thin secondary septum connects the two medial replum regions and divides the cavity. The valve margins flank the repla. Funiculi attach developing seeds to the medial placental region.",
     "parts": {
-      "locule-cavity": "Bilocular fruit interior divided by the false septum.",
-      "valves": "Two lateral protective fruit valves (`valve-left`, `valve-right`).",
-      "repla": "Two median vascularized placental frames (`replum-top`, `replum-bottom`).",
-      "dehiscence-zones": "Four narrow separation/lignification strips (`dehiscence-zone-1`..`4`) at the valve–replum junctions.",
-      "false-septum": "Central membranous septum partitioning the two locules.",
-      "funiculi": "Closed stalks (`funiculus-left`, `funiculus-right`) connecting the seeds to the repla.",
-      "seeds": "Two developing seeds (`seed-left`, `seed-right`), one per locule."
+      "locule-cavity": "Two locular spaces.",
+      "valves": "Lateral fruit walls.",
+      "repla": "Medial replum regions with vascular bundles.",
+      "dehiscence-zones": "Four valve margins where separation can occur.",
+      "false-septum": "Thin partition between locules.",
+      "funiculi": "Stalks from the placental margins to the seeds.",
+      "seeds": "Two developing seeds at adjacent levels."
     },
-    "scope": "Transverse section of a closed, mature Brassicaceae silique. See `rapeseed-silique` for an opening fruit viewed from the side."
+    "scope": "Diagram of an attached Brassicaceae fruit before dehiscence. Two seed profiles and their attachments are projected into the same plane for orientation."
   },
   "palettes": [
     {
       "id": "botanical-silique-green",
       "name": "Botanical Brassicaceae Silique Palette",
-      "rationale": "Chlorophyll-green valves (#8ac998), deeper repla (#5a9e6f), contrasting gold dehiscence margins (#f6d878), cream false septum and funiculi (#f3e8d2), and warm seed-brown seeds (#c9a27a).",
+      "rationale": "Green valves border narrow yellow separation zones. Pale seeds flank the septum.",
       "fills": {
-        "locule-cavity": "#f8faf5",
-        "valves": "#8ac998",
-        "repla": "#5a9e6f",
-        "dehiscence-zones": "#f6d878",
-        "false-septum": "#f3e8d2",
-        "funiculi": "#e8d5a8",
-        "seeds": "#c9a27a"
+        "locule-cavity": "#faf0d3",
+        "valves": "#aecb9d",
+        "inner-left": "#8bbb9a",
+        "inner-right": "#8bbb9a",
+        "false-septum": "#b9cc96",
+        "dehiscence-zones": "#eace89",
+        "repla": "#c1dcc9",
+        "bundle-top": "#c0cedd",
+        "bundle-bottom": "#c0cedd",
+        "funiculi": "#75a380",
+        "seeds": "#d4c2a3",
+        "seed-core-left": "#f7f2e3",
+        "developing-embryo-left": "#b9cc96",
+        "seed-core-right": "#f7f2e3",
+        "developing-embryo-right": "#b9cc96"
       }
     }
   ],
@@ -48,5 +58,31 @@
       "seed-arabidopsis-longitudinal",
       "rapeseed-silique"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Characterizing the role of endocarp a and b cells layers during pod (silique) development in Brassicaceae",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11290770/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sections at 3, 6, 9 and 12 days after pollination"
+    },
+    {
+      "title": "Fruit Development in Arabidopsis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3243326/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cross sections of Arabidopsis fruit and valve margins"
+    },
+    {
+      "title": "Evolution of the fruit endocarp: molecular mechanisms underlying adaptations in seed protection and dispersal strategies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4070412/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Silique endocarp and dehiscence zone"
+    }
+  ]
 }

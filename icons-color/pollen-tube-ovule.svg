@@ -8,48 +8,65 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#c1dcc9 }
-    .c2 { fill:#e8f3eb }
-    .c3 { fill:#ffffff }
-    .c4 { fill:#9f93b4 }
-    .c5 { fill:#c8867e }
-    .c6 { fill:#e7dab6 }
-    .c7 { fill:#cdb779 }
-    .c8 { fill:#f7f2e3 }
-    .c9 { fill:#89a1bd }
-    .s1 { stroke:#9a813c }
-    .c1.ink { stroke:#38764a }
-    .c2.ink { stroke:#37804b }
-    .c3.ink { stroke:#605757 }
-    .c4.ink { stroke:#403456 }
-    .c5.ink { stroke:#662a23 }
-    .c6.ink { stroke:#8b6f22 }
-    .c7.ink { stroke:#6a561f }
-    .c8.ink { stroke:#987a1f }
-    .c9.ink { stroke:#2c435d }
+    .c1 { fill:#aecb9d }
+    .c2 { fill:#e8efd4 }
+    .c3 { fill:#f7f2e3 }
+    .c4 { fill:#e3f6f4 }
+    .c5 { fill:#c0cedd }
+    .c6 { fill:#9f93b4 }
+    .c7 { fill:#ccc5d8 }
+    .c8 { fill:#eace89 }
+    .c9 { fill:#c1dcc9 }
+    .c10 { fill:#eaf1d7 }
+    .c11 { fill:#e39978 }
+    .c12 { fill:#ce6458 }
+    .c1.ink { stroke:#44692e }
+    .c2.ink { stroke:#748f29 }
+    .c3.ink { stroke:#987a1f }
+    .c4.ink { stroke:#239488 }
+    .c5.ink { stroke:#365678 }
+    .c7.ink { stroke:#51406e }
+    .c8.ink { stroke:#8e690e }
+    .c9.ink { stroke:#38764a }
+    .c10.ink { stroke:#749127 }
+    .c11.ink { stroke:#813311 }
   </style>
   <g id="pollen-tube-ovule">
-    <path id="integument-outer" class="c1 ink" d="M140 52 C192 52 222 88 222 140 C222 186 198 218 164 226 C154 228 148 222 152 214 C168 206 188 184 190 140 C192 98 174 70 140 70 C106 70 88 98 90 140 C92 176 104 198 116 208 C122 214 118 224 108 222 C74 212 56 180 56 140 C56 88 88 52 140 52 Z" />
-    <path id="integument-inner" class="c2 ink detail" d="M140 66 C178 66 198 96 198 140 C198 178 180 206 154 214 C148 216 144 210 148 204 C168 194 184 172 184 140 C184 102 168 78 140 78 C112 78 96 102 96 140 C96 172 110 194 128 204 C132 210 128 216 122 214 C96 206 80 178 80 140 C80 96 102 66 140 66 Z" />
-    <path id="embryo-sac" class="c3 ink" d="M140 78 C170 78 184 104 184 140 C184 176 168 204 140 206 C112 204 96 176 96 140 C96 104 110 78 140 78 Z" />
+    <g id="integument-outer">
+      <path id="outer-integument-left" class="c1 ink detail" d="M168 26.3C111.9 26.3 88.8 85.2 109.3 144C117.3 168 139.5 175.3 143.1 200.2Q148.4 206.6 155.5 202C153.8 177.2 131.5 164.3 124.4 137.6C111 79.6 130.6 39.2 168 39.2Z" />
+      <path id="outer-integument-right" class="c1 ink detail" d="M168 26.3C224.1 26.3 247.2 85.2 226.7 144C218.7 168 196.5 175.3 192.9 200.2Q187.6 206.6 180.5 202C182.2 177.2 204.5 164.3 211.6 137.6C225 79.6 205.4 39.2 168 39.2Z" />
+    </g>
+    <g id="integument-inner">
+      <path id="inner-integument-left" class="c2 ink detail" d="M168 39.2C130.6 39.2 111 79.6 124.4 137.6C131.5 164.3 153.8 177.2 155.5 202Q160.9 205.7 161.8 199.2C160.9 172.6 142.2 164.3 134.2 134.8C122.6 81.5 136.8 52 168 52Z" />
+      <path id="inner-integument-right" class="c2 ink detail" d="M168 39.2C205.4 39.2 225 79.6 211.6 137.6C204.5 164.3 182.2 177.2 180.5 202Q175.1 205.7 174.2 199.2C175.1 172.6 193.8 164.3 201.8 134.8C213.4 81.5 199.2 52 168 52Z" />
+    </g>
+    <path id="nucellus" class="c3 ink detail" d="M161.8 179.9C157.3 168.9 136 152.3 132.4 125.6C123.5 73.2 142.2 51.1 168 51.1C200.9 51.1 211.6 85.2 201.8 131.2C195.6 158.8 176 170.7 174.2 179.9Q168 184.5 161.8 179.9Z" />
+    <path id="embryo-sac" class="c4 ink detail" d="M168 60.3C143.1 60.3 134.2 89.8 141.3 125.6Q144.9 145 154.7 166.1Q168 185.4 181.3 166.1C187.6 149.6 198.3 123.8 195.6 96.2C193.8 76 184 60.3 168 60.3Z" />
     <g id="antipodals">
-      <circle id="antipodal-1" class="c1 ink detail" cx="126" cy="92" r="6" />
-      <circle id="antipodal-2" class="c1 ink detail" cx="140" cy="90" r="6" />
-      <circle id="antipodal-3" class="c1 ink detail" cx="154" cy="92" r="6" />
+      <ellipse id="antipodal-1" class="c5 ink detail" cx="152.9" cy="79.6" rx="7.1" ry="10.6" transform="rotate(31 152.9 79.6)" />
+      <circle id="antipodal-nucleus-1" class="c6" cx="152.9" cy="78.7" r="3.7" />
+      <ellipse id="antipodal-2" class="c5 ink detail" cx="168" cy="72.3" rx="7.1" ry="10.6" />
+      <circle id="antipodal-nucleus-2" class="c6" cx="168" cy="71.4" r="3.7" />
+      <ellipse id="antipodal-3" class="c5 ink detail" cx="183.1" cy="79.6" rx="7.1" ry="10.6" transform="rotate(-33 183.1 79.6)" />
+      <circle id="antipodal-nucleus-3" class="c6" cx="183.1" cy="78.7" r="3.7" />
     </g>
     <g id="polar-nuclei">
-      <circle id="polar-nucleus-1" class="c4 ink" cx="132" cy="134" r="8" />
-      <circle id="polar-nucleus-2" class="c4 ink" cx="148" cy="134" r="8" />
+      <circle id="polar-nucleus-1" class="c7 ink detail" cx="160" cy="110" r="7.8" />
+      <circle id="polar-nucleus-2" class="c7 ink detail" cx="175.1" cy="112.8" r="7.6" />
     </g>
-    <ellipse id="egg-cell" class="c5 ink" cx="148" cy="172" rx="13" ry="16" />
-    <circle id="egg-nucleus" class="c3 ink detail" cx="148" cy="168" r="5" />
-    <ellipse id="synergid" class="c6 ink detail" cx="118" cy="182" rx="10" ry="13" />
-    <path id="pollen-tube" class="c6 ink" d="M124 44 C76 52 40 92 40 144 C40 198 76 228 118 228 C130 228 139 218 140 202 L129 198 C127 210 121 216 112 216 C82 216 54 190 54 144 C54 98 84 64 128 56 Z" />
-    <line id="callose-plug-1" class="ink s1" x1="43" y1="126" x2="55" y2="128" />
-    <line id="callose-plug-2" class="ink s1" x1="52" y1="184" x2="64" y2="178" />
-    <path id="pollen-grain" class="c7 ink" d="M140 22 C152 22 162 30 160 40 C162 48 154 56 140 56 C126 56 118 48 120 40 C118 30 128 22 140 22 Z" />
-    <ellipse id="pollen-core" class="c8 ink detail" cx="140" cy="39" rx="11" ry="8" />
-    <ellipse id="sperm-cell-1" class="c9 ink" cx="133" cy="198" rx="8" ry="6" />
-    <ellipse id="sperm-cell-2" class="c9 ink" cx="112" cy="220" rx="8" ry="6" />
+    <path id="egg-cell" class="c8 ink detail" d="M168 168C163.6 165.2 156.4 145 157.3 138.5C159.1 124.7 177.8 123.8 178.7 139.4Q177.8 158.8 168 168Z" />
+    <ellipse id="egg-nucleus" class="c6" cx="168" cy="140.4" rx="6.4" ry="7.1" />
+    <path id="synergid" class="c9 ink detail" d="M166.2 176.2C159.1 175.3 148.4 159.7 152 150.5C156.4 140.4 165.3 159.7 166.2 176.2Z" />
+    <ellipse id="synergid-nucleus-1" class="c6" cx="160" cy="164.3" rx="3.5" ry="4.3" transform="rotate(-20 160 164.3)" />
+    <path id="second-synergid" class="c9 ink detail" d="M169.8 176.2C176.9 175.3 187.6 159.7 184 150.5C179.6 140.4 170.7 159.7 169.8 176.2Z" />
+    <ellipse id="synergid-nucleus-2" class="c6" cx="176" cy="164.3" rx="3.5" ry="4.3" transform="rotate(20 176 164.3)" />
+    <path id="pistil-tract" class="c10 ink detail" d="M27 63Q28 50 52 53Q82 51 86 64C74 84 84 137 98 183L78 194Q51 166 48 122C43 78 33 80 27 63Z" />
+    <ellipse id="pollen-grain" class="c8 ink detail" cx="43" cy="39" rx="20" ry="17" transform="rotate(10 43 39)" />
+    <ellipse id="pollen-core" class="c3" cx="43" cy="39" rx="15" ry="11" transform="rotate(10 43 39)" />
+    <path id="pollen-tube" class="c11 ink detail" d="M44 51C64 84 50 135 74 181C92 217 126 236 154 226C180 217 170 188 165 173Q159 169 157 176C162 200 164 213 150 218C126 226 97 205 82 177C61 140 76 82 51 47Q44 43 44 51Z" />
+    <path id="callose-plug-1" class="c12" d="M58 96L67 95L67.5 102L59 103Z" />
+    <path id="callose-plug-2" class="c12" d="M96 209L101 203L107 207L102 214Z" />
+    <ellipse id="sperm-cell-1" class="c6" cx="162.3" cy="182" rx="2.6" ry="4.8" transform="rotate(-9 162.3 182)" />
+    <ellipse id="sperm-cell-2" class="c6" cx="165.7" cy="194" rx="2.8" ry="4.9" transform="rotate(-5 165.7 194)" />
   </g>
 </svg>

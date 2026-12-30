@@ -9,36 +9,48 @@
     .detail { stroke-width:1 }
   </style>
   <g id="floral-diagram-arabidopsis">
-    <circle id="inflorescence-axis" class="solid" cx="128" cy="24" r="5" />
+    <circle id="inflorescence-axis" class="fill-deep ink detail" cx="128" cy="29" r="8" />
     <g id="whorl-sepals">
-      <path id="sepal-median-adaxial" class="fill-accent ink" d="M89 60 Q104 43 128 35 Q152 43 167 60 A82 82 0 0 0 89 60 Z" />
-      <path id="sepal-median-abaxial" class="fill-accent ink" d="M167 208 Q152 225 128 233 Q104 225 89 208 A82 82 0 0 0 167 208 Z" />
-      <path id="sepal-lateral-left" class="fill-accent ink" d="M56 172 Q39 157 31 134 Q39 111 56 96 A80 80 0 0 0 56 172 Z" />
-      <path id="sepal-lateral-right" class="fill-accent ink" d="M200 96 Q217 111 225 134 Q217 157 200 172 A80 80 0 0 0 200 96 Z" />
+      <path id="sepal-median-adaxial" class="fill-accent ink detail" d="M91 64Q125 28 165 64Q158 60 133 66Q128 72 123 66Q107 60 91 64Z" />
+      <path id="sepal-lateral-right" class="fill-accent ink detail" d="M211.2 102Q251.2 136 211.2 176Q215.7 169 209 144Q202.4 139 209 134Q215.7 118 211.2 102Z" />
+      <path id="sepal-median-abaxial" class="fill-accent ink detail" d="M165 214Q131 250 91 214Q98 218 123 212Q128 206 133 212Q149 218 165 214Z" />
+      <path id="sepal-lateral-left" class="fill-accent ink detail" d="M44.7 176Q4.8 142 44.7 102Q40.3 109 47 134Q53.6 139 47 144Q40.3 160 44.7 176Z" />
     </g>
     <g id="whorl-petals">
-      <path id="petal-1" class="fill ink" d="M69 109 C67 90 84 73 103 75 A62 62 0 0 0 69 109 Z" />
-      <path id="petal-2" class="fill ink" d="M153 75 C172 73 189 90 187 109 A62 62 0 0 0 153 75 Z" />
-      <path id="petal-3" class="fill ink" d="M187 159 C189 178 172 195 153 193 A62 62 0 0 0 187 159 Z" />
-      <path id="petal-4" class="fill ink" d="M103 193 C84 195 67 178 69 159 A62 62 0 0 0 103 193 Z" />
+      <path id="petal-1" class="fill ink detail" d="M144.4 73.9C155.4 60.5 176.3 66.4 185.1 80.7C201.1 92.6 204.5 112.3 193.1 122.6C191.9 107.9 160.3 76.3 144.4 73.9Z" />
+      <path id="petal-2" class="fill ink detail" d="M193.1 155.4C206.5 166.4 200.6 187.3 186.3 196.1C174.4 212.1 154.7 215.5 144.4 204.1C159.1 202.9 190.7 171.3 193.1 155.4Z" />
+      <path id="petal-3" class="fill ink detail" d="M111.6 204.1C100.6 217.5 79.7 211.6 70.9 197.3C54.9 185.4 51.5 165.7 62.9 155.4C64.1 170.1 95.7 201.7 111.6 204.1Z" />
+      <path id="petal-4" class="fill ink detail" d="M62.9 122.6C49.5 111.6 55.4 90.7 69.7 81.9C81.6 65.9 101.3 62.5 111.6 73.9C96.9 75.1 65.3 106.7 62.9 122.6Z" />
     </g>
     <g id="whorl-stamens">
-      <path id="stamen-long-1" class="fill-accent ink" d="M111 88 C120 78 126 95 113 93 C104 103 98 86 111 88 Z" />
-      <path id="stamen-long-2" class="fill-accent ink" d="M145 88 C158 86 152 103 143 93 C130 95 136 78 145 88 Z" />
-      <path id="stamen-long-3" class="fill-accent ink" d="M145 180 C136 190 130 173 143 175 C152 165 158 182 145 180 Z" />
-      <path id="stamen-long-4" class="fill-accent ink" d="M111 180 C98 182 104 165 113 175 C126 173 120 190 111 180 Z" />
-      <path id="stamen-short-1" class="fill ink" d="M74 134 C69 125 82 125 78 134 C82 143 69 143 74 134 Z" />
-      <path id="stamen-short-2" class="fill ink" d="M182 134 C187 143 174 143 178 134 C174 125 187 125 182 134 Z" />
+      <path id="stamen-long-1" class="fill-accent ink detail" d="M104.8 91.4C106.2 80.6 118.7 81.2 122.2 90.6C126.1 101 118.5 105.8 112.3 102.2L110 102.1L108.7 103.9C106.3 112.8 96.1 112.3 92.6 102.9C89.5 94.3 95.9 86.8 104.8 91.4Z" />
+      <ellipse id="theca-1-1" class="fill-accent" cx="100.2" cy="100.3" rx="3.1" ry="5.2" transform="rotate(-26 100.2 100.3)" />
+      <ellipse id="theca-1-2" class="fill-accent" cx="114.6" cy="93.2" rx="3.1" ry="5.2" transform="rotate(-26 114.6 93.2)" />
+      <path id="stamen-long-2" class="fill-accent ink detail" d="M151.2 91.4C160.6 85.9 167.8 96.1 162.5 104.7C156.8 114.1 148.3 111.1 147.3 103.9L146 102.1L143.7 102.2C135.3 105.8 129.4 97.4 134.7 88.8C139.5 81.2 149.3 81.5 151.2 91.4Z" />
+      <ellipse id="theca-2-1" class="fill-accent" cx="141.4" cy="93.2" rx="3.1" ry="5.2" transform="rotate(26 141.4 93.2)" />
+      <ellipse id="theca-2-2" class="fill-accent" cx="155.8" cy="100.3" rx="3.1" ry="5.2" transform="rotate(26 155.8 100.3)" />
+      <path id="stamen-long-3" class="fill-accent ink detail" d="M151.2 186.6C149.8 197.4 137.3 196.8 133.8 187.4C129.9 177 137.5 172.2 143.7 175.8L146 175.9L147.3 174.1C149.7 165.2 159.9 165.7 163.4 175.1C166.5 183.7 160.1 191.2 151.2 186.6Z" />
+      <ellipse id="theca-3-1" class="fill-accent" cx="155.8" cy="177.7" rx="3.1" ry="5.2" transform="rotate(-26 155.8 177.7)" />
+      <ellipse id="theca-3-2" class="fill-accent" cx="141.4" cy="184.8" rx="3.1" ry="5.2" transform="rotate(-26 141.4 184.8)" />
+      <path id="stamen-long-4" class="fill-accent ink detail" d="M104.8 186.6C95.4 192.1 88.2 181.9 93.5 173.3C99.2 163.9 107.7 166.9 108.7 174.1L110 175.9L112.3 175.8C120.7 172.2 126.6 180.6 121.3 189.2C116.5 196.8 106.7 196.5 104.8 186.6Z" />
+      <ellipse id="theca-4-1" class="fill-accent" cx="114.6" cy="184.8" rx="3.1" ry="5.2" transform="rotate(26 114.6 184.8)" />
+      <ellipse id="theca-4-2" class="fill-accent" cx="100.2" cy="177.7" rx="3.1" ry="5.2" transform="rotate(26 100.2 177.7)" />
+      <path id="stamen-short-1" class="fill-accent ink detail" d="M190 139C199 145 193 156 183 155C172 154 171 145 177 141L178 139L177 137C170 131 175 122 185 123C194 124 198 133 190 139Z" />
+      <ellipse id="theca-5-1" class="fill-accent" cx="184" cy="131" rx="3.1" ry="5.2" transform="rotate(90 184 131)" />
+      <ellipse id="theca-5-2" class="fill-accent" cx="184" cy="147" rx="3.1" ry="5.2" transform="rotate(90 184 147)" />
+      <path id="stamen-short-2" class="fill-accent ink detail" d="M66 139C57 133 63 122 73 123C84 124 85 133 79 137L78 139L79 141C86 147 81 156 71 155C62 154 58 145 66 139Z" />
+      <ellipse id="theca-6-1" class="fill-accent" cx="72" cy="147" rx="3.1" ry="5.2" transform="rotate(-90 72 147)" />
+      <ellipse id="theca-6-2" class="fill-accent" cx="72" cy="131" rx="3.1" ry="5.2" transform="rotate(-90 72 131)" />
     </g>
     <g id="whorl-carpels">
-      <ellipse id="gynoecium-wall" class="fill-deep ink" cx="128" cy="134" rx="26" ry="20" />
-      <path id="locule-left" class="fill ink" d="M126 118 C113 118 106 125 106 134 C106 143 113 150 126 150 Z" />
-      <path id="locule-right" class="fill ink" d="M130 118 C143 118 150 125 150 134 C150 143 143 150 130 150 Z" />
-      <rect id="false-septum" class="fill-deep ink" x="125" y="114" width="6" height="40" />
-      <circle id="carpel-ovule-1" class="fill-accent ink" cx="117" cy="129" r="4" />
-      <circle id="carpel-ovule-2" class="fill-accent ink" cx="139" cy="129" r="4" />
-      <circle id="carpel-ovule-3" class="fill-accent ink" cx="117" cy="139" r="4" />
-      <circle id="carpel-ovule-4" class="fill-accent ink" cx="139" cy="139" r="4" />
+      <ellipse id="gynoecium-wall" class="fill-accent ink detail" cx="128" cy="139" rx="34" ry="26" />
+      <ellipse id="locule-left" class="fill ink detail" cx="114" cy="139" rx="12" ry="18" />
+      <ellipse id="locule-right" class="fill ink detail" cx="142" cy="139" rx="12" ry="18" />
+      <path id="false-septum" class="fill-deep" d="M125 120L131 120L131 158L125 158Z" />
+      <circle id="carpel-ovule-1" class="fill-accent ink detail" cx="121" cy="132" r="3.8" />
+      <circle id="carpel-ovule-2" class="fill-accent ink detail" cx="121" cy="146" r="3.8" />
+      <circle id="carpel-ovule-3" class="fill-accent ink detail" cx="135" cy="132" r="3.8" />
+      <circle id="carpel-ovule-4" class="fill-accent ink detail" cx="135" cy="146" r="3.8" />
     </g>
   </g>
 </svg>

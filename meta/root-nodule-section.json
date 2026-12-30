@@ -10,53 +10,76 @@
     "nitrogen-fixation",
     "symbiosome",
     "leghemoglobin",
-    "rhizobium-nodule"
+    "rhizobium-nodule",
+    "determinate nodule",
+    "Glycine max",
+    "infected zone"
   ],
   "description": {
-    "biology": "Pure 2D anatomical cross-section of a determinate **legume root nodule (*Glycine max*)** attached directly to its **host lateral root** (`host-root`): vascular traces (`nodule-vascular-system`) branch continuously from the host root stele around the **inner cortex** (`nodule-inner-cortex`) inside the corky **outer cortex** (`nodule-outer-cortex`), enclosing the oxygen-regulated leghemoglobin-pink central **bacteroid zone** (`bacteroid-zone`) packed with rhizobium-filled **infected cells** (`infected-cells`) interspersed with pale **uninfected interstitial cells** (`uninfected-cells`).",
+    "biology": "A determinate **soybean** nodule attached to a lateral root. The vascular supply branches from the host into the nodule cortex around a central zone of enlarged infected cells interspersed with smaller uninfected cells.",
     "parts": {
-      "host-root": "Host legume lateral root segment showing cortex and central vascular stele.",
-      "nodule-outer-cortex": "Corky outer nodule cortex continuous with the host root.",
-      "nodule-inner-cortex": "Inner parenchyma and oxygen-diffusion barrier cortex.",
-      "nodule-vascular-system": "Peripheral nodule vascular bundles branching continuously from the host root stele.",
-      "bacteroid-zone": "Central leghemoglobin-rich symbiotic nitrogen-fixing core.",
-      "infected-cells": "Enlarged host cells packed with nitrogen-fixing rhizobial symbiosomes.",
-      "uninfected-cells": "Smaller pale interstitial host cells mediating ureide/amide export.",
-      "oxygen-barrier-ring": "Nodule endodermal oxygen-diffusion barrier protecting nitrogenase from O2."
+      "host-root": "Host lateral root and vascular axis.",
+      "nodule-outer-cortex": "Outer protective cortex.",
+      "nodule-inner-cortex": "Parenchyma surrounding the central tissue.",
+      "nodule-vascular-system": "Host-connected vascular branches and peripheral bundle profiles.",
+      "bacteroid-zone": "Central symbiotic zone.",
+      "infected-cells": "Large infected host cells with symbiosomes below the depicted resolution.",
+      "uninfected-cells": "Smaller uninfected cells among the infected host cells.",
+      "oxygen-barrier-ring": "Approximate peripheral diffusion barrier."
     },
-    "scope": "Canonical plant–microbe symbiosis anatomy for rhizobium nodulation, leghemoglobin, and nitrogen-fixation figures. Pairs with `soybean-fruiting-detailed` and `soybean-pod`."
+    "scope": "Section through the attachment, with the host root at left. The oxygen diffusion barrier is a cortical domain. Color suggests the interior of a cut nodule and cannot measure fixation. Individual symbiosomes are below this scale."
   },
   "palettes": [
     {
       "id": "active-leghemoglobin-nodule",
-      "name": "Active Leghemoglobin-Pink Root Nodule Palette",
-      "rationale": "Warm earthy host root and corky nodule cortex (#c9b089 / #d6bf9a), pale ivory oxygen-barrier inner cortex (#f5ecd6), rosy-coral leghemoglobin bacteroid core (#eba49d) with deeper crimson-rose infected symbiosome cells (#d46f6a), pale uninfected cells (#faf2e8), and golden-tan vascular stele (#9c7b54).",
+      "name": "Soybean nodule",
+      "rationale": "Blush tissue surrounds light interstitial cells. Vascular bundles sit outside this region.",
       "fills": {
-        "host-root-cortex": "#c9b089",
-        "host-root-stele": "#9c7b54",
-        "nodule-outer-cortex": "#d6bf9a",
-        "nodule-inner-cortex": "#f5ecd6",
-        "nodule-vascular-system": "#9c7b54",
-        "bacteroid-zone": "#f2b8b1",
-        "infected-cells": "#d46f6a",
-        "uninfected-cells": "#faf2e8",
-        "oxygen-barrier-ring": "#ebe0c2"
+        "host-root": "#efe6d6",
+        "host-epidermis-line": "#a0825d",
+        "host-root-stele": "#eace89",
+        "host-xylem-line": "#ce6458",
+        "nodule-outer-cortex": "#efe6d6",
+        "nodule-inner-cortex": "#faf0d3",
+        "oxygen-barrier-ring": "#e7dab6",
+        "nodule-vascular-system": "#e39978",
+        "bundle-phloem-1": "#c0cedd",
+        "bundle-phloem-2": "#c0cedd",
+        "bundle-phloem-3": "#c0cedd",
+        "bundle-phloem-4": "#c0cedd",
+        "bundle-phloem-5": "#c0cedd",
+        "bundle-phloem-6": "#c0cedd",
+        "bundle-phloem-7": "#c0cedd",
+        "bundle-phloem-8": "#c0cedd",
+        "bacteroid-zone": "#f5e7e6",
+        "infected-cells": "#e2bfbb",
+        "uninfected-cells": "#faf0d3"
       }
     },
     {
       "id": "senescent-green-nodule",
-      "name": "Senescent / Inactive Nodule Variant Palette",
-      "rationale": "Biliverdin-green senescent bacteroid core (#96b078 / #738f57) contrasting inactive or mutant nodules.",
+      "name": "Green interior",
+      "rationale": "A green cast represents an alternative interior appearance. It cannot diagnose activity.",
       "fills": {
-        "host-root-cortex": "#c9b089",
-        "host-root-stele": "#9c7b54",
-        "nodule-outer-cortex": "#d6bf9a",
-        "nodule-inner-cortex": "#f5ecd6",
-        "nodule-vascular-system": "#9c7b54",
-        "bacteroid-zone": "#bdd19f",
-        "infected-cells": "#87a368",
-        "uninfected-cells": "#f5f5e6",
-        "oxygen-barrier-ring": "#ebe0c2"
+        "host-root": "#f5ece5",
+        "host-epidermis-line": "#c89c7e",
+        "host-root-stele": "#eace89",
+        "host-xylem-line": "#ce6458",
+        "nodule-outer-cortex": "#f5ece5",
+        "nodule-inner-cortex": "#faf0d3",
+        "oxygen-barrier-ring": "#e7dab6",
+        "nodule-vascular-system": "#e39978",
+        "bundle-phloem-1": "#c0cedd",
+        "bundle-phloem-2": "#c0cedd",
+        "bundle-phloem-3": "#c0cedd",
+        "bundle-phloem-4": "#c0cedd",
+        "bundle-phloem-5": "#c0cedd",
+        "bundle-phloem-6": "#c0cedd",
+        "bundle-phloem-7": "#c0cedd",
+        "bundle-phloem-8": "#c0cedd",
+        "bacteroid-zone": "#eaf1d7",
+        "infected-cells": "#aecb9d",
+        "uninfected-cells": "#faf0d3"
       }
     }
   ],
@@ -65,5 +88,23 @@
       "soybean-fruiting-detailed",
       "soybean-pod"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Differential symbiotic compatibilities between rhizobium strains and cultivated and wild soybeans revealed by anatomical and transcriptome analyses",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1435632/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2A-D, infected zone, outer layers and vascular profiles"
+    },
+    {
+      "title": "Visualization and Quantitative Evaluation of Functional Structures of Soybean Root Nodules via Synchrotron X-ray Imaging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11254386/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sectional views of host vasculature and the nodule infection zone"
+    }
+  ]
 }

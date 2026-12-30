@@ -8,61 +8,53 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#f8c9d8 }
-    .c2 { fill:#f3e8d2 }
-    .c3 { fill:#f2cf66 }
-    .c4 { fill:#9dd4a9 }
-    .c5 { fill:#fbfcf8 }
-    .c6 { fill:#c6e7cd }
-    .c7 { fill:#e59882 }
-    .c8 { fill:#f5d77f }
-    .c9 { fill:#7dbf8e }
-    .c10 { fill:#8ac998 }
-    .c11 { fill:#6ea87f }
-    .s1 { stroke:#c97a96 }
-    .s2 { stroke:#9a7420 }
-    .c1.ink { stroke:#ae093e }
-    .c2.ink { stroke:#9b711d }
-    .c3.ink { stroke:#8f6c02 }
-    .c4.ink { stroke:#287339 }
-    .c5.ink { stroke:#72892f }
-    .c6.ink { stroke:#2d8740 }
-    .c7.ink { stroke:#862b11 }
-    .c8.ink { stroke:#9c7401 }
-    .c9.ink { stroke:#265f35 }
-    .c10.ink { stroke:#276835 }
-    .c11.ink { stroke:#274d33 }
+    .c1 { fill:#aecb9d }
+    .c2 { fill:#f9e1c9 }
+    .c3 { fill:#edac84 }
+    .c4 { fill:#b9cc96 }
+    .c5 { fill:#eace89 }
+    .c6 { fill:#a0825d }
+    .c7 { fill:#c1dcc9 }
+    .c8 { fill:#f7f2e3 }
+    .c9 { fill:#8bbb9a }
+    .c1.ink { stroke:#44692e }
+    .c2.ink { stroke:#b15c06 }
+    .c4.ink { stroke:#546a2a }
+    .c5.ink { stroke:#8e690e }
+    .c7.ink { stroke:#38764a }
+    .c8.ink { stroke:#987a1f }
+    .c9.ink { stroke:#2d5c3c }
   </style>
   <g id="flower-dicot-longitudinal">
+    <path id="pedicel" class="c1 ink detail" d="M119 235Q125 209 118 175L139 175Q133 198 135 235Z" />
     <g id="petals">
-      <path id="petal-left" class="c1 ink" d="M110 184 C84 176 54 146 40 106 C30 78 40 50 60 50 C82 50 102 82 114 132 C117 152 116 172 110 184 Z" />
-      <path id="petal-right" class="c1 ink" d="M146 184 C172 176 202 146 216 106 C226 78 216 50 196 50 C174 50 154 82 142 132 C139 152 140 172 146 184 Z" />
-      <path id="petal-vein-left" class="ink detail s1" fill="none" d="M108 178 C88 148 70 112 58 76" />
-      <path id="petal-vein-right" class="ink detail s1" fill="none" d="M148 178 C168 148 186 112 198 76" />
-    </g>
-    <g id="stamens">
-      <path id="filament-left" class="c2 ink detail" d="M113 183 C102 156 91 124 85 90 L91 89 C97 122 108 154 118 182 Z" />
-      <path id="filament-right" class="c2 ink detail" d="M143 183 C154 156 165 124 171 90 L165 89 C159 122 148 154 138 182 Z" />
-      <path id="anther-left" class="c3 ink" d="M83 91 C75 88 71 76 76 66 C80 59 87 61 89 67 C93 61 100 62 102 70 C104 80 97 91 90 92 Q86 93 83 91 Z" />
-      <path id="anther-cleft-left" class="ink detail s2" fill="none" d="M89 67 Q88 79 87 91" />
-      <path id="anther-right" class="c3 ink" d="M173 91 C181 88 185 76 180 66 C176 59 169 61 167 67 C163 61 156 62 154 70 C152 80 159 91 166 92 Q170 93 173 91 Z" />
-      <path id="anther-cleft-right" class="ink detail s2" fill="none" d="M167 67 Q168 79 169 91" />
-    </g>
-    <g id="pistil">
-      <path id="pistil-body" class="c4 ink" d="M120 56 Q128 59 136 56 C134 76 135 96 140 112 C152 124 158 139 158 155 C158 175 146 188 128 188 C110 188 98 175 98 155 C98 139 104 124 116 112 C121 96 122 76 120 56 Z" />
-      <path id="ovary-cavity" class="c5 ink detail" d="M128 119 C142 124 150 138 150 155 C150 170 140 179 128 179 C116 179 106 170 106 155 C106 138 114 124 128 119 Z" />
-      <path id="placenta" class="c6 ink detail" d="M126 120 Q128 121 130 120 L131 178 Q128 179 125 178 Z" />
-      <path id="ovule-1" class="c7 ink detail" d="M122 138 C116 136 111 140 112 145 C113 150 119 151 123 148 C126 146 126 140 122 138 Z" />
-      <path id="ovule-2" class="c7 ink detail" d="M121 157 C115 155 110 160 111 165 C112 170 119 171 123 168 C126 165 125 159 121 157 Z" />
-      <path id="ovule-3" class="c7 ink detail" d="M134 138 C140 136 145 140 144 145 C143 150 137 151 133 148 C130 146 130 140 134 138 Z" />
-      <path id="ovule-4" class="c7 ink detail" d="M135 157 C141 155 146 160 145 165 C144 170 137 171 133 168 C130 165 131 159 135 157 Z" />
-      <path id="stigma" class="c8 ink" d="M120 56 C113 54 107 49 107 43 C107 37 112 35 117 37 C120 33 125 34 128 38 C131 34 136 33 139 37 C144 35 149 37 149 43 C149 49 143 54 136 56 Q128 59 120 56 Z" />
+      <path id="petal-left" class="c2 ink detail" d="M117 180C90 165 76 129 60 100C41 68 22 60 23 30C45 24 67 49 76 79C86 117 90 148 117 173Z" />
+      <path id="petal-vein-left" class="c3" d="M34 41Q64 65 84 131Q61 71 34 41Z" />
+      <path id="petal-right" class="c2 ink detail" d="M139 179.6C166 165.4 180 131.1 196 102.9C215 70.8 234 62.7 233 31.6C211 25.3 189 51.3 180 82C170 119.5 166 149.3 139 172.9Z" />
+      <path id="petal-vein-right" class="c3" d="M222 43Q192 67.8 172 133Q195 73.9 222 43Z" />
     </g>
     <g id="sepals">
-      <path id="sepal-left" class="c9 ink" d="M104 188 C84 182 56 172 34 166 C44 182 68 194 96 196 C101 196 104 193 104 188 Z" />
-      <path id="sepal-right" class="c9 ink" d="M152 188 C172 182 200 172 222 166 C212 182 188 194 160 196 C155 196 152 193 152 188 Z" />
+      <path id="sepal-left" class="c4 ink detail" d="M117 185C86 182 71 167 56 147Q43 132 24 127Q49 119 73 140Q96 169 118 177Z" />
+      <path id="sepal-right" class="c4 ink detail" d="M139 184.3C170 181.5 185 167.3 200 148.3Q213 134 232 129.2Q207 121.5 183 141.7Q160 169.2 138 176.7Z" />
     </g>
-    <path id="pedicel" class="c10 ink" d="M120 198 Q128 202 136 198 C135 210 135 220 136 232 L120 232 C121 220 121 210 120 198 Z" />
-    <path id="receptacle" class="c11 ink" d="M96 184 C106 180 150 180 160 184 C156 196 144 203 128 203 C112 203 100 196 96 184 Z" />
+    <g id="stamens">
+      <path id="filament-left" class="c1 ink detail" d="M105 174C88 144 86 95 89 76L95 75C93 94 95 145 111 172Z" />
+      <path id="anther-left" class="c5 ink detail" d="M85 88C76 76 72 47 85 47C95 45 104 83 96 89Q90 93 85 88Z" />
+      <path id="anther-cleft-left" class="c6" d="M84 51C84 62 89 80 94 86Q87 79 84 51Z" />
+      <path id="filament-right" class="c1 ink detail" d="M151 173.9C168 145.5 170 98 167 79L161 77.9C163 97 161 146.4 145 172Z" />
+      <path id="anther-right" class="c5 ink detail" d="M171 91C180 79 184 49.3 171 49.3C161 47.2 152 86 160 92Q166 96 171 91Z" />
+      <path id="anther-cleft-right" class="c6" d="M172 53.4C172 64.7 167 83 162 89Q169 82 172 53.4Z" />
+    </g>
+    <path id="receptacle" class="c7 ink detail" d="M99 174Q127 180 157 174Q151 188 138 194L119 194Q104 187 99 174Z" />
+    <g id="pistil">
+      <path id="pistil-body" class="c1 ink detail" d="M122 42C124 99 121 100 110 119C98 140 102 168 119 175Q128 180 137 175C154 166 158 136 144 115C132 98 133 88 134 42Z" />
+      <path id="ovary-cavity" class="c8 ink detail" d="M128 110C147 121 152 156 133 169Q128 172 123 169C104 159 109 121 128 110Z" />
+      <path id="placenta" class="c1" d="M126 111L130 111L131 170L125 170Z" />
+      <ellipse id="ovule-1" class="c5 ink detail" cx="120.3" cy="132" rx="5.8" ry="8.1" transform="rotate(25 120.3 132)" />
+      <ellipse id="ovule-2" class="c5 ink detail" cx="135.7" cy="132" rx="5.8" ry="8.1" transform="rotate(-24 135.7 132)" />
+      <ellipse id="ovule-3" class="c5 ink detail" cx="120.3" cy="151" rx="5.8" ry="8.1" transform="rotate(-23 120.3 151)" />
+      <ellipse id="ovule-4" class="c5 ink detail" cx="135.7" cy="151" rx="5.8" ry="8.1" transform="rotate(21 135.7 151)" />
+      <path id="stigma" class="c9 ink detail" d="M124 44C106 40 111 29 123 30Q128 33 133 30C149 30 148 44 132 44Z" />
+    </g>
   </g>
 </svg>

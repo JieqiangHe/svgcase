@@ -19,7 +19,7 @@
     "angiosperm reproduction"
   ],
   "description": {
-    "biology": "Angiosperm **double fertilization** harmonized with `ovule-embryo-sac-polygonum`. A germinated **pollen grain** extends a callose-plugged **pollen tube** through the **micropyle** into a receptive **synergid**, delivering two **sperm cells** to fertilize the **egg cell** (diploid zygote) and the twin **polar nuclei** (triploid endosperm).",
+    "biology": "A pollen tube grows from a grain on the stigma toward the micropylar opening of an ovule. Its tip reaches one synergid with two sperm cells. Callose plugs isolate older tube segments behind the tip.",
     "parts": {
       "integument-outer": "Outer ovule integument framing the micropylar canal.",
       "integument-inner": "Inner ovule integument lining the embryo sac.",
@@ -28,43 +28,53 @@
       "antipodal-1": "Left antipodal cell.",
       "antipodal-2": "Central antipodal cell.",
       "antipodal-3": "Right antipodal cell.",
-      "polar-nuclei": "Two central-cell polar nuclei fusing with one sperm cell to form endosperm.",
+      "polar-nuclei": "Pair of polar nuclei shown before fusion.",
       "polar-nucleus-1": "Left polar nucleus.",
       "polar-nucleus-2": "Right polar nucleus.",
       "egg-cell": "Haploid egg cell fertilized to form the diploid zygote.",
       "egg-nucleus": "Haploid egg cell nucleus.",
-      "synergid": "Receptive synergid attracting the pollen tube via LURE peptides.",
+      "synergid": "Receptive synergid at the micropylar pole.",
       "pollen-tube": "Tip-growing pollen tube navigating through the micropyle.",
-      "callose-plug-1": "Upper callose plug sealing off the vacated pollen tube.",
-      "callose-plug-2": "Lower callose plug.",
-      "pollen-grain": "Germinated tricolpate pollen grain.",
+      "callose-plug-1": "Plug behind the growing region.",
+      "callose-plug-2": "More distal plug behind the sperm pair.",
+      "pollen-grain": "Germinated pollen on the stigma.",
       "pollen-core": "Pollen grain vegetative cytoplasm.",
-      "sperm-cell-1": "Leading sperm cell entering the embryo sac.",
-      "sperm-cell-2": "Trailing sperm cell in the pollen tube tip."
+      "sperm-cell-1": "Leading sperm cell in the pollen tube tip.",
+      "sperm-cell-2": "Second sperm cell before discharge.",
+      "second-synergid": "Non-receptive partner of the egg apparatus.",
+      "pistil-tract": "Abbreviated stigma and stylar route."
     },
-    "scope": "Double fertilization process; unfertilized detailed ovule is `ovule-embryo-sac-polygonum` and free pollen is `pollen-grain-tricellular`."
+    "scope": "Compressed path before discharge. Stigma, transmitting tract and ovule are shown at different scales. The female gametophyte retains two polar nuclei in this generalized pre-fusion view."
   },
   "palettes": [
     {
       "id": "mineral-double-fert",
       "name": "Double Fertilization",
-      "rationale": "Layered green ovule integuments framing a pure white embryo sac (crimson egg cell, violet polar nuclei, yellow synergid) entered by a golden pollen tube delivering two blue sperm cells.",
+      "rationale": "The orange tube leads through the micropylar gap to one of two green synergids.",
       "fills": {
-        "integument-outer": "#c1dcc9",
-        "integument-inner": "#e8f3eb",
-        "embryo-sac": "#ffffff",
-        "antipodals": "#c1dcc9",
-        "polar-nuclei": "#9f93b4",
-        "egg-cell": "#c8867e",
-        "egg-nucleus": "#ffffff",
-        "synergid": "#e7dab6",
-        "pollen-tube": "#e7dab6",
-        "callose-plug-1": "#9a813c",
-        "callose-plug-2": "#9a813c",
-        "pollen-grain": "#cdb779",
+        "integument-outer": "#aecb9d",
+        "integument-inner": "#e8efd4",
+        "nucellus": "#f7f2e3",
+        "embryo-sac": "#e3f6f4",
+        "antipodals": "#c0cedd",
+        "antipodal-nucleus-1": "#9f93b4",
+        "antipodal-nucleus-2": "#9f93b4",
+        "antipodal-nucleus-3": "#9f93b4",
+        "polar-nuclei": "#ccc5d8",
+        "egg-cell": "#eace89",
+        "egg-nucleus": "#9f93b4",
+        "synergid": "#c1dcc9",
+        "synergid-nucleus-1": "#9f93b4",
+        "second-synergid": "#c1dcc9",
+        "synergid-nucleus-2": "#9f93b4",
+        "pistil-tract": "#eaf1d7",
+        "pollen-grain": "#eace89",
         "pollen-core": "#f7f2e3",
-        "sperm-cell-1": "#89a1bd",
-        "sperm-cell-2": "#89a1bd"
+        "pollen-tube": "#e39978",
+        "callose-plug-1": "#ce6458",
+        "callose-plug-2": "#ce6458",
+        "sperm-cell-1": "#9f93b4",
+        "sperm-cell-2": "#9f93b4"
       }
     }
   ],
@@ -74,5 +84,39 @@
       "pollen-grain-tricellular",
       "embryo-heart-stage"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "The Formation and Function of the Female Reproductive Tract in Flowering Plants",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982208010506",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "From stigma to female gametophyte"
+    },
+    {
+      "title": "Distinct short-range ovule signals attract or repel Arabidopsis thaliana pollen tubes in vitro",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1489931/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Pollen tube attraction at the micropyle"
+    },
+    {
+      "title": "The Female Gametophyte",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3268550/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Polygonum-type female gametophyte, cell positions before polar fusion"
+    },
+    {
+      "title": "Gamete fusion is required to block multiple pollen tubes from entering an Arabidopsis ovule",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3973743/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 2, egg cell and synergid landmarks"
+    }
+  ]
 }

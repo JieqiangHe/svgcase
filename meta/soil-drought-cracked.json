@@ -14,38 +14,46 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **desiccated drought-stressed soil profile**: wrap-around sun-baked **curled mud-crust plates** (`curled-crust-plates`) over a pale-ochre **parched matrix** (`parched-matrix`), split by deep forked **shrinkage fissures** (`desiccation-fissures`) and a wrap-around polygonal **fracture network** (`dry-fractures`) matching at `y = 128` and `y = 172` across tile boundaries.",
+    "biology": "Drying shrinks the soil surface into curled plates. Tapering fissures extend down into the drier matrix.",
     "parts": {
       "parched-matrix": "Open-sided 216 px desiccated ochre soil band (x = 20..236).",
       "curled-crust-plates": "Sun-baked upward-cupped surface mud-crust plates wrapping across x = 20 / 236.",
-      "desiccation-fissures": "Five forked V-shaped vertical shrinkage cracks penetrating into the deep subsoil.",
+      "desiccation-fissures": "Two main cracks and three short branches.",
       "dry-fractures": "Wrap-around polygonal shrinkage fractures connecting continuously across adjacent tiles.",
       "surface-horizon": "Top desiccated surface contour docking at (20, 84) and (236, 84).",
       "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Repeatable modular drought soil tile (`Δx = 216 px`) contrasting directly with `soil-hydrated`. Pairs with `cue-drought` and `plant-drought-wilted`."
+    "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
   "palettes": [
     {
       "id": "parched-ochre-earth",
       "name": "Parched Ochre Desiccated Earth Palette",
-      "rationale": "Bleached sun-baked surface crust (#ebd7b7), dry tan-ochre clay (#d6b485), and deep shadowed umber shrinkage fissures (#4f3824).",
+      "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "parched-matrix": "#d6b485",
-        "curled-crust-plates": "#ebd7b7",
-        "desiccation-fissures": "#4f3824",
-        "dry-fractures": "#876443"
+        "parched-matrix": "#eace89",
+        "curled-crust-plates": "#faf0d3",
+        "crust-seam-left": "#a0825d",
+        "crust-seam-right": "#a0825d",
+        "dry-fractures": "#a0825d",
+        "desiccation-fissures": "#a0825d",
+        "surface-horizon": "#a0825d",
+        "subsoil-base": "#a0825d"
       }
     },
     {
       "id": "red-laterite-drought",
       "name": "Arid Terracotta-Loess Drought Palette",
-      "rationale": "Warm dry loess-terracotta soil (#d49e7a) with sun-bleached crust (#ebbfa0) and dark russet fissures (#573120).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "parched-matrix": "#d49e7a",
-        "curled-crust-plates": "#ebbfa0",
-        "desiccation-fissures": "#573120",
-        "dry-fractures": "#8c553b"
+        "parched-matrix": "#d4c2a3",
+        "curled-crust-plates": "#efe6d6",
+        "crust-seam-left": "#c89c7e",
+        "crust-seam-right": "#c89c7e",
+        "dry-fractures": "#c89c7e",
+        "desiccation-fissures": "#c89c7e",
+        "surface-horizon": "#c89c7e",
+        "subsoil-base": "#c89c7e"
       }
     }
   ],
@@ -63,5 +71,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Soil properties | UMN Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-properties",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil aggregates, pores and water"
+    },
+    {
+      "title": "11.1 Plants and Water",
+      "url": "https://open.lib.umn.edu/horticulture/chapter/11-1-plants-and-water/",
+      "rightsHolder": "University of Minnesota Libraries Publishing",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Water status and turgor"
+    }
+  ]
 }

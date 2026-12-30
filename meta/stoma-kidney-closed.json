@@ -13,33 +13,47 @@
     "ABA-closure"
   ],
   "description": {
-    "biology": "Pure 2D paradermal surface view of a **closed dicot kidney-type stoma** (*Arabidopsis*-type anomocytic stoma following turgor loss, e.g., under drought/ABA signaling): the two flaccid **kidney-shaped guard cells** relax inward while retaining curved kidney contours, bringing their thickened **ventral walls** together to narrow the **stomatal pore** to a closed slit. Each guard cell retains its single **nucleus** and four **chloroplasts**.",
+    "biology": "Surface view of a pair of kidney-shaped guard cells. The pore-facing walls meet along a narrow contact seam. Chloroplasts and a nucleus remain in each cell.",
     "parts": {
-      "stomatal-pore": "Narrowed closed stomatal slit between the apposed ventral walls.",
-      "guard-cell-left": "Left flaccid kidney-shaped guard cell.",
-      "guard-cell-right": "Right flaccid kidney-shaped guard cell.",
-      "ventral-wall-left": "Thickened inner ventral wall of the left guard cell apposed to the pore slit.",
-      "ventral-wall-right": "Thickened inner ventral wall of the right guard cell apposed to the pore slit.",
-      "guard-nuclei": "Single nucleus in each guard cell (`nucleus-left`, `nucleus-right`).",
-      "chloroplasts-left": "Four schematic chloroplasts (`chl-left-1`..`4`) inside the left guard cell.",
-      "chloroplasts-right": "Four schematic chloroplasts (`chl-right-1`..`4`) inside the right guard cell."
+      "stomatal-pore": "Closed contact line between guard cells.",
+      "guard-cell-left": "Left guard cell.",
+      "guard-cell-right": "Right guard cell.",
+      "ventral-wall-left": "Thickened pore-facing wall on the left.",
+      "ventral-wall-right": "Thickened pore-facing wall on the right.",
+      "guard-nuclei": "A nucleus in each guard cell.",
+      "chloroplasts-left": "Chloroplast profiles of the left guard cell.",
+      "chloroplasts-right": "Chloroplast profiles of the right guard cell."
     },
-    "scope": "Closed turgor-loss state variant matched 1-to-1 in `#id` hierarchy, element count, and palette with `stoma-kidney-open` for direct state-comparison figures."
+    "scope": "Matched closed state of the same eudicot stoma. The isolated pair excludes neighboring epidermal cells. Aperture width is illustrative."
   },
   "palettes": [
     {
       "id": "botanical-stoma-guard",
       "name": "Botanical Guard Cell & Chloroplast Palette",
-      "rationale": "Directly aligns with leaf-cross-section guard-cell and chloroplast tones: soft sage guard cells (#8ac998), deeper thickened ventral pore walls (#5a9e6f), rich chlorophyll chloroplasts (#4e8f61), warm cream nuclei (#f3e8d2), and clean white stomatal pore (#ffffff).",
+      "rationale": "The darker ventral walls delineate the aperture against the guard-cell cytoplasm.",
       "fills": {
-        "stomatal-pore": "#ffffff",
-        "guard-cell-left": "#8ac998",
-        "guard-cell-right": "#8ac998",
-        "ventral-wall-left": "#5a9e6f",
-        "ventral-wall-right": "#5a9e6f",
-        "guard-nuclei": "#f3e8d2",
-        "chloroplasts-left": "#4e8f61",
-        "chloroplasts-right": "#4e8f61"
+        "stomatal-pore": "#8bbb9a",
+        "guard-cell-left": "#b9cc96",
+        "ventral-wall-left": "#759963",
+        "chloroplasts-left": "#759963",
+        "starch-left-1": "#eaf1d7",
+        "starch-left-2": "#eaf1d7",
+        "starch-left-3": "#eaf1d7",
+        "starch-left-4": "#eaf1d7",
+        "starch-left-5": "#eaf1d7",
+        "starch-left-6": "#eaf1d7",
+        "guard-cell-right": "#b9cc96",
+        "ventral-wall-right": "#759963",
+        "chloroplasts-right": "#759963",
+        "starch-right-1": "#eaf1d7",
+        "starch-right-2": "#eaf1d7",
+        "starch-right-3": "#eaf1d7",
+        "starch-right-4": "#eaf1d7",
+        "starch-right-5": "#eaf1d7",
+        "starch-right-6": "#eaf1d7",
+        "guard-nuclei": "#ccc5d8",
+        "nucleolus-left": "#9f93b4",
+        "nucleolus-right": "#9f93b4"
       }
     }
   ],
@@ -51,5 +65,23 @@
       "abscisic-acid",
       "leaf-cross-section"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Arabidopsis thaliana Leaf Epidermal Guard Cells: A Model for Studying Chloroplast Proliferation and Partitioning in Plants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6831612/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Arabidopsis guard cells and plastids"
+    },
+    {
+      "title": "Pores for Thought: Can Genetic Manipulation of Stomatal Density Protect Future Rice Yields?",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01783/full",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Guard cell morphology and paired stomata"
+    }
+  ]
 }

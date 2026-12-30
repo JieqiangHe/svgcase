@@ -8,54 +8,90 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d4c2a3 }
-    .c2 { fill:#e8f3eb }
-    .c3 { fill:#ccc5d8 }
-    .c4 { fill:#655681 }
-    .c5 { fill:#c2dbd8 }
-    .c6 { fill:#cdb779 }
-    .c7 { fill:#e7dab6 }
+    .c1 { fill:#efe6d6 }
+    .c2 { fill:#eaf1d7 }
+    .c3 { fill:#c2dbd8 }
+    .c4 { fill:#ccc5d8 }
+    .c5 { fill:#9f93b4 }
+    .c6 { fill:#eace89 }
+    .c7 { fill:#faf0d3 }
     .c8 { fill:#8bbb9a }
-    .s1 { stroke:#6e5638 }
-    .c1.ink { stroke:#72582b }
-    .c2.ink { stroke:#37804b }
-    .c3.ink { stroke:#51406e }
-    .c5.ink { stroke:#3a746d }
-    .c6.ink { stroke:#6a561f }
-    .c7.ink { stroke:#8b6f22 }
+    .c9 { fill:#7896af }
+    .c1.ink { stroke:#8d692b }
+    .c2.ink { stroke:#749127 }
+    .c3.ink { stroke:#3a746d }
+    .c4.ink { stroke:#51406e }
+    .c6.ink { stroke:#8e690e }
     .c8.ink { stroke:#2d5c3c }
   </style>
   <g id="columella-statocyte-root">
     <g id="statocyte-cell">
-      <rect id="cell-wall" class="c1 ink" x="34" y="26" width="150" height="204" rx="22" />
-      <rect id="cell-cytoplasm" class="c2 ink detail" x="45" y="37" width="128" height="182" rx="14" />
-    </g>
-    <g id="statocyte-nucleus">
-      <ellipse id="nucleus-body" class="c3 ink" cx="109" cy="76" rx="30" ry="20" />
-      <circle id="nucleolus-core" class="c4" cx="116" cy="74" r="7" />
+      <path id="cell-wall" class="c1 ink detail" d="M39 40Q44 26 67 26Q124 24 172 28Q192 30 192 54L193 193Q193 222 173 226C148 231 87 231 58 228Q35 226 35 201L35 67Q35 50 39 40Z" />
+      <path id="cell-cytoplasm" class="c2 ink detail" d="M44 46Q48 33 68 33Q125 30 171 35Q185 36 185 55L186 191Q187 216 170 220Q118 226 59 221Q41 220 42 199L42 66Q42 51 44 46Z" />
     </g>
     <g id="cortical-er">
-      <rect id="er-sac-1" class="c5 ink detail" x="56" y="196" width="106" height="9" rx="4" />
-      <rect id="er-sac-2" class="c5 ink detail" x="64" y="185" width="90" height="8" rx="4" />
+      <path id="er-sac-1" class="c3 ink detail" d="M50 195C54.6 195.1 58.5 194.8 63.1 195.2C67.8 195.6 82.5 197.9 89.6 198.1C96.6 198.3 107.2 196.7 109.5 196.4C111.8 196.1 113.7 195.5 116 195L116 195C113.6 193.8 112 191.7 109.3 191.6C106.7 191.5 96.6 194 89.6 193.9C82.7 193.8 68.2 190.7 63.3 190.8C58.3 190.9 54.7 193.5 50 195Z" />
+      <path id="er-sac-2" class="c3 ink detail" d="M110 204C114.6 204.1 118.4 203.8 122.9 204.2C127.5 204.6 142 206.9 149 207.1C155.9 207.3 166.3 205.7 168.6 205.4C170.9 205.1 172.7 204.5 175 204L175 204C172.7 202.8 171 200.7 168.4 200.6C165.8 200.5 155.9 203 149 202.9C142.2 202.8 127.9 199.7 123.1 199.8C118.2 199.9 114.6 202.5 110 204Z" />
+      <path id="er-sac-3" class="c3 ink detail" d="M60 210C63.8 210.1 67 209.8 70.7 210.2C74.5 210.6 86.5 212.9 92.3 213.1C98.2 213.3 106.8 211.7 108.7 211.4C110.6 211.1 112.1 210.5 114 210L114 210C112.1 208.8 110.8 206.7 108.5 206.6C106.2 206.5 98.2 209 92.5 208.9C86.7 208.8 75 205.7 70.9 205.8C66.8 205.9 63.8 208.5 60 210Z" />
+      <path id="er-sac-4" class="c3 ink detail" d="M128 190C131.4 190.1 134.2 189.8 137.5 190.2C140.9 190.6 151.6 192.9 156.7 193.1C161.9 193.3 169.6 191.7 171.3 191.4C173 191.1 174.3 190.5 176 190L176 190C174.3 188.8 173.2 186.7 171.1 186.6C169 186.5 161.9 189 156.9 188.9C151.8 188.8 141.4 185.7 137.7 185.8C134 185.9 131.4 188.5 128 190Z" />
+    </g>
+    <g id="statocyte-nucleus">
+      <path id="nucleus-body" class="c4 ink detail" d="M54 76C53.1 69.4 56.1 58.9 62 53C67.9 47.1 76 46.5 84 46C92 45.5 100 47.1 106 50C112 52.9 119 56.4 119 63C119 69.6 111.8 73.8 106 78C100.2 82.2 91.2 86.2 85 88C78.8 89.8 73.1 91.3 67 89C60.9 86.7 54.9 82.6 54 76Z" />
+      <ellipse id="nucleolus-core" class="c5" cx="77" cy="68" rx="8.4" ry="7.5" transform="rotate(-20 77 68)" />
     </g>
     <g id="amyloplast-statoliths">
-      <circle id="statolith-1" class="c6 ink detail" cx="76" cy="174" r="13" />
-      <circle id="statolith-2" class="c7 ink detail" cx="102" cy="175" r="14" />
-      <circle id="statolith-3" class="c6 ink detail" cx="128" cy="174" r="13" />
-      <circle id="statolith-4" class="c7 ink detail" cx="148" cy="172" r="11" />
-      <circle id="statolith-5" class="c7 ink detail" cx="88" cy="154" r="12" />
-      <circle id="statolith-6" class="c6 ink detail" cx="114" cy="153" r="13" />
-      <circle id="statolith-7" class="c7 ink detail" cx="138" cy="156" r="11" />
+      <g id="statolith-1">
+        <ellipse id="amyloplast-1" class="c6 ink detail" cx="68" cy="174" rx="15" ry="14" transform="rotate(-8 68 174)" />
+        <ellipse id="starch-1-1" class="c7" cx="63.2" cy="172" rx="6.4" ry="8.1" transform="rotate(-8 63.2 172)" />
+        <ellipse id="starch-1-2" class="c7" cx="73.9" cy="170.2" rx="4.6" ry="5.7" transform="rotate(-8 73.9 170.2)" />
+        <ellipse id="starch-1-3" class="c7" cx="71.2" cy="180.7" rx="6.3" ry="3.8" transform="rotate(-8 71.2 180.7)" />
+      </g>
+      <g id="statolith-2">
+        <ellipse id="amyloplast-2" class="c6 ink detail" cx="98" cy="176" rx="15.8" ry="14.8" transform="rotate(11 98 176)" />
+        <ellipse id="starch-2-1" class="c7" cx="92.8" cy="174.4" rx="6.8" ry="8.6" transform="rotate(11 92.8 174.4)" />
+        <ellipse id="starch-2-2" class="c7" cx="103.8" cy="171.4" rx="4.9" ry="6.1" transform="rotate(11 103.8 171.4)" />
+        <ellipse id="starch-2-3" class="c7" cx="102.1" cy="182.7" rx="6.7" ry="4" transform="rotate(11 102.1 182.7)" />
+      </g>
+      <g id="statolith-3">
+        <ellipse id="amyloplast-3" class="c6 ink detail" cx="130" cy="169" rx="17" ry="16" transform="rotate(-29 130 169)" />
+        <ellipse id="starch-3-1" class="c7" cx="125.1" cy="165.8" rx="7.4" ry="9.3" transform="rotate(-29 125.1 165.8)" />
+        <ellipse id="starch-3-2" class="c7" cx="137.4" cy="166" rx="5.3" ry="6.6" transform="rotate(-29 137.4 166)" />
+        <ellipse id="starch-3-3" class="c7" cx="132.2" cy="177.2" rx="7.2" ry="4.3" transform="rotate(-29 132.2 177.2)" />
+      </g>
+      <g id="statolith-4">
+        <ellipse id="amyloplast-4" class="c6 ink detail" cx="161" cy="169" rx="14" ry="13" transform="rotate(8 161 169)" />
+        <ellipse id="starch-4-1" class="c7" cx="156.3" cy="168.3" rx="6" ry="7.5" transform="rotate(8 156.3 168.3)" />
+        <ellipse id="starch-4-2" class="c7" cx="165.4" cy="164.3" rx="4.3" ry="5.3" transform="rotate(8 165.4 164.3)" />
+        <ellipse id="starch-4-3" class="c7" cx="165.4" cy="174.3" rx="5.9" ry="3.5" transform="rotate(8 165.4 174.3)" />
+      </g>
+      <g id="statolith-5">
+        <ellipse id="amyloplast-5" class="c6 ink detail" cx="83" cy="150" rx="14.6" ry="13.6" transform="rotate(15 83 150)" />
+        <ellipse id="starch-5-1" class="c7" cx="79.1" cy="146.9" rx="6.3" ry="7.9" transform="rotate(15 79.1 146.9)" />
+        <ellipse id="starch-5-2" class="c7" cx="89.5" cy="148" rx="4.5" ry="5.6" transform="rotate(15 89.5 148)" />
+        <ellipse id="starch-5-3" class="c7" cx="84.2" cy="157.1" rx="6.1" ry="3.7" transform="rotate(15 84.2 157.1)" />
+      </g>
+      <g id="statolith-6">
+        <ellipse id="amyloplast-6" class="c6 ink detail" cx="110" cy="145" rx="15.2" ry="14.2" transform="rotate(-14 110 145)" />
+        <ellipse id="starch-6-1" class="c7" cx="104.8" cy="144.4" rx="6.5" ry="8.2" transform="rotate(-14 104.8 144.4)" />
+        <ellipse id="starch-6-2" class="c7" cx="114.7" cy="139.7" rx="4.7" ry="5.8" transform="rotate(-14 114.7 139.7)" />
+        <ellipse id="starch-6-3" class="c7" cx="115" cy="150.7" rx="6.4" ry="3.8" transform="rotate(-14 115 150.7)" />
+      </g>
+      <g id="statolith-7">
+        <ellipse id="amyloplast-7" class="c6 ink detail" cx="146" cy="139" rx="16" ry="15" transform="rotate(32 146 139)" />
+        <ellipse id="starch-7-1" class="c7" cx="141.5" cy="135.8" rx="6.9" ry="8.7" transform="rotate(32 141.5 135.8)" />
+        <ellipse id="starch-7-2" class="c7" cx="153.1" cy="136.5" rx="5" ry="6.1" transform="rotate(32 153.1 136.5)" />
+        <ellipse id="starch-7-3" class="c7" cx="147.7" cy="146.8" rx="6.8" ry="4.1" transform="rotate(32 147.7 146.8)" />
+      </g>
     </g>
     <g id="pin3-carriers">
-      <rect id="pin-carrier-1" class="c8 ink detail" x="72" y="213" width="18" height="10" rx="4" />
-      <rect id="pin-carrier-2" class="c8 ink detail" x="100" y="213" width="18" height="10" rx="4" />
-      <rect id="pin-carrier-3" class="c8 ink detail" x="128" y="213" width="18" height="10" rx="4" />
+      <path id="pin-carrier-1" class="c8 ink detail" d="M67 218.5L75 218.5Q77 218.5 77 220.5L77 222.5Q77 224.5 75 224.5L67 224.5Q65 224.5 65 222.5L65 220.5Q65 218.5 67 218.5Z" />
+      <path id="pin-carrier-2" class="c8 ink detail" d="M104 220.2L112 220.2Q114 220.2 114 222.2L114 224.2Q114 226.2 112 226.2L104 226.2Q102 226.2 102 224.2L102 222.2Q102 220.2 104 220.2Z" />
+      <path id="pin-carrier-3" class="c8 ink detail" d="M142 218.9L150 218.9Q152 218.9 152 220.9L152 222.9Q152 224.9 150 224.9L142 224.9Q140 224.9 140 222.9L140 220.9Q140 218.9 142 218.9Z" />
     </g>
     <g id="gravity-vector">
-      <path id="gravity-shaft" class="ink s1" fill="none" d="M210 56 V204" />
-      <polygon id="gravity-head" class="solid" points="204,198 210,210 216,198" />
-      <text id="label-g" class="solid" x="210" y="44" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">g</text>
+      <path id="gravity-shaft" class="c9" d="M214 69L214 69Q215.5 69 215.5 70.5L215.5 183.5Q215.5 185 214 185L214 185Q212.5 185 212.5 183.5L212.5 70.5Q212.5 69 214 69Z" />
+      <path id="gravity-head" class="c9" d="M208 182L214 197L220 182Z" />
+      <text id="label-g" class="solid" x="214" y="55" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700">g</text>
     </g>
   </g>
 </svg>

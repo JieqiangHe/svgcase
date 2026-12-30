@@ -14,44 +14,62 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **combined soda saline-alkali soil profile** (Solonetz): sealed by a continuous white crystalline **soda-salt druse** (`soda-salt-crust`), the dispersive matrix (`sodic-matrix`) forms four full interior dome-topped **columnar prisms** plus a split wrap-around fifth column (`columnar-clods`, `bleached-dome-caps`) that fuses across adjacent tiles, loaded with **`pH 9+`, `Na+`, and `OH-`** (`saline-alkali-ions`).",
+    "biology": "Columnar aggregates with pale caps illustrate one sodic structural pattern. Salt deposits and high-pH labels indicate concurrent salt and alkali stress.",
     "parts": {
       "sodic-matrix": "Open-sided 216 px dispersive sodic soil band (x = 20..236).",
       "columnar-clods": "Four interior Solonetz dome columns plus one wrap-around column split across x = 20 / 236.",
-      "bleached-dome-caps": "Whitish alkali-dispersed silica caps crowning each columnar dome.",
-      "soda-salt-crust": "Open-sided crystalline Na2CO3/NaHCO3 + NaCl crust docking at (20, 80..93) and (236, 80..93).",
-      "saline-alkali-ions": "Concurrent rhizosphere `pH 9+`, `Na+`, and `OH-` dual-stress markers.",
+      "bleached-dome-caps": "Pale caps over rounded column heads.",
+      "soda-salt-crust": "Surface efflorescence over columnar soil.",
+      "saline-alkali-ions": "Sodium and high-pH symbols for combined stress.",
       "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Repeatable modular soda saline-alkali tile (`Δx = 216 px`) combining features of `soil-saline` and `soil-alkaline`. Pairs with `cue-saline-alkali` and `plant-saline-alkali`."
+    "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
   "palettes": [
     {
       "id": "soda-solonetz-crust",
       "name": "White-Crusted Soda Saline-Alkali Solonetz Palette",
-      "rationale": "Stark chalk-white soda-salt surface druse (#fafcfd) and bleached dome caps (#edeae4) sealing compacted grey-taupe columnar clay (#c2bab0 / #968b7e), paired with amber Na+ (#f2be6b) and alkaline violet pH 9+ / OH- (#dfd4f5 / #baa4e3).",
+      "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "sodic-matrix": "#c2bab0",
-        "columnar-clods": "#968b7e",
-        "bleached-dome-caps": "#edeae4",
-        "soda-crust-body": "#fafcfd",
-        "sa-soil-ph": "#dfd4f5",
-        "sa-soil-na": "#f2be6b",
-        "sa-soil-oh": "#baa4e3"
+        "sodic-matrix": "#efe6d6",
+        "soda-salt-crust": "#f5f9fc",
+        "soda-crust-top": "#7896af",
+        "soda-crust-bed": "#7896af",
+        "soda-crust-facets": "#b6cbdc",
+        "columnar-clods": "#d4c2a3",
+        "sodic-wrap-l-rim": "#a0825d",
+        "sodic-wrap-r-rim": "#a0825d",
+        "bleached-dome-caps": "#faf0d3",
+        "prism-joint-wrap": "#a0825d",
+        "prism-joint-1": "#a0825d",
+        "prism-joint-2": "#a0825d",
+        "saline-alkali-ions": "#ece9f1",
+        "sa-soil-na": "#faf0d3",
+        "sa-soil-oh": "#ece9f1",
+        "subsoil-base": "#a0825d"
       }
     },
     {
       "id": "arid-soda-saline-alkali",
       "name": "Arid Songnen-Plain Soda Soil Palette",
-      "rationale": "Pale grey-tan compacted soda clay (#cfc7b8 / #a39887) representing northeastern soda steppes.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "sodic-matrix": "#cfc7b8",
-        "columnar-clods": "#a39887",
-        "bleached-dome-caps": "#f2efe9",
-        "soda-crust-body": "#ffffff",
-        "sa-soil-ph": "#dce4f5",
-        "sa-soil-na": "#ebb865",
-        "sa-soil-oh": "#9db4e0"
+        "sodic-matrix": "#f5ece5",
+        "soda-salt-crust": "#f5f9fc",
+        "soda-crust-top": "#7896af",
+        "soda-crust-bed": "#7896af",
+        "soda-crust-facets": "#b6cbdc",
+        "columnar-clods": "#e3caba",
+        "sodic-wrap-l-rim": "#c89c7e",
+        "sodic-wrap-r-rim": "#c89c7e",
+        "bleached-dome-caps": "#efe6d6",
+        "prism-joint-wrap": "#c89c7e",
+        "prism-joint-1": "#c89c7e",
+        "prism-joint-2": "#c89c7e",
+        "saline-alkali-ions": "#e7edf3",
+        "sa-soil-na": "#efe6d6",
+        "sa-soil-oh": "#e7edf3",
+        "subsoil-base": "#c89c7e"
       }
     }
   ],
@@ -71,5 +89,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "4. SODIC SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e05.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sodium, structure, alkalinity and carbonate chemistry"
+    },
+    {
+      "title": "3. SALINE SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e04.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil salts and surface efflorescence"
+    }
+  ]
 }

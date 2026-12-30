@@ -14,51 +14,60 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D synergistic trigger badge for **combined saline-alkali stress** (typical of `Na2CO3 / NaHCO3 + NaCl` soda saline-alkali soils): unites cubic **soda-halite crystals** (`soda-salt-crystals`) and **`Na+` ionic toxicity** (`sa-ion-na`) with a deflected **high-pH alkaline gauge** (`alkali-gauge`, `sa-ph-pill` `pH 9+`) and **`OH-` proton depletion** (`sa-ion-oh`).",
+    "biology": "Combined salt and high-pH stress represented by crystals, sodium, hydroxide and an alkaline indicator. Carbonate and bicarbonate salts can contribute to alkalinity.",
     "parts": {
-      "alkali-gauge": "Graduated high-pH indicator arch and pointer deflected into the strongly basic zone.",
-      "sa-ph-pill": "Editable `pH 9+` alkaline threshold badge.",
-      "soda-salt-crystals": "Cubic salt-soda crystals with stepped hopper cleavage.",
-      "sa-ion-na": "Sodium cation (Na+) sphere representing concurrent ionic toxicity.",
-      "sa-ion-oh": "Hydroxide anion (OH-) sphere representing concurrent alkaline pH stress."
+      "alkali-gauge": "Alkaline indicator.",
+      "sa-ph-pill": "Example pH label.",
+      "soda-salt-crystals": "Salt deposits.",
+      "sa-ion-na": "Sodium ion.",
+      "sa-ion-oh": "Hydroxide as a cue for elevated pH."
     },
-    "scope": "Synergistic treatment cue for saline-alkali crop tolerance studies, contrasting single-factor `cue-salt-nacl` and `cue-alkali-ph`. Pairs with `soil-saline-alkali` and `plant-saline-alkali`."
+    "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
   "palettes": [
     {
       "id": "synergistic-saline-alkali",
       "name": "Amber Na+ & Violet High-pH Saline-Alkali Palette",
-      "rationale": "Combines the crystalline white halite (#fafcfd / #d9e3eb) and warm amber Na+ (#f0b454) of `cue-salt-nacl` with the alkaline indigo-violet pH gauge and OH- (#7e63b8 / #a188d4) of `cue-alkali-ph`.",
+      "rationale": "Pale symbols support dark editable labels. A shared color identifies each ion across the stress and soil series.",
       "fills": {
-        "sa-zone-neutral": "#84bd71",
-        "sa-zone-mild": "#64abba",
-        "sa-zone-high": "#7e63b8",
-        "sa-hub": "#faf9f5",
-        "sa-ph-pill": "#efeaf7",
-        "sa-cube-back": "#d9e3eb",
-        "sa-cube-front": "#fafcfd",
-        "sa-hopper-1": "#e4ecf2",
-        "sa-hopper-2": "#fafcfd",
-        "sa-na-sphere": "#f0b454",
-        "sa-oh-sphere": "#a188d4"
+        "alkali-gauge": "#ccc5d8",
+        "sa-zone-neutral": "#b9cc96",
+        "sa-zone-mild": "#c2dbd8",
+        "sa-tick-1": "#7896af",
+        "sa-tick-2": "#7896af",
+        "sa-tick-3": "#7896af",
+        "sa-tick-4": "#7896af",
+        "sa-needle": "#354f68",
+        "sa-hub": "#b6cbdc",
+        "sa-ph-pill": "#ece9f1",
+        "soda-salt-crystals": "#f5f9fc",
+        "sa-cube-back": "#e7edf3",
+        "sa-hopper-1": "#c0cedd",
+        "sa-hopper-2": "#c0cedd",
+        "sa-ion-na": "#faf0d3",
+        "sa-ion-oh": "#ece9f1"
       }
     },
     {
       "id": "chalk-cobalt-saline-alkali",
       "name": "Chalk and cobalt",
-      "rationale": "Warm gold and blue separate the ion symbols from the light salt crystal.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "sa-zone-neutral": "#e8f3eb",
-        "sa-zone-mild": "#c0cedd",
-        "sa-zone-high": "#89a1bd",
-        "sa-hub": "#ffffff",
+        "alkali-gauge": "#c0cedd",
+        "sa-zone-neutral": "#b9cc96",
+        "sa-zone-mild": "#c2dbd8",
+        "sa-tick-1": "#89a1bd",
+        "sa-tick-2": "#89a1bd",
+        "sa-tick-3": "#89a1bd",
+        "sa-tick-4": "#89a1bd",
+        "sa-needle": "#4b698b",
         "sa-ph-pill": "#e7edf3",
-        "sa-cube-back": "#cbcfd2",
-        "sa-cube-front": "#f5f9fc",
-        "sa-hopper-1": "#d4e1ed",
-        "sa-hopper-2": "#ffffff",
-        "sa-na-sphere": "#eace89",
-        "sa-oh-sphere": "#9f93b4"
+        "soda-salt-crystals": "#f5f9fc",
+        "sa-cube-back": "#e8f2f1",
+        "sa-hopper-1": "#c2dbd8",
+        "sa-hopper-2": "#c2dbd8",
+        "sa-ion-na": "#ece9f1",
+        "sa-ion-oh": "#e7edf3"
       }
     }
   ],
@@ -69,5 +78,23 @@
       "cue-salt-nacl",
       "cue-alkali-ph"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "4. SODIC SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e05.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Sodium, structure, alkalinity and carbonate chemistry"
+    },
+    {
+      "title": "3. SALINE SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e04.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil salts and surface efflorescence"
+    }
+  ]
 }

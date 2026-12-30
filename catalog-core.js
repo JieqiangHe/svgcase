@@ -950,7 +950,9 @@ const ZH_TERMS = {
   '嫁接植株': ['graft-plant-scion-stock'], '嫁接苗': ['graft-plant-scion-stock', 'graft-hypocotyl-seedling'],
   '移动mrna': ['mrna-mobile'], '可移动mrna': ['mrna-mobile'], '移动转录本': ['mrna-mobile'],
   '嫁接': ['graft'], '接穗': ['scion'], '砧木': ['rootstock', 'stock'], '愈伤组织': ['tissue-culture-callus', 'callus'],
-  '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['whip-tongue'],
+  '愈伤': ['callus'], '劈接': ['graft-cleft', 'cleft'], '舌接': ['graft-whip-tongue', 'whip and tongue'],
+  '嫁接不亲和': ['graft-union-incompatible'], '嫁接口维管重连': ['graft-union-reconnected'],
+  '嫁接口包扎': ['graft-union-wrapped'], '嫁接口愈伤组织': ['graft-union-callus'],
   '芽接': ['budding'], '贴接': ['splice'],
 
   '复合体符号': ['complex-symbol'], '蛋白复合体': ['protein complex'], '蛋白质复合体': ['protein complex'],
@@ -976,6 +978,8 @@ const ZH_TERMS = {
   '耐盐碱': ['saline-alkali', 'saline'], '耐盐': ['salt', 'saline'], '盐碱': ['saline-alkali'], '盐胁迫': ['salt', 'saline'], '碱胁迫': ['alkali', 'alkaline'],
   '盐害': ['salt', 'saline'], '碱害': ['alkali', 'alkaline'], '干旱': ['drought'],
   '冷害': ['chilling'], '低温': ['chilling'], '冻害': ['freezing'], '胁迫': ['stress'],
+  '低温冷害': ['cue-chilling'], '冰冻胁迫': ['cue-freezing'], '病原真菌侵入': ['cue-biotic-pathogen'],
+  '叶片萎蔫对照': ['leaf-stress-comparison'], '碱性土壤': ['soil-alkaline'], '盐渍土壤': ['soil-saline'],
   '失绿': ['chlorosis'], '黄化': ['seedling-etiolated-dark', 'chlorosis'], '坏死': ['necrosis'], '萎蔫': ['wilted', 'drought'],
   '土壤': ['soil'], '土': ['soil'], '团聚体': ['ped'], '盐结皮': ['halite', 'crust'], '裂隙': ['cracked', 'fissure'],
 
@@ -1285,6 +1289,9 @@ const ZH_TERMS = {
   '维管形成层': ['woody-stem-cambium', 'vascular cambium'], '次生木质部': ['woody-stem-cambium', 'secondary xylem'], '根冠柱细胞': ['columella-statocyte-root', 'columella statocyte'], '重力感应': ['columella-statocyte-root', 'gravitropism', 'statolith'],
   '绒毡层': ['pollen-tetrad-tapetum', 'tapetum'], '四分体': ['pollen-tetrad-tapetum', 'microspore tetrad'], '叶片衰老': ['leaf-senescence-stages', 'leaf senescence'], '细胞壁质膜': ['cell-wall-pm-track', 'cell wall plasma membrane'],
   '筛板': ['sieve-plate-pore', 'sieve plate'], '通气组织': ['aerenchyma-root-cortex', 'aerenchyma'],
+  '导管与管胞': ['xylem-vessel-tracheid'], '导管和管胞': ['xylem-vessel-tracheid'],
+  '根冠平衡细胞': ['columella-statocyte-root'], '木本茎次生生长': ['woody-stem-cambium'],
+  '直根系': ['root-system-taproot'], '须根系': ['root-system-fibrous'],
   '口针': ['root-knot-nematode', 'stylet'],
   '根结线虫': ['root-knot-nematode', 'root-knot nematode', 'meloidogyne'], '根际微生物组': ['rhizosphere-biofilm-exudate', 'rhizosphere microbiome'], '根系分泌物': ['rhizosphere-biofilm-exudate', 'root exudates'], '生物膜': ['rhizosphere-biofilm-exudate', 'biofilm'], '菟丝子': ['cuscuta-haustorium-stem', 'cuscuta', 'dodder'],
 

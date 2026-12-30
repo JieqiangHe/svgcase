@@ -14,7 +14,7 @@
     "abiotic stress"
   ],
   "description": {
-    "biology": "Pure 2D **seamlessly tileable (`216 px` horizontal period, `x = 20..236`)** pedological cutaway of a **neutral saline soil profile**: an open-sided **soil matrix** (`soil-matrix`, `soil-aggregates`) capped by a continuous white crystalline **halite efflorescence druse** (`salt-efflorescence-crust`) that fuses across adjacent tiles without vertical seams, paired with **tilted cubic halite grains** (`pore-salt-crystals`) and **`Na+` / `Cl-` ions** (`pore-ions`).",
+    "biology": "The surface shows salt efflorescence. Pore crystals and sodium and chloride symbols represent an example of soluble salt accumulation.",
     "parts": {
       "soil-matrix": "Open-sided 216 px modular saline soil band (x = 20..236).",
       "soil-aggregates": "Staggered soil peds plus three wrap-around boundary ped pairs at x = 20 / 236.",
@@ -23,33 +23,55 @@
       "pore-ions": "Dissolved rhizosphere Na+ and Cl- ions.",
       "subsoil-base": "Lower geological cutline at y = 216."
     },
-    "scope": "Repeatable modular neutral-salinity soil tile (`Δx = 216 px`) contrasting with `soil-alkaline` and `soil-saline-alkali`. Pairs with `cue-salt-nacl` and `plant-salt-necrosis`."
+    "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
   "palettes": [
     {
       "id": "white-crust-saline-soil",
       "name": "Crystalline Halite-Druse Saline Soil Palette",
-      "rationale": "Sparkling mineral-white crystalline salt druse (#fafcfd) over muted grey-brown saline earth (#a89176 / #877158), with amber Na+ (#f2be6b) and sea-teal Cl- (#88c4b8) pore ions.",
+      "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "soil-matrix": "#a89176",
-        "soil-aggregates": "#877158",
-        "crust-body": "#fafcfd",
-        "pore-salt-crystals": "#eef4f7",
-        "pore-na": "#f2be6b",
-        "pore-cl": "#88c4b8"
+        "soil-matrix": "#efe6d6",
+        "soil-aggregates": "#d4c2a3",
+        "saline-wrap-1-l-rim": "#a0825d",
+        "saline-wrap-1-r-rim": "#a0825d",
+        "saline-wrap-2-l-rim": "#a0825d",
+        "saline-wrap-2-r-rim": "#a0825d",
+        "saline-wrap-3-l-rim": "#a0825d",
+        "saline-wrap-3-r-rim": "#a0825d",
+        "saline-basal-ped": "#d4c2a3",
+        "salt-efflorescence-crust": "#f5f9fc",
+        "crust-top-line": "#7896af",
+        "crust-bed-line": "#7896af",
+        "crust-facets": "#b6cbdc",
+        "pore-salt-crystals": "#e5eef5",
+        "pore-ions": "#faf0d3",
+        "pore-cl": "#e3f6f4",
+        "subsoil-base": "#a0825d"
       }
     },
     {
       "id": "coastal-saline-soil",
       "name": "Coastal Grey-Silt Saline Soil Palette",
-      "rationale": "Cool coastal estuarine silt (#9ca19e / #7b827f) capped by bright sea-salt efflorescence (#ffffff).",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "soil-matrix": "#9ca19e",
-        "soil-aggregates": "#7b827f",
-        "crust-body": "#ffffff",
-        "pore-salt-crystals": "#e8f0f5",
-        "pore-na": "#f2be6b",
-        "pore-cl": "#88c4b8"
+        "soil-matrix": "#f5ece5",
+        "soil-aggregates": "#e3caba",
+        "saline-wrap-1-l-rim": "#c89c7e",
+        "saline-wrap-1-r-rim": "#c89c7e",
+        "saline-wrap-2-l-rim": "#c89c7e",
+        "saline-wrap-2-r-rim": "#c89c7e",
+        "saline-wrap-3-l-rim": "#c89c7e",
+        "saline-wrap-3-r-rim": "#c89c7e",
+        "saline-basal-ped": "#e3caba",
+        "salt-efflorescence-crust": "#f5f9fc",
+        "crust-top-line": "#7896af",
+        "crust-bed-line": "#7896af",
+        "crust-facets": "#b6cbdc",
+        "pore-salt-crystals": "#e5eef5",
+        "pore-ions": "#efe6d6",
+        "pore-cl": "#e7edf3",
+        "subsoil-base": "#c89c7e"
       }
     }
   ],
@@ -69,5 +91,23 @@
       20,
       236
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "3. SALINE SOILS AND THEIR MANAGEMENT",
+      "url": "https://www.fao.org/4/x5871e/x5871e04.htm",
+      "rightsHolder": "FAO",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil salts and surface efflorescence"
+    },
+    {
+      "title": "Soil properties | UMN Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/soil-properties",
+      "rightsHolder": "University of Minnesota Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil aggregates, pores and water"
+    }
+  ]
 }

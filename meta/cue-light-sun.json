@@ -20,72 +20,51 @@
     "environmental cue"
   ],
   "description": {
-    "biology": "Environmental **light / solar radiation cue** harmonized with `cue-drought` and `cue-heat-stress`. Eight alternating sculpted rays surround a double-ringed solar disc, with separate palettes for **Sunlight (PAR)**, **Red / Far-Red Light**, and **Blue Light**.",
+    "biology": "A source of incident light for photoperiod, illumination and photosynthesis diagrams. A radial set of eight rays surrounds a circular source.",
     "parts": {
-      "sun-rays": "Eight alternating sculpted solar radiation rays.",
-      "sun-halo": "Outer luminous solar corona ring.",
-      "sun-core": "Inner bright solar disc.",
-      "ray-1": "Solar ray 1.",
-      "ray-2": "Solar ray 2.",
-      "ray-3": "Solar ray 3.",
-      "ray-4": "Solar ray 4.",
-      "ray-5": "Solar ray 5.",
-      "ray-6": "Solar ray 6.",
-      "ray-7": "Solar ray 7.",
-      "ray-8": "Solar ray 8."
+      "sun-rays": "Eight emission marks.",
+      "sun-halo": "Pale annulus around the source.",
+      "sun-core": "Light source.",
+      "ray-1": "Upper ray.",
+      "ray-2": "Upper right ray.",
+      "ray-3": "Right ray.",
+      "ray-4": "Lower right ray.",
+      "ray-5": "Lower ray.",
+      "ray-6": "Lower left ray.",
+      "ray-7": "Left ray.",
+      "ray-8": "Upper left ray."
     },
-    "scope": "Environmental light signal badge pairing with `phytochrome-photoreceptor`, `cryptochrome-photoreceptor`, and `photosystem-ii`."
+    "scope": "The white, red and blue light presets are symbolic. Color does not specify wavelength, photon flux or exposure duration."
   },
   "palettes": [
     {
       "id": "sunlight-par",
       "name": "Sunlight (PAR)",
-      "rationale": "Warm ochre and yellow solar badge for broad-spectrum PAR illumination.",
+      "rationale": "Warm amber represents broad-spectrum illumination.",
       "fills": {
-        "sun-halo": "#e7dab6",
-        "sun-core": "#f7f2e3",
-        "ray-1": "#c89c7e",
-        "ray-2": "#cdb779",
-        "ray-3": "#c89c7e",
-        "ray-4": "#cdb779",
-        "ray-5": "#c89c7e",
-        "ray-6": "#cdb779",
-        "ray-7": "#c89c7e",
-        "ray-8": "#cdb779"
+        "sun-rays": "#eace89",
+        "sun-halo": "#faf0d3",
+        "sun-core": "#eace89"
       }
     },
     {
       "id": "red-light",
       "name": "Red / Far-Red Light",
-      "rationale": "Red solar cue for PhyA/PhyB red/far-red signaling diagrams.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "sun-halo": "#e2bfbb",
-        "sun-core": "#f5e7e6",
-        "ray-1": "#c8867e",
-        "ray-2": "#e3caba",
-        "ray-3": "#c8867e",
-        "ray-4": "#e3caba",
-        "ray-5": "#c8867e",
-        "ray-6": "#e3caba",
-        "ray-7": "#c8867e",
-        "ray-8": "#e3caba"
+        "sun-rays": "#e2bfbb",
+        "sun-halo": "#f5e7e6",
+        "sun-core": "#e2bfbb"
       }
     },
     {
       "id": "blue-light",
       "name": "Blue Light",
-      "rationale": "Lapis-blue radiation cue for CRY/PHOT blue-light signaling diagrams.",
+      "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "sun-halo": "#c0cedd",
-        "sun-core": "#e7edf3",
-        "ray-1": "#89a1bd",
-        "ray-2": "#c2dbd8",
-        "ray-3": "#89a1bd",
-        "ray-4": "#c2dbd8",
-        "ray-5": "#89a1bd",
-        "ray-6": "#c2dbd8",
-        "ray-7": "#89a1bd",
-        "ray-8": "#c2dbd8"
+        "sun-rays": "#c0cedd",
+        "sun-halo": "#e7edf3",
+        "sun-core": "#c0cedd"
       }
     }
   ],
@@ -96,5 +75,23 @@
       "phytochrome-photoreceptor",
       "cryptochrome-photoreceptor"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "How plants tell the time",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1479754/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Light cycles and plant rhythms"
+    },
+    {
+      "title": "Q&A: How do plants sense and respond to UV-B radiation?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4484705/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "UV-B perception and responses"
+    }
+  ]
 }
