@@ -455,11 +455,13 @@ def literal(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
 
-def pack_json(value):
+def pack_json(value, *, mem_level=zlib.DEF_MEM_LEVEL):
     # The Base85 alphabet needs no escaping in JSON strings. Share one
     # encoding across the search, geometry and lazy artwork modules.
     raw = literal(value).encode()
-    return base64.b85encode(zlib.compress(raw, 9)).decode("ascii"), len(raw)
+    encoder = zlib.compressobj(level=9, memLevel=mem_level)
+    compressed = encoder.compress(raw) + encoder.flush()
+    return base64.b85encode(compressed).decode("ascii"), len(raw)
 
 
 def packed_expression(value):
@@ -781,7 +783,9 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
             return
         for key in items:
             block_of[key] = len(blocks)
-        data, size = pack_json(block)
+        # Smaller DEFLATE blocks adapt more closely to the different byte
+        # distributions in metadata, templates and coordinate columns.
+        data, size = pack_json(block, mem_level=6)
         blocks.append(data)
         block_sizes.append(size)
 
