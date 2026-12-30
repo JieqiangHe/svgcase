@@ -808,16 +808,21 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id, catalog):
         if series:
             pack(keys)
             continue
-        # Let adjacent standalone drawings share the same compression window
-        # as a series. pack() checks the decoded size after adding metadata.
-        current, size = [], 0
+        # Count a shared contour once, as asset_block does. Otherwise a
+        # second view can force its own copy of the same paths into a new
+        # block. pack() still checks the actual decoded size.
+        current, size, paths = [], 0, set()
         for key in keys:
             length = len(gray_by_id[key].encode()) + len(literal(metas_by_id[key]).encode())
-            if current and size + length > block_limit:
+            contours = set(PATH_DATA.findall(gray_by_id[key]))
+            shared = sum(map(len, paths & contours))
+            if current and size + length - shared > block_limit:
                 pack(current)
-                current, size = [], 0
+                current, size, shared = [], 0, 0
+                paths.clear()
             current.append(key)
-            size += length
+            paths.update(contours)
+            size += length - shared
         if current:
             pack(current)
     return (HEADER + "// Artwork and metadata: CC BY 4.0, see LICENSE.md.\n"
@@ -886,7 +891,7 @@ def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
     catalog = PACKED_HEADER + "export const [mcpIndex, parts, names, words] = "
     # Shorter DEFLATE blocks adapt to the switch from metadata to search
     # vocabulary. Keep the default for the more uniform postings and boxes.
-    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes]], mem_level=6) + ";\n"
+    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes]], mem_level=5) + ";\n"
     index = PACKED_HEADER + "import { mcpIndex, words, parts, names } from './edge-catalog.mjs';\n"
     index += "import { unpackSearch } from './postings.mjs';\nexport { mcpIndex };\n"
     index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {packed_expression(packed)}, {literal(alphabet)});\n"

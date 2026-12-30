@@ -2,13 +2,15 @@
   <title>Graft union and phloem anatomy at three schematic scales</title>
   <g id="whole-plant">
     <text x="30" y="30" font-size="18" font-weight="700">A   Grafted plant</text>
-    <g data-svgcase-ref="soil-hydrated" data-box="46 187 258 258" data-edition="color" data-fit="canvas" data-hide="fine-earth" data-overrides='{"soil-matrix":"#faf6ec","humus-horizon":"#d4c2a3","humus-seam":"#c8b493","surface-horizon":"#a0825d","subsoil-base":"#ddceb3","capillary-water":"#d9e6ea","moist-horizon":"#f5efdf","soil-aggregates":"#faf6ec","soil-wrap-1-l-rim":"#e6d9bf","soil-wrap-1-r-rim":"#e6d9bf","soil-wrap-2-l-rim":"#faf6ec","soil-wrap-2-r-rim":"#faf6ec","soil-wrap-3-l-rim":"#eee4cf","soil-wrap-3-r-rim":"#eee4cf","soil-ped-8":"#e6d9bf","soil-ped-10":"#eee4cf","silt-left":"#eee4cf","silt-right":"#eee4cf","soil-ped-5":"#e6d9bf","soil-wrap-1-l":"#e6d9bf","soil-wrap-1-r":"#e6d9bf","soil-wrap-3-l":"#eee4cf","soil-wrap-3-r":"#eee4cf","soil-ped-1":"#e6d9bf"}'/>
-    <g data-svgcase-ref="graft-union-wrapped" data-box="-17 20 384 384" data-edition="color" data-fit="canvas" data-hide="graft-tape-wrap" data-overrides='{"basal-roots":"#a0825d","root-axis":"#6e5638","lateral-1":"#6e5638","lateral-2":"#6e5638","lateral-3":"#6e5638","lateral-4":"#6e5638","lateral-5":"#6e5638","lateral-6":"#6e5638"}'/>
-    <g id="graft-locator" fill="none" stroke="#51655e" stroke-width="1.6">
-      <circle cx="175" cy="215" r="26"/>
-      <path d="M201 215H305L387 189"/>
+    <g id="soil-profile" display="none">
+      <g data-svgcase-ref="soil-hydrated" data-box="46 187 258 258" data-edition="color" data-fit="canvas" data-hide="fine-earth" data-overrides='{"soil-matrix":"#faf6ec","humus-horizon":"#d4c2a3","humus-seam":"#c8b493","surface-horizon":"#a0825d","subsoil-base":"#ddceb3","capillary-water":"#d9e6ea","moist-horizon":"#f5efdf","soil-aggregates":"#faf6ec","soil-wrap-1-l-rim":"#e6d9bf","soil-wrap-1-r-rim":"#e6d9bf","soil-wrap-2-l-rim":"#faf6ec","soil-wrap-2-r-rim":"#faf6ec","soil-wrap-3-l-rim":"#eee4cf","soil-wrap-3-r-rim":"#eee4cf","soil-ped-8":"#e6d9bf","soil-ped-10":"#eee4cf","silt-left":"#eee4cf","silt-right":"#eee4cf","soil-ped-5":"#e6d9bf","soil-wrap-1-l":"#e6d9bf","soil-wrap-1-r":"#e6d9bf","soil-wrap-3-l":"#eee4cf","soil-wrap-3-r":"#eee4cf","soil-ped-1":"#e6d9bf"}'/>
     </g>
-    <text x="140" y="220" text-anchor="end" font-size="15">Graft</text>
+    <g data-svgcase-ref="graft-union-wrapped" data-box="-17 20 384 384" data-edition="color" data-fit="canvas" data-hide="graft-tape-wrap"/>
+    <g id="graft-locator" fill="none" stroke="#51655e" stroke-width="1.25" stroke-linejoin="round">
+      <circle cx="174.25" cy="213" r="17"/>
+      <path d="M191.25 213H299L387 189"/>
+    </g>
+    <text x="147" y="218" text-anchor="end" font-size="15">Graft union</text>
   </g>
   <g id="tissue-view">
     <text x="342" y="30" font-size="18" font-weight="700">B   Vascular reconnection</text>

@@ -104,10 +104,10 @@ test('graft shoots can shed individual leaves without removing the stem or a nei
   for (const id of ['graft-cleft', 'graft-splice', 'graft-union-wrapped']) {
     const { svg } = await call('render_icon_svg', {
       id, edition: 'color', css_mode: 'inline',
-      hide_parts: ['scion-leaf-mid', 'scion-leaf-flush'],
+      hide_parts: ['scion-leaf-mid', 'scion-leaf-flush', 'scion-leaf-front'],
       overrides: { 'scion-leaf-lower-blade': '#304e45' }
     });
-    assert.doesNotMatch(svg, /id="scion-leaf-(?:mid|flush)(?:-|")/);
+    assert.doesNotMatch(svg, /id="scion-leaf-(?:mid|flush|front)(?:-|")/);
     for (const part of ['shoot-neck', 'scion-leaf-upper-petiole', 'apical-bud', 'root-axis']) {
       assert.ok(svg.includes(`id="${part}"`), `${id}: ${part}`);
     }
@@ -239,6 +239,8 @@ test('a graft figure can be edited at plant, tissue and cell scales independentl
   const ids = Array.from(result.svg.matchAll(/\sid="([^"]+)"/g), m => m[1]);
   assert.equal(ids.length, new Set(ids).size);
   const present = (n, part) => ids.includes(result.resolved[n].slotId + '__' + part);
+  assert.match(result.svg, /<g id="soil-profile" display="none">\s*<g [^>]*data-svgcase="soil-hydrated"/);
+  assert.ok(present(1, 'scion-leaf-front-blade') && present(1, 'scion-leaf-front-petiole'));
   assert.ok(present(0, 'capillary-water') && !present(0, 'fine-earth'));
   assert.ok(present(1, 'roots') && present(1, 'wrapped-wedge') && !present(1, 'graft-tape-wrap'));
   assert.ok(present(2, 'phloem-bridge-right') && present(2, 'xylem-bridge-right'));
