@@ -100,6 +100,21 @@ test('a graft joint can be extracted and each partner recolored without its grow
   }
 });
 
+test('graft shoots can shed individual leaves without removing the stem or a neighboring leaf', async () => {
+  for (const id of ['graft-cleft', 'graft-splice', 'graft-union-wrapped']) {
+    const { svg } = await call('render_icon_svg', {
+      id, edition: 'color', css_mode: 'inline',
+      hide_parts: ['scion-leaf-mid', 'scion-leaf-flush'],
+      overrides: { 'scion-leaf-lower-blade': '#304e45' }
+    });
+    assert.doesNotMatch(svg, /id="scion-leaf-(?:mid|flush)(?:-|")/);
+    for (const part of ['shoot-neck', 'scion-leaf-upper-petiole', 'apical-bud', 'root-axis']) {
+      assert.ok(svg.includes(`id="${part}"`), `${id}: ${part}`);
+    }
+    assert.match(svg, /id="scion-leaf-lower-blade"[^>]*fill="#304e45"/);
+  }
+});
+
 test('stress cues retain an editable exposure independently of response or ion labels', async () => {
   const uv = await call('render_icon_svg', { id: 'cue-uv-radiation', hide_parts: ['lesion-spark'] });
   assert.match(uv.svg, />UV-B</);

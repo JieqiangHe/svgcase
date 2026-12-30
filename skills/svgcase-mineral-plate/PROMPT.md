@@ -79,6 +79,8 @@ Check the silhouette in one color, then inspect both versions side by side at th
 
 Start with the edit the scientist will make. Name the structure that must stay visible, the context they can remove, and the observation they may add later. Check the section plane and specimen stage against micrographs. Record which boundaries, insertion points and tissue layers those references support. Preserve the distinction between an open conduit, contact between cells and an inferred transport route.
 
+For a whole grafted plant, compare the silhouette with a young plant at the same stage. Keep the stem taper, leaf arrangement and root collar credible at whole-plant scale. Use a separate enlargement for the cut surfaces and tissue detail. Inspect the plant in the assembled panel, with the soil and locator visible, and check that every root stays within the soil profile.
+
 Trace each interface from one tissue into the next. Match the tangents of continuous surfaces, draw one shared edge at an actual boundary and leave a gap only where a cavity exists. A funiculus ends at the hilum. An oblique graft has complementary faces. A lower petiole widens into the axis. In a section, keep openings continuous through the wall. Avoid a line down the middle of a lumen unless it represents a specific removable signal.
 
 Use the library's eudicot root, leaf and anther sections to judge the clarity of tissue boundaries. Name the biological structure or observation behind every line. Fit partitions to the contour of their host cell. Follow the curvature of an organelle with its internal membrane. Keep adjacent cell layers legible when either one is recolored. Inspect both ends of each joint at high magnification and at the intended print size.

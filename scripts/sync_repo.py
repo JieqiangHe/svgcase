@@ -464,8 +464,8 @@ def pack_json(value, *, mem_level=zlib.DEF_MEM_LEVEL):
     return base64.b85encode(compressed).decode("ascii"), len(raw)
 
 
-def packed_expression(value):
-    data, size = pack_json(value)
+def packed_expression(value, *, mem_level=zlib.DEF_MEM_LEVEL):
+    data, size = pack_json(value, mem_level=mem_level)
     return f"unpackJSON85({literal(data)}, {size})"
 
 
@@ -884,7 +884,9 @@ def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
     prefixes = " ".join(blocks)
     suffixes = "\n".join(" ".join(row) for row in blocks.values())
     catalog = PACKED_HEADER + "export const [mcpIndex, parts, names, words] = "
-    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes]]) + ";\n"
+    # Shorter DEFLATE blocks adapt to the switch from metadata to search
+    # vocabulary. Keep the default for the more uniform postings and boxes.
+    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes]], mem_level=6) + ";\n"
     index = PACKED_HEADER + "import { mcpIndex, words, parts, names } from './edge-catalog.mjs';\n"
     index += "import { unpackSearch } from './postings.mjs';\nexport { mcpIndex };\n"
     index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {packed_expression(packed)}, {literal(alphabet)});\n"
