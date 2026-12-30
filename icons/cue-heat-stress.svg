@@ -9,9 +9,9 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cue-heat-stress">
-    <path id="thermometer-glass" class="fill ink detail" d="M45 169L45 40C45 15 81 15 81 40L81 169C115 193 96 234 63 234C30 234 11 193 45 169Z" />
+    <path id="thermometer-glass" class="fill ink detail" d="M45 159L45 40C45 15 81 15 81 40L81 159C81 170 99 172 99 198C99 246 27 246 27 198C27 172 45 170 45 159Z" />
     <path id="capillary-bore" class="fill" d="M63 33L63 33Q70 33 70 40L70 189Q70 196 63 196L63 196Q56 196 56 189L56 40Q56 33 63 33Z" />
-    <path id="liquid-column" class="fill-deep" d="M57 36Q63 38 69 36L69 174C95 181 92 222 63 222C34 222 31 181 57 174Z" />
+    <path id="liquid-column" class="fill-deep" d="M57 36Q63 37.8 69 36L69 166C69 179 86 174 86 198C86 229 40 229 40 198C40 174 57 179 57 166Z" />
     <g id="scale-ticks">
       <path id="tick-42c" class="ink" fill="none" d="M80 36L101 36" />
       <path id="tick-1" class="ink detail" fill="none" d="M80 66L92 66" />
@@ -19,15 +19,17 @@
       <path id="tick-3" class="ink detail" fill="none" d="M80 126L92 126" />
       <path id="tick-4" class="ink detail" fill="none" d="M80 156L92 156" />
     </g>
-    <path id="temp-badge" class="fill ink detail" d="M136 40L213 40Q227 40 227 54L227 73Q227 87 213 87L136 87Q122 87 122 73L122 54Q122 40 136 40Z" />
-    <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">42°C</text>
+    <g id="temperature-mark">
+      <path id="temp-badge" class="fill ink detail" d="M132 40L217 40Q227 40 227 50L227 77Q227 87 217 87L132 87Q122 87 122 77L122 50Q122 40 132 40Z" />
+      <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">42°C</text>
+    </g>
     <g id="heat-waves">
       <path id="heat-wave-1" class="fill-deep" d="M139 208C158 168.4 117.2 162.1 136.2 119.8C125.7 155.8 166.6 172.9 139 208Z" />
-      <path id="heat-tip-1" class="fill-deep" d="M127.6 128.8L139 116.2L141.8 132.4L135.2 127.9Z" />
+      <path id="heat-tip-1" class="fill-deep" d="M128.6 128.8L138.1 116.2L140.9 130.6L135.2 127Z" />
       <path id="heat-wave-2" class="fill-deep" d="M178 208C197 160.5 156.2 152.9 175.2 102.2C164.7 145.4 205.6 165.9 178 208Z" />
-      <path id="heat-tip-2" class="fill-deep" d="M166.6 113L178 97.8L180.8 117.3L174.2 111.9Z" />
+      <path id="heat-tip-2" class="fill-deep" d="M167.6 113L177.1 97.8L179.9 115.1L174.2 110.8Z" />
       <path id="heat-wave-3" class="fill-deep" d="M217 208C236 168.4 195.2 162.1 214.2 119.8C203.7 155.8 244.6 172.9 217 208Z" />
-      <path id="heat-tip-3" class="fill-deep" d="M205.6 128.8L217 116.2L219.8 132.4L213.2 127.9Z" />
+      <path id="heat-tip-3" class="fill-deep" d="M206.6 128.8L216.1 116.2L218.9 130.6L213.2 127Z" />
     </g>
   </g>
 </svg>

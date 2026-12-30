@@ -20,7 +20,10 @@
       "whorl-sepals": "Two median and two lateral sepals.",
       "whorl-petals": "Four petals alternating with the sepals.",
       "whorl-stamens": "Four long and two short stamens.",
-      "whorl-carpels": "Two fused carpels with a partitioned ovary."
+      "whorl-carpels": "Two fused carpels with a partitioned ovary.",
+      "gynoecium-wall": "Fused carpels around the two locules.",
+      "locule-left": "Cavity left of the septum.",
+      "locule-right": "Cavity right of the septum."
     },
     "scope": "Positional diagram of a wild-type flower. Radial distance indicates whorl position. It does not measure filament length."
   },
@@ -32,20 +35,36 @@
       "fills": {
         "inflorescence-axis": "#75a380",
         "whorl-sepals": "#aecb9d",
+        "sepal-trace-median-adaxial": "#8bbb9a",
+        "sepal-trace-lateral-right": "#8bbb9a",
+        "sepal-trace-median-abaxial": "#8bbb9a",
+        "sepal-trace-lateral-left": "#8bbb9a",
         "whorl-petals": "#f9e1c9",
         "whorl-stamens": "#eace89",
-        "theca-1-1": "#d4c2a3",
-        "theca-1-2": "#d4c2a3",
-        "theca-2-1": "#d4c2a3",
-        "theca-2-2": "#d4c2a3",
-        "theca-3-1": "#d4c2a3",
-        "theca-3-2": "#d4c2a3",
-        "theca-4-1": "#d4c2a3",
-        "theca-4-2": "#d4c2a3",
-        "theca-5-1": "#d4c2a3",
-        "theca-5-2": "#d4c2a3",
-        "theca-6-1": "#d4c2a3",
-        "theca-6-2": "#d4c2a3",
+        "theca-1-1": "#faf0d3",
+        "pollen-sac-1-1": "#faf0d3",
+        "theca-1-2": "#faf0d3",
+        "pollen-sac-1-2": "#faf0d3",
+        "theca-2-1": "#faf0d3",
+        "pollen-sac-2-1": "#faf0d3",
+        "theca-2-2": "#faf0d3",
+        "pollen-sac-2-2": "#faf0d3",
+        "theca-3-1": "#faf0d3",
+        "pollen-sac-3-1": "#faf0d3",
+        "theca-3-2": "#faf0d3",
+        "pollen-sac-3-2": "#faf0d3",
+        "theca-4-1": "#faf0d3",
+        "pollen-sac-4-1": "#faf0d3",
+        "theca-4-2": "#faf0d3",
+        "pollen-sac-4-2": "#faf0d3",
+        "theca-5-1": "#faf0d3",
+        "pollen-sac-5-1": "#faf0d3",
+        "theca-5-2": "#faf0d3",
+        "pollen-sac-5-2": "#faf0d3",
+        "theca-6-1": "#faf0d3",
+        "pollen-sac-6-1": "#faf0d3",
+        "theca-6-2": "#faf0d3",
+        "pollen-sac-6-2": "#faf0d3",
         "whorl-carpels": "#c1dcc9",
         "locule-left": "#faf0d3",
         "locule-right": "#faf0d3",
@@ -81,5 +100,21 @@
       "handling": "redrawn-from-reference",
       "figure": "Arabidopsis floral whorls"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "floral-diagram-arabidopsis",
+    "detail": "detailed",
+    "view": "top-down",
+    "role": "object",
+    "hide": [
+      "whorl-stamens",
+      "whorl-petals",
+      "whorl-sepals"
+    ],
+    "recolor": [
+      "gynoecium-wall",
+      "locule-left",
+      "locule-right"
+    ]
+  }
 }

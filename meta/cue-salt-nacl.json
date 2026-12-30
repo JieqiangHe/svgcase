@@ -18,7 +18,9 @@
     "parts": {
       "halite-crystals": "Cubic salt crystals and stepped hopper faces.",
       "ion-sodium": "Sodium ion.",
-      "ion-chloride": "Chloride ion."
+      "ion-chloride": "Chloride ion.",
+      "halite-cube-front": "Front face of a halite crystal.",
+      "halite-cube-back": "Rear crystal face."
     },
     "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
@@ -83,5 +85,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Abiotic stress categories"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-salt-nacl",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "ion-sodium",
+      "ion-chloride"
+    ],
+    "recolor": [
+      "halite-cube-front",
+      "halite-cube-back"
+    ]
+  }
 }

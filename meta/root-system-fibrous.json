@@ -20,7 +20,9 @@
       "stem-base": "Overlapping leaf sheath and the basal crown that bears the nodal roots.",
       "adventitious-roots": "Foreground crown roots arising from stem nodes.",
       "adventitious-roots-rear": "Rear crown roots, separated by tone.",
-      "lateral-roots": "Finer first-order lateral roots attached to crown roots."
+      "lateral-roots": "Finer first-order lateral roots attached to crown roots.",
+      "culm-base": "Nodal region of the shoot.",
+      "culm-leaf-sheath": "Sheathing leaf base."
     },
     "scope": "Frontal view with a short shoot base and a subset of lateral roots. Angles and lengths vary with age and substrate."
   },
@@ -61,5 +63,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Figure 1, branching of nodal and lateral roots"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "root-system-fibrous",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "component",
+    "hide": [
+      "adventitious-roots-rear",
+      "lateral-roots"
+    ],
+    "recolor": [
+      "culm-base",
+      "culm-leaf-sheath"
+    ]
+  }
 }

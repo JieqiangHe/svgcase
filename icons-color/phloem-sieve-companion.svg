@@ -8,78 +8,102 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d4c2a3 }
+    .c1 { fill:#e7dab6 }
     .c2 { fill:#e7edf3 }
     .c3 { fill:#aecb9d }
-    .c4 { fill:#eace89 }
-    .c5 { fill:#c1dcc9 }
-    .c6 { fill:#8bbb9a }
-    .c7 { fill:#89a1bd }
-    .c8 { fill:#ccc5d8 }
-    .c9 { fill:#9f93b4 }
-    .c10 { fill:#e39978 }
+    .c4 { fill:#eaf1d7 }
+    .c5 { fill:#a0825d }
+    .c6 { fill:#eace89 }
+    .c7 { fill:#8db9b3 }
+    .c8 { fill:#c1dcc9 }
+    .c9 { fill:#8bbb9a }
+    .c10 { fill:#89a1bd }
+    .c11 { fill:#ccc5d8 }
+    .c12 { fill:#9f93b4 }
+    .c13 { fill:#f6d6b4 }
     .s1 { stroke:#a0825d }
-    .s2 { stroke:#8db9b3 }
-    .s3 { stroke:#ce6458 }
-    .c1.ink { stroke:#72582b }
+    .s2 { stroke:#ce6458 }
+    .c1.ink { stroke:#8b6f22 }
     .c2.ink { stroke:#365c82 }
     .c3.ink { stroke:#44692e }
-    .c5.ink { stroke:#38764a }
-    .c8.ink { stroke:#51406e }
-    .c10.ink { stroke:#813311 }
+    .c8.ink { stroke:#38764a }
+    .c11.ink { stroke:#51406e }
+    .c13.ink { stroke:#ab5c08 }
   </style>
   <g id="phloem-sieve-companion">
-    <path id="vascular-wall" class="c1 ink detail" d="M47 22L209 22Q223 22 223 36L223 220Q223 234 209 234L47 234Q33 234 33 220L33 36Q33 22 47 22Z" />
-    <path id="sieve-element" class="c2 ink detail" d="M47 22L143 22Q150 22 150 29L150 227Q150 234 143 234L47 234Q40 234 40 227L40 29Q40 22 47 22Z" />
-    <path id="companion-cell" class="c3 ink detail" d="M173 29L203 29Q215 29 215 41L215 215Q215 227 203 227L173 227Q161 227 161 215L161 41Q161 29 173 29Z" />
+    <path id="vascular-wall" class="c1 ink detail" d="M29 22L146 22Q156 21 175 26C202 26 215 34 219 60C225 102 216 128 224 165Q232 220 200 226Q170 233 140 234L31 234Q26 188 31 157C36 120 26 62 29 22Z" />
+    <path id="sieve-element" class="c2 ink detail" d="M36 22L147 22C145 55 154 95 148 134Q144 160 149 195L148 234L38 234Q33 191 38 155C43 115 33 64 36 22Z" />
+    <path id="companion-cell" class="c3 ink detail" d="M169 33C199 30 210 40 212 63C216 105 210 126 217 166Q224 215 198 219C166 227 156 218 156 192C149 138 161 123 157 83Q150 28 169 33Z" />
+    <g id="vacuolar-space">
+      <path id="vacuole-upper" class="c4" d="M180 41C206 37 208 60 203 71C199 83 173 74 168 65C161 55 166 43 180 41Z" />
+      <path id="vacuole-lower" class="c4" d="M171 199C168 188 179 177 195 176Q211 176 209 195Q208 214 187 214Q175 214 171 199Z" />
+    </g>
     <g id="sieve-plate-1">
-      <path id="plate-wall-1" class="c1" d="M39 56Q98 57 151 56L151 68Q97 69 39 68Z" />
-      <path id="callose-1-1" class="c4" d="M44.1 58.2C45 51.7 52 53.5 53.8 53.5C61.7 53.5 63.4 55.4 63.4 61.1Q63.4 71.4 54.6 70.5C47.6 70.5 43.2 69.5 44.1 58.2Z" />
-      <path id="pore-1-1" class="c2" d="M46.7 51.7C50.2 56.4 50.2 67.6 46.7 72.3L60.8 72.3C57.3 67.6 57.3 56.4 60.8 51.7Z" />
-      <path id="pore-rim-1-1" class="ink detail s1" fill="none" d="M47.6 53.5C50.2 57.3 50.2 66.7 47.6 70.5M59.9 53.5C57.3 57.3 57.3 66.7 59.9 70.5" />
-      <path id="callose-1-2" class="c4" d="M71.6 58.2C72.5 51.7 79.5 53.5 81.2 53.5C89.2 53.5 90.9 55.4 90.9 61.1Q90.9 71.4 82.1 70.5C75.1 70.5 70.7 69.5 71.6 58.2Z" />
-      <path id="pore-1-2" class="c2" d="M74.2 51.7C77.7 56.4 77.7 67.6 74.2 72.3L88.3 72.3C84.8 67.6 84.8 56.4 88.3 51.7Z" />
-      <path id="pore-rim-1-2" class="ink detail s1" fill="none" d="M75.1 53.5C77.7 57.3 77.7 66.7 75.1 70.5M87.4 53.5C84.8 57.3 84.8 66.7 87.4 70.5" />
-      <path id="callose-1-3" class="c4" d="M99.1 58.2C100 51.7 107 53.5 108.8 53.5C116.7 53.5 118.4 55.4 118.4 61.1Q118.4 71.4 109.6 70.5C102.6 70.5 98.2 69.5 99.1 58.2Z" />
-      <path id="pore-1-3" class="c2" d="M101.7 51.7C105.2 56.4 105.2 67.6 101.7 72.3L115.8 72.3C112.3 67.6 112.3 56.4 115.8 51.7Z" />
-      <path id="pore-rim-1-3" class="ink detail s1" fill="none" d="M102.6 53.5C105.2 57.3 105.2 66.7 102.6 70.5M114.9 53.5C112.3 57.3 112.3 66.7 114.9 70.5" />
-      <path id="callose-1-4" class="c4" d="M126.6 58.2C127.5 51.7 134.5 53.5 136.2 53.5C144.2 53.5 145.9 55.4 145.9 61.1Q145.9 71.4 137.1 70.5C130.1 70.5 125.7 69.5 126.6 58.2Z" />
-      <path id="pore-1-4" class="c2" d="M129.2 51.7C132.7 56.4 132.7 67.6 129.2 72.3L143.3 72.3C139.8 67.6 139.8 56.4 143.3 51.7Z" />
-      <path id="pore-rim-1-4" class="ink detail s1" fill="none" d="M130.1 53.5C132.7 57.3 132.7 66.7 130.1 70.5M142.4 53.5C139.8 57.3 139.8 66.7 142.4 70.5" />
+      <path id="plate-wall-1" class="c1" d="M33.4 55.9Q36.7 60 45.7 59.4Q82.7 57.8 133.5 53.2Q146.4 51.8 150.1 47.2L151.6 69.3Q147.3 64.7 135.3 65.5Q93.4 67.4 49.5 71Q37.6 71.8 34.9 77.4Z" />
+      <path id="septal-margin-1-1" class="c5" d="M60.6 58.3Q65.2 59.1 69.7 57.7L69.8 58.7Q65.3 60.1 60.6 59.4ZM61.4 70.2Q65.9 68.8 70.6 69.5L70.5 68.4Q65.8 67.7 61.3 69.1Z" />
+      <path id="septal-margin-1-2" class="c5" d="M88 56.4Q92.7 57.2 97.2 55.8L97.2 56.8Q92.7 58.2 88.1 57.5ZM88.8 68.2Q93.3 66.8 98 67.6L97.9 66.5Q93.3 65.8 88.8 67.2Z" />
+      <path id="septal-margin-1-3" class="c5" d="M115.4 54.5Q120.1 55.2 124.6 53.8L124.7 54.9Q120.2 56.3 115.5 55.6ZM116.3 66.3Q120.8 64.9 125.4 65.7L125.4 64.6Q120.7 63.9 116.2 65.3Z" />
+      <path id="callose-1-1" class="c6" d="M42.1 61.2Q42.6 59 44.6 58.3L58.1 57.4Q60.2 57.8 61 59.9Q59.3 64.4 61.6 68.5Q61.1 70.7 59.1 71.4L45.6 72.4Q43.5 72 42.7 69.9Q44.4 65.4 42.1 61.2Z" />
+      <path id="pore-1-1" class="c2" d="M43.1 57.4C48 58.7 48.9 71 44.3 73.5L60.6 72.4C55.7 70.6 54.8 58.2 59.4 56.2Z" />
+      <path id="pore-rim-1-1" class="ink detail s1" fill="none" d="M44.6 58.3C48.2 61.3 48.7 68.9 45.6 72.4M58.1 57.4C55 60.9 55.5 68.4 59.1 71.4" />
+      <path id="callose-1-2" class="c6" d="M69.5 59.3Q70 57.1 72 56.4L85.6 55.5Q87.6 55.9 88.5 58Q86.7 62.4 89.1 66.6Q88.6 68.8 86.6 69.5L73 70.4Q70.9 70 70.1 67.9Q71.8 63.5 69.5 59.3Z" />
+      <path id="pore-1-2" class="c2" d="M70.6 55.4C75.4 56.7 76.3 69.1 71.7 71.6L88 70.5C83.1 68.6 82.2 56.3 86.9 54.3Z" />
+      <path id="pore-rim-1-2" class="ink detail s1" fill="none" d="M72 56.4C75.6 59.4 76.2 67 73 70.4M85.6 55.5C82.4 59 82.9 66.5 86.6 69.5" />
+      <path id="callose-1-3" class="c6" d="M96.9 57.4Q97.4 55.2 99.4 54.5L113 53.6Q115.1 54 115.9 56.1Q114.2 60.5 116.5 64.7Q116 66.9 114 67.6L100.4 68.5Q98.4 68.1 97.5 66Q99.3 61.6 96.9 57.4Z" />
+      <path id="pore-1-3" class="c2" d="M98 53.5C102.9 54.8 103.7 67.2 99.1 69.7L115.4 68.6C110.5 66.7 109.7 54.3 114.3 52.4Z" />
+      <path id="pore-rim-1-3" class="ink detail s1" fill="none" d="M99.4 54.5C103.1 57.5 103.6 65 100.4 68.5M113 53.6C109.8 57 110.4 64.6 114 67.6" />
+      <path id="callose-1-4" class="c6" d="M124.4 55.5Q124.9 53.3 126.9 52.6L140.4 51.6Q142.5 52 143.3 54.1Q141.6 58.6 143.9 62.8Q143.4 65 141.4 65.7L127.9 66.6Q125.8 66.2 125 64.1Q126.7 59.6 124.4 55.5Z" />
+      <path id="pore-1-4" class="c2" d="M125.4 51.6C130.3 52.9 131.2 65.3 126.6 67.8L142.9 66.6C138 64.8 137.1 52.4 141.7 50.5Z" />
+      <path id="pore-rim-1-4" class="ink detail s1" fill="none" d="M126.9 52.6C130.5 55.6 131 63.1 127.9 66.6M140.4 51.6C137.3 55.1 137.8 62.7 141.4 65.7" />
     </g>
     <g id="sieve-plate-2">
-      <path id="plate-wall-2" class="c1" d="M39 187Q98 188 151 187L151 199Q97 200 39 199Z" />
-      <path id="callose-2-1" class="c4" d="M44.1 189.2C45 182.7 52 184.5 53.8 184.5C61.7 184.5 63.4 186.4 63.4 192.1Q63.4 202.4 54.6 201.5C47.6 201.5 43.2 200.5 44.1 189.2Z" />
-      <path id="pore-2-1" class="c2" d="M46.7 182.7C50.2 187.4 50.2 198.6 46.7 203.3L60.8 203.3C57.3 198.6 57.3 187.4 60.8 182.7Z" />
-      <path id="pore-rim-2-1" class="ink detail s1" fill="none" d="M47.6 184.5C50.2 188.3 50.2 197.7 47.6 201.5M59.9 184.5C57.3 188.3 57.3 197.7 59.9 201.5" />
-      <path id="callose-2-2" class="c4" d="M71.6 189.2C72.5 182.7 79.5 184.5 81.2 184.5C89.2 184.5 90.9 186.4 90.9 192.1Q90.9 202.4 82.1 201.5C75.1 201.5 70.7 200.5 71.6 189.2Z" />
-      <path id="pore-2-2" class="c2" d="M74.2 182.7C77.7 187.4 77.7 198.6 74.2 203.3L88.3 203.3C84.8 198.6 84.8 187.4 88.3 182.7Z" />
-      <path id="pore-rim-2-2" class="ink detail s1" fill="none" d="M75.1 184.5C77.7 188.3 77.7 197.7 75.1 201.5M87.4 184.5C84.8 188.3 84.8 197.7 87.4 201.5" />
-      <path id="callose-2-3" class="c4" d="M99.1 189.2C100 182.7 107 184.5 108.8 184.5C116.7 184.5 118.4 186.4 118.4 192.1Q118.4 202.4 109.6 201.5C102.6 201.5 98.2 200.5 99.1 189.2Z" />
-      <path id="pore-2-3" class="c2" d="M101.7 182.7C105.2 187.4 105.2 198.6 101.7 203.3L115.8 203.3C112.3 198.6 112.3 187.4 115.8 182.7Z" />
-      <path id="pore-rim-2-3" class="ink detail s1" fill="none" d="M102.6 184.5C105.2 188.3 105.2 197.7 102.6 201.5M114.9 184.5C112.3 188.3 112.3 197.7 114.9 201.5" />
-      <path id="callose-2-4" class="c4" d="M126.6 189.2C127.5 182.7 134.5 184.5 136.2 184.5C144.2 184.5 145.9 186.4 145.9 192.1Q145.9 202.4 137.1 201.5C130.1 201.5 125.7 200.5 126.6 189.2Z" />
-      <path id="pore-2-4" class="c2" d="M129.2 182.7C132.7 187.4 132.7 198.6 129.2 203.3L143.3 203.3C139.8 198.6 139.8 187.4 143.3 182.7Z" />
-      <path id="pore-rim-2-4" class="ink detail s1" fill="none" d="M130.1 184.5C132.7 188.3 132.7 197.7 130.1 201.5M142.4 184.5C139.8 188.3 139.8 197.7 142.4 201.5" />
+      <path id="plate-wall-2" class="c1" d="M34.9 178.6Q37.6 183.2 46.5 183.8Q83.4 187.5 134.3 189.9Q147.3 190.3 151.6 186.3L150.1 208.4Q146.4 203.2 134.4 202.4Q92.6 198.4 48.7 195.9Q36.7 195 33.4 200.2Z" />
+      <path id="septal-margin-2-1" class="c5" d="M61.4 184.8Q65.9 186.2 70.6 185.5L70.5 186.6Q65.8 187.3 61.3 185.9ZM60.6 196.7Q65.2 195.9 69.7 197.3L69.8 196.3Q65.3 194.9 60.6 195.6Z" />
+      <path id="septal-margin-2-2" class="c5" d="M88.8 186.8Q93.3 188.2 98 187.4L97.9 188.5Q93.3 189.2 88.8 187.8ZM88 198.6Q92.7 197.8 97.2 199.2L97.2 198.2Q92.7 196.8 88.1 197.5Z" />
+      <path id="septal-margin-2-3" class="c5" d="M116.3 188.7Q120.8 190.1 125.4 189.3L125.4 190.4Q120.7 191.1 116.2 189.7ZM115.4 200.5Q120.1 199.8 124.6 201.2L124.7 200.1Q120.2 198.7 115.5 199.4Z" />
+      <path id="callose-2-1" class="c6" d="M42.7 185.1Q43.5 183 45.6 182.6L59.1 183.6Q61.1 184.3 61.6 186.5Q59.3 190.6 61 195.1Q60.2 197.2 58.1 197.6L44.6 196.7Q42.6 196 42.1 193.8Q44.4 189.6 42.7 185.1Z" />
+      <path id="pore-2-1" class="c2" d="M44.3 181.5C48.9 183.4 48 195.8 43.1 197.6L59.4 198.8C54.8 196.3 55.7 183.9 60.6 182.6Z" />
+      <path id="pore-rim-2-1" class="ink detail s1" fill="none" d="M45.6 182.6C48.7 186.1 48.2 193.7 44.6 196.7M59.1 183.6C55.5 186.6 55 194.1 58.1 197.6" />
+      <path id="callose-2-2" class="c6" d="M70.1 187.1Q70.9 185 73 184.6L86.6 185.5Q88.6 186.2 89.1 188.4Q86.7 192.6 88.5 197Q87.6 199.1 85.6 199.5L72 198.6Q70 197.9 69.5 195.7Q71.8 191.5 70.1 187.1Z" />
+      <path id="pore-2-2" class="c2" d="M71.7 183.4C76.3 185.3 75.5 197.7 70.6 199.6L86.9 200.7C82.3 198.2 83.1 185.8 88 184.5Z" />
+      <path id="pore-rim-2-2" class="ink detail s1" fill="none" d="M73 184.6C76.2 188 75.6 195.6 72 198.6M86.6 185.5C82.9 188.5 82.4 196 85.6 199.5" />
+      <path id="callose-2-3" class="c6" d="M97.5 189Q98.4 186.9 100.4 186.5L114 187.4Q116 188.1 116.5 190.3Q114.2 194.5 115.9 198.9Q115.1 201 113 201.4L99.4 200.5Q97.4 199.8 96.9 197.6Q99.3 193.4 97.5 189Z" />
+      <path id="pore-2-3" class="c2" d="M99.1 185.3C103.8 187.3 102.9 199.6 98 201.5L114.3 202.6C109.7 200.1 110.6 187.7 115.4 186.4Z" />
+      <path id="pore-rim-2-3" class="ink detail s1" fill="none" d="M100.4 186.5C103.6 190 103.1 197.5 99.4 200.5M114 187.4C110.4 190.4 109.8 198 113 201.4" />
+      <path id="callose-2-4" class="c6" d="M125 190.9Q125.8 188.8 127.9 188.4L141.4 189.3Q143.4 190 143.9 192.2Q141.6 196.4 143.3 200.9Q142.5 203 140.4 203.4L126.9 202.4Q124.9 201.7 124.4 199.5Q126.7 195.4 125 190.9Z" />
+      <path id="pore-2-4" class="c2" d="M126.6 187.2C131.2 189.2 130.3 201.6 125.4 203.4L141.7 204.5C137.1 202 138 189.7 142.9 188.4Z" />
+      <path id="pore-rim-2-4" class="ink detail s1" fill="none" d="M127.9 188.4C131 191.9 130.5 199.4 126.9 202.4M141.4 189.3C137.8 192.3 137.3 199.9 140.4 203.4" />
     </g>
-    <path id="ppu-1" class="ink s2" fill="none" d="M147 85L156 85C159 85 158 78 163 78M156 85L164 85M156 85C159 85 158 92 163 92" />
-    <path id="ppu-2" class="ink s2" fill="none" d="M147 119L156 119C159 119 158 112 163 112M156 119L164 119M156 119C159 119 158 126 163 126" />
-    <path id="ppu-3" class="ink s2" fill="none" d="M147 169L156 169C159 169 158 162 163 162M156 169L164 169M156 169C159 169 158 176 163 176" />
-    <ellipse id="plastid-1" class="c5 ink detail" cx="50" cy="92" rx="6.3" ry="10" transform="rotate(9 50 92)" />
-    <ellipse id="plastid-core-1" class="c6" cx="50" cy="92" rx="3.1" ry="4" transform="rotate(15 50 92)" />
-    <ellipse id="plastid-2" class="c5 ink detail" cx="140" cy="148" rx="6.3" ry="10" transform="rotate(9 140 148)" />
-    <ellipse id="plastid-core-2" class="c6" cx="140" cy="148" rx="3.1" ry="4" transform="rotate(15 140 148)" />
-    <ellipse id="plastid-3" class="c5 ink detail" cx="49" cy="164" rx="6.3" ry="10" transform="rotate(9 49 164)" />
-    <ellipse id="plastid-core-3" class="c6" cx="49" cy="164" rx="3.1" ry="4" transform="rotate(15 49 164)" />
-    <ellipse id="plastid-4" class="c5 ink detail" cx="139" cy="76" rx="6.3" ry="10" transform="rotate(9 139 76)" />
-    <ellipse id="plastid-core-4" class="c6" cx="139" cy="76" rx="3.1" ry="4" transform="rotate(15 139 76)" />
-    <path id="solute-stream-1" class="c7" d="M80.2 39Q83.2 113 80.3 205L76.3 205L81.3 218L86.3 205L82.3 205Q85.2 105 82.2 39Z" />
-    <path id="solute-stream-2" class="c7" d="M107.8 39Q110.8 113 107.8 205L103.8 205L108.8 218L113.8 205L109.8 205Q112.8 105 109.8 39Z" />
-    <ellipse id="nucleus" class="c8 ink detail" cx="188" cy="126" rx="17" ry="24" transform="rotate(-7 188 126)" />
-    <ellipse id="nucleolus" class="c9" cx="184" cy="119" rx="6.1" ry="7.3" transform="rotate(12 184 119)" />
-    <ellipse id="mitochondrion-1" class="c10 ink detail" cx="187" cy="72" rx="8.2" ry="15" transform="rotate(33 187 72)" />
-    <path id="matrix-1" class="ink detail s3" fill="none" d="M189.9 62Q195.6 68 192.8 68.6Q191.4 68.9 186.1 67.9Q183.9 67.6 185.3 70.9L188.4 75.3Q189 78.1 186 77.3L179.6 77.9" />
-    <ellipse id="mitochondrion-2" class="c10 ink detail" cx="190" cy="182" rx="8.2" ry="15" transform="rotate(-18 190 182)" />
-    <path id="matrix-2" class="ink detail s3" fill="none" d="M184.1 173.4Q192.3 172.8 191 175.4Q190.4 176.6 186.2 180.1Q184.6 181.6 188.1 182.6L193.5 183Q196 184.3 193.4 186.1L189.9 191.5" />
+    <path id="ppu-1" class="c7" d="M145.9 90.6L153.9 90Q155.9 89.9 157.6 85.7Q158.4 83.7 162.5 84.4L162.6 85.4Q159.6 85.6 157.9 89.7L156.9 90.8L162.9 90.4L163 92.4L157.1 92.8L158.1 93.7Q160.4 97.6 163.4 97.4L163.5 98.4Q159.5 99.6 158.4 97.7Q156.1 93.9 154.1 94L146.2 94.6Z" />
+    <path id="ppu-2" class="c7" d="M144.9 120.6L152.9 120Q154.9 119.9 156.6 115.7Q157.4 113.7 161.5 114.4L161.6 115.4Q158.6 115.6 156.9 119.7L155.9 120.8L161.9 120.4L162 122.4L156.1 122.8L157.1 123.7Q159.4 127.6 162.4 127.4L162.5 128.4Q158.5 129.6 157.4 127.7Q155.1 123.9 153.1 124L145.2 124.6Z" />
+    <path id="ppu-3" class="c7" d="M142.9 162.6L150.9 162Q152.9 161.9 154.6 157.7Q155.4 155.7 159.5 156.4L159.6 157.4Q156.6 157.6 154.9 161.7L153.9 162.8L159.9 162.4L160 164.4L154.1 164.8L155.1 165.7Q157.4 169.6 160.4 169.4L160.5 170.4Q156.5 171.6 155.4 169.7Q153.1 165.9 151.1 166L143.2 166.6Z" />
+    <ellipse id="plastid-1" class="c8 ink detail" cx="47" cy="97" rx="4.7" ry="7.9" transform="rotate(8 47 97)" />
+    <ellipse id="plastid-core-1" class="c9" cx="47" cy="97" rx="2.4" ry="3.7" transform="rotate(9 47 97)" />
+    <ellipse id="plastid-2" class="c8 ink detail" cx="139" cy="148" rx="4.7" ry="7.9" transform="rotate(8 139 148)" />
+    <ellipse id="plastid-core-2" class="c9" cx="139" cy="148" rx="2.4" ry="3.7" transform="rotate(9 139 148)" />
+    <ellipse id="plastid-3" class="c8 ink detail" cx="47" cy="164" rx="4.7" ry="7.9" transform="rotate(8 47 164)" />
+    <ellipse id="plastid-core-3" class="c9" cx="47" cy="164" rx="2.4" ry="3.7" transform="rotate(9 47 164)" />
+    <ellipse id="plastid-4" class="c8 ink detail" cx="140" cy="76" rx="4.7" ry="7.9" transform="rotate(8 140 76)" />
+    <ellipse id="plastid-core-4" class="c9" cx="140" cy="76" rx="2.4" ry="3.7" transform="rotate(9 140 76)" />
+    <g id="mobile-solutes">
+      <g id="solute-stream-1">
+        <circle id="mobile-solute-1-1" class="c10" cx="77" cy="35" r="3.1" />
+        <circle id="mobile-solute-1-2" class="c10" cx="79" cy="53" r="2.2" />
+        <circle id="mobile-solute-1-3" class="c10" cx="79" cy="77" r="2.9" />
+        <circle id="mobile-solute-1-4" class="c10" cx="84" cy="95" r="2" />
+      </g>
+      <g id="solute-stream-2">
+        <circle id="mobile-solute-2-1" class="c10" cx="104" cy="166" r="3.1" />
+        <circle id="mobile-solute-2-2" class="c10" cx="106" cy="184" r="2.2" />
+        <circle id="mobile-solute-2-3" class="c10" cx="106" cy="208" r="2.9" />
+        <circle id="mobile-solute-2-4" class="c10" cx="111" cy="226" r="2" />
+      </g>
+    </g>
+    <ellipse id="nucleus" class="c11 ink detail" cx="186" cy="125" rx="18.6" ry="23.2" transform="rotate(-14 186 125)" />
+    <ellipse id="nucleolus" class="c12" cx="182" cy="118" rx="6" ry="6.3" transform="rotate(12 182 118)" />
+    <path id="mitochondrion-1" class="c13 ink detail" d="M177.9 77.7C184.6 71.4 190.1 81.1 185.9 85.6Q180.9 89.4 178.9 97.7C177.2 103.8 168.9 101.8 168.4 95.4Q167.6 84.1 177.9 77.7Z" />
+    <path id="matrix-1" class="ink detail s2" fill="none" d="M177.6 80Q180.9 85.8 182.6 83.3M180.9 89.4Q175.9 86.1 174.2 88.5M170.9 93.5Q175.9 93.3 177.8 95.8" />
+    <path id="mitochondrion-2" class="c13 ink detail" d="M197.8 151.9C206.5 148.7 207.7 159.8 202.1 162.2Q196 163.8 190.9 170.7C187 175.6 180.1 170.6 182.1 164.5Q185.9 153.7 197.8 151.9Z" />
+    <path id="matrix-2" class="ink detail s2" fill="none" d="M196.7 153.8Q197.4 160.5 200 158.9M196 163.8Q192.7 158.8 190.2 160.4M185.2 163.7Q189.9 165.4 190.7 168.5" />
   </g>
 </svg>

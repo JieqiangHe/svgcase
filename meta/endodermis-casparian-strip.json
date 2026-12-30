@@ -25,7 +25,9 @@
       "pericycle-cell": "Living pericycle immediately inside the endodermis.",
       "stele-xylem": "The vessel lumen lies outside the living symplast.",
       "apoplastic-route": "Wall path ending at the lignified strip.",
-      "symplastic-route": "Cytoplasmic route between living cells, omitting individual plasmodesmata."
+      "symplastic-route": "Cytoplasmic route between living cells, with representative plasmodesmal crossings.",
+      "xylem-lumen": "Vessel lumen receiving water.",
+      "endo-cyto-2": "Interior of the central endodermal cell."
     },
     "scope": "A longitudinal detail. The apoplastic route stops at the strip. The second arrow ends within the pericycle because release to the xylem requires membrane transport. Later suberin lamellae are omitted."
   },
@@ -37,16 +39,33 @@
       "fills": {
         "cortex-cells": "#faf0d3",
         "cortex-wall-1": "#efe6d6",
+        "cortex-nucleus-1": "#ccc5d8",
         "cortex-wall-2": "#efe6d6",
+        "cortex-nucleus-2": "#ccc5d8",
         "cortex-wall-3": "#efe6d6",
         "endodermis-cells": "#c1dcc9",
         "endo-wall-1": "#efe6d6",
+        "endo-nucleus-1": "#ccc5d8",
         "endo-wall-2": "#efe6d6",
+        "endo-nucleus-2": "#ccc5d8",
         "endo-wall-3": "#efe6d6",
         "casparian-bands": "#a0825d",
         "pericycle-cell": "#f7f2e3",
         "stele-xylem": "#ce6458",
         "xylem-lumen": "#faf0d3",
+        "pit-1-1": "#d4c2a3",
+        "pit-1-2": "#d4c2a3",
+        "pit-2-1": "#d4c2a3",
+        "pit-2-2": "#d4c2a3",
+        "pit-3-1": "#d4c2a3",
+        "pit-3-2": "#d4c2a3",
+        "pit-4-1": "#d4c2a3",
+        "pit-4-2": "#d4c2a3",
+        "pit-5-1": "#d4c2a3",
+        "pit-5-2": "#d4c2a3",
+        "pit-6-1": "#d4c2a3",
+        "pit-6-2": "#d4c2a3",
+        "cytoplasmic-crossings": "#8db9b3",
         "apoplastic-route": "#a0825d",
         "symplastic-route": "#7896af"
       }
@@ -58,16 +77,33 @@
       "fills": {
         "cortex-cells": "#faf0d3",
         "cortex-wall-1": "#efe6d6",
+        "cortex-nucleus-1": "#ccc5d8",
         "cortex-wall-2": "#efe6d6",
+        "cortex-nucleus-2": "#ccc5d8",
         "cortex-wall-3": "#efe6d6",
         "endodermis-cells": "#c2dbd8",
         "endo-wall-1": "#efe6d6",
+        "endo-nucleus-1": "#ccc5d8",
         "endo-wall-2": "#efe6d6",
+        "endo-nucleus-2": "#ccc5d8",
         "endo-wall-3": "#efe6d6",
         "casparian-bands": "#c29b51",
         "pericycle-cell": "#f7f2e3",
         "stele-xylem": "#a0825d",
         "xylem-lumen": "#faf0d3",
+        "pit-1-1": "#d4c2a3",
+        "pit-1-2": "#d4c2a3",
+        "pit-2-1": "#d4c2a3",
+        "pit-2-2": "#d4c2a3",
+        "pit-3-1": "#d4c2a3",
+        "pit-3-2": "#d4c2a3",
+        "pit-4-1": "#d4c2a3",
+        "pit-4-2": "#d4c2a3",
+        "pit-5-1": "#d4c2a3",
+        "pit-5-2": "#d4c2a3",
+        "pit-6-1": "#d4c2a3",
+        "pit-6-2": "#d4c2a3",
+        "cytoplasmic-crossings": "#8db9b3",
         "apoplastic-route": "#c29b51",
         "symplastic-route": "#7896af"
       }
@@ -97,5 +133,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Figure 1, localized endodermal wall domains"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "endodermis-casparian-strip",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "context",
+    "hide": [
+      "apoplastic-route",
+      "symplastic-route"
+    ],
+    "recolor": [
+      "xylem-lumen",
+      "endo-cyto-2"
+    ]
+  }
 }

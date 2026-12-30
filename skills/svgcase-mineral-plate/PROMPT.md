@@ -75,6 +75,14 @@ Use a quiet outer contour and lighter internal edges. Separate adjacent planes w
 
 Check the silhouette in one color, then inspect both versions side by side at the final size. Zoom in to review the joints and surface transitions. Hide the finest layer. If the subject becomes easier to recognize, simplify the default illustration. Detail should reveal a meaningful part, attachment or edit.
 
+## Design a plant anatomy element for a model figure
+
+Start with the edit the scientist will make. Name the structure that must stay visible, the context they can remove, and the observation they may add later. Check the section plane and specimen stage against micrographs. Record which boundaries, insertion points and tissue layers those references support. Preserve the distinction between an open conduit, contact between cells and an inferred transport route.
+
+Trace each interface from one tissue into the next. Match the tangents of continuous surfaces, draw one shared edge at an actual boundary and leave a gap only where a cavity exists. A funiculus ends at the hilum. An oblique graft has complementary faces. A lower petiole widens into the axis. In a section, keep openings continuous through the wall. Avoid a line down the middle of a lumen unless it represents a specific removable signal.
+
+Plan a second use of the element. Hide a signal with its arrowhead, a seed with its funiculus, or a tape wrap to expose an intact joint. Test a different genotype color on each graft partner. Put transport arrows, data values, leader lines and experimental labels in the containing figure. A stock and scion touching in profile alone cannot establish vascular reconnection. Use a separate tissue inset for that claim.
+
 ## Build and verify the deliverable
 
 Group by edit. Keep a whole panicle, tube pair or leaf removable together with its attached details. Give each paintable surface its own stable kebab-case ID. Keep underlying geometry complete. Name the exact recolorable leaves separately from groups used for hiding or moving. Try both a requested color change and a removal when meaningful. Inspect the rendered difference, neighboring parts and newly exposed surfaces. A matched ID alone proves only existence.

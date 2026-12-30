@@ -21,7 +21,9 @@
       "ph-needle": "Pointer in the alkaline region.",
       "ph-badge": "Example pH label.",
       "ion-hydroxide": "Hydroxide.",
-      "ion-bicarbonate": "Bicarbonate."
+      "ion-bicarbonate": "Bicarbonate.",
+      "needle-pointer": "Qualitative indicator of alkalinity.",
+      "ph-zone-high-alkali": "High end of the pH scale."
     },
     "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
@@ -90,5 +92,20 @@
       "handling": "redrawn-from-reference",
       "figure": "Sodium, structure, alkalinity and carbonate chemistry"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-alkali-ph",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "ph-badge",
+      "ion-hydroxide",
+      "ion-bicarbonate"
+    ],
+    "recolor": [
+      "needle-pointer",
+      "ph-zone-high-alkali"
+    ]
+  }
 }

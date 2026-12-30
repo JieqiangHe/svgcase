@@ -24,7 +24,10 @@
       "leaf-primordium-left": "Older leaf primordium.",
       "leaf-primordium-right": "Younger leaf primordium.",
       "stem-parenchyma": "Subapical cell files.",
-      "stem-ground-tissue": "Ground tissue below the dome."
+      "stem-ground-tissue": "Ground tissue below the dome.",
+      "provascular-strands": "Differentiating strands below the shoot apex.",
+      "primordium-left-body": "Older leaf primordium.",
+      "primordium-right-body": "Younger leaf primordium."
     },
     "scope": "Layer organization of a eudicot shoot tip. Cell geometry and primordium size are schematic. Clonal layers and molecular expression domains are distinct concepts."
   },
@@ -41,10 +44,19 @@
         "corpus-l3": "#e8efd4",
         "leaf-primordium-left": "#aecb9d",
         "prim-left-core-1": "#e8efd4",
+        "primordium-left-wall-1": "#75a380",
+        "primordium-left-wall-2": "#75a380",
+        "primordium-left-wall-3": "#75a380",
+        "primordium-left-wall-4": "#75a380",
         "prim-left-core-2": "#e8efd4",
         "leaf-primordium-right": "#aecb9d",
         "prim-right-core-1": "#e8efd4",
-        "prim-right-core-2": "#e8efd4"
+        "primordium-right-wall-1": "#75a380",
+        "primordium-right-wall-2": "#75a380",
+        "primordium-right-wall-3": "#75a380",
+        "primordium-right-wall-4": "#75a380",
+        "prim-right-core-2": "#e8efd4",
+        "provascular-strands": "#c1dcc9"
       }
     }
   ],
@@ -72,5 +84,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Shoot apical meristem in longitudinal view"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "shoot-apex-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "provascular-strands"
+    ],
+    "recolor": [
+      "primordium-left-body",
+      "primordium-right-body"
+    ]
+  }
 }

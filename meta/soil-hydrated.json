@@ -22,7 +22,9 @@
       "soil-aggregates": "Staggered loam aggregates plus three wrap-around boundary ped pairs at x = 20 / 236.",
       "capillary-water": "Eight concave capillary water films bridging inter-aggregate pore throats.",
       "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
-      "subsoil-base": "Lower geological cutline at y = 216."
+      "subsoil-base": "Lower geological cutline at y = 216.",
+      "fine-earth": "Fine particles in the larger pore network.",
+      "water-film-1": "Water meniscus between adjacent aggregates."
     },
     "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
@@ -43,6 +45,26 @@
         "soil-wrap-2-r-rim": "#a0825d",
         "soil-wrap-3-l-rim": "#a0825d",
         "soil-wrap-3-r-rim": "#a0825d",
+        "soil-ped-1": "#d4c2a3",
+        "soil-ped-3": "#e7dab6",
+        "soil-ped-6": "#d4c2a3",
+        "soil-ped-8": "#e7dab6",
+        "soil-ped-10": "#d4c2a3",
+        "silt-left": "#d4c2a3",
+        "silt-right": "#d4c2a3",
+        "fine-earth": "#a0825d",
+        "crumb-satellite-1": "#d4c2a3",
+        "crumb-satellite-2": "#d4c2a3",
+        "crumb-satellite-3": "#d4c2a3",
+        "crumb-satellite-4": "#d4c2a3",
+        "crumb-satellite-5": "#d4c2a3",
+        "crumb-satellite-6": "#d4c2a3",
+        "crumb-satellite-7": "#d4c2a3",
+        "crumb-satellite-8": "#d4c2a3",
+        "crumb-satellite-9": "#d4c2a3",
+        "crumb-satellite-10": "#d4c2a3",
+        "crumb-satellite-11": "#d4c2a3",
+        "crumb-satellite-12": "#d4c2a3",
         "surface-horizon": "#a0825d",
         "subsoil-base": "#a0825d"
       }
@@ -63,6 +85,26 @@
         "soil-wrap-2-r-rim": "#c89c7e",
         "soil-wrap-3-l-rim": "#c89c7e",
         "soil-wrap-3-r-rim": "#c89c7e",
+        "soil-ped-1": "#e3caba",
+        "soil-ped-3": "#e7dab6",
+        "soil-ped-6": "#e3caba",
+        "soil-ped-8": "#e7dab6",
+        "soil-ped-10": "#e3caba",
+        "silt-left": "#e3caba",
+        "silt-right": "#e3caba",
+        "fine-earth": "#c89c7e",
+        "crumb-satellite-1": "#e3caba",
+        "crumb-satellite-2": "#e3caba",
+        "crumb-satellite-3": "#e3caba",
+        "crumb-satellite-4": "#e3caba",
+        "crumb-satellite-5": "#e3caba",
+        "crumb-satellite-6": "#e3caba",
+        "crumb-satellite-7": "#e3caba",
+        "crumb-satellite-8": "#e3caba",
+        "crumb-satellite-9": "#e3caba",
+        "crumb-satellite-10": "#e3caba",
+        "crumb-satellite-11": "#e3caba",
+        "crumb-satellite-12": "#e3caba",
         "surface-horizon": "#c89c7e",
         "subsoil-base": "#c89c7e"
       }
@@ -101,6 +143,29 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Surface organic matter and aggregation"
+    },
+    {
+      "title": "Soil Basics: Texture, Structure, and Pore Space | University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/soil-basics-texture-structure-and-pore-space",
+      "rightsHolder": "University of Maryland Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil structure, aggregate size and pore space"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "soil-hydrated",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "capillary-water",
+      "fine-earth"
+    ],
+    "recolor": [
+      "soil-matrix",
+      "humus-horizon",
+      "water-film-1"
+    ]
+  }
 }

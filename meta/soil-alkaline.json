@@ -22,7 +22,8 @@
       "insoluble-iron-flecks": "Six pore-precipitated insoluble Fe(III) hydroxide mineral flecks.",
       "alkaline-ions": "Elevated soil pH and a hydroxide symbol.",
       "surface-horizon": "C1-periodic topsoil surface contour docking seamlessly at (20, 84) and (236, 84).",
-      "subsoil-base": "Lower geological cutline at y = 216."
+      "subsoil-base": "Lower geological cutline at y = 216.",
+      "soil-oh-sphere": "Background of the hydroxide symbol."
     },
     "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
@@ -40,10 +41,26 @@
         "alkali-wrap-2-r-rim": "#a0825d",
         "alkali-wrap-3-l-rim": "#a0825d",
         "alkali-wrap-3-r-rim": "#a0825d",
-        "alkaline-ped-2": "#d4c2a3",
-        "alkaline-ped-4": "#d4c2a3",
-        "alkaline-ped-5": "#d4c2a3",
+        "alkaline-ped-1": "#d4c2a3",
+        "alkaline-ped-3": "#e7dab6",
+        "alkaline-ped-6": "#d4c2a3",
+        "alkali-aggregate-8": "#e7dab6",
+        "alkali-aggregate-10": "#d4c2a3",
         "alkali-basal-ped": "#d4c2a3",
+        "silt-right": "#d4c2a3",
+        "fine-earth": "#a0825d",
+        "crumb-satellite-1": "#d4c2a3",
+        "crumb-satellite-2": "#d4c2a3",
+        "crumb-satellite-3": "#d4c2a3",
+        "crumb-satellite-4": "#d4c2a3",
+        "crumb-satellite-5": "#d4c2a3",
+        "crumb-satellite-6": "#d4c2a3",
+        "crumb-satellite-7": "#d4c2a3",
+        "crumb-satellite-8": "#d4c2a3",
+        "crumb-satellite-9": "#d4c2a3",
+        "crumb-satellite-10": "#d4c2a3",
+        "crumb-satellite-11": "#d4c2a3",
+        "crumb-satellite-12": "#d4c2a3",
         "carbonate-nodules": "#f7f2e3",
         "insoluble-iron-flecks": "#ce6458",
         "alkaline-ions": "#ece9f1",
@@ -64,10 +81,26 @@
         "alkali-wrap-2-r-rim": "#c89c7e",
         "alkali-wrap-3-l-rim": "#c89c7e",
         "alkali-wrap-3-r-rim": "#c89c7e",
-        "alkaline-ped-2": "#e3caba",
-        "alkaline-ped-4": "#e3caba",
-        "alkaline-ped-5": "#e3caba",
+        "alkaline-ped-1": "#e3caba",
+        "alkaline-ped-3": "#e7dab6",
+        "alkaline-ped-6": "#e3caba",
+        "alkali-aggregate-8": "#e7dab6",
+        "alkali-aggregate-10": "#e3caba",
         "alkali-basal-ped": "#e3caba",
+        "silt-right": "#e3caba",
+        "fine-earth": "#c89c7e",
+        "crumb-satellite-1": "#e3caba",
+        "crumb-satellite-2": "#e3caba",
+        "crumb-satellite-3": "#e3caba",
+        "crumb-satellite-4": "#e3caba",
+        "crumb-satellite-5": "#e3caba",
+        "crumb-satellite-6": "#e3caba",
+        "crumb-satellite-7": "#e3caba",
+        "crumb-satellite-8": "#e3caba",
+        "crumb-satellite-9": "#e3caba",
+        "crumb-satellite-10": "#e3caba",
+        "crumb-satellite-11": "#e3caba",
+        "crumb-satellite-12": "#e3caba",
         "carbonate-nodules": "#f7f2e3",
         "insoluble-iron-flecks": "#ce6458",
         "alkaline-ions": "#e7edf3",
@@ -109,6 +142,28 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Soil aggregates, pores and water"
+    },
+    {
+      "title": "Soil Basics: Texture, Structure, and Pore Space | University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/soil-basics-texture-structure-and-pore-space",
+      "rightsHolder": "University of Maryland Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil structure, aggregate size and pore space"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "soil-alkaline",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "alkaline-ions",
+      "insoluble-iron-flecks"
+    ],
+    "recolor": [
+      "alkaline-matrix",
+      "soil-oh-sphere"
+    ]
+  }
 }

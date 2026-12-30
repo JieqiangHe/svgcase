@@ -12,18 +12,18 @@
     <circle id="bezel" class="fill ink detail" cx="128" cy="128" r="106" />
     <path id="day" class="fill" d="M34 128C34 76 76 34 128 34C180 34 222 76 222 128Z" />
     <path id="night" class="fill-deep" d="M222 128C222 180 180 222 128 222C76 222 34 180 34 128Z" />
-    <path id="hour-tick-1" class="ink" fill="none" d="M224 128L233 128" />
-    <path id="hour-tick-2" class="ink" fill="none" d="M211.1 176L218.9 180.5" />
-    <path id="hour-tick-3" class="ink" fill="none" d="M176 211.1L180.5 218.9" />
-    <path id="hour-tick-4" class="ink" fill="none" d="M128 224L128 233" />
-    <path id="hour-tick-5" class="ink" fill="none" d="M80 211.1L75.5 218.9" />
-    <path id="hour-tick-6" class="ink" fill="none" d="M44.9 176L37.1 180.5" />
-    <path id="hour-tick-7" class="ink" fill="none" d="M32 128L23 128" />
-    <path id="hour-tick-8" class="ink" fill="none" d="M44.9 80L37.1 75.5" />
-    <path id="hour-tick-9" class="ink" fill="none" d="M80 44.9L75.5 37.1" />
-    <path id="hour-tick-10" class="ink" fill="none" d="M128 32L128 23" />
-    <path id="hour-tick-11" class="ink" fill="none" d="M176 44.9L180.5 37.1" />
-    <path id="hour-tick-12" class="ink" fill="none" d="M211.1 80L218.9 75.5" />
+    <path id="hour-tick-1" class="ink" fill="none" d="M220 128L233 128" />
+    <path id="hour-tick-2" class="ink" fill="none" d="M212 176.5L218.9 180.5" />
+    <path id="hour-tick-3" class="ink" fill="none" d="M176.5 212L180.5 218.9" />
+    <path id="hour-tick-4" class="ink" fill="none" d="M128 220L128 233" />
+    <path id="hour-tick-5" class="ink" fill="none" d="M79.5 212L75.5 218.9" />
+    <path id="hour-tick-6" class="ink" fill="none" d="M44 176.5L37.1 180.5" />
+    <path id="hour-tick-7" class="ink" fill="none" d="M36 128L23 128" />
+    <path id="hour-tick-8" class="ink" fill="none" d="M44 79.5L37.1 75.5" />
+    <path id="hour-tick-9" class="ink" fill="none" d="M79.5 44L75.5 37.1" />
+    <path id="hour-tick-10" class="ink" fill="none" d="M128 36L128 23" />
+    <path id="hour-tick-11" class="ink" fill="none" d="M176.5 44L180.5 37.1" />
+    <path id="hour-tick-12" class="ink" fill="none" d="M212 79.5L218.9 75.5" />
     <circle id="sun" class="fill-accent ink detail" cx="86" cy="85" r="14" />
     <path id="sun-ray-1" class="ink" fill="none" d="M104 85L109 85" />
     <path id="sun-ray-2" class="ink" fill="none" d="M98.7 97.7L102.3 101.3" />
@@ -36,7 +36,9 @@
     <path id="moon" class="fill" d="M164 156C141 158 142 194 164 194Q178 193 181 180Q157 181 164 156Z" />
     <circle id="star-1" class="fill" cx="122" cy="183" r="2.8" />
     <circle id="star-2" class="fill" cx="185" cy="152" r="2.4" />
-    <path id="phase-hands" class="solid" d="M124 129L156 63L160 65L131 128L96 175L91 171Z" />
-    <circle id="phase-hub" class="fill ink detail" cx="128" cy="128" r="8.4" />
+    <g id="clock-pointer">
+      <path id="phase-hands" class="solid" d="M124 128L158 61L131 130L92 175L91 173Z" />
+      <circle id="phase-hub" class="fill ink detail" cx="128" cy="128" r="7.6" />
+    </g>
   </g>
 </svg>

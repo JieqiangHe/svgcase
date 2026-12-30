@@ -18,7 +18,9 @@
     "parts": {
       "scorching-sun": "Incident sunlight.",
       "depleted-droplet": "Partially depleted water reserve.",
-      "deficit-slash": "Deficit mark."
+      "deficit-slash": "Deficit mark.",
+      "droplet-meniscus": "Remaining water in the symbol.",
+      "droplet-shell": "Outer contour of the water symbol."
     },
     "scope": "Drought cue with no quantitative moisture scale. Drought and heat can also occur independently."
   },
@@ -74,5 +76,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Abiotic stress categories"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-drought",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "deficit-slash",
+      "scorching-sun"
+    ],
+    "recolor": [
+      "droplet-meniscus",
+      "droplet-shell"
+    ]
+  }
 }

@@ -14,15 +14,23 @@
     <path id="soil-peds" class="ink detail" fill="none" d="M21 207Q65 199 131 208Q187 214 235 204M57 181Q68 192 60 203M89 205L83 232M177 186L174 210M202 208L208 232" />
     <path id="adventitious-root-left" class="fill-accent" d="M117 123C89 126 83 145 66 155Q49 164 44 182Q54 166 71 161C97 151 86 142 119 135Z" />
     <path id="adventitious-root-right" class="fill-accent" d="M139 124C158 123 163 146 182 148Q200 150 207 170Q197 158 181 155C153 152 158 134 139 135Z" />
-    <path id="stem-base" class="fill-accent ink detail" d="M109 24Q120 125 101 201L154 201Q138 123 146 24Z" />
+    <g id="submerged-rootlets">
+      <path id="rootlet-1" class="fill-deep" d="M64.9 158.7C64.1 162.1 63.2 165.4 62.2 168.7C61.2 171.8 60.1 174.9 59 178L59 178C60.7 175.2 62.5 172.3 63.8 169.3C65.2 166.1 66.2 162.7 67.1 159.3Z" />
+      <path id="rootlet-2" class="fill-deep" d="M85 145.4C82.6 149.4 80.1 153.4 79.2 157.8C78.3 161.7 78.7 165.8 79 170L79 170C79.3 166 79.6 161.9 80.8 158.2C82.1 154.1 84.6 150.3 87 146.6Z" />
+      <path id="rootlet-3" class="fill-deep" d="M177.2 151.8C180.4 154.9 183.5 158 186.3 161.5C189.2 165.1 191.6 169 194 173L194 173C192.1 168.7 190.3 164.4 187.7 160.5C185.2 156.8 182 153.5 178.8 150.2Z" />
+      <path id="rootlet-4" class="fill-deep" d="M162 146.6C164.4 150.7 166.8 154.8 168.2 159.2C169.5 163.6 169.7 168.3 170 173L170 173C170.4 168.2 170.8 163.3 169.8 158.8C168.8 154.1 166.4 149.8 164 145.4Z" />
+    </g>
+    <path id="stem-base" class="fill-accent ink detail" d="M109 24Q120 125 101 201Q129 206 154 201Q138 123 146 24Z" />
     <ellipse id="lacuna-1" class="fill ink detail" cx="121" cy="78" rx="4.6" ry="26" />
     <ellipse id="lacuna-2" class="fill ink detail" cx="135" cy="80" rx="4.8" ry="28" />
     <ellipse id="lacuna-3" class="fill ink detail" cx="128" cy="161" rx="8" ry="22" />
-    <path id="stem-node" class="fill-accent ink detail" d="M109 119Q127 126 147 119Q153 124 148 134Q129 139 109 134Q104 126 109 119Z" />
+    <path id="stem-node" class="fill-accent ink detail" d="M111 115C115 125 101 119 105 131Q106 136 111 137Q130 141 145 136C156 133 142 121 145 115Q126 119 111 115Z" />
     <path id="waterline" class="ink" fill="none" d="M21 92Q49 81 78 92T134 92T190 92Q211 83 235 92" />
-    <circle id="gas-bubble-1" class="fill ink detail" cx="56" cy="120" r="6" />
-    <circle id="gas-bubble-2" class="fill ink detail" cx="77" cy="105" r="3.7" />
-    <circle id="gas-bubble-3" class="fill ink detail" cx="196" cy="111" r="6.8" />
-    <circle id="gas-bubble-4" class="fill ink detail" cx="188" cy="131" r="4" />
+    <g id="trapped-gas">
+      <circle id="gas-bubble-1" class="fill ink detail" cx="56" cy="120" r="6" />
+      <circle id="gas-bubble-2" class="fill ink detail" cx="77" cy="105" r="3.7" />
+      <circle id="gas-bubble-3" class="fill ink detail" cx="196" cy="111" r="6.8" />
+      <circle id="gas-bubble-4" class="fill ink detail" cx="188" cy="131" r="4" />
+    </g>
   </g>
 </svg>

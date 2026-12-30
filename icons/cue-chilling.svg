@@ -9,9 +9,9 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cue-chilling">
-    <path id="thermometer-glass" class="fill ink detail" d="M45 169L45 40C45 15 81 15 81 40L81 169C115 193 96 234 63 234C30 234 11 193 45 169Z" />
+    <path id="thermometer-glass" class="fill ink detail" d="M45 159L45 40C45 15 81 15 81 40L81 159C81 170 99 172 99 198C99 246 27 246 27 198C27 172 45 170 45 159Z" />
     <path id="capillary-bore" class="fill" d="M63 33L63 33Q70 33 70 40L70 189Q70 196 63 196L63 196Q56 196 56 189L56 40Q56 33 63 33Z" />
-    <path id="liquid-column" class="fill-deep" d="M57 135Q63 137 69 135L69 174C95 181 92 222 63 222C34 222 31 181 57 174Z" />
+    <path id="liquid-column" class="fill-deep" d="M57 135Q63 136.8 69 135L69 166C69 179 86 174 86 198C86 229 40 229 40 198C40 174 57 179 57 166Z" />
     <g id="scale-ticks">
       <path id="tick-1" class="ink detail" fill="none" d="M80 45L92 45" />
       <path id="tick-2" class="ink detail" fill="none" d="M80 75L92 75" />
@@ -20,8 +20,10 @@
       <path id="tick-0c" class="ink detail" fill="none" d="M80 146L92 146" />
       <path id="tick-sub" class="ink detail" fill="none" d="M80 157L92 157" />
     </g>
-    <path id="temp-badge" class="fill ink detail" d="M136 40L213 40Q227 40 227 54L227 73Q227 87 213 87L136 87Q122 87 122 73L122 54Q122 40 136 40Z" />
-    <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">4°C</text>
+    <g id="temperature-mark">
+      <path id="temp-badge" class="fill ink detail" d="M132 40L217 40Q227 40 227 50L227 77Q227 87 217 87L132 87Q122 87 122 77L122 50Q122 40 132 40Z" />
+      <text id="label-temp" class="solid" x="174" y="72" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700">4°C</text>
+    </g>
     <g id="cold-breeze">
       <path id="breeze-1" class="ink" fill="none" d="M114 129C149 120 211 143 211 117C211 105 196 103 193 116" />
       <path id="breeze-2" class="ink" fill="none" d="M127 149C144 145 184 151 209 147Q226 145 233 137" />

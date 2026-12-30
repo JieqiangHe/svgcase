@@ -22,7 +22,8 @@
       "ovary-locule": "Locular space on either side of the central placenta.",
       "placenta": "Axial tissue bearing the ovules.",
       "funiculi": "Four short ovule stalks.",
-      "ovules": "Integumented ovules containing embryo sacs."
+      "ovules": "Integumented ovules containing embryo sacs.",
+      "ovule-attachments": "Ovules together with the funiculi linking them to the placenta."
     },
     "scope": "Longitudinal section through a compound pistil with axile placentation. The ovules are enlarged relative to the stigma."
   },
@@ -38,12 +39,21 @@
         "placenta": "#aecb9d",
         "transmitting-tract": "#8bbb9a",
         "stigma": "#c1dcc9",
-        "funiculi": "#75a380",
+        "stigma-papilla-1": "#c1dcc9",
+        "stigma-papilla-2": "#c1dcc9",
+        "stigma-papilla-3": "#c1dcc9",
+        "stigma-papilla-4": "#c1dcc9",
+        "stigma-papilla-5": "#c1dcc9",
+        "stigma-papilla-6": "#c1dcc9",
+        "stigma-papilla-7": "#c1dcc9",
+        "stigma-papilla-8": "#c1dcc9",
+        "stigma-papilla-9": "#c1dcc9",
         "ovules": "#eace89",
         "ovule-sac-1": "#e3f6f4",
         "ovule-sac-2": "#e3f6f4",
         "ovule-sac-3": "#e3f6f4",
-        "ovule-sac-4": "#e3f6f4"
+        "ovule-sac-4": "#e3f6f4",
+        "ovule-attachments": "#75a380"
       }
     }
   ],
@@ -79,5 +89,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Polygonum-type female gametophyte, cell positions before polar fusion"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "pistil-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "object",
+    "hide": [
+      "ovule-attachments"
+    ],
+    "recolor": [
+      "carpel-wall",
+      "transmitting-tract",
+      "stigma"
+    ]
+  }
 }

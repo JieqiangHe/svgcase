@@ -10,36 +10,106 @@
   </style>
   <g id="xylem-vessel-tracheid">
     <g id="xylem-vessel">
-      <path id="vessel-wall-outer" class="fill-accent ink detail" d="M39 22L123 22Q128 22 128 27L128 229Q128 234 123 234L39 234Q34 234 34 229L34 27Q34 22 39 22Z" />
-      <path id="vessel-lumen" class="fill" d="M51 22L111 22Q114 22 114 25L114 231Q114 234 111 234L51 234Q48 234 48 231L48 25Q48 22 51 22Z" />
-      <path id="perf-rim-left" class="fill-deep" d="M44 119Q50 122 59 122Q69 122 64 129Q55 135 44 134Z" />
-      <path id="perf-rim-right" class="fill-deep" d="M118 119Q112 122 104 122Q94 122 98 129Q106 135 118 134Z" />
-      <ellipse id="pit-chamber-1" class="fill ink detail" cx="43" cy="55" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-1" class="fill-deep" cx="43" cy="55" rx="2.6" ry="6.2" transform="rotate(12 43 55)" />
-      <ellipse id="pit-chamber-2" class="fill ink detail" cx="119" cy="76" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-2" class="fill-deep" cx="119" cy="76" rx="2.6" ry="6.2" transform="rotate(12 119 76)" />
-      <ellipse id="pit-chamber-3" class="fill ink detail" cx="43" cy="95" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-3" class="fill-deep" cx="43" cy="95" rx="2.6" ry="6.2" transform="rotate(12 43 95)" />
-      <ellipse id="pit-chamber-4" class="fill ink detail" cx="119" cy="158" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-4" class="fill-deep" cx="119" cy="158" rx="2.6" ry="6.2" transform="rotate(12 119 158)" />
-      <ellipse id="pit-chamber-5" class="fill ink detail" cx="43" cy="179" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-5" class="fill-deep" cx="43" cy="179" rx="2.6" ry="6.2" transform="rotate(12 43 179)" />
-      <ellipse id="pit-chamber-6" class="fill ink detail" cx="119" cy="206" rx="7.6" ry="12" />
-      <ellipse id="pit-aperture-6" class="fill-deep" cx="119" cy="206" rx="2.6" ry="6.2" transform="rotate(12 119 206)" />
+      <path id="vessel-wall-outer" class="fill-accent ink detail" d="M37 24C33 51 41 97 36 119Q34 123 36 127C39 145 32 194 36 230Q74 235 126 231C128 195 123 160 128 133Q130 127 127 123C124 87 131 57 127 24Q80 20 37 24Z" />
+      <path id="vessel-lumen" class="fill ink detail" d="M54 24Q49 78 53 112Q54 119 62 121L62 126Q53 127 52 135C49 162 50 211 52 231Q81 233 111 231Q108 186 111 143Q112 136 102 133L102 128Q110 127 110 118C108 87 114 56 110 24Q81 22 54 24Z" />
+      <path id="perf-rim-left" class="fill-deep" d="M36 120Q42 124 50 120Q55 118 62 121Q68 123 65 126Q62 128 54 127Q42 129 36 126Z" />
+      <path id="perf-rim-right" class="fill-deep" d="M128 125Q125 128 113 126Q107 125 102 128Q96 132 102 134Q114 132 127 134Z" />
+      <ellipse id="pit-chamber-1" class="fill ink detail" cx="44" cy="51" rx="6.4" ry="8.8" transform="rotate(6 44 51)" />
+      <ellipse id="pit-aperture-1" class="fill-deep" cx="44" cy="51" rx="2.6" ry="5" transform="rotate(-17 44 51)" />
+      <ellipse id="pit-chamber-2" class="fill ink detail" cx="120" cy="61" rx="6.4" ry="8.8" transform="rotate(6 120 61)" />
+      <ellipse id="pit-aperture-2" class="fill-deep" cx="120" cy="61" rx="2.6" ry="5" transform="rotate(-17 120 61)" />
+      <ellipse id="pit-chamber-3" class="fill ink detail" cx="44" cy="97" rx="6.4" ry="8.8" transform="rotate(6 44 97)" />
+      <ellipse id="pit-aperture-3" class="fill-deep" cx="44" cy="97" rx="2.6" ry="5" transform="rotate(-17 44 97)" />
+      <ellipse id="pit-chamber-4" class="fill ink detail" cx="119" cy="155" rx="6.4" ry="8.8" transform="rotate(6 119 155)" />
+      <ellipse id="pit-aperture-4" class="fill-deep" cx="119" cy="155" rx="2.6" ry="5" transform="rotate(-17 119 155)" />
+      <ellipse id="pit-chamber-5" class="fill ink detail" cx="42" cy="178" rx="6.4" ry="8.8" transform="rotate(6 42 178)" />
+      <ellipse id="pit-aperture-5" class="fill-deep" cx="42" cy="178" rx="2.6" ry="5" transform="rotate(-17 42 178)" />
+      <ellipse id="pit-chamber-6" class="fill ink detail" cx="118" cy="205" rx="6.4" ry="8.8" transform="rotate(6 118 205)" />
+      <ellipse id="pit-aperture-6" class="fill-deep" cx="118" cy="205" rx="2.6" ry="5" transform="rotate(-17 118 205)" />
+      <g id="pit-field-1">
+        <ellipse id="pit-border-1-1-1" class="fill-accent" cx="62" cy="36" rx="4" ry="5.5" transform="rotate(13 62 36)" />
+        <ellipse id="pit-slit-1-1-1" class="fill-deep" cx="62" cy="36" rx="1.2" ry="3.4" transform="rotate(31 62 36)" />
+        <ellipse id="pit-border-1-2-1" class="fill-accent" cx="62.9" cy="51.3" rx="4" ry="5.5" transform="rotate(13 62.9 51.3)" />
+        <ellipse id="pit-slit-1-2-1" class="fill-deep" cx="62.9" cy="51.3" rx="1.2" ry="3.4" transform="rotate(31 62.9 51.3)" />
+        <ellipse id="pit-border-1-2-2" class="fill-accent" cx="71.5" cy="58.3" rx="4" ry="5.5" transform="rotate(13 71.5 58.3)" />
+        <ellipse id="pit-slit-1-2-2" class="fill-deep" cx="71.5" cy="58.3" rx="1.2" ry="3.4" transform="rotate(31 71.5 58.3)" />
+        <ellipse id="pit-border-1-3-1" class="fill-accent" cx="60.8" cy="66.6" rx="4" ry="5.5" transform="rotate(13 60.8 66.6)" />
+        <ellipse id="pit-slit-1-3-1" class="fill-deep" cx="60.8" cy="66.6" rx="1.2" ry="3.4" transform="rotate(31 60.8 66.6)" />
+        <ellipse id="pit-border-1-3-2" class="fill-accent" cx="69.4" cy="73.6" rx="4" ry="5.5" transform="rotate(13 69.4 73.6)" />
+        <ellipse id="pit-slit-1-3-2" class="fill-deep" cx="69.4" cy="73.6" rx="1.2" ry="3.4" transform="rotate(31 69.4 73.6)" />
+        <ellipse id="pit-border-1-4-1" class="fill-accent" cx="62.7" cy="81.9" rx="4" ry="5.5" transform="rotate(13 62.7 81.9)" />
+        <ellipse id="pit-slit-1-4-1" class="fill-deep" cx="62.7" cy="81.9" rx="1.2" ry="3.4" transform="rotate(31 62.7 81.9)" />
+        <ellipse id="pit-border-1-4-2" class="fill-accent" cx="71.3" cy="88.9" rx="4" ry="5.5" transform="rotate(13 71.3 88.9)" />
+        <ellipse id="pit-slit-1-4-2" class="fill-deep" cx="71.3" cy="88.9" rx="1.2" ry="3.4" transform="rotate(31 71.3 88.9)" />
+        <ellipse id="pit-border-1-5-1" class="fill-accent" cx="62.3" cy="97.2" rx="4" ry="5.5" transform="rotate(13 62.3 97.2)" />
+        <ellipse id="pit-slit-1-5-1" class="fill-deep" cx="62.3" cy="97.2" rx="1.2" ry="3.4" transform="rotate(31 62.3 97.2)" />
+      </g>
+      <g id="pit-field-2">
+        <ellipse id="pit-border-2-1-1" class="fill-accent" cx="102" cy="44" rx="4" ry="5.5" transform="rotate(13 102 44)" />
+        <ellipse id="pit-slit-2-1-1" class="fill-deep" cx="102" cy="44" rx="1.2" ry="3.4" transform="rotate(31 102 44)" />
+        <ellipse id="pit-border-2-2-1" class="fill-accent" cx="100.8" cy="59.3" rx="4" ry="5.5" transform="rotate(13 100.8 59.3)" />
+        <ellipse id="pit-slit-2-2-1" class="fill-deep" cx="100.8" cy="59.3" rx="1.2" ry="3.4" transform="rotate(31 100.8 59.3)" />
+        <ellipse id="pit-border-2-2-2" class="fill-accent" cx="92.2" cy="66.3" rx="4" ry="5.5" transform="rotate(13 92.2 66.3)" />
+        <ellipse id="pit-slit-2-2-2" class="fill-deep" cx="92.2" cy="66.3" rx="1.2" ry="3.4" transform="rotate(31 92.2 66.3)" />
+        <ellipse id="pit-border-2-3-1" class="fill-accent" cx="100.2" cy="74.6" rx="4" ry="5.5" transform="rotate(13 100.2 74.6)" />
+        <ellipse id="pit-slit-2-3-1" class="fill-deep" cx="100.2" cy="74.6" rx="1.2" ry="3.4" transform="rotate(31 100.2 74.6)" />
+        <ellipse id="pit-border-2-3-2" class="fill-accent" cx="91.6" cy="81.6" rx="4" ry="5.5" transform="rotate(13 91.6 81.6)" />
+        <ellipse id="pit-slit-2-3-2" class="fill-deep" cx="91.6" cy="81.6" rx="1.2" ry="3.4" transform="rotate(31 91.6 81.6)" />
+        <ellipse id="pit-border-2-4-1" class="fill-accent" cx="102.2" cy="89.9" rx="4" ry="5.5" transform="rotate(13 102.2 89.9)" />
+        <ellipse id="pit-slit-2-4-1" class="fill-deep" cx="102.2" cy="89.9" rx="1.2" ry="3.4" transform="rotate(31 102.2 89.9)" />
+      </g>
+      <g id="pit-field-3">
+        <ellipse id="pit-border-3-1-1" class="fill-accent" cx="61.1" cy="150" rx="4" ry="5.5" transform="rotate(13 61.1 150)" />
+        <ellipse id="pit-slit-3-1-1" class="fill-deep" cx="61.1" cy="150" rx="1.2" ry="3.4" transform="rotate(31 61.1 150)" />
+        <ellipse id="pit-border-3-2-1" class="fill-accent" cx="58.9" cy="165.3" rx="4" ry="5.5" transform="rotate(13 58.9 165.3)" />
+        <ellipse id="pit-slit-3-2-1" class="fill-deep" cx="58.9" cy="165.3" rx="1.2" ry="3.4" transform="rotate(31 58.9 165.3)" />
+        <ellipse id="pit-border-3-2-2" class="fill-accent" cx="67.5" cy="172.3" rx="4" ry="5.5" transform="rotate(13 67.5 172.3)" />
+        <ellipse id="pit-slit-3-2-2" class="fill-deep" cx="67.5" cy="172.3" rx="1.2" ry="3.4" transform="rotate(31 67.5 172.3)" />
+        <ellipse id="pit-border-3-3-1" class="fill-accent" cx="60.4" cy="180.6" rx="4" ry="5.5" transform="rotate(13 60.4 180.6)" />
+        <ellipse id="pit-slit-3-3-1" class="fill-deep" cx="60.4" cy="180.6" rx="1.2" ry="3.4" transform="rotate(31 60.4 180.6)" />
+        <ellipse id="pit-border-3-3-2" class="fill-accent" cx="69" cy="187.6" rx="4" ry="5.5" transform="rotate(13 69 187.6)" />
+        <ellipse id="pit-slit-3-3-2" class="fill-deep" cx="69" cy="187.6" rx="1.2" ry="3.4" transform="rotate(31 69 187.6)" />
+        <ellipse id="pit-border-3-4-1" class="fill-accent" cx="60.6" cy="195.9" rx="4" ry="5.5" transform="rotate(13 60.6 195.9)" />
+        <ellipse id="pit-slit-3-4-1" class="fill-deep" cx="60.6" cy="195.9" rx="1.2" ry="3.4" transform="rotate(31 60.6 195.9)" />
+      </g>
+      <g id="pit-field-4">
+        <ellipse id="pit-border-4-1-1" class="fill-accent" cx="101.2" cy="149" rx="4" ry="5.5" transform="rotate(13 101.2 149)" />
+        <ellipse id="pit-slit-4-1-1" class="fill-deep" cx="101.2" cy="149" rx="1.2" ry="3.4" transform="rotate(31 101.2 149)" />
+        <ellipse id="pit-border-4-2-1" class="fill-accent" cx="100" cy="164.3" rx="4" ry="5.5" transform="rotate(13 100 164.3)" />
+        <ellipse id="pit-slit-4-2-1" class="fill-deep" cx="100" cy="164.3" rx="1.2" ry="3.4" transform="rotate(31 100 164.3)" />
+        <ellipse id="pit-border-4-2-2" class="fill-accent" cx="91.4" cy="171.3" rx="4" ry="5.5" transform="rotate(13 91.4 171.3)" />
+        <ellipse id="pit-slit-4-2-2" class="fill-deep" cx="91.4" cy="171.3" rx="1.2" ry="3.4" transform="rotate(31 91.4 171.3)" />
+        <ellipse id="pit-border-4-3-1" class="fill-accent" cx="102.2" cy="179.6" rx="4" ry="5.5" transform="rotate(13 102.2 179.6)" />
+        <ellipse id="pit-slit-4-3-1" class="fill-deep" cx="102.2" cy="179.6" rx="1.2" ry="3.4" transform="rotate(31 102.2 179.6)" />
+        <ellipse id="pit-border-4-3-2" class="fill-accent" cx="93.6" cy="186.6" rx="4" ry="5.5" transform="rotate(13 93.6 186.6)" />
+        <ellipse id="pit-slit-4-3-2" class="fill-deep" cx="93.6" cy="186.6" rx="1.2" ry="3.4" transform="rotate(31 93.6 186.6)" />
+        <ellipse id="pit-border-4-4-1" class="fill-accent" cx="100.5" cy="194.9" rx="4" ry="5.5" transform="rotate(13 100.5 194.9)" />
+        <ellipse id="pit-slit-4-4-1" class="fill-deep" cx="100.5" cy="194.9" rx="1.2" ry="3.4" transform="rotate(31 100.5 194.9)" />
+        <ellipse id="pit-border-4-4-2" class="fill-accent" cx="91.9" cy="201.9" rx="4" ry="5.5" transform="rotate(13 91.9 201.9)" />
+        <ellipse id="pit-slit-4-4-2" class="fill-deep" cx="91.9" cy="201.9" rx="1.2" ry="3.4" transform="rotate(31 91.9 201.9)" />
+        <ellipse id="pit-border-4-5-1" class="fill-accent" cx="100.6" cy="210.2" rx="4" ry="5.5" transform="rotate(13 100.6 210.2)" />
+        <ellipse id="pit-slit-4-5-1" class="fill-deep" cx="100.6" cy="210.2" rx="1.2" ry="3.4" transform="rotate(31 100.6 210.2)" />
+      </g>
     </g>
     <g id="transpiration-flow">
-      <path id="water-arrow-shaft" class="fill-deep" d="M79 204Q75 124 79 68L83 68Q80 124 83 204Z" />
-      <path id="water-arrow-head" class="fill-deep" d="M72 71Q80 55 81 47Q82 55 90 71Z" />
+      <path id="water-arrow-shaft" class="fill-deep" d="M80 199Q82 206 83 199L83 60L80 60Z" />
+      <path id="water-arrow-head" class="fill-deep" d="M75 62L81.5 46L88 62L81.5 60Z" />
     </g>
     <g id="spiral-tracheid">
-      <path id="tracheid-wall" class="fill-accent ink detail" d="M195 22C216 76 220 119 210 176Q204 211 180 234Q160 191 164 135Q166 63 195 22Z" />
-      <path id="tracheid-lumen" class="fill" d="M194 42C207 87 213 120 203 172Q197 204 182 216Q169 178 172 129Q175 73 194 42Z" />
-      <path id="spiral-band-1" class="fill-deep" d="M180 76C188.1 78 202.3 68 207 61L207 67C202.9 75 188.1 84 180 82Z" />
-      <path id="spiral-band-2" class="fill-deep" d="M174 99C185.1 101 204.5 91 211 84L211 90C205.4 98 185.1 107 174 105Z" />
-      <path id="spiral-band-3" class="fill-deep" d="M170 124C182.6 126 204.7 116 212 109L212 115C205.7 123 182.6 132 170 130Z" />
-      <path id="spiral-band-4" class="fill-deep" d="M168 150C180.9 152 203.5 142 211 135L211 141C204.6 149 180.9 158 168 156Z" />
-      <path id="spiral-band-5" class="fill-deep" d="M169 175C180.1 177 199.5 167 206 160L206 166C200.4 174 180.1 183 169 181Z" />
-      <path id="spiral-band-6" class="fill-deep" d="M174 198C181.5 200 194.6 190 199 183L199 189C195.2 197 181.5 206 174 204Z" />
+      <path id="tracheid-wall" class="fill-accent ink detail" d="M201 22C183 37 171 64 168 95C164 135 169 185 161 227Q159 239 166 231C189 208 202 191 206 151C211 100 204 57 205 26Q205 19 201 22Z" />
+      <path id="tracheid-lumen" class="fill ink detail" d="M200 31C181 55 174 76 172 102C170 148 172 185 166 224C192 196 200 176 202 145C205 101 201 60 200 31Z" />
+      <path id="back-turn-1" class="fill-accent" d="M184.6 54.5C183.4 56.9 186.5 59.3 191.4 61.7C196.3 64.1 201.8 66.5 201.9 68.8L202.1 72.4C202 70 196.1 67.6 190.8 65.2C185.4 62.8 181.8 60.4 182.9 58.1Z" />
+      <path id="back-turn-2" class="fill-accent" d="M174.6 83.1C174.1 85.5 180.5 87.9 188 90.3C195.6 92.7 202.9 95.1 203 97.4L203 101C203 98.6 195.6 96.2 187.8 93.8C180.1 91.4 173.5 89 173.9 86.7Z" />
+      <path id="back-turn-3" class="fill-accent" d="M171.6 111.7C171.5 114.1 179 116.5 187.2 118.9C195.5 121.3 203 123.7 202.9 126L202.8 129.6C202.9 127.2 195.4 124.8 187.2 122.4C178.9 120 171.4 117.6 171.5 115.3Z" />
+      <path id="back-turn-4" class="fill-accent" d="M171 140.3C170.9 142.7 178.3 145.1 186.3 147.5C194.3 149.9 201.4 152.3 201.1 154.6L200.7 158.2C201 155.8 194.1 153.4 186.2 151C178.2 148.6 170.9 146.2 170.9 143.9Z" />
+      <path id="back-turn-5" class="fill-accent" d="M170.4 168.9C170.3 171.3 176.9 173.7 183.4 176.1C189.9 178.5 195 180.9 194 183.2L192.5 186.8C193.6 184.4 188.9 182 182.7 179.6C176.6 177.2 170.2 174.8 170.3 172.5Z" />
+      <path id="back-turn-6" class="fill-accent" d="M169 197.5C168.8 199.9 172.6 202.3 175.2 204.7C177.8 207.1 178.5 209.5 176.6 211.8L173.7 215.4C175.7 213 175.7 210.6 173.7 208.2C171.8 205.8 168.5 203.4 168.7 201.1Z" />
+      <path id="spiral-band-1" class="fill-deep" d="M200.4 40.2C200.5 42.6 198.5 45 194.7 47.4C190.8 49.8 185.8 52.2 184.6 54.5L182.9 58.1C184 55.7 189.4 53.3 193.7 50.9C198.1 48.5 200.7 46.1 200.6 43.8Z" />
+      <path id="spiral-band-2" class="fill-deep" d="M201.9 68.8C202 71.2 196.3 73.6 189.3 76C182.2 78.4 175.1 80.8 174.6 83.1L173.9 86.7C174.3 84.3 181.6 81.9 188.9 79.5C196.2 77.1 202.2 74.7 202.1 72.4Z" />
+      <path id="spiral-band-3" class="fill-deep" d="M203 97.4C203 99.8 195.7 102.2 187.5 104.6C179.3 107 171.7 109.4 171.6 111.7L171.5 115.3C171.6 112.9 179.2 110.5 187.4 108.1C195.7 105.7 203.1 103.3 203 101Z" />
+      <path id="spiral-band-4" class="fill-deep" d="M202.9 126C202.8 128.4 195.2 130.8 186.9 133.2C178.5 135.6 171 138 171 140.3L170.9 143.9C171 141.5 178.4 139.1 186.8 136.7C195.1 134.3 202.7 131.9 202.8 129.6Z" />
+      <path id="spiral-band-5" class="fill-deep" d="M201.1 154.6C200.8 157 193.3 159.4 185.3 161.8C177.4 164.2 170.5 166.6 170.4 168.9L170.3 172.5C170.4 170.1 177.1 167.7 185 165.3C192.8 162.9 200.3 160.5 200.7 158.2Z" />
+      <path id="spiral-band-6" class="fill-deep" d="M194 183.2C193 185.6 186.3 188 180.1 190.4C173.9 192.8 169.2 195.2 169 197.5L168.7 201.1C168.9 198.7 173.2 196.3 179 193.9C184.9 191.5 191.4 189.1 192.5 186.8Z" />
     </g>
   </g>
 </svg>

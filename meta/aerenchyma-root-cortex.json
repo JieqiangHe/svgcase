@@ -26,7 +26,9 @@
       "root-endodermis": "Single layer immediately enclosing the stele.",
       "vascular-stele": "Central vascular cylinder with multiple xylem poles and alternating phloem.",
       "inner-cortex": "Cells between the gas spaces and the endodermis.",
-      "outer-cortex": "Outer surviving tissue bordering the lacunae."
+      "outer-cortex": "Outer surviving tissue bordering the lacunae.",
+      "lacuna-1": "Air space bounded by cortical cell files.",
+      "stele-core": "Central vascular domain."
     },
     "scope": "The transverse plane shows profiles of longitudinal gas spaces. Lacuna number and vascular pole number are schematic. A barrier to radial oxygen loss is condition dependent."
   },
@@ -134,5 +136,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Rice adventitious root cross sections and the radial oxygen loss barrier"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "aerenchyma-root-cortex",
+    "detail": "detailed",
+    "view": "cross-section",
+    "role": "component",
+    "hide": [
+      "aerenchyma-lacunae"
+    ],
+    "recolor": [
+      "lacuna-1",
+      "stele-core"
+    ]
+  }
 }

@@ -13,47 +13,52 @@
     "model archetype"
   ],
   "description": {
-    "biology": "Leaf posture and color are shown side by side. The turgid blade is supported by an upright petiole. The affected blade droops and has patchy chlorosis and a necrotic margin.",
+    "biology": "The left leaf has a supporting petiole and expanded blade. Bending of the petiole and folding of the blade show reduced turgor at right. An optional small necrotic margin distinguishes accompanying damage.",
     "parts": {
       "healthy-petiole": "Upright petiole.",
       "healthy-lamina": "Turgid ovate blade with an acuminate apex.",
       "healthy-midrib": "Tapered primary vein.",
       "healthy-vein-1": "Arcuate pair of secondary veins.",
       "healthy-vein-2": "Arcuate pair of secondary veins.",
-      "healthy-vein-3": "Arcuate pair of secondary veins.",
-      "healthy-vein-4": "Arcuate pair of secondary veins.",
+      "healthy-vein-3": "Secondary vein near the tip.",
+      "healthy-vein-4": "Secondary vein near the tip.",
       "wilted-petiole": "Bent petiole after loss of turgor.",
-      "marginal-necrosis": "Scalloped necrotic margins and damaged tip.",
-      "wilted-lamina": "Curled chlorotic tissue.",
+      "marginal-necrosis": "Removable example of distal marginal injury.",
+      "wilted-lamina": "Drooping folded leaf blade.",
       "wilted-midrib": "Drooping primary vein.",
       "wilted-vein-1": "Secondary veins folding with the blade.",
       "wilted-vein-2": "Secondary veins folding with the blade.",
       "wilted-vein-3": "Secondary veins folding with the blade.",
-      "wilted-vein-4": "Secondary veins folding with the blade."
+      "wilted-vein-4": "Secondary veins folding with the blade.",
+      "turgid-leaf": "Supported leaf in profile.",
+      "wilted-leaf": "Bent petiole and folded lamina."
     },
-    "scope": "Wilting may be reversible. This second example combines loss of turgor and tissue injury and cannot identify a specific causal stress."
+    "scope": "Paired posture comparison. Wilting may be reversible. Hide the damaged margin for a comparison without visible necrosis. No specific cause is implied."
   },
   "palettes": [
     {
       "id": "mineral",
       "name": "Default",
-      "rationale": "Cool green tissue is distinct from the pale affected blade and the brown necrotic margin.",
+      "rationale": "Green tissue in both states keeps the comparison focused on posture.",
       "fills": {
+        "turgid-leaf": "#b9cc96",
         "healthy-petiole": "#75a380",
-        "healthy-lamina": "#b9cc96",
-        "healthy-midrib": "#eaf1d7",
-        "healthy-vein-1": "#eaf1d7",
-        "healthy-vein-2": "#eaf1d7",
-        "healthy-vein-3": "#eaf1d7",
-        "healthy-vein-4": "#eaf1d7",
-        "wilted-petiole": "#d4c2a3",
-        "marginal-necrosis": "#a0825d",
-        "wilted-lamina": "#eace89",
-        "wilted-midrib": "#faf0d3",
-        "wilted-vein-1": "#faf0d3",
-        "wilted-vein-2": "#faf0d3",
-        "wilted-vein-3": "#faf0d3",
-        "wilted-vein-4": "#faf0d3"
+        "healthy-fold": "#aecb9d",
+        "healthy-vein-1": "#e8efd4",
+        "healthy-vein-2": "#e8efd4",
+        "healthy-vein-3": "#e8efd4",
+        "healthy-vein-4": "#e8efd4",
+        "healthy-midrib": "#e8efd4",
+        "wilted-leaf": "#aecb9d",
+        "wilted-petiole": "#75a380",
+        "wilted-fold": "#b9cc96",
+        "wilted-rolled-margin": "#75a380",
+        "marginal-necrosis": "#d4c2a3",
+        "wilted-vein-1": "#e8efd4",
+        "wilted-vein-2": "#e8efd4",
+        "wilted-vein-3": "#e8efd4",
+        "wilted-vein-4": "#e8efd4",
+        "wilted-midrib": "#e8efd4"
       }
     },
     {
@@ -61,21 +66,24 @@
       "name": "Comparison",
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "healthy-petiole": "#75a380",
-        "healthy-lamina": "#c1dcc9",
-        "healthy-midrib": "#eaf1d7",
-        "healthy-vein-1": "#eaf1d7",
-        "healthy-vein-2": "#eaf1d7",
-        "healthy-vein-3": "#eaf1d7",
-        "healthy-vein-4": "#eaf1d7",
-        "wilted-petiole": "#e39978",
-        "marginal-necrosis": "#ce6458",
-        "wilted-lamina": "#e3caba",
-        "wilted-midrib": "#f5ece5",
-        "wilted-vein-1": "#f5ece5",
-        "wilted-vein-2": "#f5ece5",
-        "wilted-vein-3": "#f5ece5",
-        "wilted-vein-4": "#f5ece5"
+        "turgid-leaf": "#c1dcc9",
+        "healthy-petiole": "#759963",
+        "healthy-fold": "#b3c78b",
+        "healthy-vein-1": "#e8f3eb",
+        "healthy-vein-2": "#e8f3eb",
+        "healthy-vein-3": "#e8f3eb",
+        "healthy-vein-4": "#e8f3eb",
+        "healthy-midrib": "#e8f3eb",
+        "wilted-leaf": "#b3c78b",
+        "wilted-petiole": "#759963",
+        "wilted-fold": "#c1dcc9",
+        "wilted-rolled-margin": "#759963",
+        "marginal-necrosis": "#e39978",
+        "wilted-vein-1": "#e8f3eb",
+        "wilted-vein-2": "#e8f3eb",
+        "wilted-vein-3": "#e8f3eb",
+        "wilted-vein-4": "#e8f3eb",
+        "wilted-midrib": "#e8f3eb"
       }
     }
   ],
@@ -99,5 +107,20 @@
       "handling": "redrawn-from-reference",
       "figure": "Age-dependent progression of leaf senescence"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "leaf-stress-comparison",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "marginal-necrosis",
+      "turgid-leaf",
+      "wilted-leaf"
+    ],
+    "recolor": [
+      "healthy-lamina",
+      "wilted-lamina"
+    ]
+  }
 }

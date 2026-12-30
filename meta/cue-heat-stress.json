@@ -38,7 +38,8 @@
       "heat-wave-3": "Right rising heat wave.",
       "heat-tip-1": "Left heat arrowhead.",
       "heat-tip-2": "Central heat arrowhead.",
-      "heat-tip-3": "Right heat arrowhead."
+      "heat-tip-3": "Right heat arrowhead.",
+      "temperature-mark": "Optional example treatment temperature."
     },
     "scope": "Treatment marker with an editable example temperature. The thermometer is symbolic and the value is not a threshold for injury."
   },
@@ -52,7 +53,7 @@
         "capillary-bore": "#e5eef5",
         "liquid-column": "#ce6458",
         "scale-ticks": "#7896af",
-        "temp-badge": "#f6d6b4",
+        "temperature-mark": "#f6d6b4",
         "heat-waves": "#ce6458"
       }
     }
@@ -82,5 +83,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Contrasting temperature stresses"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-heat-stress",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "temperature-mark",
+      "heat-waves"
+    ],
+    "recolor": [
+      "liquid-column",
+      "thermometer-glass"
+    ]
+  }
 }

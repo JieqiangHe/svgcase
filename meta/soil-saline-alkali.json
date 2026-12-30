@@ -21,7 +21,8 @@
       "bleached-dome-caps": "Pale caps over rounded column heads.",
       "soda-salt-crust": "Surface efflorescence over columnar soil.",
       "saline-alkali-ions": "Sodium and high-pH symbols for combined stress.",
-      "subsoil-base": "Lower geological cutline at y = 216."
+      "subsoil-base": "Lower geological cutline at y = 216.",
+      "soda-crust-body": "Surface salt accumulation above the columnar horizon."
     },
     "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
@@ -43,6 +44,7 @@
         "prism-joint-wrap": "#a0825d",
         "prism-joint-1": "#a0825d",
         "prism-joint-2": "#a0825d",
+        "mineral-inclusions": "#a0825d",
         "saline-alkali-ions": "#ece9f1",
         "sa-soil-na": "#faf0d3",
         "sa-soil-oh": "#ece9f1",
@@ -66,6 +68,7 @@
         "prism-joint-wrap": "#c89c7e",
         "prism-joint-1": "#c89c7e",
         "prism-joint-2": "#c89c7e",
+        "mineral-inclusions": "#c89c7e",
         "saline-alkali-ions": "#e7edf3",
         "sa-soil-na": "#efe6d6",
         "sa-soil-oh": "#e7edf3",
@@ -106,6 +109,28 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Soil salts and surface efflorescence"
+    },
+    {
+      "title": "Soil Basics: Texture, Structure, and Pore Space | University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/soil-basics-texture-structure-and-pore-space",
+      "rightsHolder": "University of Maryland Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil structure, aggregate size and pore space"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "soil-saline-alkali",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "saline-alkali-ions",
+      "soda-salt-crust"
+    ],
+    "recolor": [
+      "sodic-matrix",
+      "soda-crust-body"
+    ]
+  }
 }

@@ -26,7 +26,8 @@
       "antipodal-cells": "Three chalazal antipodal cells (`antipodal-1`..`3`) with their nuclei (`antipodal-nucleus-1`..`3`).",
       "polar-nuclei": "Two unfused polar nuclei (`polar-nucleus-1`..`2`) positioned in the central cell.",
       "synergid-cells": "Two micropylar synergid cells (`synergid-1`..`2`) with their nuclei (`synergid-nucleus-1`..`2`).",
-      "egg-cell-group": "Female gamete (`egg-cell` and `egg-nucleus`) positioned directly above the synergids."
+      "egg-cell-group": "Female gamete (`egg-cell` and `egg-nucleus`) positioned directly above the synergids.",
+      "egg-cell": "Female gamete at the micropylar end."
     },
     "scope": "Idealized median view showing all cell identities in one projection. Antipodal persistence and the timing of nuclear fusion vary among flowering plants."
   },
@@ -51,7 +52,9 @@
         "egg-nucleus": "#9f93b4",
         "synergid-cells": "#c1dcc9",
         "synergid-nucleus-1": "#9f93b4",
-        "synergid-nucleus-2": "#9f93b4"
+        "filiform-apparatus-1": "#8db9b3",
+        "synergid-nucleus-2": "#9f93b4",
+        "filiform-apparatus-2": "#8db9b3"
       }
     }
   ],
@@ -78,5 +81,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Arabidopsis ovule integuments and chalazal domain"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "ovule-embryo-sac-polygonum",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "polar-nuclei",
+      "antipodal-cells"
+    ],
+    "recolor": [
+      "central-cell",
+      "egg-cell"
+    ]
+  }
 }

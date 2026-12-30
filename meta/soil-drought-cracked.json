@@ -21,7 +21,10 @@
       "desiccation-fissures": "Two main cracks and three short branches.",
       "dry-fractures": "Wrap-around polygonal shrinkage fractures connecting continuously across adjacent tiles.",
       "surface-horizon": "Top desiccated surface contour docking at (20, 84) and (236, 84).",
-      "subsoil-base": "Lower geological cutline at y = 216."
+      "subsoil-base": "Lower geological cutline at y = 216.",
+      "mineral-inclusions": "Fine mineral particles within larger aggregates.",
+      "fissure-1": "Main crack under the left plate boundary.",
+      "fissure-2": "Main crack under the right plate boundary."
     },
     "scope": "Horizontal repeat over 216 units. This is a conceptual soil profile. The drawn features alone cannot determine soil chemistry, water potential or diagnostic class."
   },
@@ -31,12 +34,13 @@
       "name": "Parched Ochre Desiccated Earth Palette",
       "rationale": "Warm soil particles separate the solid matrix from pores and surface features.",
       "fills": {
-        "parched-matrix": "#eace89",
+        "parched-matrix": "#d4c2a3",
         "curled-crust-plates": "#faf0d3",
         "crust-seam-left": "#a0825d",
         "crust-seam-right": "#a0825d",
         "dry-fractures": "#a0825d",
         "desiccation-fissures": "#a0825d",
+        "mineral-inclusions": "#a0825d",
         "surface-horizon": "#a0825d",
         "subsoil-base": "#a0825d"
       }
@@ -46,12 +50,13 @@
       "name": "Arid Terracotta-Loess Drought Palette",
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
-        "parched-matrix": "#d4c2a3",
+        "parched-matrix": "#e3caba",
         "curled-crust-plates": "#efe6d6",
         "crust-seam-left": "#c89c7e",
         "crust-seam-right": "#c89c7e",
         "dry-fractures": "#c89c7e",
         "desiccation-fissures": "#c89c7e",
+        "mineral-inclusions": "#c89c7e",
         "surface-horizon": "#c89c7e",
         "subsoil-base": "#c89c7e"
       }
@@ -88,6 +93,29 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Water status and turgor"
+    },
+    {
+      "title": "Soil Basics: Texture, Structure, and Pore Space | University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/soil-basics-texture-structure-and-pore-space",
+      "rightsHolder": "University of Maryland Extension",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Soil structure, aggregate size and pore space"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "soil-drought-cracked",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "mineral-inclusions",
+      "dry-fractures"
+    ],
+    "recolor": [
+      "parched-matrix",
+      "fissure-1",
+      "fissure-2"
+    ]
+  }
 }

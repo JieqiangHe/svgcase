@@ -42,7 +42,8 @@
       "sperm-cell-1": "Leading sperm cell in the pollen tube tip.",
       "sperm-cell-2": "Second sperm cell before discharge.",
       "second-synergid": "Non-receptive partner of the egg apparatus.",
-      "pistil-tract": "Abbreviated stigma and stylar route."
+      "pistil-tract": "Abbreviated stigma and stylar route.",
+      "male-gametes": "Pair of sperm cells carried within the pollen tube."
     },
     "scope": "Compressed path before discharge. Stigma, transmitting tract and ovule are shown at different scales. The female gametophyte retains two polar nuclei in this generalized pre-fusion view."
   },
@@ -65,16 +66,26 @@
         "egg-nucleus": "#9f93b4",
         "synergid": "#c1dcc9",
         "synergid-nucleus-1": "#9f93b4",
+        "filiform-apparatus-1": "#8db9b3",
         "second-synergid": "#c1dcc9",
         "synergid-nucleus-2": "#9f93b4",
+        "filiform-apparatus-2": "#8db9b3",
         "pistil-tract": "#eaf1d7",
         "pollen-grain": "#eace89",
         "pollen-core": "#f7f2e3",
+        "exine-1": "#c29b51",
+        "exine-2": "#c29b51",
+        "exine-3": "#c29b51",
+        "exine-4": "#c29b51",
+        "exine-5": "#c29b51",
+        "exine-6": "#c29b51",
+        "exine-7": "#c29b51",
+        "exine-8": "#c29b51",
+        "exine-9": "#c29b51",
         "pollen-tube": "#e39978",
         "callose-plug-1": "#ce6458",
         "callose-plug-2": "#ce6458",
-        "sperm-cell-1": "#9f93b4",
-        "sperm-cell-2": "#9f93b4"
+        "male-gametes": "#9f93b4"
       }
     }
   ],
@@ -118,5 +129,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Figure 2, egg cell and synergid landmarks"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "pollen-tube-ovule",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "male-gametes",
+      "polar-nuclei"
+    ],
+    "recolor": [
+      "pollen-tube",
+      "embryo-sac"
+    ]
+  }
 }

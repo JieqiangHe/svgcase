@@ -22,7 +22,12 @@
       "sepals": "Outer green calyx in section.",
       "petals": "Corolla blades outside the stamens.",
       "stamens": "Two visible filaments with terminal anthers.",
-      "pistil": "Stigma, style, superior ovary and attached ovules."
+      "pistil": "Stigma, style, superior ovary and attached ovules.",
+      "pistil-body": "Ovary wall continuous with the style.",
+      "ovary-cavity": "Space around the ovules and placenta.",
+      "stigma": "Pollen-receptive tip of the pistil.",
+      "petal-left": "Petal in the left half of the section.",
+      "petal-right": "Petal in the right half of the section."
     },
     "scope": "Selected organs on the section plane. The drawing describes insertion level and tissue continuity. Whorl counts are shown separately in the Arabidopsis floral diagram."
   },
@@ -35,22 +40,47 @@
         "pedicel": "#aecb9d",
         "petals": "#f9e1c9",
         "petal-vein-left": "#edac84",
+        "petal-fold-left": "#f5ece5",
         "petal-vein-right": "#edac84",
+        "petal-fold-right": "#f5ece5",
         "sepals": "#b9cc96",
+        "calyx-vein-left": "#eaf1d7",
+        "calyx-vein-right": "#eaf1d7",
         "stamens": "#aecb9d",
         "anther-left": "#eace89",
-        "anther-cleft-left": "#a0825d",
+        "anther-cleft-left": "#c29b51",
+        "anther-lip-left": "#f7f2e3",
         "anther-right": "#eace89",
-        "anther-cleft-right": "#a0825d",
-        "receptacle": "#c1dcc9",
-        "pistil": "#aecb9d",
+        "anther-cleft-right": "#c29b51",
+        "anther-lip-right": "#f7f2e3",
+        "receptacle": "#aecb9d",
+        "axial-trace": "#eaf1d7",
+        "pistil": "#c1dcc9",
+        "stylar-tract": "#e8efd4",
         "ovary-cavity": "#f7f2e3",
         "placenta": "#aecb9d",
+        "funicle-1": "#75a380",
         "ovule-1": "#eace89",
+        "ovule-sac-1": "#f7f2e3",
+        "funicle-2": "#75a380",
         "ovule-2": "#eace89",
+        "ovule-sac-2": "#f7f2e3",
+        "funicle-3": "#75a380",
         "ovule-3": "#eace89",
+        "ovule-sac-3": "#f7f2e3",
+        "funicle-4": "#75a380",
         "ovule-4": "#eace89",
-        "stigma": "#8bbb9a"
+        "ovule-sac-4": "#f7f2e3",
+        "stigma": "#8bbb9a",
+        "papilla-1": "#c1dcc9",
+        "papilla-2": "#c1dcc9",
+        "papilla-3": "#c1dcc9",
+        "papilla-4": "#c1dcc9",
+        "papilla-5": "#c1dcc9",
+        "papilla-6": "#c1dcc9",
+        "papilla-7": "#c1dcc9",
+        "papilla-8": "#c1dcc9",
+        "papilla-9": "#c1dcc9"
       }
     }
   ],
@@ -78,5 +108,23 @@
       "handling": "redrawn-from-reference",
       "figure": "Stamen anatomy and development"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "flower-dicot-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "object",
+    "hide": [
+      "petals",
+      "stamens",
+      "sepals"
+    ],
+    "recolor": [
+      "pistil-body",
+      "ovary-cavity",
+      "stigma",
+      "petal-left",
+      "petal-right"
+    ]
+  }
 }

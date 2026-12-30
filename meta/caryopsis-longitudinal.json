@@ -27,7 +27,8 @@
       "plumule": "Embryonic shoot apex and young leaf primordia inside the coleoptile.",
       "coleorhiza": "Basal protective root sheath enveloping the radicle.",
       "radicle": "Embryonic primary root inside the coleorhiza.",
-      "embryonic-axis": "Continuity of the shoot and root poles beside the scutellum."
+      "embryonic-axis": "Continuity of the shoot and root poles beside the scutellum.",
+      "aleurone-cells": "Detail of the outermost endosperm cell layer."
     },
     "scope": "Generalized wheat-like caryopsis with an enlarged basal embryo. The peripheral aleurone is a band. Grain shape and aleurone thickness vary among cereals."
   },
@@ -40,6 +41,7 @@
         "pericarp-testa": "#d4c2a3",
         "aleurone-layer": "#eace89",
         "starchy-endosperm": "#f7f2e3",
+        "aleurone-cells": "#faf0d3",
         "embryo-bed": "#faf0d3",
         "scutellum": "#c1dcc9",
         "coleorhiza": "#b9cc96",
@@ -83,5 +85,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Longitudinal sections through developing grains"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "caryopsis-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "object",
+    "hide": [
+      "aleurone-cells"
+    ],
+    "recolor": [
+      "starchy-endosperm",
+      "scutellum"
+    ]
+  }
 }

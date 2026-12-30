@@ -23,7 +23,9 @@
       "cortical-er": "Peripheral ER cisternae beneath the sedimented plastids.",
       "amyloplast-statoliths": "Seven amyloplast profiles with multiple starch grains.",
       "pin3-carriers": "Representative PIN3 sites on one membrane domain.",
-      "gravity-vector": "Downward acceleration due to gravity."
+      "gravity-vector": "Downward acceleration due to gravity.",
+      "cell-cytoplasm": "Statocyte cytoplasm.",
+      "nucleus-body": "Statocyte nucleus."
     },
     "scope": "A still view after settling. The three PIN3 marks identify one membrane domain for editing. They do not report the complete PIN3 distribution or transporter polarity in a gravistimulated root."
   },
@@ -38,6 +40,7 @@
         "cortical-er": "#c2dbd8",
         "statocyte-nucleus": "#ccc5d8",
         "nucleolus-core": "#9f93b4",
+        "tonoplast": "#e8f3eb",
         "amyloplast-statoliths": "#eace89",
         "starch-1-1": "#faf0d3",
         "starch-1-2": "#faf0d3",
@@ -74,6 +77,7 @@
         "cortical-er": "#c2dbd8",
         "statocyte-nucleus": "#ccc5d8",
         "nucleolus-core": "#9f93b4",
+        "tonoplast": "#e8f2f1",
         "amyloplast-statoliths": "#e3caba",
         "starch-1-1": "#f5ece5",
         "starch-1-2": "#f5ece5",
@@ -125,5 +129,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Figure 1A-C, cell files and the quiescent centre in a median plane"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "columella-statocyte-root",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "gravity-vector",
+      "pin3-carriers"
+    ],
+    "recolor": [
+      "cell-cytoplasm",
+      "nucleus-body"
+    ]
+  }
 }

@@ -34,7 +34,8 @@
       "metal-ion-1": "Dissociated metal cation.",
       "metal-ion-2": "Dissociated metal cation.",
       "metal-ion-3": "Dissociated metal cation.",
-      "stress-ticks": "Toxicity response."
+      "stress-ticks": "Toxicity response.",
+      "exposure-ions": "Optional soluble metal ion marks."
     },
     "scope": "Generic contaminant marker. The prisms do not identify a mineral, elemental species or exposure level."
   },
@@ -57,9 +58,7 @@
         "right-facet": "#89a1bd",
         "right-cap": "#e7edf3",
         "right-ridge": "#89a1bd",
-        "metal-ion-1": "#e39978",
-        "metal-ion-2": "#e39978",
-        "metal-ion-3": "#e39978",
+        "exposure-ions": "#e39978",
         "stress-ticks": "#ce6458"
       }
     },
@@ -81,9 +80,7 @@
         "right-facet": "#8db9b3",
         "right-cap": "#e8f2f1",
         "right-ridge": "#8db9b3",
-        "metal-ion-1": "#e39978",
-        "metal-ion-2": "#e39978",
-        "metal-ion-3": "#e39978",
+        "exposure-ions": "#e39978",
         "stress-ticks": "#ce6458"
       }
     }
@@ -108,5 +105,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Abiotic stress categories"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-heavy-metal",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "stress-ticks",
+      "exposure-ions"
+    ],
+    "recolor": [
+      "main-prism",
+      "main-cap"
+    ]
+  }
 }

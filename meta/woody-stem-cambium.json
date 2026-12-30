@@ -29,7 +29,8 @@
       "xylem-ring-inner": "Older wood increment toward the centre.",
       "medullary-rays": "Radial parenchyma crossing the wood.",
       "xylem-vessel-pores": "Vessel profiles in secondary xylem.",
-      "stem-pith": "Central primary parenchyma."
+      "stem-pith": "Central primary parenchyma.",
+      "cambium-initials": "Radial boundaries in the cambial ring."
     },
     "scope": "A schematic stem with distinct growth increments. Ring widths and vessel distributions vary across species and climates. The periderm and outer bark are condensed."
   },
@@ -46,6 +47,7 @@
         "xylem-ring-inner": "#faf0d3",
         "medullary-rays": "#f7f2e3",
         "xylem-vessel-pores": "#f5ece5",
+        "cambium-initials": "#8db9b3",
         "stem-pith": "#f7f2e3"
       }
     },
@@ -61,6 +63,7 @@
         "xylem-ring-inner": "#f7f2e3",
         "medullary-rays": "#f7f2e3",
         "xylem-vessel-pores": "#f5ece5",
+        "cambium-initials": "#8db9b3",
         "stem-pith": "#f7f2e3"
       }
     }
@@ -89,5 +92,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Secondary growth of a woody stem"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "woody-stem-cambium",
+    "detail": "detailed",
+    "view": "cross-section",
+    "role": "component",
+    "hide": [
+      "xylem-vessel-pores",
+      "cambium-initials"
+    ],
+    "recolor": [
+      "vascular-cambium",
+      "xylem-ring-outer"
+    ]
+  }
 }

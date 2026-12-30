@@ -44,7 +44,8 @@
       "star-1": "Night sky marker.",
       "star-2": "Night sky marker.",
       "phase-hands": "Clock phase.",
-      "phase-hub": "Clock pivot."
+      "phase-hub": "Clock pivot.",
+      "clock-pointer": "Time indicator and central pin."
     },
     "scope": "Equal day and night intervals are an example photoperiod. Hand position is illustrative. The dial does not report a measured phase."
   },
@@ -81,8 +82,8 @@
         "moon": "#f7f2e3",
         "star-1": "#faf0d3",
         "star-2": "#faf0d3",
-        "phase-hands": "#354f68",
-        "phase-hub": "#f5f9fc"
+        "clock-pointer": "#f5f9fc",
+        "phase-hands": "#354f68"
       }
     },
     {
@@ -117,8 +118,8 @@
         "moon": "#f7f2e3",
         "star-1": "#f5ece5",
         "star-2": "#f5ece5",
-        "phase-hands": "#4b698b",
-        "phase-hub": "#f5f9fc"
+        "clock-pointer": "#f5f9fc",
+        "phase-hands": "#4b698b"
       }
     }
   ],
@@ -134,5 +135,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Light cycles and plant rhythms"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-circadian-clock",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "clock-pointer"
+    ],
+    "recolor": [
+      "day",
+      "night"
+    ]
+  }
 }

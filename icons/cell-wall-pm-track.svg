@@ -9,75 +9,75 @@
     .detail { stroke-width:1 }
   </style>
   <g id="cell-wall-pm-track">
-    <path id="cell-wall-matrix" class="fill" d="M20 44L236 44L236 92L20 92Z" />
-    <path id="apoplast-cleft" class="fill" d="M20 92L236 92L236 104L20 104Z" />
-    <path id="cytosol-band" class="fill" d="M20 152L236 152L236 212L20 212Z" />
+    <path id="cell-wall-matrix" class="fill" d="M20 44C59 44 68 37 111 43C154 49 195 44 236 44L236 92C201 92 171 95 126 88C81 81 57 92 20 92Z" />
+    <path id="apoplast-cleft" class="fill" d="M20 92C57 92 81 81 126 88C171 95 201 92 236 92L236 104L20 104Z" />
+    <path id="cytosol-band" class="fill" d="M20 152H236V212H20Z" />
     <path id="bilayer-core" class="fill" d="M20 112L236 112L236 144L20 144Z" />
     <g id="pectin-crosslinks">
-      <path id="pectin-1" class="ink detail" fill="none" d="M28 50Q42 56 38 68Q34 76 45 86M29 56Q32 59 38 68Q42 75 50 77" />
-      <path id="pectin-2" class="ink detail" fill="none" d="M64 50Q78 56 74 68Q70 76 81 86M65 56Q68 59 74 68Q78 75 86 77" />
-      <path id="pectin-3" class="ink detail" fill="none" d="M100 50Q114 56 110 68Q106 76 117 86M101 56Q104 59 110 68Q114 75 122 77" />
-      <path id="pectin-4" class="ink detail" fill="none" d="M136 50Q150 56 146 68Q142 76 153 86M137 56Q140 59 146 68Q150 75 158 77" />
-      <path id="pectin-5" class="ink detail" fill="none" d="M172 50Q186 56 182 68Q178 76 189 86M173 56Q176 59 182 68Q186 75 194 77" />
-      <path id="pectin-6" class="ink detail" fill="none" d="M208 50Q222 56 218 68Q214 76 225 86M209 56Q212 59 218 68Q222 75 230 77" />
+      <path id="pectin-1" class="ink detail" fill="none" d="M27 56Q33 55 33 63Q32 67 35 70Q38 74 36 79L39 83M26 79Q30 78 30 74Q31 69 35 70Q42 72 44 63" />
+      <path id="pectin-2" class="ink detail" fill="none" d="M78 48Q72 47 72 55Q73 59 70 62Q67 66 69 71L66 75M79 71Q75 70 75 66Q74 61 70 62Q63 64 61 55" />
+      <path id="pectin-3" class="ink detail" fill="none" d="M97 54Q103 53 103 61Q102 65 105 68Q108 72 106 77L109 81M96 77Q100 76 100 72Q101 67 105 68Q112 70 114 61" />
+      <path id="pectin-4" class="ink detail" fill="none" d="M151 56Q145 55 145 63Q146 67 143 70Q140 74 142 79L139 83M152 79Q148 78 148 74Q147 69 143 70Q136 72 134 63" />
+      <path id="pectin-5" class="ink detail" fill="none" d="M169 55Q175 54 175 62Q174 66 177 69Q180 73 178 78L181 82M168 78Q172 77 172 73Q173 68 177 69Q184 71 186 62" />
+      <path id="pectin-6" class="ink detail" fill="none" d="M221 54Q215 53 215 61Q216 65 213 68Q210 72 212 77L209 81M222 77Q218 76 218 72Q217 67 213 68Q206 70 204 61" />
     </g>
     <g id="cellulose-fibrils">
-      <path id="fibril-1" class="ink" fill="none" d="M20 55C67 55 67 72 127 61C172 53 201 55 236 55" />
-      <path id="fibril-2" class="ink" fill="none" d="M20 72C40 72 94 54 142 69C184 82 201 72 236 72" />
-      <path id="fibril-3" class="ink" fill="none" d="M20 84C68 84 95 73 139 80C170 85 202 84 236 84" />
+      <path id="fibril-1" class="fill-deep" d="M20 55C65 55 75 46 116 53C175 63 203 55 236 55L236 58C203 58 175 66 116 56C75 49 65 58 20 58Z" />
+      <path id="fibril-2" class="fill-deep" d="M20 67C70 67 74 73 127 66C186 58 198 67 236 67L236 70C198 70 186 61 127 69C74 76 70 70 20 70Z" />
+      <path id="fibril-3" class="fill-deep" d="M20 81C75 81 86 71 128 77C170 83 204 81 236 81L236 84C204 84 170 86 128 80C86 74 75 84 20 84Z" />
     </g>
     <g id="pectin-ca-nodes">
-      <circle id="ca-bridge-1" class="fill-deep" cx="38" cy="68" r="3.2" />
-      <circle id="ca-bridge-2" class="fill-deep" cx="74" cy="68" r="3.2" />
-      <circle id="ca-bridge-3" class="fill-deep" cx="110" cy="68" r="3.2" />
-      <circle id="ca-bridge-4" class="fill-deep" cx="146" cy="68" r="3.2" />
-      <circle id="ca-bridge-5" class="fill-deep" cx="182" cy="68" r="3.2" />
-      <circle id="ca-bridge-6" class="fill-deep" cx="218" cy="68" r="3.2" />
+      <circle id="ca-bridge-1" class="fill-deep ink detail" cx="35" cy="70" r="2.6" />
+      <circle id="ca-bridge-2" class="fill-deep ink detail" cx="70" cy="62" r="2.6" />
+      <circle id="ca-bridge-3" class="fill-deep ink detail" cx="105" cy="68" r="2.6" />
+      <circle id="ca-bridge-4" class="fill-deep ink detail" cx="143" cy="70" r="2.6" />
+      <circle id="ca-bridge-5" class="fill-deep ink detail" cx="177" cy="69" r="2.6" />
+      <circle id="ca-bridge-6" class="fill-deep ink detail" cx="213" cy="68" r="2.6" />
     </g>
-    <path id="cell-wall-top" class="ink detail" fill="none" d="M20 44L236 44" />
-    <path id="cell-wall-bot" class="ink detail" fill="none" d="M20 92L236 92" />
+    <path id="cell-wall-top" class="ink detail" fill="none" d="M20 44C59 44 68 37 111 43C154 49 195 44 236 44" />
+    <path id="cell-wall-bot" class="ink detail" fill="none" d="M20 92C57 92 81 81 126 88C171 95 201 92 236 92" />
     <path id="cytosol-base" class="ink detail" fill="none" d="M20 212L236 212" />
     <g id="acyl-tails">
-      <path id="tail-pair-1" class="ink detail" fill="none" d="M27 113L27 126M31 113L34 119L32 126M27 143L27 130M31 143L34 137L32 130" />
-      <path id="tail-pair-2" class="ink detail" fill="none" d="M45 113L45 126M49 113L52 119L50 126M45 143L45 130M49 143L52 137L50 130" />
-      <path id="tail-pair-3" class="ink detail" fill="none" d="M63 113L63 126M67 113L70 119L68 126M63 143L63 130M67 143L70 137L68 130" />
-      <path id="tail-pair-4" class="ink detail" fill="none" d="M81 113L81 126M85 113L88 119L86 126M81 143L81 130M85 143L88 137L86 130" />
-      <path id="tail-pair-5" class="ink detail" fill="none" d="M99 113L99 126M103 113L106 119L104 126M99 143L99 130M103 143L106 137L104 130" />
-      <path id="tail-pair-6" class="ink detail" fill="none" d="M117 113L117 126M121 113L124 119L122 126M117 143L117 130M121 143L124 137L122 130" />
-      <path id="tail-pair-7" class="ink detail" fill="none" d="M135 113L135 126M139 113L142 119L140 126M135 143L135 130M139 143L142 137L140 130" />
-      <path id="tail-pair-8" class="ink detail" fill="none" d="M153 113L153 126M157 113L160 119L158 126M153 143L153 130M157 143L160 137L158 130" />
-      <path id="tail-pair-9" class="ink detail" fill="none" d="M171 113L171 126M175 113L178 119L176 126M171 143L171 130M175 143L178 137L176 130" />
-      <path id="tail-pair-10" class="ink detail" fill="none" d="M189 113L189 126M193 113L196 119L194 126M189 143L189 130M193 143L196 137L194 130" />
-      <path id="tail-pair-11" class="ink detail" fill="none" d="M207 113L207 126M211 113L214 119L212 126M207 143L207 130M211 143L214 137L212 130" />
-      <path id="tail-pair-12" class="ink detail" fill="none" d="M225 113L225 126M229 113L232 119L230 126M225 143L225 130M229 143L232 137L230 130" />
+      <path id="tail-pair-1" class="ink" fill="none" d="M31.5 114Q33 119 31 126M27 114L24 120L26 126M31 142L33 136L31 130M26.5 142Q25 136 26 130" />
+      <path id="tail-pair-2" class="ink" fill="none" d="M44.5 114Q43 119 45 126M49 114L52 120L50 126M45 142L43 136L45 130M49.5 142Q51 136 50 130" />
+      <path id="tail-pair-3" class="ink" fill="none" d="M62.5 114Q61 119 63 126M67 114L70 120L68 126M63 142L61 136L63 130M67.5 142Q69 136 68 130" />
+      <path id="tail-pair-4" class="ink" fill="none" d="M85.5 114Q87 119 85 126M81 114L78 120L80 126M85 142L87 136L85 130M80.5 142Q79 136 80 130" />
+      <path id="tail-pair-5" class="ink" fill="none" d="M98.5 114Q97 119 99 126M103 114L106 120L104 126M99 142L97 136L99 130M103.5 142Q105 136 104 130" />
+      <path id="tail-pair-6" class="ink" fill="none" d="M116.5 114Q115 119 117 126M121 114L124 120L122 126M117 142L115 136L117 130M121.5 142Q123 136 122 130" />
+      <path id="tail-pair-7" class="ink" fill="none" d="M139.5 114Q141 119 139 126M135 114L132 120L134 126M139 142L141 136L139 130M134.5 142Q133 136 134 130" />
+      <path id="tail-pair-8" class="ink" fill="none" d="M152.5 114Q151 119 153 126M157 114L160 120L158 126M153 142L151 136L153 130M157.5 142Q159 136 158 130" />
+      <path id="tail-pair-9" class="ink" fill="none" d="M170.5 114Q169 119 171 126M175 114L178 120L176 126M171 142L169 136L171 130M175.5 142Q177 136 176 130" />
+      <path id="tail-pair-10" class="ink" fill="none" d="M193.5 114Q195 119 193 126M189 114L186 120L188 126M193 142L195 136L193 130M188.5 142Q187 136 188 130" />
+      <path id="tail-pair-11" class="ink" fill="none" d="M206.5 114Q205 119 207 126M211 114L214 120L212 126M207 142L205 136L207 130M211.5 142Q213 136 212 130" />
+      <path id="tail-pair-12" class="ink" fill="none" d="M224.5 114Q223 119 225 126M229 114L232 120L230 126M225 142L223 136L225 130M229.5 142Q231 136 230 130" />
     </g>
     <g id="outer-leaflet-heads">
-      <circle id="head-top-1" class="fill-accent ink detail" cx="29" cy="109" r="5" />
-      <circle id="head-top-2" class="fill-accent ink detail" cx="47" cy="109" r="5" />
-      <circle id="head-top-3" class="fill-accent ink detail" cx="65" cy="109" r="5" />
-      <circle id="head-top-4" class="fill-accent ink detail" cx="83" cy="109" r="5" />
-      <circle id="head-top-5" class="fill-accent ink detail" cx="101" cy="109" r="5" />
-      <circle id="head-top-6" class="fill-accent ink detail" cx="119" cy="109" r="5" />
-      <circle id="head-top-7" class="fill-accent ink detail" cx="137" cy="109" r="5" />
-      <circle id="head-top-8" class="fill-accent ink detail" cx="155" cy="109" r="5" />
-      <circle id="head-top-9" class="fill-accent ink detail" cx="173" cy="109" r="5" />
-      <circle id="head-top-10" class="fill-accent ink detail" cx="191" cy="109" r="5" />
-      <circle id="head-top-11" class="fill-accent ink detail" cx="209" cy="109" r="5" />
-      <circle id="head-top-12" class="fill-accent ink detail" cx="227" cy="109" r="5" />
+      <circle id="head-top-1" class="fill-accent ink detail" cx="29" cy="110.4" r="6.4" />
+      <circle id="head-top-2" class="fill-accent ink detail" cx="47" cy="110.4" r="6.4" />
+      <circle id="head-top-3" class="fill-accent ink detail" cx="65" cy="110.4" r="6.4" />
+      <circle id="head-top-4" class="fill-accent ink detail" cx="83" cy="110.4" r="6.4" />
+      <circle id="head-top-5" class="fill-accent ink detail" cx="101" cy="110.4" r="6.4" />
+      <circle id="head-top-6" class="fill-accent ink detail" cx="119" cy="110.4" r="6.4" />
+      <circle id="head-top-7" class="fill-accent ink detail" cx="137" cy="110.4" r="6.4" />
+      <circle id="head-top-8" class="fill-accent ink detail" cx="155" cy="110.4" r="6.4" />
+      <circle id="head-top-9" class="fill-accent ink detail" cx="173" cy="110.4" r="6.4" />
+      <circle id="head-top-10" class="fill-accent ink detail" cx="191" cy="110.4" r="6.4" />
+      <circle id="head-top-11" class="fill-accent ink detail" cx="209" cy="110.4" r="6.4" />
+      <circle id="head-top-12" class="fill-accent ink detail" cx="227" cy="110.4" r="6.4" />
     </g>
     <g id="inner-leaflet-heads">
-      <circle id="head-bot-1" class="fill-accent ink detail" cx="29" cy="147" r="5" />
-      <circle id="head-bot-2" class="fill-accent ink detail" cx="47" cy="147" r="5" />
-      <circle id="head-bot-3" class="fill-accent ink detail" cx="65" cy="147" r="5" />
-      <circle id="head-bot-4" class="fill-accent ink detail" cx="83" cy="147" r="5" />
-      <circle id="head-bot-5" class="fill-accent ink detail" cx="101" cy="147" r="5" />
-      <circle id="head-bot-6" class="fill-accent ink detail" cx="119" cy="147" r="5" />
-      <circle id="head-bot-7" class="fill-accent ink detail" cx="137" cy="147" r="5" />
-      <circle id="head-bot-8" class="fill-accent ink detail" cx="155" cy="147" r="5" />
-      <circle id="head-bot-9" class="fill-accent ink detail" cx="173" cy="147" r="5" />
-      <circle id="head-bot-10" class="fill-accent ink detail" cx="191" cy="147" r="5" />
-      <circle id="head-bot-11" class="fill-accent ink detail" cx="209" cy="147" r="5" />
-      <circle id="head-bot-12" class="fill-accent ink detail" cx="227" cy="147" r="5" />
+      <circle id="head-bot-1" class="fill-accent ink detail" cx="29" cy="145.6" r="6.4" />
+      <circle id="head-bot-2" class="fill-accent ink detail" cx="47" cy="145.6" r="6.4" />
+      <circle id="head-bot-3" class="fill-accent ink detail" cx="65" cy="145.6" r="6.4" />
+      <circle id="head-bot-4" class="fill-accent ink detail" cx="83" cy="145.6" r="6.4" />
+      <circle id="head-bot-5" class="fill-accent ink detail" cx="101" cy="145.6" r="6.4" />
+      <circle id="head-bot-6" class="fill-accent ink detail" cx="119" cy="145.6" r="6.4" />
+      <circle id="head-bot-7" class="fill-accent ink detail" cx="137" cy="145.6" r="6.4" />
+      <circle id="head-bot-8" class="fill-accent ink detail" cx="155" cy="145.6" r="6.4" />
+      <circle id="head-bot-9" class="fill-accent ink detail" cx="173" cy="145.6" r="6.4" />
+      <circle id="head-bot-10" class="fill-accent ink detail" cx="191" cy="145.6" r="6.4" />
+      <circle id="head-bot-11" class="fill-accent ink detail" cx="209" cy="145.6" r="6.4" />
+      <circle id="head-bot-12" class="fill-accent ink detail" cx="227" cy="145.6" r="6.4" />
     </g>
   </g>
 </svg>

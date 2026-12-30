@@ -13,25 +13,26 @@
     "citrus-budding"
   ],
   "description": {
-    "biology": "A T-shaped opening in rootstock bark exposes the cambial region. A separate shield bears a single axillary bud above a trimmed petiole. The basal tip of the shield faces down.",
+    "biology": "A T-shaped opening in rootstock bark exposes the cambial region. The seated shield bears a single axillary bud above a trimmed petiole. The basal tip of the shield faces down.",
     "parts": {
       "rootstock-trunk": "Young woody stock.",
       "cambium-window": "Exposed inner bark and cambial face.",
       "bark-flap-left": "Lifted left flap.",
       "bark-flap-right": "Lifted right flap.",
-      "scion-bud-chip": "Shield bearing one bud.",
+      "scion-bud-chip": "Inserted bud shield with the trimmed petiole.",
       "bud-shield-cambium": "Inner shield margin.",
       "bud-shield-bark": "Outer bark of the shield.",
       "scion-axillary-bud": "Axillary bud above the petiole.",
-      "petiole-stub": "Trimmed leaf stalk."
+      "petiole-stub": "Trimmed leaf stalk.",
+      "rootstock-bark": "Bark supporting the inserted shield."
     },
-    "scope": "Exploded view of the two partners before insertion. The lifted bark flaps flank the vertical cut."
+    "scope": "The shield sits under the bark flaps. The lifted bark flaps flank the vertical cut."
   },
   "palettes": [
     {
       "id": "nursery-citrus-rose-budding",
       "name": "Nursery Sapling Bark & Emerald Shield-Bud Palette",
-      "rationale": "The green bud shield is separate from the amber receiving stem.",
+      "rationale": "The green bud shield contrasts with the amber receiving stem.",
       "fills": {
         "rootstock-trunk": "#d4c2a3",
         "rootstock-twig-cut": "#faf0d3",
@@ -106,5 +107,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Photographs of the shield and receiving bark attributed to Fruitmentor"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "graft-t-budding",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "scion-bud-chip"
+    ],
+    "recolor": [
+      "rootstock-bark",
+      "bud-shield-bark",
+      "scion-axillary-bud"
+    ]
+  }
 }

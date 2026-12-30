@@ -21,7 +21,8 @@
       "capillary-bore": "Upper capillary.",
       "scale-ticks": "Illustrative graduations.",
       "temp-badge": "Temperature in degrees Celsius.",
-      "cold-breeze": "Cool airflow beside the thermometer."
+      "cold-breeze": "Cool airflow beside the thermometer.",
+      "temperature-mark": "Optional example treatment temperature."
     },
     "scope": "Treatment marker with an editable example temperature. The thermometer is symbolic and the value is not a threshold for injury."
   },
@@ -35,7 +36,7 @@
         "capillary-bore": "#e5eef5",
         "liquid-column": "#55bcae",
         "scale-ticks": "#7896af",
-        "temp-badge": "#e3f6f4",
+        "temperature-mark": "#e3f6f4",
         "cold-breeze": "#55bcae"
       }
     },
@@ -48,7 +49,7 @@
         "capillary-bore": "#e7edf3",
         "liquid-column": "#7896af",
         "scale-ticks": "#89a1bd",
-        "temp-badge": "#e5eef5",
+        "temperature-mark": "#e5eef5",
         "cold-breeze": "#7896af"
       }
     }
@@ -69,5 +70,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Contrasting temperature stresses"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-chilling",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "temperature-mark",
+      "cold-breeze"
+    ],
+    "recolor": [
+      "liquid-column",
+      "thermometer-glass"
+    ]
+  }
 }

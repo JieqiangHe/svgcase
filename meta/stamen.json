@@ -20,7 +20,10 @@
       "filament": "Slender stalk carrying the anther.",
       "connective": "Sterile tissue between both thecae.",
       "anther-thecae": "Two anther halves before opening.",
-      "dehiscence-grooves": "Longitudinal stomia where the anther opens."
+      "dehiscence-grooves": "Longitudinal stomia where the anther opens.",
+      "wall-facets": "Outer faces of the two anther lobes.",
+      "theca-left": "Left pollen-bearing half of the anther.",
+      "theca-right": "Right pollen-bearing half of the anther."
     },
     "scope": "External face of an undehisced stamen. The four pollen sacs are resolved in the transverse companion view."
   },
@@ -31,9 +34,11 @@
       "rationale": "Two ochre thecae remain distinct from the pale filament.",
       "fills": {
         "filament": "#aecb9d",
-        "connective": "#c29b51",
+        "filament-strand": "#8bbb9a",
+        "connective": "#e7dab6",
         "anther-thecae": "#eace89",
-        "dehiscence-grooves": "#a0825d"
+        "wall-facets": "#faf0d3",
+        "dehiscence-grooves": "#c29b51"
       }
     }
   ],
@@ -61,5 +66,21 @@
       "handling": "redrawn-from-reference",
       "figure": "Flowers, reproductive organs and their position"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "stamen",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "component",
+    "hide": [
+      "dehiscence-grooves",
+      "wall-facets"
+    ],
+    "recolor": [
+      "filament",
+      "connective",
+      "theca-left",
+      "theca-right"
+    ]
+  }
 }

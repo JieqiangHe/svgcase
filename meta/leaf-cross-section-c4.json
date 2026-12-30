@@ -29,7 +29,9 @@
       "radial-mesophyll": "Mesophyll surrounding the sheath.",
       "kranz-bundle-sheath": "Concentric layer around the vein.",
       "bs-chloroplasts": "Centrifugal chloroplast profiles within the sheath.",
-      "vascular-vein": "Adaxial vessels above abaxial sieve elements."
+      "vascular-vein": "Adaxial vessels above abaxial sieve elements.",
+      "mesophyll-plastids": "Chloroplasts outside the bundle sheath.",
+      "vein-core": "Internal vascular tissue."
     },
     "scope": "One small vein in a C4 grass blade. Chloroplast placement varies among C4 lineages. Cell counts are illustrative. The lower stoma is a section through a pore."
   },
@@ -114,5 +116,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Zea mays leaf, mesophyll, sheath and vein"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "leaf-cross-section-c4",
+    "detail": "detailed",
+    "view": "cross-section",
+    "role": "component",
+    "hide": [
+      "mesophyll-plastids",
+      "bs-chloroplasts"
+    ],
+    "recolor": [
+      "vein-core",
+      "leaf-airspace"
+    ]
+  }
 }

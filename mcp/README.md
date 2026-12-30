@@ -61,6 +61,8 @@ Search hits for tagged art include `illustration.family`, `illustration.detail`,
 {"id":"microcentrifuge-open-detailed","edition":"color","hide_parts":["tube-pair"],"overrides":{"rotor-face":"#55bcae"}}
 ```
 
+The [graft anatomy template](examples/plant-anatomy.svg) combines a plant with a soil tile and two independently editable insets. The stock meets the soil at the surface. The tissue view highlights one phloem file, and a separate figure layer places an illustrative arrow through open sieve pores. Hide `example-transport` to show structure alone. Keep the canvas fit for these placements so that changes to the visible bounds leave the leaders in place. In the example below, use `plant-anatomy.svg` in both paths to render this template.
+
 The [rice template](examples/rice-views.svg) reuses the same plant twice and extracts two grain views. Each placement has its own group, and fitting uses the visible geometry. From the repository root, run this example to write a standalone figure and print its credit.
 
 ```sh

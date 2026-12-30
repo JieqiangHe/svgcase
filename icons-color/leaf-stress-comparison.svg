@@ -10,32 +10,34 @@
 
     .c1 { fill:#75a380 }
     .c2 { fill:#b9cc96 }
-    .c3 { fill:#eaf1d7 }
-    .c4 { fill:#d4c2a3 }
-    .c5 { fill:#a0825d }
-    .c6 { fill:#eace89 }
-    .c7 { fill:#faf0d3 }
-    .c1.ink { stroke:#2b4b33 }
+    .c3 { fill:#aecb9d }
+    .c4 { fill:#e8efd4 }
+    .c5 { fill:#d4c2a3 }
     .c2.ink { stroke:#546a2a }
-    .c4.ink { stroke:#72582b }
-    .c5.ink { stroke:#473723 }
-    .c6.ink { stroke:#8e690e }
+    .c3.ink { stroke:#44692e }
   </style>
   <g id="leaf-stress-comparison">
-    <path id="healthy-petiole" class="c1 ink detail" d="M83 231Q80 190 69 158L74 156Q87 189 90 231Z" />
-    <path id="healthy-lamina" class="c2 ink detail" d="M73 169C37 158 19 122 24 79Q29 46 23 25C43 43 91 50 102 87C114 124 93 155 73 169Z" />
-    <path id="healthy-midrib" class="c3" d="M72 168Q62 96 31 41Q64 92 76 167Z" />
-    <path id="healthy-vein-1" class="c3" d="M66 136Q41 129 30 103Q46 129 68 133Z" />
-    <path id="healthy-vein-2" class="c3" d="M67 136Q90 113 99 94Q94 117 67 140Z" />
-    <path id="healthy-vein-3" class="c3" d="M54 98Q33 86 29 66Q38 87 55 95Z" />
-    <path id="healthy-vein-4" class="c3" d="M56 99Q70 80 69 65Q74 82 58 102Z" />
-    <path id="wilted-petiole" class="c4 ink detail" d="M129 231C122 187 106 78 141 68Q161 58 175 92L171 95C158 64 136 67 131 95C122 137 132 194 136 231Z" />
-    <path id="marginal-necrosis" class="c5 ink detail" d="M164 81C183 72 204 86 219 117Q232 152 226 174Q222 195 234 221C212 200 189 213 167 190C145 165 144 109 164 81Z" />
-    <path id="wilted-lamina" class="c6 ink detail" d="M164 82C182 77 206 91 215 116Q209 126 219 132Q212 144 220 153L215 169Q223 190 227 208C211 191 207 203 200 191Q179 194 181 182Q158 178 161 152Q149 149 153 132Q151 109 164 82Z" />
-    <path id="wilted-midrib" class="c7" d="M164 81C179 101 198 158 224 205C194 165 177 101 161 86Z" />
-    <path id="wilted-vein-1" class="c7" d="M177 113Q198 106 206 116Q193 110 179 116Z" />
-    <path id="wilted-vein-2" class="c7" d="M180 122Q164 126 161 141Q167 128 181 125Z" />
-    <path id="wilted-vein-3" class="c7" d="M193 152Q203 144 214 149Q200 147 195 155Z" />
-    <path id="wilted-vein-4" class="c7" d="M198 162Q178 160 169 165Q179 157 197 159Z" />
+    <g id="turgid-leaf">
+      <path id="healthy-petiole" class="c1" d="M82 231C82 203 79 177 67 148L73 145C87 180 89 209 89 231Z" />
+      <path id="healthy-lamina" class="c2 ink detail" d="M76 165C64 155 42 151 32 129C18 103 29 69 23 25C34 42 68 44 84 67C97 84 106 112 98 134C92 150 81 155 76 165Z" />
+      <path id="healthy-fold" class="c3" d="M76 165C74 120 52 75 23 25C34 42 68 44 84 67C97 84 106 112 98 134C92 150 81 155 76 165Z" />
+      <path id="healthy-vein-1" class="c4" d="M68 138Q37 125 30 105Q42 129 69 135ZM57 103Q29 88 29 73Q34 88 56 100Z" />
+      <path id="healthy-vein-2" class="c4" d="M70 138Q93 117 95 97Q92 123 70 142ZM60 110Q83 91 80 72Q85 89 61 114Z" />
+      <path id="healthy-vein-3" class="c4" d="M45 76Q33 66 30 52Q32 63 44 72Z" />
+      <path id="healthy-vein-4" class="c4" d="M50 84Q64 72 58 55Q66 70 52 87Z" />
+      <path id="healthy-midrib" class="c4" d="M74 162Q67 112 26 33Q68 106 77 163Z" />
+    </g>
+    <g id="wilted-leaf">
+      <path id="wilted-petiole" class="c1" d="M128 231C127 190 105 68 142 62C157 59 170 70 175 86L170 89C161 67 142 60 132 81C118 111 136 197 135 231Z" />
+      <path id="wilted-lamina" class="c3 ink detail" d="M165 76C183 69 203 83 212 105Q214 117 219 121C228 137 219 151 224 167C228 183 223 195 234 219C213 201 193 211 178 190C174 182 163 190 158 169C155 150 143 141 148 124C154 104 146 89 165 76Z" />
+      <path id="wilted-fold" class="c2" d="M165 76C183 69 203 83 212 105Q214 117 219 121C228 137 219 151 224 167C228 183 223 195 234 219C216 192 206 185 202 164C193 141 191 102 165 76Z" />
+      <path id="wilted-rolled-margin" class="c1" d="M165 76C144 105 173 112 159 143Q154 162 170 181C157 178 159 158 151 146Q145 135 148 124C154 104 146 89 165 76Z" />
+      <path id="marginal-necrosis" class="c5" d="M224 168Q230 207 234 219C219 206 212 211 198 204Q211 201 212 196Q217 202 220 197Q225 192 224 168Z" />
+      <path id="wilted-vein-1" class="c4" d="M181.8 106Q201 113 211 137Q201 117 183.5 110Z" />
+      <path id="wilted-vein-2" class="c4" d="M186.7 119Q165 138 172 154Q168 134 188 123Z" />
+      <path id="wilted-vein-3" class="c4" d="M194.8 146Q210 151 219 174Q209 155 196.1 150Z" />
+      <path id="wilted-vein-4" class="c4" d="M200.8 164Q190 177 193 193Q187 175 199.7 161Z" />
+      <path id="wilted-midrib" class="c4" d="M166 80C200 112 181 156 231 216C189 175 197 124 165 84Z" />
+    </g>
   </g>
 </svg>

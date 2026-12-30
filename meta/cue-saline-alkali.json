@@ -20,7 +20,9 @@
       "sa-ph-pill": "Example pH label.",
       "soda-salt-crystals": "Salt deposits.",
       "sa-ion-na": "Sodium ion.",
-      "sa-ion-oh": "Hydroxide as a cue for elevated pH."
+      "sa-ion-oh": "Hydroxide as a cue for elevated pH.",
+      "sa-needle": "Qualitative pointer on the alkaline scale.",
+      "sa-cube-front": "Front face of the salt deposit."
     },
     "scope": "Environmental cue for figures. Symbol areas do not indicate concentration, chemical proportions or severity."
   },
@@ -96,5 +98,20 @@
       "handling": "redrawn-from-reference",
       "figure": "Soil salts and surface efflorescence"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-saline-alkali",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "sa-ph-pill",
+      "sa-ion-na",
+      "sa-ion-oh"
+    ],
+    "recolor": [
+      "sa-needle",
+      "sa-cube-front"
+    ]
+  }
 }

@@ -30,7 +30,9 @@
       "gas-bubble-1": "Gas bubble at the flooded interface.",
       "gas-bubble-2": "Gas bubble at the flooded interface.",
       "gas-bubble-3": "Gas bubble at the flooded interface.",
-      "gas-bubble-4": "Gas bubble at the flooded interface."
+      "gas-bubble-4": "Gas bubble at the flooded interface.",
+      "trapped-gas": "Gas bubbles in the flooded zone.",
+      "submerged-rootlets": "Fine laterals of adventitious roots."
     },
     "scope": "Flooding can limit root oxygen supply. The bubbles are a water cue and do not measure dissolved oxygen or gas release."
   },
@@ -45,16 +47,14 @@
         "soil-peds": "#a0825d",
         "adventitious-root-left": "#d4c2a3",
         "adventitious-root-right": "#d4c2a3",
+        "submerged-rootlets": "#a0825d",
         "stem-base": "#aecb9d",
         "lacuna-1": "#e3f6f4",
         "lacuna-2": "#e3f6f4",
         "lacuna-3": "#e3f6f4",
         "stem-node": "#c1dcc9",
         "waterline": "#89a1bd",
-        "gas-bubble-1": "#f5f9fc",
-        "gas-bubble-2": "#f5f9fc",
-        "gas-bubble-3": "#f5f9fc",
-        "gas-bubble-4": "#f5f9fc"
+        "trapped-gas": "#f5f9fc"
       }
     },
     {
@@ -67,16 +67,14 @@
         "soil-peds": "#c29b51",
         "adventitious-root-left": "#eace89",
         "adventitious-root-right": "#eace89",
+        "submerged-rootlets": "#c29b51",
         "stem-base": "#b9cc96",
         "lacuna-1": "#e3f6f4",
         "lacuna-2": "#e3f6f4",
         "lacuna-3": "#e3f6f4",
         "stem-node": "#c1dcc9",
         "waterline": "#55bcae",
-        "gas-bubble-1": "#f5f9fc",
-        "gas-bubble-2": "#f5f9fc",
-        "gas-bubble-3": "#f5f9fc",
-        "gas-bubble-4": "#f5f9fc"
+        "trapped-gas": "#f5f9fc"
       }
     }
   ],
@@ -100,5 +98,20 @@
       "handling": "redrawn-from-reference",
       "figure": "Abiotic stress categories"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-hypoxia-flooding",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "trapped-gas",
+      "submerged-rootlets"
+    ],
+    "recolor": [
+      "floodwater",
+      "stem-base",
+      "soil-bed"
+    ]
+  }
 }

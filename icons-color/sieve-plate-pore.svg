@@ -8,61 +8,71 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#d4c2a3 }
+    .c1 { fill:#e7dab6 }
     .c2 { fill:#e7edf3 }
     .c3 { fill:#aecb9d }
-    .c4 { fill:#eace89 }
-    .c5 { fill:#c1dcc9 }
-    .c6 { fill:#8bbb9a }
-    .c7 { fill:#ccc5d8 }
-    .c8 { fill:#9f93b4 }
-    .c9 { fill:#e39978 }
+    .c4 { fill:#eaf1d7 }
+    .c5 { fill:#a0825d }
+    .c6 { fill:#eace89 }
+    .c7 { fill:#8db9b3 }
+    .c8 { fill:#c1dcc9 }
+    .c9 { fill:#8bbb9a }
+    .c10 { fill:#ccc5d8 }
+    .c11 { fill:#9f93b4 }
+    .c12 { fill:#f6d6b4 }
     .s1 { stroke:#a0825d }
-    .s2 { stroke:#8db9b3 }
-    .s3 { stroke:#ce6458 }
-    .c1.ink { stroke:#72582b }
+    .s2 { stroke:#ce6458 }
+    .c1.ink { stroke:#8b6f22 }
     .c2.ink { stroke:#365c82 }
     .c3.ink { stroke:#44692e }
-    .c5.ink { stroke:#38764a }
-    .c7.ink { stroke:#51406e }
-    .c9.ink { stroke:#813311 }
+    .c8.ink { stroke:#38764a }
+    .c10.ink { stroke:#51406e }
+    .c12.ink { stroke:#ab5c08 }
   </style>
   <g id="sieve-plate-pore">
-    <path id="vascular-wall" class="c1 ink detail" d="M47 22L209 22Q223 22 223 36L223 220Q223 234 209 234L47 234Q33 234 33 220L33 36Q33 22 47 22Z" />
-    <path id="sieve-element-lumen" class="c2 ink detail" d="M47 22L143 22Q150 22 150 29L150 227Q150 234 143 234L47 234Q40 234 40 227L40 29Q40 22 47 22Z" />
-    <path id="companion-cell-body" class="c3 ink detail" d="M173 29L203 29Q215 29 215 41L215 215Q215 227 203 227L173 227Q161 227 161 215L161 41Q161 29 173 29Z" />
+    <path id="vascular-wall" class="c1 ink detail" d="M29 22L146 22Q156 21 175 26C202 26 215 34 219 60C225 102 216 128 224 165Q232 220 200 226Q170 233 140 234L31 234Q26 188 31 157C36 120 26 62 29 22Z" />
+    <path id="sieve-element-lumen" class="c2 ink detail" d="M36 22L147 22C145 55 154 95 148 134Q144 160 149 195L148 234L38 234Q33 191 38 155C43 115 33 64 36 22Z" />
+    <path id="companion-cell-body" class="c3 ink detail" d="M169 33C199 30 210 40 212 63C216 105 210 126 217 166Q224 215 198 219C166 227 156 218 156 192C149 138 161 123 157 83Q150 28 169 33Z" />
+    <g id="vacuolar-space">
+      <path id="vacuole-upper" class="c4" d="M180 41C206 37 208 60 203 71C199 83 173 74 168 65C161 55 166 43 180 41Z" />
+      <path id="vacuole-lower" class="c4" d="M171 199C168 188 179 177 195 176Q211 176 209 195Q208 214 187 214Q175 214 171 199Z" />
+    </g>
     <g id="sieve-plate">
-      <path id="plate-wall" class="c1" d="M39 119Q98 120 151 119L151 135Q97 136 39 135Z" />
-      <path id="callose-ring-1" class="c4" d="M45 121.8C46.2 112.8 55.9 115.4 58.3 115.4C69.2 115.4 71.6 118 71.6 125.7Q71.6 139.9 59.5 138.6C49.9 138.6 43.8 137.3 45 121.8Z" />
-      <path id="sieve-pore-1" class="c2" d="M48.7 112.8C53.5 119.3 53.5 134.7 48.7 141.2L68 141.2C63.2 134.7 63.2 119.3 68 112.8Z" />
-      <path id="pore-rim-1" class="ink detail s1" fill="none" d="M49.9 115.4C53.5 120.5 53.5 133.4 49.9 138.6M66.8 115.4C63.2 120.5 63.2 133.4 66.8 138.6" />
-      <path id="callose-ring-2" class="c4" d="M81.7 121.8C82.9 112.8 92.6 115.4 95 115.4C105.9 115.4 108.3 118 108.3 125.7Q108.3 139.9 96.2 138.6C86.5 138.6 80.5 137.3 81.7 121.8Z" />
-      <path id="sieve-pore-2" class="c2" d="M85.3 112.8C90.2 119.3 90.2 134.7 85.3 141.2L104.7 141.2C99.8 134.7 99.8 119.3 104.7 112.8Z" />
-      <path id="pore-rim-2" class="ink detail s1" fill="none" d="M86.5 115.4C90.2 120.5 90.2 133.4 86.5 138.6M103.5 115.4C99.8 120.5 99.8 133.4 103.5 138.6" />
-      <path id="callose-ring-3" class="c4" d="M118.4 121.8C119.6 112.8 129.2 115.4 131.7 115.4C142.6 115.4 145 118 145 125.7Q145 139.9 132.9 138.6C123.2 138.6 117.1 137.3 118.4 121.8Z" />
-      <path id="sieve-pore-3" class="c2" d="M122 112.8C126.8 119.3 126.8 134.7 122 141.2L141.3 141.2C136.5 134.7 136.5 119.3 141.3 112.8Z" />
-      <path id="pore-rim-3" class="ink detail s1" fill="none" d="M123.2 115.4C126.8 120.5 126.8 133.4 123.2 138.6M140.1 115.4C136.5 120.5 136.5 133.4 140.1 138.6" />
+      <path id="plate-wall" class="c1" d="M32.8 112.2Q36.4 119.9 45.3 119.3Q82.4 118.7 133.1 113.2Q146 111.3 149.5 103L152.3 143.9Q147.7 135.2 135.7 136Q93.7 137 49.9 141Q37.9 141.9 35.6 152.1Z" />
+      <path id="septal-margin-1" class="c5" d="M67.9 117.7Q74.1 119.3 80.1 116.9L80.2 118.9Q74.3 121.3 68 119.7ZM69.4 139.7Q75.4 137.3 81.6 138.8L81.5 136.8Q75.2 135.3 69.3 137.7Z" />
+      <path id="septal-margin-2" class="c5" d="M104.4 115.2Q110.6 116.7 116.6 114.3L116.7 116.3Q110.8 118.7 104.5 117.2ZM105.9 137.1Q111.9 134.7 118.1 136.3L118 134.3Q111.7 132.7 105.8 135.1Z" />
+      <path id="callose-ring-1" class="c6" d="M41.9 122.6Q42.6 118.5 45.5 117.3L65.5 115.9Q68.6 116.7 69.8 120.6Q67.4 128.8 70.9 136.6Q70.2 140.6 67.3 141.8L47.4 143.2Q44.3 142.4 43 138.5Q45.4 130.3 41.9 122.6Z" />
+      <path id="sieve-pore-1" class="c2" d="M43.4 115.4C50.6 117.9 52.2 140.9 45.5 145.4L69.4 143.7C62.2 140.2 60.6 117.2 67.3 113.8Z" />
+      <path id="pore-rim-1" class="ink detail s1" fill="none" d="M45.5 117.3C50.9 122.9 51.9 136.9 47.4 143.2M65.5 115.9C60.9 122.2 61.9 136.2 67.3 141.8" />
+      <path id="callose-ring-2" class="c6" d="M78.5 120Q79.2 115.9 82.1 114.7L102.1 113.3Q105.1 114.1 106.4 118Q104 126.2 107.5 134Q106.8 138.1 103.9 139.3L83.9 140.7Q80.9 139.9 79.6 136Q82 127.8 78.5 120Z" />
+      <path id="sieve-pore-2" class="c2" d="M80 112.9C87.2 115.4 88.8 138.3 82.1 142.8L106 141.1C98.8 137.6 97.2 114.7 103.9 111.2Z" />
+      <path id="pore-rim-2" class="ink detail s1" fill="none" d="M82.1 114.7C87.5 120.4 88.5 134.3 83.9 140.7M102.1 113.3C97.5 119.7 98.5 133.6 103.9 139.3" />
+      <path id="callose-ring-3" class="c6" d="M115.1 117.4Q115.8 113.4 118.7 112.2L138.6 110.8Q141.7 111.6 143 115.5Q140.6 123.7 144.1 131.4Q143.4 135.5 140.5 136.7L120.5 138.1Q117.4 137.3 116.2 133.4Q118.6 125.2 115.1 117.4Z" />
+      <path id="sieve-pore-3" class="c2" d="M116.6 110.3C123.8 112.8 125.4 135.8 118.7 140.2L142.6 138.6C135.3 135.1 133.7 112.1 140.5 108.6Z" />
+      <path id="pore-rim-3" class="ink detail s1" fill="none" d="M118.7 112.2C124.1 117.8 125.1 131.8 120.5 138.1M138.6 110.8C134.1 117.1 135.1 131.1 140.5 136.7" />
     </g>
     <g id="ppu-channels">
-      <path id="ppu-upper" class="ink s2" fill="none" d="M147 64L156 64C159 64 158 57 163 57M156 64L164 64M156 64C159 64 158 71 163 71" />
-      <path id="ppu-lower" class="ink s2" fill="none" d="M147 188L156 188C159 188 158 181 163 181M156 188L164 188M156 188C159 188 158 195 163 195" />
+      <path id="ppu-upper" class="c7" d="M144.9 70.6L152.9 70Q154.9 69.9 156.6 65.7Q157.4 63.7 161.5 64.4L161.6 65.4Q158.6 65.6 156.9 69.7L155.9 70.8L161.9 70.4L162 72.4L156.1 72.8L157.1 73.7Q159.4 77.6 162.4 77.4L162.5 78.4Q158.5 79.6 157.4 77.7Q155.1 73.9 153.1 74L145.2 74.6Z" />
+      <path id="ppu-lower" class="c7" d="M142.9 182.6L150.9 182Q152.9 181.9 154.6 177.7Q155.4 175.7 159.5 176.4L159.6 177.4Q156.6 177.6 154.9 181.7L153.9 182.8L159.9 182.4L160 184.4L154.1 184.8L155.1 185.7Q157.4 189.6 160.4 189.4L160.5 190.4Q156.5 191.6 155.4 189.7Q153.1 185.9 151.1 186L143.2 186.6Z" />
     </g>
     <g id="translocating-cargo">
-      <ellipse id="sieve-plastid" class="c5 ink detail" cx="49" cy="88" rx="6.3" ry="10" transform="rotate(9 49 88)" />
-      <ellipse id="plastid-core-1" class="c6" cx="49" cy="88" rx="3.1" ry="4" transform="rotate(15 49 88)" />
-      <path id="p-protein-1" class="ink detail s2" fill="none" d="M70.3 38Q65.3 91 58.3 108C63.3 127 51.3 136 57.3 152Q69.3 176 53.3 221" />
-      <path id="p-protein-2" class="ink detail s2" fill="none" d="M99 54Q102 80 96 111C91 136 101 139 96 161Q94 174 94 186" />
-      <path id="p-protein-3" class="ink detail s2" fill="none" d="M137.7 45Q124.7 88 129.7 111C135.7 140 127.7 143 132.7 169L138.7 214" />
-      <ellipse id="mobile-rnp-1" class="c7 ink detail" cx="84" cy="80" rx="6.5" ry="4" transform="rotate(-32 84 80)" />
-      <ellipse id="mobile-rnp-2" class="c7 ink detail" cx="83" cy="157" rx="5" ry="7" transform="rotate(26 83 157)" />
+      <ellipse id="sieve-plastid" class="c8 ink detail" cx="46" cy="74" rx="4.7" ry="7.9" transform="rotate(8 46 74)" />
+      <ellipse id="plastid-core-1" class="c9" cx="46" cy="74" rx="2.4" ry="3.7" transform="rotate(9 46 74)" />
+      <path id="p-protein-1" class="c7" d="M146 34Q145 39 145 45Q147 49 146 57Q143 63 144 70C140 63 144 58 143 54Q141 43 146 34Z" />
+      <path id="p-protein-2" class="c7" d="M40 172Q41 177 41 183Q39 187 40 195Q43 201 42 208C46 201 42 196 43 192Q45 181 40 172Z" />
+      <path id="p-protein-3" class="c7" d="M144 153Q143 158 143 164Q145 168 144 176Q141 182 142 189C138 182 142 177 141 173Q139 162 144 153Z" />
+      <g id="mobile-cargo">
+        <ellipse id="mobile-rnp-1" class="c10 ink detail" cx="89" cy="80" rx="4.5" ry="3" transform="rotate(-32 89 80)" />
+        <ellipse id="mobile-rnp-2" class="c10 ink detail" cx="112" cy="162" rx="3.4" ry="4" transform="rotate(26 112 162)" />
+      </g>
     </g>
     <g id="companion-organelles">
-      <ellipse id="companion-nucleus" class="c7 ink detail" cx="188" cy="126" rx="17" ry="24" transform="rotate(-7 188 126)" />
-      <ellipse id="companion-nucleolus" class="c8" cx="184" cy="119" rx="6.1" ry="7.3" transform="rotate(12 184 119)" />
-      <ellipse id="companion-mito-1" class="c9 ink detail" cx="187" cy="72" rx="8.2" ry="15" transform="rotate(33 187 72)" />
-      <path id="matrix-1" class="ink detail s3" fill="none" d="M189.9 62Q195.6 68 192.8 68.6Q191.4 68.9 186.1 67.9Q183.9 67.6 185.3 70.9L188.4 75.3Q189 78.1 186 77.3L179.6 77.9" />
-      <ellipse id="companion-mito-2" class="c9 ink detail" cx="190" cy="182" rx="8.2" ry="15" transform="rotate(-18 190 182)" />
-      <path id="matrix-2" class="ink detail s3" fill="none" d="M184.1 173.4Q192.3 172.8 191 175.4Q190.4 176.6 186.2 180.1Q184.6 181.6 188.1 182.6L193.5 183Q196 184.3 193.4 186.1L189.9 191.5" />
+      <ellipse id="companion-nucleus" class="c10 ink detail" cx="186" cy="125" rx="18.6" ry="23.2" transform="rotate(-14 186 125)" />
+      <ellipse id="companion-nucleolus" class="c11" cx="182" cy="118" rx="6" ry="6.3" transform="rotate(12 182 118)" />
+      <path id="companion-mito-1" class="c12 ink detail" d="M177.9 77.7C184.6 71.4 190.1 81.1 185.9 85.6Q180.9 89.4 178.9 97.7C177.2 103.8 168.9 101.8 168.4 95.4Q167.6 84.1 177.9 77.7Z" />
+      <path id="matrix-1" class="ink detail s2" fill="none" d="M177.6 80Q180.9 85.8 182.6 83.3M180.9 89.4Q175.9 86.1 174.2 88.5M170.9 93.5Q175.9 93.3 177.8 95.8" />
+      <path id="companion-mito-2" class="c12 ink detail" d="M197.8 151.9C206.5 148.7 207.7 159.8 202.1 162.2Q196 163.8 190.9 170.7C187 175.6 180.1 170.6 182.1 164.5Q185.9 153.7 197.8 151.9Z" />
+      <path id="matrix-2" class="ink detail s2" fill="none" d="M196.7 153.8Q197.4 160.5 200 158.9M196 163.8Q192.7 158.8 190.2 160.4M185.2 163.7Q189.9 165.4 190.7 168.5" />
     </g>
   </g>
 </svg>

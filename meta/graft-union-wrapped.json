@@ -17,7 +17,12 @@
     "parts": {
       "rootstock-base": "Lower stock.",
       "scion-shoot": "Scion with three leaves and an apical bud.",
-      "graft-tape-wrap": "Overlapping film and tied ends."
+      "graft-tape-wrap": "Overlapping film and tied ends.",
+      "basal-roots": "Optional roots of the stock.",
+      "rootstock-stem": "Basal stem below the cut.",
+      "scion-stem": "Shoot above the graft.",
+      "roots": "Entire root system attached to the stock.",
+      "tape-band-3": "Central turn of film over the union."
     },
     "scope": "External comparison of graft geometry. Buds and leaves indicate polarity. Vascular continuity requires a separate section."
   },
@@ -28,39 +33,48 @@
       "rationale": "The green scion and warm stock retain the same orientation and color across the graft series.",
       "fills": {
         "rootstock-base": "#d4c2a3",
-        "rootstock-node-bud": "#a0825d",
         "rootstock-grain": "#a0825d",
+        "rootstock-node-bud": "#a0825d",
         "scion-shoot": "#75a380",
+        "scion-trace": "#aecb9d",
         "scion-leaf-lower": "#759963",
-        "scion-leaf-lower-midrib": "#eaf1d7",
+        "scion-leaf-lower-petiole": "#75a380",
+        "scion-leaf-lower-plane": "#75a380",
         "scion-leaf-lower-vein-1": "#eaf1d7",
         "scion-leaf-lower-vein-2": "#eaf1d7",
         "scion-leaf-lower-vein-3": "#eaf1d7",
         "scion-leaf-lower-vein-4": "#eaf1d7",
         "scion-leaf-lower-vein-5": "#eaf1d7",
         "scion-leaf-lower-vein-6": "#eaf1d7",
-        "scion-leaf-mid": "#8bbb9a",
-        "scion-leaf-mid-midrib": "#eaf1d7",
+        "scion-leaf-lower-midrib": "#eaf1d7",
+        "scion-leaf-mid": "#759963",
+        "scion-leaf-mid-petiole": "#75a380",
+        "scion-leaf-mid-plane": "#75a380",
         "scion-leaf-mid-vein-1": "#eaf1d7",
         "scion-leaf-mid-vein-2": "#eaf1d7",
         "scion-leaf-mid-vein-3": "#eaf1d7",
         "scion-leaf-mid-vein-4": "#eaf1d7",
         "scion-leaf-mid-vein-5": "#eaf1d7",
         "scion-leaf-mid-vein-6": "#eaf1d7",
+        "scion-leaf-mid-midrib": "#eaf1d7",
         "scion-leaf-upper": "#75a380",
-        "scion-leaf-upper-midrib": "#eaf1d7",
+        "scion-leaf-upper-petiole": "#75a380",
+        "scion-leaf-upper-plane": "#aecb9d",
         "scion-leaf-upper-vein-1": "#eaf1d7",
         "scion-leaf-upper-vein-2": "#eaf1d7",
         "scion-leaf-upper-vein-3": "#eaf1d7",
         "scion-leaf-upper-vein-4": "#eaf1d7",
         "scion-leaf-upper-vein-5": "#eaf1d7",
         "scion-leaf-upper-vein-6": "#eaf1d7",
+        "scion-leaf-upper-midrib": "#eaf1d7",
         "apical-bud": "#aecb9d",
         "bud-center": "#b9cc96",
+        "wrapped-wedge": "#b9cc96",
         "graft-tape-wrap": "#e5eef5",
         "tape-coil-seams": "#b6cbdc",
         "tape-outer-rim": "#7896af",
-        "tape-knot": "#b6cbdc"
+        "tape-knot": "#b6cbdc",
+        "roots": "#a0825d"
       }
     },
     {
@@ -69,39 +83,48 @@
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
         "rootstock-base": "#d4c2a3",
-        "rootstock-node-bud": "#a0825d",
         "rootstock-grain": "#a0825d",
+        "rootstock-node-bud": "#a0825d",
         "scion-shoot": "#75a380",
+        "scion-trace": "#aecb9d",
         "scion-leaf-lower": "#759963",
-        "scion-leaf-lower-midrib": "#eaf1d7",
+        "scion-leaf-lower-petiole": "#75a380",
+        "scion-leaf-lower-plane": "#75a380",
         "scion-leaf-lower-vein-1": "#eaf1d7",
         "scion-leaf-lower-vein-2": "#eaf1d7",
         "scion-leaf-lower-vein-3": "#eaf1d7",
         "scion-leaf-lower-vein-4": "#eaf1d7",
         "scion-leaf-lower-vein-5": "#eaf1d7",
         "scion-leaf-lower-vein-6": "#eaf1d7",
-        "scion-leaf-mid": "#8bbb9a",
-        "scion-leaf-mid-midrib": "#eaf1d7",
+        "scion-leaf-lower-midrib": "#eaf1d7",
+        "scion-leaf-mid": "#759963",
+        "scion-leaf-mid-petiole": "#75a380",
+        "scion-leaf-mid-plane": "#75a380",
         "scion-leaf-mid-vein-1": "#eaf1d7",
         "scion-leaf-mid-vein-2": "#eaf1d7",
         "scion-leaf-mid-vein-3": "#eaf1d7",
         "scion-leaf-mid-vein-4": "#eaf1d7",
         "scion-leaf-mid-vein-5": "#eaf1d7",
         "scion-leaf-mid-vein-6": "#eaf1d7",
+        "scion-leaf-mid-midrib": "#eaf1d7",
         "scion-leaf-upper": "#75a380",
-        "scion-leaf-upper-midrib": "#eaf1d7",
+        "scion-leaf-upper-petiole": "#75a380",
+        "scion-leaf-upper-plane": "#aecb9d",
         "scion-leaf-upper-vein-1": "#eaf1d7",
         "scion-leaf-upper-vein-2": "#eaf1d7",
         "scion-leaf-upper-vein-3": "#eaf1d7",
         "scion-leaf-upper-vein-4": "#eaf1d7",
         "scion-leaf-upper-vein-5": "#eaf1d7",
         "scion-leaf-upper-vein-6": "#eaf1d7",
+        "scion-leaf-upper-midrib": "#eaf1d7",
         "apical-bud": "#aecb9d",
         "bud-center": "#b9cc96",
+        "wrapped-wedge": "#b9cc96",
         "graft-tape-wrap": "#e7edf3",
         "tape-coil-seams": "#c0cedd",
         "tape-outer-rim": "#89a1bd",
-        "tape-knot": "#c0cedd"
+        "tape-knot": "#c0cedd",
+        "roots": "#a0825d"
       }
     }
   ],
@@ -131,6 +154,29 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Scion and stock cut surfaces"
+    },
+    {
+      "title": "Techniques for Tomato Grafting",
+      "url": "https://extension.purdue.edu/extmedia/HO/HO-260-W.pdf",
+      "rightsHolder": "Purdue University",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Splice grafting, scion alignment and the grafting clip"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "graft-union-wrapped",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "graft-tape-wrap",
+      "roots"
+    ],
+    "recolor": [
+      "scion-stem",
+      "rootstock-stem",
+      "tape-band-3"
+    ]
+  }
 }

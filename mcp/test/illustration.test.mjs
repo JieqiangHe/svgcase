@@ -170,6 +170,45 @@ test('material colors survive harmonization and both editions validate', async (
   }
 });
 
+test('a graft figure can be edited at plant, tissue and cell scales independently', async () => {
+  const svg = await readFile(new URL('../examples/plant-anatomy.svg', import.meta.url), 'utf8');
+  const result = await call('hydrate_figure_svg', { svg });
+  assert.deepEqual(result.missing, []);
+  assert.deepEqual(result.warnings, []);
+  assert.equal(result.resolved.length, 4);
+  const ids = Array.from(result.svg.matchAll(/\sid="([^"]+)"/g), m => m[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  const present = (n, part) => ids.includes(result.resolved[n].slotId + '__' + part);
+  assert.ok(present(0, 'capillary-water') && !present(0, 'fine-earth'));
+  assert.ok(present(1, 'roots') && present(1, 'wrapped-wedge') && !present(1, 'graft-tape-wrap'));
+  assert.ok(present(2, 'phloem-bridge-right') && present(2, 'xylem-bridge-right'));
+  assert.ok(present(3, 'sieve-plate-2') && !present(3, 'mobile-solutes'));
+  assert.ok(ids.includes('example-transport'));
+});
+
+test('declared plant anatomy edits change the rendered part and leave source SVGs intact', async () => {
+  const index = JSON.parse(await readFile(new URL('../../mcp-index.json', import.meta.url), 'utf8'));
+  const reviewed = index.icons.filter(i => i.category === 'plant-anatomy' && i.illustration);
+  assert.ok(reviewed.some(i => i.id === 'graft-cleft'));
+  for (const { id } of reviewed) {
+    const { illustration, description } = await loader.getMeta(id);
+    const options = { id, edition: 'color', css_mode: 'inline', fit: 'canvas' };
+    const raw = (await call('render_icon_svg', options)).svg;
+    for (const part of illustration.hide) {
+      assert.ok(description.parts[part] && raw.includes('id="' + part + '"'), id + ' / ' + part);
+      const edited = await call('render_icon_svg', { ...options, hide_parts: [part] });
+      assert.ok(!edited.svg.includes('id="' + part + '"'), id + ' / ' + part);
+    }
+    for (const part of illustration.recolor) {
+      const edited = await call('render_icon_svg', { ...options, overrides: { [part]: '#2941fa' } });
+      assert.ok(description.parts[part]);
+      const node = edited.svg.split('<').find(s => s.includes('id="' + part + '"'));
+      assert.ok(node?.split('>')[0].includes('#2941fa'), id + ' / ' + part);
+    }
+    assert.equal((await call('render_icon_svg', options)).svg, raw);
+  }
+});
+
 test('rice figure reuses editable geometry and isolates the inset and grain views', async () => {
   const svg = await readFile(new URL('../examples/rice-views.svg', import.meta.url), 'utf8');
   const result = await call('hydrate_figure_svg', { svg });

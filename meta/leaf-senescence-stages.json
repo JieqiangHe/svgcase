@@ -20,7 +20,12 @@
       "stage-mature": "Mature fully expanded dark-green photosynthetic leaf",
       "stage-early-sen": "Early senescing leaf showing basipetal chlorophyll loss starting at the leaf apex",
       "stage-late-sen": "Late senescent golden-amber leaf following chlorophyll breakdown",
-      "progression-arrow": "Developmental and senescence timeline progression arrow"
+      "progression-arrow": "Developmental and senescence timeline progression arrow",
+      "leaf-young": "Lamina at the expanding stage.",
+      "leaf-mature": "Lamina at the fully expanded stage.",
+      "leaf-early-sen": "Lamina on the near side during early chlorophyll loss.",
+      "leaf-late-sen": "Lamina on the near side during late chlorophyll loss.",
+      "chlorosis-tip": "Tip-first chlorosis in the third state."
     },
     "scope": "Four relative leaf states displayed on a common baseline. Chlorosis patterns vary and the arrow has no calibrated time units. The second palette illustrates retention of green color."
   },
@@ -32,26 +37,32 @@
       "fills": {
         "stage-young": "#aecb9d",
         "petiole-young": "#75a380",
-        "vein-young": "#e8efd4",
-        "lat-young-1": "#e8efd4",
-        "lat-young-2": "#e8efd4",
+        "abaxial-fold-young": "#b9cc96",
+        "lat-young-1": "#eaf1d7",
+        "lat-young-2": "#eaf1d7",
+        "vein-young": "#eaf1d7",
         "stage-mature": "#759963",
         "petiole-mature": "#75a380",
-        "vein-mature": "#eaf1d7",
-        "lat-mature-1": "#eaf1d7",
-        "lat-mature-2": "#eaf1d7",
+        "abaxial-fold-mature": "#75a380",
+        "lat-mature-1": "#aecb9d",
+        "lat-mature-2": "#aecb9d",
+        "vein-mature": "#aecb9d",
         "stage-early-sen": "#b9cc96",
         "petiole-early-sen": "#75a380",
+        "abaxial-fold-early-sen": "#aecb9d",
         "chlorosis-tip": "#eace89",
-        "leaf-early-rim": "#c29b51",
-        "vein-early-sen": "#faf0d3",
+        "leaf-early-rim": "#e7dab6",
         "lat-early-sen-1": "#faf0d3",
         "lat-early-sen-2": "#faf0d3",
+        "vein-early-sen": "#faf0d3",
         "stage-late-sen": "#eace89",
-        "petiole-late-sen": "#75a380",
-        "vein-late-sen": "#faf0d3",
-        "lat-late-sen-1": "#faf0d3",
-        "lat-late-sen-2": "#faf0d3",
+        "petiole-late-sen": "#c29b51",
+        "abaxial-fold-late-sen": "#e7dab6",
+        "distal-senescent-edge": "#d4c2a3",
+        "basal-green-island": "#b9cc96",
+        "lat-late-sen-1": "#f7f2e3",
+        "lat-late-sen-2": "#f7f2e3",
+        "vein-late-sen": "#f7f2e3",
         "progression-arrow": "#7896af"
       }
     },
@@ -62,26 +73,32 @@
       "fills": {
         "stage-young": "#aecb9d",
         "petiole-young": "#75a380",
-        "vein-young": "#e8efd4",
-        "lat-young-1": "#e8efd4",
-        "lat-young-2": "#e8efd4",
+        "abaxial-fold-young": "#b9cc96",
+        "lat-young-1": "#eaf1d7",
+        "lat-young-2": "#eaf1d7",
+        "vein-young": "#eaf1d7",
         "stage-mature": "#759963",
         "petiole-mature": "#75a380",
-        "vein-mature": "#eaf1d7",
-        "lat-mature-1": "#eaf1d7",
-        "lat-mature-2": "#eaf1d7",
+        "abaxial-fold-mature": "#75a380",
+        "lat-mature-1": "#aecb9d",
+        "lat-mature-2": "#aecb9d",
+        "vein-mature": "#aecb9d",
         "stage-early-sen": "#b9cc96",
         "petiole-early-sen": "#75a380",
+        "abaxial-fold-early-sen": "#aecb9d",
         "chlorosis-tip": "#aecb9d",
-        "leaf-early-rim": "#75a380",
-        "vein-early-sen": "#eaf1d7",
+        "leaf-early-rim": "#aecb9d",
         "lat-early-sen-1": "#eaf1d7",
         "lat-early-sen-2": "#eaf1d7",
+        "vein-early-sen": "#eaf1d7",
         "stage-late-sen": "#aecb9d",
         "petiole-late-sen": "#75a380",
-        "vein-late-sen": "#eaf1d7",
-        "lat-late-sen-1": "#eaf1d7",
-        "lat-late-sen-2": "#eaf1d7",
+        "abaxial-fold-late-sen": "#aecb9d",
+        "distal-senescent-edge": "#c1dcc9",
+        "basal-green-island": "#b9cc96",
+        "lat-late-sen-1": "#f7f2e3",
+        "lat-late-sen-2": "#f7f2e3",
+        "vein-late-sen": "#f7f2e3",
         "progression-arrow": "#7896af"
       }
     }
@@ -109,6 +126,33 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Leaf chlorophyll and plastids during senescence"
+    },
+    {
+      "title": "Turnover of Fatty Acids during Natural Senescence of Arabidopsis, Brachypodium, and Switchgrass and in Arabidopsis β-Oxidation Mutants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719120/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Changes in leaf color during natural senescence"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "leaf-senescence-stages",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "progression-arrow",
+      "stage-young",
+      "stage-mature",
+      "stage-early-sen",
+      "stage-late-sen"
+    ],
+    "recolor": [
+      "leaf-mature",
+      "leaf-early-sen",
+      "leaf-late-sen",
+      "chlorosis-tip"
+    ]
+  }
 }

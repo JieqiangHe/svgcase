@@ -41,7 +41,9 @@
       "wax-platelet-8": "Epicuticular wax crystal.",
       "wax-platelet-9": "Epicuticular wax crystal.",
       "wax-platelet-10": "Epicuticular wax crystal.",
-      "wax-platelet-11": "Epicuticular wax crystal."
+      "wax-platelet-11": "Epicuticular wax crystal.",
+      "epicuticular-wax": "External crystalline wax platelets.",
+      "surface-film": "Continuous surface wax film."
     },
     "scope": "One platelet habit of crystalline wax. The cuticle and crystals are enlarged relative to the cells. Intracuticular wax is included in the cuticle."
   },
@@ -54,28 +56,23 @@
         "epidermis-1": "#aecb9d",
         "cytoplasm-1": "#e8efd4",
         "vacuole-1": "#e3f6f4",
+        "epidermal-nucleus-1": "#c1dcc9",
         "epidermis-2": "#aecb9d",
         "cytoplasm-2": "#e8efd4",
         "vacuole-2": "#e3f6f4",
+        "epidermal-nucleus-2": "#c1dcc9",
         "epidermis-3": "#aecb9d",
         "cytoplasm-3": "#e8efd4",
         "vacuole-3": "#e3f6f4",
+        "epidermal-nucleus-3": "#c1dcc9",
         "epidermis-4": "#aecb9d",
         "cytoplasm-4": "#e8efd4",
         "vacuole-4": "#e3f6f4",
-        "cellulose-wall": "#faf0d3",
-        "cuticular-membrane": "#eace89",
-        "wax-platelet-1": "#f7f2e3",
-        "wax-platelet-2": "#f7f2e3",
-        "wax-platelet-3": "#f7f2e3",
-        "wax-platelet-4": "#f7f2e3",
-        "wax-platelet-5": "#f7f2e3",
-        "wax-platelet-6": "#f7f2e3",
-        "wax-platelet-7": "#f7f2e3",
-        "wax-platelet-8": "#f7f2e3",
-        "wax-platelet-9": "#f7f2e3",
-        "wax-platelet-10": "#f7f2e3",
-        "wax-platelet-11": "#f7f2e3"
+        "epidermal-nucleus-4": "#c1dcc9",
+        "cellulose-wall": "#f7f2e3",
+        "cuticular-membrane": "#e7dab6",
+        "surface-film": "#c29b51",
+        "epicuticular-wax": "#faf0d3"
       }
     },
     {
@@ -86,28 +83,23 @@
         "epidermis-1": "#aecb9d",
         "cytoplasm-1": "#e8f3eb",
         "vacuole-1": "#e3f6f4",
+        "epidermal-nucleus-1": "#c1dcc9",
         "epidermis-2": "#aecb9d",
         "cytoplasm-2": "#e8f3eb",
         "vacuole-2": "#e3f6f4",
+        "epidermal-nucleus-2": "#c1dcc9",
         "epidermis-3": "#aecb9d",
         "cytoplasm-3": "#e8f3eb",
         "vacuole-3": "#e3f6f4",
+        "epidermal-nucleus-3": "#c1dcc9",
         "epidermis-4": "#aecb9d",
         "cytoplasm-4": "#e8f3eb",
         "vacuole-4": "#e3f6f4",
-        "cellulose-wall": "#f5ece5",
-        "cuticular-membrane": "#e3caba",
-        "wax-platelet-1": "#efe6d6",
-        "wax-platelet-2": "#efe6d6",
-        "wax-platelet-3": "#efe6d6",
-        "wax-platelet-4": "#efe6d6",
-        "wax-platelet-5": "#efe6d6",
-        "wax-platelet-6": "#efe6d6",
-        "wax-platelet-7": "#efe6d6",
-        "wax-platelet-8": "#efe6d6",
-        "wax-platelet-9": "#efe6d6",
-        "wax-platelet-10": "#efe6d6",
-        "wax-platelet-11": "#efe6d6"
+        "epidermal-nucleus-4": "#c1dcc9",
+        "cellulose-wall": "#efe6d6",
+        "cuticular-membrane": "#d4c2a3",
+        "surface-film": "#c89c7e",
+        "epicuticular-wax": "#f5ece5"
       }
     }
   ],
@@ -130,6 +122,28 @@
       "license": "Unknown",
       "handling": "redrawn-from-reference",
       "figure": "Wax crystal morphologies"
+    },
+    {
+      "title": "Tender leaf and fully-expanded leaf exhibited distinct cuticle structure and wax lipid composition in Camellia sinensis cv Fuyun 6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6175935/",
+      "rightsHolder": "Authors of the cited work",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Cuticular regions of young and expanded leaf surfaces"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cuticle-wax-barrier",
+    "detail": "detailed",
+    "view": "cross-section",
+    "role": "component",
+    "hide": [
+      "epicuticular-wax"
+    ],
+    "recolor": [
+      "cuticular-membrane",
+      "cellulose-wall",
+      "surface-film"
+    ]
+  }
 }

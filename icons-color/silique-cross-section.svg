@@ -8,57 +8,211 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#faf0d3 }
-    .c2 { fill:#aecb9d }
+    .c1 { fill:#f7f2e3 }
+    .c2 { fill:#b9cc96 }
     .c3 { fill:#8bbb9a }
-    .c4 { fill:#b9cc96 }
-    .c5 { fill:#eace89 }
-    .c6 { fill:#c1dcc9 }
-    .c7 { fill:#c0cedd }
-    .c8 { fill:#75a380 }
-    .c9 { fill:#d4c2a3 }
-    .c10 { fill:#f7f2e3 }
-    .c2.ink { stroke:#44692e }
-    .c4.ink { stroke:#546a2a }
-    .c5.ink { stroke:#8e690e }
-    .c6.ink { stroke:#38764a }
-    .c7.ink { stroke:#365678 }
-    .c8.ink { stroke:#2b4b33 }
-    .c9.ink { stroke:#72582b }
-    .c10.ink { stroke:#987a1f }
+    .c4 { fill:#eaf1d7 }
+    .c5 { fill:#c1dcc9 }
+    .c6 { fill:#eace89 }
+    .c7 { fill:#faf0d3 }
+    .c8 { fill:#e8f3eb }
+    .c9 { fill:#c0cedd }
+    .c10 { fill:#f6d6b4 }
+    .c11 { fill:#75a380 }
+    .c12 { fill:#d4c2a3 }
+    .c13 { fill:#e8efd4 }
+    .c2.ink { stroke:#546a2a }
+    .c4.ink { stroke:#749127 }
+    .c5.ink { stroke:#38764a }
+    .c6.ink { stroke:#8e690e }
+    .c7.ink { stroke:#b18507 }
+    .c8.ink { stroke:#37804b }
+    .c9.ink { stroke:#365678 }
+    .c10.ink { stroke:#ab5c08 }
+    .c11.ink { stroke:#2b4b33 }
+    .c12.ink { stroke:#72582b }
+    .c13.ink { stroke:#748f29 }
   </style>
   <g id="silique-cross-section">
-    <ellipse id="locule-cavity" class="c1" cx="128" cy="128" rx="98" ry="62" />
+    <path id="locule-cavity" class="c1" d="M128 67C74 33 30 69 30 128C30 193 80 215 128 188C186 220 226 183 226 128C226 75 184 35 128 67Z" />
     <g id="valves">
-      <path id="valve-left" class="c2 ink detail" d="M114 62C78 46 22 75 22 127C22 171 66 211 114 194L110 176C76 186 42 162 42 127C42 89 80 70 110 80Z" />
-      <path id="inner-left" class="c3" d="M110 74C78 63 36 88 36 127C36 165 74 191 110 182L110 176C76 186 42 162 42 127C42 89 80 70 110 80Z" />
-      <path id="valve-right" class="c2 ink detail" d="M142 62C178 46 234 75 234 127C234 171 190 211 142 194L146 176C180 186 214 162 214 127C214 89 176 70 146 80Z" />
-      <path id="inner-right" class="c3" d="M146 74C178 63 220 88 220 127C220 165 182 191 146 182L146 176C180 186 214 162 214 127C214 89 176 70 146 80Z" />
+      <path id="valve-left" class="c2 ink detail" d="M112.3 53C104 50.4 95.3 49.4 86.7 50.3C78.1 51.2 69.6 53.9 61.9 58.1C54.1 62.4 47.1 68.3 41.3 75.4C35.5 82.5 30.9 90.8 27.7 99.8C24.6 108.8 23 118.4 23 128C23 137.6 24.6 147.2 27.7 156.2C30.9 165.2 35.5 173.5 41.3 180.6C47.1 187.7 54.1 193.6 61.9 197.9C69.6 202.1 78.1 204.8 86.7 205.7C95.3 206.6 104 205.6 112.3 203L111.5 182.8C105.7 184.7 99.6 185.4 93.6 184.8C87.5 184.1 81.6 182.2 76.2 179.1C70.8 175.9 65.9 171.6 61.8 166.4C57.7 161.2 54.5 155.2 52.3 148.6C50.1 142.1 49 135 49 128C49 121 50.1 113.9 52.3 107.4C54.5 100.8 57.7 94.8 61.8 89.6C65.9 84.4 70.8 80.1 76.2 76.9C81.6 73.8 87.5 71.9 93.6 71.2C99.6 70.6 105.7 71.3 111.5 73.2L112.3 53Z" />
+      <path id="inner-left" class="c3" d="M111.6 69.6C105.4 67.5 98.8 66.8 92.3 67.5C85.8 68.1 79.5 70.2 73.6 73.6C67.8 76.9 62.5 81.5 58.1 87C53.7 92.6 50.2 99 47.9 106C45.5 113 44.3 120.5 44.3 128C44.3 135.5 45.5 143 47.9 150C50.2 157 53.7 163.4 58.1 169C62.5 174.5 67.8 179.1 73.6 182.4C79.5 185.8 85.8 187.9 92.3 188.5C98.8 189.2 105.4 188.5 111.6 186.4L111.5 182.8C105.7 184.7 99.6 185.4 93.6 184.8C87.5 184.1 81.6 182.2 76.2 179.1C70.8 175.9 65.9 171.6 61.8 166.4C57.7 161.2 54.5 155.2 52.3 148.6C50.1 142.1 49 135 49 128C49 121 50.1 113.9 52.3 107.4C54.5 100.8 57.7 94.8 61.8 89.6C65.9 84.4 70.8 80.1 76.2 76.9C81.6 73.8 87.5 71.9 93.6 71.2C99.6 70.6 105.7 71.3 111.5 73.2L111.6 69.6Z" />
+      <path id="valve-left-layer-1-1" class="c4 ink detail" d="M112.3 53C108.6 51.8 104.8 51 100.9 50.5Q101.4 53.1 101.3 55.7C104.8 56.1 108.6 57 112.1 58.1Q111.9 55.5 112.3 53Z" />
+      <path id="valve-left-layer-1-2" class="c4 ink detail" d="M100.9 50.5C98 50.1 95.1 50 92.1 50Q93 52.6 93.4 55.3C96 55.2 98.7 55.4 101.3 55.7Q100.9 53.1 100.9 50.5Z" />
+      <path id="valve-left-layer-1-3" class="c4 ink detail" d="M92.1 50C87.8 50.1 83.5 50.6 79.3 51.5Q80.8 53.9 81.8 56.6C85.6 55.8 89.5 55.3 93.4 55.3Q92.5 52.7 92.1 50Z" />
+      <path id="valve-left-layer-1-4" class="c4 ink detail" d="M79.3 51.5C76.2 52.2 73.1 53.1 70 54.3Q71.9 56.6 73.3 59.2C76.1 58.1 78.9 57.2 81.8 56.6Q80.3 54.2 79.3 51.5Z" />
+      <path id="valve-left-layer-1-5" class="c4 ink detail" d="M70 54.3C66.8 55.6 63.6 57.1 60.5 58.9Q62.7 61 64.4 63.4C67.3 61.8 70.3 60.3 73.3 59.2Q71.4 56.9 70 54.3Z" />
+      <path id="valve-left-layer-1-6" class="c4 ink detail" d="M60.5 58.9C56.8 61.1 53.3 63.6 50 66.5Q52.4 68.4 54.4 70.7C57.5 67.9 60.9 65.5 64.4 63.4Q62.3 61.3 60.5 58.9Z" />
+      <path id="valve-left-layer-1-7" class="c4 ink detail" d="M50 66.5C47.7 68.4 45.6 70.6 43.5 72.8Q46.1 74.6 48.3 76.7C50.2 74.6 52.2 72.5 54.4 70.7Q52 68.8 50 66.5Z" />
+      <path id="valve-left-layer-1-8" class="c4 ink detail" d="M43.5 72.8C40.6 76 38 79.5 35.7 83.3Q38.5 84.7 41.1 86.5C43.2 83.1 45.6 79.8 48.3 76.7Q45.8 75 43.5 72.8Z" />
+      <path id="valve-left-layer-1-9" class="c4 ink detail" d="M35.7 83.3C33.6 86.6 31.7 90 30.2 93.6Q33.2 94.6 36.1 96.1C37.5 92.8 39.2 89.6 41.1 86.5Q38.2 85.1 35.7 83.3Z" />
+      <path id="valve-left-layer-1-10" class="c4 ink detail" d="M30.2 93.6C28.8 96.7 27.6 99.9 26.6 103.2Q29.8 103.7 32.9 104.7C33.8 101.8 34.9 98.9 36.1 96.1Q33 95.1 30.2 93.6Z" />
+      <path id="valve-left-layer-1-11" class="c4 ink detail" d="M26.6 103.2C25.3 107.8 24.3 112.5 23.7 117.3Q26.9 117.2 30.2 117.7C30.7 113.2 31.7 108.9 32.9 104.7Q29.7 104.2 26.6 103.2Z" />
+      <path id="valve-left-layer-1-12" class="c4 ink detail" d="M23.7 117.3C23.2 120.6 23 124 23 127.3Q26.2 127 29.5 127.1C29.5 123.9 29.8 120.8 30.2 117.7Q26.9 117.7 23.7 117.3Z" />
+      <path id="valve-left-layer-1-13" class="c4 ink detail" d="M23 127.3C23 131.5 23.2 135.6 23.8 139.7Q27 139 30.2 138.9C29.7 135 29.5 131 29.5 127.1Q26.3 127.5 23 127.3Z" />
+      <path id="valve-left-layer-1-14" class="c4 ink detail" d="M23.8 139.7C24.4 144.1 25.3 148.5 26.6 152.7Q29.7 151.7 32.9 151.3C31.7 147.3 30.8 143.1 30.2 138.9Q27 139.6 23.8 139.7Z" />
+      <path id="valve-left-layer-1-15" class="c4 ink detail" d="M26.6 152.7C27.5 155.7 28.6 158.7 29.8 161.6Q32.8 160.4 36 159.7C34.8 157 33.8 154.2 32.9 151.3Q29.8 152.3 26.6 152.7Z" />
+      <path id="valve-left-layer-1-16" class="c4 ink detail" d="M29.8 161.6C31.7 165.9 33.8 170 36.3 173.8Q39 172.1 41.9 170.8C39.7 167.3 37.7 163.6 36 159.7Q33 160.9 29.8 161.6Z" />
+      <path id="valve-left-layer-1-17" class="c4 ink detail" d="M36.3 173.8C38.3 176.8 40.5 179.7 42.8 182.4Q45.1 180.3 47.7 178.6C45.6 176.2 43.7 173.6 41.9 170.8Q39.2 172.5 36.3 173.8Z" />
+      <path id="valve-left-layer-1-18" class="c4 ink detail" d="M42.8 182.4C45.1 185 47.6 187.5 50.2 189.7Q52.1 187.4 54.4 185.4C52.1 183.3 49.8 181 47.7 178.6Q45.4 180.7 42.8 182.4Z" />
+      <path id="valve-left-layer-1-19" class="c4 ink detail" d="M50.2 189.7C53.6 192.6 57.2 195.2 61 197.4Q62.5 194.8 64.5 192.6C60.9 190.5 57.5 188.1 54.4 185.4Q52.5 187.7 50.2 189.7Z" />
+      <path id="valve-left-layer-1-20" class="c4 ink detail" d="M61 197.4C63.6 198.9 66.2 200.2 69 201.3Q70.3 198.7 72 196.3C69.4 195.2 66.9 194 64.5 192.6Q62.9 195.1 61 197.4Z" />
+      <path id="valve-left-layer-1-21" class="c4 ink detail" d="M69 201.3C72.7 202.8 76.5 203.9 80.4 204.7Q81.4 202.1 82.8 199.6C79.1 198.9 75.5 197.8 72 196.3Q70.7 198.9 69 201.3Z" />
+      <path id="valve-left-layer-1-22" class="c4 ink detail" d="M80.4 204.7C84.1 205.5 87.9 205.9 91.6 206Q92.2 203.3 93.3 200.7C89.8 200.7 86.3 200.3 82.8 199.6Q81.8 202.3 80.4 204.7Z" />
+      <path id="valve-left-layer-1-23" class="c4 ink detail" d="M91.6 206C94.6 206 97.6 205.9 100.6 205.5Q100.8 202.9 101.4 200.3C98.8 200.6 96 200.8 93.3 200.7Q92.7 203.4 91.6 206Z" />
+      <path id="valve-left-layer-1-24" class="c4 ink detail" d="M100.6 205.5C104.5 205.1 108.5 204.2 112.3 203Q111.9 200.5 112.1 197.9C108.6 199 105 199.8 101.4 200.3Q101.3 203 100.6 205.5Z" />
+      <path id="valve-left-layer-2-1" class="c2 ink detail" d="M112.1 58.1C107.1 56.5 101.7 55.5 96.6 55.3Q98 61.4 98.8 67.7C102.7 67.8 107.4 68.7 111.6 70Q111.6 64 112.1 58.1Z" />
+      <path id="valve-left-layer-2-2" class="c2 ink detail" d="M96.6 55.3C91.5 55.1 86.5 55.5 81.5 56.7Q84.6 62.6 87.2 68.7C91.1 67.9 94.9 67.5 98.8 67.7Q97.4 61.5 96.6 55.3Z" />
+      <path id="valve-left-layer-2-3" class="c2 ink detail" d="M81.5 56.7C75.6 58 69.7 60.3 64.2 63.6Q68.9 68.8 73.2 74.3C77.9 71.5 82.7 69.8 87.2 68.7Q84.1 62.8 81.5 56.7Z" />
+      <path id="valve-left-layer-2-4" class="c2 ink detail" d="M64.2 63.6C60.4 65.8 56.7 68.5 53.3 71.6Q58.8 76.3 64 81.4C66.8 78.6 70 76.3 73.2 74.3Q68.5 69.1 64.2 63.6Z" />
+      <path id="valve-left-layer-2-5" class="c2 ink detail" d="M53.3 71.6C48.5 76.1 44.3 81.3 40.8 86.9Q47.4 90.4 53.7 94.4C56.4 89.8 59.8 85.3 64 81.4Q58.5 76.7 53.3 71.6Z" />
+      <path id="valve-left-layer-2-6" class="c2 ink detail" d="M40.8 86.9C37.9 91.7 35.5 96.8 33.7 102.2Q41.1 104.1 48.3 106.4C49.7 102.3 51.4 98.3 53.7 94.4Q47.2 90.8 40.8 86.9Z" />
+      <path id="valve-left-layer-2-7" class="c2 ink detail" d="M33.7 102.2C32.1 106.9 30.9 111.9 30.2 117Q37.9 117.4 45.5 118.3C46.1 114 47.1 110.1 48.3 106.4Q40.9 104.6 33.7 102.2Z" />
+      <path id="valve-left-layer-2-8" class="c2 ink detail" d="M30.2 117C29.3 124.1 29.2 131.6 30.2 138.9Q37.8 137.7 45.4 137C44.6 130.6 44.7 124.1 45.5 118.3Q37.9 117.9 30.2 117Z" />
+      <path id="valve-left-layer-2-9" class="c2 ink detail" d="M30.2 138.9C30.9 143.9 32.1 148.8 33.6 153.5Q40.9 151.4 48.4 149.8C47 145.8 46 141.4 45.4 137Q37.9 138.2 30.2 138.9Z" />
+      <path id="valve-left-layer-2-10" class="c2 ink detail" d="M33.6 153.5C35.6 159.5 38.2 165 41.4 170Q47.9 166.3 54.6 163.1C52.2 159.2 50 154.8 48.4 149.8Q41.1 151.9 33.6 153.5Z" />
+      <path id="valve-left-layer-2-11" class="c2 ink detail" d="M41.4 170C44.7 175.2 48.5 179.9 53 184.1Q58.1 178.9 63.5 174.2C60 170.8 57.1 167.2 54.6 163.1Q48.1 166.8 41.4 170Z" />
+      <path id="valve-left-layer-2-12" class="c2 ink detail" d="M53 184.1C56.3 187.1 59.8 189.8 63.7 192.1Q67.7 186.4 72.1 181C68.9 178.9 66 176.6 63.5 174.2Q58.4 179.3 53 184.1Z" />
+      <path id="valve-left-layer-2-13" class="c2 ink detail" d="M63.7 192.1C69.4 195.5 75.6 198 81.9 199.4Q84.5 193.3 87.6 187.3C82.2 186.2 76.8 183.9 72.1 181Q68.1 186.7 63.7 192.1Z" />
+      <path id="valve-left-layer-2-14" class="c2 ink detail" d="M81.9 199.4C86.8 200.5 91.7 200.9 96.5 200.7Q97.8 194.4 99.6 188.3C95.8 188.5 91.7 188.2 87.6 187.3Q85 193.5 81.9 199.4Z" />
+      <path id="valve-left-layer-2-15" class="c2 ink detail" d="M96.5 200.7C101.8 200.5 107.1 199.5 112.1 197.9Q111.6 192 111.6 186C107.8 187.3 103.7 188.1 99.6 188.3Q98.3 194.6 96.5 200.7Z" />
+      <path id="valve-left-layer-3-1" class="c5 ink detail" d="M111.6 70C108.7 69.1 105.2 68.3 102.4 67.9Q102.9 69.6 102.8 71.3C105.3 71.6 108.8 72.4 111.5 73.2Q111.3 71.6 111.6 70Z" />
+      <path id="valve-left-layer-3-2" class="c5 ink detail" d="M102.4 67.9C98.9 67.5 95.5 67.5 92.1 67.9Q92.9 69.5 93.2 71.3C96.3 70.9 99.5 70.9 102.8 71.3Q102.3 69.6 102.4 67.9Z" />
+      <path id="valve-left-layer-3-3" class="c5 ink detail" d="M92.1 67.9C89.2 68.3 86.4 68.8 83.4 69.8Q84.6 71.2 85.2 73C88 72.1 90.6 71.6 93.2 71.3Q92.4 69.7 92.1 67.9Z" />
+      <path id="valve-left-layer-3-4" class="c5 ink detail" d="M83.4 69.8C80.8 70.6 78 71.7 75.3 73.2Q76.7 74.5 77.6 76.2C80.2 74.8 82.8 73.7 85.2 73Q84.1 71.5 83.4 69.8Z" />
+      <path id="valve-left-layer-3-5" class="c5 ink detail" d="M75.3 73.2C71.6 75.1 68 77.7 64.7 80.7Q66.3 81.8 67.6 83.3C70.7 80.5 74.2 78 77.6 76.2Q76.3 74.8 75.3 73.2Z" />
+      <path id="valve-left-layer-3-6" class="c5 ink detail" d="M64.7 80.7C62.4 82.7 60.4 85 58.5 87.3Q60.3 88.3 61.7 89.7C63.4 87.5 65.4 85.3 67.6 83.3Q65.9 82.2 64.7 80.7Z" />
+      <path id="valve-left-layer-3-7" class="c5 ink detail" d="M58.5 87.3C56.1 90.4 54.1 93.6 52.4 96.8Q54.3 97.5 56 98.6C57.6 95.6 59.4 92.6 61.7 89.7Q59.9 88.7 58.5 87.3Z" />
+      <path id="valve-left-layer-3-8" class="c5 ink detail" d="M52.4 96.8C50.7 100 49.3 103.3 48.2 106.8Q50.2 107.1 52.1 107.9C53.2 104.7 54.4 101.7 56 98.6Q54.1 97.9 52.4 96.8Z" />
+      <path id="valve-left-layer-3-9" class="c5 ink detail" d="M48.2 106.8C47.3 109.4 46.6 112 46.1 114.9Q48.2 114.9 50.2 115.5C50.7 112.8 51.4 110.3 52.1 107.9Q50.1 107.6 48.2 106.8Z" />
+      <path id="valve-left-layer-3-10" class="c5 ink detail" d="M46.1 114.9C45.3 119 44.8 123.6 44.8 128.3Q46.9 128 49 128.2C49 123.6 49.4 119.4 50.2 115.5Q48.1 115.4 46.1 114.9Z" />
+      <path id="valve-left-layer-3-11" class="c5 ink detail" d="M44.8 128.3C44.9 131.9 45.2 135.5 45.7 139.1Q47.8 138.6 49.8 138.5C49.3 135.1 49 131.6 49 128.2Q46.9 128.5 44.8 128.3Z" />
+      <path id="valve-left-layer-3-12" class="c5 ink detail" d="M45.7 139.1C46.4 142.9 47.3 146.6 48.4 150Q50.4 149.2 52.4 148.9C51.3 145.7 50.4 142.2 49.8 138.5Q47.8 139.1 45.7 139.1Z" />
+      <path id="valve-left-layer-3-13" class="c5 ink detail" d="M48.4 150C49.9 154.2 51.6 157.9 53.5 161.3Q55.3 160.2 57.2 159.6C55.4 156.4 53.8 152.9 52.4 148.9Q50.5 149.7 48.4 150Z" />
+      <path id="valve-left-layer-3-14" class="c5 ink detail" d="M53.5 161.3C54.9 163.6 56.3 165.8 57.8 167.8Q59.4 166.5 61.2 165.6C59.7 163.7 58.4 161.7 57.2 159.6Q55.5 160.7 53.5 161.3Z" />
+      <path id="valve-left-layer-3-15" class="c5 ink detail" d="M57.8 167.8C60 170.7 62.5 173.4 65.3 175.9Q66.5 174.3 68.1 173.1C65.4 170.7 63.2 168.2 61.2 165.6Q59.6 166.9 57.8 167.8Z" />
+      <path id="valve-left-layer-3-16" class="c5 ink detail" d="M65.3 175.9C67.9 178.1 70.7 180.2 73.8 182Q74.7 180.3 76.1 179C73.1 177.2 70.4 175.2 68.1 173.1Q66.9 174.7 65.3 175.9Z" />
+      <path id="valve-left-layer-3-17" class="c5 ink detail" d="M73.8 182C76.5 183.5 79.3 184.8 82.1 185.8Q82.8 184.1 83.9 182.6C81.2 181.6 78.5 180.4 76.1 179Q75.2 180.6 73.8 182Z" />
+      <path id="valve-left-layer-3-18" class="c5 ink detail" d="M82.1 185.8C86.2 187.2 90.3 188 94.3 188.3Q94.6 186.5 95.4 184.9C91.7 184.7 87.8 183.9 83.9 182.6Q83.3 184.3 82.1 185.8Z" />
+      <path id="valve-left-layer-3-19" class="c5 ink detail" d="M94.3 188.3C97 188.4 99.7 188.4 102.2 188.1Q102.2 186.4 102.8 184.7C100.4 185 98 185.1 95.4 184.9Q95.1 186.7 94.3 188.3Z" />
+      <path id="valve-left-layer-3-20" class="c5 ink detail" d="M102.2 188.1C105.4 187.7 108.6 187 111.6 186Q111.3 184.4 111.5 182.8C108.8 183.7 105.7 184.4 102.8 184.7Q102.8 186.4 102.2 188.1Z" />
+      <path id="valve-right" class="c2 ink detail" d="M143.7 53C152 50.4 160.7 49.4 169.3 50.3C177.9 51.2 186.4 53.9 194.1 58.1C201.9 62.4 208.9 68.3 214.7 75.4C220.5 82.5 225.1 90.8 228.3 99.8C231.4 108.8 233 118.4 233 128C233 137.6 231.4 147.2 228.3 156.2C225.1 165.2 220.5 173.5 214.7 180.6C208.9 187.7 201.9 193.6 194.1 197.9C186.4 202.1 177.9 204.8 169.3 205.7C160.7 206.6 152 205.6 143.7 203L144.5 182.8C150.3 184.7 156.4 185.4 162.4 184.8C168.5 184.1 174.4 182.2 179.8 179.1C185.2 175.9 190.1 171.6 194.2 166.4C198.3 161.2 201.5 155.2 203.7 148.6C205.9 142.1 207 135 207 128C207 121 205.9 113.9 203.7 107.4C201.5 100.8 198.3 94.8 194.2 89.6C190.1 84.4 185.2 80.1 179.8 76.9C174.4 73.8 168.5 71.9 162.4 71.2C156.4 70.6 150.3 71.3 144.5 73.2L143.7 53Z" />
+      <path id="inner-right" class="c3" d="M144.4 69.6C150.6 67.5 157.2 66.8 163.7 67.5C170.2 68.1 176.5 70.2 182.4 73.6C188.2 76.9 193.5 81.5 197.9 87C202.3 92.6 205.8 99 208.1 106C210.5 113 211.7 120.5 211.7 128C211.7 135.5 210.5 143 208.1 150C205.8 157 202.3 163.4 197.9 169C193.5 174.5 188.2 179.1 182.4 182.4C176.5 185.8 170.2 187.9 163.7 188.5C157.2 189.2 150.6 188.5 144.4 186.4L144.5 182.8C150.3 184.7 156.4 185.4 162.4 184.8C168.5 184.1 174.4 182.2 179.8 179.1C185.2 175.9 190.1 171.6 194.2 166.4C198.3 161.2 201.5 155.2 203.7 148.6C205.9 142.1 207 135 207 128C207 121 205.9 113.9 203.7 107.4C201.5 100.8 198.3 94.8 194.2 89.6C190.1 84.4 185.2 80.1 179.8 76.9C174.4 73.8 168.5 71.9 162.4 71.2C156.4 70.6 150.3 71.3 144.5 73.2L144.4 69.6Z" />
+      <path id="valve-right-layer-1-1" class="c4 ink detail" d="M143.7 53C147.4 51.8 151.2 51 155.1 50.5Q154.6 53.1 154.7 55.7C151.2 56.1 147.4 57 143.9 58.1Q144.1 55.5 143.7 53Z" />
+      <path id="valve-right-layer-1-2" class="c4 ink detail" d="M155.1 50.5C158 50.1 160.9 50 163.9 50Q163 52.6 162.6 55.3C160 55.2 157.3 55.4 154.7 55.7Q155.1 53.1 155.1 50.5Z" />
+      <path id="valve-right-layer-1-3" class="c4 ink detail" d="M163.9 50C168.2 50.1 172.5 50.6 176.7 51.5Q175.2 53.9 174.2 56.6C170.4 55.8 166.5 55.3 162.6 55.3Q163.5 52.7 163.9 50Z" />
+      <path id="valve-right-layer-1-4" class="c4 ink detail" d="M176.7 51.5C179.8 52.2 182.9 53.1 186 54.3Q184.1 56.6 182.7 59.2C179.9 58.1 177.1 57.2 174.2 56.6Q175.7 54.2 176.7 51.5Z" />
+      <path id="valve-right-layer-1-5" class="c4 ink detail" d="M186 54.3C189.2 55.6 192.4 57.1 195.5 58.9Q193.3 61 191.6 63.4C188.7 61.8 185.7 60.3 182.7 59.2Q184.6 56.9 186 54.3Z" />
+      <path id="valve-right-layer-1-6" class="c4 ink detail" d="M195.5 58.9C199.2 61.1 202.7 63.6 206 66.5Q203.6 68.4 201.6 70.7C198.5 67.9 195.1 65.5 191.6 63.4Q193.7 61.3 195.5 58.9Z" />
+      <path id="valve-right-layer-1-7" class="c4 ink detail" d="M206 66.5C208.3 68.4 210.4 70.6 212.5 72.8Q209.9 74.6 207.7 76.7C205.8 74.6 203.8 72.5 201.6 70.7Q204 68.8 206 66.5Z" />
+      <path id="valve-right-layer-1-8" class="c4 ink detail" d="M212.5 72.8C215.4 76 218 79.5 220.3 83.3Q217.5 84.7 214.9 86.5C212.8 83.1 210.4 79.8 207.7 76.7Q210.2 75 212.5 72.8Z" />
+      <path id="valve-right-layer-1-9" class="c4 ink detail" d="M220.3 83.3C222.4 86.6 224.3 90 225.8 93.6Q222.8 94.6 219.9 96.1C218.5 92.8 216.8 89.6 214.9 86.5Q217.8 85.1 220.3 83.3Z" />
+      <path id="valve-right-layer-1-10" class="c4 ink detail" d="M225.8 93.6C227.2 96.7 228.4 99.9 229.4 103.2Q226.2 103.7 223.1 104.7C222.2 101.8 221.1 98.9 219.9 96.1Q223 95.1 225.8 93.6Z" />
+      <path id="valve-right-layer-1-11" class="c4 ink detail" d="M229.4 103.2C230.7 107.8 231.7 112.5 232.3 117.3Q229.1 117.2 225.8 117.7C225.3 113.2 224.3 108.9 223.1 104.7Q226.3 104.2 229.4 103.2Z" />
+      <path id="valve-right-layer-1-12" class="c4 ink detail" d="M232.3 117.3C232.8 120.6 233 124 233 127.3Q229.8 127 226.5 127.1C226.5 123.9 226.2 120.8 225.8 117.7Q229.1 117.7 232.3 117.3Z" />
+      <path id="valve-right-layer-1-13" class="c4 ink detail" d="M233 127.3C233 131.5 232.8 135.6 232.2 139.7Q229 139 225.8 138.9C226.3 135 226.5 131 226.5 127.1Q229.7 127.5 233 127.3Z" />
+      <path id="valve-right-layer-1-14" class="c4 ink detail" d="M232.2 139.7C231.6 144.1 230.7 148.5 229.4 152.7Q226.3 151.7 223.1 151.3C224.3 147.3 225.2 143.1 225.8 138.9Q229 139.6 232.2 139.7Z" />
+      <path id="valve-right-layer-1-15" class="c4 ink detail" d="M229.4 152.7C228.5 155.7 227.4 158.7 226.2 161.6Q223.2 160.4 220 159.7C221.2 157 222.2 154.2 223.1 151.3Q226.2 152.3 229.4 152.7Z" />
+      <path id="valve-right-layer-1-16" class="c4 ink detail" d="M226.2 161.6C224.3 165.9 222.2 170 219.7 173.8Q217 172.1 214.1 170.8C216.3 167.3 218.3 163.6 220 159.7Q223 160.9 226.2 161.6Z" />
+      <path id="valve-right-layer-1-17" class="c4 ink detail" d="M219.7 173.8C217.7 176.8 215.5 179.7 213.2 182.4Q210.9 180.3 208.3 178.6C210.4 176.2 212.3 173.6 214.1 170.8Q216.8 172.5 219.7 173.8Z" />
+      <path id="valve-right-layer-1-18" class="c4 ink detail" d="M213.2 182.4C210.9 185 208.4 187.5 205.8 189.7Q203.9 187.4 201.6 185.4C203.9 183.3 206.2 181 208.3 178.6Q210.6 180.7 213.2 182.4Z" />
+      <path id="valve-right-layer-1-19" class="c4 ink detail" d="M205.8 189.7C202.4 192.6 198.8 195.2 195 197.4Q193.5 194.8 191.5 192.6C195.1 190.5 198.5 188.1 201.6 185.4Q203.5 187.7 205.8 189.7Z" />
+      <path id="valve-right-layer-1-20" class="c4 ink detail" d="M195 197.4C192.4 198.9 189.8 200.2 187 201.3Q185.7 198.7 184 196.3C186.6 195.2 189.1 194 191.5 192.6Q193.1 195.1 195 197.4Z" />
+      <path id="valve-right-layer-1-21" class="c4 ink detail" d="M187 201.3C183.3 202.8 179.5 203.9 175.6 204.7Q174.6 202.1 173.2 199.6C176.9 198.9 180.5 197.8 184 196.3Q185.3 198.9 187 201.3Z" />
+      <path id="valve-right-layer-1-22" class="c4 ink detail" d="M175.6 204.7C171.9 205.5 168.1 205.9 164.4 206Q163.8 203.3 162.7 200.7C166.2 200.7 169.7 200.3 173.2 199.6Q174.2 202.3 175.6 204.7Z" />
+      <path id="valve-right-layer-1-23" class="c4 ink detail" d="M164.4 206C161.4 206 158.4 205.9 155.4 205.5Q155.2 202.9 154.6 200.3C157.2 200.6 160 200.8 162.7 200.7Q163.3 203.4 164.4 206Z" />
+      <path id="valve-right-layer-1-24" class="c4 ink detail" d="M155.4 205.5C151.5 205.1 147.5 204.2 143.7 203Q144.1 200.5 143.9 197.9C147.4 199 151 199.8 154.6 200.3Q154.7 203 155.4 205.5Z" />
+      <path id="valve-right-layer-2-1" class="c2 ink detail" d="M143.9 58.1C148.9 56.5 154.3 55.5 159.4 55.3Q158 61.4 157.2 67.7C153.3 67.8 148.6 68.7 144.4 70Q144.4 64 143.9 58.1Z" />
+      <path id="valve-right-layer-2-2" class="c2 ink detail" d="M159.4 55.3C164.5 55.1 169.5 55.5 174.5 56.7Q171.4 62.6 168.8 68.7C164.9 67.9 161.1 67.5 157.2 67.7Q158.6 61.5 159.4 55.3Z" />
+      <path id="valve-right-layer-2-3" class="c2 ink detail" d="M174.5 56.7C180.4 58 186.3 60.3 191.8 63.6Q187.1 68.8 182.8 74.3C178.1 71.5 173.3 69.8 168.8 68.7Q171.9 62.8 174.5 56.7Z" />
+      <path id="valve-right-layer-2-4" class="c2 ink detail" d="M191.8 63.6C195.6 65.8 199.3 68.5 202.7 71.6Q197.2 76.3 192 81.4C189.2 78.6 186 76.3 182.8 74.3Q187.5 69.1 191.8 63.6Z" />
+      <path id="valve-right-layer-2-5" class="c2 ink detail" d="M202.7 71.6C207.5 76.1 211.7 81.3 215.2 86.9Q208.6 90.4 202.3 94.4C199.6 89.8 196.2 85.3 192 81.4Q197.5 76.7 202.7 71.6Z" />
+      <path id="valve-right-layer-2-6" class="c2 ink detail" d="M215.2 86.9C218.1 91.7 220.5 96.8 222.3 102.2Q214.9 104.1 207.7 106.4C206.3 102.3 204.6 98.3 202.3 94.4Q208.8 90.8 215.2 86.9Z" />
+      <path id="valve-right-layer-2-7" class="c2 ink detail" d="M222.3 102.2C223.9 106.9 225.1 111.9 225.8 117Q218.1 117.4 210.5 118.3C209.9 114 208.9 110.1 207.7 106.4Q215.1 104.6 222.3 102.2Z" />
+      <path id="valve-right-layer-2-8" class="c2 ink detail" d="M225.8 117C226.7 124.1 226.8 131.6 225.8 138.9Q218.2 137.7 210.6 137C211.4 130.6 211.3 124.1 210.5 118.3Q218.1 117.9 225.8 117Z" />
+      <path id="valve-right-layer-2-9" class="c2 ink detail" d="M225.8 138.9C225.1 143.9 223.9 148.8 222.4 153.5Q215.1 151.4 207.6 149.8C209 145.8 210 141.4 210.6 137Q218.1 138.2 225.8 138.9Z" />
+      <path id="valve-right-layer-2-10" class="c2 ink detail" d="M222.4 153.5C220.4 159.5 217.8 165 214.6 170Q208.1 166.3 201.4 163.1C203.8 159.2 206 154.8 207.6 149.8Q214.9 151.9 222.4 153.5Z" />
+      <path id="valve-right-layer-2-11" class="c2 ink detail" d="M214.6 170C211.3 175.2 207.5 179.9 203 184.1Q197.9 178.9 192.5 174.2C196 170.8 198.9 167.2 201.4 163.1Q207.9 166.8 214.6 170Z" />
+      <path id="valve-right-layer-2-12" class="c2 ink detail" d="M203 184.1C199.7 187.1 196.2 189.8 192.3 192.1Q188.3 186.4 183.9 181C187.1 178.9 190 176.6 192.5 174.2Q197.6 179.3 203 184.1Z" />
+      <path id="valve-right-layer-2-13" class="c2 ink detail" d="M192.3 192.1C186.6 195.5 180.4 198 174.1 199.4Q171.5 193.3 168.4 187.3C173.8 186.2 179.2 183.9 183.9 181Q187.9 186.7 192.3 192.1Z" />
+      <path id="valve-right-layer-2-14" class="c2 ink detail" d="M174.1 199.4C169.2 200.5 164.3 200.9 159.5 200.7Q158.2 194.4 156.4 188.3C160.2 188.5 164.3 188.2 168.4 187.3Q171 193.5 174.1 199.4Z" />
+      <path id="valve-right-layer-2-15" class="c2 ink detail" d="M159.5 200.7C154.2 200.5 148.9 199.5 143.9 197.9Q144.4 192 144.4 186C148.2 187.3 152.3 188.1 156.4 188.3Q157.7 194.6 159.5 200.7Z" />
+      <path id="valve-right-layer-3-1" class="c5 ink detail" d="M144.4 70C147.3 69.1 150.8 68.3 153.6 67.9Q153.1 69.6 153.2 71.3C150.7 71.6 147.2 72.4 144.5 73.2Q144.7 71.6 144.4 70Z" />
+      <path id="valve-right-layer-3-2" class="c5 ink detail" d="M153.6 67.9C157.1 67.5 160.5 67.5 163.9 67.9Q163.1 69.5 162.8 71.3C159.7 70.9 156.5 70.9 153.2 71.3Q153.7 69.6 153.6 67.9Z" />
+      <path id="valve-right-layer-3-3" class="c5 ink detail" d="M163.9 67.9C166.8 68.3 169.6 68.8 172.6 69.8Q171.4 71.2 170.8 73C168 72.1 165.4 71.6 162.8 71.3Q163.6 69.7 163.9 67.9Z" />
+      <path id="valve-right-layer-3-4" class="c5 ink detail" d="M172.6 69.8C175.2 70.6 178 71.7 180.7 73.2Q179.3 74.5 178.4 76.2C175.8 74.8 173.2 73.7 170.8 73Q171.9 71.5 172.6 69.8Z" />
+      <path id="valve-right-layer-3-5" class="c5 ink detail" d="M180.7 73.2C184.4 75.1 188 77.7 191.3 80.7Q189.7 81.8 188.4 83.3C185.3 80.5 181.8 78 178.4 76.2Q179.7 74.8 180.7 73.2Z" />
+      <path id="valve-right-layer-3-6" class="c5 ink detail" d="M191.3 80.7C193.6 82.7 195.6 85 197.5 87.3Q195.7 88.3 194.3 89.7C192.6 87.5 190.6 85.3 188.4 83.3Q190.1 82.2 191.3 80.7Z" />
+      <path id="valve-right-layer-3-7" class="c5 ink detail" d="M197.5 87.3C199.9 90.4 201.9 93.6 203.6 96.8Q201.7 97.5 200 98.6C198.4 95.6 196.6 92.6 194.3 89.7Q196.1 88.7 197.5 87.3Z" />
+      <path id="valve-right-layer-3-8" class="c5 ink detail" d="M203.6 96.8C205.3 100 206.7 103.3 207.8 106.8Q205.8 107.1 203.9 107.9C202.8 104.7 201.6 101.7 200 98.6Q201.9 97.9 203.6 96.8Z" />
+      <path id="valve-right-layer-3-9" class="c5 ink detail" d="M207.8 106.8C208.7 109.4 209.4 112 209.9 114.9Q207.8 114.9 205.8 115.5C205.3 112.8 204.6 110.3 203.9 107.9Q205.9 107.6 207.8 106.8Z" />
+      <path id="valve-right-layer-3-10" class="c5 ink detail" d="M209.9 114.9C210.7 119 211.2 123.6 211.2 128.3Q209.1 128 207 128.2C207 123.6 206.6 119.4 205.8 115.5Q207.9 115.4 209.9 114.9Z" />
+      <path id="valve-right-layer-3-11" class="c5 ink detail" d="M211.2 128.3C211.1 131.9 210.8 135.5 210.3 139.1Q208.2 138.6 206.2 138.5C206.7 135.1 207 131.6 207 128.2Q209.1 128.5 211.2 128.3Z" />
+      <path id="valve-right-layer-3-12" class="c5 ink detail" d="M210.3 139.1C209.6 142.9 208.7 146.6 207.6 150Q205.6 149.2 203.6 148.9C204.7 145.7 205.6 142.2 206.2 138.5Q208.2 139.1 210.3 139.1Z" />
+      <path id="valve-right-layer-3-13" class="c5 ink detail" d="M207.6 150C206.1 154.2 204.4 157.9 202.5 161.3Q200.7 160.2 198.8 159.6C200.6 156.4 202.2 152.9 203.6 148.9Q205.5 149.7 207.6 150Z" />
+      <path id="valve-right-layer-3-14" class="c5 ink detail" d="M202.5 161.3C201.1 163.6 199.7 165.8 198.2 167.8Q196.6 166.5 194.8 165.6C196.3 163.7 197.6 161.7 198.8 159.6Q200.5 160.7 202.5 161.3Z" />
+      <path id="valve-right-layer-3-15" class="c5 ink detail" d="M198.2 167.8C196 170.7 193.5 173.4 190.7 175.9Q189.5 174.3 187.9 173.1C190.6 170.7 192.8 168.2 194.8 165.6Q196.4 166.9 198.2 167.8Z" />
+      <path id="valve-right-layer-3-16" class="c5 ink detail" d="M190.7 175.9C188.1 178.1 185.3 180.2 182.2 182Q181.3 180.3 179.9 179C182.9 177.2 185.6 175.2 187.9 173.1Q189.1 174.7 190.7 175.9Z" />
+      <path id="valve-right-layer-3-17" class="c5 ink detail" d="M182.2 182C179.5 183.5 176.7 184.8 173.9 185.8Q173.2 184.1 172.1 182.6C174.8 181.6 177.5 180.4 179.9 179Q180.8 180.6 182.2 182Z" />
+      <path id="valve-right-layer-3-18" class="c5 ink detail" d="M173.9 185.8C169.8 187.2 165.7 188 161.7 188.3Q161.4 186.5 160.6 184.9C164.3 184.7 168.2 183.9 172.1 182.6Q172.7 184.3 173.9 185.8Z" />
+      <path id="valve-right-layer-3-19" class="c5 ink detail" d="M161.7 188.3C159 188.4 156.3 188.4 153.8 188.1Q153.8 186.4 153.2 184.7C155.6 185 158 185.1 160.6 184.9Q160.9 186.7 161.7 188.3Z" />
+      <path id="valve-right-layer-3-20" class="c5 ink detail" d="M153.8 188.1C150.6 187.7 147.4 187 144.4 186Q144.7 184.4 144.5 182.8C147.2 183.7 150.3 184.4 153.2 184.7Q153.2 186.4 153.8 188.1Z" />
     </g>
-    <path id="false-septum" class="c4 ink detail" d="M120 73C126 107 127 145 120 184L136 184Q128 133 136 73Z" />
+    <path id="false-septum" class="c4 ink detail" d="M122 74C130 94 122 135 126 159Q127 177 122 184L134 184Q130 168 130 143C128 109 134 97 134 74Z" />
     <g id="dehiscence-zones">
-      <path id="dehiscence-tl" class="c5 ink detail" d="M108 60L118 61Q123 73 114 83L106 80Z" />
-      <path id="dehiscence-tr" class="c5 ink detail" d="M148 60L138 61Q133 73 142 83L150 80Z" />
-      <path id="dehiscence-bl" class="c5 ink detail" d="M108 196L118 195Q123 183 114 173L106 176Z" />
-      <path id="dehiscence-br" class="c5 ink detail" d="M148 196L138 195Q133 183 142 173L150 176Z" />
+      <path id="dehiscence-tl" class="c6 ink detail" d="M112 53Q118 55 122 53L120 79L111 74Z" />
+      <ellipse id="margin-tl-1" class="c7 ink detail" cx="115" cy="58" rx="2.8" ry="2.9" />
+      <ellipse id="margin-tl-2" class="c7 ink detail" cx="115" cy="64" rx="2.8" ry="2.9" />
+      <ellipse id="margin-tl-3" class="c7 ink detail" cx="115" cy="70" rx="2.8" ry="2.9" />
+      <path id="dehiscence-tr" class="c6 ink detail" d="M144 53Q138 55 134 53L136 79L145 74Z" />
+      <ellipse id="margin-tr-1" class="c7 ink detail" cx="141" cy="58" rx="2.8" ry="2.9" />
+      <ellipse id="margin-tr-2" class="c7 ink detail" cx="141" cy="64" rx="2.8" ry="2.9" />
+      <ellipse id="margin-tr-3" class="c7 ink detail" cx="141" cy="70" rx="2.8" ry="2.9" />
+      <path id="dehiscence-bl" class="c6 ink detail" d="M112 203Q118 201 122 203L120 177L111 182Z" />
+      <ellipse id="margin-bl-1" class="c7 ink detail" cx="115" cy="198" rx="2.8" ry="2.9" />
+      <ellipse id="margin-bl-2" class="c7 ink detail" cx="115" cy="192" rx="2.8" ry="2.9" />
+      <ellipse id="margin-bl-3" class="c7 ink detail" cx="115" cy="186" rx="2.8" ry="2.9" />
+      <path id="dehiscence-br" class="c6 ink detail" d="M144 203Q138 201 134 203L136 177L145 182Z" />
+      <ellipse id="margin-br-1" class="c7 ink detail" cx="141" cy="198" rx="2.8" ry="2.9" />
+      <ellipse id="margin-br-2" class="c7 ink detail" cx="141" cy="192" rx="2.8" ry="2.9" />
+      <ellipse id="margin-br-3" class="c7 ink detail" cx="141" cy="186" rx="2.8" ry="2.9" />
     </g>
     <g id="repla">
-      <ellipse id="replum-top" class="c6 ink detail" cx="128" cy="64" rx="14.2" ry="19" />
-      <ellipse id="bundle-top" class="c7 ink detail" cx="128" cy="64" rx="7" ry="6.1" />
-      <ellipse id="replum-bottom" class="c6 ink detail" cx="128" cy="192" rx="14.2" ry="19" />
-      <ellipse id="bundle-bottom" class="c7 ink detail" cx="128" cy="192" rx="7" ry="6.1" />
+      <path id="replum-top" class="c5 ink detail" d="M117 54C119 41 137 41 139 54Q137 62 141 75Q139 83 128 83C119 83 114 77 116 68Z" />
+      <ellipse id="medial-cell-top-1" class="c8 ink detail" cx="120.2" cy="52" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-top-2" class="c8 ink detail" cx="123.5" cy="49.1" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-top-3" class="c8 ink detail" cx="128" cy="48" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-top-4" class="c8 ink detail" cx="132.5" cy="49.1" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-top-5" class="c8 ink detail" cx="135.8" cy="52" rx="3" ry="3.1" />
+      <ellipse id="bundle-top" class="c9 ink detail" cx="128" cy="62" rx="7.3" ry="7.1" />
+      <ellipse id="tracheary-top-1" class="c10 ink detail" cx="125" cy="65" rx="2.9" ry="3" />
+      <ellipse id="tracheary-top-2" class="c10 ink detail" cx="131" cy="65" rx="2.9" ry="3" />
+      <path id="replum-bottom" class="c5 ink detail" d="M117 202C119 215 137 215 139 202Q137 194 141 181Q139 173 128 173C119 173 114 179 116 188Z" />
+      <ellipse id="medial-cell-bottom-1" class="c8 ink detail" cx="120.2" cy="204" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-bottom-2" class="c8 ink detail" cx="123.5" cy="206.9" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-bottom-3" class="c8 ink detail" cx="128" cy="208" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-bottom-4" class="c8 ink detail" cx="132.5" cy="206.9" rx="3" ry="3.1" />
+      <ellipse id="medial-cell-bottom-5" class="c8 ink detail" cx="135.8" cy="204" rx="3" ry="3.1" />
+      <ellipse id="bundle-bottom" class="c9 ink detail" cx="128" cy="194" rx="7.3" ry="7.1" />
+      <ellipse id="tracheary-bottom-1" class="c10 ink detail" cx="125" cy="191" rx="2.9" ry="3" />
+      <ellipse id="tracheary-bottom-2" class="c10 ink detail" cx="131" cy="191" rx="2.9" ry="3" />
     </g>
-    <g id="funiculi">
-      <path id="funiculus-left" class="c8 ink detail" d="M122 77Q114 98 92 105L93 96Q109 91 114 73Z" />
-      <path id="funiculus-right" class="c8 ink detail" d="M134 179Q143 162 169 156L164 164Q147 172 141 183Z" />
-    </g>
-    <g id="seeds">
-      <ellipse id="seed-left" class="c9 ink detail" cx="84" cy="131" rx="33" ry="38" transform="rotate(-13 84 131)" />
-      <ellipse id="seed-core-left" class="c10 ink detail" cx="84" cy="131" rx="28" ry="33" transform="rotate(-13 84 131)" />
-      <ellipse id="developing-embryo-left" class="c4 ink detail" cx="85" cy="134" rx="15.8" ry="21.8" transform="rotate(-13 85 134)" />
-      <ellipse id="seed-right" class="c9 ink detail" cx="169" cy="124" rx="30" ry="35" transform="rotate(16 169 124)" />
-      <ellipse id="seed-core-right" class="c10 ink detail" cx="169" cy="124" rx="25" ry="30" transform="rotate(16 169 124)" />
-      <ellipse id="developing-embryo-right" class="c4 ink detail" cx="170" cy="127" rx="14.4" ry="19.8" transform="rotate(16 170 127)" />
+    <g id="seed-attachments">
+      <g id="funiculi">
+        <path id="funiculus-left" class="c11 ink detail" d="M119 78C129 90 100 93 103 111Q107 114 110 113C109 101 131 97 127 82Q121 81 119 78Z" />
+        <path id="funiculus-right" class="c11 ink detail" d="M130 174C132 161 150 161 146 143L153 143C156 161 139 163 138 177Q135 174 130 174Z" />
+      </g>
+      <g id="seeds">
+        <path id="seed-left" class="c12 ink detail" d="M110 108C111 112 105 116 110 125C126 149 105 173 82 168C53 162 44 127 62 104C76 86 103 90 110 108Z" />
+        <path id="seed-core-left" class="c7 ink detail" d="M105 108C102 117 105 123 108 129C120 151 96 171 76 159C55 147 52 123 66 106Q88 85 105 108Z" />
+        <path id="developing-embryo-left" class="c2 ink detail" d="M100 112C97 119 99 123 104 134C112 156 86 164 72 146C55 126 73 98 90 103Q97 103 100 112Z" />
+        <path id="cotyledon-fold-left" class="c13 ink detail" d="M99 111C80 100 66 130 90 144Q80 129 98 119Z" />
+        <path id="seed-right" class="c12 ink detail" d="M146 148C145 144 151 140 146 131C130 107 151 83 174 88C203 94 212 129 194 152C180 170 153 166 146 148Z" />
+        <path id="seed-core-right" class="c7 ink detail" d="M151 148C154 139 151 133 148 127C136 105 160 85 180 97C201 109 204 133 190 150Q168 171 151 148Z" />
+        <path id="developing-embryo-right" class="c2 ink detail" d="M156 144C159 137 157 133 152 122C144 100 170 92 184 110C201 130 183 158 166 153Q159 153 156 144Z" />
+        <path id="cotyledon-fold-right" class="c13 ink detail" d="M157 145C176 156 190 126 166 112Q176 127 158 137Z" />
+      </g>
     </g>
   </g>
 </svg>

@@ -25,7 +25,8 @@
       "bacteroid-zone": "Central symbiotic zone.",
       "infected-cells": "Large infected host cells with symbiosomes below the depicted resolution.",
       "uninfected-cells": "Smaller uninfected cells among the infected host cells.",
-      "oxygen-barrier-ring": "Approximate peripheral diffusion barrier."
+      "oxygen-barrier-ring": "Approximate peripheral diffusion barrier.",
+      "outer-cell-file": "Wall detail in the outer nodule cortex."
     },
     "scope": "Section through the attachment, with the host root at left. The oxygen diffusion barrier is a cortical domain. Color suggests the interior of a cut nodule and cannot measure fixation. Individual symbiosomes are below this scale."
   },
@@ -40,6 +41,7 @@
         "host-root-stele": "#eace89",
         "host-xylem-line": "#ce6458",
         "nodule-outer-cortex": "#efe6d6",
+        "outer-cell-file": "#d4c2a3",
         "nodule-inner-cortex": "#faf0d3",
         "oxygen-barrier-ring": "#e7dab6",
         "nodule-vascular-system": "#e39978",
@@ -53,6 +55,28 @@
         "bundle-phloem-8": "#c0cedd",
         "bacteroid-zone": "#f5e7e6",
         "infected-cells": "#e2bfbb",
+        "infected-nucleus-2": "#c8867e",
+        "infected-nucleus-3": "#c8867e",
+        "infected-nucleus-5": "#c8867e",
+        "infected-nucleus-6": "#c8867e",
+        "infected-nucleus-8": "#c8867e",
+        "infected-nucleus-9": "#c8867e",
+        "infected-nucleus-11": "#c8867e",
+        "infected-nucleus-12": "#c8867e",
+        "infected-nucleus-14": "#c8867e",
+        "infected-nucleus-15": "#c8867e",
+        "infected-nucleus-17": "#c8867e",
+        "infected-nucleus-18": "#c8867e",
+        "infected-nucleus-20": "#c8867e",
+        "infected-nucleus-21": "#c8867e",
+        "infected-nucleus-23": "#c8867e",
+        "infected-nucleus-24": "#c8867e",
+        "infected-nucleus-26": "#c8867e",
+        "infected-nucleus-27": "#c8867e",
+        "infected-nucleus-29": "#c8867e",
+        "infected-nucleus-30": "#c8867e",
+        "infected-nucleus-32": "#c8867e",
+        "infected-nucleus-33": "#c8867e",
         "uninfected-cells": "#faf0d3"
       }
     },
@@ -66,6 +90,7 @@
         "host-root-stele": "#eace89",
         "host-xylem-line": "#ce6458",
         "nodule-outer-cortex": "#f5ece5",
+        "outer-cell-file": "#e3caba",
         "nodule-inner-cortex": "#faf0d3",
         "oxygen-barrier-ring": "#e7dab6",
         "nodule-vascular-system": "#e39978",
@@ -79,6 +104,28 @@
         "bundle-phloem-8": "#c0cedd",
         "bacteroid-zone": "#eaf1d7",
         "infected-cells": "#aecb9d",
+        "infected-nucleus-2": "#75a380",
+        "infected-nucleus-3": "#75a380",
+        "infected-nucleus-5": "#75a380",
+        "infected-nucleus-6": "#75a380",
+        "infected-nucleus-8": "#75a380",
+        "infected-nucleus-9": "#75a380",
+        "infected-nucleus-11": "#75a380",
+        "infected-nucleus-12": "#75a380",
+        "infected-nucleus-14": "#75a380",
+        "infected-nucleus-15": "#75a380",
+        "infected-nucleus-17": "#75a380",
+        "infected-nucleus-18": "#75a380",
+        "infected-nucleus-20": "#75a380",
+        "infected-nucleus-21": "#75a380",
+        "infected-nucleus-23": "#75a380",
+        "infected-nucleus-24": "#75a380",
+        "infected-nucleus-26": "#75a380",
+        "infected-nucleus-27": "#75a380",
+        "infected-nucleus-29": "#75a380",
+        "infected-nucleus-30": "#75a380",
+        "infected-nucleus-32": "#75a380",
+        "infected-nucleus-33": "#75a380",
         "uninfected-cells": "#faf0d3"
       }
     }
@@ -106,5 +153,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Sectional views of host vasculature and the nodule infection zone"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "root-nodule-section",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "outer-cell-file"
+    ],
+    "recolor": [
+      "oxygen-barrier-ring",
+      "nodule-inner-cortex",
+      "nodule-outer-cortex"
+    ]
+  }
 }

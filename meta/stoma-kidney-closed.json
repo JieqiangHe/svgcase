@@ -34,6 +34,7 @@
       "fills": {
         "stomatal-pore": "#8bbb9a",
         "guard-cell-left": "#b9cc96",
+        "peripheral-vacuole-left": "#e8efd4",
         "ventral-wall-left": "#759963",
         "chloroplasts-left": "#759963",
         "starch-left-1": "#eaf1d7",
@@ -43,6 +44,7 @@
         "starch-left-5": "#eaf1d7",
         "starch-left-6": "#eaf1d7",
         "guard-cell-right": "#b9cc96",
+        "peripheral-vacuole-right": "#e8efd4",
         "ventral-wall-right": "#759963",
         "chloroplasts-right": "#759963",
         "starch-right-1": "#eaf1d7",
@@ -83,5 +85,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Guard cell morphology and paired stomata"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "stoma-kidney-closed",
+    "detail": "detailed",
+    "view": "top-down",
+    "role": "object",
+    "hide": [
+      "guard-nuclei"
+    ],
+    "recolor": [
+      "guard-cell-left",
+      "guard-cell-right"
+    ]
+  }
 }

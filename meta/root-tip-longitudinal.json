@@ -25,7 +25,10 @@
       "epidermis": "Outer cell files beneath the lateral root cap.",
       "quiescent-center": "Slowly dividing organizer cells at the root pole.",
       "columella": "Distal initials and successive layers of the central root cap.",
-      "lateral-root-cap": "Flanking cells of the cap continuous with the distal cap."
+      "lateral-root-cap": "Flanking cells of the cap continuous with the distal cap.",
+      "sedimented-statoliths": "Starch-rich amyloplasts in differentiated columella cells.",
+      "qc-cell-1": "Left cell in the quiescent centre.",
+      "qc-cell-2": "Right cell in the quiescent centre."
     },
     "scope": "The distal meristem and onset of elongation are shown with the tip down. The mature root hair zone is outside this field. Cell files are condensed."
   },
@@ -57,6 +60,7 @@
         "flank-cell-6": "#e7dab6",
         "flank-cell-7": "#e7dab6",
         "flank-cell-8": "#e7dab6",
+        "sedimented-statoliths": "#a0825d",
         "lateral-root-cap": "#efe6d6"
       }
     }
@@ -84,5 +88,18 @@
       "handling": "redrawn-from-reference",
       "figure": "Root tip cell types and position of the quiescent centre"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "root-tip-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "component",
+    "hide": [
+      "sedimented-statoliths"
+    ],
+    "recolor": [
+      "qc-cell-1",
+      "qc-cell-2"
+    ]
+  }
 }

@@ -15,7 +15,7 @@
   "description": {
     "biology": "Ultraviolet radiation reaches a leaf surface. Violet waves indicate incident UV and the small mark represents possible localized injury under excessive exposure.",
     "parts": {
-      "epidermal-strip": "Arched epidermis deformed at the UV lesion.",
+      "epidermal-strip": "Leaf surface beneath the incident radiation.",
       "cell-boundaries": "Anticlinal epidermal walls.",
       "solar-disc": "Solar source of UV-B photons.",
       "solar-core": "Photosphere.",
@@ -25,11 +25,11 @@
       "corona-ray-4": "Solar corona.",
       "corona-ray-5": "Solar corona.",
       "corona-ray-6": "Solar corona.",
-      "uv-ray-1": "Oscillating ultraviolet photon path.",
+      "uv-ray-1": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-1": "Photon propagation direction.",
-      "uv-ray-2": "Oscillating ultraviolet photon path.",
+      "uv-ray-2": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-2": "Photon propagation direction.",
-      "uv-ray-3": "Oscillating ultraviolet photon path.",
+      "uv-ray-3": "Symbol for incoming ultraviolet radiation.",
       "uv-tip-3": "Photon propagation direction.",
       "lesion-spark": "Local photodamage."
     },
@@ -42,6 +42,7 @@
       "rationale": "Violet incident waves and a warm injury marker separate exposure from response.",
       "fills": {
         "epidermal-strip": "#aecb9d",
+        "cuticle": "#b9cc96",
         "cell-boundaries": "#75a380",
         "solar-disc": "#eace89",
         "solar-core": "#faf0d3",
@@ -66,6 +67,7 @@
       "rationale": "An alternate color scheme preserves the same section, tissue boundaries and edit targets.",
       "fills": {
         "epidermal-strip": "#c1dcc9",
+        "cuticle": "#b9cc96",
         "cell-boundaries": "#8bbb9a",
         "solar-disc": "#eace89",
         "solar-core": "#faf0d3",
@@ -97,5 +99,18 @@
       "handling": "redrawn-from-reference",
       "figure": "UV-B perception and responses"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-uv-radiation",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "lesion-spark"
+    ],
+    "recolor": [
+      "epidermal-strip",
+      "solar-disc"
+    ]
+  }
 }

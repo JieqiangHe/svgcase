@@ -30,7 +30,8 @@
       "elicitor-1": "Released microbial elicitor.",
       "elicitor-2": "Released microbial elicitor.",
       "elicitor-3": "Released microbial elicitor.",
-      "elicitor-4": "Released microbial elicitor."
+      "elicitor-4": "Released microbial elicitor.",
+      "released-signals": "Elicitor symbols near the epidermal surface."
     },
     "scope": "Conceptual view of one surface contact. Small marks denote elicitor signals. Their number and positions are illustrative."
   },
@@ -51,10 +52,7 @@
         "penetration-peg": "#9f93b4",
         "appressorium": "#9f93b4",
         "infection-pore": "#ece9f1",
-        "elicitor-1": "#ce6458",
-        "elicitor-2": "#ce6458",
-        "elicitor-3": "#ce6458",
-        "elicitor-4": "#ce6458"
+        "released-signals": "#ce6458"
       }
     },
     {
@@ -73,10 +71,7 @@
         "penetration-peg": "#a0825d",
         "appressorium": "#a0825d",
         "infection-pore": "#efe6d6",
-        "elicitor-1": "#ce6458",
-        "elicitor-2": "#ce6458",
-        "elicitor-3": "#ce6458",
-        "elicitor-4": "#ce6458"
+        "released-signals": "#ce6458"
       }
     }
   ],
@@ -92,5 +87,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Appressorial penetration of leaf surfaces"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "cue-biotic-pathogen",
+    "detail": "basic",
+    "view": "side-profile",
+    "role": "context",
+    "hide": [
+      "released-signals"
+    ],
+    "recolor": [
+      "appressorium",
+      "conidium",
+      "cuticle"
+    ]
+  }
 }

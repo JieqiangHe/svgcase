@@ -21,7 +21,10 @@
       "embryo-cavity": "Internal embryonic compartment inside the endosperm layer.",
       "hypocotyl-radicle": "Embryonic axis bending toward the micropylar end.",
       "embryonic-sam": "Embryonic shoot apex at the bases of the cotyledons.",
-      "cotyledons": "Paired parallel folded storage cotyledons (`cotyledon-inner`, `cotyledon-outer`)."
+      "cotyledons": "Paired parallel folded storage cotyledons (`cotyledon-inner`, `cotyledon-outer`).",
+      "embryonic-stele": "Provascular strand of the embryonic axis.",
+      "cotyledon-outer": "Outer cotyledon in the folded embryo.",
+      "cotyledon-inner": "Inner cotyledon in the folded embryo."
     },
     "scope": "Median view of a mature seed with the embryo folded back on itself. Individual seed coat layers and the endosperm cell walls are combined into tissue bands."
   },
@@ -37,6 +40,7 @@
         "hypocotyl-radicle": "#b9cc96",
         "cotyledons": "#c1dcc9",
         "cotyledon-inner": "#aecb9d",
+        "embryonic-stele": "#75a380",
         "embryonic-sam": "#8bbb9a"
       }
     }
@@ -66,5 +70,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Developing embryo and endosperm"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "seed-arabidopsis-longitudinal",
+    "detail": "detailed",
+    "view": "longitudinal-section",
+    "role": "object",
+    "hide": [
+      "embryonic-stele"
+    ],
+    "recolor": [
+      "seed-coat",
+      "cotyledon-outer",
+      "cotyledon-inner"
+    ]
+  }
 }

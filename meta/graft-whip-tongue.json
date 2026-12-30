@@ -13,7 +13,7 @@
     "woody-scion"
   ],
   "description": {
-    "biology": "Dormant scion and stock with oblique cut surfaces. Each face has a second cut into the wood. The two opposing tongues interlock when the stem segments are seated.",
+    "biology": "Dormant scion and stock with oblique cut surfaces. Each face has a second cut into the wood. The opposing tongues interlock along the cut.",
     "parts": {
       "rootstock": "Lower woody partner.",
       "rootstock-cut-face": "Bevel and upward tongue.",
@@ -21,9 +21,13 @@
       "scion-cut-face": "Opposing bevel and downward tongue.",
       "scion-bud-left": "Lower axillary bud.",
       "scion-bud-right": "Upper axillary bud.",
-      "scion-apical-bud": "Terminal bud."
+      "scion-apical-bud": "Terminal bud.",
+      "rootstock-stem": "Woody stock.",
+      "scion-stem": "Upper dormant shoot.",
+      "scion-lenticels": "Surface markings on the scion.",
+      "rootstock-lenticels": "Surface markings on the stock."
     },
-    "scope": "Side view with the mating surfaces separated. Buds retain their apical orientation."
+    "scope": "Side view with the cut margins expanded to show both tongues. Buds retain their apical orientation."
   },
   "palettes": [
     {
@@ -93,5 +97,20 @@
       "handling": "redrawn-from-reference",
       "figure": "Cleft and whip grafting"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "graft-whip-tongue",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "scion-lenticels",
+      "rootstock-lenticels"
+    ],
+    "recolor": [
+      "scion-stem",
+      "rootstock-stem",
+      "scion-cut-face"
+    ]
+  }
 }

@@ -27,7 +27,8 @@
       "socket-left": "Left socket cell.",
       "socket-right": "Right socket cell.",
       "pavement-left": "Neighboring pavement cell.",
-      "pavement-right": "Neighboring pavement cell."
+      "pavement-right": "Neighboring pavement cell.",
+      "trichome-nucleus": "Polyploid nucleus with its nucleolus."
     },
     "scope": "A non-glandular leaf hair in side view. Branch number and nuclear position vary with development."
   },
@@ -44,7 +45,7 @@
         "socket-right": "#aecb9d",
         "trichome-cell": "#eaf1d7",
         "trichome-lumen-crease": "#aecb9d",
-        "polyploid-nucleus": "#ccc5d8",
+        "trichome-nucleus": "#ccc5d8",
         "polyploid-nucleolus": "#9f93b4"
       }
     }
@@ -73,5 +74,19 @@
       "handling": "redrawn-from-reference",
       "figure": "Trichome branch development"
     }
-  ]
+  ],
+  "illustration": {
+    "family": "leaf-trichome-arabidopsis",
+    "detail": "detailed",
+    "view": "side-profile",
+    "role": "object",
+    "hide": [
+      "trichome-nucleus"
+    ],
+    "recolor": [
+      "trichome-cell",
+      "socket-left",
+      "socket-right"
+    ]
+  }
 }
