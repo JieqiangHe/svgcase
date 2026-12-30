@@ -8,107 +8,231 @@
     .fill-deep { fill:#8f8f8f }
     .detail { stroke-width:1 }
 
-    .c1 { fill:#f4f9f2 }
-    .c2 { fill:#f6d878 }
-    .c3 { fill:#e9f2e1 }
-    .c4 { fill:#8ac998 }
-    .c5 { fill:#4e8f61 }
-    .c6 { fill:#b0dbb9 }
-    .c7 { fill:#f3e8d2 }
-    .c8 { fill:#fbf8f1 }
-    .c9 { fill:#d97757 }
-    .c10 { fill:#93c5fd }
-    .c11 { fill:#5a9e6f }
-    .c12 { fill:#2b6cb0 }
-    .s1 { stroke:#2b6cb0 }
-    .c2.ink { stroke:#9a7500 }
-    .c3.ink { stroke:#59882f }
-    .c4.ink { stroke:#276835 }
-    .c5.ink { stroke:#1d4027 }
-    .c6.ink { stroke:#2d793d }
-    .c7.ink { stroke:#9b711d }
-    .c8.ink { stroke:#98741f }
-    .c9.ink { stroke:#6f2810 }
-    .c10.ink { stroke:#004fa8 }
-    .c11.ink { stroke:#22462d }
+    .c1 { fill:#ffffff }
+    .c2 { fill:#aecb9d }
+    .c3 { fill:#759963 }
+    .c4 { fill:#b9cc96 }
+    .c5 { fill:#e8efd4 }
+    .c6 { fill:#faf0d3 }
+    .c7 { fill:#ce6458 }
+    .c8 { fill:#c0cedd }
+    .c9 { fill:#eaf1d7 }
+    .c10 { fill:#75a380 }
+    .c11 { fill:#7896af }
+    .c2.ink { stroke:#44692e }
+    .c3.ink { stroke:#304426 }
+    .c4.ink { stroke:#546a2a }
+    .c5.ink { stroke:#748f29 }
+    .c6.ink { stroke:#b18507 }
+    .c7.ink { stroke:#661e16 }
+    .c8.ink { stroke:#365678 }
+    .c9.ink { stroke:#749127 }
   </style>
   <g id="leaf-cross-section">
-    <rect id="mesophyll-airspace" class="c1" x="28" y="56" width="200" height="136" />
-    <rect id="waxy-cuticle" class="c2 ink" x="26" y="32" width="204" height="8" rx="3" />
-    <g id="upper-epidermis">
-      <rect id="upper-epi-1" class="c3 ink detail" x="26" y="40" width="34" height="16" rx="4" />
-      <rect id="upper-epi-2" class="c3 ink detail" x="60" y="40" width="38" height="16" rx="4" />
-      <rect id="upper-epi-3" class="c3 ink detail" x="98" y="40" width="32" height="16" rx="4" />
-      <rect id="upper-epi-4" class="c3 ink detail" x="130" y="40" width="38" height="16" rx="4" />
-      <rect id="upper-epi-5" class="c3 ink detail" x="168" y="40" width="34" height="16" rx="4" />
-      <rect id="upper-epi-6" class="c3 ink detail" x="202" y="40" width="28" height="16" rx="4" />
-    </g>
+    <path id="mesophyll-airspace" class="c1" d="M20 73.8L236 74.5L236 172.9L95 171.1Q83 178.2 65 172.2L20 173.9Z" />
     <g id="palisade-mesophyll">
-      <rect id="palisade-1" class="c4 ink detail" x="27" y="56" width="28" height="56" rx="9" />
-      <rect id="palisade-2" class="c4 ink detail" x="55" y="56" width="30" height="58" rx="9" />
-      <rect id="palisade-3" class="c4 ink detail" x="85" y="56" width="28" height="57" rx="9" />
-      <rect id="palisade-4" class="c4 ink detail" x="113" y="56" width="30" height="59" rx="9" />
-      <rect id="palisade-5" class="c4 ink detail" x="143" y="56" width="29" height="57" rx="9" />
-      <rect id="palisade-6" class="c4 ink detail" x="172" y="56" width="29" height="56" rx="9" />
-      <rect id="palisade-7" class="c4 ink detail" x="201" y="56" width="28" height="58" rx="9" />
-    </g>
-    <g id="palisade-chloroplasts">
-      <circle id="pal-chl-1" class="c5 ink detail" cx="35" cy="72" r="3" />
-      <circle id="pal-chl-2" class="c5 ink detail" cx="47" cy="94" r="3" />
-      <circle id="pal-chl-3" class="c5 ink detail" cx="63" cy="76" r="3" />
-      <circle id="pal-chl-4" class="c5 ink detail" cx="76" cy="98" r="3" />
-      <circle id="pal-chl-5" class="c5 ink detail" cx="93" cy="71" r="3" />
-      <circle id="pal-chl-6" class="c5 ink detail" cx="105" cy="95" r="3" />
-      <circle id="pal-chl-7" class="c5 ink detail" cx="121" cy="75" r="3" />
-      <circle id="pal-chl-8" class="c5 ink detail" cx="135" cy="99" r="3" />
-      <circle id="pal-chl-9" class="c5 ink detail" cx="151" cy="73" r="3" />
-      <circle id="pal-chl-10" class="c5 ink detail" cx="164" cy="96" r="3" />
-      <circle id="pal-chl-11" class="c5 ink detail" cx="180" cy="74" r="3" />
-      <circle id="pal-chl-12" class="c5 ink detail" cx="193" cy="95" r="3" />
-      <circle id="pal-chl-13" class="c5 ink detail" cx="209" cy="72" r="3" />
-      <circle id="pal-chl-14" class="c5 ink detail" cx="221" cy="96" r="3" />
+      <path id="palisade-1" class="c2 ink detail" d="M20 80.1Q20 74.8 25 75.1C27 75.2 29.1 75.3 31 75.4Q35.5 75.6 35.9 80.2C36.6 90.2 36.4 104.6 34 117.2C33.1 122.2 21.2 118.5 20 113.3Q20 113.2 20 113.1C20 102.6 20 89.5 20 80.1Z" />
+      <path id="palisade-2" class="c2 ink detail" d="M36 81.5Q35.5 75.6 41.1 75.7C43.3 75.7 45.7 75.7 47.9 75.7Q53.8 75.6 53 81.7C51.7 92.1 50.6 106.4 48.9 117.2C48 122.2 39.1 120.6 38 115.4C37 104.8 36.7 91.4 36 81.5Z" />
+      <path id="palisade-3" class="c2 ink detail" d="M53.2 79.8Q53.8 75.6 57.9 75.5C61 75.4 64.3 75.3 67.3 75.1Q72 74.8 72.1 79.7C72 89.2 70.1 102.9 65.1 114.9Q65.1 115 65.1 115C64.1 120 54.3 122.9 53.1 117.8C51.2 105.8 51.9 90.4 53.2 79.8Z" />
+      <path id="palisade-4" class="c2 ink detail" d="M72.1 80.4Q72 74.8 77.3 74.5C79.6 74.3 82 74.1 84.2 73.9Q89 73.5 89.1 78.5C89.2 88.9 88.2 103.7 85.1 114.9C84.2 120 72.5 118.8 71.3 113.8Q71.3 113.7 71.3 113.7C71 103 72.1 89.9 72.1 80.4Z" />
+      <path id="palisade-5" class="c2 ink detail" d="M89.2 79.1Q89 73.5 93.9 73.1C95.8 72.9 97.7 72.8 99.6 72.6Q104 72.2 104.5 76.7C105.2 86.5 105 100.9 102.2 113.4C101.3 118.6 90.1 121.6 88.9 116.4Q88.9 116.4 88.9 116.3C88.7 104.2 89.3 89.4 89.2 79.1Z" />
+      <path id="palisade-6" class="c2 ink detail" d="M104.6 78.2Q104 72.2 109.6 71.7C112.1 71.5 114.6 71.2 117.1 71Q123 70.6 121.8 76.8C120.1 87.7 118.9 102.5 117 114C116.1 119.2 107.9 117.6 106.8 112.4C105.7 101.4 105.3 87.9 104.6 78.2Z" />
+      <path id="palisade-7" class="c2 ink detail" d="M122.2 74.5Q123 70.6 126.8 70.4C129.1 70.3 131.5 70.2 133.9 70.1Q139 69.9 138 76.3C136.9 85.7 136.1 98.4 135.2 109.2C134.3 114.3 124.2 119.5 123 114.3C119.7 101.7 120.4 85.5 122.2 74.5Z" />
+      <path id="palisade-8" class="c2 ink detail" d="M138.3 74.2Q139 69.9 143 69.9C145.3 69.9 147.7 69.9 150 69.9Q155.2 70 153.9 76.4C152.7 85 152.2 96.1 151.5 104.8C150.6 109.9 139.9 113.2 138.8 107.8C136.7 97.3 137.1 83.6 138.3 74.2Z" />
+      <path id="palisade-9" class="c2 ink detail" d="M154.4 73.8Q155.2 70 158.8 70.2C161.1 70.3 163.6 70.4 165.9 70.5Q171 70.8 170.1 77.3C169.4 85.8 169.5 97 169 106.3C168.1 111.6 157.6 111.2 156.5 105.6C153 95.4 152.9 82.6 154.4 73.8Z" />
+      <path id="palisade-10" class="c2 ink detail" d="M170.4 75Q171 70.8 174.9 71.1C177 71.2 179.3 71.4 181.5 71.5Q186 71.9 186.4 76.9C187 87 187 101.2 185.3 112.4C184.4 117.7 176.2 112.2 175 106.6Q175 106.6 174.9 106.5C170.5 96 169.5 83.6 170.4 75Z" />
+      <path id="palisade-11" class="c2 ink detail" d="M186.5 78Q186 71.9 191.1 72.3C193.1 72.5 195.2 72.6 197.3 72.8Q201.5 73.2 202 77.6C203 87.9 202.7 103 199.2 115.2C198.3 120.3 189.9 119 188.7 113.5C187.6 101.9 187.1 88.1 186.5 78Z" />
+      <path id="palisade-12" class="c2 ink detail" d="M202.2 79.4Q201.5 73.2 207 73.6C209.2 73.8 211.6 74 213.8 74.1Q218.3 74.5 218.7 79.2C219.3 88.3 219.5 101.1 217.4 111.3C216.5 116.2 205.6 120.5 204.4 115.2C203.4 103.7 203.2 89.7 202.2 79.4Z" />
+      <path id="palisade-13" class="c2 ink detail" d="M218.8 80.3Q218.3 74.5 223.8 74.8C226.2 75 228.6 75.1 231 75.3Q236 75.5 236 80.7C236 90.6 236 104.6 236 115.7Q236 115.7 236 115.8C235.1 120.6 224.2 116.2 223 111.1C220.5 101.4 219.5 89.3 218.8 80.3Z" />
+      <g id="palisade-chloroplasts">
+        <ellipse id="pal-chl-1" class="c3" cx="23.1" cy="81.5" rx="3.2" ry="1.2" transform="rotate(90 23.1 81.5)" />
+        <ellipse id="pal-chl-2" class="c3" cx="22.9" cy="94.9" rx="3" ry="1.4" transform="rotate(-78 22.9 94.9)" />
+        <ellipse id="pal-chl-3" class="c3" cx="22.5" cy="101.5" rx="2.4" ry="1.4" transform="rotate(-84 22.5 101.5)" />
+        <ellipse id="pal-chl-4" class="c3" cx="33.9" cy="85.5" rx="2.1" ry="1.2" transform="rotate(80 33.9 85.5)" />
+        <ellipse id="pal-chl-5" class="c3" cx="33.4" cy="103.7" rx="2.3" ry="1" transform="rotate(85 33.4 103.7)" />
+        <ellipse id="pal-chl-6" class="c3" cx="38.8" cy="80.9" rx="3" ry="0.9" transform="rotate(-83 38.8 80.9)" />
+        <ellipse id="pal-chl-7" class="c3" cx="39.9" cy="96.8" rx="2.5" ry="1.1" transform="rotate(-87 39.9 96.8)" />
+        <ellipse id="pal-chl-8" class="c3" cx="40.2" cy="104.8" rx="2.1" ry="1.4" transform="rotate(78 40.2 104.8)" />
+        <ellipse id="pal-chl-9" class="c3" cx="50" cy="84.3" rx="2.3" ry="1.4" transform="rotate(86 50 84.3)" />
+        <ellipse id="pal-chl-10" class="c3" cx="48.1" cy="105.1" rx="2.8" ry="1.3" transform="rotate(-80 48.1 105.1)" />
+        <ellipse id="pal-chl-11" class="c3" cx="55.5" cy="80.1" rx="2.5" ry="1" transform="rotate(-77 55.5 80.1)" />
+        <ellipse id="pal-chl-12" class="c3" cx="54.7" cy="97" rx="2.1" ry="0.9" transform="rotate(82 54.7 97)" />
+        <ellipse id="pal-chl-13" class="c3" cx="55.2" cy="108.6" rx="2.2" ry="1" transform="rotate(76 55.2 108.6)" />
+        <ellipse id="pal-chl-14" class="c3" cx="69" cy="81.8" rx="2.7" ry="1.3" transform="rotate(-84 69 81.8)" />
+        <ellipse id="pal-chl-15" class="c3" cx="66.6" cy="101.6" rx="3.1" ry="1.4" transform="rotate(-65 66.6 101.6)" />
+        <ellipse id="pal-chl-16" class="c3" cx="74.5" cy="78.9" rx="2.2" ry="1.3" transform="rotate(81 74.5 78.9)" />
+        <ellipse id="pal-chl-17" class="c3" cx="74.1" cy="92.5" rx="2.2" ry="1.1" transform="rotate(82 74.1 92.5)" />
+        <ellipse id="pal-chl-18" class="c3" cx="73.9" cy="106.8" rx="2.7" ry="0.9" transform="rotate(-86 73.9 106.8)" />
+        <ellipse id="pal-chl-19" class="c3" cx="86.2" cy="81.3" rx="3.1" ry="1" transform="rotate(-78 86.2 81.3)" />
+        <ellipse id="pal-chl-20" class="c3" cx="84.9" cy="100.1" rx="3.1" ry="1.2" transform="rotate(-81 84.9 100.1)" />
+        <ellipse id="pal-chl-21" class="c3" cx="92" cy="79.1" rx="2.2" ry="1.4" transform="rotate(79 92 79.1)" />
+        <ellipse id="pal-chl-22" class="c3" cx="91.6" cy="90.7" rx="2.6" ry="1.4" transform="rotate(-86 91.6 90.7)" />
+        <ellipse id="pal-chl-23" class="c3" cx="91.1" cy="109.4" rx="3.1" ry="1.2" transform="rotate(-78 91.1 109.4)" />
+        <ellipse id="pal-chl-24" class="c3" cx="102.2" cy="80.7" rx="3.2" ry="1" transform="rotate(90 102.2 80.7)" />
+        <ellipse id="pal-chl-25" class="c3" cx="101.7" cy="95.7" rx="2.8" ry="0.9" transform="rotate(83 101.7 95.7)" />
+        <ellipse id="pal-chl-26" class="c3" cx="107.7" cy="79.1" rx="2.6" ry="1.1" transform="rotate(89 107.7 79.1)" />
+        <ellipse id="pal-chl-27" class="c3" cx="108.1" cy="86.9" rx="3.1" ry="1.4" transform="rotate(-82 108.1 86.9)" />
+        <ellipse id="pal-chl-28" class="c3" cx="108.7" cy="105.1" rx="3.2" ry="1.4" transform="rotate(88 108.7 105.1)" />
+        <ellipse id="pal-chl-29" class="c3" cx="118.8" cy="82" rx="2.8" ry="1.3" transform="rotate(87 118.8 82)" />
+        <ellipse id="pal-chl-30" class="c3" cx="117.2" cy="94.6" rx="2.3" ry="1" transform="rotate(89 117.2 94.6)" />
+        <ellipse id="pal-chl-31" class="c3" cx="124.1" cy="80.2" rx="3" ry="0.9" transform="rotate(-72 124.1 80.2)" />
+        <ellipse id="pal-chl-32" class="c3" cx="123.9" cy="86.9" rx="3.2" ry="1.1" transform="rotate(-85 123.9 86.9)" />
+        <ellipse id="pal-chl-33" class="c3" cx="124.3" cy="104.7" rx="2.8" ry="1.3" transform="rotate(73 124.3 104.7)" />
+        <ellipse id="pal-chl-34" class="c3" cx="134.8" cy="81.4" rx="2.3" ry="1.4" transform="rotate(88 134.8 81.4)" />
+        <ellipse id="pal-chl-35" class="c3" cx="134.3" cy="90.8" rx="2.1" ry="1.3" transform="rotate(-79 134.3 90.8)" />
+        <ellipse id="pal-chl-36" class="c3" cx="140.1" cy="79.2" rx="3.2" ry="1.1" transform="rotate(-83 140.1 79.2)" />
+        <ellipse id="pal-chl-37" class="c3" cx="140" cy="85.3" rx="2.9" ry="0.9" transform="rotate(82 140 85.3)" />
+        <ellipse id="pal-chl-38" class="c3" cx="140.5" cy="97.8" rx="2.4" ry="1" transform="rotate(79 140.5 97.8)" />
+        <ellipse id="pal-chl-39" class="c3" cx="150.3" cy="81.2" rx="2.1" ry="1.3" transform="rotate(-77 150.3 81.2)" />
+        <ellipse id="pal-chl-40" class="c3" cx="149.8" cy="89.9" rx="2.4" ry="1.4" transform="rotate(-75 149.8 89.9)" />
+        <ellipse id="pal-chl-41" class="c3" cx="156.2" cy="78.4" rx="2.9" ry="1.4" transform="rotate(85 156.2 78.4)" />
+        <ellipse id="pal-chl-42" class="c3" cx="155.7" cy="86.1" rx="2.4" ry="1.1" transform="rotate(82 155.7 86.1)" />
+        <ellipse id="pal-chl-43" class="c3" cx="156.5" cy="94.7" rx="2.1" ry="0.9" transform="rotate(89 156.5 94.7)" />
+        <ellipse id="pal-chl-44" class="c3" cx="166.9" cy="81.4" rx="2.3" ry="1" transform="rotate(-76 166.9 81.4)" />
+        <ellipse id="pal-chl-45" class="c3" cx="166.4" cy="92.3" rx="2.8" ry="1.2" transform="rotate(-90 166.4 92.3)" />
+        <ellipse id="pal-chl-46" class="c3" cx="173" cy="77.8" rx="2.5" ry="1.4" transform="rotate(86 173 77.8)" />
+        <ellipse id="pal-chl-47" class="c3" cx="172.9" cy="88.5" rx="2.1" ry="1.4" transform="rotate(-90 172.9 88.5)" />
+        <ellipse id="pal-chl-48" class="c3" cx="173.7" cy="95" rx="2.3" ry="1.2" transform="rotate(89 173.7 95)" />
+        <ellipse id="pal-chl-49" class="c3" cx="184.2" cy="82.9" rx="2.8" ry="1" transform="rotate(87 184.2 82.9)" />
+        <ellipse id="pal-chl-50" class="c3" cx="183.8" cy="99" rx="3.2" ry="0.9" transform="rotate(82 183.8 99)" />
+        <ellipse id="pal-chl-51" class="c3" cx="189.5" cy="78.4" rx="2.1" ry="1.1" transform="rotate(-87 189.5 78.4)" />
+        <ellipse id="pal-chl-52" class="c3" cx="190.3" cy="93.8" rx="2.3" ry="1.4" transform="rotate(-82 190.3 93.8)" />
+        <ellipse id="pal-chl-53" class="c3" cx="190.4" cy="101.1" rx="2.8" ry="1.4" transform="rotate(85 190.4 101.1)" />
+        <ellipse id="pal-chl-54" class="c3" cx="200.1" cy="82.5" rx="3.2" ry="1.3" transform="rotate(76 200.1 82.5)" />
+        <ellipse id="pal-chl-55" class="c3" cx="199.3" cy="102.3" rx="3.1" ry="1" transform="rotate(-88 199.3 102.3)" />
+        <ellipse id="pal-chl-56" class="c3" cx="204.8" cy="78.3" rx="2.2" ry="0.9" transform="rotate(-85 204.8 78.3)" />
+        <ellipse id="pal-chl-57" class="c3" cx="206.2" cy="95.2" rx="2.7" ry="1" transform="rotate(86 206.2 95.2)" />
+        <ellipse id="pal-chl-58" class="c3" cx="206.7" cy="104.8" rx="3.1" ry="1.3" transform="rotate(75 206.7 104.8)" />
+        <ellipse id="pal-chl-59" class="c3" cx="216.1" cy="81.2" rx="3.1" ry="1.4" transform="rotate(82 216.1 81.2)" />
+        <ellipse id="pal-chl-60" class="c3" cx="216.5" cy="99.9" rx="2.7" ry="1.3" transform="rotate(-77 216.5 99.9)" />
+        <ellipse id="pal-chl-61" class="c3" cx="221.1" cy="80.2" rx="2.7" ry="1.1" transform="rotate(84 221.1 80.2)" />
+        <ellipse id="pal-chl-62" class="c3" cx="222.5" cy="92.6" rx="3.1" ry="0.9" transform="rotate(72 222.5 92.6)" />
+        <ellipse id="pal-chl-63" class="c3" cx="224.4" cy="104.1" rx="3.1" ry="1" transform="rotate(75 224.4 104.1)" />
+        <ellipse id="pal-chl-64" class="c3" cx="232.9" cy="82.4" rx="2.7" ry="1.2" transform="rotate(-80 232.9 82.4)" />
+        <ellipse id="pal-chl-65" class="c3" cx="233.2" cy="101.9" rx="2.2" ry="1.4" transform="rotate(-80 233.2 101.9)" />
+      </g>
     </g>
     <g id="spongy-mesophyll">
-      <path id="spongy-cell-1" class="c6 ink detail" d="M29 128 C29 116 48 115 60 122 C69 128 69 142 58 148 C47 152 43 146 35 146 C29 146 29 136 29 128 Z" />
-      <path id="spongy-cell-2" class="c6 ink detail" d="M63 143 C67 131 83 127 97 133 C105 137 106 147 98 153 C88 159 78 153 69 155 C62 156 61 149 63 143 Z" />
-      <path id="spongy-cell-3" class="c6 ink detail" d="M29 167 C29 155 46 151 58 155 C68 159 71 174 61 182 C51 188 29 182 29 167 Z" />
-      <path id="spongy-cell-4" class="c6 ink detail" d="M105 129 C107 117 123 115 135 123 C144 129 144 140 134 146 C125 150 118 144 111 144 C103 144 103 137 105 129 Z" />
-      <path id="spongy-cell-5" class="c6 ink detail" d="M116 165 C116 153 131 147 142 155 C149 161 148 178 137 184 C126 188 116 177 116 165 Z" />
+      <path id="spongy-cell-1" class="c4 ink detail" d="M20 116.2C25 113.5 36 115.8 39 120.7C42 125.7 50 122.4 53 126.2C57 130.9 54 135.1 48 135.4C39 133.8 38 139.8 30 138.9C24 138.7 20 135.5 20 131.4Z" />
+      <path id="spongy-cell-2" class="c4 ink detail" d="M51 118.3C55 113.2 62 119.9 66 117.7C71 115.6 74 112.5 80 114.2C87 115.9 86 121 82 124.2C79 127.2 79 132.2 73 133.4C68 135.5 63 130.7 61 127.8C58 125 47 125.5 51 118.3Z" />
+      <path id="spongy-cell-3" class="c4 ink detail" d="M20 148.6C23 144.7 31 148 36 144.9C40 141.7 43 135.6 49 135.3C57 134.9 56 140.9 52 145.1C49 148.2 46 150.4 44 156.5C42 160.6 37 161.9 34 158C31 154 25 154.9 20 155.7Z" />
+      <path id="spongy-cell-4" class="c4 ink detail" d="M81 130.2C88 130 91 116.7 97 115.3C104 113.8 110 116.3 109 122.5C108 126.6 102 129.2 104 135.1C107 144 100 146.5 94 142.8C88 139 87 138 80 138.2C75 138.3 74 132.3 81 130.2Z" />
+      <path id="spongy-cell-5" class="c4 ink detail" d="M108 120.5C109 115.4 115 113.9 120 115.5C124 117.3 128 111 133 110.9C139 111 141 117.3 137 122.3C133 126.3 126 122.3 124 129.5C120 139.9 112 135.4 114 128.2C115 124 106 125.8 108 120.5Z" />
+      <path id="spongy-cell-6" class="c4 ink detail" d="M20 156.7C25 157 32 158 35 163C38 166.9 43 164.5 44 168.5C45 172.4 43 174.5 40 174.7L20 174.9Z" />
+      <path id="spongy-cell-7" class="c4 ink detail" d="M49 153.2C50 149.2 57 146.8 58 141.8C60 135.8 66 132.6 72 133.4C76 134.3 79 138.2 75 142.3C71 146.3 65 146.4 64 150.4C61 157.5 48 162.2 49 153.2Z" />
+      <path id="spongy-cell-8" class="c4 ink detail" d="M43 160.6C44 157.5 50 157.1 53 158.9C59 162.5 63 157.4 68 159.2C73 163.2 67 167.2 62 170.3C58 173.4 50 175 46 172.3C42 169.6 40 163.7 43 160.6Z" />
+      <path id="spongy-cell-9" class="c4 ink detail" d="M98 145.6C104 144.2 106 141 111 137.6C116 134.1 122 136.7 121 142.9C121 146.9 115 149.4 115 154.5C114 160.7 107 167.3 103 162.6C98 159.8 102 154.5 95 152.9C89 151.1 93 145.9 98 145.6Z" />
+      <path id="spongy-cell-10" class="c4 ink detail" d="M113 157.7C118 150.2 124 150.9 126 145.7C127 139.6 133 135.5 137 139.7C142 145.2 135 147.8 136 152.9C136 159.1 141 160.5 139 165.5C138 170.5 130 171.1 127 166C124 161 119 168.4 114 165.7C111 164 111 160.9 113 157.7Z" />
+      <path id="spongy-cell-11" class="c4 ink detail" d="M93 169.1C94 165 98 160.8 105 163.4C113 167.9 119 161.3 124 164.1C130 167 124 172.2 120 172.4L100 173.9C96 174.1 92 173.2 93 169.1Z" />
+      <path id="spongy-cell-12" class="c4 ink detail" d="M135 162.1C139 156.2 144 156.8 149 161.6C153 165.4 158 159.9 163 163.7C170 167.6 165 175.6 158 174.6L143 172.1C136 172.4 133 166.1 135 162.1Z" />
+      <path id="spongy-cell-13" class="c4 ink detail" d="M163 165.8C168 162.1 175 164.6 180 160.4C184 157.1 190 158.8 190 165.1C191 172.3 185 177.1 179 177.4L167 175.9C162 175.3 158 170.4 163 165.8Z" />
+      <path id="spongy-cell-14" class="c4 ink detail" d="M184 113.9C189 109.8 198 115 202 116C206 118 209 113 216 115.2C222 118.4 218 124.2 213 125.1C205 126.2 209 137.2 200 137.5C195 137.7 195 132.6 194 127.4C193 121.2 180 122.3 184 113.9Z" />
+      <path id="spongy-cell-15" class="c4 ink detail" d="M217 116.2C223 110.5 231 111.9 236 116.2L236 135.1C228 136.5 226 129.5 221 131.3C214 134.1 208 129.1 213 125.1C219 122.3 213 121.1 217 116.2Z" />
+      <path id="spongy-cell-16" class="c4 ink detail" d="M188 143.3C194 136.8 200 137.5 203 142.5C206 147.4 210 142.2 216 145.1C222 148.2 217 154.1 212 155.2C204 157.7 199 149.9 195 156.4C192 160.8 183 162.4 183 156.1C182 151.9 186 149.7 188 143.3Z" />
+      <path id="spongy-cell-17" class="c4 ink detail" d="M212 135.1C216 131.2 222 130.3 226 133.5C231 137.7 236 135.1 236 140.1L236 157C231 158.5 227 153.3 226 149.3C225 142.3 217 147.1 213 143.1C211 141.2 210 138.2 212 135.1Z" />
+      <path id="spongy-cell-18" class="c4 ink detail" d="M186 168.6C189 163.1 194 165.8 198 158.2C200 153.9 206 153.5 211 156.2C216 161.1 211 164.3 211 169.3C210 175.4 196 175.9 192 175.3C187 174.8 183 173 186 168.6Z" />
+      <path id="spongy-cell-19" class="c4 ink detail" d="M211 165.3C213 160.2 219 160 220 154.1C222 149.2 228 150.4 230 154.5C233 160.7 236 158.9 236 162.9L236 173.8L218 173C213 173.2 209 170.4 211 165.3Z" />
+      <g id="spongy-chloroplasts">
+        <ellipse id="spongy-plastid-1" class="c3" cx="26" cy="118.6" rx="2.3" ry="1.1" transform="rotate(-10 26 118.6)" />
+        <ellipse id="spongy-plastid-2" class="c3" cx="35" cy="120.8" rx="2.3" ry="1.1" transform="rotate(21 35 120.8)" />
+        <ellipse id="spongy-plastid-3" class="c3" cx="31" cy="135.9" rx="2.3" ry="1.1" transform="rotate(-6 31 135.9)" />
+        <ellipse id="spongy-plastid-4" class="c3" cx="59" cy="120" rx="2.3" ry="1.1" transform="rotate(19 59 120)" />
+        <ellipse id="spongy-plastid-5" class="c3" cx="76" cy="117.4" rx="2.3" ry="1.1" transform="rotate(-20 76 117.4)" />
+        <ellipse id="spongy-plastid-6" class="c3" cx="72" cy="130.4" rx="2.3" ry="1.1" transform="rotate(-11 72 130.4)" />
+        <ellipse id="spongy-plastid-7" class="c3" cx="36" cy="148.9" rx="2.3" ry="1.1" transform="rotate(-26 36 148.9)" />
+        <ellipse id="spongy-plastid-8" class="c3" cx="51" cy="139.2" rx="2.3" ry="1.1" transform="rotate(-27 51 139.2)" />
+        <ellipse id="spongy-plastid-9" class="c3" cx="97" cy="119.4" rx="2.3" ry="1.1" transform="rotate(-24 97 119.4)" />
+        <ellipse id="spongy-plastid-10" class="c3" cx="99" cy="137.5" rx="2.3" ry="1.1" transform="rotate(40 99 137.5)" />
+        <ellipse id="spongy-plastid-11" class="c3" cx="119" cy="119.6" rx="2.3" ry="1.1" transform="rotate(8 119 119.6)" />
+        <ellipse id="spongy-plastid-12" class="c3" cx="134" cy="115" rx="2.3" ry="1.1" transform="rotate(-16 134 115)" />
+        <ellipse id="spongy-plastid-13" class="c3" cx="24" cy="161" rx="2.3" ry="1.1" transform="rotate(12 24 161)" />
+        <ellipse id="spongy-plastid-14" class="c3" cx="68" cy="136.5" rx="2.3" ry="1.1" transform="rotate(-13 68 136.5)" />
+        <ellipse id="spongy-plastid-15" class="c3" cx="57" cy="152.7" rx="2.3" ry="1.1" transform="rotate(-36 57 152.7)" />
+        <ellipse id="spongy-plastid-16" class="c3" cx="50" cy="169" rx="2.3" ry="1.1" transform="rotate(6 50 169)" />
+        <ellipse id="spongy-plastid-17" class="c3" cx="101" cy="148.5" rx="2.3" ry="1.1" transform="rotate(-16 101 148.5)" />
+        <ellipse id="spongy-plastid-18" class="c3" cx="111" cy="142.6" rx="2.3" ry="1.1" transform="rotate(-26 111 142.6)" />
+        <ellipse id="spongy-plastid-19" class="c3" cx="129" cy="155.8" rx="2.3" ry="1.1" transform="rotate(75 129 155.8)" />
+        <ellipse id="spongy-plastid-20" class="c3" cx="120" cy="167.3" rx="2.3" ry="1.1" transform="rotate(-3 120 167.3)" />
+        <ellipse id="spongy-plastid-21" class="c3" cx="144" cy="166.1" rx="2.3" ry="1.1" transform="rotate(13 144 166.1)" />
+        <ellipse id="spongy-plastid-22" class="c3" cx="174" cy="171" rx="2.3" ry="1.1" transform="rotate(-16 174 171)" />
+        <ellipse id="spongy-plastid-23" class="c3" cx="193" cy="118.7" rx="2.3" ry="1.1" transform="rotate(10 193 118.7)" />
+        <ellipse id="spongy-plastid-24" class="c3" cx="201" cy="132.4" rx="2.3" ry="1.1" transform="rotate(-36 201 132.4)" />
+        <ellipse id="spongy-plastid-25" class="c3" cx="227" cy="116.7" rx="2.3" ry="1.1" transform="rotate(7 227 116.7)" />
+        <ellipse id="spongy-plastid-26" class="c3" cx="198.5" cy="141.9" rx="2.3" ry="1.1" transform="rotate(-18 198.5 141.9)" />
+        <ellipse id="spongy-plastid-27" class="c3" cx="211" cy="151.2" rx="2.3" ry="1.1" transform="rotate(3 211 151.2)" />
+        <ellipse id="spongy-plastid-28" class="c3" cx="221" cy="137.2" rx="2.3" ry="1.1" transform="rotate(-1 221 137.2)" />
+        <ellipse id="spongy-plastid-29" class="c3" cx="201" cy="161" rx="2.3" ry="1.1" transform="rotate(-25 201 161)" />
+        <ellipse id="spongy-plastid-30" class="c3" cx="222" cy="168" rx="2.3" ry="1.1" transform="rotate(3 222 168)" />
+        <ellipse id="spongy-plastid-31" class="c3" cx="232" cy="164.6" rx="2.3" ry="1.1" transform="rotate(53 232 164.6)" />
+      </g>
     </g>
     <g id="bundle-sheath">
-      <path id="bundle-sheath-1" class="c7 ink detail" d="M217 142 A36 36 0 0 1 217 162 Q215 166 211 164 L206 162 Q202 160 204 156 A22 22 0 0 0 204 148 Q202 144 206 142 L211 140 Q215 138 217 142 Z" />
-      <path id="bundle-sheath-2" class="c7 ink detail" d="M213 170 A36 36 0 0 1 200 183 Q196 185 194 181 L192 176 Q190 172 194 170 A22 22 0 0 0 200 164 Q202 160 206 162 L211 164 Q215 166 213 170 Z" />
-      <path id="bundle-sheath-3" class="c7 ink detail" d="M192 187 A36 36 0 0 1 172 187 Q168 185 170 181 L172 176 Q174 172 178 174 A22 22 0 0 0 186 174 Q190 172 192 176 L194 181 Q196 185 192 187 Z" />
-      <path id="bundle-sheath-4" class="c7 ink detail" d="M164 183 A36 36 0 0 1 151 170 Q149 166 153 164 L158 162 Q162 160 164 164 A22 22 0 0 0 170 170 Q174 172 172 176 L170 181 Q168 185 164 183 Z" />
-      <path id="bundle-sheath-5" class="c7 ink detail" d="M147 162 A36 36 0 0 1 147 142 Q149 138 153 140 L158 142 Q162 144 160 148 A22 22 0 0 0 160 156 Q162 160 158 162 L153 164 Q149 166 147 162 Z" />
-      <path id="bundle-sheath-6" class="c7 ink detail" d="M151 134 A36 36 0 0 1 164 121 Q168 119 170 123 L172 128 Q174 132 170 134 A22 22 0 0 0 164 140 Q162 144 158 142 L153 140 Q149 138 151 134 Z" />
-      <path id="bundle-sheath-7" class="c7 ink detail" d="M172 117 A36 36 0 0 1 192 117 Q196 119 194 123 L192 128 Q190 132 186 130 A22 22 0 0 0 178 130 Q174 132 172 128 L170 123 Q168 119 172 117 Z" />
-      <path id="bundle-sheath-8" class="c7 ink detail" d="M200 121 A36 36 0 0 1 213 134 Q215 138 211 140 L206 142 Q202 144 200 140 A22 22 0 0 0 194 134 Q190 132 192 128 L194 123 Q196 119 200 121 Z" />
+      <path id="bundle-sheath-1" class="c5 ink detail" d="M192.2 135.5Q194.4 135.5 195 137.5C196.1 142.4 193.5 148.2 188.9 151.7Q188 152.4 186.8 152.1C184.5 151.5 182.1 150.5 179.9 149.3Q176.3 146.8 179 143.5C179.8 142.2 180.3 140.8 180.6 139.3Q180.8 135.2 185.3 135.4C187.6 135.4 189.9 135.5 192.2 135.5Z" />
+      <path id="bundle-sheath-2" class="c5 ink detail" d="M183.9 151.2Q188 152.4 184.7 156.7C181.8 159.5 177.7 161.8 173.1 163.2Q168.8 164 168.2 159.7C167.9 158.2 167.5 156.8 167 155.3Q165.2 151.3 169.3 150.6C170.9 150.2 172.4 149.5 173.8 148.8Q176.3 146.8 178.9 148.6C180.5 149.7 182.2 150.5 183.9 151.2Z" />
+      <path id="bundle-sheath-3" class="c5 ink detail" d="M168.6 161.5Q168.8 164 166.7 164.8C159.8 166.5 152 162.1 145.9 156.8Q142.9 154.1 145.2 151.3C146.3 150.2 147.4 149.1 148.7 148.1Q150.6 146.7 153 148.3C155.9 150 159.4 151 162.8 151.3Q165.2 151.3 166.3 153.7C167.4 156.2 168.2 158.8 168.6 161.5Z" />
+      <path id="bundle-sheath-4" class="c5 ink detail" d="M144.6 152Q142.9 154.1 140.4 152.9C135.5 150.3 131.9 146.3 130.9 141.5Q130.6 138.3 133.8 137.8C136.3 137.5 138.7 137.4 141.2 137.4Q143.8 137.5 145 140.1C145.8 141.5 146.7 142.8 147.8 144.1Q150.6 146.7 147.9 148.9C146.7 149.7 145.6 150.9 144.6 152Z" />
+      <path id="bundle-sheath-5" class="c5 ink detail" d="M133.5 137.8Q130.6 138.3 129.6 135.4C128.3 130.6 129.1 125 132.5 121.3Q134.7 119.4 137 121.4C138.5 122.6 140.1 123.7 141.8 124.6Q145.7 126.6 143.5 129.6C143.1 130.8 142.9 132.1 143 133.5Q143.8 137.5 139.5 137.5C137.5 137.5 135.5 137.6 133.5 137.8Z" />
+      <path id="bundle-sheath-6" class="c5 ink detail" d="M137 121.4Q134.7 119.4 136.5 116.9C139.8 113.4 145.5 111.3 151.3 110.5Q154.4 110.3 155.4 113.4C155.8 115.5 156 117.7 156 119.8Q155.9 122 153.8 122.6C151.5 123.4 149.2 124.2 147.3 125.4Q145.7 126.6 143.9 125.7C141.5 124.5 139.2 123.2 137 121.4Z" />
+      <path id="bundle-sheath-7" class="c5 ink detail" d="M155.4 113.6Q154.4 110.3 157.5 108.9C163.5 107.1 171.2 108 176.8 111.4Q179.7 113.6 178.1 116.6C177.3 118.1 176.6 119.6 175.9 121.2Q174.4 125.1 170.2 122.6C167.1 121.3 163.7 120.8 160.4 121.1Q155.9 122 156 118.1C155.9 116.6 155.7 115.1 155.4 113.6Z" />
+      <path id="bundle-sheath-8" class="c5 ink detail" d="M178 116.7Q179.7 113.6 182.7 115.1C189.2 119 193.5 125.3 194.3 131.7Q194.4 135.5 190.6 135.5C188.4 135.5 186.2 135.5 184.1 135.4Q180.8 135.2 179.8 131.8C179.1 130.2 178.1 128.6 176.7 127.2Q174.4 125.1 175.6 122C176.3 120.2 177.2 118.5 178 116.7Z" />
     </g>
-    <circle id="vascular-stele" class="c8 ink detail" cx="182" cy="152" r="22" />
+    <path id="vascular-stele" class="c6 ink detail" d="M180.8 135.2C181.4 139.4 179.6 143.8 176.3 146.8C173.5 149.5 169.5 151.1 165.2 151.3C160.1 151.5 154.6 149.8 150.6 146.7C147.5 144.3 145.2 141.1 143.8 137.5C142.3 133.3 142.6 129.1 145.7 126.6C148.3 124.4 152.2 123.1 155.9 122C162.1 120.1 169.1 120.9 174.4 125.1C178 127.8 180.3 131.5 180.8 135.2Z" />
     <g id="xylem-vessels">
-      <circle id="xylem-1" class="c9 ink detail" cx="173" cy="144" r="5" />
-      <circle id="xylem-2" class="c9 ink detail" cx="182" cy="140" r="6" />
-      <circle id="xylem-3" class="c9 ink detail" cx="191" cy="144" r="5" />
+      <g id="xylem-1">
+        <circle id="xylem-wall-1" class="c7 ink detail" cx="152.3" cy="132.2" r="4.5" />
+        <circle id="xylem-lumen-1" class="c6" cx="152.3" cy="132.2" r="3" />
+      </g>
+      <g id="xylem-2">
+        <circle id="xylem-wall-2" class="c7 ink detail" cx="162.1" cy="129.6" r="5.7" />
+        <circle id="xylem-lumen-2" class="c6" cx="162.1" cy="129.6" r="4.2" />
+      </g>
+      <g id="xylem-3">
+        <ellipse id="xylem-wall-3" class="c7 ink detail" cx="172.2" cy="133.5" rx="4.4" ry="4.5" transform="rotate(6 172.2 133.5)" />
+        <ellipse id="xylem-lumen-3" class="c6" cx="172.2" cy="133.5" rx="3" ry="3" transform="rotate(6 172.2 133.5)" />
+      </g>
     </g>
     <g id="phloem-sieve">
-      <circle id="phloem-1" class="c10 ink detail" cx="173" cy="158" r="4" />
-      <circle id="phloem-2" class="c10 ink detail" cx="182" cy="160" r="4" />
-      <circle id="phloem-3" class="c10 ink detail" cx="191" cy="158" r="4" />
-      <circle id="phloem-4" class="c10 ink detail" cx="177" cy="166" r="3" />
-      <circle id="phloem-5" class="c10 ink detail" cx="187" cy="166" r="3" />
+      <ellipse id="phloem-1" class="c8 ink detail" cx="153.2" cy="140.6" rx="4" ry="3.3" transform="rotate(28 153.2 140.6)" />
+      <ellipse id="phloem-2" class="c8 ink detail" cx="161.1" cy="139.5" rx="4.1" ry="3.4" transform="rotate(-3 161.1 139.5)" />
+      <ellipse id="phloem-3" class="c8 ink detail" cx="169.7" cy="142" rx="4.5" ry="3.5" transform="rotate(-18 169.7 142)" />
+      <ellipse id="phloem-4" class="c8 ink detail" cx="158.2" cy="146.2" rx="3.7" ry="2.6" transform="rotate(29 158.2 146.2)" />
+      <ellipse id="phloem-5" class="c8 ink detail" cx="165.5" cy="147.3" rx="3.7" ry="2.7" transform="rotate(-13 165.5 147.3)" />
     </g>
+    <g id="upper-epidermis">
+      <path id="upper-epi-1" class="c9 ink detail" d="M20 64.3Q20 61.6 22.7 61.6C28.8 61.6 35.7 62.3 41.5 62.7Q43 62.7 43.6 64C45 67.2 45.5 70.3 45.3 73.7Q45 75.7 42.9 75.9C36.4 76.5 28.7 77 22.1 75.4Q20 74.8 20 72.6C20 69.8 20 67.1 20 64.3Z" />
+      <path id="upper-epi-2" class="c9 ink detail" d="M44.3 65.8Q43 62.7 46.5 62.4C52.3 61.7 58.8 61.4 64.5 61.9Q68 62.2 66.9 65.4C66.3 67.8 66 70.2 65.9 72.6Q66 75.2 63.4 75.7C58.5 76.6 52.9 76.7 47.9 76.2Q45 75.7 45.3 72.9C45.4 70.5 45.1 68.1 44.3 65.8Z" />
+      <path id="upper-epi-3" class="c9 ink detail" d="M67.5 63.5Q68 62.2 69.4 61.9C73.9 61.1 79 60.9 83.5 60.8Q87 60.7 86.6 63.9C86.4 66.1 86.6 68.3 87.1 70.4Q88 73.6 84.4 74.1C79.3 74.9 73.4 75.6 68.2 75.4Q66 75.2 65.9 73C65.9 69.8 66.5 66.6 67.5 63.5Z" />
+      <path id="upper-epi-4" class="c9 ink detail" d="M86.7 62.9Q87 60.7 89.2 60.3C95.1 59.3 101.7 58.3 107.5 58.3Q111 58.3 110.2 61.7C109.8 64 109.6 66.3 109.7 68.6Q110 71.6 106.8 72.2C101.2 73.4 94.7 74.7 89.1 73.8Q88 73.6 87.6 72.6C86.6 69.4 86.3 66.1 86.7 62.9Z" />
+      <path id="upper-epi-5" class="c9 ink detail" d="M110.5 60.2Q111 58.3 113 58.1C118.6 57.4 125.1 56.7 130.5 56.7Q132 56.9 132.5 58.3C133.6 61.3 134.2 64.5 134.2 67.8Q134.2 70.1 131.9 70.5C125.7 71.7 118.3 72.3 111.9 71.8Q110 71.6 109.8 69.7C109.5 66.6 109.7 63.4 110.5 60.2Z" />
+      <path id="upper-epi-6" class="c9 ink detail" d="M133.1 60.1Q132 56.9 135.5 56.4C141.9 55.8 149.2 55.7 155.5 56.1Q159 56.4 158 59.9C157.5 62.1 157.3 64.5 157.4 66.8Q157.7 70.1 154.4 70.2C148.9 70.5 142.5 70.7 136.9 70.3Q134.2 70.1 134.2 67.4C134.2 64.8 133.8 62.4 133.1 60.1Z" />
+      <path id="upper-epi-7" class="c9 ink detail" d="M158.5 57.9Q159 56.4 160.4 56.3C165.6 55.6 171.7 55.8 176.9 56.9Q180 57.7 179.5 60.7C179.3 63.1 179.5 65.6 180 68Q181 71.5 177.4 71.6C171.7 71.8 165.1 72.1 159.4 70.6Q157.7 70.1 157.5 68.3C157.2 64.7 157.6 61.3 158.5 57.9Z" />
+      <path id="upper-epi-8" class="c9 ink detail" d="M179.7 59.7Q180 57.7 182 57.6C189.7 57.9 198.6 59.2 206.2 60.3Q209 60.7 209 63.4C208.8 66.4 208.3 69.4 207.4 72.2Q206.9 73.6 205.4 73.7C198.3 74.1 189.6 73.7 182.3 71.8Q181 71.5 180.6 70.1C179.5 66.7 179.2 63.2 179.7 59.7Z" />
+      <path id="upper-epi-9" class="c9 ink detail" d="M209 63.6Q209 60.7 211.9 60.9C218.9 61.1 226.8 61.1 233.6 62.1Q236 62.6 236 65C236 67.5 236 70.2 236 72.8Q236 75.5 233.2 75.6C226.1 75.6 217.8 75.3 210.4 74.2Q206.9 73.6 207.9 70.3C208.5 68.2 208.8 65.9 209 63.6Z" />
+    </g>
+    <path id="waxy-cuticle" class="c10" d="M20 59.8C26.5 60.2 33.1 60.4 39.6 60.7C46.2 60.9 52.7 61.2 59.3 61C65.8 60.7 72.4 60 78.9 59.4C85.5 58.7 92 58.2 98.5 57.7C105.1 57.2 111.6 56.5 118.2 55.9C124.7 55.2 131.3 54.7 137.8 54.6C144.4 54.5 150.9 54.6 157.5 54.6C164 54.6 170.5 54.7 177.1 55.3C183.6 55.8 190.2 56.8 196.7 57.6C203.3 58.4 209.8 59 216.4 59.4C222.9 59.9 229.5 60.4 236 60.7L236 64.2C229.5 63.6 222.9 63.1 216.4 62.9C209.8 62.6 203.3 62.1 196.7 61.1C190.2 60 183.6 59 177.1 58.7C170.5 58.3 164 58.3 157.5 58.1C150.9 57.8 144.4 57.7 137.8 58.1C131.3 58.4 124.7 58.9 118.2 59.3C111.6 59.8 105.1 60.4 98.5 61.2C92 61.9 85.5 62.4 78.9 62.8C72.4 63.3 65.8 64 59.3 64.4C52.7 64.8 46.2 64.6 39.6 64.1C33.1 63.6 26.5 63.4 20 63.3L20 59.8Z" />
     <g id="lower-epidermis">
-      <rect id="lower-epi-1" class="c3 ink detail" x="26" y="192" width="42" height="16" rx="4" />
-      <rect id="lower-epi-2" class="c3 ink detail" x="120" y="192" width="38" height="16" rx="4" />
-      <rect id="lower-epi-3" class="c3 ink detail" x="158" y="192" width="36" height="16" rx="4" />
-      <rect id="lower-epi-4" class="c3 ink detail" x="194" y="192" width="36" height="16" rx="4" />
+      <path id="lower-epi-1" class="c9 ink detail" d="M20 176.5Q20 173.9 22.7 173.8C28.1 173.7 34.1 173.8 39.4 173.7Q43 173.5 41.9 176.8C41.3 178.9 41 180.9 40.9 182.9Q41 185.7 38.1 186.3C33 187.2 27.1 187.9 22 186.7Q20 186 20 184C20 181.5 20 179 20 176.5Z" />
+      <path id="lower-epi-2" class="c9 ink detail" d="M42.5 174.8Q43 173.5 44.3 173.2C50.4 171.9 57.6 171.2 63.5 171.9Q65 172.2 65.4 173.6C66 176.3 66.3 179.2 66.2 181.9Q66 184 63.9 184.4C57.4 185.4 49.8 186.1 43.2 185.8Q41 185.7 40.9 183.5C40.9 180.6 41.5 177.6 42.5 174.8Z" />
+      <path id="lower-epi-3" class="c9 ink detail" d="M99.5 173.5Q100 171.9 101.7 171.7C107 170.9 113.1 170.6 118.4 170.4Q122 170.3 121.6 173.6C121.5 175.6 121.6 177.4 122 179.2Q123 182.4 119.5 183C113.5 184.1 106.6 185.2 100.7 184.4Q99 184.1 98.8 182.4C98.5 179.4 98.7 176.5 99.5 173.5Z" />
+      <path id="lower-epi-4" class="c9 ink detail" d="M121.7 172.1Q122 170.3 123.8 169.9C129.3 169 135.6 169 141 170.4Q143 171.1 143.1 173.2C143.2 176.2 142.8 179.2 141.9 182Q141.5 183.3 140.2 183.4C135.2 183.8 129.3 183.5 124.2 182.7Q123 182.4 122.6 181.2C121.6 178.3 121.3 175.2 121.7 172.1Z" />
+      <path id="lower-epi-5" class="c9 ink detail" d="M143.1 174Q143 171.1 145.9 171.2C151.3 171.7 157.3 172.9 162.6 174.1Q166 174.7 165.7 178.1C165.6 180.1 165.8 182 166.1 184Q167 187.6 163.4 187.3C157.6 186.8 150.9 185.8 145 184.2Q141.5 183.3 142.5 180C142.9 178.1 143.1 176.1 143.1 174Z" />
+      <path id="lower-epi-6" class="c9 ink detail" d="M165.7 177Q166 174.7 168.3 174.8C174 174.7 180.5 174.3 186.1 174.4Q189 174.6 188.8 177.6C188.8 179.6 189.1 181.8 189.8 183.8Q191 186.9 187.4 187.8C181.3 188.9 174.3 189.7 168.2 188Q167 187.6 166.6 186.2C165.8 183.2 165.5 180.1 165.7 177Z" />
+      <path id="lower-epi-7" class="c9 ink detail" d="M188.8 177.1Q189 174.6 191.5 174.2C197.2 173.3 203.8 172.3 209.4 172.2Q211 172.3 211.5 173.8C212.3 176.5 212.6 179.4 212.4 182.3Q212.2 184.2 210.3 184.7C204.6 186.2 197.8 187.3 192.1 187Q191 186.9 190.5 185.9C189.4 183.2 188.8 180.3 188.8 177.1Z" />
+      <path id="lower-epi-8" class="c9 ink detail" d="M211.9 175.5Q211 172.3 214.5 171.8C220.6 171.3 227.4 171.6 233.3 172.4Q236 172.9 236 175.5C236 177.7 236 179.9 236 182.1Q236 184.8 233.2 184.7C227.6 184.7 221 184.8 215.2 184.3Q212.2 184.2 212.5 181.3C212.5 179.3 212.3 177.4 211.9 175.5Z" />
     </g>
-    <rect id="lower-cuticle-left" class="c2 ink" x="26" y="208" width="54" height="6" rx="2" />
-    <rect id="lower-cuticle-right" class="c2 ink" x="108" y="208" width="122" height="6" rx="2" />
-    <path id="guard-cell-left" class="c11 ink" d="M70 200 C70 192 82 190 89 194 C85 198 85 204 89 208 C82 212 70 208 70 200 Z" />
-    <path id="guard-cell-right" class="c11 ink" d="M118 200 C118 192 106 190 99 194 C103 198 103 204 99 208 C106 212 118 208 118 200 Z" />
-    <path id="stomata-flux" class="ink s1" fill="none" d="M94 230 V178" />
-    <polygon id="stomata-arrow" class="c12" points="90,180 94,172 98,180" />
+    <path id="lower-cuticle-left" class="c10" d="M20 185.1C28.2 185.5 36.3 184.8 44.5 184.3C52.7 183.8 60.8 183.3 69 183L69 185.9C60.8 186.1 52.7 187.1 44.5 187.5C36.3 187.9 28.2 188.3 20 188.1L20 185.1Z" />
+    <path id="lower-cuticle-right" class="c10" d="M96 183.2C102.7 183.2 109.3 182.6 116 181.9C122.7 181.2 129.3 180.8 136 181.5C142.7 182.2 149.3 183.8 156 185C162.7 186.2 169.3 186.8 176 186.8C182.7 186.8 189.3 186.2 196 185.3C202.7 184.5 209.3 183.4 216 182.9C222.7 182.5 229.3 182.9 236 183.8L236 186.9C229.3 185.8 222.7 185.4 216 186C209.3 186.6 202.7 187.7 196 188.4C189.3 189 182.7 189.7 176 189.9C169.3 190.1 162.7 189.4 156 188.1C149.3 186.7 142.7 185.1 136 184.6C129.3 184.1 122.7 184.4 116 184.9C109.3 185.4 102.7 186.1 96 186.4L96 183.2Z" />
+    <g id="guard-cell-left">
+      <path id="guard-wall-left" class="c3 ink detail" d="M64 177.1C64 170.2 71 168.1 76 170.1Q80 171.2 79.5 173.2C75.6 176.1 76 180.1 79.7 183.5Q81 186.2 77 186.3C70 187 64 184.1 64 177.1Z" />
+      <path id="guard-interior-left" class="c2" d="M67 177.1C67 173.1 71 171.1 75 172.1C72.8 176.1 72.9 180 75.6 183.1C70 183 67 181 67 177.1Z" />
+    </g>
+    <g id="guard-cell-right">
+      <path id="guard-wall-right" class="c3 ink detail" d="M101 176.9C101 169.8 95 168 90 169.2Q85 170.2 85.6 173.2C89.5 176.2 89 180.3 85.3 183.7Q84 186.2 88 186.7C95 187.3 101 184 101 176.9Z" />
+      <path id="guard-interior-right" class="c2" d="M98 177C98 173 95 171.1 90 172C92.4 176.2 92 180.2 89.7 183.3C95 183.2 98 181.1 98 177Z" />
+    </g>
+    <g id="gas-exchange">
+      <path id="stomata-flux" class="c11" d="M81.9 157.2L83.1 157.2L83.1 196.6Q83.1 197.7 82.5 197.7Q81.9 197.7 81.9 196.6Z" />
+      <path id="stomata-arrow" class="c11" d="M79.7 158.2L82.5 151.2L85.3 158.2Z" />
+    </g>
   </g>
 </svg>

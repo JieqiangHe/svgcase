@@ -15,37 +15,52 @@
     "hypophysis",
     "sam",
     "cotyledon primordia",
-    "arabidopsis embryo"
+    "arabidopsis embryo",
+    "early heart stage",
+    "embryo proper",
+    "quiescent centre",
+    "quiescent center",
+    "columella initials",
+    "provascular cells",
+    "median longitudinal section",
+    "embryonic root pole"
   ],
   "description": {
-    "biology": "Median longitudinal section of an *Arabidopsis* **heart-stage embryo** establishing bilateral symmetry: refined outer **protoderm** and **ground tissue** bulge into twin cotyledon shoulders flanking the **shoot apical meristem (SAM)**, a Y-forked central **procambium** runs down to the **hypophysis / QC** root pole, and a graduated single-file **suspensor** terminates in an enlarged **basal cell**.",
+    "biology": "Median longitudinal section of an early heart-stage **Arabidopsis thaliana** embryo. Two cotyledon primordia flank a shallow apical cleft. The shoot meristem domain lies between their bases. A continuous outer protoderm encloses ground tissue and files of provascular cells. At the root pole, descendants of the hypophysis contribute to the quiescent centre and columella lineage above the suspensor.",
     "parts": {
-      "protoderm": "Outermost L1 protoderm layer giving rise to the epidermis.",
-      "ground-tissue": "Inner ground meristem of the cotyledon shoulders and embryonic axis.",
-      "procambium": "Y-forked provascular tissue branching into both developing cotyledons.",
-      "shoot-apical-meristem": "Embryonic shoot apical meristem (SAM) between the cotyledon lobes.",
-      "hypophysis-qc": "Hypophysis / quiescent center organizing the embryonic root meristem.",
-      "suspensor": "Graduated single-file suspensor transporting nutrients and auxin.",
-      "suspensor-1": "Upper suspensor cell.",
-      "suspensor-2": "Middle suspensor cell.",
-      "suspensor-3": "Lower suspensor cell.",
-      "basal-cell": "Enlarged maternal-anchoring basal cell of the suspensor."
+      "protoderm": "Single superficial layer of the embryo proper, including the surface at the apical cleft.",
+      "ground-tissue": "Developing ground tissue in the cotyledon primordia and embryonic axis.",
+      "cotyledon-left": "Internal ground tissue of the left cotyledon primordium.",
+      "cotyledon-right": "Internal ground tissue of the right cotyledon primordium.",
+      "shoot-apical-meristem": "Central apical domain beneath the surface between the cotyledons.",
+      "procambium": "Provascular cell files in the axis extending into the two primordia.",
+      "hypophysis-qc": "Quiescent centre (QC) precursors from the apical daughter of the hypophysis.",
+      "root-cap": "Columella lineage below the QC, derived from the basal daughter of the hypophysis.",
+      "suspensor": "Single file of extraembryonic cells connecting the embryo to the basal cell.",
+      "suspensor-1": "Upper suspensor cell adjacent to the columella lineage.",
+      "suspensor-2": "Second suspensor cell below the embryonic root pole.",
+      "suspensor-3": "Third suspensor cell in the file.",
+      "suspensor-4": "Suspensor cell next to the enlarged basal cell.",
+      "basal-cell": "Enlarged basal suspensor cell toward the micropylar end of the seed."
     },
-    "scope": "Bilateral patterning stage of embryogenesis bridging `pollen-tube-ovule` and `seed-arabidopsis-longitudinal`."
+    "scope": "Section through both cotyledon primordia, not to scale. Cell boundaries summarize tissue domains, not a lineage trace or expression map. The provascular files have not differentiated into conducting vessels. The suspensor is shortened. Endosperm, seed coat and maternal tissues are omitted."
   },
   "palettes": [
     {
       "id": "mineral-embryo",
-      "name": "Embryo",
-      "rationale": "Two-tone botanical green protoderm and ground tissue, lapis-blue Y-forked procambium, crimson SAM, violet hypophysis/QC, and warm yellow-earth suspensor.",
+      "name": "Early embryonic tissues",
+      "rationale": "Muted greens separate surface and internal tissues. Soft blue marks provascular files, rose the shoot domain and violet the quiescent centre precursors. Buff cells distinguish the root cap and suspensor.",
       "fills": {
+        "basal-cell": "#d4c2a3",
+        "suspensor": "#faf0d3",
+        "ground-tissue": "#e8efd4",
+        "cotyledon-left": "#eaf1d7",
+        "cotyledon-right": "#eaf1d7",
+        "procambium": "#b6cbdc",
         "protoderm": "#c1dcc9",
-        "ground-tissue": "#e8f3eb",
-        "procambium": "#c0cedd",
-        "shoot-apical-meristem": "#c8867e",
-        "hypophysis-qc": "#9f93b4",
-        "suspensor": "#f7f2e3",
-        "basal-cell": "#d4c2a3"
+        "shoot-apical-meristem": "#e2bfbb",
+        "hypophysis-qc": "#ccc5d8",
+        "root-cap": "#e7dab6"
       }
     }
   ],
@@ -55,5 +70,31 @@
       "seed-arabidopsis-longitudinal",
       "seedling-dicot-light"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Mutations affecting the radial organisation of the Arabidopsis root display specific defects throughout the embryonic axis",
+      "doi": "10.1242/dev.121.1.53",
+      "rightsHolder": "Scheres et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1I, longitudinal heart-stage section showing cell files and the quiescent centre"
+    },
+    {
+      "title": "Plastid-Localized EMB2726 Is Involved in Chloroplast Biogenesis and Early Embryo Development in Arabidopsis",
+      "doi": "10.3389/fpls.2021.675838",
+      "rightsHolder": "Li et al.",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 7A and 7B, wild-type early heart-stage SHR and SCR reporters (10 micrometre bar)"
+    },
+    {
+      "title": "Arabidopsis TIC236 contributes to proplastid development and chloroplast biogenesis during embryogenesis",
+      "doi": "10.3389/fpls.2024.1424994",
+      "rightsHolder": "Liu et al.",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 4C, wild-type heart-stage outline and suspensor attachment (20 micrometre bar)"
+    }
+  ]
 }

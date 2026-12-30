@@ -50,6 +50,27 @@ test('search preserves distinct views and separates them from related organs', a
   assert.equal(nodule.matchedViews, undefined);
 });
 
+test('plant sections keep tissue edits when retrieved by their Chinese names', async () => {
+  const sections = [
+    ['双子叶植物根横切面', 'root-cross-section-dicot', 'casparian-strips', 'epidermis-cell-2'],
+    ['叶片横切面', 'leaf-cross-section', 'gas-exchange', 'guard-cell-left'],
+    ['花药横切面', 'anther-cross-section', 'tapetum', 'microspores'],
+    ['心形胚', 'embryo-heart-stage', 'hypophysis-qc', 'suspensor']
+  ];
+  for (const [query, id, part, neighbor] of sections) {
+    const { results } = await call('search_icons', { query, limit: 1 });
+    assert.equal(results[0]?.id, id, query);
+    const options = { id, edition: 'color', css_mode: 'inline' };
+    const edited = await call('render_icon_svg', { ...options, overrides: { [part]: '#2941fa' } });
+    assert.ok(edited.svg.includes('#2941fa'), part);
+    const hidden = await call('render_icon_svg', { ...options, hide_parts: [part] });
+    assert.ok(!hidden.svg.includes('id="' + part + '"'), part);
+    assert.ok(hidden.svg.includes('id="' + neighbor + '"'), neighbor);
+  }
+  const c4 = await call('search_icons', { query: 'C4 叶片横切面', limit: 1 });
+  assert.equal(c4.results[0]?.id, 'leaf-cross-section-c4');
+});
+
 test('the drawing prompt carries the brief, scientific constraints and canonical source style', async () => {
   const brief = 'Show fine lateral veins at 256 px.';
   const prompt = await server.getPrompt('draw_svgcase_element', { entity: 'broad leaf', detail: 'detailed', brief });

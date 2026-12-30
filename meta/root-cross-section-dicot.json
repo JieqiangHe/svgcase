@@ -11,50 +11,92 @@
     "casparian-strip",
     "endodermis",
     "pericycle",
-    "arabidopsis-root"
+    "arabidopsis-root",
+    "root transverse section",
+    "root hair zone",
+    "primary root anatomy",
+    "H position",
+    "xylem pole",
+    "eudicot root"
   ],
   "description": {
-    "biology": "Pure 2D circular transverse section of an *Arabidopsis*-type **diarch primary dicot root**. Concentric layers from outside inward comprise the **epidermis** (with two trichoblast root-hair outgrowths positioned strictly over anticlinal cortical walls in authentic *Arabidopsis* H-positions), a single-cell **cortex** monolayer, a single-cell **endodermis** bearing radial **Casparian strip** barriers, a uniseriate **pericycle** ring, and a central **diarch vascular stele** with a horizontal exarch **xylem axis** (outer small protoxylem poles flanking central larger metaxylem vessels) perpendicular to two **phloem poles**. In real *Arabidopsis thaliana* primary roots, the epidermis typically contains ~18–22 cells surrounding 8 cortical and 8 endodermal cells; many other eudicots possess multi-layered cortices and triarch, tetrarch, or polyarch steles.",
+    "biology": "Primary **Arabidopsis thaliana** root in the root-hair zone, before secondary growth. A hair-bearing epidermal cell spans the junction of two cortical cells. Single layers of cortex and endodermis surround the pericycle. In the **diarch** stele, narrow protoxylem elements at two poles flank wider metaxylem. Two phloem groups lie on opposite sides of this axis.",
     "parts": {
-      "epidermis": "Twelve-cell schematic root epidermis with rounded outer walls and two elongated tubular root hairs arising from H-position trichoblasts directly overlying cortical anticlinal walls.",
-      "cortex": "Single-layer ring of eight parenchymatous cortical cells (`cortex-cell-1`..`8`).",
-      "endodermis": "Single-layer ring of eight endodermal cells (`endo-cell-1`..`8`) controlling apoplastic uptake.",
-      "casparian-strips": "Eight lignified/suberized Casparian strip thickenings (`casparian-strip-1`..`8`) seated on endodermal radial walls.",
-      "pericycle": "Ten-cell pericycle monolayer immediately inside the endodermis, forming the lateral-root-initiating boundary of the vascular cylinder.",
-      "vascular-stele": "Central stele cylinder housing the diarch vascular tissues.",
-      "xylem-axis": "Horizontal exarch xylem plate (`protoxylem-left`, `metaxylem-left/center/right`, `protoxylem-right`).",
-      "phloem-poles": "Two opposing phloem clusters (`phloem-top-1`..`3`, `phloem-bot-1`..`3`) perpendicular to the xylem axis."
+      "epidermis": "Single outer layer of twenty cells with two hair outgrowths at cortical junctions.",
+      "epidermis-cell-2": "Lower right trichoblast. Its root hair is continuous with the outer cell wall.",
+      "epidermis-cell-8": "Upper left trichoblast over the anticlinal wall between two cortex cells.",
+      "cortex": "Eight broad cortical cells with pale central vacuoles and narrow cytoplasmic margins.",
+      "endodermis": "Eight cells enclosing the stele.",
+      "casparian-strips": "Localized lignin in radial endodermal walls. The strip extends out of the section plane.",
+      "pericycle": "Outer cell layer of the stele immediately inside the endodermis, including the sites of lateral root initiation.",
+      "vascular-stele": "Small intervening procambial cells around the conducting tissues.",
+      "xylem-axis": "Exarch xylem with two protoxylem poles and three central metaxylem profiles with pale vessel lumina.",
+      "phloem-poles": "Two groups of phloem cells between the xylem poles."
     },
-    "scope": "Primary *Arabidopsis*-type diarch root cross-section using schematic epidermal cell count (12 cells) for clarity at `64 x 64 px`. Secondary growth and monocot polyarch roots belong to separate future icons."
+    "scope": "Schematic transverse section of the differentiation zone, not to scale. Two hairs are shortened. Only the exposed section of each Casparian strip is shown. Cell counts outside the eight cortex and eight endodermal cells are illustrative. Other eudicots can have more cortical layers or xylem poles."
   },
   "palettes": [
     {
       "id": "botanical-dicot-root-xsec",
-      "name": "Botanical Dicot Root Histology Palette",
-      "rationale": "Matches leaf-cross-section vascular colors (terracotta xylem #d97757, sky-blue phloem #93c5fd) with warm cream epidermis (#f8f3e8), parchment cortex (#f1e6d0), warm ochre endodermis (#e8d5a8), dark umber Casparian strips (#7c2d12), and pale gold pericycle (#f3e8d2).",
+      "name": "Primary root tissues",
+      "rationale": "The green endodermis separates the ochre cortex from the pale pericycle. Terracotta walls identify xylem and blue marks phloem.",
       "fills": {
-        "epidermis": "#f8f3e8",
-        "cortex": "#f1e6d0",
-        "endodermis": "#e8d5a8",
-        "casparian-strip-1": "#7c2d12",
-        "casparian-strip-2": "#7c2d12",
-        "casparian-strip-3": "#7c2d12",
-        "casparian-strip-4": "#7c2d12",
-        "casparian-strip-5": "#7c2d12",
-        "casparian-strip-6": "#7c2d12",
-        "casparian-strip-7": "#7c2d12",
-        "casparian-strip-8": "#7c2d12",
-        "pericycle": "#f3e8d2",
-        "vascular-stele": "#fbf8f1",
-        "xylem-axis": "#d97757",
-        "phloem-poles": "#93c5fd"
+        "epidermis": "#f5ece5",
+        "cortex": "#eace89",
+        "cortical-vacuole-1": "#faf0d3",
+        "cortical-vacuole-2": "#faf0d3",
+        "cortical-vacuole-3": "#faf0d3",
+        "cortical-vacuole-4": "#faf0d3",
+        "cortical-vacuole-5": "#faf0d3",
+        "cortical-vacuole-6": "#faf0d3",
+        "cortical-vacuole-7": "#faf0d3",
+        "cortical-vacuole-8": "#faf0d3",
+        "endodermis": "#c1dcc9",
+        "casparian-strips": "#a0825d",
+        "pericycle": "#f7f2e3",
+        "vascular-stele": "#f5ece5",
+        "xylem-axis": "#ce6458",
+        "vessel-lumen-1": "#faf0d3",
+        "vessel-lumen-2": "#faf0d3",
+        "vessel-lumen-3": "#faf0d3",
+        "vessel-lumen-4": "#faf0d3",
+        "vessel-lumen-5": "#faf0d3",
+        "phloem-poles": "#c0cedd"
       }
     }
   ],
   "relations": {
     "pairsWith": [
       "root-tip-longitudinal",
-      "root-system-taproot"
+      "root-system-taproot",
+      "endodermis-casparian-strip",
+      "root-hair-cell"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "Root Hairs",
+      "doi": "10.1199/tab.0172",
+      "rightsHolder": "Grierson, Nielsen, Ketelaar and Schiefelbein",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 4, H and N positions in transverse section"
+    },
+    {
+      "title": "Cellular Patterning of Arabidopsis Roots Under Low Phosphate Conditions",
+      "doi": "10.3389/fpls.2018.00735",
+      "rightsHolder": "Janes et al.",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 4A, confocal reconstruction near the meristem under sufficient phosphate, used only for cortical file number"
+    },
+    {
+      "title": "Cell signalling by microRNA165/6 directs gene dose-dependent root cell fate",
+      "doi": "10.1038/nature08977",
+      "rightsHolder": "Carlsbecker et al.",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 1a and 1e, vascular pattern and wild-type xylem"
+    }
+  ]
 }

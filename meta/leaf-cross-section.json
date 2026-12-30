@@ -11,54 +11,68 @@
     "spongy-mesophyll",
     "vascular-bundle",
     "stomata",
-    "guard-cells"
+    "guard-cells",
+    "leaf transverse section",
+    "C3 leaf",
+    "dorsiventral lamina",
+    "minor vein",
+    "substomatal cavity",
+    "adaxial epidermis",
+    "abaxial epidermis"
   ],
   "description": {
-    "biology": "Canonical *Taiz & Zeiger* / *The Plant Cell* histological cross-section of a dorsiventral **Dicot Leaf**: an adaxial **waxy cuticle** (`waxy-cuticle`) and varied tabular **upper epidermis** (`upper-epidermis`) overlie seven slender columnar **palisade mesophyll** cells (`palisade-mesophyll`) packed with peripheral chloroplasts (`palisade-chloroplasts`); organically lobed **spongy mesophyll** parenchyma (`spongy-mesophyll`) frames a vaulted sub-stomatal air chamber (`mesophyll-airspace`); a lateral **vascular bundle** features an eight-cell **bundle-sheath rosette** (`bundle-sheath`) encircling the **vascular stele** (`vascular-stele`) with three adaxial thick-walled **xylem vessels** (`xylem-vessels`) over five compact abaxial **phloem sieve elements** (`phloem-sieve`); and an abaxial **lower epidermis** (`lower-epidermis`) and stomatal-interrupted **abaxial cuticle** (`lower-cuticle-left`, `lower-cuticle-right`) flank paired kidney-shaped **guard cells** (`guard-cell-left`, `guard-cell-right`) regulating gas exchange (`stomata-flux`, `stomata-arrow`).",
+    "biology": "Transverse view of a **dorsiventral C3 eudicot leaf** with the adaxial surface uppermost. Elongated palisade cells lie beneath the upper epidermis. Loosely arranged spongy cells surround branching air spaces connected to an open abaxial stoma. A bundle sheath surrounds a minor vein with adaxial xylem and abaxial phloem.",
     "parts": {
-      "mesophyll-airspace": "Intercellular gas-exchange air space and vaulted sub-stomatal cavity.",
-      "waxy-cuticle": "Hydrophobic cutin/wax adaxial cuticle barrier.",
-      "upper-epidermis": "Adaxial tabular pavement epidermal cell monolayer (`upper-epi-1`..`6`).",
-      "palisade-mesophyll": "Slender columnar palisade parenchyma cells (`palisade-1`..`7`) maximizing light capture.",
-      "palisade-chloroplasts": "Peripheral chloroplasts (`pal-chl-1`..`14`) aligned along palisade cell walls.",
-      "spongy-mesophyll": "Organically lobed spongy parenchyma cells (`spongy-cell-1`..`5`) framing intercellular air spaces.",
-      "bundle-sheath": "Eight-cell parenchymatous bundle-sheath rosette (`bundle-sheath-1`..`8`) encircling the lateral vein.",
-      "vascular-stele": "Central vascular stele lumen housing xylem and phloem.",
-      "xylem-vessels": "Adaxial (upper) thick-walled lignified xylem tracheary vessels (`xylem-1`..`3`) conducting water.",
-      "phloem-sieve": "Abaxial (lower) compact phloem sieve elements (`phloem-1`..`5`) translocating photoassimilates.",
-      "lower-epidermis": "Abaxial epidermal layer (`lower-epi-1`..`4`) flanking the stomatal apparatus.",
-      "lower-cuticle-left": "Left segment of the abaxial waxy cuticle interrupted at the stomatal pore.",
-      "lower-cuticle-right": "Right segment of the abaxial waxy cuticle interrupted at the stomatal pore.",
-      "guard-cell-left": "Left curved kidney-shaped stomatal guard cell.",
-      "guard-cell-right": "Right curved kidney-shaped stomatal guard cell.",
-      "stomata-flux": "Gas-exchange (`CO2` influx / transpiration) shaft through the open stomatal pore.",
-      "stomata-arrow": "Directional gas-exchange arrowhead terminating inside the sub-stomatal chamber."
+      "mesophyll-airspace": "Air spaces between mesophyll cells, including the chamber above the pore.",
+      "waxy-cuticle": "Continuous cuticle on the upper surface.",
+      "upper-epidermis": "One layer of flattened adaxial epidermal cells.",
+      "palisade-mesophyll": "Closely spaced photosynthetic cells oriented across the blade thickness.",
+      "palisade-chloroplasts": "Representative chloroplasts near the walls of the palisade cells.",
+      "spongy-mesophyll": "Irregular cells linked by narrow contacts around intercellular spaces.",
+      "spongy-chloroplasts": "Chloroplasts lining portions of the spongy cell periphery.",
+      "bundle-sheath": "Living cells around the small collateral vein.",
+      "vascular-stele": "Ground tissue between the xylem and phloem of the minor vein.",
+      "xylem-vessels": "Three thick-walled vessel profiles toward the upper surface.",
+      "phloem-sieve": "A cluster of abaxial phloem cells, including sieve elements.",
+      "lower-epidermis": "Lower epidermal cells on each side of the guard cells.",
+      "lower-cuticle-left": "Lower cuticle terminating at the left guard cell.",
+      "lower-cuticle-right": "Lower cuticle terminating at the right guard cell.",
+      "guard-cell-left": "Left guard cell in section with a thickened wall facing the pore.",
+      "guard-cell-right": "Right guard cell in section with a thickened wall facing the pore.",
+      "gas-exchange": "Removable annotation for inward gas diffusion.",
+      "stomata-flux": "Path from outside the leaf through the pore.",
+      "stomata-arrow": "Arrowhead inside the substomatal chamber."
     },
-    "scope": "Tissue-scale dicot leaf cross-section; pairs with cellular organelles (`chloroplast`, `vacuole`, `plasmodesma`) and photosynthetic/phytohormone icons (`rubisco-l8s8`, `auxin-iaa`)."
+    "scope": "Local blade segment with a minor vein, not to scale. Cell numbers, chloroplast profiles and stomatal aperture are schematic. The arrow illustrates one possible direction of CO₂ diffusion and can be removed with the gas-exchange group. This view omits the midrib and Kranz anatomy."
   },
   "palettes": [
     {
       "id": "taiz-leaf-histology-botanical",
-      "name": "Taiz Plant Physiology Leaf Histology Palette",
-      "rationale": "Uses classical botanical histology conventions: wax-gold adaxial and abaxial cuticles (#f6d878), chlorophyll-green palisade (#8ac998) with deeper chloroplasts (#4e8f61) and lighter spongy mesophyll (#b0dbb9), cream bundle-sheath rosette (#f3e8d2) around terracotta xylem (#d97757) and sky-blue phloem (#93c5fd), and deep green guard cells (#5a9e6f).",
+      "name": "Leaf tissues and minor vein",
+      "rationale": "Green tones separate mesophyll and guard cells. Terracotta xylem and blue phloem retain their orientation inside the pale sheath.",
       "fills": {
-        "mesophyll-airspace": "#f4f9f2",
-        "waxy-cuticle": "#f6d878",
-        "upper-epidermis": "#e9f2e1",
-        "palisade-mesophyll": "#8ac998",
-        "palisade-chloroplasts": "#4e8f61",
-        "spongy-mesophyll": "#b0dbb9",
-        "bundle-sheath": "#f3e8d2",
-        "vascular-stele": "#fbf8f1",
-        "xylem-vessels": "#d97757",
-        "phloem-sieve": "#93c5fd",
-        "lower-epidermis": "#e9f2e1",
-        "lower-cuticle-left": "#f6d878",
-        "lower-cuticle-right": "#f6d878",
-        "guard-cell-left": "#5a9e6f",
-        "guard-cell-right": "#5a9e6f",
-        "stomata-flux": "#2b6cb0",
-        "stomata-arrow": "#2b6cb0"
+        "mesophyll-airspace": "#ffffff",
+        "palisade-mesophyll": "#aecb9d",
+        "palisade-chloroplasts": "#759963",
+        "spongy-mesophyll": "#b9cc96",
+        "spongy-chloroplasts": "#759963",
+        "bundle-sheath": "#e8efd4",
+        "vascular-stele": "#faf0d3",
+        "xylem-vessels": "#ce6458",
+        "xylem-lumen-1": "#faf0d3",
+        "xylem-lumen-2": "#faf0d3",
+        "xylem-lumen-3": "#faf0d3",
+        "phloem-sieve": "#c0cedd",
+        "upper-epidermis": "#eaf1d7",
+        "waxy-cuticle": "#75a380",
+        "lower-epidermis": "#eaf1d7",
+        "lower-cuticle-left": "#75a380",
+        "lower-cuticle-right": "#75a380",
+        "guard-cell-left": "#759963",
+        "guard-interior-left": "#aecb9d",
+        "guard-cell-right": "#759963",
+        "guard-interior-right": "#aecb9d",
+        "gas-exchange": "#7896af"
       }
     }
   ],
@@ -67,6 +81,38 @@
       "chloroplast",
       "vacuole",
       "plasmodesma"
+    ],
+    "pairsWith": [
+      "stoma-kidney-open",
+      "cuticle-wax-barrier",
+      "leaf-blade-detailed",
+      "leaf-cross-section-c4"
     ]
-  }
+  },
+  "provenance": [
+    {
+      "title": "C3 and C4 Plants, BSCI 1510L",
+      "url": "https://researchguides.library.vanderbilt.edu/c.php?g=69346&p=809936",
+      "rightsHolder": "Vanderbilt University, BSCI 1510L",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Annotated Ligustrum minor vein transverse section"
+    },
+    {
+      "title": "Atlas of Plant and Animal Histology, leaf transverse section",
+      "url": "https://mmegias.webs.uvigo.es/02-english/2-organos-v/o-imagenes-grandes/hoja-transv.php",
+      "rightsHolder": "M. Megías, P. Molist and M. A. Pombal, University of Vigo",
+      "license": "Unknown",
+      "handling": "redrawn-from-reference",
+      "figure": "Mallow leaf cross section, palisade and spongy cells and lower stomata"
+    },
+    {
+      "title": "Mesophyll porosity is modulated by the presence of functional stomata",
+      "doi": "10.1038/s41467-019-10826-5",
+      "rightsHolder": "Lundgren et al.",
+      "license": "CC-BY-4.0",
+      "handling": "redrawn-from-reference",
+      "figure": "Figure 4, stomatal pores and underlying air spaces"
+    }
+  ]
 }

@@ -48,14 +48,14 @@ Separate the response into shape, color, prominence and intended use. If the rea
 
 At `b0a5c58`, 71 of the 87 plant anatomy sources were unchanged relative to `5ff3c10`. This is a review queue. The number counts unchanged files, including soil tiles, stress symbols and grafting diagrams. It does not measure scientific accuracy or prescribe 71 redraws.
 
-Start with four proposed examples before extending the approach to other tissues.
+The first four drawings were revised under their existing IDs. They are ready for side-by-side review. The other 67 entries from this snapshot remain to be assessed. Each linked record identifies the reference panels, the section plane and the simplifications. The drawings use relative proportions without a calibrated scale.
 
-| Existing ID | What to check against the reference |
+| Drawing and sources | Landmarks to compare |
 |---|---|
-| `root-cross-section-dicot` | Locate the section along the root. Trace the tissue layers into the stele and compare the arrangement of xylem and phloem. |
-| `leaf-cross-section` | Check the upper and lower surfaces, mesophyll, air spaces and orientation of the vascular bundle. Keep the C4 view separate. |
-| `anther-cross-section` | Match the developmental stage, wall layers and pollen sacs. Check what connects the sacs and what changes at dehiscence. |
-| `embryo-heart-stage` | Confirm the stage, cotyledon primordia, axis and suspensor attachment. Distinguish a whole mount from a section. |
+| [Primary root](../../meta/root-cross-section-dicot.json) | In the Arabidopsis root-hair zone, follow a hair cell across the junction of two cortical cells. Locate the radial Casparian strips and both poles of the diarch xylem axis. |
+| [Leaf blade](../../meta/leaf-cross-section.json) | In the dorsiventral C3 blade, follow the pore into the air chamber. Locate xylem above phloem inside the minor vein. The C4 view stays separate. |
+| [Anther](../../meta/anther-cross-section.json) | At Arabidopsis stage 8, check the thin middle layer and tapetum around each of four sacs. Follow the connective between the two thecae. |
+| [Heart-stage embryo](../../meta/embryo-heart-stage.json) | In the median longitudinal section, locate the shoot meristem between the cotyledon primordia. Distinguish the quiescent centre precursors, columella lineage and suspensor at the root pole. |
 
 For each example, compare independent micrographs with a labelled literature figure. Record the species, stage, plane, scale, source panel, rights and permitted use. Document what has been simplified. First trace the order of tissues, contacts and open spaces in a sketch. Smooth the contours only where continuity is supported. Preserve real boundaries, avoid double outlines and use shading only when it separates structures. Check the unlabelled drawing at 64 and 256 px and the junctions at 4×. Hide and recolor each key tissue. Present the old and revised views side by side at matching landmarks. Use whole-organ photographs for grafts and check tile seams and meaning separately for soil and treatment symbols.
 
