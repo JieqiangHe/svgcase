@@ -8,9 +8,22 @@ export function unpackSearch(icons, lexicon, rows, keys, text, alphabet) {
   const names = keys.split('\n');
   const fields = text.split('\n');
   const cache = new Map();
+  // The first digit counts characters shared with the previous cell. Each
+  // block starts fresh so a lookup still opens only matching word ranges.
+  function decodeRow(row) {
+    const cells = row.split(' ');
+    if (lexicon[2] === 'prefix') {
+      let previous = '';
+      for (let i = 0; i < cells.length; i++) {
+        const n = digits[cells[i].charCodeAt(0)];
+        previous = cells[i] = previous.slice(0, n) + cells[i].slice(1);
+      }
+    }
+    return cells;
+  }
   function block(i) {
     if (!cache.has(i)) cache.set(i, {
-      words: suffixes[i].split(' ').map(s => prefixes[i] + s),
+      words: decodeRow(suffixes[i]).map(s => prefixes[i] + s),
       names: names[i].split(' '), fields: fields[i].split(' ')
     });
     return cache.get(i);
@@ -20,7 +33,7 @@ export function unpackSearch(icons, lexicon, rows, keys, text, alphabet) {
   const owners = [];
   const starts = [];
   const parts = rows.map((s, i) => {
-    const ids = s ? s.split(' ') : [];
+    const ids = s ? decodeRow(s) : [];
     starts.push(owners.length);
     for (let j = 0; j < ids.length + 3; j++) owners.push(i);
     return ids;
@@ -79,7 +92,8 @@ export function unpackSearch(icons, lexicon, rows, keys, text, alphabet) {
   for (let i = 0; i < icons.length; i++) {
     Object.defineProperty(index, icons[i].id, { enumerable: true, get: () => expand()[i] });
   }
-  Object.defineProperty(index, '_postings', { value: { lookup, parts, rows } });
+  const partRows = lexicon[2] === 'prefix' ? parts.map(ids => ids.join(' ')) : rows;
+  Object.defineProperty(index, '_postings', { value: { lookup, parts, rows: partRows } });
   return index;
 }
 

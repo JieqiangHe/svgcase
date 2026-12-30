@@ -831,6 +831,17 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id, catalog):
             + "export const blocks = [\n" + ",\n".join(map(literal, blocks)) + "\n];\n")
 
 
+def prefix_row(words):
+    """Front-code one independent row of part IDs or sorted search suffixes."""
+    previous = ""
+    cells = []
+    for word in words:
+        n = min(len(ALPHABET) - 1, len(os.path.commonprefix((previous, word))))
+        cells.append(ALPHABET[n] + word[n:])
+        previous = word
+    return " ".join(cells)
+
+
 def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
     # Store each word once. Its postings identify fields in catalog order:
     # biology, scope, palettes, then the descriptions of the named parts.
@@ -845,7 +856,7 @@ def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
         for pos, words in enumerate(entry["ids"]):
             for word in words:
                 names.setdefault(word, []).append((field + 3 + pos, None))
-        rows.append(" ".join(pid for pid, _ in parts))
+        rows.append(prefix_row(pid for pid, _ in parts))
         for text in [entry.get(k, "") for k in "bsl"] + [t for _, t in parts]:
             for word in text.split():
                 postings.setdefault(word, []).append(field)
@@ -887,11 +898,11 @@ def edge_modules(mcp, entries, geometry_bytes, asset_bytes):
     packed = "\n".join(block_cells(k, suffixes, False) for k, suffixes in blocks.items())
     keys_payload = "\n".join(block_cells(k, suffixes, True) for k, suffixes in blocks.items())
     prefixes = " ".join(blocks)
-    suffixes = "\n".join(" ".join(row) for row in blocks.values())
+    suffixes = "\n".join(prefix_row(row) for row in blocks.values())
     catalog = PACKED_HEADER + "export const [mcpIndex, parts, names, words] = "
     # Shorter DEFLATE blocks adapt to the switch from metadata to search
     # vocabulary. Keep the default for the more uniform postings and boxes.
-    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes]], mem_level=5) + ";\n"
+    catalog += packed_expression([mcp, rows, keys_payload, [prefixes, suffixes, "prefix"]], mem_level=5) + ";\n"
     index = PACKED_HEADER + "import { mcpIndex, words, parts, names } from './edge-catalog.mjs';\n"
     index += "import { unpackSearch } from './postings.mjs';\nexport { mcpIndex };\n"
     index += f"export const searchIndex = unpackSearch(mcpIndex.icons, words, parts, names, {packed_expression(packed)}, {literal(alphabet)});\n"

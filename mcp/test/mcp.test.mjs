@@ -11,7 +11,7 @@ import { createSvgcaseMcpServer, prepareBundledIndex } from '../core.mjs';
 import { createHttpAssetLoader, createStreamableHttpHandler } from '../http-handler.mjs';
 import { hydrateFigureSvg } from '../hydrate.mjs';
 import { createNodeMcpServer } from '../http-server.mjs';
-import { unpackLeafBoxes } from '../postings.mjs';
+import { unpackLeafBoxes, unpackSearch } from '../postings.mjs';
 import { decodeAssetBytes, unpackBytes, unpackAssetBlock } from '../unpack-assets.mjs';
 import { blockOf, blocks, blockSizes } from '../edge-assets.mjs';
 import { mcpIndex as bundledCatalog } from '../edge-catalog.mjs';
@@ -527,6 +527,27 @@ test('Edge discovery records survive compression within the combined data budget
   const modules = ['edge-catalog', 'edge-index', 'edge-assets', 'geometry'];
   const sizes = modules.map(name => fs.statSync(path.join(REPO_DIR, 'mcp', name + '.mjs')).size);
   assert.ok(sizes.reduce((sum, size) => sum + size, 0) <= 4_500_000);
+});
+
+test('Edge prefix rows retain every part ID and support repeated and out-of-order lookups', async () => {
+  const { searchIndex } = await import('../edge-index.mjs');
+  const original = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'search-index.json'), 'utf8'));
+  for (const [i, icon] of bundledCatalog.icons.entries()) {
+    const parts = Object.keys(original[icon.id].p || {});
+    assert.deepEqual(searchIndex._postings.parts[i], parts, icon.id);
+    assert.equal(searchIndex._postings.rows[i], parts.join(' '), icon.id);
+  }
+  const rows = Object.freeze(['!leaf-1 (2', '']);
+  const alphabet = '!#$%&()*+,-./:';
+  // Prefix lengths 0 and 5 in the ID row, 0 and 1 in the suffix row.
+  const lexicon = ['bud lea', '!\n!f #y', 'prefix'];
+  const index = unpackSearch([{ id: 'a' }, { id: 'b' }], lexicon, rows, '\n ', '!\n$ %', alphabet);
+  assert.deepEqual(index._postings.parts, [['leaf-1', 'leaf-2'], []]);
+  for (const word of ['leafy', 'bud', 'leaf', 'leafy']) {
+    const hits = [];
+    index._postings.lookup(word, (...hit) => hits.push(hit));
+    assert.equal(hits.filter(hit => hit[3]).length, 1, word);
+  }
 });
 
 test('Base85 asset blocks decode full and partial groups and reject malformed data', () => {
