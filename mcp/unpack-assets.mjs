@@ -136,9 +136,9 @@ export function unpackJSON85(data, size) {
 // Reverse asset_block in sync_repo.py. The first varints encode alternating
 // coordinate deltas. Each SVG then has path references followed by part
 // references for the descriptions and each palette, in metadata order.
-export function unpackAssetBlock(data, size) {
+export function unpackAssetBlock(data, size, catalog) {
   const [metas, templates, patterns, columns, alphabet, encoding] = unpackJSON85(data, size);
-  if (encoding !== undefined && encoding !== 'prefix') throw Error('Unknown part encoding');
+  if (encoding !== undefined && encoding !== 'prefix' && encoding !== 'catalog-v1') throw Error('Unknown part encoding');
   const radix = alphabet.length / 2;
   // Each column contains the next digit of the values that continued.
   const offsets = columns.map(() => 0);
@@ -198,6 +198,19 @@ export function unpackAssetBlock(data, size) {
       return ' d="' + path + '"';
     });
     const meta = metas[i];
+    if (encoding === 'catalog-v1') {
+      const entry = catalog?.get(meta.id);
+      if (!entry || meta.palettes.length !== entry.palettes.length) throw Error('Mismatched asset catalog');
+      // A decoded block must not share mutable fields with the search index.
+      for (const key of Object.keys(meta)) {
+        if (meta[key] !== null) continue;
+        if (!Object.hasOwn(entry, key)) throw Error('Missing catalog field');
+        const value = entry[key];
+        meta[key] = typeof value === 'object' ? JSON.parse(JSON.stringify(value)) : value;
+      }
+      meta.categories = [entry.category];
+      meta.palettes = meta.palettes.map((p, j) => ({ ...entry.palettes[j], ...p }));
+    }
     meta.description.parts = fields(meta.description.parts, ids);
     for (const palette of meta.palettes) palette.fills = fields(palette.fills, ids);
     result[meta.id] = [svg, meta];

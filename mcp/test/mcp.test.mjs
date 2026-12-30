@@ -14,6 +14,7 @@ import { createNodeMcpServer } from '../http-server.mjs';
 import { unpackLeafBoxes } from '../postings.mjs';
 import { decodeAssetBytes, unpackBytes, unpackAssetBlock } from '../unpack-assets.mjs';
 import { blockOf, blocks, blockSizes } from '../edge-assets.mjs';
+import { mcpIndex as bundledCatalog } from '../edge-catalog.mjs';
 import { createFsLoader } from '../stdio.mjs';
 // Load the actual EdgeOne .js entry as ESM, including under Node without syntax detection.
 const entry = new URL('../../edge-functions/mcp.js', import.meta.url);
@@ -30,7 +31,8 @@ const ICON_COUNT = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json
 test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'manifest.json'), 'utf8'));
   assert.ok(manifest.length >= 546);
-  const packed = blocks.map((s, i) => unpackAssetBlock(s, blockSizes[i]));
+  const catalog = new Map(bundledCatalog.icons.map(icon => [icon.id, icon]));
+  const packed = blocks.map((s, i) => unpackAssetBlock(s, blockSizes[i], catalog));
   for (const [i, block] of packed.entries()) {
     if (Object.keys(block).length > 1) assert.ok(blockSizes[i] <= 524288, 'Oversized shared asset block ' + i);
   }
@@ -43,6 +45,7 @@ test('isomorphic catalog-core matches every icons-color/*.svg byte-for-byte', ()
     const meta = JSON.parse(fs.readFileSync(path.join(REPO_DIR, 'meta', `${item.id}.json`), 'utf8'));
     const decoded = packed[blockOf[item.id]][item.id];
     assert.deepEqual(decoded, [gray, meta], item.id);
+    assert.notEqual(decoded[1].aliases, catalog.get(item.id).aliases);
     assert.deepEqual(partOrders(decoded[1]), partOrders(meta), item.id);
     const rendered = CORE.applyPaletteToSvg(gray, meta.palettes[0].fills);
     assert.equal(rendered, col, `Color render mismatch on ${item.id}`);

@@ -632,7 +632,7 @@ def expand_part_ids(template):
     return ASSET_ID.sub(decode, template)
 
 
-def asset_block(items, gray_by_id, metas_by_id):
+def asset_block(items, gray_by_id, metas_by_id, catalog):
     """Store identical paths once per block and split their syntax from their coordinates."""
     paths, indices, coordinates = {}, [], []
 
@@ -658,11 +658,20 @@ def asset_block(items, gray_by_id, metas_by_id):
         positions = {name: i for i, name in enumerate(ASSET_ID.findall(template))}
         meta = metas_by_id[key]
         desc = meta["description"]
-        metas.append({
-            **meta,
-            "description": {**desc, "parts": fields(desc["parts"], positions)},
-            "palettes": [{**p, "fills": fields(p["fills"], positions)} for p in meta["palettes"]],
-        })
+        # The discovery catalog is already in memory on Edge. Reuse its
+        # exact fields while keeping the original key order, including
+        # optional empty objects that may be absent from the catalog.
+        entry = catalog[key]
+        shared = {"name", "kind", "aliases", "relations", "series", "tiling", "assembly"}
+        data = {k: None if k in shared and v == entry.get(k) else v for k, v in meta.items()}
+        del data["categories"]
+        data["description"] = {**desc, "parts": fields(desc["parts"], positions)}
+        data["palettes"] = [
+            {**{k: v for k, v in p.items() if k not in ("id", "name")},
+             "fills": fields(p["fills"], positions)}
+            for p in meta["palettes"]
+        ]
+        metas.append(data)
     patterns = []
     for path in paths:
         assert not set(PATH_UNITS).intersection(path), "invalid path data"
@@ -694,7 +703,7 @@ def asset_block(items, gray_by_id, metas_by_id):
             if i == len(columns):
                 columns.append([])
             columns[i].append(digit)
-    return [metas, templates, patterns, ["".join(c) for c in columns], ALPHABET, "prefix"]
+    return [metas, templates, patterns, ["".join(c) for c in columns], ALPHABET, "catalog-v1"]
 
 
 def format_coordinate(value, scale):
@@ -721,10 +730,10 @@ def asset_values(columns):
         raise ValueError("unused Edge path digits")
 
 
-def unpack_asset_block(block):
+def unpack_asset_block(block, catalog):
     metas, templates, patterns, columns, alphabet, encoding = block
     assert alphabet == ALPHABET
-    assert encoding == "prefix"
+    assert encoding in ("prefix", "catalog-v1")
     values = asset_values(columns)
     paths = []
     for pattern in patterns:
@@ -749,6 +758,12 @@ def unpack_asset_block(block):
 
     result = {}
     for meta, template in zip(metas, templates, strict=True):
+        if encoding == "catalog-v1":
+            entry = catalog[meta["id"]]
+            meta = {k: entry[k] if v is None else v for k, v in meta.items()}
+            meta["categories"] = [entry["category"]]
+            meta["palettes"] = [{**label, **payload} for label, payload in
+                                zip(entry["palettes"], meta["palettes"], strict=True)]
         template = expand_part_ids(template)
         svg = re.sub(' d=""', lambda _: ' d="' + paths[next(values)] + '"', template)
         ids = ASSET_ID.findall(template)
@@ -763,7 +778,7 @@ def unpack_asset_block(block):
     return result
 
 
-def edge_assets(ordered_ids, gray_by_id, metas_by_id):
+def edge_assets(ordered_ids, gray_by_id, metas_by_id, catalog):
     """Keep related views together, with independent, bounded lazy reads."""
     blocks, block_of, block_sizes = [], {}, []
     groups = {}
@@ -773,7 +788,7 @@ def edge_assets(ordered_ids, gray_by_id, metas_by_id):
     block_limit = 524288
 
     def pack(items):
-        block = asset_block(items, gray_by_id, metas_by_id)
+        block = asset_block(items, gray_by_id, metas_by_id, catalog)
         # Related views share paths, descriptions and palettes. Bound the
         # decoded block after this sharing, before compression on the wire.
         if len(items) > 1 and len(literal(block).encode()) > block_limit:
@@ -1198,7 +1213,7 @@ def sync_all(use_browser=True, full_bbox=False):
     }
 
     geometry = geometry_module({k: leaves[k] for k in ordered_ids}).encode()
-    assets = edge_assets(ordered_ids, gray_by_id, metas_by_id).encode()
+    assets = edge_assets(ordered_ids, gray_by_id, metas_by_id, {m["id"]: m for m in mcp_icons}).encode()
     edge, catalog = edge_modules(mcp_payload, search_entries, len(geometry), len(assets))
     manifest_path.write_text(
         json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n",
@@ -1271,7 +1286,7 @@ def validate(check_bbox=True, full_bbox=False, fresh_measured=None):
     sizes = json.loads(source.split("export const blockSizes = ", 1)[1].split(";\n", 1)[0])
     raw_blocks = [zlib.decompress(base64.b85decode(b)) for b in blocks]
     assert sizes == list(map(len, raw_blocks)), "stale Edge asset sizes"
-    packed = [unpack_asset_block(json.loads(block)) for block in raw_blocks]
+    packed = [unpack_asset_block(json.loads(block), mcp_by_id) for block in raw_blocks]
     assert set(block_of) == all_icon_ids and sum(map(len, packed)) == len(all_icon_ids), "stale Edge assets"
     ns = SVG_NS
     drawings = {}

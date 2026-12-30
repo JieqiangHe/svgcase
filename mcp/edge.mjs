@@ -10,8 +10,9 @@ import { blockOf, blocks, blockSizes } from './edge-assets.mjs';
 
 // Share in-flight reads and a small set of decoded blocks across warm requests.
 const hot = new Map();
+const catalog = new Map(mcpIndex.icons.map(icon => [icon.id, icon]));
 async function unpack(n) {
-  return unpackAssetBlock(blocks[n], blockSizes[n]);
+  return unpackAssetBlock(blocks[n], blockSizes[n], catalog);
 }
 
 async function icon(id) {
