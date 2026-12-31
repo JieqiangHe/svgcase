@@ -27,7 +27,7 @@ Choose the subject and the change you need to make. **Basic** keeps the identify
 | Broad leaf | [![Basic Broad leaf](icons-color/leaf-blade-basic.svg)](meta/leaf-blade-basic.json) | [![Detailed Broad leaf](icons-color/leaf-blade-detailed.svg)](meta/leaf-blade-detailed.json) | Change `blade` or hide `side-veins` |
 | Open microcentrifuge | [![Basic centrifuge](icons-color/microcentrifuge-open-basic.svg)](meta/microcentrifuge-open-basic.json) | [![Detailed centrifuge](icons-color/microcentrifuge-open-detailed.svg)](meta/microcentrifuge-open-detailed.json) | Hide `tube-pair` to expose the empty sockets |
 
-**Fit artwork** is on by default. Copying, downloading, dragging or inserting an element trims the SVG to its artwork with a 2-unit margin. Uncheck it to keep the original canvas for aligned tracks. MCP `render_icon_svg` uses the same default and accepts `"fit":"canvas"` to keep the full canvas.
+**Fit artwork** is selected by default. Copying, downloading, dragging or inserting an element trims the SVG to its artwork with a 2-unit margin. Choose **Full canvas** to keep the original canvas for aligned tracks. MCP `render_icon_svg` uses the same default and accepts `"fit":"canvas"` to keep the full canvas.
 
 The catalog offers **Stage** or **Form** where a series supports it. Changing stage keeps the detail level. In the plant stress series compare the healthy and wilted examples. The morphology is illustrative and cannot diagnose a cause on its own.
 
