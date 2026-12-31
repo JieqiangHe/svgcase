@@ -651,6 +651,11 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-weight: 600;
 }
 .browse-heading.rebuild { color: var(--onac); }
+.browse-heading.subsection {
+  position: static;
+  z-index: auto;
+  padding: 3px 0;
+}
 .browse-heading::after {
   content: "";
   height: 1px;
@@ -3660,7 +3665,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=2.0.1"></script>
+<script src="catalog-core.js?v=2.0.2"></script>
 <script>
 'use strict';
 
@@ -4521,9 +4526,32 @@ function isRebuilt(item) {
   return rebuildExtras.has(item.id);
 }
 
+// Keep seed-focused close-ups next to germination pairs in the grid only.
+// Sprouting tubers, crowns, and suckers stay with their vegetative series.
+const seedViews = new Set([
+  'seedling-monocot-shoot', 'coffee-bean', 'seed-germination-radicle',
+  'seed-arabidopsis-longitudinal', 'caryopsis-longitudinal'
+]);
+
+function isSeedView(item) {
+  return item.series?.stage === 'germination' || seedViews.has(item.id);
+}
+
+function browseCategory(item) {
+  // In the full grid, seed sections follow the crops. In a filtered category
+  // they follow that category's other drawings without changing membership.
+  return state.category === 'all' && isSeedView(item) ? 'plants-crops' : item.categories[0];
+}
+
 function compareRebuilt(a, b) {
-  const category = CATEGORY_ORDER.indexOf(a.categories[0]) - CATEGORY_ORDER.indexOf(b.categories[0]);
-  if (category || a.categories[0] !== 'plants-crops') return category;
+  const group = browseCategory(a);
+  const category = CATEGORY_ORDER.indexOf(group) - CATEGORY_ORDER.indexOf(browseCategory(b));
+  if (category) return category;
+  const seeds = Number(isSeedView(a)) - Number(isSeedView(b));
+  if (seeds || group !== 'plants-crops') return seeds;
+  // The cereal seedling bridges the whole plants and the paired seed views.
+  const transition = Number(b.id === 'seedling-monocot-shoot') - Number(a.id === 'seedling-monocot-shoot');
+  if (transition) return transition;
   if (!a.series || !b.series) return Number(!!b.series) - Number(!!a.series);
   return a.series.id.localeCompare(b.series.id, 'en') || compareSeries(a, b);
 }
@@ -4839,6 +4867,16 @@ function renderCurrentPage(resetScroll = false) {
       count.textContent = `${pos - first + 1}–${Math.min(start + slice.length, last) - first} / ${last - first}`;
       heading.appendChild(count);
       frag.appendChild(heading);
+    }
+    if (!state.query.trim() && pos < state.rebuildCount) {
+      const seed = isSeedView(item);
+      const previousSeed = offset > 0 && isSeedView(slice[offset - 1]);
+      if (seed !== previousSeed) {
+        const section = document.createElement('h3');
+        section.className = 'browse-heading subsection';
+        section.textContent = seed ? 'Seeds & germination' : fmtCategory(item.categories[0]);
+        frag.appendChild(section);
+      }
     }
     const btn = createCardEl(item);
     imgsToObserve.push([btn.querySelector('img'), item.id]);

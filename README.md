@@ -8,7 +8,7 @@
 
 [Release status](STATUS.md) · [Migrating from v1.9.4](STATUS.md#migration-from-v194) · [Review plan](PLAN.md)
 
-The catalog shows **Rebuild** first, followed by **Earlier releases**. Each section has its own counter. Rebuild contains the 512 source drawings added or revised for v2.0.0. Plant series run in developmental order with Basic and Detailed together. Searches use relevance ranking.
+The catalog shows **Rebuild** first, followed by **Earlier releases**. Each section has its own counter. Rebuild contains the 512 source drawings added or revised for v2.0.0. Browse plants first, then **Seeds & germination**. Basic and Detailed stay together. The inspector's Stage selector keeps developmental order, and searches use relevance ranking.
 
 The library includes original drawings and licensed restorations that preserve the source artwork. See the [drawing prompt](skills/svgcase-mineral-plate/PROMPT.md), [design guide and scientific checks](skills/svgcase-mineral-plate/DESIGN.md) and [zero-dependency MCP server](mcp/).
 
