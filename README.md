@@ -27,7 +27,9 @@ Choose the subject and the change you need to make. **Basic** keeps the identify
 | Broad leaf | [![Basic Broad leaf](icons-color/leaf-blade-basic.svg)](meta/leaf-blade-basic.json) | [![Detailed Broad leaf](icons-color/leaf-blade-detailed.svg)](meta/leaf-blade-detailed.json) | Change `blade` or hide `side-veins` |
 | Open microcentrifuge | [![Basic centrifuge](icons-color/microcentrifuge-open-basic.svg)](meta/microcentrifuge-open-basic.json) | [![Detailed centrifuge](icons-color/microcentrifuge-open-detailed.svg)](meta/microcentrifuge-open-detailed.json) | Hide `tube-pair` to expose the empty sockets |
 
-Choose **Fit artwork** in the inspector for a compact SVG when copying, downloading or inserting the selection. Leave it off to keep the original coordinate frame for aligned tracks. The catalog offers **Stage** or **Form** where a series supports it. Changing stage keeps the detail level. In the plant stress series compare the healthy and wilted examples. The morphology is illustrative and cannot diagnose a cause on its own.
+**Fit artwork** is on by default. Copying, downloading, dragging or inserting an element trims the SVG to its artwork with a 2-unit margin. Uncheck it to keep the original canvas for aligned tracks. MCP `render_icon_svg` uses the same default and accepts `"fit":"canvas"` to keep the full canvas.
+
+The catalog offers **Stage** or **Form** where a series supports it. Changing stage keeps the detail level. In the plant stress series compare the healthy and wilted examples. The morphology is illustrative and cannot diagnose a cause on its own.
 
 Select a preview for its part names. The [rice figure template](mcp/examples/rice-views.svg) uses two elements to make four independently editable views. [Render it with MCP](mcp/README.md#illustration-detail-and-edits) before opening it in an editor. The [plant research template](mcp/examples/plant-research.svg) combines independent botanical, molecular and analytical views. Retired insect drawings are absent from this catalog.
 

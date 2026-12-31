@@ -3601,8 +3601,8 @@ html:not(.in-embed) .search-input { width: 100%; min-width: 0; }
       </div>
 
       <div class="export-fit">
-        <label title="Trim the exported SVG to the artwork with a 2-unit margin. Leave off to preserve the original canvas and alignment ports.">
-          <input type="checkbox" id="fitArtwork" autocomplete="off">Fit artwork
+        <label title="Trim the exported SVG to the artwork with a 2-unit margin. Uncheck to preserve the original canvas and alignment ports.">
+          <input type="checkbox" id="fitArtwork" checked autocomplete="off">Fit artwork
         </label>
         <output id="exportSize" for="fitArtwork" aria-label="SVG export size"></output>
       </div>
@@ -3814,7 +3814,7 @@ html:not(.in-embed) .search-input { width: 100%; min-width: 0; }
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=2.0.5"></script>
+<script src="catalog-core.js?v=2.0.6"></script>
 <script>
 'use strict';
 
@@ -4086,7 +4086,7 @@ async function fetchEmbedPayload(item, edition, paletteOverride, tiles) {
   if (nTiles > 1 && item.tiling) {
     svg = composeTiledSvg(svg, item.tiling, nTiles);
   }
-  return { id: item.id, name: item.name, edition: ed, palette, tiles: nTiles, svg, attribution: embedAttribution(meta) };
+  return { id: item.id, name: item.name, edition: ed, palette, tiles: nTiles, svg: exportArtwork(svg), attribution: embedAttribution(meta) };
 }
 
 async function quickInsertItem(item, btnEl) {
@@ -4941,7 +4941,7 @@ function createCardEl(item) {
     attachEmbedDrag(btn, () => {
       const ed = state.edition;
       const cache = ed === 'color' ? state.colorCache : state.grayCache;
-      const svg = cache.get(item.id) || '';
+      const svg = exportArtwork(cache.get(item.id) || '');
       const meta = state.metaCache.get(item.id);
       const palette = ed === 'gray' ? 'gray' : ((meta && meta.palettes && meta.palettes[0] && meta.palettes[0].id) || '');
       return { id: item.id, name: item.name, edition: ed, palette, tiles: 1, svg };
@@ -5669,10 +5669,32 @@ function updateExportSize() {
 function currentExportSvg() {
   const stage = $('stage256');
   if (!state.currentSvg || stage.dataset.renderedId !== state.selectedId) return '';
-  if (!$('fitArtwork').checked) return state.currentSvg;
-  const { x, y, width, height } = exportBounds(stage.querySelector('svg'));
+  return exportArtwork(state.currentSvg, stage.querySelector('svg'));
+}
+
+// Quick insert and card drags can target a different icon. Isolate its
+// style rules and IDs from the inspector while measuring the artwork.
+function cardExportBounds(source) {
+  const host = document.createElement('div');
+  host.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none';
+  const shadow = host.attachShadow({ mode: 'closed' });
+  shadow.innerHTML = source;
+  document.body.appendChild(host);
+  try {
+    const svg = shadow.querySelector('svg');
+    return svg && exportBounds(svg);
+  } finally {
+    host.remove();
+  }
+}
+
+function exportArtwork(source, preview) {
+  if (!source || !$('fitArtwork').checked) return source;
+  const bounds = preview ? exportBounds(preview) : cardExportBounds(source);
+  if (!bounds) return source;
+  const { x, y, width, height } = bounds;
   const attrs = { viewBox: `${x} ${y} ${width} ${height}`, width, height };
-  return state.currentSvg.replace(/<svg\b[^>]*>/, tag =>
+  return source.replace(/<svg\b[^>]*>/, tag =>
     tag.replace(/\b(viewBox|width|height)="[^"]*"/g, (_, key) => `${key}="${attrs[key]}"`));
 }
 

@@ -15,7 +15,7 @@ async function render(args, provider = server) {
   const root = CORE.parseSvgTree(data.svg);
   assert.equal(root.tag, args.strip_outer_svg ? 'g' : 'svg');
   if (!args.strip_outer_svg) assert.equal(CORE.getAttr(root, 'viewBox'), data.viewBox);
-  if (args.fit === 'bbox') {
+  if (args.fit !== 'canvas') {
     assert.equal(data.fit, 'bbox');
     const [x, y, w, h] = data.viewBox.split(' ').map(Number);
     assert.deepEqual([w, h], [data.width, data.height]);
@@ -31,14 +31,16 @@ async function render(args, provider = server) {
   return data;
 }
 
-test('fit is opt-in and preserves the original canvas by default', async () => {
+test('render fits artwork by default and supports the original canvas on request', async () => {
   const tool = TOOL_DEFINITIONS.find(t => t.name === 'render_icon_svg');
   const fit = tool.inputSchema.properties.fit;
   assert.deepEqual(fit.enum, ['canvas', 'bbox']);
-  assert.equal(fit.default, 'canvas');
-  const id = 'mrna-mobile';
-  const full = await render({ id });
-  assert.deepEqual(await render({ id, fit: 'canvas' }), full);
+  assert.equal(fit.default, 'bbox');
+  const id = 'arabidopsis-fruiting-detailed';
+  const fitted = await render({ id });
+  assert.equal(fitted.viewBox, '68 20 138 215');
+  assert.deepEqual(await render({ id, fit: 'bbox' }), fitted);
+  const full = await render({ id, fit: 'canvas' });
   assert.equal(full.viewBox, '0 0 256 256');
   const invalid = await server.callTool('render_icon_svg', { id, fit: 'stretch' });
   assert.equal(invalid.isError, true);
@@ -48,12 +50,12 @@ test('fit is opt-in and preserves the original canvas by default', async () => {
 test('compact wrappers and group fragments keep coordinates and styles', async () => {
   for (const css_mode of ['inline', 'classes']) {
     const args = { id: 'mrna-mobile', css_mode, id_prefix: 'plot_', palette: 'tracked-blue' };
-    const full = await render(args);
-    const tight = await render({ ...args, fit: 'bbox' });
+    const full = await render({ ...args, fit: 'canvas' });
+    const tight = await render(args);
     assert.deepEqual(tight.bbox, [20, 106, 236, 151]);
     assert.equal(tight.viewBox, '18 104 220 49');
     assert.equal(tight.svg.slice(tight.svg.indexOf('>')), full.svg.slice(full.svg.indexOf('>')));
-    const group = await render({ ...args, fit: 'bbox', strip_outer_svg: true });
+    const group = await render({ ...args, strip_outer_svg: true });
     assert.equal(group.viewBox, tight.viewBox);
     assert.match(group.svg, /id="plot_rna-strand"/);
     assert.match(group.svg, /#4b698b/);
@@ -76,9 +78,10 @@ test('removing groups and stubs changes bounds, while zero-height strokes retain
 });
 
 test('compact tiling respects the tile axis, local hiding and label replacements', async () => {
-  const args = { id: 'soil-saline', fit: 'bbox', tiles: 3 };
+  const args = { id: 'soil-saline', tiles: 3 };
   const row = await render(args);
   assert.deepEqual(row.bbox, [20, 76, 668, 216]);
+  assert.equal((await render({ ...args, fit: 'canvas' })).viewBox, '0 0 688 256');
   const partial = await render({ ...args, hide_parts: ['soil-saline-t1'] });
   assert.deepEqual(partial.bbox, [236, 76, 668, 216]);
   assert.match(partial.svg, /translate\(216 0\)/);

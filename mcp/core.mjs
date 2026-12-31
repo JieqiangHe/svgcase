@@ -13,6 +13,7 @@ import { analyzeColors, validateMineralPlateSvg, validateProvenance } from './va
 const CORE = globalThis.SVGCASE_CORE;
 const SUPPORTED_PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const DEFAULT_PROTOCOL_VERSION = '2025-06-18';
+const DEFAULT_RENDER_FIT = 'bbox';
 const ID_RE = /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/;
 const HEX6_RE = /^#[0-9a-f]{6}$/i;
 
@@ -25,7 +26,7 @@ const SERVER_INSTRUCTIONS = [
   '2. Apply the 3-tier asset policy: (a) Use exact verified SVG Case IDs via lightweight <g data-svgcase-ref="<id>" data-box="x y w h" .../> placeholders (NEVER invent unverified IDs); (b) For named specific proteins/transporters/TFs not listed by name (e.g. SOS1, NHX1, IRT1, AHA2, SnRK2, NAC), adapt a verified structural archetype returned in hits or missing_guidance.archetype using data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewLabel"}\', and data-overrides=\'{"part-id":"#rrggbb"}\'; (c) For elements truly absent from SVG Case, draw clean custom native SVG using the role fill + tonal outline tokens returned in missing_guidance (flat fills, darker tonal strokes, no gradients/shadows).',
   '3. Identify the focal claim and verify each subject, state, view and attachment. A component, isolated object and interaction serve different purposes. Use detail="basic" for a repeated symbol or "detailed" for focal anatomy when tagged. Retry without this filter for legacy artwork. Structural kind is independent of detail. Inspect get_icon_details before editing. Use illustration.hide for complete removable groups and illustration.recolor for direct targets. Check the visible change. Preserve white space around the focal structure. Join compartments at compatible ports or draw a local interface and use explicit insets across scales.',
   '4. Supported placeholder composition attributes: data-box="x y w h", data-edition="color|mono", data-palette="<palette-id>", data-fit="bbox|canvas", data-align="left|center|right top|center|bottom", data-tiles="1..4", data-flip="x|y|xy", data-rotate="deg", data-overrides=\'{"part":"#hex"}\', data-hide="id1,id2", data-strip-schematic="1", data-strip-membrane="1", data-keep-flux="1" to preserve schematic labels, data-text=\'{"label-id":"NewText"}\', and data-anchor="x y" data-size="h" (for anchor-mark pins).',
-  '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). For a tightly framed standalone SVG use render_icon_svg with fit="bbox". Use render_icon_svg only when you need raw SVG markup of a single element.'
+  '5. Hydrate the figure with hydrate_figure_svg (in svguest SVG Chat, the editor hydrates placeholders locally automatically). Use render_icon_svg for a single element. It fits the visible artwork by default. Set fit="canvas" to retain the original coordinate frame for alignment.'
 ].join('\n');
 
 const PORT_FAMILIES_SPEC = {
@@ -434,8 +435,8 @@ export const TOOL_DEFINITIONS = [
         fit: {
           type: 'string',
           enum: ['canvas', 'bbox'],
-          default: 'canvas',
-          description: '"canvas" keeps the original artboard. "bbox" fits the visible artwork with a small stroke margin and returns viewBox, width and height even for a group fragment. Coordinates stay unchanged. Replacement label bounds are conservative estimates.'
+          default: DEFAULT_RENDER_FIT,
+          description: '"bbox" (default) fits the visible artwork with a small stroke margin and returns viewBox, width and height even for a group fragment. "canvas" keeps the original artboard. Coordinates stay unchanged. Replacement label bounds are conservative estimates.'
         },
         css_mode: {
           type: 'string',
@@ -1220,7 +1221,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
   }
 
   async function runRenderIcon(args = {}) {
-    const fit = args.fit === undefined ? 'canvas' : args.fit;
+    const { fit = DEFAULT_RENDER_FIT } = args;
     if (fit !== 'canvas' && fit !== 'bbox') throw new Error('fit must be "canvas" or "bbox"');
     const idxState = await ensureCatalogIndex();
     const requested = String(args.id || '').trim();
@@ -1343,7 +1344,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
     let width = 256 + (tiles - 1) * dx;
     let height = 256 + (tiles - 1) * dy;
     let viewBox = `0 0 ${width} ${height}`;
-    const sourceBox = (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox || [18, 18, 238, 238];
+    const sourceBox = (args.strip_membrane && mcp?.strippedBbox) || mcp?.bbox ||
+      visibleBounds(graySvg, id, new Set()) || [18, 18, 238, 238];
     let effBbox;
     if (fit === 'bbox') {
       // The measured leaf boxes are in the source coordinate system. Match
@@ -1492,7 +1494,8 @@ export function createSvgcaseMcpServer(loader, options = {}) {
         return res.results[0] || null;
       },
       async renderIcon(params) {
-        return runRenderIcon(params);
+        // Hydration fits each placement itself and only consumes the inner group.
+        return runRenderIcon({ ...params, fit: 'canvas' });
       }
     };
     return hydrateFigureSvg(svgText, provider, {
@@ -1669,7 +1672,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       const id = CORE.canonicalIconId(requested);
       if (id === 'complex-symbol' && requested !== id && kind !== 'meta') {
         const edition = kind === 'mono.svg' ? 'mono' : 'color';
-        const rendered = await runRenderIcon({ id: requested, edition, css_mode: 'classes' });
+        const rendered = await runRenderIcon({ id: requested, edition, css_mode: 'classes', fit: 'canvas' });
         return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: rendered.svg }] };
       }
       if (kind === 'meta') {
@@ -1685,7 +1688,7 @@ export function createSvgcaseMcpServer(loader, options = {}) {
       if (kind === 'color.svg') {
         const svg = typeof loader.getColorSvg === 'function' ? await loadAsset('getColorSvg', id) : null;
         if (!svg) {
-          const rendered = await runRenderIcon({ id, edition: 'color', css_mode: 'classes' });
+          const rendered = await runRenderIcon({ id, edition: 'color', css_mode: 'classes', fit: 'canvas' });
           return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: rendered.svg }] };
         }
         return { contents: [{ uri: u, mimeType: 'image/svg+xml', text: svg }] };

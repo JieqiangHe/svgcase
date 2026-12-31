@@ -41,7 +41,7 @@ Model Context Protocol (MCP `2025-06-18` / `2025-03-26`) server for the [SVG Cas
 
 See the [v2.0.0 migration table](../STATUS.md#migration-from-v194) for renamed files, retired entries and saved part edits.
 
-A square 256-unit source preserves editing coordinates. For a standalone element use `render_icon_svg({"id":"mrna-mobile","fit":"bbox"})`. The fitted viewport includes stroke clearance. Omit `fit` for the original canvas. In figures, `data-box` fits the artwork uniformly by default for ordinary objects. Use `data-fit="canvas"` to preserve registered ports. Genomic tracks default to canvas. Recheck positioning after removing parts.
+`render_icon_svg({"id":"mrna-mobile"})` fits the visible artwork by default (`"fit":"bbox"`). The viewport includes stroke clearance and keeps all part coordinates unchanged. Use `"fit":"canvas"` to keep the full source canvas. In figures, `data-box` fits ordinary objects uniformly by default. Use `data-fit="canvas"` to preserve registered ports. Genomic tracks default to canvas. Recheck positioning after removing parts.
 
 Use `search_icons({"series":"broadleaf-plant","stage":"seedling","detail":"basic"})` and change `stage` to `vegetative` for the later stage. `search_icons({"series":"plant-stress","form":"wilted"})` selects a morphology. Omit the query to browse a series. In `batch_search_icons` the same filters apply to every query. `get_icon_details` lists `series_members` including available stages, forms and detail. Untagged assets remain searchable without these filters.
 

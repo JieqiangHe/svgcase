@@ -154,7 +154,7 @@ test('render_icon_svg handles mono, overrides, tiling, inline CSS, and strip_out
   assert.ok(!res.isError);
   const data = res.structuredContent;
   assert.equal(data.tiles, 3);
-  assert.equal(data.viewBox, '0 0 688 256');
+  assert.equal(data.viewBox, '18 74 652 144');
   assert.ok(data.svg.startsWith('<g '));
   assert.ok(!data.svg.includes('<style'));
   assert.ok(data.svg.includes('data-svgcase="soil-saline"'));
