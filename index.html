@@ -635,38 +635,7 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   gap: 8px;
 }
-.browse-heading {
-  position: sticky;
-  top: 0;
-  z-index: 4;
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0;
-  padding: 5px 0;
-  background: var(--view);
-  color: var(--h4);
-  font-size: 12px;
-  font-weight: 600;
-}
-.browse-heading.rebuild { color: var(--onac); }
-.browse-heading.subsection {
-  position: static;
-  z-index: auto;
-  padding: 3px 0;
-}
-.browse-heading::after {
-  content: "";
-  height: 1px;
-  background: var(--line);
-  flex: 1;
-}
-.browse-heading span {
-  color: var(--h4);
-  font: 500 11px/1 var(--font-mono);
-}
-.browse-heading ~ .card { scroll-margin-top: 30px; }
+.card { scroll-margin-top: 30px; }
 .card {
   padding: 7px;
   border: 0;
@@ -3665,7 +3634,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=2.0.2"></script>
+<script src="catalog-core.js?v=2.0.3"></script>
 <script>
 'use strict';
 
@@ -3706,7 +3675,6 @@ const state = {
   sidebarCollapsed: true,
   page: 1,
   filtered: [],
-  rebuildCount: 0,
   selectedId: null,
   selectedPaletteId: null, // 'gray' or palette.id
   tileCount: 1,            // 1..4 for icons declaring meta.tiling
@@ -4510,7 +4478,7 @@ function buildSearchDocs() {
 
 // v1.9.4 to v2.0.0 changed every crop and all but two restored anatomy
 // drawings. These are the other changed sources, independent of metadata edits.
-const rebuildExtras = new Set([
+const featuredExtras = new Set([
   'microcentrifuge-tube', 'micropipette', 'pipette-tip', 'microcentrifuge',
   'microscope-compound', 'tissue-culture-callus', 'tissue-culture-plantlet',
   'microcentrifuge-open-basic', 'microcentrifuge-open-detailed',
@@ -4519,11 +4487,11 @@ const rebuildExtras = new Set([
   'omics-feature-matrix', 'neural-network-deep'
 ]);
 
-function isRebuilt(item) {
+function isFeatured(item) {
   const category = item.categories[0];
   if (category === 'plants-crops') return true;
   if (category === 'plant-anatomy') return item.id !== 'plant-heterograft' && item.id !== 'plant-shoot-root';
-  return rebuildExtras.has(item.id);
+  return featuredExtras.has(item.id);
 }
 
 // Keep seed-focused close-ups next to germination pairs in the grid only.
@@ -4543,7 +4511,7 @@ function browseCategory(item) {
   return state.category === 'all' && isSeedView(item) ? 'plants-crops' : item.categories[0];
 }
 
-function compareRebuilt(a, b) {
+function compareFeatured(a, b) {
   const group = browseCategory(a);
   const category = CATEGORY_ORDER.indexOf(group) - CATEGORY_ORDER.indexOf(browseCategory(b));
   if (category) return category;
@@ -4559,13 +4527,11 @@ function compareRebuilt(a, b) {
 function filteredItems() {
   const res = filterSearchItems(state.manifest, state.searchDocs, state.query, state.category);
   state.matchById = res.matchById;
-  state.rebuildCount = 0;
   if (state.query.trim()) return res.items;
   // Change browsing only. Search relevance and MCP share the original manifest.
-  const rebuilt = [], earlier = [];
-  for (const item of res.items) (isRebuilt(item) ? rebuilt : earlier).push(item);
-  state.rebuildCount = rebuilt.length;
-  return rebuilt.sort(compareRebuilt).concat(earlier);
+  const featured = [], rest = [];
+  for (const item of res.items) (isFeatured(item) ? featured : rest).push(item);
+  return featured.sort(compareFeatured).concat(rest);
 }
 
 function renderFilters() {
@@ -4854,30 +4820,7 @@ function renderCurrentPage(resetScroll = false) {
   const frag = document.createDocumentFragment();
   const imgsToObserve = [];
 
-  for (const [offset, item] of slice.entries()) {
-    const pos = start + offset;
-    if (!state.query.trim() && (offset === 0 || pos === state.rebuildCount)) {
-      const rebuilt = pos < state.rebuildCount;
-      const first = rebuilt ? 0 : state.rebuildCount;
-      const last = rebuilt ? state.rebuildCount : state.filtered.length;
-      const heading = document.createElement('h2');
-      heading.className = 'browse-heading' + (rebuilt ? ' rebuild' : '');
-      heading.textContent = rebuilt ? 'Rebuild' : 'Earlier releases';
-      const count = document.createElement('span');
-      count.textContent = `${pos - first + 1}–${Math.min(start + slice.length, last) - first} / ${last - first}`;
-      heading.appendChild(count);
-      frag.appendChild(heading);
-    }
-    if (!state.query.trim() && pos < state.rebuildCount) {
-      const seed = isSeedView(item);
-      const previousSeed = offset > 0 && isSeedView(slice[offset - 1]);
-      if (seed !== previousSeed) {
-        const section = document.createElement('h3');
-        section.className = 'browse-heading subsection';
-        section.textContent = seed ? 'Seeds & germination' : fmtCategory(item.categories[0]);
-        frag.appendChild(section);
-      }
-    }
+  for (const item of slice) {
     const btn = createCardEl(item);
     imgsToObserve.push([btn.querySelector('img'), item.id]);
     frag.appendChild(btn);
