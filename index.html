@@ -635,6 +635,33 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   gap: 8px;
 }
+.browse-heading {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 5px 0;
+  background: var(--view);
+  color: var(--h4);
+  font-size: 12px;
+  font-weight: 600;
+}
+.browse-heading.rebuild { color: var(--onac); }
+.browse-heading::after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+.browse-heading span {
+  color: var(--h4);
+  font: 500 11px/1 var(--font-mono);
+}
+.browse-heading ~ .card { scroll-margin-top: 30px; }
 .card {
   padding: 7px;
   border: 0;
@@ -3633,7 +3660,7 @@ html.in-embed .seg-report .report-nav-btn span {
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=2.0.0"></script>
+<script src="catalog-core.js?v=2.0.1"></script>
 <script>
 'use strict';
 
@@ -3674,6 +3701,7 @@ const state = {
   sidebarCollapsed: true,
   page: 1,
   filtered: [],
+  rebuildCount: 0,
   selectedId: null,
   selectedPaletteId: null, // 'gray' or palette.id
   tileCount: 1,            // 1..4 for icons declaring meta.tiling
@@ -4475,10 +4503,41 @@ function buildSearchDocs() {
   state.searchDocs = coreBuildSearchDocs(state.manifest, state.searchIndex, { lazy: true });
 }
 
+// v1.9.4 to v2.0.0 changed every crop and all but two restored anatomy
+// drawings. These are the other changed sources, independent of metadata edits.
+const rebuildExtras = new Set([
+  'microcentrifuge-tube', 'micropipette', 'pipette-tip', 'microcentrifuge',
+  'microscope-compound', 'tissue-culture-callus', 'tissue-culture-plantlet',
+  'microcentrifuge-open-basic', 'microcentrifuge-open-detailed',
+  'mrna-mobile', 'rna-binding-rrm', 'complex-symbol', 'protein-dna-complex',
+  'protein-rna-complex', 'protein-trimer', 'multiomics-integration',
+  'omics-feature-matrix', 'neural-network-deep'
+]);
+
+function isRebuilt(item) {
+  const category = item.categories[0];
+  if (category === 'plants-crops') return true;
+  if (category === 'plant-anatomy') return item.id !== 'plant-heterograft' && item.id !== 'plant-shoot-root';
+  return rebuildExtras.has(item.id);
+}
+
+function compareRebuilt(a, b) {
+  const category = CATEGORY_ORDER.indexOf(a.categories[0]) - CATEGORY_ORDER.indexOf(b.categories[0]);
+  if (category || a.categories[0] !== 'plants-crops') return category;
+  if (!a.series || !b.series) return Number(!!b.series) - Number(!!a.series);
+  return a.series.id.localeCompare(b.series.id, 'en') || compareSeries(a, b);
+}
+
 function filteredItems() {
   const res = filterSearchItems(state.manifest, state.searchDocs, state.query, state.category);
   state.matchById = res.matchById;
-  return res.items;
+  state.rebuildCount = 0;
+  if (state.query.trim()) return res.items;
+  // Change browsing only. Search relevance and MCP share the original manifest.
+  const rebuilt = [], earlier = [];
+  for (const item of res.items) (isRebuilt(item) ? rebuilt : earlier).push(item);
+  state.rebuildCount = rebuilt.length;
+  return rebuilt.sort(compareRebuilt).concat(earlier);
 }
 
 function renderFilters() {
@@ -4767,7 +4826,20 @@ function renderCurrentPage(resetScroll = false) {
   const frag = document.createDocumentFragment();
   const imgsToObserve = [];
 
-  for (const item of slice) {
+  for (const [offset, item] of slice.entries()) {
+    const pos = start + offset;
+    if (!state.query.trim() && (offset === 0 || pos === state.rebuildCount)) {
+      const rebuilt = pos < state.rebuildCount;
+      const first = rebuilt ? 0 : state.rebuildCount;
+      const last = rebuilt ? state.rebuildCount : state.filtered.length;
+      const heading = document.createElement('h2');
+      heading.className = 'browse-heading' + (rebuilt ? ' rebuild' : '');
+      heading.textContent = rebuilt ? 'Rebuild' : 'Earlier releases';
+      const count = document.createElement('span');
+      count.textContent = `${pos - first + 1}–${Math.min(start + slice.length, last) - first} / ${last - first}`;
+      heading.appendChild(count);
+      frag.appendChild(heading);
+    }
     const btn = createCardEl(item);
     imgsToObserve.push([btn.querySelector('img'), item.id]);
     frag.appendChild(btn);
@@ -6788,7 +6860,7 @@ async function init() {
     if (hashId === 'libraries') setLibsOpen(true, false);
     const initialId = state.byId.has(hashId)
       ? hashId
-      : (state.byId.has('base-pair-gc') ? 'base-pair-gc' : (state.manifest[0] && state.manifest[0].id));
+      : state.filtered[0]?.id;
     if (initialId) {
       ensureIconVisiblePage(initialId);
       await selectIcon(initialId);
