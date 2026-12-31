@@ -946,6 +946,8 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   margin: -2px 0;
 }
 .series-bar label {
+  position: relative;
+  cursor: pointer;
   display: flex;
   flex: 1 1 140px;
   min-width: 0;
@@ -955,19 +957,92 @@ button, .card, .cat-opt, .pal-btn, .part-row, .rel-card, .swatch-chip {
   font-size: 11.5px;
 }
 .series-bar select {
+  -webkit-appearance: none;
+  appearance: none;
   flex: 1;
   min-width: 0;
   height: 26px;
-  padding: 0 4px;
+  padding: 0 24px 0 8px;
   border: 1px solid var(--btnb);
   border-radius: 6px;
   background: var(--btn);
   color: var(--fg);
   font: inherit;
+  font-size: 12px;
   text-overflow: ellipsis;
   cursor: pointer;
+  transition: border-color .12s;
 }
-.series-bar select:hover { background: var(--btnh-s); }
+.series-bar select:hover { border-color: var(--t3); }
+.series-bar select:focus, .series-bar select[aria-expanded="true"] {
+  outline: none;
+  border-color: var(--onb);
+}
+.series-bar .series-chevron {
+  position: absolute;
+  right: 7px;
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: var(--h4);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  transition: transform .13s ease;
+}
+.series-bar select[aria-expanded="true"] + .series-chevron { transform: rotate(180deg); }
+.series-menu {
+  position: fixed;
+  z-index: 52;
+  padding: 4px;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sbt) transparent;
+  background: var(--btn);
+  color: var(--fg);
+  border-radius: 8px;
+  box-shadow: var(--shm);
+  font: 12px/1.4 var(--font-sans);
+  user-select: none;
+  transform-origin: top;
+  animation: series-in .13s cubic-bezier(.2,.8,.2,1);
+}
+.series-menu.above { transform-origin: bottom; --offset: 4px; }
+@keyframes series-in {
+  from { opacity: 0; transform: translateY(var(--offset, -4px)) scale(.985); }
+  to { opacity: 1; transform: none; }
+}
+.series-menu [role="option"] {
+  position: relative;
+  min-height: 26px;
+  padding: 4px 10px 4px 24px;
+  border-radius: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: background-color .06s;
+}
+.series-menu [aria-selected="true"] { font-weight: 500; }
+.series-menu .active { background: var(--btnh); }
+.series-menu .active[aria-selected="true"] { background: var(--on); color: var(--onac); }
+.series-menu svg {
+  position: absolute;
+  left: 7px;
+  top: calc(50% - 6px);
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: var(--onb);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (pointer: coarse) {
+  .series-menu [role="option"] { padding-block: 9px; }
+}
 
 /* Stage */
 .stage-frame {
@@ -3482,8 +3557,14 @@ html:not(.in-embed) .search-input { width: 100%; min-width: 0; }
       </div>
 
       <div id="seriesBar" class="series-bar" hidden>
-        <label hidden>Stage<select id="seriesStage"></select></label>
-        <label hidden>Form<select id="seriesForm"></select></label>
+        <label hidden><span id="stageLabel">Stage</span>
+          <select id="seriesStage" aria-controls="seriesMenu" aria-expanded="false"></select>
+          <svg class="series-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+        </label>
+        <label hidden><span id="formLabel">Form</span>
+          <select id="seriesForm" aria-controls="seriesMenu" aria-expanded="false"></select>
+          <svg class="series-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+        </label>
       </div>
 
       <div id="detailSeg" class="seg seg-sm" role="group" aria-label="Illustration detail" hidden>
@@ -3593,6 +3674,7 @@ html:not(.in-embed) .search-input { width: 100%; min-width: 0; }
       </div>
     </aside>
   </main>
+  <div id="seriesMenu" class="series-menu" role="listbox" hidden></div>
 
   <div id="libModalBackdrop" class="lib-backdrop" hidden>
     <section id="libModal" class="lib-modal" role="dialog" aria-modal="true" aria-labelledby="libModalTitle">
@@ -3732,7 +3814,7 @@ html:not(.in-embed) .search-input { width: 100%; min-width: 0; }
 
   <div id="toast" class="toast" hidden></div>
 
-<script src="catalog-core.js?v=2.0.4"></script>
+<script src="catalog-core.js?v=2.0.5"></script>
 <script>
 'use strict';
 
@@ -4960,6 +5042,7 @@ function updateSelectedCardUI() {
 }
 
 function setDrawerOpen(open) {
+  if (!open) closeSeriesMenu();
   state.drawerOpen = Boolean(open);
   $('inspector').classList.toggle('open', state.drawerOpen);
   $('drawerBackdrop').classList.toggle('open', state.drawerOpen);
@@ -5033,7 +5116,128 @@ async function selectIcon(id, preferredPalId = null, opts = {}) {
   applySearchSpotlight(meta.id, true);
 }
 
+// Keep the two native selects as the source of options and change events.
+// A shared listbox sits outside the scrollable inspector, including in embed mode.
+const closeSeriesMenu = (() => {
+  const bar = $('seriesBar');
+  const menu = $('seriesMenu');
+  let field = null, cursor = -1, prefix = '', lastKey = 0;
+
+  function close() {
+    if (!field) return;
+    field.setAttribute('aria-expanded', 'false');
+    field.removeAttribute('aria-activedescendant');
+    field = null;
+    cursor = -1;
+    prefix = '';
+    menu.hidden = true;
+    menu.replaceChildren();
+  }
+
+  function highlight(index, scroll = true) {
+    const row = menu.children[index];
+    if (!row || index === cursor) return;
+    menu.children[cursor]?.classList.remove('active');
+    cursor = index;
+    row.classList.add('active');
+    field.setAttribute('aria-activedescendant', row.id);
+    if (scroll) row.scrollIntoView({ block: 'nearest' });
+  }
+
+  function open(select) {
+    close();
+    if (!select.options.length) return;
+    select.focus({ preventScroll: true });
+    field = select;
+    field.setAttribute('aria-expanded', 'true');
+    menu.setAttribute('aria-labelledby', select.parentElement.querySelector('span').id);
+    for (const option of select.options) {
+      const row = document.createElement('div');
+      row.id = 'series-choice-' + option.index;
+      row.setAttribute('role', 'option');
+      row.setAttribute('aria-selected', String(option.selected));
+      if (option.selected) {
+        row.innerHTML = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.2 4.8 8.8 9.8 3.4"/></svg>';
+      }
+      row.append(option.text);
+      row.onpointermove = e => { if (e.pointerType !== 'touch') highlight(option.index, false); };
+      row.onclick = () => commit(option.index);
+      menu.appendChild(row);
+    }
+    menu.hidden = false;
+    const above = placeListbox(select, menu, 150, 'left', 360);
+    menu.classList.toggle('above', above);
+    highlight(select.selectedIndex);
+  }
+
+  function commit(index) {
+    const select = field;
+    close();
+    if (!select || select.selectedIndex === index) return;
+    select.selectedIndex = index;
+    select.dispatchEvent(new Event('input', { bubbles: true }));
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+
+  function toggle(select) {
+    if (field === select) close();
+    else open(select);
+  }
+
+  for (const select of bar.querySelectorAll('select')) {
+    const label = select.parentElement;
+    label.addEventListener('pointerdown', e => {
+      if (e.button !== 0 || !e.isPrimary) return;
+      e.preventDefault();
+      toggle(select);
+    });
+    label.addEventListener('mousedown', e => e.preventDefault());
+    label.addEventListener('click', e => {
+      e.preventDefault();
+      // Keyboard and assistive-technology clicks have no pointer down.
+      if (e.detail === 0) toggle(select);
+    });
+    select.addEventListener('blur', close);
+    select.addEventListener('keydown', e => {
+      if (e.isComposing || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'Tab') { close(); return; }
+      if (!field && !['Enter', ' ', 'ArrowDown', 'ArrowUp'].includes(e.key)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (!field) { open(select); return; }
+      const count = select.options.length;
+      switch (e.key) {
+        case 'Escape': close(); break;
+        case 'Enter': case ' ': commit(cursor); break;
+        case 'ArrowUp': highlight((cursor + count - 1) % count); break;
+        case 'ArrowDown': highlight((cursor + 1) % count); break;
+        case 'PageUp': case 'Home': highlight(0); break;
+        case 'PageDown': case 'End': highlight(count - 1); break;
+        default: {
+          if (e.key.length !== 1 || e.altKey) break;
+          const key = e.key.toLowerCase();
+          prefix = e.timeStamp - lastKey < 600 && prefix !== key ? prefix + key : key;
+          lastKey = e.timeStamp;
+          for (let n = 0; n < count; n++) {
+            const i = (cursor + n + (prefix.length === 1 ? 1 : 0)) % count;
+            if (select.options[i].text.toLowerCase().startsWith(prefix)) { highlight(i); break; }
+          }
+        }
+      }
+    });
+  }
+  menu.addEventListener('mousedown', e => e.preventDefault());
+  document.addEventListener('pointerdown', e => {
+    if (field && !field.parentElement.contains(e.target) && !menu.contains(e.target)) close();
+  }, true);
+  $('inspector').addEventListener('scroll', close, { passive: true });
+  window.addEventListener('resize', close);
+  window.addEventListener('blur', close);
+  return close;
+})();
+
 function renderSeriesSwitch(id, token) {
+  closeSeriesMenu();
   const bar = $('seriesBar');
   const series = state.byId.get(id)?.series;
   if (!series?.id) {
@@ -5769,7 +5973,7 @@ function closeRepMenus() {
   closeRepPartMenu();
 }
 
-function placeRepPopover(anchorEl, menuEl, minW = 240, align = 'left') {
+function placeListbox(anchorEl, menuEl, minW = 240, align = 'left', maxH = 228) {
   const r = anchorEl.getBoundingClientRect();
   const vw = window.innerWidth;
   const vh = window.innerHeight;
@@ -5783,15 +5987,11 @@ function placeRepPopover(anchorEl, menuEl, minW = 240, align = 'left') {
   menuEl.style.width = `${Math.round(w)}px`;
   menuEl.style.left = `${Math.round(left)}px`;
 
-  if (below >= 140 || below >= above) {
-    menuEl.style.top = `${Math.round(r.bottom + 5)}px`;
-    menuEl.style.bottom = 'auto';
-    menuEl.style.maxHeight = `${Math.max(100, Math.min(228, Math.floor(below)))}px`;
-  } else {
-    menuEl.style.top = 'auto';
-    menuEl.style.bottom = `${Math.round(vh - r.top + 5)}px`;
-    menuEl.style.maxHeight = `${Math.max(100, Math.min(228, Math.floor(above)))}px`;
-  }
+  const up = below < Math.min(menuEl.scrollHeight, maxH) && above > below;
+  menuEl.style.top = up ? 'auto' : `${Math.round(r.bottom + 4)}px`;
+  menuEl.style.bottom = up ? `${Math.round(vh - r.top + 4)}px` : 'auto';
+  menuEl.style.maxHeight = `${Math.max(0, Math.min(maxH, Math.floor(up ? above : below)))}px`;
+  return up;
 }
 
 function setRepPartValue(partId) {
@@ -5872,7 +6072,7 @@ function openRepIconMenu() {
   menu.hidden = false;
   reportState.iconMenuOpen = true;
   inp.setAttribute('aria-expanded', 'true');
-  placeRepPopover(inp, menu, 268);
+  placeListbox(inp, menu, 268);
 }
 
 function stepRepIconMenu(delta) {
@@ -5942,7 +6142,7 @@ function openRepPartMenu() {
   reportState.partMenuOpen = true;
   btn.classList.add('open');
   btn.setAttribute('aria-expanded', 'true');
-  placeRepPopover(btn, menu, 256, 'right');
+  placeListbox(btn, menu, 256, 'right');
 }
 
 async function syncReportIconParts(preferredPartId = '') {
@@ -6427,8 +6627,8 @@ function reportInit() {
   });
   document.querySelector('#reportModal .rep-body').addEventListener('scroll', () => closeRepMenus(), { passive: true });
   addEventListener('resize', () => {
-    if (reportState.iconMenuOpen) placeRepPopover(iconInp, $('repIconMenu'), 268, 'left');
-    if (reportState.partMenuOpen) placeRepPopover($('btnRepPart'), $('repPartMenu'), 256, 'right');
+    if (reportState.iconMenuOpen) placeListbox(iconInp, $('repIconMenu'), 268, 'left');
+    if (reportState.partMenuOpen) placeListbox($('btnRepPart'), $('repPartMenu'), 256, 'right');
   });
 
   $('btnRepToggleLog').onclick = () => {
