@@ -6,6 +6,8 @@
 
 **Catalog: https://svgcase.svguest.online** · [GitHub Pages](https://jieqianghe.github.io/svgcase/)
 
+[Release status](STATUS.md) · [Migrating from v1.9.4](STATUS.md#migration-from-v194) · [Review plan](PLAN.md)
+
 The library includes original drawings and licensed restorations that preserve the source artwork. See the [drawing prompt](skills/svgcase-mineral-plate/PROMPT.md), [design guide and scientific checks](skills/svgcase-mineral-plate/DESIGN.md) and [zero-dependency MCP server](mcp/).
 
 ## Choosing an editable illustration

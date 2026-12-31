@@ -48,7 +48,9 @@ Separate the response into shape, color, prominence and intended use. If the rea
 
 At `b0a5c58`, 71 of the 87 plant anatomy sources were unchanged relative to `5ff3c10`. This is a review queue. The number counts unchanged files, including soil tiles, stress symbols and grafting diagrams. It does not measure scientific accuracy or prescribe 71 redraws.
 
-All 71 entries in that snapshot have been checked. The first four examples below were reviewed with the user. The next 65 drawings retain their catalog IDs and await visual review. These include 32 tissue and developmental views, 6 organ and plant comparisons, 8 grafting diagrams, 14 environmental cues and 5 soil tiles. The two published restorations, [heterograft](../../meta/plant-heterograft.json) and [shoot and root](../../meta/plant-shoot-root.json), retain their source geometry and credits. Each revised record links its references and states the limits of interpretation. The drawings use relative proportions without a calibrated scale.
+All 71 entries in that snapshot have been checked. The first four examples below serve as visual references. The next 65 were redrawn under their existing IDs. A further pass refined 44 of those drawings at `da49e59`. See the [release status](../../STATUS.md) and [remaining visual review](../../PLAN.md#next-review).
+
+The 65 drawings include 32 tissue and developmental views, 6 organ and plant comparisons, 8 grafting diagrams, 14 environmental cues and 5 soil tiles. The two published restorations, [heterograft](../../meta/plant-heterograft.json) and [shoot and root](../../meta/plant-shoot-root.json), retain their source geometry and credits. Each revised record links its references and states the limits of interpretation. The drawings use relative proportions without a calibrated scale.
 
 | Drawing and sources | Landmarks to compare |
 |---|---|
